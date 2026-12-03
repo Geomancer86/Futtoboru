@@ -1,0 +1,916 @@
+[
+  {
+    "id": "press-20190221-celtic-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-02-21",
+    "effective": "2019-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190221-celtic-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Celtic 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, second qualifying round, Celtic v Rosenborg: leg 1, 2018-07-25: Celtic 3-1 Rosenborg, Celtic Park, Glasgow, attendance 51,184, scorers: Celtic: Édouard 43', 75', Ntcham 46'; Rosenborg: Meling 16'; leg 2, 2018-08-01: Rosenborg 0-0 Celtic, Lerkendal Stadion, Trondheim, attendance 14,263, scorers: none. Aggregate checked in code: Celtic 3-1 Rosenborg, advancing Celtic (by aggregate; the page labels no advancing club in every case). UEFA Champions League, third qualifying round, Celtic v AEK Athens: leg 1, 2018-08-08: Celtic 1-1 AEK Athens, Celtic Park, Glasgow, attendance 54,370, scorers: Celtic: McGregor 17'; AEK: Klonaridis 44'; leg 2, 2018-08-14: AEK Athens 2-1 Celtic, Olympic Stadium, Athens, attendance 32,300, scorers: AEK: Galo 6', Livaja 50'; Celtic: Sinclair 78'. Aggregate checked in code: Celtic 2-3 AEK Athens, advancing AEK Athens (by aggregate; the page labels no advancing club in every case). Celtic then dropped to the Europa League play-off round. UEFA Europa League, play-off round, Sūduva v Celtic: leg 1, 2018-08-23: Sūduva 1-1 Celtic, Sūduva Stadium, Marijampolė, attendance not printed, scorers: Sūduva: Verbickas 13'; Celtic: Ntcham 3'; leg 2, 2018-08-30: Celtic 3-0 Sūduva, Celtic Park, Glasgow, attendance not printed, scorers: Celtic: Griffiths 27', McGregor 52', Ajer 61'. Aggregate checked in code: Sūduva 1-4 Celtic, advancing Celtic (by aggregate; the page labels no advancing club in every case). The group stage (Group B) is staged separately. UEFA Europa League, round of 32, Celtic v Valencia: leg 1, 2019-02-14: Celtic 0-2 Valencia, Celtic Park, Glasgow, attendance not printed, scorers: Valencia: Cheryshev 42', Sobrino 49'; leg 2, 2019-02-21: Valencia 1-0 Celtic, Mestalla, Valencia, attendance not printed, scorers: Valencia: Gameiro 70'. Aggregate checked in code: Celtic 0-3 Valencia, advancing Valencia (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20200227-celtic-europe-2019-20",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-02-27",
+    "effective": "2020-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200227-celtic-europe-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_in_Scottish_football"
+    ],
+    "notes": "R-382: Celtic 2019-20 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, first qualifying round, Sarajevo v Celtic: leg 1, 2019-07-09: Sarajevo 1-3 Celtic, Koševo City Stadium, Sarajevo, attendance not printed, scorers: Sarajevo: Oremuš 29'; Celtic: Johnston 35', Édouard 51', Sinclair 85'; leg 2, 2019-07-17: Celtic 2-1 Sarajevo, Celtic Park, Glasgow, attendance not printed, scorers: Celtic: Christie 26', McGregor 76'; Sarajevo: Tatar 63'. Aggregate checked in code: Sarajevo 2-5 Celtic, advancing Celtic (by aggregate; the page labels no advancing club in every case). UEFA Champions League, second qualifying round, Celtic v Nõmme Kalju: leg 1, 2019-07-24: Celtic 5-0 Nõmme Kalju, Celtic Park, Glasgow, attendance not printed, scorers: Celtic: Ajer 36', Christie 44' (pen.), 65', Griffiths 45+3', McGregor 77'; leg 2, 2019-07-30: Nõmme Kalju 0-2 Celtic, A Le Coq Arena, Tallinn, attendance not printed, scorers: Kulinits 10' (own goal, printed under Celtic), Shved 90+3'. Aggregate checked in code: Celtic 7-0 Nõmme Kalju, advancing Celtic (by aggregate; the page labels no advancing club in every case). The printed aggregate 0-7 is in the other club's order, same totals. UEFA Champions League, third qualifying round, CFR Cluj v Celtic: leg 1, 2019-08-07: CFR Cluj 1-1 Celtic, Stadionul Dr. Constantin Rădulescu, Cluj-Napoca, attendance 13,055, scorers: Cluj: Rondón 28'; Celtic: Forrest 37'; leg 2, 2019-08-13: Celtic 3-4 CFR Cluj, Celtic Park, Glasgow, attendance 50,964, scorers: Celtic: Forrest 51', Édouard 61', Christie 76'; Cluj: Deac 27', Omrani 74' (pen.), 80', Țucudean 90+7'. Aggregate checked in code: CFR Cluj 5-4 Celtic, advancing CFR Cluj (by aggregate; the page labels no advancing club in every case). The page text says \"5-4 aggregate defeat\", the scoreboard \"4-5\"; Celtic dropped into the Europa League play-off round. UEFA Europa League, play-off round, Celtic v AIK: leg 1, 2019-08-22: Celtic 2-0 AIK, Celtic Park, Glasgow, attendance 40,885, scorers: Celtic: Forrest 48', Édouard 73'; leg 2, 2019-08-29: AIK 1-4 Celtic, Friends Arena, Stockholm, attendance 28,410, scorers: AIK: Larsson 33' (pen.); Celtic: Forrest 17', Johnston 34', Jullien 87', Morgan 90+3'. Aggregate checked in code: Celtic 6-1 AIK, advancing Celtic (by aggregate; the page labels no advancing club in every case). The Scottish-football page prints the 34' goal as Linnér (own goal) where the club-season page prints Johnston; both as printed. UEFA Europa League, round of 32, Copenhagen v Celtic: leg 1, 2020-02-20: Copenhagen 1-1 Celtic, Parken Stadium, Copenhagen, attendance 34,346, scorers: Copenhagen: N'Doye 52'; Celtic: Édouard 14'; leg 2, 2020-02-27: Celtic 1-3 Copenhagen, Celtic Park, Glasgow, attendance 56,172, scorers: Celtic: Édouard 83' (pen.); Copenhagen: Santos 51', Biel 85', N'Doye 88'. Aggregate checked in code: Copenhagen 4-2 Celtic, advancing Copenhagen (by aggregate; the page labels no advancing club in every case). The group stage (Group E) is staged separately. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20201001-celtic-europe-2020-21",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-01",
+    "effective": "2020-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201001-celtic-europe-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_in_Scottish_football"
+    ],
+    "notes": "R-382: Celtic 2020-21 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, second qualifying round (single leg), Celtic v Ferencváros: 2020-08-26: Celtic 1-2 Ferencváros, Celtic Park, Glasgow, attendance not printed, scorers: Celtic: Christie 53'; Ferencváros: Siger 7', Nguen 75'. Result checked in code: Celtic 1-2 Ferencváros; winner Ferencváros. Celtic dropped into the Europa League third qualifying round. UEFA Europa League, third qualifying round (single leg), Riga v Celtic: 2020-09-24: Riga 0-1 Celtic, Skonto Stadium, Riga, attendance not printed, scorers: Celtic: Elyounoussi 90'. Result checked in code: Riga 0-1 Celtic; winner Celtic. UEFA Europa League, play-off round (single leg), FK Sarajevo v Celtic: 2020-10-01: FK Sarajevo 0-1 Celtic, Bilino Polje Stadium, Zenica, attendance not printed, scorers: Celtic: Édouard 70'. Result checked in code: FK Sarajevo 0-1 Celtic; winner Celtic. The group stage (Group H) is staged separately. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20220224-celtic-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-02-24",
+    "effective": "2022-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220224-celtic-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_in_Scottish_football"
+    ],
+    "notes": "R-382: Celtic 2021-22 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, second qualifying round, Celtic v Midtjylland: leg 1, 2021-07-20: Celtic 1-1 Midtjylland, Celtic Park, Glasgow, attendance 9,000, scorers: Celtic: Abada 39'; Midtjylland: Evander 66'; leg 2, 2021-07-28: Midtjylland 2-1 Celtic (a.e.t.), MCH Arena, Herning, attendance 4,890, scorers: Midtjylland: Mabil 61', Onyedika 94'; Celtic: McGregor 48'. Aggregate checked in code: Celtic 2-3 Midtjylland, advancing Midtjylland (by aggregate; the page labels no advancing club in every case). UEFA Europa League, third qualifying round, Jablonec v Celtic: leg 1, 2021-08-05: Jablonec 2-4 Celtic, Stadion Střelnice, Jablonec nad Nisou, attendance 4,805, scorers: Jablonec: Pilař 17', Bitton 85' (own goal, printed under Jablonec); Celtic: Abada 12', Furuhashi 16', Forrest 64', Christie 90'; leg 2, 2021-08-12: Celtic 3-0 Jablonec, Celtic Park, Glasgow, attendance 50,076, scorers: Celtic: Turnbull 25', 55', Forrest 72'. Aggregate checked in code: Jablonec 2-7 Celtic, advancing Celtic (by aggregate; the page labels no advancing club in every case). UEFA Europa League, play-off round, Celtic v AZ Alkmaar: leg 1, 2021-08-18: Celtic 2-0 AZ Alkmaar, Celtic Park, Glasgow, attendance 52,916, scorers: Celtic: Furuhashi 12', Letschert 61' (own goal); leg 2, 2021-08-26: AZ Alkmaar 2-1 Celtic, AFAS Stadion, Alkmaar, attendance 10,041, scorers: AZ: Aboukhlal 6', Starfelt 26' (own goal); Celtic: Furuhashi 3'. Aggregate checked in code: Celtic 3-2 AZ Alkmaar, advancing Celtic (by aggregate; the page labels no advancing club in every case). The Europa League group stage (Group G) is staged separately. UEFA Europa Conference League, knockout round play-offs, Celtic v Bodø/Glimt: leg 1, 2022-02-17: Celtic 1-3 Bodø/Glimt, Celtic Park, Glasgow, attendance 54,926, scorers: Celtic: Maeda 79'; Bodø/Glimt: Espejord 7', Pellegrino 55', Vetlesen 81'; leg 2, 2022-02-24: Bodø/Glimt 2-0 Celtic, Aspmyra Stadion, Bodø, attendance 5,801, scorers: Bodø/Glimt: Solbakken 9', Vetlesen 69'. Aggregate checked in code: Celtic 1-5 Bodø/Glimt, advancing Bodø/Glimt (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20250218-celtic-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-02-18",
+    "effective": "2025-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250218-celtic-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_in_Scottish_football"
+    ],
+    "notes": "R-382: Celtic 2024-25 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, knockout phase play-offs, Celtic v Bayern Munich: leg 1, 2025-02-12: Celtic 1-2 Bayern Munich, Celtic Park, Glasgow, attendance 57,406, scorers: Celtic: Maeda 79'; Bayern: Olise 45', Kane 49'; leg 2, 2025-02-18: Bayern Munich 1-1 Celtic, Allianz Arena, Munich, attendance 75,000, scorers: Bayern: Davies 90+4'; Celtic: Kühn 63'. Aggregate checked in code: Celtic 2-3 Bayern Munich, advancing Bayern Munich (by aggregate; the page labels no advancing club in every case). The league phase matches are staged separately (matchday events). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180830-rangers-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-08-30",
+    "effective": "2018-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180830-rangers-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_Rangers_F.C._season"
+    ],
+    "notes": "R-382: Rangers 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Rangers v Shkupi: leg 1, 2018-07-12: Rangers 2-0 Shkupi, Ibrox Stadium, Glasgow, attendance 49,309, scorers: Rangers: Murphy 23', Tavernier 90+2' (pen.); leg 2, 2018-07-17: Shkupi 0-0 Rangers, Philip II Arena, Skopje, attendance 4,750, scorers: none. Aggregate checked in code: Rangers 2-0 Shkupi, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, second qualifying round, Osijek v Rangers: leg 1, 2018-07-26: Osijek 0-1 Rangers, Stadion Gradski vrt, Osijek, attendance 7,112, scorers: Rangers: Morelos 18'; leg 2, 2018-08-02: Rangers 1-1 Osijek, Ibrox Stadium, Glasgow, attendance 48,202, scorers: Rangers: Katić 53'; Osijek scorer not printed. Aggregate checked in code: Osijek 1-2 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, third qualifying round, Rangers v Maribor: leg 1, 2018-08-09: Rangers 3-1 Maribor, Ibrox Stadium, Glasgow, attendance 48,001, scorers: Rangers: Morelos 6', Tavernier 50' (pen.), Coulibaly 86'; Maribor: Bajde 40'; leg 2, 2018-08-16: Maribor 0-0 Rangers, Ljudski vrt, Maribor, attendance 11,166, scorers: none. Aggregate checked in code: Rangers 3-1 Maribor, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, play-off round, Rangers v Ufa: leg 1, 2018-08-23: Rangers 1-0 Ufa, Ibrox Stadium, Glasgow, attendance 49,338, scorers: Rangers: Goldson 41'; leg 2, 2018-08-30: Ufa 1-1 Rangers, Neftyanik Stadium, Ufa, attendance 13,186, scorers: Ufa: Sysuyev 32'; Rangers: Ejaria 10'. Aggregate checked in code: Rangers 2-1 Ufa, advancing Rangers (by aggregate; the page labels no advancing club in every case). The printed aggregate 1-2 is in the other club's order, same totals. The group stage (Group G) is staged separately. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20200806-rangers-europe-2019-20",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-06",
+    "effective": "2020-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200806-rangers-europe-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_in_Scottish_football"
+    ],
+    "notes": "R-382: Rangers 2019-20 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, St Joseph's v Rangers: leg 1, 2019-07-09: St Joseph's 0-4 Rangers, Victoria Stadium, Gibraltar, attendance 2,050, scorers: Rangers: Jack 49', Ojo 56', Goldson 68', Morelos 76'; leg 2, 2019-07-18: Rangers 6-0 St Joseph's, Ibrox Stadium, Glasgow, attendance 45,718, scorers: Rangers: Aribo 3', Morelos 45+1', 57' (pen.), 66', Defoe 77', 86'. Aggregate checked in code: St Joseph's 0-10 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). The Scottish-football page prints leg 1 scorers as Jack 50' and Morelos 77'. UEFA Europa League, second qualifying round, Rangers v Progrès Niederkorn: leg 1, 2019-07-25: Rangers 2-0 Progrès Niederkorn, Ibrox Stadium, Glasgow, attendance 43,629, scorers: Rangers: Aribo 20', Ojo 54' (Tavernier 70' appears with a card icon, not counted); leg 2, 2019-08-01: Progrès Niederkorn 0-0 Rangers, Stade Josy Barthel, Luxembourg City, attendance 3,867, scorers: none. Aggregate checked in code: Rangers 2-0 Progrès Niederkorn, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, third qualifying round, Midtjylland v Rangers: leg 1, 2019-08-08: Midtjylland 2-4 Rangers, MCH Arena, Herning, attendance 9,322, scorers: Midtjylland: Onyeka 58', Kaba 63'; Rangers: Morelos 43', Aribo 52', Katić 56', Arfield 70'; leg 2, 2019-08-15: Rangers 3-1 Midtjylland, Ibrox Stadium, Glasgow, attendance 47,184, scorers: Rangers: Morelos 14', 49', Ojo 39'; Midtjylland: Evander 72'. Aggregate checked in code: Midtjylland 3-7 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, play-off round, Legia Warsaw v Rangers: leg 1, 2019-08-22: Legia Warsaw 0-0 Rangers, Polish Army Stadium, Warsaw, attendance 26,665, scorers: none; leg 2, 2019-08-29: Rangers 1-0 Legia Warsaw, Ibrox Stadium, Glasgow, attendance 45,463, scorers: Rangers: Morelos 90+1'. Aggregate checked in code: Legia Warsaw 0-1 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). The group stage (Group G) is staged separately. UEFA Europa League, round of 32, Rangers v Braga: leg 1, 2020-02-20: Rangers 3-2 Braga, Ibrox Stadium, Glasgow, attendance 49,378, scorers: Rangers: Hagi 67', 82', Aribo 75'; Braga: Fransérgio 11', Ruiz 59'; leg 2, 2020-02-26: Braga 0-1 Rangers, Estádio Municipal de Braga, attendance 18,113, scorers: Rangers: Kent 61' (Hagi 45+1' appears with a card icon, not counted). Aggregate checked in code: Rangers 4-2 Braga, advancing Rangers (by aggregate; the page labels no advancing club in every case). Leg 2 date as read (26 Feb) from the club-season page. UEFA Europa League, round of 16, Rangers v Bayer Leverkusen: leg 1, 2020-03-12: Rangers 1-3 Bayer Leverkusen, Ibrox Stadium, Glasgow, attendance 47,494, scorers: Rangers: Edmundson 75'; Leverkusen: Havertz 37' (pen.), Aránguiz 67', Bailey 88'; leg 2, 2020-08-06: Bayer Leverkusen 1-0 Rangers, BayArena, Leverkusen, attendance 0 (printed 0, behind closed doors), scorers: Leverkusen: Diaby 51'. Aggregate checked in code: Rangers 1-4 Bayer Leverkusen, advancing Bayer Leverkusen (by aggregate; the page labels no advancing club in every case). Leg 2 played behind closed doors after the Covid suspension. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20210318-rangers-europe-2020-21",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-03-18",
+    "effective": "2021-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210318-rangers-europe-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_in_Scottish_football"
+    ],
+    "notes": "R-382: Rangers 2020-21 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, second qualifying round (single leg), Lincoln Red Imps v Rangers: 2020-09-17: Lincoln Red Imps 0-5 Rangers, Victoria Stadium, Gibraltar, attendance not printed, scorers: Rangers: Tavernier 21', Goldson 45+4', Morelos 67', 88', Defoe 84'. Result checked in code: Lincoln Red Imps 0-5 Rangers; winner Rangers. UEFA Europa League, third qualifying round (single leg), Willem II v Rangers: 2020-09-24: Willem II 0-4 Rangers, Koning Willem II Stadion, Tilburg, attendance not printed, scorers: Rangers: Tavernier 22' (pen.), Kent 25', Helander 55', Goldson 71'. Result checked in code: Willem II 0-4 Rangers; winner Rangers. UEFA Europa League, play-off round (single leg), Rangers v Galatasaray: 2020-10-01: Rangers 2-1 Galatasaray, Ibrox Stadium, Glasgow, attendance not printed, scorers: Rangers: Arfield 52', Tavernier 59'; Galatasaray: Marcão 87'. Result checked in code: Rangers 2-1 Galatasaray; winner Rangers. The group stage (Group D) is staged separately. UEFA Europa League, round of 32, Antwerp v Rangers: leg 1, 2021-02-18: Antwerp 3-4 Rangers, Bosuilstadion, Antwerp, attendance not printed, scorers: Antwerp: Avenatti 45', Refaelov 45+8' (pen.), Hongla 66'; Rangers: Aribo 38', Barišić 59' (pen.), Kent 83', Barišić 90' (pen.); leg 2, 2021-02-25: Rangers 5-2 Antwerp, Ibrox Stadium, Glasgow, attendance not printed, scorers: Rangers: Morelos 9', Patterson 46', Kent 55', Barišić 79' (pen.), Itten 90+2' (pen.); Antwerp: Refaelov 31', Lamkel Zé 57'. Aggregate checked in code: Antwerp 5-9 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, round of 16, Slavia Prague v Rangers: leg 1, 2021-03-11: Slavia Prague 1-1 Rangers, Sinobo Stadium, Prague, attendance 300, scorers: Slavia: Stanciu 7'; Rangers: Helander 36'; leg 2, 2021-03-18: Rangers 0-2 Slavia Prague, Ibrox Stadium, Glasgow, attendance not printed, scorers: Slavia: Olayinka 14', Stanciu 74'. Aggregate checked in code: Slavia Prague 3-1 Rangers, advancing Slavia Prague (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20220414-rangers-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-14",
+    "effective": "2022-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220414-rangers-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-382: Rangers 2021-22 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, third qualifying round, Malmö FF v Rangers: leg 1, 2021-08-03: Malmö FF 2-1 Rangers, Eleda Stadion, Malmö, attendance 5,820, scorers: Malmö: Rieks 47', Birmančević 49'; Rangers: Davis 90+5'; leg 2, 2021-08-10: Rangers 1-2 Malmö FF, Ibrox Stadium, Glasgow, attendance 47,021, scorers: Rangers: Morelos 18'; Malmö: Čolak 53', 57'. Aggregate checked in code: Malmö FF 4-2 Rangers, advancing Malmö FF (by aggregate; the page labels no advancing club in every case). UEFA Europa League, play-off round, Rangers v Alashkert: leg 1, 2021-08-19: Rangers 1-0 Alashkert, Ibrox Stadium, Glasgow, attendance 42,649, scorers: Rangers: Morelos 67'; leg 2, 2021-08-26: Alashkert 0-0 Rangers, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 6,800, scorers: none. Aggregate checked in code: Rangers 1-0 Alashkert, advancing Rangers (by aggregate; the page labels no advancing club in every case). The group stage (Group A) is staged separately. UEFA Europa League, knockout round play-offs, Borussia Dortmund v Rangers: leg 1, 2022-02-17: Borussia Dortmund 2-4 Rangers, Westfalenstadion, Dortmund, attendance 10,000, scorers: Dortmund: Bellingham 51', Guerreiro 82'; Rangers: Tavernier 38' (pen.), Morelos 41', Lundstram 49', Zagadou 54' (own goal); leg 2, 2022-02-24: Rangers 2-2 Borussia Dortmund, Ibrox Stadium, Glasgow, attendance 47,709, scorers: Rangers: Tavernier 22' (pen.), 57'; Dortmund: Bellingham 31', Malen 42'. Aggregate checked in code: Borussia Dortmund 4-6 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Europa League, round of 16, Rangers v Red Star Belgrade: leg 1, 2022-03-10: Rangers 3-0 Red Star Belgrade, Ibrox Stadium, Glasgow, attendance 48,589, scorers: Rangers: Tavernier 11' (pen.), Morelos 15', Balogun 51'; leg 2, 2022-03-17: Red Star Belgrade 2-1 Rangers, Red Star Stadium, Belgrade, attendance not printed, scorers: Red Star: Ivanic 10', Nabouhane 90+3' (pen.); Rangers: Kent 56'. Aggregate checked in code: Rangers 4-2 Red Star Belgrade, advancing Rangers (by aggregate; the page labels no advancing club in every case). The printed aggregate 2-4 is in the other club's order, same totals. The Scottish-football page prints the aggregate as \"2-4\" and flags it; the knockout-phase page prints 4-2 with Rangers advancing. UEFA Europa League, quarter-final, Braga v Rangers: leg 1, 2022-04-07: Braga 1-0 Rangers, Estádio Municipal de Braga, attendance not printed, scorers: Braga: Ruiz 40'; leg 2, 2022-04-14: Rangers v Braga, score not in the part read. Aggregate and advancing club not derived (a leg score is missing from the read). Leg 2 and the semi-final v RB Leipzig were beyond the part of the pages read; the final (v Eintracht Frankfurt) is staged separately. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20220824-rangers-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-08-24",
+    "effective": "2022-08-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220824-rangers-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_in_Scottish_football"
+    ],
+    "notes": "R-382: Rangers 2022-23 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, third qualifying round, Union Saint-Gilloise v Rangers: leg 1, 2022-08-02: Union Saint-Gilloise 2-0 Rangers, Den Dreef, Leuven, attendance 1,100, scorers: Union: Teuma 27', Vanzeir 76' (pen.); leg 2, 2022-08-09: Rangers 3-0 Union Saint-Gilloise, Ibrox Stadium, Glasgow, attendance 48,454, scorers: Rangers: Tavernier 45' (pen.), Čolak 58', Tillman 79' (78' on the Scottish-football page). Aggregate checked in code: Union Saint-Gilloise 2-3 Rangers, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Champions League, play-off round, Rangers v PSV Eindhoven: leg 1, 2022-08-16: Rangers 2-2 PSV Eindhoven, Ibrox Stadium, Glasgow, attendance 49,097, scorers: Rangers: Čolak 40', Lawrence 70'; PSV: Sangaré 37', Obispo 78'; leg 2, 2022-08-24: PSV Eindhoven 0-1 Rangers, Philips Stadion, Eindhoven, attendance 34,893, scorers: Rangers: Čolak 60'. Aggregate checked in code: Rangers 3-2 PSV Eindhoven, advancing Rangers (by aggregate; the page labels no advancing club in every case). The Group A matches are staged separately. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20231130-rangers-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-30",
+    "effective": "2023-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231130-rangers-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-382: Rangers 2023-24 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, third qualifying round, Rangers v Servette: leg 1, 2023-08-09: Rangers 2-1 Servette, Ibrox Stadium, Glasgow, attendance 48,956, scorers: Rangers: Tavernier 6' (pen.), Dessers 15'; Servette: Bedia 44' (pen.); leg 2, 2023-08-15: Servette 1-1 Rangers, Stade de Genève, Lancy, attendance 26,000, scorers: Servette: Kutesa 22'; Rangers: Tavernier 50'. Aggregate checked in code: Rangers 3-2 Servette, advancing Rangers (by aggregate; the page labels no advancing club in every case). UEFA Champions League, play-off round, Rangers v PSV Eindhoven: leg 1, 2023-08-22: Rangers 2-2 PSV Eindhoven, Ibrox Stadium, Glasgow, attendance 47,537, scorers: Rangers: Sima 45', Matondo 76'; PSV: Sangaré 61', de Jong 80'; leg 2, 2023-08-30: PSV Eindhoven 5-1 Rangers, Philips Stadion, Eindhoven, attendance 34,560, scorers: PSV: Saibari 35', 53', de Jong 66', Veerman 78', Goldson 81' (own goal); Rangers: Tavernier 64'. Aggregate checked in code: Rangers 3-7 PSV Eindhoven, advancing PSV Eindhoven (by aggregate; the page labels no advancing club in every case). UEFA Europa League, Group C: match 1, 2023-09-21: Rangers 1-0 Real Betis, Ibrox Stadium, Glasgow, attendance 45,634, scorers: Rangers: Sima 67'; match 2, 2023-10-05: Aris Limassol 2-1 Rangers, Alphamega Stadium, Kolossi, attendance 3,911, scorers: Aris: Moucketou-Moussounda 9', Babicka 59'; Rangers: Sima 70'; match 3, 2023-10-26: Sparta Prague 0-0 Rangers, Stadion Letná, Prague, attendance 18,250, scorers: none; match 4, 2023-11-09: Rangers 2-1 Sparta Prague, Ibrox Stadium, Glasgow, attendance 48,838, scorers: Rangers: Danilo 11', Cantwell 20'; Sparta: Haraslín 77'; match 5, 2023-11-30: Rangers 1-1 Aris Limassol, venue not printed, attendance not printed, scorers: score from the group grid; details not in the part read; match 6, date not printed: Real Betis 2-3 Rangers, venue not printed, attendance not printed, scorers: score from the group grid; date and details not in the part read. Group C table as printed: Rangers 1st, 11 points, P6 W3 D2 L1 GF8 GA6 (agrees with the six scores, checked in code). The round-of-16 tie v Benfica is not staged: the two pages read disagree (one lists Benfica 2-2 Rangers and Rangers 1-0 Benfica yet a 3-2 Benfica aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20250306-rangers-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-03-06",
+    "effective": "2025-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250306-rangers-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-382: Rangers 2024-25 European ties (not already staged), as printed by the pages in sources. UEFA Champions League, third qualifying round, Dynamo Kyiv v Rangers: leg 1, 2024-08-06: Dynamo Kyiv 1-1 Rangers, Arena Lublin, Lublin, attendance 8,315, scorers: Dynamo Kyiv: Yarmolenko 37' (38' on the Scottish-football page); Rangers: Dessers 90+4'; leg 2, 2024-08-13: Rangers 0-2 Dynamo Kyiv, Hampden Park, Glasgow, attendance 39,180, scorers: Dynamo Kyiv: Pikhalyonok 82', Voloshyn 84'. Aggregate checked in code: Dynamo Kyiv 3-1 Rangers, advancing Dynamo Kyiv (by aggregate; the page labels no advancing club in every case). UEFA Europa League, league phase: match 1, 2024-09-26: Malmö FF 0-2 Rangers, Malmö, attendance 20,021, scorers: Rangers: Bajrami 1', McCausland 76'; match 2, 2024-10-03: Rangers 1-4 Lyon, Ibrox Stadium, Glasgow, attendance 41,981, scorers: Rangers: Lawrence 14'; Lyon: Fofana 10', 55', Lacazette 19', 45+1'; match 3, 2024-10-24: Rangers 4-0 FCSB, Ibrox Stadium, Glasgow, attendance 41,191, scorers: Rangers: Lawrence 10', Černý 31', 55', Igamane 71'; match 4, 2024-11-07: Olympiacos 1-1 Rangers, Karaiskakis Stadium, Piraeus, attendance 31,795, scorers: Olympiacos: El Kaabi 56'; Rangers: Dessers 64'; match 5, 2024-11-28: Nice 1-4 Rangers, Allianz Riviera, Nice, attendance 18,008, scorers: Nice: Bouanani 83'; Rangers: Černý 35', Diomande 38', Igamane 45+3', 54'; match 6, 2024-12-12: Rangers 1-1 Tottenham Hotspur, Ibrox Stadium, Glasgow, attendance 48,064, scorers: Rangers: Igamane 47'; Tottenham: Kulusevski 75'; match 7, 2025-01-23: Manchester United 2-1 Rangers, Old Trafford, Manchester, attendance 73,288, scorers: Man United: Butland 52' (own goal), Fernandes 90+2'; Rangers: Dessers 88'; match 8, 2025-01-30: Rangers 2-1 Union Saint-Gilloise, Ibrox Stadium, Glasgow, attendance 46,993, scorers: Rangers: Raskin 20', Černý 55'; Union: Mac Allister 83'. The page read prints no league table; the eight scores give Rangers 14 points (checked in code). UEFA Europa League, round of 16, Fenerbahçe v Rangers: leg 1, 2025-03-06: Fenerbahçe 1-3 Rangers, Şükrü Saracoğlu Stadium, Istanbul, attendance 42,090, scorers: Fenerbahçe: Djiku 30'; Rangers: Dessers 6', Černý 42', 81'; leg 2, date not printed: Rangers v Fenerbahçe, score not in the part read. Aggregate and advancing club not derived (a leg score is missing from the read). Leg 2 and the quarter-final were not in the part read; the bracket page prints \"3 (3)\" against \"3 (2)\" for Rangers without leg detail, not staged as a result. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180816-hibernian-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-08-16",
+    "effective": "2018-08-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180816-hibernian-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_Hibernian_F.C._season"
+    ],
+    "notes": "R-382: Hibernian 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Hibernian v NSÍ Runavík: leg 1, 2018-07-12: Hibernian 6-1 NSÍ Runavík, Easter Road, Edinburgh, attendance 12,501, scorers: Hibernian: Kamberi 3' (pen.), 21', 48', Shaw 29', Mallan 43', 84'; NSÍ: Knudsen 53'; leg 2, 2018-07-19: NSÍ Runavík 4-6 Hibernian, Svangaskarð, Toftir, attendance 587, scorers: NSÍ: Ambrose 1' (own goal), Olsen 6', 35', 57'; Hibernian: McGinn 10', Stevenson 16', Gray 45+1', Ambrose 50', Mallan 70', 77'. Aggregate checked in code: Hibernian 12-5 NSÍ Runavík, advancing Hibernian (by aggregate; the page labels no advancing club in every case). UEFA Europa League, second qualifying round, Hibernian v Asteras Tripolis: leg 1, 2018-07-26: Hibernian 3-2 Asteras Tripolis, Easter Road, Edinburgh, attendance 14,148, scorers: Hibernian: Ambrose 64', Gray 77', Kamberi 90+3'; Asteras: Kyriakopoulous 12', 35'; leg 2, 2018-08-02: Asteras Tripolis 1-1 Hibernian, Theodoros Kolokotronis Stadium, Tripoli, attendance 3,870, scorers: Asteras: Tsilianidis 56'; Hibernian: McGinn 44'. Aggregate checked in code: Hibernian 4-3 Asteras Tripolis, advancing Hibernian (by aggregate; the page labels no advancing club in every case). UEFA Europa League, third qualifying round, Hibernian v Molde: leg 1, 2018-08-09: Hibernian 0-0 Molde, Easter Road, Edinburgh, attendance 16,339, scorers: none; leg 2, 2018-08-16: Molde 3-0 Hibernian, Aker Stadion, Molde, attendance 5,554, scorers: Molde: Haaland 35', 82', Aursnes 66'. Aggregate checked in code: Hibernian 0-3 Molde, advancing Molde (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20210812-hibernian-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-08-12",
+    "effective": "2021-08-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210812-hibernian-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Hibernian_F.C._season"
+    ],
+    "notes": "R-382: Hibernian 2021-22 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, second qualifying round, Hibernian v FC Santa Coloma: leg 1, 2021-07-22: Hibernian 3-0 FC Santa Coloma, Easter Road, Edinburgh, attendance 4,697, scorers: Hibernian: Boyle 14' (pen.), 47', Nisbet 81'; leg 2, 2021-07-29: FC Santa Coloma 1-2 Hibernian, Estadi Nacional, Andorra la Vella, attendance 0 (printed 0, behind closed doors), scorers: Santa Coloma: Lopez 70'; Hibernian: Murphy 73', MacKay 75'. Aggregate checked in code: Hibernian 5-1 FC Santa Coloma, advancing Hibernian (by aggregate; the page labels no advancing club in every case). Leg 2 behind closed doors. UEFA Europa Conference League, third qualifying round, Hibernian v HNK Rijeka: leg 1, 2021-08-05: Hibernian 1-1 HNK Rijeka, Easter Road, Edinburgh, attendance 5,600, scorers: Hibernian: Boyle 67'; Rijeka: Ampem 61'; leg 2, 2021-08-12: HNK Rijeka 4-1 Hibernian, Stadion Rujevica, Rijeka, attendance 4,077, scorers: Rijeka: Pavičić 36', Issah 68', McGinn 73' (own goal), Bušnja 90+3'; Hibernian: Magennis 56'. Aggregate checked in code: Hibernian 2-5 HNK Rijeka, advancing HNK Rijeka (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20230823-hibernian-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-08-23",
+    "effective": "2023-08-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230823-hibernian-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Hibernian_F.C._season"
+    ],
+    "notes": "R-382: Hibernian 2023-24 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, second qualifying round, Inter Club d'Escaldes v Hibernian: leg 1, 2023-07-27: Inter Club d'Escaldes 2-1 Hibernian, Estadi Comunal d'Andorra la Vella, attendance 223, scorers: Escaldes: Gallego 15', Assoubre 71'; Hibernian: Newell 90+1'; leg 2, 2023-08-03: Hibernian 6-1 Inter Club d'Escaldes, Easter Road, Edinburgh, attendance 13,840, scorers: Hibernian: Boyle 10', 21', Doidge 29', Campbell 48', 61', Youan 65'; Escaldes: De la Torre 83'. Aggregate checked in code: Inter Club d'Escaldes 3-7 Hibernian, advancing Hibernian (by aggregate; the page labels no advancing club in every case). UEFA Europa Conference League, third qualifying round, Hibernian v Luzern: leg 1, 2023-08-10: Hibernian 3-1 Luzern, Easter Road, Edinburgh, attendance 13,075, scorers: Hibernian: Newell 46', Vente 72', Obita 90'; Luzern: Beka 56'; leg 2, 2023-08-17: Luzern 2-2 Hibernian, Swissporarena, Lucerne, attendance 13,987, scorers: Luzern: Kadák 16', Ademi 67'; Hibernian: Youan 10', Boyle 73'. Aggregate checked in code: Hibernian 5-3 Luzern, advancing Hibernian (by aggregate; the page labels no advancing club in every case). The printed aggregate 3-5 is in the other club's order, same totals. UEFA Europa Conference League, play-off round, Hibernian v Aston Villa: leg 1, 2023-08-23: Hibernian 0-5 Aston Villa, Easter Road, Edinburgh, attendance not printed, scorers: Aston Villa: Watkins (minute and other scorers cut off in the read); leg 2, date not printed: Aston Villa v Hibernian, score not in the part read. Aggregate and advancing club not derived (a leg score is missing from the read). Leg 2 not in the part read; the prose prints an 8-0 aggregate defeat (leg 2 score not staged, not derived). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180802-aberdeen-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-08-02",
+    "effective": "2018-08-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180802-aberdeen-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Aberdeen 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, second qualifying round, Aberdeen v Burnley: leg 1, 2018-07-26: Aberdeen 1-1 Burnley, Pittodrie Stadium, Aberdeen, attendance 20,313, scorers: Aberdeen: Mackay-Steven 19' (pen.); Burnley: Vokes 80'; leg 2, 2018-08-02: Burnley 3-1 Aberdeen (a.e.t.), venue not printed, attendance not printed, scorers: Burnley: Wood 6', Cork 101', Barnes 114'; Aberdeen: Ferguson (minute cut off). Aggregate checked in code: Aberdeen 2-4 Burnley, advancing Burnley (by aggregate; the page labels no advancing club in every case). Venue of leg 2 not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20190815-aberdeen-europe-2019-20",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-08-15",
+    "effective": "2019-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190815-aberdeen-europe-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Aberdeen_F.C._season"
+    ],
+    "notes": "R-382: Aberdeen 2019-20 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Aberdeen v RoPS Rovaniemi: leg 1, 2019-07-11: Aberdeen 2-1 RoPS Rovaniemi, Pittodrie Stadium, Aberdeen, attendance 14,377, scorers: Aberdeen: McGinn 36', Cosgrove 48'; RoPS: Jäntti 90+3'; leg 2, 2019-07-18: RoPS Rovaniemi 1-2 Aberdeen, Rovaniemen keskuskenttä, Rovaniemi, attendance 1,992, scorers: RoPS: Kada 2'; Aberdeen: Cosgrove 26' (pen.), Ferguson 90+4'. Aggregate checked in code: Aberdeen 4-2 RoPS Rovaniemi, advancing Aberdeen (by aggregate; the page labels no advancing club in every case). UEFA Europa League, second qualifying round, Chikhura Sachkhere v Aberdeen: leg 1, 2019-07-25: Chikhura Sachkhere 1-1 Aberdeen, Boris Paichadze Dinamo Arena, Tbilisi, attendance 3,218, scorers: Chikhura: Koripadze 41' (pen.); Aberdeen: Cosgrove 68' (pen.); leg 2, 2019-08-01: Aberdeen 5-0 Chikhura Sachkhere, Pittodrie Stadium, Aberdeen, attendance 15,167, scorers: Aberdeen: Cosgrove 9', 20', 80', Leigh 58', Wright 64'. Aggregate checked in code: Chikhura Sachkhere 1-6 Aberdeen, advancing Aberdeen (by aggregate; the page labels no advancing club in every case). UEFA Europa League, third qualifying round, Rijeka v Aberdeen: leg 1, 2019-08-08: Rijeka 2-0 Aberdeen, Stadion Rujevica, Rijeka, attendance 6,452, scorers: Rijeka: Čolak 62' (pen.), Murić 87'; leg 2, 2019-08-15: Aberdeen 0-2 Rijeka, Pittodrie Stadium, Aberdeen, attendance 15,246, scorers: Rijeka: Lončar 10', Čolak 32'. Aggregate checked in code: Rijeka 4-0 Aberdeen, advancing Rijeka (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20200924-aberdeen-europe-2020-21",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-24",
+    "effective": "2020-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200924-aberdeen-europe-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Aberdeen_F.C._season"
+    ],
+    "notes": "R-382: Aberdeen 2020-21 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round (single leg), Aberdeen v NSÍ Runavík: 2020-08-27: Aberdeen 6-0 NSÍ Runavík, Pittodrie Stadium, Aberdeen, attendance not printed, scorers: Aberdeen: Ferguson 37', Main 43', Hedges 50', 59', 87' (pen.), Hayes 60'. Result checked in code: Aberdeen 6-0 NSÍ Runavík; winner Aberdeen. UEFA Europa League, second qualifying round (single leg), Viking v Aberdeen: 2020-09-17: Viking 0-2 Aberdeen, Viking Stadion, Stavanger, attendance not printed, scorers: Aberdeen: McCrorie 45+1', Hedges 78'. Result checked in code: Viking 0-2 Aberdeen; winner Aberdeen. UEFA Europa League, third qualifying round (single leg), Sporting CP v Aberdeen: 2020-09-24: Sporting CP 1-0 Aberdeen, Estádio José Alvalade, Lisbon, attendance not printed, scorers: Sporting: Tomás 7'. Result checked in code: Sporting CP 1-0 Aberdeen; winner Sporting CP. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20210826-aberdeen-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-08-26",
+    "effective": "2021-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210826-aberdeen-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Aberdeen_F.C._season"
+    ],
+    "notes": "R-382: Aberdeen 2021-22 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, second qualifying round, Aberdeen v BK Häcken: leg 1, 2021-07-22: Aberdeen 5-1 BK Häcken, Pittodrie Stadium, Aberdeen, attendance 5,665, scorers: Aberdeen: Considine 28', Ferguson 44' (pen.), 53', Ramirez 84', McLennan 90+3'; Häcken: Jeremejeff 59'; leg 2, 2021-07-29: BK Häcken 2-0 Aberdeen, Hisingen Arena, Gothenburg, attendance 823, scorers: Häcken: Olsson 51', Bengtsson 68'. Aggregate checked in code: Aberdeen 5-3 BK Häcken, advancing Aberdeen (by aggregate; the page labels no advancing club in every case). UEFA Europa Conference League, third qualifying round, Breiðablik v Aberdeen: leg 1, 2021-08-05: Breiðablik 2-3 Aberdeen, Laugardalsvöllur, Reykjavík, attendance 1,197, scorers: Breiðablik: Eyjólfsson 16', Vilhjálmsson 43' (pen.); Aberdeen: Ramirez 3', 49', Ferguson 11'; leg 2, 2021-08-12: Aberdeen 2-1 Breiðablik, Pittodrie Stadium, Aberdeen, attendance 15,107, scorers: Aberdeen: Hedges 47', 70'; Breiðablik: Eyjólfsson 59'. Aggregate checked in code: Breiðablik 3-5 Aberdeen, advancing Aberdeen (by aggregate; the page labels no advancing club in every case). UEFA Europa Conference League, play-off round, Qarabağ v Aberdeen: leg 1, 2021-08-19: Qarabağ 1-0 Aberdeen, Tofiq Bahramov Stadium, Baku, attendance 9,756, scorers: Qarabağ: Romero 30'; leg 2, 2021-08-26: Aberdeen 1-3 Qarabağ, Pittodrie Stadium, Aberdeen, attendance 15,533, scorers: Aberdeen: Ferguson 90+2' (pen.); Qarabağ: Bayramov 8', Kady 18', Zoubir 72'. Aggregate checked in code: Qarabağ 4-1 Aberdeen, advancing Qarabağ (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20230824-aberdeen-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-08-24",
+    "effective": "2023-08-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230824-aberdeen-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Aberdeen_F.C._season"
+    ],
+    "notes": "R-382: Aberdeen 2023-24 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, play-off round, BK Häcken v Aberdeen: leg 1, 2023-08-24: BK Häcken 2-2 Aberdeen, Bravida Arena, Gothenburg, attendance 4,424, scorers: Häcken: Layouni 36', Sadiq 69' (pen.); Aberdeen: Miovski 75', Devlin 79'; leg 2, date not printed: Aberdeen v BK Häcken, score not in the part read. Aggregate and advancing club not derived (a leg score is missing from the read). Leg 2 not in the part read; the summary prints Aberdeen out 5-3 on aggregate (leg 2 score not staged, not derived). Aberdeen then went into the Conference League, Group G (third; Eintracht Frankfurt, HJK, PAOK): the page prose gives Eintracht Frankfurt 2-1 Aberdeen (Polvara scoring), a 1-1 draw with HJK (Miovski), a draw with PAOK (McGrath free-kick) and a 2-0 home win over Eintracht Frankfurt as the last European match; dates, venues and the rest not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20190718-kilmarnock-europe-2019-20",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-07-18",
+    "effective": "2019-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190718-kilmarnock-europe-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Kilmarnock_F.C._season"
+    ],
+    "notes": "R-382: Kilmarnock 2019-20 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Connah's Quay Nomads v Kilmarnock: leg 1, 2019-07-11: Connah's Quay Nomads 1-2 Kilmarnock, Belle Vue, Rhyl, attendance 1,410, scorers: Kilmarnock: Brophy 82' (pen.), Findlay 90+2'; Connah's Quay scorer not printed; leg 2, 2019-07-18: Kilmarnock 0-2 Connah's Quay Nomads, Rugby Park, Kilmarnock, attendance 8,306, scorers: scorers not printed. Aggregate checked in code: Connah's Quay Nomads 3-2 Kilmarnock, advancing Connah's Quay Nomads (by aggregate; the page labels no advancing club in every case). The page prints leg 1 as \"2-1\" with Kilmarnock marked away (Kilmarnock first); read here as Connah's Quay 1-2 Kilmarnock, which fits the printed 3-2 aggregate to Connah's Quay; leg 1 played at Rhyl. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20240829-kilmarnock-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-08-29",
+    "effective": "2024-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240829-kilmarnock-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Kilmarnock_F.C._season"
+    ],
+    "notes": "R-382: Kilmarnock 2024-25 European ties (not already staged), as printed by the pages in sources. UEFA Europa League and Conference League, second qualifying round (Cercle Brugge), third qualifying round (Tromsø), play-off round (Copenhagen), as printed: match 1, 2024-07-25: Kilmarnock 1-1 Cercle Brugge, Rugby Park, Kilmarnock, attendance 10,410, scorers: Kilmarnock: Watson 70'; Cercle scorer not printed; match 2, 2024-08-01: Cercle Brugge 0-1 Kilmarnock, Jan Breydel Stadium, Bruges, attendance 10,230, scorers: scorers not printed; match 3, 2024-08-08: Kilmarnock 2-2 Tromsø, Rugby Park, Kilmarnock, attendance 6,995, scorers: Kilmarnock: Vassell 6', Wales 90+2'; match 4, 2024-08-15: Tromsø 1-0 Kilmarnock, Romssa Arena, Tromsø, attendance 5,891, scorers: Skjærvik 11' (own goal) printed in the Kilmarnock column; match 5, 2024-08-22: Copenhagen 0-2 Kilmarnock, Parken, Copenhagen, attendance 17,056, scorers: scorers not printed; match 6, 2024-08-29: Kilmarnock 1-1 Copenhagen, Rugby Park, Kilmarnock, attendance 8,083, scorers: Kilmarnock: Watkins 16'. The read is internally inconsistent: the table is printed \"Kilmarnock first\" but home/away labels follow the venue, and Tromsø 1-0 Kilmarnock (with a Tromsø own goal) conflicts with Kilmarnock then playing the play-off round. Orientation unresolved; no aggregate or advancing club derived. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20210826-st-johnstone-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-08-26",
+    "effective": "2021-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210826-st-johnstone-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_St_Johnstone_F.C._season"
+    ],
+    "notes": "R-382: St Johnstone 2021-22 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, third qualifying round, Galatasaray v St Johnstone: leg 1, 2021-08-05: Galatasaray 1-1 St Johnstone, Başakşehir Fatih Terim Stadium, Istanbul, attendance 6,216, scorers: Galatasaray: Boey 60'; St Johnstone: Kerr 58' (pen.); leg 2, 2021-08-12: St Johnstone 2-4 Galatasaray, McDiarmid Park, Perth, attendance 9,106, scorers: St Johnstone: Kerr 36', O'Halloran 90+3'; Galatasaray: Diagne 29', Aktürkoglu 64', Feghouli 70', Kilinç 90+2'. Aggregate checked in code: Galatasaray 5-3 St Johnstone, advancing Galatasaray (by aggregate; the page labels no advancing club in every case). The printed aggregate 3-5 is in the other club's order, same totals. UEFA Europa Conference League, play-off round, LASK v St Johnstone: leg 1, 2021-08-19: LASK 1-1 St Johnstone, Wörthersee Stadion, Klagenfurt, attendance 550, scorers: LASK: Karamoko 60' (pen.); St Johnstone: Kane 17'; leg 2, 2021-08-26: St Johnstone 0-2 LASK, McDiarmid Park, Perth, attendance 8,845, scorers: LASK: Balic 72', Raguž 85' (pen.). Aggregate checked in code: LASK 3-1 St Johnstone, advancing LASK (by aggregate; the page labels no advancing club in every case). The printed aggregate 1-3 is in the other club's order, same totals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20221013-heart-of-midlothian-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-10-13",
+    "effective": "2022-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221013-heart-of-midlothian-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "R-382: Heart of Midlothian 2022-23 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, play-off round, FC Zürich v Heart of Midlothian: leg 1, 2022-08-18: FC Zürich 2-1 Heart of Midlothian, Kybunpark, St. Gallen, attendance 7,958, scorers: Zürich: Guerrero 32', Džemaili 34'; Hearts: Shankland 22' (pen.); leg 2, 2022-08-25: Heart of Midlothian 0-1 FC Zürich, Tynecastle Park, Edinburgh, attendance 17,225, scorers: Zürich: Rohner 80'. Aggregate checked in code: FC Zürich 3-1 Heart of Midlothian, advancing FC Zürich (by aggregate; the page labels no advancing club in every case). The printed aggregate 1-3 is in the other club's order, same totals. UEFA Europa Conference League, group stage, matchdays 1-4 (matchdays 5-6 cut off in the read): match 1, 2022-09-08: Heart of Midlothian 0-4 İstanbul Başakşehir, Tynecastle Park, Edinburgh, attendance 15,131, scorers: Başakşehir: Kaldırım 26', Ndayishimiye 67', Okaka 75', Özcan 82'; match 2, 2022-09-15: RFS 0-2 Heart of Midlothian, Skonto Stadium, Riga, attendance 6,747, scorers: Hearts: Shankland 43' (pen.), Forrest 90+3'; match 3, 2022-10-06: Heart of Midlothian 0-3 Fiorentina, Tynecastle Park, Edinburgh, attendance 17,243, scorers: Fiorentina: Mandragora 4', Kouamé 42', Jović 79'; match 4, 2022-10-13: Fiorentina 5-1 Heart of Midlothian, Stadio Artemio Franchi, Florence, attendance 18,576, scorers: Fiorentina: Jović 5', Biraghi 22', González 31', 79' (pen.), Barák 38'; Hearts: Humphrys 47'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20230831-heart-of-midlothian-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-08-31",
+    "effective": "2023-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230831-heart-of-midlothian-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "R-382: Heart of Midlothian 2023-24 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, third qualifying round, Rosenborg v Heart of Midlothian: leg 1, 2023-08-10: Rosenborg 2-1 Heart of Midlothian, Lerkendal Stadion, Trondheim, attendance 11,882, scorers: Rosenborg: Frederiksen 14', Nelson 45+1'; Hearts: Shankland 78'; leg 2, 2023-08-17: Heart of Midlothian 3-1 Rosenborg, Tynecastle Park, Edinburgh, attendance 17,942, scorers: Hearts: Shankland 13', Devlin 50', 90+2'; Rosenborg: Þorvaldsson 5'. Aggregate checked in code: Rosenborg 3-4 Heart of Midlothian, advancing Heart of Midlothian (by aggregate; the page labels no advancing club in every case). UEFA Europa Conference League, play-off round, Heart of Midlothian v PAOK: leg 1, 2023-08-24: Heart of Midlothian 1-2 PAOK, Tynecastle Park, Edinburgh, attendance 17,409, scorers: Hearts: Shankland 9' (pen.); PAOK: Shwab 12', Živković 75'; leg 2, 2023-08-31: PAOK 4-0 Heart of Midlothian, Toumba Stadium, Thessaloniki, attendance 19,032, scorers: PAOK: Taison 16', 71', Thomas 23', Konstantelias 58'. Aggregate checked in code: Heart of Midlothian 1-6 PAOK, advancing PAOK (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20241219-heart-of-midlothian-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-19",
+    "effective": "2024-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241219-heart-of-midlothian-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "R-382: Heart of Midlothian 2024-25 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, play-off round, Viktoria Plzeň v Heart of Midlothian: leg 1, 2024-08-22: Viktoria Plzeň 1-0 Heart of Midlothian, Doosan Arena, Plzeň, attendance 10,506, scorers: Plzeň: Oyegoke 90+6' (own goal); leg 2, 2024-08-29: Heart of Midlothian 0-1 Viktoria Plzeň, Tynecastle Park, Edinburgh, attendance 18,164, scorers: Plzeň: Červ 76'. Aggregate checked in code: Viktoria Plzeň 2-0 Heart of Midlothian, advancing Viktoria Plzeň (by aggregate; the page labels no advancing club in every case). Hearts then entered the Conference League league phase. UEFA Conference League, league phase: match 1, 2024-10-03: Dinamo Minsk 1-2 Heart of Midlothian, Sumgayit City Stadium, Sumgayit, attendance 0 (printed 0, behind closed doors), scorers: Alfred 21'; Politevich 37' (own goal); Dhanda 90+4' (sides not labelled in the read); match 2, 2024-10-24: Heart of Midlothian 2-0 Omonia, Tynecastle Park, Edinburgh, attendance 17,178, scorers: Hearts: Forrest 16', Spittal 23'; match 3, 2024-11-07: Heart of Midlothian 0-2 1. FC Heidenheim, Tynecastle Park, Edinburgh, attendance 17,692, scorers: Heidenheim: Conteh 57', Schöppner 89'; match 4, 2024-11-28: Cercle Brugge 2-0 Heart of Midlothian, Jan Breydel Stadium, Bruges, attendance 7,722, scorers: Cercle: Efekele 40', Magnée 90'; match 5, 2024-12-12: Copenhagen 2-0 Heart of Midlothian, Parken Stadium, Copenhagen, attendance not printed, scorers: Copenhagen: Chiakha 48', Diks 78' (pen.); match 6, 2024-12-19: Heart of Midlothian 2-2 Petrocub Hîncești, Tynecastle Park, Edinburgh, attendance 17,103, scorers: Hearts: Wilson 64', Spittal 70'; Petrocub: Plătică 20', Mudrac 83' (pen.). The league table was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20220811-dundee-united-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-08-11",
+    "effective": "2022-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220811-dundee-united-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Dundee_United_F.C._season"
+    ],
+    "notes": "R-382: Dundee United 2022-23 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, third qualifying round, Dundee United v AZ Alkmaar: leg 1, 2022-08-04: Dundee United 1-0 AZ Alkmaar, Tannadice Park, Dundee, attendance 10,181, scorers: Dundee United: Middleton 61'; leg 2, 2022-08-11: AZ Alkmaar 7-0 Dundee United, AFAS Stadion, Alkmaar, attendance 11,005, scorers: AZ: Pavlidis 21', 36', Reijnders 31', 41', Evjen 44', de Wit 46', Lahdo 74'. Aggregate checked in code: Dundee United 1-7 AZ Alkmaar, advancing AZ Alkmaar (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20220728-motherwell-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-28",
+    "effective": "2022-07-28",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220728-motherwell-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Motherwell_F.C._season"
+    ],
+    "notes": "R-382: Motherwell 2022-23 European ties (not already staged), as printed by the pages in sources. UEFA Europa Conference League, second qualifying round v Sligo Rovers (totals only): no match detail. Only the infobox and overview table were read: second qualifying round v Sligo Rovers, 2 matches played between 21 July and 28 July 2022, 0 W 0 D 2 L, goals 0-3. Match dates, venues and scores are not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20240815-st-mirren-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-08-15",
+    "effective": "2024-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240815-st-mirren-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_St_Mirren_F.C._season"
+    ],
+    "notes": "R-382: St Mirren 2024-25 European ties (not already staged), as printed by the pages in sources. UEFA Conference League, second qualifying round, Valur v St Mirren: leg 1, 2024-07-25: Valur 0-0 St Mirren, Hlíðarendi, Reykjavík, attendance 1,200, scorers: none (Valur red card: Jóhannsson 81'); leg 2, 2024-08-01: St Mirren 4-1 Valur, St Mirren Park, Paisley, attendance 6,715, scorers: St Mirren: Rooney 16', Olusanya 52', O'Hara 65', Iacovitti 87'; Valur: Haraldsson 75' (pen.). Aggregate checked in code: Valur 1-4 St Mirren, advancing St Mirren (by aggregate; the page labels no advancing club in every case). UEFA Conference League, third qualifying round, St Mirren v SK Brann: leg 1, 2024-08-08: St Mirren 1-1 SK Brann, St Mirren Park, Paisley, attendance 7,023, scorers: St Mirren: Olusanya 90'; Brann: Myhre 75'; leg 2, 2024-08-15: SK Brann 3-1 St Mirren, Brann Stadion, Bergen, attendance 14,500, scorers: Brann: Soltvedt 5', Myhre 85', Heggebø 88'; St Mirren: Iacovitti 74'. Aggregate checked in code: St Mirren 2-4 SK Brann, advancing SK Brann (by aggregate; the page labels no advancing club in every case). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-the-new-saints-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-the-new-saints-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_qualifying_phase_and_play-off_round",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: The New Saints 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, second qualifying round, The New Saints v Lincoln Red Imps: leg 1, The New Saints 2-1 Lincoln Red Imps (summary table, tie order; date, host and venue not printed); leg 2, The New Saints 1-1 Lincoln Red Imps (summary table, tie order; date, host and venue not printed). Aggregate checked in code: The New Saints 3-2 Lincoln Red Imps, advancing The New Saints (by aggregate; the page labels no advancing club in every case). Summary table only: leg dates (26 July; 31 July to 2 August), venues and scorers not printed in the part read. UEFA Europa League, third qualifying round, The New Saints v Midtjylland: leg 1, The New Saints 0-2 Midtjylland (summary table, tie order; date, host and venue not printed); leg 2, The New Saints 1-3 Midtjylland (summary table, tie order; date, host and venue not printed). Aggregate checked in code: The New Saints 1-5 Midtjylland, advancing Midtjylland (by aggregate; the page labels no advancing club in every case). Summary table only: leg dates (first legs 7 and 9 August; second legs 16 August), venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-crusaders-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-crusaders-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_qualifying_phase_and_play-off_round",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Crusaders 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, second qualifying round, Olimpija Ljubljana v Crusaders: leg 1, Olimpija Ljubljana 5-1 Crusaders (summary table, tie order; date, host and venue not printed); leg 2, Olimpija Ljubljana 1-1 Crusaders (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Olimpija Ljubljana 6-2 Crusaders, advancing Olimpija Ljubljana (by aggregate; the page labels no advancing club in every case). Summary table only: dates (26 July; 31 July to 2 August), venues and scorers not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-cork-city-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-cork-city-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_qualifying_phase_and_play-off_round",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Cork City 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, third qualifying round, Cork City v Rosenborg: leg 1, Cork City 0-2 Rosenborg (summary table, tie order; date, host and venue not printed); leg 2, Cork City 0-3 Rosenborg (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Cork City 0-5 Rosenborg, advancing Rosenborg (by aggregate; the page labels no advancing club in every case). Summary table only (Cork had a bye to this round): dates (first legs 7 and 9 August; second legs 16 August), venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180802-dundalk-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-08-02",
+    "effective": "2018-08-02",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180802-dundalk-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Dundalk 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, FCI Levadia v Dundalk: leg 1, FCI Levadia 0-1 Dundalk (summary table, tie order; date, host and venue not printed); leg 2, FCI Levadia 1-2 Dundalk (summary table, tie order; date, host and venue not printed). Aggregate checked in code: FCI Levadia 1-3 Dundalk, advancing Dundalk (by aggregate; the page labels no advancing club in every case). Summary table only: first legs 10-12 July, second legs 17-19 July 2018; venues, exact dates and scorers not printed. UEFA Europa League, second qualifying round, Dundalk v AEK Larnaca: leg 1, Dundalk 0-0 AEK Larnaca (summary table, tie order; date, host and venue not printed); leg 2, Dundalk 0-4 AEK Larnaca (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Dundalk 0-4 AEK Larnaca, advancing AEK Larnaca (by aggregate; the page labels no advancing club in every case). Summary table only; the read lists leg 2 as \"AEK Larnaca v Dundalk 0-4\" in tie order (Dundalk 0, AEK 4); AEK advanced. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-shamrock-rovers-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-shamrock-rovers-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Shamrock Rovers 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Shamrock Rovers v AIK: leg 1, Shamrock Rovers 0-1 AIK (summary table, tie order; date, host and venue not printed); leg 2, Shamrock Rovers 1-1 AIK (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Shamrock Rovers 1-2 AIK, advancing AIK (by aggregate; the page labels no advancing club in every case). Summary table only; leg 2 after extra time (a.e.t. printed); dates, venues, scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-connahs-quay-nomads-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-connahs-quay-nomads-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Connah's Quay Nomads 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Connah's Quay Nomads v Shakhtyor Soligorsk: leg 1, Connah's Quay Nomads 1-3 Shakhtyor Soligorsk (summary table, tie order; date, host and venue not printed); leg 2, Connah's Quay Nomads 0-2 Shakhtyor Soligorsk (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Connah's Quay Nomads 1-5 Shakhtyor Soligorsk, advancing Shakhtyor Soligorsk (by aggregate; the page labels no advancing club in every case). Summary table only; dates (10-12 and 17-19 July), venues, scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-derry-city-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-derry-city-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Derry City 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Derry City v Dinamo Minsk: leg 1, Derry City 0-2 Dinamo Minsk (summary table, tie order; date, host and venue not printed); leg 2, Derry City 2-1 Dinamo Minsk (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Derry City 2-3 Dinamo Minsk, advancing Dinamo Minsk (by aggregate; the page labels no advancing club in every case). Summary table only; dates, venues, scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-cliftonville-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-cliftonville-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Cliftonville 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Cliftonville v Nordsjælland: leg 1, Cliftonville 0-1 Nordsjælland (summary table, tie order; date, host and venue not printed); leg 2, Cliftonville 1-2 Nordsjælland (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Cliftonville 1-3 Nordsjælland, advancing Nordsjælland (by aggregate; the page labels no advancing club in every case). Summary table only; dates, venues, scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180719-coleraine-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-19",
+    "effective": "2018-07-19",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180719-coleraine-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Coleraine 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, first qualifying round, Coleraine v Spartak Subotica: leg 1, Coleraine 1-1 Spartak Subotica (summary table, tie order; date, host and venue not printed); leg 2, Coleraine 2-0 Spartak Subotica (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Coleraine 3-1 Spartak Subotica, advancing Coleraine (by aggregate; the page labels no advancing club in every case). The printed aggregate 1-3 is in the other club's order, same totals. Summary table only; dates, venues, scorers not printed. The read lists leg 2 as \"2-0\" while the aggregate is 1-3 to Spartak, so leg 2 is probably printed in home order (Spartak 2, Coleraine 0); kept as read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  },
+  {
+    "id": "press-20180710-bala-town-europe-2018-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-07-10",
+    "effective": "2018-07-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180710-bala-town-europe-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+    ],
+    "notes": "R-382: Bala Town 2018-19 European ties (not already staged), as printed by the pages in sources. UEFA Europa League, preliminary round, Tre Fiori v Bala Town: leg 1, Tre Fiori 3-0 Bala Town (summary table, tie order; date, host and venue not printed); leg 2, Tre Fiori 0-1 Bala Town (summary table, tie order; date, host and venue not printed). Aggregate checked in code: Tre Fiori 3-1 Bala Town, advancing Tre Fiori (by aggregate; the page labels no advancing club in every case). Summary table only; dates, venues, scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country."
+  }
+]
