@@ -99,7 +99,7 @@ public final class Commentary {
             return null;
         }
         String token = token(e);
-        if (token == null || (linesmen && "appeal_refused".equals(token) && !e.crowdSwayed())) {
+        if (token == null || (linesmen && "appeal_refused".equals(token) && !e.crowdSwayed() && !e.flagLean())) {
             return null; // ERA-1891-VIEW: a refusal the umpires' lean decided has no place in the linesmen era
         }
         String text = pick(token, e, 0);
@@ -111,6 +111,9 @@ public final class Commentary {
         if (appeal(e) && e.leanDecided() && (e.crowdSwayed() || !linesmen)) {
             // B-19 V10 (MATCH_VOICES 5.1): the umpires' lean (umpire era only), or the crowd's roar, decided it
             text = text + " " + pick(e.crowdSwayed() ? "voice_crowd" : "voice_lean", e, 2);
+        } else if (appeal(e) && linesmen && e.flagLean()) {
+            // ENG-LINESMEN: a club linesman's flag carried the referee on a close call
+            text = text + " " + pick("voice_flag", e, 2);
         }
         String flavour = flavour(e);
         return flavour == null ? text : text + " " + flavour;

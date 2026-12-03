@@ -54,11 +54,13 @@ public final class LawRecord {
     public boolean unheard;
     /** B-19 (MATCH_VOICES 5.1): the lean changed the decision; and the crowd's part of it did. */
     public boolean leanDecided, crowdSwayed;
+    /** ENG-LINESMEN (1891+): a linesman's club lean in his flag decided it (then {@link #leanDecided} too). */
+    public boolean flagLeanDecided;
 
     void clear() {
         tick = 0;
         type = foulKind = 0;
-        appealed = refereeCalled = given = unheard = leanDecided = crowdSwayed = false;
+        appealed = refereeCalled = given = unheard = leanDecided = crowdSwayed = flagLeanDecided = false;
         appealingTeam = offender = victim = restartType = restartTeam = scoringTeam = -1;
         x = y = z = evidence = restartX = restartY = 0;
         homeUmpireVote = awayUmpireVote = refereeVote = NO_VOTE;

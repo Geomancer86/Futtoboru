@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.38"; // CAL-D (FUT-03 CAL pass): roll drag, injury risk, plan bonus in engine/ticks.json
+    public static final String ENGINE_VERSION = "ecs-0.39"; // ENG-LINESMEN: 1891+ linesmen flag, the referee rules (1888-91 unchanged)
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;

@@ -92,6 +92,7 @@ public final class MatchReport {
         VARIANTS.put("report_disputed_lm", 3);
         VARIANTS.put("report_disputed_denied_lm", 2);
         VARIANTS.put("report_voice_crowd_lm", 2);
+        VARIANTS.put("report_voice_flag_lm", 2); // ENG-LINESMEN: a club linesman's flag decided a call
         VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
@@ -629,7 +630,8 @@ public final class MatchReport {
 
         /** ERA-1891-VIEW: an appeal the home umpire's lean decided (not the crowd's roar, detail 2) */
         static boolean umpiresLean(MatchFacts.Incident i) {
-            return (i.type() == MatchEventType.OFFSIDE_APPEAL || i.type() == MatchEventType.FOUL) && i.detail() != 2;
+            return (i.type() == MatchEventType.OFFSIDE_APPEAL || i.type() == MatchEventType.FOUL) && i.detail() != 2
+                    && i.detail() != 3; // ENG-LINESMEN: 2 the crowd, 3 a linesman's flag (both told from 1891)
         }
 
         /** How telling an incident is: a sending-off over a man carried off over a lace cut over a passenger. */
@@ -675,6 +677,9 @@ public final class MatchReport {
                 case FOUL: // B-19 (MATCH_VOICES 5.1): only when the lean changed the outcome
                     if (i.detail() == 2) {
                         return format(variant(linesmen ? "report_voice_crowd_lm" : "report_voice_crowd"), f.home(), when);
+                    }
+                    if (i.detail() == 3) { // ENG-LINESMEN: a club linesman's flag carried the referee
+                        return format(variant("report_voice_flag_lm"), team(i.home()), when);
                     }
                     // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
                     return crew == null ? format(variant("report_voice_lean"), f.home(), when)

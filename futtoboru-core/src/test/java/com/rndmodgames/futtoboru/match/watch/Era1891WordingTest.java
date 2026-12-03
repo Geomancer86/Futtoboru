@@ -210,6 +210,29 @@ class Era1891WordingTest {
     }
 
     @Test
+    void aLinesmansFlagThatDecidedACallIsToldFrom1891() {
+        // ENG-LINESMEN: the flag's lean (MatchEvent.FLAG_LEAN) is told in the ticker and the report, never as an umpire's
+        int flag = MatchEvent.appeal(-1, 1, true, 0, false, 0) | MatchEvent.LEAN_DECIDED | MatchEvent.FLAG_LEAN;
+        for (boolean named : new boolean[] { false, true }) {
+            Commentary c = commentary(crew(LINESMEN_DAY), named);
+            String refused = c.line(ev(70, MatchEventType.OFFSIDE_APPEAL, Team.HOME, 1, -1, flag));
+            assertNotNull(refused, "a refusal the flag decided is told");
+            assertTrue(refused.contains("linesman") && !umpire(refused) && !refused.contains("{"), refused);
+        }
+        for (String lang : LANGS) {
+            Properties p = bundle(lang);
+            MatchFacts.Play play = new MatchFacts.Play(0, 0, 4, 3, 1, 1, null, null, 0, 0,
+                    List.of(new MatchFacts.Incident(MatchEventType.OFFSIDE_APPEAL, 70, false, null, 3)));
+            String after = MatchReport.write(facts(LINESMEN_DAY, play), null, List.of(), crew(LINESMEN_DAY),
+                    p::getProperty).getParagraph();
+            assertFalse(after.contains("{") || umpire(after), lang + ": " + after);
+            if (lang.startsWith("en")) {
+                assertTrue(after.contains("linesman") && after.contains("Aston Villa"), after);
+            }
+        }
+    }
+
+    @Test
     void theLinesmenEraBaseFallsBackToThePlainSet() {
         Commentary c = commentary(crew(LINESMEN_DAY), true);
         MatchEvent goal = ev(30, MatchEventType.GOAL, Team.HOME, 1, -1, 0);
@@ -228,7 +251,8 @@ class Era1891WordingTest {
                 "voices_referee_appeal_denied_lm_2", "report_disputed_lm_3", "report_disputed_denied_lm_2",
                 "report_voice_crowd_lm_2", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm",
                 "watch_cm_kickoff_lm_named_2", "watch_cm_offside_lm_3", "watch_cm_foul_7_lm_2",
-                "watch_cm_disputed_ref_off_lm_named_2", "watch_cm_appeal_refused_lm_2", "watch_cm_voice_crowd_lm_2" };
+                "watch_cm_disputed_ref_off_lm_named_2", "watch_cm_appeal_refused_lm_2", "watch_cm_voice_crowd_lm_2",
+                "watch_cm_voice_flag_lm_2", "report_voice_flag_lm_2" };
         for (String lang : LANGS) {
             Properties p = bundle(lang);
             for (String k : keys) {
