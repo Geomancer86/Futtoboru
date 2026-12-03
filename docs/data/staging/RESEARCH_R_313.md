@@ -85,3 +85,8 @@ Cesar Sanchez (cesar-sanchez-1865), Sergio Ramos (sergio-ramos-1986), Xavi (xavi
 1. R-313b: the men not reached (the clubs after the first ones in the order printed by the script; Boca, Hibernian, Manchester City remainder, Celtic remainder, Porto, Marseille, Ajax...), same method.
 2. Re-try the unresolved with the Wikipedia article titles.
 3. England-staged men whose only Wikidata citizenship is the United Kingdom: Scottish, Welsh and Northern Irish men need the national team (P1532) or the birth place, not P27.
+
+## Fold (R-313, 2026-12-03)
+- `incoming/R-313/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 236 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
