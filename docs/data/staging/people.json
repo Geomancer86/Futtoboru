@@ -37805,9 +37805,10 @@
     "lastName": "Ramsay",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (17 apps, 0 goals). Nationality as on the page."
   },
@@ -453385,5 +453386,57 @@
       "https://en.wikipedia.org/wiki/Tom_McLean_(Scottish_footballer)"
     ],
     "notes": "RS-SQ93b: Full back, Derby County 1892-93 per the Wikipedia infobox; born Alexandria, August 1866. Not tom-mclean-1863."
+  },
+  {
+    "id": "reuben-pitman-1864",
+    "firstName": "Reuben",
+    "lastName": "Pitman",
+    "born": "1864-04-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reuben_Pitman",
+      "https://www.wikidata.org/wiki/Q7375995"
+    ],
+    "notes": "RS-SQ90: Wikidata P54 lists Derby County with a club span covering 1889-90; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
+  },
+  {
+    "id": "samuel-mills-1871",
+    "firstName": "Samuel",
+    "lastName": "Mills",
+    "born": "1871",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Mills_(footballer)",
+      "https://www.wikidata.org/wiki/Q7412195"
+    ],
+    "notes": "RS-SQ90: Wikidata P54 lists Derby County with a club span covering 1891-92; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
+  },
+  {
+    "id": "john-murray-1865",
+    "firstName": "John",
+    "lastName": "Murray",
+    "born": "1865-04-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)",
+      "https://www.wikidata.org/wiki/Q16031804"
+    ],
+    "notes": "RS-SQ90: Wikidata P54 lists Sunderland A with a club span covering 1890-91; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
+  },
+  {
+    "id": "teddy-may-1865",
+    "firstName": "Teddy",
+    "lastName": "May",
+    "born": "1865-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teddy_May",
+      "https://www.wikidata.org/wiki/Q5344371"
+    ],
+    "notes": "RS-SQ90: Wikidata P54 lists Burton Swifts with a club span covering 1892-93; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
   }
 ]
