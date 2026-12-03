@@ -167,7 +167,8 @@ public class NegotiationScreenTable extends VisTable {
                     LanguageModLoader.format("jobs_counter_accepted_text", terms));
         } else if (counter != null) {
             info(stage, LanguageModLoader.getValue("jobs_counter_rejected_title"),
-                    LanguageModLoader.format("jobs_counter_rejected_text", terms));
+                    LanguageModLoader.format("jobs_counter_rejected_text", terms,
+                            LanguageModLoader.getValue(jobManager.lastCounterWhy())));
         } else {
             Log.info(Log.UI_JOBS, "NegotiationScreenTable", "Counter-offer could not be made");
         }

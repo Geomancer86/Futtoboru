@@ -763,7 +763,7 @@ public class ReElectionManager {
         messages.deliverMessage(meetingMessage(league, season, vote, clubs, order));
         Club own = ownClub();
         if (own != null && candidates.contains(own.getId())) {
-            messages.deliverMessage(resultMessage(league, season, vote, own));
+            messages.deliverMessage(resultMessage(league, season, vote, own, now));
         }
     }
 
@@ -1225,7 +1225,8 @@ public class ReElectionManager {
                 LanguageModLoader.format("msg_reelection_meeting_title", seasonName(league, season)), text.toString());
     }
 
-    private Message resultMessage(League league, CompetitionEdition season, ReElection vote, Club own) {
+    private Message resultMessage(League league, CompetitionEdition season, ReElection vote, Club own,
+            LocalDateTime now) {
         boolean member = vote.getRetiringIds().contains(own.getId());
         boolean elected = vote.getElectedIds().contains(own.getId());
         String key = member ? (elected ? "msg_reelection_result_reelected" : "msg_reelection_result_out")
@@ -1234,6 +1235,10 @@ public class ReElectionManager {
         String text = LanguageModLoader.format(key, own.getName(), league.getName()) + "\n\n"
                 + LanguageModLoader.format("msg_reelection_result_votes", vote.getVotes().get(i))
                 + secondResultLine(league, vote, own, elected);
+        if (!elected) {
+            // WHY-AUDIT: a club turned down is told what weighed with the members
+            text += "\n" + whyLine(parts(own, league, season, now, member));
+        }
         boolean inSecond = vote.getSecondElectedIds().contains(own.getId());
         League lower = !elected && !inSecond ? laterLeague(league) : null;
         ReElection offer = null;

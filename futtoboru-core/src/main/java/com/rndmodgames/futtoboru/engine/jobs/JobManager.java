@@ -509,6 +509,10 @@ public class JobManager {
                 Person applicant = getPersonById(app.getApplicantId());
                 if (applicant != null) {
                     applicant.getActiveApplicationIds().remove(app.getId());
+                    Club filled = currentGame.getClubById(opening.getClubId());
+                    if (filled != null && applicant == currentGame.getOwner()) {
+                        sendRefusal(applicant, filled, "job_refused_filled"); // WHY-AUDIT: a turned-down letter says why
+                    }
                 }
             }
         }
@@ -694,14 +698,16 @@ public class JobManager {
             Log.info(Log.ENGINE_JOBS, "JobManager", "Application rejected: " + application.getId() + " (match: "
                     + matchPercentage + "%, standing " + applicant.getReputation() + "/" + jobOpening.getMinReputation()
                     + (dismissedHere ? ", dismissed here" : "") + ")");
-            if (shortOfStanding && !dismissedHere && club != null && applicant == currentGame.getOwner()) {
-                sendRefusal(applicant, club);
+            if (club != null && applicant == currentGame.getOwner()) {
+                // WHY-AUDIT: every turning-down of the player's letter says why
+                sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
+                        : shortOfStanding ? "job_refused_standing" : "job_refused_match");
             }
         }
     }
 
     /** BUG-10: the club's letter turning the player down for want of standing (the reason, in his inbox). */
-    private void sendRefusal(Person applicant, Club club) {
+    private void sendRefusal(Person applicant, Club club, String reasonKey) {
         Message message = new Message();
         message.setId(nextId());
         message.setRemitent(null);
@@ -710,7 +716,7 @@ public class JobManager {
         message.setPriority(MessagePriority.NORMAL);
         message.setMessageType(MSG_REFUSED_STANDING);
         message.setTitle(LanguageModLoader.format("job_refused_standing_title", club.getName()));
-        message.setPlainTextMessage(LanguageModLoader.format("job_refused_standing", club.getName(),
+        message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
                 applicant.getReputation(), minStanding(currentGame, club)));
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -955,6 +961,13 @@ public class JobManager {
 
     // ========== Negotiation ==========
 
+    /** WHY-AUDIT: the bundle key of why the last counter-offer was refused (salary or length), null when it was taken. */
+    public String lastCounterWhy() {
+        return counterWhy;
+    }
+
+    private String counterWhy;
+
     /**
      * Submit a counter-offer: one negotiation round. The club accepts terms within
      * {@link JobConstants#AI_NEGOTIATION_TOLERANCE} of the salary it advertised and 3 months of its contract
@@ -1001,6 +1014,7 @@ public class JobManager {
         BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
         boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
         boolean lengthAcceptable = advertisedLength == null || Math.abs(newContractLength - advertisedLength) <= 3;
+        counterWhy = salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
 
         if (salaryAcceptable && lengthAcceptable) {
             originalOffer.setSalary(salary);
