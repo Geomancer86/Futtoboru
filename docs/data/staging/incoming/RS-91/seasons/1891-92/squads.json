@@ -1,0 +1,20 @@
+[
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "jimmy-ross-1866",
+      "george-drummond-1865",
+      "fred-dewhurst-1863"
+    ],
+    "notes": "RS-91, unverified: Wikipedia 'List of Preston North End F.C. players' gives career spans covering 1891-92 (Jimmy Ross 1883-94, top scorer 1891-92 with 18 goals; George Drummond 1883-99; Fred Dewhurst 1888-95). Ids reused from core/staging."
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "jonathan-staley-1868"
+    ],
+    "notes": "RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular."
+  }
+]

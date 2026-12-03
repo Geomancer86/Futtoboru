@@ -1,0 +1,42 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1892-01-16,blackpool,sheffield-united,0,3,,,WP-FAC92
+R1,1892-01-23,preston-north-end,middlesbrough-ironopolis,6,0,,,WP-FAC92
+R1,1892-01-16,stoke,casuals,3,0,,,WP-FAC92;match void (replayed)
+R1R,1892-01-23,stoke,casuals,3,0,,,WP-FAC92
+R1,1892-01-16,nottingham-forest,newcastle-east-end,2,1,,,WP-FAC92
+R1,1892-01-16,blackburn-rovers,derby-county,4,1,,,WP-FAC92
+R1,1892-01-16,aston-villa,heanor-town,4,1,,,WP-FAC92
+R1,1892-01-16,sheffield-wednesday,bolton-wanderers,2,1,,,WP-FAC92;match void (replayed)
+R1R,1892-01-23,sheffield-wednesday,bolton-wanderers,4,1,,,WP-FAC92
+R1,1892-01-16,bootle,darwen,0,2,,,WP-FAC92
+R1,1892-01-16,old-westminsters,west-bromwich-albion,2,3,,,WP-FAC92
+R1,1892-01-16,wolverhampton-wanderers,crewe-alexandra,2,2,,,WP-FAC92
+R1R,1892-01-23,crewe-alexandra,wolverhampton-wanderers,1,4,,,WP-FAC92
+R1,1892-01-16,sunderland,notts-county,3,0,,,WP-FAC92;match void (replayed)
+R1R,1892-01-23,sunderland,notts-county,4,0,,,WP-FAC92
+R1,1892-01-16,luton-town,middlesbrough,0,3,,,WP-FAC92
+R1,1892-01-16,crusaders,accrington,1,4,,,WP-FAC92
+R1,1892-01-16,everton,burnley,2,4,,,WP-FAC92;match void (replayed)
+R1R,1892-01-23,everton,burnley,1,3,,,WP-FAC92
+R1,1892-01-16,sunderland-albion,birmingham-st-georges,1,2,,,WP-FAC92;match void (replayed)
+R1R,1892-01-23,sunderland-albion,birmingham-st-georges,4,0,,,WP-FAC92
+R1,1892-01-16,small-heath,royal-arsenal,5,1,,,WP-FAC92
+R2,1892-01-30,burnley,stoke,1,3,,,WP-FAC92
+R2,1892-01-30,aston-villa,darwen,2,0,,,WP-FAC92
+R2,1892-01-30,sheffield-wednesday,small-heath,2,0,,,WP-FAC92
+R2,1892-01-30,accrington,sunderland,1,0,,,WP-FAC92;match void (replayed)
+R2R,1892-02-06,accrington,sunderland,1,3,,,WP-FAC92
+R2,1892-01-30,wolverhampton-wanderers,sheffield-united,3,1,,,WP-FAC92
+R2,1892-01-30,middlesbrough,preston-north-end,1,2,,,WP-FAC92
+R2,1892-01-30,west-bromwich-albion,blackburn-rovers,3,1,,,WP-FAC92
+R2,1892-01-30,sunderland-albion,nottingham-forest,0,1,,,WP-FAC92
+R3,1892-02-13,stoke,sunderland,2,2,,,WP-FAC92
+R3R,1892-02-20,sunderland,stoke,4,0,,,WP-FAC92
+R3,1892-02-13,nottingham-forest,preston-north-end,2,0,,,WP-FAC92
+R3,1892-02-13,wolverhampton-wanderers,aston-villa,1,3,,,WP-FAC92
+R3,1892-02-13,west-bromwich-albion,sheffield-wednesday,2,1,,,WP-FAC92
+SF,1892-02-27,aston-villa,sunderland,4,1,,,WP-FAC92
+SF,1892-02-27,west-bromwich-albion,nottingham-forest,1,1,,,WP-FAC92
+SFR,1892-03-05,nottingham-forest,west-bromwich-albion,1,1,,Molineux (per Wikipedia),WP-FAC92
+SFR,1892-03-09,west-bromwich-albion,nottingham-forest,6,2,,Derby (neutral; per Wikipedia),WP-FAC92
+F,1892-03-19,west-bromwich-albion,aston-villa,3,0,32810,Kennington Oval,"WP-FAC92;scorers Geddes 4, Nicholls 27, Reynolds 55; referee J.C. Clegg"
