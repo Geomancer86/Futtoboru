@@ -35,6 +35,10 @@ public final class AnnualMeetingPage {
     public final Integer extraPlaces;
     /** ALL-01c: the league whose meeting it was; null for a record from an older save. */
     public final String leagueName;
+    /** LG-1892b: the Second Division's chairs filled at this meeting, and the club's second ballot; null otherwise. */
+    public final Integer secondDivisionClubs;
+    public final String secondBallot;
+    public final Integer secondVotesFor;
     /** FAN-01: what the supporters said at the meeting, one line; null when the record has none (an older save). */
     public final String supporters;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
@@ -65,6 +69,9 @@ public final class AnnualMeetingPage {
         this.leagueGrowsTo = r.getLeagueGrowsTo();
         this.extraPlaces = r.getExtraPlaces();
         this.leagueName = r.getLeagueName();
+        this.secondDivisionClubs = r.getSecondDivisionClubs();
+        this.secondBallot = r.getSecondBallot();
+        this.secondVotesFor = r.getSecondVotesFor();
         this.supporters = r.getSupportersMood() != null
                 ? com.rndmodgames.futtoboru.engine.fans.Supporters.line(r.getSupportersMood(), r.getSupportersCauses())
                 : null;
@@ -93,6 +100,25 @@ public final class AnnualMeetingPage {
     public String voteLine() {
         return leagueName != null ? com.rndmodgames.localization.LanguageModLoader.format(voteKey(), leagueName)
                 : com.rndmodgames.localization.LanguageModLoader.getValue(voteKey());
+    }
+
+    /** LG-1892b: the line on the Second Division's ballot for this club, or null when the meeting formed none. */
+    public String secondBallotLine() {
+        if (secondDivisionClubs == null) {
+            return null;
+        }
+        String formed = com.rndmodgames.localization.LanguageModLoader.format("agm_screen_second_division",
+                secondDivisionClubs);
+        if (secondBallot == null) {
+            return formed;
+        }
+        int votes = secondVotesFor != null ? secondVotesFor : 0;
+        String own = AnnualMeetingRecord.VOTE_ELECTED.equals(secondBallot)
+                ? com.rndmodgames.localization.LanguageModLoader.format("agm_screen_second_elected", votes)
+                : AnnualMeetingRecord.VOTE_OUT.equals(secondBallot)
+                        ? com.rndmodgames.localization.LanguageModLoader.format("agm_screen_second_out", votes)
+                        : com.rndmodgames.localization.LanguageModLoader.getValue("agm_screen_second_first_only");
+        return formed + " " + own;
     }
 
     public static String answerKey(int option) {

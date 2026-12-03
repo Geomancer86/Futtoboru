@@ -53,6 +53,12 @@ import com.rndmodgames.localization.LanguageModLoader;
  * LG-14: when the era says the League is larger next season ({@code league.topDivisionClubs} on the next season's
  * opening day, e.g. 14 from 1891-92), the same vote also fills the new places: places = the new size minus the
  * members who sit on (members minus the retiring clubs). The game's own vote decides who takes them (D17).
+ * LG-1892b: when the era also gives the next season a Second Division ({@code league.secondDivisionClubs} &gt; 0), the
+ * meeting holds a second ballot for its chairs: the ballot-one losers stand again (failed members first) unless they
+ * struck out the form's Second Division clause ({@link ReElection#FIRST_ONLY}); the new First Division votes. With
+ * {@code league.cupHolderExempt} the Cup holder in the bottom places is excused and nobody takes its turn. Both params
+ * default to none, so a world without them meets as before. LG-1892d builds the Second Division's league from
+ * {@link #secondDivisionElected} (hook: {@link #setSecondDivisionFormed}).
  * Real outcomes (1889: all four re-elected) are reference data only (D17): nothing here reads them. All draws are
  * forks of the game's seeded source, so the same seed holds the same vote. AI clubs and the player's club go through
  * the same path; the player's club also gets letters (notice + application, canvass report, result).
@@ -84,10 +90,32 @@ public class ReElectionManager {
     /** A voter's own liking for a candidate: standing times a seeded factor in [1 - x, 1 + x]. */
     static final double VOTER_SPREAD = 0.35;
 
+    /** LG-1892b: the Second Division is within a weaker club's reach: added to its standing when it weighs applying (D30). */
+    static final double SECOND_REACH = 0.15;
+    /** LG-1892b: an AI club this sure of the First may strike out the Second Division clause (D30: placeholder)... */
+    static final double FIRST_ONLY_STANDING = 0.80;
+    /** ...with this chance (Liverpool's gamble of 1892; D30: placeholder). */
+    static final double FIRST_ONLY_CHANCE = 0.15;
+
+    /**
+     * LG-1892b: what the era says of the League's next season besides its size: the chairs of a Second Division
+     * filled at the same meeting (0: one division, today) and whether the Cup holder is excused re-election.
+     */
+    public record Divisions(int secondDivisionClubs, boolean cupHolderExempt) {
+        public static final Divisions NONE = new Divisions(0, false);
+    }
+
     private final Futtoboru game;
     private Function<League, ReElectionRule> rules = this::ruleFromData;
     /** LG-14: the League's size on a day (the next season's opening), or null when no era rule speaks for it. */
     private BiFunction<League, LocalDate, Integer> sizes = this::sizeFromEra;
+    /** LG-1892b: the Second Division and the Cup-holder rule on a day (the next season's opening). */
+    private BiFunction<League, LocalDate, Divisions> divisions = this::divisionsFromEra;
+    /** LG-1892b: the FA Cup holder at the end of the season starting in a year, or null. */
+    private Function<Integer, Long> cupHolder = year -> cupHolderOf(save(), year);
+    /** LG-1892b: the hook LG-1892d replaces: called once the meeting has filled the Second Division. */
+    private java.util.function.BiConsumer<League, CompetitionEdition> secondDivisionFormed = (l, s) -> {
+    };
 
     public ReElectionManager(Futtoboru game) {
         this.game = game;
@@ -101,6 +129,22 @@ public class ReElectionManager {
     /** Tests: the League's size for the season that opens on a day (default: the era's topDivisionClubs). */
     public void setSizes(BiFunction<League, LocalDate, Integer> sizes) {
         this.sizes = sizes;
+    }
+
+    /** Tests: the era's Second Division and Cup-holder rule for the season that opens on a day. */
+    public void setDivisions(BiFunction<League, LocalDate, Divisions> divisions) {
+        this.divisions = divisions;
+    }
+
+    /** Tests: the Cup holder of the season starting in a year (default: the FA Cup edition's champions). */
+    public void setCupHolder(Function<Integer, Long> cupHolder) {
+        this.cupHolder = cupHolder;
+    }
+
+    /** LG-1892d: what to do once the meeting has elected the Second Division (default: nothing more yet). */
+    public void setSecondDivisionFormed(java.util.function.BiConsumer<League, CompetitionEdition> hook) {
+        this.secondDivisionFormed = hook != null ? hook : (l, s) -> {
+        };
     }
 
     /**
@@ -138,12 +182,19 @@ public class ReElectionManager {
         boolean covered = rule != null && rule.appliesTo(startYear);
         int retiring = covered ? Math.min(rule.getPlaces(), standings.size() - 1) : 0;
         // LG-14: the League's size for next season, read on its opening day (the era rule, not the real lists, D17)
-        Integer size = sizes.apply(league, AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate());
+        LocalDate nextOpening = AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate();
+        Integer size = sizes.apply(league, nextOpening);
         int extra = extraPlaces(standings.size(), size);
+        // LG-1892b: a Second Division filled at the same meeting, and the Cup holder excused (era, default none)
+        Divisions split = divisions.apply(league, nextOpening);
+        if (split == null) {
+            split = Divisions.NONE;
+        }
+        Long excused = split.cupHolderExempt() && retiring > 0 ? excusedCupHolder(standings, retiring, startYear) : null;
         // ALL-01c: a league with chairs (the Alliance's twelve) also fills the chairs empty now
         int vacant = rule != null && rule.getChairs() != null
                 ? Math.max(0, rule.getChairs() - standings.size() - extra) : 0;
-        int places = Math.max(0, retiring) + extra + vacant;
+        int places = Math.max(0, retiring - (excused != null ? 1 : 0)) + extra + vacant;
         if (places <= 0) {
             return false;
         }
@@ -154,20 +205,31 @@ public class ReElectionManager {
             vote.setExtraPlaces(extra);
             vote.setGrowsTo(size);
         }
+        if (split.secondDivisionClubs() > 0) {
+            vote.setSecondPlaces(split.secondDivisionClubs());
+        }
         vote.setMeeting(meetingDay(rule, now.toLocalDate().plusDays(afterDays)).atStartOfDay());
         for (int i = standings.size() - retiring; i < standings.size(); i++) {
-            vote.getRetiringIds().add(standings.get(i).getId());
+            if (!standings.get(i).getId().equals(excused)) { // 1892: the next club up does not take its place
+                vote.getRetiringIds().add(standings.get(i).getId());
+            }
         }
+        vote.setCupHolderExcusedId(excused);
         Club ownBefore = ownClub();
         for (Club club : eligibleApplicants(league)) {
             if (ownBefore != null && ownBefore.getId().equals(club.getId())) {
                 vote.setOwnClubId(club.getId()); // ALL-01d: the secretary decides, by letter; no dice
                 continue;
             }
-            double chance = APPLY_BASE + APPLY_PER_STANDING * Math.min(1.0, standing(club, league, season, now, false));
+            double standing = standing(club, league, season, now, false);
+            double reach = vote.hasSecondBallot() ? SECOND_REACH : 0.0; // LG-1892b: the same weights as the committee's
+            double chance = APPLY_BASE + APPLY_PER_STANDING * Math.min(1.0, standing + reach);
             RandomSource dice = game.random().fork("reelection:apply:" + season.getId() + ":" + club.getId());
             if (dice.nextDouble() < chance) {
                 vote.getApplicantIds().add(club.getId());
+                if (vote.hasSecondBallot() && firstOnly(standing, dice)) {
+                    vote.setFirstOnly(club.getId(), true); // LG-1892b: the clause struck out
+                }
             }
         }
         season.setReElection(vote);
@@ -196,6 +258,53 @@ public class ReElectionManager {
             }
         }
         return true;
+    }
+
+    /** LG-1892b: an AI applicant strikes out the Second Division clause only when very sure of the First (seeded). */
+    static boolean firstOnly(double standing, RandomSource dice) {
+        return standing >= FIRST_ONLY_STANDING && dice.nextDouble() < FIRST_ONLY_CHANCE;
+    }
+
+    /** LG-1892b: the Cup holder when it is among the bottom {@code retiring} clubs, else null. */
+    private Long excusedCupHolder(List<Club> standings, int retiring, int startYear) {
+        Long holder = cupHolder.apply(startYear);
+        if (holder == null) {
+            return null;
+        }
+        for (int i = standings.size() - retiring; i < standings.size(); i++) {
+            if (holder.equals(standings.get(i).getId())) {
+                return holder;
+            }
+        }
+        return null;
+    }
+
+    /** LG-1892b: the champions of the FA Cup edition of the season starting in {@code year} (final in spring), or null. */
+    public static Long cupHolderOf(SaveGame save, int year) {
+        if (save == null || save.getAllCups() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition cup : save.getAllCups()) {
+            if (cup == null || !"fa-cup".equals(cup.getDataId()) || cup.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : cup.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year) {
+                    return e.getChampionsId();
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * LG-1892b: the clubs the meeting after the season starting in {@code year} elected to the Second Division, most
+     * votes first (empty when it formed none). LG-1892d reads it to build the Second Division's league.
+     */
+    public static List<Long> secondDivisionElected(League league, int year) {
+        CompetitionEdition season = editionStarting(league, year);
+        ReElection vote = season != null ? season.getReElection() : null;
+        return vote != null && vote.isHeld() ? new ArrayList<>(vote.getSecondElectedIds()) : new ArrayList<>();
     }
 
     /**
@@ -348,12 +457,17 @@ public class ReElectionManager {
         String decision = vote.ownDecision();
         if (ReElection.DECLINE.equals(decision)) {
             vote.getApplicantIds().remove(id);
+            vote.setFirstOnly(id, false);
             return;
         }
+        boolean firstOnly = ReElection.FIRST_ONLY.equals(decision) && vote.hasSecondBallot();
         Club c = save().getClubById(id);
-        if (ReElection.APPLY.equals(decision) && c != null && !vote.getApplicantIds().contains(id)
+        if ((ReElection.APPLY.equals(decision) || firstOnly) && c != null && !vote.getApplicantIds().contains(id)
                 && mayApply(league, c, lower)) {
             vote.getApplicantIds().add(id);
+        }
+        if (vote.getApplicantIds().contains(id)) {
+            vote.setFirstOnly(id, firstOnly); // LG-1892b: the form's Second Division clause as answered
         }
     }
 
@@ -464,7 +578,8 @@ public class ReElectionManager {
         ReElection vote = season.getReElection();
         Club own = ownClub();
         if (own == null || vote.isOwnCanvassSent() || !own.getId().equals(vote.getOwnClubId())
-                || !ReElection.APPLY.equals(vote.getOwnAnswer()) || !vote.getApplicantIds().contains(own.getId())
+                || !(ReElection.APPLY.equals(vote.getOwnAnswer()) || ReElection.FIRST_ONLY.equals(vote.getOwnAnswer()))
+                || !vote.getApplicantIds().contains(own.getId())
                 || vote.getMeeting() == null || !now.toLocalDate().isBefore(vote.getMeeting().toLocalDate())) {
             return;
         }
@@ -517,6 +632,9 @@ public class ReElectionManager {
         for (int k = 0; k < Math.min(vote.getPlaces(), order.size()); k++) {
             vote.getElectedIds().add(candidates.get(order.get(k)));
         }
+        if (vote.hasSecondBallot()) {
+            secondBallot(league, season, vote, candidates, standing, clubs); // LG-1892b
+        }
         vote.setHeld(true);
         AnnualMeeting.hold(game, league, season, now); // AGM-01a: each club's meeting, from the books as they stand
 
@@ -541,6 +659,10 @@ public class ReElectionManager {
             }
         }
 
+        if (vote.hasSecondBallot()) {
+            secondDivisionFormed.accept(league, season); // LG-1892d builds the Second Division's league here
+        }
+
         MessageManager messages = game.getGameEngine().getMessageManager();
         messages.deliverMessage(meetingMessage(league, season, vote, clubs, order));
         Club own = ownClub();
@@ -550,13 +672,78 @@ public class ReElectionManager {
     }
 
     /**
+     * LG-1892b: ballot two, the Second Division. Candidates are the ballot-one losers: the failed members first (they
+     * keep their member standing), then the applicants who kept the Second Division clause; a First-only applicant
+     * that lost is out of it altogether. Voters are the new First Division (D30: who voted is not sourced). The chairs
+     * go to the most votes, as in ballot one; fewer candidates than chairs leave chairs empty (LG-1892d decides).
+     */
+    private void secondBallot(League league, CompetitionEdition season, ReElection vote, List<Long> candidates,
+            double[] standing, Map<Long, Club> clubs) {
+        List<Long> second = new ArrayList<>();
+        List<Double> secondStanding = new ArrayList<>();
+        for (int pass = 0; pass < 2; pass++) {
+            for (int i = 0; i < candidates.size(); i++) {
+                Long id = candidates.get(i);
+                boolean member = vote.getRetiringIds().contains(id);
+                if (vote.getElectedIds().contains(id) || member != (pass == 0)
+                        || (!member && !vote.alsoSecond(id))) {
+                    continue;
+                }
+                second.add(id);
+                secondStanding.add(standing[i]);
+            }
+        }
+        List<Club> voters = new ArrayList<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && (!vote.getRetiringIds().contains(c.getId()) || vote.getElectedIds().contains(c.getId()))) {
+                voters.add(c);
+            }
+        }
+        for (Long id : vote.getElectedIds()) {
+            Club in = clubs.get(id);
+            if (in != null && !vote.getRetiringIds().contains(id)) {
+                voters.add(in);
+            }
+        }
+        double[] s = new double[second.size()];
+        for (int i = 0; i < s.length; i++) {
+            s[i] = secondStanding.get(i);
+        }
+        int[] votes = tally(second, s, voters, vote.getSecondPlaces(), "reelection:vote2:" + season.getId());
+        List<Integer> order = new ArrayList<>();
+        for (int i = 0; i < second.size(); i++) {
+            order.add(i);
+        }
+        order.sort((a, b) -> votes[a] != votes[b] ? Integer.compare(votes[b], votes[a])
+                : s[a] != s[b] ? Double.compare(s[b], s[a]) : Long.compare(second.get(a), second.get(b)));
+        List<Integer> counted = new ArrayList<>();
+        for (int v : votes) {
+            counted.add(v);
+        }
+        List<Long> elected = new ArrayList<>();
+        for (int k = 0; k < Math.min(vote.getSecondPlaces(), order.size()); k++) {
+            elected.add(second.get(order.get(k)));
+        }
+        vote.setSecondCandidateIds(second);
+        vote.setSecondVotes(counted);
+        vote.setSecondElectedIds(elected);
+        Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": Second Division ballot, "
+                + second.size() + " candidates for " + vote.getSecondPlaces() + " chairs, " + elected.size() + " elected");
+    }
+
+    /**
      * The votes: each voter names {@code places} different candidates, drawn one after another with weight
      * (standing x the voter's seeded liking)^2 among those it has not named yet.
      */
     int[] tally(List<Long> candidates, double[] standing, List<Club> voters, int places, Long seasonId) {
+        return tally(candidates, standing, voters, places, "reelection:vote:" + seasonId);
+    }
+
+    /** The same, each voter's dice forked from {@code stream} + its id (LG-1892b: ballot two has its own). */
+    int[] tally(List<Long> candidates, double[] standing, List<Club> voters, int places, String stream) {
         int[] votes = new int[candidates.size()];
         for (Club voter : voters) {
-            RandomSource dice = game.random().fork("reelection:vote:" + seasonId + ":" + voter.getId());
+            RandomSource dice = game.random().fork(stream + ":" + voter.getId());
             double[] weight = new double[candidates.size()];
             for (int i = 0; i < candidates.size(); i++) {
                 double liking = 1.0 + VOTER_SPREAD * (2.0 * dice.nextDouble() - 1.0);
@@ -763,6 +950,22 @@ public class ReElectionManager {
 
     /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */
     public static final String TOP_DIVISION_CLUBS = "league.topDivisionClubs";
+    /** LG-1892b: the Second Division's chairs (0 until LG-1892a ships the 1892 event). */
+    public static final String SECOND_DIVISION_CLUBS = "league.secondDivisionClubs";
+    /** LG-1892b: the Cup holder is excused re-election (false until LG-1892a). */
+    public static final String CUP_HOLDER_EXEMPT = "league.cupHolderExempt";
+
+    /** LG-1892b: the Football League's Second Division and Cup-holder rule on a day; none when the era says nothing. */
+    private Divisions divisionsFromEra(League league, LocalDate day) {
+        String dataId = dataIdOf(league);
+        if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
+            return Divisions.NONE;
+        }
+        EraProfile.Resolved era = EraRules.at(day, dataId);
+        int second = era.has(SECOND_DIVISION_CLUBS) ? Math.max(0, era.getInt(SECOND_DIVISION_CLUBS)) : 0;
+        boolean exempt = era.has(CUP_HOLDER_EXEMPT) && era.getBoolean(CUP_HOLDER_EXEMPT);
+        return second == 0 && !exempt ? Divisions.NONE : new Divisions(second, exempt);
+    }
 
     /** The data id of the League's competition ({@link Leagues#dataIdOf}: its own id; by name for an older league). */
     private String dataIdOf(League league) {
@@ -815,6 +1018,10 @@ public class ReElectionManager {
                         league.getName(), vote.getRetiringIds().size(), names(vote.getRetiringIds()),
                         day(vote.getMeeting())) + "\n\n")
                 + growthLine(vote, day(vote.getMeeting()))
+                + (vote.getCupHolderExcusedId() != null ? LanguageModLoader.format("msg_reelection_cup_holder_excused",
+                        names(List.of(vote.getCupHolderExcusedId()))) + "\n\n" : "")
+                + (vote.hasSecondBallot() ? LanguageModLoader.format("msg_reelection_second_places",
+                        vote.getSecondPlaces()) + "\n\n" : "")
                 + (vacant > 0 ? LanguageModLoader.format("msg_reelection_vacant", vacant) + "\n\n" : "")
                 + LanguageModLoader.format("msg_reelection_applicants", names(vote.getApplicantIds()));
         return message(MessageCategory.AUTHORITY, MSG_CALL, MessagePriority.NORMAL,
@@ -877,6 +1084,20 @@ public class ReElectionManager {
             text.append(LanguageModLoader.format("msg_reelection_votes_row", c != null ? c.getName() : candidates.get(i),
                     vote.getVotes().get(i))).append("\n");
         }
+        if (vote.hasSecondBallot()) { // LG-1892b: the second ballot, printed like the first
+            text.append("\n").append(LanguageModLoader.format("msg_reelection_meeting_second", vote.getSecondPlaces(),
+                    names(vote.getSecondElectedIds()))).append("\n\n");
+            List<Long> second = vote.getSecondCandidateIds();
+            List<Integer> rows = new ArrayList<>();
+            for (int i = 0; i < second.size(); i++) {
+                rows.add(i);
+            }
+            rows.sort((a, b) -> Integer.compare(vote.getSecondVotes().get(b), vote.getSecondVotes().get(a)));
+            for (int i : rows) {
+                text.append(LanguageModLoader.format("msg_reelection_votes_row", names(List.of(second.get(i))),
+                        vote.getSecondVotes().get(i))).append("\n");
+            }
+        }
         return message(MessageCategory.AUTHORITY, MSG_MEETING, MessagePriority.NORMAL,
                 LanguageModLoader.format("msg_reelection_meeting_title", seasonName(league, season)), text.toString());
     }
@@ -888,8 +1109,10 @@ public class ReElectionManager {
                 : (elected ? "msg_reelection_result_elected" : "msg_reelection_result_rejected");
         int i = vote.candidates().indexOf(own.getId());
         String text = LanguageModLoader.format(key, own.getName(), league.getName()) + "\n\n"
-                + LanguageModLoader.format("msg_reelection_result_votes", vote.getVotes().get(i));
-        League lower = !elected ? laterLeague(league) : null;
+                + LanguageModLoader.format("msg_reelection_result_votes", vote.getVotes().get(i))
+                + secondResultLine(league, vote, own, elected);
+        boolean inSecond = vote.getSecondElectedIds().contains(own.getId());
+        League lower = !elected && !inSecond ? laterLeague(league) : null;
         ReElection offer = null;
         if (lower != null && Leagues.of(save(), own) == null) {
             CompetitionEdition lowerSeason = pendingSeason(lower);
@@ -920,6 +1143,24 @@ public class ReElectionManager {
         return m;
     }
 
+    /** LG-1892b: what ballot two made of a club the First turned down ("" when there was no ballot two or it got in). */
+    private static String secondResultLine(League league, ReElection vote, Club own, boolean elected) {
+        if (!vote.hasSecondBallot() || elected) {
+            return "";
+        }
+        Long id = own.getId();
+        Integer votes = vote.secondVotesOf(id);
+        if (vote.getSecondElectedIds().contains(id)) {
+            return "\n\n" + LanguageModLoader.format("msg_reelection_result_second_elected", own.getName(),
+                    league.getName(), votes);
+        }
+        if (votes != null) {
+            return "\n\n" + LanguageModLoader.format("msg_reelection_result_second_rejected", own.getName(), votes);
+        }
+        return vote.getFirstOnlyIds().contains(id)
+                ? "\n\n" + LanguageModLoader.format("msg_reelection_result_first_only_out", own.getName()) : "";
+    }
+
     // ------------------------------------------------------------------------------------- ALL-01d: applying
 
     /**
@@ -931,13 +1172,21 @@ public class ReElectionManager {
             LocalDateTime now) {
         Parts p = parts(own, league, season, now, false);
         double standing = p.total();
-        vote.setOwnDefault(standing >= COMMITTEE_APPLY_STANDING ? ReElection.APPLY : ReElection.DECLINE);
-        String text = LanguageModLoader.format("msg_reelection_apply_text", own.getName(), league.getName(),
-                day(vote.getMeeting()), vote.getPlaces())
+        vote.setOwnDefault(committeeDefault(standing, vote.hasSecondBallot()));
+        boolean two = vote.hasSecondBallot();
+        String text = (two
+                ? LanguageModLoader.format("msg_reelection_apply_text_two", own.getName(), league.getName(),
+                        day(vote.getMeeting()), vote.getPlaces(), vote.getSecondPlaces())
+                : LanguageModLoader.format("msg_reelection_apply_text", own.getName(), league.getName(),
+                        day(vote.getMeeting()), vote.getPlaces()))
                 + "\n\n" + LanguageModLoader.format("msg_reelection_apply_chances", chancesText(standing))
+                + (two ? "\n" + LanguageModLoader.format("msg_reelection_apply_chances_second",
+                        chancesText(standing + SECOND_REACH)) : "")
                 + "\n" + whyLine(p)
+                + (two ? "\n\n" + LanguageModLoader.getValue("msg_reelection_apply_first_only_why") : "")
                 + "\n\n" + LanguageModLoader.getValue(ReElection.APPLY.equals(vote.getOwnDefault())
-                        ? "msg_reelection_apply_default_apply" : "msg_reelection_apply_default_decline");
+                        ? (two ? "msg_reelection_apply_default_two" : "msg_reelection_apply_default_apply")
+                        : "msg_reelection_apply_default_decline");
         Message m = message(MessageCategory.AUTHORITY, MSG_APPLY, MessagePriority.URGENT,
                 LanguageModLoader.format("msg_reelection_apply_title", league.getName(), seasonName(league, season)),
                 text);
@@ -947,6 +1196,16 @@ public class ReElectionManager {
         LocalDate replyBy = vote.getMeeting().toLocalDate().minusDays(1);
         ReplyMarks.mark(m, replyBy.isBefore(now.toLocalDate()) ? now.toLocalDate() : replyBy);
         return m;
+    }
+
+    /**
+     * ALL-01d / LG-1892b: the committee's answer when the secretary gives none: apply when the case reaches
+     * {@link #COMMITTEE_APPLY_STANDING}; with a Second Division the case gains {@link #SECOND_REACH} (the same weights
+     * the AI clubs apply by) and the application is "First, else Second", never First only.
+     */
+    static String committeeDefault(double standing, boolean secondBallot) {
+        double reach = secondBallot ? SECOND_REACH : 0.0;
+        return standing + reach >= COMMITTEE_APPLY_STANDING ? ReElection.APPLY : ReElection.DECLINE;
     }
 
     /** ALL-01d: the five words of a club's chances, weakest first. */
@@ -1013,19 +1272,25 @@ public class ReElectionManager {
      * @return true when it was recorded
      */
     public static boolean answer(SaveGame game, Message letter, String answer) {
-        if (!canAnswer(game, letter) || !(ReElection.APPLY.equals(answer) || ReElection.DECLINE.equals(answer))) {
+        if (!canAnswer(game, letter) || !(ReElection.APPLY.equals(answer) || ReElection.DECLINE.equals(answer)
+                || ReElection.FIRST_ONLY.equals(answer))) {
             return false;
         }
         ReElection vote = voteOfLetter(game, letter);
+        if (ReElection.FIRST_ONLY.equals(answer) && !vote.hasSecondBallot()) {
+            return false; // LG-1892b: only a meeting with a Second Division has the clause to strike out
+        }
         vote.setOwnAnswer(answer);
         Long id = vote.getOwnClubId();
-        if (ReElection.APPLY.equals(answer)) {
+        if (!ReElection.DECLINE.equals(answer)) {
             Club c = game.getClubById(id);
             if (c != null && !vote.candidates().contains(id)) {
                 vote.getApplicantIds().add(id);
             }
+            vote.setFirstOnly(id, ReElection.FIRST_ONLY.equals(answer));
         } else {
             vote.getApplicantIds().remove(id);
+            vote.setFirstOnly(id, false);
         }
         return true;
     }

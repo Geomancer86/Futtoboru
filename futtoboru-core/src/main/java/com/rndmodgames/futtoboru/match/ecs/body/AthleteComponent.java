@@ -74,6 +74,16 @@ public final class AthleteComponent implements Component, HashedComponent {
         return keeper;
     }
 
+    /**
+     * B-01: agility 0..1 (the {@code dexterity} rating) read back from the standing turn rate it set, so no new state:
+     * the keeper's dive launch speed.
+     */
+    public double agility01(BodyParams p) {
+        double span = p.turnStandingMax - p.turnStandingMin;
+        double u = span > 0 ? (turnStanding - p.turnStandingMin) / span : 0.5;
+        return u < 0 ? 0 : (u > 1 ? 1 : u);
+    }
+
     /** Puts this player in goal (or takes him out of it). */
     public void setKeeper(boolean inGoal) {
         this.keeper = inGoal;

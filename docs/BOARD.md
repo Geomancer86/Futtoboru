@@ -19,10 +19,13 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | RES-01 a second eleven: a second team sheet (the committee picks unless you do) plays Saturday friendlies on the instant result; men back from injury and trialists get minutes; AI clubs too (PARITY RES-01, D28 = A) | BOOK3PRO | `b3/RES-01` | 2026-12-03 |
-| LG-1892b the 1892 meeting's two ballots: First Division to 16, then a Second Division of 12 from ballot-one losers + applicants; the player's "First, else Second" / "First only" letter (LEAGUE_1892.md; era params stubbed until LG-1892a) | BOOK3PRO | `b3/LG-1892b` | 2026-12-03 |
+| LG-1892d the Second Division as a league (level 2): formed from ballot two's winners, elected clubs leave the Alliance/old league, failed members drop into it, its own season, table and fixtures; the Alliance after 1892 (LG-1892e part) (LEAGUE_1892.md; era stubbed until LG-1892a) | BOOK3PRO | `b3/LG-1892d` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | ENG-SHOT: FUT-03 wave 'Shot and save' (result-changing, serial): B-01 keeper dives, B-02 shot placement/power/lane, A-11 contact solver iterations (producer: add now) | WORKSTATION | `ws/ENG-SHOT` | 2026-12-03 |
+| CAL-SHOT: FUT-03 CAL pass for waves AI stage 1 + Shot and save (ecs-0.25): bring goals/game, H/D/A, stronger-side, 0-0s back into bands via data knobs | WORKSTATION | `ws/CAL-SHOT` | 2026-12-03 |
+| VIEW-DIVE: FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders) | WORKSTATION | `ws/VIEW-DIVE` | 2026-12-03 |
+| IQ-ATTR-2: FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs | WORKSTATION | `ws/IQ-ATTR-2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

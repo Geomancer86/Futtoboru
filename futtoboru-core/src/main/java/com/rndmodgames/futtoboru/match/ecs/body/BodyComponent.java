@@ -43,6 +43,13 @@ public final class BodyComponent implements Component, HashedComponent {
     public int stumbleTicks;
     /** Ticks left on the ground after a knock-down (no control, no contacts given). */
     public int downTicks;
+    /**
+     * B-01: ticks left in the flight of a keeper's dive (committed: no control, he flies on at the launch velocity;
+     * his hands reach further, {@code ActionParams#diveReachMinM}).
+     */
+    public int diveTicks;
+    /** B-01: ticks left on the ground after a dive (no control, the ball only if he holds it). */
+    public int diveRecoverTicks;
 
     public BodyComponent(Team team, int slot, double radius, double bodyMassKg, double x, double y, double facing) {
         if (team == null || !(radius > 0) || !(bodyMassKg > 0)) {
@@ -103,6 +110,16 @@ public final class BodyComponent implements Component, HashedComponent {
         return downTicks > 0;
     }
 
+    /** B-01: in a dive, in the air or getting up from it. */
+    public boolean isDiving() {
+        return diveTicks > 0 || diveRecoverTicks > 0;
+    }
+
+    /** On the ground: knocked down, or getting up after a dive (B-01). */
+    public boolean onGround() {
+        return downTicks > 0 || diveRecoverTicks > 0;
+    }
+
     @Override
     public void hashInto(StateHash h) {
         h.mix("body.team", team.ordinal());
@@ -121,5 +138,7 @@ public final class BodyComponent implements Component, HashedComponent {
         h.mix("body.mass", massKg);
         h.mix("body.stumble", stumbleTicks);
         h.mix("body.down", downTicks);
+        h.mix("body.dive", diveTicks);
+        h.mix("body.diveRecover", diveRecoverTicks);
     }
 }

@@ -32,6 +32,13 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  * he does not move, a man who meets him is stopped along the normal (no bounce, no fall, no injury, no record) and the
  * whole overlap is taken out of the man on his feet. Two men on the ground leave each other be. Bodies helped off the
  * field take no part. No allocation per tick once the body set is fixed.
+ *
+ * <p><b>A-11 (FUT-03, producer option B).</b> After the impulse pass, {@link BodyParams#contactIterations} position-only
+ * passes take out the overlap that pushes in a pile left behind (no impulses, falls or records), pairs in the order of
+ * a sweep along x (insertion-sorted, so deterministic). Then one read-only pass measures what is left: the counters
+ * {@link #maxResidualOverlapM()}, {@link #residualOverlapTicks()}, {@link #broadPhaseFallbacks()},
+ * {@link #droppedContacts()} and {@link #largestPile()} are match statistics for the calibration harness, not state
+ * (not hashed: nothing in the simulation reads them).
  */
 public final class ContactSystem extends EntitySystem implements SimSystem {
 
@@ -78,6 +85,18 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     private double drift;
     private boolean bruteForce;
 
+    // A-11: relaxation passes and the counters (statistics, not hashed)
+    private final int iterations;
+    private final double pileGap;
+    private int[] sweep = new int[0];
+    private int[] pileParent = new int[0];
+    private int[] pileSize = new int[0];
+    private long fallbacks;
+    private double maxResidual;
+    private double residualSum;
+    private long residualTicks;
+    private int largestPile;
+
     public ContactSystem(MatchWorld world) {
         super(SystemPriority.CONTACT);
         this.world = world;
@@ -90,6 +109,8 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         this.knockDownTicks = pp.ticks(p.knockDownTicks);
         this.knockDownTicksPerDeltaV = pp.ticks(p.knockDownTicksPerDeltaV);
         this.knockTicks = pp.ticks(p.knockTicks);
+        this.iterations = p.contactIterations;
+        this.pileGap = p.pileGapM;
         for (int i = 0; i < records.length; i++) {
             records[i] = new ContactRecord();
         }
@@ -110,6 +131,163 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         int n = cached;
         pairs(n);
         clearLying(n);
+        sortSweep(n);
+        for (int k = 0; k < iterations; k++) {
+            relax(n);
+        }
+        measure(n);
+    }
+
+    /** A-11: {@code sweep} sorted by current x (insertion sort: last tick's order is nearly right; ties keep it). */
+    private void sortSweep(int n) {
+        for (int k = 1; k < n; k++) {
+            int v = sweep[k];
+            double key = body[v].x;
+            int l = k - 1;
+            while (l >= 0 && body[sweep[l]].x > key) {
+                sweep[l + 1] = sweep[l];
+                l--;
+            }
+            sweep[l + 1] = v;
+        }
+    }
+
+    /**
+     * A-11 option B: one position-only pass over the pairs still overlapping, in sweep order: the overlap is taken out
+     * along the line of centres, split by inverse mass; a man on the ground stays put and the man on his feet takes it
+     * all; two men down leave each other be. Velocities, falls and records are the impulse pass's alone.
+     */
+    private void relax(int n) {
+        double reach = 0;
+        for (int k = 0; k < n; k++) {
+            reach = Math.max(reach, body[k].radius);
+        }
+        reach *= 2;
+        for (int k = 0; k < n; k++) {
+            int i = sweep[k];
+            if (injury[i].carriedOff) {
+                continue;
+            }
+            BodyComponent a = body[i];
+            for (int l = k + 1; l < n; l++) {
+                int j = sweep[l];
+                BodyComponent b = body[j];
+                if (b.x - a.x > reach) {
+                    break; // pushes this pass may have unsorted a pair by a few cm: the next tick's sort mends it
+                }
+                if (injury[j].carriedOff) {
+                    continue;
+                }
+                double dx = b.x - a.x;
+                double dy = b.y - a.y;
+                double r = a.radius + b.radius;
+                double dd = dx * dx + dy * dy;
+                if (dd >= r * r) {
+                    continue;
+                }
+                double len = Math.sqrt(dd);
+                double nx;
+                double ny;
+                if (len < 1e-9) {
+                    nx = i < j ? 1 : -1; // same spot: the earlier-created man west (deterministic)
+                    ny = 0;
+                } else {
+                    nx = dx / len;
+                    ny = dy / len;
+                }
+                double pen = r - len;
+                boolean aLies = lies(i);
+                boolean bLies = lies(j);
+                double shareA;
+                if (aLies && bLies) {
+                    continue;
+                } else if (aLies) {
+                    shareA = 0;
+                } else if (bLies) {
+                    shareA = 1;
+                } else {
+                    double invA = 1 / a.massKg;
+                    double invB = 1 / b.massKg;
+                    shareA = invA / (invA + invB);
+                }
+                a.x -= nx * pen * shareA;
+                a.y -= ny * pen * shareA;
+                b.x += nx * pen * (1 - shareA);
+                b.y += ny * pen * (1 - shareA);
+            }
+        }
+    }
+
+    /**
+     * A-11 counters, read-only: the largest overlap left this tick (and its running maximum and sum), whether any is
+     * left above a centimetre, and the largest pile (men within {@link BodyParams#pileGapM} of touching, chained).
+     */
+    private void measure(int n) {
+        double reach = 0;
+        for (int k = 0; k < n; k++) {
+            reach = Math.max(reach, body[k].radius);
+            pileParent[k] = k;
+            pileSize[k] = 1;
+        }
+        reach = 2 * reach + pileGap;
+        double worst = 0;
+        int pile = 1;
+        for (int k = 0; k < n; k++) {
+            int i = sweep[k];
+            if (injury[i].carriedOff) {
+                continue;
+            }
+            BodyComponent a = body[i];
+            for (int l = k + 1; l < n; l++) {
+                int j = sweep[l];
+                BodyComponent b = body[j];
+                if (b.x - a.x > reach) {
+                    break;
+                }
+                if (injury[j].carriedOff) {
+                    continue;
+                }
+                double dx = b.x - a.x;
+                double dy = b.y - a.y;
+                double r = a.radius + b.radius;
+                double near = r + pileGap;
+                double dd = dx * dx + dy * dy;
+                if (dd >= near * near) {
+                    continue;
+                }
+                double pen = r - Math.sqrt(dd);
+                if (pen > worst && !(lies(i) && lies(j))) {
+                    worst = pen;
+                }
+                int ri = root(i);
+                int rj = root(j);
+                if (ri != rj) {
+                    pileParent[rj] = ri;
+                    pileSize[ri] += pileSize[rj];
+                    if (pileSize[ri] > pile) {
+                        pile = pileSize[ri];
+                    }
+                }
+            }
+        }
+        residualSum += worst;
+        if (worst > maxResidual) {
+            maxResidual = worst;
+        }
+        if (worst > 0.01) {
+            residualTicks++;
+        }
+        if (pile > largestPile) {
+            largestPile = pile;
+        }
+    }
+
+    private int root(int i) {
+        while (pileParent[i] != i) {
+            pileParent[i] = pileParent[pileParent[i]];
+            i = pileParent[i];
+        }
+        return i;
     }
 
     /**
@@ -151,6 +329,9 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
 
     private void pairs(int n) {
         if (bruteForce || n > Long.SIZE || !broadPhase(n)) {
+            if (!bruteForce) {
+                fallbacks++;
+            }
             bruteFrom(0, n);
             return;
         }
@@ -164,6 +345,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             while (true) {
                 if (drift > DRIFT_LIMIT) {
                     // pushes moved bodies past the margin: the masks no longer prove anything, finish by brute force
+                    fallbacks++;
                     bruteRow(i, j + 1, n);
                     bruteFrom(i + 1, n);
                     return;
@@ -273,8 +455,12 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         maxY = new double[n];
         order = new int[n];
         rowMask = new long[n];
+        sweep = new int[n];
+        pileParent = new int[n];
+        pileSize = new int[n];
         for (int i = 0; i < n; i++) {
             order[i] = i;
+            sweep[i] = i;
         }
         cached = n;
     }
@@ -379,9 +565,9 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         }
     }
 
-    /** On the ground: knocked down, or injured off and still lying where he fell (E-21-PUSH). */
+    /** On the ground: knocked down, up from a dive (B-01), or injured off and still lying where he fell (E-21-PUSH). */
     private boolean lies(int i) {
-        return body[i].isDown() || injury[i].liesOnField();
+        return body[i].onGround() || injury[i].liesOnField();
     }
 
     /**
@@ -497,6 +683,31 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     /** Impacts beyond {@link #MAX_CONTACTS_PER_TICK} so far (not recorded). */
     public long droppedContacts() {
         return dropped;
+    }
+
+    /** A-11: ticks the broad phase gave way to the all-pairs loop (pushes past its margin, or a position not finite). */
+    public long broadPhaseFallbacks() {
+        return fallbacks;
+    }
+
+    /** A-11: the largest body overlap left after the solve in any tick so far, m (two men down not counted). */
+    public double maxResidualOverlapM() {
+        return maxResidual;
+    }
+
+    /** A-11: the sum over ticks of each tick's largest overlap left, m (divide by ticks for the mean). */
+    public double residualOverlapSumM() {
+        return residualSum;
+    }
+
+    /** A-11: ticks that ended with an overlap above 1 cm left. */
+    public long residualOverlapTicks() {
+        return residualTicks;
+    }
+
+    /** A-11: the most men in one pile (within {@link BodyParams#pileGapM} of touching, chained) in any tick so far. */
+    public int largestPile() {
+        return largestPile;
     }
 
     /** Impacts so far this match. */

@@ -219,4 +219,104 @@ public class ReElection implements Serializable {
         all.addAll(getApplicantIds());
         return all;
     }
+
+    // ------------------------------------------------------------------- LG-1892b: two divisions, two ballots
+
+    /** LG-1892b: "First only": the Second Division clause struck out (the player's third answer, an AI's gamble). */
+    public static final String FIRST_ONLY = "first_only";
+
+    /** LG-1892b: chairs of the new Second Division put to the second ballot; null when the League keeps one division. */
+    private Integer secondPlaces;
+    /** LG-1892b: applicants who struck out the Second Division clause (First only); null when none. */
+    private List<Long> firstOnlyIds;
+    /** LG-1892b: the Cup holder excused re-election (era {@code league.cupHolderExempt}); null when none. */
+    private Long cupHolderExcusedId;
+    /** LG-1892b: the second ballot's candidates (failed members first, then applicants who kept the clause). */
+    private List<Long> secondCandidateIds;
+    /** LG-1892b: votes per second-ballot candidate, same order. */
+    private List<Integer> secondVotes;
+    /** LG-1892b: the clubs elected to the Second Division, most votes first. */
+    private List<Long> secondElectedIds;
+
+    /** @return true when this meeting also fills a Second Division (ballot two) */
+    public boolean hasSecondBallot() {
+        return secondPlaces != null && secondPlaces > 0;
+    }
+
+    public Integer getSecondPlaces() {
+        return secondPlaces;
+    }
+
+    public void setSecondPlaces(Integer secondPlaces) {
+        this.secondPlaces = secondPlaces;
+    }
+
+    public Long getCupHolderExcusedId() {
+        return cupHolderExcusedId;
+    }
+
+    public void setCupHolderExcusedId(Long cupHolderExcusedId) {
+        this.cupHolderExcusedId = cupHolderExcusedId;
+    }
+
+    /** @return the First-only applicants (read-only view; empty when none) */
+    public List<Long> getFirstOnlyIds() {
+        return firstOnlyIds != null ? firstOnlyIds : List.of();
+    }
+
+    public void setFirstOnlyIds(List<Long> firstOnlyIds) {
+        this.firstOnlyIds = firstOnlyIds;
+    }
+
+    /** LG-1892b: marks (true) or clears (false) a club's First-only choice. */
+    public void setFirstOnly(Long clubId, boolean firstOnly) {
+        if (clubId == null) {
+            return;
+        }
+        if (firstOnly) {
+            if (firstOnlyIds == null) {
+                firstOnlyIds = new ArrayList<>();
+            }
+            if (!firstOnlyIds.contains(clubId)) {
+                firstOnlyIds.add(clubId);
+            }
+        } else if (firstOnlyIds != null) {
+            firstOnlyIds.remove(clubId);
+        }
+    }
+
+    /** @return true when a club stays a candidate for the Second if the First turns it down */
+    public boolean alsoSecond(Long clubId) {
+        return hasSecondBallot() && !getFirstOnlyIds().contains(clubId);
+    }
+
+    public List<Long> getSecondCandidateIds() {
+        return secondCandidateIds != null ? secondCandidateIds : List.of();
+    }
+
+    public void setSecondCandidateIds(List<Long> secondCandidateIds) {
+        this.secondCandidateIds = secondCandidateIds;
+    }
+
+    public List<Integer> getSecondVotes() {
+        return secondVotes != null ? secondVotes : List.of();
+    }
+
+    public void setSecondVotes(List<Integer> secondVotes) {
+        this.secondVotes = secondVotes;
+    }
+
+    public List<Long> getSecondElectedIds() {
+        return secondElectedIds != null ? secondElectedIds : List.of();
+    }
+
+    public void setSecondElectedIds(List<Long> secondElectedIds) {
+        this.secondElectedIds = secondElectedIds;
+    }
+
+    /** @return the club's second-ballot votes, or null when it was not a candidate there */
+    public Integer secondVotesOf(Long clubId) {
+        int i = getSecondCandidateIds().indexOf(clubId);
+        return i >= 0 && i < getSecondVotes().size() ? getSecondVotes().get(i) : null;
+    }
 }

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
@@ -15,6 +16,13 @@ import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
  * through ball, cross, clear, or dribble. B-06H S1-06: the option equal to his current choice gets his profile's
  * stick bonus, and a chosen dribble holds for the profile's dribble hold (the whims are still drawn). Off it but first to it: run to the interception point, head or cushion a
  * high ball, and shoulder-charge the opposing carrier.
+ *
+ * <p><b>B-02 shots that differ.</b> A shot is aimed by scoring five candidates (near and far post, low and high, and a
+ * placed shot low to the far post at {@link AiParams#shotPlacedPower}) on his beliefs: the chance it is on target given
+ * his error cone (kicking, pressure, distance, power: {@code ActionParams#shotNoiseAtSoft}), how far it passes the
+ * keeper against what an average keeper covers standing and diving in the time it takes (B-01), and the clearest lane
+ * past the outfield bodies. The best is the shot's aim, and its value scales the shot's utility. The draw that used to
+ * set a random height now tips close calls toward high or low: the same draws in the same order.
  */
 final class OnBallRole {
 
@@ -28,6 +36,8 @@ final class OnBallRole {
     private ActionIntent bestIntent;
     private int bestMate;
     private double bestX, bestY, bestZ, bestPower;
+    // B-02: the chosen shot aim (no allocation)
+    private double shotY, shotZ, shotPower;
 
     OnBallRole(AiContext c, AiReading r) {
         this.c = c;
@@ -157,14 +167,15 @@ final class OnBallRole {
         double wShot = rnd.nextDouble() * p.whim;
         double gx = s * hl;
         double dg = AiGeometry.dist(bx, by, gx, 0);
-        double aimZ = 0.2 + 1.2 * rnd.nextDouble();
+        double pick = rnd.nextDouble(); // B-02: tips close calls between a high and a low aim
         if (dg < (p.shotRangeM + tc.talkEffect.shotRangeM())) {
             double angle = AiGeometry.clamp01(Math.abs(gx - bx) / (dg + 1e-9) * 1.2);
-            double u = p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
-                    * angle + (dg < 14 ? 0.4 : 0);
+            double q = aimShot(i, bx, by, gx, sk.kicking, pressure, pick);
+            double u = (p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
+                    * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
             shotU = u + wShot;
-            consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, r.keeperSideAim(i),
-                    aimZ, 0.85 + 0.15 * sk.kicking);
+            consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, shotY, shotZ,
+                    shotPower);
         }
 
         // pass, along the ground or lofted
@@ -305,6 +316,70 @@ final class OnBallRole {
         } else {
             c.go(i, bx, by, Math.max(c.cruise(i), 0.75 * c.athlete[i].topSpeed));
         }
+    }
+
+    /**
+     * B-02: scores the five shot candidates from (bx, by) at the goal line x = gx and keeps the best in
+     * {@link #shotY}, {@link #shotZ}, {@link #shotPower}; returns its value 0..1 (on target x beats the keeper x clear
+     * lane). Beliefs only, no draws: {@code pick} (0..1) is the caller's draw.
+     */
+    private double aimShot(int i, double bx, double by, double gx, double kicking, double pressure, double pick) {
+        PerceptionComponent pc = c.perception[i];
+        int k = r.opponentKeeper(i);
+        boolean keeper = k >= 0 && c.onField(k);
+        double kx = keeper ? pc.x(k) : gx;
+        double ky = keeper ? pc.y(k) : 0;
+        double ballR = c.world.params().ballRadiusM;
+        double inside = c.postY - p.shotPostInsideM;
+        double near = ky >= 0 ? inside : -inside; // the post on the keeper's side
+        double footFull = AiGeometry.lerp(ap.footSpeedMin, ap.footSpeedMax, kicking) * 1.1;
+        double press = 1 + ap.pressureGain * pressure;
+        double dirSig = ap.noiseScale * AiGeometry.lerp(ap.dirSigmaWorst, ap.dirSigmaBest, kicking) * press;
+        double elevSig = ap.noiseScale * AiGeometry.lerp(ap.elevSigmaWorst, ap.elevSigmaBest, kicking) * press;
+        // what an average keeper covers: standing reach, then the dive (B-01) once he has reacted
+        double stand = c.bp.radiusByPosition[Position.GOALKEEPER.ordinal()] + ap.handReachM;
+        double diveReach = 0.5 * (ap.diveReachMinM + ap.diveReachMaxM);
+        double diveSpeed = 0.5 * (c.bp.diveSpeedMin + c.bp.diveSpeedMax);
+        double struck = 0.85 + 0.15 * kicking;
+        double best = -1;
+        for (int cand = 0; cand < 5; cand++) {
+            double y = cand < 2 ? near : -near;
+            boolean high = cand == 1 || cand == 3;
+            double z = high ? p.shotHighZ : p.shotLowZ;
+            double power = cand == 4 ? p.shotPlacedPower : struck;
+            double v = AiGeometry.lerp(ap.shotPowerMin, ap.shotPowerMax, power) * footFull;
+            double sx = gx - bx;
+            double sy = y - by;
+            double len = Math.sqrt(sx * sx + sy * sy) + 1e-9;
+            double noise = AiGeometry.lerp(ap.shotNoiseAtSoft, 1, power);
+            double sigY = len * dirSig * noise + 0.05;
+            double sigZ = len * elevSig * noise + 0.05;
+            double onY = AiGeometry.clamp01(0.5 + 0.4 * (c.postY - Math.abs(y) - ballR) / sigY);
+            double onZ = high ? AiGeometry.clamp01(0.5 + 0.4 * (c.barZ - z - ballR) / sigZ) : 1;
+            double beat = 1;
+            double clear = 1;
+            if (keeper) {
+                double tk = AiGeometry.clamp01(((kx - bx) * sx + (ky - by) * sy) / (len * len));
+                double qx = bx + sx * tk - kx;
+                double qy = by + sy * tk - ky;
+                double miss = Math.sqrt(qx * qx + qy * qy);
+                double tArrive = tk * len / v;
+                double cover = stand + (high ? -0.2 : 0) + diveReach
+                        + diveSpeed * AiGeometry.clamp(tArrive - p.shotKeeperReactS, 0, c.bp.diveFlightS);
+                beat = AiGeometry.clamp01(0.5 + (miss - cover) / 1.5);
+                clear = AiGeometry.clamp01(r.laneGatheredSkip(bx, by, gx, y, kx, ky) / 1.5);
+            } else {
+                clear = AiGeometry.clamp01(r.laneGathered(bx, by, gx, y) / 1.5);
+            }
+            double value = onY * onZ * (0.2 + 0.8 * beat) * (0.3 + 0.7 * clear) + 0.05 * (high ? pick : 1 - pick);
+            if (value > best) {
+                best = value;
+                shotY = y;
+                shotZ = z;
+                shotPower = power;
+            }
+        }
+        return AiGeometry.clamp01(best);
     }
 
     /** S1-06: the stick bonus when this option (not a dribble) is his current choice, else 0. */
