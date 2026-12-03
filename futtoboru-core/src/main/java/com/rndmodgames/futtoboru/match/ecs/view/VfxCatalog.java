@@ -24,7 +24,9 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
 public final class VfxCatalog {
 
     public static final String PATH = "gfx/match_vfx.json";
-    public static final int SCHEMA_VERSION = 1;
+    /** Schema 2 adds the optional look, blend, ramp, spin, trail and light fields; schema 1 files still load. */
+    public static final int SCHEMA_VERSION = 2;
+    public static final int MIN_SCHEMA_VERSION = 1;
 
     /** The view events the feed knows (names follow {@code MatchEventType} where one exists). */
     public enum Event {
@@ -52,6 +54,21 @@ public final class VfxCatalog {
         }
     }
 
+    /** C-06: the textured looks of a particle, all generated into the runtime atlas ({@link ViewArt#look}). */
+    public enum Look {
+        /** The flat white square every schema-1 emitter has. */
+        SQUARE, DOT, FLAKE, SCRAP, SPARK;
+
+        static Look of(String emitter, String name) {
+            for (Look l : values()) {
+                if (l.name().equalsIgnoreCase(name)) {
+                    return l;
+                }
+            }
+            throw new IllegalArgumentException(PATH + ": emitter " + emitter + " has unknown look " + name);
+        }
+    }
+
     /** One kind of particle burst. Ranges are {min, max}; the spawn draws between them. */
     public static final class Emitter {
         public final String id;
@@ -62,8 +79,29 @@ public final class VfxCatalog {
         public final int rgb;
         /** Ambient effects (breath) never take the {@code reserve} slots kept for ball effects. */
         public final boolean ambient;
+        // ---- schema 2 (C-06; field names follow DarkBlade's EmitterSpec, the integrator does not come along) ----
+        public final Look look;
+        /** Blended as light adds up (a flame, a spark) instead of laid over the picture. */
+        public final boolean additive;
+        /** Drawn after the dusk grade, so the grade never dims it (the emissive pass). */
+        public final boolean emissive;
+        /** Colour at birth and at death, 0xRRGGBB; both equal {@link #rgb} when not declared. */
+        public final int rgb0, rgb1;
+        /** True when {@code alpha0/alpha1} were declared: alpha then runs linearly between them, no legacy fade. */
+        public final boolean alphaRamp;
+        public final float alpha0, alpha1;
+        /** True when {@code size0/size1} were declared: multipliers of the drawn size at birth and at death. */
+        public final boolean sizeRamp;
+        public final float size0, size1;
+        /** Spin in radians per second (each particle turns either way from its own phase); 0 = upright. */
+        public final float spin;
+        /** Ghost trail: {@code ghosts} copies drawn {@code ghostDt} seconds apart behind the particle. */
+        public final int ghosts;
+        public final float ghostDt;
+        /** Light the particle gives (reserved: read by the lamp pass of C-04); 0 = none. */
+        public final float light;
 
-        Emitter(String id, int index, JsonValue v) {
+        Emitter(String id, int index, JsonValue v, int schema) {
             this.id = id;
             this.index = index;
             this.count = v.getInt("count");
@@ -84,6 +122,32 @@ public final class VfxCatalog {
             grow = v.getFloat("grow");
             alpha = v.getFloat("alpha");
             rgb = Integer.parseInt(v.getString("rgb"), 16);
+            if (schema < 2) {
+                for (String f : SCHEMA_2_FIELDS) {
+                    if (v.has(f)) {
+                        throw new IllegalArgumentException(PATH + ": emitter " + id + "." + f + " needs schemaVersion 2");
+                    }
+                }
+            }
+            look = v.has("look") ? Look.of(id, v.getString("look")) : Look.SQUARE;
+            additive = v.getBoolean("additive", false);
+            emissive = v.getBoolean("emissive", false);
+            rgb0 = v.has("rgb0") ? Integer.parseInt(v.getString("rgb0"), 16) : rgb;
+            rgb1 = v.has("rgb1") ? Integer.parseInt(v.getString("rgb1"), 16) : rgb;
+            alphaRamp = v.has("alpha0") || v.has("alpha1");
+            alpha0 = v.getFloat("alpha0", alpha);
+            alpha1 = v.getFloat("alpha1", 0f);
+            sizeRamp = v.has("size0") || v.has("size1");
+            size0 = v.getFloat("size0", 1f);
+            size1 = v.getFloat("size1", 1f);
+            spin = v.getFloat("spin", 0f);
+            ghosts = v.getInt("ghosts", 0);
+            ghostDt = v.getFloat("ghostDt", 0.04f);
+            light = v.getFloat("light", 0f);
+            if (alpha0 < 0 || alpha0 > 1 || alpha1 < 0 || alpha1 > 1 || size0 < 0 || size1 < 0 || ghosts < 0
+                    || ghosts > MAX_GHOSTS || ghostDt <= 0 || light < 0) {
+                throw new IllegalArgumentException(PATH + ": emitter " + id + " has a bad ramp, ghost or light value");
+            }
             String owner = v.getString("owner");
             if (!owner.equals("ambient") && !owner.equals("gameplay")) {
                 throw new IllegalArgumentException(PATH + ": emitter " + id + " owner " + owner);
@@ -106,6 +170,12 @@ public final class VfxCatalog {
             return f;
         }
     }
+
+    /** Ghosts per particle at most: every ghost is one more quad. */
+    public static final int MAX_GHOSTS = 4;
+
+    private static final Set<String> SCHEMA_2_FIELDS = Set.of("look", "additive", "emissive", "rgb0", "rgb1", "alpha0",
+            "alpha1", "size0", "size1", "spin", "ghosts", "ghostDt", "light");
 
     private static final Set<String> TOP_LEVEL = Set.of("schemaVersion", "note", "emitters", "events");
 
@@ -139,13 +209,15 @@ public final class VfxCatalog {
                 throw new IllegalArgumentException(PATH + ": unknown field " + f.name);
             }
         }
-        if (root.getInt("schemaVersion", -1) != SCHEMA_VERSION) {
-            throw new IllegalArgumentException(PATH + ": schemaVersion must be " + SCHEMA_VERSION);
+        int schema = root.getInt("schemaVersion", -1);
+        if (schema < MIN_SCHEMA_VERSION || schema > SCHEMA_VERSION) {
+            throw new IllegalArgumentException(PATH + ": schemaVersion must be " + MIN_SCHEMA_VERSION + " or "
+                    + SCHEMA_VERSION);
         }
         Map<String, Emitter> byId = new LinkedHashMap<>();
         JsonValue em = root.get("emitters");
         for (JsonValue e = em == null ? null : em.child; e != null; e = e.next) {
-            if (byId.put(e.name, new Emitter(e.name, byId.size(), e)) != null) {
+            if (byId.put(e.name, new Emitter(e.name, byId.size(), e, schema)) != null) {
                 throw new IllegalArgumentException(PATH + ": emitter " + e.name + " twice");
             }
         }

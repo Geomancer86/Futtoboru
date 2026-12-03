@@ -56,16 +56,22 @@ public final class GraphicsQuality {
     private static final String[] SOFTWARE_RENDERERS = { "llvmpipe", "softpipe", "swrast", "software rasterizer",
             "gdi generic", "microsoft basic render" };
 
-    private static final Set<String> TOP_LEVEL_FIELDS = Set.of("schemaVersion", "default", "modules");
+    /** C-15: milliseconds per frame the new light and particle effects may add at each level (low, medium, high, ultra). */
+    private static final float[] DEFAULT_BUDGET_MS = { 0f, 0.5f, 1.5f, 3f };
+
+    private static final Set<String> TOP_LEVEL_FIELDS = Set.of("schemaVersion", "default", "budgetMs", "modules");
 
     // module -> knob -> one value per level
     private final Map<String, Map<String, float[]>> knobs;
     private final VfxSwitches switches;
     private final String fileDefault;
+    private final float[] budgetMs;
     private String quality;
 
-    private GraphicsQuality(Map<String, Map<String, float[]>> knobs, String fileDefault, VfxSwitches switches) {
+    private GraphicsQuality(Map<String, Map<String, float[]>> knobs, String fileDefault, float[] budgetMs,
+            VfxSwitches switches) {
         this.knobs = knobs;
+        this.budgetMs = budgetMs;
         this.fileDefault = fileDefault;
         this.switches = switches;
         this.quality = startingQuality(fileDefault, false);
@@ -109,6 +115,13 @@ public final class GraphicsQuality {
         if (!QUALITIES.contains(byDefault)) {
             throw new IllegalArgumentException(PATH + ": default " + byDefault + " is not one of " + QUALITIES);
         }
+        JsonValue budget = root.get("budgetMs");
+        float[] budgetMs = budget == null ? DEFAULT_BUDGET_MS.clone() : values("budgetMs", budget);
+        for (float ms : budgetMs) {
+            if (ms < 0) {
+                throw new IllegalArgumentException(PATH + ": budgetMs must not be negative");
+            }
+        }
         Map<String, Map<String, float[]>> parsed = new LinkedHashMap<>();
         JsonValue modules = root.get("modules");
         for (JsonValue module = modules != null ? modules.child : null; module != null; module = module.next) {
@@ -123,7 +136,7 @@ public final class GraphicsQuality {
             }
             parsed.put(module.name, moduleKnobs);
         }
-        return new GraphicsQuality(parsed, byDefault, new VfxSwitches(parsed.keySet(), forcedOff));
+        return new GraphicsQuality(parsed, byDefault, budgetMs, new VfxSwitches(parsed.keySet(), forcedOff));
     }
 
     /** One number for every level, or one number per level in the order of {@link #QUALITIES}. */
@@ -170,6 +183,14 @@ public final class GraphicsQuality {
         }
         Map<String, float[]> moduleKnobs = knobs.get(module);
         return moduleKnobs == null || !moduleKnobs.containsKey(ON) || knob(module, ON) > 0f;
+    }
+
+    /**
+     * C-15: the frame time the effects group may add at the current level (low +0, medium +0.5, high +1.5, ultra +3 ms),
+     * checked against {@code FrameProfile.groupMsPerFrame(EFFECTS)}.
+     */
+    public float budgetMs() {
+        return budgetMs[QUALITIES.indexOf(quality)];
     }
 
     public String quality() {
