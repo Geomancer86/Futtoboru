@@ -1,0 +1,4504 @@
+[
+  {
+    "id": "press-20240113-afcon-2023-group-a-ivory-coast-v-guinea-bissau",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-13",
+    "effective": "2024-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea-bissau",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240113-afcon-2023-group-a-ivory-coast-v-guinea-bissau",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Ivory Coast 2-0 Guinea-Bissau, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-13. Scorers as printed: S. Fofana 4', Krasso 58'. Attendance 36,858; referee Amin Omar (Egypt)."
+  },
+  {
+    "id": "press-20240114-afcon-2023-group-a-nigeria-v-equatorial-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-afcon-2023-group-a-nigeria-v-equatorial-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Nigeria 1-1 Equatorial Guinea, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-14. Scorers as printed: Osimhen 38' (Nigeria); Salvador 36' (Equatorial Guinea). Attendance 8,500; referee Abongile Tom (South Africa)."
+  },
+  {
+    "id": "press-20240118-afcon-2023-group-a-equatorial-guinea-v-guinea-bissau",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "guinea-bissau"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-afcon-2023-group-a-equatorial-guinea-v-guinea-bissau",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Equatorial Guinea 4-2 Guinea-Bissau, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-18. Scorers as printed: Nsue 21', 51', 61'; Miranda 46'; Esteban 37' (o.g.); Zé Turbo 90+3'. Attendance 13,888; referee Samuel Uwikunda (Rwanda)."
+  },
+  {
+    "id": "press-20240118-afcon-2023-group-a-ivory-coast-v-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-afcon-2023-group-a-ivory-coast-v-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Ivory Coast 0-1 Nigeria, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-18. Scorers as printed: Troost-Ekong 55' (pen.). Attendance 49,517; referee Mustapha Ghorbal (Algeria)."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-a-equatorial-guinea-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-a-equatorial-guinea-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Equatorial Guinea 4-0 Ivory Coast, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-22. Scorers as printed: Nsue 42', 75'; Ganet 73'; Buyla 88'. Attendance 42,550; referee Mahmood Ismail (Sudan)."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-a-guinea-bissau-v-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea-bissau",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-a-guinea-bissau-v-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Guinea-Bissau 0-1 Nigeria, Group A of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-22. Scorers as printed: Sanganté 36' (o.g.). Attendance 15,650; referee Bouchra Karboubi (Morocco)."
+  },
+  {
+    "id": "press-20240114-afcon-2023-group-b-egypt-v-mozambique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "mozambique"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-afcon-2023-group-b-egypt-v-mozambique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Egypt 2-2 Mozambique, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-14. Scorers as printed: Mohamed 2'; Salah 90+7' (pen.) / Witi 55'; Clésio 58'. Attendance 11,933; referee Dahane Beida (Mauritania)."
+  },
+  {
+    "id": "press-20240114-afcon-2023-group-b-ghana-v-cape-verde",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-afcon-2023-group-b-ghana-v-cape-verde",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Ghana 1-2 Cape Verde, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-14. Scorers as printed: Djiku 56' / Monteiro 17'; Rodrigues 90+2'. Attendance 11,943; referee Jean-Jacques Ndala (DR Congo)."
+  },
+  {
+    "id": "press-20240118-afcon-2023-group-b-egypt-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-afcon-2023-group-b-egypt-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Egypt 2-2 Ghana, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-18. Scorers as printed: Marmoush 69'; Mohamed 74' / Kudus 45+3', 71'. Attendance 20,808; referee Pierre Atcho (Gabon)."
+  },
+  {
+    "id": "press-20240119-afcon-2023-group-b-cape-verde-v-mozambique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "mozambique"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-afcon-2023-group-b-cape-verde-v-mozambique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Cape Verde 3-0 Mozambique, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-19. Scorers as printed: Bebé 32'; Mendes 51'; Pina 69'. Attendance 5,794; referee Samir Guezzaz (Morocco)."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-b-mozambique-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "mozambique"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-b-mozambique-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mozambique 2-2 Ghana, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-22. Scorers as printed: Geny 90+1' (pen.); Mandava 90+4' / J. Ayew 15' (pen.), 70' (pen.). Attendance 6,000; referee Mutaz Ibrahim (Libya)."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-b-cape-verde-v-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-b-cape-verde-v-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Cape Verde 2-2 Egypt, Group B of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-22. Scorers as printed: G. Tavares 45+1'; Teixeira 90+9' / Trézéguet 50'; Mohamed 90+3'. Attendance 15,650; referee Alhadi Allaou Mahamat (Chad)."
+  },
+  {
+    "id": "press-20240115-afcon-2023-group-c-senegal-v-the-gambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "senegal",
+        "the-gambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-afcon-2023-group-c-senegal-v-the-gambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Senegal 3-0 The Gambia, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-15. Scorers as printed: P. Gueye 4'; Camara 52', 86'. Attendance 7,896; referee Redouane Jiyed (Morocco)."
+  },
+  {
+    "id": "press-20240115-afcon-2023-group-c-cameroon-v-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-afcon-2023-group-c-cameroon-v-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Cameroon 1-1 Guinea, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-15. Scorers as printed: Magri 51' / Bayo 10'. Attendance 11,271; referee Mutaz Ibrahim (Libya)."
+  },
+  {
+    "id": "press-20240119-afcon-2023-group-c-senegal-v-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-afcon-2023-group-c-senegal-v-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Senegal 3-1 Cameroon, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-19. Scorers as printed: I. Sarr 16'; H. Diallo 71'; Mané 90+5' / Castelletto 83'. Attendance 19,176; referee Mahmood Ismail (Sudan)."
+  },
+  {
+    "id": "press-20240119-afcon-2023-group-c-guinea-v-the-gambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "the-gambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-afcon-2023-group-c-guinea-v-the-gambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Guinea 1-0 The Gambia, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-19. Scorers as printed: A. Camara 69'. Attendance 19,822; referee Abdel Aziz Bouh (Mauritania)."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-c-guinea-v-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-c-guinea-v-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Guinea 0-2 Senegal, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-23. Scorers as printed: Seck 61'; I. Ndiaye 90'. Attendance 15,753; referee Pacifique Ndabihawenimana (Burundi)."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-c-the-gambia-v-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "the-gambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-c-the-gambia-v-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: The Gambia 2-3 Cameroon, Group C of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-23. Scorers as printed: Jallow 72'; E. Colley 85' / Toko Ekambi 56'; Gomez 87' (o.g.); Wooh 90+1'. Attendance 24,172; referee Bamlak Tessema Weyesa (Ethiopia)."
+  },
+  {
+    "id": "press-20240115-afcon-2023-group-d-algeria-v-angola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "angola"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-afcon-2023-group-d-algeria-v-angola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Algeria 1-1 Angola, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-15. Scorers as printed: Bounedjah 18' / Mabululu 68' (pen.). Attendance 19,740; referee Issa Sy (Senegal)."
+  },
+  {
+    "id": "press-20240116-afcon-2023-group-d-burkina-faso-v-mauritania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-16",
+    "effective": "2024-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "burkina-faso",
+        "mauritania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240116-afcon-2023-group-d-burkina-faso-v-mauritania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Burkina Faso 1-0 Mauritania, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-16. Scorers as printed: Traoré 90+6' (pen.). Attendance 27,898; referee Jalal Jiyed (Morocco)."
+  },
+  {
+    "id": "press-20240120-afcon-2023-group-d-algeria-v-burkina-faso",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-20",
+    "effective": "2024-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "burkina-faso"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240120-afcon-2023-group-d-algeria-v-burkina-faso",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Algeria 2-2 Burkina Faso, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-20. Scorers as printed: Bounedjah 51', 90+5' / M. Konaté 45+3'; Traoré 71' (pen.). Attendance 33,501; referee Abongile Tom (South Africa)."
+  },
+  {
+    "id": "press-20240120-afcon-2023-group-d-mauritania-v-angola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-20",
+    "effective": "2024-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "angola",
+        "mauritania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240120-afcon-2023-group-d-mauritania-v-angola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mauritania 2-3 Angola, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-20. Scorers as printed: Amar 43'; Koita 58' / Dala 30', 50'; Gilberto 53'. Attendance 36,318; referee Mohamed Maarouf (Egypt)."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-d-angola-v-burkina-faso",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "angola",
+        "burkina-faso"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-d-angola-v-burkina-faso",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Angola 2-0 Burkina Faso, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-23. Scorers as printed: Mabululu 36'; Zini 90+2'. Attendance 15,753; referee Jean-Jacques Ndala (DR Congo)."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-d-mauritania-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "mauritania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-d-mauritania-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mauritania 1-0 Algeria, Group D of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-23. Scorers as printed: Yali 37'. Attendance 28,010; referee Omar Artan (Somalia)."
+  },
+  {
+    "id": "press-20240116-afcon-2023-group-e-tunisia-v-namibia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-16",
+    "effective": "2024-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "namibia",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240116-afcon-2023-group-e-tunisia-v-namibia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Tunisia 0-1 Namibia, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-16. Scorers as printed: Hotto 88'. Attendance 13,991; referee Omar Artan (Somalia)."
+  },
+  {
+    "id": "press-20240116-afcon-2023-group-e-mali-v-south-africa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-16",
+    "effective": "2024-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240116-afcon-2023-group-e-mali-v-south-africa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mali 2-0 South Africa, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-16. Scorers as printed: H. Traoré 60'; Sinayoko 66'. Attendance 16,894; referee Mohamed Adel (Egypt)."
+  },
+  {
+    "id": "press-20240120-afcon-2023-group-e-tunisia-v-mali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-20",
+    "effective": "2024-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240120-afcon-2023-group-e-tunisia-v-mali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Tunisia 1-1 Mali, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-20. Scorers as printed: Rafia 20' / Sinayoko 10'. Attendance 18,130; referee Daniel Nii Laryea (Ghana)."
+  },
+  {
+    "id": "press-20240121-afcon-2023-group-e-south-africa-v-namibia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-21",
+    "effective": "2024-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "namibia",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240121-afcon-2023-group-e-south-africa-v-namibia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: South Africa 4-0 Namibia, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-21. Scorers as printed: Tau 14' (pen.); Zwane 25', 40'; Maseko 75'. Attendance 9,304; referee Youcef Gamouh (Algeria)."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-e-south-africa-v-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-africa",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-e-south-africa-v-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: South Africa 0-0 Tunisia, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-24. No scorers printed (goalless or not printed). Attendance 12,847; referee Issa Sy (Senegal)."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-e-namibia-v-mali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "namibia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-e-namibia-v-mali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Namibia 0-0 Mali, Group E of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-24. No scorers printed (goalless or not printed). Attendance 15,231; referee Samuel Uwikunda (Rwanda)."
+  },
+  {
+    "id": "press-20240117-afcon-2023-group-f-morocco-v-tanzania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-17",
+    "effective": "2024-01-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "tanzania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240117-afcon-2023-group-f-morocco-v-tanzania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Morocco 3-0 Tanzania, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-17. Scorers as printed: Saïss 30'; Ounahi 77'; En-Nesyri 80'. Attendance 15,478; referee Alhadj Allaou Mahamat (Chad)."
+  },
+  {
+    "id": "press-20240117-afcon-2023-group-f-dr-congo-v-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-17",
+    "effective": "2024-01-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240117-afcon-2023-group-f-dr-congo-v-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: DR Congo 1-1 Zambia, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-17. Scorers as printed: Wissa 27' / Kangwa 23'. Attendance 15,478; referee Bamlak Tessema Weyesa (Ethiopia)."
+  },
+  {
+    "id": "press-20240121-afcon-2023-group-f-morocco-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-21",
+    "effective": "2024-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240121-afcon-2023-group-f-morocco-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Morocco 1-1 DR Congo, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-21. Scorers as printed: Hakimi 6' / Silas 76'. Attendance 13,342; referee Peter Waweru (Kenya)."
+  },
+  {
+    "id": "press-20240121-afcon-2023-group-f-zambia-v-tanzania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-21",
+    "effective": "2024-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "tanzania",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240121-afcon-2023-group-f-zambia-v-tanzania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Zambia 1-1 Tanzania, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-21. Scorers as printed: Daka 88' / Msuva 11'. Attendance 13,342; referee Djindo Louis Houngnandande (Benin)."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-f-tanzania-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "tanzania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-f-tanzania-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Tanzania 0-0 DR Congo, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-24. No scorers printed (goalless or not printed). Attendance 12,847; referee Amin Omar (Egypt)."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-f-zambia-v-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-f-zambia-v-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Zambia 0-1 Morocco, Group F of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-24. Scorers as printed: Ziyech 37'. Attendance 15,231; referee Patrice Tanguy (Gabon)."
+  },
+  {
+    "id": "press-20240127-afcon-2023-round-of-16-angola-v-namibia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-27",
+    "effective": "2024-01-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "angola",
+        "namibia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240127-afcon-2023-round-of-16-angola-v-namibia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Angola 3-0 Namibia, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-01-27. Scorers as printed: Dala 38', 42'; Mabululu 66'. Attendance 28,663; referee Dahane Beida (Mauritania)."
+  },
+  {
+    "id": "press-20240127-afcon-2023-round-of-16-nigeria-v-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-27",
+    "effective": "2024-01-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240127-afcon-2023-round-of-16-nigeria-v-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Nigeria 2-0 Cameroon, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-27. Scorers as printed: Lookman 36', 90'. Attendance 22,085; referee Redouane Jiyed (Morocco)."
+  },
+  {
+    "id": "press-20240128-afcon-2023-round-of-16-equatorial-guinea-v-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-28",
+    "effective": "2024-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240128-afcon-2023-round-of-16-equatorial-guinea-v-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Equatorial Guinea 0-1 Guinea, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-01-28. Scorers as printed: Bayo 90+8'. Attendance 36,340; referee Omar Artan (Somalia)."
+  },
+  {
+    "id": "press-20240128-afcon-2023-round-of-16-egypt-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-28",
+    "effective": "2024-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240128-afcon-2023-round-of-16-egypt-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Egypt 1-1 a.e.t., DR Congo won the shoot-out (read as 7-8; order unsure) DR Congo, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-28. Scorers as printed: Mohamed 45+1' (pen.); Elia 37'. Attendance 12,342; referee Abongile Tom (South Africa)."
+  },
+  {
+    "id": "press-20240129-afcon-2023-round-of-16-cape-verde-v-mauritania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-29",
+    "effective": "2024-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "mauritania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240129-afcon-2023-round-of-16-cape-verde-v-mauritania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Cape Verde 1-0 Mauritania, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-01-29. Scorers as printed: Mendes 88' (pen.). Attendance 16,088; referee Mohamed Adel (Egypt)."
+  },
+  {
+    "id": "press-20240129-afcon-2023-round-of-16-senegal-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-29",
+    "effective": "2024-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240129-afcon-2023-round-of-16-senegal-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Senegal 1-1 a.e.t., Ivory Coast won the shoot-out (read as 4-5; order unsure) Ivory Coast, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-01-29. Scorers as printed: H. Diallo 4'; Kessié 86' (pen.). Attendance 19,948; referee Pierre Atcho (Gabon)."
+  },
+  {
+    "id": "press-20240130-afcon-2023-round-of-16-mali-v-burkina-faso",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-30",
+    "effective": "2024-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "burkina-faso",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240130-afcon-2023-round-of-16-mali-v-burkina-faso",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mali 2-1 Burkina Faso, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Amadou Gon Coulibaly Stadium, Korhogo, 2024-01-30. Scorers as printed: E. Tapsoba 3' (o.g.); Sinayoko 47'; Traoré 57' (pen.). Attendance 19,184; referee Mutaz Ibrahim (Libya)."
+  },
+  {
+    "id": "press-20240130-afcon-2023-round-of-16-morocco-v-south-africa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-30",
+    "effective": "2024-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240130-afcon-2023-round-of-16-morocco-v-south-africa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Morocco 0-2 South Africa, Round of 16 of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Laurent Pokou Stadium, San-Pédro, 2024-01-30. Scorers as printed: Makgopa 57'; Mokoena 90+5'. Attendance 19,078; referee Mahmood Ismail (Sudan)."
+  },
+  {
+    "id": "press-20240202-afcon-2023-quarter-final-nigeria-v-angola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-02",
+    "effective": "2024-02-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "angola",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240202-afcon-2023-quarter-final-nigeria-v-angola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Nigeria 1-0 Angola, Quarter-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-02-02. Scorers as printed: Lookman 41'. Attendance 18,757; referee Issa Sy (Senegal)."
+  },
+  {
+    "id": "press-20240202-afcon-2023-quarter-final-dr-congo-v-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-02",
+    "effective": "2024-02-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240202-afcon-2023-quarter-final-dr-congo-v-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: DR Congo 3-1 Guinea, Quarter-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-02-02. Scorers as printed: Mbemba 27'; Wissa 65' (pen.); Masuaku 82' / Bayo 21' (pen.). Attendance 33,278; referee Mustapha Ghorbal (Algeria)."
+  },
+  {
+    "id": "press-20240203-afcon-2023-quarter-final-mali-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-03",
+    "effective": "2024-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240203-afcon-2023-quarter-final-mali-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Mali 1-2 a.e.t. Ivory Coast, Quarter-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-02-03. Scorers as printed: Nene 71'; Adingra 90'; Diakité 120+2'. Attendance 39,836; referee Mohamed Adel (Egypt)."
+  },
+  {
+    "id": "press-20240203-afcon-2023-quarter-final-cape-verde-v-south-africa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-03",
+    "effective": "2024-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240203-afcon-2023-quarter-final-cape-verde-v-south-africa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Cape Verde 0-0 a.e.t., South Africa won the shoot-out (read as 1-2; order unsure) South Africa, Quarter-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Charles Konan Banny Stadium, Yamoussoukro, 2024-02-03. No scorers printed (goalless or not printed). Attendance 12,162; referee Jean-Jacques Ndala (DR Congo)."
+  },
+  {
+    "id": "press-20240207-afcon-2023-semi-final-nigeria-v-south-africa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-07",
+    "effective": "2024-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240207-afcon-2023-semi-final-nigeria-v-south-africa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Nigeria 1-1 a.e.t., Nigeria went through to the final (shoot-out read as 2-4; order unsure) South Africa, Semi-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Stade de la Paix, Bouaké, 2024-02-07. Scorers as printed: Troost-Ekong 67' (pen.); Mokoena 90' (pen.). Attendance 31,227; referee Amin Omar (Egypt)."
+  },
+  {
+    "id": "press-20240207-afcon-2023-semi-final-ivory-coast-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-07",
+    "effective": "2024-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240207-afcon-2023-semi-final-ivory-coast-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Ivory Coast 1-0 DR Congo, Semi-final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-02-07. Scorers as printed: Haller 65'. Attendance 51,020; referee Mutaz Ibrahim (Libya)."
+  },
+  {
+    "id": "press-20240210-afcon-2023-third-place-play-off-south-africa-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-10",
+    "effective": "2024-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240210-afcon-2023-third-place-play-off-south-africa-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: South Africa 0-0, shoot-out read as 6-5 (winner not confirmed by the read) DR Congo, Third place play-off of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Félix Houphouët-Boigny Stadium, Abidjan, 2024-02-10. No scorers printed (goalless or not printed). Attendance 21,975; referee Bamlak Tessema Weyesa (Ethiopia)."
+  },
+  {
+    "id": "press-20240211-afcon-2023-final-nigeria-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-11",
+    "effective": "2024-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240211-afcon-2023-final-nigeria-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Nigeria 1-2 Ivory Coast, Final of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), at Alassane Ouattara Stadium, Abidjan, 2024-02-11. Scorers as printed: Troost-Ekong 38'; Kessié 62'; Haller 81'. Attendance 57,094; referee Dahane Beida (Mauritania)."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "guinea-bissau",
+        "ivory-coast",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group A table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Equatorial Guinea P3 2-1-0 (W-D-L), GF 9 GA 3, 7 pts; 2 Nigeria P3 2-1-0 (W-D-L), GF 3 GA 1, 7 pts; 3 Ivory Coast P3 1-0-2 (W-D-L), GF 2 GA 5, 3 pts; 4 Guinea-Bissau P3 0-0-3 (W-D-L), GF 2 GA 7, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240122-afcon-2023-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "egypt",
+        "ghana",
+        "mozambique"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-afcon-2023-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group B table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Cape Verde P3 2-1-0 (W-D-L), GF 7 GA 3, 7 pts; 2 Egypt P3 0-3-0 (W-D-L), GF 6 GA 6, 3 pts; 3 Ghana P3 0-2-1 (W-D-L), GF 5 GA 6, 2 pts; 4 Mozambique P3 0-2-1 (W-D-L), GF 4 GA 7, 2 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "guinea",
+        "senegal",
+        "the-gambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group C table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Senegal P3 3-0-0 (W-D-L), GF 8 GA 1, 9 pts; 2 Cameroon P3 1-1-1 (W-D-L), GF 5 GA 6, 4 pts; 3 Guinea P3 1-1-1 (W-D-L), GF 2 GA 3, 4 pts; 4 The Gambia P3 0-0-3 (W-D-L), GF 2 GA 7, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240123-afcon-2023-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "angola",
+        "burkina-faso",
+        "mauritania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-afcon-2023-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group D table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Angola P3 2-1-0 (W-D-L), GF 6 GA 3, 7 pts; 2 Burkina Faso P3 1-1-1 (W-D-L), GF 3 GA 4, 4 pts; 3 Mauritania P3 1-0-2 (W-D-L), GF 3 GA 4, 3 pts; 4 Algeria P3 0-2-1 (W-D-L), GF 3 GA 4, 2 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-e-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "namibia",
+        "south-africa",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-e-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group E table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Mali P3 1-2-0 (W-D-L), GF 3 GA 1, 5 pts; 2 South Africa P3 1-1-1 (W-D-L), GF 4 GA 2, 4 pts; 3 Namibia P3 1-1-1 (W-D-L), GF 1 GA 4, 4 pts; 4 Tunisia P3 0-2-1 (W-D-L), GF 1 GA 2, 2 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240124-afcon-2023-group-f-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "morocco",
+        "tanzania",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-group-f-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Group F table of the 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Morocco P3 2-1-0 (W-D-L), GF 5 GA 1, 7 pts; 2 DR Congo P3 0-3-0 (W-D-L), GF 2 GA 2, 3 pts; 3 Zambia P3 0-2-1 (W-D-L), GF 2 GA 3, 2 pts; 4 Tanzania P3 0-2-1 (W-D-L), GF 1 GA 4, 2 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240124-afcon-2023-third-placed-ranking",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-afcon-2023-third-placed-ranking",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-319: Ranking of third-placed teams, 2023 Africa Cup of Nations (played January-February 2024) (Ivory Coast), as printed: 1 Guinea (Group C) P3 1-1-1, GF 2 GA 3, 4 pts; 2 Namibia (E) P3 1-1-1, GF 1 GA 4, 4 pts; 3 Mauritania (D) P3 1-0-2, GF 3 GA 4, 3 pts; 4 Ivory Coast (A, hosts) P3 1-0-2, GF 2 GA 5, 3 pts; 5 Ghana (B) P3 0-2-1, GF 5 GA 6, 2 pts; 6 Zambia (F) P3 0-2-1, GF 2 GA 3, 2 pts."
+  },
+  {
+    "id": "press-20240112-asian-cup-2023-group-a-qatar-v-lebanon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-12",
+    "effective": "2024-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "lebanon",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240112-asian-cup-2023-group-a-qatar-v-lebanon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Qatar 3-0 Lebanon, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Lusail Stadium, Lusail, 2024-01-12. Scorers as printed: Afif 45', 90+6'; Ali 56'. Attendance 82,490; referee Alireza Faghani (Iran)."
+  },
+  {
+    "id": "press-20240113-asian-cup-2023-group-a-china-v-tajikistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-13",
+    "effective": "2024-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "tajikistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240113-asian-cup-2023-group-a-china-v-tajikistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: China 0-0 Tajikistan, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-13. No scorers printed (goalless or not printed). Attendance 4,001; referee Mohammed Al-Hoaish (Saudi Arabia)."
+  },
+  {
+    "id": "press-20240117-asian-cup-2023-group-a-lebanon-v-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-17",
+    "effective": "2024-01-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "lebanon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240117-asian-cup-2023-group-a-lebanon-v-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Lebanon 0-0 China, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-01-17. No scorers printed (goalless or not printed). Attendance 14,137; referee Ko Hyung-jin (South Korea)."
+  },
+  {
+    "id": "press-20240117-asian-cup-2023-group-a-tajikistan-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-17",
+    "effective": "2024-01-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "tajikistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240117-asian-cup-2023-group-a-tajikistan-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Tajikistan 0-1 Qatar, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Bayt Stadium, Al Khor, 2024-01-17. Scorers as printed: Afif 17'. Attendance 57,460; referee Hiroyuki Kimura (Japan)."
+  },
+  {
+    "id": "press-20240122-asian-cup-2023-group-a-qatar-v-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-asian-cup-2023-group-a-qatar-v-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Qatar 1-0 China, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-22. Scorers as printed: Al-Haydos 66'. Attendance 42,104; referee Abdullah Jamali (Kuwait)."
+  },
+  {
+    "id": "press-20240122-asian-cup-2023-group-a-tajikistan-v-lebanon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "lebanon",
+        "tajikistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-asian-cup-2023-group-a-tajikistan-v-lebanon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Tajikistan 2-1 Lebanon, Group A of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-22. Scorers as printed: Umarbayev 80', Khamrokulov 90+2' / Jradi 47'. Attendance 11,843; referee Mohanad Qasim Sarray (Iraq)."
+  },
+  {
+    "id": "press-20240113-asian-cup-2023-group-b-australia-v-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-13",
+    "effective": "2024-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240113-asian-cup-2023-group-b-australia-v-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Australia 2-0 India, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-01-13. Scorers as printed: Irvine 50', Bos 73'. Attendance 36,253; referee Yoshimi Yamashita (Japan)."
+  },
+  {
+    "id": "press-20240113-asian-cup-2023-group-b-uzbekistan-v-syria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-13",
+    "effective": "2024-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "syria",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240113-asian-cup-2023-group-b-uzbekistan-v-syria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Uzbekistan 0-0 Syria, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-13. No scorers printed (goalless or not printed). Attendance 10,198; referee Ahmed Al-Kaf (Oman)."
+  },
+  {
+    "id": "press-20240118-asian-cup-2023-group-b-syria-v-australia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-asian-cup-2023-group-b-syria-v-australia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Syria 0-1 Australia, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-18. Scorers as printed: Irvine 59'. Attendance 10,097; referee Adel Al-Naqbi (United Arab Emirates)."
+  },
+  {
+    "id": "press-20240118-asian-cup-2023-group-b-india-v-uzbekistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-asian-cup-2023-group-b-india-v-uzbekistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: India 0-3 Uzbekistan, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-01-18. Scorers as printed: Fayzullaev 4', Sergeev 18', Nasrullaev 45+4'. Attendance 38,491; referee Fu Ming (China)."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-b-australia-v-uzbekistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-b-australia-v-uzbekistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Australia 1-1 Uzbekistan, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-01-23. Scorers as printed: Boyle 45+1' (pen.) / Turgunboev 78'. Attendance 15,290; referee Yusuke Araki (Japan)."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-b-syria-v-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-b-syria-v-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Syria 1-0 India, Group B of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Bayt Stadium, Al Khor, 2024-01-23. Scorers as printed: Khribin 76'. Attendance 42,787; referee Sivakorn Pu-udom (Thailand)."
+  },
+  {
+    "id": "press-20240114-asian-cup-2023-group-c-united-arab-emirates-v-hong-kong",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-asian-cup-2023-group-c-united-arab-emirates-v-hong-kong",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: United Arab Emirates 3-1 Hong Kong, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-14. Scorers as printed: Adil 34' (pen.), Sultan 52', Al-Ghassani 90+5' (pen.) / Chan Siu Kwan 49'. Attendance 15,586; referee Muhammad Taqi (Singapore)."
+  },
+  {
+    "id": "press-20240114-asian-cup-2023-group-c-iran-v-palestine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "palestine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-asian-cup-2023-group-c-iran-v-palestine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iran 4-1 Palestine, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-01-14. Scorers as printed: Ansarifard 2', Khalilzadeh 12', Ghayedi 38', Azmoun 55' / Seyam 45+6'. Attendance 27,691; referee Abdulrahman Al-Jassim (Qatar)."
+  },
+  {
+    "id": "press-20240118-asian-cup-2023-group-c-palestine-v-united-arab-emirates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-18",
+    "effective": "2024-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "palestine",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240118-asian-cup-2023-group-c-palestine-v-united-arab-emirates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Palestine 1-1 United Arab Emirates, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-01-18. Scorers as printed: Nasser 50' (o.g.) / Adil 23'. Attendance 41,986; referee Ahmad Al-Ali (Kuwait)."
+  },
+  {
+    "id": "press-20240119-asian-cup-2023-group-c-hong-kong-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-asian-cup-2023-group-c-hong-kong-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Hong Kong 0-1 Iran, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-19. Scorers as printed: Ghayedi 24'. Attendance 36,412; referee Hanna Hattab (Syria)."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-c-iran-v-united-arab-emirates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-c-iran-v-united-arab-emirates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iran 2-1 United Arab Emirates, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-01-23. Scorers as printed: Taremi 26', 65' / Al-Ghassani 90+3'. Attendance 34,259; referee Ilgiz Tantashev (Uzbekistan)."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-c-hong-kong-v-palestine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "palestine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-c-hong-kong-v-palestine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Hong Kong 0-3 Palestine, Group C of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-23. Scorers as printed: Dabbagh 12', 60'; Z. Qunbar 48'. Attendance 6,568; referee Shaun Evans (Australia)."
+  },
+  {
+    "id": "press-20240114-asian-cup-2023-group-d-japan-v-vietnam",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-14",
+    "effective": "2024-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240114-asian-cup-2023-group-d-japan-v-vietnam",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Japan 4-2 Vietnam, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-01-14. Scorers as printed: Minamino 11', 45'; Nakamura 45+4'; Ueda 85' / Nguyễn Đình Bắc 16'; Phạm Tuấn Hải 33'. Attendance 17,385; referee Kim Jong-hyeok (South Korea)."
+  },
+  {
+    "id": "press-20240115-asian-cup-2023-group-d-indonesia-v-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-asian-cup-2023-group-d-indonesia-v-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Indonesia 1-3 Iraq, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-01-15. Scorers as printed: Marselino 37' / M. Ali 17', Rashid 45+7', Hussein 75'. Attendance 16,532; referee Ilgiz Tantashev (Uzbekistan)."
+  },
+  {
+    "id": "press-20240119-asian-cup-2023-group-d-iraq-v-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-asian-cup-2023-group-d-iraq-v-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iraq 2-1 Japan, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-01-19. Scorers as printed: Hussein 5', 45+4' / Endo 90+3'. Attendance 38,663; referee Khalid Al-Turais (Saudi Arabia)."
+  },
+  {
+    "id": "press-20240119-asian-cup-2023-group-d-vietnam-v-indonesia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-19",
+    "effective": "2024-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240119-asian-cup-2023-group-d-vietnam-v-indonesia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Vietnam 0-1 Indonesia, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-19. Scorers as printed: Asnawi 42' (pen.). Attendance 7,253; referee Sadullo Gulmurodi (Tajikistan)."
+  },
+  {
+    "id": "press-20240124-asian-cup-2023-group-d-japan-v-indonesia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-asian-cup-2023-group-d-japan-v-indonesia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Japan 3-1 Indonesia, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-01-24. Scorers as printed: Ueda 6' (pen.), 52'; Hubner 88' (o.g.) / Walsh 90+1'. Attendance 26,453; referee Khamis Al-Marri (Qatar)."
+  },
+  {
+    "id": "press-20240124-asian-cup-2023-group-d-iraq-v-vietnam",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-asian-cup-2023-group-d-iraq-v-vietnam",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iraq 3-2 Vietnam, Group D of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-24. Scorers as printed: Sulaka 47', Hussein 73', 90+12' (pen.) / Bùi Hoàng Việt Anh 42', Nguyễn Quang Hải 90+1'. Attendance 8,932; referee Nazmi Nasaruddin (Malaysia)."
+  },
+  {
+    "id": "press-20240115-asian-cup-2023-group-e-south-korea-v-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-asian-cup-2023-group-e-south-korea-v-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: South Korea 3-1 Bahrain, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-15. Scorers as printed: Hwang In-beom 38', Lee Kang-in 56', 68' / Al-Hashash 51'. Attendance 8,388; referee Ma Ning (China)."
+  },
+  {
+    "id": "press-20240115-asian-cup-2023-group-e-malaysia-v-jordan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-15",
+    "effective": "2024-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240115-asian-cup-2023-group-e-malaysia-v-jordan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Malaysia 0-4 Jordan, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-01-15. Scorers as printed: Al-Mardi 12', 32'; Al-Taamari 18' (pen.), 85'. Attendance 20,410; referee Mohammed Abdulla Hassan Mohamed (United Arab Emirates)."
+  },
+  {
+    "id": "press-20240120-asian-cup-2023-group-e-jordan-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-20",
+    "effective": "2024-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240120-asian-cup-2023-group-e-jordan-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Jordan 2-2 South Korea, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-01-20. Scorers as printed: Park Yong-woo 37' (o.g.), Al-Naimat 45+6' / Son Heung-min 9' (pen.), Al-Arab 90+1' (o.g.). Attendance 36,627; referee Salman Falahi (Qatar)."
+  },
+  {
+    "id": "press-20240120-asian-cup-2023-group-e-bahrain-v-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-20",
+    "effective": "2024-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240120-asian-cup-2023-group-e-bahrain-v-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Bahrain 1-0 Malaysia, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-20. Scorers as printed: Madan 90+5'. Attendance 10,386; referee Ahmed Al-Kaf (Oman)."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-e-south-korea-v-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-e-south-korea-v-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: South Korea 3-3 Malaysia, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-01-25. Scorers as printed: Jeong Woo-yeong 21', Lee Kang-in 83', Son Heung-min 90+4' (pen.) / Faisal 51', Arif 62' (pen.), Morales 90+15'. Attendance 30,117; referee Khalid Al-Turais (Saudi Arabia)."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-e-jordan-v-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-e-jordan-v-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Jordan 0-1 Bahrain, Group E of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-25. Scorers as printed: Helal 34'. Attendance 39,650; referee Omar Al-Ali (United Arab Emirates)."
+  },
+  {
+    "id": "press-20240116-asian-cup-2023-group-f-thailand-v-kyrgyzstan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-16",
+    "effective": "2024-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kyrgyzstan",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240116-asian-cup-2023-group-f-thailand-v-kyrgyzstan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Thailand 2-0 Kyrgyzstan, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-16. Scorers as printed: Supachai 26', 48'. Attendance 4,530; referee Adham Makhadmeh (Jordan)."
+  },
+  {
+    "id": "press-20240116-asian-cup-2023-group-f-saudi-arabia-v-oman",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-16",
+    "effective": "2024-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "oman",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240116-asian-cup-2023-group-f-saudi-arabia-v-oman",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Saudi Arabia 2-1 Oman, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-16. Scorers as printed: Ghareeb 78', Al-Bulaihi 90+6' / Al-Yahyaei 14' (pen.). Attendance 41,987; referee Shaun Evans (Australia)."
+  },
+  {
+    "id": "press-20240121-asian-cup-2023-group-f-oman-v-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-21",
+    "effective": "2024-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "oman",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240121-asian-cup-2023-group-f-oman-v-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Oman 0-0 Thailand, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-21. No scorers printed (goalless or not printed). Attendance 6,340; referee Mooud Bonyadifard (Iran)."
+  },
+  {
+    "id": "press-20240121-asian-cup-2023-group-f-kyrgyzstan-v-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-21",
+    "effective": "2024-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kyrgyzstan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240121-asian-cup-2023-group-f-kyrgyzstan-v-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Kyrgyzstan 0-2 Saudi Arabia, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-01-21. Scorers as printed: Kanno 35', Al-Ghamdi 84'. Attendance 39,557; referee Jumpei Iida (Japan)."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-f-saudi-arabia-v-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-f-saudi-arabia-v-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Saudi Arabia 0-0 Thailand, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-01-25. No scorers printed (goalless or not printed). Attendance 38,773; referee Kim Hee-gon (South Korea)."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-f-kyrgyzstan-v-oman",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kyrgyzstan",
+        "oman"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-f-kyrgyzstan-v-oman",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Kyrgyzstan 1-1 Oman, Group F of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-25. Scorers as printed: Kojo 80' / Al-Ghassani 8'. Attendance 6,231; referee Ahmad Al-Ali (Kuwait)."
+  },
+  {
+    "id": "press-20240128-asian-cup-2023-round-of-16-australia-v-indonesia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-28",
+    "effective": "2024-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240128-asian-cup-2023-round-of-16-australia-v-indonesia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Australia 4-0 Indonesia, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Jassim bin Hamad Stadium, Al Rayyan, 2024-01-28. Scorers as printed: Baggott 12' (o.g.); Boyle 45'; Goodwin 89'; Souttar 90+1'. Attendance 7,863; referee Mohammed Abdulla Hassan Mohamed (United Arab Emirates)."
+  },
+  {
+    "id": "press-20240128-asian-cup-2023-round-of-16-tajikistan-v-united-arab-emirates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-28",
+    "effective": "2024-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "tajikistan",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240128-asian-cup-2023-round-of-16-tajikistan-v-united-arab-emirates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Tajikistan 1-1 a.e.t., 5-3 on penalties United Arab Emirates, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-01-28. Scorers as printed: Hanonov 30' / Al Hammadi 90+5'. Attendance 33,584; referee Yusuke Araki (Japan)."
+  },
+  {
+    "id": "press-20240129-asian-cup-2023-round-of-16-iraq-v-jordan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-29",
+    "effective": "2024-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240129-asian-cup-2023-round-of-16-iraq-v-jordan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iraq 2-3 Jordan, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Khalifa International Stadium, Al Rayyan, 2024-01-29. Scorers as printed: Natiq 68'; Hussein 76' (scorers of the two sides as printed, unlabelled). Attendance 35,814; referee Alireza Faghani (Iran)."
+  },
+  {
+    "id": "press-20240129-asian-cup-2023-round-of-16-qatar-v-palestine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-29",
+    "effective": "2024-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "palestine",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240129-asian-cup-2023-round-of-16-qatar-v-palestine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Qatar 2-1 Palestine, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Bayt Stadium, Al Khor, 2024-01-29. Scorers as printed: Al-Haydos 45+6'; Afif 49' (pen.). Attendance 63,753; referee Ma Ning (China)."
+  },
+  {
+    "id": "press-20240130-asian-cup-2023-round-of-16-uzbekistan-v-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-30",
+    "effective": "2024-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240130-asian-cup-2023-round-of-16-uzbekistan-v-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Uzbekistan 2-1 Thailand, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-01-30. Scorers as printed: Turgunboev 37'; Fayzullaev 65'. Attendance 18,691; referee Nazmi Nasaruddin (Malaysia)."
+  },
+  {
+    "id": "press-20240130-asian-cup-2023-round-of-16-saudi-arabia-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-30",
+    "effective": "2024-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240130-asian-cup-2023-round-of-16-saudi-arabia-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Saudi Arabia 1-1 a.e.t., 2-4 on penalties South Korea, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-01-30. Scorers as printed: Radif 46' / Cho Gue-sung 90+9'. Attendance 42,389; referee Ilgiz Tantashev (Uzbekistan)."
+  },
+  {
+    "id": "press-20240131-asian-cup-2023-round-of-16-bahrain-v-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-31",
+    "effective": "2024-01-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240131-asian-cup-2023-round-of-16-bahrain-v-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Bahrain 1-3 Japan, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-01-31. Scorers as printed: Ueda 64' (o.g.); Dōan 31'; Kubo 49'; Ueda 72'. Attendance 31,832; referee Ahmad Al-Ali (Kuwait)."
+  },
+  {
+    "id": "press-20240131-asian-cup-2023-round-of-16-iran-v-syria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-31",
+    "effective": "2024-01-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240131-asian-cup-2023-round-of-16-iran-v-syria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iran 1-1 a.e.t., 5-3 on penalties Syria, Round of 16 of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Abdullah bin Khalifa Stadium, Doha, 2024-01-31. Scorers as printed: Taremi 34' (pen.); Khribin 64' (pen.). Attendance 8,720; referee Kim Jong-hyeok (South Korea)."
+  },
+  {
+    "id": "press-20240202-asian-cup-2023-quarter-final-tajikistan-v-jordan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-02",
+    "effective": "2024-02-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "tajikistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240202-asian-cup-2023-quarter-final-tajikistan-v-jordan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Tajikistan 0-1 Jordan, Quarter-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-02-02. Scorers as printed: Hanonov 66' (o.g.). Attendance 35,530; referee Fu Ming (China)."
+  },
+  {
+    "id": "press-20240202-asian-cup-2023-quarter-final-australia-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-02",
+    "effective": "2024-02-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240202-asian-cup-2023-quarter-final-australia-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Australia 1-2 a.e.t. South Korea, Quarter-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Janoub Stadium, Al Wakrah, 2024-02-02. Scorers as printed: Goodwin 42'; Hwang Hee-chan 90+6' (pen.); Son Heung-min 104'. Attendance 39,632; referee Ahmed Al-Kaf (Oman)."
+  },
+  {
+    "id": "press-20240203-asian-cup-2023-quarter-final-iran-v-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-03",
+    "effective": "2024-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240203-asian-cup-2023-quarter-final-iran-v-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iran 2-1 Japan, Quarter-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Education City Stadium, Al Rayyan, 2024-02-03. Scorers as printed: Mohebi 55'; Jahanbakhsh 90+6' (pen.); Morita 28'. Attendance 35,640; referee Ma Ning (China)."
+  },
+  {
+    "id": "press-20240203-asian-cup-2023-quarter-final-qatar-v-uzbekistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-03",
+    "effective": "2024-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240203-asian-cup-2023-quarter-final-qatar-v-uzbekistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Qatar 1-1 a.e.t., 3-2 on penalties Uzbekistan, Quarter-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Bayt Stadium, Al Khor, 2024-02-03. Scorers as printed: Al-Haydos 27'; Hamrobekov 59'. Attendance 58,791; referee Kim Hee-gon (South Korea)."
+  },
+  {
+    "id": "press-20240206-asian-cup-2023-semi-final-jordan-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-06",
+    "effective": "2024-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240206-asian-cup-2023-semi-final-jordan-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Jordan 2-0 South Korea, Semi-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Ahmad bin Ali Stadium, Al Rayyan, 2024-02-06. Scorers as printed: Al-Naimat 53'; Al-Taamari 66'. Attendance 42,850; referee Mohammed Abdulla Hassan Mohamed (United Arab Emirates)."
+  },
+  {
+    "id": "press-20240207-asian-cup-2023-semi-final-iran-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-07",
+    "effective": "2024-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240207-asian-cup-2023-semi-final-iran-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Iran 2-3 Qatar, Semi-final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Al Thumama Stadium, Doha, 2024-02-07. Scorers as printed: Azmoun 4'; Jahanbakhsh 51' (pen.); Gaber 17'; Afif 43'; Ali 82'. Attendance 40,342; referee Ahmad Al-Ali (Kuwait)."
+  },
+  {
+    "id": "press-20240210-asian-cup-2023-final-jordan-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-02-10",
+    "effective": "2024-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240210-asian-cup-2023-final-jordan-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Jordan 1-3 Qatar, Final of the 2023 AFC Asian Cup (played January-February 2024) (Qatar), at Lusail Stadium, Lusail, 2024-02-10. Scorers as printed: Al-Naimat 67'; Afif 22' (pen.), 73' (pen.), 90+5' (pen.). Attendance 86,492; referee Ma Ning (China)."
+  },
+  {
+    "id": "press-20240122-asian-cup-2023-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-22",
+    "effective": "2024-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "lebanon",
+        "qatar",
+        "tajikistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240122-asian-cup-2023-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group A table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Qatar P3 3-0-0 (W-D-L), GF 5 GA 0, 9 pts; 2 Tajikistan P3 1-1-1 (W-D-L), GF 2 GA 2, 4 pts; 3 China P3 0-2-1 (W-D-L), GF 0 GA 1, 2 pts; 4 Lebanon P3 0-1-2 (W-D-L), GF 1 GA 5, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "india",
+        "syria",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group B table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Australia P3 2-1-0 (W-D-L), GF 4 GA 1, 7 pts; 2 Uzbekistan P3 1-2-0 (W-D-L), GF 4 GA 1, 5 pts; 3 Syria P3 1-1-1 (W-D-L), GF 1 GA 1, 4 pts; 4 India P3 0-0-3 (W-D-L), GF 0 GA 6, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240123-asian-cup-2023-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-23",
+    "effective": "2024-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "palestine",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240123-asian-cup-2023-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group C table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Iran P3 3-0-0 (W-D-L), GF 7 GA 2, 9 pts; 2 United Arab Emirates P3 1-1-1 (W-D-L), GF 5 GA 4, 4 pts; 3 Palestine P3 1-1-1 (W-D-L), GF 5 GA 5, 4 pts; 4 Hong Kong P3 0-0-3 (W-D-L), GF 1 GA 7, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240124-asian-cup-2023-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-24",
+    "effective": "2024-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "iraq",
+        "japan",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240124-asian-cup-2023-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group D table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Iraq P3 3-0-0 (W-D-L), GF 8 GA 4, 9 pts; 2 Japan P3 2-0-1 (W-D-L), GF 8 GA 5, 6 pts; 3 Indonesia P3 1-0-2 (W-D-L), GF 3 GA 6, 3 pts; 4 Vietnam P3 0-0-3 (W-D-L), GF 4 GA 8, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-e-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "jordan",
+        "malaysia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-e-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group E table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Bahrain P3 2-0-1 (W-D-L), GF 3 GA 3, 6 pts; 2 South Korea P3 1-2-0 (W-D-L), GF 8 GA 6, 5 pts; 3 Jordan P3 1-1-1 (W-D-L), GF 6 GA 3, 4 pts; 4 Malaysia P3 0-1-2 (W-D-L), GF 3 GA 8, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-group-f-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kyrgyzstan",
+        "oman",
+        "saudi-arabia",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-group-f-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Group F table of the 2023 AFC Asian Cup (played January-February 2024) (Qatar) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Saudi Arabia P3 2-1-0 (W-D-L), GF 4 GA 1, 7 pts; 2 Thailand P3 1-2-0 (W-D-L), GF 2 GA 0, 5 pts; 3 Oman P3 0-2-1 (W-D-L), GF 2 GA 3, 2 pts; 4 Kyrgyzstan P3 0-1-2 (W-D-L), GF 1 GA 5, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20240125-asian-cup-2023-third-placed-ranking",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-01-25",
+    "effective": "2024-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240125-asian-cup-2023-third-placed-ranking",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup"
+    ],
+    "notes": "R-319: Ranking of third-placed teams, 2023 AFC Asian Cup (played January-February 2024) (Qatar), as printed: 1 Jordan (Group E) 4 pts, GD +3, GF 6; 2 Palestine (C) 4 pts, GD 0, GF 5; 3 Syria (B) 4 pts, GD 0, GF 1; 4 Indonesia (D) 3 pts, GD -3, GF 3; 5 Oman (F) 2 pts, GD -1, GF 2; 6 China (A) 2 pts, GD -1, GF 0."
+  },
+  {
+    "id": "press-20230624-gold-cup-2023-group-a-united-states-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-24",
+    "effective": "2023-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230624-gold-cup-2023-group-a-united-states-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 1-1 Jamaica, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at Soldier Field, Chicago, 2023-06-24. Scorers as printed: Vázquez 88' / Lowe 13'. Attendance 36,666; referee César Ramos (Mexico)."
+  },
+  {
+    "id": "press-20230625-gold-cup-2023-group-a-trinidad-and-tobago-v-saint-kitts-and-nevis",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-25",
+    "effective": "2023-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saint-kitts-and-nevis",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230625-gold-cup-2023-group-a-trinidad-and-tobago-v-saint-kitts-and-nevis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Trinidad and Tobago 3-0 Saint Kitts and Nevis, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at DRV PNK Stadium, Fort Lauderdale, 2023-06-25. Scorers as printed: A. Jones 43'; Fortune 65'; Ible 73' (o.g.). Attendance 3,646; referee Saíd Martínez (Honduras)."
+  },
+  {
+    "id": "press-20230628-gold-cup-2023-group-a-jamaica-v-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-28",
+    "effective": "2023-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230628-gold-cup-2023-group-a-jamaica-v-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Jamaica 4-1 Trinidad and Tobago, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at CityPark, St. Louis, 2023-06-28. Scorers as printed: Gray 14', 30'; Bailey 18'; Richards 90+2' / Rampersad 49'. Attendance 21,216; referee Fernando Guerrero (Mexico)."
+  },
+  {
+    "id": "press-20230628-gold-cup-2023-group-a-saint-kitts-and-nevis-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-28",
+    "effective": "2023-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saint-kitts-and-nevis",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230628-gold-cup-2023-group-a-saint-kitts-and-nevis-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Saint Kitts and Nevis 0-6 United States, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at CityPark, St. Louis, 2023-06-28. Scorers as printed: Mihailovic 12', 79'; Reynolds 14'; Ferreira 16', 25', 50'. Attendance 21,216; referee Juan Gabriel Calderón (Costa Rica)."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-a-united-states-v-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-a-united-states-v-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 6-0 Trinidad and Tobago, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at Bank of America Stadium, Charlotte, 2023-07-02. Scorers as printed: Ferreira 14', 38', 45+3' (pen.); Cowell 65'; Busio 79'; Vázquez 90+4'. Attendance 47,382; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-a-jamaica-v-saint-kitts-and-nevis",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "saint-kitts-and-nevis"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-a-jamaica-v-saint-kitts-and-nevis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Jamaica 5-0 Saint Kitts and Nevis, Group A of the 2023 CONCACAF Gold Cup (United States and Canada), at Levi's Stadium, Santa Clara, 2023-07-02. Scorers as printed: Archibald 30' (o.g.); Russell 45+2'; Bernard 49'; Johnson 72'; Burke 74'. Attendance 60,347; referee Adonai Escobedo (Mexico)."
+  },
+  {
+    "id": "press-20230625-gold-cup-2023-group-b-haiti-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-25",
+    "effective": "2023-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230625-gold-cup-2023-group-b-haiti-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Haiti 2-1 Qatar, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at NRG Stadium, Houston, 2023-06-25. Scorers as printed: Nazon 45+1' (pen.), Pierrot 90+7' / Abdurisag 20'. Attendance 66,255; referee Daneon Parchment (Jamaica)."
+  },
+  {
+    "id": "press-20230625-gold-cup-2023-group-b-mexico-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-25",
+    "effective": "2023-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230625-gold-cup-2023-group-b-mexico-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 4-0 Honduras, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at NRG Stadium, Houston, 2023-06-25. Scorers as printed: Romo 1', 23'; Pineda 52'; Chávez 64'. Attendance 66,255; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20230629-gold-cup-2023-group-b-qatar-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-29",
+    "effective": "2023-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230629-gold-cup-2023-group-b-qatar-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Qatar 1-1 Honduras, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at State Farm Stadium, Glendale, 2023-06-29. Scorers as printed: Al-Abdullah 7' / Elis 90+6'. Attendance 34,517; referee Armando Villarreal (United States)."
+  },
+  {
+    "id": "press-20230629-gold-cup-2023-group-b-haiti-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-29",
+    "effective": "2023-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230629-gold-cup-2023-group-b-haiti-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Haiti 1-3 Mexico, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at State Farm Stadium, Glendale, 2023-06-29. Scorers as printed: Jean Jacques 78' / Martín 46', Adé 56' (o.g.), Giménez 83'. Attendance 34,517; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-b-honduras-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-b-honduras-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Honduras 2-1 Haiti, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at Bank of America Stadium, Charlotte, 2023-07-02. Scorers as printed: Bengtson 42', Pinto 59' / Pierrot 20'. Attendance 47,382; referee Oshane Nation (Jamaica)."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-b-mexico-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-b-mexico-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 0-1 Qatar, Group B of the 2023 CONCACAF Gold Cup (United States and Canada), at Levi's Stadium, Santa Clara, 2023-07-02. Scorers as printed: Shehata 27'. Attendance 60,347; referee Drew Fischer (Canada)."
+  },
+  {
+    "id": "press-20230626-gold-cup-2023-group-c-el-salvador-v-martinique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-26",
+    "effective": "2023-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230626-gold-cup-2023-group-c-el-salvador-v-martinique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: El Salvador 1-2 Martinique, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at DRV PNK Stadium, Fort Lauderdale, 2023-06-26. Scorers as printed: Tamacas 90+5' (pen.) / Burner 11', Fortuné 16'. Attendance 10,101; referee Adonai Escobedo (Mexico)."
+  },
+  {
+    "id": "press-20230626-gold-cup-2023-group-c-costa-rica-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-26",
+    "effective": "2023-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230626-gold-cup-2023-group-c-costa-rica-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Costa Rica 1-2 Panama, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at DRV PNK Stadium, Fort Lauderdale, 2023-06-26. Scorers as printed: Suárez 90+1' / Fajardo 23', Bárcenas 68'. Attendance 10,101; referee Drew Fischer (Canada)."
+  },
+  {
+    "id": "press-20230630-gold-cup-2023-group-c-martinique-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-30",
+    "effective": "2023-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230630-gold-cup-2023-group-c-martinique-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Martinique 1-2 Panama, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at Red Bull Arena, Harrison, 2023-06-30. Scorers as printed: Fabien 90+5' / Fajardo 57', Murillo 69'. Attendance 22,615; referee Saíd Martínez (Honduras)."
+  },
+  {
+    "id": "press-20230630-gold-cup-2023-group-c-el-salvador-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-30",
+    "effective": "2023-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230630-gold-cup-2023-group-c-el-salvador-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: El Salvador 0-0 Costa Rica, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at Red Bull Arena, Harrison, 2023-06-30. No scorers printed (goalless or not printed). Attendance 22,615; referee César Ramos (Mexico)."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-c-costa-rica-v-martinique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-c-costa-rica-v-martinique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Costa Rica 6-4 Martinique, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at Red Bull Arena, Harrison, 2023-07-04. Scorers as printed: Waston 9', Calvo 40', Vargas 53', Campbell 58' (pen.), Contreras 68', Campos 89' / Burner 18', 78', Labeau 74' (pen.), Mexique 90+2'. Attendance 21,531; referee Bryan López (Guatemala)."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-c-panama-v-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-c-panama-v-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Panama 2-2 El Salvador, Group C of the 2023 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2023-07-04. Scorers as printed: Escobar 26', Díaz 71' / B. Gil 4', M. Gil 90+1'. Attendance 20,002; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20230627-gold-cup-2023-group-d-canada-v-guadeloupe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-27",
+    "effective": "2023-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230627-gold-cup-2023-group-d-canada-v-guadeloupe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Canada 2-2 Guadeloupe, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at BMO Field, Toronto, 2023-06-27. Scorers as printed: Cavallini 49', Lina 70' (o.g.) / Ambrose 23', Russell-Rowe 90+3' (o.g.). Attendance 15,301; referee Rubiel Vazquez (United States)."
+  },
+  {
+    "id": "press-20230627-gold-cup-2023-group-d-guatemala-v-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-27",
+    "effective": "2023-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cuba",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230627-gold-cup-2023-group-d-guatemala-v-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guatemala 1-0 Cuba, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at DRV PNK Stadium, Fort Lauderdale, 2023-06-27. Scorers as printed: Lom 48'. Attendance 13,426; referee Oshane Nation (Jamaica)."
+  },
+  {
+    "id": "press-20230701-gold-cup-2023-group-d-cuba-v-guadeloupe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-01",
+    "effective": "2023-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230701-gold-cup-2023-group-d-cuba-v-guadeloupe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Cuba 1-4 Guadeloupe, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2023-07-01. Scorers as printed: A. Hernández 62' (pen.) / Phaëton 13', 43', Plumain 41', Baron 50'. Attendance 19,766; referee Iván Barton (El Salvador)."
+  },
+  {
+    "id": "press-20230701-gold-cup-2023-group-d-guatemala-v-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-01",
+    "effective": "2023-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230701-gold-cup-2023-group-d-guatemala-v-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guatemala 0-0 Canada, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2023-07-01. No scorers printed (goalless or not printed). Attendance 19,766; referee Marco Ortíz (Mexico)."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-d-guadeloupe-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-d-guadeloupe-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guadeloupe 2-3 Guatemala, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at Red Bull Arena, Harrison, 2023-07-04. Scorers as printed: Gravillon 27', Plumain 63' (pen.) / Rubin 39', 70', Mejía 76'. Attendance 21,531; referee Juan Gabriel Calderón (Costa Rica)."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-d-canada-v-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-d-canada-v-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Canada 4-2 Cuba, Group D of the 2023 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2023-07-04. Scorers as printed: Hoilett 21' (pen.), Osorio 27', Nelson 47', Millar 62' / Paradela 45+4' (pen.), Reyes 89' (pen.). Attendance 20,002; referee Keylor Herrera (Costa Rica)."
+  },
+  {
+    "id": "press-20230708-gold-cup-2023-quarter-final-panama-v-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-08",
+    "effective": "2023-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230708-gold-cup-2023-quarter-final-panama-v-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Panama 4-0 Qatar, Quarter-final of the 2023 CONCACAF Gold Cup (United States and Canada), at AT&T Stadium, Arlington, 2023-07-08. Scorers as printed: Bárcenas 19', Díaz 56', 63', 65'. Attendance 60,355; referee César Ramos (Mexico)."
+  },
+  {
+    "id": "press-20230708-gold-cup-2023-quarter-final-mexico-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-08",
+    "effective": "2023-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230708-gold-cup-2023-quarter-final-mexico-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 2-0 Costa Rica, Quarter-final of the 2023 CONCACAF Gold Cup (United States and Canada), at AT&T Stadium, Arlington, 2023-07-08. Scorers as printed: Pineda 52' (pen.), É. Sánchez 87'. Attendance 60,355; referee Saíd Martínez (Honduras)."
+  },
+  {
+    "id": "press-20230709-gold-cup-2023-quarter-final-guatemala-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-09",
+    "effective": "2023-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230709-gold-cup-2023-quarter-final-guatemala-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guatemala 0-1 Jamaica, Quarter-final of the 2023 CONCACAF Gold Cup (United States and Canada), at TQL Stadium, Cincinnati, 2023-07-09. Scorers as printed: Bell 51'. Attendance 24,979; referee Drew Fischer (Canada)."
+  },
+  {
+    "id": "press-20230709-gold-cup-2023-quarter-final-united-states-v-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-09",
+    "effective": "2023-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230709-gold-cup-2023-quarter-final-united-states-v-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 2-2 a.e.t., 3-2 on penalties Canada, Quarter-final of the 2023 CONCACAF Gold Cup (United States and Canada), at TQL Stadium, Cincinnati, 2023-07-09. Scorers as printed: Vázquez 88', Kennedy 114' (o.g.) / Vitória 90+3' (pen.), Shaffelburg 109'. Attendance 24,979; referee Marco Ortíz (Mexico)."
+  },
+  {
+    "id": "press-20230712-gold-cup-2023-semi-final-united-states-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-12",
+    "effective": "2023-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230712-gold-cup-2023-semi-final-united-states-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 1-1 a.e.t., Panama won the shoot-out (read as 4-5; order unsure) Panama, Semi-final of the 2023 CONCACAF Gold Cup (United States and Canada), at Snapdragon Stadium, San Diego, 2023-07-12. Scorers as printed: Ferreira 105' / I. Anderson 99'. Attendance 31,690; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20230712-gold-cup-2023-semi-final-jamaica-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-12",
+    "effective": "2023-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230712-gold-cup-2023-semi-final-jamaica-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Jamaica 0-3 Mexico, Semi-final of the 2023 CONCACAF Gold Cup (United States and Canada), at Allegiant Stadium, Paradise, 2023-07-12. Scorers as printed: Martín 2', Chávez 30', Alvarado 90+3'. Attendance 29,886; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20230716-gold-cup-2023-final-mexico-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-16",
+    "effective": "2023-07-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230716-gold-cup-2023-final-mexico-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 1-0 Panama, Final of the 2023 CONCACAF Gold Cup (United States and Canada), at SoFi Stadium, Inglewood, 2023-07-16. Scorers as printed: Giménez 88'. Attendance 72,963; referee Saíd Martínez (Honduras)."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "saint-kitts-and-nevis",
+        "trinidad-and-tobago",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group A table of the 2023 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 United States P3 2-1-0 (W-D-L), GF 13 GA 1, 7 pts; 2 Jamaica P3 2-1-0 (W-D-L), GF 10 GA 2, 7 pts; 3 Trinidad and Tobago P3 1-0-2 (W-D-L), GF 4 GA 10, 3 pts; 4 Saint Kitts and Nevis P3 0-0-3 (W-D-L), GF 0 GA 14, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20230702-gold-cup-2023-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-02",
+    "effective": "2023-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "honduras",
+        "mexico",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230702-gold-cup-2023-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group B table of the 2023 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Mexico P3 2-0-1 (W-D-L), GF 7 GA 2, 6 pts; 2 Qatar P3 1-1-1 (W-D-L), GF 3 GA 3, 4 pts; 3 Honduras P3 1-1-1 (W-D-L), GF 3 GA 6, 4 pts; 4 Haiti P3 1-0-2 (W-D-L), GF 4 GA 6, 3 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group C table of the 2023 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Panama P3 2-1-0 (W-D-L), GF 6 GA 4, 7 pts; 2 Costa Rica P3 1-1-1 (W-D-L), GF 7 GA 6, 4 pts; 3 Martinique P3 1-0-2 (W-D-L), GF 7 GA 9, 3 pts; 4 El Salvador P3 0-2-1 (W-D-L), GF 3 GA 4, 2 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20230704-gold-cup-2023-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-04",
+    "effective": "2023-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "cuba",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230704-gold-cup-2023-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group D table of the 2023 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Guatemala P3 2-1-0 (W-D-L), GF 4 GA 2, 7 pts; 2 Canada P3 1-2-0 (W-D-L), GF 6 GA 4, 5 pts; 3 Guadeloupe P3 1-1-1 (W-D-L), GF 8 GA 6, 4 pts; 4 Cuba P3 0-0-3 (W-D-L), GF 3 GA 9, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20250614-gold-cup-2025-group-a-mexico-v-dominican-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-14",
+    "effective": "2025-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "dominican-republic",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250614-gold-cup-2025-group-a-mexico-v-dominican-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 3-2 Dominican Republic, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at SoFi Stadium, Inglewood, 2025-06-14. Scorers as printed: Ed. Álvarez 44', Jiménez 47', Montes 53' / Peter 51', Azcona 67'. Attendance 54,309; referee Oshane Nation (Jamaica)."
+  },
+  {
+    "id": "press-20250615-gold-cup-2025-group-a-costa-rica-v-suriname",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-15",
+    "effective": "2025-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "suriname"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250615-gold-cup-2025-group-a-costa-rica-v-suriname",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Costa Rica 4-3 Suriname, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at Snapdragon Stadium, San Diego, 2025-06-15. Scorers as printed: Martínez 14', Ugalde 19' (pen.), 90+13' (pen.), Alcócer 76' / Kerk 34', Margaret 59', Pinas 64' (pen.). Attendance 7,736; referee Joe Dickerson (United States)."
+  },
+  {
+    "id": "press-20250618-gold-cup-2025-group-a-costa-rica-v-dominican-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-18",
+    "effective": "2025-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "dominican-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250618-gold-cup-2025-group-a-costa-rica-v-dominican-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Costa Rica 2-1 Dominican Republic, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at AT&T Stadium, Arlington, 2025-06-18. Scorers as printed: Ugalde 44' (pen.), Alcócer 85' / Urbáez 16'. Attendance 34,015; referee Lukasz Szpala (United States)."
+  },
+  {
+    "id": "press-20250618-gold-cup-2025-group-a-suriname-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-18",
+    "effective": "2025-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "suriname"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250618-gold-cup-2025-group-a-suriname-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Suriname 0-2 Mexico, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at venue not printed, 2025-06-18. Scorers as printed: Montes (minute not printed; the other scorer not printed). Attendance, referee not printed."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-a-mexico-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-a-mexico-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 0-0 Costa Rica, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at Allegiant Stadium, Paradise, 2025-06-22. No scorers printed (goalless or not printed). Attendance 35,000; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-a-dominican-republic-v-suriname",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "dominican-republic",
+        "suriname"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-a-dominican-republic-v-suriname",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Dominican Republic 0-0 Suriname, Group A of the 2025 CONCACAF Gold Cup (United States and Canada), at AT&T Stadium, Arlington, 2025-06-22. No scorers printed (goalless or not printed). Attendance 20,918; referee Ismael Cornejo (El Salvador)."
+  },
+  {
+    "id": "press-20250617-gold-cup-2025-group-b-curacao-v-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-17",
+    "effective": "2025-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250617-gold-cup-2025-group-b-curacao-v-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Curaçao 0-0 El Salvador, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at PayPal Park, San Jose, 2025-06-17. No scorers printed (goalless or not printed). Attendance 13,042; referee Katia García (Mexico)."
+  },
+  {
+    "id": "press-20250617-gold-cup-2025-group-b-canada-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-17",
+    "effective": "2025-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250617-gold-cup-2025-group-b-canada-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Canada 6-0 Honduras, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at BC Place, Vancouver, 2025-06-17. Scorers as printed: Sigur 27', Oluwaseyi 45+2', Buchanan 48', 65', P. David 75', Saliba 90'. Attendance 24,286; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20250621-gold-cup-2025-group-b-curacao-v-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-21",
+    "effective": "2025-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250621-gold-cup-2025-group-b-curacao-v-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Curaçao 1-1 Canada, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2025-06-21. Scorers as printed: Antonisse 90+4' / Saliba 9'. Attendance 20,536; referee Juan Gabriel Calderón (Costa Rica)."
+  },
+  {
+    "id": "press-20250621-gold-cup-2025-group-b-honduras-v-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-21",
+    "effective": "2025-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250621-gold-cup-2025-group-b-honduras-v-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Honduras 2-0 El Salvador, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2025-06-21. Scorers as printed: Quioto 33', Ramírez 90+5'. Attendance 20,536; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-b-honduras-v-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-b-honduras-v-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Honduras 2-1 Curaçao, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at PayPal Park, San Jose, 2025-06-24. Scorers as printed: Álvarez 32', Palma 90+1' / Menjívar 42' (o.g.). Attendance 10,935; referee Oshane Nation (Jamaica)."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-b-canada-v-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-b-canada-v-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Canada 2-0 El Salvador, Group B of the 2025 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2025-06-24. Scorers as printed: J. David 53', Buchanan 56'. Attendance 19,417; referee Joe Dickerson (United States)."
+  },
+  {
+    "id": "press-20250616-gold-cup-2025-group-c-panama-v-guadeloupe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-16",
+    "effective": "2025-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250616-gold-cup-2025-group-c-panama-v-guadeloupe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Panama 5-2 Guadeloupe, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at Dignity Health Sports Park, Carson, 2025-06-16. Scorers as printed: Martínez 6', Díaz 13', 17', Guerrero 22' (pen.), T. Rodríguez 90+2' / Leborgne 29', David 71' (pen.). Attendance 18,262; referee Keylor Herrera (Costa Rica)."
+  },
+  {
+    "id": "press-20250616-gold-cup-2025-group-c-jamaica-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-16",
+    "effective": "2025-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250616-gold-cup-2025-group-c-jamaica-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Jamaica 0-1 Guatemala, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at Dignity Health Sports Park, Carson, 2025-06-16. Scorers as printed: Santis 32'. Attendance 18,262; referee Juan Gabriel Calderón (Costa Rica)."
+  },
+  {
+    "id": "press-20250620-gold-cup-2025-group-c-jamaica-v-guadeloupe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-20",
+    "effective": "2025-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250620-gold-cup-2025-group-c-jamaica-v-guadeloupe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Jamaica 2-1 Guadeloupe, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at PayPal Park, San Jose, 2025-06-20. Scorers as printed: Bailey 41', Russell 45+4' / Ambrose 32'. Attendance 2,405; referee Kwinsi Williams (Trinidad and Tobago)."
+  },
+  {
+    "id": "press-20250620-gold-cup-2025-group-c-guatemala-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-20",
+    "effective": "2025-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250620-gold-cup-2025-group-c-guatemala-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guatemala 0-1 Panama, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at Q2 Stadium, Austin, 2025-06-20. Scorers as printed: T. Rodríguez 19'. Attendance 12,829; referee Adonai Escobedo (Mexico)."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-c-panama-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-c-panama-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Panama 4-1 Jamaica, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at Q2 Stadium, Austin, 2025-06-24. Scorers as printed: Díaz 4', 17', 45' (pen.), T. Rodríguez 89' / Bell 27'. Attendance 3,283; referee Selvin Brown (Honduras)."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-c-guadeloupe-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-c-guadeloupe-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Guadeloupe 2-3 Guatemala, Group C of the 2025 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2025-06-24. Scorers as printed: Plumain 50' (pen.), Phaëton 78' / Pinto 13' (pen.), Escobar 29', Rubin 70'. Attendance 19,417; referee Marco Ortíz (Mexico)."
+  },
+  {
+    "id": "press-20250615-gold-cup-2025-group-d-united-states-v-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-15",
+    "effective": "2025-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250615-gold-cup-2025-group-d-united-states-v-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 5-0 Trinidad and Tobago, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at PayPal Park, San Jose, 2025-06-15. Scorers as printed: Tillman 16', 41', Agyemang 44', B. Aaronson 82', Wright 84'. Attendance 12,610; referee Adonai Escobedo (Mexico)."
+  },
+  {
+    "id": "press-20250615-gold-cup-2025-group-d-haiti-v-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-15",
+    "effective": "2025-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250615-gold-cup-2025-group-d-haiti-v-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Haiti 0-1 Saudi Arabia, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at Snapdragon Stadium, San Diego, 2025-06-15. Scorers as printed: Al-Shehri 21' (pen.). Attendance 7,736; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20250619-gold-cup-2025-group-d-trinidad-and-tobago-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-19",
+    "effective": "2025-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250619-gold-cup-2025-group-d-trinidad-and-tobago-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Trinidad and Tobago 1-1 Haiti, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at Shell Energy Stadium, Houston, 2025-06-19. Scorers as printed: J. Garcia 68' / Pierrot 49'. Attendance 2,409; referee Ismael Cornejo (El Salvador)."
+  },
+  {
+    "id": "press-20250619-gold-cup-2025-group-d-saudi-arabia-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-19",
+    "effective": "2025-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250619-gold-cup-2025-group-d-saudi-arabia-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Saudi Arabia 0-1 United States, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at Q2 Stadium, Austin, 2025-06-19. Scorers as printed: Richards 63'. Attendance 11,727; referee Marco Ortíz (Mexico)."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-d-saudi-arabia-v-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-d-saudi-arabia-v-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Saudi Arabia 1-1 Trinidad and Tobago, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at Allegiant Stadium, Paradise, 2025-06-22. Scorers as printed: Al-Buraikan 60' / Sealy 10'. Attendance 35,000; referee Keylor Herrera (Costa Rica)."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-d-united-states-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-d-united-states-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 2-1 Haiti, Group D of the 2025 CONCACAF Gold Cup (United States and Canada), at AT&T Stadium, Arlington, 2025-06-22. Scorers as printed: Tillman 10', Agyemang 75' / Deedson 19'. Attendance 20,918; referee Katia García (Mexico)."
+  },
+  {
+    "id": "press-20250628-gold-cup-2025-quarter-final-panama-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-28",
+    "effective": "2025-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250628-gold-cup-2025-quarter-final-panama-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Panama 1-1 a.e.t., Honduras won the shoot-out (read as 4-5; order unsure) Honduras, Quarter-final of the 2025 CONCACAF Gold Cup (United States and Canada), at State Farm Stadium, Glendale, 2025-06-28. Scorers as printed: Díaz 45+1' (pen.) / Lozano 82'. Attendance 45,255; referee Katia García (Mexico)."
+  },
+  {
+    "id": "press-20250628-gold-cup-2025-quarter-final-mexico-v-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-28",
+    "effective": "2025-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250628-gold-cup-2025-quarter-final-mexico-v-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 2-0 Saudi Arabia, Quarter-final of the 2025 CONCACAF Gold Cup (United States and Canada), at State Farm Stadium, Glendale, 2025-06-28. Scorers as printed: Vega 49', Madu 81' (o.g.). Attendance 45,255; referee Lukasz Szpala (United States)."
+  },
+  {
+    "id": "press-20250629-gold-cup-2025-quarter-final-canada-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-29",
+    "effective": "2025-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250629-gold-cup-2025-quarter-final-canada-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Canada 1-1 a.e.t., Guatemala won the shoot-out (read as 5-6; order unsure) Guatemala, Quarter-final of the 2025 CONCACAF Gold Cup (United States and Canada), at U.S. Bank Stadium, Minneapolis, 2025-06-29. Scorers as printed: J. David 30' (pen.) / Rubin 69'. Attendance 32,289; referee Keylor Herrera (Costa Rica)."
+  },
+  {
+    "id": "press-20250629-gold-cup-2025-quarter-final-united-states-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-29",
+    "effective": "2025-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250629-gold-cup-2025-quarter-final-united-states-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 2-2 a.e.t., United States won the shoot-out (read as 4-3) Costa Rica, Quarter-final of the 2025 CONCACAF Gold Cup (United States and Canada), at U.S. Bank Stadium, Minneapolis, 2025-06-29. Scorers as printed: Luna 43', Arfsten 47' / Calvo 12' (pen.), Martínez 71'. Attendance 32,289; referee Walter López (Guatemala)."
+  },
+  {
+    "id": "press-20250702-gold-cup-2025-semi-final-united-states-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-07-02",
+    "effective": "2025-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250702-gold-cup-2025-semi-final-united-states-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 2-1 Guatemala, Semi-final of the 2025 CONCACAF Gold Cup (United States and Canada), at Energizer Park, St. Louis, 2025-07-02. Scorers as printed: Luna 4', 15' / Escobar 80'. Attendance 22,423; referee Oshane Nation (Jamaica)."
+  },
+  {
+    "id": "press-20250702-gold-cup-2025-semi-final-mexico-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-07-02",
+    "effective": "2025-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250702-gold-cup-2025-semi-final-mexico-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Mexico 1-0 Honduras, Semi-final of the 2025 CONCACAF Gold Cup (United States and Canada), at Levi's Stadium, Santa Clara, 2025-07-02. Scorers as printed: Jiménez 50'. Attendance 70,975; referee Juan Gabriel Calderón (Costa Rica)."
+  },
+  {
+    "id": "press-20250706-gold-cup-2025-final-united-states-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-07-06",
+    "effective": "2025-07-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250706-gold-cup-2025-final-united-states-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: United States 1-2 Mexico, Final of the 2025 CONCACAF Gold Cup (United States and Canada), at NRG Stadium, Houston, 2025-07-06. Scorers as printed: Richards 4' / Jiménez 27', Ed. Álvarez 77'. Attendance 70,925; referee Mario Escobar (Guatemala)."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "dominican-republic",
+        "mexico",
+        "suriname"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group A table of the 2025 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Mexico P3 2-1-0 (W-D-L), GF 5 GA 2, 7 pts; 2 Costa Rica P3 2-1-0 (W-D-L), GF 6 GA 4, 7 pts; 3 Dominican Republic P3 0-1-2 (W-D-L), GF 3 GA 5, 1 pts; 4 Suriname P3 0-1-2 (W-D-L), GF 3 GA 6, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "el-salvador",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group B table of the 2025 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Canada P3 2-1-0 (W-D-L), GF 9 GA 1, 7 pts; 2 Honduras P3 2-0-1 (W-D-L), GF 4 GA 7, 6 pts; 3 Curaçao P3 0-2-1 (W-D-L), GF 2 GA 3, 2 pts; 4 El Salvador P3 0-1-2 (W-D-L), GF 0 GA 4, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20250624-gold-cup-2025-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "jamaica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-gold-cup-2025-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group C table of the 2025 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Panama P3 3-0-0 (W-D-L), GF 10 GA 3, 9 pts; 2 Guatemala P3 2-0-1 (W-D-L), GF 4 GA 3, 6 pts; 3 Jamaica P3 1-0-2 (W-D-L), GF 3 GA 6, 3 pts; 4 Guadeloupe P3 0-0-3 (W-D-L), GF 5 GA 10, 0 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  },
+  {
+    "id": "press-20250622-gold-cup-2025-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-22",
+    "effective": "2025-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "saudi-arabia",
+        "trinidad-and-tobago",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250622-gold-cup-2025-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Gold_Cup"
+    ],
+    "notes": "R-319: Group D table of the 2025 CONCACAF Gold Cup (United States and Canada) as printed (rows: pos team played W-D-L, GF GA, pts): 1 United States P3 3-0-0 (W-D-L), GF 8 GA 1, 9 pts; 2 Saudi Arabia P3 1-1-1 (W-D-L), GF 2 GA 2, 4 pts; 3 Trinidad and Tobago P3 0-2-1 (W-D-L), GF 2 GA 7, 2 pts; 4 Haiti P3 0-1-2 (W-D-L), GF 2 GA 4, 1 pts. Points and played checked in code (3 x W + D, W+D+L) and against the staged group matches: no differences."
+  }
+]
