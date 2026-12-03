@@ -557,6 +557,51 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * REF-01: the referee takes charge on the ticker at the kick-off; the result's facts name him and both umpires in
+     * words and stars, and the report says who refereed; all inside the panel at every size.
+     */
+    @Test
+    void theOfficialsAreOnTheTickerTheFactsAndTheReport() {
+        com.rndmodgames.futtoboru.engine.officials.MatchOfficials.Crew crew =
+                com.rndmodgames.futtoboru.engine.officials.MatchOfficials.of(world.game, match);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                screen.advanceTicker(0.05f);
+                settle(stage);
+                MatchVoices.Line first = screen.tickerLinesNow().stream()
+                        .filter(l -> l.voice() == MatchVoices.Voice.REFEREE).findFirst().orElse(null);
+                assertNotNull(first, where + ": the referee at the kick-off");
+                assertEquals(0, first.minute(), where);
+                assertTrue(first.text().contains(crew.referee().surname()), where + ": " + first.text());
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("voices_label_referee")), where);
+                assertNoRawKeys(screen, where);
+                screen.skipTicker();
+                settle(stage);
+                Label report = screen.findActor(MatchResultScreenTable.OFFICIALS_REPORT_NAME);
+                assertNotNull(report, where + ": the report's officials");
+                String r = report.getText().toString();
+                assertTrue(r.contains(crew.referee().name()) && r.contains(crew.homeUmpire().name())
+                        && r.contains(crew.awayUmpire().name()), where + ": " + r);
+                List<Actor> lines = named(screen, com.rndmodgames.futtoboru.tables.match.preview.OfficialsCard.LINE_NAME);
+                assertEquals(3, lines.size(), where + ": referee and two umpires in the facts");
+                for (Actor l : lines) {
+                    assertFalse(collect((Group) l, com.rndmodgames.futtoboru.tables.recruitment.StarRating.class)
+                            .isEmpty(), where + ": stars on each official");
+                }
+                assertTrue(text(screen).contains(LanguageModLoader.getValue(
+                        com.rndmodgames.futtoboru.engine.officials.MatchOfficials.mannerKey(crew.referee()))), where);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** MD-01i: no label on the screen is a bare dash */
     private static void assertNoBareDash(Group root, String where) {
         for (Label l : collect(root, Label.class)) {

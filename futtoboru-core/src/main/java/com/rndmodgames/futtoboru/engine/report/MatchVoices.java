@@ -53,7 +53,9 @@ public final class MatchVoices {
         REPORTER("voices_label_reporter"), CROWD("voices_label_crowd"),
         /** MD-01h: the change-of-ends mark at half time, with the score */
         INTERVAL("voices_label_interval"),
-        CAPTAIN("voices_label_captain"), TRAINER("voices_label_trainer");
+        CAPTAIN("voices_label_captain"), TRAINER("voices_label_trainer"),
+        /** REF-01: the referee settles an appeal, or takes charge at the kick-off ({@code engine.officials.OfficialsText}) */
+        REFEREE("voices_label_referee");
 
         /** the small label before the line */
         public final String labelKey;
@@ -301,6 +303,10 @@ public final class MatchVoices {
         VARIANTS.put("penalty_scored", 3);
         VARIANTS.put("penalty_saved", 2);
         VARIANTS.put("penalty_missed", 2);
+        // REF-01: the referee at the kick-off and at an appeal (engine.officials.OfficialsText)
+        VARIANTS.put("referee_kickoff", 2);
+        VARIANTS.put("referee_appeal_stood", 2);
+        VARIANTS.put("referee_appeal_denied", 2);
     }
 
     /** order of the lines inside one minute */

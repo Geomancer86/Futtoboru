@@ -1,0 +1,210 @@
+package com.rndmodgames.futtoboru.engine.officials;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
+/**
+ * REF-01: the three officials of a fixture in 1888-89 (one umpire named by each club, a referee off the pitch; no
+ * cards), chosen at read time as a pure function of the fixture: no field is saved, no random stream is drawn, so
+ * schedules, results and determinism are untouched and the same fixture always has the same men. The player's
+ * matches and the AI clubs' get them from this one function (D31).
+ * <ul>
+ * <li>the referee: from the pool ({@link OfficialsPool}), by a hash of the fixture (the two clubs and the day);</li>
+ * <li>each club's umpire: one of its committee men (not the president or treasurer), the same man all season; a club
+ * with no such man takes one from the pool's umpires, also for the season.</li>
+ * </ul>
+ * How the secretary sees a man (D46): a manner word from his strictness and an eye word with stars from his eye; the
+ * eye is hearsay until he has stood at the club's matches, each match narrowing the spread ({@link #eyeView}); the
+ * club's own umpire is known exactly. Traits and cuts are placeholders (D30). No effect on any result yet.
+ */
+public final class MatchOfficials {
+
+    /** the four cuts between the five eye words and the stars (0-100); placeholder (D30) */
+    public static final double[] EYE_CUTS = { 20, 40, 60, 80 };
+    /** the four cuts between the five manner words (0-100); placeholder (D30) */
+    public static final double[] STRICTNESS_CUTS = { 20, 40, 60, 80 };
+    /** the eye by hearsay is this far out (points, half width) before he has stood at one of the club's matches */
+    static final double HEARSAY_HALF_WIDTH = 30;
+    /** each match he stood at narrows it: half width / (1 + matches) */
+    static final double MATCH_NARROWS = 1.0;
+    /** a half width this small or less is as good as exact */
+    static final double MIN_HALF_WIDTH = 4;
+
+    /**
+     * The officials of one fixture.
+     *
+     * @param referee    the referee (off the pitch before 1891-92)
+     * @param homeUmpire the home club's umpire
+     * @param awayUmpire the away club's umpire
+     */
+    public record Crew(Official referee, Official homeUmpire, Official awayUmpire) {
+
+        /** @return the umpire of the home or the away club */
+        public Official umpireOf(boolean home) {
+            return home ? homeUmpire : awayUmpire;
+        }
+
+        /** @return referee, home umpire, away umpire (the ECS order) */
+        public List<Official> all() {
+            return List.of(referee, homeUmpire, awayUmpire);
+        }
+    }
+
+    private MatchOfficials() {
+    }
+
+    /** @return the officials of a fixture of {@code game} (its clubs looked up; a missing club gets a pool umpire) */
+    public static Crew of(SaveGame game, Match match) {
+        return of(OfficialsPool.standard(), match, game.getClubById(match.getHomeClubId()),
+                game.getClubById(match.getAwayClubId()));
+    }
+
+    /** @return the officials of a fixture between these clubs, from the game's pool */
+    public static Crew of(Match match, Club home, Club away) {
+        return of(OfficialsPool.standard(), match, home, away);
+    }
+
+    /** @return the officials of a fixture between these clubs, from {@code pool} */
+    public static Crew of(OfficialsPool pool, Match match, Club home, Club away) {
+        String key = fixtureKey(match);
+        List<Official> refs = pool.referees();
+        Official referee = refs.get(Math.floorMod(mix("referee:" + key), refs.size()));
+        int season = seasonOf(match);
+        Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
+        Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
+        return new Crew(referee, homeUmpire, awayUmpire);
+    }
+
+    /**
+     * A club's umpire for a season: one of its committee men (not the president or the treasurer) by a hash of the
+     * club and the season; else one of the pool's umpires the same way, never the man {@code avoid} (the other club's).
+     */
+    static Official clubUmpire(OfficialsPool pool, Club club, Long clubId, int season, String avoid) {
+        String clubKey = club != null && club.getDataId() != null && !club.getDataId().isBlank() ? club.getDataId()
+                : String.valueOf(clubId);
+        long h = mix("umpire:" + clubKey + ":" + season);
+        List<CommitteeMember> men = new ArrayList<>();
+        if (club != null && club.getCommittee() != null) {
+            for (CommitteeMember m : club.getCommittee().getMembers()) {
+                if (m != null && CommitteeMember.MEMBER.equals(m.getRole()) && m.getLastname() != null
+                        && !m.getLastname().isBlank()) {
+                    men.add(m);
+                }
+            }
+        }
+        if (!men.isEmpty()) {
+            CommitteeMember m = men.get(Math.floorMod(h, men.size()));
+            String name = initialled(m);
+            return new Official("club:" + clubKey + ":" + name, name, null, trait("strictness:" + clubKey + name),
+                    trait("eye:" + clubKey + name), clubId, true);
+        }
+        List<Official> pooled = pool.umpires();
+        int i = Math.floorMod(h, pooled.size());
+        if (pooled.size() > 1 && pooled.get(i).id().equals(avoid)) {
+            i = (i + 1) % pooled.size();
+        }
+        return pooled.get(i).asUmpireOf(clubId, false);
+    }
+
+    /**
+     * How many of {@code observer}'s played matches each official stood at (by {@link Official#id()}): the referees
+     * and both umpires, from the same function as today's.
+     */
+    public static Map<String, Integer> exposure(SaveGame game, Club observer) {
+        Map<String, Integer> out = new HashMap<>();
+        if (game == null || observer == null || observer.getPlayedMatches() == null) {
+            return out;
+        }
+        for (Match m : observer.getPlayedMatches()) {
+            if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null) {
+                continue;
+            }
+            for (Official o : of(game, m).all()) {
+                out.merge(o.id(), 1, Integer::sum);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * The secretary's view of a man's eye (0-100): exact for his own club's umpire, else the hearsay spread narrowed by
+     * each match the man stood at for his club ({@code matches}).
+     */
+    public static Perception.Range eyeView(Official o, int matches, boolean own) {
+        if (o == null) {
+            return Perception.UNSEEN;
+        }
+        double eye = o.eye();
+        double half = own ? 0 : HEARSAY_HALF_WIDTH / (1 + MATCH_NARROWS * Math.max(0, matches));
+        if (half <= MIN_HALF_WIDTH) {
+            half = 0;
+        }
+        return Perception.seen((float) Math.max(0, eye - half), (float) Math.min(100, eye + half), (float) eye);
+    }
+
+    /** @return the view of a man for {@code observer}: his own umpire exact, else by the matches he stood at */
+    public static Perception.Range eyeView(Official o, Club observer, Map<String, Integer> exposure) {
+        boolean own = o != null && observer != null && o.clubId() != null && o.clubId().equals(observer.getId());
+        return eyeView(o, o == null ? 0 : exposure.getOrDefault(o.id(), 0), own);
+    }
+
+    /** @return the stars of an eye view (as precise as the view) */
+    public static PerceptionStars.Rating stars(Perception.Range eye) {
+        return PerceptionStars.onScale(eye, EYE_CUTS);
+    }
+
+    /** @return the bundle key of a man's manner ({@code official_manner_1} lenient .. {@code _5} severe) */
+    public static String mannerKey(Official o) {
+        return "official_manner_" + PerceptionStars.band(o.strictness(), STRICTNESS_CUTS);
+    }
+
+    /** @return the bundle key of an eye view ({@code official_eye_1} misses a great deal .. {@code _5} misses nothing) */
+    public static String eyeKey(Perception.Range eye) {
+        return eye == null || !eye.seen() ? "perceive_no_opinion"
+                : "official_eye_" + PerceptionStars.band(eye.centre(), EYE_CUTS);
+    }
+
+    /** the fixture: both clubs and the day (stable from the schedule to the result, whatever the match's id) */
+    static String fixtureKey(Match match) {
+        return match.getHomeClubId() + "-" + match.getAwayClubId() + "@"
+                + (match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : "?");
+    }
+
+    /** the football year of a match (it starts in July), 0 when undated */
+    static int seasonOf(Match match) {
+        if (match.getMatchDateTime() == null) {
+            return 0;
+        }
+        int y = match.getMatchDateTime().getYear();
+        return match.getMatchDateTime().getMonthValue() >= 7 ? y : y - 1;
+    }
+
+    /** "J. Holden" from a committee man */
+    private static String initialled(CommitteeMember m) {
+        String first = m.getName() != null ? m.getName().trim() : "";
+        String last = m.getLastname().trim();
+        return first.isEmpty() ? last : first.charAt(0) + ". " + last;
+    }
+
+    /** a committee man's placeholder trait (D30): 25..85 from a hash of the man */
+    private static int trait(String s) {
+        return 25 + (int) Math.floorMod(mix(s), 61L);
+    }
+
+    /** a stable 64-bit hash of a string (String.hashCode is fixed by the language; then a SplitMix64 finish) */
+    static long mix(String s) {
+        long z = s.hashCode() * 0x9E3779B97F4A7C15L + s.length();
+        z = (z ^ (z >>> 30)) * 0xBF58476D1CE4E5B9L;
+        z = (z ^ (z >>> 27)) * 0x94D049BB133111EBL;
+        return z ^ (z >>> 31);
+    }
+}
