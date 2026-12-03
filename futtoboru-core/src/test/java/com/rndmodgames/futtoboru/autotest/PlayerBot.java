@@ -172,11 +172,16 @@ public final class PlayerBot {
                 .countries(selected).startingCountry(england).profession(secretary).club(start)
                 // E06-FLIP: the bot's seasons test the club's systems, pinned to the instant result (D53 made ECS the
                 // default; -Dbot.engine=ecs plays the bot's career on it)
-                .ecsEngine(MatchEngine.ECS.equals(System.getProperty("bot.engine"))));
+                .ecsEngine(onEcs()));
         if (game.getCurrentClub() == null) {
             throw new IllegalArgumentException("no club " + strategy.clubDataId + " in the new game");
         }
         return new PlayerBot(app, seed, strategy);
+    }
+
+    /** ECS-CAREER: {@code -Dbot.engine=ecs}, the bot's career plays on the ECS engine (pinned to instant otherwise). */
+    public static boolean onEcs() {
+        return MatchEngine.ECS.equals(System.getProperty("bot.engine"));
     }
 
     /** A choice the human is offered (the bot takes it). */
