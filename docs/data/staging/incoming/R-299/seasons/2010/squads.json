@@ -51,6 +51,13 @@
     "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Alania Vladikavkaz (RUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
   },
   {
+    "club": "ud-almeria",
+    "players": [
+      "kalu-uche-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Almería (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
     "club": "club-america-mexico-city",
     "players": [
       "guillermo-ochoa-1985",
@@ -271,6 +278,14 @@
       "victor-obinna-1987"
     ],
     "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Málaga (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "cd-nacional-madeira",
+    "players": [
+      "nejc-pecnik-1986",
+      "rafik-halliche-1986"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Nacional (POR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
   },
   {
     "club": "newcastle-jets",

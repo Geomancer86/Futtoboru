@@ -44,6 +44,13 @@
     "notes": "R-299: men of the 2014 FIFA World Cup squads whose printed club is this club (printed as \"Al-Kuwait (KUW)\"), as the squads page prints them (club as at the tournament); calendar-year season 2014; not a full club squad."
   },
   {
+    "club": "ud-almeria",
+    "players": [
+      "ramon-azeez-1992"
+    ],
+    "notes": "R-299: men of the 2014 FIFA World Cup squads whose printed club is this club (printed as \"Almería (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2014; not a full club squad."
+  },
+  {
     "club": "brisbane-roar",
     "players": [
       "ivan-franjic-1987",
@@ -65,6 +72,14 @@
       "oswaldo-minda-1983"
     ],
     "notes": "R-299: men of the 2014 FIFA World Cup squads whose printed club is this club (printed as \"Chivas USA (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2014; not a full club squad."
+  },
+  {
+    "club": "eintracht-braunschweig",
+    "players": [
+      "daniel-davari-1988",
+      "ermin-bicakcic-1990"
+    ],
+    "notes": "R-299: men of the 2014 FIFA World Cup squads whose printed club is this club (printed as \"Eintracht Braunschweig (GER)\"), as the squads page prints them (club as at the tournament); calendar-year season 2014; not a full club squad."
   },
   {
     "club": "fc-augsburg",

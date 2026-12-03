@@ -719,6 +719,106 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Stade_Malherbe_Caen"
       ]
+    },
+    "orlando-city-sc": {
+      "hook": "The Lions of Orlando, founded in 2010 and an MLS club from 2015.",
+      "history": [
+        "Orlando City was founded in 2010, announced as MLS's twenty-first franchise on 19 November 2013 and has played at the Inter.co Stadium (24,453) since 2017.",
+        "It won the USL Pro in 2011 and 2013 and the U.S. Open Cup in 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orlando_City_SC"
+      ]
+    },
+    "new-york-city-fc": {
+      "hook": "New York's second MLS side, announced in 2013 and MLS champions in 2021.",
+      "history": [
+        "New York City FC was announced as MLS's 20th franchise on 21 May 2013, played at Yankee Stadium from 2015 and has used Citi Field since 2022.",
+        "It won the MLS Cup in 2021 and the Campeones Cup in 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_York_City_FC"
+      ]
+    },
+    "minnesota-united-fc": {
+      "hook": "The Loons of Minnesota, an MLS club of 2015 that moved into Allianz Field in 2019.",
+      "history": [
+        "Minnesota United FC was founded in 2015 and has played at Allianz Field in Saint Paul (19,400) since March 2019.",
+        "It was U.S. Open Cup runner-up in 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minnesota_United_FC"
+      ]
+    },
+    "melbourne-city-fc": {
+      "hook": "Melbourne Heart renamed City, A-League champions in 2021 and 2025.",
+      "history": [
+        "Melbourne City was founded on 12 June 2009 as Melbourne Heart and renamed after 2013-14; it plays at AAMI Park (30,050).",
+        "It won the A-League Premiership in 2020-21, 2021-22 and 2022-23, the Championship in 2021 and 2025 and the Australia Cup in 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Melbourne_City_FC"
+      ]
+    },
+    "dijon-fco": {
+      "hook": "The Burgundy club formed in 1998 by merging two Dijon sides, in Ligue 1 from 2011.",
+      "history": [
+        "Dijon FCO was founded in 1998 by merging Cercle Sportif Laïque Dijonnais and Dijon FC and plays at the Stade Gaston Gérard (15,459).",
+        "It reached Ligue 1 for the first time after 2010-11, came back in 2016 and was relegated again in 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dijon_FCO"
+      ]
+    },
+    "fc-crotone": {
+      "hook": "The Pythagoreans of Calabria, first promoted to Serie A in 2016.",
+      "history": [
+        "FC Crotone dates from 20 September 1910 and was refounded after bankruptcies; it plays at the Stadio Ezio Scida (16,647).",
+        "It first reached Serie B in 2000 and Serie A in 2016, was relegated in 2018 and spent the 2020-21 season in Serie A again."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Crotone"
+      ]
+    },
+    "ud-almeria": {
+      "hook": "Andalusia's Cowboys, founded in 1989 and eighth in La Liga in 2007-08.",
+      "history": [
+        "UD Almería was founded on 26 July 1989 as Almería Club de Fútbol and took its present name in 2001; its stadium holds 18,311 in the infobox.",
+        "It reached La Liga as 2006-07 runner-up, finished eighth in 2007-08 and won the Segunda División in 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UD_Almer%C3%ADa"
+      ]
+    },
+    "cd-nacional-madeira": {
+      "hook": "The Madeira club of Funchal, fourth in the Primeira Liga in 2003-04 and 2008-09.",
+      "history": [
+        "CD Nacional was founded on 8 December 1910 and has played at the Estádio da Madeira (about 5,200), built in 1998.",
+        "Its best Primeira Liga finish is fourth, in 2003-04 and 2008-09; it won the Segunda Liga in 2017-18."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Nacional"
+      ]
+    },
+    "eintracht-braunschweig": {
+      "hook": "The Lions of Brunswick, Bundesliga champions in 1966-67.",
+      "history": [
+        "Eintracht Braunschweig was founded on 15 December 1895 as FuCC Eintracht 1895 and has used the Eintracht-Stadion, built in 1923.",
+        "It won the Bundesliga in 1966-67 and the 3. Liga in 2010-11, and was 2. Bundesliga runner-up in 1980-81 and 2012-13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eintracht_Braunschweig"
+      ]
+    },
+    "lobos-buap": {
+      "hook": "The university wolves of Puebla, Ascenso MX champions in 2017 and dissolved in 2019.",
+      "history": [
+        "Lobos BUAP was founded on 28 May 1967 as Carolinos UAP, played at the Estadio Universitario BUAP and was dissolved on 11 June 2019.",
+        "It won the Ascenso MX in Clausura 2017 and the Segunda División Profesional in Apertura 2003."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lobos_BUAP"
+      ]
     }
   }
 }

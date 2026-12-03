@@ -773,5 +773,107 @@
     "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
     "capacity": 20300,
     "opened": 1993
+  },
+  {
+    "id": "inter-co-stadium",
+    "name": "Inter.co Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Orlando City as its club page prints it, downtown Orlando; the club moved there for the 2017 season, capacity 24,453; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 24453,
+    "opened": 2017
+  },
+  {
+    "id": "yankee-stadium-nycfc",
+    "name": "Yankee Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of New York City FC as its club page prints it, the Bronx, capacity 28,743 (expandable to 47,422), used since 2015; the club has used Citi Field (41,922) since 2022; opening years and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_City_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 28743
+  },
+  {
+    "id": "allianz-field",
+    "name": "Allianz Field",
+    "ownedByClub": false,
+    "description": "Home ground of Minnesota United as its club page prints it, Saint Paul, Minnesota, opened March 2019, capacity 19,400; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minnesota_United_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 19400,
+    "opened": 2019
+  },
+  {
+    "id": "stade-gaston-gerard",
+    "name": "Stade Gaston Gérard",
+    "ownedByClub": false,
+    "description": "Home ground of Dijon FCO as its club page prints it, capacity 15,459; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dijon_FCO"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 15459
+  },
+  {
+    "id": "stadio-ezio-scida",
+    "name": "Stadio Ezio Scida",
+    "ownedByClub": false,
+    "description": "Home ground of Crotone as its club page prints it, capacity 16,647; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Crotone"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 16647
+  },
+  {
+    "id": "ud-almeria-stadium",
+    "name": "UD Almería Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of UD Almería as its club page prints it, capacity 18,311 in the infobox and 17,400 in the text; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UD_Almer%C3%ADa"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18311
+  },
+  {
+    "id": "estadio-da-madeira",
+    "name": "Estádio da Madeira",
+    "ownedByClub": false,
+    "description": "Home ground of CD Nacional as its club page prints it (Estádio da Choupana), built 1998 as Estádio Eng. Rui Alves, capacity about 5,200; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Nacional"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 5200,
+    "opened": 1998
+  },
+  {
+    "id": "eintracht-stadion-braunschweig",
+    "name": "Eintracht-Stadion",
+    "ownedByClub": false,
+    "description": "Home ground of Eintracht Braunschweig as its club page prints it, built 1923, capacity 23,325 (infobox), 24,406 (lead) or about 25,000 (stadium section); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eintracht_Braunschweig"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 23325,
+    "opened": 1923
+  },
+  {
+    "id": "estadio-universitario-buap",
+    "name": "Estadio Universitario BUAP",
+    "ownedByClub": false,
+    "description": "Home ground of Lobos BUAP as its club page prints it, Puebla; the page says it was to expand from 9,000 to 20,700 with the opening set for January 2012, without confirming that this was completed; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos_BUAP"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
   }
 ]

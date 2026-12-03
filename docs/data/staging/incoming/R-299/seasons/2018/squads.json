@@ -89,12 +89,28 @@
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Corinthians (BRA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
+    "club": "fc-crotone",
+    "players": [
+      "marcus-rohden-1991",
+      "simy-1992"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Crotone (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
     "club": "dalian-professional-fc",
     "players": [
       "jose-fonte-1983",
       "yannick-carrasco-1993"
     ],
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Dalian Yifang (CHN)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
+    "club": "dijon-fco",
+    "players": [
+      "naim-sliti-1992",
+      "oussama-haddadi-1992"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Dijon (FRA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
     "club": "sd-eibar",
@@ -223,6 +239,14 @@
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Legia Warsaw (POL)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
+    "club": "lobos-buap",
+    "players": [
+      "luis-advincula-1990",
+      "pedro-aquino-1995"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Lobos BUAP (MEX)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
     "club": "los-angeles-fc",
     "players": [
       "carlos-vela-1989",
@@ -247,11 +271,32 @@
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Mainz 05 (GER)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
+    "club": "melbourne-city-fc",
+    "players": [
+      "daniel-arzani-1999"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Melbourne City (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
+    "club": "minnesota-united-fc",
+    "players": [
+      "francisco-calvo-1992"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Minnesota United FC (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
     "club": "malaga-cf",
     "players": [
       "youssef-en-nesyri-1997"
     ],
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Málaga (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
+    "club": "new-york-city-fc",
+    "players": [
+      "rodney-wallace-1988"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"New York City FC (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
     "club": "newcastle-jets",
@@ -266,6 +311,13 @@
       "farid-diaz-1983"
     ],
     "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Olimpia (PAR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
+  },
+  {
+    "club": "orlando-city-sc",
+    "players": [
+      "yoshimar-yotun-1990"
+    ],
+    "notes": "R-299: men of the 2018 FIFA World Cup squads whose printed club is this club (printed as \"Orlando City (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2018; not a full club squad."
   },
   {
     "club": "portland-timbers-mls",

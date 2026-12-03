@@ -859,5 +859,125 @@
     ],
     "notes": "R-299: Founded 17 November 1913 by the merger of Club Malherbe Caennais and Club Sportif Caennais (place not stated beyond Caen, Normandy). Nickname Malherbe. Home Stade Michel d'Ornano, opened 1993, capacity 20,300 (infobox; the history says built for 21,500). Ligue 2 champions 1995-96 and 2009-10; Ligue 1 best fifth in 1991-92; Coupe de la Ligue runners-up 2004-05; Coupe de France semi-final 2017-18. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
     "founded": 1913
+  },
+  {
+    "id": "orlando-city-sc",
+    "name": "Orlando City",
+    "fullName": "Orlando City Soccer Club",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    ],
+    "notes": "R-299: Founded 2010 (place not printed beyond Orlando, Florida); announced as MLS's twenty-first franchise on 19 November 2013. Regal Red, Pride Purple and Championship Gold; nickname The Lions. Home Inter.co Stadium, downtown Orlando, from the 2017 season, capacity 24,453. USL Pro 2011 (regular season and champions) and 2013; U.S. Open Cup 2022. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2010
+  },
+  {
+    "id": "new-york-city-fc",
+    "name": "New York City FC",
+    "fullName": "New York City Football Club",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_City_FC"
+    ],
+    "notes": "R-299: Announced as the 20th MLS franchise on 21 May 2013 (state registration 7 May 2013; place not printed beyond New York City). Navy blue, sky blue and orange; nicknames The Pigeons and The Boys in Blue. Yankee Stadium, the Bronx (28,743, expandable to 47,422) since 2015; Citi Field, Queens (41,922) since 2022; Etihad Park (25,000) scheduled for 2027; opening years not printed. MLS Cup 2021; Campeones Cup 2022. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2013
+  },
+  {
+    "id": "minnesota-united-fc",
+    "name": "Minnesota United",
+    "fullName": "Minnesota United Football Club",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minnesota_United_FC"
+    ],
+    "notes": "R-299: Founded 2015 (place not stated; Minneapolis-Saint Paul area). Gray, sky blue, black and a red accent; nicknames The Loons and The Black and Blue. Home Allianz Field, Saint Paul, opened March 2019, capacity 19,400. U.S. Open Cup runners-up 2019. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2015
+  },
+  {
+    "id": "melbourne-city-fc",
+    "name": "Melbourne City",
+    "fullName": "Melbourne City Football Club (Melbourne Heart)",
+    "country": "australia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melbourne_City_FC"
+    ],
+    "notes": "R-299: Founded 12 June 2009 as Melbourne Heart (place not stated; south-eastern Melbourne), Melbourne Heart from 2010-11 to 2013-14. City blue. Nicknames City, Hearts, City Boys, City Blues. Home Melbourne Rectangular Stadium (AAMI Park), capacity 30,050 (opening year not printed). A-League Men Championship 2021 and 2025; Premiership 2020-21, 2021-22, 2022-23; Australia Cup 2016. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2009
+  },
+  {
+    "id": "dijon-fco",
+    "name": "Dijon",
+    "fullName": "Dijon Football Côte-d'Or",
+    "country": "france",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dijon_FCO"
+    ],
+    "notes": "R-299: Founded 1998 in Dijon by the merger of Cercle Sportif Laïque Dijonnais (origins 1903 as Cercle Laïque Dijonnais) and Dijon FC; no other names printed. Nickname Les rouges. Home Stade Gaston Gérard, capacity 15,459 (opening year not printed). French Amateur title (year not printed); promoted to Ligue 2 in 2004; Coupe de France semi-final 2004; promoted to Ligue 1 after 2010-11 for the first time; relegated 2012; back in 2016; relegated 2021. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1998
+  },
+  {
+    "id": "fc-crotone",
+    "name": "Crotone",
+    "fullName": "Football Club Crotone S.r.l.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Crotone"
+    ],
+    "notes": "R-299: Founded 20 September 1910 as Società sportiva Crotona (place not printed beyond Crotone, Calabria); replaced after the Second World War by US Crotone, by AS Crotone after a 1979 bankruptcy and later by Football Club Crotone Calcio (Raffaele Vrenna chairman, restarting in the Promozione); also named Kroton Calcio at an undated point. Dark blue and red stripes; nicknames I Pitagorici and Gli Squali. Home Stadio Ezio Scida, capacity 16,647 (opening year not printed). First reached Serie B in 2000; promoted to Serie A for the first time in 2016 (17th in 2016-17, relegated after 2017-18); back in Serie A after 2019-20, relegated after 2020-21. No trophy list on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1910
+  },
+  {
+    "id": "ud-almeria",
+    "name": "Almería",
+    "fullName": "Unión Deportiva Almería, S.A.D.",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UD_Almer%C3%ADa"
+    ],
+    "notes": "R-299: Founded 26 July 1989 as Almería Club de Fútbol and renamed Unión Deportiva Almería in 2001 (place not stated beyond Almería, Andalusia). Nicknames Cowboys, La Unión, Los Indálicos, Los Rojiblancos. Home UD Almería Stadium, capacity 18,311 (infobox) or 17,400 (text; opening year not printed). Segunda División champions 2021-22; runners-up 2006-07 (promoted to La Liga); eighth in La Liga 2007-08; first Copa del Rey semi-final 2010-11. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1989
+  },
+  {
+    "id": "cd-nacional-madeira",
+    "name": "Nacional",
+    "fullName": "Clube Desportivo Nacional (Nacional da Madeira)",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Nacional"
+    ],
+    "notes": "R-299: Founded 8 December 1910 (place not stated; based in Funchal, Madeira). Black-and-white stripes; nicknames Alvinegros and Nacionalistas. Home Estádio da Madeira (Estádio da Choupana), built 1998 and first named Estádio Eng. Rui Alves, capacity about 5,200. Best Primeira Liga finish fourth in 2003-04 and 2008-09; Segunda Liga 2017-18; Taça de Portugal semi-finals four times 2009-2023; UEFA Europa League third in the 2009-10 group stage. A separate record from the Uruguayan and Paraguayan Nacionals. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1910
+  },
+  {
+    "id": "eintracht-braunschweig",
+    "name": "Eintracht Braunschweig",
+    "fullName": "Braunschweiger Turn- und Sportverein Eintracht von 1895 e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eintracht_Braunschweig"
+    ],
+    "notes": "R-299: Founded 15 December 1895 as FuCC Eintracht 1895 (place not stated beyond Braunschweig). Blue and yellow from the flag of the Duchy of Brunswick; nickname Die Löwen. Home Eintracht-Stadion, built 1923, capacity 23,325 (infobox), 24,406 (lead) or about 25,000 (stadium section). Bundesliga champions 1966-67; 2. Bundesliga runners-up 1980-81 and 2012-13; 3. Liga champions 2010-11; Regionalliga Nord champions 1973-74 and 2004-05; Northern German championship 1907-08 and 1912-13. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1895
+  },
+  {
+    "id": "lobos-buap",
+    "name": "Lobos BUAP",
+    "fullName": "Club de Fútbol Lobos de la Benemérita Universidad Autónoma de Puebla",
+    "country": "mexico",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos_BUAP"
+    ],
+    "notes": "R-299: Founded 28 May 1967 as Carolinos UAP, based in Puebla; dissolved 11 June 2019. Nicknames Los Lobos, La Manada, Los Licántropos; club colours from 2011 red, black and white. Home Estadio Universitario BUAP, Puebla (the page says it was to expand from 9,000 to 20,700, opening set for January 2012, without confirming completion). Ascenso MX champions Clausura 2017 (runners-up Clausura 2012); Segunda División Profesional champions Apertura 2003. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1967
   }
 ]
