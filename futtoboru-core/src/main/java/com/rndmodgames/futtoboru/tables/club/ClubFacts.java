@@ -11,7 +11,6 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -76,6 +75,11 @@ final class ClubFacts {
 
     /** the ground card: name, capacity, built, value, ownership, land value or rent, total asset value; null without */
     static VisTable stadiumCard(Club club) {
+        return stadiumCard(club, club);
+    }
+
+    /** the ground card as the secretary of {@code observer} knows it (how well he knows the ground sets the spread) */
+    static VisTable stadiumCard(Club club, Club observer) {
         Stadium s = club.getStadium();
         if (s == null) {
             return null;
@@ -83,9 +87,12 @@ final class ClubFacts {
         VisTable card = Cards.card();
         Cards.section(card, t("club_stadium_information"), 2);
         Cards.fact(card, t("club_stadium"), s.getName());
+        // STARS-04 (D46): capacity, pitch and accommodation as a word and stars (a figure only with "Show figures")
         if (s.getCapacity() != null) {
-            Cards.fact(card, t("club_capacity"), GameFormat.integer(s.getCapacity())); // U-12: "10,000"
+            Cards.fact(card, t("club_capacity"), GroundRating.capacity(s, observer));
         }
+        Cards.fact(card, t("ground_pitch"), GroundRating.pitch(s, observer));
+        Cards.fact(card, t("ground_accommodation"), GroundRating.accommodation(s, observer));
         if (s.getBuiltYear() != null) {
             Cards.fact(card, t("club_built_year"), s.getBuiltYear().toString());
         }
