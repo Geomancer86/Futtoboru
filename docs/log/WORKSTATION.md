@@ -807,3 +807,4 @@
 - 2026-12-03 · CLAIM · VIEW-DIVE · FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders)
 - 2026-12-03 · MERGE · VIEW-DIVE @ 776bd5cd · FUT-03 view for B-01: keeper parry (3f) + divedown (4f) poses baked x8 (placeholders), dive frames by launch direction, ground phase off the generic fall; replay flags F_DIVE/F_DIVED, Cue.PARRY appended. View-only. Branch deleted (D49).
 - 2026-12-03 · CLAIM · IQ-ATTR-2 · FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs
+- 2026-12-03 · CLAIM · STARS-FIX · D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop
