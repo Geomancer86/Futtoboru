@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -64,6 +65,8 @@ public final class WeeklyPaper {
     public static final int MAX_POINTS = 4;
     public static final int MAX_RESULTS = 12;
     public static final int TABLE_TOP = 4;
+    /** rows of another league's table in the paper (ALL-01f) */
+    static final int OTHER_TOP = 3;
     public static final int TOP_SCORERS = 3;
     /** A win by this many goals is a big win. */
     public static final int BIG_WIN = 4;
@@ -213,6 +216,7 @@ public final class WeeklyPaper {
         house(out, week, facts);
         table(out, league, own);
         leading(out, league);
+        otherLeagues(out, league);
         talkingPoints(out, week, facts);
         gates(out, week);
         committee(out, own);
@@ -312,6 +316,24 @@ public final class WeeklyPaper {
                 out.append(t("paper_table_gap")).append('\n');
             }
             out.append(tableRow(at + 1, own)).append('\n');
+        }
+    }
+
+    /** ALL-01f: the top of each other league that played, its own table under its own name (never merged). */
+    private void otherLeagues(StringBuilder out, League own) {
+        for (League other : Leagues.all(game)) {
+            if (other == own || other.getName() == null || other.getLeagueClubs() == null) {
+                continue;
+            }
+            List<Club> standings = new LeagueStandingsManager().calculateStandings(other);
+            if (standings.isEmpty() || standings.get(0).getMatchesPlayed() == 0) {
+                continue;
+            }
+            out.append('\n');
+            section(out, "paper_table", other.getName());
+            for (int i = 0; i < standings.size() && i < OTHER_TOP; i++) {
+                out.append(tableRow(i + 1, standings.get(i))).append('\n');
+            }
         }
     }
 

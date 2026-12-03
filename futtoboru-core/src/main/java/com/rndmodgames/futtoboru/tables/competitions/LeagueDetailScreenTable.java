@@ -120,6 +120,25 @@ public class LeagueDetailScreenTable extends VisTable {
         info.append(LanguageModLoader.format("league_clubs", clubCount));
         contentTable.add(CompetitionUi.dim(info.toString())).padLeft(pad).padTop(UiTheme.space("xxs")).row();
 
+        // ALL-01f: with more than one league, a link to each of the others (the table, results and fixtures switch)
+        List<League> all = com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame);
+        if (all.size() > 1) {
+            VisTable others = new VisTable(true);
+            others.add(CompetitionUi.dim(LanguageModLoader.getValue("league_switch"))).left();
+            for (League other : all) {
+                if (other == selectedLeague || other.getName() == null) {
+                    continue;
+                }
+                com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(other.getName());
+                link.setListener(url -> {
+                    selectedLeague = other;
+                    updateDynamicComponents();
+                });
+                others.add(link).left();
+            }
+            contentTable.add(others).padLeft(pad).padTop(UiTheme.space("xs")).row();
+        }
+
         // Standings (F-14): position, movement, kit swatch, club, P W D L F A GAv Pts, form
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_standings"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<LeagueTableData.Row> table = LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub());

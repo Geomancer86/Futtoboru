@@ -99,6 +99,12 @@ public class CompetitionsScreenTable extends VisTable {
 
         Log.info(Log.UI_COMPETITIONS, "Found " + leagues.size() + " leagues to display");
 
+        League yours = currentGame.getCurrentClub() == null ? null
+            : com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, currentGame.getCurrentClub());
+        if (yours != null && yours.getName() != null && leagues.size() > 1) { // ALL-01f: which of the leagues is his
+            this.add(CompetitionUi.dim(LanguageModLoader.format("competitions_your_league", yours.getName())))
+                .padLeft(pad).row();
+        }
         // --- LEAGUES SECTION ---
         VisTable leagueRows = section(LanguageModLoader.getValue("competitions_leagues"),
             LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
