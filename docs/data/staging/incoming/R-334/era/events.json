@@ -936,5 +936,254 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Rock_Cup"
     ],
     "notes": "R-334: 2025-26 Rock Cup final: Mons Calpe 0-5 Lincoln Red Imps, 14 March 2026, kick-off 17:00 CET, Europa Point Stadium, Gibraltar; referee José Delgado. Lincoln Red Imps won (21st title, page infobox). Gibraltar has no game country slug, so the event carries an empty scope. Goals as printed (no club labels): Gómez 7', 25', 62'; Tjay De Barr 57'; Flahi Idrissi 88'. Attendance, extra time, penalties, cards, XIs and managers not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260526-bosnia-and-herzegovina-bih-premier-league-2025-26-champions-borac-banja-luka",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-bosnia-and-herzegovina-bih-premier-league-2025-26-champions-borac-banja-luka",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League_of_Bosnia_and_Herzegovina"
+    ],
+    "notes": "R-334: Premier League of Bosnia and Herzegovina 2025-26: champions Borac Banja Luka (4th title; clinched with four games to spare), season 26 July 2025 to 26 May 2026 (winter break mid-December to early February). 10 clubs, 36 rounds. Relegated: Posušje (to Prva Liga FBiH) and Rudar Prijedor (to Prva Liga RS). Sloga Doboj above Posušje on head-to-head points (2-0, 2-2, 1-0, 0-1 as printed). Europe: Borac Champions League first qualifying round; Zrinjski Mostar Conference League second qualifying round; Sarajevo Conference League first qualifying round; the infobox also lists Velež Mostar, not reconciled on the page. Top scorer Luka Juričić (Borac) 27. No deductions printed. Final table (club W-D-L GF-GA Pts): 1 Borac Banja Luka 27-5-4 76-20 86; 2 Zrinjski Mostar 21-8-7 48-25 71; 3 Sarajevo 19-8-9 54-37 65; 4 Velež Mostar 14-9-13 36-35 51; 5 Široki Brijeg 11-12-13 37-48 45; 6 Željezničar 10-12-14 34-37 42; 7 Radnik Bijeljina 8-11-17 27-45 35; 8 Sloga Doboj 8-10-18 21-46 34; 9 Posušje 8-10-18 25-41 34; 10 Rudar Prijedor 7-9-20 31-55 30. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260525-north-macedonia-macedonian-first-league-2025-26-champions-vardar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-25",
+    "effective": "2026-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-macedonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260525-north-macedonia-macedonian-first-league-2025-26-champions-vardar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Macedonian_First_Football_League"
+    ],
+    "notes": "R-334: Macedonian First Football League 2025-26: champions Vardar (12th title), season 8 August 2025 to 25 May 2026 (figures as of 25 May 2026). 12 clubs, 33 rounds. Gostivar (after leaving the pitch in the 29th-round match against Rabotnički) and Voska Sport (after leaving the pitch in the 28th-round match against Vardar) withdrew and are not in the table; the page does not say how their results were treated. Relegated per infobox: Brera, Pelister, Makedonija G.P., Rabotnički, Shkupi. Play-off (as read): Pelister 1-1 Shkëndija 77, shoot-out printed 5-6 without naming the winner; Brera 0-1 Skopje; the page says Skopje and Shkëndija 77 were promoted. Europe: Vardar Champions League first qualifying round; Shkëndija and Sileks (Sileks as 2025-26 cup winners) Conference League first qualifying round. Top scorer Bassirou Compaoré (Struga) 17. No deductions printed. Final table (club W-D-L GF-GA Pts): 1 Vardar 26-5-2 80-21 83; 2 Shkëndija 23-5-5 67-30 74; 3 Struga 19-5-9 68-28 62; 4 Sileks 16-5-12 59-36 53; 5 Tikvesh 14-6-13 59-47 48; 6 Arsimi 13-7-13 50-53 46; 7 Bashkimi 11-9-13 40-54 42; 8 Pelister 10-10-13 40-42 40; 9 Brera 10-10-13 46-56 40; 10 Makedonija G.P. 9-7-17 42-57 34; 11 Rabotnički 9-6-18 45-58 33; 12 Shkupi 0-1-32 15-130 1. Checked in code: P = W+D+L, 3W+D = points, points in order, wins = losses; the printed GF sum (611) differs from the GA sum (612) by one, left as printed (the page does not say how the results of the two withdrawn clubs were treated). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260517-moldova-moldovan-liga-2025-26-champions-petrocub-hincesti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-17",
+    "effective": "2026-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260517-moldova-moldovan-liga-2025-26-champions-petrocub-hincesti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Moldovan_Super_Liga"
+    ],
+    "notes": "R-334: Moldovan Super Liga 2025-26: champions Petrocub Hîncești (2nd title), season 21 June 2025 to 17 May 2026. Two phases: Phase I of 8 clubs and 21 rounds, then Phase II for the top 6 (10 rounds) with Phase I points carried over halved (rounded down; starting points as printed: Petrocub 15, Zimbru 14, Sheriff 11, Milsami 10, Bălți 8, Dacia Buiucani 1; the printed Phase II totals equal the halved start plus points won, checked in code). Relegated: Spartanii Sportul (infobox; the Phase I table also carries an unexplained relegation marker under Politehnica UTM). Europe: Petrocub Champions League first qualifying round; Sheriff Tiraspol Europa League first qualifying round (as 2025-26 Moldovan Cup winners); Zimbru Conference League second qualifying round; Milsami Conference League first qualifying round. Top scorer Dzianis Kazlouski (Zimbru) 20. 114 matches, 336 goals (as printed). No deductions printed. Phase I (club W-D-L GF-GA Pts): 1 Petrocub Hîncești 14-6-1 44-14 48; 2 Zimbru Chișinău 13-5-3 52-21 44; 3 Sheriff Tiraspol 13-2-6 43-17 41; 4 Milsami Orhei 11-4-6 42-25 37; 5 Bălți 8-5-8 27-29 29; 6 Dacia Buiucani 4-3-14 24-39 15; 7 Politehnica UTM 4-1-16 24-61 13; 8 Spartanii Sportul 3-2-16 13-63 11. Phase II (points halved start + won) (club W-D-L GF-GA Pts): 1 Petrocub Hîncești 8-1-1 20-3 40; 2 Sheriff Tiraspol 7-2-1 14-5 34; 3 Zimbru Chișinău 5-3-2 18-11 32; 4 Milsami Orhei 2-3-5 5-13 19; 5 Bălți 2-2-6 4-15 16; 6 Dacia Buiucani 0-1-9 6-20 2. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260531-albania-kategoria-superiore-2025-26-champions-egnatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-31",
+    "effective": "2026-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260531-albania-kategoria-superiore-2025-26-champions-egnatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kategoria_Superiore"
+    ],
+    "notes": "R-334: Kategoria Superiore 2025-26: champions Egnatia (3rd title), won on 31 May 2026 in the last Final four round match against Dinamo City (the page does not print the score of that match), season 22 August 2025 to 31 May 2026. 10 clubs, 36 rounds, then a Final four round of the top four (points halved, rounded down; at Arena Kombëtare; the printed totals equal the halved start plus the points won, checked in code). Egnatia and Elbasani tied on head-to-head points, the page gives head-to-head goal difference Egnatia +3, Elbasani -3. Relegated: Bylis (to the 2026-27 Kategoria e Parë) and Flamurtari; Teuta (8th) won the relegation play-off 1-0 against Pogradeci on 16 May 2026 (Daci 90+3', Niko Dovana Stadium, Durrës). Europe: Egnatia Champions League first qualifying round; Elbasani and Vllaznia Conference League first qualifying round; Dinamo City as Albanian Cup winners. Top scorer Bekim Balaj (Vllaznia) 14. No deductions printed. Regular season (club W-D-L GF-GA Pts): 1 Vllaznia 18-9-9 42-27 63; 2 Elbasani 17-11-8 48-37 62; 3 Egnatia 16-9-11 42-34 57; 4 Dinamo City 12-13-11 43-33 49; 5 Partizani 13-9-14 38-48 48; 6 Tirana 11-11-14 36-46 44; 7 Vora 10-12-14 39-40 42; 8 Teuta 9-15-12 32-37 42; 9 Bylis 10-11-15 38-50 41; 10 Flamurtari 8-12-16 39-45 36. Final four round (points halved start + won) (club W-D-L GF-GA Pts): 1 Egnatia 3-0-0 8-1 37; 2 Elbasani 2-0-1 5-5 37; 3 Vllaznia 0-0-3 2-6 31; 4 Dinamo City 1-0-2 2-5 27. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260524-montenegro-montenegrin-first-league-2025-26-champions-sutjeska",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-24",
+    "effective": "2026-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "montenegro"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260524-montenegro-montenegrin-first-league-2025-26-champions-sutjeska",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Montenegrin_First_League"
+    ],
+    "notes": "R-334: Montenegrin First League 2025-26: champions Sutjeska (6th title), season 4 August 2025 to 24 May 2026. 10 clubs, 36 rounds. Relegated: Jedinstvo (to the 2. CFL); Jezero and Bokelj (marked (O)) went to the play-off (not read). Petrovac above Dečić on head-to-head points (6 v 3); Mladost Donja Gorica above Arsenal Tivat (7 v 4). Europe: Sutjeska Champions League first qualifying round; Mornar (as cup winners, so that berth passed to the fourth-placed side), Petrovac and Dečić Conference League first qualifying round. Top scorer Balša Sekulić (Mornar): infobox 15, scorers table 13 as of 17 April 2026 (not reconciled). No deductions printed. Final table (club W-D-L GF-GA Pts): 1 Sutjeska 22-6-8 61-36 72; 2 Mornar 20-9-7 51-29 69; 3 Petrovac 13-12-11 44-36 51; 4 Dečić 14-9-13 43-45 51; 5 Budućnost 13-9-14 36-35 48; 6 Mladost Donja Gorica 14-4-18 49-54 46; 7 Arsenal Tivat 12-10-14 36-46 46; 8 Jezero 10-11-15 38-48 41; 9 Bokelj 8-12-16 38-48 36; 10 Jedinstvo 9-8-19 30-49 35. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260528-bulgaria-first-league-2025-26-championship-and-relegation-groups",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-bulgaria-first-league-2025-26-championship-and-relegation-groups",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_First_Professional_Football_League_(Bulgaria)"
+    ],
+    "notes": "R-334: Bulgarian First League 2025-26, group tables (the champion Levski Sofia is staged in R-332): championship group rows 1-4 as read (rows 5-8 were cut off by the page window; 36 matches each as printed) and the relegation group of 8 clubs (37 matches each as printed). CSKA 1948 above Ludogorets on head-to-head points (9 v 3) at 67 points each. Ludogorets (O) are marked play-off winners for the Conference League play-off. Relegated (R): Beroe, Dobrudzha, Montana; Septemvri Sofia (13th, (O)) won the relegation play-off 2-1 against Yantra Gabrovo on 28 May 2026, 17:00 EEST, Stadion Dragalevtsi, Sofia (P. Georgiev 73', Stojanović 90' for Septemvri; Mi. Angelov 42' for Yantra; referee Kristiyan Kolev; single match as printed). Europe: Levski Sofia Champions League first qualifying round; CSKA 1948 Conference League second qualifying round; CSKA Sofia Europa League first qualifying round as 2025-26 cup winners. No deductions printed. Event dated at the printed play-off date. Championship group, rows 1-4 (club W-D-L GF-GA Pts): 1 Levski Sofia 25-6-5 71-25 81; 2 CSKA 1948 20-7-9 54-35 67; 3 Ludogorets 19-10-7 61-25 67; 4 CSKA Sofia 18-9-9 47-30 63. Relegation group (club W-D-L GF-GA Pts): 1 Botev Vratsa 13-14-10 36-32 53; 2 Lokomotiv Sofia 11-14-12 51-48 47; 3 Slavia Sofia 12-10-15 42-44 46; 4 Spartak Varna 8-13-16 35-57 37; 5 Septemvri Sofia 9-9-19 32-64 36; 6 Beroe 7-13-17 28-52 34; 7 Dobrudzha 8-7-22 28-52 31; 8 Montana 4-11-22 21-55 23. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order (group table: GF/GA sums not applied). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260524-czech-republic-czech-first-league-2025-26-relegation-group-and-playoffs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-24",
+    "effective": "2026-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260524-czech-republic-czech-first-league-2025-26-relegation-group-and-playoffs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Czech_First_League"
+    ],
+    "notes": "R-334: Czech First League 2025-26, relegation group (champion Slavia Prague is staged in R-332): final table of 6 clubs (35 matches each as printed). Relegated: Dukla Prague (to the FNL). Slovácko (14th) and Baník Ostrava (15th) are marked (O) play-off winners: Artis Brno 1-7 Slovácko on aggregate (1-4, 0-3) and Baník Ostrava 8-0 Táborsko (3-0, 5-0); the page says 14th and 15th faced the 2nd and 3rd of the Czech National Football League but does not say which opponent came from which position. The middle group (Bohemians 1905, Sigma Olomouc, Karviná, Pardubice) has no final table on the page, only a two-round bracket with scattered scores, so it is not staged; the winner gets a bonus and a better start in the 2026-27 Czech Cup. No deductions column printed. The page window gave no date for the group or play-offs; the event is placed on the date of the staged Czech champions event (24 May 2026), which is not a printed date. Relegation group (club W-D-L GF-GA Pts): 1 Teplice 10-12-13 40-42 42; 2 Zlín 11-8-16 43-56 41; 3 Mladá Boleslav 9-13-13 49-57 40; 4 Slovácko 7-9-19 30-51 30; 5 Baník Ostrava 7-8-20 32-49 29; 6 Dukla Prague 5-11-19 23-51 26. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order (group table: GF/GA sums not applied). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260516-malta-maltese-premier-league-2025-26-champions-floriana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-16",
+    "effective": "2026-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260516-malta-maltese-premier-league-2025-26-champions-floriana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Maltese_Premier_League"
+    ],
+    "notes": "R-334: Maltese Premier League 2025-26 (111th top-flight season): champions Floriana, season 16 August 2025 to 16 May 2026 (infobox). The title was decided in the Final Four, where Floriana beat Marsaxlokk 2-1 on 16 May 2026 (page). Ħamrun Spartans won the Opening Round and Floriana the Closing Round (page). 12 clubs, 32 rounds in the aggregate table. Relegated: Naxxar Lions and Tarxien Rainbows after the relegation play-off (Mosta 1-0 Naxxar Lions; Żabbar St. Patrick 2-0 Tarxien Rainbows after extra time). Birkirkara above Naxxar Lions on head-to-head points (4 v 1). Europe (infobox): Floriana Champions League; Valletta (as FA Trophy winners, second qualifying round), Marsaxlokk and Ħamrun Spartans Conference League. Top scorer: infobox Yuri and Joseph Mbong 12 each; the scorers table shows Mbong with 14 (not reconciled; the scorers table is dated 17 August 2026). No deductions printed. Final aggregate table (club W-D-L GF-GA Pts): 1 Floriana 21-7-4 51-27 70; 2 Ħamrun Spartans 18-8-6 52-21 62; 3 Marsaxlokk 16-8-8 42-36 56; 4 Valletta 14-11-7 41-24 53; 5 Sliema Wanderers 12-12-8 37-36 48; 6 Gżira United 12-7-13 38-43 43; 7 Hibernians 10-9-13 45-49 39; 8 Birkirkara 8-11-13 29-36 35; 9 Naxxar Lions 9-8-15 41-51 35; 10 Żabbar St. Patrick 6-13-13 41-44 31; 11 Mosta 6-8-18 34-58 26; 12 Tarxien Rainbows 4-10-18 32-58 22. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260523-luxembourg-luxembourg-national-division-2025-26-champions-atert-bissen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-23",
+    "effective": "2026-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260523-luxembourg-luxembourg-national-division-2025-26-champions-atert-bissen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Luxembourg_National_Division"
+    ],
+    "notes": "R-334: Luxembourg National Division 2025-26: champions Atert Bissen, season 3 August 2025 to 23 May 2026 (figures as of 23 May 2026). 16 clubs, 30 rounds. Atert Bissen and Differdange 03 level on 65 points, the table puts Atert first (goal difference +43 v +41). Four clubs marked (R): Jeunesse Canach, Mamer 32, Union Titus Pétange, Rodange (the infobox says Rodange 91); the 13th and 14th faced the 3rd and 4th of the Division of Honour in play-offs: Mamer 32 v Wiltz 71 (31 May 2026) 0-0 after extra time, shoot-out 4-5; Jeunesse Canach v Résidence Walferdange (1 June 2026) 1-1 after extra time, shoot-out 5-6 (the page does not state which clubs secured the places). Europe: Atert Bissen Champions League first qualifying round; Differdange 03 Conference League first qualifying round (as Luxembourg Cup winners; the infobox also lists Mondorf-les-Bains and UNA Strassen). Top scorer Roman Ferber (Atert Bissen) 21. No deductions printed. Final table (club W-D-L GF-GA Pts): 1 Atert Bissen 20-5-5 70-27 65; 2 Differdange 03 19-8-3 63-22 65; 3 Mondorf-les-Bains 19-3-8 51-24 60; 4 UNA Strassen 17-7-6 57-26 58; 5 F91 Dudelange 17-7-6 59-38 58; 6 Jeunesse Esch 10-10-10 35-34 40; 7 Racing Union 11-7-12 48-50 40; 8 Käerjeng 97 11-5-14 43-48 38; 9 Hostert 10-6-14 35-56 36; 10 Victoria Rosport 10-5-15 33-50 35; 11 Progrès Niederkorn 9-7-14 44-47 34; 12 Swift Hesperange 9-5-16 31-46 32; 13 Jeunesse Canach 9-4-17 29-44 31; 14 Mamer 32 8-5-17 33-59 29; 15 Union Titus Pétange 6-7-17 26-49 25; 16 Rodange 6-7-17 28-65 25. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260516-san-marino-campionato-sammarinese-2025-26-champions-tre-fiori",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-16",
+    "effective": "2026-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "san-marino"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260516-san-marino-campionato-sammarinese-2025-26-champions-tre-fiori",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campionato_Sammarinese_di_Calcio"
+    ],
+    "notes": "R-334: Campionato Sammarinese 2025-26: champions Tre Fiori (infobox and (C) mark), season 29 August 2025 to May 2026 (no end day printed; the event is dated at the printed play-off final of 16 May 2026). 16 clubs, 30 rounds. Deductions as printed: La Fiorita 5 points and Murata 9 points, both for administrative irregularities (details not printed). Europe: Tre Fiori Champions League first qualifying round; the Conference League play-off winners (Virtus, (O)) and the Coppa Titano winners (La Fiorita) Conference League first qualifying round. Conference League play-off (teams 2nd to 11th): first round Juvenes/Dogana 1-1 Libertas (Juvenes/Dogana through on league position), Cosmos 3-0 Pennarossa; quarter-finals Virtus 2-0 Juvenes/Dogana on aggregate (0-0, 2-0), Domagnano 3-2 Folgore (0-1, 3-1), Tre Penne 0-0 Cosmos twice (Tre Penne through on league position), La Fiorita 3-3 Fiorentino on aggregate (1-0, 2-3; La Fiorita through on league position); semi-finals Virtus 3-3 Domagnano (2-1, 1-2; Virtus through on league position), La Fiorita 2-1 Tre Penne (1-1, 1-0); fourth place Tre Penne 3-1 Domagnano; final Virtus 2-1 La Fiorita (16 May 2026). Top scorer Matthias Bonetti (Domagnano) 28 (infobox dated 18 January 2026, the scorers table 19 April 2026, not reconciled). Table source printed as Flashscore. Final table (club W-D-L GF-GA Pts): 1 Tre Fiori 22-7-1 63-13 73; 2 Virtus 22-6-2 76-20 72; 3 Tre Penne 21-7-2 71-18 70; 4 La Fiorita 17-11-2 64-25 57; 5 Folgore 16-9-5 67-33 57; 6 Domagnano 14-7-9 59-36 49; 7 Fiorentino 14-4-12 37-42 46; 8 Cosmos 11-9-10 30-23 42; 9 Juvenes/Dogana 9-10-11 36-38 37; 10 Libertas 9-8-13 32-63 35; 11 Pennarossa 8-8-14 29-53 32; 12 San Giovanni 7-10-13 24-43 31; 13 Faetano 6-4-20 22-55 22; 14 San Marino Academy U22 3-7-20 23-60 16; 15 Cailungo 2-5-23 23-71 11; 16 Murata 1-4-25 20-83 -2. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260426-gibraltar-gibraltar-football-league-2025-26-champions-lincoln-red-imps",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-04-26",
+    "effective": "2026-04-26",
+    "dateCertainty": "day",
+    "scope": {},
+    "effects": [],
+    "message": {
+      "key": "era.press-20260426-gibraltar-gibraltar-football-league-2025-26-champions-lincoln-red-imps",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Gibraltar_Football_League"
+    ],
+    "notes": "R-334: Gibraltar Football League 2025-26: champions Lincoln Red Imps (30th title overall), season 15 August 2025 to 26 April 2026; the page says they won their fourth successive title on the final weekend, beating St Joseph's on head-to-head. 12 clubs: 22-round regular season, then a championship group of 6 (27 matches, cumulative as printed). Manchester 62 folded after the season (page marker (E)) and were deducted six points for failing to meet licensing requirements (GFA ruling of 31 October 2025) and six more on 6 February 2026 (no reason printed). Mons Calpe above Europa on goal difference at 46 points. Relegation not mentioned on the page. Europe: Lincoln Red Imps Champions League first qualifying round; the page says the runners-up and Rock Cup winners go to the Conference League and the infobox lists St Joseph's and Europa (Europa's route is not explained). Top scorer Manu Toledano (Mons Calpe) 30. Gibraltar has no game country slug, so the event carries an empty scope. Championship group (club W-D-L GF-GA Pts): 1 Lincoln Red Imps 23-3-1 89-17 72; 2 St Joseph's 20-3-4 96-17 63; 3 Europa 18-2-7 54-20 56; 4 Mons Calpe 18-1-8 66-35 55; 5 Lions Gibraltar 13-4-10 53-44 43; 6 Lynx 10-4-13 38-45 34. Regular season (club W-D-L GF-GA Pts): 1 Lincoln Red Imps 19-2-1 79-14 59; 2 St Joseph's 19-1-2 90-10 58; 3 Mons Calpe 15-1-6 55-24 46; 4 Europa 15-1-6 44-16 46; 5 Lions Gibraltar 12-2-8 47-34 38; 6 Lynx 10-4-8 34-33 34; 7 FC Magpies 8-2-12 22-37 26; 8 Europa Point 7-1-14 31-61 22; 9 College 1975 3-5-14 15-45 14; 10 Glacis United 3-3-16 18-57 12; 11 Hound Dogs 1-5-16 10-66 8; 12 Manchester 62 6-1-15 29-77 7. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the regular season. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
   }
 ]
