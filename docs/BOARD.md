@@ -10,8 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| PREP-DRY2 dry-run promotion of 1890-91, 1891-92, 1892-93 (promote --dry-run --strict, in season order on one core copy) + GameData load; blockers listed in staging README so PACK-90/91/92 are 45-min jobs; plus sam-thomson-1862 1891-92 and the tom-mcinnes-1873 split in Forest 1893-98 | BOOK3PRO | `b3/PREP-DRY2` | 2026-12-03 |
-| SAVE-RED (D31, develop red): Jenkins #350 fails 5 save round-trip tests ("a second save is the same text": TurnProfessionalTests x2, SigningsTests, PerceptionTests, CandidateSourcesTests) — root cause + fix; not SAVE-FIX-062 (that waits for the v0.6.2 tag) | BOOK3PRO | `b3/SAVE-RED` | 2026-12-03 |
+| TM-NEUTRAL (GAP-1.0d card 3): a test-match or replay neutral ground must be in another town than both clubs and >= 15 km (placeholder) from each club's ground — no Bootle at Anfield; GroundPlaces town check, seeds 1-6 | BOOK3PRO | `b3/TM-NEUTRAL` | 2026-12-03 |
+| CAL-PROBE (GAP-1.0d card 4, input for WS CAL-E per D55 Q-9 A): ECS career harness prints per-season goals (open play / penalties / set pieces), H/D/A, mean XI ratings, sendings-off, injuries next to the real per-season bands; harness only | BOOK3PRO | `b3/CAL-PROBE` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
