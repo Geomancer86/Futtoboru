@@ -22,3 +22,8 @@ R-309: TNS v Shkendija (match boxes: 10 and 17 July 2018), Alashkert v Celtic, L
 
 ## Next
 1. The summary-only ties still lack dates and venues; a source with match boxes (not cut) would settle them; none found on the fetch tool.
+
+## Fold (R-400, 2026-12-03)
+- `incoming/R-400/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
