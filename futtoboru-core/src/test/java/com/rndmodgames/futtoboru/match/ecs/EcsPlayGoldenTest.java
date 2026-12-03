@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
 
 /**
  * Golden hashes of {@code EcsMatchEngine.play} over full matches (162,000 ticks); see BallPhysicsTest for the rule.
@@ -38,15 +39,26 @@ class EcsPlayGoldenTest {
 
     static final long GOLDEN_PLAY_DRY = 0x6b5eda80ffc22bc7L;
     static final long GOLDEN_PLAY_RAIN = 0xeabf74b54653bf89L;
+    /** A-02: the same two matches on the unwatched clock (ticks.json "unwatched" default, 15 Hz), pinned at last. */
+    static final long GOLDEN_UNWATCHED_DRY = 0x17403121909a29a7L;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x47b921b460b2a876L;
 
+    /**
+     * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
+     * first bad minute; see {@link StateTrails} for re-pinning.
+     */
     @Test
     void playIsDeterministicAndPinnedByAGoldenHash() {
         EcsMatchEngine engine = new EcsMatchEngine();
         RandomSource game = RandomSource.seeded(1888L);
         EcsMatchInput dry = new EcsMatchInput("m1", new UniformPitch(Surface.DRY, PitchConditions.DRY));
         EcsMatchInput rain = new EcsMatchInput("m2", new UniformPitch(Surface.WET, PitchConditions.RAIN));
-        EcsMatchResult a = engine.play(dry, game.fork("match:m1"));
-        EcsMatchResult b = engine.play(rain, game.fork("match:m2"));
+        StateTrails.Run runA = StateTrails.play(engine, dry, game.fork("match:m1"));
+        StateTrails.Run runB = StateTrails.play(engine, rain, game.fork("match:m2"));
+        EcsMatchResult a = runA.result();
+        EcsMatchResult b = runB.result();
+        StateTrails.assertGolden("play-dry", GOLDEN_PLAY_DRY, runA);
+        StateTrails.assertGolden("play-rain", GOLDEN_PLAY_RAIN, runB);
         assertEquals(a, engine.play(dry, game.fork("match:m1")));
         assertEquals(162_000, a.ticks());
         assertEquals(EcsMatchEngine.ENGINE_VERSION, a.engineVersion());
@@ -58,5 +70,24 @@ class EcsPlayGoldenTest {
         assertEquals(GOLDEN_PLAY_DRY, a.finalStateHash(), () -> "dry " + Long.toHexString(a.finalStateHash()) + " " + a);
         assertEquals(GOLDEN_PLAY_RAIN, b.finalStateHash(),
                 () -> "rain " + Long.toHexString(b.finalStateHash()) + " " + b);
+    }
+
+    /** A-02: the unwatched clock had no golden; these pin the two matches above at it, with their trails. */
+    @Test
+    void unwatchedClockIsPinnedByAGoldenHashAndTrail() {
+        TickProfiles data = TickProfiles.loadDefault();
+        TickProfile unwatched = data.unwatched(null);
+        EcsMatchEngine engine = new EcsMatchEngine(data.apply(new PhysicsParams(), unwatched));
+        assertEquals(unwatched, engine.tickProfile());
+        RandomSource game = RandomSource.seeded(1888L);
+        EcsMatchInput dry = new EcsMatchInput("m1", new UniformPitch(Surface.DRY, PitchConditions.DRY));
+        EcsMatchInput rain = new EcsMatchInput("m2", new UniformPitch(Surface.WET, PitchConditions.RAIN));
+        StateTrails.Run a = StateTrails.play(engine, dry, game.fork("match:m1"));
+        StateTrails.Run b = StateTrails.play(engine, rain, game.fork("match:m2"));
+        assertEquals(90L * 60 * unwatched.tickHz(), a.result().ticks());
+        assertEquals(91, a.trail().size(), "kick-off + 90 minutes");
+        StateTrails.assertGolden("unwatched-dry", GOLDEN_UNWATCHED_DRY, a);
+        StateTrails.assertGolden("unwatched-rain", GOLDEN_UNWATCHED_RAIN, b);
+        assertEquals(a.result(), engine.play(dry, game.fork("match:m1")), "play() is the same match");
     }
 }
