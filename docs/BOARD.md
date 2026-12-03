@@ -35,6 +35,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | AI-S2: FUT-03 B-06H stage 2 (wave 'Team and era', serial): behaviour trees from JSON for set pieces (B-13), 1888 keeper (B-12), throw-ins, kick-off | WORKSTATION | `ws/AI-S2` | 2026-12-03 |
 | AI-S3: FUT-03 B-06H stage 3 (wave 'Team and era', serial): GOAP short plans for the 3-4 men near the ball + B-09, scaled by Football IQ (depth 0/2/3, options seen 2/4/all) | WORKSTATION | `ws/AI-S3` | 2026-12-03 |
 | ENG-TEAM1: FUT-03 wave 'Team and era' part 1 (result-changing, serial): B-08 unit defending (full), B-09 support spots + S3-07, B-10 crosses/goalmouth, B-11 heading era-weighted | WORKSTATION | `ws/ENG-TEAM1` | 2026-12-03 |
+| ENG-TEAM2: FUT-03 wave 'Team and era' part 2 (result-changing, serial): B-15 knowledge model (noise now), B-17 tactics vocabulary + AI captain, A-10 wind then pitch patches | WORKSTATION | `ws/ENG-TEAM2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
