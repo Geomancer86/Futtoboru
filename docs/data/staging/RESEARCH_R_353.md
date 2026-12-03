@@ -143,3 +143,12 @@ Andorra, Pau, Clermont, Laval, Felgueiras, Lusitânia Lourosa, Oliveirense, Emme
 ## 6. Next
 1. R-353b: the rest of section 3, starting with the Netherlands, Belgium, Turkey, Scotland, Austria, Czech, Poland, Denmark, Sweden, Finland, Greece, Hungary, Ukraine, Israel, Serbia, Romania, Cyprus, Russia and Ireland (the leagues R-352 does not touch); check `origin/ws/R-R-352` and the folded develop before each club.
 2. Slovakia 2. Liga 2025-26 and a Croatian second-tier page once a live title exists; Bulgarian promotion play-off result (First League page).
+
+## Fold (R-353, 2026-12-03)
+- `incoming/R-353/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
