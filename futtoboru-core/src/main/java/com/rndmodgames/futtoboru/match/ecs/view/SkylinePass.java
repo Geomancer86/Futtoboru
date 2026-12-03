@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 import java.util.Random;
 
 import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
@@ -27,6 +28,8 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
 
     public static final String MODULE = "skyline";
     public static final String SMOKE = "smoke";
+    /** Knob of module {@code skyline}: how many town lamps may light at dusk (0 none). */
+    public static final String LAMPS = "lamps";
     /** Skyline scroll per metre of camera travel (the far touchline moves about 3 px/m: the town is further). */
     public static final double PARALLAX = 0.8;
     /** Puffs per chimney at full density. */
@@ -41,6 +44,7 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     private double driftTarget = 1;
     private double nextGust;
     private int puffsDrawn;
+    private int lampsLit;
 
     public SkylinePass(ViewFrame view) {
         super(SystemPriority.DRAW_SKYLINE);
@@ -85,6 +89,7 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         if (smoke) {
             smoke(batch, white, sky, offset, base, width, frame.viewSeconds());
         }
+        lamps(batch, white, sky, offset, base, width);
         ViewColors.white(batch);
         batch.end();
     }
@@ -153,6 +158,49 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
                 puffsDrawn++;
             }
         }
+    }
+
+    /** FUT-03 E-04: the town's gas lamps at dusk, small warm dots on the street line (never the pitch). */
+    private void lamps(Batch batch, TextureRegion white, SkylineArt sky, int offset, float base, float width) {
+        lampsLit = 0;
+        GraphicsQuality quality = view.quality();
+        int count = Math.min(SkylineLamps.MAX_LAMPS, Math.round(quality.knob(MODULE, LAMPS)));
+        if (count <= 0 || view.kickOff() == null) {
+            return;
+        }
+        double dusk = SkylineLamps.dusk(view.kickOff(), view.tick() * view.tickSeconds(), view.latitude(),
+                view.longitude());
+        if (dusk <= SkylineLamps.FIRST_DUSK) {
+            return;
+        }
+        int stride = Math.max(1, SkylineLamps.MAX_LAMPS / count);
+        batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
+        for (int n = 0; n < count; n++) {
+            double lit = SkylineLamps.lit(n, count, dusk);
+            if (lit <= 0) {
+                continue;
+            }
+            int i = n * stride;
+            float sx = Math.floorMod(SkylineLamps.column(i, sky.width) - offset, sky.width);
+            if (sx > width + 4) {
+                sx -= sky.width;
+            }
+            if (sx < -4 || sx > width + 4) {
+                continue;
+            }
+            float sy = base + SkylineLamps.height(i);
+            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) (0.25 * lit)); // soft halo
+            batch.draw(white, sx - 2, sy - 2, 5, 5);
+            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) lit);
+            batch.draw(white, sx - 1, sy - 1, 2, 2);
+            lampsLit++;
+        }
+        batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
+    }
+
+    /** Lamps lit and drawn in the last frame (0 headless, by day or with the knob at 0). */
+    public int lampsLit() {
+        return lampsLit;
     }
 
     private static double frac(double v) {
