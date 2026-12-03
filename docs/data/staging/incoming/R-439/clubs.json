@@ -1,0 +1,884 @@
+[
+  {
+    "id": "2nd-scots-guards",
+    "name": "2nd Scots Guards",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html"
+    ],
+    "notes": "R-439: 4 FA Cup ties in 1893-94 as printed on the qualifying pages. Army side. The staged Southern League record `first-scots-guards` says the 2nd Scots Guards were to be founder members of the 1894 Southern League but withdrew before the first season. Separate battalion from the 1st; no link. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "3rd-grenadier-guards",
+    "name": "3rd Grenadier Guards",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ardsley",
+    "name": "Ardsley",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html"
+    ],
+    "notes": "R-439: Ardsley (town from the name). 1 FA Cup ties in 1893-94 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ashby-albion",
+    "name": "Ashby Albion",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "barking-woodville",
+    "name": "Barking Woodville",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Barking (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "beeston-humber",
+    "name": "Beeston Humber",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Beeston (town from the name). 2 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "birkenhead-lnwr",
+    "name": "Birkenhead LNWR",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Birkenhead (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "black-diamonds",
+    "name": "Black Diamonds",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 2 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "brandon-rovers",
+    "name": "Brandon Rovers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "buckley",
+    "name": "Buckley",
+    "country": "wales",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Buckley (town from the name). 3 FA Cup ties in 1896-97 as printed on the qualifying pages. Buckley in Flintshire is the only town of the name the notes could place; not stated by the source. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "bulwell-united",
+    "name": "Bulwell United",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Bulwell (town from the name). 6 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. The Wikipedia page Bulwell_United_F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "carlisle-city",
+    "name": "Carlisle City",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Carlisle (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Not `carlisle-united` (founded 1904) and not the staged `carlisle`; no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "civil-service",
+    "name": "Civil Service",
+    "country": "england",
+    "founded": 1863,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Civil_Service_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: London (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia (read 2026-12-03): Civil Service F.C., founded 1863, London; ground Kings House Sports Ground, Chiswick (modern); the page lists no 1893-97 FA Cup tie (only a 1874-75 second round). Same name as printed; identity of the 1896-97 side is the page-name match only."
+  },
+  {
+    "id": "clay-cross-town",
+    "name": "Clay Cross Town",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Clay Cross (town from the name). 3 FA Cup ties in 1893-94, 1894-95, 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "coalville-town",
+    "name": "Coalville Town",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Coalville (town from the name). 9 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Coalville_Town_F.C. describes the present club (founded 1926 as Ravenstone Miners Athletic); it mentions an earlier Coalville Town F.C. (1878) only in a hatnote and no 1893-97 tie. The 1878 date is a hatnote, not stated as this club: no founding set. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "crescent-hampstead",
+    "name": "Crescent Hampstead",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hampstead (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "croydon-park",
+    "name": "Croydon Park",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html"
+    ],
+    "notes": "R-439: Croydon (town from the name). 1 FA Cup ties in 1893-94 as printed on the qualifying pages. Not `croydon-common` (founded 1897). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "dover",
+    "name": "Dover",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dover_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: Dover (town from the name). 2 FA Cup ties in 1894-95 as printed on the qualifying pages. Wikipedia Dover_F.C. (read 2026-12-03): the club joined the Kent League in 1894 (founding year not printed); folded 1901, revived 1902, folded 1909, reformed 1920 as Dover United (1920-33), later incarnations 1934, 1947 and a club folded 1983. Which incarnation is the 1894-95 side is not stated, so no continuity claim. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "eastbourne",
+    "name": "Eastbourne",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: Eastbourne (town from the name). 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Wikipedia Eastbourne_F.C. is a disambiguation page (Eastbourne Town, called Eastbourne F.C. until 1971; Eastbourne Borough; Eastbourne United Association); none is shown to be the 1894-95 side. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "eastleigh-lswr",
+    "name": "Eastleigh LSWR",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Eastleigh (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Not the staged `eastleigh-athletic`; no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "eastwood-town",
+    "name": "Eastwood Town",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Eastwood (town from the name). 2 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "enfield",
+    "name": "Enfield",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enfield_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Enfield (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia Enfield_F.C.: the present Enfield club was founded in August 1893 as Enfield Spartans and called that until 1900; the page does not say the club entered the FA Cup in 1893-97. The 1896-97 tie prints Enfield, so the side may be another Enfield club: not stated, no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "faversham",
+    "name": "Faversham",
+    "country": "england",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faversham_Town_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Faversham (town from the name). 2 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Faversham_Town_F.C. (read 2026-12-03): founded 1884, Faversham, Kent; Faversham Rangers from 1924, Faversham Invicta from 1934; nickname the Lilywhites; the page prints no 1893-97 FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "gresley-rovers",
+    "name": "Gresley Rovers",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresley_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Church Gresley (town from the name). 5 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Gresley_F.C. (read 2026-12-03): founded 1882 as Gresley Rovers at Church Gresley near Swadlincote, Derbyshire; nickname the Moatmen; ground the Moat Ground; liquidated 2009 and reformed as Gresley F.C. (Gresley Rovers again from 2020). This record is the pre-2009 club; no continuity claimed with the later holders of the name. The page prints no 1893-97 FA Cup tie."
+  },
+  {
+    "id": "hebburn-argyle",
+    "name": "Hebburn Argyle",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hebburn_Argyle_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hebburn (town from the name). 8 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Hebburn_Argyle_F.C. (read 2026-12-03): founded 1882 in Hebburn, Tyne and Wear as St Aloysius Juniors, renamed Hebburn Argyle shortly after founding (year not printed, so no nameHistory); nickname the Highlanders; ground Ellison Ground; dissolved 1919 when its ground was taken for a shipyard. The page prints no 1893-97 tie (its FA Cup mention is 1898-99)."
+  },
+  {
+    "id": "hereford-thistle",
+    "name": "Hereford Thistle",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hereford (town from the name). 2 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Not `hereford` (staged placeholder) or `hereford-united`; no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "hexham-excelsior",
+    "name": "Hexham Excelsior",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hexham (town from the name). 3 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Hexham_F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "hinckley-town",
+    "name": "Hinckley Town",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hinckley (town from the name). 2 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "hucknall-portland",
+    "name": "Hucknall Portland",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hucknall (town from the name). 3 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Hucknall_Town_F.C. (founded 1946 as Hucknall Colliery Welfare) does not mention Portland or Constitutional: not the same club as stated. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "hunslet",
+    "name": "Hunslet",
+    "country": "england",
+    "founded": 1889,
+    "nameHistory": [
+      {
+        "name": "Hunslet Club",
+        "from": 1889,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hunslet_F.C._(association_football)"
+        ]
+      },
+      {
+        "name": "Hunslet",
+        "from": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hunslet_F.C._(association_football)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hunslet_F.C._(association_football)",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Hunslet (town from the name). 2 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia (read 2026-12-03): Hunslet F.C. (association football), Hunslet, Leeds (West Yorkshire); infobox full name Hunslet Club Football Club, renamed Hunslet Football Club in 1894; nickname the Twinklers; grounds Parkside, Wellington Ground, Nelson Ground; dissolved 1902 after losing the Nelson Ground lease; reached the quarter-finals of the FA Amateur Cup in 1895-96. The page prints no FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "hurst-nook-rovers",
+    "name": "Hurst Nook Rovers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 2 FA Cup ties in 1893-94, 1894-95 as printed on the qualifying pages. Not shown to be the staged `hurst` (Hurst F.C., Ashton-under-Lyne, folded 1892); no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "jarrow",
+    "name": "Jarrow",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jarrow_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "kimberley",
+    "name": "Kimberley",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 8 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Town not stated. Not the staged `kimberley-athletic-club` (Argentina, founded 1906). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "kings-own-rifles",
+    "name": "Kings Own Rifles",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 3 FA Cup ties in 1894-95 as printed on the qualifying pages. Army side; regiment and battalion not printed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Leeds (town from the name). 4 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Not `leeds-albion` (dissolved 1892), `leeds-city` (1904) or `leeds-united` (1919): no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "leicester-ymca",
+    "name": "Leicester YMCA",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Leicester (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "lewisham-st-marys",
+    "name": "Lewisham St Marys",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Lewisham (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "leytonstone",
+    "name": "Leytonstone",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leytonstone_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Leytonstone (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia Leytonstone_F.C. (read 2026-12-03): founded 1886, Leytonstone, Greater London; ground Granleigh Road; red and white hoops; dissolved 1979 on merging with Ilford to form Leytonstone-Ilford. The page prints no 1893-97 FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "llandudno-swifts",
+    "name": "Llandudno Swifts",
+    "country": "wales",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Llandudno (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "london-united",
+    "name": "London United",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: London (town from the name). 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "mid-kent",
+    "name": "Mid Kent",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "middlewich-rangers",
+    "name": "Middlewich Rangers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Middlewich (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "newstead-byron",
+    "name": "Newstead Byron",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Newstead (town from the name). 7 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Newstead_Byron_F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "nomads",
+    "name": "Nomads",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Town not stated; not `san-diego-nomads` or `connahs-quay-nomads-fc`. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "north-wingfield",
+    "name": "North Wingfield",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: North Wingfield (town from the name). 2 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "notts-wanderers",
+    "name": "Notts Wanderers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Nottingham (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Not shown to be the staged `mellors` (Mellors Limited, called Nottingham Wanderers in 1888-89, dissolved 1889); no link claimed. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "old-castle-swifts",
+    "name": "Old Castle Swifts",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 2 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "oswaldtwistle-road",
+    "name": "Oswaldtwistle Road",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "oxford-city",
+    "name": "Oxford City",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxford_City_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Oxford_City_F.C. (read 2026-12-03): founded 1882, Marston, Oxford; nickname the Hoops; the page says the club was \"reorganized and reconstituted in 1897\" and prints no 1893-97 FA Cup tie. The 1895-96 tie prints Oxford City; identity implied by the name only."
+  },
+  {
+    "id": "oxford-cygnets",
+    "name": "Oxford Cygnets",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "parkgate-united",
+    "name": "Parkgate United",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Parkgate (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Wikipedia Parkgate_F.C. (founded 1969, Rotherham) is a later club; no link. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "peterborough",
+    "name": "Peterborough",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Peterborough (town from the name). 3 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Not `peterborough-city` (table-only, 1909-10) or `peterborough-united` (1934); Wikipedia Peterborough_F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "port-sunlight",
+    "name": "Port Sunlight",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Port Sunlight (town from the name). 2 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Port_Sunlight_A.F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "reading-amateurs",
+    "name": "Reading Amateurs",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Reading (town from the name). 2 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "redditch-town",
+    "name": "Redditch Town",
+    "country": "england",
+    "founded": 1891,
+    "nameHistory": [
+      {
+        "name": "Redditch Town",
+        "from": 1891,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Redditch_United_F.C."
+        ]
+      },
+      {
+        "name": "Redditch United",
+        "from": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Redditch_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redditch_United_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Redditch (town from the name). 7 FA Cup ties in 1893-94, 1894-95, 1895-96 as printed on the qualifying pages. Wikipedia Redditch_United_F.C. (read 2026-12-03): founded 1891 as Redditch Town, Redditch, Worcestershire; the page also calls the club Redditch in its history and says it became Redditch United in 1971; nickname the Reds. The page prints no 1893-97 FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "rendal",
+    "name": "Rendal",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Possibly a variant of the staged `rendel` (R-431 placeholder, Rendel); the source prints Rendal, not shown to be the same club: no link. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "royal-ordnance",
+    "name": "Royal Ordnance",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 9 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Possibly the Woolwich works side staged as `royal-ordnance-factories` (Southern League 1894-97; the table-only record is named Royal Ordnance Factories). The cup pages print Royal Ordnance and no page states the two are one club: kept apart, pair left open. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "royal-scots-chatham",
+    "name": "Royal Scots (Chatham)",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Chatham (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Name printed as Royal Scots, Chatham; not the staged Belfast `royal-scots-belfast`. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "royal-scots-fusiliers",
+    "name": "Royal Scots Fusiliers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: 2 FA Cup ties in 1894-95, 1895-96 as printed on the qualifying pages. Army side; not the staged `royal-scots-belfast`. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "sheepbridge-works",
+    "name": "Sheepbridge Works",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheepbridge_Works_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Chesterfield (town from the name). 7 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Sheepbridge_Works_F.C. (read 2026-12-03): Chesterfield, Derbyshire; defunct; founding year, ground and colours not printed; best FA Cup run the third qualifying round in 1893-94 and 1896-97 (the page text says 1996-97 but links to the 1896-97 cup). Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "sittingbourne",
+    "name": "Sittingbourne",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sittingbourne_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Sittingbourne (town from the name). 7 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Sittingbourne_F.C. (read 2026-12-03): Sittingbourne, Kent; reorganised under this name in 1886 (predecessor Sittingbourne United, playing since 1881); nickname the Brickies; the page says the club entered the FA Cup first in 1893-94 (printed \"1893-1994\") with a first win in 1894-95; disbanded 1914, reformed 1919; discontinued 1941, reformed 1946."
+  },
+  {
+    "id": "slough",
+    "name": "Slough",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slough_Town_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Slough (town from the name). 3 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Slough_Town_F.C. (read 2026-12-03): Slough, Berkshire; Chalvey, Slough Albion and Friendly Society clubs amalgamated in 1889 (football began 10 Sep 1889) as Slough and District, shortened to Slough (no years); Slough United from 1943, Slough Town from Nov 1947; nickname the Rebels. The page prints a 1894-95 qualifying round loss 4-1 to Marlow."
+  },
+  {
+    "id": "smethwick-carriage-works",
+    "name": "Smethwick Carriage Works",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: Smethwick (town from the name). 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "south-west-ham",
+    "name": "South West Ham",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: West Ham (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Name printed South West Ham; town from the name only. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "st-lukes",
+    "name": "St Lukes",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Not shown to be the staged `derby-st-lukes` (Derby, dissolved 1892); no link. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "stafford-rangers",
+    "name": "Stafford Rangers",
+    "country": "england",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stafford_Rangers_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Stafford (town from the name). 3 FA Cup ties in 1894-95, 1895-96 as printed on the qualifying pages. Wikipedia Stafford_Rangers_F.C. (read 2026-12-03): Stafford, Staffordshire; founded 1876 (an 1891 newspaper theory says 1877); nicknames Boro and Rangers; ground Marston Road; disbanded after 1939-40, reformed after the war; the page prints FA Cup entries in 1884-85, 1885-86 and 1904-05 only, no 1893-97 tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "staple-hill",
+    "name": "Staple Hill",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staple_Hill_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Staple Hill (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Staple_Hill_F.C. (read 2026-12-03): Staple Hill, Bristol; earliest reference the 1889-90 season; maroon with white stripes in the 1890s; nickname the Hillians; ground Staple Hill Cricket Ground; wound up 1909-10. The page prints no 1893-97 FA Cup tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "stapleford-town",
+    "name": "Stapleford Town",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Stapleford (town from the name). 2 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Stapleford_Town_F.C. (founded 2013, Nottinghamshire) is a later club, not this one. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "swadlincote",
+    "name": "Swadlincote",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Swadlincote (town from the name). 4 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Swadlincote_Town_F.C. returned 404. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "swalwell-axwell-rovers",
+    "name": "Swalwell Axwell Rovers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Swalwell (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "swanscombe",
+    "name": "Swanscombe",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Swanscombe (town from the name). 5 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "tonge",
+    "name": "Tonge",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "trafalgar",
+    "name": "Trafalgar",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1894-95 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "vampires",
+    "name": "Vampires",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 6 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "wallsend-park-villa",
+    "name": "Wallsend Park Villa",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Wallsend (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "walsingham",
+    "name": "Walsingham",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "warrington-st-elphins",
+    "name": "Warrington St Elphins",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Warrington (town from the name). 3 FA Cup ties in 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "watford-st-marys",
+    "name": "Watford St Marys",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Watford (town from the name). 5 FA Cup ties in 1896-97 as printed on the qualifying pages. Not the staged `watford-rovers` / `west-herts`; no link. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "wath-upon-dearne",
+    "name": "Wath-upon-Dearne",
+    "country": "england",
+    "fullName": "Wath Athletic F.C.",
+    "founded": 1878,
+    "nameHistory": [
+      {
+        "name": "Wath",
+        "from": 1878,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wath_Athletic_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wath_Athletic_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Wath-upon-Dearne (town from the name). 9 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Wath_Athletic_F.C. (read 2026-12-03): Wath-upon-Dearne, South Yorkshire; founded 1878 as Wath F.C.; ground the Athletic Ground; entered the FA Cup first in 1893 as Wath-upon-Dearne, going out in the second, second, first and third qualifying rounds of 1893-94 to 1896-97."
+  },
+  {
+    "id": "wellington-afc",
+    "name": "Wellington AFC",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Wellington (town from the name). 3 FA Cup ties in 1896-97 as printed on the qualifying pages. Which Wellington (Shropshire, Somerset) is not stated; not shown to be the staged `wellington-town` (Shropshire, Welsh Cup 1901-06). Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "west-norwood",
+    "name": "West Norwood",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: West Norwood (town from the name). 3 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "weymouth",
+    "name": "Weymouth",
+    "country": "england",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Weymouth_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1893-94.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1894-95.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Weymouth (town from the name). 10 FA Cup ties in 1893-94, 1894-95, 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Weymouth_F.C. (read 2026-12-03): Weymouth, Dorset; founded 26 August 1890; nickname the Terras; terracotta colours; withdrew about 1928-29 over debts, folded for five years and reformed (football resumed 1947 after wartime requisition of the ground); earliest FA Cup mention on the page 1905-06, no 1893-97 tie. Same name as printed; identity implied by the name."
+  },
+  {
+    "id": "wrockwardine-wood",
+    "name": "Wrockwardine Wood",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html",
+      "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
+    ],
+    "notes": "R-439: Wrockwardine Wood (town from the name). 6 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  }
+]

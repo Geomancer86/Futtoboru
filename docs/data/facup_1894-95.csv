@@ -7,7 +7,7 @@ Q0,,tow-law,leadgate-park,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-9
 Q0,,trafalgar,gateshead-ner,1,3,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q0,,willington-athletic,seaham-harbour,7,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,1st-highland-light-infantry,ashford-united,,,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;1st HLI walkover; Ashford United scratched
-Q1,,accrington,bacup,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
+Q1,,accrington,bacup-borough,0,4,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,barnsley,grantham-rovers,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,barnton-rovers,hurst-nook-rovers,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,bishop-auckland,hebburn-argyle,6,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
@@ -57,7 +57,7 @@ Q1,,norwich-ceyms,london-united,,,,,https://www.stevesfootballstats.uk/fa_cup_18
 Q1,,old-castle-swifts,wolverton-lnwr,1,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,old-hill-wanderers,hereford,,,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;Old Hill Wanderers walkover; Hereford scratched
 Q1,,redditch-town,stafford-rangers,3,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
-Q1,,royal-engineers-training-battalion,sheppey-united,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
+Q1,,retb-chatham,sheppey-united,3,3,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,royal-ordnance,eastbourne,,,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;Royal Ordnance walkover; Eastbourne scratched
 Q1,,sheffield-fc,wath-upon-dearne,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1,,slough,marlow,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
@@ -77,7 +77,7 @@ Q1,,west-manchester,nelson,3,6,,,https://www.stevesfootballstats.uk/fa_cup_1894-
 Q1,,workington,oswaldtwistle-rovers,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1r,,belper-town,derby-junction,,,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;Belper Town walkover; Derby Junction scratched
 Q1r,,matlock-town,north-wingfield,6,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
-Q1r,,sheppey-united,royal-engineers-training-battalion,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
+Q1r,,sheppey-united,retb-chatham,0,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1r,,sittingbourne,chatham-town,1,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q1r,,wolverton-lnwr,old-castle-swifts,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,1st-highland-light-infantry,royal-scots-fusiliers,3,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
@@ -90,7 +90,7 @@ Q2,,blyth,gateshead-ner,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.
 Q2,,coalville-town,redditch-town,,,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;Coalville Town walkover; Redditch Town scratched
 Q2,,crewe-alexandra,fairfield-droylsden,3,6,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html;page marks GIANT KILLING
 Q2,,darlington,stockton,2,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
-Q2,,fleetwood-rangers,bacup,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
+Q2,,fleetwood-rangers,bacup-borough,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,flint,middleton-fc,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,glossop-north-end,barnton-rovers,5,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,grimsby-town,attercliffe-fc,2,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
@@ -110,7 +110,7 @@ Q2,,new-brompton,chatham-town,3,0,,,https://www.stevesfootballstats.uk/fa_cup_18
 Q2,,norwich-ceyms,clapton,2,3,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,old-hill-wanderers,wellington-st-georges,4,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,rossendale,blackpool,2,1,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
-Q2,,royal-engineers-training-battalion,millwall-athletic,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
+Q2,,retb-chatham,millwall-athletic,1,4,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,royal-ordnance,dover,6,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,rushden,newstead-byron,3,0,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
 Q2,,southampton,reading,5,2,,,https://www.stevesfootballstats.uk/fa_cup_1894-95.html
