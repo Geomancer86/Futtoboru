@@ -16,8 +16,9 @@ import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.ui.gfx.NoGl;
 
 /**
- * CROWD-ROW (FUT-04 P-3 A): the near-touchline spectators are one row of small silhouettes, kept under the near
- * touchline, never bigger than a man at halfway, and thinned out around the ball's screen x.
+ * CROWD-ROW (FUT-04 P-3 A): the near-touchline spectators are one row of silhouettes at 0.8 of a man at halfway,
+ * feet on the bottom edge, see-through where they rise over the near touchline, never opaque over a man or the ball,
+ * and thinned out around the ball's screen x.
  */
 class CrowdPassRowTest {
 
@@ -50,6 +51,7 @@ class CrowdPassRowTest {
             double figure = CROWD_TALL * CrowdPass.nearTexel(cam) / mag;
             double halfwayMan = DOLL_TALL * SpriteScale.size(cam.scale(0), mag, 1) / mag;
             assertTrue(figure <= halfwayMan + 1e-6, "figure " + figure + " px vs man " + halfwayMan + " px");
+            assertTrue(CrowdPass.nearScale(cam) >= 0.79 * cam.pixelsPerMetre(), "no smaller than 0.8 of a halfway man");
         }
     }
 
@@ -70,18 +72,26 @@ class CrowdPassRowTest {
     }
 
     @Test
-    void noNearRowFigureReachesThePitch() {
+    void nearFiguresStandWholeAndOnlyTheirTopsRiseOverTheTouchline() {
         for (ViewCamera cam : cameras()) {
             double touchline = cam.screenY(-cam.halfWidth(), 0);
             int mag = cam.magnification();
             for (int tall : new int[] { CROWD_TALL, CrowdPass.PLACEHOLDER_TEXELS }) {
                 for (double drop : new double[] { -1, 0, 0.5, 1, 2 }) {
                     double art = tall * CrowdPass.nearTexel(cam) / mag;
-                    double top = CrowdPass.nearFeetY(cam, art, drop) + art;
-                    assertTrue(top <= touchline - CrowdPass.NEAR_GAP_PX + 1e-9, "top " + top + " vs " + touchline);
+                    double feet = CrowdPass.nearFeetY(cam, art, drop);
+                    assertTrue(feet >= 0, "feet on or above the bottom edge: " + feet);
+                    if (art + CrowdPass.NEAR_GAP_PX + CrowdPass.NEAR_DROP_PX <= touchline) {
+                        assertTrue(feet + art <= touchline - CrowdPass.NEAR_GAP_PX + 1e-9, "fits under the line");
+                    }
                 }
             }
         }
+        assertEquals(0, CrowdPass.rowsOver(10, 12, 2, 14), "under the line: nothing over the pitch");
+        assertEquals(1, CrowdPass.rowsOver(13, 12, 2, 14));
+        assertEquals(3, CrowdPass.rowsOver(18, 12, 2, 14));
+        assertEquals(14, CrowdPass.rowsOver(100, 12, 2, 14), "never more rows than the frame");
+        assertTrue(CrowdPass.NEAR_OVER_PITCH_ALPHA >= 0.55 && CrowdPass.NEAR_OVER_PITCH_ALPHA <= 0.65);
     }
 
     /** One draw of a TextureRegion while the batch carried the silhouette tint. */
@@ -158,7 +168,11 @@ class CrowdPassRowTest {
             double ground = cam.scale(-hw);
             double man = DOLL_TALL * SpriteScale.size(cam.scale(0), cam.magnification(), 1) / cam.magnification();
             for (Rect r : rec.rects) {
-                assertTrue(r.y() + r.h() <= touchline + 1e-3, "under the near touchline: " + r + " vs " + touchline);
+                if (r.y() + r.h() > touchline + 1e-3) {
+                    assertTrue(r.alpha() <= CrowdPass.NEAR_OVER_PITCH_ALPHA + 1e-4,
+                            "see-through over the pitch: " + r + " vs " + touchline);
+                }
+                assertTrue(r.y() >= -1e-3, "whole figure, feet on the bottom edge at worst: " + r);
                 assertTrue(r.h() <= man + 1e-3, "no taller than a man at halfway: " + r);
                 double centre = r.x() + r.w() / 2;
                 assertTrue(Math.abs(centre - ballSx) / ground > CrowdPass.NEAR_CLEAR_M - 0.6,
