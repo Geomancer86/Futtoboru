@@ -248,6 +248,9 @@ public final class MatchWatchView {
                 awayClub.getDataId());
         frame.setSprites(sprites);
         frame.setLabelMode(GameOptions.labelMode());
+        // E-21i: the daylight grade from the kick-off; grounds store no place coordinates yet (northern England)
+        frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(), Double.NaN,
+                Double.NaN);
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
+import java.time.LocalDateTime;
 import java.util.Random;
 
 import com.badlogic.gdx.graphics.Camera;
@@ -46,6 +47,9 @@ public final class ViewFrame implements FrameContext {
     private double wetness;
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
+    private LocalDateTime kickOff;
+    private double latitude = Double.NaN;
+    private double longitude = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
     private boolean crowdNeutral;
@@ -141,6 +145,28 @@ public final class ViewFrame implements FrameContext {
 
     public void setSurface(Surface surface) {
         this.surface = surface == null ? Surface.DRY : surface;
+    }
+
+    /** E-21i: kick-off date and time for the daylight grade; null (scenes with no date) keeps full light. */
+    public LocalDateTime kickOff() {
+        return kickOff;
+    }
+
+    /** Degrees north of the ground; NaN when its place has none stored ({@link LightGrade#DEFAULT_LATITUDE}). */
+    public double latitude() {
+        return latitude;
+    }
+
+    /** Degrees east of the ground; NaN when unknown ({@link LightGrade#DEFAULT_LONGITUDE}). */
+    public double longitude() {
+        return longitude;
+    }
+
+    /** Sets when and where the match is played (the daylight grade); NaN coordinates mean northern England. */
+    public void setDaylight(LocalDateTime kickOff, double latitude, double longitude) {
+        this.kickOff = kickOff;
+        this.latitude = latitude;
+        this.longitude = longitude;
     }
 
     /** Length of one simulation tick (velocities from two captured positions). */
