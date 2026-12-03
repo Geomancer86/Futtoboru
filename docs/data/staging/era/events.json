@@ -605656,5 +605656,23 @@
       "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
     ],
     "notes": "R-387: A joint League and Alliance meeting in December 1891 discussed 'poaching' of players and agreed to limit signing-on fees to 10 pounds (the1888letter.com, via the fetch tool). Day, venue and vote are not printed. The same page gives the League meeting at Birmingham on 23 March 1892 (already staged as league-1892-alliance-second-division-resolved). Placeholder day 1 December; unverified."
+  },
+  {
+    "id": "press-1892-penalty-small-heath-bootle-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-03-26",
+    "effective": "1892-03-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-small-heath-bootle-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "notes": "R-388: Football Alliance, Small Heath 4-1 Bootle (home), 26 Mar 1892. The Wikipedia season article of Small Heath: Fred Wheldon \"also had a penalty saved\" (taker Wheldon, saved = missed). No Everton side in the match. Not a League match."
   }
 ]

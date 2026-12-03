@@ -11054,5 +11054,15 @@
     ],
     "notes": "PM (R-386 flag): William Henry Siddons, born 1864 West Bromwich — the core billy-siddons-1864 and the staged william-siddons-1864 are one man (same Wikidata item, both in Darwen 1891-92); staged copy merged into the core id.",
     "applied": true
+  },
+  {
+    "keep": "robert-macbeth-1866",
+    "drop": "robert-macbeth-1862",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Macbeth"
+    ],
+    "notes": "PM (R-388/R-386): one man — Robert Macbeth of Accrington, Northwich and Burton Swifts; the core record gives born 1866, Wikidata 1862 (conflict kept for a page check); staged copy merged into the core id.",
+    "applied": true
   }
 ]

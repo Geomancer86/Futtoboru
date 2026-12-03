@@ -24,3 +24,16 @@ Dead or empty: avfchistory.co.uk redirects (301, by the site) to avdb.co.uk, whi
 ## Next
 1. Remaining 1891-92 season articles for Wolves, WBA, Stoke, Notts County, Bolton (penalties and season squads).
 2. Walsall Town Swifts / Crewe 1892-93 via a club-history site that is live.
+
+## Fold (R-388, 2026-12-03)
+- `incoming/R-388/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
