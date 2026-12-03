@@ -76,3 +76,34 @@ Wikidata SPARQL (query.wikidata.org) and the Wikipedia API intros (en.wikipedia.
 1. Wikidata sweep (same method) for Manchester City (Ardwick), Preston, Derby, Bury, Leicester Fosse, Loughborough: not queried by R-282 or here.
 2. Wikipedia pages of T.B.A. Clarke and the other Sheffield United 1889-91 men; Scottish clubs through the SFHA / londonhearts match pages for Cowlairs, Renton, Cambuslang, Leith.
 3. Paid archives per R-282 (British Newspaper Archive first) for the Irish and Welsh sides.
+
+## Fold (R-285, 2026-12-02)
+- `incoming/R-285/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 8 differing, 8 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 5 differing, 5 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1888-89/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1888-89/squads.json: `renton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `partick-thistle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `oswestry` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `wrexham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `partick-thistle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `wrexham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `wrexham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)

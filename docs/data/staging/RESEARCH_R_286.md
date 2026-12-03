@@ -20,3 +20,15 @@ Validated: `python tools/data/staging.py validate --incoming R-286` -> 0 errors.
 1. East Bengal and Mohammedan club pages (deepen through staging_corrections and history fixes), Calcutta League season pages, Rovers Cup and Cooch Behar Cup winners.
 2. Season pages of the first Gulf leagues (Saudi 1976-77, Qatar 1972-73, UAE 1973-74, Bahrain, Lebanon) and Al-Ahli Saudi, Al-Shabab, Al-Rayyan, Nejmeh deepening.
 3. Al Ahly/Zamalek second halves of the pages (offset 100000), Egypt grounds (Cairo Stadium, Mokhtar El-Tetsh) and Hafia, Enugu, Kumasi stadium pages for coordinates.
+
+## Fold (R-286, 2026-12-02)
+- `incoming/R-286/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/en_history_fixes.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/es_history_fixes.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

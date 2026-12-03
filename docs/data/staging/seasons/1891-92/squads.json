@@ -661,9 +661,10 @@
       "william-dalton-1864",
       "jack-peden-1863",
       "nathaniel-mckeown-1868",
-      "william-gordon-1871"
+      "william-gordon-1871",
+      "bob-hill-1865"
     ],
-    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795"
   },
   {
     "club": "distillery",
@@ -692,9 +693,11 @@
       "ben-lewis-1865",
       "william-turner-1866",
       "job-wilding-1862",
-      "joseph-turner-1872"
+      "joseph-turner-1872",
+      "bob-roberts-1859-2",
+      "robert-davies-1861"
     ],
-    "notes": "Partial: Wrexham men in the 1892 Wales line-ups (archive ids 40-42; Wilding at Wrexham 26 March 1892, \"Joseph H Turner\" on 5 March taken as William Turner, unsure). Welsh Cup semi-finalists 1891-92 (lost 2-1 to Chirk in a replay); Combination 6th. Not a full squad. R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "Partial: Wrexham men in the 1892 Wales line-ups (archive ids 40-42; Wilding at Wrexham 26 March 1892, \"Joseph H Turner\" on 5 March taken as William Turner, unsure). Welsh Cup semi-finalists 1891-92 (lost 2-1 to Chirk in a replay); Combination 6th. Not a full squad. R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-roberts-1859-2; robert-davies-1861. Sources: https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1863) ; https://www.wikidata.org/wiki/Q4933800 ; https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861) ; https://www.wikidata.org/wiki/Q7343424"
   },
   {
     "club": "chirk",
@@ -1026,9 +1029,13 @@
     "players": [
       "peter-connolly-1865",
       "jack-mcbean-1865",
-      "edmund-bee-1865"
+      "edmund-bee-1865",
+      "bill-julian-1865",
+      "charlie-williams-1873",
+      "gavin-crawford-1865",
+      "charles-ambler-1868"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Edmund Bee; Jack McBean; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Edmund Bee; Jack McBean; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-julian-1865; charlie-williams-1873; gavin-crawford-1865; charles-ambler-1868. Sources: https://en.wikipedia.org/wiki/Bill_Julian ; https://www.wikidata.org/wiki/Q2461222 ; https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873) ; https://www.wikidata.org/wiki/Q2658342 ; https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer) ; https://www.wikidata.org/wiki/Q2081016 ; https://en.wikipedia.org/wiki/Charles_Ambler_(footballer) ; https://www.wikidata.org/wiki/Q5075104",
     "ground": "manor-ground-plumstead"
   }
 ]

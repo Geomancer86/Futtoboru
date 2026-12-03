@@ -325240,10 +325240,11 @@
     "firstName": "David",
     "lastName": "Alexander",
     "born": "1869-04-22",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5230693"
+      "https://www.wikidata.org/wiki/Q5230693",
+      "https://en.wikipedia.org/wiki/David_Alexander_(footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5230693 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325300,10 +325301,11 @@
     "firstName": "James",
     "lastName": "Haddow",
     "born": "1872",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6135341"
+      "https://www.wikidata.org/wiki/Q6135341",
+      "https://en.wikipedia.org/wiki/James_Haddow"
     ],
     "notes": "Birth date and club years from Wikidata Q6135341 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325335,11 +325337,12 @@
     "id": "richard-thornber-1867",
     "firstName": "Richard",
     "lastName": "Thornber",
-    "born": "1867",
+    "born": "1866-06",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7329466"
+      "https://www.wikidata.org/wiki/Q7329466",
+      "https://en.wikipedia.org/wiki/Richard_Thornber"
     ],
     "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325360,10 +325363,11 @@
     "firstName": "Jack",
     "lastName": "L. Jones",
     "born": "1869",
-    "country": "england",
+    "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6113547"
+      "https://www.wikidata.org/wiki/Q6113547",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
     ],
     "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325371,11 +325375,12 @@
     "id": "bob-mcfarlane-1850",
     "firstName": "Bob",
     "lastName": "McFarlane",
-    "born": "1850",
-    "country": "england",
+    "born": "1866",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4933344"
+      "https://www.wikidata.org/wiki/Q4933344",
+      "https://en.wikipedia.org/wiki/Bob_McFarlane_(footballer,_died_1898)"
     ],
     "notes": "Birth date and club years from Wikidata Q4933344 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325395,11 +325400,12 @@
     "id": "billy-ingram-1866",
     "firstName": "Billy",
     "lastName": "Ingram",
-    "born": "1866-12-11",
+    "born": "1865-12-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q22098266"
+      "https://www.wikidata.org/wiki/Q22098266",
+      "https://en.wikipedia.org/wiki/Billy_Ingram"
     ],
     "notes": "Birth date and club years from Wikidata Q22098266 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325407,11 +325413,12 @@
     "id": "joe-darroch-1872",
     "firstName": "Joe",
     "lastName": "Darroch",
-    "born": "1872",
-    "country": "england",
+    "born": "1871-01-28",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6209377"
+      "https://www.wikidata.org/wiki/Q6209377",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "Birth date and club years from Wikidata Q6209377 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325419,11 +325426,12 @@
     "id": "thomas-brandon-1869",
     "firstName": "Thomas",
     "lastName": "Brandon",
-    "born": "1869-02-26",
+    "born": "1867-10-03",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7787837"
+      "https://www.wikidata.org/wiki/Q7787837",
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
     ],
     "notes": "Birth date and club years from Wikidata Q7787837 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check. Country scotland per the Blackburn Rovers players list (Tom Brandon, Scotland)."
   },
@@ -325456,10 +325464,11 @@
     "firstName": "Bob",
     "lastName": "Crone",
     "born": "1870-01-04",
-    "country": "england",
+    "country": "ireland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4932171"
+      "https://www.wikidata.org/wiki/Q4932171",
+      "https://en.wikipedia.org/wiki/Bob_Crone"
     ],
     "notes": "Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325468,10 +325477,11 @@
     "firstName": "Henry",
     "lastName": "Boyd",
     "born": "1868-05-06",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5718474"
+      "https://www.wikidata.org/wiki/Q5718474",
+      "https://en.wikipedia.org/wiki/Henry_Boyd_(footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5718474 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325480,10 +325490,11 @@
     "firstName": "George",
     "lastName": "King",
     "born": "1870",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5541342"
+      "https://www.wikidata.org/wiki/Q5541342",
+      "https://en.wikipedia.org/wiki/George_King_(Scottish_footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5541342 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -331204,5 +331215,148 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-283: In the 1929-30 squad/XI of slavia-prague printed on the page (cs.wikipedia.org). Birth 1905-11-16 from Wikidata Q12026637 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds a club the page places him at); Country as the club's country, nationality not read."
+  },
+  {
+    "id": "fred-beardsley-1856",
+    "firstName": "Fred",
+    "lastName": "Beardsley",
+    "born": "1856-07-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Beardsley",
+      "https://www.wikidata.org/wiki/Q1452230"
+    ],
+    "notes": "Royal Arsenal founder. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "morris-bates-1864",
+    "firstName": "Morris",
+    "lastName": "Bates",
+    "born": "1864-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morris_Bates",
+      "https://www.wikidata.org/wiki/Q585157"
+    ],
+    "notes": "Royal Arsenal; left its first team in summer 1890. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "charles-ambler-1868",
+    "firstName": "Charles",
+    "lastName": "Ambler",
+    "born": "1868-08-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Ambler_(footballer)",
+      "https://www.wikidata.org/wiki/Q5075104"
+    ],
+    "notes": "Royal Arsenal. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "bill-sawers-1871",
+    "firstName": "Bill",
+    "lastName": "Sawers",
+    "born": "1871-06-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers",
+      "https://www.wikidata.org/wiki/Q4910764"
+    ],
+    "notes": "Blackburn Rovers. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "coombe-hall-1871",
+    "firstName": "Coombe",
+    "lastName": "Hall",
+    "born": "1871-09-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall",
+      "https://www.wikidata.org/wiki/Q16029325"
+    ],
+    "notes": "Blackburn Rovers. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "billy-mosforth-1858",
+    "firstName": "Billy",
+    "lastName": "Mosforth",
+    "born": "1858-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Mosforth",
+      "https://www.wikidata.org/wiki/Q4913072"
+    ],
+    "notes": "Born in Sheffield; Sheffield United 1889-90, retired in 1890. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "george-groves-1868",
+    "firstName": "George",
+    "lastName": "Groves",
+    "born": "1868-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Groves_(footballer)",
+      "https://www.wikidata.org/wiki/Q5539949"
+    ],
+    "notes": "Sheffield United; also first-class cricketer for Nottinghamshire. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "jack-hudson-1860",
+    "firstName": "Jack",
+    "lastName": "Hudson",
+    "born": "1860-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hudson_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q6240244"
+    ],
+    "notes": "Born in Sheffield; Sheffield United. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "ralph-aitken-1863",
+    "firstName": "Ralph",
+    "lastName": "Aitken",
+    "born": "1863-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Aitken",
+      "https://www.wikidata.org/wiki/Q1611999"
+    ],
+    "notes": "Dumbarton per Wikidata; the article names no clubs. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "duncan-stewart-1860",
+    "firstName": "Duncan",
+    "lastName": "Stewart",
+    "born": "1860",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860)",
+      "https://www.wikidata.org/wiki/Q20713208"
+    ],
+    "notes": "Dumbarton per Wikidata; the article gives c. 1860. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "robert-davies-1861",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1861",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861)",
+      "https://www.wikidata.org/wiki/Q7343424"
+    ],
+    "notes": "Wrexham sides. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
   }
 ]
