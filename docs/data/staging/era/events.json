@@ -533192,5 +533192,1895 @@
       "https://en.wikipedia.org/wiki/2018_Major_League_Soccer_season"
     ],
     "notes": "R-302: MLS 2018 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 22-5-7 (W-D-L), GF 62 GA 33, 71 pts; 2 Atlanta United FC 21-6-7 (W-D-L), GF 70 GA 44, 69 pts; 3 New York City FC 16-8-10 (W-D-L), GF 59 GA 45, 56 pts; 4 D.C. United 14-9-11 (W-D-L), GF 60 GA 50, 51 pts; 5 Columbus Crew 14-9-11 (W-D-L), GF 43 GA 45, 51 pts; 6 Philadelphia Union 15-5-14 (W-D-L), GF 49 GA 50, 50 pts; 7 Montreal Impact 14-4-16 (W-D-L), GF 47 GA 53, 46 pts; 8 New England Revolution 10-11-13 (W-D-L), GF 49 GA 55, 41 pts; 9 Toronto FC 10-6-18 (W-D-L), GF 59 GA 64, 36 pts; 10 Chicago Fire 8-8-18 (W-D-L), GF 48 GA 61, 32 pts; 11 Orlando City SC 8-4-22 (W-D-L), GF 43 GA 74, 28 pts. Western Conference: 1 Sporting Kansas City 18-8-8 (W-D-L), GF 65 GA 40, 62 pts; 2 Seattle Sounders FC 18-5-11 (W-D-L), GF 52 GA 37, 59 pts; 3 Los Angeles FC 16-9-9 (W-D-L), GF 68 GA 52, 57 pts; 4 FC Dallas 16-9-9 (W-D-L), GF 52 GA 44, 57 pts; 5 Portland Timbers 15-9-10 (W-D-L), GF 54 GA 48, 54 pts; 6 Real Salt Lake 14-7-13 (W-D-L), GF 55 GA 58, 49 pts; 7 LA Galaxy 13-9-12 (W-D-L), GF 66 GA 64, 48 pts; 8 Vancouver Whitecaps FC 13-8-13 (W-D-L), GF 54 GA 67, 47 pts; 9 Houston Dynamo 10-8-16 (W-D-L), GF 58 GA 58, 38 pts; 10 Minnesota United FC 11-3-20 (W-D-L), GF 49 GA 71, 36 pts; 11 Colorado Rapids 8-7-19 (W-D-L), GF 36 GA 63, 31 pts; 12 San Jose Earthquakes 4-9-21 (W-D-L), GF 49 GA 71, 21 pts. Points verified as 3xW+D. Supporters' Shield: New York Red Bulls (third shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+  },
+  {
+    "id": "press-2019-manchester-city-premier-league-champions-2018-19",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-31",
+    "effective": "2019-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-manchester-city-premier-league-champions-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League"
+    ],
+    "notes": "R-304: 2018-19 Premier League: champions Manchester City. Manchester City (as printed they 'claimed the league title on the last day of the season with a 4-1 win at Brighton & Hove Albion', the match date is not printed, the season ended 12 May 2019, so the event is dated to the season end) finished one point ahead of Liverpool, 98 to 97. Relegated: Cardiff City, Fulham, Huddersfield Town. Top scorers Pierre-Emerick Aubameyang, Sadio Mane and Mohamed Salah, 22 goals each; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester City 32-2-4 95-23 98; 2 Liverpool 30-7-1 89-22 97; 3 Chelsea 21-9-8 63-39 72; 4 Tottenham Hotspur 23-2-13 67-39 71; 5 Arsenal 21-7-10 73-51 70; 6 Manchester United 19-9-10 65-54 66; 7 Wolverhampton Wanderers 16-9-13 47-46 57; 8 Everton 15-9-14 54-46 54; 9 Leicester City 15-7-16 51-48 52; 10 West Ham United 15-7-16 52-55 52; 11 Watford 14-8-16 52-59 50; 12 Crystal Palace 14-7-17 51-53 49; 13 Newcastle United 12-9-17 42-48 45; 14 Bournemouth 13-6-19 56-70 45; 15 Burnley 11-7-20 45-68 40; 16 Southampton 9-12-17 45-65 39; 17 Brighton & Hove Albion 9-9-20 35-60 36; 18 Cardiff City 10-4-24 34-69 34; 19 Fulham 7-5-26 34-81 26; 20 Huddersfield Town 3-7-28 22-76 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-liverpool-premier-league-champions-2019-20",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-06-25",
+    "effective": "2020-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-liverpool-premier-league-champions-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Premier_League"
+    ],
+    "notes": "R-304: 2019-20 Premier League: champions Liverpool. Liverpool were confirmed champions after Manchester City lost 2-1 to Chelsea at Stamford Bridge on 25 June 2020 (as printed); their first league title of the Premier League era, 99 points. The season was suspended on 13 March 2020 and restarted on 17 June behind closed doors (see the COVID-19 event). Relegated: Bournemouth, Watford, Norwich City. Top scorer Jamie Vardy (Leicester City) 23; no point deductions printed. Note (a) printed: Manchester City, as EFL Cup winners, qualified by league position so the EFL Cup place passed to sixth place; note (b): Arsenal qualified as FA Cup winners. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Liverpool 32-3-3 85-33 99; 2 Manchester City 26-3-9 102-35 81; 3 Manchester United 18-12-8 66-36 66; 4 Chelsea 20-6-12 69-54 66; 5 Leicester City 18-8-12 67-41 62; 6 Tottenham Hotspur 16-11-11 61-47 59; 7 Wolverhampton Wanderers 15-14-9 51-40 59; 8 Arsenal 14-14-10 56-48 56; 9 Sheffield United 14-12-12 39-39 54; 10 Burnley 15-9-14 43-50 54; 11 Southampton 15-7-16 51-60 52; 12 Everton 13-10-15 44-56 49; 13 Newcastle United 11-11-16 38-58 44; 14 Crystal Palace 11-10-17 31-50 43; 15 Brighton & Hove Albion 9-14-15 39-54 41; 16 West Ham United 10-9-19 49-62 39; 17 Aston Villa 9-8-21 41-67 35; 18 Bournemouth 9-7-22 40-65 34; 19 Watford 8-10-20 36-64 34; 20 Norwich City 5-6-27 26-75 21. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-manchester-city-premier-league-champions-2020-21",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-12",
+    "effective": "2021-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-manchester-city-premier-league-champions-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Premier_League"
+    ],
+    "notes": "R-304: 2020-21 Premier League: champions Manchester City. Manchester City were confirmed champions on 12 May 2021 'with three matches to spare, following a home defeat for Manchester United against Leicester' (Manchester United 1-2 Leicester City in the results grid). Relegated: Sheffield United (confirmed 17 April 2021), West Bromwich Albion (9 May) and Fulham (10 May). Top scorer Harry Kane (Tottenham Hotspur) 23; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester City 27-5-6 83-32 86; 2 Manchester United 21-11-6 73-44 74; 3 Liverpool 20-9-9 68-42 69; 4 Chelsea 19-10-9 58-36 67; 5 Leicester City 20-6-12 68-50 66; 6 West Ham United 19-8-11 62-47 65; 7 Tottenham Hotspur 18-8-12 68-45 62; 8 Arsenal 18-7-13 55-39 61; 9 Leeds United 18-5-15 62-54 59; 10 Everton 17-8-13 47-48 59; 11 Aston Villa 16-7-15 55-46 55; 12 Newcastle United 12-9-17 46-62 45; 13 Wolverhampton Wanderers 12-9-17 36-52 45; 14 Crystal Palace 12-8-18 41-66 44; 15 Southampton 12-7-19 47-68 43; 16 Brighton & Hove Albion 9-14-15 40-46 41; 17 Burnley 10-9-19 33-55 39; 18 Fulham 5-13-20 27-53 28; 19 West Bromwich Albion 5-11-22 35-76 26; 20 Sheffield United 7-2-29 20-63 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-manchester-city-premier-league-champions-2021-22",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-31",
+    "effective": "2022-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-manchester-city-premier-league-champions-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Premier_League"
+    ],
+    "notes": "R-304: 2021-22 Premier League: champions Manchester City. Manchester City were confirmed champions on the last day, as printed: a '3-2 comeback win over Villa'; no match date is printed (the season ended 22 May 2022), so the event is dated to the season end. Relegated: Burnley, Watford, Norwich City. Top scorers Mohamed Salah and Son Heung-min 23 each; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester City 29-6-3 99-26 93; 2 Liverpool 28-8-2 94-26 92; 3 Chelsea 21-11-6 76-33 74; 4 Tottenham Hotspur 22-5-11 69-40 71; 5 Arsenal 22-3-13 61-48 69; 6 Manchester United 16-10-12 57-57 58; 7 West Ham United 16-8-14 60-51 56; 8 Leicester City 14-10-14 62-59 52; 9 Brighton & Hove Albion 12-15-11 42-44 51; 10 Wolverhampton Wanderers 15-6-17 38-43 51; 11 Newcastle United 13-10-15 44-62 49; 12 Crystal Palace 11-15-12 50-46 48; 13 Brentford 13-7-18 48-56 46; 14 Aston Villa 13-6-19 52-54 45; 15 Southampton 9-13-16 43-67 40; 16 Everton 11-6-21 43-66 39; 17 Leeds United 9-11-18 42-79 38; 18 Burnley 7-14-17 34-53 35; 19 Watford 6-5-27 34-77 23; 20 Norwich City 5-7-26 23-84 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-norwich-city-championship-champions-2018-19",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-05",
+    "effective": "2019-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-norwich-city-championship-champions-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Championship"
+    ],
+    "notes": "R-304: 2018-19 Championship: champions Norwich City. Norwich City were crowned champions on the final day with a 2-1 win over Aston Villa (listed 5 May 2019; the page prints no separate confirmation date). Promoted: Norwich City, Sheffield United and, through the play-offs, Aston Villa. Relegated: Rotherham United, Bolton Wanderers, Ipswich Town. Top scorer Teemu Pukki (Norwich City) 29. Printed deduction: Birmingham City 9 points (failure to comply with the EFL profitability and sustainability rules). Brentford were awarded a 1-0 win over Bolton Wanderers, who could not hold the fixture (printed note). Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Norwich City 27-13-6 93-57 94; 2 Sheffield United 26-11-9 78-41 89; 3 Leeds United 25-8-13 73-50 83; 4 West Bromwich Albion 23-11-12 87-62 80; 5 Aston Villa 20-16-10 82-61 76; 6 Derby County 20-14-12 69-54 74; 7 Middlesbrough 20-13-13 49-41 73; 8 Bristol City 19-13-14 59-53 70; 9 Nottingham Forest 17-15-14 61-54 66; 10 Swansea City 18-11-17 65-62 65; 11 Brentford 17-13-16 73-59 64; 12 Sheffield Wednesday 16-16-14 60-62 64; 13 Hull City 17-11-18 66-68 62; 14 Preston North End 16-13-17 67-67 61; 15 Blackburn Rovers 16-12-18 64-69 60; 16 Stoke City 11-22-13 45-52 55; 17 Birmingham City 14-19-13 64-58 52 (printed deduction 9); 18 Wigan Athletic 13-13-20 51-64 52; 19 Queens Park Rangers 14-9-23 53-71 51; 20 Reading 10-17-19 49-66 47; 21 Millwall 10-14-22 48-64 44; 22 Rotherham United 8-16-22 52-83 40; 23 Bolton Wanderers 8-8-30 29-78 32; 24 Ipswich Town 5-16-25 36-77 31. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-leeds-united-championship-champions-2019-20",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-07-31",
+    "effective": "2020-07-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-leeds-united-championship-champions-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Championship"
+    ],
+    "notes": "R-304: 2019-20 Championship: champions Leeds United. Leeds United champions (the page prints no confirmation date; the event is dated to the end of the restarted season, 31 July 2020, as season). Promoted: Leeds United, West Bromwich Albion and, through the play-offs, Fulham. Relegated: Charlton Athletic, Wigan Athletic, Hull City. Top scorer Aleksandar Mitrovic (Fulham) 26. Printed deduction: Wigan Athletic 12 points (administration); no deduction printed for Derby County. The season was suspended on 13 March 2020 and restarted behind closed doors (see the COVID-19 event); the page prints that on 31 May the EFL stated plans to restart on 20 June. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Leeds United 28-9-9 77-35 93; 2 West Bromwich Albion 22-17-7 77-45 83; 3 Brentford 24-9-13 80-38 81; 4 Fulham 23-12-11 64-48 81; 5 Cardiff City 19-16-11 68-58 73; 6 Swansea City 18-16-12 62-53 70; 7 Nottingham Forest 18-16-12 58-50 70; 8 Millwall 17-17-12 57-51 68; 9 Preston North End 18-12-16 59-54 66; 10 Derby County 17-13-16 62-64 64; 11 Blackburn Rovers 17-12-17 66-63 63; 12 Bristol City 17-12-17 60-65 63; 13 Queens Park Rangers 16-10-20 67-76 58; 14 Reading 15-11-20 59-58 56; 15 Stoke City 16-8-22 62-68 56; 16 Sheffield Wednesday 15-11-20 58-66 56; 17 Middlesbrough 13-14-19 48-61 53; 18 Huddersfield Town 13-12-21 52-70 51; 19 Luton Town 14-9-23 54-82 51; 20 Birmingham City 12-14-20 54-75 50; 21 Barnsley 12-13-21 49-69 49; 22 Charlton Athletic 12-12-22 50-65 48; 23 Wigan Athletic 15-14-17 57-56 47 (printed deduction 12); 24 Hull City 12-9-25 57-87 45. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-norwich-city-championship-champions-2020-21",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-31",
+    "effective": "2021-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-norwich-city-championship-champions-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Championship"
+    ],
+    "notes": "R-304: 2020-21 Championship: champions Norwich City. Norwich City champions (the page prints no confirmation date). Promoted: Norwich City, Watford and, through the play-offs, Brentford. Relegated: Wycombe Wanderers, Rotherham United, Sheffield Wednesday. Top scorer Ivan Toney (Brentford) 33. Printed: Sheffield Wednesday a '12 point deduction' for breaching the profitability and sustainability rules, later reduced to 6 points by an Independent League Arbitration panel (the table prints 41 points, 3W+D less 6). Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Norwich City 29-10-7 75-36 97; 2 Watford 27-10-9 63-30 91; 3 Brentford 24-15-7 79-42 87; 4 Swansea City 23-11-12 56-39 80; 5 Barnsley 23-9-14 58-50 78; 6 Bournemouth 22-11-13 73-46 77; 7 Reading 19-13-14 62-54 70; 8 Cardiff City 18-14-14 66-49 68; 9 Queens Park Rangers 19-11-16 57-55 68; 10 Middlesbrough 18-10-18 55-53 64; 11 Millwall 15-17-14 47-52 62; 12 Luton Town 17-11-18 41-52 62; 13 Preston North End 18-7-21 49-56 61; 14 Stoke City 15-15-16 50-52 60; 15 Blackburn Rovers 15-12-19 65-54 57; 16 Coventry City 14-13-19 49-61 55; 17 Nottingham Forest 12-16-18 37-45 52; 18 Birmingham City 13-13-20 37-61 52; 19 Bristol City 15-6-25 46-68 51; 20 Huddersfield Town 12-13-21 50-71 49; 21 Derby County 11-11-24 36-58 44; 22 Wycombe Wanderers 11-10-25 39-69 43; 23 Rotherham United 11-9-26 44-60 42; 24 Sheffield Wednesday 12-11-23 40-61 41 (printed deduction 6). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-fulham-championship-champions-2021-22",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-31",
+    "effective": "2022-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-fulham-championship-champions-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Championship"
+    ],
+    "notes": "R-304: 2021-22 Championship: champions Fulham. Fulham champions (the page prints no confirmation date). Promoted: Fulham, Bournemouth and, through the play-offs, Nottingham Forest. Relegated: Peterborough United, Derby County, Barnsley. Top scorer Aleksandar Mitrovic (Fulham) 43. Printed deductions: Reading 6 points (breach of profit and sustainability regulations); Derby County 12 points for entering administration and a further 9 points for financial irregularities (21 in all, as the table's points imply). Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Fulham 27-9-10 106-43 90; 2 Bournemouth 25-13-8 74-39 88; 3 Huddersfield Town 23-13-10 64-47 82; 4 Nottingham Forest 23-11-12 73-40 80; 5 Sheffield United 21-12-13 63-45 75; 6 Luton Town 21-12-13 63-55 75; 7 Middlesbrough 20-10-16 59-50 70; 8 Blackburn Rovers 19-12-15 59-50 69; 9 Millwall 18-15-13 53-45 69; 10 West Bromwich Albion 18-13-15 52-45 67; 11 Queens Park Rangers 19-9-18 60-59 66; 12 Coventry City 17-13-16 60-59 64; 13 Preston North End 16-16-14 52-56 64; 14 Stoke City 17-11-18 57-52 62; 15 Swansea City 16-13-17 58-68 61; 16 Blackpool 16-12-18 54-58 60; 17 Bristol City 15-10-21 62-77 55; 18 Cardiff City 15-8-23 50-68 53; 19 Hull City 14-9-23 41-54 51; 20 Birmingham City 11-14-21 50-75 47; 21 Reading 13-8-25 54-87 41 (printed deduction 6); 22 Peterborough United 9-10-27 43-87 37; 23 Derby County 14-13-19 45-53 34 (printed deduction 21); 24 Barnsley 6-12-28 33-73 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-luton-town-league-one-champions-2018-19",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-31",
+    "effective": "2019-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-luton-town-league-one-champions-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_League_One"
+    ],
+    "notes": "R-304: 2018-19 League One: champions Luton Town. Luton Town champions (their second divisional title; the page prints no confirmation date). Promoted: Luton Town, Barnsley and, through the play-offs, Charlton Athletic. Relegated: Plymouth Argyle, Walsall, Scunthorpe United, Bradford City. Top scorer James Collins (Luton Town) 25. No points deductions printed. Bury (League Two runners-up this season) were promoted to League One. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Luton Town 27-13-6 90-42 94; 2 Barnsley 26-13-7 80-39 91; 3 Charlton Athletic 26-10-10 73-40 88; 4 Portsmouth 25-13-8 83-51 88; 5 Sunderland 22-19-5 80-47 85; 6 Doncaster Rovers 20-13-13 76-58 73; 7 Peterborough United 20-12-14 71-62 72; 8 Coventry City 18-11-17 54-54 65; 9 Burton Albion 17-12-17 66-57 63; 10 Blackpool 15-17-14 50-52 62; 11 Fleetwood Town 16-13-17 58-52 61; 12 Oxford United 15-15-16 58-64 60; 13 Gillingham 15-10-21 61-72 55; 14 Accrington Stanley 14-13-19 51-67 55; 15 Bristol Rovers 13-15-18 47-50 54; 16 Rochdale 15-9-22 54-87 54; 17 Wycombe Wanderers 14-11-21 55-67 53; 18 Shrewsbury Town 12-16-18 51-59 52; 19 Southend United 14-8-24 55-68 50; 20 AFC Wimbledon 13-11-22 42-63 50; 21 Plymouth Argyle 13-11-22 56-80 50; 22 Walsall 12-11-23 49-71 47; 23 Scunthorpe United 12-10-24 53-83 46; 24 Bradford City 11-8-27 49-77 41. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-coventry-city-league-one-champions-2019-20",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-06-09",
+    "effective": "2020-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-coventry-city-league-one-champions-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_League_One"
+    ],
+    "notes": "R-304: 2019-20 League One: champions Coventry City. The season was curtailed: on 9 June 2020 the clubs voted to end it and calculate the final table by points per game, with the play-offs played behind closed doors (as printed); the table below is in points-per-game order, so the games played column (34-36) is not 46. Coventry City champions on 1.97 points per game. Promoted: Coventry City, Rotherham United and, through the play-offs, Wycombe Wanderers. Relegated: Tranmere Rovers, Southend United, Bolton Wanderers (printed deduction 12 points for entering administration; the text also prints a five-point deduction suspended for 18 months, 21 November 2019). Bury were expelled from the EFL on 27 August 2019 and played no matches (see the Bury event). Top scorer Ivan Toney (Peterborough United) 24. Printed points per game: Coventry City 1.97, Rotherham United 1.77, Wycombe Wanderers 1.74, Oxford United 1.71, Portsmouth 1.71, Fleetwood Town 1.71, Peterborough United 1.69, Sunderland 1.64, Doncaster Rovers 1.59, Gillingham 1.46, Ipswich Town 1.44, Burton Albion 1.37, Blackpool 1.29, Bristol Rovers 1.29, Shrewsbury Town 1.21, Lincoln City 1.20, Accrington Stanley 1.14, Rochdale 1.06, Milton Keynes Dons 1.06, AFC Wimbledon 1.00, Tranmere Rovers 0.94, Southend United 0.54, Bolton Wanderers 0.41; rows 3-8 are kept in the order the page prints them. Full table (W-D-L GF-GA Pts; in points-per-game order as printed; printed deductions as listed; checked in code before writing: 23 rows, win+draw+loss within the games played, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses): 1 Coventry City 18-13-3 48-30 67; 2 Rotherham United 18-8-9 61-38 62; 3 Wycombe Wanderers 17-8-9 45-40 59; 4 Oxford United 17-9-9 61-37 60; 5 Portsmouth 17-9-9 53-36 60; 6 Fleetwood Town 16-12-7 51-38 60; 7 Peterborough United 17-8-10 68-40 59; 8 Sunderland 16-11-9 48-32 59; 9 Doncaster Rovers 15-9-10 51-33 54; 10 Gillingham 12-15-8 42-34 51; 11 Ipswich Town 14-10-12 46-36 52; 12 Burton Albion 12-12-11 50-50 48; 13 Blackpool 11-12-12 44-43 45; 14 Bristol Rovers 12-9-14 38-49 45; 15 Shrewsbury Town 10-11-13 31-42 41; 16 Lincoln City 12-6-17 44-46 42; 17 Accrington Stanley 10-10-15 47-53 40; 18 Rochdale 10-6-18 39-57 36; 19 Milton Keynes Dons 10-7-18 36-47 37; 20 AFC Wimbledon 8-11-16 39-52 35; 21 Tranmere Rovers 8-8-18 36-60 32; 22 Southend United 4-7-24 39-85 19; 23 Bolton Wanderers 5-11-18 27-66 14 (printed deduction 12). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-hull-city-league-one-champions-2020-21",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-31",
+    "effective": "2021-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-hull-city-league-one-champions-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_League_One"
+    ],
+    "notes": "R-304: 2020-21 League One: champions Hull City. Hull City champions (the page prints no confirmation date). Promoted: Hull City, Peterborough United and, through the play-offs, Blackpool. Relegated: Rochdale, Northampton Town, Swindon Town, Bristol Rovers. Top scorer Jonson Clarke-Harris (Peterborough United) 31. No points deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Hull City 27-8-11 80-38 89; 2 Peterborough United 26-9-11 83-46 87; 3 Blackpool 23-11-12 60-37 80; 4 Sunderland 20-17-9 70-42 77; 5 Lincoln City 22-11-13 69-50 77; 6 Oxford United 22-8-16 77-56 74; 7 Charlton Athletic 20-14-12 70-56 74; 8 Portsmouth 21-9-16 65-51 72; 9 Ipswich Town 19-12-15 46-46 69; 10 Gillingham 19-10-17 63-60 67; 11 Accrington Stanley 18-13-15 63-68 67; 12 Crewe Alexandra 18-12-16 56-61 66; 13 Milton Keynes Dons 18-11-17 64-62 65; 14 Doncaster Rovers 19-7-20 63-67 64; 15 Fleetwood Town 16-12-18 49-46 60; 16 Burton Albion 15-12-19 61-73 57; 17 Shrewsbury Town 13-15-18 50-57 54; 18 Plymouth Argyle 14-11-21 53-80 53; 19 AFC Wimbledon 12-15-19 54-70 51; 20 Wigan Athletic 13-9-24 54-77 48; 21 Rochdale 11-14-21 61-78 47; 22 Northampton Town 11-12-23 41-67 45; 23 Swindon Town 13-4-29 55-89 43; 24 Bristol Rovers 10-8-28 40-70 38. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-wigan-athletic-league-one-champions-2021-22",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-31",
+    "effective": "2022-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-wigan-athletic-league-one-champions-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_League_One"
+    ],
+    "notes": "R-304: 2021-22 League One: champions Wigan Athletic. Wigan Athletic champions (the page prints no confirmation date). Promoted: Wigan Athletic, Rotherham United and, through the play-offs, Sunderland. Relegated: Gillingham, Doncaster Rovers, AFC Wimbledon, Crewe Alexandra. Top scorer Will Keane (Wigan Athletic) 26. No points deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Wigan Athletic 27-11-8 82-44 92; 2 Rotherham United 27-9-10 70-33 90; 3 Milton Keynes Dons 26-11-9 78-44 89; 4 Sheffield Wednesday 24-13-9 78-50 85; 5 Sunderland 24-12-10 79-53 84; 6 Wycombe Wanderers 23-14-9 75-51 83; 7 Plymouth Argyle 23-11-12 68-48 80; 8 Oxford United 22-10-14 82-59 76; 9 Bolton Wanderers 21-10-15 74-57 73; 10 Portsmouth 20-13-13 68-51 73; 11 Ipswich Town 18-16-12 67-46 70; 12 Accrington Stanley 17-10-19 61-80 61; 13 Charlton Athletic 17-8-21 55-59 59; 14 Cambridge United 15-13-18 56-74 58; 15 Cheltenham Town 13-17-16 66-80 56; 16 Burton Albion 14-11-21 51-67 53; 17 Lincoln City 14-10-22 55-63 52; 18 Shrewsbury Town 12-14-20 47-51 50; 19 Morecambe 10-12-24 57-88 42; 20 Fleetwood Town 8-16-22 62-82 40; 21 Gillingham 8-16-22 35-69 40; 22 Doncaster Rovers 10-8-28 37-82 38; 23 AFC Wimbledon 6-19-21 49-75 37; 24 Crewe Alexandra 7-8-31 37-83 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-lincoln-city-league-two-champions-2018-19",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-31",
+    "effective": "2019-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-lincoln-city-league-two-champions-2018-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_League_Two"
+    ],
+    "notes": "R-304: 2018-19 League Two: champions Lincoln City. Lincoln City champions (their second title; the page prints no confirmation date). Promoted: Lincoln City, Bury, Milton Keynes Dons and, through the play-offs, Tranmere Rovers. Relegated to the National League: Notts County, Yeovil Town. Top scorer James Norwood (Tranmere Rovers) 29. No points deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Lincoln City 23-16-7 73-43 85; 2 Bury 22-13-11 82-56 79; 3 Milton Keynes Dons 23-10-13 71-49 79; 4 Mansfield Town 20-16-10 69-41 76; 5 Forest Green Rovers 20-14-12 68-47 74; 6 Tranmere Rovers 20-13-13 63-50 73; 7 Newport County 20-11-15 59-59 71; 8 Colchester United 20-10-16 65-53 70; 9 Exeter City 19-13-14 60-49 70; 10 Stevenage 20-10-16 59-55 70; 11 Carlisle United 20-8-18 67-62 68; 12 Crewe Alexandra 19-8-19 60-59 65; 13 Swindon Town 16-16-14 59-56 64; 14 Oldham Athletic 16-14-16 67-60 62; 15 Northampton Town 14-19-13 64-63 61; 16 Cheltenham Town 15-12-19 57-68 57; 17 Grimsby Town 16-8-22 45-56 56; 18 Morecambe 14-12-20 54-70 54; 19 Crawley Town 15-8-23 51-68 53; 20 Port Vale 12-13-21 39-55 49; 21 Cambridge United 12-11-23 40-66 47; 22 Macclesfield Town 10-14-22 48-74 44; 23 Notts County 9-14-23 48-84 41; 24 Yeovil Town 9-13-24 41-66 40. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-swindon-town-league-two-champions-2019-20",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-05-15",
+    "effective": "2020-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-swindon-town-league-two-champions-2019-20",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_League_Two"
+    ],
+    "notes": "R-304: 2019-20 League Two: champions Swindon Town. The season ended on 15 May 2020: 'the clubs voted to end the season with immediate effect with the final table being determined on a points-per-game basis' (as printed), the play-offs to be played as normal; the table below is in points-per-game order, games played 36-37. Swindon Town champions (1.92 points per game). Promoted: Swindon Town, Crewe Alexandra, Plymouth Argyle and, through the play-offs, Northampton Town. Relegated: Macclesfield Town; Stevenage were reprieved from relegation (note b, as printed). Top scorer Eoin Doyle (Swindon Town) 25 as of 7 March 2020. Printed deductions: Macclesfield Town 17 points in all (six for failing to pay players' wages and to fulfil a fixture, reduced to four after appeal; seven for failing to play December's match against Plymouth Argyle; two for breaches over non-payment of wages; a further four on 11 August 2020, resulting in relegation, as printed). Printed points per game: Swindon Town 1.92, Crewe Alexandra 1.86, Plymouth Argyle 1.84, Cheltenham Town 1.78, Exeter City 1.76, Colchester United 1.57, Northampton Town 1.57, Port Vale 1.54, Bradford City 1.46, Forest Green Rovers 1.36, Salford City 1.35, Walsall 1.31, Crawley Town 1.30, Newport County 1.28, Grimsby Town 1.27, Cambridge United 1.22, Leyton Orient 1.17, Carlisle United 1.14, Oldham Athletic 1.11, Scunthorpe United 1.08, Mansfield Town 1.06, Morecambe 0.86, Stevenage 0.61, Macclesfield Town 0.51; points and games are as printed (Cheltenham Town 64 from 36 games, Exeter City 65 from 37). Full table (W-D-L GF-GA Pts; in points-per-game order as printed; printed deductions as listed; checked in code before writing: 24 rows, win+draw+loss within the games played, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses): 1 Swindon Town 21-6-9 62-39 69; 2 Crewe Alexandra 20-9-8 67-43 69; 3 Plymouth Argyle 20-8-9 61-39 68; 4 Cheltenham Town 17-13-6 52-27 64; 5 Exeter City 18-11-8 53-43 65; 6 Colchester United 15-13-9 52-37 58; 7 Northampton Town 17-7-13 54-40 58; 8 Port Vale 14-15-8 50-44 57; 9 Bradford City 14-12-11 44-40 54; 10 Forest Green Rovers 13-10-13 43-40 49; 11 Salford City 13-11-13 49-46 50; 12 Walsall 13-8-15 40-49 47; 13 Crawley Town 11-15-11 51-47 48; 14 Newport County 12-10-14 32-39 46; 15 Grimsby Town 12-11-14 45-51 47; 16 Cambridge United 12-9-16 40-48 45; 17 Leyton Orient 10-12-14 47-55 42; 18 Carlisle United 10-12-15 39-56 42; 19 Oldham Athletic 9-14-14 44-57 41; 20 Scunthorpe United 10-10-17 44-56 40; 21 Mansfield Town 9-11-16 48-55 38; 22 Morecambe 7-11-19 35-60 32; 23 Stevenage 3-13-20 24-50 22; 24 Macclesfield Town 7-15-15 32-47 19 (printed deduction 17). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-cheltenham-town-league-two-champions-2020-21",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-31",
+    "effective": "2021-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-cheltenham-town-league-two-champions-2020-21",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_League_Two"
+    ],
+    "notes": "R-304: 2020-21 League Two: champions Cheltenham Town. Cheltenham Town champions (the page prints no confirmation date). Promoted: Cheltenham Town, Cambridge United, Bolton Wanderers and, through the play-offs, Morecambe. Relegated: Southend United, Grimsby Town. Top scorer Paul Mullin (Cambridge United) 32. No points deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Cheltenham Town 24-10-12 61-39 82; 2 Cambridge United 24-8-14 73-49 80; 3 Bolton Wanderers 23-10-13 59-50 79; 4 Morecambe 23-9-14 69-58 78; 5 Newport County 20-13-13 57-42 73; 6 Forest Green Rovers 20-13-13 59-51 73; 7 Tranmere Rovers 20-13-13 55-50 73; 8 Salford City 19-14-13 54-34 71; 9 Exeter City 18-16-12 71-50 70; 10 Carlisle United 18-12-16 60-51 66; 11 Leyton Orient 17-10-19 53-55 61; 12 Crawley Town 16-13-17 56-62 61; 13 Port Vale 17-9-20 57-57 60; 14 Stevenage 14-18-14 41-41 60; 15 Bradford City 16-11-19 48-53 59; 16 Mansfield Town 13-19-14 57-55 58; 17 Harrogate Town 16-9-21 52-61 57; 18 Oldham Athletic 15-9-22 72-81 54; 19 Walsall 11-20-15 45-53 53; 20 Colchester United 11-18-17 44-61 51; 21 Barrow 13-11-22 53-59 50; 22 Scunthorpe United 13-9-24 41-64 48; 23 Southend United 10-15-21 29-58 45; 24 Grimsby Town 10-13-23 37-69 43. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-forest-green-rovers-league-two-champions-2021-22",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-31",
+    "effective": "2022-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-forest-green-rovers-league-two-champions-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_League_Two"
+    ],
+    "notes": "R-304: 2021-22 League Two: champions Forest Green Rovers. Forest Green Rovers champions (the page prints no confirmation date; level on 84 points with Exeter City, ahead on goal difference +31 to +24). Promoted: Forest Green Rovers, Exeter City, Bristol Rovers and, through the play-offs, Port Vale. Relegated: Oldham Athletic, Scunthorpe United. Top scorer Dom Telford (Newport County) 25. No points deductions printed. Full table (W-D-L GF-GA Pts; printed deductions as listed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Forest Green Rovers 23-15-8 75-44 84; 2 Exeter City 23-15-8 65-41 84; 3 Bristol Rovers 23-11-12 71-49 80; 4 Northampton Town 23-11-12 60-38 80; 5 Port Vale 22-12-12 67-46 78; 6 Swindon Town 22-11-13 77-54 77; 7 Mansfield Town 22-11-13 67-52 77; 8 Sutton United 22-10-14 69-53 76; 9 Tranmere Rovers 21-12-13 53-40 75; 10 Salford City 19-13-14 60-46 70; 11 Newport County 19-12-15 67-58 69; 12 Crawley Town 17-10-19 56-66 61; 13 Leyton Orient 14-16-16 62-47 58; 14 Bradford City 14-16-16 53-55 58; 15 Colchester United 14-13-19 48-60 55; 16 Walsall 14-12-20 47-60 54; 17 Hartlepool United 14-12-20 44-64 54; 18 Rochdale 12-17-17 51-59 53; 19 Harrogate Town 14-11-21 64-75 53; 20 Carlisle United 14-11-21 39-62 53; 21 Stevenage 11-14-21 45-68 47; 22 Barrow 10-14-22 44-57 44; 23 Oldham Athletic 9-11-26 46-75 38; 24 Scunthorpe United 4-14-28 29-90 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0527-championship-play-offs-aston-villa-derby-county",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-27",
+    "effective": "2019-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0527-championship-play-offs-aston-villa-derby-county",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2018-19 Championship play-offs (as printed): semi-finals Aston Villa 2-1 West Bromwich Albion (11 May 2019, Villa Park, 40,754, Graham Scott; Hourihane 75', Abraham 79' pen.; Gayle 16'), Derby County 0-1 Leeds United (11 May, Pride Park Stadium, 31,723, Craig Pawson; Roofe 55'), West Bromwich Albion 1-0 Aston Villa after extra time (14 May, The Hawthorns, 25,702, Chris Kavanagh; Dawson 29'; aggregate 2-2, Aston Villa won 4-3 on penalties), Leeds United 2-4 Derby County (15 May, Elland Road, 36,326, Anthony Taylor; Dallas 23', 62'; Marriott 45', 85', Mount 46', Wilson 58' pen.; Derby won 4-3 on aggregate). Final: Aston Villa 2-1 Derby County (27 May 2019, Wembley Stadium, 85,826, referee Paul Tierney; El Ghazi 44', McGinn 59'; Marriott 81'); Aston Villa promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0526-league-one-play-offs-charlton-athletic-sunderland",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-26",
+    "effective": "2019-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0526-league-one-play-offs-charlton-athletic-sunderland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2018-19 League One play-offs (as printed): semi-finals Sunderland 1-0 Portsmouth (11 May 2019, Stadium of Light, 26,610, Andy Woolmer; Maguire 62'), Doncaster Rovers 1-2 Charlton Athletic (12 May, Keepmoat Stadium, 11,140, Oliver Langford; Blair 87'; Taylor 32', Aribo 34'), Portsmouth 0-0 Sunderland (16 May, Fratton Park, 18,007, Peter Bankes; Sunderland won 1-0 on aggregate), Charlton Athletic 2-3 Doncaster Rovers after extra time (17 May, The Valley, 25,428, Gavin Ward; Bielik 2', Pratley 101'; Rowe 11', Butler 88', Marquis 100'; aggregate 4-4, Charlton won 4-3 on penalties). Final: Charlton Athletic 2-1 Sunderland (26 May 2019, Wembley Stadium, 76,155, referee Andrew Madley); the page prints the scorers Purrington 35', Bauer 90+4' and Sarr 5' (own goal) without labelling the sides, so none is assigned here; Charlton Athletic promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0525-league-two-play-offs-tranmere-rovers-newport-county",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0525-league-two-play-offs-tranmere-rovers-newport-county",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2018-19 League Two play-offs (as printed): semi-finals Newport County 1-1 Mansfield Town (9 May 2019, Rodney Parade, 6,035, Charles Breakspear; Amond 83'; Hamilton 12'), Tranmere Rovers 1-0 Forest Green Rovers (10 May, Prenton Park, 9,579, John Busby; Banks 26'), Mansfield Town 0-0 Newport County after extra time (12 May, Field Mill, 7,361, Michael Salisbury; aggregate 1-1, Newport won 5-3 on penalties), Forest Green Rovers 1-1 Tranmere Rovers (13 May, The New Lawn, 4,492, Eddie Ilderton; Mills 12'; Norwood 27'; Tranmere won 2-1 on aggregate). Final: Newport County 0-1 Tranmere Rovers after extra time (25 May 2019, Wembley Stadium, 25,217, referee Ross Joyce; Jennings 119'); Tranmere Rovers promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0804-championship-play-offs-fulham-brentford",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-08-04",
+    "effective": "2020-08-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0804-championship-play-offs-fulham-brentford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2019-20 Championship play-offs, played behind closed doors (attendance printed 0): semi-finals Swansea City 1-0 Brentford (26 July 2020, Liberty Stadium, Keith Stroud; Ayew 81'), Cardiff City 0-2 Fulham (27 July, Cardiff City Stadium, Geoff Eltringham; Onomah 49', Kebano 90+1'), Brentford 3-1 Swansea City (29 July, Griffin Park, Chris Kavanagh; Watkins 11', Marcondes 15', Mbeumo 46'; Brewster 78'; Brentford won 3-2 on aggregate), Fulham 1-2 Cardiff City (30 July, Craven Cottage, Paul Tierney; Kebano 9'; Nelson 8', Tomlin 47'; Fulham won 3-2 on aggregate). Final: Brentford 1-2 Fulham after extra time (4 August 2020, Wembley Stadium, referee Martin Atkinson; Dalsgaard 120+4'; Bryan 105', 117'); Fulham promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0713-league-one-play-offs-wycombe-wanderers-oxford-united",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-07-13",
+    "effective": "2020-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0713-league-one-play-offs-wycombe-wanderers-oxford-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2019-20 League One play-offs, played behind closed doors (attendance printed 0): semi-finals Portsmouth 1-1 Oxford United (3 July 2020, Fratton Park, Gavin Ward; Curtis 32'; Browne 43'), Fleetwood Town 1-4 Wycombe Wanderers (3 July, Highbury Stadium, Tony Harrington; Evans 4' pen.; Ofoborh 2', Jacobson 6', Wheeler 45+3', Samuel 57'), Oxford United 1-1 Portsmouth after extra time (6 July, Kassam Stadium, Darren England; scorers printed Harrison 45+3' own goal and Harness 38', sides not clear from the page; aggregate 2-2, Oxford won 5-4 on penalties), Wycombe Wanderers 2-2 Fleetwood Town (6 July, Adams Park, Darren Bond; Onyedinma 47', 90+4'; Andrew 23', Evans 60' pen.; Wycombe won 6-3 on aggregate). Final: Wycombe Wanderers 2-1 Oxford United (13 July 2020, Wembley Stadium, referee Robert Jones; Stewart 9', Jacobson 79' pen.; Sykes 57'); Wycombe Wanderers promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0629-league-two-play-offs-northampton-town-exeter-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-06-29",
+    "effective": "2020-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0629-league-two-play-offs-northampton-town-exeter-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2019-20 League Two play-offs, played behind closed doors except as noted (the page's attendance is 0 for every match; the League Two final has no footnote): semi-finals Colchester United 1-0 Exeter City (18 June 2020, Colchester Community Stadium, Josh Smith; Bramall 81'), Northampton Town 0-2 Cheltenham Town (18 June, Sixfields Stadium, Marc Edwards; Raglan 26', Thomas 86'), Exeter City 3-1 Colchester United after extra time (22 June, St James Park, Charles Breakspear; Martin 10', Richardson 58', Bowman 111'; Senior 78'; Exeter won 3-2 on aggregate), Cheltenham Town 0-3 Northampton Town (22 June, Whaddon Road, Leigh Doughty; Oliver 9', Morton 57', 77'; Northampton won 3-2 on aggregate). Final: Exeter City 0-4 Northampton Town (29 June 2020, Wembley Stadium, referee Michael Salisbury; Watson 11', Morton 31', Hoskins 80', Williams 89'); Northampton Town promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0529-championship-play-offs-brentford-swansea-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-29",
+    "effective": "2021-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0529-championship-play-offs-brentford-swansea-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2020-21 Championship play-offs (limited crowds as printed): semi-finals Bournemouth 1-0 Brentford (17 May 2021, Vitality Stadium, 2,000, Tim Robinson; Danjuma 55'), Barnsley 0-1 Swansea City (17 May, Oakwell, 4,000, Geoff Eltringham; A. Ayew 39'), Brentford 3-1 Bournemouth (22 May, Brentford Community Stadium, 4,000, Jarred Gillett; Toney 16' pen., Janelt 50', Forss 81'; Danjuma 5'; Brentford won 3-2 on aggregate), Swansea City 1-1 Barnsley (22 May, Liberty Stadium, 3,000, John Brooks; Grimes 39'; Woodrow 71'; Swansea won 2-1 on aggregate). Final: Brentford 2-0 Swansea City (29 May 2021, Wembley Stadium, 11,689, referee Chris Kavanagh; Toney 10' pen., Marcondes 20'); the page does not state the winner in words, the score shows Brentford won and the table marks them promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0530-league-one-play-offs-blackpool-lincoln-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-30",
+    "effective": "2021-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0530-league-one-play-offs-blackpool-lincoln-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2020-21 League One play-offs (limited crowds as printed): semi-finals Oxford United 0-3 Blackpool (18 May 2021, Kassam Stadium, 3,224, Bobby Madley; scorers Turton 23', Simms 26', 74', sides not labelled on the page), Lincoln City 2-0 Sunderland (19 May, Sincil Bank, 3,145, Craig Hicks; Hopper 51', Johnson 77'), Blackpool 3-3 Oxford United (21 May, Bloomfield Road, 4,000, Keith Stroud; scorers Embleton 11', Dougall 13', Yates 54', Taylor 7', Atkinson 52', Shodipo 74', sides not labelled; Blackpool won 6-3 on aggregate), Sunderland 2-1 Lincoln City (22 May, Stadium of Light, 9,971, Michael Salisbury; Stewart 13', Wyke 33'; Hopper 56'; Lincoln City won 3-2 on aggregate). Final: Blackpool 2-1 Lincoln City (30 May 2021, Wembley Stadium, 9,751, referee Tony Harrington; Dougall 34', 54'; Turton 1' own goal as printed); the page does not state the winner in words, the score shows Blackpool won and the table marks them promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0531-league-two-play-offs-morecambe-newport-county",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-05-31",
+    "effective": "2021-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0531-league-two-play-offs-morecambe-newport-county",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2020-21 League Two play-offs (limited crowds as printed): semi-finals Newport County 2-0 Forest Green Rovers (18 May 2021, Rodney Parade, 900, Charles Breakspear; Dolan 31', Collins 56'), Tranmere Rovers 1-2 Morecambe (20 May, Prenton Park, 3,400, Darren Drysdale; Clarke 19'; Knight-Percival 15', McAlinden 45+1'), Morecambe 1-1 Tranmere Rovers (23 May, Mazuma Stadium, 1,558, Thomas Bramall; Wildig 9'; Vaughan 53'; Morecambe won 3-2 on aggregate), Forest Green Rovers 4-3 Newport County after extra time (23 May, The New Lawn, 1,300, Martin Coy; Adams 7', Collins 8', Cadden 53', Matt 87'; Ellison 70', Labadie 77', Maynard 119'; Newport won 5-4 on aggregate). Final: Morecambe 1-0 Newport County after extra time (31 May 2021, Wembley Stadium, 9,083, referee Bobby Madley; Mendes Gomes 107' pen.); the page does not state the winner in words, the score shows Morecambe won and the table marks them promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0529-championship-play-offs-nottingham-forest-huddersfield-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-29",
+    "effective": "2022-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0529-championship-play-offs-nottingham-forest-huddersfield-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2021-22 Championship play-offs (as printed): semi-finals Luton Town 1-1 Huddersfield Town (13 May 2022, Kenilworth Road, 10,005, Robert Jones; Bradley 30'; Sinani 12'), Sheffield United 1-2 Nottingham Forest (14 May, Bramall Lane, 30,225, Andre Marriner; Robinson 90+1'; Colback 10', Johnson 71'), Huddersfield Town 1-0 Luton Town (16 May, John Smith's Stadium, 23,507, Peter Bankes; Rhodes 82'; Huddersfield won 2-1 on aggregate), Nottingham Forest 1-2 Sheffield United after extra time (17 May, City Ground, 29,015, Michael Oliver; Johnson 19'; Gibbs-White 47', Fleck 75'; 3-3 on aggregate, Forest won 3-2 on penalties). Final: Huddersfield Town 0-1 Nottingham Forest (29 May 2022, Wembley Stadium, 80,019, referee Jon Moss; Colwill 43' own goal); Nottingham Forest promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0521-league-one-play-offs-sunderland-wycombe-wanderers",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-21",
+    "effective": "2022-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0521-league-one-play-offs-sunderland-wycombe-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2021-22 League One play-offs (as printed): semi-finals Wycombe Wanderers 2-0 Milton Keynes Dons (5 May 2022, Adams Park, 8,987, Darren Bond; Tafazolli 38', Vokes 82'), Sunderland 1-0 Sheffield Wednesday (6 May, Stadium of Light, 44,742, Matthew Donohue; Stewart 45+1'), Milton Keynes Dons 1-0 Wycombe Wanderers (8 May, Stadium MK, 13,012, Thomas Bramall; Parrott 26'; Wycombe won 2-1 on aggregate), Sheffield Wednesday 1-1 Sunderland (9 May, Hillsborough, 32,978, James Linington; Gregory 74'; Roberts 90+3'; Sunderland won 2-1 on aggregate). Final: Wycombe Wanderers 0-2 Sunderland (21 May 2022, Wembley Stadium, 72,332, referee Simon Hooper; Embleton 12', Stewart 79'); Sunderland won (the table marks them promoted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0528-league-two-play-offs-port-vale-mansfield-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-05-28",
+    "effective": "2022-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0528-league-two-play-offs-port-vale-mansfield-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_English_Football_League_play-offs"
+    ],
+    "notes": "R-304: 2021-22 League Two play-offs (as printed): semi-finals Mansfield Town 2-1 Northampton Town (14 May 2022, Field Mill, 7,469, Anthony Backhouse; Oates 13', Bowery 32', Koiki 61'; sides of the three scorers not labelled on the page), Swindon Town 2-1 Port Vale (15 May, County Ground, 14,086, Ross Joyce; McKirdy 26', 68'; Wilson 83'), Northampton Town 0-1 Mansfield Town (18 May, Sixfields Stadium, 7,619, Ben Toner; McLaughlin 32'; Mansfield won 3-1 on aggregate), Port Vale 1-0 Swindon Town after extra time (19 May, Vale Park, 11,669, Seb Stockbridge; Wilson 8'; 2-2 on aggregate, Port Vale won 6-5 on penalties). Final: Mansfield Town 0-3 Port Vale (28 May 2022, Wembley Stadium, 37,303, referee Jarred Gillett; Harratt 20', Wilson 24', Benning 85'); Port Vale won (the table marks them promoted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0827-bury-expelled-from-the-football-league",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-08-27",
+    "effective": "2019-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0827-bury-expelled-from-the-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_League_One",
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_League_Two"
+    ],
+    "notes": "R-304: Bury (promoted to League One as League Two runners-up in 2018-19, 79 points) were expelled from the EFL on 27 August 2019 because of financial issues at the club: they could not meet the requirements of their notice of withdrawal by that deadline (as printed). They played no matches in 2019-20; the League One table lists them with a 12-point deduction for entering an insolvency event and no games, and League One finished with 23 clubs in play. The page prints no further detail; no later fixture or ground facts are staged here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0313-football-suspended-covid-19-pandemic",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-03-13",
+    "effective": "2020-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0313-football-suspended-covid-19-pandemic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Premier_League",
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Championship",
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_League_One",
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_League_Two"
+    ],
+    "notes": "R-304: 2019-20: league football in England was suspended during the COVID-19 pandemic. As printed: on 13 March 2020 the Premier League decided to suspend the league (first until 4 April, then extended on 19 March to at least 30 April, later to mid-June); the EFL's suspension is printed likewise (13 March, 4 April, 30 April). Premier League restart: two matches on 17 June and a full round on 19-22 June 2020, all behind closed doors; Liverpool were confirmed champions on 25 June. Championship: on 13 May the clubs decided to continue, players returned to training on 25 May and on 31 May the EFL stated plans to restart on 20 June, subject to safety requirements and government approval. League One: on 9 June 2020 the clubs voted to curtail the season, final table by points per game, play-offs behind closed doors. League Two: on 15 May 2020 the clubs voted to end the season with immediate effect, final table by points per game, play-offs as normal. No effect values are staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0908-england-v-spain",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-09-08",
+    "effective": "2018-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0908-england-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=986"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, League A Group 4, 2018-09-08: England 1-2 Spain (HT 0-2 (printed England 1-2); Wembley Stadium, London, attendance 81,392 as printed). Scorers as printed: Marcus Rashford 11' (England); Saúl 13'; Rodrigo 32'. Referee Danny Makkelie (Netherlands). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kieran Trippier; Luke Shaw; Joe Gomez; John Stones; Harry Maguire; Jesse Lingard; Jordan Henderson; Harry Kane; Marcus Rashford; Dele Alli. Substitutions as printed (minute; off-names where the page pairs them): Danny Rose 53 (for Luke Shaw); Eric Dier 64 (for Jordan Henderson); Danny Welbeck 90+4 (for Marcus Rashford). England manager and opponent manager: Gareth Southgate; Luis Enrique (Spain). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0911-england-v-switzerland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-09-11",
+    "effective": "2018-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0911-england-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=987"
+    ],
+    "notes": "R-304: Friendly, 2018-09-11: England 1-0 Switzerland (HT 0-0; King Power Stadium, Leicester, attendance 30,256 as printed). Scorers as printed: Marcus Rashford 54'. Referee Clément Turpin (France). England XI (the starters on englandstats, shirt order, captain Eric Dier): Jack Butland; Trent Alexander-Arnold; Danny Rose; Kyle Walker; James Tarkowski; Harry Maguire; Ruben Loftus-Cheek; Eric Dier; Danny Welbeck; Marcus Rashford; Fabian Delph. Substitutions as printed (minute; off-names where the page pairs them): John Stones 61; Jesse Lingard 61; Harry Kane 61; Jordan Henderson 68; Kieran Trippier 78; Ben Chilwell 79 (the page prints off-minutes beside the starters: Tarkowski, Loftus-Cheek and Welbeck 61', Delph 68', Alexander-Arnold 78', Rose 79'; the pairing of the three 61' changes is not printed). England manager and opponent manager: Gareth Southgate; Vladimir Petković (Switzerland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1012-croatia-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-10-12",
+    "effective": "2018-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1012-croatia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=988"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, League A Group 4, 2018-10-12: Croatia 0-0 England (HT 0-0; Stadion Rujevica, Rijeka, attendance 0 (behind closed doors) as printed). No goals. Referee Felix Brych (Germany). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Ben Chilwell; Eric Dier; John Stones; Harry Maguire; Ross Barkley; Jordan Henderson; Harry Kane; Raheem Sterling; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Jadon Sancho 78 (for Raheem Sterling). England manager and opponent manager: Gareth Southgate; Zlatko Dalić (Croatia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1015-spain-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-10-15",
+    "effective": "2018-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1015-spain-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=989"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, League A Group 4, 2018-10-15: Spain 2-3 England (HT 0-3; Estadio Benito Villamarín, Seville, attendance 50,355 as printed). Scorers as printed: Raheem Sterling 16' (England); Marcus Rashford 29' (England); Raheem Sterling 38' (England); Paco Alcácer 58' (Spain); Sergio Ramos 90+7' (Spain). Referee Szymon Marciniak (Poland). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kieran Trippier; Ben Chilwell; Eric Dier; Joe Gomez; Harry Maguire; Ross Barkley; Harry Winks; Harry Kane; Raheem Sterling; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Kyle Walker 76 (for Ross Barkley); Trent Alexander-Arnold 85 (for Kieran Trippier); Nathaniel Chalobah 90+1 (for Harry Winks). England manager and opponent manager: Gareth Southgate; Luis Enrique (Spain). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1115-england-v-united-states",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-11-15",
+    "effective": "2018-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1115-england-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=990"
+    ],
+    "notes": "R-304: Friendly, 2018-11-15: England 3-0 United States (HT 2-0; Wembley Stadium, London, attendance 68,155 as printed). Scorers as printed: Jesse Lingard 25'; Trent Alexander-Arnold 27'; Callum Wilson 77'. Referee Jesús Gil Manzano (Spain). England XI (the starters on englandstats, shirt order, captain Fabian Delph): Jordan Pickford; Trent Alexander-Arnold; Ben Chilwell; Fabian Delph; Michael Keane; Lewis Dunk; Jadon Sancho; Harry Winks; Callum Wilson; Jesse Lingard; Dele Alli. Substitutions as printed (minute; off-names where the page pairs them): Alex McCarthy 45 (for Jordan Pickford); Jordan Henderson 57 (for Dele Alli); Eric Dier 58 (for Ben Chilwell); Wayne Rooney 58 (for Jesse Lingard); Ruben Loftus-Cheek 70 (for Harry Winks); Marcus Rashford 79 (for Callum Wilson). England manager and opponent manager: Gareth Southgate; Dave Sarachan (United States). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1118-england-v-croatia",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-11-18",
+    "effective": "2018-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1118-england-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=991"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, League A Group 4, 2018-11-18: England 2-1 Croatia (HT 0-0; Wembley Stadium, London, attendance 78,221 as printed). Scorers as printed: Andrej Kramarić 57' (Croatia); Jesse Lingard 78'; Harry Kane 85'. Referee Tasos Sidiropoulos (Greece). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Ben Chilwell; Eric Dier; Joe Gomez; John Stones; Ross Barkley; Fabian Delph; Harry Kane; Raheem Sterling; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Dele Alli 63 (for Ross Barkley); Jesse Lingard 73 (for Fabian Delph); Jadon Sancho 73 (for Marcus Rashford). England manager and opponent manager: Gareth Southgate; Zlatko Dalić (Croatia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0322-england-v-czech-republic",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-03-22",
+    "effective": "2019-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0322-england-v-czech-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=992"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-03-22: England 5-0 Czech Republic (HT 2-0; Wembley Stadium, London, attendance 82,575 as printed). Scorers as printed: Raheem Sterling 24', 62', 68'; Harry Kane 45+2' (pen.); Tomáš Kalas 84' (own goal). Referee Artur Soares Dias (Portugal). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Ben Chilwell; Eric Dier; Michael Keane; Harry Maguire; Jadon Sancho; Jordan Henderson; Harry Kane; Dele Alli; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Ross Barkley 17 (for Eric Dier); Declan Rice 63 (for Dele Alli); Callum Hudson-Odoi 70 (for Raheem Sterling). England manager and opponent manager: Gareth Southgate; Jaroslav Šilhavý (Czech Republic). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0325-montenegro-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-03-25",
+    "effective": "2019-03-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0325-montenegro-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=993"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-03-25: Montenegro 1-5 England (HT 1-2; Stadion pod Goricom, Podgorica, attendance 8,329 as printed). Scorers as printed: Marko Vešović 17' (Montenegro); Michael Keane 30'; Ross Barkley 38', 59'; Harry Kane 71'; Raheem Sterling 81'. Referee Alyaksey Kulbakow (Belarus). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Danny Rose; Declan Rice; Michael Keane; Harry Maguire; Raheem Sterling; Ross Barkley; Harry Kane; Dele Alli; Callum Hudson-Odoi. Substitutions as printed (minute; off-names where the page pairs them): Jordan Henderson 64 (for Dele Alli); James Ward-Prowse 82 (for Ross Barkley); Callum Wilson 83 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Ljubiša Tumbaković (Montenegro). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0606-netherlands-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-06-06",
+    "effective": "2019-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0606-netherlands-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=994"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, semi-final, 2019-06-06: Netherlands 3-1 England (after extra time) (HT 0-1; Estádio D. Afonso Henriques, Guimarães, attendance 25,711 as printed). Scorers as printed: Marcus Rashford 32' (pen.); Matthijs de Ligt 73' (Netherlands); Kyle Walker 97' (own goal); Quincy Promes 114' (Netherlands). Referee Clément Turpin (France). England XI (the starters on englandstats, shirt order, captain Raheem Sterling): Jordan Pickford; Kyle Walker; John Stones; Harry Maguire; Raheem Sterling; Jadon Sancho; Ben Chilwell; Declan Rice; Fabian Delph; Ross Barkley; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Harry Kane 46 (for Marcus Rashford); Jesse Lingard 61 (for Jadon Sancho); Jordan Henderson 77 (for Fabian Delph); Dele Alli 106 (for Declan Rice). England manager and opponent manager: Gareth Southgate; Ronald Koeman (Netherlands). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0609-switzerland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-06-09",
+    "effective": "2019-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0609-switzerland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=995"
+    ],
+    "notes": "R-304: UEFA Nations League 2018-19, third-place play-off, 2019-06-09: Switzerland 0-0 England (after extra time; England won 6-5 on penalties) (HT 0-0; Estádio D. Afonso Henriques, Guimarães, attendance 15,742 as printed). No goals. Referee Ovidiu Hațegan (Romania). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Danny Rose; Eric Dier; Harry Maguire; Jesse Lingard; Harry Kane; Raheem Sterling; Joe Gomez; Fabian Delph; Dele Alli; Trent Alexander-Arnold. Substitutions as printed (minute; off-names where the page pairs them): Kyle Walker 70 (for Danny Rose); Callum Wilson 75 (for Harry Kane); Jadon Sancho 106 (for Jesse Lingard); Ross Barkley 106 (for Fabian Delph). England manager and opponent manager: Gareth Southgate; Vladimir Petković (Switzerland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0907-england-v-bulgaria",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-09-07",
+    "effective": "2019-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0907-england-v-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=996"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-09-07: England 4-0 Bulgaria (HT 1-0; Wembley Stadium, London, attendance 82,605 as printed). Scorers as printed: Harry Kane 24', 49' (pen.), 73' (pen.); Raheem Sterling 55'. Referee Marco Guida (Italy). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kieran Trippier; Danny Rose; Declan Rice; Michael Keane; Harry Maguire; Raheem Sterling; Jordan Henderson; Harry Kane; Ross Barkley; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Mason Mount 67 (for Jordan Henderson); Jadon Sancho 71 (for Raheem Sterling); Alex Oxlade-Chamberlain 77 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Krasimir Balakov (Bulgaria). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0910-england-v-kosovo",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-09-10",
+    "effective": "2019-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0910-england-v-kosovo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=997"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-09-10: England 5-3 Kosovo (HT 5-1; St Mary's Stadium, Southampton, attendance 30,155 as printed). Scorers as printed: Valon Berisha 1', 49' (Kosovo); Raheem Sterling 8'; Harry Kane 19'; Mërgim Vojvoda 38' (own goal); Jadon Sancho 44', 45+1'; Vedat Muriqi 55' (pen., Kosovo). Referee Felix Zwayer (Germany). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Trent Alexander-Arnold; Ben Chilwell; Declan Rice; Michael Keane; Harry Maguire; Raheem Sterling; Jordan Henderson; Harry Kane; Ross Barkley; Jadon Sancho. Substitutions as printed (minute; off-names where the page pairs them): Mason Mount 83 (for Ross Barkley); Marcus Rashford 85 (for Jadon Sancho). England manager and opponent manager: Gareth Southgate; Bernard Challandes (Kosovo). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1011-czech-republic-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-10-11",
+    "effective": "2019-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1011-czech-republic-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=998"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-10-11: Czech Republic 2-1 England (HT 1-1; Sinobo Stadium, Prague, attendance 5,951 as printed). Scorers as printed: Harry Kane 5' (pen.); Jakub Brabec 9', Zdeněk Ondrášek 85' (Czech Republic). Referee Damir Skomina (Slovenia). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kieran Trippier; Danny Rose; Declan Rice; Michael Keane; Harry Maguire; Raheem Sterling; Jordan Henderson; Harry Kane; Jadon Sancho; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Ross Barkley 72 (for Mason Mount); Marcus Rashford 73 (for Jadon Sancho); Tammy Abraham 88 (for Declan Rice). England manager and opponent manager: Gareth Southgate; Jaroslav Šilhavý (Czech Republic). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1014-bulgaria-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-10-14",
+    "effective": "2019-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1014-bulgaria-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=999"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-10-14: Bulgaria 0-6 England (HT 0-4; Vasil Levski National Stadium, Sofia, attendance 17,481 as printed). Scorers as printed: Marcus Rashford 7'; Ross Barkley 20', 32'; Raheem Sterling 45+4', 69'; Harry Kane 85'. Referee Ivan Bebek (Croatia). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kieran Trippier; Ben Chilwell; Harry Winks; Tyrone Mings; Harry Maguire; Raheem Sterling; Jordan Henderson; Harry Kane; Ross Barkley; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Mason Mount 73 (for Ross Barkley); Jadon Sancho 73 (for Raheem Sterling); Callum Wilson 76 (for Marcus Rashford). England manager and opponent manager: Gareth Southgate; Krasimir Balakov (Bulgaria). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1114-england-v-montenegro",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-11-14",
+    "effective": "2019-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1114-england-v-montenegro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1000"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-11-14: England 7-0 Montenegro (HT 5-0; Wembley Stadium, London, attendance 77,277 as printed). Scorers as printed: Alex Oxlade-Chamberlain 11'; Harry Kane 18', 24', 37'; Marcus Rashford 30'; Aleksandar Šofranac 66' (own goal); Tammy Abraham 84'. Referee Antonio Mateu Lahoz (Spain). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Trent Alexander-Arnold; Ben Chilwell; Harry Winks; John Stones; Harry Maguire; Jadon Sancho; Alex Oxlade-Chamberlain; Harry Kane; Mason Mount; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): James Maddison 56 (for Alex Oxlade-Chamberlain); Tammy Abraham 57 (for Harry Kane); Joe Gomez 70 (for Mason Mount). England manager and opponent manager: Gareth Southgate; Faruk Hadžibegić (Montenegro). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1117-kosovo-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-11-17",
+    "effective": "2019-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1117-kosovo-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1001"
+    ],
+    "notes": "R-304: UEFA Euro 2020 qualifying, Group A, 2019-11-17: Kosovo 0-4 England (HT 0-1; Fadil Vokrri Stadium, Pristina, attendance 12,326 as printed). Scorers as printed: Harry Winks 32'; Harry Kane 79'; Marcus Rashford 83'; Mason Mount 90+1'. Referee Paweł Gil (Poland). England XI (the starters on englandstats, shirt order, captain Harry Kane): Nick Pope; Trent Alexander-Arnold; Ben Chilwell; Declan Rice; Harry Maguire; Tyrone Mings; Raheem Sterling; Alex Oxlade-Chamberlain; Harry Kane; Harry Winks; Callum Hudson-Odoi. Substitutions as printed (minute; off-names where the page pairs them): Marcus Rashford 59 (for Callum Hudson-Odoi); Mason Mount 73 (for Alex Oxlade-Chamberlain); Fikayo Tomori 84 (for Trent Alexander-Arnold). England manager and opponent manager: Gareth Southgate; Bernard Challandes (Kosovo). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0905-iceland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-09-05",
+    "effective": "2020-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0905-iceland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1002"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-09-05: Iceland 0-1 England (HT 0-0; Laugardalsvöllur, Reykjavík, attendance 0 (behind closed doors) as printed). Scorers as printed: Raheem Sterling 90+1' (pen.). Referee Srđan Jovanović (Serbia). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Kieran Trippier; Declan Rice; Joe Gomez; Eric Dier; Raheem Sterling; James Ward-Prowse; Jadon Sancho; Harry Kane; Phil Foden. Substitutions as printed (minute; off-names where the page pairs them): Danny Ings 68 (for Phil Foden); Trent Alexander-Arnold 73 (for Jadon Sancho); Mason Greenwood 78 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Erik Hamrén (Iceland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0908-denmark-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-09-08",
+    "effective": "2020-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0908-denmark-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1003"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-09-08: Denmark 0-0 England (HT 0-0; Parken Stadium, Copenhagen, attendance 0 (behind closed doors) as printed). No goals. Referee István Kovács (Romania). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Trent Alexander-Arnold; Kieran Trippier; Conor Coady; Joe Gomez; Eric Dier; Kalvin Phillips; Declan Rice; Harry Kane; Raheem Sterling; Jadon Sancho. Substitutions as printed (minute; off-names where the page pairs them): Mason Mount 60 (for Jadon Sancho); Jack Grealish 76 (for Kalvin Phillips); Ainsley Maitland-Niles 87 (for Trent Alexander-Arnold). England manager and opponent manager: Gareth Southgate; Åge Hareide (Denmark). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1008-england-v-wales",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-10-08",
+    "effective": "2020-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1008-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1004"
+    ],
+    "notes": "R-304: Friendly, 2020-10-08: England 3-0 Wales (HT 1-0; Wembley Stadium, London, attendance 0 (behind closed doors) as printed). Scorers as printed: Dominic Calvert-Lewin 26'; Conor Coady 53'; Danny Ings 63'. Referee Bobby Madden (Scotland). England XI (the starters on englandstats, shirt order, captain Kieran Trippier): Nick Pope; Kieran Trippier; Bukayo Saka; Joe Gomez; Conor Coady; Michael Keane; Harry Winks; Kalvin Phillips; Dominic Calvert-Lewin; Danny Ings; Jack Grealish. Substitutions as printed (minute; off-names where the page pairs them): Mason Mount 58 (for Dominic Calvert-Lewin); Reece James 58 (for Kieran Trippier); Tyrone Mings 58 (for Joe Gomez); James Ward-Prowse 76 (for Harry Winks); Harvey Barnes 76 (pairing not printed); Ainsley Maitland-Niles 76 (for Bukayo Saka); Jack Grealish is printed off at 77' without a named replacement. England manager and opponent manager: Gareth Southgate; Ryan Giggs (Wales). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1011-england-v-belgium",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-10-11",
+    "effective": "2020-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1011-england-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1005"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-10-11: England 2-1 Belgium (HT 1-1; Wembley Stadium, London, attendance 0 (behind closed doors) as printed). Scorers as printed: Romelu Lukaku 16' (pen., Belgium); Marcus Rashford 39' (pen.); Mason Mount 64'. Referee Tobias Stieler (Germany). England XI (the starters on englandstats, shirt order, captain Jordan Henderson): Jordan Pickford; Trent Alexander-Arnold; Kieran Trippier; Kyle Walker; Eric Dier; Harry Maguire; Declan Rice; Jordan Henderson; Dominic Calvert-Lewin; Mason Mount; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Harry Kane 66 (for Dominic Calvert-Lewin); Kalvin Phillips 66 (for Jordan Henderson); Reece James 79 (for Trent Alexander-Arnold); Jadon Sancho 89 (for Mason Mount). England manager and opponent manager: Gareth Southgate; Roberto Martínez (Belgium). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1014-england-v-denmark",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-10-14",
+    "effective": "2020-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1014-england-v-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1006"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-10-14: England 0-1 Denmark (HT 0-1; Wembley Stadium, London, attendance 0 (behind closed doors) as printed). Scorers as printed: Christian Eriksen 35' (pen., Denmark). Referee Jesús Gil Manzano (Spain). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Reece James; Ainsley Maitland-Niles; Kyle Walker; Conor Coady; Harry Maguire; Declan Rice; Kalvin Phillips; Harry Kane; Mason Mount; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Tyrone Mings 36 (for Ainsley Maitland-Niles); Dominic Calvert-Lewin 72 (for Marcus Rashford); Jadon Sancho 73 (for Mason Mount); Jordan Henderson 76 (for Declan Rice). England manager and opponent manager: Gareth Southgate; Åge Hareide (Denmark). Unused substitutes are not listed on englandstats. Harry Maguire was sent off at 31' and Reece James at 90+4' (as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1112-england-v-ireland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-11-12",
+    "effective": "2020-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1112-england-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1007"
+    ],
+    "notes": "R-304: Friendly, 2020-11-12: England 3-0 Ireland (HT 2-0; Wembley Stadium, London, attendance 0 (behind closed doors) as printed). Scorers as printed: Harry Maguire 18'; Jadon Sancho 31'; Dominic Calvert-Lewin 56' (pen.). Referee Carlos del Cerro Grande (Spain). England XI (the starters on englandstats, shirt order, captain Harry Maguire): Nick Pope; Reece James; Bukayo Saka; Michael Keane; Harry Maguire; Tyrone Mings; Mason Mount; Harry Winks; Dominic Calvert-Lewin; Jadon Sancho; Jack Grealish. Substitutions as printed (minute; off-names where the page pairs them): Dean Henderson 45 (for Nick Pope); Ainsley Maitland-Niles 61 (for Tyrone Mings); Phil Foden 61 (for Jack Grealish); Tammy Abraham 63 (for Dominic Calvert-Lewin); Jude Bellingham 73 (for Mason Mount). England manager and opponent manager: Gareth Southgate; Stephen Kenny (Ireland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1115-belgium-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-11-15",
+    "effective": "2020-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1115-belgium-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1008"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-11-15: Belgium 2-0 England (HT 2-0; Den Dreef, Leuven, attendance 0 (behind closed doors) as printed). Scorers as printed: Youri Tielemans 10'; Dries Mertens 23'. Referee Danny Makkelie (Netherlands). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Kieran Trippier; Eric Dier; Declan Rice; Mason Mount; Jordan Henderson; Harry Kane; Tyrone Mings; Ben Chilwell; Jack Grealish. Substitutions as printed (minute; off-names where the page pairs them): Bukayo Saka 38 (for Ben Chilwell); Harry Winks 45 (for Jordan Henderson); Dominic Calvert-Lewin 69 and Jadon Sancho 69 (for Kieran Trippier and Mason Mount; pairing not printed). England manager and opponent manager: Gareth Southgate; Roberto Martínez (Belgium). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1118-england-v-iceland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-11-18",
+    "effective": "2020-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1118-england-v-iceland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1009"
+    ],
+    "notes": "R-304: UEFA Nations League 2020-21, League A Group 2, 2020-11-18: England 4-0 Iceland (HT 2-0; Wembley Stadium, London, attendance 0 (behind closed doors) as printed). Scorers as printed: Declan Rice 20'; Mason Mount 24'; Phil Foden 80', 84'. Referee Fábio Veríssimo (Portugal). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Kieran Trippier; Eric Dier; Harry Maguire; Mason Mount; Declan Rice; Harry Kane; Jack Grealish; Phil Foden; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Tyrone Mings 64 (for Kyle Walker); Harry Winks 64 (for Mason Mount); Jadon Sancho 76 (for Harry Kane); Tammy Abraham 76 (for Jack Grealish); Ainsley Maitland-Niles 85 (for Kieran Trippier). England manager and opponent manager: Gareth Southgate; Erik Hamrén (Iceland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0602-england-v-austria",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-02",
+    "effective": "2021-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0602-england-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1013"
+    ],
+    "notes": "R-304: Friendly, 2021-06-02: England 1-0 Austria (HT 0-0; Riverside Stadium, Middlesbrough, attendance 8,000 as printed). Scorers as printed: Bukayo Saka 56'. Referee Lawrence Visser (Belgium). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Trent Alexander-Arnold; Kieran Trippier; Declan Rice; Tyrone Mings; Conor Coady; Bukayo Saka; Jude Bellingham; Harry Kane; Jack Grealish; Jesse Lingard. Substitutions as printed (minute; off-names where the page pairs them): Ben Godfrey 61 (for Tyrone Mings); Ollie Watkins 61 (for Jesse Lingard); Dominic Calvert-Lewin 61 (for Harry Kane); James Ward-Prowse 62 (for Declan Rice); Ben White 71 (for Jack Grealish). England manager and opponent manager: Gareth Southgate; Franco Foda (Austria). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0606-england-v-romania",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-06",
+    "effective": "2021-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0606-england-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1014"
+    ],
+    "notes": "R-304: Friendly, 2021-06-06: England 1-0 Romania (HT 0-0; Riverside Stadium, Middlesbrough, attendance 8,000 as printed). Scorers as printed: Marcus Rashford 68' (pen.). Referee Tiago Martins (Portugal). England XI (the starters on englandstats, shirt order, captain Marcus Rashford): Sam Johnstone; Ben Godfrey; Luke Shaw; Kalvin Phillips; Tyrone Mings; Ben White; Jadon Sancho; James Ward-Prowse; Dominic Calvert-Lewin; Jack Grealish; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Jordan Henderson 45 (for Kalvin Phillips); Declan Rice 65 (for James Ward-Prowse); Jude Bellingham 65 (for Jadon Sancho); Kieran Trippier 75 (for Marcus Rashford); Jesse Lingard 75 (for Luke Shaw); Ollie Watkins 82 (for Dominic Calvert-Lewin). England manager and opponent manager: Gareth Southgate; Mirel Rădoi (Romania). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0613-england-v-croatia",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-13",
+    "effective": "2021-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0613-england-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1015"
+    ],
+    "notes": "R-304: UEFA Euro 2020, Group D, 2021-06-13: England 1-0 Croatia (HT 0-0; Wembley Stadium, London, attendance 18,497 as printed). Scorers as printed: Raheem Sterling 57'. Referee Daniele Orsato (Italy). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Declan Rice; John Stones; Harry Kane; Raheem Sterling; Kieran Trippier; Kalvin Phillips; Tyrone Mings; Mason Mount; Phil Foden. Substitutions as printed (minute; off-names where the page pairs them): Marcus Rashford 71 (for Phil Foden); Jude Bellingham 82 (for Harry Kane); Dominic Calvert-Lewin 90+2 (for Raheem Sterling). England manager and opponent manager: Gareth Southgate; Zlatko Dalić (Croatia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0618-england-v-scotland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-18",
+    "effective": "2021-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0618-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1016"
+    ],
+    "notes": "R-304: UEFA Euro 2020, Group D, 2021-06-18: England 0-0 Scotland (HT 0-0; Wembley Stadium, London, attendance 20,306 as printed). No goals. Referee Antonio Mateu Lahoz (Spain). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Luke Shaw; Declan Rice; John Stones; Harry Kane; Raheem Sterling; Kalvin Phillips; Tyrone Mings; Mason Mount; Phil Foden; Reece James. Substitutions as printed (minute; off-names where the page pairs them): Jack Grealish 63 (for Phil Foden); Marcus Rashford 74 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Steve Clarke (Scotland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0622-england-v-czech-republic",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-22",
+    "effective": "2021-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0622-england-v-czech-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1017"
+    ],
+    "notes": "R-304: UEFA Euro 2020, Group D, 2021-06-22: England 1-0 Czech Republic (HT 1-0; Wembley Stadium, London, attendance 19,104 as printed). Scorers as printed: Raheem Sterling 12'. Referee Artur Soares Dias (Portugal). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Luke Shaw; Declan Rice; John Stones; Harry Maguire; Jack Grealish; Harry Kane; Raheem Sterling; Kalvin Phillips; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Jordan Henderson 45 (for Declan Rice); Marcus Rashford 67 (for Raheem Sterling); Jude Bellingham 68 (for Jack Grealish); Tyrone Mings 79 (for John Stones); Jadon Sancho 84 (for Bukayo Saka). England manager and opponent manager: Gareth Southgate; Jaroslav Šilhavý (Czech Republic). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0629-england-v-germany",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-06-29",
+    "effective": "2021-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0629-england-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1018"
+    ],
+    "notes": "R-304: UEFA Euro 2020, round of sixteen, 2021-06-29: England 2-0 Germany (HT 0-0; Wembley Stadium, London, attendance 41,973 as printed). Scorers as printed: Raheem Sterling 75'; Harry Kane 86'. Referee Danny Makkelie (Netherlands). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Luke Shaw; Declan Rice; John Stones; Harry Maguire; Harry Kane; Raheem Sterling; Kieran Trippier; Kalvin Phillips; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Jack Grealish 69 (for Bukayo Saka); Jordan Henderson 88 (for Declan Rice). England manager and opponent manager: Gareth Southgate; Joachim Löw (Germany). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0703-ukraine-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-07-03",
+    "effective": "2021-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0703-ukraine-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1019"
+    ],
+    "notes": "R-304: UEFA Euro 2020, quarter-final, 2021-07-03: Ukraine 0-4 England (HT 0-1; Stadio Olimpico, Rome, attendance 11,880 as printed). Scorers as printed: Harry Kane 4', 50'; Harry Maguire 46'; Jordan Henderson 63'. Referee Felix Brych (Germany). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Luke Shaw; Declan Rice; John Stones; Harry Maguire; Harry Kane; Raheem Sterling; Kalvin Phillips; Jadon Sancho; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Jordan Henderson 57 (for Declan Rice); Kieran Trippier 65 (for Luke Shaw); Marcus Rashford 65 (for Raheem Sterling); Jude Bellingham 65 (for Kalvin Phillips); Dominic Calvert-Lewin 73 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Andriy Shevchenko (Ukraine). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0707-england-v-denmark",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-07-07",
+    "effective": "2021-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0707-england-v-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1020"
+    ],
+    "notes": "R-304: UEFA Euro 2020, semi-final, 2021-07-07: England 2-1 Denmark (after extra time) (HT 1-1; Wembley Stadium, London, attendance 64,950 as printed). Scorers as printed: Mikkel Damsgaard 30' (Denmark); Simon Kjær 39' (own goal); Harry Kane 104'. Referee Danny Makkelie (Netherlands). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Luke Shaw; Declan Rice; John Stones; Harry Maguire; Harry Kane; Raheem Sterling; Kalvin Phillips; Mason Mount; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Jack Grealish 69 (for Bukayo Saka); Phil Foden 95 (for Mason Mount); Jordan Henderson 95 (for Declan Rice); Kieran Trippier 107 (for Jack Grealish). England manager and opponent manager: Gareth Southgate; Kasper Hjulmand (Denmark). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0711-england-v-italy",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-07-11",
+    "effective": "2021-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0711-england-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1021"
+    ],
+    "notes": "R-304: UEFA Euro 2020, final, 2021-07-11: England 1-1 Italy (after extra time; Italy won 3-2 on penalties) (HT 1-0; Wembley Stadium, London, attendance 67,173 as printed). Scorers as printed: Luke Shaw 2'; Leonardo Bonucci 67' (Italy). Referee Björn Kuipers (Netherlands). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Luke Shaw; Declan Rice; John Stones; Harry Maguire; Harry Kane; Raheem Sterling; Kieran Trippier; Kalvin Phillips; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Bukayo Saka 70 (for Kieran Trippier); Jordan Henderson 74 (for Declan Rice); Jack Grealish 99 (for Mason Mount); Marcus Rashford 120 (for Jordan Henderson); Jadon Sancho 120 (for Kyle Walker). England manager and opponent manager: Gareth Southgate; Roberto Mancini (Italy). Unused substitutes are not listed on englandstats. Shoot-out as printed in order: Domenico Berardi (Italy) scored; Harry Kane scored; Andrea Belotti (Italy) saved; Harry Maguire scored; Leonardo Bonucci (Italy) scored; Marcus Rashford hit the post; Federico Bernardeschi (Italy) scored; Jadon Sancho saved; Jorginho (Italy) saved; Bukayo Saka saved. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0326-england-v-switzerland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-03-26",
+    "effective": "2022-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0326-england-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1029"
+    ],
+    "notes": "R-304: Friendly, 2022-03-26: England 2-1 Switzerland (HT 1-1; Wembley Stadium, London, attendance 78,881 as printed). Scorers as printed: Breel Embolo 22' (Switzerland); Luke Shaw 45+1'; Harry Kane 78' (pen.). Referee Andreas Ekberg (Sweden). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker-Peters; Luke Shaw; Marc Guéhi; Conor Coady; Conor Gallagher; Jordan Henderson; Harry Kane; Phil Foden; Mason Mount; Ben White. Substitutions as printed (minute; off-names where the page pairs them): Tyrick Mitchell 61 (for Luke Shaw); Declan Rice 61 (for Conor Gallagher); Jack Grealish 62 (for Kyle Walker-Peters); Raheem Sterling 62 (for Mason Mount); Jude Bellingham 80 (for Phil Foden); Ollie Watkins 88 (for Harry Kane). England manager and opponent manager: Gareth Southgate; Murat Yakin (Switzerland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0329-england-v-cote-divoire",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-03-29",
+    "effective": "2022-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0329-england-v-cote-divoire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1030"
+    ],
+    "notes": "R-304: Friendly, 2022-03-29: England 3-0 Côte d'Ivoire (HT 2-0 as printed (the page's scorer minutes put Sterling's goal at 45+4', so the printed half-time score is doubtful); Wembley Stadium, London, attendance 73,405 as printed). Scorers as printed: Ollie Watkins 30'; Raheem Sterling 45+4'; Tyrone Mings 90+3'. Referee Erik Lambrechts (Belgium). England XI (the starters on englandstats, shirt order, captain Raheem Sterling): Nick Pope; Ben White; Tyrick Mitchell; Declan Rice; Tyrone Mings; Harry Maguire; Raheem Sterling; James Ward-Prowse; Ollie Watkins; Jude Bellingham; Jack Grealish. Substitutions as printed (minute; off-names where the page pairs them): Kyle Walker-Peters 45 (for Ben White); Luke Shaw 62 (for Tyrick Mitchell); Emile Smith Rowe 62 (for Jack Grealish); Phil Foden 62 (for Raheem Sterling); Harry Kane 62 (for Ollie Watkins); Conor Gallagher 80 (for James Ward-Prowse). England manager and opponent manager: Gareth Southgate; Patrice Beaumelle (Côte d'Ivoire). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0604-hungary-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-06-04",
+    "effective": "2022-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0604-hungary-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1031"
+    ],
+    "notes": "R-304: UEFA Nations League 2022-23, League A Group 3, 2022-06-04: Hungary 1-0 England (HT 0-0; Puskás Aréna, Budapest, attendance 26,935 as printed). Scorers as printed: Dominik Szoboszlai 66' (pen., Hungary). Referee Artur Soares Dias (Portugal). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; James Justin; Declan Rice; Conor Coady; Harry Maguire; Trent Alexander-Arnold; Jude Bellingham; Harry Kane; Jarrod Bowen; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Bukayo Saka 45 (for James Justin); John Stones 62 (for Kyle Walker); Reece James 62 (for Trent Alexander-Arnold); Jack Grealish 62 (for Mason Mount); Kalvin Phillips 79 (for Conor Coady). England manager and opponent manager: Gareth Southgate; Marco Rossi (Hungary). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0607-germany-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-06-07",
+    "effective": "2022-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0607-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1032"
+    ],
+    "notes": "R-304: UEFA Nations League 2022-23, League A Group 3, 2022-06-07: Germany 1-1 England (HT 0-0; Allianz Arena, Munich, attendance 66,289 as printed). Scorers as printed: Jonas Hofmann 50' (Germany); Harry Kane 88' (pen.). Referee Carlos del Cerro Grande (Spain). England XI (the starters on englandstats, shirt order, captain Harry Kane): Jordan Pickford; Kyle Walker; Kieran Trippier; Declan Rice; John Stones; Harry Maguire; Bukayo Saka; Kalvin Phillips; Harry Kane; Raheem Sterling; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Jude Bellingham 15 (for Kalvin Phillips); Jack Grealish 72 (for Mason Mount); Jarrod Bowen 80 (for Bukayo Saka). England manager and opponent manager: Gareth Southgate; Hansi Flick (Germany). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0611-england-v-italy",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-06-11",
+    "effective": "2022-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0611-england-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1033"
+    ],
+    "notes": "R-304: UEFA Nations League 2022-23, League A Group 3, 2022-06-11: England 0-0 Italy (HT 0-0; Molineux Stadium, Wolverhampton, attendance 1,782 as printed). No goals. Referee Szymon Marciniak (Poland). England XI (the starters on englandstats, shirt order, captain Raheem Sterling): Aaron Ramsdale; Reece James; Kieran Trippier; Declan Rice; Fikayo Tomori; Harry Maguire; Jack Grealish; James Ward-Prowse; Tammy Abraham; Raheem Sterling; Mason Mount. Substitutions as printed (minute; off-names where the page pairs them): Harry Kane 65 (for Tammy Abraham); Jarrod Bowen 65 (for Mason Mount); Kalvin Phillips 65 (for Declan Rice); Bukayo Saka 79 (for Raheem Sterling); Marc Guéhi 88 (for Fikayo Tomori). England manager and opponent manager: Gareth Southgate; Roberto Mancini (Italy). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0614-england-v-hungary",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-06-14",
+    "effective": "2022-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0614-england-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1034"
+    ],
+    "notes": "R-304: UEFA Nations League 2022-23, League A Group 3, 2022-06-14: England 0-4 Hungary (HT 0-1; Molineux Stadium, Wolverhampton, attendance 28,839 as printed). Scorers as printed: Roland Sallai 16', 70' (Hungary); Zsolt Nagy 80' (Hungary); Dániel Gazdag 89' (Hungary). Referee Clément Turpin (France). England XI (the starters on englandstats, shirt order, captain Harry Kane): Aaron Ramsdale; Kyle Walker; Reece James; Kalvin Phillips; John Stones; Marc Guéhi; Jarrod Bowen; Conor Gallagher; Harry Kane; Jude Bellingham; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Raheem Sterling 45 (for Jarrod Bowen); Mason Mount 56 (for Conor Gallagher); Phil Foden 68 (for Jude Bellingham); Harry Maguire 85 (for Bukayo Saka). England manager and opponent manager: Gareth Southgate; Marco Rossi (Hungary). Unused substitutes are not listed on englandstats. John Stones was sent off at 82' (second yellow, as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0518-fa-cup-final-manchester-city-watford",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2019-05-18",
+    "effective": "2019-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0518-fa-cup-final-manchester-city-watford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: 2018-19 FA Cup final: Manchester City 6-0 Watford (18 May 2019, Wembley Stadium, London, 85,854; referee Kevin Friend). Scorers: David Silva 26', Gabriel Jesus 38', 68', Kevin De Bruyne 61', Raheem Sterling 81', 87'. Managers Pep Guardiola and Javi Gracia; man of the match Kevin De Bruyne (the page's line-up headings are swapped; assigned by managers and scorers). Route as printed: Manchester City Rotherham United 7-0 (h), Burnley 5-0 (h), Newport County 4-1 (a), Swansea City 3-2 (a), semi-final Brighton & Hove Albion 1-0 (neutral); Watford Woking 2-0 (a), Newcastle United 2-0 (a), Queens Park Rangers 1-0 (a), Crystal Palace 2-1 (h), semi-final Wolverhampton Wanderers 3-2 (neutral). Manchester City XI (manager Pep Guardiola; shirt order not printed here, captain starred as printed): Ederson; Kyle Walker; Vincent Kompany (captain); Aymeric Laporte; Oleksandr Zinchenko; Bernardo Silva; İlkay Gündoğan; David Silva; Riyad Mahrez; Gabriel Jesus; Raheem Sterling. Manchester City substitutions as printed (minute; off-names where the page pairs them): John Stones (79, for David Silva); Kevin De Bruyne (55, for Riyad Mahrez); Leroy Sané (73, for İlkay Gündoğan). Manchester City named unused substitutes: Arijanet Muric; Danilo; Nicolás Otamendi; Sergio Agüero. Watford XI (manager Javi Gracia; shirt order not printed here, captain starred as printed): Heurelho Gomes; Kiko Femenía; Adrian Mariappa; Craig Cathcart; José Holebas; Will Hughes; Abdoulaye Doucouré; Étienne Capoue; Roberto Pereyra; Gerard Deulofeu; Troy Deeney (captain). Watford substitutions as printed (minute; off-names where the page pairs them): Tom Cleverley (73, for Will Hughes); Andre Gray (66, for Deulofeu or Pereyra, pairing not printed); Isaac Success (66, for Deulofeu or Pereyra, pairing not printed). Watford named unused substitutes: Ben Foster; Daryl Janmaat; Adam Masina; Christian Kabasele. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0801-fa-cup-final-arsenal-chelsea",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2020-08-01",
+    "effective": "2020-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0801-fa-cup-final-arsenal-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: 2019-20 FA Cup final: Arsenal 2-1 Chelsea (1 August 2020, 17:30, Wembley Stadium, London, behind closed doors, attendance 0; referee Anthony Taylor; postponed from 23 May because of COVID-19). Scorers: Pierre-Emerick Aubameyang 28' (pen.), 67' (Arsenal); Christian Pulisic 5' (Chelsea). Managers Mikel Arteta and Frank Lampard (head coach); man of the match Aubameyang. The page's line-up headings are swapped; assigned by managers and scorers. Route as printed: Arsenal Leeds United 1-0 (h), Bournemouth 2-1 (a), Portsmouth 2-0 (a), Sheffield United 2-1 (a), semi-final Manchester City 2-0 (neutral); Chelsea Nottingham Forest 2-0 (h), Hull City 2-1 (a), Liverpool 2-0 (h), Leicester City 1-0 (a), semi-final Manchester United 3-1 (neutral). Arsenal XI (manager Mikel Arteta; shirt order not printed here, captain starred as printed): Emiliano Martínez; Rob Holding; David Luiz; Kieran Tierney; Héctor Bellerín; Dani Ceballos; Granit Xhaka; Ainsley Maitland-Niles; Nicolas Pépé; Alexandre Lacazette; Pierre-Emerick Aubameyang (captain). Arsenal substitutions as printed (minute; off-names where the page pairs them): Sokratis Papastathopoulos (88, for David Luiz); Sead Kolašinac (90+13, for Kieran Tierney); Eddie Nketiah (82, for Alexandre Lacazette). Arsenal named unused substitutes: Matt Macey; Lucas Torreira; Joe Willock; Matt Smith; Bukayo Saka; Reiss Nelson. Chelsea XI (manager Frank Lampard; shirt order not printed here, captain starred as printed): Willy Caballero; César Azpilicueta (captain); Kurt Zouma; Antonio Rüdiger; Reece James; Jorginho; Mateo Kovačić; Marcos Alonso; Mason Mount; Olivier Giroud; Christian Pulisic. Chelsea substitutions as printed (minute; off-names where the page pairs them): Andreas Christensen (35, for César Azpilicueta); Pedro (49, for Christian Pulisic); Ross Barkley, Callum Hudson-Odoi and Tammy Abraham (78, on for Mason Mount, Antonio Rüdiger and Olivier Giroud; the page gives the three pairs of names but not which replaced which); Mateo Kovačić was sent off at 73'. Chelsea named unused substitutes: Kepa Arrizabalaga; Fikayo Tomori; Emerson; N'Golo Kanté. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0515-fa-cup-final-leicester-city-chelsea",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2021-05-15",
+    "effective": "2021-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0515-fa-cup-final-leicester-city-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: 2020-21 FA Cup final: Chelsea 0-1 Leicester City (15 May 2021, 17:15, Wembley Stadium, London, attendance 20,000 as printed; referee Michael Oliver). Scorer: Youri Tielemans 63' (Leicester City). Managers Thomas Tuchel and Brendan Rodgers; man of the match Youri Tielemans. Leicester City's first FA Cup. The headings match the title on this page. The page's text and its line-up table differ in places on the substitutions; the table times are used. Route as printed: Chelsea Morecambe 4-0 (h), Luton Town 3-1 (h), Barnsley 1-0 (a), Sheffield United 2-0 (h), semi-final Manchester City 1-0 (neutral); Leicester City Stoke City 4-0 (a), Brentford 3-1 (a), Brighton & Hove Albion 1-0 (h), Manchester United 3-1 (h), semi-final Southampton 1-0 (neutral). Chelsea XI (manager Thomas Tuchel; shirt order not printed here, captain starred as printed): Kepa Arrizabalaga; César Azpilicueta (captain); Thiago Silva; Antonio Rüdiger; Reece James; N'Golo Kanté; Jorginho; Marcos Alonso; Hakim Ziyech; Mason Mount; Timo Werner. Chelsea substitutions as printed (minute; off-names where the page pairs them): Ben Chilwell (68, on; Alonso and Ziyech off at 68'); Christian Pulisic (68); Callum Hudson-Odoi (76); Kai Havertz (75); Olivier Giroud (82); the page prints the off-minutes Azpilicueta 76', Jorginho 75', Alonso 68', Ziyech 68', Werner 82' and does not pair every change. Chelsea named unused substitutes: Édouard Mendy; Kurt Zouma; Emerson; Billy Gilmour. Leicester City XI (manager Brendan Rodgers; shirt order not printed here, captain starred as printed): Kasper Schmeichel (captain); Wesley Fofana; Jonny Evans; Çağlar Söyüncü; Timothy Castagne; Youri Tielemans; Wilfred Ndidi; Luke Thomas; Ayoze Pérez; Kelechi Iheanacho; Jamie Vardy. Leicester City substitutions as printed (minute; off-names where the page pairs them): Marc Albrighton (34, on; Evans off 34'); James Maddison (67, Iheanacho off 67'); Wes Morgan (82); Hamza Choudhury (82); the page prints off-minutes Luke Thomas 82' and Ayoze Pérez 82' without pairing the two substitutes. Leicester City named unused substitutes: Danny Ward; Daniel Amartey; Ricardo Pereira; Nampalys Mendy; Dennis Praet. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0514-fa-cup-final-liverpool-chelsea",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2022-05-14",
+    "effective": "2022-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0514-fa-cup-final-liverpool-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final"
+    ],
+    "notes": "R-304: 2021-22 FA Cup final: Chelsea 0-0 Liverpool after extra time, Liverpool won 6-5 on penalties (14 May 2022, 16:45, Wembley Stadium, London, 84,897; referee Craig Pawson). No goals. Managers Thomas Tuchel and Jurgen Klopp; man of the match Luis Diaz. Shoot-out by team as printed: Chelsea Alonso scored, Azpilicueta missed (hit the post), James scored, Barkley scored, Jorginho scored, Ziyech scored, Mount missed (saved by Alisson); Liverpool Milner, Thiago, Firmino, Alexander-Arnold scored, Mane missed (saved by Mendy), Jota scored, Tsimikas scored. The page's headings are swapped (the Mendy, Chalobah, Tuchel list under the Liverpool heading); assigned by managers. Route as printed: Chelsea Chesterfield 5-1 (h), Plymouth Argyle 2-1 (h), Luton Town 3-2 (a), Middlesbrough 2-0 (a), semi-final Crystal Palace 2-0 (neutral); Liverpool Shrewsbury Town 4-1 (h), Cardiff City 3-1 (h), Norwich City 2-1 (h), Nottingham Forest 1-0 (a), semi-final Manchester City 3-2 (neutral). Chelsea XI (manager Thomas Tuchel; shirt order not printed here, captain starred as printed): Édouard Mendy; Trevoh Chalobah; Thiago Silva; Antonio Rüdiger; Reece James; Jorginho (captain); Mateo Kovačić; Marcos Alonso; Mason Mount; Christian Pulisic; Romelu Lukaku. Chelsea substitutions as printed (minute; off-names where the page pairs them): César Azpilicueta (106, matching Chalobah off 106'); N'Golo Kanté (66, matching Kovačić off 66'); Ruben Loftus-Cheek (106, off 120'); Hakim Ziyech (85, matching Lukaku off 85'); Ross Barkley (120, matching Loftus-Cheek off 120'); pairings by minute only. Chelsea named unused substitutes: Kepa Arrizabalaga; Malang Sarr; Saúl; Timo Werner. Liverpool XI (manager Jürgen Klopp; shirt order not printed here, captain starred as printed): Alisson; Trent Alexander-Arnold; Ibrahima Konaté; Virgil van Dijk; Andy Robertson; Naby Keïta; Jordan Henderson (captain); Thiago; Mohamed Salah; Sadio Mané; Luis Díaz. Liverpool substitutions as printed (minute; off-names where the page pairs them): Joël Matip (91, matching Van Dijk off 91'); Kostas Tsimikas (111, matching Robertson off 111'); James Milner (74, matching Keïta off 74'); Diogo Jota (33, matching Salah off 33'); Roberto Firmino (98, matching Díaz off 98'); pairings by minute only. Liverpool named unused substitutes: Caoimhín Kelleher; Joe Gomez; Curtis Jones; Divock Origi. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0224-efl-cup-final-manchester-city-chelsea",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2019-02-24",
+    "effective": "2019-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0224-efl-cup-final-manchester-city-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_EFL_Cup_final"
+    ],
+    "notes": "R-304: 2018-19 EFL Cup final: Chelsea 0-0 Manchester City after extra time, Manchester City won 4-3 on penalties (24 February 2019, Wembley Stadium, London, 81,775; referee Jon Moss). No goals. Managers Maurizio Sarri and Pep Guardiola; man of the match Bernardo Silva. Shoot-out as printed (Chelsea first): Jorginho saved (Ederson); Gündoğan scored; Azpilicueta scored; Agüero scored; Emerson scored; Sané saved (Kepa Arrizabalaga); David Luiz hit the post; Bernardo Silva scored; Hazard scored; Sterling scored. The page's line-up headings are swapped; assigned by managers. Route as printed: Chelsea Liverpool 2-1 (a), Derby County 3-2 (h), Bournemouth 1-0 (h), semi-final Tottenham Hotspur 0-1 (a) and 2-1 (h), 4-2 on penalties; Manchester City Oxford United 3-0 (a), Fulham 2-0 (h), Leicester City 1-1 (a, 3-1 on penalties), semi-final Burton Albion 9-0 (h) and 1-0 (a). Chelsea XI (manager Maurizio Sarri; shirt order not printed here, captain starred as printed): Kepa Arrizabalaga; César Azpilicueta (captain); Antonio Rüdiger; David Luiz; Emerson; N'Golo Kanté; Jorginho; Ross Barkley; Willian; Eden Hazard; Pedro. Chelsea substitutions as printed (minute; off-names where the page pairs them): Ruben Loftus-Cheek (89, for Ross Barkley); Callum Hudson-Odoi (79, for Pedro); Gonzalo Higuaín (95, for Willian). Chelsea named unused substitutes: Willy Caballero; Andreas Christensen; Mateo Kovačić; Olivier Giroud. Manchester City XI (manager Pep Guardiola; shirt order not printed here, captain starred as printed): Ederson; Kyle Walker; Nicolás Otamendi; Aymeric Laporte; Oleksandr Zinchenko; Kevin De Bruyne; Fernandinho; David Silva (captain); Bernardo Silva; Sergio Agüero; Raheem Sterling. Manchester City substitutions as printed (minute; off-names where the page pairs them): Vincent Kompany (46, for Aymeric Laporte); Leroy Sané (86, for Kevin De Bruyne); Danilo (91, for Fernandinho); İlkay Gündoğan (79, for David Silva). Manchester City named unused substitutes: Arijanet Muric; Riyad Mahrez; Phil Foden. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0301-efl-cup-final-manchester-city-aston-villa",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2020-03-01",
+    "effective": "2020-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0301-efl-cup-final-manchester-city-aston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: 2019-20 EFL Cup final: Aston Villa 1-2 Manchester City (1 March 2020, 16:30, Wembley Stadium, London, 82,145; referee Lee Mason). Scorers: Mbwana Samatta 41' (Aston Villa); Sergio Agüero 20', Rodri 30' (Manchester City). Managers Dean Smith and Pep Guardiola; man of the match Phil Foden. The page's headings are swapped; assigned by managers and scorers. Route as printed: Aston Villa Crewe Alexandra 6-1 (a), Brighton & Hove Albion 3-1 (a), Wolverhampton Wanderers 2-1 (h), Liverpool 5-0 (h), semi-final Leicester City 1-1 (a) and 2-1 (h); Manchester City Preston North End 3-0 (a), Southampton 3-1 (h), Oxford United 3-1 (a), semi-final Manchester United 3-1 (a) and 0-1 (h). Aston Villa XI (manager Dean Smith; shirt order not printed here, captain starred as printed): Ørjan Nyland; Frédéric Guilbert; Björn Engels; Tyrone Mings; Matt Targett; Douglas Luiz; Marvelous Nakamba; Ahmed Elmohamady; Jack Grealish (captain); Anwar El Ghazi; Mbwana Samatta. Aston Villa substitutions as printed (minute; off-names where the page pairs them): Conor Hourihane (70); Trézéguet (70); Keinan Davis (80); the page prints off-minutes Elmohamady 70', El Ghazi 70', Samatta 80' without pairing the substitutes. Aston Villa named unused substitutes: Pepe Reina; Neil Taylor; Ezri Konsa; Henri Lansbury. Manchester City XI (manager Pep Guardiola; shirt order not printed here, captain starred as printed): Claudio Bravo; Kyle Walker; John Stones; Fernandinho; Oleksandr Zinchenko; İlkay Gündoğan; Rodri; Phil Foden; David Silva (captain); Raheem Sterling; Sergio Agüero. Manchester City substitutions as printed (minute; off-names where the page pairs them): Kevin De Bruyne (58, for İlkay Gündoğan); Bernardo Silva (77, David Silva off 77'); Gabriel Jesus (84, Agüero off 84'). Manchester City named unused substitutes: Ederson; Benjamin Mendy; Nicolás Otamendi; Riyad Mahrez. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2021-04-25",
+    "effective": "2021-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final"
+    ],
+    "notes": "R-304: 2020-21 EFL Cup final: Manchester City 1-0 Tottenham Hotspur (25 April 2021, 16:30, Wembley Stadium, London, 7,773; referee Paul Tierney). Scorer: Aymeric Laporte 82'. Managers Pep Guardiola and Ryan Mason (interim); man of the match Riyad Mahrez. The page's headings are swapped; assigned by content. Route as printed: Manchester City Bournemouth 2-1 (h), Burnley 3-0 (a), Arsenal 4-1 (a), semi-final Manchester United 2-0 (a); Tottenham Hotspur Leyton Orient walkover (3-0 awarded, a), Chelsea 1-1 (h, won 5-4 on penalties), Stoke City 3-1 (a), semi-final Brentford 2-0 (h). Manchester City XI (manager Pep Guardiola; shirt order not printed here, captain starred as printed): Zack Steffen; Kyle Walker; Rúben Dias; Aymeric Laporte; João Cancelo; Kevin De Bruyne; Fernandinho (captain); İlkay Gündoğan; Riyad Mahrez; Raheem Sterling; Phil Foden. Manchester City substitutions as printed (minute; off-names where the page pairs them): Rodri (84, for Fernandinho); Bernardo Silva (87, for Kevin De Bruyne). Manchester City named unused substitutes: Ederson; Nathan Aké; Oleksandr Zinchenko; Benjamin Mendy; Gabriel Jesus; Sergio Agüero; Ferran Torres. Tottenham Hotspur XI (manager Ryan Mason; shirt order not printed here, captain starred as printed): Hugo Lloris (captain); Serge Aurier; Toby Alderweireld; Eric Dier; Sergio Reguilón; Harry Winks; Pierre-Emile Højbjerg; Lucas Moura; Giovani Lo Celso; Son Heung-min; Harry Kane. Tottenham Hotspur substitutions as printed (minute; off-names where the page pairs them): Moussa Sissoko (67, for Giovani Lo Celso); Gareth Bale (67, for Lucas Moura); Dele Alli (84, for Pierre-Emile Højbjerg); Steven Bergwijn (90, for Serge Aurier). Tottenham Hotspur named unused substitutes: Joe Hart; Davinson Sánchez; Japhet Tanganga; Erik Lamela; Tanguy Ndombele. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0227-efl-cup-final-liverpool-chelsea",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2022-02-27",
+    "effective": "2022-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0227-efl-cup-final-liverpool-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final"
+    ],
+    "notes": "R-304: 2021-22 EFL Cup final: Chelsea 0-0 Liverpool after extra time, Liverpool won 11-10 on penalties (27 February 2022, 16:30, Wembley Stadium, London, 85,512; referee Stuart Attwell). No goals. Managers Thomas Tuchel and Jurgen Klopp; man of the match Virgil van Dijk. Shoot-out by team as printed: Chelsea Alonso, Lukaku, Havertz, James, Jorginho, Rudiger, Kante, Werner, Silva, Chalobah scored and Kepa Arrizabalaga missed the eleventh; Liverpool Milner, Fabinho, Van Dijk, Alexander-Arnold, Salah, Jota, Origi, Robertson, Elliott, Konate and Kelleher scored. Kepa Arrizabalaga came on for Mendy at 120' (as printed). Route as printed: Chelsea Aston Villa 1-1 (h, won 4-3 on penalties), Southampton 1-1 (h, won 4-3 on penalties), Brentford 2-0 (a), semi-final Tottenham Hotspur 2-0 (h) and 1-0 (a); Liverpool Norwich City 3-0 (a), Preston North End 2-0 (a), Leicester City 3-3 (h, won 5-4 on penalties), semi-final Arsenal 0-0 (h) and 2-0 (a). Chelsea XI (manager Thomas Tuchel; shirt order not printed here, captain starred as printed): Édouard Mendy; Trevoh Chalobah; Thiago Silva; Antonio Rüdiger; César Azpilicueta (captain); N'Golo Kanté; Mateo Kovačić; Marcos Alonso; Mason Mount; Christian Pulisic; Kai Havertz. Chelsea substitutions as printed (minute; off-names where the page pairs them): Kepa Arrizabalaga (120, for Édouard Mendy); Reece James (57); Jorginho (106); Romelu Lukaku (74); Timo Werner (74); the page prints off-minutes Azpilicueta 57', Kovačić 106', Mount 74', Pulisic 74' and pairs only Kepa and Mendy. Chelsea named unused substitutes: Malang Sarr; Ruben Loftus-Cheek; Saúl; Callum Hudson-Odoi. Liverpool XI (manager Jürgen Klopp; shirt order not printed here, captain starred as printed): Caoimhín Kelleher; Trent Alexander-Arnold; Joël Matip; Virgil van Dijk; Andy Robertson; Jordan Henderson (captain); Fabinho; Naby Keïta; Mohamed Salah; Sadio Mané; Luis Díaz. Liverpool substitutions as printed (minute; off-names where the page pairs them): Ibrahima Konaté (91); James Milner (80); Harvey Elliott (79); Diogo Jota (80); Divock Origi (97); the page prints off-minutes Matip 91', Henderson 79', Keïta 80', Mané 80', Díaz 97' and pairs by minute only. Liverpool named unused substitutes: Alisson; Kostas Tsimikas; Alex Oxlade-Chamberlain; Takumi Minamino. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0601-champions-league-final-liverpool-tottenham-hotspur",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-01",
+    "effective": "2019-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0601-champions-league-final-liverpool-tottenham-hotspur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: 2018-19 UEFA Champions League final: Tottenham Hotspur 0-2 Liverpool (1 June 2019, Estadio Metropolitano, Madrid, 63,272; referee Damir Skomina, Slovenia). Scorers: Mohamed Salah 2' (pen.), Divock Origi 87' (Liverpool). Managers Mauricio Pochettino and Jurgen Klopp; man of the match Virgil van Dijk. The page's headings are swapped (the Lloris, Kane list is under the Liverpool heading); assigned by captains, managers and scorers. Liverpool's sixth European Cup. Route as printed: Tottenham Hotspur Group B runners-up (8 points; level with Inter Milan, through on head-to-head), Borussia Dortmund 4-0 on aggregate (3-0 h, 1-0 a), Manchester City 4-4 on aggregate, through on away goals (1-0 h, 3-4 a), Ajax 3-3 on aggregate, through on away goals (0-1 h, 3-2 a); Liverpool Group C runners-up (9 points), Bayern Munich 3-1 on aggregate (0-0 h, 3-1 a), FC Porto 6-1 (2-0 h, 4-1 a), Barcelona 4-3 (0-3 a, 4-0 h). Tottenham Hotspur XI (manager Mauricio Pochettino; shirt order not printed here, captain starred as printed): Hugo Lloris (captain); Kieran Trippier; Toby Alderweireld; Jan Vertonghen; Danny Rose; Moussa Sissoko; Harry Winks; Dele Alli; Christian Eriksen; Son Heung-min; Harry Kane. Tottenham Hotspur substitutions as printed (minute; off-names where the page pairs them): Eric Dier (74, for Moussa Sissoko); Lucas Moura (66, for Harry Winks); Fernando Llorente (81, for Dele Alli). Tottenham Hotspur named unused substitutes: Michel Vorm; Paulo Gazzaniga; Davinson Sánchez; Kyle Walker-Peters; Juan Foyth; Serge Aurier; Ben Davies; Erik Lamela; Victor Wanyama. Liverpool XI (manager Jürgen Klopp; shirt order not printed here, captain starred as printed): Alisson; Trent Alexander-Arnold; Joël Matip; Virgil van Dijk; Andy Robertson; Jordan Henderson (captain); Fabinho; Georginio Wijnaldum; Mohamed Salah; Roberto Firmino; Sadio Mané. Liverpool substitutions as printed (minute; off-names where the page pairs them): James Milner (62, for Georginio Wijnaldum); Joe Gomez (90, for Sadio Mané); Divock Origi (for Roberto Firmino per the article text; the captured line-up does not show his number or minute). Liverpool named unused substitutes: Simon Mignolet; Caoimhín Kelleher; Dejan Lovren; Alberto Moreno; Adam Lallana; Alex Oxlade-Chamberlain. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0529-europa-league-final-chelsea-arsenal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-29",
+    "effective": "2019-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0529-europa-league-final-chelsea-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: 2018-19 UEFA Europa League final: Chelsea 4-1 Arsenal (29 May 2019, Olympic Stadium, Baku, 51,370; referee Gianluca Rocchi, Italy). Scorers: Olivier Giroud 49', Pedro 60', Eden Hazard 65' (pen.), 72' (Chelsea); Alex Iwobi 69' (Arsenal). Managers Maurizio Sarri and Unai Emery; man of the match Eden Hazard. The page's headings are swapped; assigned by managers and scorers. The page lists 11 Chelsea substitutes (not 12); nothing inferred. Route as printed (two rows assigned by row order, less certain: Rennes, Dynamo Kyiv): Chelsea Malmo FF 5-1, Rennes 4-3, Slavia Prague 5-3, semi-final Eintracht Frankfurt 2-2 (4-3 on penalties); Arsenal BATE Borisov 3-1, Dynamo Kyiv 8-0, Napoli 3-0, semi-final Valencia 7-3 (all aggregates). Chelsea XI (manager Maurizio Sarri; shirt order not printed here, captain starred as printed): Kepa Arrizabalaga; César Azpilicueta (captain); Andreas Christensen; David Luiz; Emerson Palmieri; N'Golo Kanté; Jorginho; Mateo Kovačić; Pedro; Olivier Giroud; Eden Hazard. Chelsea substitutions as printed (minute; off-names where the page pairs them): Willian (71, for Pedro); Ross Barkley (76, for Mateo Kovačić); Davide Zappacosta (89, for Eden Hazard). Chelsea named unused substitutes: Willy Caballero; Jamie Cumming; Marcos Alonso; Gary Cahill; Ethan Ampadu; Conor Gallagher; George McEachran; Gonzalo Higuaín. Arsenal XI (manager Unai Emery; shirt order not printed here, captain starred as printed): Petr Čech; Sokratis Papastathopoulos; Laurent Koscielny (captain); Nacho Monreal; Ainsley Maitland-Niles; Lucas Torreira; Granit Xhaka; Sead Kolašinac; Mesut Özil; Alexandre Lacazette; Pierre-Emerick Aubameyang. Arsenal substitutions as printed (minute; off-names where the page pairs them): Matteo Guendouzi and Alex Iwobi (66, on; Monreal and Torreira off, pairing not printed); Joe Willock (77, for Mesut Özil). Arsenal named unused substitutes: Bernd Leno; Dejan Iliev; Stephan Lichtsteiner; Shkodran Mustafi; Carl Jenkinson; Mohamed Elneny; Danny Welbeck; Eddie Nketiah; Bukayo Saka. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0529-champions-league-final-chelsea-manchester-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-29",
+    "effective": "2021-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0529-champions-league-final-chelsea-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: 2020-21 UEFA Champions League final: Manchester City 0-1 Chelsea (29 May 2021, Estadio do Dragao, Porto, 14,110; referee Antonio Mateu Lahoz, Spain). Scorer: Kai Havertz 42' (Chelsea). Managers Pep Guardiola and Thomas Tuchel; man of the match N'Golo Kante. Chelsea's second European Cup. The page's bold headings look swapped but the line-up contents follow the title order (City then Chelsea). Route as printed: Manchester City Group C winners (16 points), Borussia Monchengladbach 4-0 (both legs in Budapest), Borussia Dortmund 4-2, Paris Saint-Germain 4-1; Chelsea Group E winners (14 points), Atletico Madrid 3-0 (first leg in Bucharest), Porto 2-1 on aggregate (both legs in Seville; the leg scores as printed are unclear), Real Madrid 3-1 (1-1 away, 2-0 home). Manchester City XI (manager Pep Guardiola; shirt order not printed here, captain starred as printed): Ederson; Kyle Walker; John Stones; Rúben Dias; Oleksandr Zinchenko; Bernardo Silva; İlkay Gündoğan; Phil Foden; Kevin De Bruyne (captain); Riyad Mahrez; Raheem Sterling. Manchester City substitutions as printed (minute; off-names where the page pairs them): Gabriel Jesus (60, for Kevin De Bruyne); Fernandinho (64, for Bernardo Silva); Sergio Agüero (77, for Raheem Sterling). Manchester City named unused substitutes: Zack Steffen; Scott Carson; Nathan Aké; Aymeric Laporte; Benjamin Mendy; João Cancelo; Eric García; Rodri; Ferran Torres. Chelsea XI (manager Thomas Tuchel; shirt order not printed here, captain starred as printed): Édouard Mendy; César Azpilicueta (captain); Thiago Silva; Antonio Rüdiger; Reece James; Ben Chilwell; Jorginho; N'Golo Kanté; Kai Havertz; Mason Mount; Timo Werner. Chelsea substitutions as printed (minute; off-names where the page pairs them): Andreas Christensen (39, for Thiago Silva); Christian Pulisic (66, for Timo Werner); Mateo Kovačić (80, for Mason Mount). Chelsea named unused substitutes: Kepa Arrizabalaga; Willy Caballero; Marcos Alonso; Kurt Zouma; Emerson Palmieri; Callum Hudson-Odoi; Hakim Ziyech; Billy Gilmour; Olivier Giroud. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0526-europa-league-final-villarreal-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-26",
+    "effective": "2021-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0526-europa-league-final-villarreal-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: 2020-21 UEFA Europa League final: Villarreal 1-1 Manchester United after extra time, Villarreal won 11-10 on penalties (26 May 2021, Stadion Gdansk, Gdansk, 9,412; referee Clement Turpin, France). Scorers: Gerard Moreno 29' (Villarreal); Edinson Cavani 55' (Manchester United). Managers Unai Emery and Ole Gunnar Solskjaer; man of the match Etienne Capoue. Shoot-out by team as printed: Villarreal Gerard Moreno, Raba, Alcacer, Moreno, Parejo, Gomez, Albiol, Coquelin, Gaspar, Torres and Rulli scored; Manchester United Mata, Telles, Fernandes, Rashford, Cavani, Fred, James, Shaw, Tuanzebe and Lindelof scored and De Gea's kick was saved by Rulli. The page's headings are swapped; assigned by managers and the goal. Route as printed (semi-final not shown in the page read): Villarreal Red Bull Salzburg 4-1, Dynamo Kyiv 4-0, Dinamo Zagreb 3-1, Arsenal 2-1 (2-1 h, 0-0 a); Manchester United Real Sociedad 4-0, Milan 2-1, Granada 4-0, semi-final Roma 8-5 (6-2 h, 2-3 a). Villarreal XI (manager Unai Emery; shirt order not printed here, captain starred as printed): Gerónimo Rulli; Juan Foyth; Raúl Albiol (captain); Pau Torres; Alfonso Pedraza; Dani Parejo; Étienne Capoue; Manu Trigueros; Gerard Moreno; Carlos Bacca; Yéremy Pino. Villarreal substitutions as printed (minute; off-names where the page pairs them): Mario Gaspar (88); Alberto Moreno (88); Francis Coquelin (60); Moi Gómez (77); Paco Alcácer (77); Dani Raba (120+3); the page prints off-minutes Foyth 88', Pedraza 88', Trigueros 77', Pino 77', Bacca 60', Capoue 120+3' and does not pair every change. Villarreal named unused substitutes: Sergio Asenjo; Ramiro Funes Mori; Pervis Estupiñán; Rubén Peña; Jaume Costa; Fer Niño. Manchester United XI (manager Ole Gunnar Solskjær; shirt order not printed here, captain starred as printed): David de Gea; Aaron Wan-Bissaka; Victor Lindelöf; Eric Bailly; Luke Shaw; Paul Pogba; Scott McTominay; Mason Greenwood; Bruno Fernandes (captain); Marcus Rashford; Edinson Cavani. Manchester United substitutions as printed (minute; off-names where the page pairs them): Fred (100); Axel Tuanzebe (116); Daniel James (116); Alex Telles (120+3); Juan Mata (120+3); the page prints off-minutes Greenwood 100', Bailly 116', Pogba 116', Wan-Bissaka 120+3', McTominay 120+3' and does not pair them. Manchester United named unused substitutes: Lee Grant; Dean Henderson; Harry Maguire; Brandon Williams; Amad Diallo; Nemanja Matić; Donny van de Beek. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0528-champions-league-final-real-madrid-liverpool",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-28",
+    "effective": "2022-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0528-champions-league-final-real-madrid-liverpool",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: 2021-22 UEFA Champions League final: Liverpool 0-1 Real Madrid (28 May 2022, Stade de France, Saint-Denis, 75,000; referee Clement Turpin, France). Scorer: Vinicius Junior 59' (Real Madrid; the introduction credits Federico Valverde with the assist). Managers Jurgen Klopp and Carlo Ancelotti; man of the match Thibaut Courtois. The page's headings are ambiguous; line-ups assigned by managers and players. Route as printed (finalist's score first): Liverpool Inter Milan 2-1 (2-0 a, 0-1 h), Benfica 6-4 (3-1 a, 3-3 h), Villarreal 5-2 (2-0 h, 3-2 a); Real Madrid Paris Saint-Germain 3-2 (0-1 a, 3-1 h), Chelsea 5-4 (3-1 a, 2-3 after extra time h), Manchester City 6-5 (3-4 a, 3-1 after extra time h). Liverpool XI (manager Jürgen Klopp; shirt order not printed here, captain starred as printed): Alisson; Trent Alexander-Arnold; Ibrahima Konaté; Virgil van Dijk; Andy Robertson; Jordan Henderson (captain); Fabinho; Thiago; Mohamed Salah; Sadio Mané; Luis Díaz. Liverpool substitutions as printed (minute; off-names where the page pairs them): Diogo Jota (65, for Luis Díaz); Naby Keïta and Roberto Firmino (77, on for Thiago and Jordan Henderson; the page does not say which replaced which). Liverpool named unused substitutes: Caoimhín Kelleher; Joe Gomez; Kostas Tsimikas; Joël Matip; James Milner; Alex Oxlade-Chamberlain; Curtis Jones; Harvey Elliott; Takumi Minamino. Real Madrid XI (manager Carlo Ancelotti; shirt order not printed here, captain starred as printed): Thibaut Courtois; Dani Carvajal; Éder Militão; David Alaba; Ferland Mendy; Luka Modrić; Casemiro; Toni Kroos; Federico Valverde; Karim Benzema (captain); Vinícius Júnior. Real Madrid substitutions as printed (minute; off-names where the page pairs them): Eduardo Camavinga (86, for Federico Valverde); Dani Ceballos (90, for Luka Modrić); Rodrygo (90+3, for Vinícius Júnior). Real Madrid named unused substitutes: Andriy Lunin; Nacho; Marcelo; Lucas Vázquez; Isco; Eden Hazard; Marco Asensio; Gareth Bale; Mariano. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   }
 ]

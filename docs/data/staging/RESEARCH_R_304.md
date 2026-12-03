@@ -32,3 +32,13 @@ Sources through the fetch tool only (a small model summarised each page, so ever
 1. English clubs in the Champions League and Europa League 2018-19 to 2021-22: group tables and knockout legs (Wikipedia group-stage and knockout pages), plus the UEFA Super Cup and Club World Cup matches.
 2. The 20 placeholder men of this batch and the surname-only men, resolved through Wikipedia player pages; semi-final line-ups of the FA Cup and EFL Cup 2019-22.
 3. England 2022-23 and 2023-24 (Nations League 2023, Euro 2024) in the same shape, and the 2018 World Cup / qualifying run if the brief changes.
+
+## Fold (R-304, 2026-12-03)
+- `incoming/R-304/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 143 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2018-19/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2019-20/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2020-21/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2021-22/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
