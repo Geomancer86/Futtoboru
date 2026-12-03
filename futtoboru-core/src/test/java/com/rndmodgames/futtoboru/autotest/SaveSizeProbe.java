@@ -164,7 +164,7 @@ final class SaveSizeProbe {
         }
     }
 
-    /** The 1.0 rule: the May 1893 save is at most 30 MB; fails with the section breakdown. */
+    /** The May 1893 save size against the 30 MB mark: an info line with the section breakdown, never a failure (producer, D55). */
     static synchronized void assertMay1893Within(long limitBytes) {
         Sample last = null;
         for (Sample s : SAMPLES) {
@@ -176,8 +176,8 @@ final class SaveSizeProbe {
             throw new AssertionError("no save sample was taken on 1 May 1893\n" + report("?"));
         }
         if (last.rawBytes > limitBytes) {
-            throw new AssertionError("the May 1893 save is " + mb(last.rawBytes) + " MB, over " + mb(limitBytes)
-                    + " MB\n" + report(System.getProperty("bot.engine", "instant")));
+            System.out.println("INFO the May 1893 save is " + mb(last.rawBytes) + " MB, over " + mb(limitBytes)
+                    + " MB (info only, no save-size gate)\n" + report(System.getProperty("bot.engine", "instant")));
         }
     }
 

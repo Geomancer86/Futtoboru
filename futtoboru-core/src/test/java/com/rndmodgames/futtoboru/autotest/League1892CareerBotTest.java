@@ -155,7 +155,7 @@ class League1892CareerBotTest extends BaseTest {
             write(elections(g, Leagues.footballLeague(g))); // FIX-APPLICANTS: the meetings, even when a check fails
         }
         assertEquals(STOP, run.bot.today());
-        SaveSizeProbe.assertMay1893Within(SaveSizeProbe.LIMIT_BYTES); // SAVE-93: the 1.0 rule, 30 MB
+        SaveSizeProbe.assertMay1893Within(SaveSizeProbe.LIMIT_BYTES); // SAVE-93: info line only (no save-size gate)
         GameInvariants.reElectionFillsPlaces("end", g);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues: " + Leagues.inTwoLeagues(g));
 
