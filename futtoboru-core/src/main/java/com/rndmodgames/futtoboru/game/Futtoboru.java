@@ -339,10 +339,24 @@ public class Futtoboru extends Game {
      * game gets a fresh seed unless one is forced ({@link #reseedForNewGame()}).
      */
     public void prepareNewGame() {
+        prepareNewGame(null);
+    }
+
+    /**
+     * NG-WORLD (DIV-02): {@link #prepareNewGame()} with the world seed the player typed or rolled on New Career
+     * ({@code null} = the session's usual seed: the forced one, else a fresh one). The same seed and the same choices
+     * make the same world.
+     */
+    public void prepareNewGame(Long worldSeed) {
         Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
         awaitAutosave();
         session.setGame(null);
-        reseedForNewGame();
+        if (worldSeed != null) {
+            setSeed(worldSeed);
+            Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
+        } else {
+            reseedForNewGame();
+        }
         DatabaseLoader.setRandom(random.fork("database"));
         DatabaseLoader.rebuild();
         createEngine();

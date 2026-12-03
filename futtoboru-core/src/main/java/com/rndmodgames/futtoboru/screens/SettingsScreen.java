@@ -499,7 +499,10 @@ public class SettingsScreen implements Screen {
         worldRow(pane, text("match_engine"), engine == null ? text("settings_world_unknown")
                 : text(MatchEngine.ECS.equals(engine) ? "match_engine_new" : "match_engine_classic"), help);
         if (current.getSeed() != null) {
-            worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
+            // NG-WORLD (DIV-02): a seed typed at New Career says so
+            String seed = Long.toString(current.getSeed());
+            worldRow(pane, text("settings_world_seed"), WorldOptions.seedTyped(current)
+                    ? LanguageModLoader.format("settings_world_seed_typed", seed) : seed, help);
         }
         String inflation = world.get(WorldOptions.INFLATION);
         worldRow(pane, text("inflation"), inflation == null ? text("settings_world_unknown")

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "test-league",
+    "name": "Test League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://example.org/league"
+    ]
+  }
+]
