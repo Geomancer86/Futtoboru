@@ -42,3 +42,8 @@ Only the 1893 final, the 1893 semi-finals and a few League matches print linesme
 1. Wikipedia/RSSSF-style semi-final and quarter-final officials, if any free page prints them.
 2. Re-read the Blue Correspondent May pages and 1892-93 Dec/Jan chunks for Cup replays missed by the summaries.
 3. Cross-check the date of every "date-from-report" row against `league_1889-91_reference.json` etc.
+
+## Fold (R-423, 2026-12-03)
+- `incoming/R-423/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/officials_real_1888-93.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
