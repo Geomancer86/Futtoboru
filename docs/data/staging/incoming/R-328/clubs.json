@@ -1,0 +1,530 @@
+[
+ {
+  "id": "barracas-central",
+  "name": "Barracas Central",
+  "fullName": "Club Atlético Barracas Central",
+  "founded": 1904,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Barracas_Central"
+  ],
+  "notes": "R-328: es Wikipedia: founded 5 April 1904 in the Barracas district of Buenos Aires (founders not printed); red and white; El Guapo. It joined the AFA in 1911 under the name Villa Soldati and took its current name in 1913. First division 1920-30 (the 1919 División Intermedia title), Primera C 2009-10, Primera B Nacional from 2019, Primera División by the 2021 playoff. 8 seasons in the 2011-25 Argentine tables. First 100,000 of 135,792 characters read.",
+  "nameHistory": [
+   {
+    "name": "Villa Soldati",
+    "from": 1911,
+    "to": 1913,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Barracas_Central"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "royal-pari",
+  "name": "Royal Pari",
+  "fullName": "Club Deportivo Royal Pari",
+  "founded": 2013,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Royal_Pari_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-328: es Wikipedia: club page (title Royal Pari Fútbol Club) prints the date 14 September 2013 as that on which Ing. Mario Franklin Chávez Méndez of Grupo SION Internacional acquired it (a founding place is not printed); Santa Cruz de la Sierra; red home kit; El Inmobiliario, Los Guerreros de Kalomai. Promoted to the Asociación Cruceña Primera A for 2014-15, won Nacional B 2017 and played the Primera División 2018-24 (15th in 2024); Copa Simón Bolívar 2017. 7 seasons in the 2011-25 Bolivian tables."
+ },
+ {
+  "id": "guayaquil-city",
+  "name": "Guayaquil City",
+  "fullName": "Guayaquil City Fútbol Club",
+  "founded": 2007,
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Guayaquil_City_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-328: es Wikipedia: founded 7 September 2007 in Guayaquil as Club Deportivo River Plate Ecuador (2007-2013), River Ecuador (2013-2017), Guayaquil City Fútbol Club from 2017 (founders not printed); celeste and white; Los Ciudadanos, Los Celestes. Segunda Categoría 2008, Serie B 2010-14, Serie A from 31 January 2015 (best finish 6th, 2020), Serie B Grupo Ascenso 2025 champion. The tables' 'River Ecuador' is this club. 7 seasons in the 2011-25 Ecuadorian tables as Guayaquil City, plus River Ecuador. First 100,000 of 163,172 characters read.",
+  "nameHistory": [
+   {
+    "name": "River Plate Ecuador",
+    "from": 2007,
+    "to": 2013,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Guayaquil_City_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "River Ecuador",
+    "from": 2013,
+    "to": 2017,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Guayaquil_City_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orense-sporting-club",
+  "name": "Orense",
+  "fullName": "Club Especializado Formativo Orense Sporting Club",
+  "founded": 2009,
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Orense_Sporting_Club"
+  ],
+  "notes": "R-328: es Wikipedia: founded in Machala by a group of parents led by Darwin Palacios; the infobox says 15 December 2009, the history section 10 December 2009 (both printed); registered with the Ministry of Sport 28 March 2012; green and white; El vendaval verde, Los bananeros. Provincial Segunda Categoría 2012, 2015, 2017; Serie B debut 2018 and champion 2019; Serie A debut 2020 (2-2 v Emelec). 6 seasons in the 2011-25 Ecuadorian tables. First 100,000 of 156,377 characters read."
+ },
+ {
+  "id": "agua-santa",
+  "name": "Água Santa",
+  "fullName": "Esporte Clube Água Santa",
+  "founded": 1981,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Esporte_Clube_%C3%81gua_Santa"
+  ],
+  "notes": "R-328: pt Wikipedia: founded 27 October 1981 in Jardim Eldorado, Diadema (São Paulo state), by migrants from the north, north-east and Minas Gerais (founders not printed); professional from 8 December 2011; blue and white; Netuno, Gigante de Diadema. Paulista A2 2013, A3 2014, first Série A1 season 2016, Série A1 runner-up 2023 (2020, 2022-25 also top flight, relegated 2025). 6 seasons in the 2011-25 Paulista tables. Page title Esporte_Clube_Água_Santa (the earlier pt titles 404)."
+ },
+ {
+  "id": "associacao-atletica-portuguesa-rio-de-janeiro",
+  "name": "Portuguesa-RJ",
+  "fullName": "Associação Atlética Portuguesa",
+  "founded": 1924,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_(Rio_de_Janeiro)"
+  ],
+  "notes": "R-328: pt Wikipedia: 'Portuguesa Carioca', not Portuguesa of São Paulo (portuguesa-sao-paulo) or of Santos: founded 17 December 1924 at the commercial house of Luís Gomes Teixeira (first president, statutes 2 January 1925) by bosses and employees of the jute-sacking trade, Ilha do Governador, Rio de Janeiro; red-green ('Rubro-verde' as nickname; colours not printed); Portuguesa da Ilha, Lusa. Série A2 of the Carioca 1939, 1940, 1996, 2000, 2003; Copa Rio 2000, 2016, 2023, 2025; best Carioca first-division finish 3rd in 2021. 6 seasons in the 2011-25 Carioca tables as Portuguesa-RJ."
+ },
+ {
+  "id": "sportivo-ameliano",
+  "name": "Sportivo Ameliano",
+  "fullName": "Club Sportivo Ameliano",
+  "founded": 1936,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Sportivo_Ameliano"
+  ],
+  "notes": "R-328: es Wikipedia: founded 6 January 1936 at Villa Amelia, outskirts of Asunción (founders not printed); headquarters Barrio Jara, Asunción, home matches at Villeta; white with a blue V; La V Azulada. Third-tier title 1959 and 2019, Copa Paraguay and Supercopa 2022, first Primera División season 2022 (best 4th). 8 seasons in the 2011-25 Paraguayan tables."
+ },
+ {
+  "id": "sportivo-trinidense",
+  "name": "Sportivo Trinidense",
+  "fullName": "Club Sportivo Trinidense",
+  "founded": 1935,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Sportivo_Trinidense"
+  ],
+  "notes": "R-328: es Wikipedia: founded 11 August 1935 (refounded at the home of Manuel Arce González, first president, Molas López 162, Santísima Trinidad, Asunción; the page says an American oil company had first founded it, with a pitch on Avenida Artigas); blue shirt with a yellow cross; El Triki, La Trifuerza. Segunda División champion 2009 and 2022; Copa Paraguay runner-up 2023; Primera División 1994, 2006-07, 2010, 2017. 8 seasons in the 2011-25 Paraguayan tables."
+ },
+ {
+  "id": "deportivo-santani",
+  "name": "Deportivo Santaní",
+  "fullName": "Club Deportivo Santaní",
+  "founded": 2009,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportivo_Santan%C3%AD"
+  ],
+  "notes": "R-328: es Wikipedia: founded 27 February 2009 in San Estanislao (Santaní), San Pedro department, from the selection of the Liga Santaniana de Fútbol (founders not printed); black and white; Albinegra, Depor. Segunda División runner-up 2014 and 2017; Primera División 2015 and 2018-19 (best 5th, Clausura 2018). 6 seasons in the 2011-25 Paraguayan tables."
+ },
+ {
+  "id": "guairena-fc",
+  "name": "Guaireña",
+  "fullName": "Guaireña Fútbol Club",
+  "founded": 2016,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Guaire%C3%B1a_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-328: es Wikipedia: founded 28 March 2016 in Villarrica (Guairá department) when the Liga Guaireña de Fútbol had to be refounded as a club to compete in APF divisions (founders and colours not printed); El Albiceleste, Gua'i. Segunda División champion 2019; Primera División 2020-23 (best 5th, Apertura 2021, relegated 2023). 6 seasons in the 2011-25 Paraguayan tables."
+ },
+ {
+  "id": "carlos-a-mannucci",
+  "name": "Carlos A. Mannucci",
+  "fullName": "Club Social y Deportivo Carlos A. Mannucci",
+  "founded": 1959,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Carlos_A._Mannucci"
+  ],
+  "notes": "R-328: es Wikipedia: founded 16 November 1959 in Trujillo, La Libertad, on the initiative of volleyball players of the Hospital Víctor Lazarte, sponsored by Carlos José Mannucci Vega and his mother Laura Vega de Mannucci; blue, white and red; El Grifo, La Tricolor. Copa Perú 1968 and 1969; Primera División 25 seasons (1968-72, 1974-76, 1984-94, 2019-24; best 5th, 1985 and 2020), relegated 2024. 6 seasons in the 2011-25 Peruvian tables. First 100,000 of 149,599 characters read."
+ },
+ {
+  "id": "general-caballero-zeballos-cue",
+  "name": "General Caballero ZC",
+  "fullName": "General Caballero Sport Club",
+  "founded": 1918,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/General_Caballero_Sport_Club"
+  ],
+  "notes": "R-328: es Wikipedia: the Zeballos Cué (Asunción) club, NOT General Caballero JLM (Juan León Mallorquín, Alto Paraná), which the 2011-25 tables name: founded 6 September 1918 as Deportivo Meilicke by the owners of a tannery (founders not printed), renamed General Caballero Sport Club in 1924 for Bernardino Caballero; El Matarife, Los Rojos de Zeballos Cué. Segunda División titles 1923, 1928, 1962, 1970, 1986, 2010; 16 top-flight seasons 1924-2016 (best 4th, 1959 and 1987). Staged only to keep the two apart; the JLM page is still to be read.",
+  "nameHistory": [
+   {
+    "name": "Deportivo Meilicke",
+    "from": 1918,
+    "to": 1924,
+    "sources": [
+     "https://es.wikipedia.org/wiki/General_Caballero_Sport_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "montevideo-city-torque",
+  "name": "Montevideo City Torque",
+  "fullName": "Montevideo City Torque",
+  "founded": 2007,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Montevideo_City_Torque"
+  ],
+  "notes": "R-328: es Wikipedia: founded 26 December 2007 as Club Atlético Torque by Uruguayan businessmen living in Cancún (Raúl Aquino Reynoso; Raúl Aquino Jr. and Marcelo Yaurreche, who proposed the name Torque); headquarters Roque Graseras 694, Punta Carretas, Montevideo; bought by City Football Group on 6 April 2017; renamed Montevideo City Torque on 22 January 2020; celeste; Los Citadinos. Segunda División 2017 and 2019 champion; Primera División 2018, 2020-23 and from 2025. 5 seasons in the 2011-25 Uruguayan tables. First 100,000 of 117,917 characters read.",
+  "nameHistory": [
+   {
+    "name": "Club Atlético Torque",
+    "from": 2007,
+    "to": 2020,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Montevideo_City_Torque"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "academia-deportiva-cantolao",
+  "name": "Academia Cantolao",
+  "fullName": "Academia Deportiva Cantolao",
+  "founded": 1981,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Academia_Deportiva_Cantolao"
+  ],
+  "notes": "R-328: es Wikipedia: founded 14 April 1981 at the Cantolao beach resort, Callao, as Deportivo Cantolao (founders not printed; Dante Mandriotti drove the academy from 1982); Academia Cantolao 1987-2013; Aurora-Cantolao 1989-92 (merger with Aurora Miraflores); yellow and black; El Delfín. Segunda División champion 2016; Primera División 2017-23. 5 seasons in the 2011-25 Peruvian tables. First 100,000 of 155,034 characters read.",
+  "nameHistory": [
+   {
+    "name": "Deportivo Cantolao",
+    "from": 1981,
+    "to": 1985,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Academia_Deportiva_Cantolao"
+    ]
+   },
+   {
+    "name": "Academia Cantolao",
+    "from": 1987,
+    "to": 2013,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Academia_Deportiva_Cantolao"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-grau",
+  "name": "Atlético Grau",
+  "fullName": "Club Atlético Grau",
+  "founded": 1919,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Grau"
+  ],
+  "notes": "R-328: es Wikipedia: founded 5 June 1919 in Piura as Club Miguel Grau, at the home of Juan Seminario Vinces on Calle Tacna (Guillermo Herrera 'is considered the founder'; José Erquiaga first president); white, red and yellow; Los Albos. Copa Perú 1972; Primera División 1966-70, 1972-75, 1986-91, 2020, 2022-; Liga2 2021. 5 seasons in the 2011-25 Peruvian tables. First 100,000 of 155,653 characters read (title Club_Atlético_Grau; Club_Deportivo_Atlético_Grau 404)."
+ },
+ {
+  "id": "portuguesa-fc-araure",
+  "name": "Portuguesa FC",
+  "fullName": "Portuguesa Fútbol Club",
+  "founded": 1972,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Portuguesa_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-328: es Wikipedia: Venezuelan club of Araure (Acarigua-Araure), Portuguesa state, NOT portuguesa-sao-paulo: founded 1972 (infobox 2 March, text 9 April; a group of businessmen met at the Club Ítalo Venezolano de Araure on 12 February 1972; Gaetano Costa president); red and black; Los Rojinegros, Los Lanceros. Primera División champion 1973, 1975, 1976, 1977, 1978; Copa Venezuela 1973, 1976, 1977; Copa Libertadores semi-final 1977; last relegation 2012-13. 6+ seasons in the 2011-25 Venezuelan tables. First 100,000 of 175,390 characters read."
+ },
+ {
+  "id": "red-bull-brasil",
+  "name": "Red Bull Brasil",
+  "fullName": "Red Bull Brasil",
+  "founded": 2007,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Red_Bull_Brasil"
+  ],
+  "notes": "R-328: pt Wikipedia: founded 19 November 2007 as Red Bull Brasil (place not printed; Campinas, then Bragança Paulista from February 2021; training centre in Jarinu); renamed Red Bull Bragantino II in 2023 (the pt page is headed so); closed 22 November 2024 as the B team of Red Bull Bragantino (clube-atletico-bragantino, taken over by Red Bull in 2019). Paulista A3 2010; Série A1 2015-19. 5 seasons in the 2011-25 Paulista tables.",
+  "nameHistory": [
+   {
+    "name": "Red Bull Bragantino II",
+    "from": 2023,
+    "to": 2024,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Red_Bull_Brasil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fortaleza-fc-bogota",
+  "name": "Fortaleza CEIF",
+  "fullName": "Fortaleza Fútbol Club",
+  "founded": 2010,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Fortaleza_CEIF"
+  ],
+  "notes": "R-328: es Wikipedia: Bogotá club, NOT fortaleza-esporte-clube (Brazil): founded 15 November 2010 per the infobox, formally established 4 January 2011 for Primera B, by a buying group (Ricardo Pérez, Víctor López) that took the place of Atlético Juventud (earlier Atlético Bello); Fortaleza F.C. 2011-14, Fortaleza CEIF 2015-25, Fortaleza from 2026; white and blue; Los Amix. Primera A 2014, 2016 and from 2024 (best 6th, 2025-II). 8 seasons in the 2011-25 Colombian tables as Fortaleza CEIF. First 100,000 of 188,468 characters read.",
+  "nameHistory": [
+   {
+    "name": "Fortaleza F.C.",
+    "from": 2011,
+    "to": 2014,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Fortaleza_CEIF"
+    ]
+   },
+   {
+    "name": "Fortaleza CEIF",
+    "from": 2015,
+    "to": 2025,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Fortaleza_CEIF"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deportivo-riestra",
+  "name": "Deportivo Riestra",
+  "fullName": "Deportivo Riestra Asociación de Fomento Barrio Colón",
+  "founded": 1931,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Riestra"
+  ],
+  "notes": "R-328: es Wikipedia: founded 22 February 1931 as Club Social, Cultural y Deportivo Riestra by young people of Nueva Pompeya, Buenos Aires; merged with the Asociación de Fomento Barrio Colón around 1971; black and white; Los Malevos de Pompeya. Joined the AFA 1946; Primera D champion 1953 and 2013-14, Primera B runner-up 2016-17, Primera Nacional playoff winner 2023, Primera División from 2024. Page read to 100,000 of 288,495 characters.",
+  "nameHistory": [
+   {
+    "name": "Club Social, Cultural y Deportivo Riestra",
+    "from": 1931,
+    "to": 1971,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Riestra"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-sportivo-independiente-rivadavia",
+  "name": "Independiente Rivadavia",
+  "fullName": "Club Sportivo Independiente Rivadavia",
+  "founded": 1913,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+  ],
+  "notes": "R-328: es Wikipedia: founded 24 January 1913 (officially; refounded by the merger with Club Sportivo Rivadavia on 4 January 1919) in Mendoza (founders not printed); names Club Belgrano (1902), Club Atlético Belgrano (1908), Club Atlético Independiente (1913); blue; La Lepra, Azul del Parque. 25 Liga Mendocina titles; Torneo Regional 1980; promoted to the Primera División 2023 (Primera B Nacional Zona B and final); Copa Argentina 2025 (5-3 on penalties v Argentinos Juniors after 2-2). Page read to 100,000 of 300,270 characters.",
+  "nameHistory": [
+   {
+    "name": "Club Belgrano",
+    "from": 1902,
+    "to": 1908,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ]
+   },
+   {
+    "name": "Club Atlético Belgrano",
+    "from": 1908,
+    "to": 1913,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ]
+   },
+   {
+    "name": "Club Atlético Independiente",
+    "from": 1913,
+    "to": 1919,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-temperley",
+  "name": "Temperley",
+  "fullName": "Club Atlético Temperley",
+  "founded": 1912,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
+  ],
+  "notes": "R-328: es Wikipedia: founded 1 November 1912 at an assembly in the former Colegio Arias, Turdera (Lomas de Zamora, Buenos Aires province); begun as Centenario Football Club (1910) / Club Atlético Centenario, Club Atlético Temperley from 1921, Argentino de Temperley after the 1932 merger with Argentino de Lomas; celeste and white; El Gasolero. First division 1922 (runner-up 1924), 1974, 1982, 2014; Primera C champion 1994-95. Page read to 100,000 of 369,009 characters.",
+  "nameHistory": [
+   {
+    "name": "Club Atlético Centenario",
+    "from": 1912,
+    "to": 1921,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-sarmiento-junin",
+  "name": "Sarmiento (Junín)",
+  "fullName": "Club Atlético Sarmiento",
+  "founded": 1911,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Jun%C3%ADn)"
+  ],
+  "notes": "R-328: es Wikipedia: Junín (Buenos Aires province) club, founded 1 April 1911 by a group of enthusiasts as Sarmiento Football Club (founders not printed), Club Atlético Sarmiento since 27 January 1933; green; El Verde, Guerrero. Joined the AFA 1952; Primera B champion 1980 (first Primera División), Primera Nacional champion 2020, promoted 1980, 2014 and 2021. Not Sarmiento of Resistencia. Page read to 100,000 of 211,596 characters.",
+  "nameHistory": [
+   {
+    "name": "Sarmiento Football Club",
+    "from": 1911,
+    "to": 1933,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Jun%C3%ADn)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "atletico-palmaflor",
+  "name": "Atlético Palmaflor",
+  "fullName": "Club Atlético Municipal Vinto Palma Flor",
+  "founded": 2008,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Palmaflor_del_Tr%C3%B3pico"
+  ],
+  "notes": "R-328: es Wikipedia: page title Club Deportivo Palmaflor del Trópico (headed Club Atlético Palma Flor): founded 10 September 2008 as Club Municipal Vinto (Quillacollo, Cochabamba; place and founders not printed), Atlético Palmaflor after the 2017 sale, based at Villa Tunari; Las Fieras, La Escuadra Azul. Copa Simón Bolívar 2019; Primera División 2020-23 (17th in 2023, relegated; the club later disappeared). Not Universitario de Vinto (a separate table club, not read).",
+  "nameHistory": [
+   {
+    "name": "Club Municipal Vinto",
+    "from": 2008,
+    "to": 2017,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Palmaflor_del_Tr%C3%B3pico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "capivariano-futebol-clube",
+  "name": "Capivariano",
+  "fullName": "Capivariano Futebol Clube",
+  "founded": 1918,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Capivariano_Futebol_Clube"
+  ],
+  "notes": "R-328: pt Wikipedia: founded 12 October 1918 in Capivari, interior of São Paulo state (founders and colours not printed); Leão da Sorocabana. Paulista A3 1984 and 2023, A2 2014 and 2025; first top-flight season 2015 (relegated 2016)."
+ },
+ {
+  "id": "marica-futebol-clube",
+  "name": "Maricá",
+  "fullName": "Maricá Futebol Clube",
+  "founded": 2017,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Maric%C3%A1_Futebol_Clube"
+  ],
+  "notes": "R-328: pt Wikipedia: Maricá, Rio de Janeiro state: founded 8 March 2017 (uncited on the page; after the 2018 merger the club used the founding date of Clube de Futebol Rio de Janeiro), conceived by Douglas Almeida; played as Rio de Janeiro/Maricá 2017-18, Maricá FC from 16 July 2018 (22 July in another place); Tsunami. Carioca Série A2 and Copa Rio 2024, Taça Corcovado 2020; Carioca top flight from 2025 (10th). Colours not printed.",
+  "nameHistory": [
+   {
+    "name": "Rio de Janeiro/Maricá",
+    "from": 2017,
+    "to": 2018,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Maric%C3%A1_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deportes-limache",
+  "name": "Deportes Limache",
+  "fullName": "Club de Deportes Limache",
+  "founded": 2012,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Limache"
+  ],
+  "notes": "R-328: es Wikipedia: founded 8 November 2012 in Limache, Valparaíso region (founders not printed; coordinated by Limachinos SADP); red and black; Tomateros. Tercera B 2013, Tercera A 2020, Segunda División Profesional 2023, Primera B promotion 2024, Primera División from 2025; Copa Chile 2025 runner-up. Page read to 100,000 of 158,396 characters."
+ },
+ {
+  "id": "deportes-copiapo",
+  "name": "Deportes Copiapó",
+  "fullName": "Club de Deportes Copiapó",
+  "founded": 1999,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Copiap%C3%B3"
+  ],
+  "notes": "R-328: es Wikipedia: founded 9 March 1999 in Copiapó, Atacama (founders not printed; first president Ítalo González) as Club de Deportes Copiapó S.A.; white and red; León de Atacama, Albirrojos. Tercera División 2002, Primera B from 2003, Segunda División liguilla 2012, Primera División 2023 (relegated 2024). Page read to 100,000 of 199,560 characters."
+ },
+ {
+  "id": "los-chankas",
+  "name": "Los Chankas",
+  "fullName": "Club Deportivo Los Chankas CYC",
+  "founded": 1989,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Los_Chankas"
+  ],
+  "notes": "R-328: es Wikipedia: founded 30 August 1989 in Andahuaylas, Apurímac, as Straiker (police players; later Club Deportivo Cultural Santa Rosa), renamed Los Chankas CYC in 2021 (refoundation date 7 September 2021 in the infobox, 19 August 2021 in the text); maroon and orange; Guerreros Chankas. Copa Perú from 2010, Segunda División 2016-23, promoted 2023 (penalties v Alianza Universidad), Liga 1 from 2024 (10th). First 100,000 of 114,949 characters read.",
+  "nameHistory": [
+   {
+    "name": "Straiker",
+    "from": 1989,
+    "to": 2021,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Los_Chankas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "comerciantes-unidos",
+  "name": "Comerciantes Unidos",
+  "fullName": "Asociación Social, Deportiva y Cultural Comerciantes Unidos",
+  "founded": 2002,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Comerciantes_Unidos"
+  ],
+  "notes": "R-328: es Wikipedia: founded 19 September 2002 in Cutervo, Cajamarca (formalisation begun October 2001 by Abdías Cieza Tapia, Juan Tarrillo Castro and Jorge Salas Toro); purple, yellow and green; Las Águilas Cutervinas. Segunda División 2015 and 2023; Primera División debut 2016, Copa Sudamericana 2017, relegated 2018, back 2024. 3 seasons in the 2011-25 Peruvian tables. Page read to 100,000 of 266,250 characters."
+ }
+]
