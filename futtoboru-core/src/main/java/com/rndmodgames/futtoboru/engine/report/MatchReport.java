@@ -84,6 +84,8 @@ public final class MatchReport {
         VARIANTS.put("report_sent_off", 2);
         VARIANTS.put("report_heavy_ball", 2);
         VARIANTS.put("report_woodwork_bar", 2); // EV-POST
+        VARIANTS.put("report_voice_lean", 2); // B-19: the home umpire's lean decided an appeal
+        VARIANTS.put("report_voice_crowd", 2); // B-19: the crowd's roar did
         VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
@@ -615,6 +617,9 @@ public final class MatchReport {
                     return 3;
                 case WOODWORK: // EV-POST: told when nothing graver happened
                     return 2;
+                case OFFSIDE_APPEAL:
+                case FOUL: // B-19: a decision the lean decided
+                    return 3;
                 default:
                     return 1; // the ball grown heavy
             }
@@ -639,6 +644,10 @@ public final class MatchReport {
                 case WOODWORK:
                     return format(variant(i.detail() == MatchEvent.WOODWORK_BAR ? "report_woodwork_bar"
                             : "report_woodwork_post"), man(i), when);
+                case OFFSIDE_APPEAL:
+                case FOUL: // B-19 (MATCH_VOICES 5.1): only when the lean changed the outcome
+                    return format(variant(i.detail() == 2 ? "report_voice_crowd" : "report_voice_lean"), f.home(),
+                            when);
                 default:
                     return format(variant("report_heavy_ball"), f.home(), f.away());
             }

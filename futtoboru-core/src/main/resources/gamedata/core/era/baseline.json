@@ -22,7 +22,8 @@
       "goalFromGoalKick": true,
       "maxSubstitutes": 0,
       "minutes": 90,
-      "addedTime": false
+      "addedTime": false,
+      "benchOrders": 0
     },
     "ball": {
       "radiusM": 0.111,

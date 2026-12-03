@@ -71,5 +71,10 @@ public final class AiSetup {
         if (ball.getComponent(PossessionComponent.class) == null) {
             ball.add(new PossessionComponent());
         }
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = world.params().voice;
+        if (vp.enabled && ball.getComponent(com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class) == null) {
+            // B-19: the voices' state (beliefs from calls, the captain's relay, pending deliveries)
+            ball.add(new com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent(n, vp.maxDeliveries));
+        }
     }
 }

@@ -482,6 +482,16 @@ final class OnBallRole {
         r.gatherOpponents(pc, c.side[i]); // E-19b-b: one gather for the carrier's ~30 opponent scans below
         double nearest = r.nearestGathered(b.x, b.y);
         double pressure = AiGeometry.clamp01(1 - nearest / 5);
+        // B-19: what his team-mates told him ("time!", "shoot!", "away!", "here!"), null with the voices off
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent vc = c.voice;
+        long now = c.world.tickCount();
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = c.world.params().voice;
+        if (vc != null && vc.eased(i, now)) {
+            pressure *= 1 - vp.timeEase;
+        }
+        double shoutShot = vc != null && vc.urgedToShoot(i, now) ? vp.shootBonus : 0;
+        double shoutClear = vc != null && vc.toldToClear(i, now) ? vp.awayBonus : 0;
+        int calledFor = vc == null ? -1 : vc.calledFor(i, now);
         bestU = -1;
         bestIntent = ActionIntent.NONE;
         bestMate = -1;
@@ -506,7 +516,7 @@ final class OnBallRole {
             double q = aimShot(i, bx, by, gx, sk.kicking, pressure, pick);
             double u = (p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
-            shotU = u + wShot;
+            shotU = u + wShot + shoutShot;
             consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, shotY, shotZ,
                     shotPower);
         }
@@ -554,6 +564,9 @@ final class OnBallRole {
                     * (believedOnside ? 1 : p.offsidePassFactor);
             if (c.index[j] == giver) {
                 u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
+            }
+            if (j == calledFor) {
+                u *= 1 + vp.hereGain; // B-19: he called "here!"
             }
             double pb = plans.bonus(i, ActionIntent.PASS, j, true, 0, 0); // S3-04: the plan's pass
             if (pb > 0 && u > stepU) {
@@ -618,12 +631,12 @@ final class OnBallRole {
         // clear from the own third
         double wClear = rnd.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
-            double u = p.wClear * tc.instruction.loftGain() * t.uClear * (0.25 + pressure) + simple;
+            double u = p.wClear * tc.instruction.loftGain() * t.uClear * (0.25 + pressure) + simple + shoutClear;
             consider(u + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1), ActionIntent.CLEAR, -1, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
             // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
             // (it did from the other half, and rolled dead: ~57 goal kicks a match)
-            consider(0.35 * pressure * t.uClear + simple + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
+            consider(0.35 * pressure * t.uClear + simple + shoutClear + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
                     ActionIntent.CLEAR, -1, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
         }
 

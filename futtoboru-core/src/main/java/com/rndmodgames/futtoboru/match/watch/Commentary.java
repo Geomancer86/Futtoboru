@@ -96,6 +96,10 @@ public final class Commentary {
             String verdict = (e.refereeCalled() ? "disputed_ref_" : "disputed_ump_") + (e.goalStood() ? "stood" : "off");
             text = text + " " + pick(verdict, e, 1);
         }
+        if (appeal(e) && e.leanDecided()) {
+            // B-19 V10 (MATCH_VOICES 5.1): the umpires' lean, or the crowd's roar, decided it
+            text = text + " " + pick(e.crowdSwayed() ? "voice_crowd" : "voice_lean", e, 2);
+        }
         String flavour = flavour(e);
         return flavour == null ? text : text + " " + flavour;
     }
@@ -116,8 +120,8 @@ public final class Commentary {
                 return e.ownGoal() ? "goal_own" : "goal";
             case DISPUTED_GOAL:
                 return "disputed";
-            case OFFSIDE_APPEAL:
-                return e.given() ? "offside" : null;
+            case OFFSIDE_APPEAL: // B-19 V10: a refused appeal is told only when the lean decided it
+                return e.given() ? "offside" : e.leanDecided() ? "appeal_refused" : null;
             case FOUL:
                 return e.given() ? "foul_" + Math.max(1, Math.min(7, e.foulKind())) : null; // B-16: 6 trip, 7 push
             case INJURY:
@@ -140,6 +144,12 @@ public final class Commentary {
             default:
                 return null;
         }
+    }
+
+    /** An appeal to the officials (the kinds whose data carry the votes). */
+    private static boolean appeal(MatchEvent e) {
+        return e.type() == MatchEventType.OFFSIDE_APPEAL || e.type() == MatchEventType.FOUL
+                || e.type() == MatchEventType.DISPUTED_GOAL;
     }
 
     /** Variant of a token for this event: hash of the event, stepped on when it is the one used last. */

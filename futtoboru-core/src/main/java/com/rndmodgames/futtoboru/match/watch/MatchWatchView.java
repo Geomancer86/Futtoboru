@@ -361,6 +361,7 @@ public final class MatchWatchView {
         intro = buildIntro(game);
         statsPanel.setVisible(false);
         pauseMenu.setVisible(false);
+        frame.setVoiceWords(LanguageModLoader::getValue); // B-19 V5: the speech lines' words
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
             private final String[] positions = new String[32];
@@ -722,11 +723,11 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            t.add(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal())).growX();
+            t.add(intervalTip(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
         }
         t.row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal())).colspan(2).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal())).growX().row();
+        t.add(intervalTip(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
+        t.add(intervalTip(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
         t.add(orderButton(LanguageModLoader.getValue("watch_order_press"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal())).growX();
         t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal())).growX();
         t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal())).growX().row();
@@ -739,6 +740,17 @@ public final class MatchWatchView {
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
         t.add(orderNote).colspan(3).growX();
         return t;
+    }
+
+    /** B-19 V9: the era's bench rule lets shape and style change only at the interval (1888: no touchline orders). */
+    private boolean intervalOnly() {
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = live.world().params().voice;
+        return vp.enabled && vp.benchOrders == 0;
+    }
+
+    /** B-19 V9: a shape or style button says, on hover, that the era keeps such changes for the interval. */
+    private VisTextButton intervalTip(VisTextButton b) {
+        return intervalOnly() ? com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "watch_order_interval_tip") : b;
     }
 
     private VisTextButton orderButton(String label, MatchCommand.Kind kind, int arg) {
@@ -780,8 +792,7 @@ public final class MatchWatchView {
             b.setChecked(m != OrdersMarks.Mark.OFF);
             b.setText(m == OrdersMarks.Mark.WAITING ? orderLabels.get(i) + " ..." : orderLabels.get(i));
         }
-        orderNote.setText(OrdersMarks.anyWaiting(st) ? LanguageModLoader.getValue("watch_order_noted")
-                : LanguageModLoader.getValue("watch_order_in_force"));
+        orderNote.setText(LanguageModLoader.getValue(OrdersMarks.noteKey(st, intervalOnly())));
     }
 
     private VisTable controls() {

@@ -93,7 +93,9 @@ public final class MatchSystems {
             CrowdComponent.class,
             // B-06H stage 1: player behaviour records and team phases
             BrainComponent.class,
-            TeamPhaseComponent.class);
+            TeamPhaseComponent.class,
+            // B-19 voices on the pitch
+            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
 
     private MatchSystems() {
     }
@@ -109,13 +111,21 @@ public final class MatchSystems {
      */
     public static void installSimulation(MatchWorld world, PitchGeometry pitch) {
         world.addSimulation(new PerceptionSystem(world));
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voice =
+                world.addSimulation(new com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem(world));
+        voice.setPitch(pitch);
         world.addSimulation(new DecisionSystem(world, pitch));
         world.addSimulation(new OfficialSystem(world));
         world.addSimulation(new LocomotionSystem(world)).setPitch(pitch);
         world.addSimulation(new ActionSystem(world));
         world.addSimulation(new BallSystem(world)).setPitch(pitch);
         world.addSimulation(new ContactSystem(world));
-        world.addSimulation(new LawsSystem(world)).setPitch(pitch);
+        LawsSystem laws = world.addSimulation(new LawsSystem(world));
+        laws.setPitch(pitch);
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = world.params().voice;
+        if (vp.enabled) {
+            laws.setVoice(voice, vp.pressureGain, vp.refereePressureGain, vp.maxLeanFactor); // B-19 appeals
+        }
         CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
         world.engine().getSystem(ActionSystem.class).setCrowd(crowd);
@@ -151,6 +161,7 @@ public final class MatchSystems {
         world.addDrawPass(new TouchlinePass.Buildings(frame));
         world.addDrawPass(new StandsPass(frame));
         frame.setCrowd(world.engine().getSystem(CrowdSystem.class));
+        frame.setVoices(world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)); // B-19
         world.addDrawPass(new CrowdPass(frame));
         world.addDrawPass(new TouchlinePass(frame));
         world.addDrawPass(new StandsPass.Front(frame));

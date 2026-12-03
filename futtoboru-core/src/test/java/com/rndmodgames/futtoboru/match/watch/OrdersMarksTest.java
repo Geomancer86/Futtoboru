@@ -40,6 +40,18 @@ class OrdersMarksTest {
         assertTrue(OrdersMarks.anyWaiting(s));
     }
 
+    /** B-19 V9: in an era whose bench changes shape and style only at the interval, the note says so. */
+    @Test
+    void theNoteTellsAShapeWaitsForTheInterval() {
+        OrderState none = new OrderState(0, 0, 0, -1, -1, -1);
+        OrderState shape = new OrderState(0, 0, 0, 2, -1, -1);
+        OrderState instruction = new OrderState(0, 0, 0, -1, -1, 3);
+        assertEquals("watch_order_in_force", OrdersMarks.noteKey(none, true));
+        assertEquals("watch_order_interval", OrdersMarks.noteKey(shape, true));
+        assertEquals("watch_order_noted", OrdersMarks.noteKey(shape, false));
+        assertEquals("watch_order_noted", OrdersMarks.noteKey(instruction, true), "the captain passes it on");
+    }
+
     @Test
     void anOrderEqualToWhatIsInForceIsNotWaiting() {
         OrderState s = new OrderState(1, 1, 0, 1, -1, -1);

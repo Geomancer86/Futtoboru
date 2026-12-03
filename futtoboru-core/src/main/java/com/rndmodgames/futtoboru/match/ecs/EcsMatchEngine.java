@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.34"; // ENG-TEAM2 (FUT-03 "team and era" part 2): A-10 wind gusts + aimed kicks, B-17 period orders + AI captain, B-15 perception behind, A-10 pitch patches
+    public static final String ENGINE_VERSION = "ecs-0.35"; // ENG-VOICES (FUT-03 B-19): shouts heard in the crowd's noise, captain relay, appeals heard + crowd pressure on umpires, era bench orders
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -505,6 +505,8 @@ public final class EcsMatchEngine {
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
+        world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
+                .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din
 
         int[] teamOf = new int[world.engine().getEntities().size()];
         int[] slotOf = new int[teamOf.length];
