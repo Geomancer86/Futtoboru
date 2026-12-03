@@ -26,3 +26,30 @@ Sonnet. Fetch tool only (no curl); no bot check or refusal met (en.wikipedia.org
 
 ## Sources (fetch tool)
 en.wikipedia.org season, group-stage, knockout-phase, final, Super Cup and Euro 2016 pages (URLs in each event's `sources`); query.wikidata.org SPARQL (batches under 2000 characters, exact English labels, full statements `p:P54/ps:P54`).
+
+## Fold (R-296, 2026-12-03)
+- `incoming/R-296/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 119 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 55 new, 0 identical, 15 differing, 0 squads unioned
+- `seasons/2014-15/squads.json`: 3 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2015-16/squads.json`: 3 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2016-17/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2017-18/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `marc-andre-ter-stegen-1992` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `yannick-carrasco-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `lucas-hernandez-1996` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paulo-dybala-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `medhi-benatia-1987` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nikola-kalinic-1988` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `florian-thauvin-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `michael-krohn-dehli-1983` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `matias-kranevitter-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `cedric-1991` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-fonte-1983` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `raphael-guerreiro-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adrien-silva-1989` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joao-mario-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `samuel-umtiti-1993` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2014-15/squads.json: `sevilla-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2015-16/squads.json: `sevilla-fc` differs from the top-level record (top-level kept, sources/notes merged)
