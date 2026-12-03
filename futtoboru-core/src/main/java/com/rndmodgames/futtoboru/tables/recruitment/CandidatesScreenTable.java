@@ -282,6 +282,15 @@ public class CandidatesScreenTable extends VisTable {
             where.setWrap(true);
             where.setColor(UiTheme.color("text.secondary"));
             who.add(where).left().width(UiTheme.size("col.wide")).row();
+            // REC-READ: why he is in the list and the next step (Add, then watch, try, offer from the Shortlist)
+            boolean onList = r.entry() != null && r.entry().isListed();
+            RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, onList, today));
+            VisLabel step = new VisLabel(RecruitmentSteps.line(
+                    RecruitmentSteps.whyCandidateKey(v.recommended(), r.favoured(), v.tipped()), next));
+            step.setWrap(true);
+            step.setName("rec-read-step");
+            step.setColor(UiTheme.color("text.secondary"));
+            who.add(step).left().width(UiTheme.size("col.wide")).row();
             rows.add(who).left().top().minWidth(UiTheme.size("col.wide"));
             rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-"))
                     .left().top();
