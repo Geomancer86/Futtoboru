@@ -28,3 +28,8 @@ No staged id (no club records this batch): 1. FC Heidenheim, A.E. Kifisia, AVS, 
 1. R-332b: the cup finals not reached (list above), Israel play-off tables, Bulgaria relegation group, Czech middle group, the small UEFA countries' leagues.
 2. Club records for the unmatched champions and cup winners (Celje, Sabah, Thun, AGF, LASK).
 3. League-phase match results of the three UEFA competitions (only the tables were read).
+
+## Fold (R-332, 2026-12-03)
+- `incoming/R-332/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

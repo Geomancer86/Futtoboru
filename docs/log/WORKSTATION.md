@@ -840,3 +840,4 @@
 - 2026-12-03 · MERGE · VIEW-DRAWCALLS @ 4b2abe7a · D31: match atlas pages 2048 -> 4096 (kit 2x + head-overlay sheets were split across pages): ActorPass 52 -> 1 draw call/frame, Touchline 6 -> 1, total 71 -> 14.6; ceilings tightened (3/4/22). GL_MAX_TEXTURE_SIZE fallback to 2048 on small GPUs (ViewArt.atlasPage, tested). View-only. Branch deleted (D49).
 - 2026-12-03 · MERGE · R-331 @ 7158105f, folded · British Isles 2025-26 (60 events, 113 men); 40 capitalised country slugs lowercased; validate 0 errors; branch deleted (D49). R-332 told to skip the three 2026 UEFA finals (staged by R-331).
 - 2026-12-03 · CLAIM · R-333 rest of world + South America late 2025 to mid 2026.
+- 2026-12-03 · MERGE · R-332 @ 8cf24c94, folded · continental Europe 2025-26 part 1 (48 events, 25 countries); validate 0 errors; branch deleted (D49). CLAIM R-334 continental Europe 2025-26 part 2.
