@@ -1262,5 +1262,1362 @@
    "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_play-offs"
   ],
   "notes": "R-323: UEFA Euro 2024 qualifying play-offs (March 2024), non-British ties only: 21 March 2024: Path A semi-final: Poland 5-1 Estonia; 21 March 2024: Path B semi-final: Israel 1-4 Iceland; 21 March 2024: Path B semi-final: Bosnia and Herzegovina 1-2 Ukraine; 26 March 2024: Path B final: Ukraine 2-1 Iceland; 21 March 2024: Path C semi-final: Georgia 2-0 Luxembourg; 21 March 2024: Path C semi-final: Greece 5-0 Kazakhstan; 26 March 2024: Path C final: Georgia 0 (a.e.t.)-0 (Georgia won 4-2 on penalties) Greece. Omitted: Path A semi-final Wales v Finland (21 March) and the Path A final Wales v Poland (26 March). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20230524-italy-coppa-italia-final-2022-23-fiorentina-inter",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-italy-coppa-italia-final-2022-23-fiorentina-inter",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Coppa_Italia_final"
+  ],
+  "notes": "R-323: 2022-23 Coppa Italia final, single match. Fiorentina 1-2 Internazionale (Internazionale won). 24 May 2023, kick-off 21:00 CEST, Stadio Olimpico, Rome. Attendance 68,500. Referee Massimiliano Irrati. Scorers: Nicolas Gonzalez 3' (Fiorentina), Lautaro Martinez 29' and 37' (Internazionale). Half-time score, extra time and penalties not printed. Fiorentina XI (manager Vincenzo Italiano, captain Cristiano Biraghi): Terracciano 1, Dodo 2, Quarta 28, Milenkovic 4, Biraghi 3 (c), Amrabat 34, Bonaventura 5, Ikone 11, Castrovilli 10, Nicolas Gonzalez 22, Arthur Cabral 9; subs used Jovic 70', Terzic 82', Ranieri 70', Mandragora 60', Sottil 60'. Internazionale XI (manager Simone Inzaghi, captain Handanovic): Handanovic 1 (c), Darmian 36, Acerbi 15, Bastoni 95, Brozovic 77, Barella 23, Calhanoglu 20, Dumfries 2, Dimarco 32, Lautaro Martinez 10, Dzeko 9; subs used de Vrij 58', Lukaku 58', Gosens 68', Gagliardini 83', Correa 83'. Page defect: club headings are misplaced; XIs tied to clubs by the scorer columns, managers and captains. Last 5816 characters of the page not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240515-italy-coppa-italia-final-2023-24-atalanta-juventus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-15",
+  "effective": "2024-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240515-italy-coppa-italia-final-2023-24-atalanta-juventus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Coppa_Italia_final"
+  ],
+  "notes": "R-323: 2023-24 Coppa Italia final, single match. Atalanta 0-1 Juventus (Juventus won). 15 May 2024, kick-off 21:00 CEST, Stadio Olimpico, Rome. Attendance 66,854. Referee Fabio Maresca. Scorer: Dusan Vlahovic 4' (Juventus). Half-time score, extra time, penalties not printed. Atalanta XI (manager Gian Piero Gasperini, captain Marten de Roon): Carnesecchi 29, de Roon 15 (c), Hien 4, Djimsiti 19, Zappacosta 77, Pasalic 8, Ederson 13, Ruggeri 22, Koopmeiners 7, Lookman 11, De Ketelaere 17; subs used Toure 46', Hateboer, Scalvini, Miranchuk 59', Toloi 65'. Juventus XI (manager Massimiliano Allegri, captain Danilo): Perin 36, Gatti 4, Bremer 3, Danilo 6 (c), Nicolussi Caviglia 41, Cambiaso 27, Rabiot 25, McKennie 16, Iling-Junior 17, Vlahovic 9, Chiesa 7; subs used Miretti 62', Yildiz 69', Weah and Milik 81'. Allegri shown a red card 90+5'. Page defect: club headings misplaced; XIs tied by the printed managers. Last 9920 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250514-italy-coppa-italia-final-2024-25-milan-bologna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-14",
+  "effective": "2025-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250514-italy-coppa-italia-final-2024-25-milan-bologna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Coppa_Italia_final"
+  ],
+  "notes": "R-323: 2024-25 Coppa Italia final, single match. Milan 0-1 Bologna (Bologna won). 14 May 2025, kick-off 21:00 CEST, Stadio Olimpico, Rome. Attendance 68,490. Referee Maurizio Mariani. Scorer: Dan Ndoye 53' (Bologna). Half-time score, extra time, penalties not printed. Milan XI (manager Sergio Conceicao, captain Mike Maignan): Maignan 16 (c), Tomori 23, Gabbia 46, Pavlovic 31, Alex Jimenez 20, Fofana 29, Reijnders 14, Theo Hernandez 19, Pulisic 11, Leao 10, Jovic 9; subs used Walker, Gimenez, Joao Felix 62', Abraham 87', Chukwueze 88'. Bologna XI (manager Vincenzo Italiano, captain Lewis Ferguson): Skorupski 1, Holm 2, Beukema 31, Lucumi 26, Miranda 33, Freuler 8, Ferguson 19 (c), Fabbian 80, Orsolini 7, Castro 9, Ndoye 11; subs used Casale, Pobega 69', Calabria 76', Odgaard, Dallinga 80'. Last 11077 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230506-spain-copa-del-rey-final-2022-23-real-madrid-osasuna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-06",
+  "effective": "2023-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230506-spain-copa-del-rey-final-2022-23-real-madrid-osasuna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Copa_del_Rey_final"
+  ],
+  "notes": "R-323: 2022-23 Copa del Rey final, single match. Real Madrid 2-1 Osasuna (Real Madrid won). 6 May 2023, kick-off 22:00 CEST, La Cartuja, Seville. Attendance 55,579. Referee Jose Maria Sanchez Martinez. Scorers: Rodrygo 2' and 70' (Real Madrid), Lucas Torro 58' (Osasuna). Half-time score, extra time, penalties not printed. Real Madrid XI (manager Carlo Ancelotti, captain Karim Benzema): Courtois 1, Carvajal 2, Militao 3, Alaba 4, Camavinga 12, Tchouameni 18, Valverde 15, Kroos 8, Rodrygo 21, Benzema 9 (c), Vinicius Junior 20; subs used Rudiger 69', Modric 82', Asensio 89'. Osasuna XI (manager Jagoba Arrasate, captain David Garcia): Sergio Herrera 1, Ruben Pena 15, Aridane 23, David Garcia 5 (c), Juan Cruz 3, Lucas Torro 6, Moncayola 7, Aimar Oroz 22, Moi Gomez 16, Budimir 17, Abde 12; subs used Chimy Avila 70', Kike Barja and Ruben Garcia 75', Pablo Ibanez and Kike Garcia 86'. Page defect: headings sit above kit images; XIs tied by managers and captains. Last 2619 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240406-spain-copa-del-rey-final-2023-24-athletic-club-mallorca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-04-06",
+  "effective": "2024-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240406-spain-copa-del-rey-final-2023-24-athletic-club-mallorca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_del_Rey_final"
+  ],
+  "notes": "R-323: 2023-24 Copa del Rey final, single match. Athletic Bilbao 1-1 Mallorca after extra time, Athletic Bilbao won 4-2 on penalties (Athletic scored: Raul Garcia, Muniain, Vesga, Berenguer; Mallorca scored Muriqi, Sanchez; Morlanes and Radonjic missed). 6 April 2024, kick-off 22:00 CEST, La Cartuja, Seville. Attendance 57,619. Referee Jose Luis Munuera Montero. Scorers (clubs not labelled): Oihan Sancet 50', Dani Rodriguez 21'; Sancet is in the Athletic XI and Rodriguez in the Mallorca XI. Half-time score not printed. Athletic XI (manager Ernesto Valverde, captain Oscar de Marcos): Agirrezabala 13, de Marcos 18 (c), Vivian 3, Paredes 4, Berchiche 17, Ruiz de Galarreta 16, Prados 24, Inaki Williams 9, Sancet 8, Nico Williams 11, Guruzeta 12; subs used Vesga 46', Unai Gomez 80', Berenguer, Muniain, Raul Garcia 91', Lekue 105+1'. Mallorca XI (manager Javier Aguirre, captain Antonio Raillo): Greif 13, Giovanni Gonzalez 20, Valjent 24, Raillo 21 (c), Copete 6, Lato 3, Darder 10, Samu Costa 12, Dani Rodriguez 14, Larin 17, Muriqi 7; subs used Morlanes, Sanchez 62', Radjonic 73', Maffeo 91', Nastasic 105+3', Van der Heyden 110'. Red cards: none; Page defect: the bold headings contradict the managers; XIs tied by managers and captains.  Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250426-spain-copa-del-rey-final-2024-25-barcelona-real-madrid",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-04-26",
+  "effective": "2025-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250426-spain-copa-del-rey-final-2024-25-barcelona-real-madrid",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_del_Rey_final"
+  ],
+  "notes": "R-323: 2024-25 Copa del Rey final, single match. Barcelona 3-2 Real Madrid after extra time (Barcelona won). 26 April 2025, kick-off 22:00 CEST, La Cartuja, Seville. Attendance 55,579. Referee Ricardo de Burgos Bengoetxea. Scorers: Pedri 28', Ferran Torres 84', Jules Kounde 116' (Barcelona); Kylian Mbappe 70', Aurelien Tchouameni 77' (Real Madrid). Half-time score and penalties not printed. Barcelona XI (manager Hansi Flick, captain Frenkie de Jong): Szczesny 25, Kounde 23, Cubarsi 2, Inigo Martinez 5, Gerard Martin 35, de Jong 21 (c), Pedri 8, Lamine Yamal 19, Dani Olmo 20, Raphinha 11, Ferran Torres 7; subs used Fermin Lopez 65', Araujo and Gavi 85', Eric Garcia and Christensen 98', Pau Victor 115'. Real Madrid XI (manager Carlo Ancelotti, captain Lucas Vazquez): Courtois 1, Lucas Vazquez 17 (c), Asencio 35, Rudiger 22, Mendy 23, Valverde 8, Tchouameni 14, Rodrygo 11, Bellingham 5, Ceballos 19, Vinicius Junior 7; subs used Fran Garcia 11', Mbappe 46', Guler and Modric 55', Brahim Diaz 89', Endrick 111'. Red cards (page): Rudiger, Lucas Vazquez 120+3', Bellingham 120+4' (second yellow not printed). Page defect: headings beside kit images; XIs tied by captains and managers. Last 19794 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230603-germany-dfb-pokal-final-2022-23-rb-leipzig-eintracht-frankfurt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-06-03",
+  "effective": "2023-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230603-germany-dfb-pokal-final-2022-23-rb-leipzig-eintracht-frankfurt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_DFB-Pokal_final"
+  ],
+  "notes": "R-323: 2022-23 DFB-Pokal final, single match. RB Leipzig 2-0 Eintracht Frankfurt (Leipzig won). 3 June 2023, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance 74,322. Referee Daniel Siebert. Scorers: Christopher Nkunku 71', Dominik Szoboszlai 85' (both in the Leipzig XI; the page does not label the club). Half-time score, extra time, penalties not printed. Leipzig XI (manager Marco Rose, captain Willi Orban): Blaswich 21, Henrichs 39, Klostermann 16, Orban 4 (c), Halstenberg 23, Laimer 27, Haidara 8, Szoboszlai 17, Dani Olmo 7, Nkunku 18, Werner 11; subs used Schlager 78', Poulsen 61', Kampl 90+1'. Frankfurt XI (manager Oliver Glasner, captain Sebastian Rode): Trapp 1, Tuta 35, Hasebe 20, Ndicka 2, Buta 24, Rode 17 (c), Sow 8, Max 32, Kamada 15, Gotze 27, Kolo Muani 9; subs used Lindstrom 70', Lenz 78', Borre 78', Dina Ebimbe 87'. Page defect: the first XI sits under an Eintracht Frankfurt heading but its manager and captain are Leipzig's; tied by managers, captains and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240525-germany-dfb-pokal-final-2023-24-kaiserslautern-bayer-leverkusen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-25",
+  "effective": "2024-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240525-germany-dfb-pokal-final-2023-24-kaiserslautern-bayer-leverkusen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_DFB-Pokal_final"
+  ],
+  "notes": "R-323: 2023-24 DFB-Pokal final, single match. 1. FC Kaiserslautern 0-1 Bayer Leverkusen (Leverkusen won). 25 May 2024, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance 74,322. Referee Bastian Dankert. Scorer: Granit Xhaka 16' (Bayer Leverkusen). Half-time score, extra time, penalties not printed. Kaiserslautern XI (manager Friedhelm Funkel, captain Jean Zimmer): Krahl 18, Zolinski 31, Elvedi 33, Tomiak 2, Puchacz 15, Kaloc 26, Zimmer 8 (c), Ritter 7, Raschl 20, Redondo 11, Hanslik 19; subs used Ache 46', Tachie 74', Klement 83', Opoku 83', Toure 90+3'. Leverkusen XI (manager Xabi Alonso, captain Lukas Hradecky): Hradecky 1 (c), Kossounou 6 (second yellow, sent off 44'), Tah 4, Tapsoba 12, Frimpong 30, Xhaka 34, Andrich 8, Grimaldo 20, Hofmann 7, Wirtz 10, Schick 14; subs used Stanisic and Adli 46', Hincapie 85', Tella and Hlozek 90+3'. Page defect: headings conflict; XIs tied by printed managers and captains and the goal line. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250524-germany-dfb-pokal-final-2024-25-arminia-bielefeld-vfb-stuttgart",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-24",
+  "effective": "2025-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250524-germany-dfb-pokal-final-2024-25-arminia-bielefeld-vfb-stuttgart",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_DFB-Pokal_final"
+  ],
+  "notes": "R-323: 2024-25 DFB-Pokal final, single match. Arminia Bielefeld 2-4 VfB Stuttgart (Stuttgart won). 24 May 2025, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance 74,036. Referee Christian Dingert. Scorers: Kania 82', Vagnoman 85' (own goal) (Bielefeld); Woltemade 15', Millot 22' and 66', Undav 28' (Stuttgart). Half-time score, extra time, penalties not printed. Bielefeld XI (manager Michel Kniat, captain Mael Corboz): Kersken 1, Hagmann 2, Grosser 19, Schneider 23, Oppie 4, Russo 21, Corboz 6 (c), Schreck 8, Sarenren Bazee 37, Worl 38, Grodowski 11; subs used Lannert and Young 46', Felix 59', Kania 80', Kunze 83'. Stuttgart XI (manager Sebastian Hoeness, captain Atakan Karazor): Nubel 33, Vagnoman 4, Jaquez 14, Chabot 24, Mittelstadt 7, Karazor 16 (c), Stiller 6, Millot 8, Undav 26, Fuhrich 27, Woltemade 11; subs used Hendriks and Demirovic 69', Jeltsch 76', Nartey 87'. Man of the Match Angelo Stiller. Page defect: headings beside kit images; XIs tied by managers and captains. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230429-france-coupe-de-france-final-2022-23-nantes-toulouse",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-04-29",
+  "effective": "2023-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230429-france-coupe-de-france-final-2022-23-nantes-toulouse",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Coupe_de_France_final"
+  ],
+  "notes": "R-323: 2022-23 Coupe de France final, single match. Nantes 1-5 Toulouse (Toulouse won). 29 April 2023, kick-off 21:00 CEST, Stade de France, Saint-Denis. Attendance 78,038. Referee Benoit Millot. Scorers (clubs not labelled): Blas 75' (pen.); Costa 4' and 10'; Dallinga 23' and 31'; Aboukhlal 79'. Half-time score, extra time, penalties not printed. XI block 1 (printed under a Toulouse heading, manager Antoine Kombouare, captain Alban Lafont): Lafont 1 (c), Centonze 28, Castelletto 21, Pallois 4, Joao Victor 38, Girotto 3, Blas 10, Sissoko 17, Mollet 25, Moses Simon 27, Mostafa Mohamed 31; subs Moutoussamy, Ganago, Delort 46', Merlin 66', Coco 82'. XI block 2 (no heading, manager Philippe Montanier, captain Brecht Dejaegere): Haug 16, Desler 3, Logan Costa 14, Nicolaisen 2, Suazo 15, Spierings 17, van den Boomen 8, Dejaegere 10 (c), Aboukhlal 6, Chaibi 28, Dallinga 27; subs Rouault, Diarra 82', Sierro, Onaiwu 69', Ratao 76'. The page does not tie the blocks to clubs; the goals of block 2 (five scorers' goals: Costa 2, Dallinga 2, Aboukhlal) equal the winner's five, so block 2 is Toulouse and block 1 Nantes by the scoreline (the printed Toulouse heading over block 1 conflicts and is not used). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240525-france-coupe-de-france-final-2023-24-lyon-paris-saint-germain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-25",
+  "effective": "2024-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240525-france-coupe-de-france-final-2023-24-lyon-paris-saint-germain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Coupe_de_France_final"
+  ],
+  "notes": "R-323: 2023-24 Coupe de France final, single match. Lyon 1-2 Paris Saint-Germain (PSG won). 25 May 2024, kick-off 21:00 CEST, Stade Pierre-Mauroy, Villeneuve-d'Ascq. Attendance 46,577. Referee Francois Letexier. Scorers: O'Brien 55' (Lyon); Dembele 22', Fabian Ruiz 34' (PSG). Half-time score, extra time, penalties not printed. Lyon XI (manager Pierre Sage, captain Alexandre Lacazette): Lucas Perri 23, Mata 22, O'Brien 12, Caleta-Car 55, Tagliafico 3, Matic 31, Caqueret 6, Tolisso 8, Cherki 18, Lacazette 10 (c), Benrahma 17; subs used Nuamah 67', Maitland-Niles 73', Mangala, Fofana 74', Mama Balde 86'. PSG XI (manager Luis Enrique, captain Marquinhos): Donnarumma 99, Hakimi 2, Marquinhos 5 (c), Beraldo 35, Nuno Mendes 25, Vitinha 17, Zaire-Emery 33, Fabian Ruiz 8, Dembele 10, Mbappe 7, Barcola 29; subs used Lee Kang-in 85', Asensio 90+2'. Page defect: headings misplaced; XIs tied by printed managers and captains. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250524-france-coupe-de-france-final-2024-25-paris-saint-germain-reims",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-24",
+  "effective": "2025-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250524-france-coupe-de-france-final-2024-25-paris-saint-germain-reims",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Coupe_de_France_final"
+  ],
+  "notes": "R-323: 2024-25 Coupe de France final, single match. Paris Saint-Germain 3-0 Reims (PSG won). 24 May 2025, kick-off 21:00 CEST, Stade de France, Saint-Denis. Attendance 77,101. Referee Benoit Bastien. Scorers: Bradley Barcola 16' and 19', Achraf Hakimi 43' (PSG). Half-time score, extra time, penalties not printed. PSG XI (manager Luis Enrique, captain Marquinhos): Safonov 39, Hakimi 2, Marquinhos 5 (c), Pacho 51, Nuno Mendes 25, Joao Neves 87, Vitinha 17, Fabian Ruiz 8, Doue 14, Dembele 10, Barcola 29; subs used Lucas Hernandez and Beraldo 61', Mayulu, Zaire-Emery, Goncalo Ramos 71'. Reims XI (manager Samba Diawara, captain Yehvann Diouf): Diouf 94 (c), Okumu 2, Kipre 21, Gbane 24, Sekine 3, Akieme 18, Ito 7, Atangana 6, Amadou Kone 72, Nakamura 17, Pefok 12; subs used Moscardo, Tia, Diakite 46', Diakhon 63', Patrick 74'. Cards not printed. Page defect: team headings out of order; XIs tied by players and managers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230430-netherlands-knvb-cup-final-2022-23-ajax-psv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-04-30",
+  "effective": "2023-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230430-netherlands-knvb-cup-final-2022-23-ajax-psv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_KNVB_Cup_final"
+  ],
+  "notes": "R-323: 2022-23 KNVB Cup final, single match. Ajax 1-1 PSV after extra time, PSV won 3-2 on penalties (PSV scored Hazard, El Ghazi, Silva; Ajax scored Tadic, Godts). 30 April 2023, kick-off 18:00 (UTC+2), De Kuip, Rotterdam. Attendance 40,650. Referee Dennis Higler. Goals: Jarrad Branthwaite 42' (own goal, credited to Ajax), Thorgan Hazard 67' (PSV). Half-time score not printed. Ajax XI (manager John Heitinga, captain Dusan Tadic): Rulli 12, Jorge Sanchez 19, Timber 2, Alvarez 4, Hato 57, Grillitsch 21, Klaassen 6, Berghuis 23, Tadic 10 (c), Bergwijn 7, Brobbey 9; subs used Rensch 46', Bassey 68', Francisco Conceicao 75', Wijndal 78', Vos and Godts 116'. PSV XI (manager Ruud van Nistelrooy, captain Luuk de Jong): Drommel 16, Teze 3, Ramalho 5, Branthwaite 22, van Aanholt 30, Sangare 6, Veerman 23, Bakayoko 27, Til 20, Xavi Simons 7, de Jong 9 (c); subs used Hazard and El Ghazi 59', Mwene 76', Erick Gutierrez 98', Fabio Silva 106'. Eleven yellow cards, no red. Headings and managers agree. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240421-netherlands-knvb-cup-final-2023-24-feyenoord-nec",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-04-21",
+  "effective": "2024-04-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240421-netherlands-knvb-cup-final-2023-24-feyenoord-nec",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_KNVB_Cup_final"
+  ],
+  "notes": "R-323: 2023-24 KNVB Cup final, single match. Feyenoord 1-0 NEC (Feyenoord won). 21 April 2024, kick-off 18:00 (UTC+2), De Kuip, Rotterdam. Attendance 42,140. Referee Serdar Gozubuyuk. Scorer: Igor Paixao 56' (Feyenoord). Half-time score, extra time, penalties not printed. Feyenoord XI (manager Arne Slot, captain Lutsharel Geertruida): Wellenreuther 22, Nieuwkoop 2, Hancko 33, Beelen 3, Geertruida 4 (c), Zerrouki 6, Timber 8, Stengs 10, Paixao 14, Santiago Gimenez 29, Minteh 19 (second yellow, sent off 72'); subs used Ivanusec 67', Ueda 75', Trauner 76', Jahanbakhsh 87'. NEC XI (manager Rogier Meijer, captain Koki Ogawa): Cillessen 1, Verdonk 24, Nuytinck 17, Sandler 3, van Rooij 28, Proper 71, Hoedemakers 8, Baas 5, Chery 9, Sano 23, Ogawa 18 (c); subs used Hansen, Sow, Rober 66', Schone 87', Brayann Pereira 90+4'. XIs tied by the manager labels printed after each and the captain marks. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250421-netherlands-knvb-cup-final-2024-25-az-go-ahead-eagles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-04-21",
+  "effective": "2025-04-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250421-netherlands-knvb-cup-final-2024-25-az-go-ahead-eagles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_KNVB_Cup_final"
+  ],
+  "notes": "R-323: 2024-25 KNVB Cup final, single match. AZ 1-1 Go Ahead Eagles after extra time, Go Ahead Eagles won 4-2 on penalties (the page lists the penalty row as 2-4). 21 April 2025, kick-off 18:00 (UTC+2), De Kuip, Rotterdam. Attendance 42,972. Referee Danny Makkelie. Scorers: Troy Parrott 54' (pen., AZ), Mats Deijl 90+9' (pen., Go Ahead Eagles). Shoot-out as printed: AZ scored Meerdink, Koopmeiners; missed Buurmeester, Lahdo. Go Ahead Eagles scored Deijl, Tengstedt, Milan Smit, Dirksen. Lineup A (printed first under a bold Go Ahead Eagles label, manager Maarten Martens, captain Bruno Martins Indi): Owusu-Oduro 1, Moller Wolfe 18, Martins Indi 4 (c), Goes 3, Maikuma 16, Kees Smit 26, Koopmeiners 6, van Bommel 7, Mijnans 10, Poku 21, Parrott 9. Lineup B (manager Paul Simonis, captain Mats Deijl): De Busser 22, Adelgaard 29, Kramer 4, Nauber 3, Deijl 2 (c), Linthorst 8, Llansana 21, Suray 17, Edvardsen 16, Antman 19, Milan Smit 9. The page's label conflicts with its scorer and shoot-out names: Lineup A holds the AZ scorers and takers (Parrott, Koopmeiners, Meerdink, Buurmeester), Lineup B the Go Ahead Eagles ones, so A is AZ and B is Go Ahead Eagles by the names, not by the heading. Substitutes not listed here. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230604-portugal-taca-de-portugal-final-2022-23-braga-porto",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-06-04",
+  "effective": "2023-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230604-portugal-taca-de-portugal-final-2022-23-braga-porto",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Ta%C3%A7a_de_Portugal_final"
+  ],
+  "notes": "R-323: 2022-23 Taca de Portugal final, single match. Braga 0-2 Porto (Porto won). 4 June 2023, kick-off 17:15 WEST, Estadio Nacional, Oeiras. Attendance 35,000. Referee Joao Pinheiro. Goals: Andre Horta 53' (own goal, credited to Porto), Otavio 81' (Porto). Half-time score, extra time, penalties not printed. Braga XI (manager Artur Jorge, captain Ricardo Horta): Matheus 1, Victor Gomez 2, Vitor Tormena 3, Niakate 34 (red 79'), Borja 26, Iuri Medeiros, Musrati 8, Andre Horta 10, Bruma 27, Abel Ruiz 9, Ricardo Horta (c); subs used Joe Mendes, Racic, Djalo 58', Banza 70', Pizzi 75'. Porto XI (manager Sergio Conceicao, captain Pepe): Claudio Ramos 14, Pepe (Pepê) 11, Marcano 5, Pepe 3 (c), Wendell 22 (red 62'), Otavio 25, Uribe 8, Eustaquio 46, Galeno 13, Taremi 9, Evanilson 30; subs used Toni Martinez 44', Zaidu 67', Grujic, Andre Franco, Gabriel Veron 90+3'. Page defect: headings beside kit images; XIs tied by managers, captains and substitutes. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240526-portugal-taca-de-portugal-final-2023-24-porto-sporting-cp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-26",
+  "effective": "2024-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240526-portugal-taca-de-portugal-final-2023-24-porto-sporting-cp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Ta%C3%A7a_de_Portugal_final"
+  ],
+  "notes": "R-323: 2023-24 Taca de Portugal final, single match. Porto 2-1 Sporting CP after extra time (Porto won). 26 May 2024, kick-off 17:15 WEST, Estadio Nacional, Oeiras. Attendance 37,593. Referee Fabio Verissimo. Scorers: Evanilson 25', Mehdi Taremi 100' (pen.) (Porto); Jerry St. Juste 20' (Sporting CP; clubs not labelled, tied by the XIs). Half-time score not printed; no penalties. XI 1 = Porto (manager Sergio Conceicao, captain Alan Varela): Diogo Costa 99, Joao Mario 23, Ze Pedro 97, Otavio 31, Wendell 18, Alan Varela 22 (c), Nico Gonzalez 16, Francisco Conceicao 10, Pepe 11, Galeno 13, Evanilson 30; subs used Taremi 46', Grujic and Eustaquio 85', Romario Baro 104', Martim Fernandes 113', Goncalo Borges 119'. XI 2 = Sporting CP (manager Ruben Amorim, captain Sebastian Coates): Diogo Pinto 51, St. Juste 3, Coates 4 (c), Goncalo Inacio 25, Nuno Santos 11, Hjulmand 42, Morita 5, Catamo 20, Trincao 17, Pedro Goncalves 8, Gyokeres 9; subs used Quaresma 35', Diomande and Braganca 71', Esgaio 83', Koindredi 90+1', Paulinho 103'. St. Juste red card 30'. Page defect: club headings absent; XIs tied by captains, managers and the scorer St. Juste. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250525-portugal-taca-de-portugal-final-2024-25-benfica-sporting-cp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-25",
+  "effective": "2025-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250525-portugal-taca-de-portugal-final-2024-25-benfica-sporting-cp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ta%C3%A7a_de_Portugal_final"
+  ],
+  "notes": "R-323: 2024-25 Taca de Portugal final, single match. Benfica 1-3 Sporting CP after extra time (Sporting CP won). 25 May 2025, kick-off 17:15 WEST, Estadio Nacional, Oeiras. Attendance 37,393. Referee Luis Godinho. Scorers: Orkun Kokcu 47' (Benfica); Viktor Gyokeres 90+11' (pen.), Conrad Harder 99', Francisco Trincao 120+1' (Sporting CP). Half-time score and penalties not printed. Benfica XI (manager Bruno Lage, captain Nicolas Otamendi): Samuel Soares 24, Otamendi 30 (c), Antonio Silva 4, Carreras 3, Tomas Araujo 44, Kokcu 10, Florentino 61, Dahl 26, Bruma 27, Akturkoglu 17, Pavlidis 14; subs used Aursnes, Belotti 77', Renato Sanches 69', Schjelderup 70', Barreiro 90+1', Di Maria 103'. Sporting CP XI (manager Rui Borges, captain Morten Hjulmand): Rui Silva 24, Quaresma 72, St. Juste 3, Goncalo Inacio 25, Catamo 21, Debast 6, Hjulmand 42 (c), Maximiliano Araujo 20, Trincao 17, Pedro Goncalves 8, Gyokeres 9; subs used Morita 58', Matheus Reis and Fresneda 83', Harder and Quenda 75', David Moreira 115'. Page defect: headings confusing; XIs tied by managers, captains and the club tags on Florentino Luis and Conrad Harder. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230430-belgium-belgian-cup-final-2022-23-mechelen-antwerp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-04-30",
+  "effective": "2023-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230430-belgium-belgian-cup-final-2022-23-mechelen-antwerp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Belgian_Cup_final"
+  ],
+  "notes": "R-323: 2022-23 Belgian Cup final, single match. KV Mechelen 0-2 Antwerp (Antwerp won). 30 April 2023, kick-off 14:30 CEST, King Baudouin Stadium, Brussels. Attendance 41,500. Referee Jonathan Lardot. Scorers: Vincent Janssen 35' (pen.), Michel-Ange Balikwisha 81' (Antwerp). Half-time score, extra time, penalties not printed. XIs NOT staged: the page prints no club label for either XI (headings misplaced), and captains are not printed; managers shown are Steven Defour and Mark van Bommel, tied only by list position. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240509-belgium-belgian-cup-final-2023-24-union-saint-gilloise-antwerp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-09",
+  "effective": "2024-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240509-belgium-belgian-cup-final-2023-24-union-saint-gilloise-antwerp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Belgian_Cup_final"
+  ],
+  "notes": "R-323: 2023-24 Belgian Cup final, single match. Union SG 1-0 Antwerp (Union SG won). 9 May 2024, kick-off 15:30 CEST, King Baudouin Stadium, Brussels. Attendance not printed. Referee Erik Lambrechts. Scorer: Koki Machida 45+1' (Union SG). Half-time score, extra time, penalties, captains not printed. Union SG XI (manager Alexander Blessin): Moris 49, Mac Allister 5, Burgess 16, Machida 28, Castro-Montes 21, Vanhoutte 24, Puertas 23, Rasmussen 4, Lapoussin 10, Amoura 47, Nilsson 29; subs used Rodriguez and Sykes 81', Sadiki 84', Lazare 90+6'. Antwerp XI (manager Mark van Bommel): Lammens 91, De Laet 2, Alderweireld 23, Van Den Bosch 33, Wijndal 5, Kerk 7, Keita 27, Ekkelenkamp 24, Matazo 6, Balikwisha 10, Janssen 18; subs used Yusuf, Ejuke, Bataille 73', Ilenikhena, Coulibaly 86'. Last page part not flagged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250504-belgium-belgian-cup-final-2024-25-club-brugge-anderlecht",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-04",
+  "effective": "2025-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250504-belgium-belgian-cup-final-2024-25-club-brugge-anderlecht",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Belgian_Cup_final"
+  ],
+  "notes": "R-323: 2024-25 Belgian Cup final, single match. Club Brugge 2-1 Anderlecht (Club Brugge won). 4 May 2025, kick-off 18:00 CEST, King Baudouin Stadium, Brussels. Attendance 40,861. Referee Jasper Vergoote. Scorers: Romeo Vermant 40' and 61' (Club Brugge); Luis Vazquez 90+1' (Anderlecht; the summary says 91 and confusingly names Hans Vanaken). Half-time score, extra time, penalties not printed. Club Brugge XI (captain Hans Vanaken): Jackers 29, Siquet 41, Ordonez 4, Mechele 44, De Cuyper 55, Onyedika 15, Jashari 30, Tzolis 8, Vanaken 20 (c), Jutgla 9, Vermant 17; subs used Meijer 80', Vetlesen, Nilsson and Talbi 74', Casper Nielsen 86'. Anderlecht XI (captain Colin Coosemans): Coosemans 26 (c), Maamar 79, Hey 3, Simic 4, Huerta 21, N'Diaye 5, Hazard 11, Dendoncker 32, Verschaeren 10, Edozie 27, Dolberg 12; subs used Vertonghen and Angulo 67', Stroeykens 68', Luis Vazquez 83'. XIs tied by the scorers within them (Vermant in the first, bench notes Mignolet/Vertonghen); managers (Nicky Hayen, Besnik Hasi) not tied to a club by the page and not assigned. Last 10356 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230604-switzerland-swiss-cup-final-2022-23-young-boys-lugano",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-06-04",
+  "effective": "2023-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230604-switzerland-swiss-cup-final-2022-23-young-boys-lugano",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Swiss_Cup"
+  ],
+  "notes": "R-323: 2022-23 Swiss Cup final, single match. Young Boys 3-2 Lugano (Young Boys won). 4 June 2023, kick-off 14:00 CEST, Stadion Wankdorf, Bern. Attendance 31,500. Referee Lukas Fahndrich. Scorers printed without club labels: Nsame 20' and 45+3', Elia 85' (the three goals of the first list, matching Young Boys' three); Bottani 53', Steffen 87' (the second list, Lugano). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230430-austria-austrian-cup-final-2022-23-rapid-wien-sturm-graz",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-04-30",
+  "effective": "2023-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230430-austria-austrian-cup-final-2022-23-rapid-wien-sturm-graz",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Austrian_Cup"
+  ],
+  "notes": "R-323: 2022-23 Austrian Cup final, single match. Rapid Wien 0-2 Sturm Graz (Sturm Graz won). 30 April 2023 (the schedule lists 1 May, the match box 30 April), kick-off 12:30 CET, Worthersee Stadion, Klagenfurt. Attendance 30,000. Referee Christopher Jager. Scorers: Sarkaria 65', Emegha 84' (Sturm Graz). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230518-denmark-danish-cup-final-2022-23-aab-copenhagen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-18",
+  "effective": "2023-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230518-denmark-danish-cup-final-2022-23-aab-copenhagen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Danish_Cup"
+  ],
+  "notes": "R-323: 2022-23 Danish Cup final, single match. AaB 0-1 Copenhagen (Copenhagen won, 9th cup). 18 May 2023, kick-off 17:00, Parken, Copenhagen. Attendance 34,937. Referee Jakob A. Sundberg. Scorer: Goncalves 48' (Copenhagen). Bookings: AaB Jorgensen 49', Thelander 79', Ementa 90+3'; Copenhagen Jelert 82', Haraldsson 86', Grabara 90+3', Claesson 90+6'. Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230518-sweden-svenska-cupen-final-2022-23-mjallby-bk-hacken",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-18",
+  "effective": "2023-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230518-sweden-svenska-cupen-final-2022-23-mjallby-bk-hacken",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Svenska_Cupen"
+  ],
+  "notes": "R-323: 2022-23 Svenska Cupen final, single match. Mjallby AIF 1-4 BK Hacken (BK Hacken won). 18 May 2023, kick-off 15:00, Strandvallen, Hallevik. Goals printed without club labels: Hammar (own goal), Sadiq 45+1' and 45+4', Rygaard 48', Gustafson 66'; attendance, referee, half-time score, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230520-norway-norwegian-football-cup-final-2022-brann-lillestrom",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-20",
+  "effective": "2023-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230520-norway-norwegian-football-cup-final-2022-brann-lillestrom",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Norwegian_Football_Cup"
+  ],
+  "notes": "R-323: 2022 Norwegian Football Cup final, single match. Brann 2-0 Lillestrom (Brann won, the 2022 edition played in 2023). 20 May 2023, kick-off 16:00 CEST, Ullevaal Stadion, Oslo. Attendance 25,532. Referee Tore Hansen. Scorers: Ole Didrik Blomberg 16', Bard Finne 62' (Brann). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230502-poland-polish-cup-final-2022-23-legia-warsaw-rakow-czestochowa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-02",
+  "effective": "2023-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230502-poland-polish-cup-final-2022-23-legia-warsaw-rakow-czestochowa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Polish_Cup"
+  ],
+  "notes": "R-323: 2022-23 Polish Cup final, single match. Legia Warsaw 0-0 Rakow Czestochowa after extra time, Legia Warsaw won 6-5 on penalties (Slisz, Rosolek, Augustyniak, Sokolowski, Wszolek, Nawrocki scored for the winners by list order; Tudor, Svarnas, Piasecki, Nowak, Jean Carlos scored and Wdowiak missed for the other side; the page labels neither list, matched by order and the 6-5 score). 2 May 2023, kick-off 16:00 CEST, Stadion Narodowy, Warsaw. Attendance 44,701. Referee Piotr Lasyk. No goals; XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230503-czech-republic-czech-cup-final-2022-23-sparta-prague-slavia-prague",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-03",
+  "effective": "2023-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230503-czech-republic-czech-cup-final-2022-23-sparta-prague-slavia-prague",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Czech_Cup"
+  ],
+  "notes": "R-323: 2022-23 Czech Cup final, single match. Sparta Prague 0-2 Slavia Prague (Slavia Prague won). 3 May 2023, kick-off 19:00, epet ARENA, Prague. Attendance 17,037. Referee Dalibor Cerny. Goals: Doudera 59', Panak 64' (own goal) (clubs not printed). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230501-slovakia-slovak-cup-final-2022-23-spartak-trnava-slovan-bratislava",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-01",
+  "effective": "2023-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230501-slovakia-slovak-cup-final-2022-23-spartak-trnava-slovan-bratislava",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Slovak_Cup"
+  ],
+  "notes": "R-323: 2022-23 Slovak Cup final, single match. Spartak Trnava 3-1 Slovan Bratislava after extra time (Spartak Trnava won). 1 May 2023, kick-off 15:00 (UTC+2), Anton Malatinsky Stadium, Trnava. Attendance 15,427. Referee Michal Ocenas. Scorers printed without clubs: Taiwo 85', Paur 110', Twardzik 120+5' (pen.), Green 57'. Half-time score, shoot-out, XIs not printed. Last 3896 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230524-croatia-croatian-cup-final-2022-23-hajduk-split-sibenik",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-croatia-croatian-cup-final-2022-23-hajduk-split-sibenik",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Croatian_Football_Cup"
+  ],
+  "notes": "R-323: 2022-23 Croatian Cup final, single match. Hajduk Split 2-0 Sibenik (Hajduk Split won). 24 May 2023, kick-off 19:00 CEST, Stadion Rujevica, Rijeka (chosen host on 27 February 2023). Attendance 7,041. Referee Igor Pajac. Scorers printed without clubs: Melnjak 64', Livaja 90+4' (pen.). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230525-serbia-serbian-cup-final-2022-23-cukaricki-red-star-belgrade",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-25",
+  "effective": "2023-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230525-serbia-serbian-cup-final-2022-23-cukaricki-red-star-belgrade",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serbian_Cup"
+  ],
+  "notes": "R-323: 2022-23 Serbian Cup final, single match. Cukaricki 1-2 Red Star Belgrade (Red Star won). 25 May 2023, kick-off 21:00, Rajko Mitic Stadium, Belgrade. Scorers printed without clubs: Docic 21', Pesic 61' and 76' (three names against a printed total of one for Cukaricki: attribution unclear). Attendance, referee, half-time score, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230524-romania-cupa-romaniei-final-2022-23-sepsi-osk-universitatea-cluj",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-romania-cupa-romaniei-final-2022-23-sepsi-osk-universitatea-cluj",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-323: 2022-23 Cupa Romaniei final, single match. Sepsi OSK 0-0 Universitatea Cluj after extra time, Sepsi OSK won 5-4 on penalties. 24 May 2023, kick-off 20:30 EET, Municipal Sibiu. Attendance 11,813. Referee Catalin Popa. Penalty takers in two unlabelled lists of seven (Varga, Rodriguez, Tudorie, Gheorghe, Stefanescu, Aganovic, Mark Tamas; Chipciu, Bic, Tescan, Fernandes, Nistor, Gomes, Martic): the page does not say which list is which club. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230524-bulgaria-bulgarian-cup-final-2022-23-cska-1948-ludogorets-razgrad",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-bulgaria-bulgarian-cup-final-2022-23-cska-1948-ludogorets-razgrad",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Bulgarian_Cup"
+  ],
+  "notes": "R-323: 2022-23 Bulgarian Cup final, single match. CSKA 1948 1-3 Ludogorets Razgrad (Ludogorets won, 3rd cup). 24 May 2023, kick-off 19:00 (UTC+3), Vasil Levski National Stadium, Sofia. Attendance 1,400. Referee Dragomir Draganov. Scorers printed without clubs: Chochev 59', Caio Vidal 8' and 43', Tissera 81'. Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230524-cyprus-cypriot-cup-final-2022-23-ael-limassol-omonia-nicosia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-cyprus-cypriot-cup-final-2022-23-ael-limassol-omonia-nicosia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Cypriot_Cup"
+  ],
+  "notes": "R-323: 2022-23 Cypriot Cup final, single match. AEL Limassol 0-1 Omonia Nicosia (Omonia won). 24 May 2023, kick-off 19:00 EEST, GSP Stadium, Nicosia. Attendance 19,076. Referee Szymon Marciniak (Poland). Scorer: Karim Ansarifard 85' (Omonia). XIs, captains and managers printed but the page labels neither lineup with a club, so they are not staged. Half-time score, extra time, penalties not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20230524-greece-greek-cup-final-2022-23-aek-athens-paok",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-05-24",
+  "effective": "2023-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20230524-greece-greek-cup-final-2022-23-aek-athens-paok",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022%E2%80%9323_Greek_Football_Cup"
+  ],
+  "notes": "R-323: 2022-23 Greek Cup final, single match. AEK Athens 2-0 PAOK (AEK Athens won). 24 May 2023, kick-off 20:30 EEST, Panthessaliko Stadium, Volos. Played behind closed doors. Referee Felix Brych (Germany). Scorers printed without clubs: Moukoudi 26', Fernandes 90+2'. Half-time score, extra time, penalties, XIs not printed. Last 53127 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240515-ukraine-ukrainian-cup-final-2023-24-vorskla-poltava-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-15",
+  "effective": "2024-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240515-ukraine-ukrainian-cup-final-2023-24-vorskla-poltava-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Ukrainian_Cup"
+  ],
+  "notes": "R-323: 2023-24 Ukrainian Cup final, single match. Vorskla Poltava 1-2 Shakhtar Donetsk (Shakhtar won). 15 May 2024, kick-off 19:00, Avanhard, Rivne. Attendance 3,500. Referee Vitaliy Romanov. Scorers printed without clubs: Kovtalyuk 85', Sikan 40', Konoplya 55'. Half-time score, extra time, penalties, XIs not printed. Last 18466 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240502-poland-polish-cup-final-2023-24-pogon-szczecin-wisla-krakow",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-02",
+  "effective": "2024-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240502-poland-polish-cup-final-2023-24-pogon-szczecin-wisla-krakow",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Polish_Cup"
+  ],
+  "notes": "R-323: 2023-24 Polish Cup final, single match. Pogon Szczecin 1-2 Wisla Krakow after extra time (Wisla Krakow won, 5th cup, a second-division club). 2 May 2024, kick-off 16:00 CEST, PGE Narodowy, Warsaw. Attendance 47,506. Referee Tomasz Kwiatkowski. Scorers printed without clubs: Koulouris 75', Satrustegui 90+9', Rodado 93'. Half-time score, shoot-out, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240522-czech-republic-czech-cup-final-2023-24-viktoria-plzen-sparta-prague",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-22",
+  "effective": "2024-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240522-czech-republic-czech-cup-final-2023-24-viktoria-plzen-sparta-prague",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Czech_Cup"
+  ],
+  "notes": "R-323: 2023-24 Czech Cup final, single match. Viktoria Plzen 1-2 Sparta Prague (Sparta Prague won). 22 May 2024, kick-off 18:00, Doosan Arena, Plzen. Attendance 10,647. Referee Ondrej Berka. Goals printed without clubs: Chory 87', Sampson Dweh 79' (own goal), Birmancevic 90+1'. Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250514-czech-republic-czech-cup-final-2024-25-sigma-olomouc-sparta-prague",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-14",
+  "effective": "2025-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250514-czech-republic-czech-cup-final-2024-25-sigma-olomouc-sparta-prague",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Czech_Cup"
+  ],
+  "notes": "R-323: 2024-25 Czech Cup final, single match. Sigma Olomouc 3-1 Sparta Prague (Sigma Olomouc won). 14 May 2025, kick-off 18:00, Andruv stadion, Olomouc. Attendance 12,014. Referee Karel Roucek. Half-time score 3-0 (Sigma, printed). Scorers: Filip Zorvan 4' and 45', Matej Mikulenka 45+2' (Sigma Olomouc); Albion Rrahmani 61' (pen., Sparta Prague). Sigma XI (manager Tomas Janotka, captain Radim Breite): Koutny 91, Slama 13, Kral 21, Pokorny 38, Hadas 34, Breite 7 (c), Langer 37, Dolznikov 47, Zorvan 10, Navratil 30, Mikulenka 25; subs used Chvatal 70', Elbel and Fiala 78'. Sparta XI (manager Lars Friis, captain Filip Panak): Surovcik 44, Sevinsky 19, Panak 27 (c), Vitik 41, Zeleny 30, Vydra 26, Laci 18, Sadilek 2, Suchomel 19, Kuchta 10, Haraslin 22; subs used Olatunji and Rrahmani 46', Preciado and Kairinen 58', Krasniqi 69'. Page defect: club headings out of sequence; XIs tied by the scorers and managers. Shirt number 19 appears twice on the Sparta list as printed. Last 14941 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240501-slovakia-slovak-cup-final-2023-24-ruzomberok-spartak-trnava",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-01",
+  "effective": "2024-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240501-slovakia-slovak-cup-final-2023-24-ruzomberok-spartak-trnava",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Slovak_Cup"
+  ],
+  "notes": "R-323: 2023-24 Slovak Cup final, single match. Ruzomberok 1-0 Spartak Trnava (Ruzomberok won). 1 May 2024, kick-off 15:00 (UTC+2), Kosicka futbalova arena, Kosice. Attendance 8,764. Referee Ivan Kruzliak. Scorer: Adam Tucny 45+2' (Ruzomberok). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250501-slovakia-slovak-cup-final-2024-25-ruzomberok-spartak-trnava",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-01",
+  "effective": "2025-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250501-slovakia-slovak-cup-final-2024-25-ruzomberok-spartak-trnava",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Slovak_Cup"
+  ],
+  "notes": "R-323: 2024-25 Slovak Cup final, single match. Ruzomberok 0-1 Spartak Trnava (Spartak Trnava won). 1 May 2025, kick-off 15:00 (UTC+2), DAC Arena, Dunajska Streda. Attendance 9,437. Referee Michal Smolak. Scorer: Daniel 31' (Spartak Trnava). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240522-croatia-croatian-cup-final-2023-24-rijeka-dinamo-zagreb",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-22",
+  "effective": "2024-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240522-croatia-croatian-cup-final-2023-24-rijeka-dinamo-zagreb",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Croatian_Football_Cup"
+  ],
+  "notes": "R-323: 2023-24 Croatian Cup final, single match. Two-leg final, Dinamo Zagreb won 3-1 on aggregate. First leg 15 May 2024, 19:00, Stadion Maksimir, Zagreb: Dinamo Zagreb 0-0 Rijeka, attendance 18,709, referee Dario Bel. Second leg 22 May 2024, 18:00, Stadion Rujevica, Rijeka: Rijeka 1-3 Dinamo Zagreb, attendance 8,127, referee Jakov Titlic; scorers printed without clubs: Toni Fruk 90+2', Petar Sucic 28', Martin Baturina 42', Marko Bulat 82'. The page calendar says 15 and 30 May, the final section gives 15 and 22 May. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250529-croatia-croatian-cup-final-2024-25-slaven-belupo-rijeka",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-29",
+  "effective": "2025-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250529-croatia-croatian-cup-final-2024-25-slaven-belupo-rijeka",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_Football_Cup"
+  ],
+  "notes": "R-323: 2024-25 Croatian Cup final, single match. Two-leg final, Rijeka champions (infobox), Slaven Belupo runners-up; aggregate not printed. First leg 14 May 2025, 18:00, Koprivnica (Gradski stadion Ivan Kusek-Apaš): Slaven Belupo 1-1 Rijeka, attendance 4,448, referee Patrik Kolaric; scorers Bosec 69' (Slaven Belupo), Fruk 26' (Rijeka). Second leg 29 May 2025, 18:00, Stadion Rujevica, Rijeka: Rijeka 1-0 Slaven Belupo, attendance 8,181, referee Dario Bel; scorer Djouahra 60' (Rijeka). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240521-serbia-serbian-cup-final-2023-24-red-star-belgrade-vojvodina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-21",
+  "effective": "2024-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240521-serbia-serbian-cup-final-2023-24-red-star-belgrade-vojvodina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serbian_Cup"
+  ],
+  "notes": "R-323: 2023-24 Serbian Cup final, single match. Red Star 2-1 Vojvodina (Red Star won). 21 May 2024 (the calendar section gives 23 May), kick-off 20:15 CEST, Lagator Stadium, Loznica. Attendance 7,900. Referee Milan Ilic. Scorers: Mirko Ivanic 37', Uros Spajic 66' (Red Star); Aleksa Vukanovic 90+9' (Vojvodina). Red Star XI (manager Vladan Milojevic; block precedes Vojvodina's and matches the score order, club label not printed): Glazer 18, Mijailovic 33, Dragovic 15, Spajic 5, Rodic 23, Stamenic 6, Hwang In-beom 66, Ivanic 4, Ndiaye 9, Bukari 30, Olayinka 14. Vojvodina XI (manager Bozidar Bandovic): Carevic 25, Lazarevic 50, Korac 6, Crnomarkovic 5, Djordjevic 8, Petrovic 18, Zukic 10, Savicevic 26, Zady Sery 14, Vukanovic 92, Ivanovic 11 (tied by scorer Vukanovic). Subs used: Red Star Stamenic off 74', Kanga 75', Katai 74', Mimovic, Sljivic, Knezevic 90+5-6'; Vojvodina Radulovic 65', Campbell 77', Nikolic 88'. Captains not printed. Last 35986 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250521-serbia-serbian-cup-final-2024-25-vojvodina-red-star-belgrade",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-21",
+  "effective": "2025-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250521-serbia-serbian-cup-final-2024-25-vojvodina-red-star-belgrade",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serbian_Cup"
+  ],
+  "notes": "R-323: 2024-25 Serbian Cup final, single match. Vojvodina 0-3 Red Star (Red Star won). 21 May 2025, kick-off 18:00 CEST, Kraljevica Stadium, Zajecar. Attendance 7,000. Referee Pavle Ilic. Scorers (Red Star per the match table): Bruno Duarte 22', Felicio Milson 90+5', Aleksandar Katai 90+12'. XIs printed in two blocks with no club label (block 1 manager Miroslav Tanjga, captain Slobodan Medojevic; block 2 manager Vladan Milojevic, the Red Star coach, and the scorers Duarte, Katai, Milson in block 2's squad), the page does not tie the blocks to clubs, so the XIs are not staged. Last 28552 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240515-romania-cupa-romaniei-final-2023-24-corvinul-hunedoara-otelul-galati",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-15",
+  "effective": "2024-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240515-romania-cupa-romaniei-final-2023-24-corvinul-hunedoara-otelul-galati",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-323: 2023-24 Cupa Romaniei final, single match. Corvinul Hunedoara 2-2 Otelul Galati after extra time, Corvinul won 3-2 on penalties. 15 May 2024, kick-off 20:30 EEST, Stadionul Municipal, Sibiu. Attendance 11,703. Referee Marcel Birsan. Goals: Coman 39', Manolache 74' (Corvinul); Rusevic 27' and 58' (pen.) (Otelul). Shoot-out: Corvinul Coman (missed), Manolache, Bradu (scored), Pirvulescu (missed), Hergheligiu (scored); Otelul Cisotti (scored), Gaitan, Lameira, Ghiocel (missed), Miguel Silva (scored). XIs not printed. Last 5710 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250514-romania-cupa-romaniei-final-2024-25-cfr-cluj-hermannstadt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-14",
+  "effective": "2025-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250514-romania-cupa-romaniei-final-2024-25-cfr-cluj-hermannstadt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-323: 2024-25 Cupa Romaniei final, single match. CFR Cluj 3-2 Hermannstadt (CFR Cluj won). 14 May 2025, kick-off 20:30 EEST, Stadionul Francisc von Neuman, Arad. Attendance 9,247. Referee Andrei Chivulete. Scorers printed without clubs: Kamara 15', Munteanu 22', Nkololo 48', Capusa 37', Bus 74'. Half-time score, extra time, penalties, XIs not printed. Last 45497 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240518-cyprus-cypriot-cup-final-2023-24-omonia-pafos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-18",
+  "effective": "2024-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240518-cyprus-cypriot-cup-final-2023-24-omonia-pafos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cypriot_Cup"
+  ],
+  "notes": "R-323: 2023-24 Cypriot Cup final, single match. Omonia 0-3 Pafos (Pafos won). 18 May 2024, kick-off 17:00 EEST, GSP Stadium, Nicosia. Attendance not printed. Referee Srdjan Jovanovic (Serbia). Scorers: Tankovic 8' (pen.), Dragomir 36', Pepe 40' (listed in the Pafos column, clubs not otherwise labelled). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250524-cyprus-cypriot-cup-final-2024-25-aek-larnaca-pafos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-24",
+  "effective": "2025-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250524-cyprus-cypriot-cup-final-2024-25-aek-larnaca-pafos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cypriot_Cup"
+  ],
+  "notes": "R-323: 2024-25 Cypriot Cup final, single match. AEK Larnaca 0-0 Pafos after extra time, AEK Larnaca won 5-4 on penalties by list position (the page labels neither list). 24 May 2025, kick-off 20:00 EEST, GSP Stadium, Nicosia. Referee Daniel Siebert (Germany). Attendance not printed. First list scored Milicevic, Angielski, Gama, Gustavo, Garcia, Cantalapiedra missed; second list scored Orsic, Anderson, Tankovic, Jaja, Goldar and Quina missed. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240501-austria-austrian-cup-final-2023-24-sturm-graz-rapid-wien",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-01",
+  "effective": "2024-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240501-austria-austrian-cup-final-2023-24-sturm-graz-rapid-wien",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Austrian_Cup"
+  ],
+  "notes": "R-323: 2023-24 Austrian Cup final, single match. Sturm Graz 2-1 Rapid Wien (Sturm Graz won, per the table row). 1 May 2024, kick-off 15:00 CET. Stadium, attendance, referee, scorers, XIs not printed in the part read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250501-austria-austrian-cup-final-2024-25-wolfsberg-hartberg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-01",
+  "effective": "2025-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250501-austria-austrian-cup-final-2024-25-wolfsberg-hartberg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Austrian_Cup"
+  ],
+  "notes": "R-323: 2024-25 Austrian Cup final, single match. Wolfsberg 1-0 TSV Hartberg (Wolfsberg won). 1 May 2025, kick-off 17:00 CET, Worthersee Stadion, Klagenfurt am Worthersee. Attendance 20,500. Referee Walter Altmann. Scorer: Gattermayer 77' (Wolfsberg). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240509-denmark-danish-cup-final-2023-24-silkeborg-agf",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-09",
+  "effective": "2024-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240509-denmark-danish-cup-final-2023-24-silkeborg-agf",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Danish_Cup"
+  ],
+  "notes": "R-323: 2023-24 Danish Cup final, single match. Silkeborg 1-0 AGF (Silkeborg won). 9 May 2024, kick-off 17:00, Parken, Copenhagen. Attendance 36,300. Referee Mikkel Redder. Scorer: Oliver Sonne 38' (club not printed). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250529-denmark-danish-cup-final-2024-25-silkeborg-copenhagen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-29",
+  "effective": "2025-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250529-denmark-danish-cup-final-2024-25-silkeborg-copenhagen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Danish_Cup"
+  ],
+  "notes": "R-323: 2024-25 Danish Cup final, single match. Silkeborg 0-3 Copenhagen (Copenhagen won). 29 May 2025, kick-off 17:00, MCH Arena, Herning (planned for Brondby Stadium, moved). Attendance 11,048. Referee Jacob Karlsen. Scorers printed without clubs: Larsson 3', Lerager 34', Elyounoussi 38'. Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20231209-norway-norwegian-football-cup-final-2023-bodo-glimt-molde",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-12-09",
+  "effective": "2023-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231209-norway-norwegian-football-cup-final-2023-bodo-glimt-molde",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Norwegian_Football_Cup"
+  ],
+  "notes": "R-323: 2023 Norwegian Football Cup final, single match. Bodo/Glimt 0-1 Molde (Molde won). 9 December 2023, kick-off 16:00 CET, Ullevaal Stadion, Oslo. Attendance 19,178. Referee Kristoffer Hagenes. Scorer: Fredrik Gulbrandsen 89' (Molde). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20240515-bulgaria-bulgarian-cup-final-2023-24-ludogorets-razgrad-botev-plovdiv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-05-15",
+  "effective": "2024-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240515-bulgaria-bulgarian-cup-final-2023-24-ludogorets-razgrad-botev-plovdiv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bulgarian_Cup"
+  ],
+  "notes": "R-323: 2023-24 Bulgarian Cup final, single match. Ludogorets Razgrad 2-3 Botev Plovdiv (Botev Plovdiv won). 15 May 2024, kick-off 19:00 (UTC+3), Vasil Levski National Stadium, Sofia. Attendance 11,334. Referee Dragomir Draganov. Scorers (listed without club labels; assigned by the table order): Duah 8', Rwan Cruz 71' (Ludogorets); Conte 4', Sekulic 45', Emmanuel 58' (Botev Plovdiv). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250522-bulgaria-bulgarian-cup-final-2024-25-ludogorets-razgrad-cska-sofia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-22",
+  "effective": "2025-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250522-bulgaria-bulgarian-cup-final-2024-25-ludogorets-razgrad-cska-sofia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Bulgarian_Cup"
+  ],
+  "notes": "R-323: 2024-25 Bulgarian Cup final, single match. Ludogorets Razgrad 1-0 CSKA Sofia (Ludogorets won). 22 May 2025, kick-off 19:00 (UTC+3), Vasil Levski National Stadium, Sofia. Attendance 37,455. Referee Georgi Kabakov. Scorer: Caio Vidal 34' (placed in the Ludogorets column, club not stated). Half-time score, extra time, penalties, XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250517-greece-greek-cup-final-2024-25-ofi-olympiacos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-17",
+  "effective": "2025-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250517-greece-greek-cup-final-2024-25-ofi-olympiacos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Greek_Football_Cup"
+  ],
+  "notes": "R-323: 2024-25 Greek Cup final, single match. OFI 0-2 Olympiacos (Olympiacos won). 17 May 2025, kick-off 20:00 EEST, Olympic Stadium, Marousi. Attendance 55,000. Referee Szymon Marciniak (Poland). Scorers printed without clubs: El Kaabi 9', Yaremchuk 90+3'. Half-time score, extra time, penalties, XIs not printed. Last 45453 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250514-ukraine-ukrainian-cup-final-2024-25-shakhtar-donetsk-dynamo-kyiv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-14",
+  "effective": "2025-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250514-ukraine-ukrainian-cup-final-2024-25-shakhtar-donetsk-dynamo-kyiv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Ukrainian_Cup"
+  ],
+  "notes": "R-323: 2024-25 Ukrainian Cup final, single match. Shakhtar Donetsk 1-1 Dynamo Kyiv after extra time, Shakhtar won 6-5 on penalties. 14 May 2025, Tsentralnyi, Zhytomyr. Attendance 4,740. Referee M. Balakin. Scorers printed without clubs: Kaua 64', Yarmolenko 43'. Penalty takers in two unlabelled groups (6 scored: Nazaryna, Alisson, Kevin, Kaua, Ghram, Kryskiv; 5 scored and Karavayev missed: Vanat, Brazhko, Vivcharenko, Mykhailenko, Pikhalyonok). Kick-off, half-time score, XIs not printed. Last 10908 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20250502-poland-polish-cup-final-2024-25-legia-warsaw-pogon-szczecin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-05-02",
+  "effective": "2025-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250502-poland-polish-cup-final-2024-25-legia-warsaw-pogon-szczecin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024%E2%80%9325_Polish_Cup"
+  ],
+  "notes": "R-323: 2024-25 Polish Cup final, single match. Legia Warsaw 4-3 Pogon Szczecin (Legia Warsaw won; the introduction of the page prints the score, the match section was not reached). 2 May 2025, Stadion Narodowy, Warsaw. Kick-off, attendance, referee, scorers, XIs not printed in the part read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
  }
 ]
