@@ -1,0 +1,27 @@
+{
+ "club": {
+  "ae-aracatuba": {
+   "hook": "O Canário da Noroeste, time do interior paulista nos anos 1990.",
+   "history": [
+    "A Associação Esportiva Araçatuba foi fundada em 15 de dezembro de 1972, em Araçatuba, interior de São Paulo, e veste amarelo, azul e branco. Foi campeã da segunda divisão em 1973, 1991 e 1994, as duas primeiras sem acesso por causa de reestruturações do campeonato.",
+    "De 1995 a 2000 jogou a primeira divisão paulista e goleou o São Paulo por 4 a 1 na Copa Bandeirantes de 1994. Manda seus jogos no Estádio Adhemar de Barros, com 11.284 lugares."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Esportiva_Ara%C3%A7atuba",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+   ]
+  },
+  "se-matonense": {
+   "hook": "A Águia Azul de Matão, na elite paulista de 1998 a 2001.",
+   "history": [
+    "A Sociedade Esportiva Matonense foi fundada em 24 de maio de 1976 por um grupo de esportistas liderados pelo prefeito de Matão, Celso de Barros Perches. Venceu as divisões quarta, terceira e segunda do Paulista em 1995, 1996 e 1997, em sequência.",
+    "Chegou à primeira divisão em 1998 e foi rebaixada em 2001. Em 2024 foi suspensa e rebaixada por suspeita de manipulação de resultados."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+   ]
+  }
+ },
+ "person": {}
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "baldershovs-ip-sundsvall",
+  "name": "Baldershovs IP",
+  "description": "Baldershovs IP, Sundsvall; home of IFK Sundsvall; capacity 5,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/IFK_Sundsvall"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 5000
+ },
+ {
+  "id": "hartleyvale-stadium-cape-town",
+  "name": "Hartleyvale Stadium",
+  "description": "Hartleyvale Stadium, Observatory, Cape Town; home of Cape Town City (1960).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Town_City_F.C._(1960)"
+  ],
+  "notes": "R-401: Capacity and opening year not printed. Coordinates not read."
+ },
+ {
+  "id": "dixon-park-ballyclare",
+  "name": "Dixon Park",
+  "description": "Dixon Park, Ballyclare, County Antrim; home of Ballyclare Comrades; capacity 2,398 (538 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ballyclare_Comrades_F.C."
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 2398
+ },
+ {
+  "id": "the-weirglodd-rhayader",
+  "name": "The Weirglodd",
+  "description": "The Weirglodd (Y Weirglodd), Rhayader, Powys; home of Rhayader Town; capacity 2,200 in the infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhayader_Town_F.C."
+  ],
+  "notes": "R-401: The text gives 435 seated. Opening year not printed. Coordinates not read.",
+  "capacity": 2200
+ },
+ {
+  "id": "estadio-adhemar-de-barros-aracatuba",
+  "name": "Estádio Municipal Doutor Adhemar de Barros",
+  "description": "Estádio Municipal Doutor Adhemar de Barros, Araçatuba, São Paulo; home of Associação Esportiva Araçatuba; capacity 11,284.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Esportiva_Ara%C3%A7atuba"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 11284
+ },
+ {
+  "id": "estadio-hudson-buck-ferreira-matao",
+  "name": "Estádio Hudson Buck Ferreira",
+  "description": "Estádio Hudson Buck Ferreira, Matão, São Paulo; home of Sociedade Esportiva Matonense.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense"
+  ],
+  "notes": "R-401: Capacity and opening year not printed. Coordinates not read."
+ },
+ {
+  "id": "terreno-sebastopol-minas",
+  "name": "Terreno Sebastopol",
+  "description": "Terreno Sebastopol (infobox 'Campo de Fútbol Sebastopoll'), Minas, Camagüey Province; home of FC Camagüey; capacity 1,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Camag%C3%BCey"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 1000
+ },
+ {
+  "id": "estadio-luis-perez-lozano-cienfuegos",
+  "name": "Estadio Luis Pérez Lozano",
+  "description": "Estadio Luis Pérez Lozano, Cienfuegos; home of FC Cienfuegos; capacity 4,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Cienfuegos"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 4000
+ },
+ {
+  "id": "estadio-22-de-junho-luanda",
+  "name": "Estádio 22 de Junho",
+  "description": "Estádio 22 de Junho, Luanda; home of G.D. Interclube; capacity 7,800 in the infobox, 10,000 in the lead.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/G.D._Interclube"
+  ],
+  "notes": "R-401: The page says the stadium was built in 2004. Coordinates not read.",
+  "capacity": 7800,
+  "opened": 2004
+ },
+ {
+  "id": "york-street-boston",
+  "name": "York Street",
+  "description": "York Street, Boston, Lincolnshire; home of Boston United 1933-2020; capacity 6,643.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boston_United_F.C."
+  ],
+  "notes": "R-401: Used 1933-2020 as printed; opening year not printed separately. Coordinates not read.",
+  "capacity": 6643
+ },
+ {
+  "id": "boston-community-stadium",
+  "name": "Boston Community Stadium",
+  "description": "Boston Community Stadium, Boston, Lincolnshire; home of Boston United from 2020; capacity 5,061 (2,155 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boston_United_F.C."
+  ],
+  "notes": "R-401: Completed in 2020; first game 5 December 2020. Coordinates not read.",
+  "capacity": 5061,
+  "opened": 2020
+ }
+]

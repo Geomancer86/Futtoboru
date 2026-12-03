@@ -1,0 +1,252 @@
+[
+ {
+  "id": "tts-trencin",
+  "name": "TTS Trenčín",
+  "fullName": "Telovýchovná jednota Trenčiansky telocvičný spolok Trenčín",
+  "country": "slovakia",
+  "founded": 1904,
+  "nameHistory": [
+   {
+    "name": "Trencsény Torna Egyesület (TTE)",
+    "from": 1904,
+    "sources": [
+     "https://en.wikipedia.org/wiki/TTS_Tren%C4%8D%C3%ADn"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/TTS_Tren%C4%8D%C3%ADn",
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Czechoslovak_First_League",
+   "https://en.wikipedia.org/wiki/AS_Tren%C4%8D%C3%ADn"
+  ],
+  "notes": "R-401: Trenčín; the page prints founded 1904 as Trencsény Torna Egyesület (TTE); founders and colours not printed. Played as Jednota Trenčín 'in the sixties' (no years printed) and 'changed the name back to TTS' after the promotion that followed 1981. Czechoslovak First League runners-up 1962-63 (second behind Dukla Prague) and third 1967-68; Mitropa Cup runners-up 1966 (also played 1968); Slovak Cup 1978; relegated 1972. Decision R-401: the events' 'Jednota Trenčín' (1962-63 to 1967-68 First League tables) links to this page (TTS_Trenčín), a page of its own. The AS Trenčín page links its 'Until 1992 played as Jednota Trenčín' to this page and says the two clubs merged afterwards, so as-trencin is the merged successor and a separate id; its notes repeat the same 1962-63, 1966 and 1978 honours (a pair to review). Ground not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "ifk-sundsvall",
+  "name": "IFK Sundsvall",
+  "fullName": "Idrottsföreningen Kamraterna Sundsvall",
+  "country": "sweden",
+  "founded": 1895,
+  "sources": [
+   "https://en.wikipedia.org/wiki/IFK_Sundsvall",
+   "https://en.wikipedia.org/wiki/1977_Allsvenskan"
+  ],
+  "notes": "R-401: Sundsvall; the page prints founded 22 February 1895; founders, colours, nicknames and former names not printed. Allsvenskan seasons 1976, 1977, 1979, 1980 and 1981; Division 1 Norra 1992. The 1977 Allsvenskan page (link IFK_Sundsvall) shows it relegated that year with BK Derby. Ground Baldershovs IP, capacity 5,000, opening not printed. Not gif-sundsvall (GIF Sundsvall, founded 1903, a different page and club). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "audaz-octubrino",
+  "name": "Audaz Octubrino",
+  "fullName": "Club Social y Deportivo Audaz Octubrino",
+  "country": "ecuador",
+  "founded": 1948,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Audaz_Octubrino",
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+  ],
+  "notes": "R-401: Machala, El Oro; the es page prints founded 10 August 1948 (founders not printed), white and green, nicknames El Ciclón Bananero, Los Audacinos, El Súper Audaz and others; infobox name Club Deportivo Especializado de Fútbol Profesional Audaz Octubrino. First national match 1976; Serie A seasons 1976, 1985-1989 and 1999 (third place about 1987 under president Teófilo Oyola Cevallos); Serie B title 1975; Segunda Categoría 1992; relegated from Serie B after 2004; suspended in March 2006 over debts of more than 130,000 dollars, back in 2007 in the El Oro provincial league, reinstated again in 2022. Ground Estadio 9 de Mayo (staged estadio-9-de-mayo-machala), capacity 16,456, opened 9 May 1939 (printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "ballyclare-comrades",
+  "name": "Ballyclare Comrades",
+  "fullName": "Ballyclare Comrades Football Club",
+  "country": "ireland",
+  "founded": 1919,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ballyclare_Comrades_F.C.",
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Irish_League"
+  ],
+  "notes": "R-401: Ballyclare, County Antrim (Northern Ireland, staged under ireland); the page prints founded February 1919 by First World War veterans, mostly of 'C' Company of the 12th Royal Irish Rifles (names not printed); colours red and white; nickname not printed. Senior status 1990-2003, then intermediate when the Irish Premier League was set up; Irish League B Division 1960-61, 1962-63, 1973-74, 1977-78, 1979-80, 1988-89; Irish Intermediate Cup nine times (1925-26 to 1989-90); Ulster Cup 1997-98; IFA Intermediate League Second Division 2006-07; relegated to IFA Championship 2 in 2010-11, runners-up 2012-13. Ground Dixon Park, capacity 2,398 (538 seated), opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "union-luxembourg",
+  "name": "Union Luxembourg",
+  "fullName": "Union Sportive Luxembourg",
+  "country": "luxembourg",
+  "founded": 1925,
+  "nameHistory": [
+   {
+    "name": "Verein für Rasenspiele 08 Luxemburg",
+    "from": 1940,
+    "to": 1944,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_Luxembourg"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Union_Luxembourg",
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+  ],
+  "notes": "R-401: Luxembourg City; the page prints 1925 as the year of a merger of US Hollerich Bonnevoie and Jeunesse Sportive Verlorenkost (founders and colours not printed). Renamed Verein für Rasenspiele 08 Luxemburg 1940-1944. National Division champions 1926-27, 1961-62, 1970-71, 1989-90, 1990-91, 1991-92 (nine runners-up, 1962-63 to 1965-66 among them); Luxembourg Cup ten times (1946-47, 1958-59, 1962-63, 1963-64, 1968-69, 1969-70, 1985-86, 1988-89, 1990-91, 1995-96); as Hollerich Bonnevoie five titles 1911-12 to 1916-17 (printed). 21 European entries. Relegated in 2004-05 and dissolved in 2005 (infobox): merged with CA Spora Luxembourg and CS Alliance 01 into Racing FC Union Luxembourg (ca-spora-luxembourg is staged as a separate id). Ground Stade Achille Hammerel (staged stade-achille-hammerel), capacity 5,814, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "rhayader-town",
+  "name": "Rhayader Town",
+  "fullName": "Rhayader Town Football Club",
+  "country": "wales",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhayader_Town_F.C.",
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_League_of_Wales"
+  ],
+  "notes": "R-401: Rhayader, Powys; the infobox prints founded 2007 while the text says the club dates from around 1884 and was first recorded in 1883, and that the old Rhayader Town folded in July 2006, so no founded year is staged. Nicknames Thin Red Line and The Red Kites; colours not printed. Cymru Alliance champions 1996-97, which made it Radnorshire's first club in the League of Wales; five seasons in the League of Wales (best 12th), relegated in 2002; Mid Wales League 1924-25, 2011-12, 2016-17. Ground The Weirglodd (Y Weirglodd), capacity 2,200 in the infobox (435 seated in the text), opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "ae-aracatuba",
+  "name": "Araçatuba",
+  "fullName": "Associação Esportiva Araçatuba",
+  "country": "brazil",
+  "founded": 1972,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Esportiva_Ara%C3%A7atuba",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+  ],
+  "notes": "R-401: Araçatuba, São Paulo state; the pt page prints founded 15 December 1972 after a meeting of local politicians and merchants; the four diamonds of the crest stand for the founders Juracy Violato, Cesar Bombarda, Dr. Geraldo Costa e Silva (first president) and Aymoré Chiquito Ortega; yellow, blue and white; nicknames AEA and Canário da Noroeste. Série A2 titles 1973, 1991 and 1994 (1973 and 1991 without promotion); in the Série A1 1995-2000, relegated to A2 in 2000 and to A3 in 2002; A3 runners-up 2003. Another club, São Paulo de Araçatuba (Araçatuba Esporte Clube from 1954), is not linked to this one by the page. Ground Estádio Municipal Doutor Adhemar de Barros, capacity 11,284, opening not printed. The 1992 and 1998 Paulista pages link 'Araçatuba' to this page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "se-matonense",
+  "name": "Matonense",
+  "fullName": "Sociedade Esportiva Matonense",
+  "country": "brazil",
+  "founded": 1976,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+  ],
+  "notes": "R-401: Matão, São Paulo state; the pt page prints founded 24 May 1976 by a group of sportsmen led by the mayor Celso de Barros Perches; nicknames SEMA and Águia Azul; colours not printed. Série A4 1995 and 2013, A3 1996, A2 1997; first top-flight season 1998, relegated in 2001; promoted to A2 in 2014; suspended and relegated in 2024 over suspected result manipulation. Sociedade Esportiva Bambozzi (Matão in 1976) is named as a separate club. Ground Estádio Hudson Buck Ferreira, capacity and opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "fc-camaguey",
+  "name": "Camagüey",
+  "fullName": "Club de Fútbol Camagüey",
+  "country": "cuba",
+  "founded": 1912,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Camag%C3%BCey",
+   "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba"
+  ],
+  "notes": "R-401: Camagüey Province; the page prints founded 1912 (founders and colours not printed); nickname Los Miuras. Granjeros is its former name, linked to the 1968, 1969, 1970, 1975 and 1977 national titles without years of use; the page's sixth title is 2015. Decision R-401: the champions list of the Cuban championship links every 'Granjeros' to this page (FC_Camagüey). Ground Terreno Sebastopol (infobox 'Campo de Fútbol Sebastopoll'), Minas, capacity 1,000, opening not printed; it left Estadio Patricio Lumumba in Camagüey. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "fc-cienfuegos",
+  "name": "Cienfuegos",
+  "fullName": "FC Cienfuegos",
+  "country": "cuba",
+  "founded": 1978,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Cienfuegos",
+   "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba"
+  ],
+  "notes": "R-401: Cienfuegos Province; the page prints founded 1978 (founders and colours not printed); nickname Los Marineros. Cuban national championship five titles: 1985, 1990, 2008, 2009 and 2023 (the champions list on the championship page links 'Cienfuegos' here). Ground Estadio Luis Pérez Lozano, capacity 4,000, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "gd-interclube",
+  "name": "Interclube",
+  "fullName": "Grupo Desportivo Interclube",
+  "country": "angola",
+  "founded": 1976,
+  "nameHistory": [
+   {
+    "name": "Inter de Luanda",
+    "from": 1976,
+    "sources": [
+     "https://en.wikipedia.org/wiki/G.D._Interclube"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/G.D._Interclube",
+   "https://en.wikipedia.org/wiki/Angola_Cup",
+   "https://en.wikipedia.org/wiki/2001_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-401: Luanda; the page prints founded 28 February 1976 by the then Ministry of the Interior and Santana André Pitra (Petroff); the club of the Angolan police; nickname Os Polícias; colours not printed; known as Inter de Luanda from its foundation. Angolan Cup 1986, 2003, 2011; league 2007 and 2010; Super Cup 1986, 2001, 2008, 2012; CAF Cup Winners' Cup finalist 2001. Decision R-401: the Angola Cup page links 'Inter de Luanda' to G.D._Interclube. Ground Estádio 22 de Junho, built 2004, capacity 7,800 in the infobox and 10,000 in the lead. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "cape-town-city-fc-1960",
+  "name": "Cape Town City",
+  "fullName": "Cape Town City Football Club (1960)",
+  "country": "south-africa",
+  "founded": 1960,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Town_City_F.C._(1960)",
+   "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+  ],
+  "notes": "R-401: Cape Town; page title Cape Town City F.C. (1960) (the NFL page's link text target Cape_Town_City_F.C._(NFL) leads to it); the page prints founded 1960 and an infobox dissolution year of 1979; founders, colours and nicknames not printed. In the white National Football League 1962 to 1977; NFL champions 1973 and 1976 (the honours list also prints 1976 among the runners-up; runners-up 1965, 1970, 1971, 1974); Castle Cup 1970, 1971, 1976. In 1979 it refused to play in the Mainstay Cup, withdrew from 1980 and was put into liquidation. Not the 2016 Cape Town City F.C. Ground Hartleyvale Stadium, Observatory, capacity and opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "club-atletico-ciclon",
+  "name": "Ciclón",
+  "fullName": "Club Atlético Ciclón",
+  "country": "bolivia",
+  "founded": 1951,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Cicl%C3%B3n",
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_1991"
+  ],
+  "notes": "R-401: Tarija; the es page prints founded 21 September 1951 by Julio Cossío, Tomás Uribe, Bernardo Narváez, Julio Tolay, Telmo Baldiviezo and Escolástico Narváez (first president Isaac Cazón Aguilar); celeste and white stripes; nicknames Albiceleste, Ciclón de la Pampa, El Capo del Sur. In the top division from 1985 (13th of 15), final group stage 1990 and 1993, relegated in 1995 after losing a 7-8 penalty shoot-out decider to Blooming; Copa Simón Bolívar 2014-15 and back in the Liga for 2015-16; Tarija championship ten times (1998 to 2021). Ground Estadio IV Centenario (staged estadio-iv-centenario-tarija), capacity 20,000; inauguration 1950 in the infobox and 11 January 1950 in the text. Decision R-401: the 1991 Bolivian Primera División page links 'Ciclón' to this page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "boston-united",
+  "name": "Boston United",
+  "fullName": "Boston United Football Club",
+  "country": "england",
+  "founded": 1933,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boston_United_F.C.",
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_Football_League_Two"
+  ],
+  "notes": "R-401: Boston, Lincolnshire; the page prints founded 1933 as a successor to Boston Town (no years for the name); amber and black since 1951; nickname the Pilgrims. Football Conference champions 2001-02 and elected to the Football League; five seasons in the fourth tier, relegated from League Two on the last day of 2006-07 (May 2007). After promotion manager Steve Evans and chairman Pat Malkinson were charged over player-registration rules and the club was fined and docked four points; in 2006 both pleaded guilty to conspiracy to cheat the public revenue (1997-2002). A Company Voluntary Arrangement in May 2007 and administration the same year, relegated to the Northern Premier League for 2008-09; Southern League 1999-2000; FA Trophy runners-up 1984-85. Ground York Street 1933-2020 (capacity 6,643), then Boston Community Stadium (capacity 5,061, first match 5 December 2020). Page read to 100,000 of 122,701 characters. Not boston-river (Uruguay). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "askoe-pasching",
+  "name": "ASKÖ Pasching",
+  "fullName": "ASKÖ Pasching",
+  "country": "austria",
+  "founded": 1946,
+  "nameHistory": [
+   {
+    "name": "ATSV Pasching",
+    "from": 1946,
+    "to": 1986,
+    "sources": [
+     "https://en.wikipedia.org/wiki/ASK%C3%96_Pasching"
+    ]
+   },
+   {
+    "name": "ASKÖ Pasching",
+    "from": 1986,
+    "sources": [
+     "https://en.wikipedia.org/wiki/ASK%C3%96_Pasching"
+    ]
+   },
+   {
+    "name": "FC Superfund",
+    "from": 2003,
+    "to": 2007,
+    "sources": [
+     "https://en.wikipedia.org/wiki/ASK%C3%96_Pasching"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/ASK%C3%96_Pasching",
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_Austrian_Football_Bundesliga",
+   "https://en.wikipedia.org/wiki/FC_Pasching"
+  ],
+  "notes": "R-401: Pasching, Upper Austria; the page prints founded 28 May 1946 in the infobox and 15 June 1946 as ATSV Pasching in the text (conflict kept); ASKÖ Pasching from 1986; SV PlusCity and FC Superfund for sponsors in 2002-2007 (FC Superfund from 2003). Black-Greens (Schwarz-Grün). Bundesliga 2002 to 2007 (best finish 5th in 2006-07 as printed); 2003 Intertoto Cup final lost 0-2 on aggregate to Schalke 04; UEFA Cup qualifying 2004-05 and 2005-06 (both 3-3 on aggregate v Zenit) and first round 2006-07 (0-3 on aggregate v Livorno). Insolvent in 2007 and dissolved on 1 June 2007; SK Austria Kärnten (Klagenfurt) took over its top-flight licence and the FC Pasching page says the 2007 club was newly founded after ASKÖ Pasching moved to Carinthia. Decision R-401: the 2003-04 Bundesliga page links 'Pasching' to ASKÖ_Pasching; fc-juniors-oo (FC Pasching, founded 2007) is the later club and keeps its own id (the ASKÖ page says the current FC Pasching traces its origins to the Austria Kärnten lineage: unsure pair); fc-karnten is a different club. Ground Waldstadion Pasching, capacity 7,152 on this page (staged voestalpine-stadion-pasching, 7,870). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ }
+]
