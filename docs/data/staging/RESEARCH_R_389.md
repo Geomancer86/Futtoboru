@@ -22,3 +22,8 @@ Staged: every UEFA tie read for the 2019-20 to 2024-25 seasons of Dundalk, Shamr
 1. Club-season pages (`2020-21 The New Saints F.C. season` style) or the UEFA site-free route for the 2020-21 Europa League qualifying rounds 2-3 and play-off.
 2. Match-detail pass for the summary-only ties listed above (the match-report pages sit in the second half of each sub-page).
 3. Opposition clubs from Gibraltar, Faroe, Andorra, Luxembourg named here as club/ground records.
+
+## Fold (R-389, 2026-12-03)
+- `incoming/R-389/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
