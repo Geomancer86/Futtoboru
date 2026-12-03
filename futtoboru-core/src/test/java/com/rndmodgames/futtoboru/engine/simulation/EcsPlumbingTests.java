@@ -25,8 +25,8 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /**
- * E06-PLUMB: the world's engine choice drives {@link MatchSimulator}: the instant result when it is off (the same
- * outcome, draw for draw, as before), the ECS engine when the world was made with it (a complete outcome for both
+ * E06-PLUMB: the world's engine choice drives {@link MatchSimulator}: the ECS engine by default since E06-FLIP (D53),
+ * the instant result when the player picked it (the same outcome, draw for draw, as before), the ECS engine when the world was made with it (a complete outcome for both
  * clubs), the instant result again when the ECS engine fails, and a save made with ECS on loads and plays on.
  */
 @Tag("slow")
@@ -38,14 +38,25 @@ class EcsPlumbingTests extends BaseTest {
     }
 
     @Test
-    void offByDefaultTheGamePlaysTheInstantResultAsBefore() {
-        assertFalse(WorldOptions.ECS_BY_DEFAULT, "the producer flips it at E-06, not before");
-        assertFalse(new NewCareerChoices().ecsEngine());
+    void theEcsEngineIsTheDefaultOfANewCareer() {
+        assertTrue(WorldOptions.ECS_BY_DEFAULT, "flipped at E-06 (D53, 3 Dec 2026)");
+        assertTrue(new NewCareerChoices().ecsEngine());
+        MatchEngines.select(MatchEngine.INSTANT);
+        SaveGame game = new SaveGame();
+        WorldOptions.record(game, null, WorldOptions.engineOf(new NewCareerChoices().ecsEngine(), MatchEngines.selectedId()));
+        assertEquals(MatchEngine.ECS, MatchEngines.idFor(game));
+        assertTrue(WorldOptions.nonDefault(game).isEmpty(), "the default is not badged");
+        assertTrue(WorldOptions.enginePicked(game));
+    }
+
+    @Test
+    void thePickedInstantResultPlaysAsBefore() {
         MatchEngines.select(MatchEngine.INSTANT);
         EngineTestWorld world = new EngineTestWorld(application, 2);
         WorldOptions.record(world.game, null, MatchEngine.INSTANT);
         assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(world.game));
-        assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(new SaveGame()), "an older save without the option");
+        assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(new SaveGame()), 
+                "a world made neither at New Career nor by a load (an older save is switched on load: EngineSwitchTests)");
 
         MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(1888));
         assertTrue(sim.engine() instanceof InstantMatchEngine);
@@ -115,7 +126,7 @@ class EcsPlumbingTests extends BaseTest {
     void theOptionIsSavedBadgedAndLoaded() {
         SaveGame game = new SaveGame();
         WorldOptions.record(game, null, WorldOptions.engineOf(true, MatchEngine.INSTANT));
-        assertEquals(MatchEngine.ECS, WorldOptions.nonDefault(game).get(WorldOptions.MATCH_ENGINE), "badged");
+        assertNull(WorldOptions.nonDefault(game).get(WorldOptions.MATCH_ENGINE), "the default since D53: not badged");
         LoadResult loaded = SaveCodec.decode(SaveCodec.encode(game, "E06", LocalDateTime.of(2000, 1, 1, 0, 0)));
         assertNotNull(loaded.getGame(), String.valueOf(loaded.getMessage()));
         assertEquals(MatchEngine.ECS, loaded.getGame().getWorld().get(WorldOptions.MATCH_ENGINE));
@@ -124,7 +135,10 @@ class EcsPlumbingTests extends BaseTest {
         SaveGame off = new SaveGame();
         WorldOptions.record(off, null, WorldOptions.engineOf(false, MatchEngine.INSTANT));
         assertEquals(MatchEngine.INSTANT, off.getWorld().get(WorldOptions.MATCH_ENGINE));
-        assertTrue(WorldOptions.nonDefault(off).isEmpty(), "the default is not badged");
+        assertEquals(MatchEngine.INSTANT, WorldOptions.nonDefault(off).get(WorldOptions.MATCH_ENGINE),
+                "the legacy mode is badged since D53");
+        LoadResult back = SaveCodec.decode(SaveCodec.encode(off, "E06", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(back.getGame()), "a picked legacy mode stays");
         // Settings (or the flag) already on ECS: the world is made with it, as before E06-PLUMB
         assertEquals(MatchEngine.ECS, WorldOptions.engineOf(false, MatchEngine.ECS));
     }

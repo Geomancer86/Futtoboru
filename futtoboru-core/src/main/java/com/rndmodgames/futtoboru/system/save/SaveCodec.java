@@ -388,6 +388,8 @@ public final class SaveCodec {
                         DatabaseLoader.getInstance().getCountryByDataId("england"));
                 // PT-B01: a draw message read in the inbox is no longer mandatory
                 SaveDefaults.clearReadMandatoryDraws(result.getGame().getAllMessages());
+                // E06-FLIP (D53 C-6): a career from before the ECS default plays on it from its next match, with a letter
+                com.rndmodgames.futtoboru.engine.simulation.EngineSwitch.onLoad(result.getGame());
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
