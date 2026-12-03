@@ -14,6 +14,8 @@ public class Language implements Serializable {
 	private String id;
 	private String name;
 	private String description;
+	/** MOD-01: a player's language pack (listed with "(mod)"), not a built-in language */
+	private boolean mod;
 	
 	// No-Arg
 	public Language() {
@@ -50,8 +52,20 @@ public class Language implements Serializable {
 		this.description = description;
 	}
 	
+	public boolean isMod() {
+		return mod;
+	}
+
+	public void setMod(boolean mod) {
+		this.mod = mod;
+	}
+
 	@Override
 	public String toString() {
+		if (mod) {
+			// MOD-01: a pack's own name, marked as a mod
+			return (name != null ? name : id) + " " + LanguageModLoader.getValue("language_mod_marker");
+		}
 		// U-12: the name in the language in use (the list is built once, before any bundle is loaded)
 		String label = id != null ? LanguageModLoader.getValue(id) : null;
 		if (label != null && !label.isEmpty() && !label.equals(id)) {

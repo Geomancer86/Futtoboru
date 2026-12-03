@@ -620,7 +620,7 @@ public class SettingsScreen implements Screen {
         final VisSelectBox<Language> box = new VisSelectBox<>();
         box.setItems(LanguageModLoader.getAllAvailableLanguages());
         for (Language language : LanguageModLoader.getAllAvailableLanguages()) {
-            if (language.getId().equals(model.get(LANGUAGE))) {
+            if (language.getId().equalsIgnoreCase(model.get(LANGUAGE))) {
                 box.setSelected(language);
             }
         }
@@ -631,6 +631,16 @@ public class SettingsScreen implements Screen {
         }));
         row(pane, LANGUAGE, text("language"), box, text("language_help"));
         pane.getCell(box).width(UiTheme.size("settings.select.w"));
+        // MOD-01: where the player drops a language pack (the folder read at start)
+        if (LanguageModLoader.loadedFolder() != null) {
+            Label folder = new Label(LanguageModLoader.format("language_mods_folder",
+                    LanguageModLoader.loadedFolder().getPath()), skin.smallDimStyle);
+            folder.setWrap(true);
+            pane.add();
+            pane.add();
+            pane.add(folder).width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+            pane.row();
+        }
     }
 
     private void buildDeveloper(Table pane) {

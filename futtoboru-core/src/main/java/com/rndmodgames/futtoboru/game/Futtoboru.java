@@ -260,6 +260,10 @@ public class Futtoboru extends Game {
          * Restore Prefered Locale from User Properties
          */
         Locale locale = preferences.getSavedLocale();
+        // MOD-01: the player's language packs first, so a saved pack id loads its base language's bundle
+        loadLanguageMods();
+        String savedLanguage = locale.toString();
+        locale = new Locale(LanguageModLoader.bundleIdFor(savedLanguage));
         manager.load("mods/language/BaseBundle", I18NBundle.class, new I18NBundleLoader.I18NBundleParameter(locale));
         
         /**
@@ -302,7 +306,7 @@ public class Futtoboru extends Game {
         Gdx.app.setLogLevel(LIBGDX_LOG_LEVEL);
         
         // 
-        LanguageModLoader.setBundle(manager.get("mods/language/BaseBundle", I18NBundle.class));
+        LanguageModLoader.setBundle(manager.get("mods/language/BaseBundle", I18NBundle.class), savedLanguage);
         
         /**
          * Preload the Database
@@ -473,8 +477,22 @@ public class Futtoboru extends Game {
         if (preferences != null) {
             preferences.saveLocale(locale);
         }
-        LanguageModLoader.setBundle(I18NBundle.createBundle(Gdx.files.internal("mods/language/BaseBundle"), locale));
+        // MOD-01: a language pack loads its base language's bundle under its own keys
+        Locale bundleLocale = new Locale(LanguageModLoader.bundleIdFor(languageId));
+        LanguageModLoader.setBundle(I18NBundle.createBundle(Gdx.files.internal("mods/language/BaseBundle"), bundleLocale),
+                languageId);
         Log.info(Log.SYSTEM_CONFIG, "language " + languageId + " (dates and numbers: " + com.rndmodgames.localization.GameFormat.locale() + ")");
+    }
+
+    /**
+     * MOD-01: loads the player's language packs from {@code <game folder>/mods/language}. Test runs (in-memory
+     * preferences) never read the machine's folder.
+     */
+    private static void loadLanguageMods() {
+        if (PreferencesManager.inMemory()) {
+            return;
+        }
+        LanguageModLoader.loadMods(LanguageModLoader.modsFolder(com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder()));
     }
 
     /**
