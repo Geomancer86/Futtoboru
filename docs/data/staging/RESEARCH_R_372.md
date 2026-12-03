@@ -37,3 +37,8 @@ All men in the 10 England and Scotland XIs and every scorer in the group events 
 1. R-372B: XIs of the Nations League league phase for the other sides (opposition XIs of England are in the six England events; Wales, Northern Ireland and Republic of Ireland XIs need a page that prints them) and Scotland rounds 5-6 once londonhearts has them.
 2. Nations League 2026-27 play-off, quarter-finals and Finals (March-June 2027), when played.
 3. Asian Games 2026 men's football, CONMEBOL and CAF friendlies of Sept-Nov 2026 once a page lists them; CONCACAF Nations League League A final standings.
+
+## Fold (R-372, 2026-12-03)
+- `incoming/R-372/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
