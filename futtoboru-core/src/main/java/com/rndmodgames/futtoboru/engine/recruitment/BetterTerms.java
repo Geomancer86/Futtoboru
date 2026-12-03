@@ -1,17 +1,23 @@
 package com.rndmodgames.futtoboru.engine.recruitment;
 
 import java.math.BigDecimal;
+import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -120,6 +126,80 @@ public final class BetterTerms {
             return LanguageModLoader.format("terms_result_voted_down", Signings.money(weeklyPence));
         }
         return LanguageModLoader.getValue(result);
+    }
+
+    /** AIP-03: an AI club considers a reward this often a week (placeholder, D30) */
+    static final double AI_REWARD_A_WEEK = 0.15;
+    /** AIP-03: a regular must be at least this high in spirits to be rewarded (placeholder; level is 50) */
+    static final double REWARD_SPIRITS = 58.0;
+
+    /**
+     * AIP-03 (D31), Mondays: an AI club rewards one of its men by the same {@link #raise} the player's club uses. The man
+     * is one of its best eleven (its judges' reading, {@link ClubJudges}), high in spirits, rated above the eleven's mean
+     * and paid no more than the eleven's mean wage (under his worth). The club must carry the new wage like any AI wage
+     * ({@link Poaching#canPay}: its band plus the stretch, a season of it in hand, a wage its committee would pass),
+     * so a raise never takes a club into debt; the raise itself still goes to {@link Committee#approveWage}.
+     * Stream {@code recruit:reward:<club>:<day>}.
+     *
+     * @return how many men were raised
+     */
+    public static int aiDaily(SaveGame game, LocalDateTime now, RandomSource root) {
+        if (game == null || now == null || root == null || now.getDayOfWeek() != DayOfWeek.MONDAY) {
+            return 0;
+        }
+        LocalDate day = now.toLocalDate();
+        int raised = 0;
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || Shortlists.isHuman(game, club) || club.getPlayers().size() < 11) {
+                continue;
+            }
+            RandomSource rng = root.fork("recruit:reward:" + CandidateSources.clubKey(club) + ":" + day);
+            if (rng.nextDouble() >= AI_REWARD_A_WEEK) {
+                continue;
+            }
+            Player p = deserving(game, club, root, day);
+            if (p == null) {
+                continue;
+            }
+            PlayerContract c = club.getContractForPlayer(p.getId());
+            int pence = proposedPence(c);
+            if (Poaching.canPay(game, club, pence / 12, day) && RAISED.equals(raise(game, club, p, pence, now))) {
+                raised++;
+            }
+        }
+        return raised;
+    }
+
+    /** @return the club's best man who is high in spirits, above the eleven's mean and under its mean wage; or null */
+    static Player deserving(SaveGame game, Club club, RandomSource root, LocalDate day) {
+        ClubJudges judges = ClubJudges.of(game, club, root);
+        List<Player> men = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            PlayerContract c = p.getId() != null ? club.getContractForPlayer(p.getId()) : null;
+            if (c != null && !c.isAmateur()) {
+                men.add(p);
+            }
+        }
+        men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
+        List<Player> eleven = men.subList(0, Math.min(11, men.size()));
+        if (eleven.size() < 11) {
+            return null;
+        }
+        double meanAbility = 0;
+        double meanWage = 0;
+        for (Player p : eleven) {
+            meanAbility += judges.ability(p) / eleven.size();
+            meanWage += ContractBand.shillings(club.getContractForPlayer(p.getId()).getWeeklyWage())
+                    / (double) eleven.size();
+        }
+        for (Player p : eleven) {
+            if (Spirits.of(p) >= REWARD_SPIRITS && judges.ability(p) >= meanAbility
+                    && ContractBand.shillings(club.getContractForPlayer(p.getId()).getWeeklyWage()) <= meanWage + 1e-6
+                    && whyNot(club, p, day) == null) {
+                return p;
+            }
+        }
+        return null;
     }
 
     /**
