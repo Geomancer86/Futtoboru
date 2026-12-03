@@ -458498,5 +458498,203 @@
       "https://en.wikipedia.org/wiki/John_McKnight_(English_footballer)"
     ],
     "notes": "R-420: Wikipedia infobox: Middlesbrough Ironopolis 1892-93, Darwen 1893-94, Burnley 1894-95; the article says Darwen engaged him in March 1893 and he made 24 league appearances (10 goals). No birth given, 1865 is a placeholder (Burnley precedent). Not john-mcknight-1865 (a Scot named in a St Bernard's line-up)."
+  },
+  {
+    "id": "george-mahon-1853",
+    "firstName": "George",
+    "lastName": "Mahon",
+    "born": "1853-07-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Mahon_(Everton_F.C._chairman)",
+      "https://en.wikipedia.org/wiki/Founding_Fathers_of_Merseyside_Football",
+      "https://www.toffeeweb.com/club/business/chairmen/"
+    ],
+    "notes": "R-426: Non-player (Everton chairman). Born 27 July 1853 Liverpool per his Wikipedia page (a search snippet of another Wikipedia version gives 7 July: unresolved), died 9 Dec 1908; chartered accountant. Elected to the Everton committee in 1889 (Founding Fathers of Merseyside Football page)."
+  },
+  {
+    "id": "william-jackson-1850",
+    "firstName": "William",
+    "lastName": "Jackson",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.toffeeweb.com/club/business/chairmen/"
+    ],
+    "notes": "R-426: Non-player. Everton chairman Jan to May 1892 (shared club meetings with Mahon) per toffeeweb; birth year unknown (1850 placeholder, DATA_MODEL). The 'Mr W. Jackson' of the Blue Correspondent May 1891 (assistant treasurer, defeated candidate for treasurer) is probably the same man but no page says so, so that 1891 row is not attached to this id."
+  },
+  {
+    "id": "frederick-william-rinder-1858",
+    "firstName": "Frederick William",
+    "lastName": "Rinder",
+    "born": "1858-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederick_Rinder"
+    ],
+    "notes": "R-426: Non-player (Aston Villa committee man, financial secretary 1892, chairman 1898-1925). Born July 1858 Liverpool per his Wikipedia infobox; Villa member from 1881."
+  },
+  {
+    "id": "michael-ellison-1850",
+    "firstName": "Michael",
+    "lastName": "Ellison",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Sheffield_United_F.C._season"
+    ],
+    "notes": "R-426: Non-player (Sheffield United chairman 1889-90, 1890-91, 1892-93 per the infoboxes of the season pages). Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "joseph-wostinholm-1836",
+    "firstName": "Joseph Beckett",
+    "lastName": "Wostinholm",
+    "born": "1836",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Wostinholm"
+    ],
+    "notes": "R-426: Non-player. Sheffield United secretary 1889-1899 from the club's formation; also called 'John' or 'J.B.' Wostinholm; chartered accountant, Yorkshire CCC secretary 1864-1902. Born 1836 Sheffield, died April 1909 (no day printed)."
+  },
+  {
+    "id": "edward-w-heelis-1850",
+    "firstName": "Edward W.",
+    "lastName": "Heelis",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "R-426: Non-player. West Bromwich Albion chairman (1888-89 infobox 'Henry Jackson/Edward W. Heelis', footnote says Heelis succeeded Jackson in 1888; 1889-90 Heelis; 1890-91 'Edward W. Heelis/Henry Jackson'). Middle name not printed, birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "george-salter-1850",
+    "firstName": "George",
+    "lastName": "Salter",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "R-426: Non-player. West Bromwich Albion chairman per the infoboxes of 1891-92 ('Henry Jackson/George Salter') and 1892-93 ('George Salter'). Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "wyatt-granger-1850",
+    "firstName": "Wyatt",
+    "lastName": "Granger",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
+    ],
+    "notes": "R-426: Non-player. Burnley chairman per the infoboxes of 1888-89 (printed 'B Wyatt Granger'), 1889-90, 1890-91 and 1891-92. Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "walter-w-hart-1850",
+    "firstName": "Walter W.",
+    "lastName": "Hart",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+    ],
+    "notes": "R-426: Non-player. Small Heath's first chairman of the board (limited company of 1888), former honorary secretary, president of the Birmingham FA; infoboxes of 1890-91 to 1892-93 print 'Walter W. Hart'. Middle name not printed, birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "william-starling-1850",
+    "firstName": "William",
+    "lastName": "Starling",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)"
+    ],
+    "notes": "R-426: Non-player. One of the seven initial subscribers of the Small Heath company memorandum (1888); elected in 1892 to the Football League Management Committee as one of two Second Division representatives. Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "harry-radford-1851",
+    "firstName": "Harry Skevington",
+    "lastName": "Radford",
+    "born": "1851",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Radford_(football_manager)"
+    ],
+    "notes": "R-426: Non-player (Nottingham Forest secretary from August 1889; the managers list prints 1889-97). Born January or February 1851, died 25 Jan 1909 West Bridgford; one of Forest's earliest players (until at least 1872). Not the Harry Radford cyclist."
+  },
+  {
+    "id": "john-wilkinson-humble-1862",
+    "firstName": "John Wilkinson",
+    "lastName": "Humble",
+    "born": "1862",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Humble"
+    ],
+    "notes": "R-426: Non-player. Known as Jack Humble. Born 1862 Hartburn, County Durham, died 18 Dec 1931. Founding member of Dial Square (1886), proposed turning professional at the 1891 AGM, 'a full director' by 1893, on the board over thirty years."
+  },
+  {
+    "id": "elijah-watkins-1850",
+    "firstName": "Elijah",
+    "lastName": "Watkins",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://blog.woolwicharsenal.co.uk/archives/703"
+    ],
+    "notes": "R-426: Non-player. Known as 'George' Watkins; the Woolwich Arsenal history blog calls him Arsenal's first secretary, the most senior official of the informal Royal Arsenal club with 'no chairman'; the same blog notes another post doubting the Watkins story. No dates printed. Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "enoch-hood-1850",
+    "firstName": "Enoch",
+    "lastName": "Hood",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Port_Vale_F.C."
+    ],
+    "notes": "R-426: Non-player at first (captain in the first recorded line-up, 9 Dec 1882). Founder of Port Vale. Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "joey-law-1850",
+    "firstName": "Joey",
+    "lastName": "Law",
+    "born": "1850",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Port_Vale_F.C."
+    ],
+    "notes": "R-426: Non-player. Port Vale's first professional trainer, hired from West Bromwich Albion around 1888. Birth year unknown (1850 placeholder)."
+  },
+  {
+    "id": "william-clegg-1852",
+    "firstName": "William Edwin",
+    "lastName": "Clegg",
+    "born": "1852-04-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Clegg_(footballer)"
+    ],
+    "notes": "R-426: Non-player. Born 21 April 1852 Sheffield, died 22 Aug 1932; solicitor, brother of Charles Clegg. Sheffield Wednesday president (no dates printed)."
   }
 ]

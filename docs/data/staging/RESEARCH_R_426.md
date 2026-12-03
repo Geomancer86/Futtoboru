@@ -49,3 +49,9 @@ playupliverpool, 11v11 and web.archive.org not used. Web-search summaries were u
 1. Tony Onslow, Forgotten Rivals (Bootle) and club-history sites per club (Wolves complete history, Blades, Villa) are free where web pages; try `wolvescompletehistory.co.uk` person pages (one was down).
 2. Wikipedia season pages' infobox for the other clubs and years exist only for some titles; Sheffield United 1891-92 and Burnley 1892-93 left.
 3. League AGM reports and Football League committee 1888-93 members (Starling 1892 found).
+
+## Fold (R-426, 2026-12-03)
+- `incoming/R-426/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_officials_1888-93.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
