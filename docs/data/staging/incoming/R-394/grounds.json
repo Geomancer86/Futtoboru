@@ -103,5 +103,46 @@
     ],
     "notes": "R-394: Opening year not printed. Coordinates not read.",
     "capacity": 12000
+  },
+  {
+    "id": "estadio-municipal-federico-schwager-coronel",
+    "name": "Estadio Municipal Federico Schwager",
+    "description": "Estadio Municipal Federico Schwager, Coronel; home of Club de Deportes Lota Schwager; capacity 2,500.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_de_Deportes_Lota_Schwager"
+    ],
+    "notes": "R-394: Opened 1945 and reopened 2021 as printed. Coordinates not read.",
+    "opened": 1945,
+    "capacity": 2500
+  },
+  {
+    "id": "bluewater-stadium-napier",
+    "name": "Bluewater Stadium",
+    "description": "Bluewater Stadium, Park Island, Napier; home of Napier City Rovers; seated capacity 4,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Napier_City_Rovers_FC"
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 4000
+  },
+  {
+    "id": "nene-park-irthlingborough",
+    "name": "Nene Park",
+    "description": "Nene Park, Irthlingborough, Northamptonshire; ground of Rushden & Diamonds; capacity 6,441 (4,641 seated).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rushden_%26_Diamonds_F.C."
+    ],
+    "notes": "R-394: Opening year not printed (the page says the ground was obtained from the water board in 1969 and was home to Irthlingborough Diamonds for over 20 years). Coordinates not read.",
+    "capacity": 6441
+  },
+  {
+    "id": "volos-municipal-stadium",
+    "name": "Volos Municipal Stadium",
+    "description": "Volos Municipal Stadium, Volos; home of Olympiacos Volos from 1962; capacity 9,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 9000
   }
 ]

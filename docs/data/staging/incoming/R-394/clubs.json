@@ -440,5 +440,88 @@
         ]
       }
     ]
+  },
+  {
+    "id": "club-de-deportes-lota-schwager",
+    "name": "Lota Schwager",
+    "fullName": "Club de Deportes Lota Schwager",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_de_Deportes_Lota_Schwager"
+    ],
+    "notes": "R-394: Coronel, Region del Biobio; page prints founded 10 May 1966 by the merger of Minas Lota and Federico Schwager. Colours not listed officially (the uniform sections describe white with red, black and green trim). Segunda Division 1969 and 1986, Tercera Division 2001 (per the lead; the honours section is truncated). Registered 2001 as Club Corporacion Social de futbol y Deportes Lota Schwager; became a sociedad anonima deportiva profesional in 2006; two rival entities in 2019 merged in 2020 as Deportes Lota Schwager S.A. Recess after 1994 (wording inconsistent), back in 2001; not formally dissolved. Ground Estadio Municipal Federico Schwager, capacity 2,500, opened 1945, reopened 2021. First 100,000 of 195,627 characters read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1966
+  },
+  {
+    "id": "napier-city-rovers",
+    "name": "Napier City Rovers",
+    "fullName": "Napier City Rovers FC",
+    "country": "new-zealand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Napier_City_Rovers_FC"
+    ],
+    "notes": "R-394: Napier; page prints founded 1973 when Napier Rovers and Napier City merged; nickname The Blues, colours not stated. Chatham Cup 1985, 1993, 2000, 2002, 2019; old National Soccer League titles 1989, 1993, 1998, 2000; Central League 2012, 2015, 2018, 2026. No name changes printed; active. Ground Bluewater Stadium, Park Island, Napier, seated capacity 4,000 (opening not printed). The staged 1985 Chatham Cup event naming Napier City Rovers is this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1973
+  },
+  {
+    "id": "rushden-and-diamonds",
+    "name": "Rushden & Diamonds",
+    "fullName": "Rushden & Diamonds Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rushden_%26_Diamonds_F.C."
+    ],
+    "notes": "R-394: Irthlingborough, Northamptonshire; page prints formed 21 April 1992 by a merger of Rushden Town and Irthlingborough Diamonds, Max Griggs credited as the originator. Traditional colours red, white and blue. Southern League Division One Midlands 1993-94, Premier Division 1995-96; Football Conference 2000-01; Third Division champions 2002-03; Hillier Cup 1994, 1999, 2007, 2008; Maunsell Cup 1995, 2000, 2006, 2008. Expelled from the Conference National 11 June 2011 and entered administration 7 July 2011 (infobox dissolved 2011; notes only). Ground Nene Park, Irthlingborough, capacity 6,441 (4,641 seated); obtained from the water board in 1969 and home to Irthlingborough Diamonds for over 20 years; opening year not printed. No name changes printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1992
+  },
+  {
+    "id": "olympiacos-volos",
+    "name": "Olympiacos Volos",
+    "fullName": "Olympiacos Volos 1937 F.C.",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+    ],
+    "notes": "R-394: Volos; page prints founded 2 June 1937 as A.O. Olympiacos Volos; A.O. Ethnikos Olympiacos Volos 1961-2008 after a 1961 merger with Ethnikos Volos; Olympiacos Volos 1937 F.C. from 2008. 2004 merger with Kassandra F.C. into A.S.K. Olympiacos (the Delta Ethniki team continued as Ethnikos Olympiacos Volos); 2008 merger of Ethnikos Olympiacos Volos with Doxa Drama left A.S.K. Olympiacos the only Olympiacos club in Volos; lost its professional licence in 2011 and was inactive until 2012; no dissolution recorded. Nickname Erythrolefki (colours not named). Second Division 1966-67, 1970-71, 2009-10; Third Division 1998-99, 2018-19; Fourth Division 2006-07. Ground Volos Municipal Stadium, capacity 9,000, club there from 1962 (opening not printed). DIFFERENT from staged volos-nfc and niki-volos-fc. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1937,
+    "nameHistory": [
+      {
+        "name": "A.O. Olympiacos Volos",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+        ]
+      },
+      {
+        "name": "A.O. Ethnikos Olympiacos Volos",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+        ]
+      },
+      {
+        "name": "Olympiacos Volos 1937 F.C.",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vefa-sk",
+    "name": "Vefa",
+    "fullName": "Vefa Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vefa_S.K."
+    ],
+    "notes": "R-394: Vefa neighbourhood, Fatih district, Istanbul; page prints founded 1908 as Vefa Idman Yurdu, later Vefa Spor Klubu after the Republic (no year printed). Green and white. Second League champions 1964-65 (promoted to the First League); Istanbul Super Amateur 1st Group 2014-15; the page has no honours section. Still active. Ground Vefa Stadium (staged ground vefa-stadium), capacity 6,500 on the infobox and 6,000 in the history section; opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1908
   }
 ]

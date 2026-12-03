@@ -139,6 +139,56 @@
       "sources": [
         "https://en.wikipedia.org/wiki/NK_Vara%C5%BEdin_(1931%E2%80%932015)"
       ]
+    },
+    "club-de-deportes-lota-schwager": {
+      "hook": "Un club de Coronel formado en 1966 por la fusión de Minas Lota y Federico Schwager.",
+      "history": [
+        "El Lota Schwager se formó el 10 de mayo de 1966 en Coronel, en la región del Biobío, por la fusión de Minas Lota y Federico Schwager. Juega en el Estadio Municipal Federico Schwager, inaugurado en 1945.",
+        "El club ganó la Segunda División en 1969 y 1986 y la Tercera División en 2001. Entró en receso tras 1994 y volvió en 2001, y en 2020 dos entidades rivales que usaban su nombre se fusionaron en Deportes Lota Schwager."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Deportes_Lota_Schwager"
+      ]
+    },
+    "napier-city-rovers": {
+      "hook": "Los Blues de Napier, cinco veces ganadores de la Chatham Cup.",
+      "history": [
+        "El Napier City Rovers se formó en 1973 por la fusión del Napier Rovers y el Napier City, y se apoda The Blues. Juega en el Bluewater Stadium de Park Island, con 4.000 asientos.",
+        "El club ha ganado la Chatham Cup cinco veces, en 1985, 1993, 2000, 2002 y 2019, y la antigua National Soccer League en 1989, 1993, 1998 y 2000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Napier_City_Rovers_FC"
+      ]
+    },
+    "rushden-and-diamonds": {
+      "hook": "Un club de fusión de Northamptonshire que subió del fútbol no profesional a la Football League y ganó la Tercera División en 2002-03.",
+      "history": [
+        "El Rushden & Diamonds se formó el 21 de abril de 1992 por la fusión del Rushden Town y el Irthlingborough Diamonds, idea que se atribuye a Max Griggs. Jugaba en Nene Park, en Irthlingborough, y vestía de rojo, blanco y azul.",
+        "Ascendió en la Southern League en 1993-94 y 1995-96, ganó la Football Conference en 2000-01 y la Tercera División en 2002-03. Fue expulsado de la Conference National en junio de 2011 y entró en administración judicial al mes siguiente."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rushden_%26_Diamonds_F.C."
+      ]
+    },
+    "olympiacos-volos": {
+      "hook": "El club rojiblanco de Volos, campeón de Segunda División en 1966-67 y 1970-71.",
+      "history": [
+        "El Olympiacos Volos se fundó el 2 de junio de 1937 y se apoda Erythrolefki, los Rojiblancos. En 1961 se fusionó con el Ethnikos Volos y jugó como Ethnikos Olympiacos Volos hasta 2008, cuando pasó a ser el Olympiacos Volos 1937. Juega en el Estadio Municipal de Volos desde 1962.",
+        "El club ganó la Segunda División en 1966-67, 1970-71 y 2009-10 y la Tercera División en 1998-99 y 2018-19. Perdió su licencia profesional en 2011 y estuvo inactivo hasta 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympiacos_Volos_F.C."
+      ]
+    },
+    "vefa-sk": {
+      "hook": "Un club verdiblanco del viejo Estambul, fundado en 1908 como Vefa İdman Yurdu.",
+      "history": [
+        "El Vefa Spor Kulübü procede del barrio de Vefa, en Estambul. Se fundó en 1908 como Vefa İdman Yurdu y adoptó su nombre actual tras la proclamación de la República. Juega de verde y blanco en el Vefa Stadı.",
+        "El club ganó la Segunda Liga en 1964-65 y ascendió a la Primera Liga. Sigue activo en el fútbol aficionado de Estambul."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vefa_S.K."
+      ]
     }
   },
   "person": {}
