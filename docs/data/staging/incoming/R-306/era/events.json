@@ -1,0 +1,572 @@
+[
+ {
+  "id": "press-20151031-caf-cl-2015-final-first-leg-usm-alger-tp-mazembe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-10-31",
+  "effective": "2015-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151031-caf-cl-2015-final-first-leg-usm-alger-tp-mazembe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2015 CAF Champions League final, first leg, 2015-10-31 (20:30 UTC+1): USM Alger 1-2 TP Mazembe at Omar Hamadi Stadium, Algiers. Goals: TP Mazembe: Rainford Kalaba 28', Mbwana Samatta 79' (pen.); USM Alger: Mohamed Seguer 89'. Att. 15,000. Ref. Gehad Grisha (Egypt). Red cards: Hocine El Orfi (USM, second booking 67'), Rainford Kalaba (Mazembe, straight red 45+1'). The page's team headings were mismatched with the line-up blocks; blocks assigned by the printed managers. USM Alger (manager Miloud Hamdi) XI: GK 1 Lamine Zemmamouche; DF 25 Mokhtar Benmoussa; DF 26 Brahim Boudebouda; DF 5 Arslane Mazari (off 51'); DF 19 Houcine Benayada (off 70'); MF 23 Hamza Koudri; MF 20 Nacereddine Khoualed (captain); MF 11 Hocine El Orfi (booked 22', sent off 67'); MF 7 Zinedine Ferhat; MF 8 Kaddour Beldjilali (off 46'); FW 14 Rachid Nadji; substitutes used 18 Mohamed Seguer (on 46'), 6 Farouk Chafaï (on 51'), 2 Amine Aoudia (on 70'); unused 3 Ayoub Abdellaoui, 13 Nassim Bouchema, 28 Karim Baïteche, 29 Ismaïl Mansouri. TP Mazembe (manager Patrice Carteron) XI: GK 1 Robert Kidiaba; DF 24 Yaw Frimpong; DF 2 Joël Kimwaki (captain, booked 69'); DF 27 Richard Kissi Boateng; DF 6 Salif Coulibaly; MF 4 Nathan Sinkala (booked 15', off 72'); MF 29 Boubacar Diarra; MF 18 Rainford Kalaba (sent off 45+1'); FW 9 Mbwana Samatta (off 86'); FW 28 Thomas Ulimwengu (off 90+1'); FW 11 Adama Traoré; substitutes used 12 Merveille Bokadi (on 72'), 7 Roger Assalé (on 86'), 19 Daniel Nii Adjei (on 90+1'); unused 3 Jean Kasusula, 17 Jonathan Bolingi, 20 Solomon Asante, 22 Sylvain Gbohouo. Names as printed on the page, diacritics simplified in this note."
+ },
+ {
+  "id": "press-20151108-caf-cl-2015-final-second-leg-tp-mazembe-usm-alger",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-08",
+  "effective": "2015-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151108-caf-cl-2015-final-second-leg-tp-mazembe-usm-alger",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2015 CAF Champions League final, second leg, 2015-11-08 (15:30 UTC+2): TP Mazembe 2-0 USM Alger at Stade TP Mazembe, Lubumbashi; TP Mazembe win 4-1 on aggregate and take their fifth title (first since 2010). Goals: Mbwana Samatta 74' (pen.), Roger Assalé 90+3'. Att. 18,000. Ref. Bakary Gassama (Gambia). Red card: Zinedine Ferhat (USM, booked 73', second booking 90+5'). Headings mismatched; blocks assigned by printed managers. TP Mazembe (Patrice Carteron) XI: GK 1 Robert Kidiaba; DF 24 Yaw Frimpong; DF 2 Joël Kimwaki (captain); DF 27 Richard Kissi Boateng; DF 6 Salif Coulibaly; MF 20 Solomon Asante (off 46'); MF 4 Nathan Sinkala (off 46'); MF 29 Boubacar Diarra; FW 9 Mbwana Samatta; FW 28 Thomas Ulimwengu (booked 70', off 77'); FW 11 Adama Traoré; substitutes used 7 Roger Assalé (on 46'), 19 Daniel Nii Adjei (on 46'), 17 Jonathan Bolingi (on 77'); unused 10 Given Singuluma, 12 Merveille Bokadi, 14 Kabaso Chongo, 22 Sylvain Gbohouo. USM Alger (Miloud Hamdi) XI: GK 16 Ismaïl Mansouri; DF 19 Houcine Benayada (booked 2'); DF 25 Mokhtar Benmoussa; DF 26 Brahim Boudebouda; DF 6 Farouk Chafaï; DF 3 Ayoub Abdellaoui; MF 24 Mohamed Benkhemassa; MF 23 Hamza Koudri; MF 7 Zinedine Ferhat (booked 73', sent off 90+5'); FW 2 Amine Aoudia (off 46'); FW 9 Carolus Andriamatsinoro; substitute used 8 Kaddour Beldjilali (on 46'); unused 1 Lamine Zemmamouche, 13 Nassim Bouchema, 14 Rachid Nadji, 18 Mohamed Seguer, 27 Mourad Berrefane, 28 Karim Baïteche."
+ },
+ {
+  "id": "press-20161015-caf-cl-2016-final-first-leg-mamelodi-sundowns-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-10-15",
+  "effective": "2016-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161015-caf-cl-2016-final-first-leg-mamelodi-sundowns-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2016 CAF Champions League final, first leg, 2016-10-15 (15:00 UTC+2): Mamelodi Sundowns 3-0 Zamalek at Lucas Moripe Stadium, Pretoria. Goals: Anthony Laffor 31', Tebogo Langerman 40', Islam Gamal (Zamalek) own goal 46'. Att. 30,000. Ref. Davies Omweno (Kenya); assistants Berhe O'michael (Eritrea) and Theogene Ndagijimana Tahssen (Rwanda); fourth official Thierry Nkurunziza (Burundi). Line-ups, cards and managers are not printed on the page (read twice)."
+ },
+ {
+  "id": "press-20161023-caf-cl-2016-final-second-leg-zamalek-mamelodi-sundowns",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-10-23",
+  "effective": "2016-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161023-caf-cl-2016-final-second-leg-zamalek-mamelodi-sundowns",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2016 CAF Champions League final, second leg, 2016-10-23 (20:30 UTC+2): Zamalek 1-0 Mamelodi Sundowns at Borg El Arab Stadium, Alexandria; Mamelodi Sundowns win 3-1 on aggregate and take their first title. Goal: Stanley Ohawuchi 63'. Att. 70,000. Ref. Bakary Gassama (Gambia); assistants Jean Claude Birumushahu (Burundi) and Marwa Range (Kenya); fourth official not printed. Line-ups, cards and managers are not printed on the page."
+ },
+ {
+  "id": "press-20171028-caf-cl-2017-final-first-leg-al-ahly-wydad-ac",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-10-28",
+  "effective": "2017-10-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171028-caf-cl-2017-final-first-leg-al-ahly-wydad-ac",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2017 CAF Champions League final, first leg, 2017-10-28: Al Ahly 1-1 Wydad AC at Borg El Arab Stadium, Alexandria. Goals: Moamen Zakaria 3' (Al Ahly), Achraf Bencharki 16' (Wydad). Att. 60,000. Ref. Bamlak Tessema Weyesa (Ethiopia). The page's headings are swapped against the blocks; assigned by scorers and managers. Al Ahly (manager Hossam El Badry) XI: GK 1 Sherif Ekramy (captain); 24 Ahmed Fathy; 20 Saad Samir; 23 Mohamed Naguib; 21 Ali Maâloul; 17 Amr El Solia; 3 Ramy Rabia (off 78'); 8 Moamen Zakaria; 19 Abdallah El Said; 28 Junior Ajayi (off 63'); 12 Walid Azaro; substitutes used 11 Walid Soliman (on 63', off 86'), 16 Ahmed Hamoudi (on 78'), 10 Emad Moteab (on 86'); unused 26 Mohamed El Shenawy, 7 Hussein El Sayed, 30 Mohamed Hany, 15 Ahmed El Sheikh. Wydad AC (manager Hussein Ammouta) XI: GK 22 Zouhair Laaroubi (booked 90+2'); 28 Abdelatif Noussir; 13 Youssef Rabeh; 25 Mohamed Ouattara; 8 Badr Gaddarine; 6 Sam Mahoney (captain, booked 72'); 7 Mohamed Ounajem (off 27'); 18 Walid El Karti; 4 Salaheddine Saidi (booked 63'); 11 Ismail Haddad (off 83'); 17 Achraf Bencharki; substitutes used 26 Abdeladim Khadrouf (on 27'), 10 Guillaume Nicaise Daho (on 83'); unused 12 Badreddine Benachour, 16 Naïm Aarab, 27 Zakaria El Hachimi, 2 Anas El Asbahi, 9 Mohammed Aoulad."
+ },
+ {
+  "id": "press-20171104-caf-cl-2017-final-second-leg-wydad-ac-al-ahly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-04",
+  "effective": "2017-11-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171104-caf-cl-2017-final-second-leg-wydad-ac-al-ahly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2017 CAF Champions League final, second leg, 2017-11-04: Wydad AC 1-0 Al Ahly at Stade Mohammed V, Casablanca; Wydad win 2-1 on aggregate. Goal: Walid El Karti 69'. Att. 65,000. Ref. Bakary Gassama (Gambia). Headings swapped against the blocks; assigned by scorer and managers. Wydad AC (Hussein Ammouta) XI: GK 22 Zouhair Laaroubi (booked 90+3'); 28 Abdelatif Noussir; 13 Youssef Rabeh; 5 Amine Atouchi (booked 40'); 8 Badr Gaddarine; 26 Abdeladim Khadrouf (booked 83', off 86'); 18 Walid El Karti; 6 Sam Mahoney (captain); 4 Salaheddine Saidi; 11 Ismail Haddad (off 90+3'); 17 Achraf Bencharki; substitutes used 27 Zakaria El Hachimi (on 86'), 25 Mohamed Ouattara (on 90+3'); unused 12 Badreddine Benachour, 16 Naïm Aarab, 24 Jamel Aït Ben Idir, 9 Mohammed Aoulad, 10 Guillaume Nicaise Daho. Al Ahly (Hossam El Badry) XI: GK 1 Sherif Ekramy (captain); 30 Mohamed Hany; 3 Ramy Rabia; 20 Saad Samir; 7 Hussein El Sayed (off 77'); 17 Amr El Solia (booked 77'); 24 Ahmed Fathy (booked 39', off 72'); 8 Moamen Zakaria (booked 67'); 19 Abdallah El Said; 28 Junior Ajayi (booked 22'); 12 Walid Azaro (off 60'); substitutes used 16 Ahmed Hamoudi (on 60', booked 85'), 10 Emad Moteab (on 72'), 11 Walid Soliman (on 77'); unused 26 Mohamed El Shenawy, 6 Sabri Raheel, 23 Mohamed Naguib, 15 Ahmed El Sheikh."
+ },
+ {
+  "id": "press-20181102-caf-cl-2018-final-first-leg-al-ahly-esperance-de-tunis",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-02",
+  "effective": "2018-11-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181102-caf-cl-2018-final-first-leg-al-ahly-esperance-de-tunis",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2018 CAF Champions League final, first leg, 2018-11-02 (21:00 UTC+2): Al Ahly 3-1 Espérance de Tunis at Borg El Arab Stadium, Alexandria. Goals: Walid Soliman 34' (pen.), 77' (pen.), Amr El Solia 58' (Al Ahly); Youcef Belaïli 64' (pen.) (Espérance). Att. 60,000. Ref. Mehdi Abid Charef (Algeria). Headings swapped against the blocks; assigned by nationalities, managers and scorers (page's headings are unreliable). Al Ahly (manager Patrice Carteron) XI: GK 16 Mohamed El Shenawy; 24 Ahmed Fathy (off 22'); 20 Saad Samir (booked 49'); 3 Salif Coulibaly; 12 Ayman Ashraf; 17 Ahmed Hamoudi (off 67'); 25 Hossam Ashour (captain); 14 Amr El Solia; 5 Islam Mohareb; 11 Walid Soliman; 9 Walid Azaro; substitutes used 30 Mohamed Hany (on 22', booked 87'), 27 Mohamed Gaber (on 67'); unused 1 Sherif Ekramy, 6 Sabri Raheel, 2 Karim Walid, 18 Marwan Mohsen, 29 Salah Mohsen. Espérance (manager Moïne Chaâbani) XI: GK 1 Moez Ben Cherifia; 22 Sameh Derbali (booked 81'); 5 Chamseddine Dhaouadi (booked 18'); 12 Khalil Chemmam (captain); 26 Houcine Rabii; 15 Fousseny Coulibaly; 30 Franck Kom (booked 83'); 25 Ghailene Chaalali; 8 Anice Badri; 29 Taha Yassine Khenissi (off 80'); 11 Youcef Belaïli; substitute used 9 Bilel Mejri (on 80'); unused 19 Rami Jridi, 2 Ali Machani, 24 Iheb Mbarki, 27 Mohamed Ali Yacoubi, 18 Saad Bguir, 28 Mohamed Amine Meskini."
+ },
+ {
+  "id": "press-20181109-caf-cl-2018-final-second-leg-esperance-de-tunis-al-ahly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-09",
+  "effective": "2018-11-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181109-caf-cl-2018-final-second-leg-esperance-de-tunis-al-ahly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_CAF_Champions_League_final"
+  ],
+  "notes": "R-306: 2018 CAF Champions League final, second leg, 2018-11-09 (20:00 UTC+1): Espérance de Tunis 3-0 Al Ahly at Stade Olympique de Radès, Tunis; Espérance win on aggregate (3-1 and 3-0 as printed; the aggregate 4-3 is the sum of the printed leg scores, not a printed figure in the part read). Goals: Saad Bguir 45+1', 54'; Anice Badri 86'. Att. 60,000. Ref. Bamlak Tessema Weyesa (Ethiopia). Headings swapped; assigned by nationalities, managers and scorers. Espérance (Moïne Chaâbani) XI: GK 1 Moez Ben Cherifia (booked 89'); 22 Sameh Derbali; 27 Mohamed Ali Yacoubi; 12 Khalil Chemmam (captain); 20 Ayman Ben Mohamed; 15 Fousseny Coulibaly (booked 25'); 25 Ghailene Chaalali; 8 Anice Badri; 18 Saad Bguir (off 62'); 11 Youcef Belaïli (off 80'); 29 Taha Yassine Khenissi (off 69'); substitutes used 26 Houcine Rabii (on 62'), 9 Bilel Mejri (on 69', booked 90+2'), 28 Mohamed Amine Meskini (on 80'); unused 19 Rami Jridi, 2 Ali Machani, 24 Iheb Mbarki, 14 Haythem Jouini. Al Ahly (Patrice Carteron) XI: GK 16 Mohamed El Shenawy; 30 Mohamed Hany (off 62'); 20 Saad Samir; 3 Salif Coulibaly; 12 Ayman Ashraf; 25 Hossam Ashour (captain); 14 Amr El Solia (off 75'); 11 Walid Soliman (booked 25'); 27 Mohamed Gaber (off 62'); 5 Islam Mohareb; 18 Marwan Mohsen; substitutes used 2 Karim Walid (on 62'), 29 Salah Mohsen (on 62'), 17 Ahmed Hamoudi (on 75'); unused 1 Sherif Ekramy, 6 Sabri Raheel, 10 Nasser Maher, 22 Akram Tawfik."
+ },
+ {
+  "id": "press-20150422-concacaf-cl-2014-15-final-first-leg-america-montreal-impact",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-04-22",
+  "effective": "2015-04-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150422-concacaf-cl-2014-15-final-first-leg-america-montreal-impact",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2014-15 CONCACAF Champions League final, first leg, 2015-04-22 (20:00 UTC-5): América 1-1 Montreal Impact at Estadio Azteca, Mexico City. Goals: Ignacio Piatti 16' (Montreal); Oribe Peralta 88' (América; the article text says 89th minute, the scoreboard 88'). Att. 56,783. Ref. Héctor Rodríguez (Honduras). Headings mismatched with the blocks; assigned by players and managers. América (manager Gustavo Matosas) XI: GK 23 Moisés Muñoz; 22 Paul Aguilar (booked 89'); 4 Erik Pimentel; 12 Pablo Aguilar; 6 Miguel Samudio; 5 Cristian Pellerano (off 70'); 10 Osvaldo Martínez (booked 45', off 46'); 11 Michael Arroyo; 14 Rubens Sambueza (captain); 3 Darwin Quintero; 9 Darío Benedetto (off 80'); substitutes used 24 Oribe Peralta (on 46'), 21 José Guerrero (on 70'), 28 Martín Zúñiga (on 80'); others named: GK 1 Hugo González, 8 Moisés Velasco, 15 Osmar Mares, 30 Zaid Veyna. Montreal Impact (manager Frank Klopas) XI: GK 1 Evan Bush (booked 89'); 6 Hassoun Camara (off 66'); 5 Bakary Soumaré; 23 Laurent Ciman; 25 Donny Toia; 15 Andrés Romero (booked 88'); 14 Nigel Reo-Coker (captain, off 75'); 16 Calum Mallace; 11 Dilly Duka (booked 71', off 71'); 10 Ignacio Piatti (booked 16'); 7 Dominic Oduro; substitutes used 3 Eric Miller (on 66'), 8 Patrice Bernier (on 75'), 51 Maxim Tissot (on 71'); others named: 55 Wandrille Lefèvre, 99 Jack McInerney, 41 John Smits, 13 Kenny Cooper."
+ },
+ {
+  "id": "press-20150429-concacaf-cl-2014-15-final-second-leg-montreal-impact-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-04-29",
+  "effective": "2015-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150429-concacaf-cl-2014-15-final-second-leg-montreal-impact-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2014-15 CONCACAF Champions League final, second leg, 2015-04-29 (20:00 UTC-4): Montreal Impact 2-4 América at Olympic Stadium, Montreal; América win 5-3 on aggregate and take their sixth CONCACAF club title. Goals: Montreal: Andrés Romero 8', Jack McInerney 88'; América: Darío Benedetto 50', 67', 81'; Oribe Peralta 65'. Att. 61,004. Ref. Henry Bejarano (Costa Rica). Headings mismatched; assigned by players and managers. América (Gustavo Matosas) XI: GK 23 Moisés Muñoz; 22 Paul Aguilar; 17 Ventura Alvarado; 12 Pablo Aguilar (booked 34'); 6 Miguel Samudio; 3 Darwin Quintero (off 82'); 21 José Guerrero (booked 28'); 10 Osvaldo Martínez (booked 36'); 14 Rubens Sambueza (captain, off 87'); 24 Oribe Peralta (off 84'); 9 Darío Benedetto (booked 67'); substitutes used 15 Osmar Mares (on 87'), 11 Michael Arroyo (on 84'), 27 Jose Madueña (on 82'); others named: 1 Hugo González, 4 Erik Pimentel, 5 Cristian Pellerano, 28 Martín Zúñiga. Montreal (Frank Klopas) XI: GK 30 Kristian Nicht; 14 Nigel Reo-Coker (captain); 5 Bakary Soumaré (booked 25'); 23 Laurent Ciman (booked 63'); 25 Donny Toia (off 70'); 15 Andrés Romero (booked 36'); 16 Calum Mallace (off 78'); 10 Ignacio Piatti; 33 Marco Donadel (off 67'); 11 Dilly Duka; 7 Dominic Oduro (booked 69'); substitutes used 51 Maxim Tissot (on 70'), 8 Patrice Bernier (on 78'), 99 Jack McInerney (on 67'); others named: 40 Maxime Crépeau, 3 Eric Miller, 55 Wandrille Lefèvre, 13 Kenny Cooper. Semi-finals as printed (2014-15 season page): Montreal Impact v Alajuelense 2-0 and 2-4, aggregate 4-4 (Montreal through on away goals; the printed leg order does not reconcile with the aggregate); Herediano v América 3-0 and 0-6, aggregate 3-6."
+ },
+ {
+  "id": "press-20160420-concacaf-cl-2015-16-final-first-leg-tigres-uanl-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-04-20",
+  "effective": "2016-04-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160420-concacaf-cl-2015-16-final-first-leg-tigres-uanl-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2015-16 CONCACAF Champions League final, first leg, 2016-04-20: Tigres UANL 0-2 América at Estadio Universitario, San Nicolas de los Garza. Goals: Darío Benedetto 49', Osvaldo Martínez 90+3'. Att. 39,293. Ref. Roberto Garcia (Mexico). Managers: Ricardo Ferretti (Tigres), Ignacio Ambríz (América). Headings mismatched; assigned by scorers. Tigres XI: GK 1 Nahuel Guzmán (booked 57'); 2 Israel Jiménez; 4 Hugo Ayala; 3 Juninho (captain); 24 José Rivas; 25 Jürgen Damm (off 61'); 19 Guido Pizarro; 18 José Francisco Torres (off 70'); 20 Javier Aquino; 9 Rafael Sóbis (off 77'); 10 André-Pierre Gignac; substitutes used 11 Damián Álvarez (on 61'), 17 Héctor Mancilla (on 70'), 8 Lucas Zelarrayán (on 77'); others named 22 Enrique Palos, 6 Jorge Torres Nilo, 13 Antonio Briseño, 15 Manuel Viniegra. América XI: GK 1 Hugo González (booked 84'); 17 Ventura Alvarado; 2 Paolo Goltz; 12 Pablo Aguilar (booked 23'); 6 Miguel Samudio; 14 Rubens Sambueza (captain); 21 José Guerrero (booked 56'); 10 Osvaldo Martínez; 8 Andrés Andrade (off 88'); 9 Darío Benedetto (off 70'); 24 Oribe Peralta (off 90+2'); substitutes used 4 Erik Pimentel (on 70'), 15 Osmar Mares (on 88'), 32 Alejandro Díaz (on 90+2'); others named 39 Jonathan León, 3 Gil Burón, 26 Francisco Rivera, 33 Daniel Vázquez."
+ },
+ {
+  "id": "press-20160427-concacaf-cl-2015-16-final-second-leg-america-tigres-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-04-27",
+  "effective": "2016-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160427-concacaf-cl-2015-16-final-second-leg-america-tigres-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2015-16 CONCACAF Champions League final, second leg, 2016-04-27: América 2-1 Tigres UANL at Estadio Azteca, Mexico City; América win 4-1 on aggregate and take their seventh CONCACAF club title. Goals: Michael Arroyo 68', Osvaldo Martínez 87' (pen.) (América); André-Pierre Gignac 39' (Tigres). Att. 50,638. Ref. Fernando Guerrero (Mexico). Headings mismatched; assigned by scorers. América XI: GK 1 Hugo González; 22 Paul Aguilar (booked 43'); 2 Paolo Goltz; 12 Pablo Aguilar; 6 Miguel Samudio; 14 Rubens Sambueza (captain, booked 43'); 10 Osvaldo Martínez; 8 Andrés Andrade (off 88'); 31 Darwin Quintero (off 46'); 9 Darío Benedetto (off 65'); 24 Oribe Peralta; substitutes used 21 José Daniel Guerrero (on 46'), 11 Michael Arroyo (on 65', booked 68'), 4 Erik Pimentel (on 88'); others named 39 Jonathan León, 15 Osmar Mares, 17 Ventura Alvarado, 26 Francisco Rivera. Tigres XI: GK 1 Nahuel Guzmán; 2 Israel Jiménez (off 69'); 4 Hugo Ayala; 3 Juninho (captain); 6 Jorge Torres Nilo; 29 Jesús Dueñas (booked 78'); 19 Guido Pizarro; 20 Javier Aquino (off 82'); 9 Rafael Sóbis; 11 Damián Álvarez (booked 45', off 57'); 10 André-Pierre Gignac (booked 43'); substitutes used 25 Jürgen Damm (on 57'), 5 Fernando Fernández (on 69'), 8 Lucas Zelarrayán (on 82'); others named 22 Enrique Palos, 13 Antonio Briseño, 24 José Rivas, 15 Manuel Viniegra. Semi-finals (season page): Santos Laguna v América 0-0 and 0-1 (after extra time as printed), América through; Queretaro v UANL 0-0 and 0-2, UANL through."
+ },
+ {
+  "id": "press-20170418-concacaf-cl-2016-17-final-first-leg-tigres-uanl-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-04-18",
+  "effective": "2017-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170418-concacaf-cl-2016-17-final-first-leg-tigres-uanl-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2016-17 CONCACAF Champions League final, first leg, 2017-04-18 (21:00 UTC-5): Tigres UANL 1-1 Pachuca at Estadio Universitario, San Nicolas de los Garza. Goals: Ismael Sosa 32' (Tigres); Raúl López 3' (Pachuca). Att. 35,147. Ref. Mark Geiger (United States). Man of the Match as printed: Nahuel Guzmán. The page's headings and its manager lines disagree between legs; blocks assigned here by which club each man played for (Guzman, Gignac, Sosa, Juninho are Tigres; Jara, Lozano, Lopez, Gonzalez are Pachuca); the page prints Ricardo Ferretti under the Tigres block and Diego Alonso under the Pachuca block in this leg. Tigres XI: GK 1 Nahuel Guzmán; 28 Luis Rodríguez (off 68'); 4 Hugo Ayala; 3 Juninho (captain, booked 73'); 6 Jorge Torres Nilo; 29 Jesús Dueñas (booked 64'); 19 Guido Pizarro (booked 24', off 73'); 18 Ismael Sosa; 26 Eduardo Vargas (off 85'); 20 Javier Aquino (booked 27'); 10 André-Pierre Gignac; substitutes used 25 Jürgen Damm (on 68'), 16 Luis Advíncula (on 73', booked 90'), 8 Lucas Zelarrayán (on 85'); others named 22 Enrique Palos, 21 Francisco Meza, 11 Damián Álvarez, 17 José Torres. Pachuca XI: GK 13 Alfonso Blanco; 6 Raúl López; 4 Omar Gonzalez; 23 Óscar Murillo; 12 Emmanuel García; 10 Jonathan Urretaviscaya (booked 70'); 16 Jorge Hernández; 15 Érick Gutiérrez (captain, booked 66', off 90+1'); 8 Hirving Lozano; 5 Víctor Guzmán; 29 Franco Jara (off 84'); substitutes used 26 Érick Aguirre (on 84'), 33 Stefan Medina (on 90+1'); others named 21 Óscar Pérez, 11 Francisco Figueroa, 25 Roberto Alvarado, 7 Braian Rodríguez, 27 Juan Calero."
+ },
+ {
+  "id": "press-20170426-concacaf-cl-2016-17-final-second-leg-pachuca-tigres-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-04-26",
+  "effective": "2017-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170426-concacaf-cl-2016-17-final-second-leg-pachuca-tigres-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Champions_League_Finals",
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_CONCACAF_Champions_League"
+  ],
+  "notes": "R-306: 2016-17 CONCACAF Champions League final, second leg, 2017-04-26 (21:00 UTC-5): Pachuca 1-0 Tigres UANL at Estadio Hidalgo, Pachuca; Pachuca win 2-1 on aggregate and take their fifth CONCACAF club title. Goal: Franco Jara 83'. Att. 27,203. Ref. César Ramos (Mexico). Man of the Match as printed: Franco Jara. In this leg the page prints manager lines the other way round (Ferretti under the Pachuca players, Alonso under the Tigres players); blocks assigned by the clubs of the men named, manager lines not used. Pachuca XI: GK 13 Alfonso Blanco; 6 Raúl López; 4 Omar Gonzalez; 23 Óscar Murillo; 12 Emmanuel García; 10 Jonathan Urretaviscaya (off 84'); 16 Jorge Hernández; 15 Érick Gutiérrez (captain); 8 Hirving Lozano (off 89'); 5 Víctor Guzmán (off 77'); 29 Franco Jara (booked 83'); substitutes used 26 Érick Aguirre (on 77'), 33 Stefan Medina (on 84'), 11 Francisco Figueroa (on 89'); others named 21 Óscar Pérez, 25 Roberto Alvarado, 7 Braian Rodríguez, 27 Juan Calero. Tigres XI: GK 1 Nahuel Guzmán (booked 90+2'); 28 Luis Rodríguez (booked 35', off 46'); 4 Hugo Ayala; 3 Juninho (captain, booked 24'); 6 Jorge Torres Nilo (booked 77'); 25 Jürgen Damm (off 46'); 19 Guido Pizarro (booked 66', sent off 79' on a second booking); 29 Jesús Dueñas (off 75'); 20 Javier Aquino; 18 Ismael Sosa; 10 André-Pierre Gignac; substitutes used 16 Luis Advíncula (on 46'), 26 Eduardo Vargas (on 46'), 8 Lucas Zelarrayán (on 75'); others named 22 Enrique Palos, 24 José Rivas, 11 Damián Álvarez, 17 José Torres. Semi-finals (season page, partly read): Pachuca v FC Dallas aggregate 4-3 (legs printed 2-1 and 1-3 on one read of the table and 2-1 and 3-1 on another, so the legs are not reliable); UANL v Vancouver Whitecaps aggregate 4-1 (legs 2-0 and 2-1 as printed)."
+ },
+ {
+  "id": "press-20180417-concacaf-cl-2018-final-first-leg-toronto-fc-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-04-17",
+  "effective": "2018-04-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180417-concacaf-cl-2018-final-first-leg-toronto-fc-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_CONCACAF_Champions_League_Finals"
+  ],
+  "notes": "R-306: 2018 CONCACAF Champions League final, first leg, 2018-04-17 (20:15 UTC-4): Toronto FC 1-2 Guadalajara at BMO Field, Toronto. Goals: Jonathan Osorio 19' (Toronto); Rodolfo Pizarro 2', Alan Pulido 72' (Guadalajara). Att. 29,925. Ref. Ricardo Montero (Costa Rica); assistants Juan Carlos Mora and Ainsley Rochard; fourth official Saíd Martínez. The lead of the page gives 27 April for this leg; the infobox and match box give 17 April. Headings swapped; assigned by managers and scorers. Toronto FC (manager Greg Vanney) XI: GK 25 Alex Bono; 9 Gregory van der Wiel; 3 Drew Moor; 23 Chris Mavinga (off 46'); 96 Auro Jr.; 18 Mark Delgado (off 81'); 4 Michael Bradley (captain); 21 Jonathan Osorio; 5 Ashtone Morgan (off 67'); 17 Jozy Altidore; 10 Sebastian Giovinco; substitutes used 15 Eriq Zavaleta (on 46'), 2 Justin Morrow (on 67'), 8 Ager Aketxe (on 81'); unused 1 Clint Irwin, 26 Nicolas Hasler, 22 Jordan Hamilton, 87 Tosaint Ricketts. Guadalajara (manager Matías Almeyda) XI: GK 34 Miguel Jiménez; 11 Isaác Brizuela (booked 64'); 3 Carlos Salcido (captain); 2 Oswaldo Alanís; 88 Alejandro Mayorga (off 71'); 7 Orbelín Pineda; 25 Michael Pérez; 24 Carlos Cisneros; 9 Alan Pulido (off 90+4'); 20 Rodolfo Pizarro; 89 Jesús Godínez (off 77'); substitutes used 10 Javier López (on 71'), 14 Ángel Zaldívar (on 77'), 18 José Macías (on 90+4'); unused 1 Antonio Rodríguez, 28 Miguel Basulto, 13 Gael Sandoval, 23 Fernando Beltrán."
+ },
+ {
+  "id": "press-20180425-concacaf-cl-2018-final-second-leg-guadalajara-toronto-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-04-25",
+  "effective": "2018-04-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180425-concacaf-cl-2018-final-second-leg-guadalajara-toronto-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_CONCACAF_Champions_League_Finals"
+  ],
+  "notes": "R-306: 2018 CONCACAF Champions League final, second leg, 2018-04-25 (20:30 UTC-5): Guadalajara 1-2 Toronto FC at Estadio Akron, Guadalajara; aggregate 3-3, Guadalajara win the shoot-out 4-2 and the title (as printed). Goals: Orbelín Pineda 19' (Guadalajara); Jozy Altidore 25', Sebastian Giovinco 44' (Toronto). Shoot-out: Guadalajara scored through Oswaldo Alanís, Jesús Godínez, Alan Pulido and Ángel Zaldívar; Toronto scored through Giovinco and Mark Delgado, Jonathan Osorio and Michael Bradley missed. Att. 36,977. Ref. Óscar Moncada (Honduras); assistants Gerson López and Christian Ramírez; fourth official Kimbell Ward. Headings mismatched; assigned by managers and scorers. Guadalajara (Matías Almeyda) XI: GK 30 Rodolfo Cota; 11 Isaác Brizuela (off 68'); 4 Jair Pereira; 2 Oswaldo Alanís; 6 Edwin Hernández; 3 Carlos Salcido (captain, off 55'); 25 Michael Pérez (off 68'); 24 Carlos Cisneros; 7 Orbelín Pineda; 20 Rodolfo Pizarro; 9 Alan Pulido; substitutes used 89 Jesús Godínez (on 55'), 10 Javier López (on 68'), 14 Ángel Zaldívar (on 68'); unused 34 Miguel Jiménez, 28 Miguel Basulto, 13 Gael Sandoval, 23 Fernando Beltrán. Toronto FC (Greg Vanney) XI: GK 25 Alex Bono; 96 Auro Jr. (booked 84'); 9 Gregory van der Wiel; 4 Michael Bradley (captain); 5 Ashtone Morgan; 26 Nicolas Hasler (off 57'); 18 Mark Delgado; 21 Jonathan Osorio; 7 Víctor Vázquez (off 71'); 17 Jozy Altidore (off 85'); 10 Sebastian Giovinco (booked 43'); substitutes used 22 Jordan Hamilton (on 57'), 14 Jay Chapman (on 71'), 8 Ager Aketxe (on 85'); unused 1 Clint Irwin, 15 Eriq Zavaleta, 54 Ryan Telfer, 87 Tosaint Ricketts."
+ },
+ {
+  "id": "press-20141123-liga-mx-apertura-2014-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-11-23",
+  "effective": "2014-11-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141123-liga-mx-apertura-2014-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Apertura 2014 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 América 9-4-4 (W-D-L), GF 28 GA 18, 31 pts; 2 UANL 8-7-2 (W-D-L), GF 25 GA 17, 31 pts; 3 Atlas 9-4-4 (W-D-L), GF 22 GA 20, 31 pts; 4 Toluca 8-5-4 (W-D-L), GF 24 GA 18, 29 pts; 5 Chiapas 7-7-3 (W-D-L), GF 24 GA 20, 28 pts; 6 Monterrey 8-3-6 (W-D-L), GF 23 GA 20, 27 pts; 7 Pachuca 7-4-6 (W-D-L), GF 20 GA 18, 25 pts; 8 UNAM 6-6-5 (W-D-L), GF 24 GA 20, 24 pts; 9 Santos Laguna 5-8-4 (W-D-L), GF 23 GA 24, 23 pts; 10 León 7-1-9 (W-D-L), GF 29 GA 27, 22 pts; 11 Tijuana 4-9-4 (W-D-L), GF 21 GA 19, 21 pts; 12 Querétaro 6-3-8 (W-D-L), GF 23 GA 22, 21 pts; 13 Cruz Azul 5-6-6 (W-D-L), GF 16 GA 15, 21 pts; 14 U. de G. 3-8-6 (W-D-L), GF 11 GA 17, 17 pts; 15 Puebla 2-10-5 (W-D-L), GF 15 GA 21, 16 pts; 16 Guadalajara 3-7-7 (W-D-L), GF 13 GA 20, 16 pts; 17 Veracruz 3-6-8 (W-D-L), GF 8 GA 15, 15 pts; 18 Morelia 2-4-11 (W-D-L), GF 16 GA 34, 10 pts. Points verified in code as 3 x W + D. The page says the regular season ended on 23 November 2014 (table updated to matches of that day). Liguilla as printed (first leg, second leg, aggregate): quarter-finals UNAM v América 1-0, 0-1, 1-1 (América through on the 's' tiebreak); Pachuca v UANL 1-1, 1-1 (UANL); Monterrey v Atlas 0-1, 2-0, 2-1 (Monterrey); Chiapas v Toluca 1-1, 1-1 (Toluca); semi-finals Monterrey v América 0-3, 0-0 (América); Toluca v UANL 0-0, 0-0 (UANL through on the tiebreak); final UANL v América 1-0, 0-3, aggregate 1-3: América champions (12th title). Liguilla dates, venues and scorers are not printed."
+ },
+ {
+  "id": "press-20150510-liga-mx-clausura-2015-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-10",
+  "effective": "2015-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150510-liga-mx-clausura-2015-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Clausura 2015 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 UANL 9-2-6 (W-D-L), GF 23 GA 15, 29 pts; 2 América 8-5-4 (W-D-L), GF 21 GA 18, 29 pts; 3 Veracruz 7-7-3 (W-D-L), GF 28 GA 18, 28 pts; 4 Atlas 8-4-5 (W-D-L), GF 20 GA 21, 28 pts; 5 Guadalajara 7-5-5 (W-D-L), GF 20 GA 16, 26 pts; 6 Querétaro 8-2-7 (W-D-L), GF 25 GA 23, 26 pts; 7 Pachuca 7-4-6 (W-D-L), GF 25 GA 21, 25 pts; 8 Santos Laguna 7-4-6 (W-D-L), GF 24 GA 21, 25 pts; 9 Cruz Azul 7-4-6 (W-D-L), GF 14 GA 14, 25 pts; 10 Toluca 6-6-5 (W-D-L), GF 20 GA 18, 24 pts; 11 Tijuana 7-3-7 (W-D-L), GF 30 GA 30, 24 pts; 12 Monterrey 7-3-7 (W-D-L), GF 24 GA 27, 24 pts; 13 UNAM 6-4-7 (W-D-L), GF 22 GA 27, 22 pts; 14 Puebla 5-5-7 (W-D-L), GF 21 GA 20, 20 pts; 15 Chiapas 5-5-7 (W-D-L), GF 21 GA 30, 20 pts; 16 U. de G. 5-3-9 (W-D-L), GF 13 GA 19, 18 pts relegated (R); 17 León 4-4-9 (W-D-L), GF 27 GA 32, 16 pts; 18 Morelia 3-4-10 (W-D-L), GF 17 GA 25, 13 pts. Points verified in code as 3 x W + D. The page says the regular phase ended on 10 May (2015; it began on 9 January). Liguilla as printed (first leg, second leg, aggregate): quarter-finals Santos Laguna v UANL 1-1, 1-0, 2-1; Pachuca v América 3-2, 4-3, 7-5; Querétaro v Veracruz 2-1, 2-2, 4-3; Guadalajara v Atlas 0-0, 4-1, 4-1; semi-finals Santos Laguna v Guadalajara 0-0, 3-0, 3-0; Pachuca v Querétaro 2-0, 0-2, 2-2 (Querétaro through on the tiebreak); final Santos Laguna v Querétaro 5-0, 0-3, aggregate 5-3: Santos Laguna champions (6th title). Dates, venues and scorers not printed."
+ },
+ {
+  "id": "press-20151122-liga-mx-apertura-2015-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-22",
+  "effective": "2015-11-22",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151122-liga-mx-apertura-2015-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Apertura 2015 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 UNAM 11-2-4 (W-D-L), GF 37 GA 20, 35 pts; 2 Toluca 10-2-5 (W-D-L), GF 33 GA 24, 32 pts; 3 León 10-0-7 (W-D-L), GF 32 GA 31, 30 pts; 4 Chiapas 8-5-4 (W-D-L), GF 31 GA 27, 29 pts; 5 UANL 8-4-5 (W-D-L), GF 26 GA 16, 28 pts; 6 América 9-1-7 (W-D-L), GF 30 GA 21, 28 pts; 7 Puebla 8-3-6 (W-D-L), GF 22 GA 20, 27 pts; 8 Veracruz 8-3-6 (W-D-L), GF 23 GA 27, 27 pts; 9 Monterrey 6-5-6 (W-D-L), GF 32 GA 29, 23 pts; 10 Morelia 7-2-8 (W-D-L), GF 26 GA 26, 23 pts; 11 Querétaro 6-4-7 (W-D-L), GF 25 GA 25, 22 pts; 12 Guadalajara 6-3-8 (W-D-L), GF 23 GA 24, 21 pts; 13 Pachuca 6-3-8 (W-D-L), GF 30 GA 33, 21 pts; 14 Cruz Azul 5-5-7 (W-D-L), GF 19 GA 25, 20 pts; 15 Santos Laguna 4-5-8 (W-D-L), GF 19 GA 24, 17 pts; 16 Atlas 5-2-10 (W-D-L), GF 17 GA 28, 17 pts; 17 Tijuana 5-1-11 (W-D-L), GF 21 GA 30, 16 pts; 18 Sinaloa 3-6-8 (W-D-L), GF 13 GA 29, 15 pts last in the relegation table. Points verified in code as 3 x W + D. Date: the page says the table was updated to matches played on 22 November 2015; the season began on 24 July 2015; the end date of the regular season is not printed. Liguilla as printed (first leg, second leg, aggregate): quarter-finals Veracruz v UNAM 1-0, 0-1, 1-1 (UNAM through as the higher seed); Puebla v Toluca 2-2, 0-1, 2-3; América v León 4-1, 1-2, 5-3; UANL v Chiapas 2-1, 1-0, 3-1; semi-finals América v UNAM 0-3, 3-1, 3-4; UANL v Toluca 0-0, 2-0, 2-0; final UANL v UNAM 3-0, 1-4 after extra time, aggregate 4-4, UANL won 4-2 on penalties (as printed): UANL champions (4th title). Dates, venues and scorers not printed."
+ },
+ {
+  "id": "press-20160507-liga-mx-clausura-2016-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-07",
+  "effective": "2016-05-07",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160507-liga-mx-clausura-2016-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Clausura 2016 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 Monterrey 12-1-4 (W-D-L), GF 38 GA 23, 37 pts; 2 Pachuca 8-6-3 (W-D-L), GF 31 GA 16, 30 pts; 3 León 9-3-5 (W-D-L), GF 29 GA 19, 30 pts; 4 América 8-5-4 (W-D-L), GF 34 GA 22, 29 pts; 5 Guadalajara 7-7-3 (W-D-L), GF 26 GA 16, 28 pts; 6 Morelia 8-4-5 (W-D-L), GF 25 GA 24, 28 pts; 7 Santos Laguna 8-3-6 (W-D-L), GF 22 GA 20, 27 pts; 8 UANL 6-6-5 (W-D-L), GF 29 GA 19, 24 pts; 9 Cruz Azul 5-7-5 (W-D-L), GF 25 GA 24, 22 pts; 10 UNAM 5-7-5 (W-D-L), GF 23 GA 24, 22 pts; 11 Toluca 5-7-5 (W-D-L), GF 20 GA 21, 22 pts; 12 Puebla 5-7-5 (W-D-L), GF 21 GA 26, 22 pts; 13 Querétaro 5-4-8 (W-D-L), GF 21 GA 25, 19 pts; 14 Tijuana 3-9-5 (W-D-L), GF 17 GA 26, 18 pts; 15 Atlas 3-5-9 (W-D-L), GF 18 GA 26, 14 pts; 16 Sinaloa 4-2-11 (W-D-L), GF 18 GA 32, 14 pts relegated (R) to Ascenso MX; 17 Veracruz 2-8-7 (W-D-L), GF 18 GA 34, 14 pts; 18 Chiapas 3-3-11 (W-D-L), GF 16 GA 33, 12 pts. Points verified in code as 3 x W + D. Date: the table is printed as updated to matches played on 7 May 2016 (the page also shows a last update of 8 May 2016); the end of the regular season is not printed; the season began on 8 January 2016. Liguilla as printed (first leg, second leg, aggregate): quarter-finals UANL v Monterrey 1-3, 2-1, 3-4; Santos Laguna v Pachuca 1-1, 2-3, 3-4; Morelia v León 1-1, 1-4, 2-5; Guadalajara v América 0-0, 1-2, 1-2; semi-finals América v Monterrey 1-0, 2-4, 3-4; León v Pachuca 1-1, 1-2, 2-3; final Pachuca v Monterrey 1-0, 1-1, aggregate 2-1: Pachuca champions (6th title). Dates, venues and scorers not printed."
+ },
+ {
+  "id": "press-20161225-liga-mx-apertura-2016-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-12-25",
+  "effective": "2016-12-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161225-liga-mx-apertura-2016-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Apertura 2016 regular-season table, 17 matches each; the page says the season ended on 25 December 2016. The page prints the Tigres UANL row (third place) as all zeros, so that row is not staged and its record and points are not known here. The other 17 rows as printed (pos team W-D-L (W-D-L), GF GA, pts; positions as printed, UANL being 3rd, so the listed numbers 3-17 shift by one): 1 Tijuana 10-3-4 (W-D-L), GF 25 GA 13, 33 pts; 2 Pachuca 9-4-4 (W-D-L), GF 36 GA 21, 31 pts; 3 Guadalajara 8-4-5 (W-D-L), GF 21 GA 17, 28 pts; 4 América 7-7-3 (W-D-L), GF 29 GA 26, 28 pts; 5 UNAM 8-3-6 (W-D-L), GF 28 GA 22, 27 pts; 6 Necaxa 6-8-3 (W-D-L), GF 24 GA 18, 26 pts; 7 León 7-5-5 (W-D-L), GF 25 GA 25, 26 pts; 8 Monterrey 6-7-4 (W-D-L), GF 30 GA 21, 25 pts; 9 Toluca 6-6-5 (W-D-L), GF 22 GA 21, 24 pts; 10 Querétaro 5-5-7 (W-D-L), GF 20 GA 24, 20 pts; 11 Puebla 5-5-7 (W-D-L), GF 25 GA 30, 20 pts; 12 Morelia 5-5-7 (W-D-L), GF 28 GA 34, 20 pts; 13 Cruz Azul 4-7-6 (W-D-L), GF 25 GA 23, 19 pts; 14 Atlas 4-7-6 (W-D-L), GF 21 GA 25, 19 pts; 15 Santos Laguna 4-4-9 (W-D-L), GF 19 GA 30, 16 pts; 16 Veracruz 3-3-11 (W-D-L), GF 22 GA 38, 12 pts; 17 Chiapas 2-3-12 (W-D-L), GF 9 GA 30, 9 pts. Points verified in code as 3 x W + D. Liguilla as printed (first leg, second leg, aggregate): quarter-finals León v Tijuana 3-0, 2-3, 5-3; UNAM v UANL 2-2, 0-5, 2-7; Necaxa v Pachuca 2-1, 0-0, 2-1; América v Guadalajara 1-1, 1-0, 2-1; semi-finals León v UANL 0-1, 1-2, 1-3; Necaxa v América 1-1, 0-2, 1-3; final América v UANL 1-1, 1-1 after extra time, aggregate 2-2, UANL won 3-0 on penalties: UANL champions (5th title). Dates, venues and scorers not printed."
+ },
+ {
+  "id": "press-20170507-liga-mx-clausura-2017-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-07",
+  "effective": "2017-05-07",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170507-liga-mx-clausura-2017-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Clausura 2017 regular-season table, 17 matches each; 17 of 18 rows as printed (the 18th row, Puebla, is cut off on the page with only the team name and '4' legible, so it is not staged). Date: the table is updated to 7 May 2017 (a later update 28 May 2017 is also printed); the end of the regular season is not printed. Rows (pos team W-D-L (W-D-L), GF GA, pts): 1 Tijuana 9-4-4 (W-D-L), GF 30 GA 22, 31 pts; 2 Monterrey 7-6-4 (W-D-L), GF 26 GA 18, 27 pts; 3 Guadalajara 7-6-4 (W-D-L), GF 21 GA 18, 27 pts; 4 Toluca 8-3-6 (W-D-L), GF 21 GA 20, 27 pts; 5 Santos Laguna 5-11-1 (W-D-L), GF 25 GA 20, 26 pts; 6 Atlas 7-5-5 (W-D-L), GF 24 GA 21, 26 pts; 7 UANL 7-4-6 (W-D-L), GF 26 GA 12, 25 pts; 8 Morelia 6-6-5 (W-D-L), GF 19 GA 16, 24 pts; 9 América 7-3-7 (W-D-L), GF 19 GA 19, 24 pts; 10 Pachuca 6-6-5 (W-D-L), GF 16 GA 16, 24 pts; 11 Cruz Azul 5-6-6 (W-D-L), GF 19 GA 20, 21 pts; 12 Necaxa 5-6-6 (W-D-L), GF 16 GA 21, 21 pts; 13 Veracruz 7-0-10 (W-D-L), GF 14 GA 21, 21 pts; 14 León 5-5-7 (W-D-L), GF 21 GA 23, 20 pts; 15 Querétaro 5-4-8 (W-D-L), GF 21 GA 27, 19 pts; 16 Chiapas 5-4-8 (W-D-L), GF 18 GA 28, 19 pts relegated (R) to Ascenso MX; 17 UNAM 5-3-9 (W-D-L), GF 21 GA 30, 18 pts. Points verified in code as 3 x W + D. Liguilla as printed (first leg, second leg, aggregate): quarter-finals Morelia v Tijuana 1-0, 0-2, 1-2; UANL v Monterrey 4-1, 2-0, 6-1; Atlas v Guadalajara 1-0, 0-1, 1-1 (Guadalajara through on seeding); Santos Laguna v Toluca 1-4, 3-1, 4-5; semi-finals UANL v Tijuana 2-0, 2-0, 4-0; Toluca v Guadalajara 1-1, 1-1, 2-2 (Guadalajara through on seeding); final UANL v Guadalajara 2-2, 1-2, aggregate 3-4: Guadalajara champions (12th title; the Spanish page's caption has Estadio Chivas hosting the second leg). Dates, venues and scorers not printed."
+ },
+ {
+  "id": "press-20171119-liga-mx-apertura-2017-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-19",
+  "effective": "2017-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171119-liga-mx-apertura-2017-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Apertura 2017 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 Monterrey 11-4-2 (W-D-L), GF 29 GA 12, 37 pts; 2 UANL 9-5-3 (W-D-L), GF 28 GA 16, 32 pts; 3 América 9-3-5 (W-D-L), GF 23 GA 18, 30 pts; 4 Morelia 8-5-4 (W-D-L), GF 25 GA 17, 29 pts; 5 Toluca 8-5-4 (W-D-L), GF 24 GA 21, 29 pts; 6 Cruz Azul 7-6-4 (W-D-L), GF 22 GA 22, 27 pts; 7 León 8-2-7 (W-D-L), GF 27 GA 23, 26 pts; 8 Atlas 7-4-6 (W-D-L), GF 23 GA 19, 25 pts; 9 Necaxa 6-6-5 (W-D-L), GF 19 GA 15, 24 pts; 10 BUAP 7-2-8 (W-D-L), GF 26 GA 31, 23 pts; 11 Tijuana 6-3-8 (W-D-L), GF 17 GA 23, 21 pts; 12 Pachuca 5-4-8 (W-D-L), GF 23 GA 25, 19 pts; 13 Guadalajara 4-6-7 (W-D-L), GF 21 GA 23, 18 pts; 14 Santos Laguna 3-9-5 (W-D-L), GF 20 GA 23, 18 pts; 15 Puebla 3-7-7 (W-D-L), GF 14 GA 20, 16 pts; 16 Querétaro 3-7-7 (W-D-L), GF 19 GA 27, 16 pts; 17 Veracruz 4-2-11 (W-D-L), GF 14 GA 28, 14 pts last in the relegation table; 18 UNAM 3-4-10 (W-D-L), GF 14 GA 25, 13 pts. Points verified in code as 3 x W + D. The page says the season began on 21 July 2017 and ended on 19 November 2017. Liguilla as printed (first leg, second leg, aggregate): quarter-finals Atlas v Monterrey 1-2, 1-4, 2-6; León v UANL 1-1, 1-1, 2-2 (UANL through on the tiebreak); Cruz Azul v América 0-0, 0-0 (América through); Toluca v Morelia 2-1, 1-2, 3-3 (Morelia through on the tiebreak); semi-finals Morelia v Monterrey 0-1, 0-4, 0-5; América v UANL 0-1, 0-3, 0-4; final UANL v Monterrey 1-1, 2-1, aggregate 3-2: UANL champions (6th title). Dates, venues and scorers not printed. Relegation: none that season (the infobox says so, with a note about BUAP)."
+ },
+ {
+  "id": "press-20180429-liga-mx-clausura-2018-regular-season-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-04-29",
+  "effective": "2018-04-29",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180429-liga-mx-clausura-2018-regular-season-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Liga_MX_season"
+  ],
+  "notes": "R-306: Liga MX Clausura 2018 final regular-season table as printed (17 matches each; rows: pos team W-D-L (W-D-L), GF GA, pts): 1 Toluca 11-3-3 (W-D-L), GF 24 GA 13, 36 pts; 2 América 7-8-2 (W-D-L), GF 24 GA 14, 29 pts; 3 Monterrey 8-5-4 (W-D-L), GF 30 GA 21, 29 pts; 4 Santos Laguna 9-2-6 (W-D-L), GF 29 GA 20, 29 pts; 5 UANL 7-7-3 (W-D-L), GF 23 GA 16, 28 pts; 6 Tijuana 6-7-4 (W-D-L), GF 18 GA 12, 25 pts; 7 UNAM 6-6-5 (W-D-L), GF 24 GA 24, 24 pts; 8 Morelia 7-3-7 (W-D-L), GF 22 GA 24, 24 pts; 9 Pachuca 6-5-6 (W-D-L), GF 29 GA 27, 23 pts; 10 Puebla 7-2-8 (W-D-L), GF 23 GA 24, 23 pts; 11 Necaxa 4-10-3 (W-D-L), GF 20 GA 14, 22 pts; 12 Cruz Azul 5-7-5 (W-D-L), GF 22 GA 18, 22 pts; 13 León 6-4-7 (W-D-L), GF 24 GA 33, 22 pts; 14 Querétaro 4-6-7 (W-D-L), GF 13 GA 18, 18 pts; 15 Atlas 5-3-9 (W-D-L), GF 17 GA 26, 18 pts; 16 Veracruz 5-3-9 (W-D-L), GF 12 GA 25, 18 pts; 17 Guadalajara 3-6-8 (W-D-L), GF 14 GA 24, 15 pts; 18 BUAP 2-3-12 (W-D-L), GF 18 GA 33, 9 pts relegated (R) to Ascenso MX. Points verified in code as 3 x W + D. Date: the table is printed as updated to matches played on 29 April 2018; the end of the regular season is not printed. Liguilla as printed (first leg, second leg, aggregate): quarter-finals Morelia v Toluca 2-2, 2-2, 4-4 (Toluca through on seeding); UNAM v América 1-4, 1-2, 2-6; Tijuana v Monterrey 1-1, 2-1, 3-2; UANL v Santos Laguna 2-0, 0-2, 2-2 (Santos Laguna through on seeding); semi-finals Tijuana v Toluca 2-1, 1-4, 3-5; Santos Laguna v América 4-1, 2-2, 6-3; final Santos Laguna v Toluca 2-1, 1-1, aggregate 3-2: Santos Laguna champions (6th title). Dates, venues and scorers not printed."
+ }
+]
