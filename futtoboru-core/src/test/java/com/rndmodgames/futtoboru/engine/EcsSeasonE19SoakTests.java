@@ -63,7 +63,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code -Dtest=EcsSeasonE19SoakTests -De19.soak=true -De19.days=190}.
  *
  * <pre>
- * -De19.seeds=1888[,7]  -De19.days=0 (whole season) | N (stop after N game days)  -De19.strict=false
+ * -De19.seeds=1888,1889 (default; each played twice)  -De19.days=0 (whole season) | N (stop after N game days)  -De19.strict=false
  * </pre>
  */
 @Tag("soak")
@@ -84,6 +84,8 @@ class EcsSeasonE19SoakTests extends BaseTest {
     static final int BIGGEST_REF = 8;
     static final double BIG5_REF = 7.6;
     static final LocalDateTime SEASON_END = LocalDateTime.of(1889, 7, 1, 0, 0);
+    /** ECS-SOAK2: two seed sets by default (1888 as before, and 1889); the gate's first line covers them all. */
+    static final String DEFAULT_SEEDS = FullSeasonTests.SEED + "," + (FullSeasonTests.SEED + 1);
     static final Path SUMMARY = Paths.get("target", "e19-soak.txt");
     /** GATE-36 reads the ECS soak verdict from this file's first line. */
     static final Path ECS_REPORT = Paths.get("target", "soak-report-ecs.txt");
@@ -102,7 +104,7 @@ class EcsSeasonE19SoakTests extends BaseTest {
         boolean strict = Boolean.getBoolean("e19.strict");
         List<String> lines = new ArrayList<>();
         List<String> failures = new ArrayList<>();
-        for (String s : System.getProperty("e19.seeds", String.valueOf(FullSeasonTests.SEED)).split(",")) {
+        for (String s : System.getProperty("e19.seeds", DEFAULT_SEEDS).split(",")) {
             long seed = Long.parseLong(s.trim());
             Summary first = run(seed, dayLimit, true);
             Summary second = run(seed, dayLimit, false);
@@ -140,12 +142,26 @@ class EcsSeasonE19SoakTests extends BaseTest {
         } else if (!prevGreen) {
             word = prevFirst.contains("FIRST FAILING") ? prevFirst : "soak (ecs): FIRST FAILING " + prevFirst;
         } else {
-            word = "soak (ecs): FIRST FAILING E19-SOAK";
+            word = "soak (ecs): FIRST FAILING E19-SOAK" + firstFailingSeed(e19Lines);
         }
         List<String> out = new ArrayList<>();
         out.add(word + " | " + String.join(" | ", e19Lines));
         out.addAll(previous);
         return out;
+    }
+
+    /** ECS-SOAK2: {@code " seed=N"} of the first E19 line that failed, or "" when none says so. */
+    static String firstFailingSeed(List<String> e19Lines) {
+        for (String line : e19Lines) {
+            if (line.contains(" result=FAIL")) {
+                for (String part : line.split(" ")) {
+                    if (part.startsWith("seed=")) {
+                        return " " + part;
+                    }
+                }
+            }
+        }
+        return "";
     }
 
     /** One season on the ECS engine; {@code full}: also measure and check the save (the second run only gives its results). */

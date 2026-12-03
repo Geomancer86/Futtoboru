@@ -28,6 +28,19 @@ class EcsSeasonE19ReportTest {
         assertFalse(first.contains("all seeds green"), first);
     }
 
+    /** ECS-SOAK2: two seeds by default; the first line covers both and names the first failing one. */
+    @Test
+    void theFirstLineCoversEverySeedAndNamesTheFirstFailing() {
+        assertEquals("1888,1889", EcsSeasonE19SoakTests.DEFAULT_SEEDS);
+        List<String> two = List.of("E19-SOAK seed=1888 mode=full result=PASS", "E19-SOAK seed=1889 mode=full result=FAIL");
+        String red = EcsSeasonE19SoakTests.gateReport(List.of(), two, false).get(0);
+        assertEquals("soak (ecs): FIRST FAILING E19-SOAK seed=1889 | E19-SOAK seed=1888 mode=full result=PASS"
+                + " | E19-SOAK seed=1889 mode=full result=FAIL", red);
+        String green = EcsSeasonE19SoakTests.gateReport(List.of(), List.of(two.get(0), two.get(0)), true).get(0);
+        assertTrue(green.startsWith("soak (ecs): all seeds green | E19-SOAK seed=1888 "), green);
+        assertEquals(2, green.split(" \\| E19-SOAK ").length - 1, green);
+    }
+
     @Test
     void aSoakTestsFailureStaysOnTop() {
         String first = EcsSeasonE19SoakTests
