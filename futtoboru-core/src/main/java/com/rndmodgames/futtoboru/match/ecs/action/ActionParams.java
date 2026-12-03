@@ -42,6 +42,15 @@ public final class ActionParams {
      * aerial duel each metre a man's jump top clears the ball counts as {@code aerialReachWeight} metres nearer.
      */
     public double chestMaxZ = 1.35, chestReachM = 0.25, aerialReachWeight = 1.0;
+    /**
+     * ENG-FIX1 (B-11, placeholder under D30, CAL-D tunes): the aerial duel. A man of the other side armed for a header
+     * within his header reach plus {@code duelReachM} (m, in reach and height) of a ball being headed contests it
+     * (0 = off, the pre-ENG-FIX1 nearest-wins header); each scores {@code duelBase} + {@code duelJumpW} x jumping +
+     * {@code duelHeadingW} x heading x the season's heading readiness + {@code duelStrengthW} x strength +
+     * {@code duelCourageW} x courage + the reach term, and wins with his share of the two.
+     */
+    public double duelReachM = 1.0, duelBase = 0.5, duelJumpW = 1.0, duelHeadingW = 1.0, duelStrengthW = 0.6,
+            duelCourageW = 0.6;
     /** Reach multiplier while stumbling (D). */
     public double stumbleReachFactor = 0.6;
 
@@ -248,6 +257,8 @@ public final class ActionParams {
         req(footReachM > 0 && footMaxZ > 0 && headReachM > 0 && headMaxZ > headMinZ && headMinZ > 0, "reach");
         req(jumpMaxM >= jumpMinM && jumpMinM >= 0 && handReachM > 0 && handMaxZ > 0, "jump/hands");
         req(chestMaxZ >= footMaxZ && chestMaxZ <= headMaxZ && chestReachM >= 0 && aerialReachWeight >= 0, "chest/duel");
+        req(duelReachM >= 0 && duelBase > 0 && duelJumpW >= 0 && duelHeadingW >= 0 && duelStrengthW >= 0
+                && duelCourageW >= 0, "aerial duel");
         req(keeperJumpMaxM >= keeperJumpMinM && keeperJumpMinM >= 0, "keeper jump");
         req(stumbleReachFactor > 0 && stumbleReachFactor <= 1, "stumble reach");
         req(controlSpeedMax >= controlSpeedMin && controlSpeedMin > 0, "control");

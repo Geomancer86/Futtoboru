@@ -24,7 +24,8 @@ class ShotAndSaveTest {
 
     @Test
     void keepersDiveAndShootersPickDifferentShots() {
-        AiSystemsTest.Match m = new AiSystemsTest.Match(1888, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 15);
+        // ENG-FIX1 (ecs-0.37): seed 1889 (1888 no longer met a shot in the air in this quarter hour)
+        AiSystemsTest.Match m = new AiSystemsTest.Match(1889, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 15);
         AiParams p = m.w.params().ai;
         double inside = AiSystemsTest.PITCH.postCentreY() - p.shotPostInsideM;
         ActionSystem actions = m.w.engine().getSystem(ActionSystem.class);

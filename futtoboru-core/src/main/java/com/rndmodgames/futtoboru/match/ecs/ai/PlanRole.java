@@ -45,6 +45,8 @@ final class PlanRole {
     // sensed this think (scratch)
     private long state;
     private int mateShort = -1, mateReturn = -1, mateCut = -1;
+    /** ENG-FIX1: mates and opponents in the goalmouth (as he believes them), sensed with the mates. */
+    private int boxMates, boxOpponents;
     private double pressure;
 
     PlanRole(AiContext c, AiReading r) {
@@ -128,15 +130,56 @@ final class PlanRole {
         if (FootballActions.partnerStep(step)) {
             return tick - br.planSince <= stepMaxTicks + boardTicks; // waiting on the return
         }
-        if (tick - br.planSince > stepMaxTicks) {
-            return false;
-        }
-        // advance the steps whose effects now show (a receive, a turn, a carry)
+        // advance the steps whose effects now show (a receive, a turn, a carry), then time the step in hand
         sense(i, false);
         while (br.planStep < br.planLen && FootballActions.cameOff(br.planSteps[br.planStep], state)) {
             advance(i, br, tick);
         }
-        return br.planStep < br.planLen;
+        return br.planStep < br.planLen
+                && tick - br.planSince <= stepMaxTicks + c.secondsToTicks(stepTimeS(i, br.planSteps[br.planStep]));
+    }
+
+    /**
+     * ENG-FIX1: the time a step may take beyond {@link AiParams#planStepMaxS}, measured now (no state): a receive the
+     * ball's believed travel to him (at least {@link AiParams#planBallMps}), a carry the distance still to go at
+     * {@link AiParams#planCarryMps}; 0 for the rest. A ball that stops short, or a carry that stalls, stops adding
+     * time, so the step still runs out.
+     */
+    private double stepTimeS(int i, int step) {
+        PerceptionComponent pc = c.perception[i];
+        switch (step) {
+            case FootballActions.RECEIVE_ON_TURN, FootballActions.RECEIVE_SAFE: {
+                BodyComponent b = c.body[i];
+                double v = Math.sqrt(pc.ballVx * pc.ballVx + pc.ballVy * pc.ballVy);
+                return AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY) / Math.max(p.planBallMps, v);
+            }
+            case FootballActions.CARRY_CHANNEL:
+                return toChannelM(i) / p.planCarryMps;
+            case FootballActions.CARRY_TO_LINE:
+                return toLineM(i) / p.planCarryMps;
+            default:
+                return 0;
+        }
+    }
+
+    /** ENG-FIX1: metres the ball still has to go into the channel (wide, and up into the crossing zone). */
+    private double toChannelM(int i) {
+        PerceptionComponent pc = c.perception[i];
+        int s = c.tactics[c.side[i]].attackSign;
+        double across = Math.max(0, channelY() - Math.abs(pc.ballY));
+        double up = Math.max(0, c.hl - OnBallRole.CROSS_FROM_M - s * pc.ballX);
+        return across + up;
+    }
+
+    /** ENG-FIX1: metres the ball still has to go to the byline zone. */
+    private double toLineM(int i) {
+        int s = c.tactics[c.side[i]].attackSign;
+        return Math.max(0, c.hl - p.planBylineM - s * c.perception[i].ballX);
+    }
+
+    /** ENG-FIX1: how wide the channel starts, m from the middle: where a cross is on ({@link OnBallRole}). */
+    private double channelY() {
+        return Math.max(OnBallRole.CROSS_WIDE_M, c.hw - p.planChannelM);
     }
 
     private boolean mayPlan(int i, BrainComponent br, long tick) {
@@ -222,11 +265,21 @@ final class PlanRole {
         bm.planRunUntil = c.world.tickCount() + boardTicks;
     }
 
+    /**
+     * The next step. ENG-FIX1: a step that came off renews the board slot's expiry and the partner's run (each step
+     * gets {@link AiParams#planBoardS}, not the plan as a whole: a one-two's give, travel and return outlasted it).
+     */
     private void advance(int i, BrainComponent br, long tick) {
         br.planStep++;
         br.planSince = tick;
         if (br.planSlot >= 0 && br.planStep < br.planLen) {
-            c.phases[c.side[i]].board.step[br.planSlot] = br.planSteps[br.planStep];
+            PlanBoard board = c.phases[c.side[i]].board;
+            board.step[br.planSlot] = br.planSteps[br.planStep];
+            board.expires[br.planSlot] = tick + boardTicks;
+            int mate = br.planPartner;
+            if (mate >= 0 && c.brain[mate].planRunUntil > 0) {
+                c.brain[mate].planRunUntil = tick + boardTicks;
+            }
         }
     }
 
@@ -261,6 +314,9 @@ final class PlanRole {
             case FootballActions.CARRY_CHANNEL: {
                 if (intent != ActionIntent.DRIBBLE_TOUCH) {
                     return 0;
+                }
+                if (Math.abs(c.perception[i].ballY) >= channelY()) {
+                    return s * dx >= 0.7 ? p.planBonus : 0; // ENG-FIX1: wide already: straight up the wing
                 }
                 double wing = c.perception[i].ballY >= 0 ? 1 : -1; // toward his touchline
                 return (s * dx + wing * dy) * 0.70710678118654752 >= 0.5 ? p.planBonus : 0;
@@ -298,19 +354,28 @@ final class PlanRole {
             return;
         }
         int step = br.planSteps[br.planStep];
+        if (FootballActions.partnerStep(step)) {
+            // ENG-FIX1: the giver still near the ball he just gave waits on the return: no step of his to review
+            // (it scored "none" and dropped every one-two before the partner had the ball)
+            return;
+        }
         boolean kick = switch (step) {
             case FootballActions.PASS_TO_FEET, FootballActions.GIVE_AND_GO, FootballActions.CUT_BACK ->
                 intent == ActionIntent.PASS && mate == br.planPartner;
-            case FootballActions.CROSS -> intent == ActionIntent.CROSS;
+            // ENG-FIX1: the B-10 low ball across is the cross option played as a pass with no mate
+            case FootballActions.CROSS -> intent == ActionIntent.CROSS || intent == ActionIntent.PASS && mate < 0;
             default -> false;
         };
         if (kick) {
             if (step == FootballActions.GIVE_AND_GO && br.planStep + 1 < br.planLen) {
                 advance(i, br, tick);
-                // the giver goes into the space ahead for the return
+                // the giver goes into the space ahead for the return. ENG-FIX1: beyond his partner (the give went
+                // forward, so 12 m on from the ball left him behind the man who was to return it: the return
+                // scored no progress and lost to the dribble), but not past the offside line he reads
                 PerceptionComponent pc = c.perception[i];
                 int s = c.tactics[c.side[i]].attackSign;
-                br.planTx = c.clampX(pc.ballX + s * 12);
+                double ahead = Math.max(s * pc.ballX + 12, s * pc.x(mate) + p.planRunPastM);
+                br.planTx = c.clampX(s * Math.min(ahead, Math.max(s * pc.ballX, c.onside - 0.5)));
                 br.planTy = c.clampY(pc.ballY);
                 br.planRunUntil = tick + runTicks;
                 return;
@@ -365,16 +430,28 @@ final class PlanRole {
         double gx = s * c.hl;
         boolean facing = s * b.fx >= 0.3;
         boolean space = r.nearestGathered(bx + s * p.planSpaceAheadM, by) > p.planSpaceAheadM;
-        boolean channel = s * bx > 0 && Math.abs(by) >= c.hw - p.planChannelM;
+        // ENG-FIX1: the channel is wide where a cross is on (it was wide anywhere upfield, so a channel run's cross
+        // step was planned where no cross option exists, and never came off)
+        boolean channel = s * bx > c.hl - OnBallRole.CROSS_FROM_M && Math.abs(by) >= channelY();
         boolean byline = s * bx >= c.hl - p.planBylineM && Math.abs(by) > 10;
         mateShort = -1;
         mateReturn = -1;
         mateCut = -1;
+        boxMates = 0;
+        boxOpponents = 0;
         boolean crossTarget = false;
         if (mates) {
             double bestShort = -1e9;
             double bestReturn = -1e9;
             double bestCut = 1e9;
+            // ENG-FIX1: the cut-back is played from the byline zone, so the mate must be behind that point (the
+            // ball's line now was in front of every man while the carrier was still up the channel)
+            double cutFrom = Math.max(s * bx, c.hl - 0.5 * p.planBylineM);
+            for (int k = 0; k < r.gatheredCount(); k++) {
+                if (Math.abs(r.gatheredX(k) - gx) < 18 && Math.abs(r.gatheredY(k)) < 20) {
+                    boxOpponents++; // ENG-FIX1: the goalmouth a cross goes into
+                }
+            }
             // S3-07 (B-09): with live support spots the mates are read at their spots, and only the men sent to one
             com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[side];
             boolean spots = p.supportSpots && ph.spotCount > 0;
@@ -386,18 +463,31 @@ final class PlanRole {
                 double my = pc.y(j);
                 if (Math.abs(mx - gx) < 18 && Math.abs(my) < 20) {
                     crossTarget = true; // a mate in the goalmouth
+                    boxMates++;
                 }
+                if (p.sense && senseOf(j) < p.partnerMinSense) {
+                    continue; // a carrier never builds a plan round a man who would not read it
+                }
+                // ENG-FIX1: the cut-back mate is read where he is (the man trailing in is on no spot: wide in the
+                // last third the spots are the posts and the rusher), or at his spot
+                double bestHere = cutback(mx, my, gx, s, cutFrom);
+                SkillComponent sj = c.skill[j];
                 if (spots) {
                     int k = ph.spotOf(j);
                     if (k < 0 || ph.spotKind[k] == com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.SPOT_RUSH) {
+                        if (bestHere < bestCut) {
+                            bestCut = bestHere;
+                            mateCut = j;
+                        }
                         continue;
                     }
                     mx = ph.spotX[k];
                     my = ph.spotY[k];
+                    bestHere = Math.min(bestHere, cutback(mx, my, gx, s, cutFrom));
                 }
-                SkillComponent sj = c.skill[j];
-                if (p.sense && senseOf(j) < p.partnerMinSense) {
-                    continue; // a carrier never builds a plan round a man who would not read it
+                if (bestHere < bestCut) {
+                    bestCut = bestHere;
+                    mateCut = j;
                 }
                 double d = AiGeometry.dist(bx, by, mx, my);
                 double open = r.nearestGathered(mx, my);
@@ -413,15 +503,21 @@ final class PlanRole {
                         mateReturn = j;
                     }
                 }
-                double dSpot = AiGeometry.dist(mx, my, gx - s * 11, 0);
-                if (dSpot <= p.planCutbackM && s * mx < s * bx && open > p.planOpenM * 0.5 && dSpot < bestCut) {
-                    bestCut = dSpot;
-                    mateCut = j;
-                }
             }
         }
         state = FootballActions.state(has, !has && ballComing(i), facing, pressure >= p.planPressure, space,
                 mateShort >= 0, mateReturn >= 0, channel, byline, crossTarget, mateCut >= 0);
+    }
+
+    /**
+     * A cut-back mate at (mx, my): his distance to the penalty spot when he is within {@link AiParams#planCutbackM}
+     * of it, behind the point the ball is cut back from ({@code cutFrom}, team frame) and open (half of
+     * {@link AiParams#planOpenM}); else a large number.
+     */
+    private double cutback(double mx, double my, double gx, int s, double cutFrom) {
+        double dSpot = AiGeometry.dist(mx, my, gx - s * 11, 0);
+        return dSpot <= p.planCutbackM && s * mx < cutFrom && r.nearestGathered(mx, my) > p.planOpenM * 0.5
+                ? dSpot : 1e9;
     }
 
     /** Player j's effective Football sense now (his own think may come later this tick). */
@@ -435,8 +531,8 @@ final class PlanRole {
         SkillComponent sk = c.skill[i];
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
-        double toChannel = Math.max(0, c.hw - p.planChannelM - Math.abs(pc.ballY));
-        double toLine = Math.max(0, c.hl - p.planBylineM - s * pc.ballX);
+        double toChannel = toChannelM(i);
+        double toLine = toLineM(i);
         double mateOneTwos = mateReturn >= 0 ? c.skill[mateReturn].oneTwos : 0.5;
         double mateTech = mateReturn >= 0 ? c.skill[mateReturn].technique : 0.5;
         cost[FootballActions.RECEIVE_ON_TURN] = 1.0 + pressure + 0.5 * (1 - sk.dribbling);
@@ -447,8 +543,11 @@ final class PlanRole {
         cost[FootballActions.RETURN_PASS] = 1.0 + 0.5 * (1 - mateTech);
         cost[FootballActions.CARRY_CHANNEL] = 1.0 + toChannel / 20 + 0.5 * (1 - sk.dribbling);
         cost[FootballActions.CARRY_TO_LINE] = 1.0 + toLine / 20 + 0.5 * (1 - sk.dribbling);
-        cost[FootballActions.CROSS] = 1.0 + 0.5 * (1 - sk.technique);
-        cost[FootballActions.CUT_BACK] = 1.0 + 0.5 * (1 - sk.technique);
+        // ENG-FIX1: a cross into a goalmouth with more of them than us costs more; the cut-back to an open man is
+        // the safer ball (it cost the same as the cross, one step longer, so it was never planned)
+        cost[FootballActions.CROSS] = 1.0 + 0.5 * (1 - sk.technique)
+                + p.planCrowdCost * Math.max(0, boxOpponents - boxMates);
+        cost[FootballActions.CUT_BACK] = p.planCutbackCost + 0.5 * (1 - sk.technique);
         cost[FootballActions.SHOOT] = 9.0;
     }
 

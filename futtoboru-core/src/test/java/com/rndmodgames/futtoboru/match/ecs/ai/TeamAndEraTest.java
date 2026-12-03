@@ -275,6 +275,36 @@ class TeamAndEraTest {
         assertTrue(g.chestControls() > g.headers(), "men who do not bring it down on the chest: " + line);
     }
 
+    /**
+     * ENG-FIX1: two sides of headers contest high balls: the marker and the cover man jump with the man going for it,
+     * and a header the other side's man jumps for (within his reach plus {@code duelReachM}) is an aerial duel, won by
+     * jumping, heading (era-weighted), strength, courage and reach. With the duel and the contest off (the
+     * pre-ENG-FIX1 play) the duels nearly vanish.
+     */
+    @Test
+    void headersAreContestedInTheAir() {
+        PhysicsParams offParams = new PhysicsParams();
+        offParams.action.duelReachM = 0;
+        offParams.ai.aerialContestM = 0;
+        long[] on = new long[2];
+        long[] off = new long[2];
+        for (long seed : new long[] { 1888, 1889, 1890 }) {
+            for (boolean duel : new boolean[] { true, false }) {
+                World w = new World(seed, TeamStyle.COMBINATION, TeamStyle.COMBINATION, 20,
+                        duel ? new PhysicsParams() : offParams, aerialSheet(21, 21, 21), aerialSheet(21, 21, 21));
+                w.play();
+                long[] sum = duel ? on : off;
+                sum[0] += w.actions().aerialDuels();
+                sum[1] += w.actions().headers();
+            }
+        }
+        String line = "duels " + on[0] + " of " + on[1] + " headers vs " + off[0] + " of " + off[1]
+                + " with the duel off, 3 matches";
+        System.out.println("ENG-FIX1 " + line);
+        assertTrue(on[0] >= 4, "headers are contested: " + line);
+        assertTrue(on[0] >= 2 * Math.max(1, off[0]), "the duel and the contest make them: " + line);
+    }
+
     // ---- B-10 ------------------------------------------------------------------------------------------------------
 
     @Test

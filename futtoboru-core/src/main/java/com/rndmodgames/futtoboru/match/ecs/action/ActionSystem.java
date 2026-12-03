@@ -90,6 +90,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private final RandomSource lace;
     /** B-16: the instinctive handball draws. */
     private final RandomSource hands;
+    /** ENG-FIX1 (B-11): one draw per contested header, the aerial duel. */
+    private final RandomSource duel;
     /** B-04: ticks a missed tackle leaves the tackler wrong-footed. */
     private final int tackleMissTicks;
     private long tackles;
@@ -140,6 +142,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         this.noise = world.random().fork("action:noise");
         this.lace = world.random().fork("action:lace");
         this.hands = world.random().fork("action:hands");
+        this.duel = world.random().fork("action:duel");
         this.tackleMissTicks = pp.ticks(a.tackleMissTicks);
         for (int i = 0; i < records.length; i++) {
             records[i] = new ActionRecord();
@@ -281,15 +284,41 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         }
         bodyShare = 1;
 
-        // 3. the nearest plays it
+        // 3. the nearest plays it (ENG-FIX1: a header the other side's man jumps for too is an aerial duel)
         boolean played = false;
+        int duelled = -1;
+        int by = -1;
         for (int k = 0; k < c; k++) {
             int i = cand[k];
+            if (i == duelled) {
+                continue; // the other man of the aerial duel below: already finished
+            }
             executed[i] = true;
+            if (!played && command[i].intent == ActionIntent.HEADER) {
+                int j = challenger(i, ball);
+                if (j >= 0) {
+                    aerialDuels++;
+                    executed[j] = true;
+                    if (outjumps(j, i, ball)) {
+                        missed(i);
+                        finish(command[i], ActionCommand.RESULT_CONTESTED, tick);
+                        execute(j, ball, poss, tick);
+                        finish(command[j], ActionCommand.RESULT_DONE, tick);
+                        played = true;
+                        duelled = j;
+                        by = j;
+                        continue;
+                    }
+                    missed(j);
+                    finish(command[j], ActionCommand.RESULT_CONTESTED, tick);
+                    duelled = j;
+                }
+            }
             if (played) {
                 missed(i);
-                if (command[i].intent == ActionIntent.HEADER) {
-                    aerialDuels++; // B-11: out-jumped
+                if (command[i].intent == ActionIntent.HEADER && duelled < 0 && by >= 0
+                        && body[i].team != body[by].team) {
+                    aerialDuels++; // B-11: out-jumped (in strict reach the same tick, no duel resolved above)
                 }
                 finish(command[i], ActionCommand.RESULT_CONTESTED, tick);
                 continue;
@@ -297,6 +326,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             execute(i, ball, poss, tick);
             finish(command[i], ActionCommand.RESULT_DONE, tick);
             played = true;
+            by = i;
         }
 
         // 3b. nobody played it: an outfielder it comes at may handle it (B-16), else a body of the other side in its
@@ -483,6 +513,70 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     // ---- reach ----------------------------------------------------------------------------------------------------
+
+    /**
+     * ENG-FIX1 (B-11) the aerial duel: the man of the other side who jumps for the ball {@code i} is about to head: armed
+     * for a header, on his feet, with the ball inside his header reach plus {@link ActionParams#duelReachM} (he arrives,
+     * jumps into him) and below his jump top plus as much. Before, a duel counted only when both men were inside strict
+     * reach on the same tick, and the nearer always won: 0.03 a match against ~8 headers. The best placed such man (by
+     * horizontal distance), -1 none. No draws.
+     */
+    private int challenger(int i, BallComponent ball) {
+        if (a.duelReachM <= 0) {
+            return -1;
+        }
+        int team = body[i].team.ordinal();
+        int best = -1;
+        double bestD = Double.MAX_VALUE;
+        for (int j = 0; j < cached; j++) {
+            ActionCommand cmd = command[j];
+            BodyComponent b = body[j];
+            if (j == i || executed[j] || cmd.intent != ActionIntent.HEADER || !cmd.armed() || b.team.ordinal() == team
+                    || b.isDown() || b.diveRecoverTicks > 0 || injury[j] != null && injury[j].isOff()) {
+                continue;
+            }
+            double f = b.stumbleTicks > 0 ? a.stumbleReachFactor : 1;
+            double dx = ball.x - b.x;
+            double dy = ball.y - b.y;
+            double d = Math.sqrt(dx * dx + dy * dy);
+            double top = a.headMaxZ + (jumpTop(j) - a.headMaxZ) * f + a.duelReachM;
+            if (d <= b.radius + a.headReachM * f + a.duelReachM && ball.z >= a.headMinZ - a.duelReachM
+                    && ball.z <= top && d < bestD) {
+                best = j;
+                bestD = d;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * ENG-FIX1 (B-11): whether challenger {@code j} wins the aerial duel against {@code i}, the man the ball reached
+     * first: each scores {@link #duelScore}, and j wins with his share of the two (one draw on the
+     * {@code action:duel} fork per duel).
+     */
+    private boolean outjumps(int j, int i, BallComponent ball) {
+        double sj = duelScore(j, ball);
+        double si = duelScore(i, ball);
+        return duel.nextDouble() * (si + sj) < sj;
+    }
+
+    /**
+     * ENG-FIX1 (B-11) a man's aerial duel score, all placeholders under D30: a base, his jumping, his heading weighted
+     * by the season's heading readiness (era: heading was a minority skill in 1888), strength and courage, and the
+     * reach his jump gives him over the ball ({@link ActionParams#aerialReachWeight} per metre), less his distance to
+     * it beyond his body circle; never below a tenth of the base.
+     */
+    private double duelScore(int i, BallComponent ball) {
+        SkillComponent sk = skill[i];
+        BodyComponent b = body[i];
+        double dx = ball.x - b.x;
+        double dy = ball.y - b.y;
+        double gap = Math.max(0, Math.sqrt(dx * dx + dy * dy) - b.radius);
+        double v = a.duelBase + a.duelJumpW * sk.jumping + a.duelHeadingW * sk.heading * pp.rules.headingReadiness()
+                + a.duelStrengthW * athlete[i].strength01 + a.duelCourageW * sk.courage
+                + a.aerialReachWeight * (Math.max(0, jumpTop(i) - ball.z) - gap);
+        return Math.max(0.1 * a.duelBase, v);
+    }
 
     /** Horizontal distance to the ball if player {@code i} can do {@code intent} now, else NOT_IN_REACH or ILLEGAL. */
     private double reach(int i, ActionIntent intent, BallComponent ball, PossessionComponent poss) {
@@ -1225,9 +1319,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     /**
-     * B-10 / B-11 (FUT-03 "team and era"): headers played, aerial duels (a header beaten to the ball by another man's
-     * jump the same tick), balls brought down on the chest and crosses kicked, so far this match. Counters only
-     * (advisory bands), never read by the simulation.
+     * B-10 / B-11 (FUT-03 "team and era"): headers played, aerial duels (ENG-FIX1: a header the other side jumped for
+     * too, won or lost, {@code challenger}), balls brought down on the chest and crosses kicked, so far this match.
+     * Counters only (advisory bands), never read by the simulation.
      */
     public long headers() {
         return headers;

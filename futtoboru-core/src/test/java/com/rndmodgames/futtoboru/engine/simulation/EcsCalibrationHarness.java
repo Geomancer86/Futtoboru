@@ -87,6 +87,22 @@ class EcsCalibrationHarness extends BaseTest {
     private static final java.util.concurrent.atomic.LongAdder TRIPS = new java.util.concurrent.atomic.LongAdder();
     private static final java.util.concurrent.atomic.LongAdder PUSHES = new java.util.concurrent.atomic.LongAdder();
     private static final java.util.concurrent.atomic.LongAdder HANDBALLS = new java.util.concurrent.atomic.LongAdder();
+    /**
+     * ENG-FIX1: B-11 headers and aerial duels, and the GOAP plans made / come off by plan id
+     * ({@code FootballActions.PLAN_*}, index 0 unused) over the run.
+     */
+    private static final java.util.concurrent.atomic.LongAdder HEADERS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder DUELS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder[] PLANS_MADE = adders(5);
+    private static final java.util.concurrent.atomic.LongAdder[] PLANS_DONE = adders(5);
+
+    private static java.util.concurrent.atomic.LongAdder[] adders(int n) {
+        java.util.concurrent.atomic.LongAdder[] a = new java.util.concurrent.atomic.LongAdder[n];
+        for (int k = 0; k < n; k++) {
+            a[k] = new java.util.concurrent.atomic.LongAdder();
+        }
+        return a;
+    }
 
     @AfterAll
     static void restore() {
@@ -122,6 +138,11 @@ class EcsCalibrationHarness extends BaseTest {
         double n = Math.max(1, all.size());
         System.out.println(String.format(Locale.ROOT, "B-16 fouls given/match: trips %.2f, pushes %.2f, handballs %.2f",
                 TRIPS.sum() / n, PUSHES.sum() / n, HANDBALLS.sum() / n));
+        System.out.println(String.format(Locale.ROOT, "B-11/GOAP per match: headers %.2f, aerial duels %.2f; plans "
+                + "made/done: turn-pass %.2f/%.2f, one-two %.2f/%.2f, channel-cross %.2f/%.2f, cut-back %.2f/%.2f",
+                HEADERS.sum() / n, DUELS.sum() / n, PLANS_MADE[1].sum() / n, PLANS_DONE[1].sum() / n,
+                PLANS_MADE[2].sum() / n, PLANS_DONE[2].sum() / n, PLANS_MADE[3].sum() / n, PLANS_DONE[3].sum() / n,
+                PLANS_MADE[4].sum() / n, PLANS_DONE[4].sum() / n));
         assertTrue(!all.isEmpty());
     }
 
@@ -203,6 +224,19 @@ class EcsCalibrationHarness extends BaseTest {
                 TRIPS.add(laws.tripsGiven());
                 PUSHES.add(laws.pushesGiven());
                 HANDBALLS.add(laws.handballsGiven());
+                com.rndmodgames.futtoboru.match.ecs.action.ActionSystem as = live.world().engine()
+                        .getSystem(com.rndmodgames.futtoboru.match.ecs.action.ActionSystem.class);
+                HEADERS.add(as.headers());
+                DUELS.add(as.aerialDuels());
+                for (Entity e : live.world().engine().getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families
+                        .all(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class))) {
+                    com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard b = e.getComponent(
+                            com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class).board;
+                    for (int k = 1; k < 5; k++) {
+                        PLANS_MADE[k].add(b.madeBy[k]);
+                        PLANS_DONE[k].add(b.done[k]);
+                    }
+                }
                 EcsMatchResult r = live.result();
                 com.rndmodgames.futtoboru.engine.report.MatchStats st =
                         com.rndmodgames.futtoboru.engine.report.MatchStats.decode(r.stats());
