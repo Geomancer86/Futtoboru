@@ -386,9 +386,10 @@
     "sources": [
       "https://www.national-football-teams.com/club/18974/1889_1/Accrington_Fc.html",
       "https://www.national-football-teams.com/club/661/1891/Blackburn_Rovers.html",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
     ],
-    "notes": "national-football-teams.com 1889/90 squad. | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Blackburn."
+    "notes": "national-football-teams.com 1889/90 squad. | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Blackburn. Merged duplicate harry-chippendale-1865. Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
   },
   {
     "id": "edwin-williams-1868",
@@ -1523,11 +1524,12 @@
     "lastName": "Scott",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/John_Scott_(1890s_footballer)"
     ],
-    "notes": "Forward (11 goals); Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Forward (11 goals); Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). R-438: born Glasgow, Scotland (as printed)."
   },
   {
     "id": "duncan-mclean-1868",
@@ -1652,12 +1654,12 @@
     "lastName": "Bowes",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Billy_Bowes",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
     ],
-    "notes": "William Bowes, inside forward, born Armadale; Burnley 1891-92 (26 apps). Wikipedia gives no birth date, so 1865 is an estimate (placeholder)."
+    "notes": "William Bowes, inside forward, born Armadale; Burnley 1891-92 (26 apps). Wikipedia gives no birth date, so 1865 is an estimate (placeholder). R-438: born Armadale, Scotland (as printed)."
   },
   {
     "id": "william-graham-1865",
@@ -1700,13 +1702,14 @@
     "id": "walter-place-1865",
     "firstName": "Walter",
     "lastName": "Place",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Place_(footballer,_born_1869)"
     ],
-    "notes": "Outside forward; senior, father of the later Walter Place; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Outside forward; senior, father of the later Walter Place; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). R-438: born Burnley, England (as printed; year only)."
   },
   {
     "id": "john-walker-1865",
@@ -9630,15 +9633,16 @@
     "id": "john-harvey-1865",
     "firstName": "John",
     "lastName": "Harvey",
-    "born": "1865",
+    "born": "1867",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110031.html",
       "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
+      "https://londonhearts.com/scores/games/189204161.html",
+      "https://en.wikipedia.org/wiki/John_Harvey_(footballer,_fl._1890%E2%80%931900)"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. R-438: born Scotland (as printed); the page prints the year as c. 1867."
   },
   {
     "id": "john-madden-1865",
@@ -15302,7 +15306,7 @@
     "lastName": "Hadley",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
       "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
@@ -15682,9 +15686,10 @@
     "lastName": "McAlpine",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/C._McAlpine"
     ],
     "notes": "Full back; Burslem Port Vale 1892-93 (11 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -16668,9 +16673,10 @@
     "lastName": "Powell",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/W._E._Powell"
     ],
     "notes": "Full back; Burslem Port Vale 1892-93 (3 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -16680,9 +16686,10 @@
     "lastName": "Jones",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/W._Jones_(winger)"
     ],
     "notes": "Forward; Burslem Port Vale 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -20416,10 +20423,11 @@
     "lastName": "Davies",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/davies_john.html",
-      "https://www.mufcinfo.com/manupag/season/1892-1893"
+      "https://www.mufcinfo.com/manupag/season/1892-1893",
+      "https://en.wikipedia.org/wiki/John_Davies_(goalkeeper)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper, Newton Heath March 1892 to Nov 1893 (mufcinfo); 9 apps 1892-93."
   },
@@ -27778,7 +27786,7 @@
       "https://en.wikipedia.org/wiki/Davie_Willocks",
       "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Merged duplicate david-willocks-1871. David King Willocks, inside forward, born Arbroath; Bolton 1892-94 (32 apps, 8 goals; his page)."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Merged duplicate david-willocks-1871. David King Willocks, inside forward, born Arbroath; Bolton 1892-94 (32 apps, 8 goals; his page). Merged duplicate davie-willocks-1865. Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
   },
   {
     "id": "alex-robertson-1865",
@@ -37963,13 +37971,14 @@
     "id": "robert-tannahill-1865",
     "firstName": "Robert",
     "lastName": "Tannahill",
-    "born": "1865",
+    "born": "1872-03-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Robert_Tannahill_(footballer)"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: forward."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: forward. R-438: born Kilmarnock, Scotland (as printed)."
   },
   {
     "id": "joe-dickenson-1865",
@@ -325566,18 +325575,6 @@
     "notes": "Goalkeeper. Birth date from Wikidata Q6140951 (club list holds Bolton Wanderers). Years at club from the club players list."
   },
   {
-    "id": "davie-willocks-1865",
-    "firstName": "Davie",
-    "lastName": "Willocks",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
-    ],
-    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
-  },
-  {
     "id": "william-calder-1869",
     "firstName": "William",
     "lastName": "Calder",
@@ -325678,18 +325675,6 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
-    ],
-    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
-  },
-  {
-    "id": "harry-chippendale-1865",
-    "firstName": "Harry",
-    "lastName": "Chippendale",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
     ],
     "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
   },
@@ -435849,7 +435834,7 @@
     "lastName": "Nightingale",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q10552363",
       "https://en.wikipedia.org/wiki/James_Nightingale_(English_footballer)"
@@ -435903,7 +435888,7 @@
     "lastName": "Hardy",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Arthur_Hardy_(footballer)",
       "https://www.wikidata.org/wiki/Q4798973"
@@ -454113,7 +454098,7 @@
     "lastName": "Irvine",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Joseph_Irvine"
     ],

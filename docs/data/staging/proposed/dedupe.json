@@ -11358,5 +11358,37 @@
     ],
     "notes": "R-436: not merged. Wikipedia Bob Smellie (b. 22 Dec 1867 Blantyre; Queen's Park 1885-95, Motherwell 1895, St Bernard's 1896; 6 caps 1887-93) names no Sunderland, Clyde or Walsall spell and says his career was sometimes confused with Robert Smillie (Annbank, Sunderland, Walsall Town Swifts): the Sunderland 1892-93 squad entry of robert-smellie-1867 and robert-smellie-walsall-1865 look like Smillie. No page ties robert-smellie-1865 (Clyde 1896-97) to him either.",
     "applied": false
+  },
+  {
+    "keep": "henry-chippendale-1870",
+    "drop": "harry-chippendale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Chippendale",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-438: Wikipedia Harry Chippendale (b. 2 Oct 1870 Blackburn; Blackburn Rovers 1891-1897) is the Blackburn man the players list names; the staged 1870 record has the same Blackburn 1891-97 squads and the 1894 cap.",
+    "applied": true
+  },
+  {
+    "keep": "david-willocks-1865",
+    "drop": "davie-willocks-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Willocks",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-438: Wikipedia Davie Willocks (b. 6 Jan 1871 Arbroath; Arbroath 1891-92, Bolton Wanderers 1892-94, Burton Swifts 1894-96, Dundee 1896-98, Brighton United 1898-1900, Arbroath 1900) is the Bolton man and the Dundee 1896-98 man (staged 1871-01-06).",
+    "applied": true
+  },
+  {
+    "keep": "david-willocks-1865",
+    "drop": "david-willocks-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Willocks"
+    ],
+    "notes": "R-438: the same article ends at Arbroath in 1900; the staged Arbroath 1900-01 and 1901-02 squad entries name no other Willocks, but 1901-02 is past the printed span, so probable.",
+    "applied": false
   }
 ]

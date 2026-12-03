@@ -21,3 +21,9 @@ Before by club: 1889-90 Aston Villa 5, Everton 2, Burnley 2, WBA 1, Notts County
 - johnny-darroch-1865 (Sheffield Wednesday 1892-93 / Bury): Wikipedia Jack Darroch shows Vale of Leven 1892-93, Wednesday 1894-96; not the same record, not lifted.
 - Wikipedia Bruce Chalmers is a physicist; the staged Wednesday man has no article.
 - J. Brown / J. Hendry (Newton Heath 1892-93): articles print no years, not lifted.
+
+## Fold (R-438, 2026-12-03)
+- `incoming/R-438/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
