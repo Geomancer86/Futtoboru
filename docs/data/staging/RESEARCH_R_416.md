@@ -57,3 +57,8 @@ Gates for the Cup final 25 Mar 1893 (2,500 pounds, 40,000 to 50,000) and the FA 
 1. 1891-92 Sep 200k-end, Oct 200k-end, Dec-Apr 1892 for gates, weather, rulings (about 25 chunks); May of every season (League AGM, last gates).
 2. A live source for League matches that Everton did not play (all clubs): the Blue Correspondent has none.
 3. R-412 gaps: Notts Forest v Everton 12 Jan 1893 'penalty' resolved here (McInnes, sources differ); WBA v Everton 17 Oct 1892 'free-kick as a penalty to Robertson' stays unclear.
+
+## Fold (R-416, 2026-12-03)
+- `incoming/R-416/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 139 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
