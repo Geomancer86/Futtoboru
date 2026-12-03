@@ -347,8 +347,14 @@ public final class MatchWatchView {
         frame.setLabelMode(GameOptions.labelMode());
         // E-21i / FUT-03 C-02: the daylight and the sun from the kick-off and the home club's town (NaN: northern
         // England); the pitch's compass bearing is not stored, so the view hashes one from the ground seed (placeholder)
+        // STANDS-ALL: the ground's own place first (a cup tie on a neutral ground has its own sun), else the club's town
+        var groundPlace = com.rndmodgames.futtoboru.match.ecs.view.GroundLocations.shared().forMatch(
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
+                id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
+                homeClub.getStadium());
         frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(),
-                GroundPlaces.latitude(homeClub.getDataId()), GroundPlaces.longitude(homeClub.getDataId()));
+                groundPlace != null ? groundPlace.lat() : GroundPlaces.latitude(homeClub.getDataId()),
+                groundPlace != null ? groundPlace.lon() : GroundPlaces.longitude(homeClub.getDataId()));
         frame.setPlace(homeClub.getDataId()); // C-11 / E-07: the town's smoke level (view only)
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);

@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "note": "STANDS-01 (docs/design/MATCH_CROWD_POLISH.md s1, MATCH_VIEWER_PLAN items 19-20): stands per ground as the match viewer draws them, view only. Keys are core ground ids (gamedata/core/grounds.json); an unknown id fails the load. Sides are as the camera sees them: far and near touchline, left (-x) and right (+x) end; the main structure goes on the far side so it faces the camera. Each side: structures (kind stand / grandstand / pavilion, covered true or false, at = centre -1..1 along the side, length in metres, share of the ground's capacity) and an open part (ropes / bank / none) holding openShare. Shares of a ground add up to 1. Facts from docs/data/history/GROUNDS_1888-89.md (H-02); which side a stand faces, its roof where not found, lengths and every share are placeholders (D30). A ground with no entry keeps the generic crowd.",
+    "note": "STANDS-01 (docs/design/MATCH_CROWD_POLISH.md s1, MATCH_VIEWER_PLAN items 19-20): stands per ground as the match viewer draws them, view only. Keys are core ground ids (gamedata/core/grounds.json); an unknown id fails the load. Sides are as the camera sees them: far and near touchline, left (-x) and right (+x) end; the main structure goes on the far side so it faces the camera. Each side: structures (kind stand / grandstand / pavilion, covered true or false, at = centre -1..1 along the side, length in metres, share of the ground's capacity) and an open part (ropes / bank / none) holding openShare. Shares of a ground add up to 1. Facts from docs/data/history/GROUNDS_1888-89.md (H-02); which side a stand faces, its roof where not found, lengths and every share are placeholders (D30). STANDS-ALL: every core ground has an entry now (8 sourced, 35 placeholder with a plausible 1888 layout from size and kind, D30); a ground id not listed keeps the generic crowd.",
     "grounds": {
         "deepdale": {
             "status": "sourced",
@@ -134,6 +134,238 @@
             "near":  { "open": "ropes", "openShare": 0.25 },
             "left":  { "open": "bank", "openShare": 0.20 },
             "right": { "open": "bank", "openShare": 0.20 }
+        },
+        "gregory-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#gregory-ground",
+            "note": "wooden stands for 2,500 plus 500 members' seats, the old pavilion moved from Parkside; which touchline and the lengths are choices",
+            "far":   { "open": "ropes", "openShare": 0.08, "structures": [ { "kind": "pavilion", "at": -0.85, "length": 10, "share": 0.02 }, { "kind": "stand", "covered": true, "at": -0.3, "length": 25, "share": 0.1 }, { "kind": "stand", "covered": false, "at": 0.4, "length": 35, "share": 0.2 } ] },
+            "near":  { "open": "ropes", "openShare": 0.06, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 40, "share": 0.3 } ] },
+            "left":  { "open": "ropes", "openShare": 0.12 },
+            "right": { "open": "ropes", "openShare": 0.12 }
+        },
+        "muntz-street": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#muntz-street",
+            "note": "a small covered wooden stand on the Coventry Road side, a changing hut, open terracing round the rest (about 10,000)",
+            "far":   { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 25, "share": 0.04 } ] },
+            "near":  { "open": "bank", "openShare": 0.25, "structures": [ { "kind": "pavilion", "at": -0.7, "length": 8, "share": 0.01 } ] },
+            "left":  { "open": "bank", "openShare": 0.25 },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "hawthorne-road": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#hawthorne-road",
+            "note": "before the 1889 stands the only building was the cricket pavilion on the east side; rails round the rest",
+            "far":   { "open": "ropes", "openShare": 0.21, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 20, "share": 0.04 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "clee-park": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#clee-park",
+            "note": "a covered grandstand and a 300-seat stand (later moved to Abbey Park); which side and the lengths are choices",
+            "far":   { "open": "ropes", "openShare": 0.14, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.1, "length": 35, "share": 0.08 }, { "kind": "stand", "covered": true, "at": -0.65, "length": 20, "share": 0.04 } ] },
+            "near":  { "open": "ropes", "openShare": 0.24 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "abbey-park": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#clee-park",
+            "note": "Grimsby's new ground of 1889-90: the grandstand and the 300-seat stand moved from Clee Park; the rest is open",
+            "far":   { "open": "ropes", "openShare": 0.14, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.1, "length": 35, "share": 0.06 }, { "kind": "stand", "covered": true, "at": -0.65, "length": 20, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.27 },
+            "left":  { "open": "bank", "openShare": 0.25 },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "alexandra-recreation-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#alexandra-recreation-ground",
+            "note": "an oval: a stand about 100 ft long on the west side, banking round the rest; the side it faces is a choice",
+            "far":   { "open": "bank", "openShare": 0.15, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 30, "share": 0.1 } ] },
+            "near":  { "open": "bank", "openShare": 0.25 },
+            "left":  { "open": "bank", "openShare": 0.25 },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "olive-grove": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#olive-grove",
+            "note": "a large shed for about 1,000, a cinder path round the pitch, a railway beside; the rest is open",
+            "far":   { "open": "ropes", "openShare": 0.15, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 60, "share": 0.1 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "maidstone-road-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#chatham-the-great-lines",
+            "note": "Chatham's enclosed ground from 1889-90 with a seated pavilion (about 125 pounds); the rest is ropes",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 20, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.24 },
+            "left":  { "open": "ropes", "openShare": 0.24 },
+            "right": { "open": "ropes", "openShare": 0.24 }
+        },
+        "vincent-square": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a school playing field with a small pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "dolphin-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a club field with a small pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.2, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "brighton-college-grounds": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): school grounds, a pavilion and ropes",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": -0.2, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "ulsterville-avenue": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): Linfield's field, a small pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "the-meadow-belfast": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a roped field, a small pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "south-shore-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a seaside field with a small pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "charterhouse-school-grounds": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): school grounds with a pavilion",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 18, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "recreation-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a recreation ground, ropes round",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "archway-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a roped field with a hut",
+            "far":   { "open": "ropes", "openShare": 0.27, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 12, "share": 0.02 } ] },
+            "near":  { "open": "ropes", "openShare": 0.23 },
+            "left":  { "open": "ropes", "openShare": 0.24 },
+            "right": { "open": "ropes", "openShare": 0.24 }
+        },
+        "derby-junction-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a roped field with a hut",
+            "far":   { "open": "ropes", "openShare": 0.27, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 12, "share": 0.02 } ] },
+            "near":  { "open": "ropes", "openShare": 0.23 },
+            "left":  { "open": "ropes", "openShare": 0.24 },
+            "right": { "open": "ropes", "openShare": 0.24 }
+        },
+        "heeley-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a roped field with a hut",
+            "far":   { "open": "ropes", "openShare": 0.27, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 12, "share": 0.02 } ] },
+            "near":  { "open": "ropes", "openShare": 0.23 },
+            "left":  { "open": "ropes", "openShare": 0.24 },
+            "right": { "open": "ropes", "openShare": 0.24 }
+        },
+        "racecourse-ground-wrexham": {
+            "status": "placeholder",
+            "note": "the cricket and racecourse ground by the Turf Tavern; stands in 1889 not found, a small pavilion and rails assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "pavilion", "at": -0.3, "length": 18, "share": 0.03 }, { "kind": "stand", "covered": false, "at": 0.4, "length": 30, "share": 0.05 } ] },
+            "near":  { "open": "ropes", "openShare": 0.22 },
+            "left":  { "open": "bank", "openShare": 0.24 },
+            "right": { "open": "bank", "openShare": 0.24 }
+        },
+        "redlam-brow": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a small open stand and banked ends",
+            "far":   { "open": "ropes", "openShare": 0.18, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.22 },
+            "left":  { "open": "bank", "openShare": 0.27 },
+            "right": { "open": "bank", "openShare": 0.27 }
+        },
+        "halliwell-road-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a small open stand, a bank behind one goal",
+            "far":   { "open": "ropes", "openShare": 0.18, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 28, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.24 },
+            "left":  { "open": "bank", "openShare": 0.26 },
+            "right": { "open": "ropes", "openShare": 0.26 }
+        },
+        "blue-house-field": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): Sunderland Albion's field, a small stand and ropes",
+            "far":   { "open": "ropes", "openShare": 0.19, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "meadow-lane-1886": {
+            "status": "placeholder",
+            "note": "Notts Rangers' ground from 1886 (not Notts County); stands not found, a small stand and ropes assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.19, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "cape-hill": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a works-side field, a small stand and banked ends",
+            "far":   { "open": "ropes", "openShare": 0.17, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.2 },
+            "left":  { "open": "bank", "openShare": 0.28 },
+            "right": { "open": "bank", "openShare": 0.29 }
+        },
+        "chuckery-ground": {
+            "status": "placeholder",
+            "note": "no source found for the layout; a plausible 1888 ground from its size and kind (D30): a small stand and banked ends",
+            "far":   { "open": "ropes", "openShare": 0.19, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.2 },
+            "left":  { "open": "bank", "openShare": 0.275 },
+            "right": { "open": "bank", "openShare": 0.275 }
+        },
+        "great-lines-chatham": {
+            "status": "placeholder",
+            "note": "the Army's open Lines: no fence and no admission, so no stands (Chatham Town history); the venue itself is unverified",
+            "far":   { "open": "ropes", "openShare": 0.25 },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "bramall-lane": {
+            "status": "placeholder",
+            "note": "Yorkshire's cricket ground leased from the Duke of Norfolk; 1889 stands not found, a pavilion with open benches and banked ends assumed (D30)",
+            "far":   { "open": "ropes", "openShare": 0.14, "structures": [ { "kind": "pavilion", "at": -0.3, "length": 30, "share": 0.04 }, { "kind": "stand", "covered": false, "at": 0.35, "length": 40, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.2, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 50, "share": 0.1 } ] },
+            "left":  { "open": "bank", "openShare": 0.2 },
+            "right": { "open": "bank", "openShare": 0.2 }
         }
     }
 }
