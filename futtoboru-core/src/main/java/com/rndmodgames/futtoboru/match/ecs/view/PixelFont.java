@@ -32,11 +32,32 @@ public final class PixelFont {
     private PixelFont() {
     }
 
+    /**
+     * VIEW-PERF: normalised labels by their text. The labels are the same few surnames every frame and each was run
+     * through the Unicode normaliser and a regex twice a frame (width, then draw); the cache gives the same string.
+     * Cleared when full (speech lines come and go), so it never grows past {@link #CACHE_MAX}.
+     */
+    private static final int CACHE_MAX = 512;
+    private static final java.util.Map<String, String> NORMALISED = new java.util.concurrent.ConcurrentHashMap<>();
+
     /** Upper case, accents removed, anything the font lacks turned into a space. */
     public static String normalise(String s) {
         if (s == null) {
             return "";
         }
+        String cached = NORMALISED.get(s);
+        if (cached != null) {
+            return cached;
+        }
+        if (NORMALISED.size() >= CACHE_MAX) {
+            NORMALISED.clear();
+        }
+        String flat = flatten(s);
+        NORMALISED.put(s, flat);
+        return flat;
+    }
+
+    private static String flatten(String s) {
         String flat = Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}+", "").toUpperCase(Locale.ROOT);
         StringBuilder b = new StringBuilder(flat.length());
         for (int i = 0; i < flat.length(); i++) {
@@ -58,21 +79,30 @@ public final class PixelFont {
         return g >= 0 && ((ROWS[g][row] >> (GLYPH_W - 1 - col)) & 1) != 0;
     }
 
+    private static boolean lit(int bits, int col) {
+        return ((bits >> (GLYPH_W - 1 - col)) & 1) != 0;
+    }
+
     /** Draws text with its bottom left at (x, y), art pixels, in the batch's current colour. */
     public static void draw(Batch batch, TextureRegion white, String text, float x, float y) {
         String s = normalise(text);
         for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
+            int g = CHARS.indexOf(s.charAt(i)); // once per glyph, not per pixel (VIEW-PERF)
+            if (g < 0) {
+                continue; // normalised text has none; a space would have drawn nothing either
+            }
+            int[] rows = ROWS[g];
             float gx = x + i * ADVANCE;
             for (int row = 0; row < GLYPH_H; row++) {
+                int bits = rows[row];
                 int col = 0;
                 while (col < GLYPH_W) {
-                    if (!pixel(c, col, row)) {
+                    if (!lit(bits, col)) {
                         col++;
                         continue;
                     }
                     int start = col;
-                    while (col < GLYPH_W && pixel(c, col, row)) {
+                    while (col < GLYPH_W && lit(bits, col)) {
                         col++;
                     }
                     batch.draw(white, gx + start, y + GLYPH_H - 1 - row, col - start, 1);

@@ -1,10 +1,12 @@
 package com.rndmodgames.futtoboru.match.ecs.view.perf;
 
-import java.lang.reflect.Proxy;
-
+import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
+import com.badlogic.gdx.graphics.glutils.ShaderProgram;
+import com.badlogic.gdx.math.Affine2;
+import com.badlogic.gdx.math.Matrix4;
 
 /**
  * E-21k: a {@link Batch} that draws nothing and counts what a {@code SpriteBatch} would send, so the benchmark runs
@@ -24,45 +26,218 @@ public final class BatchCounts implements RenderCounter {
     private long sprites;
     private long switches;
 
-    private final Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(),
-            new Class<?>[] { Batch.class }, (proxy, method, args) -> {
-                switch (method.getName()) {
-                    case "draw" -> onDraw(args);
-                    case "flush", "end", "setBlendFunction", "setBlendFunctionSeparate", "setShader",
-                            "setProjectionMatrix", "setTransformMatrix" -> flush();
-                    case "begin" -> last = noTexture;
-                    default -> {
-                    }
-                }
-                Class<?> type = method.getReturnType();
-                if (type == boolean.class) {
-                    return false;
-                }
-                if (type == float.class) {
-                    return 0f;
-                }
-                if (type == int.class) {
-                    return 0;
-                }
-                return null;
-            });
+    /**
+     * VIEW-PERF: a plain class, not a reflection proxy, so a draw costs a call and allocates nothing (a proxy boxed
+     * every float and built an argument array per draw, which swamped the allocation and time numbers of the viewer
+     * budget test). Counts exactly as the proxy did.
+     */
+    private final Batch batch = new CountingBatch();
+
+    private final class CountingBatch implements Batch {
+        private final Matrix4 projection = new Matrix4();
+        private final Matrix4 transform = new Matrix4();
+
+        @Override
+        public void begin() {
+            last = noTexture;
+        }
+
+        @Override
+        public void end() {
+            flush();
+        }
+
+        @Override
+        public void setColor(Color tint) {
+            // the proxy kept no colour; nothing reads it back
+        }
+
+        @Override
+        public void setColor(float r, float g, float b, float a) {
+            // as above
+        }
+
+        @Override
+        public Color getColor() {
+            return null; // as the proxy: no colour is kept
+        }
+
+        @Override
+        public void setPackedColor(float packedColor) {
+            // as above
+        }
+
+        @Override
+        public float getPackedColor() {
+            return 0f;
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y, float originX, float originY, float width, float height,
+                float scaleX, float scaleY, float rotation, int srcX, int srcY, int srcWidth, int srcHeight,
+                boolean flipX, boolean flipY) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y, float width, float height, int srcX, int srcY,
+                int srcWidth, int srcHeight, boolean flipX, boolean flipY) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y, int srcX, int srcY, int srcWidth, int srcHeight) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y, float width, float height, float u, float v, float u2,
+                float v2) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float x, float y, float width, float height) {
+            onDraw(texture, 1);
+        }
+
+        @Override
+        public void draw(Texture texture, float[] spriteVertices, int offset, int count) {
+            onDraw(texture, Math.max(1, count / 20));
+        }
+
+        @Override
+        public void draw(TextureRegion region, float x, float y) {
+            onDraw(region == null ? null : region.getTexture(), 1);
+        }
+
+        @Override
+        public void draw(TextureRegion region, float x, float y, float width, float height) {
+            onDraw(region == null ? null : region.getTexture(), 1);
+        }
+
+        @Override
+        public void draw(TextureRegion region, float x, float y, float originX, float originY, float width,
+                float height, float scaleX, float scaleY, float rotation) {
+            onDraw(region == null ? null : region.getTexture(), 1);
+        }
+
+        @Override
+        public void draw(TextureRegion region, float x, float y, float originX, float originY, float width,
+                float height, float scaleX, float scaleY, float rotation, boolean clockwise) {
+            onDraw(region == null ? null : region.getTexture(), 1);
+        }
+
+        @Override
+        public void draw(TextureRegion region, float width, float height, Affine2 transform) {
+            onDraw(region == null ? null : region.getTexture(), 1);
+        }
+
+        @Override
+        public void flush() {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public void disableBlending() {
+            // the proxy did not flush here
+        }
+
+        @Override
+        public void enableBlending() {
+            // as above
+        }
+
+        @Override
+        public void setBlendFunction(int srcFunc, int dstFunc) {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public void setBlendFunctionSeparate(int srcFuncColor, int dstFuncColor, int srcFuncAlpha,
+                int dstFuncAlpha) {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public int getBlendSrcFunc() {
+            return 0;
+        }
+
+        @Override
+        public int getBlendDstFunc() {
+            return 0;
+        }
+
+        @Override
+        public int getBlendSrcFuncAlpha() {
+            return 0;
+        }
+
+        @Override
+        public int getBlendDstFuncAlpha() {
+            return 0;
+        }
+
+        @Override
+        public Matrix4 getProjectionMatrix() {
+            return projection;
+        }
+
+        @Override
+        public Matrix4 getTransformMatrix() {
+            return transform;
+        }
+
+        @Override
+        public void setProjectionMatrix(Matrix4 projection) {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public void setTransformMatrix(Matrix4 transform) {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public void setShader(ShaderProgram shader) {
+            BatchCounts.this.flush();
+        }
+
+        @Override
+        public ShaderProgram getShader() {
+            return null;
+        }
+
+        @Override
+        public boolean isBlendingEnabled() {
+            return false;
+        }
+
+        @Override
+        public boolean isDrawing() {
+            return false;
+        }
+
+        @Override
+        public void dispose() {
+            // nothing held
+        }
+    }
 
     /** The batch to give the {@code ViewFrame}. */
     public Batch batch() {
         return batch;
     }
 
-    private void onDraw(Object[] args) {
-        if (args == null || args.length == 0) {
+    private void onDraw(Texture tex, int n) {
+        if (tex == null) {
             return;
-        }
-        Object tex = args[0] instanceof TextureRegion r ? r.getTexture() : args[0];
-        if (!(tex instanceof Texture)) {
-            return;
-        }
-        int n = 1;
-        if (args.length == 4 && args[1] instanceof float[] && args[3] instanceof Integer count) {
-            n = Math.max(1, count / 20);
         }
         if (tex != last) {
             switches++;

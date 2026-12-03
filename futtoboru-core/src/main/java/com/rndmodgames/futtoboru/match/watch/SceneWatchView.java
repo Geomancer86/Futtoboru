@@ -20,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.TrialDays;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.scene.SceneType;
+import com.rndmodgames.futtoboru.match.ecs.scene.TrialScenes;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
@@ -155,15 +156,7 @@ public final class SceneWatchView {
             viewer = null; // headless: the playlist runs, nothing is drawn
             return;
         }
-        GraphicsQuality gfx = GraphicsQuality.load();
-        frame = new ViewFrame(gfx);
-        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
-        frame.setPitch(pitch, PitchArt.Style.of1888(), playlist.scene().forkName().hashCode());
-        frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, clubDataId, clubDataId));
-        frame.setCrowdSize(playlist.scene().spectators());
-        frame.setStands(null); // a training field: pitch P1 with no stands drawn
-        frame.setLabelMode(LabelPass.Mode.ALL);
-        frame.setNames(new ActorLabels.Names() {
+        frame = sceneFrame(GraphicsQuality.load(), playlist.live(), clubDataId, new ActorLabels.Names() {
             @Override
             public String surname(int team, int slot) {
                 return playlist.surname(team, slot);
@@ -174,15 +167,33 @@ public final class SceneWatchView {
                 return null;
             }
         });
-        if (playlist.scene().type() != SceneType.TRIAL_MATCH) {
-            frame.setCameraFocus(() -> playlist.live().focusX());
-        }
         frame.setBatch(batch);
         viewer = new MatchViewer(playlist.live().world(), frame, new ViewerClock(playlist.live().world().tickSeconds()),
                 playlist::tick);
         viewer.setSpeed(speed);
         viewer.setPaused(paused);
         viewWidth = -1;
+    }
+
+    /**
+     * The view of one trial scene as this screen draws it (VIEW-PERF: the headless budget test builds the same one):
+     * a training field with no stands, the scene's spectators, a name over every man and, for a drill, the camera on
+     * the drill. The caller sets the batch.
+     */
+    public static ViewFrame sceneFrame(GraphicsQuality gfx, TrialScenes.Live live, String clubDataId,
+            ActorLabels.Names names) {
+        ViewFrame frame = new ViewFrame(gfx);
+        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+        frame.setPitch(pitch, PitchArt.Style.of1888(), live.input().forkName().hashCode());
+        frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, clubDataId, clubDataId));
+        frame.setCrowdSize(live.input().spectators());
+        frame.setStands(null); // a training field: pitch P1 with no stands drawn
+        frame.setLabelMode(LabelPass.Mode.ALL);
+        frame.setNames(names);
+        if (live.input().type() != SceneType.TRIAL_MATCH) {
+            frame.setCameraFocus(live::focusX); // the viewer is rebuilt for each scene, so this live is the one shown
+        }
+        return frame;
     }
 
     public void setPaused(boolean paused) {
