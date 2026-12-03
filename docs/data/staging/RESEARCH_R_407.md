@@ -46,3 +46,12 @@ No record for Belgrano A.C. "B" (a reserve side, 1897), Villa Longchamp, Podilat
 1. Scottish Football Alliance / Scottish Cup unofficial exhibitions and the Sunderland 1895 return games (Glasgow Herald 17 Sep 1895).
 2. Southern League Division Two 1898-1900 and the clubs without text (1st Scots Guards, West Herts, Guildford, RETB Chatham) from club history sites.
 3. Argentine 1893-97 squads from Spanish-language club histories (Lomas, Flores, Belgrano) if a page prints names.
+
+## Fold (R-407, 2026-12-03)
+- `incoming/R-407/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/southern_league_editions.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

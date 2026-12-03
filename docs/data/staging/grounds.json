@@ -27606,5 +27606,107 @@
     ],
     "notes": "R-403: Capacity 23,067 as the page prints it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 23067
+  },
+  {
+    "id": "colne-farm-uxbridge",
+    "name": "Colne Farm",
+    "opened": 1890,
+    "description": "Uxbridge's ground on Uxbridge Moor, between two arms of the River Colne, used from 1890-91 to 1899-1900; it opened with a 4-3 win over Slough on 27 September 1890.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uxbridge_F.C."
+    ],
+    "notes": "R-407: capacity not printed (an attendance of over 1,500 is recorded for a 1893 match, not a capacity)."
+  },
+  {
+    "id": "botany-road-sheerness",
+    "name": "Botany Road",
+    "capacity": 2000,
+    "description": "Home of Sheppey United Cricket Club and the football club's ground in the Southern League; the club's first home game was played at the Welmarsh army barracks because Botany Road needed work.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheppey_United_F.C."
+    ],
+    "notes": "R-407: capacity 2,000 when the club entered the Southern League in 1895, rising to 4,000 at a year the page does not print. Opening year and location not printed."
+  },
+  {
+    "id": "york-road-maidenhead",
+    "name": "York Road",
+    "opened": 1871,
+    "description": "Maidenhead's ground: the club moved there in 1871 from Bond's Meadow, the first match being played on 16 February 1871 against Marlow.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maidenhead_United_F.C."
+    ],
+    "notes": "R-407: 1890s capacity not printed (the page gives 4,000 with 550 seated today, not used)."
+  },
+  {
+    "id": "overcliffe-ground-gravesend",
+    "name": "Overcliffe Ground",
+    "description": "Gravesend United's home from 1893 to 1902, on land the new club leased at Overcliffe; before 1893 the Gravesend club had played at the Bat and Ball cricket ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gravesend_United_F.C."
+    ],
+    "notes": "R-407: opening year, location and capacity not printed."
+  },
+  {
+    "id": "athletic-ground-northfleet",
+    "name": "Athletic Ground",
+    "description": "Northfleet F.C. moved in 1893 to Collins' Meadow, a more central ground, which was renamed the Athletic Ground early in the 1895-96 season; before that the club used the Six Bells, Perry Street, for challenge and friendly matches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northfleet_United_F.C."
+    ],
+    "notes": "R-407: opening year and capacity not printed; the name Collins' Meadow applies to 1893-95."
+  },
+  {
+    "id": "loakes-park-wycombe",
+    "name": "Loakes Park",
+    "description": "Wycombe Wanderers moved to Loakes Park in 1895 and stayed there for the next 95 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wycombe_Wanderers_F.C."
+    ],
+    "notes": "R-407: the page gives the move year 1895 but no opening date or capacity."
+  },
+  {
+    "id": "invicta-ground-plumstead",
+    "name": "Invicta Ground",
+    "description": "The Plumstead ground that was Royal Arsenal's old ground; the Royal Ordnance Factories side played there before moving to a ground at Maze Hill near Greenwich, where it was by 25 April 1895.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Ordnance_Factories_F.C."
+    ],
+    "notes": "R-407: opening year and capacity \"unknown\" on the page."
+  },
+  {
+    "id": "shirley-road-ground-freemantle",
+    "name": "Shirley Road ground",
+    "description": "Freemantle leased a new ground off Shirley Road in 1888, which later became the Civil Service Sports Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freemantle_F.C."
+    ],
+    "notes": "R-407: the ground has no printed name; this id is descriptive. Capacity not printed."
+  },
+  {
+    "id": "queensmead-recreation-ground-bromley",
+    "name": "Queensmead Recreation Ground",
+    "description": "Bromley, established in 1892, first played at the Queensmead Recreation Ground, then at Glebe Road, then (when Glebe Road was bought for housing) at the Plaistow Cricket Club ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bromley_F.C."
+    ],
+    "notes": "R-407: no years, locations or capacities printed for these grounds."
+  },
+  {
+    "id": "ingleside-road-warmley",
+    "name": "Ingleside Road ground",
+    "description": "Warmley's ground from 1897 on Ingleside Road near the Chequers; before that the club played behind the Tennis Court Inn at the bottom of Warmley Hill.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warmley_F.C."
+    ],
+    "notes": "R-407: the ground has no printed name (id descriptive); capacity not printed."
+  },
+  {
+    "id": "shepherds-bush-green",
+    "name": "Shepherd's Bush Green",
+    "description": "From 1895 Old St Stephen's played on Shepherd's Bush Green itself; the club became Shepherd's Bush F.C. in 1898.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shepherd%27s_Bush_F.C."
+    ],
+    "notes": "R-407: ground name, opening and capacity not printed beyond the Green."
   }
 ]
