@@ -307305,9 +307305,10 @@
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
       "https://www.wikidata.org/wiki/Q73480",
-      "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1988)"
+      "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1988)",
+      "https://en.wikipedia.org/wiki/2025_Grêmio_FBPA_season"
     ],
-    "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). R-289: 2014 FIFA World Cup squad of Brazil (shirt 19, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (same name and birth date). Country in this record is as first staged. R-297: 2018 FIFA World Cup squad of Brazil (shirt 19, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). R-289: 2014 FIFA World Cup squad of Brazil (shirt 19, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (same name and birth date). Country in this record is as first staged. R-297: 2018 FIFA World Cup squad of Brazil (shirt 19, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate willian-gremio-porto-alegre-1865. R-343: first-team squad of 2025 printed on the season page (club gremio-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "abdessalam-benjelloun-1985",
@@ -337079,9 +337080,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season"
     ],
-    "notes": "R-289: 2014 FIFA World Cup squad of Brazil (shirt 11, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Oscar (footballer, born 1991)."
+    "notes": "R-289: 2014 FIFA World Cup squad of Brazil (shirt 11, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Oscar (footballer, born 1991). Merged duplicate oscar-sao-paulo-futebol-clube-1865. R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "henrique-1986",
@@ -346486,9 +346488,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Football_at_the_2012_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      "https://en.wikipedia.org/wiki/Football_at_the_2012_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season"
     ],
-    "notes": "R-293: London 2012 Olympic men's football squad (Mexico gold, Brazil silver); shirt number, position and 2012 club as printed (shirt 1, GK; club Milan (ITA); birth date as printed on that page, read through the fetch tool). Country = the national team."
+    "notes": "R-293: London 2012 Olympic men's football squad (Mexico gold, Brazil silver); shirt number, position and 2012 club as printed (shirt 1, GK; club Milan (ITA); birth date as printed on that page, read through the fetch tool). Country = the national team. Merged duplicate gabriel-sport-club-do-recife-1865. R-343: first-team squad of 2025 printed on the season page (club sport-club-do-recife), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "rafael-1990",
@@ -350310,9 +350313,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2025_Cruzeiro_EC_season"
     ],
-    "notes": "R-297: 2018 FIFA World Cup squad of Brazil (shirt 22, DF; club Corinthians (BRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-297: 2018 FIFA World Cup squad of Brazil (shirt 22, DF; club Corinthians (BRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate fagner-cruzeiro-esporte-clube-1865. R-343: first-team squad of 2025 printed on the season page (club cruzeiro-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "fahad-al-muwallad-1994",
@@ -380875,13 +380879,15 @@
     "firstName": "Lucas",
     "lastName": "Zelarayán",
     "born": "1992-06-20",
-    "country": "united-states",
+    "country": "armenia",
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q5981956",
-      "https://en.wikipedia.org/wiki/MLS_Cup_2020"
+      "https://en.wikipedia.org/wiki/MLS_Cup_2020",
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Belgrano_season",
+      "https://en.wikipedia.org/wiki/Lucas_Zelaray%C3%A1n"
     ],
-    "notes": "R-324: named in the line-up of the final in event press-20201212-mls-2020-mls-cup-columbus-crew-seattle-sounders for columbus-crew; birth date from Wikidata Q5981956 (SPARQL on query.wikidata.org read through the fetch tool, exact English label 'Lucas Zelarayán', footballer, full club statements p:P54/ps:P54 list Tigres UANL; Columbus Crew; a small model copied the result rows). Wikidata lists Armenia/Argentina (not a single citizenship that maps to one game country), so country = the nation of the club (nationality not settled)."
+    "notes": "R-324: named in the line-up of the final in event press-20201212-mls-2020-mls-cup-columbus-crew-seattle-sounders for columbus-crew; birth date from Wikidata Q5981956 (SPARQL on query.wikidata.org read through the fetch tool, exact English label 'Lucas Zelarayán', footballer, full club statements p:P54/ps:P54 list Tigres UANL; Columbus Crew; a small model copied the result rows). Wikidata lists Armenia/Argentina (not a single citizenship that maps to one game country), so country = the nation of the club (nationality not settled). Merged duplicate lucas-zelarayan-club-atletico-belgrano-1865. R-343: first-team squad of 2025 printed on the season page (club club-atletico-belgrano), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARM). PM (R-346 flag): country armenia, the national side he plays for (born in Argentina); the earlier united-states came from his club (Columbus Crew)."
   },
   {
     "id": "derrick-etienne-columbus-crew-1865",
@@ -402478,9 +402484,10 @@
     "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Madrid_CF_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Madrid_CF_season",
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season"
     ],
-    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2007-08-14 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2007-08-14 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club. Merged duplicate franco-mastantuono-river-plate-buenos-aires-1865. R-343: first-team squad of 2025 printed on the season page (club river-plate-buenos-aires), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "matheus-reis-sporting-clube-de-portugal-1865",
@@ -403311,18 +403318,6 @@
     "id": "carlos-eduardo-cruzeiro-esporte-clube-1865",
     "firstName": "Carlos",
     "lastName": "Eduardo",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Cruzeiro_EC_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club cruzeiro-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "fagner-cruzeiro-esporte-clube-1865",
-    "firstName": "",
-    "lastName": "Fagner",
     "born": "1865-01-01",
     "country": "brazil",
     "confidence": "placeholder",
@@ -404758,18 +404753,6 @@
       "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (POR)."
-  },
-  {
-    "id": "oscar-sao-paulo-futebol-clube-1865",
-    "firstName": "",
-    "lastName": "Oscar",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "jonathan-calleri-sao-paulo-futebol-clube-1865",
@@ -407244,18 +407227,6 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club gremio-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "willian-gremio-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Willian",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Grêmio_FBPA_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club gremio-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
     "id": "carlos-vinicius-gremio-porto-alegre-1865",
     "firstName": "Carlos",
     "lastName": "Vinícius",
@@ -408778,18 +408749,6 @@
       "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Juventude_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-juventude), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "gabriel-sport-club-do-recife-1865",
-    "firstName": "",
-    "lastName": "Gabriel",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club sport-club-do-recife), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "kevyson-sport-club-do-recife-1865",
@@ -410860,18 +410819,6 @@
     "id": "rodrigo-aliendro-river-plate-buenos-aires-1865",
     "firstName": "Rodrigo",
     "lastName": "Aliendro",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club river-plate-buenos-aires), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "franco-mastantuono-river-plate-buenos-aires-1865",
-    "firstName": "Franco",
-    "lastName": "Mastantuono",
     "born": "1865-01-01",
     "country": "argentina",
     "confidence": "placeholder",
@@ -414959,18 +414906,6 @@
       "https://en.wikipedia.org/wiki/2025_Newell's_Old_Boys_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club newells-old-boys), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "lucas-zelarayan-club-atletico-belgrano-1865",
-    "firstName": "Lucas",
-    "lastName": "Zelarayán",
-    "born": "1865-01-01",
-    "country": "armenia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Belgrano_season"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club club-atletico-belgrano), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARM)."
   },
   {
     "id": "federico-ricca-club-atletico-belgrano-1865",
@@ -425435,5 +425370,1285 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_AS_Monaco_FC_season"
     ],
     "notes": "R-344: named in the 2025-26 squad table of as-monaco-fc (https://en.wikipedia.org/wiki/2025%E2%80%9326_AS_Monaco_FC_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "franco-petroli-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Franco",
+    "lastName": "Petroli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "tomas-rossi-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Tomás",
+    "lastName": "Rossi",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "juan-moran-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Juan",
+    "lastName": "Morán",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "lucas-arce-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Lucas",
+    "lastName": "Arce",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "bruno-leyes-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Bruno",
+    "lastName": "Leyes",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "leandro-quiroz-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Leandro",
+    "lastName": "Quiroz",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "bautista-cejas-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Bautista",
+    "lastName": "Cejas",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "agustin-valverde-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Agustín",
+    "lastName": "Valverde",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "nahuel-ulariaga-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Nahuel",
+    "lastName": "Ulariaga",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "tomas-pozzo-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Tomás",
+    "lastName": "Pozzo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "daniel-barrea-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Daniel",
+    "lastName": "Barrea",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "roberto-ramirez-1996",
+    "firstName": "Roberto",
+    "lastName": "Ramírez",
+    "born": "1996-07-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season",
+      "https://www.wikidata.org/wiki/Q50365682"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q50365682; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "nicolas-fernandez-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Nicolás",
+    "lastName": "Fernández",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (URU)."
+  },
+  {
+    "id": "mariano-santiago-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Mariano",
+    "lastName": "Santiago",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "matias-gonzalez-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Matías",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "kevin-parzajuk-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Kevin",
+    "lastName": "Parzajuk",
+    "born": "1865-01-01",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (PAR)."
+  },
+  {
+    "id": "andres-meli-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Andrés",
+    "lastName": "Meli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "martin-pino-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Martín",
+    "lastName": "Pino",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "federico-rasmussen-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Federico",
+    "lastName": "Rasmussen",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "bastian-yanez-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Bastián",
+    "lastName": "Yáñez",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "vicente-poggi-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Vicente",
+    "lastName": "Poggi",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (URU)."
+  },
+  {
+    "id": "santino-andino-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Santino",
+    "lastName": "Andino",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "facundo-ardiles-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Facundo",
+    "lastName": "Ardiles",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "agustin-auzmendi-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Agustín",
+    "lastName": "Auzmendi",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "gonzalo-abrego-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Gonzalo",
+    "lastName": "Abrego",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "edilson-salinas-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Edilson",
+    "lastName": "Salinas",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "facundo-altamira-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Facundo",
+    "lastName": "Altamira",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "juan-jose-perez-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Juan",
+    "lastName": "José Pérez",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "luca-martinez-godoy-cruz-antonio-tomba-1865",
+    "firstName": "Luca",
+    "lastName": "Martínez",
+    "born": "1865-01-01",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (MEX)."
+  },
+  {
+    "id": "juan-felipe-aguirre-atletico-nacional-1865",
+    "firstName": "Juan",
+    "lastName": "Felipe Aguirre",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "kilian-toscano-atletico-nacional-1865",
+    "firstName": "Kilian",
+    "lastName": "Toscano",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "andres-roman-atletico-nacional-1865",
+    "firstName": "Andrés",
+    "lastName": "Román",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "faber-gil-atletico-nacional-1865",
+    "firstName": "Faber",
+    "lastName": "Gil",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "edwin-cardona-1992",
+    "firstName": "Edwin",
+    "lastName": "Cardona",
+    "born": "1992-12-08",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season",
+      "https://www.wikidata.org/wiki/Q2053161"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q2053161; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "billy-arce-atletico-nacional-1865",
+    "firstName": "Billy",
+    "lastName": "Arce",
+    "born": "1865-01-01",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ECU)."
+  },
+  {
+    "id": "camilo-candido-atletico-nacional-1865",
+    "firstName": "Camilo",
+    "lastName": "Cándido",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (URU)."
+  },
+  {
+    "id": "harlen-castillo-atletico-nacional-1865",
+    "firstName": "Harlen",
+    "lastName": "Castillo",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "william-tesillo-atletico-nacional-1865",
+    "firstName": "William",
+    "lastName": "Tesillo",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "andres-salazar-atletico-nacional-1865",
+    "firstName": "Andrés",
+    "lastName": "Salazar",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "marino-hinestroza-2002",
+    "firstName": "Marino",
+    "lastName": "Hinestroza",
+    "born": "2002-07-08",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season",
+      "https://www.wikidata.org/wiki/Q106766381"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q106766381; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "kevin-viveros-atletico-nacional-1865",
+    "firstName": "Kevin",
+    "lastName": "Viveros",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "joan-castro-atletico-nacional-1865",
+    "firstName": "Joan",
+    "lastName": "Castro",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "juan-jose-arias-atletico-nacional-1865",
+    "firstName": "Juan",
+    "lastName": "José Arias",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "luis-marquinez-atletico-nacional-1865",
+    "firstName": "Luis",
+    "lastName": "Marquinez",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "elkin-rivero-atletico-nacional-1865",
+    "firstName": "Elkin",
+    "lastName": "Rivero",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "simon-garcia-atletico-nacional-1865",
+    "firstName": "Simón",
+    "lastName": "García",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "andres-sarmiento-atletico-nacional-1865",
+    "firstName": "Andrés",
+    "lastName": "Sarmiento",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "kevin-parra-atletico-nacional-1865",
+    "firstName": "Kevin",
+    "lastName": "Parra",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "juan-pablo-torres-atletico-nacional-1865",
+    "firstName": "Juan",
+    "lastName": "Pablo Torres",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "sebastian-guzman-atletico-nacional-1865",
+    "firstName": "Sebastián",
+    "lastName": "Guzmán",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "royer-caicedo-2006",
+    "firstName": "Royer",
+    "lastName": "Caicedo",
+    "born": "2006-05-05",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season",
+      "https://www.wikidata.org/wiki/Q138018885"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q138018885; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "mateo-valencia-atletico-nacional-1865",
+    "firstName": "Mateo",
+    "lastName": "Valencia",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "jayder-asprilla-atletico-nacional-1865",
+    "firstName": "Jayder",
+    "lastName": "Asprilla",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "juan-manuel-zapata-atletico-nacional-1865",
+    "firstName": "Juan",
+    "lastName": "Manuel Zapata",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "brayan-cortes-colo-colo-1865",
+    "firstName": "Brayan",
+    "lastName": "Cortés",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "jonathan-villagra-colo-colo-1865",
+    "firstName": "Jonathan",
+    "lastName": "Villagra",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "daniel-gutierrez-colo-colo-1865",
+    "firstName": "Daniel",
+    "lastName": "Gutiérrez",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "alan-saldivia-colo-colo-1865",
+    "firstName": "Alan",
+    "lastName": "Saldivia",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (URU)."
+  },
+  {
+    "id": "victor-mendez-colo-colo-1865",
+    "firstName": "Víctor",
+    "lastName": "Méndez",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "sebastian-vegas-colo-colo-1865",
+    "firstName": "Sebastián",
+    "lastName": "Vegas",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "francisco-marchant-colo-colo-1865",
+    "firstName": "Francisco",
+    "lastName": "Marchant",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "esteban-pavez-1990",
+    "firstName": "Esteban",
+    "lastName": "Pavez",
+    "born": "1990-05-01",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season",
+      "https://www.wikidata.org/wiki/Q2888507"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q2888507; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "javier-correa-colo-colo-1865",
+    "firstName": "Javier",
+    "lastName": "Correa",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "claudio-aquino-colo-colo-1865",
+    "firstName": "Claudio",
+    "lastName": "Aquino",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "marcos-bolados-1996",
+    "firstName": "Marcos",
+    "lastName": "Bolados",
+    "born": "1996-02-28",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season",
+      "https://www.wikidata.org/wiki/Q19873686"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q19873686; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "eduardo-villanueva-colo-colo-1865",
+    "firstName": "Eduardo",
+    "lastName": "Villanueva",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "bruno-gutierrez-colo-colo-1865",
+    "firstName": "Bruno",
+    "lastName": "Gutiérrez",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "cristian-zavala-colo-colo-1865",
+    "firstName": "Cristian",
+    "lastName": "Zavala",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "emiliano-amor-colo-colo-1865",
+    "firstName": "Emiliano",
+    "lastName": "Amor",
+    "born": "1865-01-01",
+    "country": "syria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (SYR)."
+  },
+  {
+    "id": "oscar-opazo-colo-colo-1865",
+    "firstName": "Óscar",
+    "lastName": "Opazo",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "cristian-riquelme-colo-colo-1865",
+    "firstName": "Cristian",
+    "lastName": "Riquelme",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "salomon-rodriguez-colo-colo-1865",
+    "firstName": "Salomón",
+    "lastName": "Rodríguez",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (URU)."
+  },
+  {
+    "id": "alexander-oroz-colo-colo-1865",
+    "firstName": "Alexander",
+    "lastName": "Oroz",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "erick-wiemberg-colo-colo-1865",
+    "firstName": "Erick",
+    "lastName": "Wiemberg",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "leandro-hernandez-colo-colo-1865",
+    "firstName": "Leandro",
+    "lastName": "Hernández",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "tomas-alarcon-colo-colo-1865",
+    "firstName": "Tomás",
+    "lastName": "Alarcón",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "diego-plaza-colo-colo-1865",
+    "firstName": "Diego",
+    "lastName": "Plaza",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "fernando-de-paul-colo-colo-1865",
+    "firstName": "Fernando",
+    "lastName": "de Paul",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "lucas-cepeda-2002",
+    "firstName": "Lucas",
+    "lastName": "Cepeda",
+    "born": "2002-10-31",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season",
+      "https://www.wikidata.org/wiki/Q115476753"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q115476753; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "vicente-pizarro-colo-colo-1865",
+    "firstName": "Vicente",
+    "lastName": "Pizarro",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Colo-Colo_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club colo-colo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "vicente-bernedo-universidad-catolica-1865",
+    "firstName": "Vicente",
+    "lastName": "Bernedo",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "martin-contreras-universidad-catolica-1865",
+    "firstName": "Martín",
+    "lastName": "Contreras",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "dario-melo-universidad-catolica-1865",
+    "firstName": "Darío",
+    "lastName": "Melo",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "daniel-gonzalez-universidad-catolica-1865",
+    "firstName": "Daniel",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "ignacio-perez-universidad-catolica-1865",
+    "firstName": "Ignacio",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "valber-huerta-universidad-catolica-1865",
+    "firstName": "Valber",
+    "lastName": "Huerta",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "sebastian-arancibia-universidad-catolica-1865",
+    "firstName": "Sebastián",
+    "lastName": "Arancibia",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "cristian-cuevas-universidad-catolica-1865",
+    "firstName": "Cristián",
+    "lastName": "Cuevas",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "branco-ampuero-1993",
+    "firstName": "Branco",
+    "lastName": "Ampuero",
+    "born": "1993-07-19",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season",
+      "https://www.wikidata.org/wiki/Q20013089"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q20013089; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "dylan-escobar-universidad-catolica-1865",
+    "firstName": "Dylan",
+    "lastName": "Escobar",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "tomas-asta-buruaga-universidad-catolica-1865",
+    "firstName": "Tomás",
+    "lastName": "Asta-Buruaga",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "fernando-zuqui-universidad-catolica-1865",
+    "firstName": "Fernando",
+    "lastName": "Zuqui",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "leenhan-romero-universidad-catolica-1865",
+    "firstName": "Leenhan",
+    "lastName": "Romero",
+    "born": "1865-01-01",
+    "country": "venezuela",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (VEN)."
+  },
+  {
+    "id": "jhojan-valencia-universidad-catolica-1865",
+    "firstName": "Jhojan",
+    "lastName": "Valencia",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL)."
+  },
+  {
+    "id": "alfred-canales-universidad-catolica-1865",
+    "firstName": "Alfred",
+    "lastName": "Canales",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "agustin-farias-universidad-catolica-1865",
+    "firstName": "Agustín",
+    "lastName": "Farías",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "fernando-zampedri-universidad-catolica-1865",
+    "firstName": "Fernando",
+    "lastName": "Zampedri",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "clemente-montes-universidad-catolica-1865",
+    "firstName": "Clemente",
+    "lastName": "Montes",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "juan-francisco-rossel-universidad-catolica-1865",
+    "firstName": "Juan",
+    "lastName": "Francisco Rossel",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "eduard-bello-universidad-catolica-1865",
+    "firstName": "Eduard",
+    "lastName": "Bello",
+    "born": "1865-01-01",
+    "country": "venezuela",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (VEN)."
+  },
+  {
+    "id": "diego-corral-universidad-catolica-1865",
+    "firstName": "Diego",
+    "lastName": "Corral",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "diego-valencia-universidad-catolica-1865",
+    "firstName": "Diego",
+    "lastName": "Valencia",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "thomas-gillier-universidad-catolica-1865",
+    "firstName": "Thomas",
+    "lastName": "Gillier",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "jader-gentil-universidad-catolica-1865",
+    "firstName": "Jader",
+    "lastName": "Gentil",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (BRA)."
+  },
+  {
+    "id": "francisco-arancibia-universidad-catolica-1865",
+    "firstName": "Francisco",
+    "lastName": "Arancibia",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
+  },
+  {
+    "id": "guillermo-soto-universidad-catolica-1865",
+    "firstName": "Guillermo",
+    "lastName": "Soto",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Deportivo_Universidad_Cat%C3%B3lica_season"
+    ],
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club universidad-catolica), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (CHI)."
   }
 ]

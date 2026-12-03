@@ -20,3 +20,13 @@ English season pages of these clubs print only transfer tables (no squad): Véle
 1. Club "Plantel" pages or the clubs' own sites may print 2025 squads; Spanish-language team-page sources other than Wikipedia (not tried: bot checks decide).
 2. Wikipedia player-page births for the 98 placeholders here and the R-343 ones (batches by club).
 3. Re-read the Colo-Colo and Atlético Nacional pages past character 100,000 for any second squad table.
+
+## Fold (R-346, 2026-12-03)
+- `incoming/R-346/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 106 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
