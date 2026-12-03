@@ -31,7 +31,12 @@ public final class VoiceParams {
 
     // ---- the catalogue ------------------------------------------------------------------------------------------------
 
-    /** Chance per think that a man whose beliefs justify a call makes it (times 0.5 + his teamwork). */
+    /**
+     * Chance per think that a man whose beliefs justify a call makes it (times 0.5 + his teamwork). CAL-C (placeholder
+     * D30): the data's clock (engine/ticks.json) plays emitChance 0.02, cooldownTicks 2700 and holdTicks 240 (with
+     * orderGapTicks 3600): ~430 shouts a match, ~115 in 24 min, from ~5 500 (the design's 60-120); fewer calls held
+     * longer keep the calls' weight on the play.
+     */
     public double emitChance = 0.2;
     /** Least ticks (30 Hz) between two calls of one kind by one side, and between two calls of one man. */
     public int cooldownTicks = 90;
@@ -73,6 +78,11 @@ public final class VoiceParams {
     public int relayMaxHops = 2;
     /** An order called at a dead ball (the first phase after it): delay and miss chance times this. */
     public double deadBallRelayFactor = 0.5;
+    /**
+     * CAL-C (placeholder D30): least ticks (30 Hz) between two orders of one captain; a phase change inside the gap is
+     * not called, every man of the side reads it for himself at once (as at a dead ball). 0 = he calls every change.
+     */
+    public int orderGapTicks = 0;
 
     // ---- appeals and the crowd's pressure (section 5) -----------------------------------------------------------------
 
@@ -126,7 +136,7 @@ public final class VoiceParams {
                 && keeperCallM > 0 && mineM > 0 && callerMaxM > 0 && carrierM > 0, "call distances");
         req(heardFactor >= 0 && p(timeEase) && shootBonus >= 0 && awayBonus >= 0 && hereGain >= 0, "call effects");
         req(relayBaseTicks >= 0 && relayPerMTicks >= 0 && p(missBase) && p(confusedMiss) && relayMaxHops >= 1
-                && relayMaxHops <= 4 && deadBallRelayFactor >= 0 && deadBallRelayFactor <= 1, "relay");
+                && relayMaxHops <= 4 && deadBallRelayFactor >= 0 && deadBallRelayFactor <= 1 && orderGapTicks >= 0, "relay");
         req(pressureGain >= 0 && pressureGain <= 1 && refereePressureGain >= 0 && refereePressureGain <= 1
                 && maxLeanFactor > 0, "pressure");
         req(noiseCellM >= 1 && noiseMarginM >= 0 && noiseStepTicks >= 1 && noiseTauS > 0 && noiseDiffusion >= 0
