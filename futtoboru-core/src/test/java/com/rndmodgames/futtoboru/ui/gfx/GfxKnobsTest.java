@@ -29,14 +29,15 @@ class GfxKnobsTest {
     void theShippedFileLoadsWithEveryPlannedModule() {
         GraphicsQuality q = GraphicsQuality.load();
         assertEquals(GraphicsQuality.HIGH, q.quality());
-        assertEquals(List.of("particles", "crowd", "touchline", "weather", "fog", "light", "shadows", "marks", "skyline", "smoke", "camera_fx"),
+        assertEquals(List.of("particles", "crowd", "touchline", "weather", "fog", "light", "shadows", "marks", "clouds", "skyline", "smoke", "camera_fx"),
                 q.modules());
         for (String module : q.modules()) {
             assertTrue(q.knobs(module).contains(GraphicsQuality.ON), module + " has no on knob");
             for (String level : GraphicsQuality.QUALITIES) {
                 q.select(level);
-                // VFX-01: the particles are off at low quality, every other module draws at every level
-                boolean off = module.equals("particles") && level.equals(GraphicsQuality.LOW);
+                // VFX-01: the particles are off at low quality, VIEW-SURFACE the cloud shadows too; every other
+                // module draws at every level
+                boolean off = (module.equals("particles") || module.equals("clouds")) && level.equals(GraphicsQuality.LOW);
                 assertEquals(!off, q.on(module), module + (off ? " on" : " off") + " at " + level);
                 if (q.knobs(module).contains(GraphicsQuality.TICKS)) {
                     assertTrue(q.ticks(module) >= 1);

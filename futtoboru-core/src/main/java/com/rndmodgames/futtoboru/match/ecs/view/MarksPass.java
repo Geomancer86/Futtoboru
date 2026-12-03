@@ -24,15 +24,25 @@ import com.rndmodgames.futtoboru.ui.gfx.TickGate;
  * left where a body brakes or turns sharply, and mud splashes where it charges; a fixed ring of decals recycles the
  * oldest ({@code GroundMarks}). Drawn over the pitch and under the shadows.
  *
+ * <p>VIEW-SURFACE: wear builds faster on wet and heavy ground (by the last quarter of a wet match the goalmouths are
+ * mud); prints are left in snow or frost and, shorter-lived, in the mud of a heavy pitch; the puddle cells come from the
+ * ground seed, so the same ground floods in the same places; a ball landing in a puddle splashes ({@link
+ * VfxEventPass}, event {@code PUDDLE}). All buffers are fixed once the grid is built: nothing grows per frame.
+ *
  * <p>Module {@code marks}: off draws and records nothing; {@code ticks} gates the work ({@link TickGate}); {@code cap}
- * is the decal ring size (0 = wear only). {@link #update(double)} also works headless (tests).
+ * is the decal ring size (0 = no decals); {@code wear}, {@code prints} and {@code puddles} switch each effect (all off
+ * at low). {@link #update(double)} also works headless (tests).
  */
 public final class MarksPass extends EntitySystem implements DrawPass {
 
     public static final String MODULE = "marks";
 
-    /** Wear a body adds per second standing in a cell, before the goalmouth weight. */
-    static final double WEAR_PER_SECOND = 0.012;
+    /**
+     * Wear a body adds per second standing in a cell, before the goalmouth and wet-ground weights. Halved when the
+     * live viewer started to wear at all (VIEW-SURFACE): a wet goalmouth is mud by the last quarter, a dry one scuffed.
+     * placeholder (D30)
+     */
+    static final double WEAR_PER_SECOND = 0.006;
     /** Speed (m/s) above which a body counts as charging. */
     static final double CHARGE_SPEED = 6.0;
     /** Speed lost (m/s, over one simulation tick) that counts as braking. */
@@ -50,6 +60,21 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     public static final int SPLASH = 1;
     /** A footprint in snow (placeholder numbers, D30). */
     public static final int PRINT = 2;
+    /** VIEW-SURFACE: a footprint in the mud of a heavy pitch (placeholder numbers, D30). */
+    public static final int MUD_PRINT = 3;
+
+    /** Match seconds a print in mud lasts: the next feet and the rain smear it sooner than snow does. placeholder (D30) */
+    static final double MUD_PRINT_LIFE = 900;
+    /** Wetness from which a soft pitch takes prints (a WET or MUDDY surface takes them from {@link PitchConditions#RAIN}). */
+    static final double MUD_PRINT_WETNESS = 0.5;
+    /** Extra wear on a waterlogged pitch: the wear rate is multiplied by up to 1 + this. placeholder (D30) */
+    static final double WET_WEAR = 2.0;
+    /** Extra wear on a MUDDY surface on top of the wetness. placeholder (D30) */
+    static final double HEAVY_WEAR = 0.5;
+    /** Knobs of the marks module that switch each effect. */
+    public static final String WEAR = "wear";
+    public static final String PRINTS = "prints";
+    public static final String PUDDLES = "puddles";
 
     /** Match seconds a footprint lasts: it fades slowly, snow keeps it far longer than mud keeps a stud mark. */
     static final double PRINT_LIFE = 1800;
@@ -69,6 +94,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     private static final int SCUFF = 0xC2B48E;
     private static final int STUD = 0x2B2014;
     private static final int SNOW_SHADE = 0x6F7C8E;
+    private static final int MUD_PRINT_SHADE = 0x2A1E10;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -83,6 +109,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     private int rows;
     private double minX;
     private double minY;
+    private long puddleSeed = Long.MIN_VALUE;
 
     // last seen simulation velocity per transform slot (first-capture order)
     private double[] lastVx = new double[32];
@@ -141,7 +168,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         }
         gate.setTicks(view.quality().ticks(MODULE));
         if (!view.paused() && gate.open((float) frame.frameSeconds())) {
-            update(gate.period());
+            // the cast matters: a float argument would pick Ashley's empty EntitySystem.update(float), and the
+            // live viewer never wore the pitch (VIEW-SURFACE bug fix)
+            update((double) gate.period());
         }
         if (view.draws()) {
             render();
@@ -154,27 +183,30 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         matchSeconds = view.tick() * view.tickSeconds();
         double hl = view.pitch().halfLength();
         boolean wet = wet();
-        boolean snow = view.surface() == Surface.FROZEN;
+        boolean wearOn = knobOn(WEAR);
+        boolean puddlesOn = wet && knobOn(PUDDLES);
+        int printKind = knobOn(PRINTS) ? printKind() : -1;
+        double wearScale = wearScale(view.wetness(), view.surface());
         ensureSlots(interpolation.size());
-        if (wet) {
+        if (puddlesOn) {
             growPuddles(dt, hl);
         }
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
-            if (id != null && wet && id.role != SpawnRole.CROWD_SECTION) {
+            if (id != null && puddlesOn && id.role != SpawnRole.CROWD_SECTION) {
                 touchPuddle(t.x, t.y);
             }
             if (id == null || id.role == SpawnRole.BALL || id.role == SpawnRole.CROWD_SECTION) {
                 continue;
             }
-            if (snow) {
-                leavePrint(i, t);
+            if (printKind >= 0) {
+                leavePrint(i, t, printKind);
             }
             int c = (int) Math.floor(t.x - minX);
             int r = (int) Math.floor(t.y - minY);
-            if (c >= 0 && c < cols && r >= 0 && r < rows) {
-                double w = WEAR_PER_SECOND * dt * (1 + 2.5 * ViewWeather.playWeight(t.x, t.y, hl));
+            if (wearOn && c >= 0 && c < cols && r >= 0 && r < rows) {
+                double w = WEAR_PER_SECOND * wearScale * dt * (1 + 2.5 * ViewWeather.playWeight(t.x, t.y, hl));
                 wear[r * cols + c] = (float) Math.min(1, wear[r * cols + c] + w);
             }
             if (wet) {
@@ -183,7 +215,34 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         }
     }
 
-    private void leavePrint(int i, ViewTransform t) {
+    /**
+     * How much faster the turf wears on this ground: 1 dry, up to {@code 1 + WET_WEAR} waterlogged, more again on a
+     * MUDDY surface; frozen ground does not cut up. placeholder (D30)
+     */
+    public static double wearScale(double wetness, Surface surface) {
+        if (surface == Surface.FROZEN) {
+            return 0.5;
+        }
+        double w = 1 + WET_WEAR * Math.min(1, Math.max(0, wetness) / PitchConditions.WATERLOGGED);
+        return surface == Surface.MUDDY ? w + HEAVY_WEAR : w;
+    }
+
+    /** The print this ground takes: {@link #PRINT} in snow or frost, {@link #MUD_PRINT} in deep mud, else -1. */
+    private int printKind() {
+        Surface s = view.surface();
+        if (s == Surface.FROZEN) {
+            return PRINT;
+        }
+        double wet = view.wetness();
+        boolean soft = s == Surface.WET || s == Surface.MUDDY;
+        return wet >= MUD_PRINT_WETNESS || (soft && wet >= PitchConditions.RAIN) ? MUD_PRINT : -1;
+    }
+
+    private boolean knobOn(String knob) {
+        return view.quality().knob(MODULE, knob) > 0;
+    }
+
+    private void leavePrint(int i, ViewTransform t, int kind) {
         if (!printKnown[i]) {
             printKnown[i] = true;
             printX[i] = t.x;
@@ -199,7 +258,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         if (d < 3) { // a longer jump is a restart, not a stride
             double heading = Math.atan2(my, mx);
             double side = (steps[i]++ & 1) == 0 ? PRINT_SIDE : -PRINT_SIDE;
-            addDecal(PRINT, t.x - Math.sin(heading) * side, t.y + Math.cos(heading) * side, heading, 0.35);
+            addDecal(kind, t.x - Math.sin(heading) * side, t.y + Math.cos(heading) * side, heading, 0.35);
         }
         printX[i] = t.x;
         printY[i] = t.y;
@@ -214,7 +273,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
                 if (ripple[k] > 0) {
                     ripple[k] = (float) Math.max(0, ripple[k] - dt);
                 }
-                if (!puddleCell(c, r)) {
+                if (!puddleCell(c, r, puddleSeed)) {
                     continue;
                 }
                 double low = 0.6 * wear[k] + 0.4 * Math.min(1, ViewWeather.playWeight(minX + c + 0.5, minY + r + 0.5, hl));
@@ -225,9 +284,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         }
     }
 
-    /** A few cells only can hold a puddle, picked by a hash of the cell so the patches stay put. */
-    private static boolean puddleCell(int c, int r) {
-        int h = c * 73856093 ^ r * 19349663;
+    /** A few cells only can hold a puddle, picked by a hash of the cell and the ground seed so the patches stay put. */
+    static boolean puddleCell(int c, int r, long seed) {
+        int h = c * 73856093 ^ r * 19349663 ^ (int) (seed ^ seed >>> 32) * 83492791;
         h ^= h >>> 13;
         h *= 0x5bd1e995;
         h ^= h >>> 15;
@@ -322,6 +381,10 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     }
 
     private void ensureGrid() {
+        if (puddleSeed != view.groundSeed()) {
+            puddleSeed = view.groundSeed();
+            Arrays.fill(puddle, 0);
+        }
         if (wear.length == 0) {
             double hl = view.pitch().halfLength();
             double hw = view.pitch().halfWidth();
@@ -349,8 +412,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         float blue = (base & 0xFF) / 255f;
         double mudLevel = ViewWeather.mud(view.wetness(), matchSeconds);
         float gain = wet ? (float) (0.35 + 0.25 * mudLevel) : 0.22f;
+        boolean wearOn = knobOn(WEAR);
         batch.begin();
-        for (int r = 0; r < rows; r++) {
+        for (int r = 0; r < rows && wearOn; r++) {
             double y0 = minY + r;
             float s0 = (float) cam.screenY(y0, 0);
             float h = (float) cam.screenY(y0 + 1, 0) - s0;
@@ -373,7 +437,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         for (int k = 0; k < decalCount; k++) {
             int i = (decalHead + k) % dx.length;
             double age = matchSeconds - dBorn[i];
-            double life = dKind[i] == PRINT ? PRINT_LIFE : DECAL_LIFE;
+            double life = life(dKind[i]);
             if (age > life) {
                 continue;
             }
@@ -381,9 +445,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             float len = (float) Math.max(1, dSize[i] * cam.scale(dy[i]));
             float sx = (float) cam.screenX(dx[i], dy[i]);
             float sy = (float) cam.screenY(dy[i], 0);
-            if (dKind[i] == PRINT) {
+            if (dKind[i] == PRINT || dKind[i] == MUD_PRINT) {
                 float ph = Math.max(1, len * 0.6f);
-                ViewColors.set(batch, SNOW_SHADE, 0.45f * fade);
+                ViewColors.set(batch, dKind[i] == PRINT ? SNOW_SHADE : MUD_PRINT_SHADE, 0.45f * fade);
                 batch.draw(view.art().ellipse(), sx - len / 4, sy - ph / 2, Math.max(1, len / 2), ph);
             } else if (dKind[i] == SKID) {
                 ViewColors.set(batch, STUD, 0.5f * fade);
@@ -401,7 +465,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     }
 
     private void renderPuddles(ViewCamera cam, Batch batch) {
-        if (!wet()) {
+        if (!wet() || !knobOn(PUDDLES)) {
             return;
         }
         TextureRegion ellipse = view.art().ellipse();
@@ -552,8 +616,49 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     /** Opacity factor 0..1 of decal {@code k} (0 = oldest) now: 1 fresh, 0 gone. */
     public float decalFade(int k) {
         int i = (decalHead + k) % dx.length;
-        double life = dKind[i] == PRINT ? PRINT_LIFE : DECAL_LIFE;
+        double life = life(dKind[i]);
         return (float) Math.max(0, 1 - (matchSeconds - dBorn[i]) / life);
+    }
+
+    private static double life(int kind) {
+        return kind == PRINT ? PRINT_LIFE : kind == MUD_PRINT ? MUD_PRINT_LIFE : DECAL_LIFE;
+    }
+
+    /** Ring size: the decals can never outnumber it (0 before the first decal). */
+    public int decalCapacity() {
+        return dx.length;
+    }
+
+    /** Sum of the wear of every cell (tests). */
+    public double wearTotal() {
+        double sum = 0;
+        for (float w : wear) {
+            sum += w;
+        }
+        return sum;
+    }
+
+    /** Mean wear over the square of side {@code 2 * half} metres around (x, y) (tests). */
+    public double wearAround(double x, double y, double half) {
+        double sum = 0;
+        int n = 0;
+        for (double py = y - half + 0.5; py < y + half; py += 1) {
+            for (double px = x - half + 0.5; px < x + half; px += 1) {
+                sum += wearAt(px, py);
+                n++;
+            }
+        }
+        return n == 0 ? 0 : sum / n;
+    }
+
+    /** VIEW-SURFACE: the ball landed at (x, y); a puddle there ripples. Whether it held water (a splash). */
+    public boolean ballLanded(double x, double y) {
+        int k = cell(x, y);
+        if (k < 0 || puddle[k] < PUDDLE_MIN || !wet()) {
+            return false;
+        }
+        ripple[k] = RIPPLE_SECONDS;
+        return true;
     }
 
     /** Puddle cells drawn in the last frame (0 headless). */

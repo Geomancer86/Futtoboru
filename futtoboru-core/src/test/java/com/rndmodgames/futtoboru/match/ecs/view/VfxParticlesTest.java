@@ -116,7 +116,8 @@ class VfxParticlesTest {
         String all = "\"BOUNCE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
                 + "\"HEADER\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
                 + "\"BREATH\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
-                + "\"WOODWORK\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"}";
+                + "\"WOODWORK\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"PUDDLE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"}";
         VfxCatalog ok = VfxCatalog.parse("{\"schemaVersion\":1,\"emitters\":{" + emitter + "},\"events\":{" + all + "}}");
         assertEquals(1, ok.emitters().size());
         assertThrows(IllegalArgumentException.class, () -> VfxCatalog.parse("{\"schemaVersion\":1,\"emitters\":{"
