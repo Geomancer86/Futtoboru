@@ -81,7 +81,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Itag%C3%BC%C3%AD_Leones_F%C3%BAtbol_Club"
     ],
-    "notes": "R-325: es Wikipedia: founded 15 February 1944 (place and founders not printed), originally known as Deportivo Rionegro; refounded 1 January 2015 as Itagüí Leones Fútbol Club (also Leones F.C. from 2015; Leones Urabá appears in the club data). Green and yellow; El Equipo Felino, Los Felinos, Auriverdes. Ground Metropolitano Ciudad de Itagüí, Itagüí, Antioquia, capacity 12,000, opened 1994. Won the first Primera B 2008 tournament as Deportivo Rionegro; Primera B Finalización 2017 and runner-up 2017; Primera A 2018 (relegated, 0-2 v La Equidad); Copa Colombia 2018 semi-final. Rivals Envigado, Rionegro Águilas, Atlético Nacional, Independiente Medellín. The tables print the short name Itagüí for 7 seasons in 2011-25; the page does not mention Itagüí Ditaires, so the 2011-14 identity of that Itagüí side is not tied to this record by a page read. First 100,000 of 109,199 characters read."
+    "notes": "R-325: es Wikipedia: founded 15 February 1944 (place and founders not printed), originally known as Deportivo Rionegro; refounded 1 January 2015 as Itagüí Leones Fútbol Club (also Leones F.C. from 2015; Leones Urabá appears in the club data). Green and yellow; El Equipo Felino, Los Felinos, Auriverdes. Ground Metropolitano Ciudad de Itagüí, Itagüí, Antioquia, capacity 12,000, opened 1994. Won the first Primera B 2008 tournament as Deportivo Rionegro; Primera B Finalización 2017 and runner-up 2017; Primera A 2018 (relegated, 0-2 v La Equidad); Copa Colombia 2018 semi-final. Rivals Envigado, Rionegro Águilas, Atlético Nacional, Independiente Medellín. The tables print the short name Itagüí for 7 seasons in 2011-25; the page does not mention Itagüí Ditaires; the Águilas Doradas page (aguilas-doradas-rionegro) prints Itagüí Ditaires and Itagüí Fútbol Club among its early names, so the table name Itagüí may be either club by season and is not decided here. First 100,000 of 109,199 characters read."
   },
   {
     "id": "patriotas-boyaca",
@@ -370,5 +370,209 @@
       "https://pt.wikipedia.org/wiki/Audax_Rio_de_Janeiro_Esporte_Clube"
     ],
     "notes": "R-325: pt Wikipedia: founded 8 May 2005 (place and founders not printed) as Sendas Esporte Clube (until early 2011, after the supermarket chain); based in São João de Meriti. First colours orange, black and white; mascot Cachorro. Ground Estádio Elcyr Resende (capacity 8,000, opening not printed; the text also says all games are held at the Estádio Jair Toscano in Angra). Copa Rio 2010; Série A2 2021; Série B1 2007; Torneio Capital 2016; Taça Corcovado 2018; Taça Santos Dumont 2021; 21st in the 2011 Brasileiro Série D; Carioca last with no points in 2024, relegated. The table name Audax (1 season) is not decided here: Audax of the Paulista (Osasco) is a different club. First 100,000 characters read. 2 seasons in the 2011-25 Carioca tables."
+  },
+  {
+    "id": "cd-universidad-de-concepcion",
+    "name": "Universidad de Concepción",
+    "fullName": "Club Deportivo Universidad de Concepción",
+    "founded": 1994,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universidad_de_Concepci%C3%B3n_(f%C3%BAtbol)"
+    ],
+    "notes": "R-325: es Wikipedia (title Universidad de Concepción (fútbol); the first title tried is a disambiguation page): founded 8 August 1994 (place and founders not printed; the football branch was created under the presidency of Marcos Israel; a predecessor Club Deportivo Universitario is named but not called a former name). Yellow and blue; U de Conce, UdeC, Campanil, Los del Foro. Ground Estadio Municipal Alcaldesa Ester Roa Rebolledo, Concepción, capacity 33,000 (infobox and lead; 'about 35,000' in the stadium section), opened 1962 (16 September 1962 in the stadium section). Copa Chile 2008-09 and 2014-15; Primera B Transición 2013 and Liga de Ascenso 2025; Tercera División 1997; Primera División runner-up Clausura 2007 and 2018; Copa Libertadores 2004, 2018, 2019; Copa Sudamericana 2004, 2015, 2016. Rivals Deportes Concepción, Fernández Vial, Huachipato. First 100,000 of 184,152 characters read. 6 seasons in the 2011-25 Chilean tables."
+  },
+  {
+    "id": "sport-boys-warnes",
+    "name": "Sport Boys (Warnes)",
+    "fullName": "Club Deportivo y Cultural Sport Boys",
+    "founded": 1954,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sport_Boys_Warnes"
+    ],
+    "notes": "R-325: es Wikipedia (the Bolivian Sport Boys; the staged `sport-boys` is the Peruvian club): founded 17 August 1954 in the infobox (15 August in the text, not reconciled) near Las Siete Calles, Santa Cruz de la Sierra, by local merchants from Vallegrande and Camiri (names not printed) as Club Deportivo Sport Boys; refounded 23 August 2001 as Sport Boys Warnes (led by Pedro Zurita). Blue (alternate orange); El Toro Warneño, Los Azules del Norte. Ground Estadio Samuel Vaca Jiménez, Warnes, capacity 9,000, opened 25 May 2010. Nacional B 2012/13 second (promoted); Primera debut 4 August 2013 (1-0 v Bolívar); Primera División Apertura 2015 champion (as printed: honours 1); Copa Libertadores 2017; infobox 'Desaparición' 2019. Rivals Guabirá (Clásico del Norte), Blooming, Oriente Petrolero. 2 seasons in the 2011-25 Bolivian tables."
+  },
+  {
+    "id": "tucanes-de-amazonas-fc",
+    "name": "Tucanes de Amazonas",
+    "fullName": "Tucanes de Amazonas Fútbol Club",
+    "founded": 2008,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Tucanes_de_Amazonas_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-325: es Wikipedia: founded 23 August 2008 (place and founders not printed; the club was based in Puerto Ayacucho, Amazonas). Colours not printed in words; Amazónicos, Selváticos. Ground Estadio Antonio José de Sucre, Puerto Ayacucho, capacity 10,000, opening not printed. Segunda División runner-up 2010-11 (promoted) and champion 2012-13; first Primera win 5 April 2015 (1-0 v Deportivo Táchira); last in the Adecuación 2015, relegated; infobox 'disappeared' 8 March 2018. 2 seasons in the 2011-25 Venezuelan tables."
+  },
+  {
+    "id": "utc-cajamarca",
+    "name": "UTC",
+    "fullName": "Club Cultural y Deportivo Universidad Técnica de Cajamarca",
+    "founded": 1964,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universidad_T%C3%A9cnica_de_Cajamarca"
+    ],
+    "notes": "R-325: es Wikipedia: founded 14 July 1964 (place not printed) by an idea of administrative staff, teachers and students of the Universidad Técnica de Cajamarca (names not printed). Cream home kit, black away; El Gavilán del Norte, Los Cremas del Norte. Ground Estadio Héroes de San Ramón, Cajamarca, capacity 18,000, opened 1942. Copa Perú twice (last 2012, back in the top flight after 20 years); best campaign 1985 (Copa Libertadores 1986); seventh in 2020 with 43 points. Rival Comerciantes Unidos (Clásico de Cajamarca). First 100,000 of 224,370 characters read. 2 seasons in the 2011-25 Peruvian tables (read as this UTC: the only club of that name staged or read)."
+  },
+  {
+    "id": "clube-atletico-penapolense",
+    "name": "Penapolense",
+    "fullName": "Clube Atlético Penapolense",
+    "founded": 1944,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Penapolense"
+    ],
+    "notes": "R-325: pt Wikipedia: founded 16 November 1944 in Penápolis, São Paulo (founding place not printed) by Feijó, with Godofredo Viana as first president. Red, blue and white (the city flag's colours); Pantera da Noroeste, CAP, Tricolor Capeano. Ground Estádio Municipal Tenente Carriço, Penápolis, capacity 8,769 (infobox; just over 8,000 in the lead), opening not printed. Troféu do Interior 2014; Paulista Terceira Divisão 2011; Quarta Divisão 2026; Paulista 4th in 2014; Série A2 4th in 2012. Rival Linense (Lins, 50 km away), also Bandeirante and Araçatuba. First 100,000 characters read. 2 seasons in the 2011-25 Paulista tables."
+  },
+  {
+    "id": "uniautonoma-fc",
+    "name": "Uniautónoma",
+    "fullName": "Corporación Deportiva Uniautónoma Fútbol Club",
+    "founded": 2010,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uniaut%C3%B3noma_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-325: es Wikipedia: professional club founded 1 November 2010 (place not printed) on the initiative of the then rector Silvia Gette of the Universidad Autónoma del Caribe, known earlier as Universidad Autónoma del Caribe Fútbol Club (the refoundation section also names Ilusión Naranja and Independiente Barranquilla). Home kit red shirt, blue shorts and socks (colour names not printed); La U, Los Delfines del Caribe. Ground Moderno Julio Torres, Barranquilla, capacity 2,200, opened 1922 (Primera A home games at the Metropolitano Roberto Meléndez). Primera B champion 2013; promotion 2014; best Primera A finish 16th (2014-II and 2015-II); 4-2 v Independiente Medellín 16 March 2014. Rival Junior (clásico barranquillero). 2 seasons in the 2011-25 Colombian tables."
+  },
+  {
+    "id": "cd-san-marcos-de-arica",
+    "name": "San Marcos de Arica",
+    "fullName": "Club Deportivo San Marcos de Arica S.A.D.P.",
+    "founded": 1978,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Marcos_de_Arica"
+    ],
+    "notes": "R-325: es Wikipedia: founded 14 February 1978 in Arica as Norte-Arica (name proposed by Alberto Serrano, president of Norte Unido) by directors of Arica Portuario and Norte Unido; renamed Club de Deportes Arica on 4 March 1978; later Deportes Arica and Club Deportivo San Marcos de Arica (adopted in the Tercera División period, no date printed). Celeste, blue and white with red; El Santo, Bravos del Morro. Ground Estadio Carlos Dittborn, Arica, capacity 9,746, opened 15 April 1962. Segunda División Apertura 1981 (promoted; relegated 1985); Tercera División 2007; Primera B 2012 (promoted; the page conflicts on a 'tricampeonato'); Liguilla Pre-Sudamericana final 2015 (lost 6-5 on penalties to Universidad Católica); relegated 2018 and 2021. Rival Deportes Iquique. First 100,000 of 139,688 characters read. 1 season in the 2011-25 Chilean tables read."
+  },
+  {
+    "id": "cd-universidad-catolica-ecuador",
+    "name": "Universidad Católica (Ecuador)",
+    "fullName": "Club Deportivo Universidad Católica",
+    "founded": 1963,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica_del_Ecuador"
+    ],
+    "notes": "R-325: es Wikipedia (Quito; not the Chilean `universidad-catolica`): founded 15 May 1963 (place not printed); the text names people who encouraged the group (Carlos Egas, Hugo Albornoz, Father José Rivera, Father Liborio López, Gustavo Riofrío) and the first president Manuel de Guzmán Polanco, without calling them founders. Blue, light blue and white; Camaratta, Trencito Azul. Ground Estadio Olímpico Atahualpa, Quito, capacity 38,500 (infobox) or 35,258 (text), opened 25 November 1951. National runner-up 1973 and 1979; Copa Libertadores return after fourth in the 2020 accumulated table; third in 2021 (best in 41 years); Copa Ecuador 2025 (first official title). Rival Liga de Quito (Clásico Universitario). First 100,000 of 178,454 characters read. 2 seasons in the 2011-25 Ecuadorian tables."
+  },
+  {
+    "id": "deportivo-quevedo",
+    "name": "Deportivo Quevedo",
+    "fullName": "Club Deportivo Especializado Profesional Deportivo Quevedo",
+    "founded": 1952,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Quevedo"
+    ],
+    "notes": "R-325: es Wikipedia (the article is titled Club Social Cultural y Deportivo Quevedo): founded 15 June 1952 (place not printed) with president David Osorio Landines (also spelled Ladines), Humberto Mora, José Ubillús, Manuel Vargas, Luis Coello Obando, Enrique Mora, Ángel Triviño, Mauro Cevallos and Ángel Caicedo. Red and blue; El Ídolo de Los Ríos, El Ídolo Fluminense, Los rojiazules. Ground Estadio 7 de Octubre, Quevedo, capacity 15,200, opened 15 June 1952 in the infobox row. Segunda Categoría 2 (last 2002), Serie B 3 (last 2004); reached the top flight 1985-86; Serie B runner-up 2012 and promoted (the heading says 2013); 11th in the 2015 Serie B, relegated. Rivals Santa Rita (Clásico Riosense), San Camilo (Clásico Quevedeño), Venecia. First 100,000 of 134,389 characters read. 1 season in the 2011-25 Ecuadorian tables."
+  },
+  {
+    "id": "club-atletico-tucuman",
+    "name": "Atlético Tucumán",
+    "fullName": "Club Atlético Tucumán",
+    "founded": 1902,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+    ],
+    "notes": "R-325: es Wikipedia: founded 27 September 1902 at an old house in calle Rivadavia 139, San Miguel de Tucumán, by Agenor Albornoz (first president), Cecil Hill (vice-president), José Fierro (secretary), Tomás Barber, Manuel Pérez (treasurer), Percy Hill, J. A. Beaumont and Claude Hill. Shirt of vertical sky-blue and white stripes (albiceleste); Decano, Gigante del Norte. Ground Estadio Monumental José Fierro (first Grand Stadium), capacity 35,000 (infobox; 35,200 in the lead), opened 21 May 1922. Campeonato de Campeones 1960; Liga Tucumana eight in a row 1957-64; Torneo Argentino A 2007-08; Primera B Nacional 2008-09 and 2015; third in the 1979 Nacional; Copa Libertadores 2017 (qualified 14 Oct 2016); Copa Argentina 2016-17 runner-up (1-2 v River). Rival San Martín (Clásico tucumano). First 100,000 of 333,759 characters read. 15 seasons in the 2011-25 Argentine tables (as Atlético Tucumán)."
+  },
+  {
+    "id": "club-atletico-central-cordoba-santiago-del-estero",
+    "name": "Central Córdoba (SdE)",
+    "fullName": "Club Atlético Central Córdoba",
+    "founded": 1919,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "R-325: es Wikipedia (Santiago del Estero; not `central-cordoba-rosario`): founded 3 June 1919 at the corner of Av. Belgrano and Sarmiento (where the Biblioteca 9 de Julio had stood) by Alfredo Terrera, Cruciano Figueroa, Miguel Pulvet, José Cruellas, Luis Méndez, Eleodoro Morales Sánchez, Lázaro Peria, Telmo Luna, Enrique Rizo Patrón, José Pereyra and Ricabel Santillán. Black and white; El Ferroviario. Ground Estadio Alfredo Terrera, capacity 20,000 (infobox; about 12,000 in the text), opened 21 October 1946; most home games now at the Estadio Único Madre de Ciudades (30,000 seated, opened 4 March 2021). Torneo Federal A 2018; Copa Argentina 2024 (1-0 v Vélez, its first title); Nacional debut 1967, Primera 1971, promoted to the Superliga 2019; Copa Libertadores and Sudamericana 2025. Rivals Güemes (clásico del oeste), Mitre (Clásico santiagueño). First 100,000 of 198,440 characters read. 12 seasons in the 2011-25 Argentine tables."
+  },
+  {
+    "id": "club-atletico-patronato",
+    "name": "Patronato",
+    "fullName": "Club Atlético Patronato de la Juventud Católica",
+    "founded": 1914,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+    ],
+    "notes": "R-325: es Wikipedia: founded 1 February 1914 (place not printed) by Father Bartolomé Grella. Red and black; Negro, Patrón, Rojinegro, El Santo. Ground Estadio Presbítero Bartolomé Grella, Paraná, Entre Ríos, capacity 22,000, opened 30 May 1956. Undefeated Liga Paranaense champion 1927; Torneo Regional 1978 (to Primera); Argentino B 2007-08; promoted to Primera after the 2015 Primera B Nacional playoffs; Copa Argentina 2022 (30 October 2022) and Copa Libertadores 2023. Rivals Paraná (Clásico Paranaense) and Gimnasia de Concepción del Uruguay. First 100,000 of 268,110 characters read. 9 seasons in the 2011-25 Argentine tables."
+  },
+  {
+    "id": "jaguares-de-cordoba",
+    "name": "Jaguares",
+    "fullName": "Jaguares Fútbol Club S.A.",
+    "founded": 2012,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jaguares_de_C%C3%B3rdoba"
+    ],
+    "notes": "R-325: es Wikipedia: founded 5 December 2012 (place and founders not printed) when an initiative of the Alcaldía de Montería and the Gobernación de Córdoba with regional companies moved the Sucre F.C. franchise to Montería (majority shareholder Nelson Soto Duque); former names of the franchise Girardot F.C., Deportes Palmira, Pacífico F.C., Sucre F.C. Colours not printed; Los Felinos, Fieras del Sinú, Jaguares de Montería. Ground Estadio Jaraguay, Montería, capacity 12,000, opened 3 November 2012. Primera B Apertura 2014 and promotion final v Deportes Quindío; Primera debut 2015; Liga quarter-final 2017 (lost to Atlético Nacional) and Copa Sudamericana 2018 (out v Boston River); relegated 2024. Honours list not printed. First 100,000 of 221,702 characters read. 18 table appearances in the 2011-25 Colombian tables (as Jaguares)."
+  },
+  {
+    "id": "aguilas-doradas-rionegro",
+    "name": "Águilas Doradas",
+    "fullName": "Águilas Doradas Rionegro",
+    "founded": 2008,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81guilas_Doradas_Rionegro"
+    ],
+    "notes": "R-325: es Wikipedia: founded 16 July 2008 (place and founders not printed; the page says it began in Itagüí and is based in Medellín); the franchise was bought by the Salazar Olano family (José Fernando Salazar Olano). Names printed: Corporación Deportiva Itagüí Ditaires, Itagüí Fútbol Club, Águilas Doradas Pereira, Rionegro Águilas, Águilas Doradas Rionegro (from 22 January 2016). So the table names Águilas Pereira, Rionegro Águilas and the 2011-14 Itagüí of the Colombian tables are read as this one club (the page lists Itagüí Ditaires as its early name; no page read ties the later Itagüí Leones to it). Gold shirt, black shorts and socks (red main colour from 2016). Ground Estadio Cincuentenario, Medellín, capacity 4,000, opened 1979; from 23 July 2024 home games at Estadio Arturo Cumplido Sierra, Sincelejo. Primera B 2010 champion; Copa Colombia 2010 runner-up (lost to Deportivo Cali); first Copa Sudamericana place through the 2012 Finalización; 2023 first in the reclassification (93 points), first Copa Libertadores place. First 100,000 of 241,233 characters read. 21 table appearances in the 2011-25 Colombian tables (Águilas Doradas, Rionegro Águilas, Águilas Pereira)."
+  },
+  {
+    "id": "furia-novorizontino",
+    "name": "Novorizontino",
+    "fullName": "Grêmio Novorizontino",
+    "founded": 2010,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Novorizontino"
+    ],
+    "notes": "R-325: pt Wikipedia (page title Grêmio Novorizontino, infobox name Furia Novorizontino; full name not printed): founded 1 March 2010 in Novo Horizonte, São Paulo (founders not printed); a separate defunct club, Grêmio Esportivo Novorizontino (closed 1999), shares colours, mascot and anthem. Yellow and black; Tigre do Vale, Aurinegro. Ground Estádio Doutor Jorge Ismael de Biasi (Jorjão), capacity 12,398, opening not printed. Paulista Série A3 2014; Troféu do Interior 2021; first promotion to A1 2015; relegated 2022; lost the 2026 Paulista final to Palmeiras; Série B champion 2026 (first Série A place for 2027, as printed). Rival Mirassol (clássico). First 100,000 of 101,283 characters read. 9 seasons in the 2011-25 Paulista tables."
+  },
+  {
+    "id": "associacao-ferroviaria-de-esportes",
+    "name": "Ferroviária",
+    "fullName": "Associação Ferroviária de Esportes",
+    "founded": 1950,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
+    ],
+    "notes": "R-325: pt Wikipedia: founded 12 April 1950 in Araraquara, São Paulo, by the engineer Antonio Tavares Pereira Lima (president of the provisional board with Hermínio Amorim Júnior, Jacob Martins, Ciro Campos, Augusto Campos and Lázaro Ferreira de Almeida Júnior), at a meeting in the Clube 22 de Agosto hall. Maroon and white; AFE, Ferrinha, Locomotiva. Ground Estádio Municipal Olivério Bazzani Filho (Fonte Luminosa), Araraquara, capacity 20,000, opening not printed. Paulista Série A2 1966 and 2015, Segunda Divisão 1955, Copa Paulista 2006 and 2017, Troféu Folha de S.Paulo 1967-69; 3rd in the Paulista 1959 and 1968; Série C runner-up 1994; promoted to Série B 2024, relegated 2025. Rival Botafogo-SP. First 100,000 of 165,314 characters read. 8 seasons in the 2011-25 Paulista tables."
+  },
+  {
+    "id": "academia-puerto-cabello-cf",
+    "name": "Academia Puerto Cabello",
+    "fullName": "Academia Puerto Cabello Club de Fútbol",
+    "founded": 2014,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Academia_Puerto_Cabello"
+    ],
+    "notes": "R-325: es Wikipedia: founded 13 June 2014 (infobox and body; the 'Datos del club' section says 21 January 2011, both printed) in Puerto Cabello, Carabobo; founders not printed. Blue and orange (dark blue shirt with orange stripes); Los Guerreros del Fortín, La Academia, Los Porteños. Ground Complejo Deportivo La Bombonerita, Puerto Cabello, capacity 7,500, opened 29 June 2017. Promoted to the second tier 2015 and to the first 2017; best league finish 2nd in the regular phase and 4th in the final phase (2023); Clausura 2025 runner-up; Copa Libertadores 2024 phase 2. Honours table lists no national titles. First 100,000 of 113,424 characters read. 8 seasons in the 2011-25 Venezuelan tables."
   }
 ]

@@ -109,6 +109,36 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Audax_Rio_de_Janeiro_Esporte_Clube"
       ]
+    },
+    "clube-atletico-penapolense": {
+      "hook": "A Pantera da Noroeste de Penápolis, rival do Linense, a 50 km.",
+      "history": [
+        "O Clube Atlético Penapolense foi fundado em 16 de novembro de 1944, em Penápolis, São Paulo, por Feijó, com Godofredo Viana como primeiro presidente. Suas cores, vermelho, azul e branco, são as da bandeira da cidade e joga no Estádio Municipal Tenente Carriço (capacidade de 8.769). Seu maior rival é o Linense, de Lins.",
+        "Foi campeão paulista da Terceira Divisão em 2011, quarto colocado na Série A2 em 2012 e quarto no Paulista em 2014, ano em que também conquistou o Troféu do Interior."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Penapolense"
+      ]
+    },
+    "furia-novorizontino": {
+      "hook": "O Tigre do Vale de Novo Horizonte, fundado em 2010 sobre as cores de um clube anterior.",
+      "history": [
+        "O Novorizontino, antes Grêmio Novorizontino, foi fundado em 1.º de março de 2010 em Novo Horizonte, São Paulo, e divide o amarelo e preto, o mascote e o hino com um clube anterior de mesmo nome, extinto em 1999. Joga no Jorjão (capacidade de 12.398).",
+        "Foi campeão paulista da Série A3 em 2014, chegou à elite em 2015, ganhou o Troféu do Interior em 2021 e perdeu a final do Paulista de 2026 para o Palmeiras."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Novorizontino"
+      ]
+    },
+    "associacao-ferroviaria-de-esportes": {
+      "hook": "A Locomotiva de Araraquara, fundada em 1950 por um engenheiro.",
+      "history": [
+        "A Associação Ferroviária de Esportes foi fundada em 12 de abril de 1950, em Araraquara, São Paulo, em reunião no salão do Clube 22 de Agosto, por iniciativa do engenheiro Antonio Tavares Pereira Lima, que também escolheu o nome. Joga de grená e branco na Fonte Luminosa (capacidade de 20.000) e seu maior rival é o Botafogo de Ribeirão Preto.",
+        "Foi campeã paulista da Série A2 em 1966 e 2015, da Copa Paulista em 2006 e 2017, e vice-campeã da Série C em 1994. Subiu para a Série B em 2024 e foi rebaixada em 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
+      ]
     }
   }
 }

@@ -289,5 +289,163 @@
     "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
     "capacity": 18277,
     "opened": 1964
+  },
+  {
+    "id": "estadio-samuel-vaca-jimenez",
+    "name": "Estadio Samuel Vaca Jiménez",
+    "description": "Ground of Sport Boys in Warnes, Santa Cruz; capacity 9,000, opened 25 May 2010 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sport_Boys_Warnes"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 9000,
+    "opened": 2010
+  },
+  {
+    "id": "estadio-antonio-jose-de-sucre-puerto-ayacucho",
+    "name": "Estadio Antonio José de Sucre",
+    "description": "Ground of Tucanes de Amazonas in Puerto Ayacucho; capacity 10,000 as printed, opening date not printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Tucanes_de_Amazonas_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 10000
+  },
+  {
+    "id": "estadio-heroes-de-san-ramon",
+    "name": "Estadio Héroes de San Ramón",
+    "description": "Ground of UTC in Cajamarca; capacity 18,000, opened 1942 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universidad_T%C3%A9cnica_de_Cajamarca"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 18000,
+    "opened": 1942
+  },
+  {
+    "id": "estadio-tenente-carrico",
+    "name": "Estádio Municipal Tenente Carriço",
+    "description": "Ground of Penapolense in Penápolis, São Paulo; capacity 8,769 (infobox), opening date not printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Penapolense"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 8769
+  },
+  {
+    "id": "estadio-moderno-julio-torres",
+    "name": "Estadio Moderno Julio Torres",
+    "description": "Barranquilla ground of Uniautónoma; capacity 2,200, opened 1922 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uniaut%C3%B3noma_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 2200,
+    "opened": 1922
+  },
+  {
+    "id": "estadio-carlos-dittborn",
+    "name": "Estadio Carlos Dittborn",
+    "description": "Arica ground of San Marcos de Arica; capacity 9,746, opened 15 April 1962 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Marcos_de_Arica"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 9746,
+    "opened": 1962
+  },
+  {
+    "id": "estadio-7-de-octubre-quevedo",
+    "name": "Estadio 7 de Octubre",
+    "description": "Ground of Deportivo Quevedo in Quevedo, Los Ríos; capacity 15,200 as printed; the infobox opening row repeats the club founding date (15 June 1952), so no year is staged.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Quevedo"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 15200
+  },
+  {
+    "id": "estadio-monumental-jose-fierro",
+    "name": "Estadio Monumental José Fierro",
+    "description": "Ground of Atlético Tucumán in San Miguel de Tucumán (first Grand Stadium); opened 21 May 1922; capacity printed as 35,000 and 35,200 on the same page.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "opened": 1922
+  },
+  {
+    "id": "estadio-alfredo-terrera",
+    "name": "Estadio Alfredo Terrera",
+    "description": "Ground of Central Córdoba in Santiago del Estero; opened 21 October 1946; capacity printed as 20,000 (infobox) and about 12,000 (text).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "opened": 1946
+  },
+  {
+    "id": "estadio-presbitero-bartolome-grella",
+    "name": "Estadio Presbítero Bartolomé Grella",
+    "description": "Ground of Patronato in Paraná, Entre Ríos; capacity 22,000, opened 30 May 1956 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 22000,
+    "opened": 1956
+  },
+  {
+    "id": "estadio-jaraguay",
+    "name": "Estadio Jaraguay",
+    "description": "Ground of Jaguares in Montería, Córdoba; capacity 12,000, opened 3 November 2012 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jaguares_de_C%C3%B3rdoba"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 12000,
+    "opened": 2012
+  },
+  {
+    "id": "estadio-cincuentenario-medellin",
+    "name": "Estadio Cincuentenario",
+    "description": "Medellín ground of Águilas Doradas; capacity 4,000, opened 1979 as printed (from 23 July 2024 the club moved home games to Sincelejo).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81guilas_Doradas_Rionegro"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 4000,
+    "opened": 1979
+  },
+  {
+    "id": "estadio-jorge-ismael-de-biasi",
+    "name": "Estádio Doutor Jorge Ismael de Biasi",
+    "description": "Jorjão, ground of Novorizontino in Novo Horizonte, São Paulo; capacity 12,398 as printed, opening date not printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Novorizontino"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 12398
+  },
+  {
+    "id": "estadio-fonte-luminosa",
+    "name": "Estádio Municipal Olivério Bazzani Filho",
+    "description": "Fonte Luminosa, ground of Ferroviária in Araraquara; capacity 20,000 as printed, opening date not printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "complejo-deportivo-la-bombonerita",
+    "name": "Complejo Deportivo La Bombonerita",
+    "description": "Ground of Academia Puerto Cabello in Puerto Cabello, Carabobo; capacity 7,500, opened 29 June 2017 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Academia_Puerto_Cabello"
+    ],
+    "notes": "R-325: capacity and opening only as printed on the club page; coordinates not read.",
+    "capacity": 7500,
+    "opened": 2017
   }
 ]
