@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| E-19b-35: ECS cost on one core: perception refresh limited to the attention radius + batched noise (E-19b-3) and half-rate locomotion for far steady bodies / cheaper atan2 (E-19b-5), per ECS_PROFILE_2026-12-02; re-pin + keep E-20 bands | WORKSTATION | `ws/E-19b-35` | 2026-12-03 |
 | DEL-RIV: rival-club desks (INBOX_DELEGATION §10 item 9): who runs a rival's recruitment + his eye as a scouting surface on the club page; AI desks from the same records | WORKSTATION | `ws/DEL-RIV` | 2026-12-03 |
 | SAVE-02 (crossing: system/save unowned, from B3's GAP queue, noted): 4-season save load test over test/resources/saves, size probe, prune old read letters + ECS logs | WORKSTATION | `ws/SAVE-02` | 2026-12-03 |
 | AIP-02 (D31 bug, crossing into B3 recruitment, logged): AI clubs sign men at a believable rate (DIV-00: 0.33/club/season), find the cause, fix, measure | WORKSTATION | `ws/AIP-02` | 2026-12-03 |
