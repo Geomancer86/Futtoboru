@@ -32,6 +32,9 @@ public final class WorldOptions {
     /** the key {@link #nonDefault} gives a typed seed under (its value is the seed) */
     public static final String SEED = "seed";
 
+    /** SET-PRESET: the Realism preset id the world was made with ({@link RealismPreset}; absent in older saves) */
+    public static final String PRESET = "preset";
+
     /** the default start season (1888-89, the first season of the game) */
     public static final int DEFAULT_START_YEAR = 1888;
 
@@ -60,6 +63,20 @@ public final class WorldOptions {
         } else {
             game.getWorld().remove(SEED_TYPED);
         }
+    }
+
+    /** SET-PRESET: writes the Realism preset of a new career (null = the default, Historical). */
+    public static void recordPreset(SaveGame game, RealismPreset preset) {
+        if (game == null) {
+            return;
+        }
+        game.getWorld().put(PRESET, (preset != null ? preset : RealismPreset.DEFAULT).id());
+    }
+
+    /** SET-PRESET: the game's Realism preset, or null when the save has none (an older save). */
+    public static RealismPreset preset(SaveGame game) {
+        String id = game != null ? game.getWorld().get(PRESET) : null;
+        return id == null ? null : RealismPreset.parse(id);
     }
 
     /** True when the game's seed was typed by hand. */
@@ -93,6 +110,10 @@ public final class WorldOptions {
         String inflation = game.getWorld().get(INFLATION);
         if (inflation != null && Inflation.nonDefault(inflation)) {
             out.put(INFLATION, Inflation.parse(inflation));
+        }
+        RealismPreset preset = preset(game);
+        if (preset != null && preset.nonDefault()) {
+            out.put(PRESET, preset.id());
         }
         if (seedTyped(game) && game.getSeed() != null) {
             out.put(SEED, Long.toString(game.getSeed()));

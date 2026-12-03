@@ -36,6 +36,18 @@ public final class NewCareerChoices {
     /** true when the player typed the seed by hand (a non-default world choice, badged) */
     private boolean seedTyped;
 
+    /** SET-PRESET: the Realism preset dial (Historical by default, Custom after a hand change of a governed row) */
+    private RealismPreset preset = RealismPreset.DEFAULT;
+
+    public RealismPreset preset() {
+        return preset;
+    }
+
+    public NewCareerChoices preset(RealismPreset preset) {
+        this.preset = preset != null ? preset : RealismPreset.DEFAULT;
+        return this;
+    }
+
     /** the world seed, or null for the seed the session already drew */
     public Long seed() {
         return seed;

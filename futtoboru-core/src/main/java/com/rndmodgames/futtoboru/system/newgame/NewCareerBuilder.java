@@ -512,6 +512,7 @@ public final class NewCareerBuilder {
         WorldOptions.record(currentGame, startingSeason,
                 com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId());
         WorldOptions.recordSeed(currentGame, choices.seedTyped());
+        WorldOptions.recordPreset(currentGame, choices.preset());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());
