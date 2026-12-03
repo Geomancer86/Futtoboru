@@ -21324,13 +21324,14 @@
       ]
     },
     "atvidabergs-ff": {
-      "hook": "Un pequeño club de Östergötland de 1907 que ganó la liga sueca en 1972 y 1973.",
+      "hook": "El equipo de un pueblo pequeño que ganó la Allsvenskan en 1972 y 1973.",
       "history": [
-        "El Åtvidabergs FF nació el 1 de julio de 1907 como Åtvidabergs IF; la sección de fútbol se separó después como club propio. Juega en el Kopparvallen, con capacidad para 8.100 personas.",
-        "El club llegó a la Allsvenskan en 1967, fue subcampeón en 1970 y 1971 y campeón en 1972 y 1973, y ganó la Svenska Cupen en 1969-70 y 1970-71. Volvió a Primera en 2009, por primera vez desde 1982, y ganó la Superettan en 2011."
+        "El Åtvidabergs FF nació el 1 de julio de 1907 como Åtvidabergs IF y viste de azul y blanco. El presidente Elof Ericsson, un empresario local cuya empresa Facit financiaba al club, sacó la sección de fútbol del club polideportivo, y contrató a entrenadores extranjeros como Kálmán Konrád.",
+        "Ascendió a la Allsvenskan en 1967, ganó la Copa de Suecia en 1969-70 y 1970-71 y la liga en 1972 y 1973, la localidad más pequeña en lograrlo hasta el Mjällby en 2025. Su campo es el Kopparvallen."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+        "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF",
+        "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup"
       ]
     },
     "varbergs-bois": {
@@ -29377,6 +29378,405 @@
       ],
       "sources": [
         "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+      ]
+    },
+    "tts-trencin": {
+      "hook": "El equipo de Trenčín que fue segundo detrás del Dukla Praga en 1962-63.",
+      "history": [
+        "El TTS Trenčín se fundó en 1904 como Trencsény Torna Egyesület. En los años sesenta jugó como Jednota Trenčín, fue segundo detrás del Dukla Praga en la Primera Liga de Checoslovaquia en 1962-63, tercero en 1967-68 y finalista de la Copa Mitropa en 1966.",
+        "Ganó la Copa de Eslovaquia en 1978 y descendió en 1972. Recuperó el nombre TTS tras un ascenso posterior a 1981 y más tarde se fusionó con otro club de Trenčín, del que salió el AS Trenčín."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TTS_Tren%C4%8D%C3%ADn",
+        "https://en.wikipedia.org/wiki/1962%E2%80%9363_Czechoslovak_First_League",
+        "https://en.wikipedia.org/wiki/AS_Tren%C4%8D%C3%ADn"
+      ]
+    },
+    "ifk-sundsvall": {
+      "hook": "Un club de Sundsvall con cinco temporadas en la Allsvenskan entre 1976 y 1981.",
+      "history": [
+        "El IFK Sundsvall se fundó el 22 de febrero de 1895. Jugó en la Allsvenskan en 1976, 1977, 1979, 1980 y 1981, descendió en 1977 junto al BK Derby y ganó la Division 1 Norra en 1992.",
+        "Jugaba en el Baldershovs IP, con capacidad para 5.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IFK_Sundsvall",
+        "https://en.wikipedia.org/wiki/1977_Allsvenskan"
+      ]
+    },
+    "audaz-octubrino": {
+      "hook": "La Academia Verde de Machala, con seis temporadas en la Serie A.",
+      "history": [
+        "El Audaz Octubrino se fundó en Machala, El Oro, el 10 de agosto de 1948 y viste de blanco y verde. Ganó la Serie B en 1975 y jugó en la Serie A en 1976, de 1985 a 1989 y en 1999, con un tercer puesto hacia 1987.",
+        "Descendió de la Serie B tras 2004 y fue suspendido en 2006 por deudas de más de 130.000 dólares; volvió en 2007 en la liga provincial y compitió de nuevo desde 2022. Su campo es el Estadio 9 de Mayo, inaugurado en 1939."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Audaz_Octubrino",
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+      ]
+    },
+    "ballyclare-comrades": {
+      "hook": "Un club de Ballyclare fundado por veteranos de los Royal Irish Rifles.",
+      "history": [
+        "El Ballyclare Comrades se fundó en febrero de 1919 por veteranos de la Primera Guerra Mundial, la mayoría de la Compañía C del 12.º de los Royal Irish Rifles, y viste de rojo y blanco en Dixon Park, en el condado de Antrim.",
+        "Ganó seis veces la División B de la Liga Irlandesa entre 1960-61 y 1988-89 y tuvo categoría sénior de 1990 a 2003, hasta que la Premier League irlandesa redujo el número de clubes sénior. Ganó la Copa Ulster en 1997-98."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ballyclare_Comrades_F.C.",
+        "https://en.wikipedia.org/wiki/1990%E2%80%9391_Irish_League"
+      ]
+    },
+    "union-luxembourg": {
+      "hook": "Seis veces campeón de Luxemburgo, nacido de una fusión en 1925.",
+      "history": [
+        "El Union Luxembourg se formó en 1925 por la fusión del US Hollerich Bonnevoie y el Jeunesse Sportive Verlorenkost. Ganó la División Nacional en 1926-27, 1961-62, 1970-71 y tres años seguidos de 1989-90 a 1991-92, y la Copa de Luxemburgo diez veces.",
+        "Entre 1959 y 1971 logró dos ligas y cinco copas. Jugaba en el Stade Achille Hammerel, disputó 21 competiciones europeas, descendió en 2004-05 y se disolvió en 2005, al fusionarse con el Spora y el Alliance 01 en el Racing FC Union Luxembourg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Union_Luxembourg",
+        "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+      ]
+    },
+    "rhayader-town": {
+      "hook": "El club de Powys que ganó la Cymru Alliance en 1996-97.",
+      "history": [
+        "El Rhayader Town ganó la Cymru Alliance en 1996-97 y fue así el primer club de Radnorshire en la Liga de Gales. Pasó cinco temporadas en ella, con un 12.º puesto como mejor clasificación, y descendió en 2002.",
+        "La página sitúa al club hacia 1884, pero también recoge una refundación en 2007 tras la desaparición del anterior en julio de 2006. Juega en The Weirglodd y se le llama la Thin Red Line."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rhayader_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1997%E2%80%9398_League_of_Wales"
+      ]
+    },
+    "ae-aracatuba": {
+      "hook": "El Canário da Noroeste, un equipo del interior de São Paulo en los años noventa.",
+      "history": [
+        "La Associação Esportiva Araçatuba se fundó el 15 de diciembre de 1972 en Araçatuba, en el estado de São Paulo, y viste de amarillo, azul y blanco. Ganó la segunda división en 1973, 1991 y 1994, las dos primeras sin ascender por la reestructuración del campeonato.",
+        "De 1995 a 2000 jugó en la primera división paulista y venció 4-1 al São Paulo en la Copa Bandeirantes de 1994. Su campo es el Estádio Adhemar de Barros, con 11.284 plazas."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Esportiva_Ara%C3%A7atuba",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+      ]
+    },
+    "se-matonense": {
+      "hook": "El Águia Azul de Matão, en la primera división paulista de 1998 a 2001.",
+      "history": [
+        "La Sociedade Esportiva Matonense se fundó el 24 de mayo de 1976 por un grupo de deportistas liderados por el alcalde de Matão, Celso de Barros Perches. Ganó las divisiones cuarta, tercera y segunda del Paulista en 1995, 1996 y 1997, seguidas.",
+        "Llegó a la primera división en 1998 y descendió en 2001. En 2024 fue suspendido y descendido por sospechas de amaño de resultados."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
+      ]
+    },
+    "fc-camaguey": {
+      "hook": "Camagüey, campeón de Cuba cinco veces como Granjeros entre 1968 y 1977.",
+      "history": [
+        "El FC Camagüey, fundado en 1912, ganó el campeonato cubano en 1968, 1969, 1970, 1975 y 1977 con el nombre de Granjeros, y de nuevo en 2015. Su apodo es Los Miuras.",
+        "Dejó el Estadio Patricio Lumumba de Camagüey y hoy juega en el pequeño campo de Sebastopol, en Minas, con capacidad para 1.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Camag%C3%BCey",
+        "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba"
+      ]
+    },
+    "fc-cienfuegos": {
+      "hook": "Los Marineros de Cienfuegos, cinco veces campeón de Cuba.",
+      "history": [
+        "El FC Cienfuegos se fundó en 1978 y representa a la provincia de Cienfuegos. Ha ganado el campeonato cubano en 1985, 1990, 2008, 2009 y 2023.",
+        "Juega en el Estadio Luis Pérez Lozano, con capacidad para 4.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Cienfuegos",
+        "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba"
+      ]
+    },
+    "gd-interclube": {
+      "hook": "Os Polícias, el club de la policía angoleña, conocido al principio como Inter de Luanda.",
+      "history": [
+        "El Grupo Desportivo Interclube se fundó en Luanda el 28 de febrero de 1976 por el Ministerio del Interior y Santana André Pitra, y al principio se llamó Inter de Luanda. Es el club de la policía de Angola.",
+        "Ganó la Copa de Angola en 1986, 2003 y 2011, la liga en 2007 y 2010 y llegó a la final de la Recopa africana de 2001. Juega en el Estádio 22 de Junho, construido en 2004."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G.D._Interclube",
+        "https://en.wikipedia.org/wiki/Angola_Cup",
+        "https://en.wikipedia.org/wiki/2001_African_Cup_Winners%27_Cup"
+      ]
+    },
+    "cape-town-city-fc-1960": {
+      "hook": "Un club de Ciudad del Cabo de la liga nacional blanca, campeón en 1973 y 1976.",
+      "history": [
+        "El Cape Town City se fundó en 1960 y jugó en la Liga Nacional de Fútbol desde 1962 hasta que esta se disolvió en 1977. Fue campeón en 1973 y 1976 y subcampeón en 1965, 1970, 1971 y 1974.",
+        "En 1979 se negó a jugar la Mainstay Cup, se retiró de la temporada de 1980 y entró en liquidación. Su campo era el Hartleyvale Stadium, en Observatory."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cape_Town_City_F.C._(1960)",
+        "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+      ]
+    },
+    "club-atletico-ciclon": {
+      "hook": "El club celeste de Tarija, en la liga boliviana de 1985 a 1995.",
+      "history": [
+        "El Club Atlético Ciclón se fundó en Tarija el 21 de septiembre de 1951 por Julio Cossío, Tomás Uribe, Bernardo Narváez, Julio Tolay, Telmo Baldiviezo y Escolástico Narváez, con Isaac Cazón Aguilar como primer presidente. Viste camiseta a rayas celestes y blancas.",
+        "Entró en la primera división en 1985, llegó a la fase final en 1990 y 1993 y descendió en 1995 tras perder una definición por penales ante el Blooming por 8-7. Volvió en 2015-16 al ganar la Copa Simón Bolívar. Su campo es el Estadio IV Centenario."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Cicl%C3%B3n",
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_1991"
+      ]
+    },
+    "boston-united": {
+      "hook": "Los Pilgrims, cinco años en la Football League desde 2002.",
+      "history": [
+        "El Boston United se fundó en 1933 como sucesor del Boston Town y viste de ámbar y negro. Ganó la Football Conference en 2001-02 y entró en la Football League, donde pasó cinco temporadas en la cuarta categoría y descendió en la última jornada de 2006-07.",
+        "Su primera temporada en la Liga empezó con una deducción de cuatro puntos, después de que el entrenador y el presidente fueran acusados por infringir las reglas de inscripción de jugadores. En 2007 siguieron un acuerdo con acreedores y la administración judicial, y el club bajó a la Northern Premier League en 2008-09. Jugó en York Street hasta 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boston_United_F.C.",
+        "https://en.wikipedia.org/wiki/2004%E2%80%9305_Football_League_Two"
+      ]
+    },
+    "askoe-pasching": {
+      "hook": "El club de la Alta Austria que llegó a la Bundesliga en 2002 y se disolvió en 2007.",
+      "history": [
+        "El ASKÖ Pasching se fundó en 1946 como ATSV Pasching y adoptó su nombre en 1986. Con nombres de patrocinadores (FC Superfund desde 2003) jugó en la Bundesliga austriaca de 2002 a 2007 y fue quinto en 2006-07.",
+        "Llegó a la final de la Copa Intertoto de 2003, que perdió ante el Schalke 04, y disputó tres veces la Copa de la UEFA. Quedó insolvente y se disolvió el 1 de junio de 2007; el SK Austria Kärnten se hizo con su licencia de primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASK%C3%96_Pasching",
+        "https://en.wikipedia.org/wiki/2003%E2%80%9304_Austrian_Football_Bundesliga",
+        "https://en.wikipedia.org/wiki/FC_Pasching"
+      ]
+    },
+    "altinordu-fk": {
+      "hook": "El club rojo y azul marino de Esmirna, en la máxima categoría turca de 1959 a 1970.",
+      "history": [
+        "El Altınordu se fundó en Esmirna en 1923 al separarse del Altay y viste de rojo y azul marino. Fue subcampeón del Campeonato de Fútbol de Turquía en 1927, 1932 y 1935.",
+        "Jugó en primera de 1959 a 1965 y de 1966 a 1970. Entre 1937 y 1939 una fusión con el Altay y el Bucaspor dio lugar al nombre Üçokspor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_F.K.",
+        "https://en.wikipedia.org/wiki/1969%E2%80%9370_1.Lig"
+      ]
+    },
+    "fostiras-fc": {
+      "hook": "El club de Tavros apodado el Matador de Gigantes, en la primera griega en 1960-63 y 1970-74.",
+      "history": [
+        "El Fostiras se fundó el 12 de diciembre de 1926 en Tavros, Atenas, por Sp. Gialampidis y otros diez, y viste de amarillo y negro. Se le llamó el Matagigantes.",
+        "Jugó en la Alpha Ethniki entre 1960 y 1963 y de nuevo entre 1970 y 1974, tras ganar la Beta Ethniki en 1969-70. Su estadio Spyros Gialampidis se inauguró en 1969 y tiene capacidad para 4.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fostiras_F.C.",
+        "https://en.wikipedia.org/wiki/1970%E2%80%9371_Alpha_Ethniki"
+      ]
+    },
+    "fc-yantra-gabrovo": {
+      "hook": "Los Herreros de Gabrovo, en la Liga A de Bulgaria desde 1970.",
+      "history": [
+        "El Yantra Gabrovo se fundó en el verano de 1919, con un primer partido el 21 de septiembre de 1919 ganado 1-0 al Gorna Oryahovitsa. Se llamó primero FC City of Gabrovo, luego Balkan en 1920, y adoptó el nombre Yantra en 1973. El club verde y blanco es apodado los Herreros.",
+        "Ganó la Segunda Liga en 1970, 1973 y 1990 y jugó ocho temporadas en la Liga A, empezando en 1970-71 con un octavo puesto. Su campo es el Stadion Hristo Botev, con 12.000 plazas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Yantra",
+        "https://en.wikipedia.org/wiki/1970%E2%80%9371_A_Group"
+      ]
+    },
+    "shimshon-tel-aviv": {
+      "hook": "El club de Kerem HaTeimanim, que lleva el nombre de un jugador del Maccabi muerto en 1948.",
+      "history": [
+        "El Shimshon Tel Aviv se fundó en 1949 en memoria de Shimshon Rouzi, antiguo jugador del Maccabi Tel Aviv muerto en la guerra de 1948. Se le conoce como el club del barrio de Kerem HaTeimanim.",
+        "Ganó la Segunda División en 1959-60, subió a primera en 1960 y fue subcampeón de liga en 1970-71 y 1982-83. Perdió la final de la Copa del Estado en 1966, 1986 y 1990, y se refundó en 2014 tras acabar su fusión con el Beitar Tel Aviv."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shimshon_Tel_Aviv_F.C.",
+        "https://en.wikipedia.org/wiki/1962%E2%80%9363_Liga_Leumit"
+      ]
+    },
+    "szegedi-eac": {
+      "hook": "El club universitario de Szeged, conocido como SZEOL en los años setenta.",
+      "history": [
+        "El Szegedi EAC se fundó en 1921 como Kitartás Egyetemi Athlétikai Club. Cambió a menudo de nombre, entre otros Szegedi Haladás en 1949-56 y Szegedi Egyetemi és Olajipari Sport Club (SZEOL) en 1969-76.",
+        "Ganó seis veces la segunda división entre 1958-59 y 1989-90 y jugó 21 temporadas en primera. Se disolvió en 1999."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Szegedi_EAC",
+        "https://en.wikipedia.org/wiki/1970%E2%80%9371_Nemzeti_Bajnoks%C3%A1g_I"
+      ]
+    },
+    "joinville-esporte-clube": {
+      "hook": "El Tricolor de Santa Catarina, en la Serie A brasileña de 1977 a 1987.",
+      "history": [
+        "El Joinville Esporte Clube se fundó el 29 de enero de 1976 al fusionarse los departamentos de fútbol del América-SC y del Caxias. Se le conoce como JEC, O Coelho y Nasceu Campeão.",
+        "Ganó el campeonato de Santa Catarina en 1976 y todos los años de 1978 a 1985, y jugó en la Serie A de 1977 a 1987. Ganó la Serie C en 2011, la Serie B en 2014 y volvió a la Serie A en 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joinville_Esporte_Clube",
+        "https://en.wikipedia.org/wiki/1984_Campeonato_Brasileiro_S%C3%A9rie_A"
+      ]
+    },
+    "aa-francana": {
+      "hook": "La Feiticeira de Franca, campeona de la segunda división paulista en 1977.",
+      "history": [
+        "La Associação Atlética Francana se fundó el 12 de octubre de 1912 en Franca, estado de São Paulo, por David Carneiro Ewank, Homero Pacheco Alves y Beneglides Saraiva. Viste de verde y blanco y se le apoda Feiticeira y Veterana.",
+        "Su título de segunda división de 1977, con un 2-0 sobre el Araçatuba, la subió a la primera paulista en 1978-82, donde venció al São Paulo, al Corinthians, al Palmeiras y al Santos. Su estadio es el Lanchão, construido en 1969."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Francana",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1978"
+      ]
+    },
+    "ec-taubate": {
+      "hook": "El Burro da Central del valle del Paraíba, fundado en 1914.",
+      "history": [
+        "El Esporte Clube Taubaté se fundó en una asamblea general el 1 de noviembre de 1914, con el alcalde Gastão da Câmara Leal como primer presidente, tras una primera reunión en 1904 que llamó al equipo Club Sportivo Taubateense. Viste de azul y blanco y se le apoda Burro da Central.",
+        "Ganó la segunda división paulista en 1918, 1926, 1928, 1942, 1954 y 1979 y el primer Campeonato Paulista do Interior en 1919. Juega en el Joaquinzão, inaugurado en 1968."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Taubat%C3%A9",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+      ]
+    },
+    "america-fc-sao-jose-do-rio-preto": {
+      "hook": "El Mecão de Rio Preto, 31 temporadas seguidas en la primera paulista.",
+      "history": [
+        "El América Futebol Clube se fundó en São José do Rio Preto el 28 de enero de 1946 por el ingeniero Antônio Tavares Pereira Lima, su primer presidente, Vítor Buongermino y otros 53 deportistas, y eligió el rojo y el blanco en la reunión fundacional.",
+        "Ganó la segunda división paulista en 1957, 1963 y 1999 y jugó 31 temporadas consecutivas en primera de 1963 a 1997, un récord para un club del interior en su momento. Debutó en el Campeonato Brasileño en 1978."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(S%C3%A3o_Jos%C3%A9_do_Rio_Preto)",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+      ]
+    },
+    "slagelse-bi": {
+      "hook": "Un club de Selandia formado en 1919, en la segunda categoría danesa en 1974-79.",
+      "history": [
+        "El Slagelse Boldklub se formó el 23 de mayo de 1887 y se fusionó con el Slagelse Idræts-Forening el 27 de agosto de 1919 como Slagelse B&I. Jugó en la 1.ª División danesa en 1974, 1978 y 1979.",
+        "Su primer equipo se llamó FC Vestsjælland de 2008 a 2015 y llegó a la final de la Copa de Dinamarca en 2014-15. Su campo es el Harboe Arena, con capacidad para 10.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Slagelse_B%26I",
+        "https://en.wikipedia.org/wiki/1974_Danish_1st_Division"
+      ]
+    },
+    "holbaek-bi": {
+      "hook": "El club de Holbæk que fue subcampeón de Dinamarca en 1975.",
+      "history": [
+        "El Holbæk B&I se formó en 1931 por la fusión del Holbæk Idrætsforening y el Holbæk Boldklub, nacido de una escisión en 1924. Su primer equipo se llamó Nordvest FC de 2008 a 2014.",
+        "Fue subcampeón del campeonato danés en 1975 y de la Copa de Dinamarca en 1974-75 y 1975-76."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Holb%C3%A6k_B%26I",
+        "https://en.wikipedia.org/wiki/1974_Danish_1st_Division"
+      ]
+    },
+    "vyzas-megara": {
+      "hook": "Los Amarillinegros de Mégara, cuatro temporadas en la primera griega desde 1966.",
+      "history": [
+        "El Vyzas se fundó en Mégara en 1928 por unos estudiantes y viste de amarillo y negro. Ganó la Segunda División en 1964-65 y 1965-66.",
+        "Jugó en la Alpha Ethniki de 1966 a 1970, con un séptimo puesto como mejor clasificación, y ganó la Tercera División en 1978-79. Su campo es el Estadio de Mégara, con capacidad para 2.350 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vyzas_F.C.",
+        "https://en.wikipedia.org/wiki/1967%E2%80%9368_Alpha_Ethniki"
+      ]
+    },
+    "trikala-fc": {
+      "hook": "El club azul y rojo de Tríkala, formado en 1963 con dos rivales de la ciudad.",
+      "history": [
+        "El Trikala se fundó en julio de 1963 por la fusión del Achilleas y el A.E.T., con lo que acabó la división del fútbol de la ciudad, y viste de azul y rojo.",
+        "Ganó la Segunda División en 1963-64, 1967-68, 1970-71 y 1998-99 y jugó siete temporadas en la Alpha Ethniki, entre 1964-65 y 1999-2000. Llegó a las semifinales de la Copa de Grecia en 1965-66."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Trikala_F.C.",
+        "https://en.wikipedia.org/wiki/1967%E2%80%9368_Alpha_Ethniki"
+      ]
+    },
+    "malatyaspor": {
+      "hook": "Los Tigres del Este, fundados en Malatya en 1966.",
+      "history": [
+        "El Malatyaspor se fundó en Malatya en 1966 y vistió de amarillo y negro hasta 1984. Ganó la Tercera Liga en 1972-73 y la Primera Liga en 1983-84.",
+        "Jugó en la Superliga de 1984 a 1990 y de 2001 a 2006."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malatyaspor",
+        "https://en.wikipedia.org/wiki/1978%E2%80%9379_1.Lig"
+      ]
+    },
+    "washington-diplomats": {
+      "hook": "La franquicia de la NASL de la capital estadounidense, de 1974 a 1981.",
+      "history": [
+        "Los Washington Diplomats nacieron en 1974 como franquicia de expansión de la North American Soccer League, jugaron en el Robert F. Kennedy Stadium y en julio de 1975 fueron vendidos a un grupo encabezado por Stephen I. Danzansky. Fueron subcampeones de la División Este en 1978, 1979 y 1980.",
+        "El club original desapareció tras la temporada de 1980. En 1981 los Detroit Express se mudaron a Washington y tomaron el nombre, y ese equipo se disolvió tras una sola temporada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Washington_Diplomats",
+        "https://en.wikipedia.org/wiki/1976_North_American_Soccer_League_season"
+      ]
+    },
+    "maidstone-united-1897": {
+      "hook": "The Stones, tres temporadas en la Football League desde 1989.",
+      "history": [
+        "El Maidstone United se fundó en 1897 y jugó de ámbar y negro en el Athletic Ground de London Road de 1898 a 1988. Ganó la Conference en 1983-84 y 1988-89 y entró en la Cuarta División de la Football League en 1989.",
+        "Tras compartir campo en Watling Street, Dartford, renunció a la Liga el 17 de agosto de 1992 y entró en liquidación."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maidstone_United_F.C._(1897)",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Football_League"
+      ]
+    },
+    "fc-aris-bonnevoie": {
+      "hook": "Tres veces campeón de Luxemburgo en los años sesenta y setenta.",
+      "history": [
+        "El Aris Bonnevoie se fundó en 1922 en la ciudad de Luxemburgo y ganó la División Nacional en 1963-64, 1965-66 y 1971-72, y la Copa de Luxemburgo en 1966-67.",
+        "En Europa ganó 3 de 22 partidos, con una derrota por 2-11 en el global ante el Barcelona en la Recopa de 1979-80. En 2001 se fusionó con el CS Hollerich en el Alliance 01, que en 2005 se unió al Spora y al Union para formar el Racing FC Union Luxembourg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Aris_Bonnevoie",
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+      ]
+    },
+    "rwd-molenbeek-1909": {
+      "hook": "El club de Bruselas que ganó la liga belga en 1975.",
+      "history": [
+        "El Racing White Daring Molenbeek nació en 1909 como White Star Athletic Club, se fusionó con el Racing de Bruselas en 1963 como Royal Racing White y adoptó el nombre R.W.D. Molenbeek en una fusión de julio de 1973. Su apodo era Les Coalisés.",
+        "Ganó la Primera División belga en 1974-75, perdió la final de la Copa de Bélgica de 1969 y llegó a las semifinales de la Copa de la UEFA en 1976-77. Jugaba en el estadio Edmond Machtens y se disolvió en 2002 tras una quiebra."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/R.W.D._Molenbeek_(1909)",
+        "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+      ]
+    },
+    "fc-grenchen": {
+      "hook": "El equipo de la ciudad suiza de los relojes, campeón de Copa en 1959 y habitual de la primera hasta 1968.",
+      "history": [
+        "El FC Grenchen se fundó el 2 de julio de 1906 en la ciudad relojera de Grenchen y viste de azul y blanco. Ganó la Copa de Suiza en 1959 y fue subcampeón de liga en 1939, 1940, 1942, 1959 y 1964.",
+        "Jugó en la Nationalliga A casi todas las temporadas entre 1924 y 1968 y de nuevo en 1971-73 y 1985-86. En 2015 se fusionó con el FC Wacker Grenchen en el FC Grenchen 15. Su campo es el Stadion Brühl."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/FC_Grenchen",
+        "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1950/51"
+      ]
+    },
+    "leones-negros-udeg": {
+      "hook": "Los Leones Negros de la Universidad de Guadalajara, subcampeones en 1975-76 y 1976-77.",
+      "history": [
+        "Los Leones Negros de la UdeG se fundaron el 1 de enero de 1970 como Venados UdeG y llegaron a la Primera División tras 1973-74. Fueron subcampeones de liga en 1975-76, 1976-77 y 1989-90.",
+        "Ganaron la Copa México en 1990-91 y compartieron la Copa de Campeones de la CONCACAF de 1978. Juegan en el Estadio Jalisco y descendieron en 2015 tras una temporada de regreso en primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leones_Negros_UdeG",
+        "https://en.wikipedia.org/wiki/1982%E2%80%9383_Mexican_Primera_Divisi%C3%B3n_season"
+      ]
+    },
+    "manta-sport-club": {
+      "hook": "Los Delfines Azules de Manta, diez temporadas en la Serie A desde 1967.",
+      "history": [
+        "El Manta Sport Club se fundó en Manta, Manabí, el 1 de enero de 1915 y es el decano del fútbol mantense. Entre sus apodos están El Equipo Pesquero y Los Delfines Azules.",
+        "Jugó en la Serie A de Ecuador en 1967-69, 1977-78, 1979-80 y 1983-85 y ganó la Serie B en 1979 y 1982. Su campo es el Estadio Jocay, inaugurado en 1962."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manta_Sport_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
       ]
     }
   },

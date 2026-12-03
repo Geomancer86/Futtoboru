@@ -34,3 +34,16 @@ Open from the task list: none (every named club is a record, an alias, or listed
 1. Ranks 118-149 with link targets from their season pages (Brazilian interior clubs by Campeonato Paulista/Carioca pages, Kuwaiti, Indonesian, Bulgarian, Croatian).
 2. The remaining Turkish, Congolese and German (Vorwärts, DWS-style) names with the link targets listed above.
 3. Coordinates for the new grounds.
+
+## Fold (R-401, 2026-12-03)
+- `incoming/R-401/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 36 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 36 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 36 new, 0 identical, 1 differing, 0 squads unioned
+- `text/pt/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `atvidabergs-ff` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `atvidabergs-ff` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `atvidabergs-ff` differs (the longer text kept, sources unioned)

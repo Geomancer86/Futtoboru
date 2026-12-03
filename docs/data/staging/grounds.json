@@ -26899,5 +26899,208 @@
     ],
     "notes": "R-399: Opened 2 November 1913; capacity about 25,000 at opening, about 7,000 today (as the German page prints it); coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "opened": 1913
+  },
+  {
+    "id": "baldershovs-ip-sundsvall",
+    "name": "Baldershovs IP",
+    "description": "Baldershovs IP, Sundsvall; home of IFK Sundsvall; capacity 5,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFK_Sundsvall"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "hartleyvale-stadium-cape-town",
+    "name": "Hartleyvale Stadium",
+    "description": "Hartleyvale Stadium, Observatory, Cape Town; home of Cape Town City (1960).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Town_City_F.C._(1960)"
+    ],
+    "notes": "R-401: Capacity and opening year not printed. Coordinates not read."
+  },
+  {
+    "id": "dixon-park-ballyclare",
+    "name": "Dixon Park",
+    "description": "Dixon Park, Ballyclare, County Antrim; home of Ballyclare Comrades; capacity 2,398 (538 seated).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballyclare_Comrades_F.C."
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 2398
+  },
+  {
+    "id": "the-weirglodd-rhayader",
+    "name": "The Weirglodd",
+    "description": "The Weirglodd (Y Weirglodd), Rhayader, Powys; home of Rhayader Town; capacity 2,200 in the infobox.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhayader_Town_F.C."
+    ],
+    "notes": "R-401: The text gives 435 seated. Opening year not printed. Coordinates not read.",
+    "capacity": 2200
+  },
+  {
+    "id": "estadio-adhemar-de-barros-aracatuba",
+    "name": "Estádio Municipal Doutor Adhemar de Barros",
+    "description": "Estádio Municipal Doutor Adhemar de Barros, Araçatuba, São Paulo; home of Associação Esportiva Araçatuba; capacity 11,284.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Esportiva_Ara%C3%A7atuba"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 11284
+  },
+  {
+    "id": "estadio-hudson-buck-ferreira-matao",
+    "name": "Estádio Hudson Buck Ferreira",
+    "description": "Estádio Hudson Buck Ferreira, Matão, São Paulo; home of Sociedade Esportiva Matonense.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense"
+    ],
+    "notes": "R-401: Capacity and opening year not printed. Coordinates not read."
+  },
+  {
+    "id": "terreno-sebastopol-minas",
+    "name": "Terreno Sebastopol",
+    "description": "Terreno Sebastopol (infobox 'Campo de Fútbol Sebastopoll'), Minas, Camagüey Province; home of FC Camagüey; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Camag%C3%BCey"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 1000
+  },
+  {
+    "id": "estadio-luis-perez-lozano-cienfuegos",
+    "name": "Estadio Luis Pérez Lozano",
+    "description": "Estadio Luis Pérez Lozano, Cienfuegos; home of FC Cienfuegos; capacity 4,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Cienfuegos"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 4000
+  },
+  {
+    "id": "estadio-22-de-junho-luanda",
+    "name": "Estádio 22 de Junho",
+    "description": "Estádio 22 de Junho, Luanda; home of G.D. Interclube; capacity 7,800 in the infobox, 10,000 in the lead.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G.D._Interclube"
+    ],
+    "notes": "R-401: The page says the stadium was built in 2004. Coordinates not read.",
+    "capacity": 7800,
+    "opened": 2004
+  },
+  {
+    "id": "york-street-boston",
+    "name": "York Street",
+    "description": "York Street, Boston, Lincolnshire; home of Boston United 1933-2020; capacity 6,643.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_United_F.C."
+    ],
+    "notes": "R-401: Used 1933-2020 as printed; opening year not printed separately. Coordinates not read.",
+    "capacity": 6643
+  },
+  {
+    "id": "boston-community-stadium",
+    "name": "Boston Community Stadium",
+    "description": "Boston Community Stadium, Boston, Lincolnshire; home of Boston United from 2020; capacity 5,061 (2,155 seated).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_United_F.C."
+    ],
+    "notes": "R-401: Completed in 2020; first game 5 December 2020. Coordinates not read.",
+    "capacity": 5061,
+    "opened": 2020
+  },
+  {
+    "id": "megara-stadium",
+    "name": "Megara Stadium",
+    "description": "Megara Stadium, Megara; home of Vyzas Megara; capacity 2,350.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vyzas_F.C."
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 2350
+  },
+  {
+    "id": "trikala-municipal-stadium",
+    "name": "Trikala Municipal Stadium",
+    "description": "Trikala Municipal Stadium, Trikala; home of Trikala F.C.; capacity 15,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trikala_F.C."
+    ],
+    "notes": "R-401: The text says a Trikala Stadium was built in 1950; not confirmed as this venue, so no opening year. Coordinates not read.",
+    "capacity": 15000
+  },
+  {
+    "id": "stadion-hristo-botev-gabrovo",
+    "name": "Stadion Hristo Botev",
+    "description": "Stadion Hristo Botev, Gabrovo; home of FC Yantra Gabrovo; capacity 12,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Yantra"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 12000
+  },
+  {
+    "id": "estadio-lanchao-franca",
+    "name": "Estádio Municipal Doutor José Lancha Filho",
+    "description": "Estádio Municipal Doutor José Lancha Filho (Lanchão), Franca, São Paulo; home of Associação Atlética Francana; capacity 10,400.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Francana"
+    ],
+    "notes": "R-401: Built 1969 as printed. Coordinates not read.",
+    "capacity": 10400,
+    "opened": 1969
+  },
+  {
+    "id": "estadio-joaquinzao-taubate",
+    "name": "Estádio Joaquim de Morais Filho",
+    "description": "Estádio Joaquim de Morais Filho (Joaquinzão), Taubaté, São Paulo; home of Esporte Clube Taubaté; capacity 9,600.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Esporte_Clube_Taubat%C3%A9"
+    ],
+    "notes": "R-401: Opened 1968 as printed. Coordinates not read.",
+    "capacity": 9600,
+    "opened": 1968
+  },
+  {
+    "id": "estadio-teixeirao-sao-jose-do-rio-preto",
+    "name": "Estádio Benedito Teixeira",
+    "description": "Estádio Benedito Teixeira (Teixeirão), São José do Rio Preto, São Paulo; home of América Futebol Clube (São José do Rio Preto); capacity 34,088 in the infobox.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(S%C3%A3o_Jos%C3%A9_do_Rio_Preto)"
+    ],
+    "notes": "R-401: Opened 10 February 1996 as printed (so after the club's early decades); the text says it was designed for about 50,000. Coordinates not read.",
+    "capacity": 34088,
+    "opened": 1996
+  },
+  {
+    "id": "robert-f-kennedy-memorial-stadium",
+    "name": "Robert F. Kennedy Memorial Stadium",
+    "description": "Robert F. Kennedy Memorial Stadium, Washington, D.C.; home of the Washington Diplomats; capacity 55,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Washington_Diplomats"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 55000
+  },
+  {
+    "id": "athletic-ground-maidstone",
+    "name": "Athletic Ground",
+    "description": "Athletic Ground, London Road, Maidstone; home of Maidstone United (1897) 1898-1988.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maidstone_United_F.C._(1897)"
+    ],
+    "notes": "R-401: The page prints the years of use 1898 to 1988; capacity not printed. Coordinates not read.",
+    "opened": 1898
+  },
+  {
+    "id": "stadion-bruehl-grenchen",
+    "name": "Stadion Brühl",
+    "description": "Stadion Brühl, Grenchen, Solothurn; home of FC Grenchen; capacity 10,964.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/FC_Grenchen"
+    ],
+    "notes": "R-401: Opening year not printed. Coordinates not read.",
+    "capacity": 10964
   }
 ]
