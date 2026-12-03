@@ -278,7 +278,9 @@ class TrainingTests extends BaseTest {
             p.setCondition(50.0);
         }
         TrainingRules.Week seaside = trainingRules().week("seaside");
-        BigDecimal cost = Shortlists.pounds(seaside.costPence());
+        // TRN-03a (re-pinned): the stay and the men's wages for the days away are paid together, once
+        int wages = Training.awayWagesPence(preston, 6);
+        BigDecimal cost = Shortlists.pounds(seaside.costPence() + wages);
 
         assertEquals(Training.Booking.BOOKED, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         assertEquals(0, BigDecimal.valueOf(100).subtract(cost).compareTo(preston.getClubBalance()));

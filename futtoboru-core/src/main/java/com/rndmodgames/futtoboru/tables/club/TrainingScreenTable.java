@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -47,6 +48,9 @@ public class TrainingScreenTable extends VisTable {
     private static final String ACTIVITY = "training_activity_";
     private static final String INTENSITY = "training_intensity_";
     private static final String TEMPLATE = "training_template_";
+    private static final String METHOD = "training_method_";
+    private static final String METHOD_KIND = "training_method_kind_";
+    private static final String METHOD_WHY = "training_method_why_";
     private static final String BOOKING = "training_booking_";
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
@@ -117,6 +121,7 @@ public class TrainingScreenTable extends VisTable {
         market(body, current);
 
         plan(body, club, training, rules, year);
+        regime(body, current, club, rules, year);
         weekAway(body, current, club, rules);
         note(body, current, club);
         reports(body, training);
@@ -214,6 +219,78 @@ public class TrainingScreenTable extends VisTable {
         }
         body.add(templates).colspan(3).left();
         body.row();
+    }
+
+    // ---------------------------------------------------------------------------------------------- the methods
+
+    /** TRN-03a: the trainer's methods: one pick for each kind (the era's only), what it costs and why, his advice. */
+    private void regime(VisTable body, SaveGame current, Club club, TrainingRules rules, int year) {
+        section(body, text("training_regime"));
+        wrap(body, text("training_regime_intro"));
+        int men = TrainingMethods.squadSize(club);
+        for (String kind : TrainingMethods.KINDS) {
+            List<TrainingMethods.Method> options = TrainingMethods.available(kind, year);
+            String[] labels = new String[options.size()];
+            TrainingMethods.Method now = TrainingMethods.methodOf(club, kind, year);
+            int chosen = 0;
+            for (int i = 0; i < labels.length; i++) {
+                TrainingMethods.Method m = options.get(i);
+                labels[i] = m.costPence() > 0 ? LanguageModLoader.format("training_method_priced",
+                        text(METHOD + keyOf(m.id())), Money.format(Shortlists.pounds(TrainingMethods.weekCostPence(m, men))))
+                        : text(METHOD + keyOf(m.id()));
+                if (m.id().equals(now.id())) {
+                    chosen = i;
+                }
+            }
+            body.add(Cards.dim(text(METHOD_KIND + kind))).left().minWidth(UiTheme.size("col.wide"));
+            VisSelectBox<String> box = new VisSelectBox<>();
+            box.setItems(labels);
+            box.setSelectedIndex(chosen);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    TrainingMethods.set(club, options.get(Math.max(0, box.getSelectedIndex())).id(), year);
+                    updateDynamicComponents();
+                }
+            });
+            body.add(box).left();
+            String why = text(METHOD_WHY + keyOf(now.id()));
+            if (!TrainingMethods.knows(current, club, now)) {
+                why = why + " " + text("training_method_unknown");
+            }
+            VisLabel whyLabel = new VisLabel(why);
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("text.secondary"));
+            body.add(whyLabel).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.row();
+        }
+        int cost = TrainingMethods.weekCostPence(club, year);
+        wrap(body, LanguageModLoader.format("training_regime_cost", Money.format(Shortlists.pounds(cost)), men));
+        if (Training.of(club).isRegimeLapsed()) {
+            wrap(body, text("training_regime_lapsed"));
+        }
+        if (TrainingMethods.trainer(current, club) != null) {
+            int agree = TrainingMethods.agreeing(current, club, year);
+            body.add(Cards.dim(text("training_regime_advice"))).left().minWidth(UiTheme.size("col.wide"));
+            body.add(PerceptionCard.verdict(text(TrainingMethods.fitKey(agree)),
+                    PerceptionStars.onScale(agree, TrainingMethods.FIT_CUTS), null, false)).colspan(2).left();
+            VisTextButton take = new VisTextButton(text("training_regime_take"));
+            take.setDisabled(agree == TrainingMethods.KINDS.size());
+            take.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!take.isDisabled()) {
+                        TrainingMethods.clear(club);
+                        for (String id : TrainingMethods.adviceFor(current, club, year).values()) {
+                            TrainingMethods.set(club, id, year);
+                        }
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            body.add(take).left();
+            body.row();
+        }
     }
 
     private static int indexOf(List<TrainingRules.Activity> activities, String id) {
@@ -420,14 +497,14 @@ public class TrainingScreenTable extends VisTable {
                     text(WEEK_NAME + keyOf(booked.getWeek())),
                     GameFormat.mediumDate(booked.getStart().toLocalDate()),
                     GameFormat.mediumDate(booked.getEnd().toLocalDate()),
-                    Money.format(Shortlists.pounds(booked.getCostPence()))));
+                    Money.format(Shortlists.pounds(booked.getTotalPence()))));
             return;
         }
         for (TrainingRules.Week w : rules.weeks()) {
             VisTable line = new VisTable(true);
             VisLabel name = new VisLabel(LanguageModLoader.format("training_week_offer",
                     text(WEEK_NAME + keyOf(w.id())), text(WEEK_EXAMPLE + keyOf(w.id())),
-                    Money.format(Shortlists.pounds(w.costPence()))));
+                    Money.format(Shortlists.pounds(w.costPence()))) + " " + awayDetail(current, club, rules, w));
             name.setWrap(true);
             line.add(name).left().width(UiTheme.size("text.wrap"));
             VisTextButton book = new VisTextButton(text("training_week_book"));
@@ -442,6 +519,15 @@ public class TrainingScreenTable extends VisTable {
             body.add(line).colspan(4).left();
             body.row();
         }
+    }
+
+    /** TRN-03a: days away from work, the wages made good, what it does for the men and the risk of the spree, in words. */
+    private static String awayDetail(SaveGame current, Club club, TrainingRules rules, TrainingRules.Week w) {
+        double chance = TrainingMethods.spreeChance(current, club, w.id(), current.getGameDate().getYear(), rules);
+        String risk = chance >= 0.008 ? "training_spree_high" : chance >= 0.003 ? "training_spree_some"
+                : "training_spree_low";
+        return LanguageModLoader.format("training_week_detail", w.days(),
+                Money.format(Shortlists.pounds(Training.awayWagesPence(club, w.days()))), text(risk));
     }
 
     // ------------------------------------------------------------------------------------------- the reports
