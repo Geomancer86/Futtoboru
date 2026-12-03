@@ -8,6 +8,7 @@ import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
@@ -26,6 +27,12 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.player.PlayerDetailData;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.engine.report.MatchFacts;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
@@ -40,6 +47,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  * of the League table (the top four and the player's club), the leading scorers, two to four talking points drawn
  * from the stored match events and ratings, and the titles of the authority news announced that week (the circulars
  * themselves stay in the inbox). All wording comes from the language bundles ({@code paper_*}).
+ *
+ * <p>NP-04: each paper of {@link Press} writes the same stored facts in its own voice (tone, house phrases, the clubs it
+ * favours and needles, how many lines of gossip it prints); the player reads the paper of his club's region, and the
+ * other papers' issues of the same week are kept as back numbers (see {@code BackNumbers}). No paper prints a fact
+ * that is not stored: only the wording, the number of gossip lines and the house lines differ.
  *
  * <p>The text is plain: a line starting with {@link #HEADING} opens a section, so the inbox can set it as a paper
  * ({@code NewspaperView}) while it still reads as text anywhere else.
@@ -59,19 +71,77 @@ public final class WeeklyPaper {
     private static final String[] MONTHS = { "january", "february", "march", "april", "may", "june", "july",
             "august", "september", "october", "november", "december" };
 
+    /** The wording that changes with a paper's tone: {@code key_partisan}, {@code key_sensational}; sober keeps the key. */
+    static final List<String> TONED = List.of("paper_results", "paper_result_line", "paper_talk", "paper_tp_big_win",
+            "paper_tp_derby", "paper_else_result", "paper_house");
+    static final List<String> TONES = List.of("partisan", "sensational");
+
     private final SaveGame game;
     private final LocalDate monday;
     private final Function<String, String> text;
+    private final Press.Paper paper;
 
-    private WeeklyPaper(SaveGame game, LocalDate monday, Function<String, String> text) {
+    private WeeklyPaper(SaveGame game, LocalDate monday, Function<String, String> text, Press.Paper paper) {
         this.game = game;
         this.monday = monday;
         this.text = text;
+        this.paper = paper;
     }
 
     /** @return the paper of the week ending the day before {@code monday}, null when it is not due */
     public static Message build(SaveGame game, LocalDate monday) {
-        return build(game, monday, LanguageModLoader::getValue);
+        List<Message> issues = buildAll(game, monday);
+        return issues.isEmpty() ? null : issues.get(0);
+    }
+
+    /** NP-04: this Monday's number of every paper (the player's own first), from the loaded data's papers. */
+    public static List<Message> buildAll(SaveGame game, LocalDate monday) {
+        Press press = press();
+        return buildAll(game, monday, LanguageModLoader::getValue, press, paperOf(game, press));
+    }
+
+    private static Press press() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return db == null ? Press.none() : db.getPress();
+    }
+
+    /** @return the paper of the player's club's place (the pool region of his club), the fallback paper elsewhere */
+    public static Press.Paper paperOf(SaveGame game, Press press) {
+        Club own = game == null ? null : game.getCurrentClub();
+        PoolRegion r = own == null ? null : CandidatePools.regionOf(own);
+        return press.forRegion(r == null ? null : r.dataId());
+    }
+
+    /**
+     * NP-04: this Monday's number of every paper of {@code press}, the player's own paper ({@code own}) first (the one
+     * that reaches the inbox); empty when no paper is due. Every issue is built from the same stored week.
+     */
+    public static List<Message> buildAll(SaveGame game, LocalDate monday, Function<String, String> text, Press press,
+            Press.Paper own) {
+        List<Message> out = new ArrayList<>();
+        if (!due(game, monday)) {
+            return out;
+        }
+        List<Press.Paper> order = new ArrayList<>();
+        order.add(own);
+        for (Press.Paper p : press.all()) {
+            if (!p.id().equals(own.id())) {
+                order.add(p);
+            }
+        }
+        for (Press.Paper p : order) {
+            Message m = new WeeklyPaper(game, monday, text, p).write();
+            if (m == null) {
+                return new ArrayList<>(); // no week to report: no paper at all
+            }
+            out.add(m);
+        }
+        return out;
+    }
+
+    private static boolean due(SaveGame game, LocalDate monday) {
+        return game != null && monday != null && monday.getDayOfWeek() == DayOfWeek.MONDAY
+                && !ContractCalendar.isCloseSeason(monday) && game.getCurrentClub() != null;
     }
 
     /**
@@ -80,16 +150,15 @@ public final class WeeklyPaper {
      *         player has no club in a League, or no match of his competitions was played that week
      */
     public static Message build(SaveGame game, LocalDate monday, Function<String, String> text) {
-        if (game == null || monday == null || monday.getDayOfWeek() != DayOfWeek.MONDAY
-                || ContractCalendar.isCloseSeason(monday) || game.getCurrentClub() == null) {
+        if (!due(game, monday)) {
             return null;
         }
-        return new WeeklyPaper(game, monday, text).write();
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK).write();
     }
 
     /** Every language key the paper can use (for the bundle tests). */
     public static List<String> keys() {
-        List<String> keys = new ArrayList<>(List.of("paper_masthead", "paper_title", "paper_results", "paper_result_line",
+        List<String> keys = new ArrayList<>(List.of("paper_title", "paper_house", "paper_house_row", "paper_results", "paper_result_line",
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
@@ -97,6 +166,11 @@ public final class WeeklyPaper {
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere",
                 "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_authority", "paper_authority_row", "msg_date"));
+        for (String key : TONED) {
+            for (String tone : TONES) {
+                keys.add(key + "_" + tone);
+            }
+        }
         for (int d = 1; d <= 7; d++) {
             keys.add("report_weekday_" + d);
         }
@@ -130,6 +204,7 @@ public final class WeeklyPaper {
         for (int i = 0; i < facts.size() && i < MAX_RESULTS; i++) {
             out.append(resultLine(facts.get(i))).append('\n');
         }
+        house(out, week, facts);
         table(out, league, own);
         leading(out, league);
         talkingPoints(out, week, facts);
@@ -142,7 +217,8 @@ public final class WeeklyPaper {
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MSG_TYPE);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(t("paper_title", t("paper_masthead"), dateLine(monday)));
+        m.setTitle(t("paper_title", paper.name(), dateLine(monday)));
+        m.setActionData(paper.id()); // NP-04: the paper this number belongs to (NewspaperView draws it from its tokens)
         m.setPlainTextMessage(out.toString().trim());
         m.setMessageTime(monday.atStartOfDay());
         m.setIsRead(false);
@@ -319,7 +395,7 @@ public final class WeeklyPaper {
             if (r != null && r.motm() >= 0 && f.motm() != null && r.tenths(r.motm()) > bestTenths) {
                 bestTenths = r.tenths(r.motm());
                 best = t("paper_tp_best", f.motm(), r.motm() < TeamShape.SLOTS ? f.home() : f.away(),
-                        String.format(java.util.Locale.ROOT, "%.1f", bestTenths / 10.0));
+                        mark(bestTenths / 10.0));
             }
             if (f.play() == null) {
                 continue;
@@ -444,19 +520,77 @@ public final class WeeklyPaper {
      * meeting's outcome (a secretary not kept, a vote), else the widest League result between two other clubs.
      */
     private void elsewhere(StringBuilder out, Club own, List<Match> week, List<MatchFacts> facts, LocalDate from) {
-        String line = signingLine(own, from);
-        if (line == null) {
-            line = meetingLine(own, from);
+        // NP-04: a paper with more appetite for gossip prints more of the same stored lines (never an invented one)
+        List<String> lines = new ArrayList<>();
+        for (String line : new String[] { signingLine(own, from), meetingLine(own, from),
+                otherResult(own, week, facts) }) {
+            if (line != null && lines.size() < paper.gossipLines()) {
+                lines.add(line);
+            }
         }
-        if (line == null) {
-            line = otherResult(own, week, facts);
-        }
-        if (line == null) {
+        if (lines.isEmpty()) {
             return;
         }
         out.append('\n');
         section(out, "paper_elsewhere");
-        out.append(line).append('\n');
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /**
+     * NP-04: the paper's own lines about the clubs it favours and the ones it needles, from the week's stored results:
+     * the first match of a favoured club and the first of a needled club, each in a house phrase of the outcome.
+     */
+    private void house(StringBuilder out, List<Match> week, List<MatchFacts> facts) {
+        List<String> lines = new ArrayList<>();
+        boolean favoured = false;
+        boolean needled = false;
+        for (int i = 0; i < week.size() && !(favoured && needled); i++) {
+            Match m = week.get(i);
+            MatchFacts f = facts.get(i);
+            String home = clubData(m.getHomeClubId());
+            String away = clubData(m.getAwayClubId());
+            if (!favoured && (has(paper.favours(), home) || has(paper.favours(), away))) {
+                lines.add(houseLine(m, f, has(paper.favours(), home), false));
+                favoured = true;
+            } else if (!needled && (has(paper.needles(), home) || has(paper.needles(), away))) {
+                lines.add(houseLine(m, f, has(paper.needles(), home), true));
+                needled = true;
+            }
+        }
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_house");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** One house phrase about the club seen from its side, picked by the paper and the match (the same each time). */
+    private String houseLine(Match m, MatchFacts f, boolean asHome, boolean needle) {
+        String club = asHome ? f.home() : f.away();
+        String other = asHome ? f.away() : f.home();
+        int mine = asHome ? f.homeGoals() : f.awayGoals();
+        int theirs = asHome ? f.awayGoals() : f.homeGoals();
+        List<String> set = mine == theirs ? paper.phrasesDraw()
+                : mine > theirs ? (needle ? paper.phrasesNeedleWin() : paper.phrasesWin())
+                        : (needle ? paper.phrasesNeedleLoss() : paper.phrasesLoss());
+        String phrase = paper.pick(set, Objects.hash(paper.id(), m.getId()));
+        String result = phrase.replace("{0}", club).replace("{1}", String.valueOf(mine)).replace("{2}", other)
+                .replace("{3}", String.valueOf(theirs));
+        return t("paper_house_row", result);
+    }
+
+    private static boolean has(List<String> ids, String id) {
+        return id != null && ids.contains(id);
+    }
+
+    private String clubData(Long clubId) {
+        Club c = clubId == null ? null : game.getClubById(clubId);
+        return c == null ? null : c.getDataId();
     }
 
     private boolean inWeek(LocalDateTime when, LocalDate from) {
@@ -585,12 +719,23 @@ public final class WeeklyPaper {
         return weekday + " " + day;
     }
 
+    /** D46: a mark as the dial says: its word, with the figure in the figures mode, the stars in words-and-stars. */
+    private String mark(double mark) {
+        return PerceptionStars.withText(PlayerDetailData.markText(mark, GameOptions.showFigures(), text),
+                PlayerDetailData.markStars(mark));
+    }
+
+    /** The key in this paper's tone: sober keeps it, the others read {@code key_<tone>}. */
+    private String toned(String key) {
+        return TONED.contains(key) && TONES.contains(paper.tone()) ? key + "_" + paper.tone() : key;
+    }
+
     private String t(String key) {
-        return text.apply(key);
+        return text.apply(toned(key));
     }
 
     private String t(String key, Object... args) {
-        String result = text.apply(key);
+        String result = text.apply(toned(key));
         for (int i = 0; i < args.length; i++) {
             result = result.replace("{" + i + "}", String.valueOf(args[i]));
         }

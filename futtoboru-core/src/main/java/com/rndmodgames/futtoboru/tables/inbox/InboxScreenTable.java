@@ -50,6 +50,8 @@ public class InboxScreenTable extends VisTable {
     private InboxData.Tab tab = InboxData.Tab.ALL; // F-19: the open tab
     /** QOL-14: true while the Filed view is open (the filed letters instead of the tab's) */
     private boolean filedView = false;
+    /** NP-02: the back-numbers page of the papers (instead of the tray); kept while the screen is rebuilt */
+    private BackNumbersView backNumbers = null;
     /** QOL-14: what is typed in the tray's search field */
     private String query = "";
     private final com.kotcrab.vis.ui.widget.VisTextField searchField = new com.kotcrab.vis.ui.widget.VisTextField();
@@ -122,6 +124,7 @@ public class InboxScreenTable extends VisTable {
 
     /** U-21: opens {@code message} full width and marks it read */
     void open(Message message) {
+        backNumbers = null; // NP-02
         selectedMessage = message;
         reading = message != null;
         if (message != null && (message.getIsRead() == null || !message.getIsRead())) {
@@ -155,9 +158,26 @@ public class InboxScreenTable extends VisTable {
 
     /** QOL-14: opens (true) or closes (false) the Filed view */
     public void showFiled(boolean filed) {
+        backNumbers = null; // NP-02
         filedView = filed;
         reading = false;
         updateDynamicComponents();
+    }
+
+    /** NP-02: opens (true) or closes (false) the back-numbers page of the papers */
+    public void showBackNumbers(boolean show) {
+        reading = false;
+        filedView = false;
+        backNumbers = !show ? null : backNumbers != null ? backNumbers : new BackNumbersView(currentGame,
+                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance() == null
+                        ? com.rndmodgames.futtoboru.engine.messages.Press.none()
+                        : com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getPress());
+        updateDynamicComponents();
+    }
+
+    /** NP-02: true while the back-numbers page is open */
+    public boolean isBackNumbersView() {
+        return backNumbers != null;
     }
 
     /** QOL-14: true while the Filed view is open */
@@ -282,7 +302,7 @@ public class InboxScreenTable extends VisTable {
         unread.put(InboxData.Tab.TO_ANSWER, toAnswer().size()); // DESK-01b: read or not, until answered
         for (InboxData.Tab t : InboxData.Tab.values()) {
             int n = unread.get(t);
-            boolean on = !filedView && tab == t;
+            boolean on = !filedView && backNumbers == null && tab == t;
             Button tabButton = rowButton(on);
             tabButton.add(label(LanguageModLoader.getValue(t.key), on ? "selection" : "text.primary", false))
                     .left().growX();
@@ -294,6 +314,7 @@ public class InboxScreenTable extends VisTable {
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     tab = t;
                     filedView = false; // QOL-14: a tab is the tray again
+                    backNumbers = null; // NP-02
                     Log.info(Log.UI_INBOX, "InboxScreenTable: Tab changed to " + t.name());
                     updateDynamicComponents();
                 }
@@ -317,6 +338,19 @@ public class InboxScreenTable extends VisTable {
         });
         filtersTable.add().height(UiTheme.space("xs")).row();
         filtersTable.add(filedButton).padBottom(UiTheme.space("xxs")).row();
+        // NP-02: the back numbers of the papers, a toggle under the Filed view
+        boolean backOn = backNumbers != null;
+        Button backButton = rowButton(backOn);
+        backButton.setName("inbox-back-numbers");
+        backButton.add(label(LanguageModLoader.getValue("paper_back_title"), backOn ? "selection" : "text.primary", false))
+                .left().growX();
+        backButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                showBackNumbers(!isBackNumbersView());
+            }
+        });
+        filtersTable.add(backButton).padBottom(UiTheme.space("xxs")).row();
 
         filtersTable.add().height(UiTheme.space("sm")).row();
         VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
@@ -336,6 +370,18 @@ public class InboxScreenTable extends VisTable {
         // MIDDLE PANEL: Message List
         // ========================================
         fillList(messagesToDisplay);
+
+        // NP-02: the back-numbers page takes the content area, the filters stay
+        if (backNumbers != null) {
+            messageDetailTable.top().left();
+            messageDetailTable.defaults().left();
+            messageDetailTable.add(backNumbers).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+            this.row();
+            this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
+            this.add(messageDetailScrollPane).grow().top().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none"));
+            return;
+        }
 
         // U-21: a selected letter opens full width in the content area, with Back to list (the side-by-side pane was
         // too narrow to read); the list and its filters come back with Back to list or the menu's Inbox

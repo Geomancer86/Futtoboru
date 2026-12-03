@@ -144,9 +144,15 @@ public class MessageManager {
         if (current == null || currentDate == null) {
             return null;
         }
-        Message paper = WeeklyPaper.build(current, currentDate.toLocalDate());
-        if (paper != null) {
-            deliverMessage(paper);
+        // NP-04: the player's paper reaches the tray; the other papers' numbers of the week are kept as back numbers
+        List<Message> issues = WeeklyPaper.buildAll(current, currentDate.toLocalDate());
+        if (issues.isEmpty()) {
+            return null;
+        }
+        Message paper = issues.get(0);
+        deliverMessage(paper);
+        for (Message other : issues.subList(1, issues.size())) {
+            BackNumbers.archive(current, other, this::nextId);
         }
         return paper;
     }
