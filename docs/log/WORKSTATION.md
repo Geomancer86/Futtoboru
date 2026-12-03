@@ -846,3 +846,4 @@
 - 2026-12-03 · MERGE · R-330 @ 3f9acc69, folded · 2026 World Cup (104 matches, 763 men, 1,248 squad men); validate 0 errors; branch deleted (D49). CLAIM R-335 WC 2026 qualifying outside UEFA.
 - 2026-12-03 · MERGE · R-334 @ 1f011340, folded · continental Europe 2025-26 part 2 (52 events); validate 0 errors; branch deleted (D49). CLAIM R-336 European club gap fill 3.
 - 2026-12-03 · MERGE · R-333 @ fd7ef942, folded · rest of world + South America late 2025 to mid 2026 (34 events); validate 0 errors; branch deleted (D49). CLAIM R-337 South America + rest of world 2026 follow-up.
+- 2026-12-03 · CLAIM · AI-S3 · FUT-03 B-06H stage 3 (wave 'Team and era', serial): GOAP short plans for the 3-4 men near the ball + B-09, scaled by Football IQ (depth 0/2/3, options seen 2/4/all)
