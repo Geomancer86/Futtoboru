@@ -665,5 +665,143 @@
    "https://en.wikipedia.org/wiki/2025_Liga_1_(Peru)"
   ],
   "notes": "R-322: Peruvian Liga 1 2025: champion Universitario (29th title, third in a row) won both the Apertura (39 points) and the Clausura (40) and clinched the title with a 2-1 win over ADT on 26 October 2025; the playoffs decided the runner-up and Libertadores places only (stage 1: Sporting Cristal 1-1 Alianza Lima on 2 December and Alianza Lima 3-3 Sporting Cristal on 6 December 2025, Sporting Cristal won 5-4 on penalties; stage 2: Sporting Cristal 1-0 Cusco on 10 December and Cusco 2-0 Sporting Cristal on 14 December 2025, Cusco 2-1 on aggregate). Binacional is marked disqualified: its Clausura row is all zeros (matches annulled) and the aggregate lists it last on 18 matches, as printed. No point deductions printed. Tables in order: Apertura, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Universitario 12-3-3 38-12 39; 2 Alianza Lima 11-4-3 23-11 37; 3 Cusco 10-4-4 34-20 34; 4 Alianza Atlético 11-1-6 28-18 34; 5 Sporting Cristal 10-2-6 31-24 32; 6 Melgar 8-7-3 28-20 31; 7 Sport Huancayo 9-3-6 23-21 30; 8 Deportivo Garcilaso 8-3-7 28-19 27; 9 ADT 6-6-6 24-30 24; 10 Cienciano 5-8-5 29-25 23; 11 Los Chankas 5-8-5 24-25 23; 12 Atlético Grau 5-7-6 23-24 22; 13 Sport Boys 5-5-8 26-28 20; 14 Juan Pablo II College 5-4-9 20-28 19; 15 UTC 5-4-9 17-34 19; 16 Binacional 4-6-8 20-33 18; 17 Ayacucho 4-3-11 14-27 15; 18 Comerciantes Unidos 2-5-11 17-31 11; 19 Alianza Universidad 2-5-11 16-33 11 | Clausura: 1 Universitario 12-4-1 29-13 40; 2 Cusco 11-3-3 29-15 36; 3 Sporting Cristal 9-4-4 29-13 31; 4 Alianza Lima 9-4-4 30-19 31; 5 Cienciano 8-3-6 25-21 27; 6 Los Chankas 9-0-8 21-28 27; 7 Comerciantes Unidos 7-5-5 20-21 26; 8 Melgar 6-7-4 24-17 25; 9 Deportivo Garcilaso 6-7-4 20-21 25; 10 ADT 7-4-6 19-20 25; 11 Alianza Atlético 6-5-6 15-12 23; 12 Sport Huancayo 5-3-9 28-28 18; 13 Alianza Universidad 5-2-10 23-33 17; 14 Atlético Grau 4-4-9 19-24 16; 15 Sport Boys 4-4-9 14-25 16; 16 Juan Pablo II College 3-5-9 13-23 14; 17 Ayacucho 4-2-11 16-29 14; 18 UTC 3-4-10 16-28 13; 19 Binacional 0-0-0 0-0 0 | Aggregate: 1 Universitario 24-7-4 67-25 79; 2 Cusco 21-7-7 63-35 70; 3 Alianza Lima 20-8-7 53-30 68; 4 Sporting Cristal 19-6-10 60-37 63; 5 Alianza Atlético 17-6-12 43-30 57; 6 Melgar 14-14-7 52-37 56; 7 Deportivo Garcilaso 14-10-11 48-40 52; 8 Cienciano 13-11-11 54-46 50; 9 Los Chankas 14-8-13 45-53 50; 10 ADT 13-10-12 43-50 49; 11 Sport Huancayo 14-6-15 51-49 48; 12 Atlético Grau 9-11-15 42-48 38; 13 Comerciantes Unidos 9-10-16 37-52 37; 14 Sport Boys 9-9-17 40-53 36; 15 Juan Pablo II College 8-9-18 33-51 33; 16 UTC 8-8-19 33-62 32; 17 Ayacucho 8-5-22 30-56 29; 18 Alianza Universidad 7-7-21 39-66 28; 19 Binacional 4-6-8 20-33 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20231126-the-strongest-champions-primera-division-bolivia-2023-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-26",
+  "effective": "2023-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231126-the-strongest-champions-primera-division-bolivia-2023-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Bolivian_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-322: Bolivian Primera División 2023 (single league of 17 clubs, 32 matches each): champion The Strongest (16th title), clinched on 26 November 2023 with a 1-1 draw against Always Ready with two games in hand. Promotion/relegation play-off: San Antonio Bulo Bulo 2-0 Libertad Gran Mamoré (13 December 2023, Estadio Félix Capriles) and Libertad Gran Mamoré 2-0 San Antonio Bulo Bulo (16 December 2023, Estadio Gran Mamoré); 2-2 on aggregate, San Antonio won 4-2 on penalties and was promoted. Printed deduction: Jorge Wilstermann 6 points. The page's aggregate table also counts the league cup matches (clubs on 40 or 42 matches) and is staged as printed. Tables in order: league, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): League: 1 The Strongest 19-8-5 65-34 65; 2 Bolívar 17-6-9 84-42 57; 3 Always Ready 16-9-7 54-36 57; 4 Nacional Potosí 16-6-10 72-46 54; 5 Aurora 14-9-9 45-31 51; 6 Real Tomayapo 13-10-9 36-34 49; 7 Real Santa Cruz 13-7-12 31-42 46; 8 Jorge Wilstermann 12-13-7 39-27 43 (adj -6); 9 Oriente Petrolero 11-10-11 44-42 43; 10 Universitario de Vinto 9-14-9 30-28 41; 11 Independiente Petrolero 13-1-18 33-45 40; 12 Royal Pari 8-11-13 40-53 35; 13 Guabirá 10-5-17 34-49 35; 14 Blooming 9-6-17 37-56 33; 15 Libertad Gran Mamoré 9-6-17 32-65 33; 16 Vaca Díez 8-8-16 42-61 32; 17 Palmaflor del Trópico 8-5-19 32-59 29 | Aggregate: 1 Bolívar 25-6-11 108-49 81; 2 The Strongest 22-11-7 75-40 77; 3 Always Ready 20-12-10 74-53 72; 4 Aurora 17-13-10 50-35 64; 5 Nacional Potosí 19-9-14 92-63 66; 6 Real Tomayapo 16-13-13 44-48 61; 7 Jorge Wilstermann 17-15-10 59-38 60 (adj -6); 8 Universitario de Vinto 13-17-12 47-45 56; 9 Blooming 16-7-19 53-64 55; 10 Real Santa Cruz 14-10-16 35-53 52; 11 Oriente Petrolero 12-13-17 51-61 49; 12 Guabirá 13-7-20 43-56 46; 13 Royal Pari 12-12-18 54-68 48; 14 Independiente Petrolero 15-3-24 43-62 48; 15 Libertad Gran Mamoré 13-7-22 42-82 46; 16 Vaca Díez 12-8-22 56-82 44; 17 Palmaflor del Trópico 10-9-21 37-64 39 [flags: Aggregate: points not in descending printed order] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20241222-bolivar-champions-primera-division-bolivia-2024-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-12-22",
+  "effective": "2024-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20241222-bolivar-champions-primera-division-bolivia-2024-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Bolivian_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-322: Bolivian Primera División 2024 (Apertura and Clausura, 16 clubs): champion Bolívar (31st title) won the Clausura and beat Apertura winner San Antonio Bulo Bulo 2-0 in a single-match championship final on 22 December 2024 (Estadio Félix Capriles, Cochabamba; attendance 13,000; the final was planned as two legs). Apertura final: Universitario de Vinto 1-2 San Antonio Bulo Bulo (1 May 2024, Estadio Félix Capriles) and San Antonio Bulo Bulo 1-1 Universitario de Vinto (5 May 2024, Entre Ríos), 3-2 on aggregate for San Antonio. Apertura quarter-finals included San Antonio 2-1 Bolívar on aggregate. Real Santa Cruz and Royal Pari relegated. No deductions printed. The Apertura first stage was four groups of four (8 matches each, the groups play other groups' clubs as well, so the group sums do not balance on their own). Tables in order: Apertura groups A-D, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura Group A: 1 The Strongest 5-1-2 17-15 16; 2 San Antonio Bulo Bulo 4-2-2 15-7 14; 3 Real Tomayapo 3-2-3 10-12 11; 4 Real Santa Cruz 1-1-6 8-17 4 | Apertura Group B: 1 Aurora 4-2-2 14-7 14; 2 Nacional Potosí 4-2-2 13-11 14; 3 Blooming 4-2-2 12-12 14; 4 Royal Pari 2-2-4 7-10 8 | Apertura Group C: 1 Universitario de Vinto 4-2-2 8-7 14; 2 Independiente Petrolero 3-2-3 10-11 11; 3 Guabirá 3-1-4 12-11 10; 4 Always Ready 1-3-4 6-10 6 | Apertura Group D: 1 Bolívar 5-1-2 19-13 16; 2 GV San José 3-2-3 12-14 11; 3 Oriente Petrolero 3-1-4 9-13 10; 4 Jorge Wilstermann 1-2-5 12-14 5 | Clausura: 1 Bolívar 20-7-3 76-25 67; 2 The Strongest 18-6-6 62-34 60; 3 GV San José 14-6-10 62-40 48; 4 Aurora 12-12-6 49-40 48; 5 Always Ready 13-7-10 48-37 46; 6 Nacional Potosí 13-7-10 52-47 46; 7 Blooming 13-6-11 36-43 45; 8 Jorge Wilstermann 11-11-8 35-30 44; 9 Real Tomayapo 13-4-13 41-41 43; 10 Independiente Petrolero 9-9-12 48-58 36; 11 Oriente Petrolero 10-5-15 44-58 35; 12 Universitario de Vinto 9-7-14 36-47 34; 13 San Antonio Bulo Bulo 8-7-15 40-58 31; 14 Guabirá 8-6-16 36-53 30; 15 Royal Pari 7-8-15 30-46 29; 16 Real Santa Cruz 6-4-20 30-68 22 | Aggregate: 1 Bolívar 25-8-5 95-38 83; 2 The Strongest 23-7-8 79-49 76; 3 Aurora 16-14-8 63-47 62; 4 Nacional Potosí 17-9-12 65-58 60; 5 GV San José 17-8-13 74-54 59; 6 Blooming 17-8-13 48-55 59; 7 Real Tomayapo 16-6-16 51-53 54; 8 Always Ready 14-10-14 54-47 52; 9 Jorge Wilstermann 12-13-13 47-44 49; 10 Universitario de Vinto 13-9-16 44-54 48; 11 Independiente Petrolero 12-11-15 58-69 47; 12 San Antonio Bulo Bulo 12-9-17 55-65 45; 13 Oriente Petrolero 13-6-19 53-71 45; 14 Guabirá 11-7-20 48-64 40; 15 Royal Pari 9-10-19 37-56 37; 16 Real Santa Cruz 7-5-26 38-85 26 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20251211-always-ready-champions-primera-division-bolivia-2025-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-11",
+  "effective": "2025-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251211-always-ready-champions-primera-division-bolivia-2025-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Bolivian_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-322: Bolivian Primera División 2025 (single league of 16 clubs, 30 matches each): champion Always Ready (4th title), clinched on 11 December 2025 with a 6-0 win over Guabirá (the penultimate matchday). Promotion/relegation play-off (annulled for Jorge Wilstermann after a CAS ruling, ABB replaced them): San Juan 3-1 ABB (21 December 2025) and ABB 2-0 San Juan (23 December 2025, El Alto); 3-3 on aggregate, ABB won 5-3 on penalties and stayed up. The page's table has no deduction column: a 33-point deduction for Aurora is not reflected (the 37 points shown are after the CAS overturned it). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): League: 1 Always Ready 22-5-3 91-34 71; 2 Bolívar 21-5-4 82-32 68; 3 The Strongest 21-1-8 77-48 64; 4 San Antonio Bulo Bulo 13-7-10 62-54 46; 5 Blooming 14-4-12 53-56 46; 6 Independiente Petrolero 13-6-11 56-57 45; 7 Nacional Potosí 12-7-11 51-41 43; 8 Guabirá 13-4-13 59-63 43; 9 GV San José 12-5-13 46-50 41; 10 Aurora 11-4-15 53-63 37; 11 Real Tomayapo 9-8-13 40-53 35; 12 Oriente Petrolero 9-6-15 45-58 33; 13 Real Oruro 8-7-15 60-66 31; 14 Universitario de Vinto 6-8-16 32-60 26; 15 ABB 6-8-16 33-64 26; 16 Jorge Wilstermann 4-7-19 30-71 19 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20231125-deportivo-tachira-champions-primera-division-de-venezuela-2023-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-25",
+  "effective": "2023-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231125-deportivo-tachira-champions-primera-division-de-venezuela-2023-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2023"
+  ],
+  "notes": "R-322: Venezuelan Primera División 2023 (single tournament: regular phase of 15 clubs, a four-club final phase and a one-match final): champion Deportivo Táchira (10th title) beat Caracas in the single-match final on 25 November 2023 (Polideportivo de Pueblo Nuevo, San Cristóbal): 1-1 after extra time (Castillo 84' for Táchira, Ortega 90+1' for Caracas), Táchira won 4-1 on penalties (referee Jesús Valenzuela). Mineros de Guayana marked relegated. No deductions printed. Tables in order: regular phase, final phase (four clubs). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Regular phase: 1 Deportivo Táchira 19-7-2 47-17 64; 2 Academia Puerto Cabello 19-3-6 49-19 60; 3 Portuguesa 13-7-8 32-26 46; 4 Caracas 10-15-3 44-27 45; 5 Carabobo 11-12-5 35-21 45; 6 Deportivo La Guaira 9-12-7 37-33 39; 7 Metropolitanos 11-6-11 37-37 39; 8 Rayo Zuliano 8-12-8 33-39 36; 9 Estudiantes de Mérida 9-6-13 39-41 33; 10 Angostura 8-6-14 32-41 30; 11 Monagas 8-6-14 29-41 30; 12 Zamora 8-6-14 31-50 30; 13 Universidad Central 6-9-13 27-36 27; 14 Hermanos Colmenárez 5-9-14 25-37 24; 15 Mineros de Guayana 4-8-16 25-57 20 | Final phase: 1 Deportivo Táchira 3-3-0 8-3 12; 2 Caracas 2-3-1 5-4 9; 3 Portuguesa 1-3-2 6-9 6; 4 Academia Puerto Cabello 0-3-3 3-6 3 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20241208-deportivo-tachira-champions-primera-division-de-venezuela-2024-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-12-08",
+  "effective": "2024-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20241208-deportivo-tachira-champions-primera-division-de-venezuela-2024-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2024"
+  ],
+  "notes": "R-322: Venezuelan Primera División 2024 (Apertura, Clausura and a two-leg final): champion Deportivo Táchira (11th title) beat Carabobo in the Final Absoluta: Táchira 1-1 Carabobo (1 December 2024; Mendoza 58' for Táchira, González 41' for Carabobo) and Carabobo 0-0 Táchira (8 December 2024), 1-1 on aggregate, Táchira won 4-2 on penalties. Apertura winner Carabobo (final 2 June 2024: Carabobo 3-0 Metropolitanos, Valencia), Clausura winner Deportivo Táchira (final 24 November 2024: Táchira 4-1 Carabobo, San Cristóbal). No deductions printed. The semi-final group tables are staged as printed and are not expected to balance on their own. Tables in order: Apertura (14 clubs), Apertura semi-final groups A and B, Clausura, Clausura groups A and B, accumulated (26 matches). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Universidad Central 6-7-0 17-8 25; 2 Angostura 7-3-3 16-13 24; 3 Inter de Barinas 7-1-5 14-12 22; 4 Portuguesa 6-3-4 17-12 21; 5 Carabobo 5-6-2 13-9 21; 6 Metropolitanos 6-3-4 19-18 21; 7 Academia Puerto Cabello 5-5-3 15-11 20; 8 Deportivo La Guaira 5-5-3 14-14 20; 9 Deportivo Táchira 5-4-4 13-10 19; 10 Monagas 5-4-4 19-18 19; 11 Caracas 2-6-5 10-13 12; 12 Estudiantes de Mérida 2-2-9 14-24 8; 13 Rayo Zuliano 1-4-8 16-23 7; 14 Zamora 0-5-8 10-22 5 | Apertura group A: 1 Metropolitanos 4-2-0 13-6 14; 2 Deportivo La Guaira 3-0-3 8-8 9; 3 Universidad Central 2-2-2 9-8 8; 4 Inter de Barinas 0-2-4 5-13 2 | Apertura group B: 1 Carabobo 3-2-1 10-5 11; 2 Portuguesa 2-2-2 10-10 8; 3 Academia Puerto Cabello 1-3-2 5-7 6; 4 Angostura 1-3-2 9-12 6 | Clausura: 1 Deportivo Táchira 7-6-0 17-5 27; 2 Monagas 7-4-2 22-14 25; 3 Rayo Zuliano 7-2-4 18-15 23; 4 Estudiantes de Mérida 6-4-3 20-14 22; 5 Carabobo 5-5-3 17-13 20; 6 Caracas 5-5-3 15-12 20; 7 Deportivo La Guaira 5-5-3 13-11 20; 8 Zamora 6-2-5 15-14 20; 9 Universidad Central 5-4-4 18-17 19; 10 Metropolitanos 4-6-3 16-16 18; 11 Academia Puerto Cabello 2-6-5 13-15 12; 12 Portuguesa 3-2-8 12-21 11; 13 Angostura 1-3-9 9-21 6; 14 Inter de Barinas 0-2-11 8-26 2 | Clausura group A: 1 Deportivo Táchira 5-1-0 14-3 16; 2 Rayo Zuliano 2-1-3 9-11 7; 3 Caracas 2-0-4 7-10 6; 4 Zamora 1-2-3 7-13 5 | Clausura group B: 1 Carabobo 4-2-0 9-2 14; 2 Deportivo La Guaira 4-1-1 10-4 13; 3 Estudiantes de Mérida 2-0-4 6-11 6; 4 Monagas 0-1-5 4-12 1 | Accumulated: 1 Deportivo Táchira 12-10-4 30-15 46; 2 Universidad Central 11-11-4 35-25 44; 3 Monagas 12-8-6 41-32 44; 4 Carabobo 10-11-5 30-22 41; 5 Deportivo La Guaira 10-10-6 27-25 40; 6 Metropolitanos 10-9-7 35-34 39; 7 Academia Puerto Cabello 7-11-8 28-26 32; 8 Caracas 7-11-8 25-25 32; 9 Portuguesa 9-5-12 29-33 32; 10 Estudiantes de Mérida 8-6-12 34-38 30; 11 Rayo Zuliano 8-6-12 34-38 30; 12 Angostura 8-6-12 25-33 30; 13 Zamora 6-7-13 25-36 25; 14 Inter de Barinas 7-3-16 22-38 24 [flags: Clausura: sum GF 213 v sum GA 214] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+ },
+ {
+  "id": "press-20251206-universidad-central-champions-primera-division-de-venezuela-2025-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-06",
+  "effective": "2025-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251206-universidad-central-champions-primera-division-de-venezuela-2025-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2025"
+  ],
+  "notes": "R-322: Venezuelan Primera División 2025 (Apertura, Clausura and a two-leg final): champion Universidad Central (2nd league title; it won the Apertura and the Final Absoluta) beat Carabobo 3-1 on aggregate: Universidad Central 1-1 Carabobo (30 November 2025, Estadio Olímpico de la UCV) and Carabobo 0-2 Universidad Central (6 December 2025, Estadio Misael Delgado); no penalties. Apertura final 14 June 2025: Universidad Central 1-0 Deportivo Táchira (single match, Estadio Olímpico de la UCV); Clausura final 23 November 2025: Carabobo 1-0 Academia Puerto Cabello (Estadio Misael Delgado). Printed deduction: Portuguesa 3 points in the Clausura and the accumulated table; Yaracuyanos marked relegated. In the Clausura group A two clubs show 5 matches played, as printed. Semi-final group tables are staged as printed and not expected to balance on their own. Tables in order: Apertura, Apertura groups A and B, Clausura, Clausura groups A and B, accumulated. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Deportivo La Guaira 7-5-1 20-11 26; 2 Carabobo 7-5-1 13-7 26; 3 Universidad Central 7-4-2 15-9 25; 4 Deportivo Táchira 6-5-2 19-10 23; 5 Academia Puerto Cabello 6-3-4 14-10 21; 6 Anzoátegui 5-5-3 17-12 20; 7 Portuguesa 5-3-5 14-14 18; 8 Metropolitanos 4-4-5 17-18 16; 9 Caracas 4-4-5 12-15 16; 10 Monagas 4-3-6 17-21 15; 11 Rayo Zuliano 4-2-7 13-17 14; 12 Estudiantes de Mérida 3-1-9 15-23 10; 13 Zamora 2-3-8 10-17 9; 14 Yaracuyanos 1-5-7 12-24 8 | Apertura group A: 1 Universidad Central 3-3-0 15-11 12; 2 Deportivo La Guaira 3-1-2 10-7 10; 3 Portuguesa 0-4-2 6-9 4; 4 Anzoátegui 0-4-2 8-12 4 | Apertura group B: 1 Deportivo Táchira 5-0-1 11-5 15; 2 Carabobo 2-2-2 10-9 8; 3 Metropolitanos 1-3-2 7-9 6; 4 Academia Puerto Cabello 0-3-3 4-9 3 | Clausura: 1 Deportivo La Guaira 10-1-2 29-8 31; 2 Deportivo Táchira 8-3-2 23-12 27; 3 Carabobo 7-4-2 14-8 25; 4 Monagas 6-4-3 19-15 22; 5 Caracas 6-3-4 17-17 21; 6 Zamora 6-1-6 11-15 19; 7 Academia Puerto Cabello 4-6-3 12-10 18; 8 Metropolitanos 5-2-6 21-19 17; 9 Universidad Central 5-2-6 19-18 17; 10 Estudiantes de Mérida 5-1-7 11-16 16; 11 Rayo Zuliano 4-1-8 10-19 13; 12 Anzoátegui 3-2-8 10-18 11; 13 Yaracuyanos 3-1-9 11-21 10; 14 Portuguesa 3-1-9 10-21 7 (adj -3) | Clausura group A: 1 Academia Puerto Cabello 4-1-0 11-4 13; 2 Deportivo La Guaira 2-2-2 5-7 8; 3 Zamora 2-1-2 5-5 7; 4 Monagas 1-0-5 5-10 3 | Clausura group B: 1 Carabobo 4-2-0 10-2 14; 2 Caracas 2-3-1 7-7 9; 3 Deportivo Táchira 1-3-2 7-7 6; 4 Metropolitanos 0-2-4 4-12 2 | Accumulated: 1 Deportivo La Guaira 17-6-3 49-19 57; 2 Carabobo 14-9-3 27-15 51; 3 Deportivo Táchira 14-8-4 42-22 50; 4 Universidad Central 12-6-8 34-27 42; 5 Academia Puerto Cabello 10-9-7 26-20 39; 6 Monagas 10-7-9 36-36 37; 7 Caracas 10-7-9 29-32 37; 8 Metropolitanos 9-6-11 38-37 33; 9 Anzoátegui 8-7-11 27-30 31; 10 Zamora 8-4-14 21-32 28; 11 Rayo Zuliano 8-3-15 23-36 27; 12 Estudiantes de Mérida 8-2-16 26-39 26; 13 Portuguesa 8-4-14 24-35 25 (adj -3); 14 Yaracuyanos 4-6-16 23-45 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
  }
 ]
