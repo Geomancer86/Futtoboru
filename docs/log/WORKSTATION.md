@@ -764,3 +764,5 @@
 - 2026-12-03 · MERGE · R-297 @ d7720c2a (partial), folded (4 corrections) · 2018 World Cup; every World Cup 1930-2018 staged; validate 0 errors; branch deleted (D49). CLAIM R-299 World Cup squad clubs 2006-18.
 - 2026-12-03 · MERGE · ENG-GUARDS @ fc1ff13d · FUT-03 A-13 + A-14A (seed-neutral, test-only): EcsHotPathGuardTest - unwatched match allocates 1.66 B/tick (min of 8 rounds, assert <=16), source guard on 9 match/ecs update() methods (0 offenders); dead-ball share 9.9% unwatched 15 Hz / 12.2% watched 30 Hz, below A-14B's 20% threshold. Goldens unchanged. Branch deleted (D49).
 - 2026-12-03 · MERGE · R-296 @ 5d0d0256, folded; Marcelo duplicate merged · continental Europe 2014-18; validate 0 errors; branch deleted (D49). CLAIM R-300 Europe's other leagues + cup finals 2014-18.
+- 2026-12-03 · CLAIM · VIEW-FIREWORKS · FUT-03 E-06 fireworks at occasions only: ground openings + gala evenings after play (event hook + view)
+- 2026-12-03 · CLAIM · IQ-FIX · D31: GameDataTests.badPositionOrDribblingIsAnErrorAndTheSquadIsSkipped red on develop (everton squad null at :329)
