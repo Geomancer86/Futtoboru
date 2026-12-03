@@ -650,5 +650,168 @@
    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Saudi_Pro_League"
   ],
   "notes": "R-333: Saudi Pro League 2025-26 (28 August 2025 to 21 May 2026 as printed; every club shows 34 played): champion Al-Nassr (11th title as printed), second Al-Hilal 84 points, third Al-Ahli 81. Relegated as printed: Damac, Al-Okhdood, Al-Najma. No points deductions noted in the table. The title-deciding match and its date are not printed in the part read. Final table (rows pos team W-D-L GF-GA pts): 1 Al-Nassr 28-2-4 91-28 86; 2 Al-Hilal 25-9-0 85-27 84; 3 Al-Ahli 25-6-3 71-25 81; 4 Al-Qadsiah 23-8-3 83-34 77; 5 Al-Ittihad 16-7-11 55-48 55; 6 Al-Taawoun 15-8-11 59-46 53; 7 Al-Ettifaq 14-8-12 51-55 50; 8 Neom 12-9-13 43-48 45; 9 Al-Hazem 11-9-14 38-57 42; 10 Al-Fayha 10-8-16 41-54 38; 11 Al-Fateh 9-10-15 41-55 37; 12 Al-Khaleej 10-7-17 54-62 37; 13 Al-Shabab 8-11-15 44-57 35; 14 Al-Kholood 9-6-19 39-61 33; 15 Al-Riyadh 7-9-18 35-63 30; 16 Damac 6-11-17 32-55 29; 17 Al-Okhdood 5-5-24 27-70 20; 18 Al-Najma 3-7-24 32-76 16. checked in code (W+D+L = played, 3W+D = points, sum GF = sum GA, sum W = sum L): no differences. Table columns: team, W-D-L, GF-GA, points; printed order. Page read to character 100,000 of 186,738. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251210-copa-chile-2025-final-huachipato-v-deportes-limache",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-10",
+  "effective": "2025-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251210-copa-chile-2025-final-huachipato-v-deportes-limache",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_Chile"
+  ],
+  "notes": "R-333: Copa Chile 2025 final, 10 December 2025 (20:00 UTC-3), Estadio El Teniente, Rancagua: Huachipato 1-1 Deportes Limache, Huachipato won 4-3 on penalties (first title as printed). Goals: Villanueva 90+6' (Huachipato); Pons 53' (Deportes Limache). Referee Piero Maza. Attendance and line-ups not printed. Page read to character 100,000 of 111,065. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251217-copa-colombia-2025-final-atletico-nacional-v-independiente-medellin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-17",
+  "effective": "2025-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251217-copa-colombia-2025-final-atletico-nacional-v-independiente-medellin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_Colombia"
+  ],
+  "notes": "R-333: Copa Colombia 2025 final, two legs: Atlético Nacional won 1-0 on aggregate over Independiente Medellín (their eighth Copa Colombia title as printed). First leg, 13 December 2025 (17:00 UTC-5), Estadio Atanasio Girardot, Medellín: Atlético Nacional 0-0 Independiente Medellín, referee Jairo Mayorga. Second leg, 17 December 2025 (19:30 UTC-5), Estadio Atanasio Girardot, Medellín: Independiente Medellín 0-1 Atlético Nacional (Román 11'), referee Wilmar Roldán. Attendances, penalties and line-ups not printed. The page was read in two passes (characters 0-100,000 and from 100,000 of 137,501). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251116-copa-paraguay-2025-final-2-de-mayo-v-general-caballero-jlm",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-16",
+  "effective": "2025-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251116-copa-paraguay-2025-final-2-de-mayo-v-general-caballero-jlm",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_Paraguay"
+  ],
+  "notes": "R-333: Copa Paraguay 2025 final, 16 November 2025 (18:00 UTC-3), Estadio Río Parapití, Pedro Juan Caballero: 2 de Mayo 0-1 General Caballero (JLM) (Mareco 49'); General Caballero JLM won their first Copa Paraguay title as printed. Referee Derlis Benítez. Attendance and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250831-leagues-cup-2025-final-seattle-sounders-v-inter-miami",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-08-31",
+  "effective": "2025-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250831-leagues-cup-2025-final-seattle-sounders-v-inter-miami",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Leagues_Cup_final"
+  ],
+  "notes": "R-333: Leagues Cup 2025 final, 31 August 2025, Lumen Field, Seattle: Seattle Sounders FC 3-0 Inter Miami CF (Osaze De Rosario 26', Alex Roldán 84' pen., Rothrock 89'); extra time and penalties not printed; Seattle's first Leagues Cup title as printed. Attendance 69,314. Referee Juan Gabriel Calderón (Costa Rica); assistants Juan Mora and William Arrieta; fourth official Joe Dickerson (United States); VAR Érick Miranda (Mexico), assistant VAR Allen Chapman. Man of the match Alex Roldán. Cards: Inter Miami Sergio Busquets yellow 69', Yannick Bright yellow 82'; Seattle cards and red cards not printed. Seattle (manager Brian Schmetzer; captain Cristian Roldan) XI: 26 Andrew Thomas; 16 Alex Roldán; 28 Yeimar Gómez Andrade; 25 Jackson Ragen; 21 Reed Baker-Whiting; 18 Obed Vargas; 7 Cristian Roldan; 14 Paul Rothrock (off 90+1'); 9 Jesús Ferreira (off 78'); 10 Pedro de la Vega (off 61'); 95 Osaze De Rosario (off 61'); substitutes: 85 Kalani Kossa-Rienzi (on 61'), 75 Danny Leyva (on 61'), 93 Georgi Minoungou (on 78'), 20 Kim Kee-hee (on 90+1'); unused as printed: 24 Stefan Frei, 29 Jacob Castro, 3 Travian Sousa, 15 Jon Bell, 33 Cody Baker, 11 Albert Rusnák, 37 Snyder Brunell. Inter Miami (manager Javier Mascherano; captain Lionel Messi) XI: 19 Oscar Ustari; 17 Ian Fray (off 72'); 37 Maximiliano Falcón; 2 Gonzalo Luján (off 57'); 18 Jordi Alba; 7 Rodrigo De Paul; 42 Yannick Bright (off 85'); 5 Sergio Busquets; 21 Tadeo Allende; 10 Lionel Messi; 9 Luis Suárez; substitutes: 8 Telasco Segovia (on 57'), 14 Fafà Picault (on 72'), 30 Benjamin Cremaschi (on 85'); unused as printed: 25 William Yarbrough, 34 Rocco Ríos Novo, 6 Tomás Avilés, 15 Ryan Sailor, 32 Noah Allen, 57 Marcelo Weigandt, 11 Baltasar Rodríguez, 41 David Ruiz, 81 Santiago Morales. Page read to character 100,000 of 118,108. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-01",
+  "effective": "2026-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil"
+  ],
+  "notes": "R-333: Supercopa do Brasil 2026, 1 February 2026 (16:00 UTC-3), Arena BRB Mané Garrincha, Brasília: Flamengo 0-2 Corinthians (Gabriel Paulista 26', Yuri Alberto 90+7'); extra time and penalties not printed; champion Corinthians. Attendance 71,244. Referee Rafael Rodrigo Klein (Rio Grande do Sul); assistants Bruno Boschilia, Rafael da Silva Alves; fourth official Jonathan Benkenstein Pinheiro; fifth official Leila Naiara Moreira da Cruz; VAR Rodolpho Toski Marques; assistant VARs Cleriston Clay Barreto Rios, Emerson de Almeida Ferreira. Man of the match Breno Bidon. Cards: Flamengo Jorge Carrascal red 46'; Corinthians Breno Bidon 43', Memphis Depay 54', Gabriel Paulista 63', Matheus Pereira 90+3' (yellow). Flamengo (manager Filipe Luís; captain Giorgian de Arrascaeta) XI: Agustín Rossi; Guillermo Varela; Léo Ortiz; Léo Pereira; Alex Sandro; Erick Pulgar; Jorginho; Gonzalo Plata; Giorgian de Arrascaeta; Jorge Carrascal; Pedro; bench: Andrew, Ayrton Lucas, Danilo, Emerson Royal, Vitão, Nicolás de la Cruz, Lucas Paquetá, Evertton Araújo, Luiz Araújo, Everton, Samuel Lino, Bruno Henrique. Corinthians (manager Dorival Júnior; captain Gustavo Henrique) XI: Hugo Souza; Matheuzinho; Gustavo Henrique; Gabriel Paulista; Matheus Bidu; Raniele; André Carrillo; André; Breno Bidon; Yuri Alberto; Memphis Depay; bench: Felipe Longo, André Ramalho, Pedro Milans, Cacá, Hugo, Rodrigo Garro, Vitinho, Matheus Pereira, Charles, Pedro Raul, Kaio César, Gui Negão. Substitution minutes not printed in the summary. Page read to character 100,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260516-caf-confederation-cup-2026-final-usm-alger-v-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-16",
+  "effective": "2026-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260516-caf-confederation-cup-2026-final-usm-alger-v-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_CAF_Confederation_Cup_final"
+  ],
+  "notes": "R-333: CAF Confederation Cup 2025-26 final, two legs: aggregate 1-1, USM Alger won 8-7 on penalties (their second title as printed). Coaches Lamine N'Diaye (USM Alger), Motamed Gamal (Zamalek). FIRST LEG, 9 May 2026 (20:00 UTC+1), Stade du 5 Juillet, Algiers: USM Alger 1-0 Zamalek (Ahmed Khaldi 90+8' pen.). Attendance 50,000. Referee Dahane Beida (Mauritania). Captains Saâdi Radouani, Mohamed Shehata. Cards: USM Alger Loucif 17', Radouani 45', Malone 81' (yellow; the page's statistics list four yellows for USM Alger, the line-up three); Zamalek Banza 88', Abdelmaguid 90+6' (yellow), Bentayg second yellow and sent off 90+6'. USM Alger XI: Oussama Benbot; Che Malone; Hocine Dehiri; Saâdi Radouani (c); Haithem Loucif; Zakaria Draoui; Brahim Benzaza (off 86'); Islam Merili; Aimé Tendeng (off 73'); Ahmed Khaldi; Dramane Kamagaté (off 73'); substitutes: Kamel Soufi; Safieddine Atmania; Rayane Mahrouz (on 86'); Ilyes Chetti; Glody Likonza (on 73'); Omar Boularas; Moncif Boutaoui; Mohamed Bouderbala (on 73'); Riad Benayad. Zamalek XI: El Mahdy Soliman; Hossam Abdelmaguid; Mahmoud Hamdy; Mohamed Ismail; Mahmoud Bentayg (sent off 90+6'); Ahmed Fatouh (off 86'); Mohamed Shehata (c); Adam Kaied (off 73'); Abdallah El Said; Chico Banza (off 90+7'); Oday Dabbagh (off 86'); substitutes: Mohamed Awad; Mohamed Ibrahim; Ahmed Abdel Rahim (on 90+7'); Ahmed Rabie (on 86'); El Sayed Osama; Nasser Mansi; Seifeddine Jaziri; Ahmed Sherif (on 86'); Juan Alvina (on 73'). SECOND LEG, 16 May 2026 (21:00 UTC+3), Cairo International Stadium, Cairo: Zamalek 1-0 USM Alger (Oday Dabbagh 5' pen.). Attendance 46,200. Referee Pierre Atcho (Gabon). Captains Ahmed Fatouh (Zamalek), Saâdi Radouani. Cards: Zamalek Abdallah El Said 64'; USM Alger Hocine Dehiri 45+6' (yellow). Zamalek XI: El Mahdy Soliman (off 30'); Hossam Abdelmaguid; Mohamed Ibrahim; Mahmoud Hamdy; Ahmed Fatouh (c, off 82'); Mohamed Shehata; Adam Kaied (off 61'); Abdallah El Said; Chico Banza (off 61'); Juan Alvina; Oday Dabbagh (off 82'); substitutes: Mohamed Awad (on 30'); Mahmoud Hamdy (printed twice, No. 24 starting and No. 28 as substitute on 30'); Ahmed Abdel Rahim (on 82'); Ahmed Rabie (on 82'); El Sayed Osama; Mohamed El Sayed (on 61'); Nasser Mansi (on 82'); Seifeddine Jaziri (on 61'); Ahmed Sherif. USM Alger XI: Oussama Benbot; Che Malone; Hocine Dehiri; Saâdi Radouani (c); Haithem Loucif; Zakaria Draoui; Brahim Benzaza (off 90+2'); Islam Merili (off 69'); Aimé Tendeng; Ahmed Khaldi; Dramane Kamagaté (off 89'); substitutes: Kamel Soufi; Walid Kourdi; Safieddine Atmania; Rayane Mahrouz; Ilyes Chetti (on 90+2'); Glody Likonza (on 69'); Omar Boularas; Mohamed Bouderbala; Riad Benayad (on 89'). Shoot-out as printed (7-8): Zamalek El Said, Abdel Rahim, Abdelmaguid, Mansi, Jaziri, Alvina, El Sayed scored, Shehata missed (over the bar); USM Alger Draoui, Khaldi, Radouani, Benayad, Loucif, Chetti, Dehiri, Likonza (winning kick) scored. Page read to character 100,000 of 140,317. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260516-afc-champions-league-two-2025-26-final-gamba-osaka-v-al-nassr",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-16",
+  "effective": "2026-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260516-afc-champions-league-two-2025-26-final-gamba-osaka-v-al-nassr",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Champions_League_Two"
+  ],
+  "notes": "R-333: AFC Champions League Two 2025-26 final, 16 May 2026, King Saud University Stadium, Riyadh: Gamba Osaka 1-0 Al-Nassr (Deniz Hümmet, minute not printed); Gamba Osaka won their first title as printed. Extra time, penalties, attendance, referee and line-ups not printed. Page read to character 100,000 of 200,822. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
  }
 ]
