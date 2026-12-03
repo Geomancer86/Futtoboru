@@ -50,6 +50,9 @@ class DisciplineCaseTests extends BaseTest {
             p.setInjury(null);
             p.setSuspendedUntil(null);
         }
+        if (preston.getCommittee() != null) {
+            preston.getCommittee().setRuleScale(com.rndmodgames.futtoboru.engine.discipline.RuleBook.FAIR); // DIS-03: a fair posted book
+        }
         wednesday = game.getGameStartDate().plusDays(90).with(TemporalAdjusters.nextOrSame(DayOfWeek.WEDNESDAY));
         sure = DisciplineCases.defaults();
         sure.put("man-week-rate", 1000.0); // the first man offends
@@ -157,10 +160,10 @@ class DisciplineCaseTests extends BaseTest {
                 && c.getLetterId().equals(m.getId())).findFirst().orElseThrow();
         assertEquals(DisciplineCases.MSG_CASE, letter.getMessageType());
         assertTrue(ReplyMarks.awaiting(game, letter, wednesday.toLocalDate()));
-        // unanswered past its day: the apology is taken, nothing stalls
+        // unanswered past its day: the fair book fines him, nothing stalls
         DisciplineCases.daily(game, wednesday.plusDays(6), application.random(), messages());
         assertFalse(c.isOpen());
-        assertEquals("ACCEPT", c.getAnswer());
+        assertEquals("FINE", c.getAnswer(), "DIS-03: unanswered, the posted rule applies"); // re-pinned from ACCEPT
         assertFalse(ReplyMarks.awaiting(game, letter, wednesday.plusDays(6).toLocalDate()));
     }
 

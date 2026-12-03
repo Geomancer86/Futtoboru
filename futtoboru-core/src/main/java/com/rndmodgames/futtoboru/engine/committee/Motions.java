@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.discipline.RuleBook;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
@@ -68,6 +69,9 @@ public final class Motions {
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.nameKey(kind);
         }
+        if (RuleBook.isRuleKind(kind)) {
+            return "motion_kind_" + kind;
+        }
         return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
     }
@@ -99,6 +103,9 @@ public final class Motions {
                     && m.getPutOn().getMonthValue() == now.getMonthValue()) {
                 return "motion_this_month";
             }
+        }
+        if (RuleBook.isRuleKind(kind)) {
+            return RuleBook.targetOf(club, kind) == null ? "motion_rules_end" : null; // DIS-03
         }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.whyNot(club, kind, now);
@@ -188,8 +195,10 @@ public final class Motions {
         double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
                 : GroundWorks.isKind(kind) ? HARD_GROUND
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK : HARD_ADVERT;
+        boolean rules = RuleBook.isRuleKind(kind);
         for (CommitteeMember m : c.getMembers()) {
-            double gen = m.getGenerosity() - 0.5;
+            // DIS-03: on the rule book a close-fisted man wants the firmer hand and an open-handed one the softer
+            double gen = (m.getGenerosity() - 0.5) * (CommitteeMotion.RULES_STRICTER.equals(kind) ? -1 : 1);
             double office = (CommitteeMember.TREASURER.equals(m.getRole()) ? -0.1
                     : CommitteeMember.PRESIDENT.equals(m.getRole()) ? 0.05 : 0) - hard;
             double score = 0.5 + gen + mood + money + office;
@@ -201,7 +210,8 @@ public final class Motions {
                     at = i;
                 }
             }
-            votes.add(new MemberVote(m.getFullName(), m.getRole(), yes, reason(at, yes)));
+            votes.add(new MemberVote(m.getFullName(), m.getRole(), yes,
+                    rules && at == 0 ? "motion_reason_" + kind + (yes ? "_yes" : "_no") : reason(at, yes)));
         }
         return votes;
     }
@@ -260,6 +270,9 @@ public final class Motions {
     private static boolean carryOut(SaveGame game, Club club, ClubCommittee c, CommitteeMotion motion,
             LocalDateTime now, RandomSource root) {
         String kind = motion.getKind();
+        if (RuleBook.isRuleKind(kind)) {
+            return RuleBook.post(club, kind, now);
+        }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.start(club, kind, now);
         }

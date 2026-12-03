@@ -145,6 +145,8 @@ public class CommitteeScreenTable extends VisTable {
 
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
         add(motionsCard(currentGame, club, c)).colspan(2).top().left().growX().pad(gap).row();
+        // DIS-03: the club's rule book (scale of fines, how the men take it, the two rule motions)
+        add(rulesCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
         // GRD-03a: who owns the ground (landlord, rent, renewal, the choices)
         VisTable leaseCard = leaseCard(currentGame, club);
         if (leaseCard != null) {
@@ -171,6 +173,38 @@ public class CommitteeScreenTable extends VisTable {
             members.row();
         }
         add(members).colspan(2).top().left().growX().pad(gap);
+    }
+
+    /**
+     * DIS-03: the club's rule book: the posted scale and its fines, how the men take it in words + stars with the why
+     * line, and the two motions (a stricter or a softer scale) put through the same committee vote.
+     */
+    private VisTable rulesCard(SaveGame currentGame, Club club) {
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("rules_heading"), 2);
+        java.time.LocalDateTime now = currentGame.getGameDate();
+        String scale = com.rndmodgames.futtoboru.engine.discipline.RuleBook.scaleOf(club);
+        card.add(Cards.prose(LanguageModLoader.format("rules_posted",
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.discipline.RuleBook.scaleKey(scale))),
+                "text.primary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        for (String kind : com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.KINDS) {
+            card.add(Cards.prose(LanguageModLoader.format("rules_fine_line",
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.discipline.RuleBook.kindKey(kind)),
+                    Money.format(com.rndmodgames.futtoboru.engine.discipline.RuleBook.fineFor(club, kind))),
+                    "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        card.add(Cards.prose(LanguageModLoader.format("rules_third",
+                GameFormat.integer(com.rndmodgames.futtoboru.engine.discipline.RuleBook.HEARD_AT)), "text.secondary"))
+                .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        card.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.discipline.RuleBook.moodKey(club, now)),
+                com.rndmodgames.futtoboru.engine.discipline.RuleBook.moodStars(club, now), null, false))
+                .colspan(2).left().row();
+        card.add(Cards.prose(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.discipline.RuleBook.whyKey(club, now)),
+                "text.primary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        motionRow(card, currentGame, club, CommitteeMotion.RULES_STRICTER, now);
+        motionRow(card, currentGame, club, CommitteeMotion.RULES_SOFTER, now);
+        return card;
     }
 
     /** COM-01: the three motions the secretary may put (how the committee leans, or why not), then the minute book. */

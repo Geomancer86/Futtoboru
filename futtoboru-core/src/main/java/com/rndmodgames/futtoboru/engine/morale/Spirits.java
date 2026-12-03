@@ -182,6 +182,7 @@ public final class Spirits {
         Map<String, Double> rules = rules();
         for (Club club : ContractManager.uniqueClubs(game)) {
             weekly(game, club, today, rules);
+            com.rndmodgames.futtoboru.engine.discipline.RuleBook.weekly(club, today); // DIS-03: the men and the rule book
         }
     }
 
