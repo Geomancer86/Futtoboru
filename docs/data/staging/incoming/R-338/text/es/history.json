@@ -1,0 +1,435 @@
+{
+  "club": {
+    "nea-salamis-famagusta": {
+      "hook": "Un club de Famagusta exiliado en Lárnaca desde 1974, campeón de Chipre en 1992-93.",
+      "history": [
+        "El Nea Salamis Famagusta se fundó el 7 de marzo de 1948 y pasó a ser un club de refugiados tras la ocupación de Famagusta en 1974; su junta lo reactivó en Lárnaca. Juega en el estadio Ammochostos, con capacidad para 5.500 personas.",
+        "El club ganó la Copa de Chipre en 1989-90 y la Primera División en 1992-93, y ganó la Segunda División en 2025-26 para volver a la máxima categoría."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nea_Salamis_Famagusta_FC"
+      ]
+    },
+    "doxa-katokopias": {
+      "hook": "Un pequeño club del distrito de Nicosia, de Katokopia, fundado en 1954.",
+      "history": [
+        "El Doxa Katokopias se fundó en 1954 en Katokopia, en el distrito de Nicosia, en Chipre. Juega en el estadio Katokopia, con capacidad para 3.500 personas.",
+        "El club militó en la Segunda División en 2025-26 y terminó quinto de 16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doxa_Katokopias_FC"
+      ]
+    },
+    "enosis-neon-paralimni": {
+      "hook": "Un club de Paralimni formado en 1944, subcampeón de Primera División en 1974-75.",
+      "history": [
+        "El Enosis Neon Paralimni se fundó en abril de 1944 por la fusión de Heracles y People's Love (la ficha indica 1936). Juega en el estadio municipal de Paralimni, con capacidad para 5.800 personas.",
+        "El club fue subcampeón de Primera División en 1974-75, perdió cuatro finales de Copa entre 1974 y 1983 y ganó la Segunda División en 1968-69, 2014-15 y 2017-18. La página lo muestra decimocuarto de 14 y descendido en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enosis_Neon_Paralimni_FC"
+      ]
+    },
+    "karmiotissa-fc": {
+      "hook": "Un club de Pano Polemidia, en Limasol, fundado en 1979 y campeón de Segunda en 2015-16 y 2021-22.",
+      "history": [
+        "El Karmiotissa se fundó en 1979 en Pano Polemidia, Limasol. Su campo se indica como el estadio Ammochostos de Lárnaca, con capacidad para 5.500 personas, y como el estadio comunitario de Pano Polemidia.",
+        "El club ganó la Tercera División en 2012-13 y la Segunda en 2015-16 y 2021-22, y fue segundo en 2025-26, lo que le dio el ascenso a Primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karmiotissa_FC"
+      ]
+    },
+    "alki-larnaca": {
+      "hook": "Un club de Lárnaca de 1948, disuelto en 2014 y refundado en 2024.",
+      "history": [
+        "El Alki Larnaca se fundó el 10 de abril de 1948. Se disolvió el 6 de mayo de 2014 por problemas económicos y se refundó en mayo de 2024 como Alki 1948 Larnaca, hoy en la cuarta categoría.",
+        "Su campo es el estadio Neo GSZ, con capacidad para 13.032 personas. El club fue cinco veces subcampeón de Copa y ganó la Segunda División en 1959-60, 1981-82, 2000-01 y 2009-10."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alki_Larnaca_FC"
+      ]
+    },
+    "akritas-chlorakas": {
+      "hook": "Un club de la zona de Pafos, de Chloraka, fundado en 1971.",
+      "history": [
+        "El Akritas Chlorakas se fundó en 1971 en Chloraka, Pafos, y juega en el estadio municipal de Chloraka, con capacidad para 3.500 personas.",
+        "Ganó la Tercera División en 1976-77, 2008-09 y 2015-16 y la Copa de categorías inferiores en 2014-15; la página lo muestra duodécimo en Primera y descendido en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Akritas_Chlorakas"
+      ]
+    },
+    "alki-oroklini": {
+      "hook": "Un club de Oroklini de 1979 que llegó a la máxima categoría y desapareció en 2023.",
+      "history": [
+        "El club se fundó en 1979 como Omonia Oroklinis y pasó a llamarse Alki Oroklini en 2014. Jugaba en el estadio Ammochostos, con capacidad para 5.500 personas.",
+        "Ganó la Cuarta División en 2014-15 y la Segunda en 2016-17, y se disolvió en 2023 tras retirarse de la Segunda División."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alki_Oroklini"
+      ]
+    },
+    "ayia-napa-fc": {
+      "hook": "Un club de la localidad turística de Ayia Napa, formado en 1990 por una fusión.",
+      "history": [
+        "El Ayia Napa se fundó el 14 de julio de 1990 por la fusión de APEAN y ENAN. Su campo municipal tiene capacidad para 2.000 personas, así que en Primera jugó en Paralimni, con 5.800.",
+        "El club ganó la Segunda División en 2011-12 y 2013-14 y fue sexto de 16 en la Segunda División en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayia_Napa_FC"
+      ]
+    },
+    "omonia-aradippou": {
+      "hook": "Un club de Aradippou, cerca de Lárnaca, fundado en 1929.",
+      "history": [
+        "El Omonia Aradippou se fundó el 4 de abril de 1929 en Aradippou. Juega en el estadio municipal de Aradippou y en 2024-25 usó el estadio Antonis Papadopoulos de Lárnaca, con capacidad para 1.500 personas.",
+        "El club ganó la Segunda División en 1977-78, 1992-93 y 2023-24 y fue noveno de 14 en la Primera División de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Omonia_Aradippou"
+      ]
+    },
+    "othellos-athienou": {
+      "hook": "Un club de Athienou, en el distrito de Lárnaca, fundado en 1933.",
+      "history": [
+        "El Othellos Athienou se fundó en 1933 en Athienou. Juega en el estadio Giannis Papadakis; la página indica capacidades de 5.500 y de 2.000 personas.",
+        "El club ganó la Segunda División en 2022-23 y la Tercera en 1990-91 y 1993-94; fue undécimo de 16 en la Tercera División en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Othellos_Athienou_F.C."
+      ]
+    },
+    "aep-paphos": {
+      "hook": "Un club de Pafos formado en 2000 con APOP y Evagoras, disuelto en 2014.",
+      "history": [
+        "El AEP Paphos se formó en 2000 por la fusión de APOP y Evagoras y jugaba en el estadio Pafiako, con capacidad para 9.394 personas. Se disolvió el 9 de junio de 2014 para fusionarse con el AEK Kouklia en el Pafos FC.",
+        "Ganó la Segunda División en 2006 y 2008, y su última temporada en las tablas fue la 2012-13, en la que fue decimocuarto y descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AEP_Paphos_FC"
+      ]
+    },
+    "aek-kouklia": {
+      "hook": "Un club de Kouklia, en el distrito de Pafos, fundado en 1968 y fusionado en el Pafos FC en 2014.",
+      "history": [
+        "El AEK Kouklia se fundó el 20 de octubre de 1968 y jugaba en el estadio Pafiako de Pafos. Se disolvió el 9 de junio de 2014 para fusionarse con el AEP Paphos en el Pafos FC.",
+        "Ganó la Tercera División en 2011-12, fue subcampeón de Segunda en 2012-13 y jugó la Primera División de 2013-14, de la que descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AEK_Kouklia_F.C."
+      ]
+    },
+    "anagennisi-deryneia": {
+      "hook": "Un club de Deryneia fundado en 1920.",
+      "history": [
+        "El Anagennisi Deryneia se fundó en 1920 en Deryneia y juega en el campo Anagennisi, con capacidad para 5.800 personas.",
+        "El club ganó la Segunda División en 1998-99 y 2002-03; la página dice que ganó la Copa dos veces pero sin indicar los años. Ganó la Tercera División en 2025-26 y ascendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anagennisi_Deryneia_FC"
+      ]
+    },
+    "krasava-eny-ypsonas": {
+      "hook": "Un club del distrito de Limasol, de Ypsonas, formado en 2014 y adquirido en 2022.",
+      "history": [
+        "El club se formó el 14 de mayo de 2014 por la fusión de Enosi Neon Ypsona y Digenis Akritas Ipsona con el nombre de Enosi Neon Ypsona-Digenis, pasó a ser Ypsonas FC en mayo de 2019 y Krasava ENY Ypsonas tras la compra de julio de 2022.",
+        "Ganó la Segunda División en 2024-25 y fue décimo de 16 en la Primera División de 2025-26; juega en el estadio Stelios Chari."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krasava_ENY_Ypsonas_FC"
+      ]
+    },
+    "paeek-kyrenia": {
+      "hook": "Un club de Kyrenia exiliado en Nicosia desde 1974, fundado en 1953.",
+      "history": [
+        "El PAEEK se fundó el 10 de octubre de 1953 en Kyrenia y juega en el exilio, en Nicosia, desde la invasión turca de 1974. Juega en el estadio Keryneia Epistrofi, con capacidad para 2.500 personas.",
+        "En fútbol ganó la Segunda División en 2020-21 y la Tercera en 1991-92, 2002-03 y 2007-08; su sección de baloncesto ganó la liga chipriota en 1970, 1971 y 1972."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PAEEK_FC"
+      ]
+    },
+    "apop-kinyras-peyias": {
+      "hook": "Un club de Peyia formado en 2003 con dos equipos locales, campeón de Copa en 2008-09 y en quiebra en 2012.",
+      "history": [
+        "El APOP Kinyras se formó en 2003 por la fusión de APOP Peyias y Kinyras Empas y jugaba en el estadio municipal de Peyia, con capacidad para 3.828 personas.",
+        "Ganó la Tercera División en 2003-04, la Segunda en 2004-05 y 2006-07 y la Copa de Chipre en 2008-09, y se disolvió en 2012 tras su quiebra."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/APOP_Kinyras_Peyias_FC"
+      ]
+    },
+    "fc-botev-vratsa": {
+      "hook": "Un club de Vratsa de 1921 que volvió a la máxima categoría búlgara en los años 2020.",
+      "history": [
+        "El Botev Vratsa se fundó en 1921 y en 1957 se le unieron la mayoría de los clubes deportivos de la ciudad. Juega en el estadio Hristo Botev desde 1948, con capacidad para 25.000 personas, de ellas 8.935 sentadas.",
+        "El club fue tercero de la Primera Liga en 1970-71, ganó la Segunda Liga en 1963-64, 2010-11 y 2017-18 y fue noveno de 16 en la Primera Liga de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Botev_Vratsa"
+      ]
+    },
+    "sfc-etar-veliko-tarnovo": {
+      "hook": "Un club de Veliko Tarnovo fundado en 2013 tras la desaparición del antiguo Etar 1924.",
+      "history": [
+        "El club se fundó en 2013 como OFC Etar Veliko Tarnovo, poco después de que el Etar 1924 se disolviera por motivos económicos, y adoptó la sigla SFC Etar en junio de 2016. Juega en el estadio Ivaylo, con capacidad para 15.000 personas.",
+        "Ganó la Tercera Liga (grupo V) en 2015-16 y la Segunda Liga en 2016-17, y fue séptimo de 17 en la Segunda Liga de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SFC_Etar_Veliko_Tarnovo"
+      ]
+    },
+    "fc-septemvri-sofia": {
+      "hook": "Un club de Sofía de 1944 que fue absorbido por el CSKA entre 1969 y 1988.",
+      "history": [
+        "El Septemvri Sofia se fundó el 5 de noviembre de 1944 por la unión de Sportclub Sofia, Sokol y Vazrazhdane. Se fusionó con el CSKA Sofia en 1969 y volvió a ser independiente en 1988; hoy usa el estadio Dragalevtsi, con capacidad para 1.500 personas.",
+        "El club ganó la Copa de Bulgaria en 1959-60 y la Segunda Liga en 1955-56, 1958-59, 1997-98 y 2021-22, y jugó la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Septemvri_Sofia"
+      ]
+    },
+    "fc-dunav-ruse": {
+      "hook": "Un club de Ruse de 1949 que quebró en 2011 y fue reconstruido por sus aficionados.",
+      "history": [
+        "El Dunav Ruse se fundó el 16 de febrero de 1949 por la fusión de Dinamo y Rusenets. Se retiró del Grupo B en febrero de 2011 y se disolvió tras anunciar su quiebra; después nació el Dunav 2010, más tarde dirigido por la asociación de aficionados. Juega en el estadio Gradski, con capacidad para 13.000 personas.",
+        "El club fue cuarto de la Primera Liga en 1974-75 y 2016-17 y perdió la final de Copa de 1961-62. Ganó la Segunda Liga en 2015-16 y de nuevo en 2025-26, año en que ascendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Dunav_Ruse"
+      ]
+    },
+    "fc-tsarsko-selo-sofia": {
+      "hook": "Un club efímero de Sofía, fundado en 2015 y disuelto en 2022.",
+      "history": [
+        "El Tsarsko Selo se fundó el 1 de julio de 2015 y se fusionó con el Sofia 2010 en diciembre de 2015 bajo su propietario Stoyne Manolov. Jugaba en el Arena Tsarsko Selo, con capacidad para 1.550 personas.",
+        "El club ganó la Segunda Liga en 2018-19, fue noveno en la Primera Liga en 2020-21 y decimocuarto en 2021-22, y se disolvió el 22 de mayo de 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Tsarsko_Selo_Sofia"
+      ]
+    },
+    "fc-hebar-pazardzhik": {
+      "hook": "Un club de Pazardzhik de 1918 que desapareció en 2012 y se refundó en 2015.",
+      "history": [
+        "El Hebar se fundó el 31 de mayo de 1918 como Hristo Botev y después se llamó Botev Maritsa, Georgi Benkovski, Hebar y Hebar-Iskar. Dejó de existir en 2012 tras descender y se refundó como Hebar 1918 en 2015; juega en el estadio Georgi Benkovski, con capacidad para 13.000 personas.",
+        "El club ganó la Segunda Liga en 1988-89 y 1990-91 y la Tercera en 1986-87 y 2018-19, y fue décimo de 17 en la Segunda Liga de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Hebar_Pazardzhik"
+      ]
+    },
+    "fc-vitosha-bistritsa": {
+      "hook": "Un club de la aldea de Bistritsa, cerca de Sofía, fundado en 1958.",
+      "history": [
+        "El Vitosha Bistritsa se fundó en 1958 en Bistritsa. Su primer equipo se disolvió el 28 de septiembre de 2020, conservando solo las categorías inferiores, y el club se refundó en 2021; juega en el estadio Bistritsa, con capacidad para 2.500 personas.",
+        "El club ganó la Copa de la Liga Amateur de Bulgaria en 2012 y 2022 y juega hoy en la Tercera Liga Suroeste."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vitosha_Bistritsa"
+      ]
+    },
+    "fc-krumovgrad": {
+      "hook": "Un club de la pequeña ciudad de Krumovgrad, fundado en 1925 como Levski.",
+      "history": [
+        "El club se fundó en 1925 como Levski Krumovgrad, se refundó en 2005 como Levski 2005 y pasó a llamarse Krumovgrad en octubre de 2021. Juega en el estadio Krumovgrad, con capacidad para 3.000 personas, y en 2023-24 usó Komatevo, en Plovdiv.",
+        "Ganó la Tercera Liga en 2021-22 y esa temporada llegó a los octavos de final de la Copa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Krumovgrad"
+      ]
+    },
+    "fc-chernomorets-burgas": {
+      "hook": "Un club de Burgas de 1919 que desapareció en 2006.",
+      "history": [
+        "El Chernomorets Burgas se fundó el 1 de agosto de 1919 y se llamó Lyuboslav en 1944-58 y Botev en 1958-68. Se retiró de la V AFG a finales de 2006 por problemas económicos y se disolvió; jugaba en el estadio Chernomorets, con capacidad para 22.000 personas.",
+        "El club fue quinto en la máxima categoría en 1979 y 1984 y perdió la final de la Copa de Bulgaria en 1989."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chernomorets_Burgas"
+      ]
+    },
+    "fc-lyubimets": {
+      "hook": "Un club de Lyubimets de 1921, restaurado en 2007 tras desaparecer en 1994.",
+      "history": [
+        "El club se fundó en 1921 como Maritsa, pasó a ser Strela en 1947 y Lyubimets en los años sesenta, se disolvió hacia 1993-94 y se restauró en 2007 como Lyubimets 2007. Juega en el estadio municipal, con capacidad para 4.000 personas.",
+        "Su mejor resultado fue el segundo puesto del Grupo B en 2012-13; hoy juega en la cuarta categoría, la A RFG Haskovo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lyubimets_2007"
+      ]
+    },
+    "fc-haskovo-1957": {
+      "hook": "Un club de Haskovo que pasó por una interrupción y una refundación en los años 2010.",
+      "history": [
+        "La página da fechas de fundación contradictorias (2009 en la ficha, 1947 como Dinamo en el texto); el club se refundó como Haskovo 1957 y, al no obtener licencia para 2015-16, desapareció durante tres años. Su campo es el estadio de Haskovo, con capacidad para 9.000 personas.",
+        "Fue subcampeón del Grupo B en 2013-14 y jugó en la cuarta categoría, la A RFG Haskovo, en la que fue segundo en 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Haskovo"
+      ]
+    },
+    "pfc-kaliakra-kavarna": {
+      "hook": "Un club de Kavarna de 1922, en la máxima categoría en 2010-11 y disuelto en 2020.",
+      "history": [
+        "El Kaliakra Kavarna se fundó en 1922 y usa su nombre desde 1957. Juega en el estadio de Kavarna, construido en 1967, con capacidad para 5.000 personas. El club original se disolvió por insolvencia en 2020 y se describe al FC Kaliakra 1 (2018) como su probable sucesor.",
+        "El club ganó el Grupo B en 2009-10, tras ser segundo en 2007-08, y fue duodécimo de la A PFG en 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Kaliakra_Kavarna"
+      ]
+    },
+    "fc-lokomotiv-gorna-oryahovitsa": {
+      "hook": "Un club ferroviario de Gorna Oryahovitsa, fundado en 1932.",
+      "history": [
+        "El club nació en 1932 como Club Deportivo Ferroviario, se fusionó con el SC Borislav en 1944 y pasó a ser Lokomotiv en 1945. Juega en el estadio Lokomotiv desde 1956, con capacidad para 10.500 personas.",
+        "Fue octavo de la Primera Liga tres veces (1989-90, 1990-91 y 1993-94), ganó la Segunda Liga en 1962-63 y la Tercera en 2023-24, y fue decimocuarto de 17 en la Segunda Liga de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lokomotiv_Gorna_Oryahovitsa"
+      ]
+    },
+    "fc-pirin-gotse-delchev": {
+      "hook": "Un club de Gotse Delchev fundado en 1925 como Pirin Nevrokop.",
+      "history": [
+        "El Pirin Gotse Delchev se fundó en 1925 como Pirin Nevrokop y juega en el estadio Gradski, con capacidad para 5.000 personas.",
+        "Ganó la B PFG Oeste en 2011-12; la página lo sitúa en la cuarta categoría y su ficha muestra la Tercera Liga Suroeste en 2025-26, decimosexto y descendido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Pirin_Gotse_Delchev"
+      ]
+    },
+    "fc-botosani": {
+      "hook": "Un club moldavo de 2001 que llegó a la máxima categoría rumana en los años 2010.",
+      "history": [
+        "El FC Botoșani se fundó en 2001 como sucesor de equipos anteriores de la ciudad (Venus, Flamura Roșie, Textila, Unirea, CS Botoșani). Juega en el estadio municipal de Botoșani, con capacidad para 7.782 personas.",
+        "El club ganó la Liga III en 2003-04 y la Liga II en 2012-13 y juega en la Liga I."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Botosani"
+      ]
+    },
+    "cs-gaz-metan-medias": {
+      "hook": "Un club de Mediaș de 1945 que jugó en la Liga I y se disolvió en 2022.",
+      "history": [
+        "El Gaz Metan Mediaș nació en 1945 como Karres Mediaș y tuvo muchos nombres antes de adoptar definitivamente el de Gaz Metan en 1963. Se disolvió en 2022 tras ser decimosexto en la Liga I de 2021-22; jugaba en el estadio Gaz Metan, con capacidad para 7.814 personas.",
+        "El club ganó la Liga II en 1999-2000 y 2015-16 y la Liga III en 1972-73, 1976-77 y 1992-93, y perdió la final de Copa de 1951."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Gaz_Metan_Mediaș"
+      ]
+    },
+    "cs-pandurii-targu-jiu": {
+      "hook": "Un club de Târgu Jiu de 1962 que fue subcampeón de la Liga I en 2012-13.",
+      "history": [
+        "El Pandurii se fundó en 1962 por la fusión de Flacăra-Unirea y CIL Târgu Jiu y se disolvió el 20 de octubre de 2022. Jugaba en el estadio Tudor Vladimirescu, inaugurado en 2019, con capacidad para 12.518 personas.",
+        "El club fue subcampeón de la Liga I en 2012-13 y tercero en 2015-16, ganó la Liga II en 2004-05 y perdió la final de la Copa de la Liga de 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Pandurii_Târgu_Jiu"
+      ]
+    },
+    "afc-chindia-targoviste": {
+      "hook": "Un club de Târgoviște fundado en 2010 tras una disputa por el antiguo FCM Târgoviște.",
+      "history": [
+        "El Chindia se fundó el 11 de agosto de 2010 tras una disputa con el propietario del FCM Târgoviște, que se trasladó a Șotânga. Juega en el estadio Eugen Popescu, inaugurado en 1982 y reabierto en 2023 tras su reconstrucción.",
+        "El club ganó la Liga III en 2010-11 y 2014-15 y la Liga II en 2018-19, y figura en la Liga II para 2026-27."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AFC_Chindia_Târgoviște"
+      ]
+    },
+    "acs-poli-timisoara": {
+      "hook": "Un club de Timișoara creado en 2012 al trasladar el ACS Recaș, en quiebra en 2021.",
+      "history": [
+        "El ACS Poli Timișoara se creó en 2012 cuando el ACS Recaș se trasladó a Timișoara y jugó casi toda su historia en el estadio Dan Păltinișanu. Quebró en septiembre de 2021 y fue excluido de la Liga III.",
+        "El club ganó la Liga II en 2014-15, llegó a las semifinales de Copa y a la final de la Copa de la Liga en 2016-17, y jugó por última vez la Liga III de 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ACS_Poli_Timișoara"
+      ]
+    },
+    "inter-ilfov-clinceni": {
+      "hook": "Un club de Buftea que pasó a ser el Academica Clinceni y llegó a la Liga I.",
+      "history": [
+        "El club se fundó en 2005 como CS Buftea y jugó como Academica Clinceni desde 2015 hasta que cesó su actividad sénior en 2022; una nueva entidad continúa como Inter Ilfov. Juega en el estadio Clinceni, inaugurado en 2011, con capacidad para 4.500 personas.",
+        "Ganó la Liga III en 2011-12 y fue subcampeón de la Liga II en 2014-15 y 2018-19."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Academica_Clinceni"
+      ]
+    },
+    "cs-mioveni": {
+      "hook": "Un club de Mioveni formado en 2000 y disuelto en 2025.",
+      "history": [
+        "El club se fundó en 2000 como AS Mioveni 2000, se fusionó con el Dacia Pitești en 2001 y se llamó Dacia Mioveni hasta 2010 y CS Mioveni después. Se disolvió en 2025 y jugaba en el estadio Orășenesc, con capacidad para 10.000 personas.",
+        "Ganó la Liga III en 2002-03, fue subcampeón de la Liga II en 2006-07 y 2014-15 y ganó la promoción de la Liga II en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Mioveni"
+      ]
+    },
+    "fcu-1948-craiova": {
+      "hook": "Un club de Craiova que reclama la historia del antiguo Universitatea; los tribunales dieron el palmarés de 1948-91 al CS Universitatea.",
+      "history": [
+        "La página del FCU 1948 Craiova muestra tres fechas de fundación (1991, 2013 y 2017) y los nombres FC Universitatea, FC U Craiova y U Craiova 1948. La describe como un club distinto del CS Universitatea Craiova, al que la LPF reconoce como sucesor del equipo original.",
+        "Ganó la Liga II en 2005-06 y 2020-21 y la Liga III en 2019-20, y fue excluido de la Liga III de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_U_Craiova_1948"
+      ]
+    },
+    "afc-unirea-04-slobozia": {
+      "hook": "Un club de Slobozia de 1955, refundado en 2004, campeón de la Liga II en 2023-24.",
+      "history": [
+        "El Unirea Slobozia nació en 1955 como Combil Slobozia, fue absorbido por el combinado de fertilizantes Amonil en los años setenta y se refundó como Unirea 04 en 2004. Juega en el estadio 1 Mai, con capacidad para 6.000 personas.",
+        "El club ganó la Liga II en 2023-24, jugó la Liga I de 2025-26 y descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unirea_Slobozia"
+      ]
+    },
+    "fc-vaslui": {
+      "hook": "Un club de Vaslui de 2002 que fue subcampeón de Rumanía en 2011-12 y desapareció en 2014.",
+      "history": [
+        "El FC Vaslui se fundó en 2002 y se disolvió en 2014 tras descender y no obtener licencia; un equipo de aficionados mantuvo el nombre hasta 2018. Jugaba en el estadio municipal, inaugurado en 1972.",
+        "El club ganó la Liga II en 2004-05, perdió la final de Copa de 2009-10, compartió la Copa Intertoto de 2008 y fue subcampeón de la Liga I en 2011-12."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vaslui"
+      ]
+    },
+    "fk-csikszereda-miercurea-ciuc": {
+      "hook": "Un club de la minoría húngara de Miercurea Ciuc, refundado en 2010, en la Liga I en 2025-26.",
+      "history": [
+        "El FK Csíkszereda remonta sus nombres a Csíkszereda (1904) y AEF (1919), pasando por Tractorul y Rapid; se retiró antes de 2000-01 por falta de fondos y se refundó en 2010. Juega en el estadio municipal.",
+        "El club ganó la Liga III en 2018-19 y fue undécimo de 16 en la Liga I de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Csíkszereda_Miercurea_Ciuc"
+      ]
+    },
+    "afc-dunarea-calarasi": {
+      "hook": "Un club de Călărași de 1962 que empezó como Celuloza y llegó a la Liga I.",
+      "history": [
+        "El club nació en 1962 como Celuloza Călărași y es el Dunărea desde 1994, tras pasar por Oțelul y Sportul. Juega en el estadio Ion Comșa, con capacidad para 10.400 personas.",
+        "Ganó la Liga II en 2017-18 y la Liga III seis veces, la última en 2014-15, y juega en la Liga III."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Dunărea_Călărași"
+      ]
+    },
+    "fc-metaloglobus-bucuresti": {
+      "hook": "Un club obrero de Bucarest de 1936 que llegó a la Liga I en los años 2020.",
+      "history": [
+        "El Metaloglobus București se fundó en 1936; el 1923 de su escudo es la fundación de las fábricas Metaloglobus. Juega en el estadio Metaloglobus, en Pantelimon, con capacidad para 1.000 personas.",
+        "El club ganó la Liga IV de Bucarest en 2010-11 y la Liga III en 2016-17, y descendió de la Liga I tras ser decimosexto en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metaloglobus_București"
+      ]
+    }
+  },
+  "person": {}
+}
