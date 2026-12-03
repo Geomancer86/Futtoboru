@@ -381,6 +381,10 @@ public final class MatchVoices {
         VARIANTS.put("referee_kickoff", 2);
         VARIANTS.put("referee_appeal_stood", 2);
         VARIANTS.put("referee_appeal_denied", 2);
+        // ERA-1891-VIEW: the same from 1891-92, the referee on the field and two linesmen on the lines
+        VARIANTS.put("referee_kickoff_lm", 2);
+        VARIANTS.put("referee_appeal_stood_lm", 2);
+        VARIANTS.put("referee_appeal_denied_lm", 2);
         // ECS-PARITY: a corner of an ECS match (the touchline reporter has no line for it)
         VARIANTS.put("corner", 3);
         // CMP-02: the reporter's period sentences of an instant match (stored facts and why codes only)
@@ -521,6 +525,7 @@ public final class MatchVoices {
         ticker.ground(log.surface(), log.wetness());
         if (crew != null) {
             ticker.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
+            ticker.linesmen(crew.linesmen()); // ERA-1891-VIEW
         }
         Picker corners = new Picker(matchKey, text);
         for (MatchEvent e : log.events()) {

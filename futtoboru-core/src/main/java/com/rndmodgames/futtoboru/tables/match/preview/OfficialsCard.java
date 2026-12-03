@@ -46,14 +46,20 @@ public final class OfficialsCard {
         Club home = save.getClubById(match.getHomeClubId());
         Club away = save.getClubById(match.getAwayClubId());
         addRow(card, LanguageModLoader.getValue("official_referee"), crew.referee(), mine, seen);
-        addRow(card, umpireLabel(home), crew.homeUmpire(), mine, seen);
-        addRow(card, umpireLabel(away), crew.awayUmpire(), mine, seen);
+        addRow(card, umpireLabel(home, crew.linesmen()), crew.homeUmpire(), mine, seen);
+        addRow(card, umpireLabel(away, crew.linesmen()), crew.awayUmpire(), mine, seen);
         return card;
     }
 
     /** "Preston North End's umpire" */
     public static String umpireLabel(Club club) {
-        return LanguageModLoader.format("official_umpire_of", club != null && club.getName() != null ? club.getName() : "?");
+        return umpireLabel(club, false);
+    }
+
+    /** "Preston North End's umpire", or "Preston North End's linesman" from 1891-92 (ERA-1891-VIEW) */
+    public static String umpireLabel(Club club, boolean linesmen) {
+        return LanguageModLoader.format(linesmen ? "official_linesman_of" : "official_umpire_of",
+                club != null && club.getName() != null ? club.getName() : "?");
     }
 
     /** a label and an official's entry on one row of {@code table} */

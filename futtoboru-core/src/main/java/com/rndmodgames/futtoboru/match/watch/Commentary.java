@@ -32,6 +32,12 @@ public final class Commentary {
     private String referee;
     private String homeUmpire;
     private String awayUmpire;
+    /**
+     * ERA-1891-VIEW: from 1891-92 the referee decides on the field and the club men are linesmen. A token with
+     * {@code watch_cm_<token>_lm_<n>} (or {@code _lm_named_<n>}) variants is then told from those; the umpires' lean
+     * is never told (linesmen did not decide) and a disputed goal is always the referee's ruling.
+     */
+    private boolean linesmen;
 
     /**
      * ECS-REF-NAMES: the tokens that have {@code watch_cm_<token>_named_<n>} variants naming the officials: {7} the
@@ -71,6 +77,11 @@ public final class Commentary {
         this.awayUmpire = known ? awayUmpire : null;
     }
 
+    /** ERA-1891-VIEW: true from 1891-92 (a referee on the field and two linesmen), false in the umpire era. */
+    public void linesmen(boolean linesmen) {
+        this.linesmen = linesmen;
+    }
+
     /** The line for an event, or null when there is nothing to report (a refused appeal, a quiet kind). */
     public String line(MatchEvent e) {
         if (done.containsKey(e)) {
@@ -88,16 +99,17 @@ public final class Commentary {
             return null;
         }
         String token = token(e);
-        if (token == null) {
-            return null;
+        if (token == null || (linesmen && "appeal_refused".equals(token) && !e.crowdSwayed())) {
+            return null; // ERA-1891-VIEW: a refusal the umpires' lean decided has no place in the linesmen era
         }
         String text = pick(token, e, 0);
         if (e.type() == MatchEventType.DISPUTED_GOAL) {
-            String verdict = (e.refereeCalled() ? "disputed_ref_" : "disputed_ump_") + (e.goalStood() ? "stood" : "off");
+            String verdict = (e.refereeCalled() || linesmen ? "disputed_ref_" : "disputed_ump_")
+                    + (e.goalStood() ? "stood" : "off");
             text = text + " " + pick(verdict, e, 1);
         }
-        if (appeal(e) && e.leanDecided()) {
-            // B-19 V10 (MATCH_VOICES 5.1): the umpires' lean, or the crowd's roar, decided it
+        if (appeal(e) && e.leanDecided() && (e.crowdSwayed() || !linesmen)) {
+            // B-19 V10 (MATCH_VOICES 5.1): the umpires' lean (umpire era only), or the crowd's roar, decided it
             text = text + " " + pick(e.crowdSwayed() ? "voice_crowd" : "voice_lean", e, 2);
         }
         String flavour = flavour(e);
@@ -154,10 +166,7 @@ public final class Commentary {
 
     /** Variant of a token for this event: hash of the event, stepped on when it is the one used last. */
     private String pick(String token, MatchEvent e, int salt) {
-        String base = "watch_cm_" + token + "_";
-        if (named(token, e)) {
-            base = base + "named_";
-        }
+        String base = base(token, e);
         int n = variants(base);
         if (n == 0) {
             return LanguageModLoader.getValue(base + 1);
@@ -174,15 +183,31 @@ public final class Commentary {
                 appealingHome ? awayUmpire : homeUmpire, homeUmpire);
     }
 
-    /** ECS-REF-NAMES: true when the officials are known and the token has named variants for this event */
+    /**
+     * The key prefix of a token's variants for this event: in the linesmen era (ERA-1891-VIEW) its {@code _lm_named_}
+     * or {@code _lm_} set when the bundle holds one, else the {@code _named_} set when the officials can be named, else
+     * the plain set.
+     */
+    String base(String token, MatchEvent e) {
+        String plain = "watch_cm_" + token + "_";
+        boolean named = named(token, e);
+        if (linesmen) {
+            if (named && variants(plain + "lm_named_") > 0) {
+                return plain + "lm_named_";
+            }
+            if (variants(plain + "lm_") > 0) {
+                return plain + "lm_";
+            }
+        }
+        return named && variants(plain + "named_") > 0 ? plain + "named_" : plain;
+    }
+
+    /** ECS-REF-NAMES: true when the officials are known and the token may name them for this event */
     private boolean named(String token, MatchEvent e) {
         if (referee == null || !NAMED.contains(token)) {
             return false;
         }
-        if (token.startsWith("kickoff") && e.data() != 1) {
-            return false; // a restart after a goal is not the start of a half
-        }
-        return variants("watch_cm_" + token + "_named_") > 0;
+        return !token.startsWith("kickoff") || e.data() == 1; // a restart after a goal is not the start of a half
     }
 
     private String flavour(MatchEvent e) {
