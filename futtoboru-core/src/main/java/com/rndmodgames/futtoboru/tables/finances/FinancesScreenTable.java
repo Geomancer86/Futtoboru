@@ -328,6 +328,20 @@ public class FinancesScreenTable extends VisTable {
         t.row();
     }
 
+    /** FIN-OD: an expense row whose amount label carries {@code name} (for the headless tests) */
+    private void namedRow(VisTable t, String name, String category, BigDecimal amount) {
+        BigDecimal money = amount != null ? amount : BigDecimal.ZERO;
+        category(t, category);
+        VisLabel l = hover(new VisLabel(Money.format(money)), money);
+        l.setName(name);
+        l.setAlignment(Align.right);
+        if (money.signum() == 0) {
+            l.setColor(UiTheme.color("text.muted"));
+        }
+        t.add(l).right().minWidth(UiTheme.size("col.long"));
+        t.row();
+    }
+
     /** BUG-09: a season-income row: label and amount */
     private void plainRow(VisTable t, String key, BigDecimal season) {
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
@@ -465,11 +479,35 @@ public class FinancesScreenTable extends VisTable {
             category(d, LanguageModLoader.getValue("finances_debt_owed"));
             amount(d, debt, "state.negative");
             d.row();
-            displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_bank"), BudgetManager.bankDebt(club));
+            namedRow(d, "finance-overdraft", LanguageModLoader.getValue("finances_debt_bank"),
+                    BudgetManager.bankDebt(club));
             displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_patrons"), BudgetManager.patronDebt(club));
         }
-        displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_facility"), b.getFacilityLimit());
+        namedRow(d, "finance-overdraft-limit", LanguageModLoader.getValue("finances_debt_facility"),
+                b.getFacilityLimit());
+        // FIN-OD: this week's interest at Bank Rate plus the margin, the rate and why it stands where it does
+        java.time.LocalDate today = currentGame != null && currentGame.getGameDate() != null
+                ? currentGame.getGameDate().toLocalDate() : null;
+        if (today != null) {
+            namedRow(d, "finance-overdraft-interest", LanguageModLoader.getValue("finances_debt_interest_week"),
+                    BudgetManager.weeklyInterest(club, today));
+        }
         displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_interest"), b.getActualInterest());
+        if (today != null) {
+            com.rndmodgames.futtoboru.engine.finances.BankRate.Change now = com.rndmodgames.futtoboru.engine.finances
+                    .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.series(), today);
+            if (now != null) {
+                VisLabel rate = Cards.tinted(LanguageModLoader.format("finances_bank_rate_line",
+                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(now.rate()),
+                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(today))),
+                        "text.primary");
+                rate.setName("finance-bank-rate");
+                d.add(rate).colspan(2).left().padTop(UiTheme.space("xxs")).row();
+                VisLabel why = Cards.prose(BudgetManager.bankRateWhy(today), "text.secondary");
+                why.setName("finance-bank-why");
+                d.add(why).colspan(2).left().growX().row();
+            }
+        }
         int level = BudgetManager.debtLevel(club);
         if (level > 0) {
             d.add(Cards.tinted(LanguageModLoader.getValue(DEBT_LEVEL[level]), level >= 3 ? "state.negative" : "state.warning"))

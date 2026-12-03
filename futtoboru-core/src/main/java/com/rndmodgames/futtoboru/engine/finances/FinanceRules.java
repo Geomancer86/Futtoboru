@@ -42,6 +42,16 @@ public final class FinanceRules {
     public static final String TRAINING_MAX = "training-max";
     public static final String ENTERTAINMENT_MIN = "entertainment-min";
     public static final String ENTERTAINMENT_MAX = "entertainment-max";
+    /** FIN-OD: points a year over Bank Rate an overdraft costs */
+    public static final String OVERDRAFT_MARGIN = "overdraft-margin";
+    /** FIN-OD: share of an owned ground's value the bank lends against */
+    public static final String OVERDRAFT_GROUND_SHARE = "overdraft-ground-share";
+    /** FIN-OD: pounds a fully generous guarantor of a League club stands for */
+    public static final String OVERDRAFT_GUARANTEE_LEAGUE = "overdraft-guarantee-league";
+    /** FIN-OD: pounds a fully generous guarantor of any other club stands for */
+    public static final String OVERDRAFT_GUARANTEE_OTHER = "overdraft-guarantee-other";
+    /** FIN-OD: share of the limit at which the bank writes that it is near */
+    public static final String OVERDRAFT_NEAR_SHARE = "overdraft-near-share";
 
     private static GameData cachedFor;
     private static Map<String, BigDecimal> cached;
@@ -75,6 +85,11 @@ public final class FinanceRules {
         m.put(TRAINING_MAX, new BigDecimal("0.80"));
         m.put(ENTERTAINMENT_MIN, new BigDecimal("0.10"));
         m.put(ENTERTAINMENT_MAX, new BigDecimal("0.30"));
+        m.put(OVERDRAFT_MARGIN, new BigDecimal("1"));
+        m.put(OVERDRAFT_GROUND_SHARE, new BigDecimal("0.1"));
+        m.put(OVERDRAFT_GUARANTEE_LEAGUE, new BigDecimal("100"));
+        m.put(OVERDRAFT_GUARANTEE_OTHER, new BigDecimal("50"));
+        m.put(OVERDRAFT_NEAR_SHARE, new BigDecimal("0.8"));
         return m;
     }
 

@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1191,
+  "next": 1196,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1133,7 +1133,12 @@
       "training-min": 1187,
       "training-max": 1188,
       "entertainment-min": 1189,
-      "entertainment-max": 1190
+      "entertainment-max": 1190,
+      "overdraft-margin": 1191,
+      "overdraft-ground-share": 1192,
+      "overdraft-guarantee-league": 1193,
+      "overdraft-guarantee-other": 1194,
+      "overdraft-near-share": 1195
     },
     "advice-rule": {
       "form-good-from": 1112,

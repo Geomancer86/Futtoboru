@@ -558,6 +558,68 @@ class MatchResultTickerLayoutTest extends BaseTest {
     }
 
     /**
+     * ECS-PARITY: a match the ECS engine played ({@code EcsParityTests.playedByEcs}): the ticker tells its own shots,
+     * saves, corners, fouls, offsides and the man hurt at their minutes beside the goals; "Key events" keeps the goals
+     * and the man hurt but no shot; the full-time panel shows the counts of its log; all inside the panel at every size.
+     */
+    @Test
+    void theTickerAndThePanelOfAnEcsMatchTellItsOwnEventsAndFit() {
+        com.rndmodgames.futtoboru.engine.report.EcsParityTests.playedByEcs(world.game, match, home, away);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                float minute = MinuteTicker.SECONDS / MinuteTicker.MINUTES;
+                screen.advanceTicker(7 * minute + 0.01f);
+                settle(stage);
+                List<MatchVoices.Line> now = screen.tickerLinesNow();
+                assertTrue(now.stream().anyMatch(l -> l.minute() == 4 && l.text().contains("Ross")),
+                        where + ": the shot is told " + now);
+                assertTrue(now.stream().anyMatch(l -> l.minute() == 4 && l.text().contains("Smalley")),
+                        where + ": the keeper's save is told " + now);
+                assertTrue(now.stream().anyMatch(l -> l.minute() == 6 && l.text().contains("Preston")),
+                        where + ": the corner is told " + now);
+                assertFalse(now.stream().anyMatch(l -> l.minute() > 7), where + ": nothing later yet");
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where + " early on");
+
+                screen.advanceTicker(24 * minute);
+                settle(stage);
+                now = screen.tickerLinesNow();
+                assertTrue(now.stream().anyMatch(l -> l.minute() == 30 && l.text().contains("Holt")),
+                        where + ": the man hurt is told " + now);
+                assertTrue(now.stream().anyMatch(l -> l.minute() == 21), where + ": the offside is told " + now);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where + " at the half hour");
+
+                press(screen, "ticker-mode-KEY");
+                settle(stage);
+                for (MatchVoices.Line l : screen.tickerLinesNow()) {
+                    assertTrue(l.key(), where + ": not a key event " + l);
+                }
+                assertTrue(screen.tickerLinesNow().stream().anyMatch(l -> l.minute() == 30), where + ": the man hurt");
+                assertFits(stage, screen, where + " key events");
+                press(screen, "ticker-mode-ALL");
+
+                screen.skipTicker();
+                settle(stage);
+                Group panel = screen.findActor("result-full-time");
+                assertNotNull(panel, where);
+                assertNull(screen.findActor(MatchStatsTable.NO_COUNT), where + ": every row has its count");
+                MatchStats stats = MatchStats.of(match);
+                assertEquals(2, stats.value(MatchStats.Row.CORNERS, true), where);
+                assertEquals(3, stats.value(MatchStats.Row.SHOTS, true), where);
+                assertNoBareDash(screen, where);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where + " at full time");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /**
      * REF-01: the referee takes charge on the ticker at the kick-off; the result's facts name him and both umpires in
      * words and stars, and the report says who refereed; all inside the panel at every size.
      */

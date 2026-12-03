@@ -61,7 +61,7 @@ WEEKDAYS = {"monday", "tuesday", "wednesday", "thursday", "friday", "saturday", 
 CUP_ROUNDS = {"quarter-final", "semi-final", "final"}  # counted back from the final
 NEUTRAL_GATES = {"association", "shared", "home"}  # who books the gate of a tie at a neutral ground
 CUP_EXEMPT_RULES = {"previous-run"}  # VAL-03: clubs that reached `round` last season skip the qualifying rounds
-SEASON_HISTORY_KINDS = {"agm", "election", "re-election", "vote", "other"}
+SEASON_HISTORY_KINDS = {"agm", "election", "re-election", "vote", "adjustment", "other"}  # adjustment: a points change (SJ-89)
 LATER_DRAWS = {"open-draw", "bracket"}  # each round drawn after the one before, or paired by the first draw
 MONTHDAY_RE = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 DAYS_IN_MONTH = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
@@ -270,7 +270,10 @@ SPECS = {
     # career never reads it (ReferenceDataGuardTest); the history screens may
     "season_history": {"id": ("str", True), "kind": ("enum:season_history_kind", True), "date": ("date", False),
                        "clubs": ("refs:club", False), "summary": ("str", True),
-                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False),
+                       # SJ-89: kind `adjustment` = a real points change that reproduces the published table
+                       # (Sunderland -2, 1890-91): one club in `clubs`, the `edition` it applies to, signed `points`
+                       "edition": ("str", False), "points": ("int", False)},
     # VAL-03: a sourced move of a man between two clubs inside one season (the one way he may be in two squads)
     "squad_move": {"person": ("ref:person", True), "from": ("ref:club", True), "to": ("ref:club", True),
                    "date": ("date", False), "source": ("str", True)},
@@ -462,6 +465,9 @@ SPECS = {
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
     "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
+    # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
+    "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -502,6 +508,7 @@ PACK_FILES = {
     "inbox/delegation.json": ("delegation_rule", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
+    "finances/bank_rate.json": ("bank_rate", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "internationals/home_championship.json": ("international_match", None),
@@ -634,6 +641,17 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.qualifyingRounds", f"{q} is outside 0-10")
         if is_int(pc) and (pc < 2 or pc & (pc - 1)):
             rep.error(f"{where}.properClubs", f"{pc} is not a power of two (the first round proper is a knockout)")
+    elif spec_name == "season_history":
+        adj = rec.get("kind") == "adjustment"
+        if adj:
+            if not (isinstance(rec.get("clubs"), list) and len(rec["clubs"]) == 1):
+                rep.error(f"{where}.clubs", "an `adjustment` names exactly one club")
+            if not isinstance(rec.get("edition"), str):
+                rep.error(f"{where}.edition", "an `adjustment` names its edition")
+            if not is_int(rec.get("points")) or rec.get("points") == 0:
+                rep.error(f"{where}.points", "an `adjustment` needs a non-zero whole `points` (signed)")
+        elif "edition" in rec or "points" in rec:
+            rep.error(where, "`edition`/`points` belong to kind `adjustment` only")
     elif spec_name == "cup_exempt":
         c = rec.get("count")
         if is_int(c) and c < 0:
@@ -1031,6 +1049,23 @@ def check_internationals(data, where: str, rep: Report):
             rep.error(w, f"`{r.get('home')}` cannot play itself")
 
 
+def check_bank_rate(data, where: str, rep: Report):
+    """FIN-OD: ids once; days in order, each once; a rate from 0 to 20 per cent; a source or `placeholder`."""
+    seen, last = set(), None
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"bank rate `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        day = r.get("date")
+        if isinstance(day, str):
+            if last is not None and day <= last:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({last})")
+            last = day
+        if is_num(r.get("rate")) and not 0 <= r["rate"] <= 20:
+            rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -1252,6 +1287,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza,
                "internationals/home_championship.json": check_internationals,
+               "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,

@@ -868,6 +868,9 @@ class FullSeasonTests extends BaseTest {
         Map<Integer, LocalDate> roundDrawnOn = new HashMap<>();
         /** LOAD-02: the game data the run's database is built from */
         java.util.function.Supplier<GameData> data = GameData::loadDefault;
+        /** E19-SOAK: stop after this many game days (0: the whole season); {@link #cutShort} when it did. */
+        int dayLimit;
+        boolean cutShort;
 
         static SeasonRun play(long seed) {
             return play(seed, GameData::loadDefault);
@@ -875,8 +878,17 @@ class FullSeasonTests extends BaseTest {
 
         /** LOAD-02: the same run on other game data (a test season pack, SeasonPackRolloverTests) */
         static SeasonRun play(long seed, java.util.function.Supplier<GameData> data) {
+            return play(seed, data, 0);
+        }
+
+        /**
+         * E19-SOAK: {@code dayLimit} > 0 stops after that many game days (a cut-down run: no rollover, no
+         * {@link #collect()}, {@link #cutShort} true); 0 plays the whole season.
+         */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data, int dayLimit) {
             SeasonRun run = new SeasonRun();
             run.data = data;
+            run.dayLimit = dayLimit;
             // Every error in main code goes through Log (LoggingStyleGuardTest keeps it that way).
             Log.ErrorListener recorder = (category, tag, message, error) ->
                     run.errors.add(category + (tag != null ? "/" + tag : "") + ": " + message
@@ -888,7 +900,9 @@ class FullSeasonTests extends BaseTest {
                 run.shortAtStart = run.shortSquads();
                 run.playUntilRolledOver();
                 run.shortAfterRollover = run.shortSquads();
-                run.collect();
+                if (!run.cutShort) {
+                    run.collect();
+                }
             } finally {
                 Log.removeErrorListener(recorder);
             }
@@ -971,6 +985,10 @@ class FullSeasonTests extends BaseTest {
                 days = (int) java.time.temporal.ChronoUnit.DAYS.between(start, save.getGameDate());
                 if (days > DAY_BUDGET) {
                     break;
+                }
+                if (dayLimit > 0 && days >= dayLimit) {
+                    cutShort = true;
+                    return;
                 }
                 switch (engine.getNextGameAction()) {
                 case FuttoboruGameEngine.DRAW_ACTION:
