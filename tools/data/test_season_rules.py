@@ -218,6 +218,27 @@ def test_season_history_is_a_known_reference_file(pack):
     assert "unknown season file" not in out
 
 
+def test_history_adjustment_rules(pack):
+    d = add_season(pack, "1889-90")
+    base = {"id": "adj-1", "kind": "adjustment", "summary": "Two points off.", "clubs": ["burnley"],
+            "confidence": "medium", "sources": ["https://example.org"], "edition": "football-league-1889-90", "points": -2}
+    bad = [dict(base, points=0, clubs=["burnley", "stoke"]), {k: v for k, v in base.items() if k != "edition"},
+           dict(base, kind="other")]
+    (d / "history.json").write_text(json.dumps(bad), encoding="utf-8")
+    edit(pack / "core" / "pack.json", lambda m: m["files"].append("seasons/1889-90/history.json"))
+    out = errors(pack)
+    assert "an `adjustment` names exactly one club" in out and "non-zero whole `points`" in out
+    assert "an `adjustment` names its edition" in out and "belong to kind `adjustment` only" in out
+    (d / "history.json").write_text(json.dumps([base]), encoding="utf-8")
+    assert "adjustment" not in errors(pack)
+
+
+def test_pack_ready_applies_a_sourced_points_adjustment():
+    hist = [{"kind": "adjustment", "edition": "football-league-1890-91", "clubs": ["sunderland"], "points": -2}]
+    assert pack_ready.adjustments(hist, "1890-91", "football-league") == {"sunderland": -2}
+    assert pack_ready.adjustments(hist, "1889-90", "football-league") == {}
+
+
 def test_shipped_data_unchanged_for_the_old_squad_warning(pack):
     assert "in 2 squads: accrington, burnley" in warnings(pack)   # the 1888-89 copied-roster debt stays a warning
 
@@ -299,3 +320,32 @@ def test_table_from_results():
     t = pack_ready.table_from_results([{"home_id": "a", "away_id": "b", "home_goals": "3", "away_goals": "1"},
                                        {"home_id": "b", "away_id": "a", "home_goals": "", "away_goals": ""}])
     assert t["a"] == [1, 1, 0, 0, 3, 1, 2] and t["b"] == [1, 0, 0, 1, 1, 3, 0]
+
+
+# SJ-91: the Second Division (football-league-second) is a League edition too
+def _two_divisions(first, second, results=None):
+    ed1 = {"id": "football-league-1892-93", "competition": "football-league", "participants": first}
+    ed2 = {"id": "football-league-second-1892-93", "competition": "football-league-second", "participants": second}
+    seasons = {"1892-93": {"id": "1892-93", "start": "1892-04-01T04:00:00", "editions": [ed1, ed2]}}
+    base = [({"parameters": {"league": {"topDivisionClubs": len(first)}}}, "baseline")]
+    rep = Rep()
+    sr.check_season_packs(rep, seasons, [], {}, results or [], base, [])
+    return "\n".join(rep.errors)
+
+
+def test_second_division_edition_is_complete_and_disjoint():
+    a, b = ["a1", "a2", "a3"], ["b1", "b2", "b3"]
+    assert _two_divisions(a, b) == ""
+    assert "a club sits in both divisions" in _two_divisions(a, ["a1", "b1"])
+    res = [{"edition": "football-league-second-1892-93", "home": "b1", "away": "b2"}]
+    out = _two_divisions(a, b, [(res, "results.json", "1892-93")])
+    assert "League edition `football-league-second-1892-93` has 1 results, 3 clubs play 6" in out
+
+
+def test_second_division_size_follows_the_era_when_it_defines_it():
+    seasons = {"1892-93": {"id": "1892-93", "start": "1892-04-01T04:00:00", "editions": [
+        {"id": "football-league-second-1892-93", "competition": "football-league-second", "participants": ["b1", "b2"]}]}}
+    base = [({"parameters": {"league": {"topDivisionClubs": 16, "secondDivisionClubs": 12}}}, "baseline")]
+    rep = Rep()
+    sr.check_season_packs(rep, seasons, [], {}, [], base, [])
+    assert "2 participants, but era `league.secondDivisionClubs` is 12" in "\n".join(rep.errors)

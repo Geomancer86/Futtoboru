@@ -345,8 +345,9 @@ public final class TrialDays {
     }
 
     /**
-     * The AI side (D31): a club holds a trial day for its first choice when he lives in its own region (he can come
-     * to the ground) and its trainer has not seen him yet. The offer follows on a later day, once the trainer has.
+     * The AI side (D31): a club about to make an offer to its first choice holds a trial day for him first when he
+     * lives in its own region (he can come to the ground) and its trainer has not seen him a whole match; the offer
+     * goes the same day (an extra step: it never holds the signing up).
      *
      * @return true when a trial day was held
      */

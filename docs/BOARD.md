@@ -9,12 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| FIN-OD [resumed 3 Dec from WIP 6277c759]: overdraft with Bank Rate (club in debt pays interest following Bank Rate, Baring crisis 1890; letters + why line; AI clubs same), ERA_ECONOMY_MONEY §7 (a) | WORKSTATION | `ws/FIN-OD` | 2026-12-03 |
-| FIX-HEADLESS (D31): Jenkins DEV #331-#333 StatPanelsLayoutTest 'Headless application did not finish create() in 60 s' in BaseTest.preload (passes alone locally in 1.4 s: order-dependent hang); find + fix in the shared test base | WORKSTATION | `ws/FIX-HEADLESS` | 2026-12-03 |
-| E06-PLUMB (FUT-03 card 1, given to WS): MatchSimulator switch to ECS behind the existing setting, new-career ECS default (off until producer flips), save fixture per tag, instant result kept as fallback | WORKSTATION | `ws/E06-PLUMB` | 2026-12-03 |
-| ECS-PARITY (FUT-03 card 2): match report, ticker and stored stats read ECS counts (consumer side; prep MATCH-06/STAT-01) | WORKSTATION | `ws/ECS-PARITY` | 2026-12-03 |
-| E19-SOAK (FUT-03 card 4): seeded whole-season soak on ECS, timing + outcome checks (Jenkins-only tag) | WORKSTATION | `ws/E19-SOAK` | 2026-12-03 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
+| ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
+| ECS-INJ2 (FUT-03 OK): on ECS skip InjuryRules' per-match pre-match roll in the adapter; injuries only from play; carried-in injuries keep availability rules; rewrite hurtMenStartTheEcsMatchWeakened (FUT-03 approved) | WORKSTATION | `ws/ECS-INJ2` | 2026-12-03 |
+| REF-01 (FUT-03 handed): named officials (referee + one umpire per side) per match so the report's umpire-partiality line names them; report side only | WORKSTATION | `ws/REF-01` | 2026-12-03 |
+| WATCH-QOL (FUT-03 handed): watch-screen QoL for ECS matches (speed keys, jump to next incident, side stats/men-count panel from STAT-01, key-events filter), headless tests | WORKSTATION | `ws/WATCH-QOL` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -23,13 +22,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
-| SJ-89 staged season.json + own calendar (from real fixture dates, Q-4 A) + cup format + history.json for 1889-90 and 1890-91, incl. Sunderlands 1890-91 points deduction as an era/reference record (GAP-1.0b card 3); staging only | BOOK3PRO | 3/SJ-89 | 2026-12-03 |
-| FIX-APPLICANTS plausible League applicants and winners: amateur old-boys/southern clubs dont apply, standing weighs gates/ground; folds in LG-1892h (career bot 1888-1893) and keeps the Alliance able to carry on (D31) | BOOK3PRO | 3/FIX-APPLICANTS | 2026-12-03 |
+| FIX-AIDEBT (D31, handed over by WS): AI season-end debt shifts by seed after AIP-02 (seeds 1/2/3 £1764/1461/2222 → £2346/1714/2042); confirm the cause (income divergence suspected) and fix | BOOK3PRO | `b3/FIX-AIDEBT` | 2026-12-03 |
+| AIP-03 AI reward raises (AI_PARITY gap, handed over by WS): AI clubs reward their men (rises, re-engagement terms, bonuses) by the same rules as the player's club, with the why line | BOOK3PRO | `b3/AIP-03` | 2026-12-03 |
+| B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
-| ENG-PERF: FUT-03 carry-over: ECS CPU/match 1.67 s → ≤1.5 s before E-06 (DecisionSystem/GOAP hot path, no outcome change: goldens identical) | WORKSTATION | `ws/ENG-PERF` | 2026-12-03 |
+| PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

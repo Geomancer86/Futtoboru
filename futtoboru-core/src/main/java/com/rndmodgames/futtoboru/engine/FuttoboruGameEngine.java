@@ -406,12 +406,12 @@ public class FuttoboruGameEngine {
     }
 
     /**
-     * True when the player has a match to play and Settings selects the ECS engine ("New (beta)"). BUG-04: with the
+     * True when the player has a match to play and the game plays on the ECS engine (its world or Settings). BUG-04: with the
      * instant engine there is nothing to watch, so no Watch at all (a watched match never contradicts the Settings
-     * choice; see {@link MatchEngines#watchAvailable()}).
+     * choice; see {@link MatchEngines#watchAvailableIn}).
      */
     public boolean canWatchMatch() {
-        if (!MatchEngines.watchAvailable()) {
+        if (!MatchEngines.watchAvailableIn(gameInstance.getCurrentGame())) {
             return false;
         }
         Club club = gameInstance.getCurrentGame().getCurrentClub();
@@ -433,7 +433,14 @@ public class FuttoboruGameEngine {
         MatchSimulator simulator = new MatchSimulator(gameInstance,
                 com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance), MatchEngines.watchEngine());
         MatchSimulator.Prepared prepared = simulator.prepare(match);
-        WatchedMatch watched = prepared != null ? simulator.watch(prepared) : null;
+        WatchedMatch watched;
+        try {
+            watched = prepared != null ? simulator.watch(prepared) : null;
+        } catch (RuntimeException | AssertionError e) {
+            // E06-PLUMB: a match the ECS engine cannot build is not offered to watch; it plays as usual (fallback)
+            Log.warn(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Cannot watch match " + match.getId() + " (" + e + ")");
+            watched = null;
+        }
         if (watched == null) {
             return null;
         }
@@ -1246,6 +1253,13 @@ public class FuttoboruGameEngine {
             return null;
         }
         
+        int size = snapshots.size();
+        PlayerAttributeSnapshot first = snapshots.get(0);
+        PlayerAttributeSnapshot last = snapshots.get(size - 1);
+        if (snapshots == snapshotScanList && size == snapshotScanSize && first == snapshotScanFirst
+                && last == snapshotScanLast) {
+            return snapshotScanMax; // DAY-PERF: the list is as it was at the last scan (six days in seven)
+        }
         LocalDateTime lastDate = null;
         for (PlayerAttributeSnapshot snapshot : snapshots) {
             if (snapshot != null && snapshot.getSnapshotDate() != null) {
@@ -1254,9 +1268,24 @@ public class FuttoboruGameEngine {
                 }
             }
         }
-        
+        snapshotScanList = snapshots;
+        snapshotScanSize = size;
+        snapshotScanFirst = first;
+        snapshotScanLast = last;
+        snapshotScanMax = lastDate;
         return lastDate;
     }
+
+    /**
+     * DAY-PERF: the last {@link #getLastSnapshotDate} scan (every man of every club, one a week, kept a year): its list,
+     * size, first and last snapshot and the answer. Snapshots are only added (weekly) or pruned, both of which change
+     * the size, so the same list with the same size and ends gives the same latest date without a scan.
+     */
+    private java.util.List<PlayerAttributeSnapshot> snapshotScanList;
+    private int snapshotScanSize = -1;
+    private PlayerAttributeSnapshot snapshotScanFirst;
+    private PlayerAttributeSnapshot snapshotScanLast;
+    private LocalDateTime snapshotScanMax;
     
     /**
      * Remove snapshots older than MAX_SNAPSHOT_AGE_DAYS

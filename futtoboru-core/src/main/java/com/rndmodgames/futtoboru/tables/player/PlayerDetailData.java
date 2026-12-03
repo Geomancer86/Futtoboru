@@ -159,6 +159,41 @@ public final class PlayerDetailData {
         return rows;
     }
 
+    // ------------------------------------------------------------------------------------------ STAT-01: his count
+
+    /**
+     * STAT-01: his count this season from the matches that stored their events, e.g. "Shots 5, On target 3, Passes
+     * 14 (9 found). Matches counted: 2"; a count of nothing is left out. Null when no match of his kept a log (the
+     * instant result), so the page stays as it was.
+     */
+    public static String seasonCountText(Club club, Player player, LocalDate today, Function<String, String> text) {
+        if (player == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Season s =
+                com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.season(club, player.getId(), today);
+        if (s.matches == 0) {
+            return null;
+        }
+        List<String> parts = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count c
+                : com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.values()) {
+            if (c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.GOALS
+                    || c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES_FOUND
+                    || s.count(c) == 0) {
+                continue; // goals have their own line; passes found go with the passes
+            }
+            String part = text.apply(c.labelKey()) + " " + s.count(c);
+            if (c == com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES) {
+                part += " " + text.apply("player_season_count_found").replace("{0}",
+                        String.valueOf(s.count(com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.Count.PASSES_FOUND)));
+            }
+            parts.add(part);
+        }
+        String counts = parts.isEmpty() ? text.apply("player_season_count_nothing") : String.join(", ", parts);
+        return text.apply("player_season_count_line").replace("{0}", counts).replace("{1}", String.valueOf(s.matches));
+    }
+
     // ------------------------------------------------------------------------------------------ PT-C02d: form words
 
     /** How many matches the form line shows. */

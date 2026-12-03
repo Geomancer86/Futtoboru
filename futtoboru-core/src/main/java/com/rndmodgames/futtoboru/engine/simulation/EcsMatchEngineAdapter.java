@@ -52,6 +52,10 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   less ({@link #hurtShare}: a passenger from his minute on, a man carried off nothing while off and a passenger if
  *   he came back; a knock costs nothing); his body ratings (speed, acceleration, dexterity, stamina, endurance,
  *   strength) slide toward the bottom of the scale by that share. The engine's own contact injuries come on top.
+ *   ECS-INJ ({@link EcsInjuries}): the outcome's list of men hurt is the engine's INJURY events (days out by their
+ *   severity, on the match's own stream; a stand-in hurt is an unnamed record) plus the rolled men it played
+ *   weakened, each man once. The stats (live and stored, {@code MatchStats.fromEvents}) count the men hurt in play,
+ *   each once: the in-play records of the list.
  * - Events (E-17): the engine's event log goes on the outcome in its compact saved form, and each goal's minute comes
  *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
  * - Clock (E-19d, D14): a match nobody watches ({@link #play}) runs its competition's {@code unwatched} tick profile
@@ -166,7 +170,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         while (!live.finished()) {
             live.tick();
         }
-        return outcome(home, away, live.result(), live.commands(), fixture, profile, toss);
+        return outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng);
     }
 
     @Override
@@ -182,7 +186,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
         return new WatchedMatch(live,
-                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss));
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng));
     }
 
     /**
@@ -200,12 +204,12 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             live.command(c);
         }
         return new WatchedMatch(live,
-                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss));
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng));
     }
 
     private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
             List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture,
-            TickProfile profile, MatchToss toss) {
+            TickProfile profile, MatchToss toss, RandomSource rng) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -227,11 +231,20 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 (g.scoringTeam() == Team.HOME ? homeScorers : awayScorers).add(id);
             }
         }
+        // ECS-INJ: the men hurt are the engine's (its INJURY events) and the men it played weakened from the roll
+        InjuryRules rules = fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
+        EcsInjuries.Split homeHurt = EcsInjuries.of(r.events(), Team.HOME, home.personIds, fixture.homeInjuries(),
+                rules, rng);
+        EcsInjuries.Split awayHurt = EcsInjuries.of(r.events(), Team.AWAY, away.personIds, fixture.awayInjuries(),
+                rules, rng);
+        com.rndmodgames.futtoboru.system.Log.debug(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH,
+                "EcsMatchEngineAdapter", "Injuries of " + fixture.matchKey() + ": home " + homeHurt.describe()
+                        + "; away " + awayHurt.describe());
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
-                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null, null, null, null,
-                profile.encode(), toss, penalties(home, away, r));
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null,
+                null, homeHurt.merged(), awayHurt.merged(), profile.encode(), toss, penalties(home, away, r));
     }
 
     /**
@@ -469,13 +482,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
     }
 
-    /** The man's injury of this match, null when he was not hurt. */
+    /**
+     * The man's injury of this match rolled before kick-off, null when he was not hurt. ECS-INJ: a man the engine hurt
+     * in play (a played match's stored list) is not an input; he is not weakened again.
+     */
     static MatchInjury injuryOf(List<MatchInjury> injuries, Long personId) {
         if (injuries == null || personId == null) {
             return null;
         }
         for (MatchInjury i : injuries) {
-            if (i != null && personId.equals(i.getPersonId())) {
+            if (i != null && !i.isInPlay() && personId.equals(i.getPersonId())) {
                 return i;
             }
         }

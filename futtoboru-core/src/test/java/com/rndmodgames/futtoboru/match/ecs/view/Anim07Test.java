@@ -161,6 +161,7 @@ class Anim07Test {
             assertEquals("player/fall", sprites.actor(p).animation, "the fall wins");
         } finally {
             atlas.dispose();
+            NoGl.uninstall();
         }
     }
 
@@ -194,6 +195,7 @@ class Anim07Test {
             }
         } finally {
             atlas.dispose();
+            NoGl.uninstall();
         }
     }
 

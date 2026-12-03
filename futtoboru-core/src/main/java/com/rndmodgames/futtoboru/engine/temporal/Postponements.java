@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
@@ -77,8 +78,18 @@ public final class Postponements {
     }
 
     /** A ground found unfit: why, and whether the home committee or the referee said so. */
-    public record CallOff(Cause cause, boolean byReferee) {
+    public record CallOff(Cause cause, boolean byReferee, boolean hardFrost) {
+
+        public CallOff(Cause cause, boolean byReferee) {
+            this(cause, byReferee, false);
+        }
     }
+
+    /** placeholder (D30): the winter share of frozen grounds before the era multiplier (MatchWeather's 10 %). */
+    static final double WINTER_FROST_SHARE = 0.10;
+
+    /** FROST-01: the era's frost multiplier on a date (weather.frostShare, 1 when the era sets none); tests stub it. */
+    static volatile java.util.function.ToDoubleFunction<LocalDate> frostShare = EraRules::frostShare;
 
     /** A match put off today: the match, why, and its new date (null: a friendly, cancelled). */
     public record Postponed(Match match, CallOff callOff, LocalDate from, LocalDateTime newDate) {
@@ -95,7 +106,27 @@ public final class Postponements {
         if (root == null || date == null || ground == null) {
             return null;
         }
-        return verdict(MatchWeather.of(root, date, ground), root.fork("postpone:" + date + ":" + ground));
+        MatchWeather weather = MatchWeather.of(root, date, ground);
+        double share = frostShare.applyAsDouble(date);
+        boolean hard = false;
+        if (share > 1.0 && weather.surface() != Surface.FROZEN && isWinter(date)) {
+            // FROST-01: a hard winter freezes the extra grounds on a stream of its own, so every date outside the
+            // window (share 1) draws exactly as before and no played match's weather moves
+            double extra = Math.min(1.0, WINTER_FROST_SHARE * (share - 1.0) / (1.0 - WINTER_FROST_SHARE));
+            if (root.fork("hardfrost:" + date + ":" + ground).nextDouble() < extra) {
+                weather = new MatchWeather(Surface.FROZEN, PitchConditions.DRY);
+                hard = true;
+            }
+        } else if (share > 1.0 && weather.surface() == Surface.FROZEN) {
+            hard = true;
+        }
+        CallOff c = verdict(weather, root.fork("postpone:" + date + ":" + ground));
+        return c != null && hard && c.cause() == Cause.FROST ? new CallOff(c.cause(), c.byReferee(), true) : c;
+    }
+
+    private static boolean isWinter(LocalDate d) {
+        java.time.Month m = d.getMonth();
+        return m == java.time.Month.DECEMBER || m == java.time.Month.JANUARY || m == java.time.Month.FEBRUARY;
     }
 
     /** The verdict for a known weather, drawing from {@code rng}. */
@@ -188,6 +219,8 @@ public final class Postponements {
         if (match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {
             home.getScheduledMatches().remove(match);
             away.getScheduledMatches().remove(match);
+            // FIN-OD (D31): a friendly called off is not played again: its takings are handed back
+            com.rndmodgames.futtoboru.engine.finances.GateRefund.refund(match, home, away);
             return new Postponed(match, callOff, today, null);
         }
         LocalDate day = match.getMatchType() == Match.LEAGUE_MATCH ? leagueDate(game, match, today)
@@ -312,6 +345,9 @@ public final class Postponements {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("msg_postponed_title", name(home), name(away),
                 GameFormat.mediumDate(p.from())));
+        if (p.callOff().hardFrost()) {
+            why += " " + LanguageModLoader.getValue("msg_postponed_hard_frost");
+        }
         m.setPlainTextMessage(why + "\n\n" + what + "\n\n" + LanguageModLoader.getValue("msg_postponed_gate"));
         m.setIsRead(false);
         m.setIsDeleted(false);

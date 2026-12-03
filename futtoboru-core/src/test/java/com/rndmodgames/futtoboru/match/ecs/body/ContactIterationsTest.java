@@ -25,8 +25,32 @@ class ContactIterationsTest {
                 out[k] = e;
             }
         }
+        w.engine().getSystem(ContactSystem.class).countOverlaps(true); // PERF-1: the counters are opt-in
         w.tick();
         return w.engine().getSystem(ContactSystem.class);
+    }
+
+    @Test
+    void theCountersAreOffByDefaultAndChangeNoBit() {
+        Entity[] a = new Entity[7];
+        pile(2, a);
+        PhysicsParams params = new PhysicsParams();
+        params.body.contactIterations = 2;
+        MatchWorld w = Bodies.contactWorld(params, 1888);
+        double[][] at = { { 0, 0 }, { 0.4, 0 }, { -0.4, 0 }, { 0.2, 0.35 }, { -0.2, 0.35 }, { 0.2, -0.35 },
+            { -0.2, -0.35 } };
+        Entity[] b = new Entity[7];
+        for (int k = 0; k < at.length; k++) {
+            b[k] = Bodies.add(w, at[k][0], at[k][1]);
+        }
+        w.tick();
+        ContactSystem cs = w.engine().getSystem(ContactSystem.class);
+        assertEquals(0, cs.largestPile());
+        assertEquals(0, cs.maxResidualOverlapM(), 0);
+        for (int k = 0; k < a.length; k++) {
+            assertEquals(Bodies.body(a[k]).x, Bodies.body(b[k]).x, 0);
+            assertEquals(Bodies.body(a[k]).y, Bodies.body(b[k]).y, 0);
+        }
     }
 
     @Test
@@ -62,6 +86,7 @@ class ContactIterationsTest {
         MatchWorld w = Bodies.contactWorld(params, 1);
         Entity e1 = Bodies.add(w, 0, 0);
         Entity e2 = Bodies.add(w, 3, 0);
+        w.engine().getSystem(ContactSystem.class).countOverlaps(true);
         w.tick();
         assertEquals(0, Bodies.body(e1).x, 0);
         assertEquals(3, Bodies.body(e2).x, 0);

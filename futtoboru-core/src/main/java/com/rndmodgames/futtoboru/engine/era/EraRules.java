@@ -50,4 +50,17 @@ public final class EraRules {
     public static boolean goalNets(LocalDate date) {
         return at(date).getBoolean("rules.goalNets");
     }
+
+    /**
+     * FROST-01: the multiplier on the frozen-ground chance on {@code date} ({@code weather.frostShare}); 1 (off) when
+     * the era data sets none, so seeded results do not move outside the 1890-91 hard winter.
+     */
+    public static double frostShare(LocalDate date) {
+        return frostShare(at(date));
+    }
+
+    /** The frost multiplier of one resolved date: 1 when absent. */
+    public static double frostShare(EraProfile.Resolved r) {
+        return r.has("weather.frostShare") ? r.getDouble("weather.frostShare") : 1.0;
+    }
 }

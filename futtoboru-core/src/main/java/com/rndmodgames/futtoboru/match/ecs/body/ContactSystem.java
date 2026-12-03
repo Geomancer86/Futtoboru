@@ -38,7 +38,8 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  *
  * <p><b>A-11 (FUT-03, producer option B).</b> After the impulse pass, {@link BodyParams#contactIterations} position-only
  * passes take out the overlap that pushes in a pile left behind (no impulses, falls or records), pairs in the order of
- * a sweep along x (insertion-sorted, so deterministic). Then one read-only pass measures what is left: the counters
+ * a sweep along x (insertion-sorted, so deterministic). Then, when {@link #countOverlaps} is on (PERF-1: the harness
+ * and tests turn it on), one read-only pass measures what is left: the counters
  * {@link #maxResidualOverlapM()}, {@link #residualOverlapTicks()}, {@link #broadPhaseFallbacks()},
  * {@link #droppedContacts()} and {@link #largestPile()} are match statistics for the calibration harness, not state
  * (not hashed: nothing in the simulation reads them).
@@ -99,6 +100,8 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     private double residualSum;
     private long residualTicks;
     private int largestPile;
+    /** PERF-1: whether {@link #measure} runs ({@link #countOverlaps}). */
+    private boolean countOverlaps;
 
     public ContactSystem(MatchWorld world) {
         super(SystemPriority.CONTACT);
@@ -138,7 +141,17 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         for (int k = 0; k < iterations; k++) {
             relax(n);
         }
-        measure(n);
+        if (countOverlaps) {
+            measure(n);
+        }
+    }
+
+    /**
+     * PERF-1: turns on the A-11 read-only measuring pass (the overlap and pile counters) for the calibration harness
+     * and tests; off by default, as nothing in the simulation reads it. No simulated bit depends on it.
+     */
+    public void countOverlaps(boolean on) {
+        countOverlaps = on;
     }
 
     /** A-11: {@code sweep} sorted by current x (insertion sort: last tick's order is nearly right; ties keep it). */

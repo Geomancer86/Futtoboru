@@ -4,7 +4,8 @@
 //   a develop commit (pollSCM)     -> fast tier only (D40: no full suites per change); moves nothing
 //   the daily verdict (cron, 03:xx) -> GATE-01 / INF-03: full + smoke (DesktopSmokeIT, PlaythroughIT under xvfb) + coverage,
 //                                     game data, the soak (instant: SoakTests + GameplayLongTests) and the ECS soak
-//                                     (SoakTests, every match on the ECS engine). Green on develop -> moves green/develop
+//                                     (SoakTests, every match on the ECS engine; then E19-SOAK: the whole 1888-89 season
+//                                     on ECS, timing + determinism + save). Green on develop -> moves green/develop
 //                                     and archives playable-latest; red moves nothing and bisects the day's merges.
 //                                     TEST_TIER=daily by hand runs the same thing (it publishes only for develop in this job).
 //   main                           -> full + smoke
@@ -41,6 +42,7 @@ pipeline {
         string(name: 'SOAK_SEASONS', defaultValue: '3', description: 'Daily: seasons per instant soak seed')
         string(name: 'ECS_SOAK_SEEDS', defaultValue: '2', description: 'Daily: ECS-engine soak seeds (about 2.5 s per match)')
         string(name: 'ECS_SOAK_SEASONS', defaultValue: '2', description: 'Daily: seasons per ECS soak seed')
+        string(name: 'E19_SEEDS', defaultValue: '1888', description: 'Daily: E19-SOAK whole-season ECS soak seeds (comma list; each played twice)')
         booleanParam(
             name: 'BISECT_ON_RED',
             defaultValue: true,
@@ -269,11 +271,21 @@ pipeline {
                         '''
                     }
                     junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*SoakTests.xml', allowEmptyResults: true
+                    // E19-SOAK (E-06 card 4): the whole 1888-89 season on ECS (League, Cup, friendlies), twice per seed for
+                    // determinism, timing vs the E-19 budget, E-20 bands (advisory), save round trip. Runs AFTER the ECS
+                    // SoakTests: it puts its summary on top of soak-report-ecs.txt, the line GATE-36 (ecs_gate.py) reads.
+                    catchError(buildResult: 'FAILURE', stageResult: 'FAILURE') {
+                        sh '''
+                            ARGS="-B -ntp test -pl futtoboru-core -Dtest=EcsSeasonE19SoakTests -Dsurefire.failIfNoSpecifiedTests=false -De19.soak=true -De19.seeds=$E19_SEEDS"
+                            if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a ./mvnw $ARGS; else ./mvnw $ARGS; fi
+                        '''
+                    }
+                    junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*EcsSeasonE19SoakTests.xml', allowEmptyResults: true
                 }
             }
             post {
                 always {
-                    archiveArtifacts artifacts: 'futtoboru-core/target/soak-report*.txt, futtoboru-core/target/autotest/*.md', allowEmptyArchive: true
+                    archiveArtifacts artifacts: 'futtoboru-core/target/soak-report*.txt, futtoboru-core/target/e19-soak.txt, futtoboru-core/target/autotest/*.md', allowEmptyArchive: true
                     script {
                         def lines = []
                         ['futtoboru-core/target/soak-report.txt', 'futtoboru-core/target/soak-report-ecs.txt'].each { f ->

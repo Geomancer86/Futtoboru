@@ -27,6 +27,8 @@ import com.badlogic.gdx.scenes.scene2d.utils.Layout;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -191,6 +193,43 @@ class NewCareerWorldStepTest extends BaseTest {
             assertNull(screen.stage().getRoot().findActor("preset-badge"));
         } finally {
             Inflation.select(Inflation.DEFAULT);
+            screen.dispose();
+        }
+    }
+
+    /** E06-PLUMB: the world's match engine, Classic by default, New (beta) chosen and badged; inside 1280x720 and 2560x1440 */
+    @Test
+    void theEngineRowChoosesTheWorldsMatchEngine() {
+        MatchEngines.select(MatchEngine.INSTANT);
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.buildStepNow(NewCareerScreen.WORLD, false);
+                layout(screen.stage(), size[0], size[1]);
+                ShellChoice engine = screen.stage().getRoot().findActor("engine-choice");
+                assertNotNull(engine, "the engine row");
+                float right = engine.localToStageCoordinates(new Vector2(engine.getWidth(), 0)).x;
+                assertTrue(right <= size[0] + EPS, size[0] + ": the engine row ends at " + right);
+                Label hint = screen.stage().getRoot().findActor("engine-hint");
+                assertNotNull(hint, "its why line");
+                float hintRight = hint.localToStageCoordinates(new Vector2(hint.getWidth(), 0)).x;
+                assertTrue(hintRight <= size[0] + EPS, size[0] + ": the hint ends at " + hintRight);
+            }
+            ShellChoice engine = screen.stage().getRoot().findActor("engine-choice");
+            assertEquals(0, engine.selected(), "Classic, the default");
+            assertFalse(screen.choices().ecsEngine());
+            assertNull(screen.stage().getRoot().findActor("engine-badge"), "the default is not badged");
+
+            engine.button(1).setChecked(true);
+            engine.button(1).fire(new ChangeEvent());
+            assertTrue(screen.choices().ecsEngine());
+            assertNotNull(screen.stage().getRoot().findActor("engine-badge"), "New (beta) is badged");
+
+            screen.pickEngine(0);
+            assertFalse(screen.choices().ecsEngine());
+            assertNull(screen.stage().getRoot().findActor("engine-badge"));
+        } finally {
+            MatchEngines.reset();
             screen.dispose();
         }
     }

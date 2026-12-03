@@ -1,0 +1,43 @@
+[
+  {
+    "id": "history-league-table-1889-90",
+    "kind": "other",
+    "date": "1890",
+    "clubs": [
+      "preston-north-end",
+      "everton",
+      "blackburn-rovers",
+      "wolverhampton-wanderers",
+      "west-bromwich-albion",
+      "accrington",
+      "derby-county",
+      "aston-villa",
+      "bolton-wanderers",
+      "notts-county",
+      "burnley",
+      "stoke"
+    ],
+    "summary": "Final 1889-90 League table (position, club, points): 1 preston-north-end 33; 2 everton 31; 3 blackburn-rovers 27; 4 wolverhampton-wanderers 25; 5 west-bromwich-albion 25; 6 accrington 24; 7 derby-county 21; 8 aston-villa 19; 9 bolton-wanderers 19; 10 notts-county 17; 11 burnley 13; 12 stoke 10. Champions: Preston North End.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+    ],
+    "notes": "Reference only (D17). Full P/W/D/L/GF/GA in docs/data/league_table_1889-91.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1889-90",
+    "kind": "other",
+    "date": "1890-03-29",
+    "clubs": [
+      "blackburn-rovers",
+      "sheffield-wednesday"
+    ],
+    "summary": "1889-90 FA Cup winners: Blackburn Rovers 6-1 Sheffield Wednesday, Kennington Oval, 1890-03-29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Reference only (D17); docs/data/facup_1889-90.csv."
+  }
+]

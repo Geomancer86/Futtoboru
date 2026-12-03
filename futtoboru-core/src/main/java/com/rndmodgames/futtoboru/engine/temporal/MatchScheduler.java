@@ -131,9 +131,7 @@ public class MatchScheduler {
      */
     public void checkClubSheduledMatches(Club club) {
         
-        //
-        Log.info(Log.ENGINE_SCHEDULING, "CLUB SCHEDULED MATCHES: " + club.getScheduledMatches().size());
-        
+        // DAY-PERF: no line per club per day here (every club, every day: noise and a share of the day's cost)
         // Get current game date
         java.time.LocalDateTime currentDate = game.getCurrentGame().getGameDate();
         
@@ -154,7 +152,6 @@ public class MatchScheduler {
             
             // BUG FIX: Skip matches that have already been played
             if (scheduled.getIsPlayed() != null && scheduled.getIsPlayed()) {
-                Log.debug(Log.ENGINE_SCHEDULING, "MatchScheduler: Skipping already played match");
                 continue;
             }
             
@@ -193,7 +190,6 @@ public class MatchScheduler {
             
             if (daysUntilMatch > 7) {
                 // Match is more than 7 days away, don't sell tickets yet
-                Log.debug(Log.ENGINE_SCHEDULING, "MatchScheduler: Match is " + daysUntilMatch + " days away, not selling tickets yet");
                 continue;
             }
             

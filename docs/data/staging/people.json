@@ -360617,9 +360617,14 @@
     "sources": [
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/2021_FIFA_Club_World_Cup",
-      "https://en.wikipedia.org/wiki/2021_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2021_FIFA_Club_World_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores_final",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2025",
+      "https://en.wikipedia.org/wiki/Murilo_Cerqueira",
+      "https://www.wikidata.org/wiki/Q32984822"
     ],
-    "notes": "R-307: Palmeiras (final XI/bench printed on the finals page, 2022-02-12); birth date from Wikidata (query.wikidata.org SPARQL, exact English label, full club statements p:P54/ps:P54 list Sociedade Esportiva Palmeiras). Country = the club's or the national team's country (nationality not printed on the page read)."
+    "notes": "R-307: Palmeiras (final XI/bench printed on the finals page, 2022-02-12); birth date from Wikidata (query.wikidata.org SPARQL, exact English label, full club statements p:P54/ps:P54 list Sociedade Esportiva Palmeiras). Country = the club's or the national team's country (nationality not printed on the page read). Merged duplicate murilo-palmeiras-1865. R-320: Sociedade Esportiva Palmeiras (palmeiras; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Sociedade Esportiva Palmeiras in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "nicolas-de-la-cruz-1997",
@@ -373062,25 +373067,13 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q65378670",
       "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
-      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final"
-    ],
-    "notes": "R-320: in the XI or bench printed for press-20240714-copa-america-2024-final-argentina-v-colombia (Colombia men's national football team). Birth date 1997-09-21 from Wikidata Q65378670 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Colombia men's national football team, the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Colombia."
-  },
-  {
-    "id": "jhon-arias-1997-fluminense",
-    "firstName": "Jhon",
-    "lastName": "Arias",
-    "born": "1997-09-21",
-    "country": "colombia",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q65378670",
+      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final",
       "https://en.wikipedia.org/wiki/2023_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final",
       "https://en.wikipedia.org/wiki/2024_Recopa_Sudamericana",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2023"
     ],
-    "notes": "R-320: in the XI or bench printed for press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito (Fluminense F.C.). Birth date 1997-09-21 from Wikidata Q65378670 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Fluminense F.C., the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Colombia."
+    "notes": "R-320: in the XI or bench printed for press-20240714-copa-america-2024-final-argentina-v-colombia (Colombia men's national football team). Birth date 1997-09-21 from Wikidata Q65378670 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Colombia men's national football team, the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Colombia. Merged duplicate jhon-arias-1997-fluminense. R-320: in the XI or bench printed for press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito (Fluminense F.C.). Birth date 1997-09-21 from Wikidata Q65378670 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Fluminense F.C., the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Colombia."
   },
   {
     "id": "jhon-cordoba-1865",
@@ -374169,22 +374162,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-320: Boca Juniors (boca-juniors; XI or bench printed on the page named in sources, press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Boca Juniors in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
-  },
-  {
-    "id": "murilo-palmeiras-1865",
-    "firstName": "",
-    "lastName": "Murilo",
-    "born": "1997-03-27",
-    "country": "brazil",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores_final",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2025",
-      "https://en.wikipedia.org/wiki/Murilo_Cerqueira",
-      "https://www.wikidata.org/wiki/Q32984822"
-    ],
-    "notes": "R-320: Sociedade Esportiva Palmeiras (palmeiras; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Sociedade Esportiva Palmeiras in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "nahuel-losada-1865",
@@ -412800,9 +412777,11 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season"
+      "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season",
+      "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club estudiantes-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club estudiantes-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG). R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Estudiantes article squad table, code ARG). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. The Wikidata query returned one Estudiantes footballer, \"Fabricio Pérez Escudero\" (born 2005-12-07, Q130600471); the pages read print only \"Fabricio Pérez\", so no birth is taken from it (unsure pair).  Country = the nationality printed on the squad page (Estudiantes article squad table, code ARG)."
   },
   {
     "id": "matias-godoy-estudiantes-la-plata-1865",
@@ -436343,5 +436322,239 @@
       "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
     ],
     "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7349871). No birth found, 1865 is a placeholder (Burnley precedent). Not robert-smith-1865 (a Scot named in a Hearts line-up). Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "charles-bunyan-1869",
+    "firstName": "Charles",
+    "lastName": "Bunyan",
+    "born": "1869-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Bunyan_Sr.",
+      "https://www.wikidata.org/wiki/Q2958643"
+    ],
+    "notes": "Goalkeeper (Charles Bunyan Sr., 1869-1922). Wikipedia: Derby County 1889-1892 (9 league appearances for the spell, no season breakdown), born Campton, no exact date printed; birth date 1869-01-26 is Wikidata's."
+  },
+  {
+    "id": "arthur-hardy-1865",
+    "firstName": "Arthur",
+    "lastName": "Hardy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Hardy_(footballer)",
+      "https://www.wikidata.org/wiki/Q4798973"
+    ],
+    "notes": "Forward; Derby County 1891-1893 (3 league appearances, 1 goal) per Wikipedia. No birth date printed, 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "george-ekins-1871",
+    "firstName": "George",
+    "lastName": "Ekins",
+    "born": "1871-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ekins",
+      "https://www.wikidata.org/wiki/Q5538929"
+    ],
+    "notes": "Winger, born Gillingham 9 September 1871; Derby County 1891-1893, Burton Swifts 1893-95, Luton Town 1895-99 per Wikipedia."
+  },
+  {
+    "id": "arthur-gabriel-palestra-italia-sao-paulo-1865",
+    "firstName": "Arthur",
+    "lastName": "Gabriel",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_SE_Palmeiras_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Palmeiras squad page, as \"Arthur\" (shirt 56, the number the final prints for Arthur Gabriel), Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Palmeiras squad page, as \"Arthur\" (shirt 56, the number the final prints for Arthur Gabriel), Brazil)."
+  },
+  {
+    "id": "larson-palestra-italia-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Larson",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_SE_Palmeiras_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Palmeiras squad page, shirt 48, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Palmeiras squad page, shirt 48, Brazil)."
+  },
+  {
+    "id": "jalil-elias-estudiantes-la-plata-1865",
+    "firstName": "Jalil",
+    "lastName": "Elías",
+    "born": "1865-01-01",
+    "country": "syria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Estudiantes article squad table, code SYR). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Estudiantes article squad table, code SYR)."
+  },
+  {
+    "id": "adolfo-gaich-estudiantes-la-plata-1865",
+    "firstName": "Adolfo",
+    "lastName": "Gaich",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Estudiantes article squad table, code ARG). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Estudiantes article squad table, code ARG)."
+  },
+  {
+    "id": "mamady-cisse-atletico-mineiro-1865",
+    "firstName": "Mamady",
+    "lastName": "Cissé",
+    "born": "1865-01-01",
+    "country": "guinea",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, Guinea). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, Guinea)."
+  },
+  {
+    "id": "fred-atletico-mineiro-1865",
+    "firstName": "",
+    "lastName": "Fred",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 7, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. Two staged Brazilian men are named Fred (fred-1983, fred-1993) and the Wikidata club lists of both hold the club; no page read says which is the shirt-7 man, so neither is reused (unsure pair).  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 7, Brazil)."
+  },
+  {
+    "id": "kaua-pascini-atletico-mineiro-1865",
+    "firstName": "Kauã",
+    "lastName": "Pascini",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 36, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 36, Brazil)."
+  },
+  {
+    "id": "leo-duarte-atletico-mineiro-1865",
+    "firstName": "Léo",
+    "lastName": "Duarte",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 3, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 3, Brazil)."
+  },
+  {
+    "id": "tomas-perez-atletico-mineiro-1865",
+    "firstName": "Tomás",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, on loan from Porto, Argentina). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, on loan from Porto, Argentina)."
+  },
+  {
+    "id": "mateo-cassierra-atletico-mineiro-1865",
+    "firstName": "Mateo",
+    "lastName": "Cassierra",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 9, Colombia). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 9, Colombia)."
+  },
+  {
+    "id": "thiago-borbas-atletico-mineiro-1865",
+    "firstName": "Thiago",
+    "lastName": "Borbas",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, on loan from Red Bull Bragantino, Uruguay). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, on loan from Red Bull Bragantino, Uruguay)."
+  },
+  {
+    "id": "victor-hugo-atletico-mineiro-1865",
+    "firstName": "Victor",
+    "lastName": "Hugo",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 30, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. A staged Victor Hugo exists (victor-hugo-santos-futebol-clube-1865, born 2004-05-11, Santos 2025) but no page read links him to Atlético Mineiro, so he is not reused (unsure pair).  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 30, Brazil)."
+  },
+  {
+    "id": "facundo-herrera-2006",
+    "firstName": "Facundo",
+    "lastName": "Herrera",
+    "born": "2006-07-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors. Birth date and country (Argentina) as printed in the current-squad table of the Boca Juniors 2026 season page (read through the fetch tool; a small model copied the rows); the Wikidata query on the club's full statements found no footballer with this name."
+  },
+  {
+    "id": "tomas-aranda-2007",
+    "firstName": "Tomás",
+    "lastName": "Aranda",
+    "born": "2007-05-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors. Birth date and country (Argentina) as printed in the current-squad table of the Boca Juniors 2026 season page (read through the fetch tool; a small model copied the rows); the Wikidata query on the club's full statements found no footballer with this name."
+  },
+  {
+    "id": "leonel-flores-2007",
+    "firstName": "Leonel",
+    "lastName": "Flores",
+    "born": "2007-02-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+    ],
+    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors. Birth date and country (Argentina) as printed in the current-squad table of the Boca Juniors 2026 season page (read through the fetch tool; a small model copied the rows); the Wikidata query on the club's full statements found no footballer with this name."
   }
 ]

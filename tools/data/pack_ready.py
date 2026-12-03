@@ -62,7 +62,16 @@ def table_from_results(rows: list[dict]) -> dict[str, list[int]]:
     return t
 
 
-def division_report(data: Path, season: str, suffix: str, label: str) -> dict:
+def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
+    """club -> signed points of the `adjustment` records of a season's history.json for one League edition."""
+    out: dict[str, int] = {}
+    for h in history if isinstance(history, list) else []:
+        if isinstance(h, dict) and h.get("kind") == "adjustment" and h.get("edition") == f"{comp}-{season}"                 and len(h.get("clubs") or []) == 1 and isinstance(h.get("points"), int):
+            out[h["clubs"][0]] = out.get(h["clubs"][0], 0) + h["points"]
+    return out
+
+
+def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[str, int] | None = None) -> dict:
     """Reference CSVs of one division: results present, count, table present, table reproduced."""
     res_name = f"results_{season}{suffix}.csv"
     results = _csv(data / res_name)
@@ -80,7 +89,8 @@ def division_report(data: Path, season: str, suffix: str, label: str) -> dict:
         calc = table_from_results(results)
         for r in table_rows:
             want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
-            got = calc.get(r["club_id"], [0] * 7)
+            got = list(calc.get(r["club_id"], [0] * 7))
+            got[6] += (adj or {}).get(r["club_id"], 0)  # sourced points deduction (history.json `adjustment`)
             if want != got:
                 out["mismatches"].append(f"{r['club_id']} table {want} vs results {got}")
     return out
@@ -94,7 +104,11 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
 
     # the League(s): members from the reference tables
     divs = DIVISIONS.get(season, [("football-league", "")])
-    rep["divisions"] = [division_report(data, season, suf, comp) for comp, suf in divs]
+    hist_path = next((p for p in (staging / "seasons" / season / "history.json",
+                                  core_root / "core" / "seasons" / season / "history.json") if p.exists()), None)
+    history = _json(hist_path, []) if hist_path else []
+    rep["divisions"] = [division_report(data, season, suf, comp, adjustments(history, season, comp))
+                        for comp, suf in divs]
     members: list[str] = []
     for d in rep["divisions"]:
         members += d["members"]

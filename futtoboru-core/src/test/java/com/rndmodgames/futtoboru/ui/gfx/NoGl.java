@@ -27,15 +27,20 @@ public final class NoGl {
     private static GL20 previous;
     private static GL20 previous20;
     private static Graphics previousGraphics;
+    private static boolean installed;
 
     private NoGl() {
     }
 
     public static void install() {
         GdxNativesLoader.load();
-        previous = Gdx.gl;
-        previous20 = Gdx.gl20;
-        previousGraphics = Gdx.graphics;
+        // a second install before an uninstall keeps the first saved GL, so uninstall never restores a mock
+        if (!installed) {
+            previous = Gdx.gl;
+            previous20 = Gdx.gl20;
+            previousGraphics = Gdx.graphics;
+            installed = true;
+        }
         // Texture asks the graphics about extensions while loading: the headless mock answers no to everything.
         if (Gdx.graphics == null) {
             Gdx.graphics = new MockGraphics();
@@ -62,6 +67,7 @@ public final class NoGl {
     }
 
     public static void uninstall() {
+        installed = false;
         Gdx.gl = previous;
         Gdx.gl20 = previous20;
         Gdx.graphics = previousGraphics;

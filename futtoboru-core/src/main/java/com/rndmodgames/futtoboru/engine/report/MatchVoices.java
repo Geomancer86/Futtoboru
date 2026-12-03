@@ -3,11 +3,14 @@ package com.rndmodgames.futtoboru.engine.report;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.EnumSet;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Function;
+import java.util.function.IntFunction;
 
 import com.rndmodgames.futtoboru.data.IntervalWord;
 import com.rndmodgames.futtoboru.engine.simulation.IntervalWords;
@@ -25,7 +28,14 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchToss;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.watch.MatchTickerText;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.match.preview.CaptainOrders;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -35,6 +45,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * (docs/design/MATCH_DAY.md 2.4). Every line is a function of what the match really produced: the goals and their
  * minutes, the weather of the ground, the gate, a derby, the scorers' standing with the fans, the score at the interval
  * and the whistle. No shot, save or possession is told (pillar 3: the instant result does not know them).
+ * ECS-PARITY: a match the ECS engine played also has its own events told ({@link #playLines}: its shots, saves,
+ * corners, fouls, offsides and men hurt, read from its stored event log).
  *
  * Pure: the variant of each line is a hash of the match key, the line's kind and its minute, never a random draw, so
  * results and determinism are untouched and the same match always reads the same. Texts are {@code voices_*} keys in
@@ -145,13 +157,25 @@ public final class MatchVoices {
      * @param injuries   MD-01i: the men hurt on both sides (the reporter tells each at its minute), null for none
      * @param toss       MATCH-04: the toss and the wind ({@link MatchToss}), null when not recorded (no such lines)
      * @param penalties  MATCH-05: the penalty kicks (from the 1891 laws), empty for none
+     * @param play       ECS-PARITY: the reporter's lines of the match's own events when the ECS engine played it
+     *                   ({@link MatchVoices#playLines}: shots, saves, corners, fouls, offsides, the woodwork, men
+     *                   hurt), empty for an instant match
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
             double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
-            MatchToss toss, List<MatchFacts.Penalty> penalties) {
+            MatchToss toss, List<MatchFacts.Penalty> penalties, List<Line> play) {
 
         public Input {
             penalties = penalties == null ? List.of() : List.copyOf(penalties);
+            play = play == null ? List.of() : List.copyOf(play);
+        }
+
+        /** without the ECS events (an instant match) */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
+                MatchToss toss, List<MatchFacts.Penalty> penalties) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, injuries,
+                    toss, penalties, null);
         }
 
         /** without penalty kicks */
@@ -184,25 +208,31 @@ public final class MatchVoices {
         /** the same match with this bench */
         public Input withBench(Bench b) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
-                    injuries, toss, penalties);
+                    injuries, toss, penalties, play);
         }
 
         /** MD-01i: the same match with these injuries */
         public Input withInjuries(List<Injury> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    list, toss, penalties);
+                    list, toss, penalties, play);
         }
 
         /** MATCH-04: the same match with this toss */
         public Input withToss(MatchToss t) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, t, penalties);
+                    injuries, t, penalties, play);
         }
 
         /** MATCH-05: the same match with these penalty kicks */
         public Input withPenalties(List<MatchFacts.Penalty> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, toss, list);
+                    injuries, toss, list, play);
+        }
+
+        /** ECS-PARITY: the same match with these lines of its own events */
+        public Input withPlay(List<Line> list) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    injuries, toss, penalties, list);
         }
     }
 
@@ -307,10 +337,12 @@ public final class MatchVoices {
         VARIANTS.put("referee_kickoff", 2);
         VARIANTS.put("referee_appeal_stood", 2);
         VARIANTS.put("referee_appeal_denied", 2);
+        // ECS-PARITY: a corner of an ECS match (the touchline reporter has no line for it)
+        VARIANTS.put("corner", 3);
     }
 
     /** order of the lines inside one minute */
-    private static final int O_WEATHER = 0, O_WIND = 1, O_TOSS = 2, O_GATE = 3, O_DERBY = 4, O_GOAL = 5,
+    private static final int O_WEATHER = 0, O_WIND = 1, O_TOSS = 2, O_GATE = 3, O_DERBY = 4, O_PLAY = 4, O_GOAL = 5,
             O_CHEER = 6, O_INJURY = 7, O_SPELL = 8, O_ENDS = 9, O_HALF = 10, O_CAPTAIN = 11, O_TRAINER = 12,
             O_FULL = 13, O_WIND_FULL = 14, O_CAPTAIN_FULL = 15, O_TRAINER_FULL = 16;
 
@@ -383,15 +415,77 @@ public final class MatchVoices {
         Bench bench = mine != null && mine == homeClub ? benchOf(match, homeClub, true)
                 : mine != null && mine == awayClub ? benchOf(match, awayClub, false) : null;
         List<Injury> injuries = new ArrayList<>();
-        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true) : List.<Hurt>of()) {
+        // ECS-INJ: a man the ECS engine hurt in play is told from his INJURY event ({@link #playLines}), not again
+        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true, false) : List.<Hurt>of()) {
             injuries.add(new Injury(true, h));
         }
-        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false) : List.<Hurt>of()) {
+        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false, false) : List.<Hurt>of()) {
             injuries.add(new Injury(false, h));
         }
+        MatchEventLog log = MatchEvents.of(match);
+        List<Line> play = log == null ? List.of()
+                : playLines(log, facts.matchKey(), facts.home(), facts.away(),
+                        ref -> MatchEvents.surname(game, match, ref), MatchOfficials.of(match, homeClub, awayClub),
+                        LanguageModLoader::getValue);
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
                 facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries,
-                MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match));
+                MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match), play);
+    }
+
+    /** ECS-PARITY: the event kinds the voices already tell from the result (goals, kicks, the whistles, the toss). */
+    private static final Set<MatchEventType> TOLD_ELSEWHERE = EnumSet.of(MatchEventType.GOAL,
+            MatchEventType.PENALTY, MatchEventType.KICK_OFF, MatchEventType.HALF_TIME, MatchEventType.FULL_TIME,
+            MatchEventType.TOSS);
+
+    /**
+     * ECS-PARITY: the reporter's lines of an ECS match's own events, worded as the watch screen's ticker words them
+     * ({@link MatchTickerText}) at its default level: every shot, save, near miss, the woodwork, offside and foul given,
+     * man hurt, lace cut, disputed goal and sending-off, plus a line for each corner. The goals, the penalty kicks, the
+     * whistles and the toss are left out: the voices tell those from the result. A line is a key event when its event
+     * shows at the key level (a man hurt badly, a disputed goal, a sending-off).
+     *
+     * @param surname the surname of the man a player ref names, null when unknown
+     * @param crew    the match's officials (named in the appeal lines), null when unknown
+     * @param text    key to template, for the corner lines
+     */
+    public static List<Line> playLines(MatchEventLog log, String matchKey, String home, String away,
+            IntFunction<String> surname, MatchOfficials.Crew crew, Function<String, String> text) {
+        List<Line> out = new ArrayList<>();
+        if (log == null) {
+            return out;
+        }
+        MatchTickerText ticker = new MatchTickerText(home, away, surname);
+        ticker.ground(log.surface(), log.wetness());
+        if (crew != null) {
+            ticker.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
+        }
+        Picker corners = new Picker(matchKey, text);
+        for (MatchEvent e : log.events()) {
+            if (e.type() == null) {
+                continue;
+            }
+            Side side = e.side() == null ? Side.NONE : e.side() == Team.HOME ? Side.HOME : Side.AWAY;
+            if (e.type() == MatchEventType.CORNER) {
+                if (side != Side.NONE) {
+                    out.add(new Line(e.minute(), Voice.REPORTER, side,
+                            corners.pick("corner", e.minute(), side == Side.HOME ? home : away)));
+                }
+                continue;
+            }
+            if (e.type() == MatchEventType.PENALTY) {
+                ticker.line(e); // read, not told: a saved kick's own SAVE is kept quiet only once its PENALTY was read
+                continue;
+            }
+            if (TOLD_ELSEWHERE.contains(e.type()) || !MatchTickerText.passes(null, e)) {
+                continue;
+            }
+            String line = ticker.line(e);
+            if (line == null) {
+                continue;
+            }
+            out.add(new Line(e.minute(), Voice.REPORTER, side, line, e.level() == MatchEventLevel.KEY));
+        }
+        return out;
     }
 
     /**
@@ -433,6 +527,11 @@ public final class MatchVoices {
 
     /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
     static List<Hurt> hurtOf(Match match, Club club, boolean home) {
+        return hurtOf(match, club, home, true);
+    }
+
+    /** As {@link #hurtOf(Match, Club, boolean)}; ECS-INJ: without the men the ECS engine hurt in play unless asked. */
+    static List<Hurt> hurtOf(Match match, Club club, boolean home, boolean withInPlay) {
         Map<Long, String> byPerson = new HashMap<>();
         if (club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
@@ -444,7 +543,7 @@ public final class MatchVoices {
         List<Hurt> hurt = new ArrayList<>();
         List<MatchInjury> recorded = home ? match.getHomeInjuries() : match.getAwayInjuries();
         for (MatchInjury i : recorded != null ? recorded : List.<MatchInjury>of()) {
-            if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
+            if (i == null || i.getKindEnum() == null || i.getMinute() == null || !withInPlay && i.isInPlay()) {
                 continue;
             }
             String name = i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null;
@@ -600,6 +699,10 @@ public final class MatchVoices {
                 for (Injury i : in.injuries()) {
                     injury(i);
                 }
+            }
+            for (Line l : in.play()) { // ECS-PARITY: the match's own events, told before a goal of the same minute
+                lines.add(l);
+                order.add(O_PLAY);
             }
             addKey(HALF, O_ENDS, Voice.INTERVAL, Side.NONE,
                     pick("ends", HALF, in.home(), in.away(), halfHome, halfAway));
