@@ -163,6 +163,25 @@ public final class Leagues {
         return l != null && !isFootballLeague(game, l) ? l : null;
     }
 
+    /**
+     * LG-1892d: the league's level: 1 for the Football League (its First Division), else its own level (the Second
+     * Division 2, the Alliance 2 until the Second Division forms, then 3), 2 when it declares none.
+     */
+    public static int levelOf(SaveGame game, League league) {
+        if (league == null || isFootballLeague(game, league)) {
+            return 1;
+        }
+        return league.getLevel() != null ? league.getLevel() : 2;
+    }
+
+    /**
+     * LG-1892d: may a club playing in {@code from} (null: in no league) apply to {@code to}? Only from a league
+     * below it (an Alliance club to the Second Division or the League), or from none.
+     */
+    public static boolean mayApplyFrom(SaveGame game, League from, League to) {
+        return from == null || (from != to && levelOf(game, from) > levelOf(game, to));
+    }
+
     /** @return true when the Football League has its clubs (it is formed) */
     public static boolean footballLeagueFormed(SaveGame game) {
         League fl = footballLeague(game);

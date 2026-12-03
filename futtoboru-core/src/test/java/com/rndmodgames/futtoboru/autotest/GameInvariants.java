@@ -646,6 +646,9 @@ public final class GameInvariants {
     static void reElectionFillsPlaces(String where, SaveGame game) {
         for (League league : game.getMainAuthority().getLeagues()) {
             List<CompetitionEdition> eds = league.getEditions();
+            if (league.isLapsed() || eds.isEmpty()) {
+                continue; // LG-1892e: a lapsed league keeps its seasons but has no clubs
+            }
             for (int i = 1; i < eds.size(); i++) {
                 int before = eds.get(i - 1).getParticipantClubsIds().size();
                 int now = eds.get(i).getParticipantClubsIds().size();
@@ -655,7 +658,10 @@ public final class GameInvariants {
                                 com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
                                 league.getDataId());
                 Integer chairs = rule != null ? rule.getChairs() : null;
-                check(chairs != null ? now <= chairs : now == before, where + " " + league.getName(),
+                // LG-14/LG-1892b: a League that grows by the era's rule has the new size
+                com.rndmodgames.futtoboru.data.ReElection vote = eds.get(i - 1).getReElection();
+                int expected = vote != null && vote.getGrowsTo() != null ? vote.getGrowsTo() : before;
+                check(chairs != null ? now <= chairs : now == expected, where + " " + league.getName(),
                         eds.get(i).getName() + " has " + now + " clubs, the season before " + before
                                 + (chairs != null ? ", chairs " + chairs : ""));
                 check(new HashSet<>(eds.get(i).getParticipantClubsIds()).size() == now,

@@ -76,6 +76,11 @@ public final class ReElectionRule {
         return places > 0 && seasonStartYear >= fromYear && seasonStartYear <= untilYear;
     }
 
+    /** LG-1892d: the same rule with another number of re-election places (an era parameter's word). */
+    public ReElectionRule withPlaces(int places) {
+        return new ReElectionRule(places, fromYear, untilYear, meetingAfterDays, afterCompetition, chairs);
+    }
+
     public int getPlaces() {
         return places;
     }
