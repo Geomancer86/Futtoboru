@@ -56,6 +56,34 @@ public final class Money {
         return text.toString();
     }
 
+    /**
+     * FIN-WORDS: the short £sd style of tight cells (ERA_ECONOMY_MONEY 1.2), position carrying the meaning: "£1/5/6",
+     * "£5/0/6", "£1,234/10/-", "£12", "5/6", "5/-", "4d"; "-" for nothing; "-" first when negative. Rounded to the
+     * penny, half up, once.
+     */
+    public static String formatShort(BigDecimal amount) {
+        BigDecimal value = amount != null ? amount : BigDecimal.ZERO;
+        long pence = value.abs().multiply(PENCE_PER_POUND).setScale(0, RoundingMode.HALF_UP).longValueExact();
+        if (pence == 0) {
+            return "-";
+        }
+        long pounds = pence / 240;
+        long shillings = pence % 240 / 12;
+        long rest = pence % 12;
+        StringBuilder text = new StringBuilder(value.signum() < 0 ? "-" : "");
+        if (pounds > 0) {
+            text.append(SYMBOL).append(new DecimalFormat("#,##0", DecimalFormatSymbols.getInstance(Locale.UK)).format(pounds));
+            if (shillings > 0 || rest > 0) {
+                text.append('/').append(shillings).append('/').append(rest > 0 ? String.valueOf(rest) : "-");
+            }
+        } else if (shillings > 0) {
+            text.append(shillings).append('/').append(rest > 0 ? String.valueOf(rest) : "-");
+        } else {
+            text.append(rest).append('d');
+        }
+        return text.toString();
+    }
+
     /** "£1,234.50" ("£0.00" for null); negative amounts as "-£12.00" */
     public static String formatDecimal(BigDecimal amount) {
         BigDecimal value = amount != null ? amount : BigDecimal.ZERO;

@@ -63,6 +63,10 @@ public class PreferencesManager {
 	public static final String GAME_FIGURES_MODE_PREF = "game.figures_mode";
 	/** CRAM-MONEY: how money is written (SD or DECIMAL); a preference, not a save field */
 	public static final String GAME_MONEY_FORMAT_PREF = "game.money_format";
+	/** FIN-WORDS: the £sd style, LEDGER (default) or SHORT */
+	public static final String GAME_LSD_STYLE_PREF = "game.lsd_style";
+	/** FIN-WORDS: "enabled" shows today's value of a sum on hover (an anachronism); off by default */
+	public static final String GAME_TODAY_VALUE_PREF = "game.today_value";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -358,6 +362,32 @@ public class PreferencesManager {
 		updateUserPreference(GAME_MONEY_FORMAT_PREF, com.rndmodgames.futtoboru.system.GameOptions.moneyFormat().name());
 	}
 
+	/** FIN-WORDS: the £sd style; the ledger by default */
+	public com.rndmodgames.futtoboru.system.GameOptions.LsdStyle getLsdStyle() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.LsdStyle.parse(prefs.getString(GAME_LSD_STYLE_PREF, null));
+	}
+
+	/** FIN-WORDS: saves the £sd style and applies it at once */
+	public void updateLsdStyle(com.rndmodgames.futtoboru.system.GameOptions.LsdStyle style) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setLsdStyle(style);
+		updateUserPreference(GAME_LSD_STYLE_PREF, com.rndmodgames.futtoboru.system.GameOptions.lsdStyle().name());
+	}
+
+	/** FIN-WORDS: today's value on hover; off by default */
+	public boolean getTodayValue() {
+
+		return ENABLED.equals(prefs.getString(GAME_TODAY_VALUE_PREF, null));
+	}
+
+	/** FIN-WORDS: saves the today's-value hover and applies it at once */
+	public void updateTodayValue(boolean on) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setTodayValue(on);
+		updateUserPreference(GAME_TODAY_VALUE_PREF, on ? ENABLED : DISABLED);
+	}
+
 	/** DESK-01d (kept): true in the figures mode */
 	public boolean getShowFigures() {
 
@@ -566,4 +596,4 @@ public class PreferencesManager {
 		// NOTE: only will get persisted if you explicitly call the flush() method
 		prefs.flush();
 	}
-}
+}

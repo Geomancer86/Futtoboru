@@ -3,6 +3,8 @@ package com.rndmodgames.futtoboru.tables.finances;
 import java.math.BigDecimal;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.finances.FinanceForecast;
+import com.rndmodgames.futtoboru.engine.finances.FinanceWords;
+import com.rndmodgames.futtoboru.engine.finances.TodayValue;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.finances.Budget;
@@ -77,6 +79,9 @@ public class FinancesScreenTable extends VisTable {
 
         // ======================================== SUMMARY
         this.add(Cards.heading(LanguageModLoader.getValue("finances_summary"), "title")).left().pad(gap).row();
+        // FIN-WORDS (D46): the head line, health and wage bill in words + stars with a why
+        this.add(FinanceReadout.card(FinanceWords.of(club, getCurrentSeasonStart()), true)).left().growX().pad(gap)
+                .row();
         this.add(summaryCard(club)).left().growX().pad(gap).row();
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
 
@@ -96,7 +101,7 @@ public class FinancesScreenTable extends VisTable {
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
                 calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH));
         totalRow(income, LanguageModLoader.getValue("finances_total_match_income"),
-                Money.format(calculateMatchDayIncome(club)), null, 4);
+                calculateMatchDayIncome(club), null, 4);
         this.add(income).left().pad(gap).row();
 
         // G-13: friendly guarantees, season and month; then the season's whole income
@@ -111,7 +116,7 @@ public class FinancesScreenTable extends VisTable {
         plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
         // FIX-LEDGER: one-off income (fines paid by the men, fees repaid, fees received)
         plainRow(ledger, "finances_income_other", seasonOtherIncome(club));
-        totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), Money.format(club.getSeasonIncome()),
+        totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), club.getSeasonIncome(),
                 null, 3);
         this.add(ledger).left().pad(gap).row();
 
@@ -135,7 +140,7 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
         BigDecimal totalExpenditure = breakdown.getTotal();
-        totalRow(expenses, LanguageModLoader.getValue("finances_total_expenditure"), Money.format(totalExpenditure),
+        totalRow(expenses, LanguageModLoader.getValue("finances_total_expenditure"), totalExpenditure,
                 totalExpenditure.signum() > 0 ? "state.negative" : null, 2);
         this.add(expenses).left().pad(gap).row();
 
@@ -155,6 +160,15 @@ public class FinancesScreenTable extends VisTable {
 
     // ------------------------------------------------------------------ U-20 lane D: layout helpers
 
+    /** FIN-WORDS: today's value of {@code money} on hover when the player turned it on (off by default) */
+    private <T extends com.badlogic.gdx.scenes.scene2d.Actor> T hover(T label, BigDecimal money) {
+        if (money != null && currentGame != null && currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(label,
+                    TodayValue.hover(money, currentGame.getGameDate().getYear()));
+        }
+        return label;
+    }
+
     private static String bare(String label) {
         String s = label == null ? "" : label.trim();
         return s.endsWith(":") ? s.substring(0, s.length() - 1) : s;
@@ -171,7 +185,7 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         VisTable left = new VisTable();
         left.add(Cards.header(bare(LanguageModLoader.getValue("finances_balance")))).left().row();
-        VisLabel balanceLabel = new VisLabel(Money.format(balance));
+        VisLabel balanceLabel = hover(new VisLabel(Money.format(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
         left.add(balanceLabel).left();
@@ -186,7 +200,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** FIN-02: how long the money lasts at this rate, and the last weeks' balances */
-    private static VisTable forecastCard(Club club) {
+    private VisTable forecastCard(Club club) {
         VisTable card = Cards.card();
         Cards.section(card, LanguageModLoader.getValue("finances_forecast_heading"), 2);
         FinanceForecast.Forecast f = FinanceForecast.of(club.getFinancialHistory(), club.getClubBalance(),
@@ -221,7 +235,7 @@ public class FinancesScreenTable extends VisTable {
             for (com.rndmodgames.futtoboru.data.FinancialSnapshot s : f.recent()) {
                 card.add(Cards.tinted(GameFormat.mediumDate(s.getSnapshotDate().toLocalDate()), "text.secondary"))
                         .left().minWidth(UiTheme.size("col.wide"));
-                amount(card, Money.format(s.getBalance()), s.getBalance().signum() < 0 ? "state.negative"
+                amount(card, s.getBalance(), s.getBalance().signum() < 0 ? "state.negative"
                         : "text.primary");
                 card.row();
             }
@@ -229,10 +243,10 @@ public class FinancesScreenTable extends VisTable {
         return card;
     }
 
-    private static VisTable stat(String label, BigDecimal amount) {
+    private VisTable stat(String label, BigDecimal amount) {
         VisTable t = new VisTable();
         t.add(Cards.header(bare(label))).left().row();
-        VisLabel value = new VisLabel(Money.format(amount));
+        VisLabel value = hover(new VisLabel(Money.format(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
         value.setColor(UiTheme.color(stateToken(amount)));
         t.add(value).left().padTop(UiTheme.space("xxs"));
@@ -263,8 +277,17 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** an amount: right-aligned in its column, in a colour token (null: the plain text) */
-    private static void amount(VisTable t, String text, String token) {
-        VisLabel l = new VisLabel(text);
+    private void amount(VisTable t, BigDecimal money, String token) {
+        amount(t, Money.format(money), token, money);
+    }
+
+    /** a count in a money column: right-aligned, no hover */
+    private void amount(VisTable t, String text, String token) {
+        amount(t, text, token, null);
+    }
+
+    private void amount(VisTable t, String text, String token, BigDecimal money) {
+        VisLabel l = hover(new VisLabel(text), money);
         l.setAlignment(Align.right);
         if (token != null) {
             l.setColor(UiTheme.color(token));
@@ -273,12 +296,12 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** the total of a table: a rule above, the label and the amount in the subheading font, the amount right */
-    private static void totalRow(VisTable t, String label, String amount, String token, int columns) {
+    private void totalRow(VisTable t, String label, BigDecimal amount, String token, int columns) {
         t.addSeparator().colspan(columns).padTop(UiTheme.space("xxs"));
         VisLabel l = new VisLabel(bare(label));
         l.setFontScale(UiTheme.fontScale("subheading"));
         t.add(l).left();
-        VisLabel a = new VisLabel(amount);
+        VisLabel a = hover(new VisLabel(Money.format(amount)), amount);
         a.setFontScale(UiTheme.fontScale("subheading"));
         a.setAlignment(Align.right);
         if (token != null) {
@@ -292,16 +315,16 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** a row of the expense breakdown: the category dim, the amount right (dim when nothing was spent) */
-    private static void displayExpenseRow(VisTable t, String category, BigDecimal amount) {
+    private void displayExpenseRow(VisTable t, String category, BigDecimal amount) {
         category(t, category);
-        amount(t, Money.format(amount), amount.signum() == 0 ? "text.muted" : null);
+        amount(t, amount, amount.signum() == 0 ? "text.muted" : null);
         t.row();
     }
 
     /** BUG-09: a season-income row: label and amount */
-    private static void plainRow(VisTable t, String key, BigDecimal season) {
+    private void plainRow(VisTable t, String key, BigDecimal season) {
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
-        amount(t, Money.format(season), season.signum() != 0 ? "state.positive" : null);
+        amount(t, season, season.signum() != 0 ? "state.positive" : null);
         t.row();
     }
 
@@ -330,9 +353,9 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** G-13: one guarantee row: label, season amount, month amount. */
-    private static void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
+    private void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
-        amount(t, Money.format(season), season.signum() != 0 ? colorToken : null);
+        amount(t, season, season.signum() != 0 ? colorToken : null);
         VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", Money.format(month)),
                 month.signum() != 0 ? colorToken : "text.secondary");
         t.add(monthLabel).left().padLeft(UiTheme.space("md"));
@@ -340,9 +363,9 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** a row of the match income table */
-    private static void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats) {
+    private void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats) {
         category(t, matchTypeLabel);
-        amount(t, Money.format(stats.totalRevenue), null);
+        amount(t, stats.totalRevenue, null);
         amount(t, stats.matchCount > 0 ? GameFormat.integer((int) Math.round(stats.getAverageAttendance())) : "-", null);
         amount(t, String.valueOf(stats.matchCount), null);
         t.row();
@@ -411,7 +434,7 @@ public class FinancesScreenTable extends VisTable {
         boolean onBudget = b.actualSpend().compareTo(b.spendToDate()) <= 0;
         BigDecimal[] totals = { b.expectedSpend(), b.spendToDate(), b.actualSpend() };
         for (int i = 0; i < totals.length; i++) {
-            VisLabel l = new VisLabel(Money.format(totals[i]));
+            VisLabel l = hover(new VisLabel(Money.format(totals[i])), totals[i]);
             l.setFontScale(UiTheme.fontScale("subheading"));
             l.setAlignment(Align.right);
             if (i == totals.length - 1) {
@@ -433,7 +456,7 @@ public class FinancesScreenTable extends VisTable {
             d.add(Cards.tinted(LanguageModLoader.getValue("finances_debt_none"), "state.positive")).colspan(2).left().row();
         } else {
             category(d, LanguageModLoader.getValue("finances_debt_owed"));
-            amount(d, Money.format(debt), "state.negative");
+            amount(d, debt, "state.negative");
             d.row();
             displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_bank"), BudgetManager.bankDebt(club));
             displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_patrons"), BudgetManager.patronDebt(club));
@@ -453,12 +476,12 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** One line of the budget table: the category dim, the money right, the actual green on budget, red over */
-    private static void budgetRow(VisTable t, String category, BigDecimal season, BigDecimal toDate, BigDecimal actual,
+    private void budgetRow(VisTable t, String category, BigDecimal season, BigDecimal toDate, BigDecimal actual,
             boolean good) {
         category(t, category);
-        amount(t, Money.format(season), null);
-        amount(t, Money.format(toDate), null);
-        amount(t, Money.format(actual), good ? "state.positive" : "state.negative");
+        amount(t, season, null);
+        amount(t, toDate, null);
+        amount(t, actual, good ? "state.positive" : "state.negative");
         t.row();
     }
 

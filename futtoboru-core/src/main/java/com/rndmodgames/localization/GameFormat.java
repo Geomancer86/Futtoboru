@@ -166,12 +166,16 @@ public final class GameFormat {
     }
 
     /**
-     * CRAM-MONEY: money in the chosen format, "£3 7s 6d" (default) or "£3.38". Display only, the amount is never
+     * CRAM-MONEY: money in the chosen format, "£3 7s 6d" (default), "£3/7/6" (short £sd, FIN-WORDS) or "£3.38". Display only, the amount is never
      * changed; the one place every finance label goes through.
      */
     public static String money(java.math.BigDecimal amount) {
-        return com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL
-                ? com.rndmodgames.futtoboru.engine.finances.Money.formatDecimal(amount)
+        if (com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL) {
+            return com.rndmodgames.futtoboru.engine.finances.Money.formatDecimal(amount);
+        }
+        // FIN-WORDS: the ledger "£3 4s 6d" or the short "£3/4/6"
+        return com.rndmodgames.futtoboru.system.GameOptions.lsdStyle() == com.rndmodgames.futtoboru.system.GameOptions.LsdStyle.SHORT
+                ? com.rndmodgames.futtoboru.engine.finances.Money.formatShort(amount)
                 : com.rndmodgames.futtoboru.engine.finances.Money.formatSd(amount);
     }
 
