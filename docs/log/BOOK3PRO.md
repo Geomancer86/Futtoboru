@@ -391,3 +391,5 @@
 - 2026-12-03 · CLAIM · FAN-02.
 - 2026-12-03 · MERGE · RS-SQ93 @ 3862d3c9 · 29 sourced men (national-football-teams.com 1892/93 club pages) into 12 thin 1892-93 squads (24 existing people ids reused, 5 new unverified records); clubs with >= 11 sourced men 12 → 15 of 28. Still under 11: Walsall 2, Bootle 3, Northwich 3, Burton Swifts 3, Grimsby 5, Crewe 5, Accrington 8, Lincoln 8, Darwen 8, Bolton 8, Preston/Wednesday/Derby 10. validate_staging 0 errors on the merged tree.
 - 2026-12-03 · CLAIM · RS-SQ93b.
+- 2026-12-03 · MERGE · FAN-02 @ 7cd94f11 · supporters' mood reaches the gate: LeagueGate.crowdFactor × Supporters.crowdFactor (0.9 angry .. 1.0 even .. 1.1 devoted; one path for League, friendlies, cup, forecast, attendance; every club) and the committee: movers supporters_warm (+1 at mood >= 60) / supporters_cross (-1 below 40), every club (placeholders). Player sees a crowd line on the Schedule gate-book card (words + stars, why) and the movers in the committee's reasons. Seed 1 season: attendance +1.2%, AI debt guard green.
+- 2026-12-03 · CLAIM · GRD-01a.
