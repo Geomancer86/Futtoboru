@@ -30,3 +30,11 @@ Keflavík (`knattspyrnudeild-keflavik`), Þór Akureyri (`thor-akureyri`), Trans
 ## Next
 1. Second-division and cup clubs of the same seasons, e.g. Kuressaare, Tallinna Kalev, Tartu Tammeka, Babrungas Plungė (check with `remaining_clubs.py` first).
 2. Earlier names of Baranovichi and the Kazakh clubs from a second page, if one exists.
+
+## Fold (R-390, 2026-12-03)
+- `incoming/R-390/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
