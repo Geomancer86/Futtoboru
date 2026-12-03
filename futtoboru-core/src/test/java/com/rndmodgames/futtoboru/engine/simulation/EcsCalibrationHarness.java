@@ -83,6 +83,11 @@ class EcsCalibrationHarness extends BaseTest {
         }
     }
 
+    /** CAL-MEN1: B-16 fouls given by kind over the run (trips, pushes, outfield handballs). */
+    private static final java.util.concurrent.atomic.LongAdder TRIPS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder PUSHES = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder HANDBALLS = new java.util.concurrent.atomic.LongAdder();
+
     @AfterAll
     static void restore() {
         DatabaseLoader.resetDatabaseLoaderInstance();
@@ -114,6 +119,9 @@ class EcsCalibrationHarness extends BaseTest {
         long ms = System.currentTimeMillis() - start;
         System.out.println(report(all, real, ms, threads, "profile " + engine.tickProfile() + "; "
                 + System.getProperty("futtoboru.calibration.set", "")));
+        double n = Math.max(1, all.size());
+        System.out.println(String.format(Locale.ROOT, "B-16 fouls given/match: trips %.2f, pushes %.2f, handballs %.2f",
+                TRIPS.sum() / n, PUSHES.sum() / n, HANDBALLS.sum() / n));
         assertTrue(!all.isEmpty());
     }
 
@@ -192,6 +200,9 @@ class EcsCalibrationHarness extends BaseTest {
                     inj[1] += c.isOff() ? 1 : 0;
                     inj[2] += c.state == InjuryComponent.PASSENGER ? 1 : 0;
                 }
+                TRIPS.add(laws.tripsGiven());
+                PUSHES.add(laws.pushesGiven());
+                HANDBALLS.add(laws.handballsGiven());
                 EcsMatchResult r = live.result();
                 com.rndmodgames.futtoboru.engine.report.MatchStats st =
                         com.rndmodgames.futtoboru.engine.report.MatchStats.decode(r.stats());

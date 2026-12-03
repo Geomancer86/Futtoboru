@@ -25,8 +25,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * ECS-PEN-TAKER: in an ECS match under the 1891 laws the penalty kick goes to the side's penalty man (the first of its
  * order still on the field), the kick is logged with its taker and result, the same seed plays the same match, and a
  * match before the 1891 laws is bit for bit what it was with or without an order. Seeds found by search (stub sides,
- * dry ground): seed 17 gives the home side a kick in the 24th minute; in seed 38 home slot 9 is carried off in the
- * 15th and the home side has a kick in the 66th. A match-AI change moves these: re-find a seed by scanning seeds for a
+ * dry ground; re-found by CAL-MEN1, ecs-0.28): seed 17 gives the home side a kick in the 71st minute; in seed 384 home
+ * slot 9 is carried off in the 8th and the home side has a kick in the 65th (before: seed 38, off in the
+ * 15th, kick in the 66th). A match-AI change moves these: re-find a seed by scanning seeds for a
  * home CARRIED_OFF of slot 9 followed by a home PENALTY (the rule check below holds whatever the play).
  */
 @Tag("slow")
@@ -59,7 +60,7 @@ class EcsPenaltyTakerTest {
         List<MatchEvent> k9 = kicks(nine, Team.HOME);
         assertFalse(k9.isEmpty(), "seed 17 gives the home side a penalty kick");
         assertEquals(9, MatchEvent.refSlot(k9.get(0).actor()), "the chosen man steps up");
-        assertEquals(24, k9.get(0).minute());
+        assertEquals(71, k9.get(0).minute());
         for (MatchEvent k : nine.events().of(MatchEventType.PENALTY)) {
             int r = k.penaltyResult();
             assertTrue(r == MatchEvent.PENALTY_SCORED || r == MatchEvent.PENALTY_SAVED
@@ -75,21 +76,21 @@ class EcsPenaltyTakerTest {
 
     @Test
     void aTakerOffTheFieldFallsBackToTheNextOfTheOrder() {
-        EcsMatchResult r = engineAt(SEASON_1891).play(input(38, List.of(9, 3), List.of(7, 2)),
-                RandomSource.seeded(38));
+        EcsMatchResult r = engineAt(SEASON_1891).play(input(384, List.of(9, 3), List.of(7, 2)),
+                RandomSource.seeded(384));
         // the rule, for every home kick: slot 9 takes it unless he was carried off before it, then slot 3
         Integer nineOffAt = r.events().of(MatchEventType.INJURY).stream()
                 .filter(e -> e.actor() == MatchEvent.ref(Team.HOME.ordinal(), 9) && e.severity() == MatchEvent.CARRIED_OFF)
                 .map(MatchEvent::minute).findFirst().orElse(null);
         List<MatchEvent> k = kicks(r, Team.HOME);
-        assertFalse(k.isEmpty(), "seed 38 gives the home side a penalty kick");
+        assertFalse(k.isEmpty(), "seed 384 gives the home side a penalty kick");
         boolean fellBack = false;
         for (MatchEvent kick : k) {
             boolean off = nineOffAt != null && nineOffAt < kick.minute();
             assertEquals(off ? 3 : 9, MatchEvent.refSlot(kick.actor()), "kick at " + kick.minute() + "': first of the order on the field");
             fellBack |= off;
         }
-        assertTrue(fellBack, "seed 38: home slot 9 is carried off before a home kick (re-find the seed if the AI changed)");
+        assertTrue(fellBack, "seed 384: home slot 9 is carried off before a home kick (re-find the seed if the AI changed)");
     }
 
     /**
