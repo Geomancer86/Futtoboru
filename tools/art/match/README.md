@@ -37,6 +37,7 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 |---|---|
 | `kits/<season>/<club>_{1x,2x}.png` | one sheet per club kit: `player/<anim>/<dir>/<frame>` and `keeper/<anim>/<dir>/<frame>` |
 | `mud_{1x,2x}.png` | mud overlay with the kit layout: draw it over any kit frame, same rect (alpha = how dirty) |
+| `look_{hair,tache,beard,cap}_{1x,2x}.png` | SPR-01 per-man head details: grey masks trimmed to the head, same animations, directions and region names as the doll (pivot = feet, lies below the trimmed region), tinted at draw time. Kit sheets have a bare head (no cap, clean-shaven, base hair). `ManLook` (view) picks hair colour (7 incl. grey by age), clean / moustache / beard, cap (keepers 70 %, outfield 10 %, clubs with `caps` all; colour = `cap` in the kit sheet's index entry, keepers dark, else shirt colour) and a +-4 % height / +-3 % width build from a hash of the player id. Facial hair shows at 2x only (1x head is 2 px wide) |
 | `officials_{1x,2x}.png` | `umpire-a`, `umpire-b` (idle, walk, flag), `referee` (idle, walk, signal); drawn in 4 directions, diagonals are aliases |
 | `people_{1x,2x}.png` | `committee`, `committee-b`, `trainer`, `press`, `constable` (idle, walk), `telegraph-boy` (idle, run) |
 | `ball_{1x,2x}.png` | `ball/<ground|high>/<dry|damp|soaked|muddy>/<spin 0-7>` |

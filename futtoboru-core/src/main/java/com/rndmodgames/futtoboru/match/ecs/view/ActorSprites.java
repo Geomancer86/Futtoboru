@@ -157,6 +157,15 @@ public interface ActorSprites {
         }
     }
 
+    /** SPR-01: who stands where, so a man's look follows his player id and age (null roster: the look follows team and slot). */
+    interface Roster {
+        /** A stable number for the man (his player id), or 0 when unknown. */
+        long id(int team, int slot);
+
+        /** His age in years, or 0 when unknown. */
+        int age(int team, int slot);
+    }
+
     /** A chosen picture: the sprite, its texel size in screen pixels and an optional overlay (mud) with its alpha. */
     final class Frame {
         public Sprite sprite;
@@ -164,6 +173,16 @@ public interface ActorSprites {
         public float texel = 1;
         public Sprite overlay;
         public float overlayAlpha;
+        /**
+         * SPR-01: the man's own head details, drawn over the body in this order, each a grey mask tinted by its colour
+         * (0xRRGGBB); null when he has none. {@link #widthScale} stretches the whole figure across (his build); the
+         * height is already in {@link #texel}.
+         */
+        public Sprite hair, facial, cap;
+        public int hairRgb, capRgb;
+        public float widthScale = 1;
+        /** The packed {@link ManLook} (tests, debug), 0 for officials. */
+        public int look;
         /** What was chosen (tests, debug): animation name, direction 0..7, frame. */
         public String animation;
         public int direction;

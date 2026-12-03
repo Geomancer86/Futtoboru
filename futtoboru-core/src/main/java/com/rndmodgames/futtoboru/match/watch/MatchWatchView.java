@@ -257,6 +257,26 @@ public final class MatchWatchView {
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
+        // SPR-01: each man's look follows his player id (and age for grey hair), so he looks the same every match
+        sprites.setRoster(new com.rndmodgames.futtoboru.match.ecs.view.ActorSprites.Roster() {
+            private com.rndmodgames.futtoboru.data.Player man(int team, int slot) {
+                return MatchEvents.player(game.getCurrentGame(), match, MatchEvent.ref(team, slot));
+            }
+
+            @Override
+            public long id(int team, int slot) {
+                var p = man(team, slot);
+                return p == null || p.getId() == null ? 0 : p.getId();
+            }
+
+            @Override
+            public int age(int team, int slot) {
+                var p = man(team, slot);
+                return p == null || p.getPerson() == null || p.getPerson().getBirthDate() == null
+                        || match.getMatchDateTime() == null ? 0
+                        : Math.max(0, match.getMatchDateTime().getYear() - p.getPerson().getBirthDate().getYear());
+            }
+        });
         frame.setLabelMode(GameOptions.labelMode());
         // E-21i: the daylight grade from the kick-off; grounds store no place coordinates yet (northern England)
         frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(), Double.NaN,
