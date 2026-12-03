@@ -14,7 +14,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * seasons name clubs and a competition core doesn't have yet, so the overlay adds a stub club for each missing id
  * and the staged {@code football-league-second} competition. A {@code squads.json} in a season folder is loaded too.
  */
-final class StagedPackFixture {
+public final class StagedPackFixture {
 
     private static final String ROOT = "gamedata-fixtures/season-pack-staged/";
     private static final String FILES = "\"seasons/1888-89/squads.json\",";
@@ -23,7 +23,7 @@ final class StagedPackFixture {
     }
 
     /** The shipped data with the given staged seasons in core (their files exist in the fixture folder). */
-    static GameData load(String... seasons) {
+    public static GameData load(String... seasons) {
         GameData.Source base = new GameData.ClasspathSource("gamedata");
         GameData.Source fixture = new GameData.ClasspathSource(ROOT);
         GameData shipped = GameData.loadDefault();
