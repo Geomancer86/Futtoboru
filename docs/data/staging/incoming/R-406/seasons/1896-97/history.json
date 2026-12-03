@@ -1,0 +1,117 @@
+[
+  {
+    "id": "history-league-table-1896-97-first",
+    "kind": "other",
+    "date": "1897",
+    "clubs": [
+      "aston-villa",
+      "sheffield-united",
+      "derby-county",
+      "preston-north-end",
+      "liverpool",
+      "sheffield-wednesday",
+      "everton",
+      "bolton-wanderers",
+      "bury",
+      "wolverhampton-wanderers",
+      "nottingham-forest",
+      "west-bromwich-albion",
+      "stoke",
+      "blackburn-rovers",
+      "sunderland",
+      "burnley"
+    ],
+    "summary": "Final 1896-97 First Division table (position, club, points): 1 aston-villa 47; 2 sheffield-united 36; 3 derby-county 36; 4 preston-north-end 34; 5 liverpool 33; 6 sheffield-wednesday 31; 7 everton 31; 8 bolton-wanderers 30; 9 bury 30; 10 wolverhampton-wanderers 28; 11 nottingham-forest 26; 12 west-bromwich-albion 26; 13 stoke 25; 14 blackburn-rovers 25; 15 sunderland 23; 16 burnley 19. Champions: Aston Villa.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals not staged."
+  },
+  {
+    "id": "history-league-table-1896-97-second",
+    "kind": "other",
+    "date": "1897",
+    "clubs": [
+      "notts-county",
+      "newton-heath",
+      "grimsby-town",
+      "small-heath",
+      "newcastle-united",
+      "ardwick",
+      "gainsborough-trinity",
+      "blackpool",
+      "leicester-fosse",
+      "royal-arsenal",
+      "darwen",
+      "walsall",
+      "loughborough",
+      "burton-swifts",
+      "burton-wanderers",
+      "lincoln-city"
+    ],
+    "summary": "Final 1896-97 Second Division table (position, club, points): 1 notts-county 42; 2 newton-heath 39; 3 grimsby-town 38; 4 small-heath 37; 5 newcastle-united 35; 6 ardwick 32 (Manchester City); 7 gainsborough-trinity 31; 8 blackpool 31; 9 leicester-fosse 30; 10 royal-arsenal 30 (Woolwich Arsenal); 11 darwen 28; 12 walsall 26; 13 loughborough 25; 14 burton-swifts 24; 15 burton-wanderers 20; 16 lincoln-city 12. Champions: Notts County.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page."
+  },
+  {
+    "id": "history-agm-1896",
+    "kind": "agm",
+    "date": "1896-05",
+    "clubs": [
+      "blackpool",
+      "gainsborough-trinity",
+      "walsall",
+      "burslem-port-vale",
+      "rotherham-town",
+      "crewe-alexandra"
+    ],
+    "summary": "1896 annual meeting: three clubs of the Second Division's bottom three left (Burslem Port Vale 14th, Rotherham Town 15th, Crewe Alexandra 16th) and three were elected to the Second Division for 1896-97: Blackpool, Gainsborough Trinity (third in the vote, ahead of existing members Port Vale and Crewe Alexandra) and Walsall (back after leaving in 1895). Wikipedia's 1896-97 League page names Blackpool, Gainsborough Trinity and Walsall as the new clubs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League",
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://en.wikipedia.org/wiki/Walsall_F.C.",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Vote counts, day and place NOT found. Sources conflict on how the three left: the 1895-96 League page says Rotherham resigned and Crewe resigned; the City Ground list marks all three 'Fail' (Port Vale replaced by Blackpool, Rotherham by Gainsborough Trinity, Crewe by Walsall; that pairing is the list's, not a printed vote). The Walsall page says they joined the Midland League in 1896 and 'a year later' returned; the League page gives 1896-97 (League page used). Staged era event: league-1896-blackpool-gainsborough-walsall-elected.",
+    "confidence": "medium"
+  },
+  {
+    "id": "history-fa-cup-final-1896-97",
+    "date": "1897-04-10",
+    "clubs": [
+      "aston-villa",
+      "everton"
+    ],
+    "summary": "1896-97 FA Cup winners: Aston Villa 3-2 Everton, Crystal Palace, London, 1897-04-10 (65,891). Semi-finals 1897-03-20: Aston Villa 3-0 Liverpool (Bramall Lane), Everton 3-2 Derby County (Victoria Ground, Stoke).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-test-matches-1897",
+    "date": "1897-04",
+    "clubs": [
+      "notts-county",
+      "sunderland",
+      "burnley",
+      "newton-heath"
+    ],
+    "summary": "1897 test matches, mini-league of Sunderland (15th) and Burnley (16th) from the First Division and Notts County (1st) and Newton Heath (2nd) from the Second. Sat 17 Apr: Notts County 1-0 Sunderland. Mon 19 Apr: Burnley 2-0 Newton Heath; Sunderland 0-0 Notts County. Wed 21 Apr: Newton Heath 2-0 Burnley. Sat 24 Apr: Burnley 0-1 Notts County; Newton Heath 1-1 Sunderland. Mon 26 Apr: Notts County 1-1 Burnley; Sunderland 2-0 Newton Heath. Table: Notts County 6, Sunderland 4, Burnley 3, Newton Heath 3. Notts County were elected to the First Division, Sunderland stayed up, Burnley went down to the Second; Newton Heath stayed in the Second.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League",
+      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/"
+    ],
+    "notes": "Reference only (D17). Venues, scorers, attendances NOT printed. The League page prints the result as 'likely' from the table, not as a vote record.",
+    "kind": "other",
+    "confidence": "medium"
+  }
+]
