@@ -1,0 +1,742 @@
+[
+  {
+    "id": "press-20231017-world-cup-2026-afc-first-round-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-10-17",
+    "effective": "2023-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "afghanistan",
+        "mongolia",
+        "maldives",
+        "bangladesh",
+        "singapore",
+        "yemen",
+        "sri-lanka",
+        "myanmar",
+        "cambodia",
+        "pakistan",
+        "taiwan",
+        "east-timor",
+        "indonesia",
+        "brunei",
+        "bhutan",
+        "nepal",
+        "laos"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231017-world-cup-2026-afc-first-round-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_first_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), first round (ten two-legged ties, 12 and 17 October 2023) (20 matches, every match as the page prints it: date, teams, score, ground, attendance, referee, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Aggregate winners as printed: Afghanistan, Bangladesh, Singapore, Yemen, Myanmar, Pakistan, Chinese Taipei, Indonesia, Bhutan, Nepal (as the aggregate column prints; the Hong Kong-Bhutan score lines read 4-0 and 0-2). | 2023-10-12 Afghanistan 1-0 Mongolia (Pamir Stadium, Dushanbe (Tajikistan); 1,456; referee Qasim Al-Hatmi, Oman; Sharza 60 (Afghanistan)) | 2023-10-17 Mongolia 0-1 Afghanistan (MFF Football Centre, Ulaanbaatar; 2,185; referee Hassan Akrami, Iran; Noor 72 (Afghanistan)) | 2023-10-12 Maldives 1-1 Bangladesh (National Football Stadium, Malé; 2,500; referee Vahid Kazemi, Iran; Nazeem 87 (Maldives); Uddin 90+2 (Bangladesh)) | 2023-10-17 Bangladesh 2-1 Maldives (Bashundhara Kings Arena, Dhaka; 6,729; referee Ammar Mahfoodh, Bahrain; Hossain 11, Fahim 46 (Bangladesh); Aisam 36 (Maldives)) | 2023-10-12 Singapore 2-1 Guam (National Stadium, Singapore; 10,355; referee Mohammad Ghabayen, Jordan; Van Huizen 35, Mahler 41 (Singapore); Cunliffe 90 (Guam)) | 2023-10-17 Guam 0-1 Singapore (GFA National Training Center, Dededo; 1,012; referee Chen Hsin-chuan, Chinese Taipei; Shawal 81 (Singapore)) | 2023-10-12 Yemen 3-0 Sri Lanka (Damac Club Stadium, Khamis Mushait (Saudi Arabia); 1,526; referee Nasrullo Kabirov, Tajikistan; Maher 33, Al-Gahwashi 67, Al-Matari 90+3 (Yemen)) | 2023-10-17 Sri Lanka 1-1 Yemen (Colombo Racecourse, Colombo; 3,000; referee Clifford Daypuyat, Philippines; Rathnayake 89 (Sri Lanka); Al-Matari 4 (Yemen)) | 2023-10-12 Myanmar 5-1 Macau (Thuwunna Stadium, Yangon; 6,213; referee Pranjal Banerjee, India; Lwin Moe Aung 39, 90+5; Soe Moe Kyaw 62; Aung Kaung Mann 81; Nay Moe Naing 90+1 (Myanmar); Torrão 55 (Macau)) | 2023-10-17 Macau 0-0 Myanmar (Estádio Campo Desportivo, Macau; 2,187; referee Salim Al-Majarafi, Oman; none printed) | 2023-10-12 Cambodia 0-0 Pakistan (Olympic Stadium, Phnom Penh; 11,718; referee Baraa Aisha, Palestine; none printed) | 2023-10-17 Pakistan 1-0 Cambodia (Jinnah Sports Stadium, Islamabad; 9,562; referee Feras Taweel, Syria; Hamid 68 (Pakistan)) | 2023-10-12 Chinese Taipei 4-0 Timor-Leste (National Stadium, Kaohsiung; 1,894; referee Ismaeel Habib Ali, Bahrain; Yu Yao-hsing 4, 60; Chen Ting-yang 57; Ko Yu-ting 88) | 2023-10-17 Timor-Leste 0-3 Chinese Taipei (National Stadium, Kaohsiung (Taiwan); 745; referee Tejas Nagvenkar, India; Yu Chia-huang 18, Wu Yen-shu 21, Kouamé 24 (Chinese Taipei)) | 2023-10-12 Indonesia 6-0 Brunei (Gelora Bung Karno Stadium, Jakarta; 23,318; referee Bijan Heydari, Iran; Drajad 7, 72, 90+2; Ridho 12; Sananta 63 pen, 67 (Indonesia)) | 2023-10-17 Brunei 0-6 Indonesia (Hassanal Bolkiah National Stadium, Bandar Seri Begawan; 17,281; referee Ahmed Faisal Al-Ali, Jordan; Caraka 6, 44; Egy 42; Witan 47 pen; Ridho 63; Sananta 82 (Indonesia)) | 2023-10-12 Hong Kong 4-0 Bhutan (Hong Kong Stadium, Hong Kong; 10,259; referee Razlan Joffri Ali, Malaysia; Udebuluzor 10, 16; S. Chan 28 (Hong Kong); Norbu 35 og (Bhutan)) | 2023-10-17 Bhutan 2-0 Hong Kong (Changlimithang Stadium, Thimphu; 5,300; referee Thoriq Alkatiri, Indonesia; Gyeltshen 28, Chogyal 47 (Bhutan)) | 2023-10-12 Nepal 1-1 Laos (Dasharath Rangasala, Kathmandu; 11,235; referee Nivon Robesh Gamini, Sri Lanka; Bista 48 (Nepal); Bounkong 33 (Laos)) | 2023-10-17 Laos 0-1 Nepal (New Laos National Stadium, Vientiane; 9,772; referee Ali Reda, Lebanon; Dangi 53 (Nepal)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "afghanistan",
+        "kuwait",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group A (Qatar, Kuwait, India, Afghanistan) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table not read. | 2023-11-16 Qatar 8-1 Afghanistan (Khalifa International Stadium, Al Rayyan; 19,374; Al-Haydos 11, Ali 15, 26, 33 pen, 45+3 pen, Meshaal 18, Alaaeldin 53 pen, Al-Abdullah 90+4 (Qatar); Sharifi 13 (Afghanistan)) | 2023-11-16 Kuwait 0-1 India (Jaber Al-Ahmad International Stadium, Kuwait City; 32,786; Manvir 75 (India)) | 2023-11-21 Afghanistan 0-4 Kuwait (Al-Ettifaq Club Stadium, Khobar (Saudi Arabia); 330; Al-Khaldi 18 pen, 80; Daham 69; Saleh 82 (Kuwait)) | 2023-11-21 India 0-3 Qatar (Kalinga Stadium, Bhubaneswar; 11,389; Meshaal 4, Ali 47, Abdurisag 86 (Qatar)) | 2024-03-21 Qatar 3-0 Kuwait (Jassim bin Hamad Stadium, Al Rayyan; 9,826; Afif 47, 68; Al-Rawi 51) | 2024-03-21 Afghanistan 0-0 India (Damac Club Stadium, Khamis Mushait (Saudi Arabia); 3,900; none printed) | 2024-03-26 India 1-2 Afghanistan (Indira Gandhi Athletic Stadium, Guwahati; 8,932; Chhetri 38 pen (India); Akbari 70, Mukhammad 88 pen (Afghanistan)) | 2024-03-26 Kuwait 1-2 Qatar (Ali Sabah Al-Salem Stadium, Farwaniya; 8,460; Daham 79 (Kuwait); Ali 77, 80 (Qatar)) | 2024-06-06 Afghanistan 0-0 Qatar (Prince Abdullah bin Jalawi Sport City, Hofuf (Saudi Arabia); 651; none printed) | 2024-06-06 India 0-0 Kuwait (Salt Lake Stadium, Kolkata; 58,921; none printed) | 2024-06-11 Qatar 2-1 India (Jassim bin Hamad Stadium, Al Rayyan; 2,816; Aymen 73, Al-Rawi 85 (Qatar); Chhangte 37 (India)) | 2024-06-11 Kuwait 1-0 Afghanistan (Sabah Al Salem Stadium, Kuwait City; 11,680; Al Rashidi 81) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "myanmar",
+        "syria",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group B (Japan, North Korea, Syria, Myanmar) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). North Korea v Japan (26 March 2024) was awarded 3-0 to Japan by forfeit as the page prints; ground and attendance not printed. | 2023-11-16 Japan 5-0 Myanmar (Suita City Football Stadium, Suita; 34,484; Ueda 11, 45+4, 50; Kamada 28; Dōan 86) | 2023-11-16 Syria 1-0 North Korea (Prince Abdullah Al-Faisal Sports City, Jeddah (Saudi Arabia); 4,285; Al Somah 37 pen) | 2023-11-21 Myanmar 1-6 North Korea (Thuwunna Stadium, Yangon; 9,500; Win Naing Tun 77 (Myanmar); Jong Il-gwan 30, 54, 56; Choe Ju-song 34 pen; Han Kwang-song 38; Ri Hyong-jin 70 (North Korea)) | 2023-11-21 Syria 0-5 Japan (Prince Abdullah Al-Faisal Sports City, Jeddah (Saudi Arabia); 6,130; Kubo 32; Ueda 37, 40; Sugawara 47; Hosoya 82 (Japan)) | 2024-03-21 Japan 1-0 North Korea (Japan National Stadium, Tokyo; 59,354; Tanaka 2) | 2024-03-21 Myanmar 1-1 Syria (Thuwunna Stadium, Yangon; 7,580; Soe Moe Kyaw 35 (Myanmar); Al Dali 71 (Syria)) | 2024-03-26 Syria 7-0 Myanmar (Prince Mohamed bin Fahd Stadium, Dammam (Saudi Arabia); 3,252; Khribin 30, 54, 63 pen; Hesar 47; Ajan 51, 68; Al-Dali 80) | 2024-03-26 North Korea 0-3 Japan (not printed; not printed; none printed (awarded 3-0 to Japan by forfeit)) | 2024-06-06 Myanmar 0-5 Japan (Thuwunna Stadium, Yangon; 21,200; Nakamura 17, 90+3; Dōan 34; Ogawa 75, 83 (Japan)) | 2024-06-06 North Korea 1-0 Syria (New Laos National Stadium, Vientiane (Laos); 100; Jong Il-gwan 90+2) | 2024-06-11 Japan 5-0 Syria (Edion Peace Wing Hiroshima, Hiroshima; 26,650; Ueda 13; Dōan 19; Krouma 21 og (Syria player, as the reading lists it); Soma 73 pen; Minamino 85 (Japan)) | 2024-06-11 North Korea 4-1 Myanmar (New Laos National Stadium, Vientiane (Laos); 141; Ri Il-song 12; Ri Jo-guk 16, 43, 87 pen (North Korea); Wai Lin Aung 57 (Myanmar)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-c-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "singapore",
+        "thailand",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-c-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group C (South Korea, China, Thailand, Singapore) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 South Korea 5-0 Singapore (Seoul World Cup Stadium, Seoul; 64,381; Cho Gue-sung 44; Hwang Hee-chan 49; Son Heung-min 63; Hwang Ui-jo 68 pen; Lee Kang-in 85) | 2023-11-16 Thailand 1-2 China (Rajamangala Stadium, Bangkok; 35,009; Sarach 23 (Thailand); Wu Lei 29, Wang Shangyuan 74 (China)) | 2023-11-21 Singapore 1-3 Thailand (National Stadium, Singapore; 29,644; Shawal 41 (Singapore); Supachok 5, Suphanat 66, 87 (Thailand)) | 2023-11-21 China 0-3 South Korea (Shenzhen Universiade Sports Centre, Shenzhen; 39,969; Son 11 pen, 45; Jung Seung-hyun 87) | 2024-03-21 South Korea 1-1 Thailand (Seoul World Cup Stadium, Seoul; 64,912; Son 42 (South Korea); Suphanat 61 (Thailand)) | 2024-03-21 Singapore 2-2 China (National Stadium, Singapore; 28,414; Faris 53, Mahler 81 (Singapore); Wu Lei 10, 45+2 (China)) | 2024-03-26 China 4-1 Singapore (Tianjin Olympic Centre, Tianjin; 42,977; Wu Lei 21, 85; Fernandinho 65 pen; Wei Shihao 90 (China); Faris 22 (Singapore)) | 2024-03-26 Thailand 0-3 South Korea (Rajamangala Stadium, Bangkok; 45,458; Lee Jae-sung 19, Son Heung-min 54, Park Jin-seob 82) | 2024-06-06 Singapore 0-7 South Korea (National Stadium, Singapore; 49,097; Lee Kang-in 9, 54; Joo Min-kyu 20; Son Heung-min 53, 56; Bae Jun-ho 79; Hwang Hee-chan 81) | 2024-06-06 China 1-1 Thailand (Shenyang Olympic Sports Centre Stadium, Shenyang; 46,979; Zhang Yuning 79 (China); Supachok 20 (Thailand)) | 2024-06-11 South Korea 1-0 China (Seoul World Cup Stadium, Seoul; 64,935; Lee Kang-in 61) | 2024-06-11 Thailand 3-1 Singapore (Rajamangala Stadium, Bangkok; 39,404; Suphanat 37, Poramet 79, Jaroensak 86 (Thailand); Ik. Fandi 57 (Singapore)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-d-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "oman",
+        "taiwan",
+        "malaysia",
+        "kyrgyzstan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-d-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group D (Oman, Kyrgyzstan, Malaysia, Chinese Taipei) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 Oman 3-0 Chinese Taipei (Sultan Qaboos Sports Complex, Muscat; 4,155; Al-Malki 17; Pan Wen-chieh 41 og (Chinese Taipei player); Saleh 90+2) | 2023-11-16 Malaysia 4-3 Kyrgyzstan (Bukit Jalil National Stadium, Kuala Lumpur; 17,142; Cools 7, 77; Brauzman 72 og (Kyrgyzstan player); Faisal 90+3 (Malaysia); Zhyrgalbek uulu 42, Batyrkanov 44, Ka. Merk 57 (Kyrgyzstan)) | 2023-11-21 Chinese Taipei 0-1 Malaysia (Taipei Municipal Stadium, Taipei; 9,521; Lok 72) | 2023-11-21 Kyrgyzstan 1-0 Oman (Dolen Omurzakov Stadium, Bishkek; 10,783; Abdurakhmanov 49) | 2024-03-21 Chinese Taipei 0-2 Kyrgyzstan (Kaohsiung Nanzih Football Stadium, Kaohsiung; 1,028; Kichin 54 pen, Ka. Merk 80) | 2024-03-21 Oman 2-0 Malaysia (Sultan Qaboos Sports Complex, Muscat; 21,836; Al-Sabhi 58, Al-Ghassani 88) | 2024-03-26 Kyrgyzstan 5-1 Chinese Taipei (Dolen Omurzakov Stadium, Bishkek; 13,657; Kojo 17, 38, 45; Brauzman 79; Ki. Merk 90+5 (Kyrgyzstan); Wu Yen-shu 87 pen (Chinese Taipei)) | 2024-03-26 Malaysia 0-2 Oman (Bukit Jalil National Stadium, Kuala Lumpur; 26,499; Al-Malki 45+4 pen, Al-Ghafri 90+4) | 2024-06-06 Chinese Taipei 0-3 Oman (Taipei Municipal Stadium, Taipei; 5,700; Al-Mushaifri 31, 55, 75) | 2024-06-06 Kyrgyzstan 1-1 Malaysia (Dolen Omurzakov Stadium, Bishkek; 14,135; Alykulov 24 (Kyrgyzstan); Abdurakhmanov 38 og (Kyrgyzstan player, credited to Malaysia)) | 2024-06-11 Oman 1-1 Kyrgyzstan (Sultan Qaboos Sports Complex, Muscat; 13,754; Shukurov 57 og (Kyrgyzstan player, credited to Oman); Zarypbekov 19 (Kyrgyzstan)) | 2024-06-11 Malaysia 3-1 Chinese Taipei (Bukit Jalil National Stadium, Kuala Lumpur; 14,731; Safawi 53, Paulo Josué 69, Adib 90+6 (Malaysia); Yu Yao-hsing 20 (Chinese Taipei)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-e-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "turkmenistan",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-e-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group E (Iran, Uzbekistan, Turkmenistan, Hong Kong) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 Iran 4-0 Hong Kong (Azadi Stadium, Tehran; 6,191; Azmoun 12, 15; Taremi 87; Rezaeian 90+2) | 2023-11-16 Turkmenistan 1-3 Uzbekistan (Ashgabat Stadium, Ashgabat; 19,500; Durdyýew 44 (Turkmenistan); Shukurov 57, 77; Shomurodov 90+1 (Uzbekistan)) | 2023-11-21 Hong Kong 2-2 Turkmenistan (Hong Kong Stadium, Hong Kong; 6,601; Wong Wai 12, Camargo 65 (Hong Kong); Mingazow 4, 36 (Turkmenistan)) | 2023-11-21 Uzbekistan 2-2 Iran (Milliy Stadium, Tashkent; 32,551; Urunov 52, Sergeev 83 (Uzbekistan); Rezaeian 14, Taremi 38 (Iran)) | 2024-03-21 Hong Kong 0-2 Uzbekistan (Mong Kok Stadium, Hong Kong; 6,263; Shomurodov 49, Ashurmatov 66) | 2024-03-21 Iran 5-0 Turkmenistan (Azadi Stadium, Tehran; 23,109; Kanaani 10, 48; Azmoun 13; Mohebi 56; Noorafkan 90+2) | 2024-03-26 Uzbekistan 3-0 Hong Kong (Milliy Stadium, Tashkent; 29,584; Shomurodov 20, Erkinov 63, Urunov 70) | 2024-03-26 Turkmenistan 0-1 Iran (Ashgabat Stadium, Ashgabat; 10,230; Ghayedi 45+5) | 2024-06-06 Hong Kong 2-4 Iran (Hong Kong Stadium, Hong Kong; 9,992; Ma Hei Wai 14, Pinto 59 (Hong Kong); Taremi 12 pen, 34 pen, 56; Azmoun 65 (Iran)) | 2024-06-06 Uzbekistan 3-1 Turkmenistan (Milliy Stadium, Tashkent; 27,306; Aliqulov 17, Urunov 29, Nasrullaev 70 (Uzbekistan); Tirkişow 25 (Turkmenistan)) | 2024-06-11 Turkmenistan 0-0 Hong Kong (Ashgabat Stadium, Ashgabat; 10,324; none printed) | 2024-06-11 Iran 0-0 Uzbekistan (Azadi Stadium, Tehran; 15,468; none printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-f-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "indonesia",
+        "philippines",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-f-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group F (Iraq, Indonesia, Vietnam, Philippines) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 Iraq 5-1 Indonesia (Basra International Stadium, Basra; 64,447; Resan 20, Amat 35 og (Indonesia player), Rashid 60, Amyn 81, Al-Hamadi 88 (Iraq); Pattynama 45+3 (Indonesia)) | 2023-11-16 Philippines 0-2 Vietnam (Rizal Memorial Stadium, Manila; 10,378; Nguyễn Văn Toàn 16, Nguyễn Đình Bắc 90+4) | 2023-11-21 Philippines 1-1 Indonesia (Rizal Memorial Stadium, Manila; 9,880; Reichelt 23 (Philippines); Saddil 70 (Indonesia)) | 2023-11-21 Vietnam 0-1 Iraq (Mỹ Đình National Stadium, Hanoi; 20,568; M. Ali 90+7) | 2024-03-21 Iraq 1-0 Philippines (Basra International Stadium, Basra; 63,750; M. Ali 84) | 2024-03-21 Indonesia 1-0 Vietnam (Gelora Bung Karno Stadium, Jakarta; 57,696; Egy 52) | 2024-03-26 Vietnam 0-3 Indonesia (Mỹ Đình National Stadium, Hanoi; 27,832; Idzes 9, Oratmangoen 23, Sananta 90+8) | 2024-03-26 Philippines 0-5 Iraq (Rizal Memorial Stadium, Manila; 10,014; Hussein 14 pen, 36; Al-Ammari 30; Iqbal 62; Tahseen 77) | 2024-06-06 Indonesia 0-2 Iraq (Gelora Bung Karno Stadium, Jakarta; 60,245; Hussein 54 pen, Jasim 88) | 2024-06-06 Vietnam 3-2 Philippines (Mỹ Đình National Stadium, Hanoi; 11,568; Nguyễn Tiến Linh 65, 76; Phạm Tuấn Hải 90+5 (Vietnam); Reichelt 62, Ingreso 89 (Philippines)) | 2024-06-11 Iraq 3-1 Vietnam (Basra International Stadium, Basra; 42,791; H. Ali 12, Jasim 71, Hussein 90+2 (Iraq); Phạm Tuấn Hải 84 (Vietnam)) | 2024-06-11 Indonesia 2-0 Philippines (Gelora Bung Karno Stadium, Jakarta; 64,842; Haye 32, Ridho 56) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-g-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "pakistan",
+        "tajikistan",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-g-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group G (Jordan, Saudi Arabia, Tajikistan, Pakistan) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 Saudi Arabia 4-0 Pakistan (Al-Fateh SC Stadium, Al-Mubarraz; 11,150; Al-Shehri 6, 48 pen; Ghareeb 90+1; Radif 90+6) | 2023-11-16 Tajikistan 1-1 Jordan (Pamir Stadium, Dushanbe; 13,650; Samiev 89 (Tajikistan); Al-Naimat 90+3 (Jordan)) | 2023-11-21 Pakistan 1-6 Tajikistan (Jinnah Sports Stadium, Islamabad; 18,316; Nabi 21 (Pakistan); Kamolov 9, 66, Soirov 13, Umarbayev 26, Panjshanbe 45, Samiev 90+1 (Tajikistan)) | 2023-11-21 Jordan 0-2 Saudi Arabia (Amman International Stadium, Amman; 13,845; Al-Shehri 8, 30) | 2024-03-21 Pakistan 0-3 Jordan (Jinnah Sports Stadium, Islamabad; 9,625; Al-Taamari 2, 86; Olwan 9 pen) | 2024-03-21 Saudi Arabia 1-0 Tajikistan (King Saud University Stadium, Riyadh; 18,756; Al-Dawsari 23) | 2024-03-26 Jordan 7-0 Pakistan (Amman International Stadium, Amman; 14,695; Al-Taamari 15, 62, 79; Al-Naimat 28 pen; Al-Rosan 52; Olwan 75; Abu Zraiq 83) | 2024-03-26 Tajikistan 1-1 Saudi Arabia (Pamir Stadium, Dushanbe; 13,300; Soirov 80 (Tajikistan); Al-Buraikan 46 (Saudi Arabia)) | 2024-06-06 Pakistan 0-3 Saudi Arabia (Jinnah Sports Stadium, Islamabad; 20,124; Al-Buraikan 26, 41; Al-Juwayr 59) | 2024-06-06 Jordan 3-0 Tajikistan (Amman International Stadium, Amman; 14,795; Olwan 51; Al-Naimat 68; Sadeh 90+4) | 2024-06-11 Tajikistan 3-0 Pakistan (Pamir Stadium, Dushanbe; 7,800; Mabatshoev 35; Safarov 65; Hanonov 70) | 2024-06-11 Saudi Arabia 1-2 Jordan (KSU Stadium, Riyadh; 17,871; Lajami 16 (Saudi Arabia); Olwan 27, Al-Rawabdeh 45+2 (Jordan)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-h-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates",
+        "nepal",
+        "yemen",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-h-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group H (UAE, Bahrain, Yemen, Nepal) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Standings table not printed in the reading. | 2023-11-16 UAE 4-0 Nepal (Al Maktoum Stadium, Dubai; 3,640; Al Hammadi 11; Mabkhout 36 pen, 44; Lima 45+1) | 2023-11-16 Yemen 0-2 Bahrain (Prince Sultan bin Abdul Aziz Stadium, Abha; 1,291; Marhoon 38 (Bahrain); Al-Zubaidi 48 og (team not printed)) | 2023-11-21 Nepal 0-2 Yemen (Dasharath Rangasala, Kathmandu; 13,735; O. Al-Dahi 72; M. Al-Dahi 90) | 2023-11-21 Bahrain 0-2 UAE (Bahrain National Stadium, Riffa; 18,267; Ramadan 36; Mabkhout 90 pen) | 2024-03-21 UAE 2-1 Yemen (Al Nahyan Stadium, Abu Dhabi; 2,948; Saleh 24 pen, Adil 72 (UAE); Idrees 69 og (team not printed)) | 2024-03-21 Nepal 0-5 Bahrain (Bahrain National Stadium, Riffa; 5,041; Al-Humaidan 2; Baqer 4; Madan 45+4; Al-Khattal 87; Abdullatif 90+6) | 2024-03-26 Bahrain 3-0 Nepal (Bahrain National Stadium, Riffa; 2,475; Baqer 7; Helal 18 pen; Al-Aswad 36) | 2024-03-26 Yemen 0-3 UAE (Prince Saud bin Jalawi Stadium, Khobar; 1,135; Lima 14, 22; Adil 35) | 2024-06-06 Nepal 0-4 UAE (Prince Mohamed bin Fahd Stadium, Dammam; 2,450; Abdalla 12, 14; Saleh 53; Mohammad 75) | 2024-06-06 Bahrain 0-0 Yemen (Bahrain National Stadium, Riffa; 2,632; none printed) | 2024-06-11 UAE 1-1 Bahrain (Zabeel Stadium, Dubai; 953; Adil 10 (UAE); Abduljabbar 4 (Bahrain)) | 2024-06-11 Yemen 2-2 Nepal (Prince Mohamed bin Fahd Stadium, Dammam; 905; Al-Gahwashi 9 pen, M. Al-Dahi 90+1 (Yemen); Bista 22, Karki 66 (Nepal)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240611-world-cup-2026-afc-second-round-group-i-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-11",
+    "effective": "2024-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "bangladesh",
+        "palestine",
+        "lebanon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240611-world-cup-2026-afc-second-round-group-i-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), second round, Group I (Australia, Bangladesh, Palestine, Lebanon) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). The fetch tool cut the page text inside Group I: only the results grid was read (scores, home team = row team), so date, ground, attendance and scorers are not printed here except that the Australia v Bangladesh 7-0 match header was dated 16 Nov 2023; the event is dated 2024-06-11, the last printed matchday of the other groups of this round. Match details to be read from the group page or a later fetch. | 2023-11-16 Australia 7-0 Bangladesh (not printed; not printed; not printed) | date not printed Australia 5-0 Palestine (not printed; not printed; not printed) | date not printed Palestine 0-1 Australia (not printed; not printed; not printed) | date not printed Australia 2-0 Lebanon (not printed; not printed; not printed) | date not printed Lebanon 0-5 Australia (not printed; not printed; not printed) | date not printed Bangladesh 0-2 Australia (not printed; not printed; not printed) | date not printed Palestine 0-0 Lebanon (not printed; not printed; not printed) | date not printed Lebanon 0-0 Palestine (not printed; not printed; not printed) | date not printed Palestine 5-0 Bangladesh (not printed; not printed; not printed) | date not printed Bangladesh 0-1 Palestine (not printed; not printed; not printed) | date not printed Lebanon 4-0 Bangladesh (not printed; not printed; not printed) | date not printed Bangladesh 1-1 Lebanon (not printed; not printed; not printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-afc-third-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uzbekistan",
+        "north-korea",
+        "iran",
+        "kyrgyzstan",
+        "qatar",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-afc-third-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), third round, Group A (Iran, Uzbekistan, UAE, Qatar, Kyrgyzstan, North Korea) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Iran 10 7 2 1 19 8 +11 23; Uzbekistan 10 6 3 1 14 7 +7 21; UAE 10 4 3 3 15 8 +7 15; Qatar 10 4 1 5 17 24 -7 13; Kyrgyzstan 10 2 2 6 12 18 -6 8; North Korea 10 0 3 7 9 21 -12 3. Scorers are listed in the order the page prints them; the reading did not name the scoring team, so none is attributed (og = own goal as printed). | 2024-09-05 Uzbekistan 1-0 North Korea (Milliy Stadium, Tashkent; 24,205; Masharipov 20) | 2024-09-05 Iran 1-0 Kyrgyzstan (Fuladshahr Stadium, Fuladshahr; 12,077; Taremi 34) | 2024-09-05 Qatar 1-3 UAE (Ahmad bin Ali Stadium, Al Rayyan; 33,952; Al-Hassan 38; Abdalla 68; Ibrahim 80; Saleh 90+4) | 2024-09-10 North Korea 2-2 Qatar (New Laos National Stadium, Vientiane (Laos); 140; Ri Il-song 19; Kang Kuk-chol 52; Afif 31 pen; Ali 44) | 2024-09-10 Kyrgyzstan 2-3 Uzbekistan (Dolen Omurzakov Stadium, Bishkek; 13,282; Kojo 15; Shomurodov 17; Abdurakhmanov 35; Aliqulov 45; Urunov 72) | 2024-09-10 UAE 0-1 Iran (Hazza bin Zayed Stadium, Al Ain; 17,826; Ghayedi 45+3) | 2024-10-10 Uzbekistan 0-0 Iran (Milliy Stadium, Tashkent; 33,829; none printed) | 2024-10-10 Qatar 3-1 Kyrgyzstan (Al Thumama Stadium, Doha; 25,195; Ali 39; Kozubaev 63 og; Al-Hassan 81; Shukurov 76) | 2024-10-10 UAE 1-1 North Korea (Hazza bin Zayed Stadium, Al Ain; 8,536; Al-Ghassani 66; Jong Il-gwan 86) | 2024-10-15 Uzbekistan 1-0 UAE (Milliy Stadium, Tashkent; 32,773; Shukurov 76 pen) | 2024-10-15 Kyrgyzstan 1-0 North Korea (Dolen Omurzakov Stadium, Bishkek; 9,769; Brauzman 11) | 2024-10-15 Iran 4-1 Qatar (Rashid Stadium, Dubai (UAE); 7,890; Azmoun 42, 48; Mo. Mohebi 65; Ismaeel 90+8 og; Ali 17) | 2024-11-14 North Korea 2-3 Iran (New Laos National Stadium, Vientiane (Laos); 100; Ghayedi 29; Mo. Mohebi 41, 45; Taremi 56 og; Kim Yu-song 59) | 2024-11-14 Qatar 3-2 Uzbekistan (Jassim bin Hamad Stadium, Al Rayyan; 10,759; Ali 25, 41; Fayzullaev 75, 80; Mendes 90+12) | 2024-11-14 UAE 3-0 Kyrgyzstan (Mohammed bin Zayed Stadium, Abu Dhabi; 6,238; Abdalla 15, 89; Meloni 35) | 2024-11-19 North Korea 0-1 Uzbekistan (New Laos National Stadium, Vientiane (Laos); 166; Fayzullaev 44) | 2024-11-19 Kyrgyzstan 2-3 Iran (Dolen Omurzakov Stadium, Bishkek; 10,021; Kojo 51, 64 pen; Taremi 12; Hardani 33; Azmoun 76) | 2024-11-19 UAE 5-0 Qatar (Al Nahyan Stadium, Abu Dhabi; 13,825; Lima 4, 45 pen, 45+5, 56 pen; Al-Ghassani 73) | 2025-03-20 Uzbekistan 1-0 Kyrgyzstan (Milliy Stadium, Tashkent; 32,458; Alijonov 40) | 2025-03-20 Iran 2-0 UAE (Azadi Stadium, Tehran; 20,469; Azmoun 45+27; Mo. Mohebi 70) | 2025-03-20 Qatar 5-1 North Korea (Jassim bin Hamad Stadium, Al Rayyan; 10,375; Afif 17; Al Ganehi 23; Kim Yu-song 34 og; Al-Rawi 56; Alaaeldin 66; Pak Kwang-hun 86) | 2025-03-25 Kyrgyzstan 3-1 Qatar (Dolen Omurzakov Stadium, Bishkek; 12,325; Kichin 45+1; Mendes 52; Mishchenko 82; Shukurov 90+3) | 2025-03-25 Iran 2-2 Uzbekistan (Azadi Stadium, Tehran; 36,702; Erkinov 16; Taremi 52, 83; Fayzullaev 53) | 2025-03-25 North Korea 1-2 UAE (Prince Faisal bin Fahd Sports City Stadium, Riyadh (Saudi Arabia); 223; Kim Yu-song 43; Lima 5; Adil 90+8) | 2025-06-05 UAE 0-0 Uzbekistan (Al Nahyan Stadium, Abu Dhabi; 9,820; none printed) | 2025-06-05 Qatar 1-0 Iran (Jassim bin Hamad Stadium, Al Rayyan; 8,925; Miguel 41) | 2025-06-05 North Korea 2-2 Kyrgyzstan (Prince Faisal bin Fahd Sports City Stadium, Riyadh (Saudi Arabia); 100; Pak Kwang-hun 44; Ri Jo-guk 52; Alykulov 57; Kim Sung-hye 90+5 og) | 2025-06-10 Uzbekistan 3-0 Qatar (Milliy Stadium, Tashkent; 32,931; Turgunboev 28; Shomurodov 86; Sergeev 90+2) | 2025-06-10 Kyrgyzstan 1-1 UAE (Dolen Omurzakov Stadium, Bishkek; 12,258; Merk 90+5; Abdalla 30) | 2025-06-10 Iran 3-0 North Korea (Azadi Stadium, Tehran; 16,803; Mo. Mohebi 74; Taremi 77; Hosseinzadeh 90+3) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-afc-third-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "palestine",
+        "iraq",
+        "oman",
+        "jordan",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-afc-third-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), third round, Group B (South Korea, Jordan, Iraq, Oman, Palestine, Kuwait) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): South Korea 10 6 4 0 20 7 +13 22; Jordan 10 4 4 2 16 8 +8 16; Iraq 10 4 3 3 9 9 0 15; Oman 10 3 2 5 9 14 -5 11; Palestine 10 2 4 4 10 13 -3 10; Kuwait 10 0 5 5 7 20 -13 5. Scorers are listed in the order the page prints them; the reading did not always name the scoring team. The 5 Sep 2024 Jordan v Kuwait line was cut: second scorer, ground and attendance not printed. A match header at the start of the second reading (Amman International Stadium, 13,555, referee Adel Al-Naqbi, Nasser 90+2 pen) was cut and is not matched to a fixture. | 2024-09-05 South Korea 0-0 Palestine (Seoul World Cup Stadium, Seoul; 59,579; none printed) | 2024-09-05 Iraq 1-0 Oman (Basra International Stadium, Basra; 63,720; Hussein 13) | 2024-09-05 Jordan 1-1 Kuwait (not printed; not printed; Al-Taamari 14; second scorer not printed) | 2024-09-10 Palestine 1-3 Jordan (Kuala Lumpur Stadium, Kuala Lumpur; 3,012; Abou Ali 41; Al-Naimat 5, 50; Al-Rawabdeh 72) | 2024-09-10 Oman 1-3 South Korea (Sultan Qaboos Sports Complex, Muscat; 27,144; Jung Seung-hyun 45+2 og; Hwang Hee-chan 10; Son Heung-min 82; Joo Min-kyu 90+11) | 2024-09-10 Kuwait 0-0 Iraq (Jaber Al-Ahmad International Stadium, Kuwait City; 58,000; none printed) | 2024-10-10 Jordan 0-2 South Korea (Amman International Stadium, Amman; 14,655; Lee Jae-sung 38; Oh Hyeon-gyu 68) | 2024-10-10 Oman 4-0 Kuwait (Sultan Qaboos Sports Complex, Muscat; 25,891; Al-Mushaifri 17, 58; Al-Ghassani 30; Fawaz 79) | 2024-10-10 Iraq 1-0 Palestine (Basra International Stadium, Basra; 44,773; Hussein 31) | 2024-10-15 South Korea 3-2 Iraq (Yongin Mireu Stadium, Yongin; 35,198; Oh Se-hun 41; Oh Hyeon-gyu 74; Lee Jae-sung 83; Hussein 50; Bayesh 90+5) | 2024-10-15 Jordan 4-0 Oman (Amman International Stadium, Amman; 14,515; Al-Naimat 26, 54; Olwan 49 pen, 87) | 2024-10-15 Palestine 2-2 Kuwait (Jassim bin Hamad Stadium, Doha (Qatar); 1,827; Abou Ali 41 pen; Qunbar 90+3; Nasser 31 pen, 80) | 2024-11-14 Kuwait 1-3 South Korea (Jaber Al-Ahmad International Stadium, Kuwait City; 22,791; Daham 60; Oh Se-hun 10; Son Heung-min 19 pen; Bae Jun-ho 74) | 2024-11-14 Oman 1-0 Palestine (Sultan Qaboos Sports Complex, Muscat; 21,754; Al-Ghassani 83) | 2024-11-14 Iraq 0-0 Jordan (Basra International Stadium, Basra; 65,000; none printed) | 2024-11-19 Palestine 1-1 South Korea (Amman International Stadium, Amman (Jordan); 2,405; Qunbar 12; Son Heung-min 16) | 2024-11-19 Oman 0-1 Iraq (Sultan Qaboos Sports Complex, Muscat; 26,377; Amyn 36) | 2024-11-19 Kuwait 1-1 Jordan (Jaber Al-Ahmad International Stadium, Kuwait City; 29,400; Daham 68; Al-Naimat 21) | 2025-03-20 South Korea 1-1 Oman (Goyang Stadium, Goyang; 35,212; Hwang Hee-chan 41; Al-Busaidi 80) | 2025-03-20 Iraq 2-2 Kuwait (Basra International Stadium, Basra; 45,851; Hashim 90+3; Bayesh 90+11; Nasser 39, 70) | 2025-03-20 Jordan 3-1 Palestine (Amman International Stadium, Amman; 9,555; Al-Arab 3; Nasib 11; Al-Taamari 45+3; Seyam 33) | 2025-03-25 South Korea 1-1 Jordan (Suwon World Cup Stadium, Suwon; 41,532; Lee Jae-sung 5; Kwon Kyung-won 30 og) | 2025-03-25 Palestine 2-1 Iraq (Amman International Stadium, Amman (Jordan); 7,305; Abou Ali 88; Mahajna 90+7; Hussein 34) | 2025-03-25 Kuwait 0-1 Oman (Jaber Al-Ahmad International Stadium, Kuwait City; 41,322; Al-Sabhi 56) | 2025-06-05 Oman 0-3 Jordan (Sultan Qaboos Sports Complex, Muscat; 13,878; Olwan 45+7 pen, 51, 64) | 2025-06-05 Iraq 0-2 South Korea (Basra International Stadium, Basra; 55,972; Kim Jin-gyu 63; Oh Hyeon-gyu 82) | 2025-06-05 Kuwait 0-2 Palestine (Jaber Al-Ahmad International Stadium, Kuwait City; 5,250; Seyam 32; Abou Ali 88 pen) | 2025-06-10 South Korea 4-0 Kuwait (Seoul World Cup Stadium, Seoul; 41,119; Al Hajeri 30 og; Lee Kang-in 51; Oh Hyeon-gyu 54; Lee Jae-sung 72) | 2025-06-10 Jordan 0-1 Iraq (Amman International Stadium, Amman; 15,502; Jassim 73) | 2025-06-10 Palestine 1-1 Oman (King Abdullah II Stadium, Amman (Jordan); 8,500; Kharoub 49; Al-Sabhi 90+7 pen) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-afc-third-round-group-c-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "bahrain",
+        "japan",
+        "china",
+        "saudi-arabia",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-afc-third-round-group-c-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), third round, Group C (Japan, Australia, Saudi Arabia, Indonesia, China, Bahrain) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Japan 10 7 2 1 30 3 +27 23; Australia 10 5 4 1 16 7 +9 19; Saudi Arabia 10 3 4 3 7 8 -1 13; Indonesia 10 3 3 4 9 20 -11 12; China 10 3 0 7 7 20 -13 9; Bahrain 10 1 3 6 5 16 -11 6. Scorers are listed in the order the page prints them; the reading did not always name the scoring team. | 2024-09-05 Australia 0-1 Bahrain (Robina Stadium, Gold Coast; 24,644; Souttar 89 og) | 2024-09-05 Japan 7-0 China (Saitama Stadium 2002, Saitama; 52,398; Endo 12; Mitoma 45+2; Minamino 52, 58; Itō 77; Maeda 87; Kubo 90+5) | 2024-09-05 Saudi Arabia 1-1 Indonesia (King Abdullah Sports City Stadium, Jeddah; 42,385; Al-Juwayr 45+3; Walsh 19) | 2024-09-10 Indonesia 0-0 Australia (Gelora Bung Karno Stadium, Jakarta; 70,059; none printed) | 2024-09-10 China 1-2 Saudi Arabia (Dalian Suoyuwan Football Stadium, Dalian; 48,628; Lajami 14 og; Kadesh 39, 90) | 2024-09-10 Bahrain 0-5 Japan (Bahrain National Stadium, Riffa; 22,729; Ueda 37 pen, 47; Morita 61, 64; Ogawa 81) | 2024-10-10 Australia 3-1 China (Adelaide Oval, Adelaide; 46,219; Miller 45+2; Goodwin 53; Velupillay 90+2; Xie Wenneng 20) | 2024-10-10 Bahrain 2-2 Indonesia (Bahrain National Stadium, Riffa; 10,731; Marhoon 15, 90+9; Oratmangoen 45+3; Struick 74) | 2024-10-10 Saudi Arabia 0-2 Japan (King Abdullah Sports City Stadium, Jeddah; 56,283; Kamada 14; Ogawa 81) | 2024-10-15 Japan 1-1 Australia (Saitama Stadium 2002, Saitama; 58,730; Burgess 76 og; Taniguchi 58 og) | 2024-10-15 China 2-1 Indonesia (Qingdao Youth Football Stadium, Qingdao; 37,133; Behram 21; Zhang Yuning 44; Haye 86) | 2024-10-15 Saudi Arabia 0-0 Bahrain (King Abdullah Sports City Stadium, Jeddah; 35,437; none printed) | 2024-11-14 Australia 0-0 Saudi Arabia (Melbourne Rectangular Stadium, Melbourne; 27,491; none printed) | 2024-11-14 Bahrain 0-1 China (Bahrain National Stadium, Riffa; 7,921; Zhang Yuning 90+1) | 2024-11-15 Indonesia 0-4 Japan (Gelora Bung Karno Stadium, Jakarta; 60,304; Hubner 35 og; Minamino 40; Morita 49; Sugawara 69) | 2024-11-19 China 1-3 Japan (Xiamen Egret Stadium, Xiamen; 45,336; Lin Liangming 48; Ogawa 39, 54; Itakura 45+6) | 2024-11-19 Indonesia 2-0 Saudi Arabia (Gelora Bung Karno Stadium, Jakarta; 55,970; Marselino 32, 57) | 2024-11-19 Bahrain 2-2 Australia (Bahrain National Stadium, Riffa; 6,873; Abduljabbar 75, 77; Yengi 1, 90+6) | 2025-03-20 Australia 5-1 Indonesia (Sydney Football Stadium, Sydney; 35,241; Boyle 18 pen; Velupillay 20; Irvine 34, 90; Miller 61; Romeny 78) | 2025-03-20 Japan 2-0 Bahrain (Saitama Stadium 2002, Saitama; 58,137; Kamada 66; Kubo 87) | 2025-03-20 Saudi Arabia 1-0 China (King Saud University Stadium, Riyadh; 24,742; S. Al-Dawsari 50) | 2025-03-25 Japan 0-0 Saudi Arabia (Saitama Stadium 2002, Saitama; 58,003; none printed) | 2025-03-25 China 0-2 Australia (Hangzhou Sports Park Stadium, Hangzhou; 70,588; Irvine 16; Velupillay 29) | 2025-03-25 Indonesia 1-0 Bahrain (Gelora Bung Karno Stadium, Jakarta; 69,599; Romeny 24) | 2025-06-05 Australia 1-0 Japan (Perth Stadium, Perth; 57,226; Behich 90) | 2025-06-05 Indonesia 1-0 China (Gelora Bung Karno Stadium, Jakarta; 69,661; Romeny 45 pen) | 2025-06-05 Bahrain 0-2 Saudi Arabia (Bahrain National Stadium, Riffa; 15,075; Al-Juwayr 16; Al-Aboud 78) | 2025-06-10 Japan 6-0 Indonesia (Suita City Football Stadium, Suita; 33,661; Kamada 15, 45+6; Kubo 19; Morishita 55; Machino 58; Hosoya 80) | 2025-06-10 China 1-0 Bahrain (Longxing Football Stadium, Chongqing; 51,236; Wang Yudong 90+3 pen) | 2025-06-10 Saudi Arabia 1-2 Australia (King Abdullah Sports City Stadium, Jeddah; 24,620; Al-Aboud 19 (Saudi Arabia); Metcalfe 42, Duke 48 (Australia)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-afc-fourth-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "oman",
+        "qatar",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-afc-fourth-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_fourth_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), fourth round, Group A (Qatar (host), UAE, Oman) (3 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Table as printed (P W D L GF GA GD Pts): Qatar 2 1 1 0 2 1 +1 4 (2026 FIFA World Cup); UAE 2 1 0 1 3 3 0 3 (fifth round); Oman 2 0 1 1 1 2 -1 1. | 2025-10-08 Oman 0-0 Qatar (Jassim bin Hamad Stadium, Al Rayyan; 12,975; none printed) | 2025-10-11 UAE 2-1 Oman (Jassim bin Hamad Stadium, Al Rayyan; 8,817; Meloni 76, Caio 83 (UAE); Autonne 12 og (UAE player, credited to Oman)) | 2025-10-14 Qatar 2-1 UAE (Jassim bin Hamad Stadium, Al Rayyan; 13,038; Khoukhi 49, Pedro 74 (Qatar); Adil 90+8 (UAE)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-afc-fourth-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "saudi-arabia",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-afc-fourth-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_fourth_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), fourth round, Group B (Saudi Arabia (host), Iraq, Indonesia) (3 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Table as printed (P W D L GF GA GD Pts): Saudi Arabia 2 1 1 0 3 2 +1 4 (2026 FIFA World Cup); Iraq 2 1 1 0 1 0 +1 4 (fifth round); Indonesia 2 0 0 2 2 4 -2 0. | 2025-10-08 Indonesia 2-3 Saudi Arabia (King Abdullah Sports City Stadium, Jeddah; 40,634; Diks 11 pen, 88 pen (Indonesia); Abu Al-Shamat 17, Al-Buraikan 36 pen, 62 (Saudi Arabia)) | 2025-10-11 Iraq 1-0 Indonesia (King Abdullah Sports City Stadium, Jeddah; 14,687; Iqbal 76 (Iraq)) | 2025-10-14 Saudi Arabia 0-0 Iraq (King Abdullah Sports City Stadium, Jeddah; 60,816; none printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251118-world-cup-2026-afc-fifth-round-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-18",
+    "effective": "2025-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251118-world-cup-2026-afc-fifth-round-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_AFC_fifth_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (AFC), fifth round (UAE v Iraq, two legs) (2 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Aggregate Iraq 3-2 UAE; Iraq advanced to the inter-confederation play-offs as printed. | 2025-11-13 UAE 1-1 Iraq (Mohammed bin Zayed Stadium, Abu Dhabi; 32,008; Luanzinho 18 (UAE); Ali Al-Hamadi 10 (Iraq)) | 2025-11-18 Iraq 2-1 UAE (Basra International Stadium, Basra; 62,444; Mohanad Ali 66, Amir Al-Ammari 90+17 pen (Iraq); Caio Lucas 52 (UAE)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251012-world-cup-2026-caf-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-12",
+    "effective": "2025-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "sierra-leone",
+        "egypt",
+        "djibouti",
+        "burkina-faso",
+        "guinea-bissau"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251012-world-cup-2026-caf-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_A"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group A (Egypt, Burkina Faso, Sierra Leone, Guinea-Bissau, Ethiopia, Djibouti) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Egypt 10 8 2 0 20 2 +18 26 (qualified); Burkina Faso 10 6 3 1 23 8 +15 21; Sierra Leone 10 4 3 3 12 10 +2 15; Guinea-Bissau 10 2 4 4 8 10 -2 10; Ethiopia 10 2 3 5 9 14 -5 9; Djibouti 10 0 1 9 5 33 -28 1. Group winners qualified directly; the best runners-up went to the CAF play-off. | 2023-11-15 Ethiopia 0-0 Sierra Leone (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 50; none printed) | 2023-11-16 Egypt 6-0 Djibouti (Cairo International Stadium, Cairo; 6,000; Salah 17, 22 pen, 48, 69; Mostafa Mohamed 73; Trézéguet 89) | 2023-11-17 Burkina Faso 1-1 Guinea-Bissau (Marrakesh Stadium, Marrakesh (Morocco); 405; B. Traoré 61 (Burkina Faso); Mama Baldé 20 (Guinea-Bissau)) | 2023-11-19 Sierra Leone 0-2 Egypt (Samuel Kanyon Doe Sports Complex, Paynesville (Liberia); 8,916; Trézéguet 18, 62) | 2023-11-20 Djibouti 0-1 Guinea-Bissau (Al Salam Stadium, Cairo (Egypt); 35; Rodrigues 39) | 2023-11-21 Ethiopia 0-3 Burkina Faso (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 385; Blati Touré 69; B. Traoré 78 pen; Dango Ouattara 90) | 2024-06-05 Sierra Leone 2-1 Djibouti (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 250; Davies 12, Kargbo 51 (Sierra Leone); Dadzie 35 pen (Djibouti)) | 2024-06-06 Egypt 2-1 Burkina Faso (Cairo International Stadium, Cairo; 65,000; Trézéguet 3, 8 (Egypt); L. Traoré 57 (Burkina Faso)) | 2024-06-06 Guinea-Bissau 0-0 Ethiopia (Estádio 24 de Setembro, Bissau; not printed; none printed) | 2024-06-09 Djibouti 1-1 Ethiopia (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 100; Dadzie 29 (Djibouti); Wondimu 31 (Ethiopia)) | 2024-06-10 Guinea-Bissau 1-1 Egypt (Estádio 24 de Setembro, Bissau; not printed; Mama Baldé 42 (Guinea-Bissau); Salah 70 (Egypt)) | 2024-06-10 Burkina Faso 2-2 Sierra Leone (Stade du 26 Mars, Bamako (Mali); not printed; Da. Ouattara 41, L. Traoré 45+2 pen (Burkina Faso); Kargbo 58, Bakayoko 88 (Sierra Leone)) | 2025-03-20 Sierra Leone 3-1 Guinea-Bissau (Samuel Kanyon Doe Sports Complex, Paynesville (Liberia); 6,443; Bundu 19, Mu. Kamara 61, I. Turay 90+6 (Sierra Leone); Monteiro 68 (Guinea-Bissau)) | 2025-03-21 Burkina Faso 4-1 Djibouti (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 244; Tiendrébéogo 12, B. Traoré 33, Zougrana 47, L. Traoré 67 (Burkina Faso); Akinbinu 88 pen (Djibouti)) | 2025-03-21 Ethiopia 0-2 Egypt (Larbi Zaouli Stadium, Casablanca (Morocco); 300; Salah 31, Zizo 40) | 2025-03-24 Guinea-Bissau 1-2 Burkina Faso (Estádio 24 de Setembro, Bissau; 6,443; Banjaqui 36 (Guinea-Bissau); L. Traoré 6, 73 (Burkina Faso)) | 2025-03-24 Ethiopia 6-1 Djibouti (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 100; Desta 19, 52, 70 pen; Nassir 34, 37, 58 pen (Ethiopia); Akinbinu 51 (Djibouti)) | 2025-03-25 Egypt 1-0 Sierra Leone (Cairo International Stadium, Cairo; not printed; Zizo 45+2) | 2025-09-04 Guinea-Bissau 1-1 Sierra Leone (Estádio 24 de Setembro, Bissau; not printed; Mama Baldé 74 (Guinea-Bissau); Kei Kamara 45+1 (Sierra Leone)) | 2025-09-05 Djibouti 0-6 Burkina Faso (Estádio 24 de Setembro, Bissau (Guinea-Bissau); not printed; Irié 16, Tiendrébéogo 25, Tapsoba 36, 43, Da. Ouattara 59, 86 pen) | 2025-09-05 Egypt 2-0 Ethiopia (Cairo International Stadium, Cairo; 37,000; Salah 41 pen, Marmoush 45+2 pen) | 2025-09-08 Guinea-Bissau 2-0 Djibouti (Estádio 24 de Setembro, Bissau; not printed; Imbeni 54, Candé 82) | 2025-09-09 Sierra Leone 2-0 Ethiopia (Samuel Kanyon Doe Sports Complex, Paynesville (Liberia); not printed; M. Kamara 37, Koroma 90+6) | 2025-09-09 Burkina Faso 0-0 Egypt (Stade du 4 Août, Ouagadougou; not printed; none printed) | 2025-10-08 Ethiopia 1-0 Guinea-Bissau (Amahoro Stadium, Kigali (Rwanda); not printed; James 27) | 2025-10-08 Djibouti 0-3 Egypt (Larbi Zaouli Stadium, Casablanca (Morocco); 1,200; Adel 8; Salah 14, 84) | 2025-10-08 Sierra Leone 0-1 Burkina Faso (Samuel Kanyon Doe Sports Complex, Paynesville (Liberia); 406; Zougrana 42) | 2025-10-12 Burkina Faso 3-1 Ethiopia (Stade du 4 Août, Ouagadougou; not printed; P. Kaboré 65, 82, 90+6 (Burkina Faso); Biniam 84 (Ethiopia)) | 2025-10-12 Djibouti 1-2 Sierra Leone (Larbi Zaouli Stadium, Casablanca (Morocco); not printed; Farah 29 (Djibouti); Bah 45+2, Tarawallie 72 (Sierra Leone)) | 2025-10-12 Egypt 1-0 Guinea-Bissau (Cairo International Stadium, Cairo; 41,000; Hamdy 10) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-caf-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "mauritania",
+        "sudan",
+        "togo",
+        "senegal",
+        "south-sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-caf-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_B"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group B (Senegal, DR Congo, Sudan, Togo, Mauritania, South Sudan) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Senegal 10 7 3 0 22 3 +19 24 (qualified); DR Congo 10 7 1 2 15 6 +9 22 (second round); Sudan 10 3 4 3 8 6 +2 13; Togo 10 1 5 4 5 10 -5 8; Mauritania 10 1 4 5 4 13 -9 7; South Sudan 10 0 5 5 3 19 -16 5. Scorers are listed home side first, then away side, as the reading printed them; a team in parentheses is as the reading gave it; own goals name the side of the player who scored. | 2023-11-15 DR Congo 2-0 Mauritania (Stade des Martyrs, Kinshasa; not printed; Wissa 62, Bongonda 81) | 2023-11-16 Sudan 1-1 Togo (Benina Martyrs Stadium, Benghazi (Libya); not printed; Eisa 17 pen; Denkey 43) | 2023-11-18 Senegal 4-0 South Sudan (Diamniadio Olympic Stadium, Diamniadio; not printed; P. Sarr 1; Mané 5, 56 pen; L. Camara 45) | 2023-11-19 Sudan 1-0 DR Congo (Benina Martyrs Stadium, Benghazi (Libya); 3,700; Pickel 79 og (DR Congo player)) | 2023-11-21 South Sudan 0-0 Mauritania (Diamniadio Olympic Stadium, Diamniadio (Senegal); not printed; not printed) | 2023-11-21 Togo 0-0 Senegal (Stade de Kégué, Lomé; not printed; not printed) | 2024-06-05 Togo 1-1 South Sudan (Stade de Kégué, Lomé; not printed; Narey 61; Aholou 68 og (Togo player)) | 2024-06-06 Mauritania 0-2 Sudan (Cheikha Ould Boïdiya Stadium, Nouakchott; not printed; Teiri 15; Abeid 29 og (Mauritania player)) | 2024-06-06 Senegal 1-1 DR Congo (Diamniadio Olympic Stadium, Diamniadio; not printed; I. Sarr 45+1; Mayele 85) | 2024-06-09 DR Congo 1-0 Togo (Stade des Martyrs, Kinshasa; not printed; Elia 6) | 2024-06-09 Mauritania 0-1 Senegal (Cheikha Ould Boïdiya Stadium, Nouakchott; not printed; H. Diallo 27) | 2024-06-11 South Sudan 0-3 Sudan (Juba Stadium, Juba; 10,000; Khedr 45+3; Muzmel 51; Al Gharbal 78) | 2025-03-21 DR Congo 1-0 South Sudan (Stade des Martyrs, Kinshasa; 70,000; Bongonda 45+3) | 2025-03-22 Togo 2-2 Mauritania (Stade de Kégué, Lomé; not printed; Klidjé 4; Denkey 69; Koïta 52; Mahmoud 55) | 2025-03-22 Sudan 0-0 Senegal (Benina Martyrs Stadium, Benghazi (Libya); not printed; not printed) | 2025-03-25 Sudan 1-1 South Sudan (Benina Martyrs Stadium, Benghazi (Libya); not printed; M. Eisa 76; Sebit 90+8) | 2025-03-25 Senegal 2-0 Togo (Diamniadio Olympic Stadium, Diamniadio; not printed; P. Sarr 35; Boma 67 og (Togo player)) | 2025-03-25 Mauritania 0-2 DR Congo (Nouadhibou Municipal Stadium, Nouadhibou; not printed; Pickel 4; Mayele 83) | 2025-09-05 South Sudan 1-4 DR Congo (Juba Stadium, Juba; not printed; Majak 68; Bakambu 13, 36; Mbuku 45+1; Wissa 57) | 2025-09-05 Mauritania 2-0 Togo (Nouadhibou Municipal Stadium, Nouadhibou; not printed; Yade 13; Abeid 68) | 2025-09-05 Senegal 2-0 Sudan (Diamniadio Olympic Stadium, Diamniadio; not printed; Koulibaly 14; P. Sarr 41) | 2025-09-09 DR Congo 2-3 Senegal (Stade des Martyrs, Kinshasa; not printed; Bakambu 26; Wissa 33; Gueye 39; Jackson 53; P. Sarr 87) | 2025-09-09 Togo 1-0 Sudan (Stade de Kégué, Lomé; not printed; Fofana 6) | 2025-09-09 Mauritania 0-0 South Sudan (Nouadhibou Municipal Stadium, Nouadhibou; not printed; not printed) | 2025-10-10 South Sudan 0-5 Senegal (Juba Stadium, Juba; not printed; I. Sarr 29, 54; Mané 46; Jackson 60 pen; Ndiaye 75) | 2025-10-10 Togo 0-1 DR Congo (Stade de Kégué, Lomé; not printed; Bakambu 7) | 2025-10-10 Sudan 0-0 Mauritania (Benjamin Mkapa Stadium, Dar es Salaam (Tanzania); not printed; not printed) | 2025-10-13 South Sudan 0-0 Togo (Juba Stadium, Juba; not printed; not printed) | 2025-10-14 DR Congo 1-0 Sudan (Stade des Martyrs, Kinshasa; not printed; Bongonda 29) | 2025-10-14 Senegal 4-0 Mauritania (Diamniadio Olympic Stadium, Diamniadio; not printed; Mané 45+1, 48; Ndiaye 64; Diallo 85) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-caf-group-c-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "rwanda",
+        "zimbabwe",
+        "nigeria",
+        "lesotho",
+        "south-africa",
+        "benin"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-caf-group-c-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_C"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group C (South Africa, Nigeria, Benin, Lesotho, Rwanda, Zimbabwe) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): South Africa 10 5 3 2 15 9 +6 18 (qualified); Nigeria 10 4 5 1 15 8 +7 17 (second round); Benin 10 5 2 3 12 11 +1 17; Lesotho 10 3 3 4 9 12 -3 12; Rwanda 10 3 2 5 5 9 -4 11; Zimbabwe 10 0 5 5 5 12 -7 5. South Africa v Lesotho (21 March 2025) finished 2-0 to South Africa and on 29 September 2025 the FIFA Disciplinary Committee awarded it 3-0 to Lesotho because South Africa fielded the ineligible Teboho Mokoena (SAFA fined CHF 10,000), as the page prints; the goals shown are the original scorers as the reading printed them, team not given. Scorers are listed home side first, then away side, as the reading printed them. | 2023-11-15 Rwanda 0-0 Zimbabwe (Huye Stadium, Butare; 7,500; none printed) | 2023-11-16 Nigeria 1-1 Lesotho (Godswill Akpabio International Stadium, Uyo; not printed; Ajayi 67; Mkwanazi 56) | 2023-11-18 South Africa 2-1 Benin (Moses Mabhida Stadium, Durban; not printed; Tau 2; Mudau 45+2; Mounié 70) | 2023-11-19 Zimbabwe 1-1 Nigeria (Huye Stadium, Butare (Rwanda); 2,876; W. Musona 26; Iheanacho 67) | 2023-11-21 Lesotho 0-0 Benin (Moses Mabhida Stadium, Durban (South Africa); 1,000; none printed) | 2023-11-21 Rwanda 2-0 South Africa (Huye Stadium, Butare; not printed; Nshuti 12; Mugisha 28) | 2024-06-06 Benin 1-0 Rwanda (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 3,600; Dokou 37) | 2024-06-07 Zimbabwe 0-2 Lesotho (Orlando Stadium, Johannesburg (South Africa); not printed; Rasethuntša 21; Thabantso 31) | 2024-06-07 Nigeria 1-1 South Africa (Godswill Akpabio International Stadium, Uyo; not printed; Dele-Bashiru 46; Zwane 29) | 2024-06-10 Benin 2-1 Nigeria (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 9,000; J. Dossou 37; Mounié 45+3; Onyedika 27) | 2024-06-11 South Africa 3-1 Zimbabwe (Free State Stadium, Bloemfontein; not printed; Rayners 1; Morena 55, 76; Chirewa 2) | 2024-06-11 Lesotho 0-1 Rwanda (Moses Mabhida Stadium, Durban (South Africa); 2,000; Kwizera 67) | 2025-03-20 Zimbabwe 2-2 Benin (Moses Mabhida Stadium, Durban (South Africa); 5,000; Munetsi 44; K. Musona 59; Mounié 12; Dokou 35) | 2025-03-21 South Africa 0-3 Lesotho (Peter Mokaba Stadium, Polokwane; 25,000; Mofokeng 60; Adams 64 (team not printed; match awarded 3-0 to Lesotho)) | 2025-03-21 Rwanda 0-2 Nigeria (Amahoro Stadium, Kigali; not printed; Osimhen 11, 45+3) | 2025-03-25 Benin 0-2 South Africa (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 786; Foster 53; Adams 84) | 2025-03-25 Nigeria 1-1 Zimbabwe (Godswill Akpabio International Stadium, Uyo; not printed; Osimhen 74; Chirewa 90) | 2025-03-25 Rwanda 1-1 Lesotho (Amahoro Stadium, Kigali; 43,000; Kwizera 58; Fothoane 82) | 2025-09-05 Benin 1-0 Zimbabwe (Alassane Ouattara Stadium, Abidjan (Ivory Coast); 457; Mounié 77) | 2025-09-05 Lesotho 0-3 South Africa (Free State Stadium, Bloemfontein (South Africa); 10,000; Nkota 15; Foster 63; Appollis 67) | 2025-09-06 Nigeria 1-0 Rwanda (Godswill Akpabio International Stadium, Uyo; not printed; Arokodare 51) | 2025-09-09 Zimbabwe 0-1 Rwanda (Orlando Stadium, Johannesburg (South Africa); not printed; Mugisha 40) | 2025-09-09 South Africa 1-1 Nigeria (Free State Stadium, Bloemfontein; not printed; Troost-Ekong 25 og (credited to South Africa); Bassey 44 (Nigeria)) | 2025-09-09 Benin 4-0 Lesotho (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 3,417; Mounié 6; Hountondji 23; Imourane 33; Olaitan 67) | 2025-10-10 Rwanda 0-1 Benin (Amahoro Stadium, Kigali; not printed; Aiyegun 80) | 2025-10-10 Lesotho 1-2 Nigeria (Peter Mokaba Stadium, Polokwane (South Africa); not printed; Kalake 83; Troost-Ekong 55 pen; Adams 80) | 2025-10-10 Zimbabwe 0-0 South Africa (Moses Mabhida Stadium, Durban (South Africa); not printed; none printed) | 2025-10-13 Lesotho 1-0 Zimbabwe (Peter Mokaba Stadium, Polokwane (South Africa); 3,500; Kalake 90+3) | 2025-10-14 South Africa 3-0 Rwanda (Mbombela Stadium, Mbombela; 13,000; Mbatha 5; Appollis 26; Makgopa 72) | 2025-10-14 Nigeria 4-0 Benin (Godswill Akpabio International Stadium, Uyo; not printed; Osimhen 3, 37, 51; Onyeka 90+1) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251013-world-cup-2026-caf-group-d-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-13",
+    "effective": "2025-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "angola",
+        "eswatini",
+        "lybia",
+        "cameroon",
+        "mauritius"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251013-world-cup-2026-caf-group-d-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_D"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group D (Cape Verde, Cameroon, Libya, Angola, Mauritius, Eswatini) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Cape Verde 10 7 2 1 16 8 +8 23 (qualified); Cameroon 10 5 4 1 17 5 +12 19 (second round); Libya 10 4 4 2 12 10 +2 16; Angola 10 2 6 2 9 8 +1 12; Mauritius 10 1 3 6 7 17 -10 6; Eswatini 10 0 3 7 6 19 -13 3. Scorers are listed home side first, then away side, as the reading printed them (so a scorer may stand out of order); a team in parentheses is as the reading gave it. The reading's table printed Cape Verde's goals as 16 for and 8 against while the match lines add to a different total; staged as printed. | 2023-11-16 Cape Verde 0-0 Angola (Estádio Nacional de Cabo Verde, Praia; not printed; none printed) | 2023-11-17 Eswatini 0-1 Libya (Mbombela Stadium, Mbombela (South Africa); 200; Krawa'a 53) | 2023-11-17 Cameroon 3-0 Mauritius (Japoma Stadium, Douala; 25,000; Mbeumo 45+2; Nkoudou 87; Magri 90+2) | 2023-11-21 Eswatini 0-2 Cape Verde (Mbombela Stadium, Mbombela (South Africa); 250; Mendes 17; Monteiro 38) | 2023-11-21 Libya 1-1 Cameroon (Benina Martyrs Stadium, Benghazi; 13,450; Aleiyan 43; Ntcham 34 pen) | 2023-11-21 Mauritius 0-0 Angola (Côte d'Or National Sports Complex, Saint Pierre; 3,700; none printed) | 2024-06-06 Libya 2-1 Mauritius (Benina Martyrs Stadium, Benghazi; not printed; Al Badri 20 pen; Krawa'a 40; Bru 34) | 2024-06-07 Angola 1-0 Eswatini (Estádio 11 de Novembro, Luanda; 30,000; Mabululu 2) | 2024-06-08 Cameroon 4-1 Cape Verde (Ahmadou Ahidjo Stadium, Yaoundé; not printed; Ngadeu-Ngadjui 13; Aboubakar 25, 44 pen; Nouhou 54; Monteiro 37) | 2024-06-11 Mauritius 2-1 Eswatini (Côte d'Or National Sports Complex, Saint Pierre; 4,000; Gaspard 19; Rose 45; Magagula 66) | 2024-06-11 Cape Verde 1-0 Libya (Estádio Nacional de Cabo Verde, Praia; not printed; Diney 10) | 2024-06-11 Angola 1-1 Cameroon (Estádio 11 de Novembro, Luanda; 40,000; Ngadeu-Ngadjui 54 og (Cameroon player); Mbeumo 11) | 2025-03-19 Eswatini 0-0 Cameroon (Mbombela Stadium, Mbombela (South Africa); 708; none printed) | 2025-03-20 Cape Verde 1-0 Mauritius (Estádio Nacional de Cabo Verde, Praia; not printed; Y. Semedo 84) | 2025-03-20 Libya 1-1 Angola (Benina Martyrs Stadium, Benghazi; not printed; Ellafi 74; Fredy 90+3) | 2025-03-23 Eswatini 3-3 Mauritius (Mbombela Stadium, Mbombela (South Africa); not printed; P. Mkhontfo 13, 18; Mabuza 75; Rose 47; Aristide 50; Vincent 90+1) | 2025-03-25 Angola 1-2 Cape Verde (Estádio 11 de Novembro, Luanda; not printed; Dala 50; Livramento 45+2, 63) | 2025-03-25 Cameroon 3-1 Libya (Ahmadou Ahidjo Stadium, Yaoundé; 28,000; Aboubakar 27 pen, 61; Mbeumo 53; El Maremi 90+1) | 2025-09-04 Angola 0-1 Libya (Estádio 11 de Novembro, Luanda; not printed; El Maremi 48) | 2025-09-04 Mauritius 0-2 Cape Verde (Côte d'Or National Sports Complex, Saint Pierre; not printed; Cabral 22; Diney 70) | 2025-09-04 Cameroon 3-0 Eswatini (Ahmadou Ahidjo Stadium, Yaoundé; 25,000; Gamedze 6 og (Eswatini player); Nkoudou 25; Avom 28) | 2025-09-08 Libya 2-0 Eswatini (Benghazi International Stadium, Benghazi; not printed; Eisay 8; El Maremi 19) | 2025-09-09 Cape Verde 1-0 Cameroon (Estádio Nacional de Cabo Verde, Praia; not printed; Livramento 54) | 2025-09-09 Angola 3-1 Mauritius (Estádio 11 de Novembro, Luanda; not printed; Nzola 17; Fredy 57; Zini 63; W. François 21) | 2025-10-08 Mauritius 0-2 Cameroon (Côte d'Or National Sports Complex, Saint Pierre; not printed; Ngamaleu 57; Mbeumo 90+2) | 2025-10-08 Libya 3-3 Cape Verde (Tripoli Stadium, Tripoli; not printed; Pico 1 og (Cape Verde player); El Maremi 42; Al-Shalui 58; Arcanjo 29; Lopes Cabral 76; W. Semedo 82) | 2025-10-08 Eswatini 2-2 Angola (Somhlolo National Stadium, Lobamba; not printed; Figuareido 48, 54; Buatu 69; Papel 80) | 2025-10-13 Cape Verde 3-0 Eswatini (Estádio Nacional de Cabo Verde, Praia; not printed; Livramento 48; W. Semedo 54; Stopira 90+1) | 2025-10-13 Mauritius 0-0 Libya (Côte d'Or National Sports Complex, Saint Pierre; 4,000; none printed) | 2025-10-13 Cameroon 0-0 Angola (Ahmadou Ahidjo Stadium, Yaoundé; 20,000; none printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-caf-group-e-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "eritrea",
+        "zambia",
+        "republic-of-the-congo",
+        "niger",
+        "tanzania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-caf-group-e-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_E"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group E (Morocco, Niger, Tanzania, Zambia, Congo, Eritrea) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Morocco 8 8 0 0 22 2 +20 24 (qualified); Niger 8 5 0 3 11 10 +1 15; Tanzania 8 3 1 4 6 7 -1 10; Zambia 8 3 0 5 10 10 0 9; Congo 8 0 1 7 4 24 -20 1; Eritrea 0 (withdrew after the draw; every Eritrea match cancelled as printed). Congo was suspended on 6 February 2025 for government interference; CAF cancelled their remaining matches and Tanzania and Zambia were awarded 3-0 wins by forfeit (the suspension was lifted by FIFA on 14 May 2025). Niger's 3-0 against Congo (6 June 2024) was awarded by forfeit after Congo refused to travel to DR Congo. Scorers are listed home side first, then away side as printed. Several dates of cancelled or awarded matches (marked 'day not printed') are given only as month and year. | 2023-11-16 Morocco cancelled Eritrea (Adrar Stadium, Agadir; not printed; none printed) | 2023-11-17 Zambia 4-2 Congo (Levy Mwanawasa Stadium, Ndola; not printed; Daka 5, 90+2; L. Banda 43; F. Sakala 69 (Zambia); Ganvoula 13, Bassouamina 15 (Congo)) | 2023-11-18 Niger 0-1 Tanzania (Marrakesh Stadium, Marrakesh (Morocco); 178; M. Mombwa 56 (Tanzania)) | 2023-11-20 Eritrea cancelled Congo (Adrar Stadium, Agadir; not printed; none printed) | 2023-11-21 Niger 2-1 Zambia (Marrakesh Stadium, Marrakesh (Morocco); 200; Moutari 6, Goumey 28 (Niger); Daka 50 (Zambia)) | 2023-11-21 Tanzania 0-2 Morocco (National Stadium, Dar es Salaam; 60,000; Ziyech 28; Mwamnyeto 54 og (Tanzania player)) | 2024-06 (day not printed) Tanzania cancelled Eritrea (not printed; not printed; none printed) | 2024-06-06 Congo 0-3 Niger (Stade des Martyrs, Kinshasa (DR Congo); not printed; none printed (awarded 3-0 to Niger by forfeit)) | 2024-06-07 Morocco 2-1 Zambia (Adrar Stadium, Agadir; not printed; Ziyech 6 pen, Ben Seghir 67 (Morocco); Chilufya 80 (Zambia)) | 2024-06 (day not printed) Eritrea cancelled Niger (not printed; not printed; none printed) | 2024-06-11 Zambia 0-1 Tanzania (Levy Mwanawasa Stadium, Ndola; not printed; Shentembo 5 (Tanzania)) | 2024-06-11 Congo 0-6 Morocco (Adrar Stadium, Agadir (Morocco); 30,000; Ounahi 8, Riad 16, El Kaabi 30, 39, 53, Rahimi 62 (Morocco)) | 2025-03 (day not printed) Zambia cancelled Eritrea (not printed; not printed; none printed) | 2025-03 (day not printed) Tanzania 3-0 Congo (not printed; not printed; none printed (awarded 3-0 to Tanzania by forfeit)) | 2025-03-21 Niger 1-2 Morocco (Honor Stadium, Oujda (Morocco); 20,000; Oumarou 47 (Niger); Saibari 59, El Khannouss 90+1 (Morocco)) | 2025-03 (day not printed) Niger cancelled Eritrea (not printed; not printed; none printed) | 2025-03 (day not printed) Congo 0-3 Zambia (not printed; not printed; none printed (awarded 3-0 to Zambia by forfeit)) | 2025-03-25 Morocco 2-0 Tanzania (Honor Stadium, Oujda; not printed; Aguerd 51, Brahim 58 pen) | 2025-09 (day not printed) Eritrea cancelled Zambia (not printed; not printed; none printed) | 2025-09-05 Congo 1-1 Tanzania (Stade Alphonse Massemba-Debat, Brazzaville; not printed; Moussavou 68 (Congo); Mwalimu 84 (Tanzania)) | 2025-09-05 Morocco 5-0 Niger (Prince Moulay Abdellah Stadium, Rabat; 63,000; Saibari 29, 38; El Kaabi 51; Igamane 69; Ounahi 84) | 2025-09 (day not printed) Congo cancelled Eritrea (not printed; not printed; none printed) | 2025-09-08 Zambia 0-2 Morocco (Levy Mwanawasa Stadium, Ndola; 49,800; En-Nesyri 7, Igamane 47 (Morocco)) | 2025-09-09 Tanzania 0-1 Niger (Amaan Stadium, Zanzibar City; not printed; Sosah 58 (Niger)) | 2025-10 (day not printed) Eritrea cancelled Morocco (not printed; not printed; none printed) | 2025-10-08 Niger 3-1 Congo (Stade du 4 Août, Ouagadougou (Burkina Faso); not printed; Sosah 45+2, Oumarou 49, Adebayor 67 (Niger); Bassinga 90+4 (Congo)) | 2025-10-08 Tanzania 0-1 Zambia (Amaan Stadium, Zanzibar City; not printed; F. Sakala 75 (Zambia)) | 2025-10 (day not printed) Eritrea cancelled Tanzania (not printed; not printed; none printed) | 2025-10-12 Zambia 0-1 Niger (Levy Mwanawasa Stadium, Ndola; 49,800; Sosah 56 (Niger)) | 2025-10-14 Morocco 1-0 Congo (Prince Moulay Abdellah Stadium, Rabat; not printed; En-Nesyri 63 (Morocco)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-caf-group-f-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "burundi",
+        "the-gambia",
+        "gabon",
+        "kenya",
+        "ivory-coast",
+        "seychelles"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-caf-group-f-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_F"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group F (Ivory Coast, Gabon, Gambia, Kenya, Burundi, Seychelles) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Ivory Coast 10 8 2 0 25 0 +25 26 (qualified); Gabon 10 8 1 1 22 9 +13 25 (second round); Gambia 10 4 1 5 27 18 +9 13; Kenya 10 3 3 4 18 14 +4 12; Burundi 10 3 1 6 13 13 0 10; Seychelles 10 0 0 10 2 53 -51 0. Scorers: home side's scorers, then ' / ', then the away side's, as printed ('none' = no goals). | 2023-11-16 Burundi 3-2 Gambia (National Stadium, Dar es Salaam (Tanzania); not printed; Bigirimana 31, Nsabiyumva 35, Abdallah 75 / Barrow 45+4, E. Colley 90+8 pen) | 2023-11-16 Gabon 2-1 Kenya (Stade de Franceville, Franceville; not printed; Bouanga 60, Kanga 88 / Juma 40) | 2023-11-17 Ivory Coast 9-0 Seychelles (Alassane Ouattara Stadium, Abidjan; 23,204; Haller 20 pen, Sangaré 24, Adingra 36, Konaté 40 pen, 90+5, S. Fofana 60, Traoré 77, 90+4, Krasso 84 pen / none) | 2023-11-19 Burundi 1-2 Gabon (National Stadium, Dar es Salaam (Tanzania); not printed; Bigirimana 87 / Allevinah 35, Bouanga 83) | 2023-11-20 Gambia 0-2 Ivory Coast (National Stadium, Dar es Salaam (Tanzania); not printed; none / Kouamé 45, S. Fofana 85) | 2023-11-20 Seychelles 0-5 Kenya (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 404; none / Olunga 3, 6, Juma 45+3, Onyango 62, Omala 73) | 2024-06-07 Kenya 1-1 Burundi (Bingu National Stadium, Lilongwe (Malawi); not printed; Abuya 72 / Abdallah 85) | 2024-06-07 Ivory Coast 1-0 Gabon (Amadou Gon Coulibaly Stadium, Korhogo; 17,522; S. Fofana 36 / none) | 2024-06-08 Gambia 5-1 Seychelles (Berkane Municipal Stadium, Berkane (Morocco); 700; Badamosi 10, 66, Barrow 52 pen, Minteh 55, Sidibeh 78 / Henriette 14) | 2024-06-11 Gabon 3-2 Gambia (Stade de Franceville, Franceville; not printed; Allevinah 52, Aubameyang 70, Bouanga 71 / Minteh 33, Adams 76) | 2024-06-11 Kenya 0-0 Ivory Coast (Bingu National Stadium, Lilongwe (Malawi); 6,000; none / none) | 2024-06-11 Seychelles 1-3 Burundi (Berkane Municipal Stadium, Berkane (Morocco); not printed; Hoareau 78 / Abdallah 34, Kanakimana 62, 69) | 2025-03-20 Gabon 3-0 Seychelles (Stade de Franceville, Franceville; not printed; Allevinah 3, Bouanga 30, 63 / none) | 2025-03-20 Gambia 3-3 Kenya (Alassane Ouattara Stadium, Abidjan (Ivory Coast); not printed; Barrow 55, 84, Minteh 61 / Olunga 69 pen, Bajaber 75, Wilson 90+6) | 2025-03-21 Burundi 0-1 Ivory Coast (Honneur Stadium, Meknes (Morocco); 1,500; none / Guessand 16) | 2025-03-23 Kenya 1-2 Gabon (Nyayo National Stadium, Nairobi; not printed; Olunga 62 / Aubameyang 16, 52 pen) | 2025-03-24 Ivory Coast 1-0 Gambia (Felix Houphouet Boigny Stadium, Abidjan; 19,471; Haller 15 / none) | 2025-03-25 Burundi 5-0 Seychelles (Honneur Stadium, Meknes (Morocco); not printed; Nduwarugira 22, Bimenyimana 24, 31, Kanakimana 50, Girumugisha 56 / none) | 2025-09-03 Seychelles 0-4 Gabon (Côte d'Or National Sports Complex, Saint Pierre (Mauritius); not printed; none / Bouanga 4, 34, 38, M'Bemba 89) | 2025-09-05 Kenya 1-3 Gambia (Moi International Sports Centre, Nairobi; not printed; Ogam 81 / Sinyan 12, Minteh 26, Barrow 38) | 2025-09-05 Ivory Coast 1-0 Burundi (Felix Houphouet Boigny Stadium, Abidjan; not printed; Bayo 3 / none) | 2025-09-09 Kenya 5-0 Seychelles (Moi International Sports Centre, Nairobi; not printed; Ogam 7, 38, Sichenje 35, Olunga 45+5 pen, 67 / none) | 2025-09-09 Gabon 0-0 Ivory Coast (Stade de Franceville, Franceville; not printed; none / none) | 2025-09-09 Gambia 2-0 Burundi (Nyayo National Stadium, Nairobi (Kenya); not printed; Fadera 34 pen, Adams 76 / none) | 2025-10-09 Burundi 0-1 Kenya (Intwari Stadium, Bujumbura; 16,000; none / Ogam 72) | 2025-10-10 Seychelles 0-7 Ivory Coast (Côte d'Or National Sports Complex, Saint Pierre (Mauritius); not printed; none / Sangaré 7 pen, Agbadou 17, Diakité 32, Guessand 39, Y. Diomande 55, Adingra 67, Kessié 90) | 2025-10-10 Gambia 3-4 Gabon (Moi International Sports Centre, Nairobi (Kenya); not printed; Minteh 23, Sidibeh 45+2, 47 / Aubameyang 20, 42, 62, 78) | 2025-10-14 Seychelles 0-7 Gambia (Côte d'Or National Sports Complex, Saint Pierre (Mauritius); 300; none / Sidibeh 2, 46, Manneh 24, 67, 75, Barrow 47, 52) | 2025-10-14 Gabon 2-0 Burundi (Stade de Franceville, Franceville; not printed; Meyo 86, M. Lemina 90+1 / none) | 2025-10-14 Ivory Coast 3-0 Kenya (Alassane Ouattara Stadium, Abidjan; 29,714; Kessié 7, Y. Diomande 54, Amad 84 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251014-world-cup-2026-caf-group-g-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-14",
+    "effective": "2025-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "botswana",
+        "mozambique",
+        "algeria",
+        "somalia",
+        "guinea",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251014-world-cup-2026-caf-group-g-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_G"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group G (Algeria, Uganda, Mozambique, Guinea, Botswana, Somalia) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Algeria 10 8 1 1 24 8 +16 25 (qualified); Uganda 10 6 0 4 14 9 +5 18; Mozambique 10 6 0 4 14 17 -3 18; Guinea 10 4 3 3 11 8 +3 15; Botswana 10 3 1 6 12 16 -4 10; Somalia 10 0 1 9 3 20 -17 1. Scorers: home side's scorers, then ' / ', then the away side's, as printed ('none' = no goals; og = own goal with the scorer's side). | 2023-11-16 Botswana 2-3 Mozambique (Obed Itani Chilume Stadium, Francistown; not printed; Tlhalefang 74, Ngele 85 / Clésio 14, Ratifo 52, Muiomo 75) | 2023-11-16 Algeria 3-1 Somalia (Nelson Mandela Stadium, Algiers; 40,784; Abdi 2 og (Somalia player), Bounedjah 31, Slimani 80 / Ahmed 65) | 2023-11-17 Guinea 2-1 Uganda (Berkane Municipal Stadium, Berkane (Morocco); 250; A. Camara 10, S. Cissé 90+5 / Bayo 30) | 2023-11-19 Mozambique 0-2 Algeria (Estádio do Zimpeto, Maputo; not printed; none / Chaïbi 69, Zerrouki 80) | 2023-11-21 Botswana 1-0 Guinea (Obed Itani Chilume Stadium, Francistown; not printed; Seakanyeng 79 / none) | 2023-11-21 Somalia 0-1 Uganda (Berkane Municipal Stadium, Berkane (Morocco); 200; none / Mato 4) | 2024-06-06 Algeria 1-2 Guinea (Nelson Mandela Stadium, Algiers; 32,000; Baldé 52 og (Guinea player) / M. Sylla 50, A. Camara 63) | 2024-06-07 Mozambique 2-1 Somalia (Estádio do Zimpeto, Maputo; 41,000; Amade 14, Ratifo 29 / Shirwa 66) | 2024-06-07 Uganda 1-0 Botswana (Mandela National Stadium, Kampala; 45,000; Shaban 74 / none) | 2024-06-10 Guinea 0-1 Mozambique (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 550; none / Catamo 90+3 pen) | 2024-06-10 Uganda 1-2 Algeria (Mandela National Stadium, Kampala; 45,000; Mutyaba 10 / Aouar 46, Benrahma 58) | 2024-06-10 Somalia 1-3 Botswana (Estádio do Zimpeto, Maputo (Mozambique); not printed; Hassan 74 / Sesinyi 10, Gaolaolwe 53, Seakanyeng 72 pen) | 2025-03-20 Mozambique 3-1 Uganda (Cairo International Stadium, Cairo (Egypt); 100; Pepo 3, 16, Ratifo 45+3 / Shaban 7) | 2025-03-21 Botswana 1-3 Algeria (Obed Itani Chilume Stadium, Francistown; 3,278; Kopelang 70 / Gouiri 44, Amoura 52, 74) | 2025-03-21 Guinea 0-0 Somalia (Alassane Ouattara Stadium, Abidjan (Ivory Coast); 213; none / none) | 2025-03-25 Uganda 1-0 Guinea (Mandela National Stadium, Kampala; not printed; Okello 36 / none) | 2025-03-25 Botswana 2-0 Somalia (Obed Itani Chilume Stadium, Francistown; not printed; Mohutsiwa 74, Johnson 83 / none) | 2025-03-25 Algeria 5-1 Mozambique (Hocine Aït Ahmed Stadium, Tizi Ouzou; 54,500; Mandi 24, Amoura 8, 30, 80, Hadjam 65 / Catamo 40) | 2025-09-04 Algeria 3-1 Botswana (Hocine Aït Ahmed Stadium, Tizi Ouzou; not printed; Amoura 33, Bounedjah 71, 90+6 / Kopelang 43) | 2025-09-05 Somalia 0-3 Guinea (Mandela National Stadium, Kampala (Uganda); not printed; none / Guirassy 22, Othman 64 og (Somalia player), O. Camara 90+6) | 2025-09-05 Uganda 4-0 Mozambique (Mandela National Stadium, Kampala; not printed; Okello 48, Mato 70, 84, Capradossi 90 / none) | 2025-09-08 Mozambique 2-0 Botswana (Estádio do Zimpeto, Maputo; 20,000; Witi 6, Bangal 71 / none) | 2025-09-08 Uganda 2-0 Somalia (Mandela National Stadium, Kampala; not printed; Okello 6 pen, Ssemugabi 39 / none) | 2025-09-08 Guinea 0-0 Algeria (Stade Mohammed V, Casablanca (Morocco); not printed; none / none) | 2025-10-09 Somalia 0-3 Algeria (Miloud Hadefi Stadium, Oran (Algeria); not printed; none / Amoura 7, 57, Mahrez 19) | 2025-10-09 Mozambique 1-2 Guinea (Estádio do Zimpeto, Maputo; not printed; Mandava 19 / Traoré 2, 59) | 2025-10-09 Botswana 0-1 Uganda (Obed Itani Chilume Stadium, Francistown; not printed; none / Ssemugabi 54) | 2025-10-14 Guinea 2-2 Botswana (Stade Mohammed V, Casablanca (Morocco); 500; Traoré 18, Baldé 35 / Boy 7, Mohutsiwa 45+2) | 2025-10-14 Somalia 0-1 Mozambique (Miloud Hadefi Stadium, Oran (Algeria); not printed; none / Catamo 6) | 2025-10-14 Algeria 2-1 Uganda (Hocine Aït Ahmed Stadium, Tizi Ouzou; 500; Amoura 81 pen, 90+9 pen / Mukwala 6) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251013-world-cup-2026-caf-group-h-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-13",
+    "effective": "2025-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "equatorial-guinea",
+        "namibia",
+        "liberia",
+        "malawi",
+        "tunisia",
+        "sao-tome-and-principe"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251013-world-cup-2026-caf-group-h-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_H"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group H (Tunisia, Namibia, Liberia, Malawi, Equatorial Guinea, São Tomé and Príncipe) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Tunisia 10 9 1 0 22 0 +22 28 (qualified); Namibia 10 4 3 3 13 10 +3 15; Liberia 10 4 3 3 13 11 +2 15; Malawi 10 4 1 5 11 10 +1 13; Equatorial Guinea 10 3 2 5 8 15 -7 11; São Tomé and Príncipe 10 1 0 9 5 26 -21 3. Equatorial Guinea forfeited two matches for fielding an ineligible player (Emilio Nsue) as the page prints: the original results were Equatorial Guinea 1-0 Namibia (15 Nov 2023) and Liberia 0-1 Equatorial Guinea (20 Nov 2023), listed as awarded 0-3 and 3-0 (the reading kept the original scorers, Nsue, in those lines). The 9 Oct 2025 Malawi v Equatorial Guinea match was not played (Equatorial Guinea's players refused to travel; another note on the page gives 'unforeseen travel complications'): listed as a 3-0 award to Malawi. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2023-11-15 Equatorial Guinea 0-3 Namibia (Estadio de Malabo, Malabo; not printed; Nsue 67 / none (awarded 3-0 to Namibia after the original 1-0)) | 2023-11-17 Liberia 0-1 Malawi (Samuel Kanyon Doe Sports Complex, Paynesville; not printed; none / Mphasi 78) | 2023-11-17 Tunisia 4-0 São Tomé and Príncipe (Hammadi Agrebi Stadium, Radès; 10,000; Meriah 37, Msakni 53, Rafia 79, Firas 88 / none) | 2023-11-20 Liberia 3-0 Equatorial Guinea (Samuel Kanyon Doe Sports Complex, Paynesville; 3,044; none / Nsue 9 (awarded 3-0 to Liberia after the original 0-1)) | 2023-11-21 Malawi 0-1 Tunisia (Bingu National Stadium, Lilongwe; 23,000; none / Msakni 87 pen) | 2023-11-21 São Tomé and Príncipe 0-2 Namibia (Adrar Stadium, Agadir (Morocco); not printed; none / Tjiueza 9, Mateus 75 og (São Tomé and Príncipe player)) | 2024-06-05 Namibia 1-1 Liberia (Orlando Stadium, Johannesburg (South Africa); not printed; Karuuombe 8 / Sackor 65) | 2024-06-05 Tunisia 1-0 Equatorial Guinea (Hammadi Agrebi Stadium, Radès; 25,000; Ben Romdhane 82 pen / none) | 2024-06-06 Malawi 3-1 São Tomé and Príncipe (Bingu National Stadium, Lilongwe; 14,000; Kawonga 6, Nkhoma 14, Mphasi 78 / Silva 67) | 2024-06-09 São Tomé and Príncipe 0-1 Liberia (Honor Stadium, Oujda (Morocco); not printed; none / Sesay 90) | 2024-06-09 Namibia 0-0 Tunisia (Orlando Stadium, Johannesburg (South Africa); not printed; none / none) | 2024-06-10 Equatorial Guinea 1-0 Malawi (Estadio de Malabo, Malabo; not printed; Salvador 81 / none) | 2025-03-19 Liberia 0-1 Tunisia (Samuel Kanyon Doe Sports Complex, Paynesville; not printed; none / Mastouri 4) | 2025-03-20 Malawi 0-1 Namibia (Bingu National Stadium, Lilongwe; 17,706; none / Tjiueza 40) | 2025-03-21 Equatorial Guinea 2-0 São Tomé and Príncipe (Estadio de Malabo, Malabo; not printed; Nsue 14, Salvador 17 / none) | 2025-03-24 Namibia 1-1 Equatorial Guinea (Peter Mokaba Stadium, Polokwane (South Africa); not printed; Shalulile 51 / Coco 54) | 2025-03-24 Liberia 2-1 São Tomé and Príncipe (Samuel Kanyon Doe Sports Complex, Paynesville; 13,025; Andrews 4, Farkarlun 32 / Dola 44) | 2025-03-24 Tunisia 2-0 Malawi (Hammadi Agrebi Stadium, Radès; 30,000; Jaziri 86, Achouri 90+2 pen / none) | 2025-09-04 São Tomé and Príncipe 2-3 Equatorial Guinea (Honor Stadium, Oujda (Morocco); not printed; Afonso 8 pen, 42 pen / Ganet 52, Salvador 61, Nabil 69) | 2025-09-04 Tunisia 3-0 Liberia (Hammadi Agrebi Stadium, Radès; 27,000; Mastouri 5, Sassi 66, Saad 90+4 / none) | 2025-09-05 Namibia 1-2 Malawi (Obed Itani Chilume Stadium, Francistown (Botswana); not printed; Ndeunyema 86 / Mbulu 5, Mhango 53) | 2025-09-08 Equatorial Guinea 0-1 Tunisia (Estadio de Malabo, Malabo; not printed; none / Ben Romdhane 90+4) | 2025-09-08 Malawi 2-2 Liberia (Bingu National Stadium, Lilongwe; not printed; Mhango 72, Kawonga 80 / Kosiah 3, 61) | 2025-09-09 Namibia 3-0 São Tomé and Príncipe (Obed Itani Chilume Stadium, Francistown (Botswana); not printed; Shalulile 41, 66, 71 / none) | 2025-10-09 Malawi 3-0 Equatorial Guinea (Bingu National Stadium, Lilongwe; not printed; none printed (awarded 3-0 to Malawi; not played)) | 2025-10-09 Liberia 3-1 Namibia (Samuel Kanyon Doe Sports Complex, Paynesville; not printed; Kosiah 3 pen, Mamadu Bah 9, Ledlum 81 / Ndeunyema 87) | 2025-10-10 São Tomé and Príncipe 0-6 Tunisia (Hammadi Agrebi Stadium, Radès (Tunisia); 5,000; none / Chaouat 36, Saad 39, 43, Gharbi 47, Ben Romdhane 68 pen, 90) | 2025-10-13 Equatorial Guinea 1-1 Liberia (Estadio de Malabo, Malabo; not printed; Bikoro 14 / Andrews 27) | 2025-10-13 São Tomé and Príncipe 1-0 Malawi (Sousse Olympic Stadium, Sousse (Tunisia); not printed; Afonso 62 pen / none) | 2025-10-13 Tunisia 3-0 Namibia (Hammadi Agrebi Stadium, Radès; not printed; Abdi 28 pen, Mejbri 55, Sassi 64 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251012-world-cup-2026-caf-group-i-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-12",
+    "effective": "2025-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "comoros",
+        "central-african-republic",
+        "ghana",
+        "madagascar",
+        "mali",
+        "chad"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251012-world-cup-2026-caf-group-i-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_Group_I"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), Group I (Ghana, Madagascar, Mali, Comoros, Central African Republic, Chad) (30 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Ghana 10 8 1 1 23 6 +17 25 (qualified); Madagascar 10 6 1 3 17 12 +5 19; Mali 10 5 3 2 17 6 +11 18; Comoros 10 5 0 5 12 13 -1 15; Central African Republic 10 2 2 6 11 24 -13 8; Chad 10 0 1 9 5 24 -19 1. The page's introduction says Madagascar, as runners-up, were eliminated among the worst runners-up; the table prints no qualification column. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2023-11-17 Comoros 4-2 Central African Republic (Stade de Moroni, Moroni; not printed; MDahoma 29, Youssouf 50, Saïd 58, Maolida 67 / Abdallah 10 og, Zahary 74 og (the reading lists both in the second column; whose own goals is not stated)) | 2023-11-17 Ghana 1-0 Madagascar (Baba Yara Stadium, Kumasi; 45,000; Williams 90+6 / none) | 2023-11-17 Mali 3-1 Chad (Stade du 26 Mars, Bamako; not printed; K. Doumbia 45, Y. Niakaté 77, Sissoko 81 / Mouandilmadji 53) | 2023-11-20 Chad 0-3 Madagascar (Honor Stadium, Oujda (Morocco); 3,000; none / Rakotoharimalala 10, 84, Lapoussin 90+1) | 2023-11-20 Mali 1-1 Central African Republic (Stade du 26 Mars, Bamako; 30,000; K. Doumbia 76 / Kondogbia 79) | 2023-11-21 Comoros 1-0 Ghana (Stade de Moroni, Moroni; 11,628; Maolida 43 / none) | 2024-06-05 Central African Republic 1-0 Chad (Honor Stadium, Oujda (Morocco); 1,300; Baboula 29 / none) | 2024-06-06 Mali 1-2 Ghana (Stade du 26 Mars, Bamako; 50,200; K. Doumbia 45+1 / Nuamah 58, J. Ayew 90+4) | 2024-06-07 Madagascar 2-1 Comoros (FNB Stadium, Johannesburg (South Africa); not printed; Raveloson 1, 66 / Ben Nabouhane 90+4) | 2024-06-10 Ghana 4-3 Central African Republic (Baba Yara Stadium, Kumasi; 39,000; J. Ayew 6 pen, 60, 69, Fatawu 62 / Mafouta 11, 41, 90) | 2024-06-11 Madagascar 0-0 Mali (FNB Stadium, Johannesburg (South Africa); not printed; none / none) | 2024-06-11 Chad 0-2 Comoros (Honor Stadium, Oujda (Morocco); 400; none / Maolida 59, Ben Nabouhane 76) | 2025-03-19 Central African Republic 1-4 Madagascar (Larbi Zaouli Stadium, Casablanca (Morocco); 300; Gambor 9 / Raveloson 17, 21, Randrianantenaina 49, Rafanomezantsoa 89) | 2025-03-20 Comoros 0-3 Mali (Berkane Municipal Stadium, Berkane (Morocco); not printed; none / Nene 20, K. Doumbia 55, 63) | 2025-03-21 Ghana 5-0 Chad (Accra Sports Stadium, Accra; not printed; Semenyo 2, Williams 31, J. Ayew 36 pen, Salisu 56, Nuamah 68 / none) | 2025-03-24 Central African Republic 0-0 Mali (Larbi Zaouli Stadium, Casablanca (Morocco); 1,600; none / none) | 2025-03-24 Madagascar 0-3 Ghana (Grand Stade d'Al Hoceima, Al Hoceima (Morocco); not printed; none / Partey 11, 53, Kudus 58) | 2025-03-25 Comoros 1-0 Chad (Berkane Municipal Stadium, Berkane (Morocco); not printed; Saïd 24 / none) | 2025-09-04 Chad 1-1 Ghana (Stade Olympique Maréchal Idriss Déby Itno, N'Djamena; not printed; Ecua 89 / J. Ayew 17) | 2025-09-04 Madagascar 2-0 Central African Republic (Larbi Zaouli Stadium, Casablanca (Morocco); 450; Caddy 45+2, Randrianantenaina 59 / none) | 2025-09-04 Mali 3-0 Comoros (Berkane Municipal Stadium, Berkane (Morocco); not printed; Nene 28, K. Doumbia 70 pen, Coulibaly 76 / none) | 2025-09-07 Central African Republic 0-2 Comoros (Meknes Honor Stadium, Meknes (Morocco); 300; none / M'Changama 20, Maolida 39) | 2025-09-08 Madagascar 3-1 Chad (Larbi Zaouli Stadium, Casablanca (Morocco); 1,200; Caddy 52, Raveloson 69, Abdallah 90+3 / Allarabaye 25) | 2025-09-08 Ghana 1-0 Mali (Accra Sports Stadium, Accra; not printed; Djiku 49 / none) | 2025-10-08 Chad 0-2 Mali (Stade Olympique Maréchal Idriss Déby Itno, N'Djamena; not printed; none / K. Doumbia 19, 74) | 2025-10-08 Central African Republic 0-5 Ghana (Ben M'Hamed El Abdi Stadium, El Jadida (Morocco); 200; none / Salisu 20, Partey 52, Djiku 69, J. Ayew 71, K. Sulemana 87) | 2025-10-08 Comoros 1-2 Madagascar (Felix Houphouet Boigny Stadium, Abidjan (Ivory Coast); 567; Saïd 81 / Couturier 11, Raheriniaina 73) | 2025-10-12 Chad 2-3 Central African Republic (Stade Olympique Maréchal Idriss Déby Itno, N'Djamena; not printed; Ecua 53, Mouandilmadji 87 / Mokonou 3, Baboula 31, Namnganda 90+3) | 2025-10-12 Ghana 1-0 Comoros (Accra Sports Stadium, Accra; 38,000; Kudus 47 / none) | 2025-10-12 Mali 4-1 Madagascar (Stade du 26 Mars, Bamako; 3,000; Sinayoko 10, Nene 39, Sinayoko 64, G. Diarra 90+5 / N'Zi 90) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251116-world-cup-2026-caf-play-off-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-16",
+    "effective": "2025-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "gabon",
+        "cameroon",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251116-world-cup-2026-caf-play-off-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CAF), second round (play-off of the four best group runners-up: Nigeria, Gabon, Cameroon, DR Congo), Rabat (3 matches, every match as the page prints it: date, teams, score, ground, attendance, referee, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Winner DR Congo advanced to the inter-confederation play-offs; the page prints no date, score, ground, attendance, referee or scorers for DR Congo's inter-confederation match with Jamaica (see the inter-confederation event). Runners-up table as printed (Pos Grp Team P W D L GF GA GD Pts): 1 F Gabon 8 6 1 1 15 9 +6 19; 2 B DR Congo 8 5 1 2 10 5 +5 16; 3 D Cameroon 8 4 3 1 14 5 +9 15; 4 C Nigeria 8 4 3 1 13 6 +7 15; 5 A Burkina Faso 8 4 3 1 13 7 +6 15; 6 E Niger 8 5 0 3 11 10 +1 15; 7 I Madagascar 8 4 1 3 11 11 0 13; 8 G Uganda 8 4 0 4 11 9 +2 12; 9 H Namibia 8 2 3 3 8 10 -2 9 (the reading printed only Gabon's qualification cell, 'second round'; the page names Cameroon, Nigeria and DR Congo as participants). The bracket names the second semi-final venue 'Rabat (Al Barid)' while the match details say Al Medina Stadium. Referees as printed: Abongile Tom (South Africa), Mahmood Ismail (Sudan), Jalal Jayed (Morocco). Semi-final scorers as printed (no pen/og markers). The final's shootout as printed: Nigeria 3, DR Congo 4 scored; Adams, Onyemaechi, Ejuke scored and Bassey, Simon, Ajayi missed for Nigeria; Sadiki, Mayele, Balikwisha, Mbemba scored and Moutoussamy, Tuanzebe missed for DR Congo. | 2025-11-13 Nigeria 4-1 aet Gabon (Moulay Hassan Stadium, Rabat; 2,500; referee Abongile Tom, South Africa; Adams 78, Ejuke 97, Osimhen 102, 110 (Nigeria); Lemina 89 (Gabon)) | 2025-11-13 Cameroon 0-1 DR Congo (Al Medina Stadium, Rabat; 10,000; referee Mahmood Ismail, Sudan; Mbemba 90+1 (DR Congo)) | 2025-11-16 Nigeria 1-1 aet (penalties 3-4) DR Congo (Moulay Hassan Stadium, Rabat; not printed; referee Jalal Jayed, Morocco; Onyeka 3 (Nigeria); Elia 32 (DR Congo)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250909-world-cup-2026-conmebol-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-09-09",
+    "effective": "2025-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "peru",
+        "colombia",
+        "venezuela",
+        "argentina",
+        "ecuador",
+        "uruguay",
+        "chile",
+        "brazil",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250909-world-cup-2026-conmebol-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(CONMEBOL)"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONMEBOL), ten teams, one league of 18 matchdays (90 matches, every match as the page prints it: date, teams, score, ground, attendance, referee, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Argentina 18 12 2 4 31 10 +21 38; Ecuador 18 8 8 2 14 5 +9 29 (3-point deduction as printed); Colombia 18 7 7 4 28 18 +10 28; Uruguay 18 7 7 4 22 12 +10 28; Brazil 18 8 4 6 24 17 +7 28; Paraguay 18 7 7 4 14 10 +4 28; Bolivia 18 6 2 10 17 35 -18 20; Venezuela 18 4 6 8 18 28 -10 18; Peru 18 2 6 10 6 21 -15 12; Chile 18 2 5 11 9 27 -18 11. The first six qualified directly; Bolivia (seventh) went to the inter-confederation play-offs. The page text was cut at Peru v Colombia (matchday 7): its date (10 Sep 2024) and home/away order are as the readings gave them (one reading labelled it 5 Sep 2024, date not printed). | 2023-09-07 Paraguay 0-0 Peru (Estadio Antonio Aranda, Ciudad del Este; 16,211; referee Andrés Matonte, Uruguay; none printed) | 2023-09-07 Colombia 1-0 Venezuela (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,084; referee Anderson Daronco, Brazil; Borré 46) | 2023-09-07 Argentina 1-0 Ecuador (Estadio Monumental, Buenos Aires; 82,500; referee Wilmar Roldán, Colombia; Messi 78) | 2023-09-08 Uruguay 3-1 Chile (Estadio Centenario, Montevideo; 49,713; referee Darío Herrera, Argentina; De la Cruz 38, 71; Valverde 45+2; Vidal 74 (Chile)) | 2023-09-08 Brazil 5-1 Bolivia (Mangueirão, Belém; 48,183; referee Juan Gabriel Benítez, Paraguay; Rodrygo 24, 53; Raphinha 47; Neymar 61, 90+3; Ábrego 78 (Bolivia)) | 2023-09-12 Bolivia 0-3 Argentina (Estadio Hernando Siles, La Paz; 38,000; referee Esteban Ostojich, Uruguay; Fernández 31; Tagliafico 42; González 83) | 2023-09-12 Ecuador 2-1 Uruguay (Estadio Rodrigo Paz Delgado, Quito; 35,613; referee Wilton Sampaio, Brazil; Torres 45+5, 61; Canobbio 38 (Uruguay)) | 2023-09-12 Venezuela 1-0 Paraguay (Estadio Monumental de Maturín, Maturín; 48,523; referee Andrés Rojas, Colombia; Rondón 90+3 pen) | 2023-09-12 Chile 0-0 Colombia (Estadio Monumental David Arellano, Santiago; 22,153; referee Jesús Valenzuela, Venezuela; none printed) | 2023-09-12 Peru 0-1 Brazil (Estadio Nacional, Lima; 36,328; referee Fernando Rapallini, Argentina; Marquinhos 90 (Brazil)) | 2023-10-12 Colombia 2-2 Uruguay (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,915; referee Piero Maza, Chile; Rodríguez 35, Uribe 52; M. Olivera 47, Núñez 90+1 pen (Uruguay)) | 2023-10-12 Bolivia 1-2 Ecuador (Estadio Hernando Siles, La Paz; 34,200; referee Cristián Garay, Chile; Ramallo 83; Páez 45, Rodríguez 90+6 (Ecuador)) | 2023-10-12 Argentina 1-0 Paraguay (Estadio Monumental, Buenos Aires; 80,000; referee Raphael Claus, Brazil; Otamendi 3) | 2023-10-12 Chile 2-0 Peru (Estadio Monumental David Arellano, Santiago; 36,847; referee Wilmar Roldán, Colombia; Valdés 74, Núñez 90+1) | 2023-10-12 Brazil 1-1 Venezuela (Arena Pantanal, Cuiabá; 39,018; referee Kevin Ortega, Peru; Gabriel 50; Bello 85 (Venezuela)) | 2023-10-17 Venezuela 3-0 Chile (Estadio Monumental de Maturín, Maturín; 50,932; referee Flavio de Souza, Brazil; Soteldo 45+1, Rondón 72, Machís 79) | 2023-10-17 Paraguay 1-0 Bolivia (Estadio Defensores del Chaco, Asunción; 30,681; referee Gustavo Tejera, Uruguay; Sanabria 69) | 2023-10-17 Ecuador 0-0 Colombia (Estadio Rodrigo Paz Delgado, Quito; 38,702; referee Facundo Tello, Argentina; none printed) | 2023-10-17 Uruguay 2-0 Brazil (Estadio Centenario, Montevideo; 52,477; referee Alexis Herrera, Venezuela; Núñez 42, De la Cruz 77) | 2023-10-17 Peru 0-2 Argentina (Estadio Nacional, Lima; 37,675; referee Jesús Valenzuela, Venezuela; Messi 32, 42) | 2023-11-16 Bolivia 2-0 Peru (Estadio Hernando Siles, La Paz; 28,000; referee Guillermo Guerrero, Ecuador; H. Vaca 20, R. Vaca 87) | 2023-11-16 Venezuela 0-0 Ecuador (Estadio Monumental de Maturín, Maturín; 51,083; referee Juan Gabriel Benítez, Paraguay; none printed) | 2023-11-16 Colombia 2-1 Brazil (Estadio Metropolitano Roberto Meléndez, Barranquilla; 44,604; referee Andrés Matonte, Uruguay; Díaz 75, 79; Martinelli 4 (Brazil)) | 2023-11-16 Argentina 0-2 Uruguay (La Bombonera, Buenos Aires; 49,000; referee Wilmar Roldán, Colombia; R. Araújo 41, Núñez 87) | 2023-11-16 Chile 0-0 Paraguay (Estadio Monumental David Arellano, Santiago; 30,076; referee Fernando Rapallini, Argentina; none printed) | 2023-11-21 Paraguay 0-1 Colombia (Estadio Defensores del Chaco, Asunción; 25,298; referee Jesús Valenzuela, Venezuela; Borré 11 pen) | 2023-11-21 Uruguay 3-0 Bolivia (Estadio Centenario, Montevideo; 46,100; referee Kevin Ortega, Peru; Núñez 15, 71; Villamíl 39 og) | 2023-11-21 Ecuador 1-0 Chile (Estadio Rodrigo Paz Delgado, Quito; 36,873; referee Anderson Daronco, Brazil; Mena 21) | 2023-11-21 Brazil 0-1 Argentina (Estádio do Maracanã, Rio de Janeiro; 68,138; referee Piero Maza, Chile; Otamendi 63 (Argentina)) | 2023-11-21 Peru 1-1 Venezuela (Estadio Nacional, Lima; 27,323; referee Darío Herrera, Argentina; Yotún 17; Savarino 54 (Venezuela)) | 2024-09-05 Bolivia 4-0 Venezuela (Estadio Municipal de El Alto, El Alto; 20,500; referee Wilmar Roldán, Colombia; R. Vaca 13, Algarañaz 45+5 pen, Terceros 46, Monteiro 89) | 2024-09-05 Argentina 3-0 Chile (Estadio Monumental, Buenos Aires; 52,160; referee Jesús Valenzuela, Venezuela; Mac Allister 48, Alvarez 84, Dybala 90+1) | 2024-09-06 Uruguay 0-0 Paraguay (Estadio Centenario, Montevideo; 47,741; referee Darío Herrera, Argentina; none printed) | 2024-09-06 Brazil 1-0 Ecuador (Estádio Couto Pereira, Curitiba; 36,914; referee Facundo Tello, Argentina; Rodrygo 30) | 2024-09-10 Peru 1-1 Colombia (Estadio Nacional, Lima; 40,000; referee Esteban Ostojich, Uruguay; Callens 68 (Peru, page text cut so the team order is as the reading gave it); Díaz 82 (Colombia)) | 2024-09-10 Colombia 2-1 Argentina (Estadio Metropolitano Roberto Meléndez, Barranquilla; 45,000; referee Piero Maza, Chile; Mosquera 25, Rodríguez 60 pen (Colombia); González 48 (Argentina)) | 2024-09-10 Chile 1-2 Bolivia (Estadio Nacional Julio Martínez Prádanos, Santiago; 40,000; referee Juan Gabriel Benítez, Paraguay; Vargas 39 (Chile); Algarañaz 13, Terceros 45+1 (Bolivia)) | 2024-09-10 Ecuador 1-0 Peru (Estadio Rodrigo Paz Delgado, Quito; 35,000; referee Andrés Rojas, Colombia; Valencia 54) | 2024-09-10 Venezuela 0-0 Uruguay (Estadio Monumental de Maturín, Maturín; 50,000; referee Raphael Claus, Brazil; none printed) | 2024-09-10 Paraguay 1-0 Brazil (Estadio Defensores del Chaco, Asunción; 31,962; referee Andrés Matonte, Uruguay; Gómez 20) | 2024-10-10 Bolivia 1-0 Colombia (Estadio Municipal de El Alto, El Alto; 17,191; referee Wilton Sampaio, Brazil; Terceros 58) | 2024-10-10 Ecuador 0-0 Paraguay (Estadio Rodrigo Paz Delgado, Quito; 31,000; referee Raphael Claus, Brazil; none printed) | 2024-10-10 Venezuela 1-1 Argentina (Estadio Monumental de Maturín, Maturín; 50,000; referee Gustavo Tejera, Uruguay; Rondón 65 (Venezuela); Otamendi 13 (Argentina)) | 2024-10-10 Chile 1-2 Brazil (Estadio Nacional Julio Martínez Prádanos, Santiago; 43,059; referee Darío Herrera, Argentina; Vargas 2 (Chile); Igor Jesus 45+1, Luiz Henrique 89 (Brazil)) | 2024-10-11 Peru 1-0 Uruguay (Estadio Nacional, Lima; 43,000; referee Facundo Tello, Argentina; Araujo 88) | 2024-10-15 Colombia 4-0 Chile (Estadio Metropolitano Roberto Meléndez, Barranquilla; 45,000; referee Jesús Valenzuela, Venezuela; Sánchez 34, Díaz 52, Durán 84, Sinisterra 90+3) | 2024-10-15 Paraguay 2-1 Venezuela (Estadio Defensores del Chaco, Asunción; 28,531; referee Piero Maza, Chile; Sanabria 59, 74; Aramburu 25 (Venezuela)) | 2024-10-15 Uruguay 0-0 Ecuador (Estadio Centenario, Montevideo; 27,112; referee Cristián Garay, Chile; none printed) | 2024-10-15 Argentina 6-0 Bolivia (Estadio Monumental, Buenos Aires; 60,000; referee Kevin Ortega, Peru; Messi 19, 84, 86; La. Martínez 43; Alvarez 45+3; Almada 69) | 2024-10-15 Brazil 4-0 Peru (Estádio Nacional Mané Garrincha, Brasília; 60,139; referee Esteban Ostojich, Uruguay; Raphinha 38 pen, 54 pen; Pereira 71; Luiz Henrique 74) | 2024-11-14 Venezuela 1-1 Brazil (Estadio Monumental de Maturín, Maturín; 40,223; referee Andrés Rojas, Colombia; Segovia 46; Raphinha 43 (Brazil)) | 2024-11-14 Paraguay 2-1 Argentina (Estadio Defensores del Chaco, Asunción; 32,200; referee Anderson Daronco, Brazil; Sanabria 19, Alderete 47; La. Martínez 11 (Argentina)) | 2024-11-14 Ecuador 4-0 Bolivia (Estadio Monumental Isidro Romero Carbo, Guayaquil; 30,758; referee Maximiliano Ramírez, Argentina; Valencia 26 pen, Plata 28, 49, Minda 61) | 2024-11-15 Uruguay 3-2 Colombia (Estadio Centenario, Montevideo; 33,400; referee Kevin Ortega, Peru; Sánchez 57 og, Aguirre 60, Ugarte 90+13; Quintero 31, A. Gómez 90+6 (Colombia) (own goal as the reading lists it, credited to Uruguay)) | 2024-11-15 Peru 0-0 Chile (Estadio Monumental, Lima; 47,122; referee Wilton Sampaio, Brazil; none printed) | 2024-11-19 Bolivia 2-2 Paraguay (Estadio Municipal de El Alto, El Alto; 18,655; referee Andrés Matonte, Uruguay; E. Vaca 15, Terceros 80 pen; Almirón 71, Enciso 90+1 (Paraguay)) | 2024-11-19 Colombia 0-1 Ecuador (Estadio Metropolitano Roberto Meléndez, Barranquilla; 37,316; referee Esteban Ostojich, Uruguay; Valencia 7) | 2024-11-19 Argentina 1-0 Peru (La Bombonera, Buenos Aires; 52,000; referee Wilmar Roldán, Colombia; La. Martínez 55) | 2024-11-19 Chile 4-2 Venezuela (Estadio Nacional Julio Martínez Prádanos, Santiago; 31,906; referee Facundo Tello, Argentina; Vargas 20, Rincón 29 og, Cepeda 38, 47; Savarino 13, R. Ramírez 22 (Venezuela)) | 2024-11-19 Brazil 1-1 Uruguay (Arena Fonte Nova, Salvador; 41,511; referee Piero Maza, Chile; Gerson 62; Valverde 55 (Uruguay)) | 2025-03-20 Paraguay 1-0 Chile (Estadio Defensores del Chaco, Asunción; 31,193; referee Raphael Claus, Brazil; Alderete 60) | 2025-03-20 Brazil 2-1 Colombia (Estádio Nacional Mané Garrincha, Brasília; 70,027; referee Alexis Herrera, Venezuela; Raphinha 6 pen, Vinícius 90+9; Díaz 41 (Colombia)) | 2025-03-20 Peru 3-1 Bolivia (Estadio Nacional, Lima; 33,683; referee Yael Falcón, Argentina; Polo 37, Guerrero 45, Flores 82; Terceros 58 pen (Bolivia)) | 2025-03-21 Ecuador 2-1 Venezuela (Estadio Rodrigo Paz Delgado, Quito; 41,575; referee Ramon Abatti, Brazil; Valencia 39, 46; Cádiz 90+1 (Venezuela)) | 2025-03-21 Uruguay 0-1 Argentina (Estadio Centenario, Montevideo; 55,000; referee Juan Gabriel Benítez, Paraguay; Almada 68) | 2025-03-25 Bolivia 0-0 Uruguay (Estadio Municipal de El Alto, El Alto; 10,723; referee Augusto Aragón, Ecuador; none printed) | 2025-03-25 Colombia 2-2 Paraguay (Estadio Metropolitano Roberto Meléndez, Barranquilla; 42,262; referee Facundo Tello, Argentina; Díaz 1, Durán 13; Alonso 45+4, Enciso 62 (Paraguay)) | 2025-03-25 Venezuela 1-0 Peru (Estadio Monumental de Maturín, Maturín; 33,683; referee Cristián Garay, Chile; Rondón 41 pen) | 2025-03-25 Argentina 4-1 Brazil (Estadio Monumental, Buenos Aires; 85,015; referee Andrés Rojas, Colombia; Alvarez 4, Fernández 12, Mac Allister 37, Simeone 71; Cunha 26 (Brazil)) | 2025-03-25 Chile 0-0 Ecuador (Estadio Nacional Julio Martínez Prádanos, Santiago; 38,996; referee Gustavo Tejera, Uruguay; none printed) | 2025-06-05 Paraguay 2-0 Uruguay (Estadio Defensores del Chaco, Asunción; 30,005; referee Darío Herrera, Argentina; Galarza 13, Enciso 81 pen) | 2025-06-05 Ecuador 0-0 Brazil (Estadio Monumental Isidro Romero Carbo, Guayaquil; 59,283; referee Piero Maza, Chile; none printed) | 2025-06-05 Chile 0-1 Argentina (Estadio Nacional Julio Martínez Prádanos, Santiago; 45,000; referee Jesús Valenzuela, Venezuela; Alvarez 16) | 2025-06-06 Colombia 0-0 Peru (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,933; referee Wilton Sampaio, Brazil; none printed) | 2025-06-06 Venezuela 2-0 Bolivia (Estadio Monumental de Maturín, Maturín; 46,741; referee Yael Falcón, Argentina; Cuéllar 5 og, Rondón 30) | 2025-06-10 Bolivia 2-0 Chile (Estadio Municipal de El Alto, El Alto; 11,467; referee Esteban Ostojich, Uruguay; Terceros 5, Monteiro 90) | 2025-06-10 Uruguay 2-0 Venezuela (Estadio Centenario, Montevideo; 29,672; referee Raphael Claus, Brazil; Aguirre 43, De Arrascaeta 47) | 2025-06-10 Argentina 1-1 Colombia (Estadio Monumental, Buenos Aires; 77,791; referee Juan Gabriel Benítez, Paraguay; Almada 81; Díaz 24 (Colombia)) | 2025-06-10 Brazil 1-0 Paraguay (Arena Corinthians, São Paulo; 43,316; referee Facundo Tello, Argentina; Vinícius 44) | 2025-06-10 Peru 0-0 Ecuador (Estadio Nacional, Lima; 33,749; referee Andrés Rojas, Colombia; none printed) | 2025-09-04 Uruguay 3-0 Peru (Estadio Centenario, Montevideo; not printed; referee Facundo Tello, Argentina; Aguirre 14, De Arrascaeta 58, Viñas 80) | 2025-09-04 Colombia 3-0 Bolivia (Estadio Metropolitano Roberto Meléndez, Barranquilla; not printed; referee Darío Herrera, Argentina; J. Rodríguez 31, Córdoba 74, Quintero 83) | 2025-09-04 Paraguay 0-0 Ecuador (Estadio Defensores del Chaco, Asunción; not printed; referee Raphael Claus, Brazil; none printed) | 2025-09-04 Argentina 3-0 Venezuela (Estadio Monumental, Buenos Aires; 76,490; referee Piero Maza, Chile; Messi 39, 80; La. Martínez 76) | 2025-09-04 Brazil 3-0 Chile (Estádio do Maracanã, Rio de Janeiro; 57,326; referee Alexis Herrera, Venezuela; Estêvão 38, Paquetá 72, Bruno Guimarães 76) | 2025-09-09 Ecuador 1-0 Argentina (Estadio Monumental Isidro Romero Carbo, Guayaquil; not printed; referee Wilmar Roldán, Colombia; Valencia 45+13 pen) | 2025-09-09 Peru 0-1 Paraguay (Estadio Nacional, Lima; not printed; referee Maximiliano Ramírez, Argentina; Galarza 78) | 2025-09-09 Venezuela 3-6 Colombia (Estadio Monumental de Maturín, Maturín; not printed; referee Wilton Sampaio, Brazil; Segovia 3, J. Martínez 12, Rondón 76; Mina 10, Suárez 42, 50, 59, 67, Córdoba 78 (Colombia)) | 2025-09-09 Bolivia 1-0 Brazil (Estadio Municipal de El Alto, El Alto; not printed; referee Cristián Garay, Chile; Terceros 45+4 pen) | 2025-09-09 Chile 0-0 Uruguay (Estadio Nacional Julio Martínez Prádanos, Santiago; not printed; referee Anderson Daronco, Brazil; none printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  }
+]
