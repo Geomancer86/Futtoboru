@@ -18,6 +18,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
+| B3 grounds (producer pick, chained one lane): GRD-VIS ground works drawn (stands/banking/fence in viewer + ground art, saved per ground) → STANDS-ALL stands + locations for the ~28 generic grounds → WEAR-01 season-long pitch wear → PITCH-01 per-ground pitch size/slope/surface in engine (E-12, result-changing: CAL with WS) + viewer | BOOK3PRO | `b3/GRD-VIS`, `b3/STANDS-ALL`, `b3/WEAR-01`, `b3/PITCH-01` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
