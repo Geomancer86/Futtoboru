@@ -151,15 +151,18 @@ final class AiReading {
         int rank = 0;
         double tMateBest = AiGeometry.INF;
         double tOppBest = AiGeometry.INF;
-        TeamTacticsComponent tc = c.tactics[c.side[i]];
-        for (int j = 0; j < c.cached; j++) {
-            if (j == i || !c.onField(j)) {
-                continue;
-            }
-            if (!keeper && c.side[j] != c.side[i]) {
+        int[] side = c.side;
+        int si = side[i];
+        TeamTacticsComponent tc = c.tactics[si];
+        for (int j = 0, n = c.cached; j < n; j++) {
+            boolean mate = side[j] == si;
+            if (j == i || !keeper && !mate) {
                 continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
             }
-            if (c.side[j] == c.side[i]) {
+            if (!c.onField(j)) {
+                continue;
+            }
+            if (mate) {
                 // skipped mates never use their time: test before solving (the tests do not read it)
                 int sj = tc.slotOf[c.body[j].slot];
                 if (!keeper && sj == 0) {
@@ -170,7 +173,7 @@ final class AiReading {
                 }
             }
             double t = c.brain[j].rankTime;
-            if (c.side[j] == c.side[i]) {
+            if (mate) {
                 // B-06H exit hysteresis: a man already going for the ball ranks with his head start
                 double tr = t - c.incumbentLead(j);
                 if (tr < tMeR - p.rankMarginS || tr <= tMeR + p.rankMarginS && j < i) {

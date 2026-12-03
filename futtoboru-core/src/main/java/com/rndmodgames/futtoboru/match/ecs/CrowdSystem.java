@@ -296,31 +296,31 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
             }
         }
         double rise = ENCROACH_PER_SECOND * dt;
+        double[] mood = c.mood;
+        double[] encroach = c.encroach;
+        double[] density = c.density;
+        com.rndmodgames.futtoboru.match.ecs.voice.NoiseField field = c.noise;
+        // B-19 (MATCH_VOICES section 2): each section puts out density x (0.3 + |mood|) of noise per second into its
+        // cell, in section order (PERF-1: in the settle pass, from the settled mood, as the separate pass did)
+        double per = field != null ? world.params().voice.noiseDepositPerS * dt : 0;
+        int[] cell = c.noiseCell;
         for (int i = 0; i < c.count; i++) {
-            c.mood[i] *= settle;
-            double heat = Math.abs(c.mood[i]) - ENCROACH_FROM;
-            double e = c.encroach[i] * encroachSettle;
+            double m = mood[i] * settle;
+            mood[i] = m;
+            double am = Math.abs(m);
+            double heat = am - ENCROACH_FROM;
+            double e = encroach[i] * encroachSettle;
             if (heat > 0) {
-                e += rise * heat / (1 - ENCROACH_FROM) * c.touch[i] * c.density[i] * 10;
+                e += rise * heat / (1 - ENCROACH_FROM) * c.touch[i] * density[i] * 10;
             }
-            c.encroach[i] = e > 1 ? 1 : e;
+            encroach[i] = e > 1 ? 1 : e;
+            if (field != null) {
+                field.deposit(cell[i], per * density[i] * (0.3 + am));
+            }
         }
-        if (c.noise != null) {
-            noise(c);
-        }
-    }
-
-    /**
-     * B-19 (MATCH_VOICES section 2): each section puts out {@code density x (0.3 + |mood|)} of noise per second into
-     * its cell; the field takes a diffusion and decay step every {@code noiseStepTicks}. Fixed order, no draws.
-     */
-    private void noise(CrowdComponent c) {
-        double per = world.params().voice.noiseDepositPerS * dt;
-        for (int i = 0; i < c.count; i++) {
-            c.noise.deposit(c.noiseCell[i], per * c.density[i] * (0.3 + Math.abs(c.mood[i])));
-        }
-        if (world.tickCount() % world.params().voice.noiseStepTicks == 0) {
-            c.noise.step();
+        // the field takes a diffusion and decay step every noiseStepTicks. Fixed order, no draws.
+        if (field != null && world.tickCount() % world.params().voice.noiseStepTicks == 0) {
+            field.step();
         }
     }
 
