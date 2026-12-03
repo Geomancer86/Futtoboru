@@ -115,7 +115,7 @@ class Anim01Test {
         assertEquals(Cue.APPEAL, cues.cue(4, 5.9));
         assertTrue(Cue.APPEAL.seconds() > (double) Cue.APPEAL.frames / Cue.APPEAL.fps, "the last frame is held");
         assertEquals(Cue.NONE, cues.cue(4, 5.0 + Cue.APPEAL.seconds() + 0.01));
-        assertEquals(Cue.values().length - 3, Cue.BOUNCE.ordinal(), "new cues are appended (replay stores ordinals)");
+        assertEquals(Cue.TACKLE.ordinal() + 2, Cue.BOUNCE.ordinal(), "new cues are appended (replay stores ordinals)");
     }
 
     @Test
