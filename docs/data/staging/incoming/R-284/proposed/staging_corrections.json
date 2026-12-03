@@ -1,0 +1,404 @@
+[
+  {
+    "kind": "person",
+    "id": "francisco-pineda-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1959-01-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Pineda_(footballer,_born_1959)",
+      "https://www.wikidata.org/wiki/Q3751032",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Real Zaragoza (also Madrid, Malaga)",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "francisco-pineda-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Pineda_(footballer,_born_1959)",
+      "https://www.wikidata.org/wiki/Q3751032",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jesus-solana-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1964-12-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jes%C3%BAs_Solana",
+      "https://www.wikidata.org/wiki/Q2628934",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Real Zaragoza, Real Madrid; Wikidata label Jesus Angel Solana",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jesus-solana-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jes%C3%BAs_Solana",
+      "https://www.wikidata.org/wiki/Q2628934",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "francisco-uria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-02-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Ur%C3%ADa",
+      "https://www.wikidata.org/wiki/Q1381567",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Sporting de Gijon; Wikidata label Francisco Javier Uria",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "francisco-uria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Ur%C3%ADa",
+      "https://www.wikidata.org/wiki/Q1381567",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jose-trino-arizcorreta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1902-09-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trino_Arizcorreta",
+      "https://www.wikidata.org/wiki/Q5691332",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Real Sociedad; Wikidata label Trino Arizcorreta",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jose-trino-arizcorreta-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trino_Arizcorreta",
+      "https://www.wikidata.org/wiki/Q5691332",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "carlos-gomes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1932-01-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Gomes_(footballer,_born_1932)",
+      "https://pt.wikipedia.org/wiki/Carlos_Ant%C3%B3nio_Gomes",
+      "https://www.wikidata.org/wiki/Q2939353",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Sporting CP; Wikidata label Carlos Antonio Gomes (Carlos Martinho Gomes Q5042339 plays at Atletico, not Sporting)",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "carlos-gomes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Gomes_(footballer,_born_1932)",
+      "https://pt.wikipedia.org/wiki/Carlos_Ant%C3%B3nio_Gomes",
+      "https://www.wikidata.org/wiki/Q2939353",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "manuel-marques-sporting-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1917-08-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Marques_(footballer)",
+      "https://www.wikidata.org/wiki/Q2805250",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Sporting CP; Wikidata label Manuel Soares Marques",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "manuel-marques-sporting-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Marques_(footballer)",
+      "https://www.wikidata.org/wiki/Q2805250",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "joao-martins-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1927-09-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Martins_(footballer,_born_1927)",
+      "https://www.wikidata.org/wiki/Q3187281",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Sporting CP; Wikidata label Joao Baptista Martins",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "joao-martins-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Martins_(footballer,_born_1927)",
+      "https://www.wikidata.org/wiki/Q3187281",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "henrique-david-atletico-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1926-12-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henrique_Ben_David",
+      "https://www.wikidata.org/wiki/Q5716671",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Atletico CP; Wikidata label Henrique Ben David",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "henrique-david-atletico-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henrique_Ben_David",
+      "https://www.wikidata.org/wiki/Q5716671",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jose-ramos-maritimo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-04-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_(Portuguese_footballer)",
+      "https://www.wikidata.org/wiki/Q6293793",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). C.S. Maritimo",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jose-ramos-maritimo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_(Portuguese_footballer)",
+      "https://www.wikidata.org/wiki/Q6293793",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "alan-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1983-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Bahia",
+      "https://pt.wikipedia.org/wiki/Alan_Bahia",
+      "https://www.wikidata.org/wiki/Q1027361",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Club Athletico Paranaense",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "alan-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Bahia",
+      "https://pt.wikipedia.org/wiki/Alan_Bahia",
+      "https://www.wikidata.org/wiki/Q1027361",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andre-rocha-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Rocha_(footballer)",
+      "https://pt.wikipedia.org/wiki/Andr%C3%A9_Rocha",
+      "https://www.wikidata.org/wiki/Q2307210",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Club Athletico Paranaense; Wikidata label Andre Guerreiro Rocha",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andre-rocha-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Rocha_(footballer)",
+      "https://pt.wikipedia.org/wiki/Andr%C3%A9_Rocha",
+      "https://www.wikidata.org/wiki/Q2307210",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tiago-cardoso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-05-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://pt.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://www.wikidata.org/wiki/Q2919690",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Club Athletico Paranaense",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tiago-cardoso-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://pt.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://www.wikidata.org/wiki/Q2919690",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "nei-dias-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-05-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nei_Dias",
+      "https://pt.wikipedia.org/wiki/Nei_Severiano_Dias",
+      "https://www.wikidata.org/wiki/Q23893188",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: Wikidata SPARQL (full statements p:P54/ps:P54 hold the staged club; one match; single birth statement; age 15-45 in the staged seasons). Clube de Regatas do Flamengo; Wikidata label Nei Severiano Dias",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "nei-dias-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nei_Dias",
+      "https://pt.wikipedia.org/wiki/Nei_Severiano_Dias",
+      "https://www.wikidata.org/wiki/Q23893188",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "manuel-yarza-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Manuel_Yarza",
+      "https://www.wikidata.org/wiki/Q109312719",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: part (a): the es.wikipedia article prints birth 1884 (Vigo) and Madrid Foot-Ball Club 1904-08, Espanol F.C. (Madrid) 1908-11; Wikidata also 1884 (year precision)",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "manuel-yarza-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Manuel_Yarza",
+      "https://www.wikidata.org/wiki/Q109312719",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-284: sourced birth",
+    "applied": false
+  }
+]
