@@ -61,7 +61,7 @@ WEEKDAYS = {"monday", "tuesday", "wednesday", "thursday", "friday", "saturday", 
 CUP_ROUNDS = {"quarter-final", "semi-final", "final"}  # counted back from the final
 NEUTRAL_GATES = {"association", "shared", "home"}  # who books the gate of a tie at a neutral ground
 CUP_EXEMPT_RULES = {"previous-run"}  # VAL-03: clubs that reached `round` last season skip the qualifying rounds
-SEASON_HISTORY_KINDS = {"agm", "election", "re-election", "vote", "other"}
+SEASON_HISTORY_KINDS = {"agm", "election", "re-election", "vote", "adjustment", "other"}  # adjustment: a points change (SJ-89)
 LATER_DRAWS = {"open-draw", "bracket"}  # each round drawn after the one before, or paired by the first draw
 MONTHDAY_RE = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 DAYS_IN_MONTH = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
@@ -270,7 +270,10 @@ SPECS = {
     # career never reads it (ReferenceDataGuardTest); the history screens may
     "season_history": {"id": ("str", True), "kind": ("enum:season_history_kind", True), "date": ("date", False),
                        "clubs": ("refs:club", False), "summary": ("str", True),
-                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False),
+                       # SJ-89: kind `adjustment` = a real points change that reproduces the published table
+                       # (Sunderland -2, 1890-91): one club in `clubs`, the `edition` it applies to, signed `points`
+                       "edition": ("str", False), "points": ("int", False)},
     # VAL-03: a sourced move of a man between two clubs inside one season (the one way he may be in two squads)
     "squad_move": {"person": ("ref:person", True), "from": ("ref:club", True), "to": ("ref:club", True),
                    "date": ("date", False), "source": ("str", True)},
@@ -638,6 +641,17 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.qualifyingRounds", f"{q} is outside 0-10")
         if is_int(pc) and (pc < 2 or pc & (pc - 1)):
             rep.error(f"{where}.properClubs", f"{pc} is not a power of two (the first round proper is a knockout)")
+    elif spec_name == "season_history":
+        adj = rec.get("kind") == "adjustment"
+        if adj:
+            if not (isinstance(rec.get("clubs"), list) and len(rec["clubs"]) == 1):
+                rep.error(f"{where}.clubs", "an `adjustment` names exactly one club")
+            if not isinstance(rec.get("edition"), str):
+                rep.error(f"{where}.edition", "an `adjustment` names its edition")
+            if not is_int(rec.get("points")) or rec.get("points") == 0:
+                rep.error(f"{where}.points", "an `adjustment` needs a non-zero whole `points` (signed)")
+        elif "edition" in rec or "points" in rec:
+            rep.error(where, "`edition`/`points` belong to kind `adjustment` only")
     elif spec_name == "cup_exempt":
         c = rec.get("count")
         if is_int(c) and c < 0:

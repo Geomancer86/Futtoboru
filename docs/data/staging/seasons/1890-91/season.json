@@ -1,0 +1,160 @@
+{
+  "id": "1890-91",
+  "name": "1890-91 Season",
+  "description": "Staged pack for the 1890-91 season (rules and reference; start state stays 1888-89).",
+  "start": "1890-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1890-91",
+      "competition": "football-league",
+      "name": "1890-91 Football League",
+      "participants": [
+        "everton",
+        "preston-north-end",
+        "notts-county",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "blackburn-rovers",
+        "sunderland",
+        "burnley",
+        "aston-villa",
+        "accrington",
+        "derby-county",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+      ],
+      "notes": "Members from the reference final table (docs/data/league_table_1889-91.csv); the vote at the annual meeting decides who sits in a running career (SEASON_PACKS design choice 3)."
+    },
+    {
+      "id": "fa-cup-1890-91",
+      "competition": "fa-cup",
+      "name": "1890-91 FA Cup",
+      "participants": [
+        "chester",
+        "lincoln-city",
+        "clapton",
+        "nottingham-forest",
+        "darwen",
+        "burnley",
+        "crewe-alexandra",
+        "stoke",
+        "preston-north-end",
+        "aston-villa",
+        "casuals",
+        "sheffield-wednesday",
+        "halliwell",
+        "accrington",
+        "bolton-wanderers",
+        "long-eaton-rangers",
+        "wolverhampton-wanderers",
+        "west-bromwich-albion",
+        "old-westminsters",
+        "sunderland",
+        "everton",
+        "birmingham-st-georges",
+        "sunderland-albion",
+        "sheffield-united",
+        "notts-county",
+        "royal-arsenal",
+        "derby-county",
+        "middlesbrough-ironopolis",
+        "blackburn-rovers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "placeholder",
+          "notes": "Not sourced: facup_1890-91.csv holds the proper rounds only. Count and round copy 1889-90 (12 League clubs + 10 other exempt): placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 4 is a placeholder (no qualifying data staged for 1890-91). Round 1 proper has 32 clubs (16 ties), then R2 (16), R3 (quarter-finals), SF, F."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper that have a club record; not staged yet: kidderminster, crusaders, 93rd-highland-regiment. The full real entry stays in docs/data/facup_1890-91.csv (reference, D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-06",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "notes": "The first League Saturday was 1890-09-06 (docs/data/results_1890-91.csv; earliest dated match 1890-09-06)."
+      },
+      "closes": {
+        "onOrBefore": "04-18",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "notes": "The last League Saturday was 1891-04-18; the last dated match 1891-04-18 (results_1890-91.csv)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League",
+        "https://stevesfootballstats.uk/football_league_1890-91.html"
+      ],
+      "notes": "SJ-89 (producer Q-4 A): rules read off the real fixture dates in results_1890-91.csv (39 distinct match days). The game builds its own fixtures (D17). Real match days off a Saturday: monday 7, thursday 4, friday 4, tuesday 2, wednesday 1, a mix of Mondays, Thursdays and holiday dates, so `midweek` stays the 1888-89 Wednesday (placeholder). Christmas Day stays a no-match day (the real list had 0 match on it)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "10-04",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "notes": "Placeholder: facup_1890-91.csv has no qualifying rounds; the first Saturday of October as in 1889 (the qualifying competition ran four rounds, not sourced)."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "03-21",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1891_FA_Cup_final",
+          "notes": "The final was on Saturday 1891-03-21 (facup_1890-91.csv)."
+        },
+        "properFrom": "01-17",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+          "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+        ],
+        "notes": "SJ-89 (Q-4 A): proper rounds in the real file: R1 1891-01-17, R2 1891-01-31, R3 1891-02-14, SF 1891-02-28, SFR 1891-03-11, F 1891-03-21. `properFrom` is the real round-1 Saturday; rounds run two weeks apart (the real gaps were 14 to 21 days). The dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "SJ-89: the 1890-91 calendar rules from the real dates."
+  }
+}
