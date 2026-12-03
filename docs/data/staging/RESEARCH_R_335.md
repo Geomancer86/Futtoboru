@@ -39,3 +39,9 @@ AEL (GRE) x2; AGMK (UZB) x1; Abha (KSA) x1; Akron Tolyatti (RUS) x1; Al Bataeh (
 1. R-335B: the AFC second round Group I match details (a page that is not cut), the CONCACAF second-round page tail.
 2. Club records for the unmatched squad clubs above (mostly Gulf, Uzbek and US clubs) and a pass of the squads page country by country for the men the reading missed.
 3. Match reports (XIs, cards) of the UEFA and inter-confederation play-off matches from englandstats-style sources or national federation sites.
+
+## Fold (R-335, 2026-12-03)
+- `incoming/R-335/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2026/squads.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -16294,8 +16294,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/LASK"
     ],
-    "notes": "R-245: Founded 7 August 1899 as Athletiksportklub Siegfried (the football side by Albert Siems in winter 1908 as Linzer Sportclub); Linzer Athletik Sport-Klub 1919; 1965 first club outside Vienna to win the league, with the cup; bankrupt 1995; merged with FC Linz in May 1997 as LASK Linz; Raiffeisen Arena opened 2023.",
-    "founded": 1899
+    "notes": "R-245: Founded 7 August 1899 as Athletiksportklub Siegfried (the football side by Albert Siems in winter 1908 as Linzer Sportclub); Linzer Athletik Sport-Klub 1919; 1965 first club outside Vienna to win the league, with the cup; bankrupt 1995; merged with FC Linz in May 1997 as LASK Linz; Raiffeisen Arena opened 2023. R-250: infobox founding 7 August 1899 as Athletiksportklub Siegfried; names as printed: Linzer Sportclub (first football name, year not printed), Linzer Athletik Sport-Klub (14 September 1919), LASK Linz (May 1997 after the merger with FC Linz), LASK (2017). Present ground Raiffeisen Arena, capacity 19,080, opened 24 February 2023; the 1994-2002 ground is not printed. Black and white. Austrian League 1964-65 and 2025-26; Austrian Cup 1964-65; Cup runners-up 1962-63, 1966-67, 1969-70, 1998-99 (1-1, lost 2-4 on penalties to Sturm Graz) and 2020-21. First 100,000 of 141,921 characters read. PM: merged parallel-lane duplicate `linzer-ask`.",
+    "founded": 1899,
+    "nameHistory": [
+      {
+        "name": "Athletiksportklub Siegfried",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      },
+      {
+        "name": "LASK Linz",
+        "from": 1997,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      },
+      {
+        "name": "LASK",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      }
+    ]
   },
   {
     "id": "sd-compostela",
@@ -18300,42 +18324,6 @@
     ],
     "notes": "R-250: infobox founding 18 August 1902; the history section says it was set up eight years after an 1894 match, on Emperor Franz Joseph's 72nd birthday; original name Grazer Athletik-Sport-Club (year not printed). Ground Merkur-Arena (Liebenauer Stadium), capacity 16,364, opening not printed; the 1994-2002 ground is not printed. Austrian Bundesliga winners 2003-04 (runners-up 2002-03, 2004-05); Austrian Cup winners 1980-81, 1999-2000 (on penalties 4-3 over Austria Salzburg), 2001-02 (3-2 over Sturm Graz), 2003-04; First League winners 1974-75, 1992-93, 1994-95. A fan-founded Grazer AC from 2013-14 was declared a continuation on 14 March 2014. Colours not printed. First 100,000 of 115,679 characters read.",
     "founded": 1902
-  },
-  {
-    "id": "linzer-ask",
-    "name": "LASK",
-    "fullName": "Linzer Athletik-Sport-Klub",
-    "country": "austria",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/LASK"
-    ],
-    "notes": "R-250: infobox founding 7 August 1899 as Athletiksportklub Siegfried; names as printed: Linzer Sportclub (first football name, year not printed), Linzer Athletik Sport-Klub (14 September 1919), LASK Linz (May 1997 after the merger with FC Linz), LASK (2017). Present ground Raiffeisen Arena, capacity 19,080, opened 24 February 2023; the 1994-2002 ground is not printed. Black and white. Austrian League 1964-65 and 2025-26; Austrian Cup 1964-65; Cup runners-up 1962-63, 1966-67, 1969-70, 1998-99 (1-1, lost 2-4 on penalties to Sturm Graz) and 2020-21. First 100,000 of 141,921 characters read.",
-    "founded": 1899,
-    "nameHistory": [
-      {
-        "name": "Athletiksportklub Siegfried",
-        "from": 1899,
-        "sources": [
-          "https://en.wikipedia.org/wiki/LASK"
-        ]
-      },
-      {
-        "name": "LASK Linz",
-        "from": 1997,
-        "to": 2017,
-        "sources": [
-          "https://en.wikipedia.org/wiki/LASK"
-        ]
-      },
-      {
-        "name": "LASK",
-        "from": 2017,
-        "sources": [
-          "https://en.wikipedia.org/wiki/LASK"
-        ]
-      }
-    ]
   },
   {
     "id": "sv-ried",
