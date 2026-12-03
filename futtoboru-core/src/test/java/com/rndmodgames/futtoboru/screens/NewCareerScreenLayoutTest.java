@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 class NewCareerScreenLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;
-    private static final int[][] SIZES = { { 1280, 720 }, { 1920, 1080 }, { 960, 540 } };
+    private static final int[][] SIZES = { { 1280, 720 }, { 1920, 1080 }, { 960, 540 }, { 2560, 1440 } };
 
     private static boolean loadedVisUi;
 
@@ -268,6 +268,25 @@ class NewCareerScreenLayoutTest extends BaseTest {
             screen.pickStart(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL.ordinal());
         } finally {
             screen.dispose();
+        }
+    }
+
+    /**
+     * WORD-PASS (FUT-04 M7): the period words are longer than the modern ones they replace ("Supporters" for "Fans",
+     * "Supporters' regard" for "Fan love"): the squad column header (with its sort arrow) and the player card's label
+     * still fit their fixed cells. The UI draws at one pixel per unit at every window size, so one check covers
+     * 1280x720 and 2560x1440.
+     */
+    @Test
+    void periodWordsFitTheirFixedCells() {
+        String[][] cells = { { "squad_col_fan", " v", "table.squad.fan" }, { "player_fan_tier", "", "col.label" },
+                { "player_fan_meter", "", "col.label" } };
+        for (String[] cell : cells) {
+            String text = com.rndmodgames.localization.LanguageModLoader.getValue(cell[0]) + cell[1];
+            float width = new com.kotcrab.vis.ui.widget.VisLabel(text).getPrefWidth();
+            float room = com.rndmodgames.futtoboru.ui.UiTheme.size(cell[2]);
+            assertTrue(width > text.length(), "\"" + text + "\" measured " + width + ": the font did not load");
+            assertTrue(width <= room + EPS, "\"" + text + "\" is " + width + " wide in a " + room + " cell (" + cell[2] + ")");
         }
     }
 

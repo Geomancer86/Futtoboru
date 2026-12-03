@@ -136,4 +136,16 @@ class BundleFragmentsTest {
         Files.writeString(dir.resolve("BaseBundle_" + id + ".properties"), body, StandardCharsets.UTF_8);
         return I18NBundle.createBundle(new FileHandle(dir.resolve("BaseBundle").toFile()), new Locale(id), "UTF-8");
     }
+
+    /** FIX-RED-361: a language's layer from a cold cache used to call builtIn() inside computeIfAbsent on the same map
+     * (ConcurrentModificationException on the first Spanish load). */
+    @Test
+    void aLayerFromAColdCacheDoesNotThrow() {
+        for (String lang : List.of("sp_sp", "sp_la", "en_us", "en_uk")) {
+            BundleFragments.clearCache();
+            java.util.Properties layer = org.junit.jupiter.api.Assertions.assertDoesNotThrow(() -> BundleFragments.layer(lang), lang);
+            assertTrue(layer != null, lang);
+            assertTrue(BundleFragments.builtIn(lang).size() >= layer.size(), lang);
+        }
+    }
 }

@@ -47,6 +47,11 @@ public final class BundleFragments {
 
     private static final Map<String, Properties> CACHE = new HashMap<>();
 
+    /** Tests: forget every cached bundle, so a layer is built from a cold cache. */
+    static synchronized void clearCache() {
+        CACHE.clear();
+    }
+
     private BundleFragments() {
     }
 
@@ -60,14 +65,18 @@ public final class BundleFragments {
      */
     public static synchronized Properties builtIn(String id) {
         String key = id == null ? FALLBACK : id.toLowerCase(Locale.ROOT);
-        return CACHE.computeIfAbsent(key, k -> {
-            List<String> problems = new ArrayList<>();
-            Properties bundle = bundle(loader(), ROOT, BASE, k, problems);
-            for (String problem : problems) {
-                Log.warn(Log.DATA_LOADING, "language fragment: " + problem);
-            }
-            return bundle;
-        });
+        // no computeIfAbsent: layer() calls builtIn() while filling the same cache (ConcurrentModificationException)
+        Properties cached = CACHE.get(key);
+        if (cached != null) {
+            return cached;
+        }
+        List<String> problems = new ArrayList<>();
+        Properties bundle = bundle(loader(), ROOT, BASE, key, problems);
+        for (String problem : problems) {
+            Log.warn(Log.DATA_LOADING, "language fragment: " + problem);
+        }
+        CACHE.put(key, bundle);
+        return bundle;
     }
 
     /**
@@ -75,19 +84,22 @@ public final class BundleFragments {
      * lacks); keys of the base bundle are left out. Cached with {@link #builtIn}.
      */
     public static synchronized Properties layer(String id) {
-        String key = (id == null ? FALLBACK : id.toLowerCase(Locale.ROOT)) + "#layer";
-        return CACHE.computeIfAbsent(key, k -> {
-            String lang = k.substring(0, k.length() - "#layer".length());
-            Properties base = read(loader(), BASE + lang + ".properties", null);
-            Properties full = builtIn(lang);
-            Properties layer = new Properties();
-            for (String name : full.stringPropertyNames()) {
-                if (base == null || !base.containsKey(name)) {
-                    layer.setProperty(name, full.getProperty(name));
-                }
+        String lang = id == null ? FALLBACK : id.toLowerCase(Locale.ROOT);
+        String key = lang + "#layer";
+        Properties cached = CACHE.get(key);
+        if (cached != null) {
+            return cached;
+        }
+        Properties base = read(loader(), BASE + lang + ".properties", null);
+        Properties full = builtIn(lang); // fills the cache itself: never inside a computeIfAbsent on CACHE
+        Properties layer = new Properties();
+        for (String name : full.stringPropertyNames()) {
+            if (base == null || !base.containsKey(name)) {
+                layer.setProperty(name, full.getProperty(name));
             }
-            return layer;
-        });
+        }
+        CACHE.put(key, layer);
+        return layer;
     }
 
     /**
