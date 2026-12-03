@@ -10,11 +10,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| GRD-03a (parity plan, grounds): the landlord and the patron — who owns the ground, the rent and lease (renewal, rent rises), a patron's loan with strings; choices: pay, negotiate, buy, move; why lines; AI clubs the same (D31); era placeholders (D30); also SAVE-93's 30 MB assertion → info line (producer: no save-size gate) | BOOK3PRO | `b3/GRD-03a` | 2026-12-03 |
+| FIX-AIDEBT2 (D31, develop red): AiSigningRateTest AI debt guard fails in season 2 (summed AI debt £2,380 v £2,000) on develop without GRD-03a — find which merge moved it (GATE-02/GRD-02 gatemen/FAN-02/RES-02/TRN-02/MED-01/FLU-01...), fix the cause by rule, AI and player alike | BOOK3PRO | `b3/FIX-AIDEBT2` | 2026-12-03 |
+| TRN-03a (parity, 1.0 list): the trainer's methods — walks, baths, diet, the week away (special training at a resort before a cup tie); what a better trainer changes; choices with cost and why; AI committees the same (TR-6 profiles); placeholders D30 | BOOK3PRO | `b3/TRN-03a` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| B3 grounds: PITCH-01a per-ground pitch size/slope/surface as data + drawn by the viewer (sim unchanged) → PITCH-01b feed pitch + Turf.cells to the engine (E-12, result-changing, waits for WS OK) | BOOK3PRO | `b3/PITCH-01a`, `b3/PITCH-01b` | 2026-12-03 |
+| PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
