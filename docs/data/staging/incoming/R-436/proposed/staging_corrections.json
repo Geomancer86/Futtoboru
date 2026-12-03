@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1892-ireland-v-england",
+    "field": "notes",
+    "old": "Ireland 0-2 England (Ireland home), British Home Championship 1891-92, Solitude, Belfast, attendance 8,000, referee Robert Harrison (Scotland). Scorers: England: Daft 2. One of two England matches on the same day. Peden went off injured on 30 minutes. Ireland: William Clugston (Cliftonville); Robert Gordon (Linfield); Robert Stewart (Cliftonville); Nathaniel McKeown (Linfield); Samuel Spencer (Distillery); Bill Cunningham (Ulster); William Dalton (Linfield); George Gaffikin (Linfield); Olphie Stanfield (Distillery); Samuel Torrans (Linfield); Jack Peden (Linfield). England: Bill Rowley (Stoke); Tommy Clare (Stoke); Alf Underwood (Stoke); John Cox (Derby County); Johnny Holt (Everton); Michael Whitham (Sheffield United); W Harper (Aston Villa); John Pearson (Crewe Alexandra); John Devey (Aston Villa); Harry Daft (Notts County); H Hodgetts (Aston Villa).",
+    "new": "Ireland 0-2 England (Ireland home), British Home Championship 1891-92, Solitude, Belfast, attendance 8,000, referee Robert Harrison (Scotland). Scorers: England: Daft 2. One of two England matches on the same day. Peden went off injured on 30 minutes. Ireland: William Clugston (Cliftonville); Robert Gordon (Linfield); Robert Stewart (Cliftonville); Nathaniel McKeown (Linfield); Samuel Spencer (Distillery); Bill Cunningham (Ulster); William Dalton (Linfield); George Gaffikin (Linfield); Olphie Stanfield (Distillery); Samuel Torrans (Linfield); Jack Peden (Linfield). England: Bill Rowley (Stoke); Tommy Clare (Stoke); Alf Underwood (Stoke); John Cox (Derby County); Johnny Holt (Everton); Michael Whitham (Sheffield United); Charlie Athersmith (Aston Villa); John Pearson (Crewe Alexandra); John Devey (Aston Villa); Harry Daft (Notts County); H Hodgetts (Aston Villa).",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=45"
+    ],
+    "notes": "R-436: englandstats (fetched 2026-12-03) prints Charlie Athersmith (Aston Villa), outside right, first cap, in this XI and no Harper.",
+    "applied": false
+  }
+]
