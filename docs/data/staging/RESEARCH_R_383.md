@@ -31,3 +31,8 @@ No staged id (16): Keflavík (Iceland), Þór Akureyri (Iceland), TransINVEST (L
 1. R-383b: the missing cup finals' details (Finland 2026 line-ups, Iceland 2026 runner-up/score/date via another page, Lithuania final date), Eliteserien final rounds + relegation play-off once played, Allsvenskan play-off round 2, Belarus relegation play-off, Kazakhstan First Division/play-offs.
 2. Club records for the 16 unmatched clubs above and the champions of 2026 (Inter Turku and Ordabasy exist; check Cork City, UCD, FCI Levadia).
 3. Second divisions 2026 of the same countries (Norway OBOS-ligaen, Superettan, Ykkösliiga, Lengjudeild, I Lyga, Esiliiga, Latvian First League).
+
+## Fold (R-383, 2026-12-03)
+- `incoming/R-383/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
