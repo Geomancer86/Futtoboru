@@ -451,13 +451,18 @@ class TestMatchesTests extends BaseTest {
         double best = Double.MAX_VALUE;
         for (String g : REAL) {
             if (!g.equals("muntz-street") && !g.equals("cape-hill")) {
-                best = Math.min(best, GroundPlaces.km(g, "muntz-street") + GroundPlaces.km(g, "cape-hill"));
+                best = Math.min(best, cost(g));
             }
         }
-        assertEquals(best, GroundPlaces.km(t.getVenue(), "muntz-street") + GroundPlaces.km(t.getVenue(), "cape-hill"),
-                1e-6, "the nearest to both");
+        assertEquals(best, cost(t.getVenue()), 1e-6, "the nearest to both");
         String text = letters(TestMatches.MSG_FIXTURE).get(0).getPlainTextMessage();
         assertTrue(text.contains("neutral ground at") && text.contains("between the towns of Birmingham and Smethwick"),
                 text);
+    }
+
+    private static double cost(String g) {
+        double a = GroundPlaces.km(g, "muntz-street");
+        double b = GroundPlaces.km(g, "cape-hill");
+        return Math.max(a, b) + 0.1 * (a + b);
     }
 }

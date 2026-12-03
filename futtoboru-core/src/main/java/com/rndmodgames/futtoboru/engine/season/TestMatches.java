@@ -425,7 +425,7 @@ public final class TestMatches {
 
     /**
      * The neutral ground for a tie (D30 placeholder rule, era-true): of the League grounds that belong to neither club,
-     * the one nearest to both (smallest sum of the two distances, {@link GroundPlaces}), grounds already used that day
+     * the one nearest to both (smallest farther trip of the two, the sum a small tie-break, {@link GroundPlaces}), grounds already used that day
      * left out while another is left; ties (to the km) go to the bigger ground, then to {@code fork("testmatch:venue:" +
      * matchId)}. A replay ({@code notHere} = the ground of the drawn match) goes to the next-nearest ground when that
      * is near (within half as far again, plus 40 km), else stays. Null if the League has no ground.
@@ -466,7 +466,9 @@ public final class TestMatches {
     }
 
     private static double cost(String ground, String a, String b) {
-        return GroundPlaces.km(ground, a) + GroundPlaces.km(ground, b);
+        double da = GroundPlaces.km(ground, a);
+        double db = GroundPlaces.km(ground, b);
+        return Math.max(da, db) + 0.1 * (da + db); // fair to both: the farther club's trip first
     }
 
     /** The ground with the smallest cost (to the km), then the biggest capacity, then a seeded pick. */
