@@ -12,8 +12,6 @@ import java.util.Comparator;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
@@ -853,55 +851,12 @@ public class InboxScreenTable extends VisTable {
             }
             
             VisTextButton actionButton = new VisTextButton(buttonText);
-            actionButton.addListener(new InputListener() {
+            actionButton.setName("inbox-action");
+            actionButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                // POLISH-01: a click (keyboard and disabled state too), as the other buttons
                 @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-                
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: Action button clicked for message: " + message.getTitle());
-                    Log.info(Log.UI_INBOX, "Action Screen: " + message.getActionScreen());
-                    Log.info(Log.UI_INBOX, "Action Data: " + message.getActionData());
-                    
-                    // Navigate to action screen
-                    if (message.getActionScreen() != null) {
-                        // Handle LEAGUE_DRAW messages specifically
-                        if (message.getMessageType() != null && message.getMessageType().equals("LEAGUE_DRAW")) {
-                            Log.info(Log.UI_INBOX, "InboxScreenTable: Handling LEAGUE_DRAW message action");
-                            
-                            // Use the helper method to set selected league (handles actionData, title, and content extraction)
-                            setSelectedLeagueFromMessageIfNeeded(message);
-                            
-                            // Navigate to draw screen
-                            if (menuManager != null) {
-                                menuManager.setActiveMainScreen(message.getActionScreen());
-                            } else {
-                                Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - menuManager is null");
-                            }
-                        } else if ("MATCH_RESULT".equals(message.getMessageType())) {
-                            // G-03: the report of this message's match (actionData = match id)
-                            if (menuManager != null && message.getActionData() instanceof Number) {
-                                menuManager.showMatchResult(menuManager.findPlayedMatch(
-                                        ((Number) message.getActionData()).longValue()));
-                            }
-                        } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason
-                                .opensTeamSheet(message.getMessageType())) {
-                            if (menuManager != null) {
-                                menuManager.openTeamSheet(); // RET-02a: straight to the Team Sheet tab
-                            }
-                        } else {
-                            // Generic action for other message types
-                            Log.info(Log.UI_INBOX, "InboxScreenTable: Generic action screen navigation");
-                            if (menuManager != null) {
-                                setSelectedLeagueFromMessageIfNeeded(message);
-                                menuManager.setActiveMainScreen(message.getActionScreen());
-                            }
-                        }
-                    } else {
-                        Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - message.getActionScreen() is null");
-                    }
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    actionHandler.accept(message);
                 }
             });
             messageDetailTable.add(actionButton).pad(UiTheme.space("xs")).row();
@@ -926,14 +881,9 @@ public class InboxScreenTable extends VisTable {
         VisTextButton readButton = new VisTextButton(
             (message.getIsRead() != null && message.getIsRead()) ? LanguageModLoader.getValue("inbox_mark_unread") : LanguageModLoader.getValue("inbox_mark_read")
         );
-        readButton.addListener(new InputListener() {
+        readButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() { // NP-03: a click, as the other buttons
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 // Toggle read status
                 boolean currentReadStatus = (message.getIsRead() != null && message.getIsRead());
                 message.setIsRead(!currentReadStatus);
@@ -1124,6 +1074,58 @@ public class InboxScreenTable extends VisTable {
             case SYSTEM:
             default:
                 return UiTheme.color("category.system");
+        }
+    }
+
+    /** What the letter's action button does: go to the screen the letter links to (POLISH-01: a test may swap it). */
+    private java.util.function.Consumer<Message> actionHandler = this::openAction;
+
+    void setActionHandler(java.util.function.Consumer<Message> handler) {
+        this.actionHandler = handler != null ? handler : this::openAction;
+    }
+
+    /** Opens the screen a letter links to (its action screen). */
+    void openAction(Message message) {
+        Log.info(Log.UI_INBOX, "InboxScreenTable: Action button clicked for message: " + message.getTitle());
+        Log.info(Log.UI_INBOX, "Action Screen: " + message.getActionScreen());
+        Log.info(Log.UI_INBOX, "Action Data: " + message.getActionData());
+
+        // Navigate to action screen
+        if (message.getActionScreen() != null) {
+            // Handle LEAGUE_DRAW messages specifically
+            if (message.getMessageType() != null && message.getMessageType().equals("LEAGUE_DRAW")) {
+                Log.info(Log.UI_INBOX, "InboxScreenTable: Handling LEAGUE_DRAW message action");
+
+                // Use the helper method to set selected league (handles actionData, title, and content extraction)
+                setSelectedLeagueFromMessageIfNeeded(message);
+
+                // Navigate to draw screen
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(message.getActionScreen());
+                } else {
+                    Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - menuManager is null");
+                }
+            } else if ("MATCH_RESULT".equals(message.getMessageType())) {
+                // G-03: the report of this message's match (actionData = match id)
+                if (menuManager != null && message.getActionData() instanceof Number) {
+                    menuManager.showMatchResult(menuManager.findPlayedMatch(
+                            ((Number) message.getActionData()).longValue()));
+                }
+            } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason
+                    .opensTeamSheet(message.getMessageType())) {
+                if (menuManager != null) {
+                    menuManager.openTeamSheet(); // RET-02a: straight to the Team Sheet tab
+                }
+            } else {
+                // Generic action for other message types
+                Log.info(Log.UI_INBOX, "InboxScreenTable: Generic action screen navigation");
+                if (menuManager != null) {
+                    setSelectedLeagueFromMessageIfNeeded(message);
+                    menuManager.setActiveMainScreen(message.getActionScreen());
+                }
+            }
+        } else {
+            Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - message.getActionScreen() is null");
         }
     }
 }

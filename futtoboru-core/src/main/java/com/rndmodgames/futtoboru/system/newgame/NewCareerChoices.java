@@ -31,6 +31,62 @@ public final class NewCareerChoices {
     private Country startingCountry;
     private Profession profession;
     private Club club;
+    /** NG-WORLD (DIV-02): the world seed, or null = the seed the session drew for this new game */
+    private Long seed;
+    /** true when the player typed the seed by hand (a non-default world choice, badged) */
+    private boolean seedTyped;
+
+    /** SET-PRESET: the Realism preset dial (Historical by default, Custom after a hand change of a governed row) */
+    private RealismPreset preset = RealismPreset.DEFAULT;
+
+    public RealismPreset preset() {
+        return preset;
+    }
+
+    public NewCareerChoices preset(RealismPreset preset) {
+        this.preset = preset != null ? preset : RealismPreset.DEFAULT;
+        return this;
+    }
+
+    /** the world seed, or null for the seed the session already drew */
+    public Long seed() {
+        return seed;
+    }
+
+    public NewCareerChoices seed(Long seed) {
+        this.seed = seed;
+        return this;
+    }
+
+    /** true when the seed was typed by hand (not the drawn one, not a dice roll) */
+    public boolean seedTyped() {
+        return seedTyped;
+    }
+
+    public NewCareerChoices seedTyped(boolean typed) {
+        this.seedTyped = typed;
+        return this;
+    }
+
+    /**
+     * NG-WORLD: the seed text of the World step read as a seed: digits with an optional minus, else any other text
+     * hashed to a number (so "preston" is a seed too, the same one every time); null for blank text.
+     */
+    public static Long parseSeed(String text) {
+        if (text == null || text.trim().isEmpty()) {
+            return null;
+        }
+        String t = text.trim();
+        try {
+            return Long.parseLong(t);
+        } catch (NumberFormatException e) {
+            long h = 1125899906842597L;
+            for (int i = 0; i < t.length(); i++) {
+                h = 31 * h + t.charAt(i);
+            }
+            return h;
+        }
+    }
 
     public Season season() {
         return season;

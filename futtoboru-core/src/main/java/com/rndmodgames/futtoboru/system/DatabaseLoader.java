@@ -110,6 +110,8 @@ public class DatabaseLoader {
     private java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ClubEconomy>> economies =
             new java.util.TreeMap<>();
     private java.util.TreeMap<Integer, Set<String>> seasonLeagueClubs = new java.util.TreeMap<>();
+    /** LOAD-02: data ids of the start season's editions (the only data editions a career plays) */
+    private Set<String> startEditions = new HashSet<>();
     private java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ContractBand>> contractBands =
             new java.util.TreeMap<>();
 
@@ -421,6 +423,7 @@ public class DatabaseLoader {
         contractBands = new java.util.TreeMap<>();
         economies = new java.util.TreeMap<>();
         seasonLeagueClubs = new java.util.TreeMap<>();
+        startEditions = new HashSet<>();
         mainAuthority = null;
     }
 
@@ -646,8 +649,34 @@ public class DatabaseLoader {
         return dataId == null ? null : groundsByDataId.get(canonical(GameData.GROUND, dataId));
     }
 
+    /**
+     * LOAD-02 (docs/design/SEASON_PACKS.md §1, D-2 A): loading is per start season. Every season's rules (wage bands
+     * and economies here, calendars and neutral grounds in {@link #loadCalendars}) are read, by start year; only the
+     * start season ({@link GameData#startSeason()}) gives the start state: its Season, squads, editions, scripts and
+     * League clubs. A later season's squads and edition participants are never built, so they cannot enter a career
+     * (D17: the game's own vote decides who sits).
+     */
     private void loadSeasons(GameData data, IdAllocator dataIds, RandomSource rng) {
+        String start = data.startSeason();
         for (DataRecord r : data.all(GameData.SEASON)) {
+            int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(
+                    LocalDateTime.parse(r.str("start")).toLocalDate());
+            List<com.rndmodgames.futtoboru.data.ContractBand> bands = loadContractBands(data, r.id());
+            if (!bands.isEmpty()) {
+                contractBands.put(startYear, bands);
+            }
+            List<com.rndmodgames.futtoboru.data.ClubEconomy> economy = loadEconomies(data, r.id());
+            if (!economy.isEmpty() || r.id().equals(start)) {
+                economies.put(startYear, economy);
+            }
+            if (!r.id().equals(start)) {
+                Log.info(Log.DATA_LOADING, "Season " + r.id() + ": rules only (the start season is " + start + ")");
+            }
+        }
+        for (DataRecord r : data.all(GameData.SEASON)) {
+            if (!r.id().equals(start)) {
+                continue;
+            }
             Season season = new Season();
             season.setId(r.runtimeId());
             season.setDataId(r.id());
@@ -669,10 +698,6 @@ public class DatabaseLoader {
             // G-04: the season's wage bands and its league clubs, before the squads' contracts are made
             int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(season.getStartDate())
                     .getStartYear();
-            List<com.rndmodgames.futtoboru.data.ContractBand> bands = loadContractBands(data, season.getDataId());
-            if (!bands.isEmpty()) {
-                contractBands.put(startYear, bands);
-            }
             Set<String> leagueClubs = new HashSet<>();
             for (DataRecord e : r.children()) {
                 Competition competition = competitionsByDataId.get(e.ref("competition"));
@@ -681,7 +706,6 @@ public class DatabaseLoader {
                 }
             }
 
-            economies.put(startYear, loadEconomies(data, season.getDataId()));
             seasonLeagueClubs.put(startYear, leagueClubs);
 
             loadSquads(data, season, dataIds, rng, startYear, leagueClubs);
@@ -704,6 +728,7 @@ public class DatabaseLoader {
                     }
                     edition.getParticipantClubsIds().add(club.getId());
                 }
+                startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
                 competition.getEditions().add(edition);
                 editions.put(edition, competition);
             }
@@ -1015,7 +1040,26 @@ public class DatabaseLoader {
         }
     }
 
-    /** G-12a: the League clubs (data ids) of the latest data season starting on or before {@code startYear} */
+    /**
+     * LOAD-02: true when a career may play this edition: one the game made (no data id) or one of the start season's
+     * data editions. A data edition of any other season is reference (D17) and never counts as a season of play.
+     */
+    public boolean isPlayEdition(CompetitionEdition edition) {
+        if (edition == null) {
+            return false;
+        }
+        if (edition.getDataId() == null) {
+            return true;
+        }
+        synchronized (DatabaseLoader.class) {
+            return startEditions.contains(canonical(GameData.EDITION, edition.getDataId()));
+        }
+    }
+
+    /**
+     * G-12a: the League clubs (data ids) of the start season (LOAD-02: never a later season's real members). Read
+     * only before the game's League has its clubs; after that the save's members decide (ContractManager.standingOf).
+     */
     public Set<String> getSeasonLeagueClubs(int startYear) {
         synchronized (DatabaseLoader.class) {
             Map.Entry<Integer, Set<String>> e = seasonLeagueClubs.floorEntry(startYear);

@@ -29,6 +29,9 @@ layout: the `ground` descriptor (H-02 `stands` list + `pitch` + the code-generat
 - Era colour: flat caps, dark coats, a scattering of hats; no replica kits, no banners, no seats of colour.
 
 **Done** (E-21-CROWD eaf44323, CROWD-D 80e9f4fb): ends, touchlines and stands from the ground.
+STANDS-01: per-ground stands from the view-side `gfx/ground_stands.json` (`GroundStands`, `StandsPass`): covered
+stand, grandstand, pavilion, banks and ropes per side with a capacity share; the crowd seats each share (covered first
+when wet); no entry = the generic look.
 
 _VISION pillar — "a living period world":_ the ground looks like 1888, not a modern stadium shell.
 _Secretary "why it matters":_ a full bank behind the goal is the gate you took at the turnstile made visible.

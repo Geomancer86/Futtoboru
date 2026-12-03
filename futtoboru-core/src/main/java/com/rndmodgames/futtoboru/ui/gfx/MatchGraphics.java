@@ -50,7 +50,7 @@ public final class MatchGraphics {
         case CROWD:
             return List.of("crowd");
         case WEATHER:
-            return List.of("weather", "fog");
+            return List.of("weather", "fog", "clouds");
         case SHADOWS:
             return List.of("shadows");
         case MARKS:

@@ -314568,18 +314568,6 @@
     "notes": "R-270: birth 1988-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
   },
   {
-    "id": "dante-bayern-munich-1865",
-    "firstName": "",
-    "lastName": "Dante",
-    "born": "1865",
-    "country": "germany",
-    "confidence": "placeholder",
-    "sources": [
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2013-14 fc-bayern-muenchen."
-  },
-  {
     "id": "david-alaba-1992",
     "firstName": "David",
     "lastName": "Alaba",
@@ -325240,10 +325228,11 @@
     "firstName": "David",
     "lastName": "Alexander",
     "born": "1869-04-22",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5230693"
+      "https://www.wikidata.org/wiki/Q5230693",
+      "https://en.wikipedia.org/wiki/David_Alexander_(footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5230693 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325300,10 +325289,11 @@
     "firstName": "James",
     "lastName": "Haddow",
     "born": "1872",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6135341"
+      "https://www.wikidata.org/wiki/Q6135341",
+      "https://en.wikipedia.org/wiki/James_Haddow"
     ],
     "notes": "Birth date and club years from Wikidata Q6135341 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325335,11 +325325,12 @@
     "id": "richard-thornber-1867",
     "firstName": "Richard",
     "lastName": "Thornber",
-    "born": "1867",
+    "born": "1866-06",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7329466"
+      "https://www.wikidata.org/wiki/Q7329466",
+      "https://en.wikipedia.org/wiki/Richard_Thornber"
     ],
     "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325360,10 +325351,11 @@
     "firstName": "Jack",
     "lastName": "L. Jones",
     "born": "1869",
-    "country": "england",
+    "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6113547"
+      "https://www.wikidata.org/wiki/Q6113547",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
     ],
     "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325371,11 +325363,12 @@
     "id": "bob-mcfarlane-1850",
     "firstName": "Bob",
     "lastName": "McFarlane",
-    "born": "1850",
-    "country": "england",
+    "born": "1866",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4933344"
+      "https://www.wikidata.org/wiki/Q4933344",
+      "https://en.wikipedia.org/wiki/Bob_McFarlane_(footballer,_died_1898)"
     ],
     "notes": "Birth date and club years from Wikidata Q4933344 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325395,11 +325388,12 @@
     "id": "billy-ingram-1866",
     "firstName": "Billy",
     "lastName": "Ingram",
-    "born": "1866-12-11",
+    "born": "1865-12-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q22098266"
+      "https://www.wikidata.org/wiki/Q22098266",
+      "https://en.wikipedia.org/wiki/Billy_Ingram"
     ],
     "notes": "Birth date and club years from Wikidata Q22098266 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325407,11 +325401,12 @@
     "id": "joe-darroch-1872",
     "firstName": "Joe",
     "lastName": "Darroch",
-    "born": "1872",
-    "country": "england",
+    "born": "1871-01-28",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6209377"
+      "https://www.wikidata.org/wiki/Q6209377",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "Birth date and club years from Wikidata Q6209377 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325419,11 +325414,12 @@
     "id": "thomas-brandon-1869",
     "firstName": "Thomas",
     "lastName": "Brandon",
-    "born": "1869-02-26",
+    "born": "1867-10-03",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7787837"
+      "https://www.wikidata.org/wiki/Q7787837",
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
     ],
     "notes": "Birth date and club years from Wikidata Q7787837 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check. Country scotland per the Blackburn Rovers players list (Tom Brandon, Scotland)."
   },
@@ -325456,10 +325452,11 @@
     "firstName": "Bob",
     "lastName": "Crone",
     "born": "1870-01-04",
-    "country": "england",
+    "country": "ireland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4932171"
+      "https://www.wikidata.org/wiki/Q4932171",
+      "https://en.wikipedia.org/wiki/Bob_Crone"
     ],
     "notes": "Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325468,10 +325465,11 @@
     "firstName": "Henry",
     "lastName": "Boyd",
     "born": "1868-05-06",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5718474"
+      "https://www.wikidata.org/wiki/Q5718474",
+      "https://en.wikipedia.org/wiki/Henry_Boyd_(footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5718474 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -325480,10 +325478,11 @@
     "firstName": "George",
     "lastName": "King",
     "born": "1870",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q5541342"
+      "https://www.wikidata.org/wiki/Q5541342",
+      "https://en.wikipedia.org/wiki/George_King_(Scottish_footballer)"
     ],
     "notes": "Birth date and club years from Wikidata Q5541342 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -331204,5 +331203,1658 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-283: In the 1929-30 squad/XI of slavia-prague printed on the page (cs.wikipedia.org). Birth 1905-11-16 from Wikidata Q12026637 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds a club the page places him at); Country as the club's country, nationality not read."
+  },
+  {
+    "id": "fred-beardsley-1856",
+    "firstName": "Fred",
+    "lastName": "Beardsley",
+    "born": "1856-07-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Beardsley",
+      "https://www.wikidata.org/wiki/Q1452230"
+    ],
+    "notes": "Royal Arsenal founder. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "morris-bates-1864",
+    "firstName": "Morris",
+    "lastName": "Bates",
+    "born": "1864-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morris_Bates",
+      "https://www.wikidata.org/wiki/Q585157"
+    ],
+    "notes": "Royal Arsenal; left its first team in summer 1890. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "charles-ambler-1868",
+    "firstName": "Charles",
+    "lastName": "Ambler",
+    "born": "1868-08-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Ambler_(footballer)",
+      "https://www.wikidata.org/wiki/Q5075104"
+    ],
+    "notes": "Royal Arsenal. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "bill-sawers-1871",
+    "firstName": "Bill",
+    "lastName": "Sawers",
+    "born": "1871-06-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers",
+      "https://www.wikidata.org/wiki/Q4910764"
+    ],
+    "notes": "Blackburn Rovers. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "coombe-hall-1871",
+    "firstName": "Coombe",
+    "lastName": "Hall",
+    "born": "1871-09-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall",
+      "https://www.wikidata.org/wiki/Q16029325"
+    ],
+    "notes": "Blackburn Rovers. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "billy-mosforth-1858",
+    "firstName": "Billy",
+    "lastName": "Mosforth",
+    "born": "1858-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Mosforth",
+      "https://www.wikidata.org/wiki/Q4913072"
+    ],
+    "notes": "Born in Sheffield; Sheffield United 1889-90, retired in 1890. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "george-groves-1868",
+    "firstName": "George",
+    "lastName": "Groves",
+    "born": "1868-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Groves_(footballer)",
+      "https://www.wikidata.org/wiki/Q5539949"
+    ],
+    "notes": "Sheffield United; also first-class cricketer for Nottinghamshire. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "jack-hudson-1860",
+    "firstName": "Jack",
+    "lastName": "Hudson",
+    "born": "1860-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hudson_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q6240244"
+    ],
+    "notes": "Born in Sheffield; Sheffield United. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "ralph-aitken-1863",
+    "firstName": "Ralph",
+    "lastName": "Aitken",
+    "born": "1863-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Aitken",
+      "https://www.wikidata.org/wiki/Q1611999"
+    ],
+    "notes": "Dumbarton per Wikidata; the article names no clubs. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "duncan-stewart-1860",
+    "firstName": "Duncan",
+    "lastName": "Stewart",
+    "born": "1860",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860)",
+      "https://www.wikidata.org/wiki/Q20713208"
+    ],
+    "notes": "Dumbarton per Wikidata; the article gives c. 1860. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "robert-davies-1861",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1861",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861)",
+      "https://www.wikidata.org/wiki/Q7343424"
+    ],
+    "notes": "Wrexham sides. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
+  },
+  {
+    "id": "roman-weidenfeller-1980",
+    "firstName": "Roman",
+    "lastName": "Weidenfeller",
+    "born": "1980-08-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "lukasz-piszczek-1985",
+    "firstName": "Łukasz",
+    "lastName": "Piszczek",
+    "born": "1985-06-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mats-hummels-1988",
+    "firstName": "Mats",
+    "lastName": "Hummels",
+    "born": "1988-12-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "marcel-schmelzer-1988",
+    "firstName": "Marcel",
+    "lastName": "Schmelzer",
+    "born": "1988-01-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "sven-bender-1989",
+    "firstName": "Sven",
+    "lastName": "Bender",
+    "born": "1989-04-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ilkay-gundogan-1990",
+    "firstName": "İlkay",
+    "lastName": "Gündoğan",
+    "born": "1990-10-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jakub-blaszczykowski-borussia-dortmund-1865",
+    "firstName": "Jakub",
+    "lastName": "Błaszczykowski",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "marco-reus-1989",
+    "firstName": "Marco",
+    "lastName": "Reus",
+    "born": "1989-05-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "kevin-grosskreutz-1988",
+    "firstName": "Kevin",
+    "lastName": "Großkreutz",
+    "born": "1988-07-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "robert-lewandowski-1988",
+    "firstName": "Robert",
+    "lastName": "Lewandowski",
+    "born": "1988-08-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "julian-schieber-1989",
+    "firstName": "Julian",
+    "lastName": "Schieber",
+    "born": "1989-02-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "nuri-sahin-1988",
+    "firstName": "Nuri",
+    "lastName": "Şahin",
+    "born": "1988-09-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mitchell-langerak-1988",
+    "firstName": "Mitchell",
+    "lastName": "Langerak",
+    "born": "1988-08-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "felipe-santana-1986",
+    "firstName": "Felipe",
+    "lastName": "Santana",
+    "born": "1986-03-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "moritz-leitner-1992",
+    "firstName": "Moritz",
+    "lastName": "Leitner",
+    "born": "1992-12-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "oliver-kirch-1982",
+    "firstName": "Oliver",
+    "lastName": "Kirch",
+    "born": "1982-08-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Borussia Dortmund in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dante-1983",
+    "firstName": "",
+    "lastName": "Dante",
+    "born": "1983-10-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Bayern Munich in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). Merged duplicate dante-bayern-munich-1865. R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "luiz-gustavo-1987",
+    "firstName": "Luiz",
+    "lastName": "Gustavo",
+    "born": "1987-07-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Bayern Munich in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dani-carvajal-1992",
+    "firstName": "Dani",
+    "lastName": "Carvajal",
+    "born": "1992-01-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "raphael-varane-1993",
+    "firstName": "Raphaël",
+    "lastName": "Varane",
+    "born": "1993-04-25",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "karim-benzema-1987",
+    "firstName": "Karim",
+    "lastName": "Benzema",
+    "born": "1987-12-19",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "marcelo-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Marcelo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "isco-1992",
+    "firstName": "",
+    "lastName": "Isco",
+    "born": "1992-04-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "alvaro-morata-1992",
+    "firstName": "Álvaro",
+    "lastName": "Morata",
+    "born": "1992-10-23",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "diego-lopez-1981",
+    "firstName": "Diego",
+    "lastName": "López",
+    "born": "1981-11-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "asier-illarramendi-1990",
+    "firstName": "Asier",
+    "lastName": "Illarramendi",
+    "born": "1990-03-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "juanfran-1985",
+    "firstName": "",
+    "lastName": "Juanfran",
+    "born": "1985-01-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_squads",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: birth date as printed on the page UEFA Euro 2012 squads (squad table, read through the fetch tool; a small model summarised the page). Country = the national team of the squad the page places him in."
+  },
+  {
+    "id": "miranda-1984",
+    "firstName": "",
+    "lastName": "Miranda",
+    "born": "1984-09-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "koke-1992",
+    "firstName": "",
+    "lastName": "Koke",
+    "born": "1992-01-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "toby-alderweireld-1989",
+    "firstName": "Toby",
+    "lastName": "Alderweireld",
+    "born": "1989-03-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "dani-aranzubia-1979",
+    "firstName": "Dani",
+    "lastName": "Aranzubia",
+    "born": "1979-09-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "diego-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "cristian-sapunaru-1984",
+    "firstName": "Cristian",
+    "lastName": "Săpunaru",
+    "born": "1984-04-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fernando-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Fernando",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "fredy-guarin-1986",
+    "firstName": "Fredy",
+    "lastName": "Guarín",
+    "born": "1986-06-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "joao-moutinho-1986",
+    "firstName": "João",
+    "lastName": "Moutinho",
+    "born": "1986-09-08",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "hulk-1986",
+    "firstName": "",
+    "lastName": "Hulk",
+    "born": "1986-07-25",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "silvestre-varela-1985",
+    "firstName": "Silvestre",
+    "lastName": "Varela",
+    "born": "1985-02-02",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fernando-belluschi-1983",
+    "firstName": "Fernando",
+    "lastName": "Belluschi",
+    "born": "1983-09-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "james-rodriguez-1991",
+    "firstName": "James",
+    "lastName": "Rodríguez",
+    "born": "1991-07-12",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "maicon-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Maicon",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "souza-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Souza",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "ruben-micael-1986",
+    "firstName": "Rúben",
+    "lastName": "Micael",
+    "born": "1986-08-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "walter-1989",
+    "firstName": "",
+    "lastName": "Walter",
+    "born": "1989-07-22",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "artur-moraes-1981",
+    "firstName": "Artur",
+    "lastName": "Moraes",
+    "born": "1981-01-25",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.C. Braga in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "paulao-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Paulão",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "alberto-rodriguez-sc-braga-1865",
+    "firstName": "Alberto",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "silvio-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Sílvio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "custodio-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Custódio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "vandinho-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Vandinho",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "alan-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Alan",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "paulo-cesar-sc-braga-1865",
+    "firstName": "Paulo",
+    "lastName": "César",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "lima-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Lima",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "kaka-1981",
+    "firstName": "",
+    "lastName": "Kaká",
+    "born": "1981-05-16",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.C. Braga in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "marcio-mossoro-1983",
+    "firstName": "Márcio",
+    "lastName": "Mossoró",
+    "born": "1983-07-04",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.C. Braga in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "cristiano-sc-braga-1865",
+    "firstName": "",
+    "lastName": "Cristiano",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "leandro-salino-1985",
+    "firstName": "Leandro",
+    "lastName": "Salino",
+    "born": "1985-04-22",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.C. Braga in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "helder-barbosa-1987",
+    "firstName": "Hélder",
+    "lastName": "Barbosa",
+    "born": "1987-05-25",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.C. Braga in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "pedro-martin-1992",
+    "firstName": "Pedro",
+    "lastName": "Martín",
+    "born": "1992-01-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "andoni-iraola-1982",
+    "firstName": "Andoni",
+    "lastName": "Iraola",
+    "born": "1982-06-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fernando-amorebieta-1985",
+    "firstName": "Fernando",
+    "lastName": "Amorebieta",
+    "born": "1985-03-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jon-aurtenetxe-1992",
+    "firstName": "Jon",
+    "lastName": "Aurtenetxe",
+    "born": "1992-01-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ander-herrera-1989",
+    "firstName": "Ander",
+    "lastName": "Herrera",
+    "born": "1989-08-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ander-iturraspe-1989",
+    "firstName": "Ander",
+    "lastName": "Iturraspe",
+    "born": "1989-03-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "oscar-de-marcos-1989",
+    "firstName": "Óscar",
+    "lastName": "de Marcos",
+    "born": "1989-04-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "markel-susaeta-1987",
+    "firstName": "Markel",
+    "lastName": "Susaeta",
+    "born": "1987-12-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "iker-muniain-athletic-club-bilbao-1865",
+    "firstName": "Iker",
+    "lastName": "Muniain",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "inigo-perez-1988",
+    "firstName": "Iñigo",
+    "lastName": "Pérez",
+    "born": "1988-01-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ibai-gomez-1989",
+    "firstName": "Ibai",
+    "lastName": "Gómez",
+    "born": "1989-11-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "gaizka-toquero-1984",
+    "firstName": "Gaizka",
+    "lastName": "Toquero",
+    "born": "1984-08-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "raul-athletic-club-bilbao-1865",
+    "firstName": "",
+    "lastName": "Raúl",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "mikel-san-jose-1989",
+    "firstName": "Mikel",
+    "lastName": "San José",
+    "born": "1989-05-30",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "igor-gabilondo-1979",
+    "firstName": "Igor",
+    "lastName": "Gabilondo",
+    "born": "1979-02-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "borja-ekiza-1988",
+    "firstName": "Borja",
+    "lastName": "Ekiza",
+    "born": "1988-03-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Athletic Club in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "coke-sevilla-fc-1865",
+    "firstName": "",
+    "lastName": "Coke",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "alberto-moreno-1992",
+    "firstName": "Alberto",
+    "lastName": "Moreno",
+    "born": "1992-07-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "daniel-carrico-1988",
+    "firstName": "Daniel",
+    "lastName": "Carriço",
+    "born": "1988-08-04",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ivan-rakitic-1988",
+    "firstName": "Ivan",
+    "lastName": "Rakitić",
+    "born": "1988-03-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "vitolo-1989",
+    "firstName": "",
+    "lastName": "Vitolo",
+    "born": "1989-11-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "carlos-bacca-1986",
+    "firstName": "Carlos",
+    "lastName": "Bacca",
+    "born": "1986-09-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "kevin-gameiro-1987",
+    "firstName": "Kevin",
+    "lastName": "Gameiro",
+    "born": "1987-05-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "diogo-figueiras-sevilla-fc-1865",
+    "firstName": "Diogo",
+    "lastName": "Figueiras",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "javi-varas-1982",
+    "firstName": "Javi",
+    "lastName": "Varas",
+    "born": "1982-09-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fernando-navarro-1982",
+    "firstName": "Fernando",
+    "lastName": "Navarro",
+    "born": "1982-06-25",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "vicente-iborra-1988",
+    "firstName": "Vicente",
+    "lastName": "Iborra",
+    "born": "1988-01-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jan-oblak-1993",
+    "firstName": "Jan",
+    "lastName": "Oblak",
+    "born": "1993-01-07",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "guilherme-siqueira-1986",
+    "firstName": "Guilherme",
+    "lastName": "Siqueira",
+    "born": "1986-04-28",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "miralem-sulejmani-1988",
+    "firstName": "Miralem",
+    "lastName": "Sulejmani",
+    "born": "1988-12-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "rodrigo-1991",
+    "firstName": "",
+    "lastName": "Rodrigo",
+    "born": "1991-03-06",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "ivan-cavaleiro-1993",
+    "firstName": "Ivan",
+    "lastName": "Cavaleiro",
+    "born": "1993-10-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "steven-vitoria-1987",
+    "firstName": "Steven",
+    "lastName": "Vitória",
+    "born": "1987-01-11",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "filip-duricic-1992",
+    "firstName": "Filip",
+    "lastName": "Đuričić",
+    "born": "1992-01-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with S.L. Benfica in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "philippe-coutinho-1992",
+    "firstName": "Philippe",
+    "lastName": "Coutinho",
+    "born": "1992-06-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Inter Milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "luca-castellazzi-1975",
+    "firstName": "Luca",
+    "lastName": "Castellazzi",
+    "born": "1975-07-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Inter Milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "fran-merida-1990",
+    "firstName": "Fran",
+    "lastName": "Mérida",
+    "born": "1990-03-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Atlético Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "andreu-fontas-1989",
+    "firstName": "Andreu",
+    "lastName": "Fontàs",
+    "born": "1989-11-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "thiago-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Thiago",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "jonathan-dos-santos-1990",
+    "firstName": "Jonathan",
+    "lastName": "dos Santos",
+    "born": "1990-04-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "kleber-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Kléber",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "rafael-bracalli-1981",
+    "firstName": "Rafael",
+    "lastName": "Bracalli",
+    "born": "1981-05-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "steven-defour-1988",
+    "firstName": "Steven",
+    "lastName": "Defour",
+    "born": "1988-04-15",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with FC Porto in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "djalma-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Djalma",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "keylor-navas-1986",
+    "firstName": "Keylor",
+    "lastName": "Navas",
+    "born": "1986-12-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Real Madrid in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "grzegorz-krychowiak-1990",
+    "firstName": "Grzegorz",
+    "lastName": "Krychowiak",
+    "born": "1990-01-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "aleix-vidal-1989",
+    "firstName": "Aleix",
+    "lastName": "Vidal",
+    "born": "1989-08-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "denis-suarez-sevilla-fc-1865",
+    "firstName": "Denis",
+    "lastName": "Suárez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+  },
+  {
+    "id": "iago-aspas-1987",
+    "firstName": "Iago",
+    "lastName": "Aspas",
+    "born": "1987-08-01",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "mariano-barbosa-1984",
+    "firstName": "Mariano",
+    "lastName": "Barbosa",
+    "born": "1984-07-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jairo-samperio-1993",
+    "firstName": "Jairo",
+    "lastName": "Samperio",
+    "born": "1993-07-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "luismi-1992",
+    "firstName": "",
+    "lastName": "Luismi",
+    "born": "1992-05-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with Sevilla FC in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "jordi-alba-1989",
+    "firstName": "Jordi",
+    "lastName": "Alba",
+    "born": "1989-03-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_squads",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "notes": "R-287: birth date as printed on the page UEFA Euro 2012 squads (squad table, read through the fetch tool; a small model summarised the page). Country = the national team of the squad the page places him in."
+  },
+  {
+    "id": "ignazio-abate-1986",
+    "firstName": "Ignazio",
+    "lastName": "Abate",
+    "born": "1986-11-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_squads",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "notes": "R-287: birth date as printed on the page UEFA Euro 2012 squads (squad table, read through the fetch tool; a small model summarised the page). Country = the national team of the squad the page places him in."
+  },
+  {
+    "id": "antonio-cassano-1982",
+    "firstName": "Antonio",
+    "lastName": "Cassano",
+    "born": "1982-07-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_squads",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "notes": "R-287: birth date as printed on the page UEFA Euro 2012 squads (squad table, read through the fetch tool; a small model summarised the page). Country = the national team of the squad the page places him in."
+  },
+  {
+    "id": "federico-balzaretti-1981",
+    "firstName": "Federico",
+    "lastName": "Balzaretti",
+    "born": "1981-12-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_squads",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "notes": "R-287: birth date as printed on the page UEFA Euro 2012 squads (squad table, read through the fetch tool; a small model summarised the page). Country = the national team of the squad the page places him in."
   }
 ]

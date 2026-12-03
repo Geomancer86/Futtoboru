@@ -78,7 +78,7 @@ public final class NewCareerBuilder {
 
     /** A season the career can start in. */
     public record SeasonOption(Season season, String name, String description, LocalDateTime startDate,
-            String urlSource, int countries) {
+            String urlSource, int countries, ResearchDepth.Counts research) {
     }
 
     /** A country of the world step: its clubs, the competitions they play in and the players they bring. */
@@ -100,9 +100,15 @@ public final class NewCareerBuilder {
         List<SeasonOption> out = new ArrayList<>();
         for (Season season : database().getSeasons()) {
             out.add(new SeasonOption(season, season.getName(), season.getDescription(), season.getStartDate(),
-                    season.getUrlSource(), season.getCountries() != null ? season.getCountries().size() : 0));
+                    season.getUrlSource(), season.getCountries() != null ? season.getCountries().size() : 0,
+                    researchDepth(season)));
         }
         return out;
+    }
+
+    /** NG-WORLD (DIV-03): how well the season's data is researched, from the game data's confidence counts */
+    public ResearchDepth.Counts researchDepth(Season season) {
+        return ResearchDepth.of(database().getGameData(), season != null ? season.getDataId() : null);
     }
 
     /**
@@ -390,6 +396,44 @@ public final class NewCareerBuilder {
     // ------------------------------------------------------------------------------------------------ start
 
     /**
+     * NG-WORLD (DIV-02): a world seed other than the one the session drew rebuilds the database from it (the same
+     * steps as the main menu's New career, {@link Futtoboru#prepareNewGame(Long)}) and points the choices at the
+     * rebuilt season, countries, background and club by their data ids. The same seed and choices make the same world.
+     */
+    void applySeed(NewCareerChoices choices) {
+        Long seed = choices.seed();
+        if (seed == null || seed == app.getSeed()) {
+            return;
+        }
+        Season season = choices.season();
+        List<Country> countries = new ArrayList<>(choices.countries());
+        Country starting = choices.startingCountry();
+        Profession profession = choices.profession();
+        Club club = choices.club();
+        app.prepareNewGame(seed);
+        DatabaseLoader db = database();
+        if (season != null && season.getDataId() != null && db.getSeasonByDataId(season.getDataId()) != null) {
+            choices.season(db.getSeasonByDataId(season.getDataId()));
+        }
+        List<Country> rebound = new ArrayList<>();
+        for (Country c : countries) {
+            Country fresh = c.getDataId() != null ? db.getCountryByDataId(c.getDataId()) : null;
+            rebound.add(fresh != null ? fresh : c);
+        }
+        choices.countries(rebound);
+        if (starting != null && starting.getDataId() != null) {
+            choices.startingCountry(db.getCountryByDataId(starting.getDataId()));
+        }
+        if (profession != null && profession.getDataId() != null
+                && db.getProfessionByDataId(profession.getDataId()) != null) {
+            choices.profession(db.getProfessionByDataId(profession.getDataId()));
+        }
+        if (club != null && club.getDataId() != null && db.getClubByDataId(club.getDataId()) != null) {
+            choices.club(db.getClubByDataId(club.getDataId()));
+        }
+    }
+
+    /**
      * Starts the career: a new {@link SaveGame} becomes the application's current game with the manager as its owner,
      * then the old Start Game steps in their order (authority, countries, owner id, profession and country, dates,
      * competitions and clubs, starting club, season scripts, job system and openings, player attributes, initial
@@ -400,6 +444,7 @@ public final class NewCareerBuilder {
      */
     public SaveGame start(NewCareerChoices choices) {
 
+        applySeed(choices);
         Season startingSeason = choices.season();
         List<Country> selectedCountries = new ArrayList<>(choices.countries());
         Country startingCountry = choices.startingCountry();
@@ -466,6 +511,8 @@ public final class NewCareerBuilder {
         currentGame.setGameDate(startingSeason.getStartDate());
         WorldOptions.record(currentGame, startingSeason,
                 com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId());
+        WorldOptions.recordSeed(currentGame, choices.seedTyped());
+        WorldOptions.recordPreset(currentGame, choices.preset());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());

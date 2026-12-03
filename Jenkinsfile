@@ -17,15 +17,15 @@
 pipeline {
 
     agent {
-        // BUILD_NODE is null on a job's very first run; cron/poll builds use the default: EXECUTOR_BACKUP
-        label "${params.BUILD_NODE ?: 'EXECUTOR_BACKUP'}"
+        // auto (and null on a job's very first run): the job "Futtoboru Windows" builds on TOSHIBA, every other job on EXECUTOR_BACKUP
+        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : (env.JOB_NAME == 'Futtoboru Windows' ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
     }
 
     parameters {
         choice(
             name: 'BUILD_NODE',
-            choices: ['EXECUTOR_BACKUP', 'TOSHIBA'],
-            description: 'Agent to build on. EXECUTOR_BACKUP: Linux VM with xvfb (all tiers). TOSHIBA: Windows laptop agent, 2 executors (fast/slow/full; no xvfb, so smoke and VIEWER_SHOTS stay on EXECUTOR_BACKUP). Use it to offload branch checks and to catch Windows-only test failures'
+            choices: ['auto', 'EXECUTOR_BACKUP', 'TOSHIBA'],
+            description: 'Agent to build on. auto: TOSHIBA for the job "Futtoboru Windows", EXECUTOR_BACKUP otherwise. EXECUTOR_BACKUP: Linux VM with xvfb (all tiers). TOSHIBA: Windows laptop agent, 1 executor (no xvfb: smoke/daily run as full there, VIEWER_SHOTS stays on EXECUTOR_BACKUP). Use it to offload branch checks and to catch Windows-only test failures'
         )
         string(
             name: 'BUILD_BRANCH',
@@ -52,6 +52,13 @@ pipeline {
             description: 'Run pytest tools/data and tools/data/validate.py (needs python3 + pytest on the agent)'
         )
         booleanParam(
+            name: 'RUN_DRIFT',
+            defaultValue: false,
+            description: 'DIV-00: run the drift probe (DriftProbe): AI-only careers from 1888-89, measured against the real history. Advisory (UNSTABLE at worst); report in the artifacts at futtoboru-core/target/drift/drift-report.md'
+        )
+        string(name: 'DRIFT_SEEDS', defaultValue: '4', description: 'With RUN_DRIFT: seeded careers to play')
+        string(name: 'DRIFT_SEASONS', defaultValue: '2', description: 'With RUN_DRIFT: seasons per career (history exists for 1888-89 and 1889-90)')
+        booleanParam(
             name: 'VIEWER_SHOTS',
             defaultValue: false,
             description: 'E-21l: run ViewerShotRegressionTest under xvfb against the llvmpipe baselines in ~/.futtoboru/viewer-shots on the agent (docs/BUILD.md)'
@@ -60,6 +67,11 @@ pipeline {
             name: 'VIEWER_SHOTS_UPDATE',
             defaultValue: false,
             description: 'With VIEWER_SHOTS: (re)write those baselines instead of comparing (only after an intended look change)'
+        )
+        booleanParam(
+            name: 'RUN_SONAR',
+            defaultValue: false,
+            description: 'SonarQube analysis of develop (project "futtoboru" on the build VM SonarQube) after a coverage tier (slow/full/daily). The nightly daily run does it by itself. Advisory: never fails the build'
         )
     }
 
@@ -124,6 +136,10 @@ pipeline {
                             tier = 'fast'
                         }
                     }
+                    // Windows agents (TOSHIBA) have no xvfb and no GL in the SYSTEM session: the desktop smoke can't run there
+                    if (!isUnix() && (tier == 'smoke' || tier == 'daily')) {
+                        tier = 'full'
+                    }
                     env.TIER = tier
                     // T-02: coverage (JaCoCo) only in the long Jenkins runs, never in the fast tier
                     env.MVN_PROFILES = [fast: '', slow: '-Pslow,coverage', full: '-Pfull,coverage', smoke: '-Pfull,smoke',
@@ -187,6 +203,31 @@ pipeline {
             }
         }
 
+        stage('Sonar') {
+            // SonarQube Community analyses one branch only: develop. Needs the JaCoCo XML of a coverage tier (slow/full/daily).
+            when {
+                expression {
+                    isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME &&
+                        (env.TIER == 'daily' || (params.RUN_SONAR && env.TIER in ['slow', 'full']))
+                }
+            }
+            steps {
+                // advisory: a Sonar outage or a scanner error marks this stage UNSTABLE, never the verdict
+                catchError(buildResult: 'SUCCESS', stageResult: 'UNSTABLE') {
+                    timeout(time: 30, unit: 'MINUTES') {
+                        // the SonarQube server + token come from Jenkins (Manage Jenkins -> System -> SonarQube servers)
+                        withSonarQubeEnv('SonarQube') {
+                            sh '''
+                                ./mvnw -B -ntp org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar \
+                                    -Dsonar.projectKey=futtoboru -Dsonar.projectName=Futtoboru \
+                                    -Dsonar.projectVersion=$GIT_COMMIT_SHORT -Dsonar.scm.revision=$GIT_COMMIT_FULL
+                            '''
+                        }
+                    }
+                }
+            }
+        }
+
         stage('Game data') {
             when { expression { params.RUN_DATA_CHECKS } }
             steps {
@@ -244,6 +285,38 @@ pipeline {
                         }
                         if (lines) {
                             currentBuild.description = lines.join('; ')
+                        }
+                    }
+                }
+            }
+        }
+
+        // DIV-00: the drift probe, only when asked (RUN_DRIFT). Advisory: a broken probe marks the build UNSTABLE, never red,
+        // and the probe itself never fails on a band (it marks rows AMBER or RED in target/drift/drift-report.md)
+        stage('Drift') {
+            when { expression { params.RUN_DRIFT } }
+            steps {
+                timeout(time: 120, unit: 'MINUTES') {
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'UNSTABLE') {
+                        script {
+                            def args = "-B -ntp test -pl futtoboru-core -Dtest=DriftProbe -Dsurefire.failIfNoSpecifiedTests=false -Ddrift.seeds=${params.DRIFT_SEEDS} -Ddrift.seasons=${params.DRIFT_SEASONS}"
+                            if (isUnix()) {
+                                sh "chmod +x mvnw; if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a ./mvnw ${args}; else ./mvnw ${args}; fi"
+                            } else {
+                                bat "mvnw.cmd ${args}"
+                            }
+                        }
+                    }
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'futtoboru-core/target/drift/**', allowEmptyArchive: true
+                    script {
+                        def f = 'futtoboru-core/target/drift/drift-summary.txt'
+                        if (fileExists(f)) {
+                            def line = readFile(f).readLines()[0]
+                            currentBuild.description = currentBuild.description ? "${currentBuild.description}; ${line}" : line
                         }
                     }
                 }

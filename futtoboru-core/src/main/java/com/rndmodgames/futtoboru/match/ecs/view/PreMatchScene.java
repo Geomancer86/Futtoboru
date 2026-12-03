@@ -51,6 +51,9 @@ public final class PreMatchScene {
     private final MatchEnds ends;
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
+    /** POLISH-01: the ground's pavilion door (x, y) and the side it faces; null = the stock pavilion spot. */
+    private double[] door;
+    private GroundStands.Side doorSide;
     private double time;
     private boolean skipped;
     /** Drawn velocity and heading per entity creation index (read by {@link ActorPass} through {@link #override}). */
@@ -70,6 +73,42 @@ public final class PreMatchScene {
         this.pitch = pitch;
         this.ends = ends;
         this.kickingOff = kickingOff;
+    }
+
+    /**
+     * POLISH-01: the walk-out starts at the ground's own pavilion door when its stands ({@link GroundStands}) have a
+     * pavilion, else at the stock pavilion spot. View only.
+     */
+    public void setStands(GroundStands.Layout stands) {
+        door = null;
+        doorSide = null;
+        if (stands == null) {
+            return;
+        }
+        for (GroundStands.Section s : stands.sections()) {
+            if (s.kind == GroundStands.Kind.PAVILION && !s.open()) {
+                doorSide = s.side;
+                door = pavilionDoor(s, pitch);
+                return;
+            }
+        }
+    }
+
+    /** The door of a pavilion section: its centre along its side, {@value #ENTRY_BEYOND_M} m beyond that line. */
+    static double[] pavilionDoor(GroundStands.Section s, PitchGeometry pitch) {
+        double along = s.at * GroundStands.halfSpan(s.side, pitch);
+        return switch (s.side) {
+            case FAR -> new double[] { along, pitch.halfWidth() + ENTRY_BEYOND_M };
+            case NEAR -> new double[] { along, -pitch.halfWidth() - ENTRY_BEYOND_M };
+            case LEFT -> new double[] { -pitch.halfLength() - ENTRY_BEYOND_M, along };
+            case RIGHT -> new double[] { pitch.halfLength() + ENTRY_BEYOND_M, along };
+        };
+    }
+
+    /** Where the officials come out (x, y): the pavilion door. */
+    public double[] entry() {
+        return door != null ? door.clone()
+                : new double[] { PAVILION_X * pitch.halfLength(), pitch.halfWidth() + ENTRY_BEYOND_M };
     }
 
     // ---- the toss, from the engine's decision -----------------------------------------------------------------------
@@ -175,11 +214,14 @@ public final class PreMatchScene {
         out.vx = 0;
         out.vy = 0;
         out.heading = Double.NaN;
-        double ex = PAVILION_X * pitch.halfLength();
-        double ey = pitch.halfWidth() + ENTRY_BEYOND_M;
+        double[] e = entry();
+        double ex = e[0];
+        double ey = e[1];
         boolean official = who == SpawnRole.OFFICIAL;
-        double entryX = official ? ex : ex + (spotX - ex) * ENTRY_ALONG;
-        double entryY = ey;
+        // the players fan out along the door's line (x on a touchline, y behind a goal)
+        boolean end = doorSide != null && doorSide.end();
+        double entryX = official || end ? ex : ex + (spotX - ex) * ENTRY_ALONG;
+        double entryY = official || !end ? ey : ey + (spotY - ey) * ENTRY_ALONG;
         double walkStart = CARD_SECONDS;
         double delay = (who == SpawnRole.AWAY_PLAYER ? 4 : 0) * STAGGER_SECONDS + (official ? 0 : slot * STAGGER_SECONDS);
         double walkTime = WALK_SECONDS - maxDelay();

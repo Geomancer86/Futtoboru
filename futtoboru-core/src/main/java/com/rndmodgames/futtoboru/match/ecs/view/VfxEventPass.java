@@ -20,8 +20,8 @@ import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
 /**
  * VFX-01 (E-21d, rule 3): turns what the match did into view events for {@link ParticlePass}, read only, once per
  * new simulation tick: a ball landing from the air (the ball's ground contact counter, as the event detector reads
- * it), a header (the tick's action records), a strike of the woodwork (the ball system's frame contacts, the same
- * fact {@code ChanceDetector} logs as WOODWORK). On a cold day (the kick-off's month, frozen ground or snow) every
+ * it; in a puddle also a splash, VIEW-SURFACE), a header (the tick's action records), a strike of the woodwork
+ * (the ball system's frame contacts, the same fact {@code ChanceDetector} logs as WOODWORK). On a cold day (the kick-off's month, frozen ground or snow) every
  * man on the pitch breathes out a cloud now and then, on a rhythm of the view clock fixed per man by the match's
  * {@link ViewFrame#vfxSeed()}. Nothing here touches the simulation; replays and the pre-match scene feed nothing.
  */
@@ -83,6 +83,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
                 if (speed >= BOUNCE_MIN_SPEED) {
                     view.vfx().push(VfxCatalog.Event.BOUNCE, ball.contactX, ball.contactY, 0, speed / FULL_SPEED,
                             ball.vx, ball.vy, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.BOUNCE, 0), now);
+                }
+                // VIEW-SURFACE: a landing in standing water also splashes (and ripples the puddle)
+                MarksPass marks = getEngine() == null ? null : getEngine().getSystem(MarksPass.class);
+                if (marks != null && marks.ballLanded(ball.contactX, ball.contactY)) {
+                    view.vfx().push(VfxCatalog.Event.PUDDLE, ball.contactX, ball.contactY, 0,
+                            0.4 + Math.min(1, speed / FULL_SPEED), ball.vx, ball.vy,
+                            VfxEvents.seedOf(seed, tick, VfxCatalog.Event.PUDDLE, 0), now);
                 }
             }
             lastGroundContacts = contacts;

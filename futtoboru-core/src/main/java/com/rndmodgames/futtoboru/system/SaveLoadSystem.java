@@ -59,6 +59,10 @@ public class SaveLoadSystem {
     public static final String AUTOSAVE_NAME = "Autosave";
     /** Language-file key of the autosave's label in the load list. */
     public static final String AUTOSAVE_LABEL_KEY = "autosave";
+    /** SET-QOL: the autosave before the newest (the last two are kept; player names never map to it either) */
+    public static final String PREVIOUS_AUTOSAVE_FILE_NAME = "autosave_2" + SAVE_EXTENSION;
+    /** Language-file key of the older autosave's label in the load list. */
+    public static final String PREVIOUS_AUTOSAVE_LABEL_KEY = "autosave_previous";
 
     private static final boolean PRODUCTION_MODE_ENCRYPT = false;
 
@@ -156,8 +160,9 @@ public class SaveLoadSystem {
             base = "save";
         }
         if (base.toUpperCase(Locale.ROOT).matches("(CON|PRN|AUX|NUL|COM\\d|LPT\\d)(\\..*)?")
-                || (base + SAVE_EXTENSION).equalsIgnoreCase(AUTOSAVE_FILE_NAME)) {
-            base = "save_" + base; // a device name, or the autosave slot (U-06)
+                || (base + SAVE_EXTENSION).equalsIgnoreCase(AUTOSAVE_FILE_NAME)
+                || (base + SAVE_EXTENSION).equalsIgnoreCase(PREVIOUS_AUTOSAVE_FILE_NAME)) {
+            base = "save_" + base; // a device name, or an autosave slot (U-06, SET-QOL)
         }
         return base + SAVE_EXTENSION;
     }
@@ -201,9 +206,31 @@ public class SaveLoadSystem {
         return new File(getSavesFolder(), AUTOSAVE_FILE_NAME);
     }
 
-    /** @return true when {@code file} is the autosave slot */
+    /** @return the older autosave slot's file (SET-QOL; it may not exist yet) */
+    public static File previousAutosaveFile() {
+        return new File(getSavesFolder(), PREVIOUS_AUTOSAVE_FILE_NAME);
+    }
+
+    /** @return true when {@code file} is one of the two autosave slots (the newest or the one before) */
     public static boolean isAutosave(File file) {
-        return file != null && AUTOSAVE_FILE_NAME.equalsIgnoreCase(file.getName());
+        return file != null && (AUTOSAVE_FILE_NAME.equalsIgnoreCase(file.getName())
+                || PREVIOUS_AUTOSAVE_FILE_NAME.equalsIgnoreCase(file.getName()));
+    }
+
+    /**
+     * SET-QOL: writes a new autosave, keeping the last two: the text goes next to the newest slot first, then the
+     * newest becomes the older slot and the new text the newest. Only the two autosave files are ever touched.
+     */
+    public static void writeRotatingAutosave(String text) throws IOException {
+        File newest = autosaveFile();
+        File older = previousAutosaveFile();
+        Files.createDirectories(newest.getParentFile().toPath());
+        File tmp = new File(newest.getParentFile(), newest.getName() + ".tmp");
+        Files.write(tmp.toPath(), text.getBytes(StandardCharsets.UTF_8));
+        if (newest.isFile()) {
+            Files.move(newest.toPath(), older.toPath(), StandardCopyOption.REPLACE_EXISTING);
+        }
+        Files.move(tmp.toPath(), newest.toPath(), StandardCopyOption.REPLACE_EXISTING);
     }
 
     /** @return true when saving under {@code saveName} would overwrite an existing save (ask the player first) */
@@ -328,7 +355,9 @@ public class SaveLoadSystem {
         JsonValue s = root.get("summary");
         String name = s != null ? s.getString("name", fallbackName) : fallbackName;
         if (isAutosave(file)) {
-            name = LanguageModLoader.getValue(AUTOSAVE_LABEL_KEY); // shown in the player's language (U-06)
+            // shown in the player's language (U-06); the older of the two says so (SET-QOL)
+            name = LanguageModLoader.getValue(PREVIOUS_AUTOSAVE_FILE_NAME.equalsIgnoreCase(file.getName())
+                    ? PREVIOUS_AUTOSAVE_LABEL_KEY : AUTOSAVE_LABEL_KEY);
         }
         String manager = s != null ? s.getString("manager", null) : null;
         String club = s != null ? s.getString("club", null) : null;
@@ -341,7 +370,28 @@ public class SaveLoadSystem {
         return new SaveSummary(file, version, name, manager, club, gameDate, savedAt != null ? savedAt : fileTime(file),
                 status, managerId, s != null ? s.getString("managerDataId", null) : null,
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
-                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null));
+                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
+                .withSeed(headerSeed(root, s), headerSeedTyped(root, s));
+    }
+
+    /** POLISH-01: the world seed from the header, else from the game's own fields (saves written before it). */
+    private static Long headerSeed(JsonValue root, JsonValue summary) {
+        if (summary != null && summary.has("seed") && summary.get("seed").isNumber()) {
+            return summary.getLong("seed");
+        }
+        JsonValue g = root.get("game");
+        return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** POLISH-01: whether the seed was typed at New Career (header flag, else the game's world options). */
+    private static boolean headerSeedTyped(JsonValue root, JsonValue summary) {
+        if (summary != null && summary.has("seedTyped")) {
+            return summary.getBoolean("seedTyped", false);
+        }
+        JsonValue g = root.get("game");
+        JsonValue world = g != null ? g.get("world") : null;
+        return world != null && world.isObject()
+                && "true".equals(world.getString(com.rndmodgames.futtoboru.system.newgame.WorldOptions.SEED_TYPED, null));
     }
 
     private static LocalDateTime parse(String s) {

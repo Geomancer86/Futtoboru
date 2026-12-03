@@ -88,7 +88,107 @@ public final class GameOptions {
     }
 
     public static final MoneyFormat DEFAULT_MONEY_FORMAT = MoneyFormat.SD;
+
+    /**
+     * SET-QOL: how often the game saves itself to the rotating autosave slots (the last two kept), at the start of
+     * the chosen period and on a season rollover. Monthly by default; the player's named saves are never touched.
+     */
+    public enum AutosaveMode {
+        OFF, MONTHLY, WEEKLY;
+
+        /** {@code autosave_mode_off}, {@code autosave_mode_monthly}, {@code autosave_mode_weekly} */
+        public String labelKey() {
+            return "autosave_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static AutosaveMode parse(String saved) {
+            if (saved != null) {
+                for (AutosaveMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_AUTOSAVE_MODE;
+        }
+    }
+
+    public static final AutosaveMode DEFAULT_AUTOSAVE_MODE = AutosaveMode.MONTHLY;
+    private static volatile AutosaveMode autosaveMode = DEFAULT_AUTOSAVE_MODE;
+
+    /** SET-QOL: the speeds of the watched match; the last one picked is used for the next match */
+    private static final double[] WATCH_SPEEDS = { 1, 2, 4 };
+    public static final double DEFAULT_WATCH_SPEED = 1;
+
+    /** @return the speeds of the watched match (1x, 2x, 4x) */
+    public static double[] watchSpeeds() {
+        return WATCH_SPEEDS.clone();
+    }
+
+    /** a saved watch speed ("1", "2", "4"); 1x when null or unknown */
+    public static double parseWatchSpeed(String saved) {
+        if (saved == null) {
+            return DEFAULT_WATCH_SPEED;
+        }
+        double v;
+        try {
+            v = Double.parseDouble(saved.trim());
+        } catch (NumberFormatException e) {
+            return DEFAULT_WATCH_SPEED; // a damaged value: the default
+        }
+        for (double speed : WATCH_SPEEDS) {
+            if (speed == v) {
+                return speed;
+            }
+        }
+        return DEFAULT_WATCH_SPEED;
+    }
+
+    /** the stored form of a watch speed ("1", "2", "4"; an unknown speed is stored as 1) */
+    public static String watchSpeedValue(double speed) {
+        return Integer.toString((int) parseWatchSpeed(Double.toString(speed)));
+    }
+
+    public static AutosaveMode autosaveMode() {
+        return autosaveMode;
+    }
+
+    public static void setAutosaveMode(AutosaveMode mode) {
+        autosaveMode = mode != null ? mode : DEFAULT_AUTOSAVE_MODE;
+    }
     private static volatile MoneyFormat moneyFormat = DEFAULT_MONEY_FORMAT;
+
+    /**
+     * FIN-WORDS: how pounds, shillings and pence are written (ERA_ECONOMY_MONEY 1.2): the ledger "£3 4s 6d" or the
+     * short "£3/4/6" that saves room in tables. Both are period styles; display only.
+     */
+    public enum LsdStyle {
+        LEDGER, SHORT;
+
+        /** {@code settings_money_lsd_style_ledger}, {@code settings_money_lsd_style_short} */
+        public String labelKey() {
+            return "settings_money_lsd_style_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved style; the default when null or unknown */
+        public static LsdStyle parse(String saved) {
+            if (saved != null) {
+                for (LsdStyle style : values()) {
+                    if (style.name().equalsIgnoreCase(saved.trim())) {
+                        return style;
+                    }
+                }
+            }
+            return DEFAULT_LSD_STYLE;
+        }
+    }
+
+    public static final LsdStyle DEFAULT_LSD_STYLE = LsdStyle.LEDGER;
+    private static volatile LsdStyle lsdStyle = DEFAULT_LSD_STYLE;
+    /** FIN-WORDS: "Today's value" on hover over money, marked as an anachronism; off by default */
+    public static final boolean DEFAULT_TODAY_VALUE = false;
+    private static volatile boolean todayValue = DEFAULT_TODAY_VALUE;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
@@ -254,6 +354,24 @@ public final class GameOptions {
         moneyFormat = format == null ? DEFAULT_MONEY_FORMAT : format;
     }
 
+    public static LsdStyle lsdStyle() {
+        return lsdStyle;
+    }
+
+    /** FIN-WORDS: null keeps the default */
+    public static void setLsdStyle(LsdStyle style) {
+        lsdStyle = style == null ? DEFAULT_LSD_STYLE : style;
+    }
+
+    /** FIN-WORDS: true when money shows its present-day value on hover */
+    public static boolean todayValue() {
+        return todayValue;
+    }
+
+    public static void setTodayValue(boolean on) {
+        todayValue = on;
+    }
+
     public static FiguresMode figuresMode() {
         return figuresMode;
     }
@@ -359,11 +477,14 @@ public final class GameOptions {
         }
         figuresMode = preferences.getFiguresMode();
         moneyFormat = preferences.getMoneyFormat();
+        lsdStyle = preferences.getLsdStyle();
+        todayValue = preferences.getTodayValue();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
         tickerMode = preferences.getTickerMode();
         tickerSpeed = preferences.getTickerSpeed();
+        autosaveMode = preferences.getAutosaveMode();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -373,11 +494,14 @@ public final class GameOptions {
     public static void reset() {
         figuresMode = DEFAULT_FIGURES_MODE;
         moneyFormat = DEFAULT_MONEY_FORMAT;
+        lsdStyle = DEFAULT_LSD_STYLE;
+        todayValue = DEFAULT_TODAY_VALUE;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;
         tickerMode = DEFAULT_TICKER_MODE;
         tickerSpeed = DEFAULT_TICKER_SPEED;
+        autosaveMode = DEFAULT_AUTOSAVE_MODE;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

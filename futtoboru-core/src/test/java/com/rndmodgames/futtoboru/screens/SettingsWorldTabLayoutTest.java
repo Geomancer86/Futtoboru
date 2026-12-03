@@ -78,6 +78,8 @@ class SettingsWorldTabLayoutTest extends BaseTest {
             SaveGame game = new SaveGame();
             game.setGameStartDate(LocalDateTime.of(1888, 4, 1, 0, 0));
             WorldOptions.record(game, seasonOf(1890), "ecs");
+            game.setSeed(42L); // NG-WORLD: a typed seed shows as typed
+            WorldOptions.recordSeed(game, true);
             application.setCurrentGame(game);
             checkTab("settings_world_intro", true);
         } finally {
@@ -115,6 +117,8 @@ class SettingsWorldTabLayoutTest extends BaseTest {
                         assertTrue(texts.contains(LanguageModLoader.getValue(key)), where + ": row " + key);
                     }
                     assertTrue(texts.contains("1890-91"), where + ": the start season");
+                    assertTrue(texts.contains(LanguageModLoader.format("settings_world_seed_typed", "42")),
+                            where + ": the typed seed");
                     assertTrue(texts.contains(LanguageModLoader.getValue("match_engine_new")), where + ": engine");
                     assertTrue(texts.contains(LanguageModLoader.format("settings_world_set", "1 April 1888"))
                             || texts.stream().anyMatch(t -> t.startsWith("Set when the career began")),

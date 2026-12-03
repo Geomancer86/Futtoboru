@@ -25,6 +25,9 @@ public class SaveSummary {
     private final String season;
     /** U-20c: the version of the game that wrote it ("gameVersion" in the save), null when unknown */
     private final String gameVersion;
+    /** POLISH-01: the world seed and whether it was typed ({@link #withSeed}; optional, null in old saves) */
+    private Long seed;
+    private boolean seedTyped;
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {
@@ -128,6 +131,23 @@ public class SaveSummary {
     /** @return the version of the game that wrote the save, or null (an old save, a damaged file) */
     public String getGameVersion() {
         return gameVersion;
+    }
+
+    /** POLISH-01: the world seed ({@code null} when the header has none) and whether it was typed at New Career. */
+    public SaveSummary withSeed(Long seed, boolean typed) {
+        this.seed = seed;
+        this.seedTyped = seed != null && typed;
+        return this;
+    }
+
+    /** @return the world seed, or null (old or damaged save) */
+    public Long getSeed() {
+        return seed;
+    }
+
+    /** @return true when the world seed was typed by hand at New Career */
+    public boolean isSeedTyped() {
+        return seedTyped;
     }
 
     public boolean isLoadable() {

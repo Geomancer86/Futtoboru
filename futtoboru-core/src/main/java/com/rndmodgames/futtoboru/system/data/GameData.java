@@ -321,7 +321,7 @@ public class GameData {
                 "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
-                "files", "strs!");
+                "startSeasons", "strs", "files", "strs!");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
         spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
@@ -481,6 +481,8 @@ public class GameData {
     /** spec name -> live records in load order (squads, names, modifiers...). */
     private final Map<String, List<DataRecord>> bySpec = new HashMap<>();
     private final List<String> packs = new ArrayList<>();
+    /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
+    private final List<String> startSeasons = new ArrayList<>();
     /** H-05: text entries read, waiting for their keys to be resolved. */
     private final List<PendingText> pendingTexts = new ArrayList<>();
     /** H-05: language -> kind (club, person) -> canonical id -> text. */
@@ -670,15 +672,46 @@ public class GameData {
         return null;
     }
 
-    /** @return the first live squad of a club (any season, load order), or null */
+    /**
+     * @return a club's squad of the start season ({@link #startSeason()}), else its first live squad of any season
+     *         (load order), or null
+     */
     public DataRecord squadOf(String clubId) {
         String club = resolve(CLUB, clubId);
+        String start = startSeason();
+        DataRecord any = null;
         for (DataRecord sq : records("squad", null)) {
             if (club != null && club.equals(sq.ref("club"))) {
-                return sq;
+                if (start == null || start.equals(sq.season)) {
+                    return sq;
+                }
+                any = any != null ? any : sq;
             }
         }
-        return null;
+        return any;
+    }
+
+    /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order */
+    public List<String> getStartSeasons() {
+        return Collections.unmodifiableList(startSeasons);
+    }
+
+    /**
+     * LOAD-02 (docs/design/SEASON_PACKS.md §1.5, D-2 A): the season whose squads and editions are a new career's
+     * start state: the first declared start season with a live {@code season.json}, else (packs that declare none:
+     * tests, old mods) the first season read. Every other season gives rules only (calendar, bands, economy) and
+     * reference; its squads and edition participants are never read by play (D17). Null when there is no season.
+     */
+    public String startSeason() {
+        List<DataRecord> seasons = all(SEASON);
+        for (String id : startSeasons) {
+            for (DataRecord r : seasons) {
+                if (r.id().equalsIgnoreCase(id)) {
+                    return r.id();
+                }
+            }
+        }
+        return seasons.isEmpty() ? null : seasons.get(0).id();
     }
 
     private static Map<String, JsonValue> squadTable(DataRecord squad, String field) {
@@ -861,6 +894,19 @@ public class GameData {
         for (JsonValue s = manifest.get("seasons").child; s != null; s = s.next) {
             if (source.read(pack + "/seasons/" + s.asString() + "/season.json") == null) {
                 report.error(manifestWhere, "season `" + s.asString() + "` has no seasons/" + s.asString() + "/season.json");
+            }
+        }
+        // LOAD-02 (SEASON_PACKS.md D-2): the seasons a career may start in; each must be one of the pack's seasons
+        JsonValue starts = manifest.get("startSeasons");
+        for (JsonValue s = starts == null ? null : starts.child; s != null; s = s.next) {
+            boolean listedSeason = false;
+            for (JsonValue x = manifest.get("seasons").child; x != null; x = x.next) {
+                listedSeason |= x.asString().equals(s.asString());
+            }
+            if (!listedSeason) {
+                report.error(manifestWhere, "start season `" + s.asString() + "` is not in `seasons`");
+            } else if (!startSeasons.contains(s.asString())) {
+                startSeasons.add(s.asString());
             }
         }
     }

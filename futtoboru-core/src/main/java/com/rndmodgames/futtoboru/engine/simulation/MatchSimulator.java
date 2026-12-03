@@ -410,6 +410,8 @@ public class MatchSimulator {
         IntervalDecisions interval = outcome.interval();
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
         match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
+        // MATCH-04: the toss and the ends chosen (the instant result; null from the ECS engine)
+        match.setToss(outcome.toss() != null ? outcome.toss().encode() : null);
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)

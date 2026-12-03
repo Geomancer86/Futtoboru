@@ -86,7 +86,10 @@ public final class MatchWatchView {
     private static final int JUMP_CHUNK_TICKS = 64;
     /** events the reporter has a line for, kept at every level so a switch of the feed level reprints them */
     private static final int MAX_LINES = 400;
-    private static final double[] SPEEDS = { 1, 2, 4 };
+    private static final double[] SPEEDS = GameOptions.watchSpeeds();
+    /** SET-QOL: the speed buttons (1x 2x 4x), kept in step with the keys; the last speed is saved for the next match */
+    private ButtonGroup<VisTextButton> speedButtons;
+    private double speed = GameOptions.DEFAULT_WATCH_SPEED;
 
     private final FuttoboruGameEngine.WatchSession session;
     private final Runnable onDone;
@@ -269,7 +272,8 @@ public final class MatchWatchView {
             @Override
             public int age(int team, int slot) {
                 var p = man(team, slot);
-                return p == null || p.getPerson() == null || p.getPerson().getBirthDate() == null || match.getMatchDateTime() == null ? 0
+                return p == null || p.getPerson() == null || p.getPerson().getBirthDate() == null
+                        || match.getMatchDateTime() == null ? 0
                         : Math.max(0, match.getMatchDateTime().getYear() - p.getPerson().getBirthDate().getYear());
             }
         });
@@ -280,6 +284,10 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        // SET-QOL: the match starts at the speed the player left the last one at
+        speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
+                : preferences.getWatchSpeed();
+        viewer.setSpeed(speed);
         frame.viewCamera().setWide(MatchGraphics.WIDE.equals(MatchGraphics.camera(saved.apply(MatchGraphics.prefKey(MatchGraphics.CAMERA)))));
         int magnification = MatchGraphics.magnification(saved.apply(MatchGraphics.prefKey(MatchGraphics.PIXEL_SIZE)));
         if (magnification > 0) {
@@ -367,6 +375,12 @@ public final class MatchWatchView {
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium()));
+        // STANDS-01: the ground's own stands (pavilion, covered stand, banks) from the view-side descriptor
+        frame.setStands(com.rndmodgames.futtoboru.match.ecs.view.GroundStands.forMatch(
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
+                id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
+                homeClub.getStadium()));
+        scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
@@ -638,19 +652,20 @@ public final class MatchWatchView {
         });
         controls.add(pauseButton).growX();
         ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
-        for (final double speed : SPEEDS) {
-            final VisTextButton b = new VisTextButton((int) speed + "x", UiTheme.style("button.toggle"));
+        for (final double s : SPEEDS) {
+            final VisTextButton b = new VisTextButton((int) s + "x", UiTheme.style("button.toggle"));
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    setSpeed(speed);
+                    setSpeed(s);
                 }
             });
             speeds.add(b);
             controls.add(b);
         }
-        speeds.getButtons().get(0).setChecked(true);
+        speedButtons = speeds;
+        speeds.getButtons().get(speedIndex(speed)).setChecked(true);
         controls.row();
         skipButton.addListener(new ChangeListener() {
             @Override
@@ -888,8 +903,31 @@ public final class MatchWatchView {
         pauseButton.setText(LanguageModLoader.getValue(paused ? "watch_resume" : "watch_pause"));
     }
 
+    /** a speed of {@link GameOptions#watchSpeeds()}: in use at once, shown on the buttons, saved for the next match */
     public void setSpeed(double speed) {
+        this.speed = speed;
         viewer.setSpeed(speed);
+        if (speedButtons != null) {
+            speedButtons.getButtons().get(speedIndex(speed)).setChecked(true);
+        }
+        if (preferences != null && preferences.prefs != null) {
+            preferences.updateWatchSpeed(speed);
+        }
+    }
+
+    /** @return the speed in use (1, 2 or 4) */
+    public double speed() {
+        return speed;
+    }
+
+    /** the button of a speed; 1x for one not offered */
+    static int speedIndex(double speed) {
+        for (int i = 0; i < SPEEDS.length; i++) {
+            if (SPEEDS[i] == speed) {
+                return i;
+            }
+        }
+        return 0;
     }
 
     /** Plays the rest of the match at once (a few ms of each frame, not drawn) and goes to the result. */

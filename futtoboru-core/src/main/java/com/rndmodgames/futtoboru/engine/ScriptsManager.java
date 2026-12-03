@@ -736,7 +736,9 @@ public class ScriptsManager {
         }
         int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(date).getStartYear();
         for (com.rndmodgames.futtoboru.data.CompetitionEdition e : competition.getEditions()) {
-            if (e == null || e.getDataId() == null) {
+            // LOAD-02: only the start season's data editions are played (a later season's is reference, D17)
+            if (e == null || e.getDataId() == null
+                    || !com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().isPlayEdition(e)) {
                 continue;
             }
             if (e.getStartDate() == null

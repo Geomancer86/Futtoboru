@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.system.save;
 
 import java.io.File;
 import java.lang.ref.WeakReference;
+import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.concurrent.ExecutorService;
@@ -10,13 +11,16 @@ import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 
 import com.badlogic.gdx.Gdx;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 
 /**
- * U-06 / D18: one rotating autosave slot ({@link SaveLoadSystem#AUTOSAVE_FILE_NAME}), written when the game date
- * reaches the 1st of a month and on the day of a season rollover. The engine calls {@link #afterDay} once per
+ * U-06 / D18: the rotating autosave ({@link SaveLoadSystem#AUTOSAVE_FILE_NAME}, the one before kept as
+ * {@link SaveLoadSystem#PREVIOUS_AUTOSAVE_FILE_NAME}, SET-QOL), written at the start of the period the player chose in
+ * Settings ({@link GameOptions#autosaveMode()}: the 1st of a month by default, each Monday, or never) and on the day
+ * of a season rollover. The engine calls {@link #afterDay} once per
  * advanced day. At most one write per game and date; the game is encoded on the game thread (a consistent
  * snapshot) and the file is written on a background thread, so play never waits on the disk. A failure is logged
  * with {@link Log#error} and the game goes on.
@@ -50,7 +54,22 @@ public class Autosave {
 
     /** @return true when an autosave is due on {@code date}: the 1st of a month, or a season rolled over that day */
     public static boolean isDue(LocalDate date, boolean seasonRolledOver) {
-        return date != null && (seasonRolledOver || date.getDayOfMonth() == 1);
+        return isDue(date, seasonRolledOver, GameOptions.AutosaveMode.MONTHLY);
+    }
+
+    /**
+     * SET-QOL: @return true when an autosave is due on {@code date} in {@code mode}: never when Off; on the 1st of a
+     * month (Monthly) or on a Monday (Weekly), and on a season rollover day either way
+     */
+    public static boolean isDue(LocalDate date, boolean seasonRolledOver, GameOptions.AutosaveMode mode) {
+        if (date == null || mode == null || mode == GameOptions.AutosaveMode.OFF) {
+            return false;
+        }
+        if (seasonRolledOver) {
+            return true;
+        }
+        return mode == GameOptions.AutosaveMode.WEEKLY ? date.getDayOfWeek() == DayOfWeek.MONDAY
+                : date.getDayOfMonth() == 1;
     }
 
     public boolean isEnabled() {
@@ -76,7 +95,12 @@ public class Autosave {
             return false;
         }
         LocalDate date = game.getGameDate().toLocalDate();
-        if (!isDue(date, rolloverPending)) {
+        GameOptions.AutosaveMode mode = GameOptions.autosaveMode();
+        if (mode == GameOptions.AutosaveMode.OFF) {
+            rolloverPending = false; // a rollover passed while off is not saved later
+            return false;
+        }
+        if (!isDue(date, rolloverPending, mode)) {
             return false;
         }
         if (lastGame.get() == game && date.equals(lastDate)) {
@@ -96,7 +120,7 @@ public class Autosave {
         writes++;
         lastWrite = WRITER.submit(() -> {
             try {
-                SaveLoadSystem.writeSaveFile(file, text);
+                SaveLoadSystem.writeRotatingAutosave(text); // SET-QOL: the last two kept, named saves untouched
                 Log.info(Log.SYSTEM_INIT, TAG, "autosaved " + date + " to " + file);
             } catch (Exception e) {
                 Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be written to " + file, e);

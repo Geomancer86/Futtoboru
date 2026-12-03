@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
+import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
 import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -90,6 +92,10 @@ public class SettingsScreen implements Screen {
     static final String WINDOW = "window_mode";
     static final String RESOLUTION = "resolution";
     static final String UI_SCALE = "ui_scale";
+    /** SET-QOL: VSync and the frame limit (Display), autosave (Gameplay) */
+    static final String VSYNC = "vsync";
+    static final String FRAME_LIMIT = "frame_limit";
+    static final String AUTOSAVE = "autosave_mode";
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
     /** CRAM-ACC: the Accessibility tab rows (reduce motion lives there too) */
@@ -101,6 +107,9 @@ public class SettingsScreen implements Screen {
     static final String SHOW_FIGURES = "show_figures";
     /** CRAM-MONEY: pounds, shillings and pence or decimal */
     static final String MONEY_FORMAT = "money_format";
+    /** FIN-WORDS: the £sd style (ledger or short) and the today's-value hover */
+    static final String LSD_STYLE = "money_lsd_style";
+    static final String TODAY_VALUE = "today_value";
     static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
@@ -229,6 +238,11 @@ public class SettingsScreen implements Screen {
         model.add(TAB_DISPLAY, WINDOW, WINDOWED, Futtoboru.FULLSCREEN ? FULLSCREEN : WINDOWED);
         model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
         model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
+        boolean hasPrefs = prefs != null && prefs.prefs != null;
+        model.add(TAB_DISPLAY, VSYNC, Boolean.toString(DisplayOptions.DEFAULT_VSYNC),
+                Boolean.toString(hasPrefs ? prefs.getVSync() : DisplayOptions.DEFAULT_VSYNC));
+        model.add(TAB_DISPLAY, FRAME_LIMIT, DisplayOptions.DEFAULT_FRAME_LIMIT,
+                hasPrefs ? prefs.getFrameLimit() : DisplayOptions.DEFAULT_FRAME_LIMIT);
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
         model.add(TAB_MATCH, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
         model.add(TAB_MATCH, MatchGraphics.QUALITY, MatchGraphics.AUTO,
@@ -248,6 +262,10 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
                 GameOptions.figuresMode().name());
         model.add(TAB_GAMEPLAY, MONEY_FORMAT, GameOptions.DEFAULT_MONEY_FORMAT.name(), GameOptions.moneyFormat().name());
+        model.add(TAB_GAMEPLAY, LSD_STYLE, GameOptions.DEFAULT_LSD_STYLE.name(), GameOptions.lsdStyle().name());
+        model.add(TAB_GAMEPLAY, TODAY_VALUE, Boolean.toString(GameOptions.DEFAULT_TODAY_VALUE),
+                Boolean.toString(GameOptions.todayValue()));
+        model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -396,6 +414,18 @@ public class SettingsScreen implements Screen {
         uiScaleChoice = skin.segmented(scales, uiScaleIndex(Float.parseFloat(model.get(UI_SCALE))),
                 i -> change(UI_SCALE, scaleValue(i <= 0 ? UiScale.AUTO : UiScale.PRESET_SCALES[i - 1])));
         row(pane, UI_SCALE, text("ui_scale"), uiScaleChoice, text("ui_scale_help"));
+
+        // SET-QOL: VSync and the frame limit (applied live)
+        row(pane, VSYNC, text("settings_vsync"), toggle(VSYNC), text("settings_vsync_help"));
+        String[] limits = new String[DisplayOptions.FRAME_LIMITS.size()];
+        for (int i = 0; i < limits.length; i++) {
+            String fps = DisplayOptions.FRAME_LIMITS.get(i);
+            limits[i] = "0".equals(fps) ? text("settings_frame_limit_unlimited") : fps;
+        }
+        ShellChoice limit = skin.segmented(limits,
+                Math.max(0, DisplayOptions.FRAME_LIMITS.indexOf(DisplayOptions.frameLimit(model.get(FRAME_LIMIT)))),
+                i -> change(FRAME_LIMIT, DisplayOptions.FRAME_LIMITS.get(i)));
+        row(pane, FRAME_LIMIT, text("settings_frame_limit"), limit, text("settings_frame_limit_help"));
     }
 
     private void buildLook(Table pane) {
@@ -456,6 +486,27 @@ public class SettingsScreen implements Screen {
                 i -> change(MONEY_FORMAT, moneyFormats[i].name()));
         row(pane, MONEY_FORMAT, text("settings_money_format"), money, text("settings_money_format_help"));
 
+        // FIN-WORDS: under it, the £sd style ("£3 4s 6d" or "£3/4/6") and today's value on hover (an anachronism)
+        GameOptions.LsdStyle[] styles = GameOptions.LsdStyle.values();
+        String[] styleLabels = new String[styles.length];
+        for (int i = 0; i < styles.length; i++) {
+            styleLabels[i] = text(styles[i].labelKey());
+        }
+        ShellChoice style = skin.segmented(styleLabels, GameOptions.LsdStyle.parse(model.get(LSD_STYLE)).ordinal(),
+                i -> change(LSD_STYLE, styles[i].name()));
+        row(pane, LSD_STYLE, text("settings_money_lsd_style"), style, text("settings_money_lsd_style_help"));
+        row(pane, TODAY_VALUE, text("settings_today_value"), toggle(TODAY_VALUE), text("settings_today_value_help"));
+        // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
+        GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
+        String[] autosaveLabels = new String[autosaveModes.length];
+        for (int i = 0; i < autosaveModes.length; i++) {
+            autosaveLabels[i] = text(autosaveModes[i].labelKey());
+        }
+        ShellChoice autosave = skin.segmented(autosaveLabels,
+                GameOptions.AutosaveMode.parse(model.get(AUTOSAVE)).ordinal(),
+                i -> change(AUTOSAVE, autosaveModes[i].name()));
+        row(pane, AUTOSAVE, text("settings_autosave"), autosave, text("settings_autosave_help"));
+
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
         for (int i = 0; i < rules.length; i++) {
@@ -492,6 +543,10 @@ public class SettingsScreen implements Screen {
         String help = LanguageModLoader.format("settings_world_set", began);
         Map<String, String> world = current.getWorld();
 
+        // SET-PRESET: the Realism preset the world was made with
+        RealismPreset preset = WorldOptions.preset(current);
+        worldRow(pane, text("newgame_preset"), preset == null ? text("settings_world_unknown")
+                : text(preset.labelKey()), help);
         String year = world.get(WorldOptions.START_SEASON);
         worldRow(pane, text("newcareer_sum_season"),
                 year != null ? Season.label(Integer.parseInt(year)) : text("settings_world_unknown"), help);
@@ -499,7 +554,10 @@ public class SettingsScreen implements Screen {
         worldRow(pane, text("match_engine"), engine == null ? text("settings_world_unknown")
                 : text(MatchEngine.ECS.equals(engine) ? "match_engine_new" : "match_engine_classic"), help);
         if (current.getSeed() != null) {
-            worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
+            // NG-WORLD (DIV-02): a seed typed at New Career says so
+            String seed = Long.toString(current.getSeed());
+            worldRow(pane, text("settings_world_seed"), WorldOptions.seedTyped(current)
+                    ? LanguageModLoader.format("settings_world_seed_typed", seed) : seed, help);
         }
         String inflation = world.get(WorldOptions.INFLATION);
         worldRow(pane, text("inflation"), inflation == null ? text("settings_world_unknown")
@@ -800,8 +858,22 @@ public class SettingsScreen implements Screen {
         case MONEY_FORMAT:
             game.preferences.updateMoneyFormat(GameOptions.MoneyFormat.parse(value));
             break;
+        case LSD_STYLE:
+            game.preferences.updateLsdStyle(GameOptions.LsdStyle.parse(value));
+            break;
+        case TODAY_VALUE:
+            game.preferences.updateTodayValue(Boolean.parseBoolean(value));
+            break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
+            break;
+        case AUTOSAVE:
+            game.preferences.updateAutosaveMode(GameOptions.AutosaveMode.parse(value));
+            break;
+        case VSYNC:
+        case FRAME_LIMIT:
+            // both saved and put in use together, whichever of the two changed
+            game.preferences.updateFrameRate(Boolean.parseBoolean(model.get(VSYNC)), model.get(FRAME_LIMIT));
             break;
         default:
             if (MatchGraphics.SWITCHES.contains(key)) {

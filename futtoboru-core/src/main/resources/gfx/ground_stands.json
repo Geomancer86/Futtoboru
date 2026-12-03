@@ -1,0 +1,139 @@
+{
+    "schemaVersion": 1,
+    "note": "STANDS-01 (docs/design/MATCH_CROWD_POLISH.md s1, MATCH_VIEWER_PLAN items 19-20): stands per ground as the match viewer draws them, view only. Keys are core ground ids (gamedata/core/grounds.json); an unknown id fails the load. Sides are as the camera sees them: far and near touchline, left (-x) and right (+x) end; the main structure goes on the far side so it faces the camera. Each side: structures (kind stand / grandstand / pavilion, covered true or false, at = centre -1..1 along the side, length in metres, share of the ground's capacity) and an open part (ropes / bank / none) holding openShare. Shares of a ground add up to 1. Facts from docs/data/history/GROUNDS_1888-89.md (H-02); which side a stand faces, its roof where not found, lengths and every share are placeholders (D30). A ground with no entry keeps the generic crowd.",
+    "grounds": {
+        "deepdale": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#deepdale",
+            "note": "only an open wooden grandstand (1876, no roof documented) is known; a railed track round the pitch, so ropes on the touchlines and banks at the ends",
+            "far":   { "open": "ropes", "openShare": 0.17, "structures": [ { "kind": "grandstand", "covered": false, "at": 0.0, "length": 40, "share": 0.08 } ] },
+            "near":  { "open": "ropes", "openShare": 0.15 },
+            "left":  { "open": "bank", "openShare": 0.30 },
+            "right": { "open": "bank", "openShare": 0.30 }
+        },
+        "wellington-road": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#wellington-road",
+            "note": "grandstand on the east touchline (roof a choice), pavilions on the west touchline and behind the south goal",
+            "far":   { "open": "ropes", "openShare": 0.18, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 50, "share": 0.12 } ] },
+            "near":  { "open": "ropes", "openShare": 0.16, "structures": [ { "kind": "pavilion", "at": -0.35, "length": 14, "share": 0.02 } ] },
+            "left":  { "open": "bank", "openShare": 0.25, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 12, "share": 0.02 } ] },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "dudley-road": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#dudley-road",
+            "note": "a lean-to shelter on the south touchline and a small duckboarded standing area; ends not found (ropes)",
+            "far":   { "open": "ropes", "openShare": 0.22, "structures": [ { "kind": "stand", "covered": true, "at": -0.1, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.20 },
+            "left":  { "open": "ropes", "openShare": 0.26 },
+            "right": { "open": "ropes", "openShare": 0.26 }
+        },
+        "leamington-road": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#leamington-road",
+            "note": "600-seat grandstand on the north-east touchline (roof a choice), a pavilion in the east corner, a hill behind one goal",
+            "far":   { "open": "ropes", "openShare": 0.24, "structures": [ { "kind": "grandstand", "covered": true, "at": -0.05, "length": 45, "share": 0.05 }, { "kind": "pavilion", "at": 0.8, "length": 12, "share": 0.01 } ] },
+            "near":  { "open": "ropes", "openShare": 0.20 },
+            "left":  { "open": "bank", "openShare": 0.30 },
+            "right": { "open": "ropes", "openShare": 0.20 }
+        },
+        "pikes-lane": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#pikes-lane",
+            "note": "embankments on both sides; the later grandstand and terracing may not be up by 1888, so none drawn",
+            "far":   { "open": "bank", "openShare": 0.35 },
+            "near":  { "open": "bank", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.20 },
+            "right": { "open": "ropes", "openShare": 0.20 }
+        },
+        "stoney-lane": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#stoney-lane",
+            "note": "the wood-roofed 'Noah's Ark' grandstand (600 seats) on the south touchline flanked by open wooden stands, banking on the north",
+            "far":   { "open": "ropes", "openShare": 0.08, "structures": [ { "kind": "stand", "covered": false, "at": -0.55, "length": 25, "share": 0.04 }, { "kind": "grandstand", "covered": true, "at": 0.0, "length": 45, "share": 0.04 }, { "kind": "stand", "covered": false, "at": 0.55, "length": 25, "share": 0.04 } ] },
+            "near":  { "open": "bank", "openShare": 0.30 },
+            "left":  { "open": "ropes", "openShare": 0.25 },
+            "right": { "open": "ropes", "openShare": 0.25 }
+        },
+        "thorneyholme-road": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#thorneyholme-road",
+            "note": "a covered stand and open seating on one touchline, open seating behind both goals (a cricket ground)",
+            "far":   { "open": "ropes", "openShare": 0.28, "structures": [ { "kind": "stand", "covered": true, "at": -0.1, "length": 25, "share": 0.06 }, { "kind": "stand", "covered": false, "at": 0.35, "length": 30, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.20 },
+            "left":  { "open": "ropes", "openShare": 0.12, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 30, "share": 0.08 } ] },
+            "right": { "open": "ropes", "openShare": 0.12, "structures": [ { "kind": "stand", "covered": false, "at": 0.0, "length": 30, "share": 0.08 } ] }
+        },
+        "anfield": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#anfield",
+            "note": "Oakfield Road stand (1886, about 4,000), the Anfield Road end stand (1887), 'two large galleries and covered stands', about 12,000 under cover",
+            "far":   { "open": "ropes", "openShare": 0.05, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 90, "share": 0.25 } ] },
+            "near":  { "open": "ropes", "openShare": 0.05, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 70, "share": 0.20 } ] },
+            "left":  { "open": "bank", "openShare": 0.05, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 50, "share": 0.15 } ] },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "turf-moor": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#turf-moor",
+            "note": "800-seat wooden grandstand on the south side (roof a choice), open standing for about 5,000 at each end",
+            "far":   { "open": "ropes", "openShare": 0.13, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 45, "share": 0.07 } ] },
+            "near":  { "open": "ropes", "openShare": 0.12 },
+            "left":  { "open": "bank", "openShare": 0.34 },
+            "right": { "open": "bank", "openShare": 0.34 }
+        },
+        "racecourse-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#racecourse-ground",
+            "note": "the large racecourse grandstand and the 1885 cricket and football pavilion; no football stand found",
+            "far":   { "open": "ropes", "openShare": 0.12, "structures": [ { "kind": "grandstand", "covered": true, "at": -0.15, "length": 80, "share": 0.20 }, { "kind": "pavilion", "at": 0.75, "length": 16, "share": 0.03 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.20 },
+            "right": { "open": "ropes", "openShare": 0.20 }
+        },
+        "trent-bridge": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#trent-bridge",
+            "note": "the 1886 members' pavilion, then the largest in England; football stands not found (roped crowd)",
+            "far":   { "open": "ropes", "openShare": 0.34, "structures": [ { "kind": "pavilion", "at": -0.45, "length": 24, "share": 0.06 } ] },
+            "near":  { "open": "ropes", "openShare": 0.20 },
+            "left":  { "open": "ropes", "openShare": 0.20 },
+            "right": { "open": "ropes", "openShare": 0.20 }
+        },
+        "victoria-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#victoria-ground",
+            "note": "a small wooden stand for 1,000 on the east side (roof a choice), a bank for 4,000 opposite, banks at each end",
+            "far":   { "open": "ropes", "openShare": 0.05, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 35, "share": 0.15 } ] },
+            "near":  { "open": "bank", "openShare": 0.40 },
+            "left":  { "open": "bank", "openShare": 0.20 },
+            "right": { "open": "bank", "openShare": 0.20 }
+        },
+        "castle-ground": {
+            "status": "sourced",
+            "source": "docs/data/history/GROUNDS_1888-89.md#castle-ground",
+            "note": "few spectator facilities apart from a pavilion at the north end; a roped crowd round a cinder track",
+            "far":   { "open": "ropes", "openShare": 0.30 },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "ropes", "openShare": 0.20 },
+            "right": { "open": "ropes", "openShare": 0.21, "structures": [ { "kind": "pavilion", "at": 0.0, "length": 14, "share": 0.04 } ] }
+        },
+        "ewood-park": {
+            "status": "placeholder",
+            "note": "Blackburn from 1890: a grandstand is in the description; side, size and the rest are placeholders",
+            "far":   { "open": "ropes", "openShare": 0.20, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 50, "share": 0.10 } ] },
+            "near":  { "open": "ropes", "openShare": 0.20 },
+            "left":  { "open": "bank", "openShare": 0.25 },
+            "right": { "open": "bank", "openShare": 0.25 }
+        },
+        "kennington-oval": {
+            "status": "placeholder",
+            "note": "FA Cup final venue: the Surrey pavilion and a roped cricket ground; layout not researched",
+            "far":   { "open": "ropes", "openShare": 0.30, "structures": [ { "kind": "pavilion", "at": -0.4, "length": 30, "share": 0.05 } ] },
+            "near":  { "open": "ropes", "openShare": 0.25 },
+            "left":  { "open": "bank", "openShare": 0.20 },
+            "right": { "open": "bank", "openShare": 0.20 }
+        }
+    }
+}

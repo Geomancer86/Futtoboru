@@ -1,0 +1,265 @@
+package com.rndmodgames.futtoboru.tables.finances;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.lang.reflect.Proxy;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Group;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.utils.Layout;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
+import com.kotcrab.vis.ui.VisUI;
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubExpenses;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.EngineTestWorld;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * FIN-WORDS, headless (a no-op GL and batch): the Finances screen at 1280x720 and 1920x1080 opens with the head line
+ * "Sound ★★★★☆ the gate covers the wages" and the wage bill under it; the stars show in words-and-stars, the figures
+ * only in the figures mode; nothing runs past the side of the stage; money reads in the chosen £sd style.
+ */
+class FinancesScreenLayoutTest extends BaseTest {
+
+    private static final float EPS = 0.5f;
+    /** width, height, UI scale */
+    private static final float[][] SIZES = { { 1280, 720, 1 }, { 1920, 1080, 1.5f } };
+
+    private static boolean loadedVisUi;
+    private EngineTestWorld world;
+
+    @BeforeAll
+    static void noOpGl() {
+        GL20 gl = (GL20) Proxy.newProxyInstance(GL20.class.getClassLoader(), new Class<?>[] { GL20.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        Gdx.gl = gl;
+        Gdx.gl20 = gl;
+        if (!VisUI.isLoaded()) {
+            VisUI.load(Gdx.files.internal("skin/tixel.json"));
+            loadedVisUi = true;
+        }
+    }
+
+    @AfterAll
+    static void dropGl() {
+        if (loadedVisUi) {
+            VisUI.dispose(false);
+        }
+        Gdx.gl = null;
+        Gdx.gl20 = null;
+    }
+
+    @AfterEach
+    void resetOptions() {
+        GameOptions.reset();
+    }
+
+    private static Object defaultOf(Class<?> type) {
+        if (type == boolean.class) {
+            return false;
+        }
+        if (type == int.class) {
+            return 0;
+        }
+        if (type == float.class) {
+            return 0f;
+        }
+        if (type == long.class) {
+            return 0L;
+        }
+        if (type == double.class) {
+            return 0d;
+        }
+        if (type == String.class) {
+            return "";
+        }
+        return null;
+    }
+
+    /** a club with 25 weeks of costs in hand and a season that pays its way: Sound, the gate covers the wages */
+    @BeforeEach
+    void world() {
+        application.setSeed(1888L);
+        world = new EngineTestWorld(application, 2);
+        Club club = world.club(0);
+        Person owner = new Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(club.getId());
+        world.game.setOwner(owner);
+        world.game.setGameDate(LocalDateTime.of(1888, 10, 6, 12, 0));
+        club.setClubBalance(new BigDecimal("500.275"));
+        club.setSeasonIncome(new BigDecimal("300"));
+        club.setSeasonExpenditure(new BigDecimal("200"));
+        for (int w = 0; w < 4; w++) {
+            LocalDateTime at = LocalDateTime.of(1888, 9, 8, 12, 0).plusWeeks(w);
+            ClubExpenses e = new ClubExpenses(club.getId(), at, at.plusWeeks(1), "WEEKLY");
+            e.setPlayerWages(new BigDecimal("20"));
+            club.getExpensesHistory().add(e);
+        }
+    }
+
+    private FinancesScreenTable screen(Stage stage, float[] size) {
+        ScreenViewport viewport = (ScreenViewport) stage.getViewport();
+        viewport.setUnitsPerPixel(1f / size[2]);
+        viewport.update((int) size[0], (int) size[1], true);
+        FinancesScreenTable screen = new FinancesScreenTable(application);
+        screen.updateDynamicComponents();
+        float gap = UiTheme.size("game.gap");
+        Table root = new Table();
+        root.setFillParent(true);
+        root.add(screen).growX().top().pad(gap).padLeft(UiTheme.size("game.nav.w") + 3 * gap);
+        root.top();
+        stage.addActor(root);
+        settle(stage);
+        return screen;
+    }
+
+    @Test
+    void theHeadLineReadsSoundWithStarsAndWhyAtTwoSizes() {
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Group readout = screen.findActor("finance-readout");
+                assertNotNull(readout, where + ": the head line card");
+                assertEquals(LanguageModLoader.getValue("finances_health_4"),
+                        ((Label) screen.findActor("finance-health")).getText().toString(), where);
+                assertEquals(LanguageModLoader.getValue("finances_health_why_covers"),
+                        ((Label) screen.findActor("finance-health-why")).getText().toString(), where);
+                assertNotNull(screen.findActor("finance-wagebill"), where + ": the wage bill line");
+                List<StarRating> stars = collect(readout, StarRating.class);
+                assertEquals(2, stars.size(), where);
+                assertEquals(8, stars.get(0).rating().lo(), where + ": four stars, his own books");
+                assertTrue(stars.get(0).getWidth() > 0, where + ": stars drawn in words-and-stars");
+                assertFitsSideways(stage, screen, where);
+                assertTrue(text(screen).contains("£500 5s 6d"), where + ": the ledger style by default");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void figuresShowOnlyInTheFiguresModeAndTheShortStyleIsUsed() {
+        GameOptions.setFiguresMode(GameOptions.FiguresMode.FIGURES);
+        GameOptions.setLsdStyle(GameOptions.LsdStyle.SHORT);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                String why = ((Label) screen.findActor("finance-health-why")).getText().toString();
+                assertTrue(why.contains(LanguageModLoader.format("finances_health_figure", "25")), where + ": " + why);
+                String wage = ((Label) screen.findActor("finance-wagebill-why")).getText().toString();
+                assertTrue(wage.contains("27%"), where + ": " + wage);
+                for (StarRating s : collect(screen, StarRating.class)) {
+                    assertEquals(0f, s.getPrefWidth(), where + ": no stars beside figures");
+                }
+                assertFitsSideways(stage, screen, where);
+                assertTrue(text(screen).contains("£500/5/6"), where + ": the short style");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    // --------------------------------------------------------------------------------------------- helpers
+
+    private static Stage stage() {
+        Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        return new Stage(new ScreenViewport(), batch);
+    }
+
+    private static void settle(Stage stage) {
+        for (int i = 0; i < 4; i++) {
+            validate(stage.getRoot());
+        }
+    }
+
+    private static void validate(Actor actor) {
+        if (actor instanceof Layout) {
+            ((Layout) actor).validate();
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                validate(child);
+            }
+        }
+    }
+
+    /** the screen inside the stage sideways, and every visible actor inside the screen (it scrolls down, not across) */
+    private static void assertFitsSideways(Stage stage, Actor screen, String where) {
+        float[] panel = bounds(screen);
+        assertTrue(panel[0] >= -EPS && panel[2] <= stage.getWidth() + EPS,
+                where + ": the screen spans " + panel[0] + ".." + panel[2] + " on a stage " + stage.getWidth());
+        for (Actor a : collect(screen, Actor.class)) {
+            if (!a.isVisible() || a.getWidth() <= 0) {
+                continue;
+            }
+            float[] b = bounds(a);
+            assertTrue(b[0] >= panel[0] - EPS && b[2] <= panel[2] + EPS, where + ": " + describe(a) + " spans "
+                    + b[0] + ".." + b[2] + " outside " + panel[0] + ".." + panel[2]);
+        }
+    }
+
+    private static String describe(Actor a) {
+        return a instanceof Label ? "label '" + ((Label) a).getText() + "'" : a.getClass().getSimpleName();
+    }
+
+    private static String text(Actor root) {
+        StringBuilder sb = new StringBuilder();
+        for (Label l : collect(root, Label.class)) {
+            sb.append(l.getText()).append('\n');
+        }
+        return sb.toString();
+    }
+
+    private static <T> List<T> collect(Actor actor, Class<T> type) {
+        List<T> out = new ArrayList<>();
+        collect(actor, type, out);
+        return out;
+    }
+
+    private static <T> void collect(Actor actor, Class<T> type, List<T> out) {
+        if (type.isInstance(actor)) {
+            out.add(type.cast(actor));
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collect(child, type, out);
+            }
+        }
+    }
+
+    private static float[] bounds(Actor actor) {
+        Vector2 low = actor.localToStageCoordinates(new Vector2(0, 0));
+        Vector2 high = actor.localToStageCoordinates(new Vector2(actor.getWidth(), actor.getHeight()));
+        return new float[] { low.x, low.y, high.x, high.y };
+    }
+}

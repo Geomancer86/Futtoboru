@@ -130,4 +130,49 @@ class SaveSlotsDataTests {
         assertTrue(SaveSlotsData.delete(slot));
         assertTrue(SaveSlotsData.list().isEmpty());
     }
+
+    @Test
+    void theWorldSeedRoundTripsThroughTheHeaderTypedOrNot() throws Exception {
+        SaveGame game;
+        try (InputStream in = SaveSlotsDataTests.class.getClassLoader().getResourceAsStream(SaveGameTests.FIXTURE)) {
+            LoadResult r = SaveCodec.decode(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+            assertTrue(r.isLoaded());
+            game = r.getGame();
+        }
+        game.setSeed(424242L);
+        com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordSeed(game, true);
+        File file = SaveLoadSystem.saveGame(game, "Typed");
+        String text = Files.readString(file.toPath());
+        com.badlogic.gdx.utils.JsonValue summary = new com.badlogic.gdx.utils.JsonReader().parse(text).get("summary");
+        assertEquals(424242L, summary.getLong("seed"), "the seed is in the header");
+        assertTrue(summary.getBoolean("seedTyped"));
+        SaveSummary s = SaveLoadSystem.readSummary(file, text);
+        assertEquals(424242L, s.getSeed());
+        assertTrue(s.isSeedTyped());
+        assertTrue(SaveList.badges(s).contains(SaveList.Badge.CHOSEN_SEED));
+
+        com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordSeed(game, false);
+        file = SaveLoadSystem.saveGame(game, "Drawn");
+        text = Files.readString(file.toPath());
+        assertFalse(new com.badlogic.gdx.utils.JsonReader().parse(text).get("summary").has("seedTyped"),
+                "a drawn seed leaves no mark");
+        s = SaveLoadSystem.readSummary(file, text);
+        assertEquals(424242L, s.getSeed());
+        assertFalse(s.isSeedTyped());
+        assertFalse(SaveList.badges(s).contains(SaveList.Badge.CHOSEN_SEED));
+        assertEquals(SaveCodec.SAVE_VERSION, s.getSaveVersion(), "no version bump");
+    }
+
+    @Test
+    void aSaveWrittenBeforeTheSeedHeaderReadsItFromTheGame() throws Exception {
+        put("before", "{\"saveVersion\":" + SaveCodec.SAVE_VERSION + ",\"summary\":{\"name\":\"before\"},"
+                + "\"game\":{\"seed\":99,\"world\":{\"seedTyped\":\"true\"}}}", System.currentTimeMillis());
+        put("none", "{\"saveVersion\":" + SaveCodec.SAVE_VERSION + ",\"summary\":{\"name\":\"none\"}}",
+                1_000_000_000_000L);
+        List<SaveSummary> saves = SaveLoadSystem.listSaves();
+        assertEquals(99L, saves.get(0).getSeed());
+        assertTrue(saves.get(0).isSeedTyped());
+        assertEquals(null, saves.get(1).getSeed(), "no seed anywhere: none shown");
+        assertFalse(saves.get(1).isSeedTyped());
+    }
 }

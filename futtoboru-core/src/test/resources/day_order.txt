@@ -48,6 +48,7 @@ messages.deliver
 messages.paper
 messages.replyMarks
 inbox.delegation
+inbox.budget
 attributes.daily
 attributes.snapshots
 expenses.weekly

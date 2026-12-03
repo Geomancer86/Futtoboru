@@ -53,6 +53,7 @@ public final class ViewFrame implements FrameContext {
     private double longitude = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
+    private GroundStands.Layout stands;
     private boolean crowdNeutral;
     private double crowdMood;
     private CrowdSystem crowd;
@@ -224,6 +225,18 @@ public final class ViewFrame implements FrameContext {
 
     public void setCrowdCapacity(int crowdCapacity) {
         this.crowdCapacity = Math.max(0, crowdCapacity);
+    }
+
+    /**
+     * STANDS-01: the stands of the ground being drawn ({@link GroundStands}); null keeps the generic crowd (far bank,
+     * near line, banks behind both goals) and the fixed touchline props.
+     */
+    public GroundStands.Layout stands() {
+        return stands;
+    }
+
+    public void setStands(GroundStands.Layout stands) {
+        this.stands = stands;
     }
 
     /**
