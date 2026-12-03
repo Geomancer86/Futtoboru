@@ -51,6 +51,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private GoalCelebration celebration;
     private TrainerLife trainers;
     private SetPieceRunUp runUp;
+    private KnockBack knock;
     private double lastAlpha;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
@@ -149,6 +150,27 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         lastAlpha = a;
         placeHelped();
         placeRunUp();
+        placeKnock(frame.viewSeconds());
+    }
+
+    /** ANIM-07: the knock-back of men shouldered in a charge (set by {@link ActorPass}). */
+    void setKnock(KnockBack knock) {
+        this.knock = knock;
+    }
+
+    /** ANIM-07: adds each running knock-back to the drawn position (once per frame; the sim spot is untouched). */
+    void placeKnock(double now) {
+        if (knock == null || replay != null) {
+            return;
+        }
+        int n = Math.min(knock.size(), slots.length);
+        for (int key = 0; key < n; key++) {
+            ViewTransform t = slots[key];
+            if (t != null && knock.active(key, now)) {
+                t.x += (float) knock.offsetX(key, now);
+                t.y += (float) knock.offsetY(key, now);
+            }
+        }
     }
 
     /** ANIM-03: the trainers' view state (set by {@link ActorPass}); the man being helped off is drawn where it says. */

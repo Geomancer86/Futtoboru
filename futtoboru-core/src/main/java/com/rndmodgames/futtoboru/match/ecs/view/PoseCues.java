@@ -34,7 +34,9 @@ public final class PoseCues {
         /** VIEW-DIVE (appended): a keeper's hand-off in a dive (parry): the arm pushes the ball away. */
         PARRY("parry", 3, 10),
         /** ANIM-06 (appended): a keeper's volley from the hands (punt) and drop-kick; keeper only. */
-        PUNT("punt", 4, 10), DROPKICK("dropkick", 4, 10);
+        PUNT("punt", 4, 10), DROPKICK("dropkick", 4, 10),
+        /** ANIM-07 (appended): the shoulder charger's brace, the man charged staggering; their length is set per man. */
+        BRACE("brace", 3, 6), STAGGER("stagger", 4, 8);
 
         public final String anim;
         public final int frames;
@@ -81,6 +83,9 @@ public final class PoseCues {
     private Cue[] cue = new Cue[32];
     private double[] start = new double[32];
     private double[] heading = new double[32];
+    /** ANIM-07: seconds a cue is shown when it is not its natural length (0 = natural). */
+    private double[] span = new double[32];
+    private long lastContactTick = -1;
     private long lastActionTick = -1;
     private long lastLawTick = -1;
     private int throwReady = -1;
@@ -100,6 +105,15 @@ public final class PoseCues {
             return false;
         }
         lastActionTick = tick;
+        return true;
+    }
+
+    /** ANIM-07: whether the contact records of {@code tick} are new. */
+    public boolean newContacts(long tick) {
+        if (tick == lastContactTick) {
+            return false;
+        }
+        lastContactTick = tick;
         return true;
     }
 
@@ -231,6 +245,18 @@ public final class PoseCues {
         cue[actor] = c;
         start[actor] = c == Cue.KICK || c == Cue.PUNT || c == Cue.DROPKICK ? now - (double) KICK_CONTACT_FRAME / c.fps : now;
         this.heading[actor] = heading;
+        this.span[actor] = 0;
+    }
+
+    /**
+     * ANIM-07: starts a cue that is shown for {@code seconds} (its frames stretched over that time, see {@link #age}).
+     */
+    public void startSpan(int actor, Cue c, double now, double seconds) {
+        if (actor < 0) {
+            return;
+        }
+        start(actor, c, Double.NaN, now);
+        span[actor] = seconds;
     }
 
     private void grow(int actor) {
@@ -241,6 +267,7 @@ public final class PoseCues {
             Arrays.fill(cue, old, n, Cue.NONE);
             start = Arrays.copyOf(start, n);
             heading = Arrays.copyOf(heading, n);
+            span = Arrays.copyOf(span, n);
         }
     }
 
@@ -252,15 +279,26 @@ public final class PoseCues {
             return Cue.NONE;
         }
         Cue c = actor < cue.length ? cue[actor] : Cue.NONE;
-        if (c != Cue.NONE && now >= start[actor] && age(actor, now) < c.seconds()) {
+        if (c != Cue.NONE && now >= start[actor] && Math.max(0, now - start[actor]) < length(actor, c)) {
             return c;
         }
         return actor == throwReady ? Cue.THROW_READY : Cue.NONE;
     }
 
-    /** Seconds since the cue started. */
+    private double length(int actor, Cue c) {
+        return span[actor] > 0 ? span[actor] : c.seconds();
+    }
+
+    /**
+     * Seconds since the cue started, as the cue's own clock: a cue stretched over a longer or shorter time
+     * ({@link #startSpan}) answers the age it would have at its natural length, so its frames run through it.
+     */
     public double age(int actor, double now) {
-        return actor < 0 || actor >= start.length ? 0 : Math.max(0, now - start[actor]);
+        if (actor < 0 || actor >= start.length) {
+            return 0;
+        }
+        double a = Math.max(0, now - start[actor]);
+        return span[actor] > 0 ? a * cue[actor].seconds() / span[actor] : a;
     }
 
     /** Dive heading (rad), or NaN to keep the facing. */
