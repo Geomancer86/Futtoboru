@@ -43,3 +43,8 @@ Branch `ws/R-R-387`. All text read through the fetch tool (a small model reads e
 1. FA Cup proper rounds 1889-90 and 1891-92 (first round to semi-finals) as round events, like the 1890-91 ones.
 2. Birmingham Daily Post / Athletic News via any free archive (archive.org full texts of "The Football League 1888-1988" or Tony Brown's histories) for meeting days.
 3. Football Alliance meetings by season from the Alliance season pages (rules, fines, the Stoke 10 pound fine, 1891).
+
+## Fold (R-387, 2026-12-03)
+- `incoming/R-387/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

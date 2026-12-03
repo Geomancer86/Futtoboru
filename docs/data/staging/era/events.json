@@ -605216,5 +605216,445 @@
       "https://bluecorrespondent.co.uk/1890-91/january1891.html"
     ],
     "notes": "Diss Express, 30 Jan 1891: 'Match after match has had to abandoned because of the impracticable state of the ground' (no club named). Athletic News, 26 Jan 1891: 'All our big Rugby matches were declared off' (about 22 Jan). Sporting Life, 26 Jan 1891: the Oval crowd was 'deprived of an opportunity witnessing football of any kind since December 6'. No League postponement is named by any page read; League dated results (stevesfootballstats.uk) list no postponement note."
+  },
+  {
+    "id": "fa-1890-91-r387-cup-preliminary-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-09-27",
+    "effective": "1890-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-91-r387-cup-preliminary-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1890-91 preliminary round, Saturday 27 September 1890: every tie as printed (1 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nCrusaders 5-0 Rochester"
+  },
+  {
+    "id": "fa-1890-91-r387-cup-first-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-10-04",
+    "effective": "1890-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-91-r387-cup-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1890-91 first qualifying round, Saturday 4 October 1890: every tie as printed (58 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\n93rd Highland Regiment 7-0 Luton Town; Ardwick 12-0 Liverpool Stanley; Bishop Auckland 3-0 Rendel; Boston 2-2 Eckington Works (Boston awarded the tie); Carlisle 1-6 Bootle; Chatham 1-2 Crusaders; Chesham 1-2 Watford Rovers; Chester St Oswalds 0-6 Chester; City Ramblers w-w Crystal Palace School of Engineering (engineering school entered by mistake and scratched); Clifton 1-7 Wednesbury Old Athletic; Cliftonville 4-3 Macclesfield Town; Clinton 3-7 Jardines; Darlington St Augustine's 3-2 Barnard Castle Athletic; Darlington West End 3-2 Darlington St Hilda's; Derby Junction 0-1 Sheffield United; Derby Midland 2-3 Loughborough; Ecclesfield 8-2 Grimsby Town; Elswick Rangers 2-5 Newcastle West End; Folkestone 2-1 Old Wykehamists; Gainsborough Trinity 1-3 Lincoln City; Gateshead N.E.R. 2-8 Sunderland Albion; Gorton Villa 4-1 Denton; Gravesend 4-1 Old Harrovians; Hunts County 3-1 Norwich CEYMS; Stockton 14-0 Hurworth (Hurworth drawn at home, tie moved to Stockton after an 11 pound payment); Ipswich Town 2-0 Reading; Kidderminster 4-1 Bath City; Langley Green Victoria 5-0 Kettering Town; Leicester Fosse 0-4 Burton Wanderers; Long Eaton Rangers w-w Heeley (walkover, home team advanced); Matlock Town w-w Leys Recreation (walkover, home team advanced); Middlesbrough 11-0 Scarborough; Millwall Athletic 2-3 Ilford; Morpeth Harriers 0-2 Whitburn; Nantwich 5-4 Linfield Athletic; Newark 4-0 Notts Olympic; Newton Heath 2-0 Higher Walton; Northwich Victoria 3-2 Chirk; Old Brightonians 3-4 Old Carthusians; Old Etonians 4-1 Swifts; Old St Mark's 2-3 London Caledonians; Oldbury Town 3-1 Wellington St George's; Over Wanderers 2-3 Druids; Port Clarence 4-1 Whitby; Rhosllanerchrugog w-w Shrewsbury Town (walkover, home team advanced); Rotherham Swifts 5-2 Attercliffe; Rotherham Town 13-0 Sheffield; Shankhouse 5-4 Birtley (game declared void); Small Heath 8-0 Hednesford Town; Southwick 6-0 Bishop Auckland Church Institute; Staveley 19-0 Walkley; Swindon Town 9-0 Maidenhead; Warmley 0-12 Walsall Town Swifts; Warwick County 1-3 Burslem Port Vale; Windsor Phoenix Athletic 6-1 Schorne College; Witton 1-4 Heywood Central; Wolverton 0-4 Marlow; Workington w-w Clitheroe (walkover, home team advanced); Replay Saturday 18 October 1890: Shankhouse 5-1 Birtley"
+  },
+  {
+    "id": "fa-1890-91-r387-cup-second-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-10-25",
+    "effective": "1890-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-91-r387-cup-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1890-91 second qualifying round, Saturday 25 October 1890: every tie as printed (40 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\n93rd Highland Regiment 3-2 Watford Rovers; Belper Town 4-2 Leeds Albion; Bishop Auckland 1-2 Newcastle East End; Bootle 1-0 Newton Heath; Burslem Port Vale 2-3 Walsall Town Swifts; Burton Swifts 2-1 Sheffield United (Burton Swifts disqualified); Chester 2-0 Northwich Victoria; City Ramblers 0-8 Old Carthusians; Cliftonville w-w Rhosllanerchrugog (walkover, home team advanced); Crusaders 6-1 Folkestone; Darlington w-w Darlington West End (walkover, home team advanced); Darlington St Augustine's 1-4 Middlesbrough; Doncaster Rovers 4-5 Kilnhurst; Ecclesfield w-w Grantham Rovers (walkover, home team advanced); Heywood Central 9-0 Gorton Villa; Ilford 2-0 Gravesend; Kidderminster 4-0 Oldbury Town; Langley Green Victoria 2-1 Great Bridge Unity (game declared void); Halliwell w-w Ardwick (walkover, home team advanced); Leek 2-0 Druids; Lincoln City 9-0 Boston; London Caledonians 6-3 Old Etonians; Long Eaton Rangers 7-3 Heanor Town; Loughborough 8-1 Burton Wanderers; Mansfield Town 0-4 Staveley; Matlock Town 1-0 Derby St Luke's; Newark 3-1 Beeston (Newark disqualified); Newcastle West End 8-1 Southwick; Thorpe 0-4 Ipswich Town; Owlerton 1-4 Rotherham Town; Rotherham Swifts 3-4 Jardines; Shankhouse 2-0 Ashington; South Bank 7-2 Port Clarence; South Shore 10-0 Workington; Stockton 1-2 Middlesbrough Ironopolis; Sunderland Albion w-w Whitburn (walkover, home team advanced); Swindon Town 2-0 Marlow; Windsor Phoenix Athletic 1-2 Hunts County; Wrexham 2-3 Nantwich; Wednesbury Old Athletic 0-2 Small Heath (Small Heath disqualified); Replay Saturday 11 November 1890: Great Bridge Unity 4-2 Langley Green Victoria"
+  },
+  {
+    "id": "fa-1890-91-r387-cup-third-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-11-15",
+    "effective": "1890-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-91-r387-cup-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1890-91 third qualifying round, Saturday 15 November 1890: every tie as printed (20 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\n93rd Highland Regiment 6-0 Swindon Town; Belper Town 2-6 Loughborough; Great Bridge Unity 1-0 Kidderminster (Great Bridge Unity disqualified); Halliwell 4-3 Bootle; Heywood Central 5-0 South Shore; Ilford 0-7 Crusaders; Ipswich Town 5-2 Hunts County; Leek 1-2 Cliftonville; Lincoln City 3-0 Ecclesfield; London Caledonians 2-0 Old Carthusians; Long Eaton Rangers 4-1 Jardines; Middlesbrough 2-0 Darlington (Middlesbrough disqualified); Middlesbrough Ironopolis 6-1 South Bank; Nantwich 4-5 Chester; Newcastle East End 5-0 Shankhouse; Newcastle West End 0-3 Sunderland Albion; Rotherham Town 6-1 Beeston; Sheffield United 3-0 Matlock Town; Staveley 6-2 Kilnhurst; Walsall Town Swifts 5-3 Wednesbury Old Athletic"
+  },
+  {
+    "id": "fa-1890-91-r387-cup-fourth-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-12-12",
+    "effective": "1890-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-91-r387-cup-fourth-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1890-91 fourth qualifying round, Saturday 12 December 1890: every tie as printed (10 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nChester w-w Cliftonville (walkover, home team advanced); Crusaders 4-2 London Caledonians; Halliwell 2-1 Heywood Central; Ipswich Town 1-4 93rd Highland Regiment; Kidderminster 3-0 Walsall Town Swifts; Lincoln City 4-1 Staveley; Long Eaton Rangers 2-1 Rotherham Town; Middlesbrough Ironopolis 6-0 Darlington (game declared void); Newcastle East End 2-2 Sunderland Albion; Sheffield United 6-1 Loughborough; Replays Saturday 20 December 1890: Middlesbrough Ironopolis 3-0 Darlington; Newcastle East End 0-2 Sunderland Albion"
+  },
+  {
+    "id": "fa-1889-90-r387-cup-first-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-10-05",
+    "effective": "1889-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-90-r387-cup-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1889-90 first qualifying round, Saturday 5 October 1889: every tie as printed (36 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nBoston 0-2 Gainsborough Trinity; Birtley 3-1 Bishop Auckland; Bishop Auckland Church Institute 0-9 Stockton; Chatham 4-5 Crusaders; Chesham 0-1 Maidenhead; Chester 2-0 Over Wanderers; Chester St Oswald's 4-0 Druids; Clapton w-w London Caledonians (walkover, home); Darlington St Augustine's 5-0 Darlington; Denton 1-5 Gorton Villa; Derby Junction 4-2 Matlock Town; Dulwich 0-9 Old St Paul's; Gateshead NER 1-0 Elswick Rangers; Halliwell 5-0 Clitheroe; Heanor Town 7-1 Long Eaton Midland; Jardines 4-1 Notts Swifts; Macclesfield Town 2-4 Hartford & Davenham United; Middlesbrough 3-4 South Bank; Millwall Athletic 0-4 Schorne College; Newcastle East End 4-0 Shankhouse; Newcastle West End 9-1 Port Clarence; Old Brightonians 4-0 Marlow; Old Harrovians 2-4 Thorpe; Old St Mark's 5-5 Norwich CEYMS (replayed); Old Wykehamists 3-4 Rochester; Owlerton 1-9 Rotherham Swifts; Redcar 1-0 Clinton F.C.; Rotherham Town 2-1 Doncaster Rovers; Royal Arsenal 11-0 Lyndhurst; Scarborough 1-6 Sheffield United; Shrewsbury Town 3-2 Nantwich; South Shore w-w Workington (walkover, home); Whitburn 7-1 Morpeth Harriers; Walsall Town Swifts 3-0 Wellington St George's; Watford Rovers 5-3 Swindon Town; Wednesbury Old Athletic 1-0 Leek; Replays Saturday 12 October 1889: Old St Mark's 2-1 Norwich CEYMS; Whitby 6-0 Attercliffe"
+  },
+  {
+    "id": "fa-1889-90-r387-cup-second-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-10-26",
+    "effective": "1889-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-90-r387-cup-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1889-90 second qualifying round, Saturday 26 October 1889: every tie as printed (40 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nChester 1-0 Burslem Port Vale; Clapton 3-0 Rochester; South Bank 3-0 Whitburn; Reading 3-4 Old St Paul's; Sheffield 2-0 Walkley; Maidenhead 1-2 Luton Town; Old Etonians 3-3 Old Brightonians (replayed); Northwich Victoria 3-1 Wrexham; South Shore 3-1 Witton; Redcar 1-8 Rotherham Town; Long Eaton Rangers 1-3 Staveley; Derby Junction 6-1 Belper Town; Notts Rangers 3-2 Beeston; Casuals 3-8 Swifts; Lincoln City 2-1 Notts Olympic; Higher Walton w-w Blackburn Park Road (walkover, home); Burton Swifts 5-3 Great Bridge Unity; Burton Wanderers 2-3 Wednesbury Old Athletic; Gainsborough Trinity w-w Kettering (walkover, home); Crusaders 2-0 Old St Mark's; Distillery bye Warwick County (as printed); Warwick County 1-1 Walsall Town Swifts (replayed); Chester St Oswald's 6-1 Shrewsbury Town; Liverpool Stanley 0-2 Halliwell; Oldbury Town 1-3 Small Heath; Birtley 1-2 Newcastle West End; Stockton 5-0 Gateshead NER; Belfast YMCA bye Gorton Villa (as printed); Gorton Villa 2-7 Darwen; Whitby 1-5 Rotherham Swifts; Schorne College 1-2 Watford Rovers; Beeston St John's 1-3 Jardines; Linfield Athletic 4-0 Cliftonville; Loughborough 2-1 Derby St Luke (game void); Sheffield United 1-0 Sheffield Heeley; Heanor Town 2-7 Derby Midland; Hartford & Davenham United 0-4 Crewe Alexandra; Thorpe 2-2 Royal Arsenal (replayed); North End Athletic bye Darlington St Augustine's (as printed); Darlington St Augustine's 2-1 Newcastle East End; Replays Saturday 2 November 1889: Old Brightonians 4-1 Old Etonians; Walsall Town Swifts 2-0 Warwick County; Derby St Luke 2-0 Loughborough; Royal Arsenal w-w Thorpe (walkover, home)"
+  },
+  {
+    "id": "fa-1889-90-r387-cup-third-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-11-16",
+    "effective": "1889-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-90-r387-cup-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1889-90 third qualifying round, Saturday 16 November 1889: every tie as printed (20 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nClapton w-w Old Brightonians (walkover, home); Darwen 4-1 Halliwell; Staveley 2-0 Derby Junction; Wednesbury Old Athletic 1-5 Small Heath; South Shore 6-2 Higher Walton; Crewe Alexandra 9-0 Northwich Victoria; Derby St Luke's 0-1 Derby Midland; Notts Rangers 2-7 Lincoln City; Burton Swifts 1-6 Walsall Town Swifts; Watford Rovers 2-5 Swifts; Newcastle West End 5-2 South Bank; Distillery w-w Belfast YMCA (walkover, home); Jardines 2-2 Gainsborough Trinity (replayed); Chester St Oswald's 0-3 Chester; Stockton 3-1 Darlington St Augustine's; Linfield Athletic w-w North End Athletic (walkover, home); Rotherham Swifts 0-0 Rotherham Town (replayed); Sheffield United 3-0 Sheffield; Royal Arsenal 5-2 Crusaders; Old St Paul's 4-0 Luton Town; Replay Saturday 18 November / Monday 2 December 1889: Rotherham Town 3-1 Rotherham Swifts (the original replay ended 6 minutes early at 2-1 to Town; the rest was played before an inter-association match and Town scored a third goal); Replay Saturday 25 November 1889: Gainsborough Trinity 4-1 Jardines"
+  },
+  {
+    "id": "fa-1889-90-r387-cup-fourth-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-12-07",
+    "effective": "1889-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-90-r387-cup-fourth-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1889-90 fourth qualifying round, Saturday 7 December 1889: every tie as printed (10 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nChester 2-1 Crewe Alexandra; South Shore 2-0 Darwen; Rotherham Town 2-2 Sheffield United (replayed); Derby Midland 6-0 Staveley; Lincoln City 5-3 Gainsborough Trinity; Distillery 3-3 Linfield Athletic (replayed); Stockton 0-1 Newcastle West End; Small Heath 4-0 Walsall Town Swifts; Royal Arsenal 1-5 Swifts; Old St Paul's 0-6 Clapton; Replays Saturday 21 December 1889: Sheffield United 2-1 Rotherham Town; Linfield Athletic 3-5 Distillery"
+  },
+  {
+    "id": "fa-1891-92-r387-cup-first-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-10-03",
+    "effective": "1891-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-92-r387-cup-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1891-92 first qualifying round, Saturday 3 October 1891: every tie as printed (59 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nFairfield 3-1 South Shore (home team disqualified); Darlington 3-0 Port Clarence; Bury 3-1 Witton; Matlock 4-2 Beeston; Reading 2-1 Newbury; Shankhouse w-w Birtley (walkover, home); Folkestone 3-3 Old St Mark's; Maidenhead 0-5 Watford Rovers; Old Etonians 6-1 Hunts County; Rochester 1-2 Millwall Athletic; Staveley 3-0 Notts Olympic; Grimsby Town 3-0 Long Eaton Rangers; Macclesfield Town 4-2 Newtown; Old Westminsters 5-1 Ipswich Town; Newark 3-1 Eckington Works; Casuals 3-2 Clapton; Lincoln City 3-2 Doncaster Rovers; Higher Walton 4-5 Blackpool; Burslem Port Vale 2-4 Burton Wanderers; Luton Town 4-3 Swindon Town; Gainsborough Trinity 3-0 Grantham; Attercliffe 1-2 Rotherham Town; London Caledonians 4-2 Chesham; Newton Heath 5-1 Ardwick; Scarborough 4-1 West Hartlepool N.E.R.; Boston 5-3 Sheffield; Whitburn 3-2 Sunderland Olympic; Heywood Central w-w Moss Bay Exchange (walkover, home); Nantwich 3-0 Chester St Oswalds; Gorton Villa 6-1 Leek; Walsall Town Swifts 7-2 Wednesbury Old Athletic; Thorpe 1-3 Old Wykehamists; Norwich CEYMS 1-9 Marlow; Gateshead NER 7-2 Ashington; Bishop Auckland 4-3 Southwick; Darlington St Augustine's 3-4 South Bank; Clifton Association 5-0 Poole; Leicester Fosse 2-6 Small Heath; Hednesford Town 1-2 Brierley Hill Alliance; Middlesbrough Ironopolis w-w Hurworth (walkover, home); Rhosllanerchrugog 0-1 Chester; Ilford 0-1 Chatham; Mansfield Town 3-0 Riddings; Grantham Rovers w-w Sheffield Heeley (walkover, home); Warmley 1-4 Southampton St Mary's; Wolverton w-w Swifts (walkover, home); Hereford w-w Kettering (walkover, home); Spennymoor 4-3 Whitby (home team disqualified); Tow Law 1-5 Newcastle East End; Prescot 1-7 Crewe Alexandra; 1st Highland Light Infantry 7-0 Maidstone; Old Cranleighans 2-3 Gravesend; Crouch End 6-2 Ashford United; Royton 6-3 Halliwell (home team disqualified); Somerset Rovers 6-3 Bristol St George; Barrow 1-3 Fleetwood Rangers; Tranmere Rovers 1-5 Northwich Victoria; Greenhalgh's 1-5 Heanor Town; Heywood 6-0 North Meols; Replay Saturday 10 October 1891: Old St Mark's 4-2 Folkestone"
+  },
+  {
+    "id": "fa-1891-92-r387-cup-second-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-10-24",
+    "effective": "1891-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-92-r387-cup-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1891-92 second qualifying round, Saturday 24 October 1891: every tie as printed (40 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nBlackpool 4-2 Fleetwood Rangers; Chester 2-4 Wrexham; Darlington 13-1 Scarborough; South Bank 2-4 Stockton; Old Wykehamists 0-5 Marlow; Old Carthusians 4-6 Old Etonians; Grimsby Town 10-0 Boston; Northwich Victoria 9-0 Liverpool Stanley; South Shore 8-1 Halliwell; Rotherham Town 5-1 Kilnhurst; Derby Junction 1-2 Newark; Luton Town 3-0 Windsor Phoenix; Burton Wanderers 1-1 Small Heath; Gainsborough Trinity 4-0 Grantham Rovers; Newcastle West End 1-3 Newcastle East End; London Caledonians 2-1 Watford Rovers; Newton Heath w-w Heywood (walkover, home); Old St Mark's 1-5 Casuals; Whitburn 4-10 Gateshead NER; Heywood Central 1-2 Bury; Nantwich 3-4 Macclesfield Town; Gorton Villa 2-3 Crewe Alexandra; Walsall Town Swifts 2-4 Burton Swifts; Loughborough 7-0 Hereford; Sheffield United 4-1 Lincoln City; Heanor Town 2-1 Staveley; Bishop Auckland 4-2 Rendel; Millwall Athletic 3-4 1st Highland Light Infantry; Clifton 8-5 Somerset Rovers; Middlesbrough Ironopolis 7-0 Whitby; Gravesend 0-8 Old Brightonians; Mansfield Town 4-0 Matlock; Wolverton 0-4 Old Westminsters; Rothwell 1-1 Leeds Albion; Buxton 6-0 Gedling Grove; Crouch End 0-4 Chatham; Willington Athletic 2-2 Shankhouse; Stourbridge 0-2 Brierley Hill Alliance; Southampton St Mary's 7-0 Reading (home team disqualified); Reading w-w 93rd Highland Regiment (walkover, home; the fetch summary flagged this row, and Bedminster, as garbled in extraction, so the pairing is unverified); Replays Saturday 31 October 1891: Small Heath 2-1 Burton Wanderers; Leeds Albion 2-0 Rothwell; Shankhouse 4-1 Willington Athletic"
+  },
+  {
+    "id": "fa-1891-92-r387-cup-third-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-11-14",
+    "effective": "1891-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-92-r387-cup-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1891-92 third qualifying round, Saturday 14 November 1891: every tie as printed (21 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nDarlington w-w Leeds Albion (walkover, home); Bury 5-5 Blackpool; Old Etonians 2-3 London Caledonians; Chatham 3-2 Old Brightonians; Grimsby Town 1-2 Sheffield United; Northwich Victoria 5-0 Macclesfield Town; South Shore 0-2 Newton Heath; Old Westminsters 6-1 Marlow; Crewe Alexandra 3-1 Wrexham; Newark 0-0 Heanor Town; Gainsborough Trinity 4-1 Rotherham Town; Newcastle East End 3-2 Shankhouse; Small Heath 4-2 Burton Swifts; Bishop Auckland 3-1 Gateshead NER; Clifton 8-2 Reading; Middlesbrough Ironopolis 1-1 Stockton; Mansfield Town 0-0 Buxton; Brierley Hill Alliance 7-0 Loughborough; 1st Highland Light Infantry 1-4 Casuals; Bedminster 1-4 Luton Town; Replays Saturday 21 November 1891: Stockton 1-1 Middlesbrough Ironopolis; Heanor Town 6-1 Newark; Mansfield Town 2-2 Buxton; Replay Wednesday 25 November 1891: Blackpool 4-3 Bury; Second replay Saturday 28 November 1891: Stockton 2-5 Middlesbrough Ironopolis"
+  },
+  {
+    "id": "fa-1891-92-r387-cup-fourth-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-12-05",
+    "effective": "1891-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-92-r387-cup-fourth-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-387: FA Cup 1891-92 fourth qualifying round, Saturday 5 December 1891: every tie as printed (10 ties listed besides replays; score first-named side at home; w-w = walkover; notes in brackets). Source: the Wikipedia page named in sources, read through the fetch tool (a small model extracted each table), so ties are as the extraction printed them and confidence is unverified. History only (D17): never schedules a match. Qualifying-round clubs include non-League sides; names as printed.\nDarlington 0-3 Middlesbrough Ironopolis; Casuals 1-2 Chatham (Chatham disqualified); Newton Heath 3-4 Blackpool; Newcastle East End 7-0 Bishop Auckland; Small Heath 6-2 Brierley Hill Alliance; Sheffield United 1-0 Gainsborough Trinity; Clifton 0-3 Luton Town; Mansfield Town 2-4 Heanor Town; London Caledonians 2-2 Old Westminsters (Saturday 12 December 1891); Crewe Alexandra 1-2 Northwich Victoria (game void; Saturday 19 December 1891); Replay Saturday 19 December 1891: London Caledonians 0-2 Old Westminsters; Replay Saturday 29 December 1891: Crewe Alexandra 6-2 Northwich Victoria"
+  },
+  {
+    "id": "league-1892-r387-ballot-votes-full",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-01",
+    "effective": "1892-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-r387-ballot-votes-full",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "R-387: the 1892 election ballot as the Wikipedia League season page prints it (vote figures per club): The Wednesday 10 (elected), Nottingham Forest 9 (elected), Accrington 7 (re-elected), Stoke 6 (re-elected), Newton Heath 6 (elected), Sheffield United 5 (not elected to the First Division), Darwen 4 (not re-elected), Burton Swifts 1 (not elected), Newcastle East End 1 (not elected), Middlesbrough / Middlesbrough Ironopolis (combined entry) 1 (not elected), Liverpool Caledonian 0 (not elected). West Bromwich Albion, bottom four but FA Cup holders, were excused re-election, so three new clubs joined (First Division 16). Second Division of 12: the remaining Alliance clubs except Birmingham St George's (disbanded, finances) plus Northwich Victoria, Burslem Port Vale and Sheffield United; Darwen took a Second Division place. The Stoke season page says Stoke were re-elected 'by one vote' over Sheffield United (6 v 5, consistent). Date and venue of the meeting are NOT printed on any page read (Sheffield Independent 14 May 1892 p. 7 'The Football League' is cited by Wikipedia but is a newspaper, not read); month placeholder. Companion to league-1892-first-division-sixteen and league-1892-darwen-demoted (this event adds the full table). The League's own Second Division ballot (a separate vote of 12 places) is not printed anywhere read: only the single table above."
+  },
+  {
+    "id": "press-1890-r387-sunderland-travel-costs-offer",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1890-05-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r387-sunderland-travel-costs-offer",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+    ],
+    "notes": "R-387: At the 1890 annual meeting Sunderland's application was considered; the club offered to pay part of other clubs' travel costs to offset the longer journeys, and this offer secured their place in Stoke's stead (History of Sunderland A.F.C., Wikipedia, via the fetch tool; the page names no day, venue or votes). The 1889-90 League page says only 'no vote was taken' at the election meeting: Burnley and Notts County were re-elected, Sunderland elected, and five Alliance clubs (Bootle, Darwen, Grimsby Town, Newton Heath, Sunderland Albion) were rejected. Month placeholder. Companion to league-1890-re-election-sunderland and league-1890-sunderland-elected."
+  },
+  {
+    "id": "press-1891-r387-alliance-election-lincoln-one-vote",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-05-11",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r387-alliance-election-lincoln-one-vote",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ],
+    "notes": "R-387: Football Alliance (not League) election, end of 1890-91: Sunderland Albion resigned in protest at having to pay half of visiting clubs' train fares; the bottom four were re-elected; eight clubs applied for three places (Ardwick, Bury, Burton Swifts, Gainsborough Trinity, Middlesbrough, Northwich Victoria, Lincoln City, Sheffield United) and Ardwick, Burton Swifts and Lincoln City were elected, Lincoln City winning by one vote. The Wikipedia footnote cites the Birmingham Daily Post of 11 May 1891 (a newspaper, not read; 11 May is the report date, the meeting day is not printed, so the certainty is month) and notes that only the Manchester Evening News suggests the Middlesbrough applicant was Middlesbrough Ironopolis, possibly a joint application. Read through the fetch tool (small-model summary); unverified."
+  },
+  {
+    "id": "press-1890-r387-alliance-stoke-replaces-long-eaton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-05-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r387-alliance-stoke-replaces-long-eaton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ],
+    "notes": "R-387: Football Alliance election, end of 1889-90: the bottom four (Walsall Town Swifts, Small Heath, Long Eaton Rangers, Nottingham Forest) had to apply for re-election and under the rules agreed at the start of the season were not allowed to vote; seven clubs applied for admission; Stoke (voted out of the League that summer) was admitted in place of Long Eaton Rangers and the other three bottom clubs were re-elected (Wikipedia Football Alliance, via the fetch tool, small-model summary). Day not printed; month placeholder. Complements press-1890-alliance-reelection-seven-applied."
+  },
+  {
+    "id": "press-1889-r387-alliance-meetings-venues",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-05-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r387-alliance-meetings-venues",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+    ],
+    "notes": "R-387: Football Alliance founding meetings of May 1889: the nine founders first planned the name Northern Counties League (Derby Daily Telegraph 10 May 1889, cited); six clubs applied for the three remaining places and Crewe Alexandra, Nottingham Forest and Walsall Town Swifts were elected by ballot, Long Eaton Rangers, Halliwell and Witton not; in May 1889 the clubs met at the Midland Hotel, Derby to arrange fixtures (Sunderland, as printed on the page, did not attend; the page does not say which Sunderland club); Witton, South Shore, Burslem Port Vale, Derby Midland, Halliwell and Long Eaton Rangers applied to replace it, Long Eaton Rangers and Witton tied and the chairman Harry Mitchell used his casting vote for the Rangers. The1888letter says several former Combination clubs met at the Douglas Hotel, Manchester and formed the Alliance. Days not printed; month placeholder; two sources differ on the first venue. Read through the fetch tool; unverified. Complements press-1889-alliance-founding-ballot."
+  },
+  {
+    "id": "press-1891-r387-league-alliance-signing-on-fee-limit",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-12-01",
+    "effective": "1891-12-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r387-league-alliance-signing-on-fee-limit",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+    ],
+    "notes": "R-387: A joint League and Alliance meeting in December 1891 discussed 'poaching' of players and agreed to limit signing-on fees to 10 pounds (the1888letter.com, via the fetch tool). Day, venue and vote are not printed. The same page gives the League meeting at Birmingham on 23 March 1892 (already staged as league-1892-alliance-second-division-resolved). Placeholder day 1 December; unverified."
   }
 ]
