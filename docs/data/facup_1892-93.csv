@@ -14,8 +14,8 @@ R1,1893-01-21,bolton-wanderers,wolverhampton-wanderers,1,1,,,WP-FAC93
 R1R,1893-01-28,wolverhampton-wanderers,bolton-wanderers,2,1,,,WP-FAC93
 R1,1893-01-21,accrington,stoke,2,1,,,WP-FAC93
 R1,1893-01-21,grimsby-town,stockton,5,0,,,WP-FAC93
-R1,1893-01-21,sunderland,royal-arsenal,6,0,,,WP-FAC93
-R1,1893-01-21,everton,west-bromwich-albion,4,1,,,WP-FAC93
+R1,1893-01-21,sunderland,royal-arsenal,6,0,3000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
+R1,1893-01-21,everton,west-bromwich-albion,4,1,23867,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 R1,1893-01-21,loughborough,northwich-victoria,1,2,,,WP-FAC93
 R1,1893-01-21,newcastle-united,middlesbrough,2,3,,,WP-FAC93
 R2,1893-02-04,darwen,grimsby-town,2,0,,,WP-FAC93
@@ -23,16 +23,16 @@ R2,1893-02-04,blackburn-rovers,northwich-victoria,4,1,,,WP-FAC93
 R2,1893-02-04,sheffield-wednesday,burnley,1,0,,,WP-FAC93
 R2,1893-02-04,accrington,preston-north-end,1,4,,,WP-FAC93
 R2,1893-02-04,wolverhampton-wanderers,middlesbrough,2,1,,,WP-FAC93
-R2,1893-02-04,everton,nottingham-forest,4,2,,,WP-FAC93
-R2,1893-02-04,sheffield-united,sunderland,1,3,,,WP-FAC93
+R2,1893-02-04,everton,nottingham-forest,4,2,25000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
+R2,1893-02-04,sheffield-united,sunderland,1,3,14769,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
 R2,1893-02-04,middlesbrough-ironopolis,notts-county,3,2,,,WP-FAC93
 R3,1893-02-18,preston-north-end,middlesbrough-ironopolis,2,2,,,WP-FAC93
 R3R,1893-02-25,middlesbrough-ironopolis,preston-north-end,0,7,,,WP-FAC93
-R3,1893-02-18,blackburn-rovers,sunderland,3,0,,,WP-FAC93
+R3,1893-02-18,blackburn-rovers,sunderland,3,0,26000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season
 R3,1893-02-18,wolverhampton-wanderers,darwen,5,0,,,WP-FAC93
-R3,1893-02-18,everton,sheffield-wednesday,3,0,,,WP-FAC93
+R3,1893-02-18,everton,sheffield-wednesday,3,0,30000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 SF,1893-03-04,wolverhampton-wanderers,blackburn-rovers,2,1,,,WP-FAC93
 SF,1893-03-04,everton,preston-north-end,2,2,,,WP-FAC93
-SFR,1893-03-16,preston-north-end,everton,0,0,,,WP-FAC93
-SFR,1893-03-20,everton,preston-north-end,2,1,,,WP-FAC93
+SFR,1893-03-16,preston-north-end,everton,0,0,30000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
+SFR,1893-03-20,everton,preston-north-end,2,1,20000,,WP-FAC93 att:https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season
 F,1893-03-25,wolverhampton-wanderers,everton,1,0,45000,Fallowfield Stadium,WP-FAC93
