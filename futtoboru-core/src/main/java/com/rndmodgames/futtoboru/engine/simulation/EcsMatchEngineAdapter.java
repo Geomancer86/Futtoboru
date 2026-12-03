@@ -40,6 +40,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   stand-in at the bottom of the rating scale who never scores (interim, until the engine can play with ten).
  * - Ground and weather: {@link MatchFixture#weather()}; home side defends west and kicks off; 2 x 45 minutes; the away
  *   side carries the home advantage ({@code ActionParams.awayNoiseGain}) unless the ground is neutral (E-20).
+ * - Toss and wind (ECS-WIND): MATCH-04's {@link MatchToss}, drawn as the instant result draws it, names the toss
+ *   winner and his choice; the day's wind ({@link #windOf}) drifts the ball in flight. The toss goes on the outcome
+ *   for the report and the feed.
  * - Scorers: the last player of the scoring side to play the ball; an own goal has no scorer.
  * - Injuries (G-02, E-17): a man on the fixture's injury list starts weakened, by the share of the match he is worth
  *   less ({@link #hurtShare}: a passenger from his minute on, a man carried off nothing while off and a passenger if
@@ -146,14 +149,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven[] sides = Eleven.pair(fixture);
         Eleven home = sides[0];
         Eleven away = sides[1];
+        MatchToss toss = tossOf(fixture, rng);
         // F-16 (D31): AI clubs give a half-time talk; the orders are kept so "watch again" replays the same match
         TickProfile profile = unwatchedProfile(fixture);
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         while (!live.finished()) {
             live.tick();
         }
-        return outcome(home, away, live.result(), live.commands(), fixture, profile);
+        return outcome(home, away, live.result(), live.commands(), fixture, profile, toss);
     }
 
     @Override
@@ -161,12 +165,14 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven[] sides = Eleven.pair(fixture);
         Eleven home = sides[0];
         Eleven away = sides[1];
+        MatchToss toss = tossOf(fixture, rng);
         TickProfile profile = watchedProfile();
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
         // F-16: as headless, both sides get the AI's talk at the break (the manager's assistant); a pick made in the
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
-        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture, profile));
+        return new WatchedMatch(live,
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss));
     }
 
     /**
@@ -178,16 +184,18 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven[] sides = Eleven.pair(fixture);
         Eleven home = sides[0];
         Eleven away = sides[1];
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
+        MatchToss toss = tossOf(fixture, rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
         for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
             live.command(c);
         }
-        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture, profile));
+        return new WatchedMatch(live,
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss));
     }
 
     private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
             List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture,
-            TickProfile profile) {
+            TickProfile profile, MatchToss toss) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -213,15 +221,68 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null, null, null, null,
-                profile.encode());
+                profile.encode(), toss);
     }
 
-    /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */
+    /** The engine's input for the fixture with these two sides, on a still day with the engine's own coin. */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
         return new EcsMatchInput(fixture.matchKey(),
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style), new EcsMatchInput.Side(away.sheet, away.style),
                 fixture.neutral(), home.attendance);
+    }
+
+    /**
+     * ECS-WIND: the engine's input for the fixture (also the calibration harness's, E-20) with the day's wind and the
+     * toss: MATCH-04's {@link MatchToss}, drawn on the match's {@code "toss"} fork as the instant result draws it, so a
+     * fixture has the same toss whichever engine plays it.
+     */
+    static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, MatchToss toss) {
+        return input(fixture, home, away).withWind(windOf(fixture.weather()), tossOf(toss));
+    }
+
+    /** MATCH-04's toss for this fixture and match stream (the instant result's draw). */
+    static MatchToss tossOf(MatchFixture fixture, RandomSource rng) {
+        return MatchToss.draw(fixture.weather(), rng.fork("toss"));
+    }
+
+    /**
+     * ECS-WIND: wind speed in m/s for each strength: placeholder (D30), the middle of Beaufort 3 (gentle breeze), 5
+     * (fresh breeze) and 8 (gale).
+     */
+    static final double BREEZE_MS = 4.4;
+    static final double STRONG_MS = 9.4;
+    static final double GALE_MS = 18.9;
+
+    /** ECS-WIND: the engine's wind for the day's weather. */
+    static EcsMatchInput.Wind windOf(MatchWeather weather) {
+        double speed;
+        switch (weather.wind()) {
+            case BREEZE:
+                speed = BREEZE_MS;
+                break;
+            case STRONG:
+                speed = STRONG_MS;
+                break;
+            case GALE:
+                speed = GALE_MS;
+                break;
+            default:
+                return EcsMatchInput.Wind.CALM;
+        }
+        return new EcsMatchInput.Wind(speed, weather.windAcross());
+    }
+
+    /** ECS-WIND: the engine's view of MATCH-04's toss: the winner and whether he took the wind first or later. */
+    static EcsMatchInput.Toss tossOf(MatchToss toss) {
+        if (toss == null) {
+            return null;
+        }
+        EcsMatchInput.Toss.Choice choice = toss.choice() == MatchToss.Choice.WIND_FIRST
+                ? EcsMatchInput.Toss.Choice.WIND_FIRST
+                : toss.choice() == MatchToss.Choice.WIND_LATER ? EcsMatchInput.Toss.Choice.WIND_LATER
+                        : EcsMatchInput.Toss.Choice.OTHER;
+        return new EcsMatchInput.Toss(toss.homeWon() ? Team.HOME : Team.AWAY, choice);
     }
 
     /** Attendance the crowd is sized for: three quarters of the home ground's capacity (the sim draws 60-90%). */

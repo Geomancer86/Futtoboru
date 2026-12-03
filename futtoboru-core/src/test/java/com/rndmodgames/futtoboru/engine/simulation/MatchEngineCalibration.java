@@ -95,6 +95,53 @@ final class MatchEngineCalibration {
      */
     static Report run(MatchEngine engine, long seed, int repeats,
             java.util.function.Consumer<java.util.Collection<Club>> prepare) throws Exception {
+        return play(engine, seed, repeats, prepare).report();
+    }
+
+    /** The scores of a run and its stronger-side count, so several runs pool into one report. */
+    record Played(List<int[]> scores, int strongerWins, int decided) {
+        Report report() {
+            return summarise(scores, decided == 0 ? 0 : 100.0 * strongerWins / decided);
+        }
+    }
+
+    /** The pooled report of several seeds and each seed's own, for the spread. */
+    record Pooled(Report pooled, List<Report> perSeed) {
+        @Override
+        public String toString() {
+            StringBuilder b = new StringBuilder("pooled ").append(pooled);
+            for (int i = 0; i < perSeed.size(); i++) {
+                Report r = perSeed.get(i);
+                b.append(String.format(Locale.ROOT, "%n  seed %d: N=%d goals/game %.2f  H/D/A %.1f/%.1f/%.1f", i,
+                        r.matches(), r.goals(), r.homePct(), r.drawPct(), r.awayPct()));
+            }
+            return b.toString();
+        }
+    }
+
+    /**
+     * ECS-WIND: one season of pairings per seed in {@code seeds} ({@code repeats} times each), pooled: about 130
+     * matches a seed, so four seeds put the draw share's standard error near 1.7 points instead of 3.5 and one tick of
+     * noise cannot flip a ±4 band. Each seed reloads the database (its own generated squads and weather).
+     */
+    static Pooled runSeeds(MatchEngine engine, long[] seeds, int repeats) throws Exception {
+        List<int[]> all = new ArrayList<>();
+        int stronger = 0;
+        int decided = 0;
+        List<Report> per = new ArrayList<>();
+        for (long seed : seeds) {
+            Played p = play(engine, seed, repeats, clubs -> {
+            });
+            all.addAll(p.scores());
+            stronger += p.strongerWins();
+            decided += p.decided();
+            per.add(p.report());
+        }
+        return new Pooled(new Played(all, stronger, decided).report(), per);
+    }
+
+    private static Played play(MatchEngine engine, long seed, int repeats,
+            java.util.function.Consumer<java.util.Collection<Club>> prepare) throws Exception {
         List<EcsCalibrationHarness.Pairing> pairings = EcsCalibrationHarness.readPairings();
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
         RandomSource root = RandomSource.seeded(seed);
@@ -168,7 +215,7 @@ final class MatchEngineCalibration {
                     }
                 }
             }
-            return summarise(scores, decided == 0 ? 0 : 100.0 * strongerWins / decided);
+            return new Played(scores, strongerWins, decided);
         } finally {
             pool.shutdown();
         }

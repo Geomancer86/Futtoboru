@@ -160,7 +160,9 @@ class EcsCalibrationHarness extends BaseTest {
             RandomSource rng = root.fork("match:" + key);
             java.util.concurrent.Callable<Played> job = () -> {
                 int[] inj = new int[3];
-                EcsMatchEngine.Live live = engine.start(EcsMatchEngineAdapter.input(f, h, a), rng);
+                // ECS-WIND: the day's wind and the game's toss, as the adapter plays it
+                EcsMatchEngine.Live live = engine.start(
+                        EcsMatchEngineAdapter.input(f, h, a, EcsMatchEngineAdapter.tossOf(f, rng)), rng);
                 com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem laws = live.world().engine()
                         .getSystem(com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem.class);
                 int gk = 0;

@@ -87,7 +87,7 @@ public class Match implements Serializable {
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
-    /** MATCH-04: the toss and the ends chosen ({@code MatchToss.encode}); null: not recorded (ECS, or older). */
+    /** MATCH-04: the toss and the ends chosen ({@code MatchToss.encode}); null: not recorded (older). */
     private String toss;
     /** MATCH-05: the penalty kicks ({@code PenaltyKicks.encode}); null: none (before 1891, ECS, or older). */
     private String penalties;

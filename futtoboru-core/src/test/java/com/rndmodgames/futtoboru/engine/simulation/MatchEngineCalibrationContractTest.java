@@ -72,21 +72,33 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     }
 
     /**
-     * The ECS engine takes about a second a match; a full season once, on Jenkins. E-19d: the adapter plays a result
+     * ECS-WIND: the ECS cases play one season of pairings on each of these seeds (4 x 132 = 528 matches, pooled), so
+     * the draw share's standard error is about 1.7 points against its +-4 band; one season alone (3.5) let a single
+     * tick of noise flip it. The matches of a seed run on the harness's pool.
+     */
+    static final long[] ECS_SEEDS = { 1888, 1889, 1890, 1891 };
+
+    private static void assertInsideBands(MatchEngineCalibration.Pooled p) {
+        System.out.println(p);
+        assertInsideBands(p.pooled());
+    }
+
+    /**
+     * The ECS engine takes about a second a match; four seasons once, on Jenkins. E-19d: the adapter plays a result
      * nobody watches, so this is the data's low-rate {@code unwatched} clock with its own tuning.
      */
     @Test
     @Tag("slow")
     void ecsAdapterLandsInsideTheBands() throws Exception {
-        assertInsideBands(MatchEngineCalibration.run(new EcsMatchEngineAdapter(), 1888, 1));
+        assertInsideBands(MatchEngineCalibration.runSeeds(new EcsMatchEngineAdapter(), ECS_SEEDS, 1));
     }
 
     /** E-19d: the watched clock (30 Hz, the reference) lands inside the bands too. */
     @Test
     @Tag("slow")
     void ecsWatchedClockLandsInsideTheBands() throws Exception {
-        assertInsideBands(MatchEngineCalibration.run(
+        assertInsideBands(MatchEngineCalibration.runSeeds(
                 new EcsMatchEngineAdapter(new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(),
-                        TickProfiles.full()), 1888, 1));
+                        TickProfiles.full()), ECS_SEEDS, 1));
     }
 }

@@ -28,6 +28,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * touchline after 20 s) is not shoved, runners are stopped by him or steer round him; dry m1 now 2-3, wet m2 4-3.
  * Re-pinned by FIX-CAL-DRAWS (ecs-0.18): shot weight 1.45 to 1.5 puts the 30 Hz clock back in the draw band after
  * E-21-PUSH (21.2 % to 18.9 % draws); dry m1 now 3-4, wet m2 4-0.
+ * ECS-WIND (ecs-0.19): the game's toss and the wind; m1 and m2 are still days with the engine's own coin, so their
+ * hashes stay; a gale case m3 is pinned (4-1 to the side with the gale at its back first).
  * Before: FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
  * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
  * Before: CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
@@ -58,5 +60,25 @@ class EcsPlayGoldenTest {
         assertEquals(GOLDEN_PLAY_DRY, a.finalStateHash(), () -> "dry " + Long.toHexString(a.finalStateHash()) + " " + a);
         assertEquals(GOLDEN_PLAY_RAIN, b.finalStateHash(),
                 () -> "rain " + Long.toHexString(b.finalStateHash()) + " " + b);
+    }
+
+    /**
+     * ECS-WIND (ecs-0.19): a gale down the ground, the home captain winning the toss and taking it at his back first.
+     * DRY and RAIN above are still days with the engine's own coin, so ECS-WIND left them as they were.
+     */
+    static final long GOLDEN_PLAY_GALE = 0xaea59117a96853d2L;
+
+    @Test
+    void aGaleIsDeterministicAndPinnedByAGoldenHash() {
+        EcsMatchEngine engine = new EcsMatchEngine();
+        RandomSource game = RandomSource.seeded(1888L);
+        EcsMatchInput gale = new EcsMatchInput("m3", new UniformPitch(Surface.DRY, PitchConditions.DRY)).withWind(
+                new EcsMatchInput.Wind(18.9, false),
+                new EcsMatchInput.Toss(com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME,
+                        EcsMatchInput.Toss.Choice.WIND_FIRST));
+        EcsMatchResult a = engine.play(gale, game.fork("match:m3"));
+        assertEquals(a, engine.play(gale, game.fork("match:m3")));
+        assertEquals(GOLDEN_PLAY_GALE, a.finalStateHash(),
+                () -> "gale " + Long.toHexString(a.finalStateHash()) + " " + a);
     }
 }
