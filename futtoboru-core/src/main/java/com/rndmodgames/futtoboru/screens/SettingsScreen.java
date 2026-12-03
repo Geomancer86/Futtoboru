@@ -27,6 +27,7 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.kotcrab.vis.ui.widget.Tooltip;
 import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -44,6 +45,8 @@ import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.match.ecs.view.LightMap;
+import com.rndmodgames.futtoboru.ui.gfx.GfxFallback;
+import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
@@ -145,6 +148,10 @@ public class SettingsScreen implements Screen {
     // the widgets of the last build
     private final List<Actor> built = new ArrayList<>();
     private final Map<String, Image> dots = new HashMap<>();
+    /** GFX-FALLBACK: the "Reduced" mark beside a Match switch (and the Lighting row), with its "why" tooltip */
+    private final Map<String, Label> reducedMarks = new HashMap<>();
+    private final Map<String, Tooltip> reducedTips = new HashMap<>();
+    private static final String LIGHT_ROW = "gfx_light";
     private Label unsavedLabel;
     private TextButton applyButton;
     private TextButton restoreButton;
@@ -290,6 +297,8 @@ public class SettingsScreen implements Screen {
         }
         built.clear();
         dots.clear();
+        reducedMarks.clear();
+        reducedTips.clear();
         resolutionBox = null;
         uiScaleChoice = null;
         debugLoggingSettings = null;
@@ -601,11 +610,9 @@ public class SettingsScreen implements Screen {
         matchSwitch(pane, MatchGraphics.GROUND, "settings_match_gfx_ground");
         matchSwitch(pane, MatchGraphics.SHAKE, "settings_match_gfx_shake");
         matchSwitch(pane, MatchGraphics.PLATE, "settings_match_gfx_plate");
-        // FUT-03 C-04: the light map could not be made on this machine; the match keeps today's flat dusk
-        if (LightMap.failed()) {
-            row(pane, null, text("settings_match_gfx_light"), new Label(text("settings_match_light_unavailable"),
-                    skin.smallDimStyle), null);
-        }
+        // FUT-03 C-04 / GFX-FALLBACK: lighting has no switch; the row says whether it draws in full, and why not
+        row(pane, null, text("settings_match_gfx_light"), reducedMark(LIGHT_ROW), null);
+        refreshReduced();
 
         ShellChoice camera = skin.segmented(new String[] { text("settings_match_close"), text("settings_match_wide") },
                 MatchGraphics.WIDE.equals(model.get(MatchGraphics.CAMERA)) ? 1 : 0,
@@ -625,7 +632,52 @@ public class SettingsScreen implements Screen {
 
     /** a Match switch row: the label key, and its help line under the key plus {@code _help} */
     private void matchSwitch(Table pane, String id, String labelKey) {
-        row(pane, id, text(labelKey), toggle(id), text(labelKey + "_help"));
+        Table control = new Table();
+        control.add(toggle(id)).left();
+        control.add(reducedMark(id)).left().padLeft(UiTheme.space("md"));
+        row(pane, id, text(labelKey), control, text(labelKey + "_help"));
+    }
+
+    /** GFX-FALLBACK: an empty dim label with a tooltip, filled by {@link #refreshReduced()} */
+    private Label reducedMark(String id) {
+        Label mark = new Label("", skin.smallDimStyle);
+        reducedMarks.put(id, mark);
+        reducedTips.put(id, new Tooltip.Builder("").target(mark).build());
+        return mark;
+    }
+
+    /**
+     * GFX-FALLBACK: marks each Match switch that the next match will draw less than in full (the pending quality, the
+     * renderer, the kill flag, a light map that could not be made) as "Reduced", the why on hover
+     */
+    private void refreshReduced() {
+        if (reducedMarks.isEmpty()) {
+            return;
+        }
+        GraphicsQuality quality = GraphicsQuality.load();
+        String renderer = GfxFallback.glRenderer();
+        String prefix = MatchGraphics.prefKey("");
+        MatchGraphics.apply(quality, key -> model.get(key.substring(prefix.length())), renderer);
+        boolean auto = MatchGraphics.AUTO.equals(model.get(MatchGraphics.QUALITY));
+        // Settings offers up to High; -Dfuttoboru.gfx.quality=ultra reads as High in the tooltip
+        String level = text(GraphicsQuality.LOW.equals(quality.quality()) ? "settings_match_low"
+                : GraphicsQuality.MEDIUM.equals(quality.quality()) ? "settings_match_medium" : "settings_match_high");
+        for (Map.Entry<String, Label> e : reducedMarks.entrySet()) {
+            String id = e.getKey();
+            String reason = LIGHT_ROW.equals(id) ? GfxFallback.lightReason(quality, LightMap.failed(), auto, renderer)
+                    : GfxFallback.reason(quality, id, MatchGraphics.on(model.get(id)), auto, renderer);
+            String shown;
+            if (reason == null) {
+                shown = LIGHT_ROW.equals(id) ? text("settings_match_full") : "";
+            } else {
+                shown = GfxFallback.LIGHT_FAILED.equals(reason) ? text("settings_match_light_unavailable")
+                        : text("settings_match_reduced");
+            }
+            e.getValue().setText(shown);
+            Tooltip tip = reducedTips.get(id);
+            tip.setText(reason == null ? text("settings_match_full_tip")
+                    : LanguageModLoader.format(reason, level));
+        }
     }
 
     private void buildLanguage(Table pane) {
@@ -717,6 +769,9 @@ public class SettingsScreen implements Screen {
     /** a control changed: pending until Apply (the theme is shown at once) */
     private void change(String key, String value) {
         model.set(key, value);
+        if (MatchGraphics.QUALITY.equals(key) || MatchGraphics.SWITCHES.contains(key)) {
+            refreshReduced();
+        }
         if (THEME.equals(key)) {
             previewTheme();
             return;
@@ -778,6 +833,24 @@ public class SettingsScreen implements Screen {
     /** TEST-01 screen sweep: the stage, the number of tabs, and a tab built at once (not posted) */
     Stage stage() {
         return stage;
+    }
+
+    /** GFX-FALLBACK test seam: picks a value as the player would (pending until Apply; nothing is saved) */
+    void pick(String key, String value) {
+        change(key, value);
+    }
+
+    /** GFX-FALLBACK test seam: the text of the "Reduced" mark of a Match switch ("gfx_light" for Lighting) */
+    String reducedText(String id) {
+        Label mark = reducedMarks.get(id);
+        return mark == null ? null : mark.getText().toString();
+    }
+
+    /** GFX-FALLBACK test seam: the "why" tooltip of the same mark */
+    String reducedWhy(String id) {
+        Tooltip tip = reducedTips.get(id);
+        Actor content = tip == null ? null : tip.getContent();
+        return content instanceof Label label ? label.getText().toString() : null;
     }
 
     int tabIndex(String name) {

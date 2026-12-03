@@ -24,6 +24,8 @@ import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
+import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** CRAM-MATCH-UI (D46): the Settings Match tab builds headless at 1280x720 and 2560x1440 and fits. */
@@ -84,9 +86,55 @@ class SettingsMatchTabLayoutTest extends BaseTest {
                 Set<String> texts = new HashSet<>();
                 check(settings.stage().getRoot(), where, texts);
                 for (String key : new String[] { "match_engine", "settings_match_quality", "settings_match_gfx_crowd",
-                        "settings_match_gfx_shake", "settings_match_camera", "settings_match_pixel" }) {
+                        "settings_match_gfx_shake", "settings_match_gfx_light", "settings_match_camera",
+                        "settings_match_pixel" }) {
                     assertTrue(texts.contains(LanguageModLoader.getValue(key)), where + ": row " + key);
                 }
+            } finally {
+                settings.dispose();
+            }
+        }
+    }
+
+    /** GFX-FALLBACK: at Low the reduced effects say so, with the why on hover; at High nothing is marked. */
+    @Test
+    void reducedEffectsAreMarkedWithTheirWhy() {
+        for (float[] size : SIZES) {
+            UiScale.setSetting(size[0]);
+            UiScale.setSystemScale(size[1]);
+            int w = (int) size[2];
+            int h = (int) size[3];
+            graphics.set(w, h);
+            SettingsScreen settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+            try {
+                settings.resize(w, h);
+                settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_MATCH));
+                String where = w + "x" + h;
+                String reduced = LanguageModLoader.getValue("settings_match_reduced");
+
+                settings.pick(MatchGraphics.QUALITY, GraphicsQuality.LOW);
+                settings.resize(w, h);
+                settings.render(1 / 60f);
+                check(settings.stage().getRoot(), where, new HashSet<>());
+                for (String id : new String[] { MatchGraphics.CROWD, MatchGraphics.WEATHER, MatchGraphics.MARKS,
+                        MatchGraphics.BALL_AIDS }) {
+                    assertEquals(reduced, settings.reducedText(id), where + ": " + id + " at Low");
+                    assertTrue(settings.reducedWhy(id).contains(LanguageModLoader.getValue("settings_match_low")),
+                            where + ": the why names the level: " + settings.reducedWhy(id));
+                }
+                assertEquals("", settings.reducedText(MatchGraphics.SHAKE), where + ": shake has no level");
+                assertEquals(reduced, settings.reducedText("gfx_light"), where + ": no light map at Low");
+
+                settings.pick(MatchGraphics.CROWD, MatchGraphics.FALSE);
+                assertEquals("", settings.reducedText(MatchGraphics.CROWD), where + ": off is a choice, not reduced");
+
+                settings.pick(MatchGraphics.QUALITY, GraphicsQuality.HIGH);
+                settings.render(1 / 60f);
+                for (String id : MatchGraphics.SWITCHES) {
+                    assertEquals("", settings.reducedText(id), where + ": " + id + " at High");
+                }
+                assertEquals(LanguageModLoader.getValue("settings_match_full"), settings.reducedText("gfx_light"));
+                assertEquals(LanguageModLoader.getValue("settings_match_full_tip"), settings.reducedWhy("gfx_light"));
             } finally {
                 settings.dispose();
             }

@@ -11,6 +11,7 @@ import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.badlogic.gdx.graphics.glutils.FrameBuffer;
 import com.badlogic.gdx.utils.BufferUtils;
 import com.badlogic.gdx.utils.Disposable;
+import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * FUT-03 C-04: the light map, the first frame buffer of the viewer. A small texture (the {@code resolution} share of
@@ -67,10 +68,21 @@ public final class LightMap implements Disposable {
             height = h;
             return true;
         } catch (RuntimeException e) {
-            failed = true;
-            dispose();
+            fail("cannot make a " + w + "x" + h + " frame buffer (" + e.getMessage() + ")");
             return false;
         }
+    }
+
+    /**
+     * GFX-FALLBACK: remembers that maps do not work here, frees the buffer and says so once in the log (a warning, not
+     * an error: the wash is a normal look, and the Settings screen shows Lighting as reduced).
+     */
+    void fail(String why) {
+        if (!failed) {
+            Log.warn(Log.ENGINE_MATCH, "LightMap", "light map off, the flat dusk wash instead: " + why);
+        }
+        failed = true;
+        dispose();
     }
 
     /**
