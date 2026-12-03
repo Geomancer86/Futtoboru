@@ -27,3 +27,8 @@ No clubs, people or squads staged. Opposition clubs are named in text only (no i
 1. Club-season pages read at the offsets after 100000 characters for the Welsh, Irish and Northern Irish clubs (or the `... qualifying (first and second round matches)` transclusion pages) for 2019-20 to 2024-25.
 2. The remaining Scottish gaps above (leg 2s, semi-final, Benfica, Athletic Club, Motherwell 2020-21).
 3. Opposition-club records for the Gibraltar, Faroe and Andorra sides named here.
+
+## Fold (R-382, 2026-12-03)
+- `incoming/R-382/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
