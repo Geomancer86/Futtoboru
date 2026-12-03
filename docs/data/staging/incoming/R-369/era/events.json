@@ -1,0 +1,782 @@
+[
+ {
+  "id": "press-20261129-fc-seoul-champions-k-league-1-2026-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-29",
+  "effective": "2026-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261129-fc-seoul-champions-k-league-1-2026-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_K_League_1",
+   "https://ko.wikipedia.org/wiki/2026%EB%85%84_K%EB%A6%AC%EA%B7%B81"
+  ],
+  "notes": "R-369: K League 1 2026, NOT FINISHED when read: the table is updated to 29 November 2026 after 37 matches each (the 12 clubs play 38; the last round is not printed). FC Seoul are marked champions (7th title per the infobox); the date the title was secured is not printed. The league split into a top six and a bottom six (Final A / Final B) after round 33: the page prints the sentence and the positions after round 33 (Seoul, Ulsan HD, Daejeon Hana Citizen, Jeonbuk Hyundai Motors, Gangwon FC, Incheon United, Jeju SK, FC Anyang, Pohang Steelers, Gimcheon Sangmu, Bucheon FC 1995, Gwangju FC) but NOT the points at the split, the Final A/Final B tables or the results of matchdays 33-38 (the page text read stops at matchday 23). Table after 37 matches (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points; no deductions printed; 5th Jeonbuk and 6th Incheon are level on 52 as printed, tie-break by goals scored): 1 FC Seoul 37p 22-7-8 67:33 73; 2 Ulsan HD 37p 17-6-14 58:53 57; 3 Daejeon Hana Citizen 37p 15-11-11 59:46 56; 4 Gangwon FC 37p 13-15-9 49:38 54; 5 Jeonbuk Hyundai Motors 37p 13-13-11 47:38 52; 6 Incheon United 37p 14-10-13 47:42 52; 7 Jeju SK 37p 13-12-12 42:40 51; 8 FC Anyang 37p 12-14-11 44:51 50; 9 Pohang Steelers 37p 11-12-14 36:47 45; 10 Gimcheon Sangmu 37p 7-20-10 37:44 41; 11 Bucheon FC 1995 37p 7-12-18 38:57 33; 12 Gwangju FC 37p 5-14-18 40:75 29. Marks printed: Seoul (C, Q) to the 2026-27/2027-28 AFC Champions League Elite league stage; Ulsan HD (T) and Daejeon Hana Citizen (T) qualify for the competition (phase not printed); Gangwon FC listed for the Champions League Elite play-off round (per the page layout); Gimcheon Sangmu (R) relegated to K League 2 (the page says the club is ineligible for AFC competitions and relegated regardless of place); Gwangju FC 12th in the relegation play-offs. Play-off scheduled 9 and 12 December 2026 between Gwangju FC and the K League 2 promotion play-off winner/runner-up (the Korean page says runner-up; no score printed). Top scorer Yago Cariello (Ulsan HD) 17 goals; top assists Lee Dong-gyeong (Ulsan HD) 13 (Korean page). Nothing was inferred for the split. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261108-dalian-yingbo-champions-chinese-super-league-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-08",
+  "effective": "2026-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261108-dalian-yingbo-champions-chinese-super-league-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Chinese_Super_League"
+  ],
+  "notes": "R-369: Chinese Super League 2026, 16 clubs, 30 matches each, season 6 March to 8 November 2026 (infobox). Champion Dalian Yingbo (1st title); the date the title was decided is not printed. Final table (pos team P W-D-L GF:GA Pts), checked in code with the printed deductions (W+D+L = P, 3W+D minus deduction = Pts, sum GF = sum GA, sum W = sum L, order by points): 1 Dalian Yingbo 30p 16-4-10 49:44 52; 2 Chengdu Rongcheng 30p 15-7-8 53:38 52; 3 Beijing Guoan 30p 15-10-5 58:36 50; 4 Shandong Taishan 30p 16-5-9 60:49 47; 5 Shanghai Port 30p 14-8-8 56:37 45; 6 Yunnan Yukun 30p 12-7-11 59:61 43; 7 Shanghai Shenhua 30p 15-5-10 67:50 40; 8 Qingdao West Coast 30p 8-15-7 32:42 39; 9 Zhejiang 30p 12-6-12 55:54 37; 10 Chongqing Tonglianglong 30p 8-12-10 31:35 36; 11 Shenzhen Peng City 30p 9-6-15 41:53 33; 12 Tianjin Jinmen Tiger 30p 11-8-11 40:38 31; 13 Liaoning Tieren 30p 8-5-17 42:58 29; 14 Henan 30p 8-10-12 38:46 28; 15 Wuhan Three Towns 30p 5-12-13 45:57 22; 16 Qingdao Hainiu 30p 6-4-20 36:64 15. Dalian Yingbo are above Chengdu Rongcheng on 52 points on head-to-head points (6 to 0, printed). Points deductions (printed): Beijing Guoan 5, Shandong Taishan 6, Shanghai Port 5, Shanghai Shenhua 10 (reason cut off after 'improper transac'), Zhejiang 5, Tianjin Jinmen Tiger 10, Henan 6, Wuhan Three Towns 5, Qingdao Hainiu 7. The reason printed for Beijing, Shandong, Port, Zhejiang, Henan and Wuhan: violation of sports ethics and loss of sportsmanship, engaging in improper transactions to seek illegitimate benefits; for Tianjin and Hainiu the same plus a serious breach of the principle of fair play causing adverse social impact; a notice of the Chinese Football Association dated 29 January 2026 is cited in the footnotes, the date of each deduction is not printed. Relegated to China League One: Wuhan Three Towns and Qingdao Hainiu. Dalian Yingbo qualify for the AFC Champions League Elite league stage, Chengdu Rongcheng for AFC Champions League Two (2027-28). Top scorer Oscar Maritu (Yunnan Yukun) 20 goals; Player of the Year Nicolae Stanciu (Dalian Yingbo), Goalkeeper Hou Sen (Beijing Guoan), Young Player Mao Weijie (Dalian Yingbo), Manager Li Guoxu (Dalian Yingbo). Round-by-round results are a grid with no dates: not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2026-mls-2026-regular-season-supporters-shield-nashville",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-01-01",
+  "effective": "2026-01-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2026-mls-2026-regular-season-supporters-shield-nashville",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Major_League_Soccer_season",
+   "https://en.wikipedia.org/wiki/2026_MLS_Cup_playoffs"
+  ],
+  "notes": "R-369: MLS 2026 regular season, 30 clubs in two conferences, 34 matches each, season paused 25 May to 16 July 2026 for the FIFA World Cup (printed). Supporters' Shield: Nashville SC (first shield) with a league-record 77 points. The date the regular season ended is not printed (the playoffs began on 19 November 2026), so the date is only the year (dateCertainty year). Eastern Conference (pos team P W-T-L GF:GA Pts), checked in code (W+T+L = P, 3W+T = Pts; the conference sums of goals do not balance on their own because of inter-conference play, so they are not expected to): 1 Nashville SC 34p 23W-8T-3L 71:25 77; 2 Inter Miami CF 34p 16W-12T-6L 80:59 60; 3 New England Revolution 34p 18W-4T-12L 55:47 58; 4 Chicago Fire FC 34p 16W-7T-11L 64:54 55; 5 Charlotte FC 34p 15W-9T-10L 66:51 54; 6 Philadelphia Union 34p 14W-8T-12L 66:52 50; 7 Columbus Crew 34p 14W-5T-15L 59:52 47; 8 Orlando City SC 34p 13W-7T-14L 63:78 46; 9 FC Cincinnati 34p 12W-10T-12L 67:75 46; 10 New York Red Bulls 34p 12W-6T-16L 48:62 42; 11 New York City FC 34p 10W-12T-12L 49:45 42; 12 Toronto FC 34p 9W-12T-13L 52:67 39; 13 Atlanta United FC 34p 9W-6T-19L 43:60 33; 14 D.C. United 34p 7W-12T-15L 39:61 33; 15 CF Montréal 34p 6W-8T-20L 37:69 26. Western Conference: 1 Vancouver Whitecaps FC 34p 19W-7T-8L 74:34 64; 2 FC Dallas 34p 16W-10T-8L 62:51 58; 3 St. Louis City SC 34p 15W-9T-10L 59:48 54; 4 San Jose Earthquakes 34p 14W-10T-10L 57:51 52; 5 Houston Dynamo FC 34p 14W-9T-11L 43:43 51; 6 Los Angeles FC 34p 12W-11T-11L 52:40 47; 7 Portland Timbers 34p 13W-7T-14L 62:61 46; 8 Seattle Sounders FC 34p 12W-10T-12L 44:46 46; 9 Real Salt Lake 34p 13W-6T-15L 53:52 45; 10 Minnesota United FC 34p 11W-11T-12L 56:58 44; 11 LA Galaxy 34p 11W-11T-12L 50:57 44; 12 Colorado Rapids 34p 12W-7T-15L 47:50 43; 13 San Diego FC 34p 9W-11T-14L 57:63 38; 14 Austin FC 34p 8W-10T-16L 42:65 34; 15 Sporting Kansas City 34p 7W-5T-22L 40:81 26. Both conferences together (checked in code): sum of goals for = sum of goals against = 1657, sum of wins = sum of losses = 380. Order is by points as printed; the page's 8th and 9th East places (Orlando City, FC Cincinnati) are both on 46 and the 10th and 11th (New York Red Bulls, New York City FC) both on 42, the West 10th/11th (Minnesota, LA Galaxy) on 44 and the East 13th/14th (Atlanta, D.C.) on 33, tie-breaks as printed. No points per game and no deductions printed. Qualification marks printed: Nashville and Vancouver (conference leaders) round one and CONCACAF Champions Cup round one; Inter Miami and FC Dallas round one; Orlando City (8th East) and Seattle Sounders (8th West) wild card round. Top of the goal list Lionel Messi 26 (not labelled as the Golden Boot). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261202-mls-cup-playoffs-2026-round-one-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-12-02",
+  "effective": "2026-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261202-mls-cup-playoffs-2026-round-one-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_MLS_Cup_playoffs",
+   "https://en.wikipedia.org/wiki/2026_Major_League_Soccer_season"
+  ],
+  "notes": "R-369: MLS Cup Playoffs 2026, NOT FINISHED when read (3 December 2026): results up to round one (best-of-three) printed. Seeds (regular-season points): East 1 Nashville 77, 2 Inter Miami 60, 3 New England 58, 4 Chicago 55, 5 Charlotte 54, 6 Philadelphia 50, 7 Columbus 47, 8 Orlando 46, 9 Cincinnati 46; West 1 Vancouver 64, 2 Dallas 58, 3 St. Louis 54, 4 San Jose 52, 5 Houston 51, 6 LAFC 47, 7 Portland 46, 8 Seattle 46, 9 Real Salt Lake 45. Higher seeds host. Wild card (single match, 19 November 2026): East at Inter.co Stadium, Orlando: Orlando City SC 1-3 FC Cincinnati (17,147; referee Rubiel Vazquez; goals Ojeda 26', Evander 43' pen and 50', Gidi 85'; club of each scorer not printed). West at Lumen Field, Seattle: Seattle Sounders FC 1-1 Real Salt Lake, Real Salt Lake won 4-2 on penalties (29,628; referee Jon Freemon; Rusnak 36', Guilavogui 63'). Round one, best of three (game, date, venue; goals as printed with the club of the scorer not printed; the scorer names are as a small model read them from the page, so some may be misattributed): East: FC Cincinnati beat Nashville SC 2-0: G1 22 Nov Geodis Park Nashville 0-1 (30,109; Yazbek 7' own goal), G2 28 Nov TQL Stadium 1-0 (21,233; Gidi 88'). Columbus Crew beat Inter Miami CF 2-0: G1 21 Nov Nu Stadium 0-3 (25,600; Tapia 9' pen and 58', Habroune 52'), G2 27 Nov ScottsMiracle-Gro Field 1-0 (attendance 20,809 in the round text, 20,908 in the attendance table; Rodriguez 90+2'). New England Revolution beat Philadelphia Union 2-1: G1 21 Nov Gillette Stadium 2-0 (18,084), G2 28 Nov Subaru Park 1-0 for Philadelphia (19,451; Iloski 86' pen), G3 2 Dec Gillette Stadium New England 2-1 (attendance and referee not printed). Charlotte FC beat Chicago Fire FC 2-0: G1 22 Nov SeatGeek Stadium Chicago 1-2 (14,879), G2 28 Nov Bank of America Stadium Charlotte 2-1 (35,046). West: Vancouver Whitecaps FC beat Real Salt Lake 2-0: G1 22 Nov BC Place 2-0 (30,193), G2 27 Nov America First Field RSL 0-1 (17,632). FC Dallas beat Portland Timbers 2-0: G1 21 Nov Toyota Stadium, Frisco, Dallas 3-0 (10,925), G2 28 Nov Providence Park Portland 2-2, Dallas won 5-3 on penalties (22,873). St. Louis City SC beat Los Angeles FC 2-1: G1 23 Nov Energizer Park St. Louis 3-2, G2 28 Nov BMO Stadium LAFC 4-1 (22,128), G3 2 Dec Energizer Park St. Louis 1-0 (Matan 57'; attendance not printed). San Jose Earthquakes beat Houston Dynamo FC 2-1: G1 24 Nov PayPal Park San Jose 2-1 (18,000), G2 28 Nov Shell Energy Stadium Houston 3-2 (20,536), G3 2 Dec PayPal Park San Jose 3-1 (attendance not printed). Conference semi-finals (single match, not yet played, no score printed): 5 Dec New England v Columbus (Gillette Stadium); 6 Dec Charlotte v FC Cincinnati (Bank of America Stadium); 6 Dec FC Dallas v St. Louis City (Toyota Stadium); 6 Dec Vancouver v San Jose (BC Place). Conference finals 11-12 December, MLS Cup 18 December 2026: teams, venue and results not printed (not played). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202612-liga-mx-apertura-2026-liguilla-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-12-01",
+  "effective": "2026-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202612-liga-mx-apertura-2026-liguilla-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_MX_season"
+  ],
+  "notes": "R-369: Liga MX Apertura 2026, NOT FINISHED when read: the Liguilla semi-finals are under way, no final or champion printed. The page's statistics line says 'correct as of 27 June 2026' while it lists matches to December 2026; the exact dates of most matches are not printed, so the event is dated to December 2026 (dateCertainty month). Regular season (17 matches each; pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points; no deductions printed): 1 Guadalajara 17p 9-6-2 27:15 33; 2 Cruz Azul 17p 10-2-5 37:27 32; 3 América 17p 8-6-3 38:24 30; 4 Atlas 17p 8-4-5 30:33 28; 5 Toluca 17p 7-6-4 35:23 27; 6 Monterrey 17p 8-3-6 29:25 27; 7 León 17p 7-5-5 25:22 26; 8 Pachuca 17p 7-4-6 31:20 25; 9 Tijuana 17p 6-7-4 26:22 25; 10 Santos Laguna 17p 8-1-8 24:22 25; 11 Pumas UNAM 17p 5-6-6 24:28 21; 12 Querétaro 17p 6-3-8 20:26 21; 13 Puebla 17p 5-5-7 20:24 20; 14 Atlético San Luis 17p 5-5-7 20:25 20; 15 Tigres UANL 17p 4-6-7 18:25 18; 16 Necaxa 17p 3-5-9 19:30 14; 17 Atlante 17p 3-5-9 16:27 14; 18 Juárez 17p 3-3-11 16:37 12. The first eight qualify for the Liguilla quarter-finals; the play-in round was permanently eliminated from this tournament. Top scorer of the regular season Salomon Rondon (Pachuca) 17 goals. Quarter-finals, aggregate (first leg, second leg; the page does not say which side was at home; venues and dates not printed): Pachuca 3-5 Guadalajara (2-1, 1-4); Leon 2-6 Cruz Azul (0-4, 2-2); Monterrey 2-0 America (0-0, 2-0); Toluca 4-2 Atlas (2-0, 2-2). Semi-finals: Monterrey v Guadalajara, legs dated 3 December and 6 December, printed aggregate 1, per-leg scores not printed; Toluca v Cruz Azul, first leg 2-1 (side not printed), second leg dated 5 December, no score printed. Final: not printed. Champion: not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261202-afc-champions-league-elite-2026-27-east-league-stage-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-12-02",
+  "effective": "2026-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "south-korea",
+    "china",
+    "thailand",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261202-afc-champions-league-elite-2026-27-east-league-stage-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_AFC_Champions_League_Elite"
+  ],
+  "notes": "R-369: AFC Champions League Elite 2026-27, East region league stage, NOT FINISHED when read: table updated to the matches of 2 December 2026 after 6 of 8 matchdays (source AFC, printed). Preliminary round, 11 August 2026 (East): Gangwon 0-1 Gamba Osaka after extra time; Adelaide United 0-2 Cong An Ha Noi. Table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points) and re-derived from the printed results of matchdays 1-6 (all 48 matches, every row identical): 1 Vissel Kobe 6p 5-0-1 10:6 15; 2 Kashima Antlers 6p 4-2-0 15:2 14; 3 Kashiwa Reysol 6p 4-1-1 15:4 13; 4 Gamba Osaka 6p 3-2-1 13:7 11; 5 Johor Darul Ta'zim 6p 3-2-1 10:5 11; 6 Shanghai Port 6p 3-1-2 17:13 10; 7 Kyoto Sanga 6p 3-1-2 7:4 10; 8 Jeonbuk Hyundai Motors 6p 3-1-2 7:8 10; 9 Beijing Guoan 6p 2-1-3 12:14 7; 10 Daejeon Hana Citizen 6p 2-1-3 6:9 7; 11 Công An Hà Nội 6p 2-1-3 7:13 7; 12 Buriram United 6p 1-3-2 4:6 6; 13 Ratchaburi 6p 1-2-3 8:11 5; 14 Port 6p 1-1-4 10:17 4; 15 Pohang Steelers 6p 1-1-4 6:13 4; 16 Newcastle Jets 6p 0-0-6 7:22 0. Vissel Kobe and Kashima Antlers are marked (A) and Vissel Kobe 'advance to round of 16' (as printed); Newcastle Jets (E) eliminated. Results (home score-score away, no dates printed): MD1: Kashima Antlers 7-1 Newcastle Jets; Daejeon Hana Citizen 1-0 Kyoto Sanga; Gamba Osaka 4-1 Công An Hà Nội; Ratchaburi 4-6 Shanghai Port; Johor Darul Ta'zim 1-1 Buriram United; Beijing Guoan 3-1 Pohang Steelers; Jeonbuk Hyundai Motors 2-1 Kashiwa Reysol; Port 1-2 Vissel Kobe. MD2: Newcastle Jets 1-3 Gamba Osaka; Kyoto Sanga 1-0 Ratchaburi; Pohang Steelers 0-2 Johor Darul Ta'zim; Shanghai Port 1-1 Daejeon Hana Citizen; Buriram United 0-1 Beijing Guoan; Công An Hà Nội 0-1 Kashima Antlers; Vissel Kobe 2-0 Jeonbuk Hyundai Motors; Kashiwa Reysol 5-1 Port. MD3: Shanghai Port 2-3 Công An Hà Nội; Johor Darul Ta'zim 3-0 Port; Daejeon Hana Citizen 0-1 Vissel Kobe; Kyoto Sanga 5-2 Newcastle Jets; Beijing Guoan 2-2 Jeonbuk Hyundai Motors; Ratchaburi 0-0 Kashiwa Reysol; Kashima Antlers 3-0 Pohang Steelers; Gamba Osaka 1-1 Buriram United. MD4: Newcastle Jets 2-4 Shanghai Port; Jeonbuk Hyundai Motors 2-0 Johor Darul Ta'zim; Vissel Kobe 3-2 Ratchaburi; Kashiwa Reysol 2-0 Daejeon Hana Citizen; Port 7-4 Beijing Guoan; Công An Hà Nội 0-0 Kyoto Sanga; Pohang Steelers 3-3 Gamba Osaka; Buriram United 0-0 Kashima Antlers. MD5: Newcastle Jets 1-2 Kashiwa Reysol; Daejeon Hana Citizen 3-2 Beijing Guoan; Kyoto Sanga 1-0 Pohang Steelers; Shanghai Port 3-1 Buriram United; Ratchaburi 1-1 Johor Darul Ta'zim; Công An Hà Nội 3-1 Vissel Kobe; Kashima Antlers 3-0 Jeonbuk Hyundai Motors; Gamba Osaka 2-0 Port. MD6: Vissel Kobe 1-0 Newcastle Jets; Kashiwa Reysol 5-0 Công An Hà Nội; Pohang Steelers 2-1 Shanghai Port; Johor Darul Ta'zim 3-1 Daejeon Hana Citizen; Beijing Guoan 0-1 Ratchaburi; Buriram United 1-0 Kyoto Sanga; Jeonbuk Hyundai Motors 1-0 Gamba Osaka; Port 1-1 Kashima Antlers. Matchday 7 is only partly shown (Newcastle Jets v Johor Darul Ta'zim, no score), matchday 8 and the round of 16 are not printed. Matchday windows printed for matchday 1: 14-15 September 2026 West, 15-16 September 2026 East. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261124-afc-champions-league-elite-2026-27-west-league-stage-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-24",
+  "effective": "2026-11-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "united-arab-emirates",
+    "qatar",
+    "iran",
+    "uzbekistan",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261124-afc-champions-league-elite-2026-27-west-league-stage-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_AFC_Champions_League_Elite"
+  ],
+  "notes": "R-369: AFC Champions League Elite 2026-27, West region league stage, NOT FINISHED when read: the table is printed 'updated to matches played on 24 November 2026' (after matchday 5; Al-Nassr and Al Wasl have 4 played because their matchday 3 match, Al-Nassr v Al Wasl, is listed for 27 December). Preliminary round, 11 August 2026 (West): Al Jazira 1-4 Al-Ittihad; Pakhtakor 3-0 Al-Hussein. Table (pos team P W-D-L GF:GA Pts), checked in code and re-derived from the printed results of matchdays 1-5 (every row identical): 1 Al Ain 5p 4-1-0 15:4 13; 2 Al-Qadsiah 5p 3-2-0 14:4 11; 3 Al-Hilal 5p 3-1-1 9:6 10; 4 Esteghlal 5p 3-1-1 7:4 10; 5 Al-Nassr 4p 3-0-1 11:8 9; 6 Shabab Al Ahli 5p 3-0-2 6:8 9; 7 Al-Ahli 5p 2-2-1 8:6 8; 8 Al-Shamal 5p 2-2-1 7:5 8; 9 Al-Ittihad 5p 2-1-2 7:8 7; 10 Al Wasl 4p 2-0-2 11:9 6; 11 Al-Quwa Al-Jawiya 5p 2-0-3 7:10 6; 12 Neftchi 5p 1-2-2 7:9 5; 13 Tractor 5p 0-2-3 4:10 2; 14 Al Sadd 5p 0-2-3 2:8 2; 15 Pakhtakor 5p 0-2-3 4:11 2; 16 Al-Gharafa 5p 0-0-5 4:13 0. Al Ain marked 'advance to round of 16' (as printed, only on the first row). Results (home score-score away, no dates printed): MD1: Neftchi 1-0 Al-Quwa Al-Jawiya; Shabab Al Ahli 1-0 Tractor; Al-Shamal 1-1 Al-Ittihad; Al-Ahli 1-1 Pakhtakor; Esteghlal 3-0 Al Sadd; Al-Qadsiah 2-1 Al Wasl; Al Ain 4-0 Al-Nassr; Al-Hilal 2-1 Al-Gharafa. MD2: Pakhtakor 1-1 Al-Qadsiah; Tractor 0-0 Al-Shamal; Al Wasl 1-3 Al-Ahli; Al-Quwa Al-Jawiya 1-4 Al Ain; Al-Nassr 3-1 Neftchi; Al-Gharafa 1-2 Esteghlal; Al Sadd 0-2 Al-Hilal; Al-Ittihad 1-2 Shabab Al Ahli. MD3: Neftchi 1-2 Al-Ittihad; Al-Ahli 2-1 Al-Gharafa; Al Ain 2-1 Tractor; Al-Quwa Al-Jawiya 1-0 Pakhtakor; Al-Qadsiah 1-1 Al Sadd; Shabab Al Ahli 2-0 Esteghlal; Al-Shamal 3-1 Al-Hilal. MD4: Pakhtakor 2-6 Al-Nassr; Tractor 2-2 Neftchi; Al Wasl 4-3 Al-Quwa Al-Jawiya; Al Sadd 0-0 Al-Ahli; Al-Ittihad 1-4 Al Ain; Al-Gharafa 0-5 Al-Qadsiah; Esteghlal 1-0 Al-Shamal; Al-Hilal 2-0 Shabab Al Ahli. MD5: Neftchi 2-2 Al-Hilal; Al Ain 1-1 Esteghlal; Tractor 1-5 Al Wasl; Al-Shamal 3-2 Al-Ahli; Al-Ittihad 2-0 Pakhtakor; Al-Quwa Al-Jawiya 2-1 Al-Gharafa; Shabab Al Ahli 1-5 Al-Qadsiah; Al-Nassr 2-1 Al Sadd. Matchdays 6-8 are listed as unplayed fixtures (matchday 6: Pakhtakor v Tractor, Al Wasl v Al-Ittihad, Al-Qadsiah v Al-Shamal, Esteghlal v Neftchi, Al-Hilal v Al Ain, Al Sadd v Al-Quwa Al-Jawiya, Al-Gharafa v Al-Nassr, Al-Ahli v Shabab Al Ahli). The East table was updated to 2 December, so the West table is a week older than the East one. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202609-caf-champions-league-2026-27-first-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-01",
+  "effective": "2026-09-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt",
+    "morocco",
+    "tunisia",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202609-caf-champions-league-2026-27-first-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League"
+  ],
+  "notes": "R-369: CAF Champions League 2026-27, first qualifying round, two legs, windows 4-6 and 11-13 September 2026 (individual dates not printed, so the date is the month, dateCertainty month). 29 ties (team 1 aggregate team 2, then first and second leg scores; a preliminary round is not printed). The winners as the page bolds them: Wiliete, Scottland, Petro de Luanda, African Stars, Orlando Pirates, 15 de Agosto, Simba, CFFA, Young Africans, Asswehly, APR, Zamalek, El Merriekh Bentiu, Pyramids, Sidama, Al Hilal, Star Sport Academy, Maghreb Fez, ASEC Mimosas, Teungueth, Colombe Sportive, Rangers, MC Alger, San Pedro, Nouadhibou, Horoya, Al Merrikh, TP Mazembe, Club Africain. Results: Wiliete (Angola) 5-0 Foresters (Seychelles) (4-0, 1-0); Scottland (Zimbabwe) 1-0 Nsingizini Hotspurs (Eswatini) (1-0, 0-0); UD Songo (Mozambique) 2-3 Petro de Luanda (Angola) (0-1, 2-2); Mangasport (Gabon) 3-3 African Stars (Namibia) (3-1, 0-2), African Stars through on away goals; La Cure Waves (Mauritius) 1-3 Orlando Pirates (South Africa) (0-0, 1-3); 15 de Agosto (Equatorial Guinea) 5-0 Fomboni (Comoros) (4-0, 1-0); Mighty Wanderers (Malawi) 1-7 Simba (Tanzania) (0-1, 1-6); CFFA (Madagascar) 3-1 Lijabatho (Lesotho) (2-0, 1-1); Gaborone United (Botswana) 2-3 Young Africans (Tanzania) (1-1, 1-2); Asswehly (Libya) 4-0 KVZ FC (Zanzibar) (1-0, 3-0); Aigles du Congo (DR Congo) 1-3 APR (Rwanda) (1-0, 0-3); AS Port (Djibouti) 1-6 Zamalek (Egypt) (1-2, 0-4); El Merriekh Bentiu (South Sudan) 4-0 Heegan (Somalia) (1-0, 3-0); Gor Mahia (Kenya) 1-7 Pyramids (Egypt) (0-2, 1-5); Aiglons (Chad) 0-3 Sidama (Ethiopia) (0-0, 0-3); Aigle Noir (Burundi) 0-3 Al Hilal (Sudan) (0-2, 0-1); Star Sport Academy (Sierra Leone) 1-1 Medina United (Gambia) (0-0, 1-1), Star Sport Academy through on away goals; Maghreb Fez (Morocco) 4-1 Rahimo (Burkina Faso) (4-1, 0-0); ASC Kara (Togo) 2-3 ASEC Mimosas (Ivory Coast) (1-1, 1-2); Canchungo (Guinea-Bissau) 0-2 Teungueth (Senegal) (0-1, 0-1); Colombe Sportive (Cameroon) 0-0 Stade Malien (Mali) (0-0, 0-0), Colombe Sportive won 4-3 on penalties; Rangers (Nigeria) 2-2 Sobemap (Benin) (1-1, 1-1), Rangers won 5-4 on penalties; ASN Nigelec (Niger) 0-5 MC Alger (Algeria) (0-0, 0-5); San Pedro (Ivory Coast) 3-3 Rivers United (Nigeria) (1-1, 2-2), San Pedro through on away goals; Vipers (Uganda) 1-1 Nouadhibou (Mauritania) (1-1, 0-0), Nouadhibou through on away goals; JS Saoura (Algeria) 2-3 Horoya (Guinea) (1-0, 1-3); Al Merrikh (Sudan) 2-0 Power Dynamos (Zambia) (1-0, 1-0); Medeama (Ghana) 1-4 TP Mazembe (DR Congo) (0-1, 1-3); Club Africain (Tunisia) 3-2 Djoliba (Mali) (1-0, 2-2). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202610-caf-champions-league-2026-27-second-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-10-01",
+  "effective": "2026-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt",
+    "morocco",
+    "tunisia",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202610-caf-champions-league-2026-27-second-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League"
+  ],
+  "notes": "R-369: CAF Champions League 2026-27, second qualifying round, two legs, windows 16-18 and 23-25 October 2026 (individual dates not printed; dateCertainty month). 16 ties, the 16 winners go to the group stage. Results (team 1 aggregate team 2, legs): Wiliete (Angola) 1-1 Mamelodi Sundowns (South Africa) (0-0, 1-1), Wiliete through on away goals; Scottland (Zimbabwe) 2-3 Petro de Luanda (Angola) (2-0, 0-3); African Stars (Namibia) 0-5 Orlando Pirates (South Africa) (0-1, 0-4); 15 de Agosto (Equatorial Guinea) 1-9 Simba (Tanzania) (1-6, 0-3); CFFA (Madagascar) 1-8 Young Africans (Tanzania) (0-4, 1-4); Asswehly (Libya) 1-1 Esperance de Tunis (Tunisia) (1-0, 0-1), Esperance won 3-1 on penalties; APR (Rwanda) 0-2 Zamalek (Egypt) (0-1, 0-1); El Merriekh Bentiu (South Sudan) 0-5 Pyramids (Egypt) (0-1, 0-4); Sidama (Ethiopia) 0-4 Al Hilal (Sudan) (0-2, 0-2); Star Sport Academy (Sierra Leone) 0-3 RS Berkane (Morocco) (0-2, 0-1); Maghreb Fez (Morocco) 3-2 ASEC Mimosas (Ivory Coast) (1-1, 2-1); Teungueth (Senegal) 0-3 Colombe Sportive (Cameroon) (0-2, 0-1); Rangers (Nigeria) 2-3 MC Alger (Algeria) (2-0, 0-3); San Pedro (Ivory Coast) 2-3 Nouadhibou (Mauritania) (2-1, 0-2); Horoya (Guinea) 1-1 Al Merrikh (Sudan) (1-0, 0-1), Horoya won 5-3 on penalties; TP Mazembe (DR Congo) 1-2 Club Africain (Tunisia) (1-1, 0-1). Winners: Wiliete, Petro de Luanda, Orlando Pirates, Simba, Young Africans, Esperance de Tunis, Zamalek, Pyramids, Al Hilal, RS Berkane, Maghreb Fez, Colombe Sportive, MC Alger, Nouadhibou, Horoya, Club Africain. The page's statistics line says 'correct as of 27 July 2026' but it prints later results. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202611-caf-champions-league-2026-27-group-stage-matchday-1-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-01",
+  "effective": "2026-11-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt",
+    "morocco",
+    "tunisia",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202611-caf-champions-league-2026-27-group-stage-matchday-1-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League"
+  ],
+  "notes": "R-369: CAF Champions League 2026-27 group stage, NOT FINISHED when read: draw held 28 October 2026 in Cairo (printed); matchday 1 played, dates not printed (matchday windows run 27 November 2026 to 24 January 2027, so the date here is only the month, dateCertainty month). Group A: Esperance de Tunis (Tunisia), Petro de Luanda (Angola), Nouadhibou (Mauritania), Wiliete (Angola). Group B: Zamalek (Egypt), MC Alger (Algeria), Young Africans (Tanzania), Club Africain (Tunisia). Group C: RS Berkane (Morocco), Simba (Tanzania), Orlando Pirates (South Africa), Colombe Sportive (Cameroon). Group D: Pyramids (Egypt), Al Hilal (Sudan), Horoya (Guinea), Maghreb Fez (Morocco). Matchday 1 results: A Esperance de Tunis 3-0 Wiliete, Petro de Luanda 0-0 Nouadhibou; B Zamalek 1-0 Club Africain, MC Alger 1-0 Young Africans; C RS Berkane 4-1 Colombe Sportive, Simba 2-2 Orlando Pirates; D Pyramids 2-0 Maghreb Fez, Al Hilal 0-0 Horoya. Tables (team P W-D-L GF:GA Pts, each team 1 played, checked against the results): A Esperance 1-0-0 3:0 3, Petro 0-1-0 0:0 1, Nouadhibou 0-1-0 0:0 1, Wiliete 0-0-1 0:3 0; B Zamalek 1-0-0 1:0 3, MC Alger 1-0-0 1:0 3, Young Africans 0-0-1 0:1 0, Club Africain 0-0-1 0:1 0; C Berkane 1-0-0 4:1 3, Simba 0-1-0 2:2 1, Orlando Pirates 0-1-0 2:2 1, Colombe 0-0-1 1:4 0; D Pyramids 1-0-0 2:0 3, Al Hilal 0-1-0 0:0 1, Horoya 0-1-0 0:0 1, Maghreb Fez 0-0-1 0:2 0. Not yet played (per page): matchdays 2-6 to 24 January 2027, quarter-finals 26-28 February and 5-7 March 2027, semi-finals 9-11 and 16-18 April 2027, final 9-31 May 2027. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261121-cavalry-champions-canadian-premier-league-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-21",
+  "effective": "2026-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261121-cavalry-champions-canadian-premier-league-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Canadian_Premier_League_season"
+  ],
+  "notes": "R-369: Canadian Premier League 2026, champion Cavalry FC: final 21 November 2026, ATCO Field, Foothills County, Alberta, Cavalry FC 3-2 Atletico Ottawa, attendance 9,131; goals Warschewski 5' and 74', Camargo 47' (Cavalry); Klomp 65' (own goal) and Fleuriau Chateau 90+11' pen (Atletico Ottawa). Line-ups not printed. Semi-finals (two legs): Atletico Ottawa 5-4 Forge FC on aggregate (1 November 2-2, 7 November Forge 2-3 Ottawa); Cavalry FC 3-2 Supra du Quebec (1 November Supra 2-1 Cavalry, 7 November Cavalry 2-0 Supra). Final regular-season table (28 matches each; pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points; deductions not printed): 1 Cavalry FC 28p 18-6-4 58:23 60; 2 Forge FC 28p 17-7-4 49:22 58; 3 Atlético Ottawa 28p 13-4-11 42:45 43; 4 Supra du Québec 28p 11-5-12 47:50 38; 5 Vancouver FC 28p 10-7-11 39:37 37; 6 Inter Toronto 28p 7-9-12 42:65 30; 7 HFX Wanderers 28p 7-7-14 44:50 28; 8 Pacific FC 28p 2-9-17 33:62 15. Cavalry marked (S, C): regular-season leaders and champions; Forge FC marked (V), the page identifies Forge FC as the 2026 Canadian Championship winners (the final's result is not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261121-sacramento-republic-champions-usl-championship-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-21",
+  "effective": "2026-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261121-sacramento-republic-champions-usl-championship-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_USL_Championship_season"
+  ],
+  "notes": "R-369: USL Championship 2026, champion Sacramento Republic FC (second title): the USL Championship Final on 21 November 2026 (bracket label), Sacramento Republic FC 4-3 on penalties over Louisville City FC (the regulation score and the venue are not printed). Playoffs read so far (visible text only): conference quarter-finals 30 October East: Louisville City 1-0 Pittsburgh Riverhounds after extra time; Charleston Battery 1-1 Rhode Island FC after extra time, Charleston won 5-4 on penalties; Tampa Bay Rowdies 1-1 Miami FC after extra time, Miami won 5-4 on penalties; Detroit City 1-2 Hartford Athletic; West: El Paso Locomotive 2-1 San Antonio FC (30 October); Lexington SC 1-1 Colorado Springs Switchbacks after extra time, Colorado Springs won 5-4 on penalties (1 November); New Mexico United 2-0 Phoenix Rising (1 November). Conference semi-finals and finals not printed. Regular season (30 matches each; tables 'updated to matches played on October 24, 2026'; Tampa Bay Rowdies (S) are the Players' Shield winners): the tables as printed FAIL the checks in code: points agree with 3W+T for every club, but for the 25 clubs together goals for 1021 and goals against 1017, wins 272 and losses 271, so some printed cell is wrong (the East table also lists Birmingham Legion 30 points above Loudoun United 31). The goals are therefore not staged; W-D-L and points as printed (pos team P W-D-L Pts) East: 1 Tampa Bay Rowdies 30p 18-7-5 61; 2 Charleston Battery 30p 16-5-9 53; 3 Detroit City FC 30p 14-9-7 51; 4 Louisville City FC 30p 13-8-9 47; 5 Pittsburgh Riverhounds SC 30p 13-6-11 45; 6 Hartford Athletic 30p 10-13-7 43; 7 Rhode Island FC 30p 12-6-12 42; 8 Miami FC 30p 9-9-12 36; 9 Indy Eleven 30p 9-7-14 34; 10 Birmingham Legion FC 30p 6-12-12 30; 11 Loudoun United FC 30p 6-13-11 31; 12 Brooklyn FC 30p 5-6-19 21; 13 Sporting Club Jacksonville 30p 3-5-22 14. West: 1 New Mexico United 30p 15-7-8 52; 2 Sacramento Republic FC 30p 13-12-5 51; 3 El Paso Locomotive FC 30p 15-5-10 50; 4 Lexington SC 30p 14-6-10 48; 5 Colorado Springs Switchbacks FC 30p 13-8-9 47; 6 San Antonio FC 30p 11-12-7 45; 7 FC Tulsa 30p 11-10-9 43; 8 Phoenix Rising FC 30p 11-9-10 42; 9 Orange County SC 30p 10-9-11 39; 10 Oakland Roots SC 30p 9-11-10 38; 11 Las Vegas Lights FC 30p 10-6-14 36; 12 Monterey Bay FC 30p 6-6-18 24. Tiebreakers (printed): conference wins, conference goal difference, conference goals scored, head-to-head points, then others. No deductions printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2026-09-toluca-champions-leagues-cup-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-01",
+  "effective": "2026-09-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "mexico",
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2026-09-toluca-champions-leagues-cup-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Leagues_Cup"
+  ],
+  "notes": "R-369: Leagues Cup 2026 (4 August to 6 September 2026 as printed): champion Toluca, final Toluca 2-0 Monterrey; the final's date, venue, scorers and attendance are not printed (the schedule gives 6 September for the third-place play-off, no date for the final), so the date is the month (dateCertainty month). Semi-finals: Toluca 2-0 Leon; America 2-2 Monterrey, Monterrey won 5-4 on penalties (written '4-5 on penalties' on the page). Quarter-finals: Monterrey 2-1 Chicago Fire FC; Leon 3-0 Real Salt Lake; Toluca 2-0 Austin FC; America 2-0 Columbus Crew. League stage matchdays 4-6, 7-9 and 11-13 August, quarter-finals 25-27 August, semi-finals 1-2 September. A round of 16 is not printed; league-stage tables not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261021-st-louis-city-champions-us-open-cup-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-10-21",
+  "effective": "2026-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261021-st-louis-city-champions-us-open-cup-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_U.S._Open_Cup"
+  ],
+  "notes": "R-369: U.S. Open Cup 2026: the page lists St. Louis City SC as champion (first title) and Columbus Crew as runner-up, final on 21 October 2026 (schedule). The score, venue, scorers and attendance of the final, and all earlier rounds (a match day of 19-20 May is the only one printed) are not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260222-esteghlal-lead-persian-gulf-pro-league-2025-26-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-22",
+  "effective": "2026-02-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260222-esteghlal-lead-persian-gulf-pro-league-2025-26-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Persian_Gulf_Pro_League"
+  ],
+  "notes": "R-369: Persian Gulf Pro League 2025-26 (Iran), NOT COMPLETED: the infobox champion reads 'Not Completed' and the league is printed as suspended, the table is as of 22 February 2026; season dates printed 18 August 2025 to 27 February 2026. 16 clubs; the clubs have played unequal numbers of matches (21 to 23). Table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, order by points; goal sums not expected to balance with unequal matches played): 1 Esteghlal 22p 11-8-3 29:16 41; 2 Tractor 22p 10-9-3 30:12 39; 3 Sepahan 22p 11-6-5 24:13 39; 4 Gol Gohar 23p 11-6-6 26:19 39; 5 Persepolis 22p 9-7-6 23:19 34; 6 Chadormalou 22p 8-8-6 22:21 32; 7 Foolad 22p 7-10-5 21:16 31; 8 Fajr Sepasi 23p 8-6-9 25:27 30; 9 Kheybar 23p 7-8-8 22:24 29; 10 Malavan 22p 7-8-7 13:21 29; 11 Esteghlal Khuzestan 22p 6-7-9 16:23 25; 12 Paykan 23p 5-9-9 15:21 24; 13 Shams Azar 23p 3-13-7 15:19 22; 14 Aluminium Arak 22p 5-7-10 14:21 22; 15 Zob Ahan 21p 3-10-8 12:19 19; 16 Mes Rafsanjan 22p 3-6-13 13:29 15. Mes Rafsanjan are marked (R) relegated although the league is not completed; Sepahan's exclusion from the AFC play-offs for failing to obtain a club licence is footnoted; no deductions printed. Top scorer Amirhossein Hosseinzadeh (Tractor) 11 goals. Esteghlal, Tractor and Sepahan appear in the AFC Champions League Elite West table staged in R-369. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260427-al-sadd-champions-qatar-stars-league-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-04-27",
+  "effective": "2026-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260427-al-sadd-champions-qatar-stars-league-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Qatar_Stars_League"
+  ],
+  "notes": "R-369: Qatar Stars League 2025-26, champion Al Sadd (19th title); the date the title was secured is not printed. Season dates printed 14 August 2025 to 27 April 2026 (infobox); the article body gives 17 April 2026 as the conclusion, so the page contradicts itself (the later date is used). 12 clubs, 22 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 Al Sadd 22p 14-3-5 56:30 45; 2 Al-Shamal 22p 12-4-6 39:28 40; 3 Al-Rayyan 22p 11-5-6 46:32 38; 4 Al-Gharafa 22p 11-3-8 36:36 36; 5 Al Duhail 22p 9-6-7 40:27 33; 6 Qatar SC 22p 9-5-8 34:32 32; 7 Al-Arabi 22p 9-5-8 37:41 32; 8 Al-Wakrah 22p 7-6-9 32:36 27; 9 Al Ahli 22p 8-2-12 34:43 26; 10 Al-Sailiya 22p 6-4-12 25:38 22; 11 Al Shahaniya 22p 6-3-13 22:39 21; 12 Umm Salal 22p 6-2-14 37:56 20. Al-Rayyan and Al Duhail separate by points; Qatar SC and Al-Arabi level on 32 (order as printed). Al Sadd to the AFC Champions League Elite league stage; Al-Rayyan to Champions League Two group stage; Al-Gharafa to Elite as winners of the 2026 Amir of Qatar Cup (note a); Al Duhail to the GFF Gulf Club Champions League group stage; Al Shahaniya (O) in the relegation play-off; Umm Salal (R) relegated to Qatar Stars League 2. Top scorer Roger Guedes (Al-Rayyan) 20 goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260516-al-ain-champions-uae-pro-league-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-16",
+  "effective": "2026-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260516-al-ain-champions-uae-pro-league-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UAE_Pro_League"
+  ],
+  "notes": "R-369: UAE Pro League 2025-26, champion Al Ain (15th league title; date secured not printed). Season dates printed 16 August 2025 to 16 May 2026. 14 clubs, 26 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 Al Ain 26p 21-5-0 62:18 68; 2 Shabab Al Ahli 26p 17-7-2 60:18 58; 3 Al Wasl 26p 14-6-6 39:29 48; 4 Al Jazira 26p 13-5-8 46:30 44; 5 Al Wahda 26p 10-10-6 38:26 40; 6 Al Nasr 26p 9-11-6 36:34 38; 7 Ajman 26p 9-5-12 27:34 32; 8 Sharjah 26p 8-5-13 35:47 29; 9 Khor Fakkan 26p 6-9-11 35:45 27; 10 Baniyas 26p 7-6-13 29:43 27; 11 Kalba 26p 5-9-12 29:45 24; 12 Al Dhafra 26p 6-4-16 28:52 22; 13 Al Bataeh 26p 4-9-13 24:37 21; 14 Dibba 26p 5-5-16 25:55 20. Khor Fakkan rank above Baniyas on head-to-head points (7 to 4, printed). Al Bataeh (13th) and Dibba (14th) relegated to UAE Division 1. Top scorer Kodjo Fo-Doh Laba (Al Ain): 25 goals in the infobox, 22 in the scorers table as of 6 May 2026 (conflict). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260514-club-africain-champions-tunisian-ligue-1-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-14",
+  "effective": "2026-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260514-club-africain-champions-tunisian-ligue-1-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tunisian_Ligue_Professionnelle_1"
+  ],
+  "notes": "R-369: Tunisian Ligue Professionnelle 1 2025-26, champion Club Africain (14th title), secured on 10 May 2026 with one game to spare (printed); season dates printed 9 August 2025 to 14 May 2026. 16 clubs, 30 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 Club Africain 30p 19-9-2 43:10 66; 2 Espérance de Tunis 30p 18-9-3 45:11 63; 3 CS Sfaxien 30p 18-8-4 44:13 62; 4 Stade Tunisien 30p 12-12-6 28:14 48; 5 US Monastir 30p 11-12-7 28:19 45; 6 ES Zarzis 30p 11-8-11 30:28 41; 7 Étoile du Sahel 30p 11-8-11 28:30 41; 8 ES Métlaoui 30p 9-13-8 19:25 40; 9 JS El Omrane 30p 10-6-14 24:33 36; 10 US Ben Guerdane 30p 8-11-11 18:22 35; 11 AS Marsa 30p 11-2-17 26:33 35; 12 CA Bizertin 30p 8-9-13 18:29 33; 13 Olympique Béja 30p 9-5-16 18:39 32; 14 JS Kairouan 30p 9-4-17 20:41 31; 15 AS Soliman 30p 6-9-15 15:31 27; 16 AS Gabès 30p 3-9-18 11:37 18. Notes printed: ES Zarzis above Etoile du Sahel on head-to-head goal difference (+1 v -1); US Ben Guerdane above AS Marsa on goal difference (-4 v -7). Club Africain to the CAF Champions League; CS Sfaxien and ES Zarzis to the Confederation Cup; JS Kairouan, AS Soliman and AS Gabes relegated to Ligue 2. Top scorer Firas Chaouat (Club Africain) 15. Club Africain and Esperance de Tunis are in the CAF Champions League 2026-27 group stage staged in R-369. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260606-mc-alger-champions-algerian-ligue-1-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-06-06",
+  "effective": "2026-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260606-mc-alger-champions-algerian-ligue-1-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Algerian_Ligue_Professionnelle_1"
+  ],
+  "notes": "R-369: Algerian Ligue Professionnelle 1 2025-26, champion MC Alger (date secured not printed); season dates printed 21 August 2025 to 6 June 2026. 16 clubs, 30 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points) (source printed as lfp.dz; no deductions printed): 1 MC Alger 30p 20-5-5 41:18 65; 2 JS Saoura 30p 16-7-7 40:26 55; 3 CR Belouizdad 30p 14-11-5 47:24 53; 4 MC Oran 30p 14-7-9 36:31 49; 5 JS Kabylie 30p 11-12-7 40:31 45; 6 Olympique Akbou 30p 12-9-9 34:31 45; 7 USM Khenchela 30p 12-8-10 37:37 44; 8 ES Ben Aknoun 30p 11-10-9 41:39 43; 9 CS Constantine 30p 11-10-9 35:30 43; 10 USM Alger 30p 8-15-7 34:29 39; 11 ES Sétif 30p 10-9-11 33:36 39; 12 MB Rouissat 30p 9-9-12 30:35 36; 13 ASO Chlef 30p 9-7-14 26:31 34; 14 Paradou AC 30p 7-3-20 35:54 24; 15 ES Mostaganem 30p 4-7-19 18:52 19; 16 MC El Bayadh 30p 2-11-17 17:40 17. Tie-break rules printed: points, head-to-head points, head-to-head goal difference, first-half goal difference, first-half goals, fair play, play-off. MC Alger to the CAF Champions League; CR Belouizdad and USM Alger (Algerian Cup winners 2025-26, note a) to the Confederation Cup; Paradou AC, ES Mostaganem and MC El Bayadh relegated to Ligue 2. Top scorer Aymen Mahious 14. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260510-buriram-united-champions-thai-league-1-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-10",
+  "effective": "2026-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260510-buriram-united-champions-thai-league-1-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Thai_League_1"
+  ],
+  "notes": "R-369: Thai League 1 2025-26, champion Buriram United (12th title; date secured not printed); season dates printed 15 August 2025 to 10 May 2026. 16 clubs listed as a 30-match season in the table read. The page text read cut off at the 16th row: Kanchanaburi Power 30 played, 4 wins, 11 draws, 15 losses printed, goals and points not printed. Rows 1-15 (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, order by points): 1 Buriram United 30p 22-4-4 76:31 70; 2 Port 30p 18-6-6 59:23 60; 3 Ratchaburi 30p 18-5-7 55:30 59; 4 BG Pathum United 30p 14-10-6 45:29 52; 5 Bangkok United 30p 13-11-6 43:32 50; 6 PT Prachuap 30p 11-12-7 39:37 45; 7 Chiangrai United 30p 9-13-8 36:37 40; 8 Chonburi 30p 10-9-11 38:41 39; 9 Rayong 30p 9-10-11 44:49 37; 10 Ayutthaya United 30p 8-8-14 34:50 32; 11 Uthai Thani 30p 7-10-13 39:44 31; 12 Lamphun Warriors 30p 4-17-9 35:47 29; 13 Sukhothai 30p 6-10-14 23:42 28; 14 Muangthong United 30p 6-8-16 27:52 26; 15 Nakhon Ratchasima 30p 6-6-18 20:44 24. Muangthong United, Nakhon Ratchasima and Kanchanaburi Power marked (R) relegated to Thai League 2. Buriram United to the AFC Champions League Elite league stage and the ASEAN Club Championship group stage; BG Pathum United to Champions League Two. Top scorer Guilherme Bissoli 23 goals. Buriram United, Port and Ratchaburi appear in the AFC Champions League Elite East table staged in R-369. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261202-neftchi-lead-uzbekistan-super-league-2026-unfinished",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-12-02",
+  "effective": "2026-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261202-neftchi-lead-uzbekistan-super-league-2026-unfinished",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Uzbekistan_Super_League"
+  ],
+  "notes": "R-369: Uzbekistan Super League 2026, NOT FINISHED (or its end not printed) when read: the table is 'updated to matches played on 2 December 2026'; the page prints no champion; Neftchi first, marked (Q) for the AFC Champions League Elite league stage. Season start 27 February 2026. Statistics dates on the page conflict (19 April, 10 September and 2 December 2026). 16 clubs; clubs have 29 or 30 played. Table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, order by points; the goals do not balance because of the unequal matches played): 1 Neftchi 30p 20-5-5 69:29 65; 2 Pakhtakor 29p 18-8-3 51:29 62; 3 Navbahor 29p 17-7-5 50:29 58; 4 Nasaf 29p 14-9-6 44:23 51; 5 Lokomotiv 29p 14-7-8 47:35 49; 6 OKMK 29p 13-6-10 38:39 45; 7 Bukhara 29p 12-8-9 41:34 44; 8 Dinamo 29p 10-8-11 44:43 38; 9 Qizilqum 29p 11-5-13 27:34 38; 10 Sogdiana 29p 10-6-13 47:54 36; 11 Andijon 29p 10-5-14 33:39 35; 12 Surkhon 29p 7-11-11 20:31 32; 13 Khorazm 29p 7-9-13 25:38 30; 14 Bunyodkor 29p 9-2-18 29:50 29; 15 Kokand 1912 29p 5-9-15 26:42 24; 16 Mash'al 30p 2-3-25 15:57 9. Printed marks: Pakhtakor (Q) to the AFC Champions League Two group stage; Navbahor (T) to the Silk Way Cup group stage; Surkhon, Khorazm (A), Bunyodkor (A) and Kokand 1912 (A) under 'Relegation play-off'; Mash'al (R) relegated. Top scorer Ljupcho Doriev (Sogdiana) 14 goals as of 10 September 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260521-east-bengal-champions-indian-super-league-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-21",
+  "effective": "2026-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260521-east-bengal-champions-indian-super-league-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_Super_League"
+  ],
+  "notes": "R-369: Indian Super League 2025-26 (season 14 February to 21 May 2026, printed), champion East Bengal (1st ISL title, 4th Indian title; date secured not printed). First season with no post-season ISL Cup playoffs (printed). 14 clubs, 13 matches each. Table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 East Bengal 13p 7-5-1 30:11 26; 2 Mohun Bagan 13p 7-5-1 23:9 26; 3 Mumbai City 13p 7-4-2 17:9 25; 4 Bengaluru 13p 6-5-2 18:12 23; 5 Jamshedpur 13p 6-4-3 15:10 22; 6 Punjab 13p 6-4-3 18:12 22; 7 Goa 13p 5-5-3 15:11 20; 8 Kerala Blasters 13p 5-2-6 15:17 17; 9 NorthEast United 13p 4-4-5 16:21 16; 10 Inter Kashi 13p 3-4-6 11:17 13; 11 Odisha 13p 2-5-6 14:22 11; 12 Delhi 13p 2-5-6 13:17 11; 13 Chennaiyin 13p 2-3-8 9:21 9; 14 Mohammedan 13p 0-3-10 7:32 3. East Bengal above Mohun Bagan on 26 points as printed (the tie-break is not shown on those two rows); Jamshedpur above Punjab on head-to-head points (3 to 0), Odisha above Delhi (3 to 0). East Bengal to the AFC Champions League Two qualifying play-offs, and Goa as 2025-26 AIFF Super Cup winners; Mohammedan (R) relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260524-enugu-rangers-champions-nigeria-premier-football-league-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-24",
+  "effective": "2026-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260524-enugu-rangers-champions-nigeria-premier-football-league-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Nigeria_Premier_Football_League"
+  ],
+  "notes": "R-369: Nigeria Premier Football League 2025-26, champion Enugu Rangers (9th title), crowned on the final matchday (24 May 2026, the season end) after beating Ikorodu City away at Lagos; the match date is not printed; season dates printed 22 August 2025 to 24 May 2026. 20 clubs, 38 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D minus printed deductions = Pts, order by points): 1 Enugu Rangers 38p 19-11-8 47:27 68; 2 Rivers United 38p 19-10-9 44:31 67; 3 Shooting Stars 38p 18-6-14 41:40 60; 4 Ikorodu City 38p 16-10-12 43:39 58; 5 Bendel Insurance 38p 14-14-10 44:38 56; 6 Nasarawa United 38p 16-8-14 37:34 56; 7 Abia Warriors 38p 16-7-15 31:34 55; 8 Barau 38p 13-13-12 34:30 52; 9 Katsina United 38p 14-10-14 36:39 52; 10 Plateau United 38p 15-5-18 39:40 50; 11 Enyimba 38p 13-10-15 44:42 49; 12 Kun Khalifat 38p 13-10-15 42:40 49; 13 Warri Wolves 38p 13-10-15 36:41 49; 14 Niger Tornadoes 38p 13-9-16 37:36 48; 15 Kano Pillars 38p 15-6-17 34:39 48; 16 Kwara United 38p 13-11-14 32:36 47; 17 Remo Stars 38p 14-5-19 42:47 47; 18 El-Kanemi Warriors 38p 13-8-17 27:46 47; 19 Bayelsa United 38p 11-10-17 37:42 43; 20 Wikki Tourists 38p 9-13-16 36:48 40. Printed deductions: Kano Pillars and Kwara United were each docked 3 points and 3 goals for match violence (the points check agrees: 15 wins and 6 draws less 3 = 48 for Kano, 13 and 11 less 3 = 47 for Kwara); the printed goals for already appear net of the 3 goals: goals for total 763 plus 6 deducted goals = 769 = goals against total 769 (checked in code), sum of wins 287 = sum of losses 287. Wikki Tourists, Bayelsa United, El-Kanemi Warriors and Remo Stars relegated. Top scorers tied on 14: Jonathan Mairiga (Wikki Tourists), Victor Mbaoma (Remo Stars), Godwin Obaje (Enugu Rangers). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260602-al-quwa-al-jawiya-champions-iraq-stars-league-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-06-02",
+  "effective": "2026-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260602-al-quwa-al-jawiya-champions-iraq-stars-league-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Iraq_Stars_League"
+  ],
+  "notes": "R-369: Iraq Stars League 2025-26 (13 September 2025 to 2 June 2026, relegation play-off 8-13 June 2026), champion Al-Quwa Al-Jawiya (8th title), clinched with a 2-0 away win at Naft Maysan in the penultimate round (date not printed). 20 clubs, 38 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 Al-Quwa Al-Jawiya 38p 27-8-3 62:28 89; 2 Al-Shorta 38p 25-7-6 71:29 82; 3 Erbil 38p 23-10-5 59:32 79; 4 Al-Zawraa 38p 17-15-6 50:32 66; 5 Al-Karma 38p 17-14-7 53:26 65; 6 Al-Talaba 38p 18-11-9 53:38 65; 7 Al-Karkh 38p 16-12-10 51:41 60; 8 Newroz 38p 16-6-16 48:47 54; 9 Zakho 38p 14-11-13 49:45 53; 10 Duhok 38p 13-11-14 44:45 50; 11 Al-Naft 38p 11-15-12 33:34 48; 12 Diyala 38p 13-9-16 39:46 48; 13 Al-Mosul 38p 11-14-13 46:49 47; 14 Al-Gharraf 38p 11-11-16 40:43 44; 15 Al-Minaa 38p 10-12-16 41:47 42; 16 Naft Maysan 38p 11-9-18 46:58 42; 17 Al-Kahrabaa 38p 12-5-21 47:56 41; 18 Amanat Baghdad 38p 10-7-21 47:68 37; 19 Al-Najaf 38p 7-4-27 33:70 25; 20 Al-Qasim 38p 0-5-33 20:98 5. Al-Naft above Diyala and Al-Minaa above Naft Maysan on equal points as printed. Amanat Baghdad, Al-Najaf and Al-Qasim marked (R); the page says Amanat Baghdad lost the relegation play-off to Karbala (0-1 away, 1-0 home, 2-0 on aggregate as printed, which does not add up: the play-off score line is staged as printed). Top scorer Sherzod Temirov (Erbil) 28 goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260607-cong-an-hanoi-champions-v-league-1-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-06-07",
+  "effective": "2026-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260607-cong-an-hanoi-champions-v-league-1-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_V.League_1"
+  ],
+  "notes": "R-369: V.League 1 2025-26 (15 August 2025 to 7 June 2026, printed as concluded on 7 June), champion Cong An Hanoi (2nd V.League title, 3rd Vietnamese title), champions 'with just 3 games to spare' (date not printed). 14 clubs, 26 matches each. Final table (pos team P W-D-L GF:GA Pts), checked in code (W+D+L = P, 3W+D = Pts, sum GF = sum GA, sum W = sum L, order by points); no deductions printed: 1 Cong An Hanoi 26p 20-4-2 58:22 64; 2 The Cong-Viettel 26p 15-9-2 39:21 54; 3 Ninh Binh 26p 15-6-5 53:31 51; 4 Hanoi FC 26p 14-4-8 48:30 46; 5 Cong An Ho Chi Minh City 26p 10-6-10 28:36 36; 6 Thep Xanh Nam Dinh 26p 9-8-9 33:32 35; 7 Haiphong 26p 9-5-12 37:36 32; 8 Hong Linh Ha Tinh 26p 7-8-11 15:29 29; 9 Song Lam Nghe An 26p 7-6-13 27:40 27; 10 Hoang Anh Gia Lai 26p 6-8-12 24:37 26; 11 Dong A Thanh Hoa 26p 5-10-11 26:38 25; 12 SHB Da Nang 26p 5-9-12 33:39 24; 13 PVF-CAND 26p 5-9-12 26:44 24; 14 Becamex Ho Chi Minh City 26p 6-6-14 31:43 24. The last three are level on 24 points and ranked on head-to-head points (printed: SHB Da Nang 10, PVF-CAND 5, Becamex Ho Chi Minh City 1). Cong An Hanoi to the AFC Champions League Elite preliminary stage and the ASEAN Club Championship group stage; The Cong-Viettel to Champions League Two; Cong An Ho Chi Minh City (Vietnamese Cup winners) to the ASEAN Club Championship. Becamex Ho Chi Minh City relegated to V.League 2; PVF-CAND lost the relegation play-off on 12 June 2026 to Bac Ninh (1-1 at Ha Tinh Stadium, Bac Ninh won 5-4 on penalties) and were relegated, Bac Ninh promoted. Top scorer Alan Grafite 16 goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20260523-persib-champions-super-league-indonesia-2025-26",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-23",
+  "effective": "2026-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260523-persib-champions-super-league-indonesia-2025-26",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indonesia_Super_League"
+  ],
+  "notes": "R-369: Indonesian Super League 2025-26 (8 August 2025 to 23 May 2026, printed as concluded), champion Persib (4th Super League title, 10th Indonesian title); the date secured is not printed. Relegated per the page: PSBS, Semen Padang and Persis (named 'Persis' in the infobox). Top scorer David da Silva 23 goals. The league table was not in the text read, so no table is staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-20261021-forge-fc-win-canadian-championship-2026",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-10-21",
+  "effective": "2026-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20261021-forge-fc-win-canadian-championship-2026",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Canadian_Championship"
+  ],
+  "notes": "R-369: Canadian Championship 2026, final on 21 October 2026, 19:00 EDT, Saputo Stadium, Montreal: CF Montreal 1-1 Forge FC after extra time, Forge FC won 4-2 on penalties; goals Rios 49' (CF Montreal), Batisse 45+6' (Forge FC); attendance 14,081. Semi-finals (two legs): Vancouver Whitecaps FC 2-3 CF Montreal (1-1 on 2 September, 1-2 on 16 September); FC Supra du Quebec 1-2 Forge FC (1-1 on 1 September, 0-1 on 15 September). Quarter-finals (two legs): Vancouver Whitecaps FC 5-2 Cavalry FC (4-1, 1-1); Vancouver FC 2-4 CF Montreal (1-2, 1-2; the page's quarter-final table prints the second leg as 1-2 while the match section gives CF Montreal 2-1 Vancouver FC, the aggregate 4-2 agrees with the match section); CS Saint-Laurent 2-3 Forge FC (1-1, 2-1); FC Supra du Quebec 6-4 Atletico Ottawa (3-1, 3-3). Preliminary round (single matches): Toronto FC 1-3 Atletico Ottawa; CF Montreal 5-0 Calgary Blizzard SC; FC Supra du Quebec 3-1 Woodbridge Strikers; Forge FC 4-0 HFX Wanderers FC; Pacific FC 1-3 Cavalry FC; Inter Toronto FC 0-1 CS Saint-Laurent; Vancouver FC 2-0 Langley United; Vancouver Whitecaps FC bye. Line-ups not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202609-concacaf-nations-league-2026-27-league-a-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-23",
+  "effective": "2026-09-23",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "nicaragua",
+    "haiti",
+    "costa-rica",
+    "dominican-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202609-concacaf-nations-league-2026-27-league-a-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CONCACAF_Nations_League"
+  ],
+  "notes": "R-369: CONCACAF Nations League 2026-27, League A Group A (Curacao, Trinidad and Tobago, Nicaragua, Haiti, Dominican Republic, Costa Rica), window 23 September to 6 October 2026 (printed), 12 matches, all played: Curaçao 1-0 Trinidad and Tobago; Curaçao 6-1 Nicaragua; Haiti 2-0 Costa Rica; Haiti 3-2 Trinidad and Tobago; Dominican Republic 1-4 Haiti; Dominican Republic 3-2 Nicaragua; Costa Rica 3-4 Curaçao; Costa Rica 2-0 Haiti; Trinidad and Tobago 1-1 Curaçao; Trinidad and Tobago 1-2 Dominican Republic; Nicaragua 1-2 Dominican Republic; Nicaragua 0-3 Costa Rica. Derived table: 1 Curaçao 4p 3-1-0 12:5 10; 2 Haiti 4p 3-0-1 9:5 9; 3 Dominican Republic 4p 3-0-1 8:8 9; 4 Costa Rica 4p 2-0-2 8:6 6; 5 Trinidad and Tobago 4p 0-1-3 4:7 1; 6 Nicaragua 4p 0-0-4 4:14 0. The page prints the results as a list without per-match dates (only the window); the printed table itself was not in the text read, so the table below is derived in code from the printed scores (P W-D-L GF:GA Pts, order by points, goal difference, goals scored: a derived order, not the printed one) and checked (W+D+L = P, sum GF = sum GA). Scores are listed home team first as in the match-page links (assumed by the page reading, not printed as such). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202609-concacaf-nations-league-2026-27-league-a-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-23",
+  "effective": "2026-09-23",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "suriname",
+    "el-salvador",
+    "jamaica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202609-concacaf-nations-league-2026-27-league-a-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CONCACAF_Nations_League"
+  ],
+  "notes": "R-369: CONCACAF Nations League 2026-27, League A Group B (Guatemala, Suriname, El Salvador, Jamaica, Honduras, Martinique), window 23 September to 6 October 2026 (printed), 12 matches, all played: Guatemala 1-0 Suriname; Guatemala 6-0 El Salvador; Jamaica 3-2 Guatemala; Jamaica 0-1 Honduras; Suriname 0-0 Guatemala; Suriname 2-1 Martinique; Honduras 1-1 Jamaica; Honduras 2-3 Suriname; Martinique 2-1 Honduras; Martinique 1-1 El Salvador; El Salvador 0-2 Jamaica; El Salvador 3-1 Martinique. Derived table: 1 Guatemala 4p 2-1-1 9:3 7; 2 Jamaica 4p 2-1-1 6:4 7; 3 Suriname 4p 2-1-1 5:4 7; 4 Honduras 4p 1-1-2 5:6 4; 5 Martinique 4p 1-1-2 5:7 4; 6 El Salvador 4p 1-1-2 4:10 4. The page prints the results as a list without per-match dates (only the window); the printed table itself was not in the text read, so the table below is derived in code from the printed scores (P W-D-L GF:GA Pts, order by points, goal difference, goals scored: a derived order, not the printed one) and checked (W+D+L = P, sum GF = sum GA). Scores are listed home team first as in the match-page links (assumed by the page reading, not printed as such). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202611-concacaf-nations-league-2026-27-league-a-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-11-12",
+  "effective": "2026-11-12",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "panama",
+    "canada",
+    "mexico",
+    "united-states",
+    "haiti",
+    "jamaica",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202611-concacaf-nations-league-2026-27-league-a-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CONCACAF_Nations_League"
+  ],
+  "notes": "R-369: CONCACAF Nations League 2026-27, League A quarter-finals, two legs, first legs 12-14 November and second legs 15-17 November 2026 (printed windows; per-match dates not printed). Results, legs in the table's order with the first-named team first: Curacao v Panama 0-0, 0-2 (Panama through, 0-2); Guatemala v Canada 2-3, 1-4 (Canada through, 3-7); Haiti v United States 0-6, 0-2 (United States through, 0-8); Jamaica v Mexico 3-2, 0-1 (aggregate 3-3 on away goals as printed, Mexico through per the page's bolding; the page prints 'a'). Semi-finals and final not played/printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202609-concacaf-nations-league-2026-27-league-b-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-24",
+  "effective": "2026-09-24",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "guyana",
+    "dominica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202609-concacaf-nations-league-2026-27-league-b-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CONCACAF_Nations_League"
+  ],
+  "notes": "R-369: CONCACAF Nations League 2026-27, League B Group A (Guyana, Puerto Rico, Dominica, Cayman Islands), window 24 September to 17 November 2026 (printed), 12 matches, all played: Guyana 4-2 Puerto Rico; Guyana 8-1 Dominica; Guyana 2-0 Cayman Islands; Puerto Rico 0-1 Guyana; Puerto Rico 4-2 Dominica; Puerto Rico 1-0 Cayman Islands; Dominica 1-5 Guyana; Dominica 0-2 Puerto Rico; Dominica 5-0 Cayman Islands; Cayman Islands 0-6 Guyana; Cayman Islands 0-3 Puerto Rico; Cayman Islands 0-0 Dominica. Derived table: 1 Guyana 6p 6-0-0 26:4 18; 2 Puerto Rico 6p 4-0-2 12:7 12; 3 Dominica 6p 1-1-4 9:19 4; 4 Cayman Islands 6p 0-1-5 0:17 1. The page prints the results as a list without per-match dates (only the window); the printed table itself was not in the text read, so the table below is derived in code from the printed scores (P W-D-L GF:GA Pts, order by points, goal difference, goals scored: a derived order, not the printed one) and checked (W+D+L = P, sum GF = sum GA). Scores are listed home team first as in the match-page links (assumed by the page reading, not printed as such). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-202609-concacaf-nations-league-2026-27-league-b-group-b-partial",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-09-24",
+  "effective": "2026-09-24",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "saint-lucia",
+    "barbados"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-202609-concacaf-nations-league-2026-27-league-b-group-b-partial",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_CONCACAF_Nations_League"
+  ],
+  "notes": "R-369: CONCACAF Nations League 2026-27, League B Group B (Saint Lucia, Guadeloupe, Barbados, Bermuda), PARTIAL: the page text read is cut off, so only six of the matches are printed: Saint Lucia 3-0 Guadeloupe; Saint Lucia 2-0 Barbados; Saint Lucia 5-2 Bermuda; Guadeloupe 0-1 Saint Lucia; Guadeloupe 2-2 Barbados; Guadeloupe 4-1 Bermuda. Barbados v Bermuda and the rest are not printed. Derived partial table (matches printed only): 1 Saint Lucia 4p 4-0-0 11:2 12; 2 Guadeloupe 4p 1-1-2 6:7 4; 3 Barbados 2p 0-1-1 2:4 1; 4 Bermuda 2p 0-0-2 3:9 0. The page prints the results as a list without per-match dates (only the window); the printed table itself was not in the text read, so the table below is derived in code from the printed scores (P W-D-L GF:GA Pts, order by points, goal difference, goals scored: a derived order, not the printed one) and checked (W+D+L = P, sum GF = sum GA). Scores are listed home team first as in the match-page links (assumed by the page reading, not printed as such). League B Groups C and D, League C and the play-in were not in the text read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+ }
+]
