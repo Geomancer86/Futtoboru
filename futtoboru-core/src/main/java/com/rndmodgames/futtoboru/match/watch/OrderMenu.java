@@ -1,0 +1,74 @@
+package com.rndmodgames.futtoboru.match.watch;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
+import com.rndmodgames.futtoboru.match.ecs.body.Shape;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * ECS-CMD: the orders a manager may give on a watched ECS match, and which of them the era lets him give now. In an era
+ * whose bench gives no orders in play ({@code rules.benchOrders} 0, 1888: B-19 V9) a new shape or style is offered only
+ * at the interval (or before the kick-off); an instruction goes through the captain at the next dead ball in every era.
+ * The order itself goes through the match's logged command path ({@code Live.order}), so a re-watch replays it. Pure.
+ */
+public final class OrderMenu {
+
+    /** One order on the menu: a shape, a style or an instruction (ordinal {@code arg}). */
+    public record Choice(MatchCommand.Kind kind, int arg) {
+    }
+
+    private OrderMenu() {
+    }
+
+    /** Every order, in the panel's order: the shapes, the styles, then the instructions ("none" first). */
+    public static List<Choice> all() {
+        List<Choice> out = new ArrayList<>();
+        for (Shape s : Shape.values()) {
+            out.add(new Choice(MatchCommand.Kind.SHAPE, s.ordinal()));
+        }
+        for (TeamStyle s : TeamStyle.values()) {
+            out.add(new Choice(MatchCommand.Kind.STYLE, s.ordinal()));
+        }
+        for (TeamInstruction i : TeamInstruction.values()) {
+            out.add(new Choice(MatchCommand.Kind.INSTRUCTION, i.ordinal()));
+        }
+        return out;
+    }
+
+    /** Whether the era keeps shape and style for the interval: the voice layer on and no bench orders in play. */
+    public static boolean intervalOnly(boolean voiceEnabled, int benchOrders) {
+        return voiceEnabled && benchOrders == 0;
+    }
+
+    /** Whether an order of {@code kind} may be given now: at the break every order, in play as the era allows. */
+    public static boolean open(MatchCommand.Kind kind, boolean intervalOnly, boolean atBreak) {
+        return switch (kind) {
+            case INSTRUCTION -> true;
+            case SHAPE, STYLE -> !intervalOnly || atBreak;
+            default -> false;
+        };
+    }
+
+    /** The orders open now, in the panel's order. */
+    public static List<Choice> open(boolean intervalOnly, boolean atBreak) {
+        List<Choice> out = new ArrayList<>();
+        for (Choice c : all()) {
+            if (open(c.kind(), intervalOnly, atBreak)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /** The words on an order's button ("No instruction" for none). */
+    public static String label(Choice c) {
+        if (c.kind() == MatchCommand.Kind.INSTRUCTION && c.arg() == TeamInstruction.NONE.ordinal()) {
+            return LanguageModLoader.getValue("watch_order_none");
+        }
+        return MatchWatchView.orderLabel(c.kind(), c.arg());
+    }
+}

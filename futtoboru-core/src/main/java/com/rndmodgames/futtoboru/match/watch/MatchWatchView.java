@@ -185,6 +185,14 @@ public final class MatchWatchView {
     /** WATCH-QOL: the part of the stats panel the swap rebuilds (the team talk under it keeps its choice) */
     private final VisTable statsBody = new VisTable();
     private final VisTextButton menButton = new VisTextButton("");
+    /** ECS-CMD: the half-time panel shows the orders for the second half instead of the stats (key O) */
+    private boolean ordersView;
+    private final VisTextButton ordersButton = new VisTextButton("");
+    /** ECS-CMD: the half-time orders panel while it is open, else null */
+    private OrdersGrid halfOrders;
+    /** ECS-CMD (D46): the judgement of the instruction in force, words and stars, under the dock's orders */
+    private final VisTable orderJudgement = new VisTable();
+    private int orderJudgementBand = -1;
     /** the open stats panel carries the half-time talk (the men's list gets less room) */
     private boolean statsTalks;
     /** WATCH-QOL: the engine this match is played on, under the clock */
@@ -365,6 +373,13 @@ public final class MatchWatchView {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 toggleMenView();
+            }
+        });
+        tip(ordersButton, "watch_tip_orders_half"); // ECS-CMD: the half-time panel's orders for the second half
+        ordersButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleOrdersView();
             }
         });
         scroll = new VisScrollPane(lines);
@@ -803,26 +818,45 @@ public final class MatchWatchView {
         t.add(orderButton(LanguageModLoader.getValue("watch_order_man"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.MAN_FOR_MAN.ordinal())).colspan(3).growX().row();
         orderNote.setWrap(true);
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
-        t.add(orderNote).colspan(3).growX();
+        t.add(orderNote).colspan(3).growX().row();
+        t.add(orderJudgement).colspan(3).left();
         return t;
     }
 
     /** B-19 V9: the era's bench rule lets shape and style change only at the interval (1888: no touchline orders). */
     private boolean intervalOnly() {
         com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = live.world().params().voice;
-        return vp.enabled && vp.benchOrders == 0;
+        return OrderMenu.intervalOnly(vp.enabled, vp.benchOrders);
     }
 
-    /** B-19 V9: a shape or style button says, on hover, that the era keeps such changes for the interval. */
-    private VisTextButton intervalTip(VisTextButton b) {
-        return intervalOnly() ? com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "watch_order_interval_tip") : b;
+    /** ECS-CMD: the break, when every order is open: before the kick-off, the half-time scene and the half-time panel. */
+    private boolean atBreak() {
+        return live.ticksDone() == 0 || halfTimeActive()
+                || statsPanel.isVisible() && statsMode == StatsMode.HALF_TIME;
+    }
+
+    /** B-19 V9: kept for the layout; the why and the era's interval note are attached by orderButton (ECS-CMD). */
+    private static VisTextButton intervalTip(VisTextButton b) {
+        return b;
     }
 
     private VisTextButton orderButton(String label, MatchCommand.Kind kind, int arg) {
         VisTextButton b = orderButton(label, () -> order(kind, arg));
         orderKinds.add(kind);
         orderArgs.add(arg);
-        return b;
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tipText(b, whyText(kind, arg, intervalOnly()));
+    }
+
+    /**
+     * ECS-CMD: an order button's tooltip: what it makes the side do, and (B-19 V9) for a shape or style in an era whose
+     * bench gives no orders in play, that it is open only at the interval.
+     */
+    static String whyText(MatchCommand.Kind kind, int arg, boolean intervalOnly) {
+        String why = LanguageModLoader.getValue(OrderAdvice.whyKey(kind, arg));
+        if (kind != MatchCommand.Kind.INSTRUCTION && intervalOnly) {
+            why = why + "\n\n" + LanguageModLoader.getValue("watch_order_interval_tip");
+        }
+        return why;
     }
 
     private VisTextButton orderButton(String label, Runnable action) {
@@ -851,13 +885,54 @@ public final class MatchWatchView {
     /** D-12: the order buttons show what is in force and what waits for the next restart, read from the engine. */
     void refreshOrders() {
         EcsMatchEngine.OrderState st = live.orderState(managerSide);
+        boolean interval = intervalOnly();
+        boolean atBreak = atBreak();
         for (int i = 0; i < ordersButtons.size() && i < orderKinds.size(); i++) {
             OrdersMarks.Mark m = OrdersMarks.mark(st, orderKinds.get(i), orderArgs.get(i));
             VisTextButton b = ordersButtons.get(i);
             b.setChecked(m != OrdersMarks.Mark.OFF);
             b.setText(m == OrdersMarks.Mark.WAITING ? orderLabels.get(i) + " ..." : orderLabels.get(i));
+            // ECS-CMD: only the orders the era allows now (1888: shape and style at the break)
+            b.setDisabled(session.readOnly() || !OrderMenu.open(orderKinds.get(i), interval, atBreak));
         }
-        orderNote.setText(LanguageModLoader.getValue(OrdersMarks.noteKey(st, intervalOnly())));
+        orderNote.setText(LanguageModLoader.getValue(OrdersMarks.noteKey(st, interval)));
+        int instruction = st.pendingInstruction() >= 0 ? st.pendingInstruction() : st.instruction();
+        int band = instruction < 0 ? OrderAdvice.NONE
+                : OrderAdvice.band(MatchCommand.Kind.INSTRUCTION, instruction, goalDiff(), minuteNow());
+        if (band != orderJudgementBand) {
+            orderJudgementBand = band;
+            orderJudgement.clearChildren();
+            if (band > OrderAdvice.NONE) {
+                VisLabel words = new VisLabel(LanguageModLoader.format("watch_order_judged",
+                        LanguageModLoader.getValue(OrderAdvice.wordKey(band))));
+                words.setColor(UiTheme.color("ticker.ink.soft"));
+                tip(words, "watch_order_judged_tip");
+                orderJudgement.add(words).left().padRight(UiTheme.space("xs"));
+                orderJudgement.add(new com.rndmodgames.futtoboru.tables.recruitment.StarRating(OrderAdvice.stars(band)))
+                        .left();
+            }
+        }
+        if (halfOrders != null) {
+            halfOrders.refresh(st);
+        }
+    }
+
+    /** ECS-CMD: the manager's side's goals less the other side's. */
+    private int goalDiff() {
+        int diff = live.homeGoals() - live.awayGoals();
+        return managerSide == Team.HOME ? diff : -diff;
+    }
+
+    /** ECS-CMD: the match minute on 90 (45 at the interval), for the orders' judgement. */
+    private double minuteNow() {
+        long halfTicks = (long) live.input().halfMinutes() * 60L * live.events().tickHz();
+        return com.rndmodgames.futtoboru.match.ecs.ai.Captain.minute(live.ticksDone(), halfTicks);
+    }
+
+    /** ECS-CMD: an order from the half-time panel, on the same logged path as the dock's. */
+    private void orderChoice(OrderMenu.Choice c) {
+        order(c.kind(), c.arg());
+        Log.info(Log.UI_MATCH, "MatchWatchView", "half-time order " + c.kind() + " " + c.arg());
     }
 
     private VisTable controls() {
@@ -1362,6 +1437,10 @@ public final class MatchWatchView {
                         toggleMenView();
                         return true;
                     }
+                    if (keycode == Input.Keys.O) { // ECS-CMD: the orders for the second half
+                        toggleOrdersView();
+                        return true;
+                    }
                     if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
                             || (keycode == Input.Keys.S || keycode == Input.Keys.ESCAPE) && statsMode == StatsMode.LIVE) {
                         closeStats();
@@ -1826,7 +1905,14 @@ public final class MatchWatchView {
         statsTalks = talks;
         fillStatsBody();
         statsPanel.add(statsBody).row();
-        statsPanel.add(menButton).growX().padTop(UiTheme.space("xs")).row();
+        if (talks) { // ECS-CMD: the half-time panel's swap to the orders for the second half
+            VisTable swaps = new VisTable(true);
+            swaps.add(menButton).growX().uniformX();
+            swaps.add(ordersButton).growX().uniformX();
+            statsPanel.add(swaps).growX().padTop(UiTheme.space("xs")).row();
+        } else {
+            statsPanel.add(menButton).growX().padTop(UiTheme.space("xs")).row();
+        }
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("xs")).row();
         if (talks) {
@@ -1897,6 +1983,16 @@ public final class MatchWatchView {
     /** WATCH-QOL: the sides' table or each man's count (scrolled when the list is long), and the swap's words */
     private void fillStatsBody() {
         statsBody.clearChildren();
+        halfOrders = null;
+        ordersButton.setText(LanguageModLoader.getValue(ordersButtonKey(ordersView)));
+        if (ordersView && statsTalks) { // ECS-CMD: the orders for the second half
+            halfOrders = new OrdersGrid(goalDiff(), minuteNow(), intervalOnly(), true, "ticker.ink", "ticker.ink.soft",
+                    this::orderChoice);
+            halfOrders.refresh(live.orderState(managerSide));
+            statsBody.add(halfOrders);
+            menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));
+            return;
+        }
         if (menView) {
             WatchMenTable men = new WatchMenTable(
                     com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.fromEvents(live.events()),
@@ -1918,6 +2014,7 @@ public final class MatchWatchView {
     /** WATCH-QOL: swaps the open stats panel between the sides and each man (its button, key M) */
     public void toggleMenView() {
         menView = !menView;
+        ordersView = false; // ECS-CMD: the men's count replaces the orders
         if (statsPanel.isVisible()) {
             fillStatsBody();
             statsPanel.pack();
@@ -1930,8 +2027,31 @@ public final class MatchWatchView {
         return menView;
     }
 
+    /** ECS-CMD: swaps the half-time panel between the stats and the orders for the second half (its button, key O) */
+    public void toggleOrdersView() {
+        if (!statsPanel.isVisible() || !statsTalks) {
+            return;
+        }
+        ordersView = !ordersView;
+        fillStatsBody();
+        statsPanel.pack();
+        Log.info(Log.UI_MATCH, "MatchWatchView", ordersView ? "half time: the orders" : "half time: the stats");
+    }
+
+    /** ECS-CMD: whether the half-time panel shows the orders */
+    public boolean ordersView() {
+        return ordersView;
+    }
+
+    /** ECS-CMD: the half-time panel's swap button key for each view */
+    static String ordersButtonKey(boolean ordersView) {
+        return ordersView ? "watch_orders_back" : "watch_orders_open";
+    }
+
     private void closeStats() {
         statsPanel.setVisible(false);
+        halfOrders = null;
+        ordersView = false;
         if (statsMode == StatsMode.FULL_TIME) {
             finish();
         } else {
