@@ -736,9 +736,10 @@
       "jimmy-ross-1866",
       "frank-becton-1873",
       "jack-gordon-1861",
-      "david-russel-1863"
+      "david-russel-1863",
+      "davie-russell-1871"
     ],
-    "notes": "R-37. Placed by the Everton match reports on the Blue Correspondent site (surnames in Preston XIs of 3 Dec 1892, 11 Feb 1893, the three FA Cup semi-final games v Everton 4, 16 and 20 Mar 1893 and the Lancashire Cup tie 11 Mar 1893) AND a full name with a career span covering 1892-93 on the Wikipedia Preston players list: Trainer 1887-99, Holmes 1888-1902, N. J. Ross 1889-93, Sanders 1891-99, Drummond 1883-99, J. Ross 1883-94, Becton 1891-95, Gordon 1888-94. David Russell: name in the XIs; id from core (no list page read), unverified. Left out: Grier, Cowan, Stewart, Thornber, Gallacher (surname only, no full name found). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://bluecorrespondent.co.uk/1892-93/march1893.html https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    "notes": "R-37. Placed by the Everton match reports on the Blue Correspondent site (surnames in Preston XIs of 3 Dec 1892, 11 Feb 1893, the three FA Cup semi-final games v Everton 4, 16 and 20 Mar 1893 and the Lancashire Cup tie 11 Mar 1893) AND a full name with a career span covering 1892-93 on the Wikipedia Preston players list: Trainer 1887-99, Holmes 1888-1902, N. J. Ross 1889-93, Sanders 1891-99, Drummond 1883-99, J. Ross 1883-94, Becton 1891-95, Gordon 1888-94. David Russell: name in the XIs; id from core (no list page read), unverified. Left out: Grier, Cowan, Stewart, Thornber, Gallacher (surname only, no full name found). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://bluecorrespondent.co.uk/1892-93/march1893.html https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/695/1892_1/Preston_North_End.html"
   },
   {
     "club": "bolton-wanderers",
@@ -757,9 +758,10 @@
       "james-dickenson-1865",
       "robert-tannahill-1865",
       "davie-willocks-1865",
-      "jim-wilson-1865"
+      "jim-wilson-1865",
+      "david-weir-1865"
     ],
-    "notes": "R-37. Bolton XIs on the Blue Correspondent site (2 Sep 1892 friendly, 29 Oct 1892 at Pikes Lane, 3 Apr 1893 at Goodison): Somerville (list 1890-1901), D. Jones (list 1888-98; Athletic News 'D. Jones (Captain)'), Cassidy (list 1889-98; his page puts a short Celtic spell in 1892, so unverified), JW Sutcliffe goal (Athletic News initials; staged id matched by name). Left out: Paton, Gardiner, Munro, Matthews, Turner, Wilson, Willock, McNee, Dickinson, Weir, Bentley (surname only). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/october1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer) R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): David McFetteridge; Davie Willocks; Handel Bentley; Harry Gardiner; James Dickenson; James McNee; Jim Wilson; Jimmy Munro; Kenny Davenport; Robert Tannahill. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+    "notes": "R-37. Bolton XIs on the Blue Correspondent site (2 Sep 1892 friendly, 29 Oct 1892 at Pikes Lane, 3 Apr 1893 at Goodison): Somerville (list 1890-1901), D. Jones (list 1888-98; Athletic News 'D. Jones (Captain)'), Cassidy (list 1889-98; his page puts a short Celtic spell in 1892, so unverified), JW Sutcliffe goal (Athletic News initials; staged id matched by name). Left out: Paton, Gardiner, Munro, Matthews, Turner, Wilson, Willock, McNee, Dickinson, Weir, Bentley (surname only). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/october1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer) R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): David McFetteridge; Davie Willocks; Handel Bentley; Harry Gardiner; James Dickenson; James McNee; Jim Wilson; Jimmy Munro; Kenny Davenport; Robert Tannahill. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/662/1892_1/Bolton_Wanderers.html",
     "ground": "pikes-lane"
   },
   {
@@ -773,9 +775,13 @@
       "albert-smith-1869",
       "william-smith-1868",
       "arthur-shaw-1865",
-      "alex-higgins-1863"
+      "alex-higgins-1863",
+      "archie-ritchie-1872",
+      "thomas-hamilton-1872",
+      "neil-mccallum-1868",
+      "alexander-barbour-1862"
     ],
-    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Smith (1892-1893); Arthur Shaw (1892-1897); Alex Higgins (1890-1894). Items: https://www.wikidata.org/wiki/Q4717180 https://www.wikidata.org/wiki/Q4800269 https://www.wikidata.org/wiki/Q8018553",
+    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Smith (1892-1893); Arthur Shaw (1892-1897); Alex Higgins (1890-1894). Items: https://www.wikidata.org/wiki/Q4717180 https://www.wikidata.org/wiki/Q4800269 https://www.wikidata.org/wiki/Q8018553 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/694/1892_1/Nottingham_Forest.html",
     "ground": "gregory-ground"
   },
   {
@@ -790,9 +796,11 @@
       "harry-davis-1873",
       "fred-spiksley-1870",
       "joe-darroch-1872",
-      "thomas-brandon-1869"
+      "thomas-brandon-1869",
+      "billy-betts-1864",
+      "robert-glen-1865-3"
     ],
-    "notes": "R-37. Wednesday XIs v Everton (26 Nov 1892, 13 and 18 Feb 1893) on the Blue Correspondent site (Athletic News gives T. and H. Brandon, J. Darroch, H. Davis, R. N. Brown, F. Spikesley; Chalmers appears in February) with the Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, T. Brandon 1892-93, Darroch 1892-93, Chalmers 1892-93, Davis 1892-99, Bob Brown 1892-94; Spiksley's own page: Wednesday 1891-1903. Billy Betts and Alec Brady not used (list spans do not fit the line-up man). Unsure: Jack Darroch vs staged john-darroch-1865. Left out: Rowan, Woolhouse, MacIntosh, Mumford, Hall (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/november1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players https://en.wikipedia.org/wiki/Fred_Spiksley R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Joe Darroch (1892-1893); Thomas Brandon (1892-1893). Items: https://www.wikidata.org/wiki/Q6209377 https://www.wikidata.org/wiki/Q7787837",
+    "notes": "R-37. Wednesday XIs v Everton (26 Nov 1892, 13 and 18 Feb 1893) on the Blue Correspondent site (Athletic News gives T. and H. Brandon, J. Darroch, H. Davis, R. N. Brown, F. Spikesley; Chalmers appears in February) with the Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, T. Brandon 1892-93, Darroch 1892-93, Chalmers 1892-93, Davis 1892-99, Bob Brown 1892-94; Spiksley's own page: Wednesday 1891-1903. Billy Betts and Alec Brady not used (list spans do not fit the line-up man). Unsure: Jack Darroch vs staged john-darroch-1865. Left out: Rowan, Woolhouse, MacIntosh, Mumford, Hall (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/november1892.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players https://en.wikipedia.org/wiki/Fred_Spiksley R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Joe Darroch (1892-1893); Thomas Brandon (1892-1893). Items: https://www.wikidata.org/wiki/Q6209377 https://www.wikidata.org/wiki/Q7787837 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/9794/1892_1/The_Wednesday_Sheffield.html",
     "ground": "olive-grove"
   },
   {
@@ -805,9 +813,11 @@
       "john-cox-1867",
       "walter-roulstone-1864",
       "jimmy-methven-1868",
-      "johnny-mcmillan-1871"
+      "johnny-mcmillan-1871",
+      "jack-robinson-1870",
+      "fred-forman-1873"
     ],
-    "notes": "R-37. Derby XI v Everton 5 Nov 1892 on the Blue Correspondent site (Leiper, Cox, A. Goodall, Roulstone, J. Goodall, Bloomer) with the Wikipedia Derby list spans (Leiper 1892-1900, Cox 1891-99, Archie Goodall 1889-1903, John Goodall 1889-99, Roulstone 1887-94, Bloomer 1892-1906). Jimmy Methven: page span 1891-1906 only (not in the XI read), unverified. Johnny McMillan (list 1890-96, in the XI) not added: staged james-mcmillan-1869 sits in Everton's squad, identity unsettled. Left out: Robinson, McLean, Mills, Storer (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/november1892.html https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players https://en.wikipedia.org/wiki/Jimmy_Methven https://en.wikipedia.org/wiki/Joe_Leiper R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "notes": "R-37. Derby XI v Everton 5 Nov 1892 on the Blue Correspondent site (Leiper, Cox, A. Goodall, Roulstone, J. Goodall, Bloomer) with the Wikipedia Derby list spans (Leiper 1892-1900, Cox 1891-99, Archie Goodall 1889-1903, John Goodall 1889-99, Roulstone 1887-94, Bloomer 1892-1906). Jimmy Methven: page span 1891-1906 only (not in the XI read), unverified. Johnny McMillan (list 1890-96, in the XI) not added: staged james-mcmillan-1869 sits in Everton's squad, identity unsettled. Left out: Robinson, McLean, Mills, Storer (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/november1892.html https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players https://en.wikipedia.org/wiki/Jimmy_Methven https://en.wikipedia.org/wiki/Joe_Leiper R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/683/1892_1/Derby_County.html",
     "ground": "racecourse-ground"
   },
   {
@@ -822,9 +832,12 @@
       "robert-buchanan-1865",
       "george-king-1870",
       "jock-espie-1868",
-      "james-mullineux-1872"
+      "james-mullineux-1872",
+      "jimmy-crabtree-1871",
+      "jack-yates-1861",
+      "thomas-chambers-1872"
     ],
-    "notes": "R-37. Burnley XI v Everton 24 Dec 1892 (Hillman, Nicol, Lang, Bowes, Hill) on the Blue Correspondent site with the Wikipedia Burnley list spans (Hillman 1890-95, Nicol 1891-96, Lang 1885-95, Bowes 1891-1901, J. Hill 1889-97). Left out: King, Espie, Mullineux, Crabtree, Buchanan, McNab (no full name or page found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Claude Lambie (1892-1893); Robert Buchanan (1892-1894); George King (1892-1894); Jock Espie (1891-1896); James Mullineux (1892-1895). Items: https://www.wikidata.org/wiki/Q5128921 https://www.wikidata.org/wiki/Q5541342 https://www.wikidata.org/wiki/Q6140138 https://www.wikidata.org/wiki/Q6207329 https://www.wikidata.org/wiki/Q7342486",
+    "notes": "R-37. Burnley XI v Everton 24 Dec 1892 (Hillman, Nicol, Lang, Bowes, Hill) on the Blue Correspondent site with the Wikipedia Burnley list spans (Hillman 1890-95, Nicol 1891-96, Lang 1885-95, Bowes 1891-1901, J. Hill 1889-97). Left out: King, Espie, Mullineux, Crabtree, Buchanan, McNab (no full name or page found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Claude Lambie (1892-1893); Robert Buchanan (1892-1894); George King (1892-1894); Jock Espie (1891-1896); James Mullineux (1892-1895). Items: https://www.wikidata.org/wiki/Q5128921 https://www.wikidata.org/wiki/Q5541342 https://www.wikidata.org/wiki/Q6140138 https://www.wikidata.org/wiki/Q6207329 https://www.wikidata.org/wiki/Q7342486 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html",
     "ground": "turf-moor"
   },
   {
@@ -859,9 +872,12 @@
       "tom-mcinnes-1869",
       "andrew-mcgregor-1865",
       "archie-osborne-1869",
-      "harry-walkerdine-1870"
+      "harry-walkerdine-1870",
+      "george-toone-1868",
+      "andrew-whitelaw-1865",
+      "billy-gunn-1858"
     ],
-    "notes": "R-37. County XIs v Everton (17 Dec 1892 at Trent Bridge, 7 Jan 1893 at Goodison) on the Blue Correspondent site (Athletic News gives D. Calderhead, A. Shelton, J. Oswald, J. Hendry, H.B. Daft). Pages: Calderhead County 1889-1900, Shelton 1888-96, Daft County to Jan 1893 then Forest. Oswald's infobox says 'Notts County 1893' and Third Lanark 1889-93: conflict with the Dec 1892 XI, unverified. Jack Hendry: first name from the Wikipedia disambiguation entry, no birth year in staging. Athletic News also prints T. McInnes in the 17 Dec XI, but he is a Forest man (Forest squad); not added here. Left out: Toone, Whitelaw, Bramley, McGregor, Bruce, Harper, Wilkinson, Burke (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players https://en.wikipedia.org/wiki/David_Calderhead https://en.wikipedia.org/wiki/Alf_Shelton https://en.wikipedia.org/wiki/Jimmy_Oswald https://en.wikipedia.org/wiki/Harry_Daft R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Daniel Bruce (1892-1895); Tom McInnes (1889-1893); Andrew McGregor (1890-1893); Archie Osborne (1890-1894); Harry Walkerdine (1889-1893). Items: https://www.wikidata.org/wiki/Q10552265 https://www.wikidata.org/wiki/Q4757953 https://www.wikidata.org/wiki/Q4786761 https://www.wikidata.org/wiki/Q5216674 https://www.wikidata.org/wiki/Q7816825",
+    "notes": "R-37. County XIs v Everton (17 Dec 1892 at Trent Bridge, 7 Jan 1893 at Goodison) on the Blue Correspondent site (Athletic News gives D. Calderhead, A. Shelton, J. Oswald, J. Hendry, H.B. Daft). Pages: Calderhead County 1889-1900, Shelton 1888-96, Daft County to Jan 1893 then Forest. Oswald's infobox says 'Notts County 1893' and Third Lanark 1889-93: conflict with the Dec 1892 XI, unverified. Jack Hendry: first name from the Wikipedia disambiguation entry, no birth year in staging. Athletic News also prints T. McInnes in the 17 Dec XI, but he is a Forest man (Forest squad); not added here. Left out: Toone, Whitelaw, Bramley, McGregor, Bruce, Harper, Wilkinson, Burke (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players https://en.wikipedia.org/wiki/David_Calderhead https://en.wikipedia.org/wiki/Alf_Shelton https://en.wikipedia.org/wiki/Jimmy_Oswald https://en.wikipedia.org/wiki/Harry_Daft R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Daniel Bruce (1892-1895); Tom McInnes (1889-1893); Andrew McGregor (1890-1893); Archie Osborne (1890-1894); Harry Walkerdine (1889-1893). Items: https://www.wikidata.org/wiki/Q10552265 https://www.wikidata.org/wiki/Q4757953 https://www.wikidata.org/wiki/Q4786761 https://www.wikidata.org/wiki/Q5216674 https://www.wikidata.org/wiki/Q7816825 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/715/1892_1/Notts_County.html",
     "ground": "trent-bridge"
   },
   {
@@ -903,9 +919,13 @@
       "william-mckennie-1865",
       "william-campbell-1865-3",
       "james-haddow-1872",
-      "jonty-entwistle-1868"
+      "jonty-entwistle-1868",
+      "joe-marsden-1868",
+      "james-orr-1871",
+      "william-chalmers-1860",
+      "joe-lofthouse-1864"
     ],
-    "notes": "R-37. footballfacts.co.uk: William McKennie, Scotland, top scorer 1892-93 (24 apps, 16 goals). No other 1892-93 Darwen man with a full name found. Sources: https://footballfacts.co.uk/clubs/england/darwen/darwen.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Campbell (1892-1893); James Haddow (1891-1896); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q8006498",
+    "notes": "R-37. footballfacts.co.uk: William McKennie, Scotland, top scorer 1892-93 (24 apps, 16 goals). No other 1892-93 Darwen man with a full name found. Sources: https://footballfacts.co.uk/clubs/england/darwen/darwen.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Campbell (1892-1893); James Haddow (1891-1896); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q8006498 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/10802/1892_1/Darwen_Fc.html",
     "ground": "barley-bank"
   },
   {
@@ -913,9 +933,10 @@
     "players": [
       "arthur-worrall-1865-2",
       "archie-bastock-1869",
-      "ted-hadley-1865"
+      "ted-hadley-1865",
+      "seth-powell-1861"
     ],
-    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed.",
+    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html",
     "ground": "peel-croft"
   },
   {
@@ -924,9 +945,11 @@
       "harry-fletcher-1865",
       "tom-frith-1866",
       "john-ackroyd-1868",
-      "sandy-higgins-1865"
+      "sandy-higgins-1865",
+      "jimmy-lundie-1861",
+      "teddy-brayshaw-1863"
     ],
-    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man.",
+    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html",
     "ground": "abbey-park"
   },
   {
@@ -951,9 +974,10 @@
       "harry-stafford-1869",
       "billy-bennett-1872",
       "robert-roberts-1866",
-      "edwin-williams-1868"
+      "edwin-williams-1868",
+      "john-pearson-1868"
     ],
-    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896); Billy Bennett (1892-1896); Robert Roberts (1892-1894). Items: https://www.wikidata.org/wiki/Q10499403 https://www.wikidata.org/wiki/Q2347898 https://www.wikidata.org/wiki/Q4912189 RS-92, unverified: Edwin Williams was capped for Wales on 13 and 18 Mar 1893 while at Crewe Alexandra (British Home Championship 1892-93, via the staged people note).",
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896); Billy Bennett (1892-1896); Robert Roberts (1892-1894). Items: https://www.wikidata.org/wiki/Q10499403 https://www.wikidata.org/wiki/Q2347898 https://www.wikidata.org/wiki/Q4912189 RS-92, unverified: Edwin Williams was capped for Wales on 13 and 18 Mar 1893 while at Crewe Alexandra (British Home Championship 1892-93, via the staged people note). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/681/1892_1/Crewe_Alexandra.html",
     "ground": "alexandra-recreation-ground"
   },
   {
@@ -970,8 +994,9 @@
     "ground": "drill-field-northwich",
     "players": [
       "ike-brookes-1865",
-      "jesse-stanley-1865"
+      "jesse-stanley-1865",
+      "harry-bradshaw-1873"
     ],
-    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list)."
+    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/4216/1892_1/Northwich_Victoria.html"
   }
 ]

@@ -50,6 +50,8 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         String shown = text(stage().getRoot());
         assertTrue(shown.contains(t("gate_book_title")), "the gate book");
         assertTrue(shown.contains(t("gate_price_hint")), "the price panel's hint");
+        assertTrue(shown.contains(com.rndmodgames.futtoboru.engine.fans.Supporters.gateLine(game.getCurrentClub())),
+                "FAN-02: the crowd's mood and what it does to the gate");
         assertTrue(shown.contains(t("arrange_friendly")), "the arrange card");
         assertEquals(3, buttons(t("gate_price_less")).size(), "a step down for the League, the Cup and friendlies");
         assertEquals(3, buttons(t("gate_price_more")).size());

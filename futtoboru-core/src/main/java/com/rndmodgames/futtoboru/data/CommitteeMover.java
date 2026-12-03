@@ -22,6 +22,10 @@ public class CommitteeMover implements Serializable {
     public static final String BROKEN_PROMISE = "broken_promise";
     /** FIX-AIMONEY: the balance in credit and above the season's start */
     public static final String MONEY_IN_HAND = "money_in_hand";
+    /** FAN-02: a warm or devoted crowd pleases the committee */
+    public static final String SUPPORTERS_WARM = "supporters_warm";
+    /** FAN-02: a discontented or angry crowd weighs on the committee */
+    public static final String SUPPORTERS_CROSS = "supporters_cross";
     /** RET-02g: the secretary kept a man against the committee's advice and he left all the same */
     public static final String RETAINED_KEPT_DECLINED = "retained_kept_declined";
     /** RET-02g: the secretary let a man go against the advice and he has done well at another club */

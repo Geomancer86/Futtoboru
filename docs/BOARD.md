@@ -9,12 +9,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| GFX-FALLBACK (FUT-03 handed): headless checks that fog/light/patch viewer knobs fall back cleanly under GfxBudget (low budget, missing GL features), fix any crash found | WORKSTATION | `ws/GFX-FALLBACK` | 2026-12-03 |
 | VIEW-PERF (FUT-03 handed): headless viewer perf budget test (frame build cost per tick for the watch screen + scene view at each GfxBudget tier), advisory budget, fix hot spots in viewer code | WORKSTATION | `ws/VIEW-PERF` | 2026-12-03 |
 | CMP-02 (PARITY mid, WS): reporter's period lines in the instant-result ticker from stored goals, injuries and why codes | WORKSTATION | `ws/CMP-02` | 2026-12-03 |
+| ECS-CMD (FUT-03 handed): interval + dead-ball orders on ECS via Live.orderState / logged order commands (UI + adapter, replays identical) | WORKSTATION | `ws/ECS-CMD` | 2026-12-03 |
+| ERA-1891-VIEW (FUT-03 handed): referee on the pitch, linesmen, nets from 1891-92 in viewer + report (RulesProfile era gate) | WORKSTATION | `ws/ERA-1891-VIEW` | 2026-12-03 |
+| ECS-SOAK2 (FUT-03 handed): second E19 seed set + 4-season ECS soak 1888-92 with save size and outcome drift per season (nightly only) | WORKSTATION | `ws/ECS-SOAK2` | 2026-12-03 |
+| VOICE-ERA (FUT-03 handed): E-02 era-table rows unlocking touchline instructions in later seasons (data + validate; no voice/** code) | WORKSTATION | `ws/VOICE-ERA` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| FAN-02 supporters' mood reaches the gate (LeagueGate) and the committee's judgement, with a why line, every club (AI too); placeholder weights (GAP-1.0b card 14) | BOOK3PRO | `b3/FAN-02` | 2026-12-03 |
-| RS-SQ93 research: sourced men for the thin 1892-93 squads (16 of 28 League clubs under 11 sourced men; Second Division first) into staging seasons/1892-93/squads.json + people.json; staging only | BOOK3PRO | `b3/RS-SQ93` | 2026-12-03 |
+| GRD-01a close-season ground works, part 1: a work (stand, banking, fencing, press seats) proposed as a motion through Motions, paid from money in hand, ready by a date, raising capacity/gate; AI clubs by balance; why line; placeholder price list (GAP-1.0b card 15) | BOOK3PRO | `b3/GRD-01a` | 2026-12-03 |
+| RS-SQ93b research: sourced men for 1892-93 clubs still under 11 (Walsall 2, Bootle 3, Northwich 3, Burton Swifts 3, Grimsby 5, Crewe 5, Accrington 8, Lincoln 8, Darwen 8, Bolton 8) via 11v11 line-ups, Wayback club histories, newspapers; staging only | BOOK3PRO | `b3/RS-SQ93b` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
