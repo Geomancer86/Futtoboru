@@ -801,6 +801,12 @@ public class FuttoboruGameEngine {
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
 
+        // POST-01: the morning of the new day: a frozen or flooded ground puts its match off (every club alike); the
+        // League match is rearranged, the cup tie played on the next free day, a friendly cancelled
+        step("matches.postpone", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
         step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
                 newDate));

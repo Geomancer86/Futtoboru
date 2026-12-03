@@ -1,0 +1,339 @@
+package com.rndmodgames.futtoboru.engine.temporal;
+
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.Consumer;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
+import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * POST-01: a frozen or flooded ground postpones the match. On the morning of a match day each fixture's ground is
+ * looked at under the day's own seeded weather ({@link MatchWeather}, the same draw the match would be played on):
+ * a frozen ground or a waterlogged one may be unfit, decided on its own stream
+ * {@code root.fork("postpone:" + date + ":" + ground)} so every match on that ground and day shares the verdict and
+ * the played matches' weather and results do not move. Real postponement lists are never read (D17).
+ *
+ * <p>Who calls it off: the home club's committee in the morning, or the referee on the day (a draw). What follows,
+ * every club alike (the AI clubs and the player's, D31):
+ * <ul>
+ * <li>a League match is rearranged by the League's rule (placeholder, D30): the first Monday-Thursday or Saturday at
+ * least {@link #NOTICE_DAYS} ahead, not a cup day of the calendar, on which both clubs are free and rested (no match the
+ * day before or after), before the league closes; no rested day: any free day; none at all: the first free day
+ * after the closing (the fixture is never lost, so every pair still meets twice);</li>
+ * <li>a cup tie is played on the next day both clubs are free (not a Sunday), before the next round when it can;</li>
+ * <li>a friendly is cancelled.</li>
+ * </ul>
+ * No gate is taken on the day (the match is not played; tickets sold for it stand for the new day). A match the
+ * weather has already put off {@link #MAX_POSTPONEMENTS} times is played whatever the ground. The player's club gets a
+ * letter with the why line whenever it is one of the two clubs, at home or away.
+ */
+public final class Postponements {
+
+    public static final String MSG_POSTPONED = "MATCH_POSTPONED";
+
+    /** placeholder (D30): share of frozen grounds found unfit. */
+    static final double FROST_UNFIT = 0.5;
+    /** placeholder (D30): share of waterlogged grounds found unfit. */
+    static final double FLOOD_UNFIT = 0.3;
+    /** placeholder (D30): share of call-offs made by the home committee in the morning (else the referee on the day). */
+    static final double CLUB_CALLS = 0.6;
+    /** placeholder (D30): the League's rule gives this many days' notice of a rearranged match. */
+    static final int NOTICE_DAYS = 2;
+    /** placeholder (D30): a cup tie is replayed within this many days. */
+    static final int CUP_WINDOW_DAYS = 14;
+    /** placeholder (D30): after this many postponements the match is played on whatever ground. */
+    static final int MAX_POSTPONEMENTS = 2;
+
+    /** What made the ground unfit. */
+    public enum Cause {
+        FROST("frost"), FLOOD("flood");
+
+        public final String id;
+
+        Cause(String id) {
+            this.id = id;
+        }
+    }
+
+    /** A ground found unfit: why, and whether the home committee or the referee said so. */
+    public record CallOff(Cause cause, boolean byReferee) {
+    }
+
+    /** A match put off today: the match, why, and its new date (null: a friendly, cancelled). */
+    public record Postponed(Match match, CallOff callOff, LocalDate from, LocalDateTime newDate) {
+    }
+
+    private Postponements() {
+    }
+
+    /**
+     * The verdict on {@code ground} on {@code date} under its seeded weather, null when it is fit. Only a frozen or a
+     * waterlogged ground can be called off.
+     */
+    public static CallOff calledOff(RandomSource root, LocalDate date, String ground) {
+        if (root == null || date == null || ground == null) {
+            return null;
+        }
+        return verdict(MatchWeather.of(root, date, ground), root.fork("postpone:" + date + ":" + ground));
+    }
+
+    /** The verdict for a known weather, drawing from {@code rng}. */
+    static CallOff verdict(MatchWeather weather, RandomSource rng) {
+        Cause cause;
+        double unfit;
+        if (weather.surface() == Surface.FROZEN) {
+            cause = Cause.FROST;
+            unfit = FROST_UNFIT;
+        } else if (weather.surface() == Surface.MUDDY && weather.wetness() >= PitchConditions.WATERLOGGED) {
+            cause = Cause.FLOOD;
+            unfit = FLOOD_UNFIT;
+        } else {
+            return null;
+        }
+        if (rng.nextDouble() >= unfit) {
+            return null;
+        }
+        return new CallOff(cause, rng.nextDouble() >= CLUB_CALLS);
+    }
+
+    /** The ground key a match is played on (the key {@link MatchWeather} draws from). */
+    static String groundOf(Match match, Club home) {
+        return NeutralVenues.isNeutral(match) ? match.getVenue() : MatchWeather.groundOf(home);
+    }
+
+    /**
+     * The morning of {@code today}: every match of the day whose ground is unfit is put off, rearranged or cancelled;
+     * the player's club gets its letters.
+     *
+     * @param letters where the player's letters go (null: none)
+     * @return the matches put off today, in match id order
+     */
+    public static List<Postponed> daily(SaveGame game, LocalDate today, RandomSource root, Consumer<Message> letters) {
+        List<Postponed> out = new ArrayList<>();
+        if (game == null || today == null || root == null || game.getAllClubs() == null) {
+            return out;
+        }
+        for (Match match : todaysMatches(game, today)) {
+            Club home = game.getClubById(match.getHomeClubId());
+            Club away = game.getClubById(match.getAwayClubId());
+            if (home == null || away == null) {
+                continue;
+            }
+            int before = match.getPostponements() != null ? match.getPostponements() : 0;
+            if (before >= MAX_POSTPONEMENTS) {
+                continue;
+            }
+            CallOff callOff = calledOff(root, today, groundOf(match, home));
+            if (callOff == null) {
+                continue;
+            }
+            Postponed p = putOff(game, match, home, away, callOff, today, before);
+            out.add(p);
+            Log.info(Log.ENGINE_SCHEDULING, "Postponements", home.getName() + " v " + away.getName() + " on " + today
+                    + " called off (" + callOff.cause().id + (callOff.byReferee() ? ", referee" : ", home club")
+                    + ") -> " + (p.newDate() != null ? p.newDate().toLocalDate() : "cancelled"));
+            Club mine = game.getCurrentClub();
+            if (letters != null && mine != null && (mine == home || mine == away
+                    || mine.getId().equals(home.getId()) || mine.getId().equals(away.getId()))) {
+                letters.accept(letter(game, p, home, away));
+            }
+        }
+        return out;
+    }
+
+    /** The day's unplayed matches with both clubs known, each once, in id order. */
+    static List<Match> todaysMatches(SaveGame game, LocalDate today) {
+        Map<Long, Match> found = new LinkedHashMap<>();
+        for (Club club : game.getAllClubs()) {
+            if (club == null || club.getScheduledMatches() == null) {
+                continue;
+            }
+            for (Match m : club.getScheduledMatches()) {
+                if (m != null && m.getId() != null && !Boolean.TRUE.equals(m.getIsPlayed())
+                        && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().equals(today)
+                        && m.getHomeClubId() != null && m.getAwayClubId() != null) {
+                    found.putIfAbsent(m.getId(), m);
+                }
+            }
+        }
+        List<Match> list = new ArrayList<>(found.values());
+        list.sort(Comparator.comparing(Match::getId));
+        return list;
+    }
+
+    private static Postponed putOff(SaveGame game, Match match, Club home, Club away, CallOff callOff, LocalDate today,
+            int before) {
+        LocalDateTime from = match.getMatchDateTime();
+        if (match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {
+            home.getScheduledMatches().remove(match);
+            away.getScheduledMatches().remove(match);
+            return new Postponed(match, callOff, today, null);
+        }
+        LocalDate day = match.getMatchType() == Match.LEAGUE_MATCH ? leagueDate(game, match, today)
+                : cupDate(game, match, today);
+        LocalDateTime newDate = day.atTime(from.toLocalTime());
+        if (match.getPostponedFrom() == null) {
+            match.setPostponedFrom(from);
+        }
+        match.setPostponements(before + 1);
+        match.setPostponedWhy(callOff.cause().id);
+        match.setMatchDateTime(newDate);
+        return new Postponed(match, callOff, today, newDate);
+    }
+
+    /** True on a day the League's rule allows a rearranged match: Monday to Thursday or Saturday. */
+    static boolean leagueWeekday(LocalDate d) {
+        DayOfWeek w = d.getDayOfWeek();
+        return w != DayOfWeek.FRIDAY && w != DayOfWeek.SUNDAY;
+    }
+
+    /**
+     * The League's rule (placeholder, D30): the first allowed day from {@code today + NOTICE_DAYS} to the closing on
+     * which both clubs are free and rested; else free; else the first free day after the closing.
+     */
+    public static LocalDate leagueDate(SaveGame game, Match match, LocalDate today) {
+        SeasonCalendar calendar = SeasonCalendar.forDate(match.getMatchDateTime() != null
+                ? match.getMatchDateTime().toLocalDate() : today);
+        LocalDate closing = calendar.leagueClosing();
+        Set<LocalDate> blocked = calendar.leagueBlockedDates();
+        LocalDate first = today.plusDays(NOTICE_DAYS);
+        for (boolean rested : new boolean[] { true, false }) {
+            for (LocalDate d = first; !d.isAfter(closing); d = d.plusDays(1)) {
+                if (leagueWeekday(d) && !blocked.contains(d) && free(game, match, d, rested)) {
+                    return d;
+                }
+            }
+        }
+        LocalDate d = closing.isBefore(first) ? first : closing.plusDays(1);
+        while (!leagueWeekday(d) || !free(game, match, d, false)) {
+            d = d.plusDays(1); // the first free day after the closing
+        }
+        Log.warn(Log.ENGINE_SCHEDULING, "Postponements", "No free day before the closing for match " + match.getId()
+                + "; rearranged for " + d);
+        return d;
+    }
+
+    /**
+     * A cup tie: the next day both clubs are free (not a Sunday) within {@link #CUP_WINDOW_DAYS}, before the next
+     * round's tie when one is dated; else the first free day.
+     */
+    public static LocalDate cupDate(SaveGame game, Match tie, LocalDate today) {
+        LocalDate next = nextRoundDay(game, tie);
+        LocalDate fallback = null;
+        for (int i = 1; i <= CUP_WINDOW_DAYS; i++) {
+            LocalDate d = today.plusDays(i);
+            if (d.getDayOfWeek() == DayOfWeek.SUNDAY || !free(game, tie, d, false)) {
+                continue;
+            }
+            if (next == null || d.isBefore(next)) {
+                return d;
+            }
+            if (fallback == null) {
+                fallback = d;
+            }
+        }
+        if (fallback != null) {
+            return fallback;
+        }
+        LocalDate d = today.plusDays(CUP_WINDOW_DAYS + 1);
+        while (d.getDayOfWeek() == DayOfWeek.SUNDAY || !free(game, tie, d, false)) {
+            d = d.plusDays(1);
+        }
+        return d;
+    }
+
+    /** The date of the tie the winner goes on to (null when none is dated). */
+    private static LocalDate nextRoundDay(SaveGame game, Match tie) {
+        for (Club club : game.getAllClubs()) {
+            if (club == null || club.getScheduledMatches() == null) {
+                continue;
+            }
+            for (Match m : club.getScheduledMatches()) {
+                if (m != null && m.getMatchDateTime() != null && tie.getId() != null
+                        && (tie.getId().equals(m.getParentMatch1Id()) || tie.getId().equals(m.getParentMatch2Id()))) {
+                    return m.getMatchDateTime().toLocalDate();
+                }
+            }
+        }
+        return null;
+    }
+
+    /** Both clubs have no other match that day (and, when {@code rested}, none the day before or after). */
+    static boolean free(SaveGame game, Match match, LocalDate d, boolean rested) {
+        for (Long id : new Long[] { match.getHomeClubId(), match.getAwayClubId() }) {
+            if (!SeasonCalendar.isFree(game, id, d)) {
+                return false;
+            }
+            if (rested && (!SeasonCalendar.isFree(game, id, d.minusDays(1))
+                    || !SeasonCalendar.isFree(game, id, d.plusDays(1)))) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /** The player's letter: why the ground was unfit, who called it off, the new date or the cancellation. */
+    static Message letter(SaveGame game, Postponed p, Club home, Club away) {
+        Match match = p.match();
+        String ground = groundName(game, match, home);
+        String why = LanguageModLoader.format(whyKey(p.callOff()), ground, name(home));
+        String what;
+        if (p.newDate() == null) {
+            what = LanguageModLoader.getValue("msg_postponed_friendly");
+        } else if (match.getMatchType() == Match.LEAGUE_MATCH) {
+            what = LanguageModLoader.format("msg_postponed_league", GameFormat.weekdayDate(p.newDate().toLocalDate()));
+        } else {
+            what = LanguageModLoader.format("msg_postponed_cup", GameFormat.weekdayDate(p.newDate().toLocalDate()));
+        }
+        Message m = new Message();
+        m.setCategory(MessageCategory.MATCH);
+        m.setMessageType(MSG_POSTPONED);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("msg_postponed_title", name(home), name(away),
+                GameFormat.mediumDate(p.from())));
+        m.setPlainTextMessage(why + "\n\n" + what + "\n\n" + LanguageModLoader.getValue("msg_postponed_gate"));
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+
+    static String whyKey(CallOff c) {
+        if (c.cause() == Cause.FROST) {
+            return c.byReferee() ? "msg_postponed_frost_referee" : "msg_postponed_frost_club";
+        }
+        return c.byReferee() ? "msg_postponed_flood_referee" : "msg_postponed_flood_club";
+    }
+
+    private static String name(Club c) {
+        return c.getName() != null ? c.getName() : String.valueOf(c.getId());
+    }
+
+    private static String groundName(SaveGame game, Match match, Club home) {
+        Stadium s = NeutralVenues.isNeutral(match) ? NeutralVenues.stadiumOf(match, game) : home.getStadium();
+        if (s != null && s.getName() != null) {
+            return s.getName();
+        }
+        return LanguageModLoader.format("msg_postponed_ground_of", name(home));
+    }
+}
