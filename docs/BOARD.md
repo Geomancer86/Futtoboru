@@ -17,7 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| B3 grounds: PITCH-01a per-ground pitch size/slope/surface as data + drawn by the viewer (sim unchanged) → PITCH-01b feed pitch + Turf.cells to the engine (E-12, result-changing, waits for WS OK) | BOOK3PRO | `b3/PITCH-01a`, `b3/PITCH-01b` | 2026-12-03 |
+| PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
