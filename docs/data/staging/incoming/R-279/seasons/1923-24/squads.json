@@ -1,0 +1,36 @@
+[
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "paul-de-ruymbecke-1865",
+      "joseph-jacquier-1897",
+      "paul-seitz-1897",
+      "raoul-blanc-1905",
+      "jean-cabassu-1902",
+      "apollon-torta-1896",
+      "adolphe-michel-1865",
+      "jean-boyer-1901",
+      "louis-subrini-1901",
+      "edouard-crut-1901",
+      "douglas-de-ruymbecke-1865"
+    ],
+    "notes": "R-279: Coupe de France final 13 Apr 1924 v FC de Cette 3-2 a.e.t. (first of two unlabelled lists; coach André Gascard) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1923-1924"
+  },
+  {
+    "club": "fc-sete",
+    "players": [
+      "laurent-henric-1905",
+      "ernest-gravier-1892",
+      "william-hewitt-1865",
+      "antoine-parachini-1897",
+      "marcel-domergue-1901",
+      "albert-jourda-1892",
+      "william-cornelius-1865",
+      "louis-cazal-1906",
+      "jean-caballero-1865",
+      "marcel-dangles-1899",
+      "victor-gibson-1888"
+    ],
+    "notes": "R-279: Coupe de France final 13 Apr 1924 lost 3-2 a.e.t. to Olympique de Marseille (printed 'FC de Cette'; coach Victor Gibson, captain Victor Gibson) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1923-1924"
+  }
+]

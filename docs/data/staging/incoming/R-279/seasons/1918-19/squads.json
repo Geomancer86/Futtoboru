@@ -1,0 +1,36 @@
+[
+  {
+    "club": "casg-paris",
+    "players": [
+      "lucien-ganneval-1865",
+      "john-mentha-1865",
+      "celestin-frizon-1865",
+      "chris-hadden-1865",
+      "alphonse-schmer-1865",
+      "emilien-devic-1888",
+      "eugene-devicq-1865",
+      "paul-deydier-1865",
+      "louis-hatzfeld-1865",
+      "jean-boyer-1901",
+      "julien-devicq-1865"
+    ],
+    "notes": "R-279: Coupe Charles-Simon final 6 Apr 1919 v Olympique 3-2 a.e.t. (first block of two unlabelled blocks, matched by the printed scorers Devic and Hatzfeld) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1918-1919"
+  },
+  {
+    "club": "olympique-de-pantin",
+    "players": [
+      "joseph-blochet-1865",
+      "emile-fievet-1886",
+      "henri-vasselin-1865",
+      "marcel-jousserand-1865",
+      "maurice-ninot-1865",
+      "henk-van-steck-1865",
+      "jules-dewaquez-1899",
+      "paul-landauer-1865",
+      "marcel-mainguet-1865",
+      "louis-darques-1896",
+      "eugene-dartoux-1865"
+    ],
+    "notes": "R-279: Coupe Charles-Simon final 6 Apr 1919 lost 3-2 a.e.t. to CA Societe Generale (second block, matched by the printed scorers Darques and Dewaquez; the club is printed as 'Olympique') Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1918-1919"
+  }
+]

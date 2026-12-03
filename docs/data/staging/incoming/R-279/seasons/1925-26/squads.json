@@ -1,0 +1,89 @@
+[
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "paul-seitz-1897",
+      "andre-durbec-1865",
+      "joseph-jacquier-1897",
+      "louis-subrini-1901",
+      "ernest-clere-1897",
+      "raoul-blanc-1905",
+      "jules-dewaquez-1899",
+      "douglas-de-ruymbecke-1865",
+      "jean-boyer-1901",
+      "edouard-crut-1901",
+      "maurice-gallay-1902"
+    ],
+    "notes": "R-279: Coupe de France final 9 May 1926 v AS Valentigney 4-1 (coach Victor Gibson) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1925-1926"
+  },
+  {
+    "club": "as-valentigney",
+    "players": [
+      "henri-entz-1865",
+      "roger-lovy-1865",
+      "valery-simonin-1865",
+      "henri-rigoulot-1865",
+      "georges-goll-1865",
+      "raoul-richard-1865",
+      "etienne-gredy-1865",
+      "leon-van-praet-1865",
+      "edmond-chavey-1865",
+      "louis-haenni-1865",
+      "louis-schaff-1865"
+    ],
+    "notes": "R-279: Coupe de France final 9 May 1926 lost 4-1 to Olympique de Marseille Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1925-1926"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "gianpiero-combi-1902",
+      "ezio-sclavi-1903",
+      "luigi-allemandi-1903",
+      "mario-ferrero-1903",
+      "guido-gianfardoni-1901",
+      "ugo-rasetto-1903",
+      "virginio-rosetta-1902",
+      "barale-ii-1865",
+      "barale-iii-1865",
+      "bigatto-i-1865",
+      "giuseppe-grabbi-1901",
+      "mario-meneghetti-1893",
+      "mario-paniati-1907",
+      "jozsef-viola-1896",
+      "tommaso-caudera-1907",
+      "camillo-fenili-1904",
+      "domenico-gariglio-1865",
+      "ferenc-hirzer-1902",
+      "federico-munerati-1901",
+      "piero-pastore-1865",
+      "giuseppe-torriani-1904",
+      "antonio-vojak-1904"
+    ],
+    "notes": "R-279: Divisione Nazionale champions; Rosa of the club season page (coaches Jenő Károly then József Viola) Source https://it.wikipedia.org/wiki/Foot-Ball_Club_Juventus_1925-1926"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "mario-gianni-1902",
+      "giovanni-borgato-1897",
+      "lajos-weber-1904",
+      "renato-bottacini-1865",
+      "felice-gasperi-1903",
+      "paolo-innocenti-1865",
+      "gualtiero-zucchini-1865",
+      "pietro-genovesi-1902",
+      "gastone-baldi-1901",
+      "alberto-giordani-1899",
+      "giuseppe-muzzioli-1904",
+      "giuseppe-martelli-1901",
+      "bernardo-perin-1897",
+      "giuseppe-della-valle-1899",
+      "alberto-pozzi-1902",
+      "angelo-schiavio-1905",
+      "jozsef-urik-1897",
+      "augusto-badini-1865",
+      "marcello-tarabusi-1865"
+    ],
+    "notes": "R-279: Divisione Nazionale; Rosa of the club season page (coach Hermann Felsner); Bologna finished behind Juventus (not the title) Source https://it.wikipedia.org/wiki/Bologna_Football_Club_1925-1926"
+  }
+]

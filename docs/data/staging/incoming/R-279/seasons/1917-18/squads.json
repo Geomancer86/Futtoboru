@@ -1,0 +1,36 @@
+[
+  {
+    "club": "olympique-de-pantin",
+    "players": [
+      "decoux-olympique-de-pantin-1917-1865",
+      "van-roey-olympique-de-pantin-1917-1865",
+      "lambrechts-olympique-de-pantin-1917-1865",
+      "van-steck-olympique-de-pantin-1917-1865",
+      "olivan-olympique-de-pantin-1917-1865",
+      "lina-olympique-de-pantin-1917-1865",
+      "devaquez-olympique-de-pantin-1917-1865",
+      "landauer-olympique-de-pantin-1917-1865",
+      "darques-olympique-de-pantin-1917-1865",
+      "fievet-olympique-de-pantin-1917-1865",
+      "delouys-olympique-de-pantin-1917-1865"
+    ],
+    "notes": "R-279: Coupe de France final 5 May 1918 v FC Lyon 3-0 (page prints surnames only; the club is printed as 'Olympique') Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1917-1918"
+  },
+  {
+    "club": "fc-lyon",
+    "players": [
+      "p-weber-fc-lyon-1917-1865",
+      "orvain-fc-lyon-1917-1865",
+      "bellon-fc-lyon-1917-1865",
+      "allemand-fc-lyon-1917-1865",
+      "ebrard-fc-lyon-1917-1865",
+      "meunier-fc-lyon-1917-1865",
+      "soulignac-fc-lyon-1917-1865",
+      "salmson-fc-lyon-1917-1865",
+      "bard-fc-lyon-1917-1865",
+      "a-weber-fc-lyon-1917-1865",
+      "g-richer-fc-lyon-1917-1865"
+    ],
+    "notes": "R-279: Coupe de France final 5 May 1918 lost 3-0 to Olympique (page prints initials and surnames only) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1917-1918"
+  }
+]
