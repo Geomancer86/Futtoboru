@@ -8,9 +8,22 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
+| AIP-02 (D31 bug, crossing into B3 recruitment, logged): AI clubs sign men at a believable rate (DIV-00: 0.33/club/season), find the cause, fix, measure | WORKSTATION | `ws/AIP-02` | 2026-12-03 |
+| CALL-UP (D44): international call-ups: a capped man leaves for a Home Championship Saturday (letter, unavailable, reputation), every club; dates from a fixture/placeholder until R-11 is promoted after 15 Dec | WORKSTATION | `ws/CALL-UP` | 2026-12-03 |
+| CAL-01e: ExpenseCalculator 1888 constants (secretary/trainer wage, ground-value shares) into a finance rules JSON, behaviour unchanged | WORKSTATION | `ws/CAL-01e` | 2026-12-03 |
+| WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
+| DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
+| CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
+| PT-FIX-SQUASH (playtest, D31): the "content pushed right / screen grows / squished to the right" layout bug on Inbox>Continue (InboxScreenTable) AND the counter-offer/tempted screen (NegotiationScreenTable) — find the common root, fix both | WORKSTATION | `ws/PT-FIX-SQUASH` | 2026-12-02 |
+| PT-FIX-RECRUIT (playtest, D31): counter-offer for a tempted player does nothing; "Offer trial" is always greyed — recruitment/negotiation logic+enablement (NegotiationScreenTable, TrialControl, Trials, Signings) | WORKSTATION | `ws/PT-FIX-RECRUIT` | 2026-12-02 |
+| PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
+| PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
+| DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | AGE-01 ageing + retirement at the 1 May rollover (WS handover; blocks season 2 / PK-01): yearly age curve on attributes, retirements (player + AI clubs, one path), "Retired" in the close-season letter | BOOK3PRO | `b3/AGE-01` | 2026-12-02 |
 | STAT-WIDGETS watch screen: movable, persistent match-stat panels (producer pick; WS named it open) | BOOK3PRO | `b3/STAT-WIDGETS` | 2026-12-02 |
-| ENG-30HZ: FUT-03 A-12C one sim clock: 30 Hz for watched and unwatched, goldens re-pinned once (result-changing, serial engine lane) | WORKSTATION | `ws/ENG-30HZ` | 2026-12-03 |
+| QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
+| QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
