@@ -48,11 +48,17 @@ public final class VfxCatalog {
         /** C-08/E-03: the glow of a cigarette in the crowd; optional. */
         EMBER,
         /** C-08/E-03: a match struck in the dusk; optional. */
-        FLARE;
+        FLARE,
+        /** E-06: a firework rocket climbing (rising, trailing); optional. */
+        FIREWORK_ROCKET,
+        /** E-06: a burst of gold, red or blue stars; optional. */
+        FIREWORK_BURST_GOLD, FIREWORK_BURST_RED, FIREWORK_BURST_BLUE,
+        /** E-06: sparks falling from a burst; optional. */
+        FIREWORK_SPARKS;
 
         /** The atmosphere events may be missing from a catalogue (nothing is drawn for them). */
         boolean optional() {
-            return this == HAZE || this == EMBER || this == FLARE;
+            return this == HAZE || this == EMBER || this == FLARE || name().startsWith("FIREWORK");
         }
     }
 

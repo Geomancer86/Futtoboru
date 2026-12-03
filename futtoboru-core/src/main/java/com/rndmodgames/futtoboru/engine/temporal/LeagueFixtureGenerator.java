@@ -217,6 +217,9 @@ public class LeagueFixtureGenerator {
 
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
         scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate);
+        // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
+        Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
+                SeasonCalendar.forDate(seasonStartDate).getStartYear());
         
         // Add matches to clubs' scheduledMatches lists
         Log.info(Log.ENGINE_SCHEDULING, "Adding " + allMatches.size() + " matches to clubs' scheduledMatches lists...");

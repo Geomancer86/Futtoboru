@@ -68,12 +68,14 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private final long[] lastMotionTick = new long[MAX_MEN];
     private double cold;
     private final AtmosphereEmitters atmosphere;
+    private final Fireworks fireworks;
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_EVENTS);
         this.view = view;
         this.interpolation = interpolation;
         this.atmosphere = new AtmosphereEmitters(view);
+        this.fireworks = new Fireworks(view);
         Arrays.fill(breathSlot, Long.MIN_VALUE);
         Arrays.fill(lastMotionTick, Long.MIN_VALUE);
     }
@@ -94,7 +96,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         }
         if (on && live) {
             atmosphere.emit();
+            fireworks.emit();
         }
+    }
+
+    /** E-06: the occasion display of this view (tests). */
+    Fireworks fireworks() {
+        return fireworks;
     }
 
     private void readTick(boolean emit) {
