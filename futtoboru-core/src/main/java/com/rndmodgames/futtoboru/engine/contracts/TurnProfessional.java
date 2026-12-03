@@ -51,6 +51,8 @@ public final class TurnProfessional {
     public static final String NO_PROFESSIONALS = "turnpro_no_professionals";
     public static final String TOO_SOON = "turnpro_too_soon";
     public static final String IN_RETAINED_LIST = "turnpro_retained";
+    /** a gentleman amateur refuses pay on principle (AMATEUR-PRO-2) */
+    public static final String GENTLEMAN = "turnpro_gentleman";
 
     /** bundle key prefix of a refusal reason ({@link ContractTerms.Odds#cause}) */
     static final String REFUSED_KEY = "turnpro_refused_";
@@ -99,6 +101,9 @@ public final class TurnProfessional {
         }
         if (!Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
+        }
+        if (Signings.gentleman(game, p)) {
+            return GENTLEMAN;
         }
         if (c.getRetain() != null) {
             return IN_RETAINED_LIST; // his terms for next season are the retained list's business

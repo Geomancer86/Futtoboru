@@ -519,4 +519,15 @@ public class Player implements Serializable {
     public void setPlayerProfession(PlayerProfession playerProfession) {
         this.playerProfession = playerProfession;
     }
+
+    /** AMATEUR-PRO-2: an amateur at heart (came as a gentleman of the pools): refuses pay on principle. Optional in saves. */
+    private Boolean gentlemanAmateur;
+
+    public boolean isGentlemanAmateur() {
+        return Boolean.TRUE.equals(gentlemanAmateur);
+    }
+
+    public void setGentlemanAmateur(boolean gentlemanAmateur) {
+        this.gentlemanAmateur = gentlemanAmateur ? Boolean.TRUE : null;
+    }
 }

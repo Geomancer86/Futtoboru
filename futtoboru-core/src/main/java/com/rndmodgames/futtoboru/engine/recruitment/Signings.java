@@ -129,7 +129,10 @@ public final class Signings {
     }
 
     /** @return true for a man who plays for the love of it (an amateur of the pools): he signs no professional form */
-    static boolean gentleman(SaveGame game, Player p) {
+    public static boolean gentleman(SaveGame game, Player p) {
+        if (p.isGentlemanAmateur()) {
+            return true; // AMATEUR-PRO-2: he stays one once in a squad
+        }
         Candidate c = Perception.candidateOf(game, p);
         return c != null && "amateur".equals(c.getSourceKind());
     }
@@ -512,6 +515,9 @@ public final class Signings {
             PositionAssigner.fillMissing(club.getPlayers());
         }
         Shortlists.book(club, o.getSigningOnPence(), now);
+        if (gentleman(game, p)) {
+            p.setGentlemanAmateur(true); // AMATEUR-PRO-2: kept after the candidate record goes
+        }
         // registered while still a candidate (the residence rule asks where he is from)
         Registration reg = Registrations.register(game, club, p, o.isPaid(), from, now);
         // R-04: what the club knew of him is kept; he leaves the pools and the free agents
