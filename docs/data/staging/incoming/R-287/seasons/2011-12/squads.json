@@ -1,0 +1,98 @@
+[
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "thibaut-courtois-1992",
+      "juanfran-1985",
+      "diego-godin-1986",
+      "miranda-1984",
+      "filipe-luis-1985",
+      "mario-suarez-1987",
+      "gabi-atletico-madrid-1865",
+      "diego-atletico-madrid-1865",
+      "adrian-atletico-madrid-1865",
+      "arda-turan-1987",
+      "radamel-falcao-1986",
+      "eduardo-salvio-1990",
+      "koke-1992",
+      "alvaro-dominguez-1989",
+      "sergio-asenjo-1989",
+      "antonio-lopez-1981",
+      "paulo-assuncao-1980",
+      "pedro-martin-1992"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match el-final-2012 as printed on https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "athletic-club-bilbao",
+    "players": [
+      "gorka-iraizoz-1981",
+      "andoni-iraola-1982",
+      "javi-martinez-1988",
+      "fernando-amorebieta-1985",
+      "jon-aurtenetxe-1992",
+      "ander-herrera-1989",
+      "ander-iturraspe-1989",
+      "oscar-de-marcos-1989",
+      "markel-susaeta-1987",
+      "iker-muniain-athletic-club-bilbao-1865",
+      "fernando-llorente-1985",
+      "inigo-perez-1988",
+      "ibai-gomez-1989",
+      "gaizka-toquero-1984",
+      "raul-athletic-club-bilbao-1865",
+      "mikel-san-jose-1989",
+      "igor-gabilondo-1979",
+      "borja-ekiza-1988"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match el-final-2012 as printed on https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "victor-valdes-1982",
+      "dani-alves-1983",
+      "javier-mascherano-1984",
+      "eric-abidal-1979",
+      "adriano-1865",
+      "seydou-keita-1980",
+      "xavi-1980",
+      "andres-iniesta-1984",
+      "lionel-messi-1987",
+      "pedro-1987",
+      "david-villa-1981",
+      "alexis-sanchez-1988",
+      "sergio-busquets-1988",
+      "cesc-fabregas-1987",
+      "oier-barcelona-1865",
+      "andreu-fontas-1989",
+      "thiago-fc-barcelona-1865",
+      "jonathan-dos-santos-1990"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match sc-2011 as printed on https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "helton-1978",
+      "cristian-sapunaru-1984",
+      "rolando-1985",
+      "nicolas-otamendi-1988",
+      "jorge-fucile-1984",
+      "souza-fc-porto-1865",
+      "fredy-guarin-1986",
+      "joao-moutinho-1986",
+      "hulk-1986",
+      "cristian-rodriguez-1985",
+      "kleber-fc-porto-1865",
+      "silvestre-varela-1985",
+      "fernando-belluschi-1983",
+      "fernando-fc-porto-1865",
+      "rafael-bracalli-1981",
+      "maicon-fc-porto-1865",
+      "steven-defour-1988",
+      "djalma-fc-porto-1865"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match sc-2011 as printed on https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season."
+  }
+]
