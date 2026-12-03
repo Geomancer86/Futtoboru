@@ -68,7 +68,7 @@ final class OffBallRole {
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
         double draw = c.whims[i].nextDouble();
-        double me = s * pc.x[i];
+        double me = s * pc.x(i);
         double ballT = s * pc.ballX;
         double onside = c.onside;
         if (dBall > p.runCarrierRangeM || ballT > me || me < onside - p.runFromBehindM || me > onside
@@ -96,7 +96,7 @@ final class OffBallRole {
                 if (c.side[j] == c.side[i] || !c.onField(j)) {
                     continue;
                 }
-                double d = AiGeometry.dist(ax, ay, pc.x[j], pc.y[j]);
+                double d = AiGeometry.dist(ax, ay, pc.x(j), pc.y(j));
                 if (d < md) {
                     md = d;
                     mark = j;
@@ -107,11 +107,11 @@ final class OffBallRole {
             }
             if (mark >= 0) {
                 double gx = -tc.attackSign * c.hl;
-                double ux = gx - pc.x[mark];
-                double uy = -pc.y[mark];
+                double ux = gx - pc.x(mark);
+                double uy = -pc.y(mark);
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-                double mx = pc.x[mark] + ux / n * p.markGoalSideM;
-                double my = pc.y[mark] + uy / n * p.markGoalSideM;
+                double mx = pc.x(mark) + ux / n * p.markGoalSideM;
+                double my = pc.y(mark) + uy / n * p.markGoalSideM;
                 double w = c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT];
                 tx = ax + (mx - ax) * w;
                 ty = ay + (my - ay) * w;
@@ -133,7 +133,7 @@ final class OffBallRole {
         int mark = nearest;
         if (keep >= 0 && keep < c.cached && keep != nearest && c.side[keep] != c.side[i] && c.onField(keep)) {
             PerceptionComponent pc = c.perception[i];
-            double dk = AiGeometry.dist(ax, ay, pc.x[keep], pc.y[keep]);
+            double dk = AiGeometry.dist(ax, ay, pc.x(keep), pc.y(keep));
             if (dk < p.markRadiusM + t.markLeaveM && (nearest < 0 || nearestD > dk - t.markSwitchM)) {
                 mark = keep;
             }

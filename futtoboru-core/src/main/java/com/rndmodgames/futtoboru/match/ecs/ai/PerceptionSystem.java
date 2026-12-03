@@ -8,8 +8,6 @@ import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
-import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
 import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
@@ -28,16 +26,15 @@ import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
  * <li>A player refreshes at the think rate ({@code PhysicsParams.thinkEveryTicks}: 10 Hz), staggered by player
  * ({@code (tick + i) % think == 0}), so the cost is flat over ticks.</li>
  * <li>Noise on position and velocity grows with distance; behind his back (outside the view cone) it is
- * {@link AiParams#behindFactor} times larger. Uniform noise with the sigma of the parameter (one draw per value, a
- * fixed count per refresh) from the player's own {@code ai:perception:<index>} fork. A perception rating (E-01) will
- * scale it later; everyone sees alike for now.</li>
+ * {@link AiParams#behindFactor} times larger. Uniform noise with the sigma of the parameter, counter-based on the
+ * player's own {@code ai:perception:<index>} fork seed (A-06): a refresh stores the lagged snapshot and the ball
+ * belief, and each belief about another man is computed when first read ({@link PerceptionComponent}). A perception
+ * rating (E-01) will scale it later; everyone sees alike for now.</li>
  * </ul>
  * Only players with a {@link PerceptionComponent} take part (worlds without AI are untouched). No allocation per tick
  * once the player set is fixed.
  */
 public final class PerceptionSystem extends EntitySystem implements SimSystem {
-
-    private static final double SQRT3 = Math.sqrt(3);
 
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
 
@@ -55,21 +52,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private BodyComponent[] body = new BodyComponent[0];
     private PerceptionComponent[] perception = new PerceptionComponent[0];
     private InjuryComponent[] injury = new InjuryComponent[0];
-    private RandomSource[] noise = new RandomSource[0];
-    /**
-     * ENG-PERF1 (A-05): the SplitMix64 state of each player's fork when it is a {@link SplittableRandomSource} (always,
-     * in play): the ~89 draws per refresh advance this counter inline instead of calling through the interface. The
-     * numbers are the fork's own ({@code nextDouble}), bit for bit; a fork of another kind (tests) keeps the call.
-     */
-    private long[] state = new long[0];
-    private boolean[] inline = new boolean[0];
+    /** A-06: the seed of each player's {@code ai:perception:<index>} fork, the key of his counter-based noise. */
+    private long[] seed = new long[0];
     /** [history][4 * n]: x, y, vx, vy per player. */
     private double[][] past = new double[0][0];
     /** [history][6]: ball centre x, y, z (lowest point) and velocity. */
     private final double[][] pastBall;
     private long recorded;
-    /** E-19b-6: the noise factor in front (1) and behind ({@link AiParams#behindFactor}), indexed by {@link #side}. */
-    private final double[] kSide = {1, 1};
 
     public PerceptionSystem(MatchWorld world) {
         super(SystemPriority.PERCEPTION);
@@ -137,58 +126,10 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             if (banded && !AiParams.bandThinks(tick, i, think, p.bandEvery(d2(body[i], ball)))) {
                 continue; // E-19e: far from the ball, he re-reads the field less often
             }
-            refresh(i, past[from], pastBall[from], tick - back);
+            BodyComponent me = body[i];
+            perception[i].refresh(p, i, past[from], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back,
+                    pastBall[from]);
         }
-    }
-
-    private void refresh(int i, double[] snap, double[] sb, long seen) {
-        BodyComponent me = body[i];
-        PerceptionComponent pc = perception[i];
-        pc.seenTick = seen;
-        double lim = p.viewCosLimit;
-        double lim2 = lim * lim;
-        kSide[1] = p.behindFactor;
-        boolean fast = inline[i];
-        long st = state[i]; // E-19b-6: the fork's counter in a register for the refresh, stored back at the end
-
-        double bx = sb[0] - me.x;
-        double by = sb[1] - me.y;
-        double bd2 = bx * bx + by * by;
-        double d = Math.sqrt(bd2);
-        double k = kSide[side(bx * me.fx + by * me.fy, bd2, d, lim, lim2)];
-        double sp = (p.ballSigmaBaseM + p.ballSigmaPerM * d) * k;
-        double sv = (p.velSigmaBase + p.velSigmaPerM * d) * k;
-        pc.ballX = sb[0] + u(i, st += GAMMA, fast) * sp;
-        pc.ballY = sb[1] + u(i, st += GAMMA, fast) * sp;
-        double z = sb[2] + u(i, st += GAMMA, fast) * sp * 0.5;
-        pc.ballZ = z < 0 ? 0 : z;
-        pc.ballVx = sb[3] + u(i, st += GAMMA, fast) * sv;
-        pc.ballVy = sb[4] + u(i, st += GAMMA, fast) * sv;
-        pc.ballVz = sb[5];
-
-        for (int j = 0; j < cached; j++) {
-            if (j == i) {
-                pc.x[j] = me.x;
-                pc.y[j] = me.y;
-                pc.vx[j] = me.vx;
-                pc.vy[j] = me.vy;
-                continue;
-            }
-            double ox = snap[4 * j];
-            double oy = snap[4 * j + 1];
-            double dx = ox - me.x;
-            double dy = oy - me.y;
-            double dd = dx * dx + dy * dy;
-            double dj = Math.sqrt(dd);
-            double kj = kSide[side(dx * me.fx + dy * me.fy, dd, dj, lim, lim2)];
-            double s = (p.playerSigmaBaseM + p.playerSigmaPerM * dj) * kj;
-            double v = (p.velSigmaBase + p.velSigmaPerM * dj) * kj;
-            pc.x[j] = ox + u(i, st += GAMMA, fast) * s;
-            pc.y[j] = oy + u(i, st += GAMMA, fast) * s;
-            pc.vx[j] = snap[4 * j + 2] + u(i, st += GAMMA, fast) * v;
-            pc.vy[j] = snap[4 * j + 3] + u(i, st += GAMMA, fast) * v;
-        }
-        state[i] = st;
     }
 
     /** E-19e: square distance from a man to the true ball (the same in perception and decision this tick). */
@@ -198,16 +139,9 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         return dx * dx + dy * dy;
     }
 
-    private static final long GAMMA = SplittableRandomSource.GOLDEN_GAMMA;
+    // ---- E-19b-6 noise and view-cone helpers, shared with PerceptionComponent's lazy beliefs (A-06) -----------
 
-    /**
-     * Uniform noise with unit standard deviation, from player i's fork: with {@code fast} (a SplittableRandomSource),
-     * {@code z} is the fork's advanced counter and this is its {@code nextDouble}, inlined; else the fork's own call.
-     */
-    private double u(int i, long z, boolean fast) {
-        return fast ? unit(SplittableRandomSource.mix64(z) >>> 11) : (2 * noise[i].nextDouble() - 1) * SQRT3;
-    }
-
+    private static final double SQRT3 = Math.sqrt(3);
     /** {@link #SQRT3} times 2^-52, exact (a power-of-two scale). */
     private static final double SQRT3_ULP = SQRT3 * 0x1.0p-52;
 
@@ -287,21 +221,18 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         return d >= NEAR_M && dot / d < lim;
     }
 
+
     private void cache() {
         int n = players.refresh();
         body = players.body;
         perception = players.perception;
         injury = players.injury;
-        noise = new RandomSource[n];
-        state = new long[n];
-        inline = new boolean[n];
+        seed = new long[n];
         past = new double[history][4 * n];
         for (int i = 0; i < n; i++) {
-            noise[i] = world.random().fork("ai:perception:" + players.index[i]);
-            inline[i] = noise[i] instanceof SplittableRandomSource; // a fresh fork: its state is its seed
-            state[i] = noise[i].getSeed();
-            if (perception[i].x.length != n) {
-                throw new IllegalStateException("perception sized for " + perception[i].x.length + " players, " + n
+            seed[i] = world.random().fork("ai:perception:" + players.index[i]).getSeed();
+            if (perception[i].size() != n) {
+                throw new IllegalStateException("perception sized for " + perception[i].size() + " players, " + n
                         + " perceive");
             }
         }
