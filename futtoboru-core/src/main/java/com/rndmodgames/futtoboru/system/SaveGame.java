@@ -247,6 +247,9 @@ public class SaveGame implements Serializable {
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
+    /** MED-01: the treatment of every man hurt in a match, every club (engine/injuries/Treatments). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.Treatment> treatments = new ArrayList<>();
+
     /** MOR-04: the minute book of promises of a place (engine/morale/Words). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.WordPromise> promises = new ArrayList<>();
 
@@ -590,6 +593,14 @@ public class SaveGame implements Serializable {
 
     public void setRetainedSettlement(com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement) {
         this.retainedSettlement = retainedSettlement;
+    }
+
+    /** MED-01: @return the treatments of hurt men (never null) */
+    public List<com.rndmodgames.futtoboru.data.Treatment> getTreatments() {
+        if (treatments == null) {
+            treatments = new ArrayList<>();
+        }
+        return treatments;
     }
 
     /** @return the unhappy men's requests (never null) */
