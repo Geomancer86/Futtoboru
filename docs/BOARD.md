@@ -11,6 +11,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | VIEW-PERF (FUT-03 handed): headless viewer perf budget test (frame build cost per tick for the watch screen + scene view at each GfxBudget tier), advisory budget, fix hot spots in viewer code | WORKSTATION | `ws/VIEW-PERF` | 2026-12-03 |
 | CMP-02 (PARITY mid, WS): reporter's period lines in the instant-result ticker from stored goals, injuries and why codes | WORKSTATION | `ws/CMP-02` | 2026-12-03 |
+| ECS-CMD (FUT-03 handed): interval + dead-ball orders on ECS via Live.orderState / logged order commands (UI + adapter, replays identical) | WORKSTATION | `ws/ECS-CMD` | 2026-12-03 |
+| ERA-1891-VIEW (FUT-03 handed): referee on the pitch, linesmen, nets from 1891-92 in viewer + report (RulesProfile era gate) | WORKSTATION | `ws/ERA-1891-VIEW` | 2026-12-03 |
+| ECS-SOAK2 (FUT-03 handed): second E19 seed set + 4-season ECS soak 1888-92 with save size and outcome drift per season (nightly only) | WORKSTATION | `ws/ECS-SOAK2` | 2026-12-03 |
+| VOICE-ERA (FUT-03 handed): E-02 era-table rows unlocking touchline instructions in later seasons (data + validate; no voice/** code) | WORKSTATION | `ws/VOICE-ERA` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | FAN-02 supporters' mood reaches the gate (LeagueGate) and the committee's judgement, with a why line, every club (AI too); placeholder weights (GAP-1.0b card 14) | BOOK3PRO | `b3/FAN-02` | 2026-12-03 |
 | RS-SQ93 research: sourced men for the thin 1892-93 squads (16 of 28 League clubs under 11 sourced men; Second Division first) into staging seasons/1892-93/squads.json + people.json; staging only | BOOK3PRO | `b3/RS-SQ93` | 2026-12-03 |
