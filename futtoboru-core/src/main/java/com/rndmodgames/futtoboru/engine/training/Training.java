@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
+import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
@@ -63,6 +64,7 @@ public final class Training {
     public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
     public static final String MSG_TRAINER_NOTE = "TRAINER_NOTE";
     public static final String MSG_TRAINING_SPREE = "TRAINING_SPREE";
+    public static final String MSG_TRAINING_FULL = "TRAINING_FULL";
     /** Bundle key prefix of the template ids (keys in all four bundles, checked by TrainingTemplateTests). */
     private static final String TEMPLATE_NAME = "training_template_";
     private static final String METHOD_KIND = "training_method_kind_";
@@ -77,7 +79,11 @@ public final class Training {
 
     /** What a booking of a special week came to. */
     public enum Booking {
-        BOOKED, UNKNOWN, NO_TIE, ALREADY, TOO_LATE, NO_MONEY
+        BOOKED, UNKNOWN, NO_TIE, ALREADY, TOO_LATE, NO_MONEY,
+        /** TR-4b: the house is full; a letter says so */
+        FULL,
+        /** TR-4b: above the cost band the committee voted it down */
+        LOST
     }
 
     private Training() {
@@ -330,8 +336,8 @@ public final class Training {
         SpecialTrainingWeek away = weekOn(club, day);
         List<TrainingRules.Activity> sessions = new ArrayList<>();
         TrainingRules.Intensity intensity;
-        if (away != null && rules.week(away.getWeek()) != null) {
-            TrainingRules.Week w = rules.week(away.getWeek());
+        if (away != null && AwayVenues.week(rules, away.getWeek()) != null) {
+            TrainingRules.Week w = AwayVenues.week(rules, away.getWeek());
             for (String a : w.activities()) {
                 sessions.add(rules.activity(a));
             }
@@ -442,7 +448,7 @@ public final class Training {
         LocalDate day = today.toLocalDate();
         TrainingWeekReport report = t.getCurrent();
         SpecialTrainingWeek away = weekOn(club, day);
-        TrainingRules.Week week = away != null ? rules.week(away.getWeek()) : null;
+        TrainingRules.Week week = away != null ? AwayVenues.week(rules, away.getWeek()) : null;
         String session = week == null ? sessionOn(club, day, rules) : null;
         TrainingRules.Activity activity = session != null ? rules.activity(session) : null;
         boolean matchDay = week == null && session == null;
@@ -456,7 +462,8 @@ public final class Training {
         if (week != null) {
             long span = Math.max(1, ChronoUnit.DAYS.between(away.getStart().toLocalDate(), away.getEnd().toLocalDate())
                     + 1);
-            flat = decay + week.condition() * trainerScale(game, club, TrainingRules.PHYSICAL, rules) / span;
+            flat = decay + AwayVenues.conditionOf(week, (int) span) * trainerScale(game, club, TrainingRules.PHYSICAL, rules)
+                    / span;
             chance = week.injury() / span;
             report.addSession();
             report.setSpecial(away.getWeek());
@@ -495,7 +502,7 @@ public final class Training {
                 c += fx.condition(); // TRN-03a: baths, the table and the drink rule work every day
             }
             if (fit && week != null) {
-                TrainingMethods.applyAway(game, club, p, day, rules); // sharpness and spirits of the change of air
+                TrainingMethods.applyAway(game, club, p, day, rules, AwayVenues.spiritsMul(away.getWeek())); // sharpness and spirits of the change of air
             }
             setCondition(p, c);
             TrainingMethods.applyDay(fx, p, day);
@@ -633,14 +640,46 @@ public final class Training {
         return null;
     }
 
+    /** TR-4b: what a week away would come to now: the days, the stay, the wages made good, the tie. */
+    public record Quote(Match tie, int days, int stayPence, int wagesPence) {
+        public int totalPence() {
+            return stayPence + wagesPence;
+        }
+
+        /** @return true when the committee must vote it (above {@link AwayVenues#COMMITTEE_BAND_PENCE}) */
+        public boolean needsVote() {
+            return totalPence() > AwayVenues.COMMITTEE_BAND_PENCE;
+        }
+    }
+
+    /** @return the quote of that week from tomorrow to the eve of the tie, or null (no such week, no tie, too late) */
+    public static Quote quote(Club club, String weekId, LocalDateTime today, TrainingRules rules) {
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
+        Match tie = w != null && club != null && today != null ? bookableTie(club, today.toLocalDate(), rules) : null;
+        if (tie == null) {
+            return null;
+        }
+        LocalDate start = today.toLocalDate().plusDays(1);
+        LocalDate eve = tie.getMatchDateTime().toLocalDate().minusDays(1);
+        LocalDate end = start.plusDays(w.days() - 1L).isBefore(eve) ? start.plusDays(w.days() - 1L) : eve;
+        if (end.isBefore(start)) {
+            return null;
+        }
+        int days = (int) ChronoUnit.DAYS.between(start, end) + 1;
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        int stay = tier != null ? AwayVenues.stayPence(club, tier, days) : w.costPence();
+        return new Quote(tie, days, stay, awayWagesPence(club, days));
+    }
+
     /**
      * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
      * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
-     * already booked for it, when the tie is tomorrow, or when the club cannot pay.
+     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
+     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
      */
     public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
             TrainingRules rules) {
-        TrainingRules.Week w = rules.week(weekId);
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
         if (w == null || club == null || today == null) {
             return Booking.UNKNOWN;
         }
@@ -651,24 +690,65 @@ public final class Training {
         if (bookedFor(club, tie) != null) {
             return Booking.ALREADY;
         }
-        LocalDate start = today.toLocalDate().plusDays(1);
-        LocalDate eve = tie.getMatchDateTime().toLocalDate().minusDays(1);
-        LocalDate end = start.plusDays(w.days() - 1L).isBefore(eve) ? start.plusDays(w.days() - 1L) : eve;
-        if (end.isBefore(start)) {
+        Quote q = quote(club, weekId, today, rules);
+        if (q == null) {
             return Booking.TOO_LATE;
         }
-        int away = (int) ChronoUnit.DAYS.between(start, end) + 1;
-        int wages = awayWagesPence(club, away);
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence() + wages)) < 0) {
+        if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
             return Booking.NO_MONEY;
         }
+        LocalDate start = today.toLocalDate().plusDays(1);
         SpecialTrainingWeek booked = new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
-                end.atStartOfDay(), w.costPence());
-        booked.setWagesPence(wages);
+                start.plusDays(q.days() - 1L).atStartOfDay(), q.stayPence());
+        booked.setWagesPence(q.wagesPence());
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        if (tier != null) {
+            booked.setResort(AwayVenues.resortOf(tier, club, tie));
+        }
         of(club).getWeeks().add(booked);
-        bookCost(club, w.costPence() + wages, today);
+        bookCost(club, q.totalPence(), today);
         return Booking.BOOKED;
+    }
+
+    /**
+     * TR-4b: a booking as the secretary makes it. A full house turns it away (the same answer every time for that
+     * tie and tier, and a letter to the player's club); above the cost band the committee votes it by name
+     * ({@link Motions#putBooking}, carried = booked, voted down = {@link Booking#LOST}); below, it is booked.
+     *
+     * @param messages for the letter of a full house, or null
+     */
+    public static Booking requestWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
+            TrainingRules rules, MessageManager messages) {
+        Quote q = quote(club, weekId, today, rules);
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        if (q == null || bookedFor(club, q.tie()) != null) {
+            return bookSpecialWeek(game, club, weekId, today, rules);
+        }
+        if (tier != null && AwayVenues.isFull(club, q.tie(), tier)) {
+            if (messages != null && game != null && club == game.getCurrentClub()) {
+                Message m = new Message();
+                m.setCategory(MessageCategory.MATCH);
+                m.setMessageType(MSG_TRAINING_FULL);
+                m.setPriority(MessagePriority.NORMAL);
+                String place = AwayVenues.resortOf(tier, club, q.tie());
+                m.setTitle(LanguageModLoader.format("msg_training_full_title", place));
+                m.setPlainTextMessage(LanguageModLoader.format("msg_training_full_text", place,
+                        GameFormat.mediumDate(q.tie().getMatchDateTime().toLocalDate())));
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                messages.deliverMessage(m);
+            }
+            return Booking.FULL;
+        }
+        if (q.needsVote() && club.getCommittee() != null && !club.getCommittee().getMembers().isEmpty()) {
+            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
+                return Booking.NO_MONEY;
+            }
+            return Motions.putBooking(game, club, weekId, q.tie(), today, rules) ? Booking.BOOKED : Booking.LOST;
+        }
+        return bookSpecialWeek(game, club, weekId, today, rules);
     }
 
     /** TRN-03a: the working men's lost wages made good for {@code days} days away (pence, all the squad). */
@@ -676,7 +756,11 @@ public final class Training {
         return TrainingMethods.WAGE_PENCE_PER_MAN_DAY * days * TrainingMethods.squadSize(club);
     }
 
-    /** An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), booked when the week fits. */
+    /**
+     * An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), the tier by the tie's weight
+     * and the purse ({@link AwayVenues#aiPick}), booked through {@link #requestWeek} (vote by name above the band, a
+     * full house sends it a tier down); a tie the committee voted down is not asked again.
+     */
     private static void aiWeekAway(SaveGame game, Club club, LocalDateTime today, RandomSource root,
             TrainingRules rules) {
         if (!rules.planFor(today.getYear()).cupWeek() || rules.weeks().isEmpty()) {
@@ -684,22 +768,25 @@ public final class Training {
         }
         LocalDate day = today.toLocalDate();
         Match tie = nextCupTie(club, day, (int) rules.value("week-window-days"));
-        if (tie == null || bookedFor(club, tie) != null) {
+        if (tie == null || bookedFor(club, tie) != null || Motions.askedFor(club, tie)) {
             return;
         }
         RandomSource rng = root.fork("training-week:" + club.getId() + ":" + tie.getId());
         boolean wants = rng.nextDouble() < rules.value("ai-week-chance");
-        TrainingRules.Week w = rules.weeks().get(rng.nextInt(rules.weeks().size()));
         long until = ChronoUnit.DAYS.between(day, tie.getMatchDateTime().toLocalDate());
-        if (!wants || until > w.days() + 1L) {
+        if (!wants || until > 7L || until < 2L) {
             return;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence() + awayWagesPence(club, w.days())).multiply(
-                BigDecimal.valueOf(rules.value("ai-week-balance")))) < 0) {
+        String pick = AwayVenues.aiPick(club, tie, Math.min(6, (int) until - 1), rules.value("ai-week-balance"));
+        if (pick == null) {
             return;
         }
-        bookSpecialWeek(game, club, w.id(), today, rules);
+        List<AwayVenues.Tier> tiers = AwayVenues.tiers();
+        for (int i = tiers.indexOf(AwayVenues.tier(pick)); i >= 0; i--) {
+            if (requestWeek(game, club, tiers.get(i).weekId(), today, rules, null) != Booking.FULL) {
+                return; // booked, voted down (not asked again) or not possible today
+            }
+        }
     }
 
     /**

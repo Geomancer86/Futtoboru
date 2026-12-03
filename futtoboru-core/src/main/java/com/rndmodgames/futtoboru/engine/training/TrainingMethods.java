@@ -314,11 +314,17 @@ public final class TrainingMethods {
 
     /** A day of a week away: the change of air gives a fit man spirits and match fitness, by his trainer's scale. */
     static void applyAway(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules) {
+        applyAway(game, club, p, day, rules, 1);
+    }
+
+    /** TR-4b: as above, the venue's tier scaling the spirits of the change of air. */
+    static void applyAway(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules,
+            double spiritsMul) {
         if (p == null || !Availability.isAvailable(p)) {
             return;
         }
         double s = Training.trainerScale(game, club, TrainingRules.PHYSICAL, rules);
-        Spirits.shift(p, AWAY_SPIRITS_PER_DAY * s);
+        Spirits.shift(p, AWAY_SPIRITS_PER_DAY * s * spiritsMul);
         sharpen(p, AWAY_SHARP_PER_DAY * s, day);
     }
 
@@ -346,7 +352,7 @@ public final class TrainingMethods {
 
     /** @return the chance a man goes on the spree on a day away (placeholder per week id; the drink rule and the trainer move it) */
     public static double spreeChance(SaveGame game, Club club, String weekId, int year, TrainingRules rules) {
-        double base = "seaside".equals(weekId) ? 0.012 : 0.004; // placeholder (D30): the seaside tempts more
+        double base = AwayVenues.spreeBase(weekId); // placeholder (D30) per tier: the seaside tempts more, the spa steadies
         double drink = day(game, club, year, rules).spree();
         int skill = Training.trainerSkill(game, club, TrainingRules.PHYSICAL);
         double f = skill < 0 ? 0 : Math.max(0, Math.min(1, (skill - StaffJudgement.MIN)

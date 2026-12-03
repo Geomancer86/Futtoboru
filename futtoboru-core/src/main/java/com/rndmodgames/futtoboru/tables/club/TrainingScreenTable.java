@@ -22,6 +22,8 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.committee.Motions;
+import com.rndmodgames.futtoboru.engine.training.AwayVenues;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -54,6 +56,7 @@ public class TrainingScreenTable extends VisTable {
     private static final String BOOKING = "training_booking_";
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
+    private static final String WEEK_WHY = "training_week_why_";
 
     private final Futtoboru game;
     /** The last booking's answer (shown once after the button). */
@@ -498,20 +501,26 @@ public class TrainingScreenTable extends VisTable {
                     GameFormat.mediumDate(booked.getStart().toLocalDate()),
                     GameFormat.mediumDate(booked.getEnd().toLocalDate()),
                     Money.format(Shortlists.pounds(booked.getTotalPence()))));
+            if (booked.getResort() != null) {
+                wrap(body, LanguageModLoader.format("training_week_resort", booked.getResort()));
+            }
             return;
         }
-        for (TrainingRules.Week w : rules.weeks()) {
+        for (TrainingRules.Week w : AwayVenues.offers(rules)) {
+            Training.Quote q = Training.quote(club, w.id(), current.getGameDate(), rules);
             VisTable line = new VisTable(true);
             VisLabel name = new VisLabel(LanguageModLoader.format("training_week_offer",
                     text(WEEK_NAME + keyOf(w.id())), text(WEEK_EXAMPLE + keyOf(w.id())),
-                    Money.format(Shortlists.pounds(w.costPence()))) + " " + awayDetail(current, club, rules, w));
+                    q != null ? Money.format(Shortlists.pounds(q.totalPence())) : "-") + " "
+                    + awayDetail(current, club, rules, w, q));
             name.setWrap(true);
             line.add(name).left().width(UiTheme.size("text.wrap"));
             VisTextButton book = new VisTextButton(text("training_week_book"));
             book.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    lastBooking = Training.bookSpecialWeek(current, club, w.id(), current.getGameDate(), rules);
+                    lastBooking = Training.requestWeek(current, club, w.id(), current.getGameDate(), rules,
+                            game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
                     updateDynamicComponents();
                 }
             });
@@ -521,13 +530,33 @@ public class TrainingScreenTable extends VisTable {
         }
     }
 
-    /** TRN-03a: days away from work, the wages made good, what it does for the men and the risk of the spree, in words. */
-    private static String awayDetail(SaveGame current, Club club, TrainingRules rules, TrainingRules.Week w) {
+    /**
+     * TR-4b: the days, board a man a day, the road, the wages made good, what it gives, the risk of the spree, in
+     * words, the why line and whether the committee votes it.
+     */
+    private static String awayDetail(SaveGame current, Club club, TrainingRules rules, TrainingRules.Week w,
+            Training.Quote q) {
         double chance = TrainingMethods.spreeChance(current, club, w.id(), current.getGameDate().getYear(), rules);
         String risk = chance >= 0.008 ? "training_spree_high" : chance >= 0.003 ? "training_spree_some"
                 : "training_spree_low";
-        return LanguageModLoader.format("training_week_detail", w.days(),
-                Money.format(Shortlists.pounds(Training.awayWagesPence(club, w.days()))), text(risk));
+        AwayVenues.Tier tier = AwayVenues.tier(w.id());
+        int days = q != null ? q.days() : w.days();
+        String gain = tier == null || tier.conditionMul() <= 1 && tier.spiritsMul() <= 1 ? "training_gain_modest"
+                : tier.conditionMul() > 1 ? "training_gain_best" : "training_gain_good";
+        String vote = "";
+        if (q != null) {
+            vote = q.needsVote()
+                    ? LanguageModLoader.format("training_week_vote",
+                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)),
+                            text(Motions.forecastBooking(club, q.totalPence())))
+                    : LanguageModLoader.format("training_week_no_vote",
+                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)));
+        }
+        return LanguageModLoader.format("training_week_detail", days,
+                tier != null ? Money.format(Shortlists.pounds(tier.perManDayPence())) : "-",
+                text(tier != null && tier.travelDays() > 0 ? "training_travel_1" : "training_travel_0"),
+                Money.format(Shortlists.pounds(Training.awayWagesPence(club, days))), text(gain), text(risk),
+                text(WEEK_WHY + keyOf(w.id())) + " " + vote);
     }
 
     // ------------------------------------------------------------------------------------------- the reports
