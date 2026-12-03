@@ -1823,7 +1823,7 @@
     "firstName": "Yankuba",
     "lastName": "Minteh",
     "born": "2004-07-22",
-    "country": "gambia",
+    "country": "the-gambia",
     "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
@@ -3351,6 +3351,1271 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wolverhampton_Wanderers_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "tommy-setford-royal-arsenal-1865",
+    "firstName": "Tommy",
+    "lastName": "Setford",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "fabio-vieira-2000",
+    "firstName": "Fábio",
+    "lastName": "Vieira",
+    "born": "2000-05-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2000-05-30 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "ethan-nwaneri-2007",
+    "firstName": "Ethan",
+    "lastName": "Nwaneri",
+    "born": "2007-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2007-03-21 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "karl-hein-royal-arsenal-1865",
+    "firstName": "Karl",
+    "lastName": "Hein",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "lucas-perri-leeds-united-1865",
+    "firstName": "Lucas",
+    "lastName": "Perri",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "jayden-bogle-leeds-united-1865",
+    "firstName": "Jayden",
+    "lastName": "Bogle",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "pascal-struijk-1999",
+    "firstName": "Pascal",
+    "lastName": "Struijk",
+    "born": "1999-08-11",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-08-11 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "joel-piroe-leeds-united-1865",
+    "firstName": "Joël",
+    "lastName": "Piroe",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "lukas-nmecha-leeds-united-1865",
+    "firstName": "Lukas",
+    "lastName": "Nmecha",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "jaka-bijol-leeds-united-1865",
+    "firstName": "Jaka",
+    "lastName": "Bijol",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "anton-stach-1998",
+    "firstName": "Anton",
+    "lastName": "Stach",
+    "born": "1998-11-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1998-11-15 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "jack-harrison-1996",
+    "firstName": "Jack",
+    "lastName": "Harrison",
+    "born": "1996-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1996-11-20 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "sebastiaan-bornauw-leeds-united-1865",
+    "firstName": "Sebastiaan",
+    "lastName": "Bornauw",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "sam-byram-1993",
+    "firstName": "Sam",
+    "lastName": "Byram",
+    "born": "1993-09-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1993-09-16 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "karl-darlow-1990",
+    "firstName": "Karl",
+    "lastName": "Darlow",
+    "born": "1990-10-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1990-10-08 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "wilfried-gnonto-leeds-united-1865",
+    "firstName": "Wilfried",
+    "lastName": "Gnonto",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "facundo-buonanotte-leeds-united-1865",
+    "firstName": "Facundo",
+    "lastName": "Buonanotte",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "ilia-gruev-leeds-united-1865",
+    "firstName": "Ilia",
+    "lastName": "Gruev",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Leeds_United_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "adrien-truffert-2001",
+    "firstName": "Adrien",
+    "lastName": "Truffert",
+    "born": "2001-11-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2001-11-20 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "lewis-cook-1997",
+    "firstName": "Lewis",
+    "lastName": "Cook",
+    "born": "1997-02-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1997-02-03 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "julio-soler-2005",
+    "firstName": "Julio",
+    "lastName": "Soler",
+    "born": "2005-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2005-02-16 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alex-scott-afc-bournemouth-1865",
+    "firstName": "Alex",
+    "lastName": "Scott",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "evanilson-afc-bournemouth-1865",
+    "firstName": "",
+    "lastName": "Evanilson",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "adam-smith-1991",
+    "firstName": "Adam",
+    "lastName": "Smith",
+    "born": "1991-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1991-04-29 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "marcus-tavernier-afc-bournemouth-1865",
+    "firstName": "Marcus",
+    "lastName": "Tavernier",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "bafode-diakite-afc-bournemouth-1865",
+    "firstName": "Bafodé",
+    "lastName": "Diakité",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "alex-jimenez-afc-bournemouth-1865",
+    "firstName": "Álex",
+    "lastName": "Jiménez",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "eli-junior-kroupi-afc-bournemouth-1865",
+    "firstName": "Eli Junior",
+    "lastName": "Kroupi",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "james-hill-afc-bournemouth-1865",
+    "firstName": "James",
+    "lastName": "Hill",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "enes-unal-1997",
+    "firstName": "Enes",
+    "lastName": "Ünal",
+    "born": "1997-05-10",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1997-05-10 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alex-toth-afc-bournemouth-1865",
+    "firstName": "Alex",
+    "lastName": "Tóth",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "veljko-milosavljevic-afc-bournemouth-1865",
+    "firstName": "Veljko",
+    "lastName": "Milosavljević",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "remy-rees-dottin-afc-bournemouth-1865",
+    "firstName": "Remy",
+    "lastName": "Rees-Dottin",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "julian-araujo-afc-bournemouth-1865",
+    "firstName": "Julián",
+    "lastName": "Araujo",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "hamed-traore-afc-bournemouth-1865",
+    "firstName": "Hamed",
+    "lastName": "Traorè",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "ben-winterburn-afc-bournemouth-1865",
+    "firstName": "Ben",
+    "lastName": "Winterburn",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_AFC_Bournemouth_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "antonin-kinsky-2003",
+    "firstName": "Antonín",
+    "lastName": "Kinský",
+    "born": "2003-03-13",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2003-03-13 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "radu-dragusin-2002",
+    "firstName": "Radu",
+    "lastName": "Drăgușin",
+    "born": "2002-02-03",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2002-02-03 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "souza-tottenham-hotspur-1865",
+    "firstName": "",
+    "lastName": "Souza",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "dejan-kulusevski-2000",
+    "firstName": "Dejan",
+    "lastName": "Kulusevski",
+    "born": "2000-04-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2000-04-25 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "yang-min-hyeok-tottenham-hotspur-1865",
+    "firstName": "Yang",
+    "lastName": "Min-hyeok",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "manor-solomon-1999",
+    "firstName": "Manor",
+    "lastName": "Solomon",
+    "born": "1999-07-24",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-07-24 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "ashley-phillips-2005",
+    "firstName": "Ashley",
+    "lastName": "Phillips",
+    "born": "2005-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2005-06-26 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alejo-veliz-2003",
+    "firstName": "Alejo",
+    "lastName": "Véliz",
+    "born": "2003-09-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2003-09-19 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alfie-devine-tottenham-hotspur-1865",
+    "firstName": "Alfie",
+    "lastName": "Devine",
+    "born": "1865-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "raul-asencio-2003",
+    "firstName": "Raúl",
+    "lastName": "Asencio",
+    "born": "2003-02-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Madrid_CF_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2003-02-13 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alvaro-carreras-madrid-fc-1865",
+    "firstName": "Álvaro",
+    "lastName": "Carreras",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Madrid_CF_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "franco-mastantuono-2007",
+    "firstName": "Franco",
+    "lastName": "Mastantuono",
+    "born": "2007-08-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Madrid_CF_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2007-08-14 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "matheus-reis-sporting-clube-de-portugal-1865",
+    "firstName": "Matheus",
+    "lastName": "Reis",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "geovany-quenda-2007",
+    "firstName": "Geovany",
+    "lastName": "Quenda",
+    "born": "2007-04-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2007-04-30 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "nuno-santos-sporting-clube-de-portugal-1865",
+    "firstName": "Nuno",
+    "lastName": "Santos",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "joao-virginia-sporting-clube-de-portugal-1865",
+    "firstName": "João",
+    "lastName": "Virgínia",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "giorgi-kochorashvili-1999",
+    "firstName": "Giorgi",
+    "lastName": "Kochorashvili",
+    "born": "1999-06-29",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-06-29 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "souleymane-faye-sporting-clube-de-portugal-1865",
+    "firstName": "Souleymane",
+    "lastName": "Faye",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "ivan-fresneda-2004",
+    "firstName": "Iván",
+    "lastName": "Fresneda",
+    "born": "2004-09-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2004-09-28 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "daniel-braganca-1999",
+    "firstName": "Daniel",
+    "lastName": "Bragança",
+    "born": "1999-05-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-05-27 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "luis-guilherme-sporting-clube-de-portugal-1865",
+    "firstName": "Luis",
+    "lastName": "Guilherme",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "diego-callai-sporting-clube-de-portugal-1865",
+    "firstName": "Diego",
+    "lastName": "Callai",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "joao-simoes-sporting-clube-de-portugal-1865",
+    "firstName": "João",
+    "lastName": "Simões",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "fotis-ioannidis-2000",
+    "firstName": "Fotis",
+    "lastName": "Ioannidis",
+    "born": "2000-01-10",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2000-01-10 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "ricardo-mangas-1998",
+    "firstName": "Ricardo",
+    "lastName": "Mangas",
+    "born": "1998-03-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1998-03-19 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "francisco-silva-sporting-clube-de-portugal-1865",
+    "firstName": "Francisco",
+    "lastName": "Silva",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "mateo-tanlongo-sporting-clube-de-portugal-1865",
+    "firstName": "Mateo",
+    "lastName": "Tanlongo",
+    "born": "1865-01-01",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "alex-meret-1997",
+    "firstName": "Alex",
+    "lastName": "Meret",
+    "born": "1997-03-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1997-03-22 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "miguel-gutierrez-2001",
+    "firstName": "Miguel",
+    "lastName": "Gutiérrez",
+    "born": "2001-07-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2001-07-27 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "alessandro-buongiorno-1999",
+    "firstName": "Alessandro",
+    "lastName": "Buongiorno",
+    "born": "1999-06-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-06-06 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "amir-rrahmani-1994",
+    "firstName": "Amir",
+    "lastName": "Rrahmani",
+    "born": "1994-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1994-02-24 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "nikita-contini-ssc-napoli-1865",
+    "firstName": "Nikita",
+    "lastName": "Contini",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "eljif-elmas-1999",
+    "firstName": "Eljif",
+    "lastName": "Elmas",
+    "born": "1999-09-24",
+    "country": "north-macedonia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1999-09-24 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "matteo-politano-1993",
+    "firstName": "Matteo",
+    "lastName": "Politano",
+    "born": "1993-08-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1993-08-03 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "giovanni-di-lorenzo-1993",
+    "firstName": "Giovanni",
+    "lastName": "Di Lorenzo",
+    "born": "1993-08-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1993-08-04 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "giovane-ssc-napoli-1865",
+    "firstName": "",
+    "lastName": "Giovane",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "antonio-vergara-ssc-napoli-1865",
+    "firstName": "Antonio",
+    "lastName": "Vergara",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "alisson-santos-ssc-napoli-1865",
+    "firstName": "Alisson",
+    "lastName": "Santos",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "pasquale-mazzocchi-ssc-napoli-1865",
+    "firstName": "Pasquale",
+    "lastName": "Mazzocchi",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "sam-beukema-ssc-napoli-1865",
+    "firstName": "Sam",
+    "lastName": "Beukema",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "stanislav-lobotka-1994",
+    "firstName": "Stanislav",
+    "lastName": "Lobotka",
+    "born": "1994-11-25",
+    "country": "slovakia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SSC_Napoli_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1994-11-25 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "yan-couto-borussia-dortmund-1865",
+    "firstName": "Yan",
+    "lastName": "Couto",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "jobe-bellingham-2005",
+    "firstName": "Jobe",
+    "lastName": "Bellingham",
+    "born": "2005-09-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2005-09-23 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "serhou-guirassy-1996",
+    "firstName": "Serhou",
+    "lastName": "Guirassy",
+    "born": "1996-03-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1996-03-12 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "patrick-drewes-1993",
+    "firstName": "Patrick",
+    "lastName": "Drewes",
+    "born": "1993-02-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1993-02-04 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "silas-ostrzinski-2003",
+    "firstName": "Silas",
+    "lastName": "Ostrzinski",
+    "born": "2003-11-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2003-11-19 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "filippo-mane-borussia-dortmund-1865",
+    "firstName": "Filippo",
+    "lastName": "Mané",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "samuele-inacio-borussia-dortmund-1865",
+    "firstName": "Samuele",
+    "lastName": "Inacio",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "mathis-albert-borussia-dortmund-1865",
+    "firstName": "Mathis",
+    "lastName": "Albert",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "almugera-kabar-borussia-dortmund-1865",
+    "firstName": "Almugera",
+    "lastName": "Kabar",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "luca-reggiani-borussia-dortmund-1865",
+    "firstName": "Luca",
+    "lastName": "Reggiani",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "rodrigo-mendoza-athletic-club-de-madrid-1865",
+    "firstName": "Rodrigo",
+    "lastName": "Mendoza",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "pablo-barrios-2003",
+    "firstName": "Pablo",
+    "lastName": "Barrios",
+    "born": "2003-06-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 2003-06-15 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "clement-lenglet-1995",
+    "firstName": "Clément",
+    "lastName": "Lenglet",
+    "born": "1995-06-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1995-06-17 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "david-hancko-1997",
+    "firstName": "Dávid",
+    "lastName": "Hancko",
+    "born": "1997-12-13",
+    "country": "slovakia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth 1997-12-13 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds the club). Country from his single Wikidata citizenship (P27), or where several, the national team in his club list or the nation of the club."
+  },
+  {
+    "id": "nico-gonzalez-athletic-club-de-madrid-1865",
+    "firstName": "Nico",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "jano-monserrate-athletic-club-de-madrid-1865",
+    "firstName": "Jano",
+    "lastName": "Monserrate",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "taufik-seidu-athletic-club-de-madrid-1865",
+    "firstName": "Taufik",
+    "lastName": "Seidu",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "rayane-belaid-athletic-club-de-madrid-1865",
+    "firstName": "Rayane",
+    "lastName": "Belaid",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "dani-martinez-athletic-club-de-madrid-1865",
+    "firstName": "Dani",
+    "lastName": "Martínez",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "javier-bonar-athletic-club-de-madrid-1865",
+    "firstName": "Javier",
+    "lastName": "Boñar",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "julio-diaz-athletic-club-de-madrid-1865",
+    "firstName": "Julio",
+    "lastName": "Díaz",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "iker-luque-athletic-club-de-madrid-1865",
+    "firstName": "Iker",
+    "lastName": "Luque",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "aleksa-puric-athletic-club-de-madrid-1865",
+    "firstName": "Aleksa",
+    "lastName": "Purić",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "javi-morcillo-athletic-club-de-madrid-1865",
+    "firstName": "Javi",
+    "lastName": "Morcillo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
+    ],
+    "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "miguel-cubo-athletic-club-de-madrid-1865",
+    "firstName": "Miguel",
+    "lastName": "Cubo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Atl%C3%A9tico_Madrid_season"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   }
