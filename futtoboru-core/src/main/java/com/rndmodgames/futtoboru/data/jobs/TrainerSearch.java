@@ -19,6 +19,15 @@ public class TrainerSearch implements Serializable {
     public static final String FILLED = "filled";
     public static final String CLOSED = "closed";
 
+    /** TRN-02: the secretary's committee gave notice (the player's call, or an old save) */
+    public static final String REASON_COMMITTEE = "committee";
+    /** TRN-02: the club finished in the bottom of its table */
+    public static final String REASON_POOR_SEASON = "poor_season";
+    /** TRN-02: the committee judged the man weak (one or two stars) */
+    public static final String REASON_WEAK = "weak";
+    /** TRN-02: the man left for a bigger club */
+    public static final String REASON_LEFT = "left";
+
     private Long club;
     private String status;
     private LocalDateTime opened;
@@ -42,6 +51,14 @@ public class TrainerSearch implements Serializable {
     private Integer engagedPence;
     private LocalDateTime startsOn;
     private Long letter;
+    /** TRN-02: why the post fell open ({@link #REASON_POOR_SEASON}...), null for an old save (the committee's call) */
+    private String reason;
+    /** TRN-02: the applicant who is another club's trainer and would leave it for this one, or null */
+    private Long poached;
+    /** TRN-02: the club that man would leave */
+    private Long poachedFrom;
+    /** TRN-02: the club the outgoing man leaves this one for (reason {@link #REASON_LEFT}) */
+    private Long leftFor;
 
     public TrainerSearch() {
     }
@@ -174,5 +191,34 @@ public class TrainerSearch implements Serializable {
 
     public void setLetter(Long letter) {
         this.letter = letter;
+    }
+
+    public String getReason() {
+        return reason != null ? reason : REASON_COMMITTEE;
+    }
+
+    public void setReason(String reason) {
+        this.reason = reason;
+    }
+
+    public Long getPoached() {
+        return poached;
+    }
+
+    public Long getPoachedFrom() {
+        return poachedFrom;
+    }
+
+    public void setPoached(Long poached, Long from) {
+        this.poached = poached;
+        this.poachedFrom = from;
+    }
+
+    public Long getLeftFor() {
+        return leftFor;
+    }
+
+    public void setLeftFor(Long leftFor) {
+        this.leftFor = leftFor;
     }
 }
