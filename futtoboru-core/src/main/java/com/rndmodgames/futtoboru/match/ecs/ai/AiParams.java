@@ -53,6 +53,19 @@ public final class AiParams {
     /** Team phase: possession confirm time, final-third hysteresis, holds (s), press end depth, set piece range (m). */
     public double possessionConfirmS = 0.4, finalThirdHystM = 4, thirdHoldS = 1.0, lostBallS = 2.5, pressHoldS = 2.0,
             pressGiveUpS = 8, pressDeepM = 5, setPieceRangeM = 35;
+    /**
+     * S1-06 sticky utility (MATCH_AI_HYBRID 3.3): bonus on the option equal to the current on-ball choice; a chosen
+     * dribble is held this long (s) unless pressure rises by more than {@code dribbleBreakPressure}, a shot scores above
+     * {@code shotBreakU} or the ball leaves his control. Defaults for a brain profile that leaves them out.
+     */
+    public double stick = 0.15, dribbleHoldS = 0.4, dribbleBreakPressure = 0.3, shotBreakU = 0.9;
+    /**
+     * S1-03 / S1-07: the phase parameter sets (shape knobs by team phase) and the brain profiles by slot line and club
+     * style, from {@code gamedata/core/engine/brains.json}. A number they leave out is this class's field. Immutable,
+     * shared by copies.
+     */
+    public com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles brains =
+            com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles.loadDefault();
 
     // ---- shape -----------------------------------------------------------------------------------------------------
 
@@ -198,6 +211,7 @@ public final class AiParams {
         for (double h : roleHoldS) {
             req(h >= 0, "role hold");
         }
+        req(stick >= 0 && dribbleHoldS >= 0 && dribbleBreakPressure >= 0 && brains != null, "sticky utility, brains");
         req(chasersDribbling >= 1 && chasersCombination >= 1 && backersUp >= 0, "chasers");
         req(shotRangeM > 0 && wShot >= 0 && wPass >= 0 && wLoft >= 0 && wDribble >= 0 && wCross >= 0 && wClear >= 0
                 && whim >= 0, "weights");

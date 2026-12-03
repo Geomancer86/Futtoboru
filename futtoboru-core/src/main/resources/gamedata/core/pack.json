@@ -20,6 +20,7 @@
     "morale/rules.json",
     "discipline/rules.json",
     "countries.json",
+    "engine/brains.json",
     "engine/ticks.json",
     "era/atmosphere.json",
     "era/baseline.json",

@@ -5,13 +5,15 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 
 /**
  * The man on the ball or going for it, and the pressers (B-06 split of {@link DecisionSystem}). On the ball: utility
  * scores, the highest wins, plus a small whim per option from the player's {@code ai:decision:<index>} fork, drawn in
  * a fixed order (shot, ground pass, lofted pass, cross, clear, dribble): shoot, pass along the ground or lofted, a
- * through ball, cross, clear, or dribble. Off it but first to it: run to the interception point, head or cushion a
+ * through ball, cross, clear, or dribble. B-06H S1-06: the option equal to his current choice gets his profile's
+ * stick bonus, and a chosen dribble holds for the profile's dribble hold (the whims are still drawn). Off it but first to it: run to the interception point, head or cushion a
  * high ball, and shoulder-charge the opposing carrier.
  */
 final class OnBallRole {
@@ -24,6 +26,7 @@ final class OnBallRole {
     // the best option so far in withBall (no allocation)
     private double bestU;
     private ActionIntent bestIntent;
+    private int bestMate;
     private double bestX, bestY, bestZ, bestPower;
 
     OnBallRole(AiContext c, AiReading r) {
@@ -143,6 +146,12 @@ final class OnBallRole {
         double pressure = AiGeometry.clamp01(1 - nearest / 5);
         bestU = -1;
         bestIntent = ActionIntent.NONE;
+        bestMate = -1;
+        // B-06H S1-06/S1-07: his brain profile (utility multipliers, stick) and current choice
+        BrainTuning t = c.tuning(i);
+        BrainComponent brain = c.brain[i];
+        double stick = t.stick;
+        double shotU = -1;
 
         // shoot
         double wShot = rnd.nextDouble() * p.whim;
@@ -151,9 +160,11 @@ final class OnBallRole {
         double aimZ = 0.2 + 1.2 * rnd.nextDouble();
         if (dg < (p.shotRangeM + tc.talkEffect.shotRangeM())) {
             double angle = AiGeometry.clamp01(Math.abs(gx - bx) / (dg + 1e-9) * 1.2);
-            double u = p.wShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
+            double u = p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0);
-            consider(u + wShot, ActionIntent.SHOT, gx, r.keeperSideAim(i), aimZ, 0.85 + 0.15 * sk.kicking);
+            shotU = u + wShot;
+            consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, r.keeperSideAim(i),
+                    aimZ, 0.85 + 0.15 * sk.kicking);
         }
 
         // pass, along the ground or lofted
@@ -184,13 +195,14 @@ final class OnBallRole {
             double len = dp <= shortM ? 1 : shortM / dp;
             double lane = AiGeometry.clamp01(r.laneGathered(bx, by, mx, my) / 3);
             boolean believedOnside = s * pc.x[j] <= c.onside + p.passOffsideToleranceM;
-            double u = p.wPass * style * progress * open * lane * len * tech
+            double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
+            double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
-            consider(u + wGround, ActionIntent.PASS, mx, my, 0, 0.5);
+            consider(u + wGround + stickJ, ActionIntent.PASS, j, mx, my, 0, 0.5);
             if (dp > 15) {
-                double ul = p.wLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
+                double ul = p.wLoft * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
                         * (believedOnside ? 1 : p.offsidePassFactor);
-                consider(ul + wLofted, ActionIntent.PASS, mx, my, 1.0, 0.5);
+                consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
             // through ball: into the path of a man running in behind who is onside as the passer sees him
             if (believedOnside && s * pc.vx[j] > p.throughMinSpeedMps && s * (pc.x[j] - bx) > 0) {
@@ -199,11 +211,11 @@ final class OnBallRole {
                 double dl = AiGeometry.dist(bx, by, lx, ly);
                 if (dl >= 8 && dl <= 45 && Math.abs(lx) < hl - 3 && Math.abs(ly) < hw - 1) {
                     double gainT = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - AiGeometry.dist(lx, ly, gx, 0) : s * (lx - bx);
-                    double ut = p.wThrough * style * AiGeometry.clamp(0.5 + gainT / 30, 0.1, 1.5)
+                    double ut = p.wThrough * t.uPass * style * AiGeometry.clamp(0.5 + gainT / 30, 0.1, 1.5)
                             * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8)
                             * AiGeometry.clamp01(r.laneGathered(bx, by, lx, ly) / 3) * tech
                             * (dl <= shortM ? 1 : shortM / dl);
-                    consider(ut + wGround, ActionIntent.PASS, lx, ly, 0, 0.5);
+                    consider(ut + wGround + stickJ, ActionIntent.PASS, j, lx, ly, 0, 0.5);
                 }
             }
         }
@@ -212,19 +224,20 @@ final class OnBallRole {
         double wCross = rnd.nextDouble() * p.whim;
         if (fwd > hl - 28 && Math.abs(by) > 15) {
             int inBox = attackersNear(i, gx - s * 9, 0, 12);
-            double u = p.wCross * (0.5 + 0.5 * sk.technique) * (inBox > 0 ? 1 : 0.3);
-            consider(u + wCross, ActionIntent.CROSS, gx - s * 7, by > 0 ? -2 : 2, 1.7, 0.5);
+            double u = p.wCross * t.uCross * (0.5 + 0.5 * sk.technique) * (inBox > 0 ? 1 : 0.3);
+            consider(u + wCross + sticky(brain, stick, ActionIntent.CROSS, -1), ActionIntent.CROSS, -1, gx - s * 7, by > 0 ? -2 : 2, 1.7, 0.5);
         }
 
         // clear from the own third
         double wClear = rnd.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
-            double u = p.wClear * (0.25 + pressure);
-            consider(u + wClear, ActionIntent.CLEAR, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
+            double u = p.wClear * t.uClear * (0.25 + pressure);
+            consider(u + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1), ActionIntent.CLEAR, -1, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
             // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
             // (it did from the other half, and rolled dead: ~57 goal kicks a match)
-            consider(0.35 * pressure + wClear, ActionIntent.CLEAR, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
+            consider(0.35 * pressure * t.uClear + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
+                    ActionIntent.CLEAR, -1, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
         }
 
         // dribble
@@ -264,11 +277,27 @@ final class OnBallRole {
         ddx /= dn;
         ddy /= dn;
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
-        double u = p.wDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * space01)
+        double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * space01)
                 * (1 - p.dribblePressurePenalty * pressure);
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
-        consider(u + wDribble, ActionIntent.DRIBBLE_TOUCH, tx, ty, 0, 0.2 + 0.5 * space01);
+        double dPower = 0.2 + 0.5 * space01;
+        double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;
+        consider(u + wDribble + dStick, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
+
+        // S1-06 dribble commitment: a chosen dribble holds (the whims above were all drawn, their result unused)
+        long tick = c.world.tickCount();
+        boolean lostControl = c.poss.lastTouchTick > brain.choiceSince && c.poss.lastTouchIndex != c.index[i];
+        if (bestIntent != ActionIntent.DRIBBLE_TOUCH && brain.dribbleHeld(tick, t.dribbleHoldTicks, pressure,
+                p.dribbleBreakPressure, shotU, p.shotBreakU, lostControl)) {
+            bestIntent = ActionIntent.DRIBBLE_TOUCH;
+            bestMate = -1;
+            bestX = tx;
+            bestY = ty;
+            bestZ = 0;
+            bestPower = dPower;
+        }
+        brain.choose(bestIntent, bestMate, ddx, ddy, pressure, tick);
 
         ac.set(bestIntent, bestX, bestY, bestZ, bestPower, c.armTicks);
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
@@ -278,10 +307,16 @@ final class OnBallRole {
         }
     }
 
-    private void consider(double u, ActionIntent intent, double x, double y, double z, double power) {
+    /** S1-06: the stick bonus when this option (not a dribble) is his current choice, else 0. */
+    private static double sticky(BrainComponent brain, double stick, ActionIntent intent, int mate) {
+        return brain.isChoice(intent, mate, 0, 0) ? stick : 0;
+    }
+
+    private void consider(double u, ActionIntent intent, int mate, double x, double y, double z, double power) {
         if (u > bestU) {
             bestU = u;
             bestIntent = intent;
+            bestMate = mate;
             bestX = x;
             bestY = y;
             bestZ = z;

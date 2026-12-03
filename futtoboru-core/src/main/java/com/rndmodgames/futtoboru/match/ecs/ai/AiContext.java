@@ -5,6 +5,7 @@ import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
@@ -51,15 +52,22 @@ final class AiContext {
     final PitchGeometry pitch;
     /** E-19d: the tick counts and per-think chance at this match's tick rate (tuned at 30 Hz, 10 Hz AI). */
     final int armTicks, keeperHoldTicks;
-    final double runStartChance;
     final double hl, hw, postY;
     final double cruiseShare;
-    /** B-06H stage 1: role holds by Role ordinal (all 0 with holds off), phase thresholds, confirm and recover time. */
-    final long[] roleHoldTicks = new long[Role.values().length];
+    /** B-06H stage 1: phase thresholds, confirm and recover time. */
     final TeamPhase.Limits phaseLimits;
     final long confirmTicks, recoverTicks;
-    /** Incumbent lead in the time-to-ball ranking (leave margin minus enter margin), s. */
-    final double onBallLead, firstLead;
+    /**
+     * B-06H S1-07: the brain profiles of {@link AiParams#brains} resolved at this tick rate (holds, hysteresis, stick,
+     * dribble hold, utility), by profile index, and the engine defaults for a man no profile serves.
+     */
+    private final BrainTuning[] tunings;
+    private final BrainTuning baseTuning;
+    /** B-06H S1-03: each team phase's shape knobs ({@code BrainProfiles.KNOBS} order), by phase ordinal. */
+    final double[][] knobs = new double[TeamPhase.values().length][BrainProfiles.KNOBS.size()];
+    /** The phase's extra chasers and per-think run start chance, by phase ordinal. */
+    final int[] extraChasers = new int[TeamPhase.values().length];
+    final double[] runStartByPhase = new double[TeamPhase.values().length];
 
     int cached = -1;
     int cachedTeams = -1;
@@ -112,20 +120,56 @@ final class AiContext {
         this.pitch = pitch;
         this.armTicks = world.params().ticks(ap.armTicks);
         this.keeperHoldTicks = world.params().ticks(p.keeperHoldTicks);
-        this.runStartChance = world.params().perThink(p.runStartChance);
         this.hl = pitch.halfLength();
         this.hw = pitch.halfWidth();
         this.postY = pitch.postCentreY();
         this.cruiseShare = Math.sqrt(bp.aerobicPowerShare) * 0.95;
-        for (int r = 0; r < roleHoldTicks.length; r++) {
-            roleHoldTicks[r] = p.roleHolds ? secondsToTicks(p.roleHoldS[r]) : 0;
+        BrainProfiles brains = p.brains;
+        this.tunings = new BrainTuning[brains.profiles().size()];
+        for (int k = 0; k < tunings.length; k++) {
+            tunings[k] = new BrainTuning(brains.profiles().get(k), p, world.params().tickHz);
+        }
+        this.baseTuning = new BrainTuning(null, p, world.params().tickHz);
+        double[] base = {p.shiftAttack, p.shiftDefendBacks, p.shiftDefendHalves, p.shiftDefendForwards, p.pushAttackM,
+                p.dropDefendM, p.spreadCombination, p.spreadDribbling, p.spreadDefend, p.lateralPull, p.markWeight, 0,
+                p.runStartChance};
+        for (TeamPhase ph : TeamPhase.values()) {
+            for (int k = 0; k < base.length; k++) {
+                knobs[ph.ordinal()][k] = brains.knob(ph, k, base[k]);
+            }
+            extraChasers[ph.ordinal()] = (int) Math.round(knobs[ph.ordinal()][BrainProfiles.K_EXTRA_CHASERS]);
+            runStartByPhase[ph.ordinal()] = world.params().perThink(knobs[ph.ordinal()][BrainProfiles.K_RUN_START]);
         }
         this.phaseLimits = new TeamPhase.Limits(secondsToTicks(p.thirdHoldS), secondsToTicks(p.lostBallS),
                 secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
         this.confirmTicks = secondsToTicks(p.possessionConfirmS);
         this.recoverTicks = secondsToTicks(p.recoverS);
-        this.onBallLead = p.roleHolds ? Math.max(0, p.onBallLeaveS - p.rankMarginS) : 0;
-        this.firstLead = p.roleHolds ? Math.max(0, p.firstLeaveS - p.rankMarginS) : 0;
+    }
+
+    /** The shape knobs of side {@code team}'s current phase (S1-03). */
+    double[] knobs(int team) {
+        return knobs[phases[team].phase];
+    }
+
+    /** Player j's resolved brain profile (S1-07): from {@link BrainComponent#profile}, set by {@link #profiles}. */
+    BrainTuning tuning(int j) {
+        int k = brain[j].profile;
+        return k < 0 ? baseTuning : tunings[k];
+    }
+
+    /**
+     * S1-07: each man's brain profile from the line of the shape slot he plays now and his club's style (again when he
+     * changes slot); -1 (the engine defaults) off the field or when no profile serves him. Once per tick, no draws.
+     */
+    void profiles() {
+        BrainProfiles brains = p.brains;
+        for (int i = 0; i < cached; i++) {
+            TeamTacticsComponent tc = tactics[side[i]];
+            int k = body[i].slot;
+            int slot = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
+            brain[i].profile = slot == TeamTacticsComponent.NO_SLOT ? -1
+                    : brains.indexOf(tc.shape.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
+        }
     }
 
     long secondsToTicks(double s) {
@@ -139,9 +183,9 @@ final class AiContext {
     double incumbentLead(int j) {
         int r = brain[j].role;
         if (r == Role.ON_BALL.ordinal()) {
-            return kicked(j) ? 0 : onBallLead;
+            return kicked(j) ? 0 : tuning(j).onBallLead;
         }
-        return r == Role.FIRST_DEFENDER.ordinal() ? firstLead : 0;
+        return r == Role.FIRST_DEFENDER.ordinal() ? tuning(j).firstLead : 0;
     }
 
     /** Player j has played the ball since his current role began. */

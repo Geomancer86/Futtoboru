@@ -1630,6 +1630,113 @@ def check_engine_ticks(data, where: str, rep: Report, refs: list):
             rep.error(where, f"no `{need[0]}` profile without a competition")
 
 
+BRAIN_PHASES = ["BUILD_UP", "FINAL_THIRD", "LOST_BALL", "DEFEND_SHAPE", "PRESS", "SET_PIECE_FOR",
+                "SET_PIECE_AGAINST", "DEAD_BALL"]
+# knob -> (low, high); same ranges as BrainProfiles.java
+BRAIN_KNOBS = {"shiftAttack": (0, 1.5), "shiftDefendBacks": (0, 1.5), "shiftDefendHalves": (0, 1.5),
+               "shiftDefendForwards": (0, 1.5), "pushAttackM": (0, 30), "dropDefendM": (0, 30),
+               "spreadCombination": (0, 1.5), "spreadDribbling": (0, 1.5), "spreadDefend": (0, 1.5),
+               "lateralPull": (0, 1), "markWeight": (0, 1), "extraChasers": (-2, 3), "runStartChance": (0, 1)}
+BRAIN_ROLES = {"ON_BALL", "SUPPORT", "RECEIVE", "FIRST_DEFENDER", "COVER", "MARK", "SHAPE", "RECOVER", "KEEPER"}
+BRAIN_HYSTERESIS = {"onBallLeaveS", "firstLeaveS", "markLeaveM", "markSwitchM"}
+BRAIN_UTILITY = {"pass", "dribble", "shot", "cross", "clear", "loft"}
+BRAIN_PLANS = {"receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback"}
+BRAIN_LINES = ["GOAL", "BACK", "HALF", "FORWARD"]
+BRAIN_STYLES = ["dribbling", "combination"]
+
+
+def check_engine_brains(data, where: str, rep: Report):
+    """B-06H (docs/design/MATCH_AI_HYBRID.md 3.1, 4): engine/brains.json, the phase parameter sets and the brain
+    profiles of the match AI: known phases, knobs, roles, plans and utility keys, numbers in range, and every slot line
+    with exactly one profile for each club style. Same rules as BrainProfiles.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+
+    def num(v, lo, hi, w, what):
+        if not is_num(v) or not lo <= v <= hi:
+            rep.error(w, f"`{what}` must be a number {lo}..{hi}")
+
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    for k in data:
+        if k not in ("version", "phases", "profiles", "confidence", "sources", "notes"):
+            rep.error(where, f"unknown field `{k}`")
+    phases = data.get("phases", {})
+    if not isinstance(phases, dict):
+        rep.error(where, "`phases` must map team phases to knob sets")
+        phases = {}
+    for ph, knobs in phases.items():
+        w = f"{where} phases.{ph}"
+        if ph not in BRAIN_PHASES:
+            rep.error(w, f"unknown phase (one of {BRAIN_PHASES})")
+        if not isinstance(knobs, dict):
+            rep.error(w, "expected an object of knobs")
+            continue
+        for k, v in knobs.items():
+            if k not in BRAIN_KNOBS:
+                rep.error(w, f"unknown knob `{k}`")
+            else:
+                num(v, *BRAIN_KNOBS[k], w, k)
+    profiles = data.get("profiles", {})
+    if not isinstance(profiles, dict):
+        rep.error(where, "`profiles` must map profile ids to profiles")
+        return
+    served = {}
+    for pid, p in profiles.items():
+        w = f"{where} profiles.{pid}"
+        if not isinstance(p, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in p:
+            if k not in ("lines", "style", "hold", "hysteresis", "stick", "dribbleHoldS", "utility", "plans", "duty",
+                         "confidence", "sources", "notes"):
+                rep.error(w, f"unknown field `{k}`")
+        lines = p.get("lines")
+        if not isinstance(lines, list) or not lines or not all(x in BRAIN_LINES for x in lines):
+            rep.error(w, f"`lines` must be a non-empty list of {BRAIN_LINES}")
+            lines = []
+        style = p.get("style", "any")
+        if style != "any" and style not in BRAIN_STYLES:
+            rep.error(w, f"`style` must be one of {BRAIN_STYLES} or `any`")
+        for line in lines:
+            for s in BRAIN_STYLES:
+                if style in ("any", s):
+                    if (line, s) in served:
+                        rep.error(w, f"a second profile for {line} {s} (also `{served[(line, s)]}`)")
+                    served[(line, s)] = pid
+        for block, keys, lo, hi in (("hold", BRAIN_ROLES, 0, 10), ("hysteresis", BRAIN_HYSTERESIS, 0, 10),
+                                    ("utility", BRAIN_UTILITY, 0, 3), ("duty", {"trackBack"}, 0, 1)):
+            b = p.get(block, {})
+            if not isinstance(b, dict):
+                rep.error(w, f"`{block}` must be an object")
+                continue
+            for k, v in b.items():
+                if k not in keys:
+                    rep.error(w, f"{block}: unknown key `{k}`")
+                else:
+                    num(v, lo, hi, w, f"{block}.{k}")
+        if "stick" in p:
+            num(p["stick"], 0, 1, w, "stick")
+        if "dribbleHoldS" in p:
+            num(p["dribbleHoldS"], 0, 3, w, "dribbleHoldS")
+        plans = p.get("plans", [])
+        if not isinstance(plans, list):
+            rep.error(w, "`plans` must be a list")
+        else:
+            for x in plans:
+                if x not in BRAIN_PLANS:
+                    rep.error(w, f"unknown plan `{x}`")
+        if p.get("confidence") not in DATA_CONFIDENCE:
+            rep.error(w, "`confidence` missing or unknown")
+        check_sourced(p, w, rep)
+    if profiles:
+        for line in BRAIN_LINES:
+            for s in BRAIN_STYLES:
+                if (line, s) not in served:
+                    rep.error(where, f"no profile for {line} {s}")
+
+
 def load_json(path: Path, rep: Report, where: str):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -1732,8 +1839,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
             if parts[0] == "engine":
                 if f == "engine/ticks.json":
                     check_engine_ticks(data, where, rep, refs)
+                elif f == "engine/brains.json":
+                    check_engine_brains(data, where, rep)
                 else:
-                    rep.error(where, "unknown engine file (ticks.json)")
+                    rep.error(where, "unknown engine file (ticks.json, brains.json)")
                 continue
             if f == "aliases.json":
                 if not isinstance(data, dict):

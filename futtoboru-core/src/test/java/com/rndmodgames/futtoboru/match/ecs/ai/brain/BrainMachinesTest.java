@@ -167,4 +167,80 @@ class BrainMachinesTest {
         b.hashInto(d);
         assertEquals(false, c.value() == d.value());
     }
+
+    // ---- S1-06 sticky utility -------------------------------------------------------------------------------------
+
+    private static long hashOf(BrainComponent b) {
+        StateHash h = new StateHash();
+        h.begin(null);
+        b.hashInto(h);
+        return h.value();
+    }
+
+    @Test
+    void theCurrentChoiceIsTheSameIntentMateAndDribbleDirection() {
+        BrainComponent b = new BrainComponent();
+        b.choose(ActionIntent.PASS, 7, 0, 0, 0.2, 100);
+        assertEquals(true, b.isChoice(ActionIntent.PASS, 7, 0, 0));
+        assertEquals(false, b.isChoice(ActionIntent.PASS, 8, 0, 0), "a pass to another mate");
+        assertEquals(false, b.isChoice(ActionIntent.SHOT, -1, 0, 0));
+        b.choose(ActionIntent.DRIBBLE_TOUCH, -1, 1, 0, 0.2, 110);
+        assertEquals(110, b.choiceSince);
+        assertEquals(true, b.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, 0.9, Math.sqrt(1 - 0.81)), "about 26 degrees");
+        assertEquals(false, b.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, 0.8, 0.6), "about 37 degrees");
+        b.choose(ActionIntent.DRIBBLE_TOUCH, -1, 0.9, Math.sqrt(1 - 0.81), 0.5, 113);
+        assertEquals(110, b.choiceSince, "the same dribble keeps its clock");
+        assertEquals(0.2, b.choicePressure, 0, "and the pressure it began under");
+        assertEquals(0.9, b.choiceDx, 0, "while it steers on");
+    }
+
+    @Test
+    void stickinessKeepsANearEqualOptionUntilTheOtherIsClearlyBetter() {
+        // two options within the whim of each other: with the stick on the current one he keeps it
+        BrainComponent b = new BrainComponent();
+        b.choose(ActionIntent.PASS, 4, 0, 0, 0, 0);
+        double stick = 0.15;
+        double keep = 0.50 + (b.isChoice(ActionIntent.PASS, 4, 0, 0) ? stick : 0);
+        double other = 0.58 + (b.isChoice(ActionIntent.PASS, 9, 0, 0) ? stick : 0);
+        assertEquals(true, keep > other);
+        double clearlyBetter = 0.70;
+        assertEquals(true, clearlyBetter > keep, "an option better by more than the stick wins");
+    }
+
+    @Test
+    void aChosenDribbleHoldsUnlessPressureShotOrControlBreakIt() {
+        BrainComponent b = new BrainComponent();
+        b.choose(ActionIntent.DRIBBLE_TOUCH, -1, 1, 0, 0.3, 100);
+        long hold = 12; // 0.4 s at 30 Hz
+        assertEquals(true, b.dribbleHeld(105, hold, 0.4, 0.3, 0.5, 0.9, false));
+        assertEquals(true, b.dribbleHeld(111, hold, 0.6, 0.3, 0.9, 0.9, false), "pressure up 0.3, shot at 0.9");
+        assertEquals(false, b.dribbleHeld(112, hold, 0.4, 0.3, 0.5, 0.9, false), "the hold has run");
+        assertEquals(false, b.dribbleHeld(105, hold, 0.7, 0.3, 0.5, 0.9, false), "pressure rose by 0.4");
+        assertEquals(false, b.dribbleHeld(105, hold, 0.4, 0.3, 0.95, 0.9, false), "a shot scores above 0.9");
+        assertEquals(false, b.dribbleHeld(105, hold, 0.4, 0.3, 0.5, 0.9, true), "the ball left his control");
+        assertEquals(false, b.dribbleHeld(105, 0, 0.4, 0.3, 0.5, 0.9, false), "holds off");
+        b.choose(ActionIntent.PASS, 3, 0, 0, 0.3, 106);
+        assertEquals(false, b.dribbleHeld(107, hold, 0.4, 0.3, 0.5, 0.9, false), "not a dribble any more");
+    }
+
+    @Test
+    void aNewRoleOrADeadBallDropsTheChoiceAndTheChoiceIsHashed() {
+        BrainComponent b = new BrainComponent();
+        long[] h = holds();
+        RoleMachine.step(b, ON_BALL, 100, h, false);
+        long before = hashOf(b);
+        b.choose(ActionIntent.DRIBBLE_TOUCH, -1, 0, 1, 0.1, 101);
+        assertEquals(false, before == hashOf(b), "the choice is part of the state hash");
+        long chose = hashOf(b);
+        b.profile = 2;
+        assertEquals(false, chose == hashOf(b), "so is the profile");
+        RoleMachine.step(b, ON_BALL, 104, h, false);
+        assertEquals(ActionIntent.DRIBBLE_TOUCH.ordinal(), b.choiceIntent, "same role: the choice stays");
+        RoleMachine.step(b, SUPPORT, 105, h, true);
+        assertEquals(-1, b.choiceIntent, "a new role starts with no choice");
+        b.choose(ActionIntent.SHOT, -1, 0, 0, 0, 106);
+        b.clear();
+        assertEquals(-1, b.choiceIntent);
+        assertEquals(-1, b.choiceMate);
+    }
 }

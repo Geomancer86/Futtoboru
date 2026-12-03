@@ -3,29 +3,82 @@ package com.rndmodgames.futtoboru.match.ecs.ai.brain;
 import com.badlogic.ashley.core.Component;
 import com.rndmodgames.futtoboru.match.ecs.HashedComponent;
 import com.rndmodgames.futtoboru.match.ecs.StateHash;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 
 /**
- * One player's behaviour record (B-06H stage 1, MATCH_AI_HYBRID 2): his role and since when, the man he marks, and
- * (from S1-06) his current on-ball choice. Primitives only, fixed size. Later stages append the plan and tree cursor.
+ * One player's behaviour record (B-06H stage 1, MATCH_AI_HYBRID 2): his role and since when, the man he marks, his
+ * brain profile (S1-07) and his current on-ball choice (S1-06, sticky utility). Primitives only, fixed size. Later
+ * stages append the plan and tree cursor.
  */
 public final class BrainComponent implements Component, HashedComponent {
+
+    /** Cosine of 30 degrees: a dribble within this of the current one is the same choice (dot product, no trig). */
+    public static final double SAME_DRIBBLE_COS = 0.8660254037844386;
 
     /** {@link Role} ordinal, {@link Role#NONE} for none. */
     public int role = Role.NONE;
     public long roleSince;
     /** The marked man (AI player order), -1 none. */
     public int roleTarget = -1;
-    /** Current on-ball choice (S1-06): intent code, -1 none; the mate for a pass; since when. */
+    /** Index into {@code BrainProfiles#profiles()} for his slot line and club style, -1 the engine defaults. */
+    public int profile = -1;
+    /** Current on-ball choice (S1-06): {@link ActionIntent} ordinal, -1 none; the mate for a pass; since when. */
     public int choiceIntent = -1;
     public int choiceMate = -1;
     public long choiceSince;
+    /** The current dribble's direction (unit vector) and the pressure on him when the choice was made. */
+    public double choiceDx, choiceDy, choicePressure;
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
         role = Role.NONE;
         roleTarget = -1;
+        clearChoice();
+    }
+
+    /** Forgets the on-ball choice (a new role, the ball lost): the next choice gets no stickiness. */
+    public void clearChoice() {
         choiceIntent = -1;
         choiceMate = -1;
+    }
+
+    /**
+     * S1-06: whether an option is his current choice: the same intent; for a pass the same mate; for a dribble a
+     * direction within 30 degrees of the current one ({@code dx, dy} a unit vector).
+     */
+    public boolean isChoice(ActionIntent intent, int mate, double dx, double dy) {
+        if (choiceIntent != intent.ordinal()) {
+            return false;
+        }
+        if (intent == ActionIntent.PASS) {
+            return mate == choiceMate;
+        }
+        return intent != ActionIntent.DRIBBLE_TOUCH || dx * choiceDx + dy * choiceDy >= SAME_DRIBBLE_COS;
+    }
+
+    /**
+     * S1-06 dribble commitment: a chosen dribble still holds at {@code tick} ({@code holdTicks} from its choice) unless
+     * the pressure on him rose by more than {@code pressureBreak}, a shot scores above {@code shotBreakU}, or the ball
+     * left his control ({@code lostControl}).
+     */
+    public boolean dribbleHeld(long tick, long holdTicks, double pressure, double pressureBreak, double shotU,
+            double shotBreakU, boolean lostControl) {
+        return choiceIntent == ActionIntent.DRIBBLE_TOUCH.ordinal() && tick - choiceSince < holdTicks
+                && pressure - choicePressure <= pressureBreak && shotU <= shotBreakU && !lostControl;
+    }
+
+    /** Records the option played this think: a new choice starts its clock; the same one keeps it (and steers on). */
+    public void choose(ActionIntent intent, int mate, double dx, double dy, double pressure, long tick) {
+        if (!isChoice(intent, mate, dx, dy)) {
+            choiceIntent = intent.ordinal();
+            choiceMate = intent == ActionIntent.PASS ? mate : -1;
+            choiceSince = tick;
+            choicePressure = pressure;
+        }
+        if (intent == ActionIntent.DRIBBLE_TOUCH) {
+            choiceDx = dx;
+            choiceDy = dy;
+        }
     }
 
     @Override
@@ -33,8 +86,12 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.role", role);
         h.mix("brain.since", roleSince);
         h.mix("brain.target", roleTarget);
+        h.mix("brain.profile", profile);
         h.mix("brain.choice", choiceIntent);
         h.mix("brain.choiceMate", choiceMate);
         h.mix("brain.choiceSince", choiceSince);
+        h.mix("brain.choiceDx", choiceDx);
+        h.mix("brain.choiceDy", choiceDy);
+        h.mix("brain.choicePressure", choicePressure);
     }
 }

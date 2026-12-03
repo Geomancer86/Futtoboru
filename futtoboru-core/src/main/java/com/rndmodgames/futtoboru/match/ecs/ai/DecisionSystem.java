@@ -145,6 +145,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         long tick = c.world.tickCount();
         c.injuries();
+        c.profiles(); // S1-07: brain profile by the slot line he plays now and the club style
         for (int t = 0; t < 2; t++) {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
             if (play.stopped()) {
@@ -252,7 +253,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         reading.judgeOffside(i);
         reading.ranking(i, slot == 0);
         if (slot == 0) {
-            RoleMachine.step(brain, Role.KEEPER.ordinal(), tick, c.roleHoldTicks, true);
+            RoleMachine.step(brain, Role.KEEPER.ordinal(), tick, c.tuning(i).holdTicks, true);
             keeper.keeper(i, ourBall); // the keeper, or the outfielder who took over in goal
             return;
         }
@@ -261,7 +262,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         Role current = Role.of(brain.role);
         boolean interrupt = passenger || current != null && current.attacking() != ourBall
                 || current == Role.ON_BALL && c.kicked(i);
-        Role role = Role.of(RoleMachine.step(brain, wanted, tick, c.roleHoldTicks, interrupt));
+        Role role = Role.of(RoleMachine.step(brain, wanted, tick, c.tuning(i).holdTicks, interrupt));
         switch (role) {
             case ON_BALL, FIRST_DEFENDER -> onBall.onBall(i, ourBall);
             case COVER -> onBall.press(i);
@@ -281,7 +282,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
-                + tc.instruction.extraChasers() + tc.talkEffect.extraChasers();
+                + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
+                + c.extraChasers[c.phases[c.side[i]].phase]; // S1-03: the phase's chasers (0 in stage 1)
         if (!ourBall && c.rank < chasers && !passenger) {
             return Role.COVER.ordinal();
         }
