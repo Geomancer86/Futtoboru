@@ -30,6 +30,8 @@ public final class LawRecord {
     public int offender = -1, victim = -1;
     /** Where it happened. */
     public double x, y;
+    /** EV-POST: OUT_OF_PLAY / GOAL: the height of the ball centre where it crossed the line (m; 0 for others). */
+    public double z;
     /** The truth the officials try to see (offside: metres beyond the line; foul: +1/-1; goal: metres in/out). */
     public double evidence;
     /** Votes of the home and away club umpires ({@link #NO_VOTE} when they did not vote). */
@@ -50,7 +52,7 @@ public final class LawRecord {
         type = foulKind = 0;
         appealed = refereeCalled = given = false;
         appealingTeam = offender = victim = restartType = restartTeam = scoringTeam = -1;
-        x = y = evidence = restartX = restartY = 0;
+        x = y = z = evidence = restartX = restartY = 0;
         homeUmpireVote = awayUmpireVote = refereeVote = NO_VOTE;
     }
 }

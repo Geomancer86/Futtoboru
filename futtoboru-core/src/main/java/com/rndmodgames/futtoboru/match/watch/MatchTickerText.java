@@ -60,10 +60,11 @@ public final class MatchTickerText {
         commentary.ground(surface, wetness);
     }
 
-    /** True for the lines the ticker sets in heavier type (goals, the whistles). */
+    /** True for the lines the ticker sets in heavier type (goals, the whistles, the woodwork). */
     public static boolean emphasised(MatchEvent e) {
         switch (e.type()) {
             case GOAL:
+            case WOODWORK:
             case HALF_TIME:
             case FULL_TIME:
             case SENDING_OFF:

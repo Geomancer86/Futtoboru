@@ -628,6 +628,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             rec = recordOrSpare(fin.goal() ? LawRecord.GOAL : LawRecord.OUT_OF_PLAY, now);
             rec.x = crossing.ballCentre().x();
             rec.y = crossing.ballCentre().y();
+            rec.z = crossing.ballCentre().z();
         }
         if (fin.goal()) {
             if (fin.scoringTeam() == Team.HOME) {

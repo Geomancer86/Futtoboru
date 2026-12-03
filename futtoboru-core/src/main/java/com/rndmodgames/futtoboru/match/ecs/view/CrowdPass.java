@@ -163,6 +163,14 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             if (cheer > 0 && moment.side() != null) {
                 cheer = CrowdLayout.reaction(cheer, moment.side() == Team.HOME,
                         CrowdLayout.homeShareAt(xs[i], halfLength, view.crowdNeutral()));
+            } else if (cheer == 0 && moment.roarSide() != null) {
+                // EV-POST: a near thing: the attacking side's people roar, the others hold their breath
+                double roar = moment.roar(xs[i], now);
+                if (roar > 0) {
+                    boolean backs = (CrowdLayout.homeShareAt(xs[i], halfLength, view.crowdNeutral()) >= 0.5)
+                            == (moment.roarSide() == Team.HOME);
+                    cheer = backs ? roar : 0;
+                }
             }
             double base = simulated ? sim.moodAt(xs[i], ys[i]) : mood;
             int m = mood(cheer > 0 ? Math.max(cheer, base) : cheer < 0 ? Math.min(cheer, base) : base, thresholds[i]);

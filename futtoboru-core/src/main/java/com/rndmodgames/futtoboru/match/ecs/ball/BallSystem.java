@@ -51,6 +51,7 @@ public final class BallSystem extends EntitySystem implements SimSystem {
     private PitchGeometry geometry = new PitchGeometry(PitchParams.defaults1888());
     private boolean contactThisTick;
     private double contactX, contactY, contactZ;
+    private com.rndmodgames.futtoboru.match.ecs.pitch.FrameMember contactMember;
     private long frameContacts;
 
     public BallSystem(MatchWorld world) {
@@ -143,6 +144,7 @@ public final class BallSystem extends EntitySystem implements SimSystem {
             contactX = b.x;
             contactY = b.y;
             contactZ = b.z;
+            contactMember = hit.member();
             frameContacts++;
             left *= 1 - t;
         }
@@ -176,6 +178,11 @@ public final class BallSystem extends EntitySystem implements SimSystem {
 
     public double contactZ() {
         return contactZ;
+    }
+
+    /** EV-POST: the part of the frame of the last contact (this tick's when {@link #frameContactThisTick()}). */
+    public com.rndmodgames.futtoboru.match.ecs.pitch.FrameMember contactMember() {
+        return contactMember;
     }
 
     /** Frame contacts (posts and bars) since the start, for stats and the report. */

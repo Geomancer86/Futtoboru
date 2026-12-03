@@ -55,7 +55,7 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
      * @param homeKeeper  surname of the home man with the most saves (null when none or unknown)
      * @param openingHome home shots in the first {@link #OPENING_MINUTES} minutes
      * @param incidents   the notable incidents in match order (disputed goals, sendings-off, men carried off or
-     *                    hurt, lace cuts, the ball grown heavy)
+     *                    hurt, lace cuts, the woodwork struck, the ball grown heavy)
      */
     public record Play(int surface, double wetness, int homeShots, int awayShots, int homeSaves, int awaySaves,
             String homeKeeper, String awayKeeper, int openingHome, int openingAway, List<Incident> incidents) {
@@ -66,7 +66,8 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
      *
      * @param home   the side it belongs to: the hurt, cut or sent-off man's; for a disputed goal the attacking side
      * @param name   the man's surname, null when unknown or none
-     * @param detail INJURY: severity (2 passenger, 3 carried off); DISPUTED_GOAL: 1 when the goal stood; HEAVY_BALL:
+     * @param detail INJURY: severity (2 passenger, 3 carried off); DISPUTED_GOAL: 1 when the goal stood; WOODWORK:
+     *               the FrameMember ordinal (2 the bar); HEAVY_BALL:
      *               the ball's mass in grams
      */
     public record Incident(MatchEventType type, int minute, boolean home, String name, int detail) {
@@ -209,6 +210,12 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
                     if (e.side() != null) {
                         incidents.add(new Incident(e.type(), e.minute(), e.side() == Team.HOME,
                                 MatchEvents.surname(game, match, e.actor()), 0));
+                    }
+                    break;
+                case WOODWORK: // EV-POST: detail = FrameMember ordinal (2 the bar)
+                    if (e.side() != null) {
+                        incidents.add(new Incident(e.type(), e.minute(), e.side() == Team.HOME,
+                                e.actor() >= 0 ? MatchEvents.surname(game, match, e.actor()) : null, e.data()));
                     }
                     break;
                 case HEAVY_BALL:

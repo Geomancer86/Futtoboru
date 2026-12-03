@@ -7,7 +7,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 /**
  * The look of a goal (pure view state, headless): fed the match's events, it keeps the last goal and answers, for a
  * view time, who is celebrating ({@link #CELEBRATE_S}), how loud the crowd near that goal is, and how visible the
- * "GOAL!" banner is. It also kicks the {@link CameraShake} for goals and big charges. Time is the view clock (it stops
+ * "GOAL!" banner is; EV-POST: and how the attacking side's people roar at a near thing ({@link #roar}). It also kicks the {@link CameraShake} for goals and big charges. Time is the view clock (it stops
  * while paused), so nothing here depends on the frame rate and nothing here reaches the simulation.
  */
 public final class GoalMoment {
@@ -25,6 +25,12 @@ public final class GoalMoment {
     private int scorerRef = -1;
     private double goalX;
     private boolean ownGoal;
+    /** EV-POST: how long the roar at a near thing lasts (s), and its peak. placeholder (D30) */
+    public static final double ROAR_S = 3.5;
+    public static final double ROAR_PEAK = 0.7;
+    private double roarStart = Double.NEGATIVE_INFINITY;
+    private Team roarSide;
+    private double roarX;
 
     /**
      * Reads one event at view time {@code now}. A GOAL starts the moment and shakes the camera hard; a rough or keeper
@@ -46,6 +52,16 @@ public final class GoalMoment {
                 shake.kick(3.0, 0.8);
             }
             return true;
+        }
+        if (e.nearThing() && e.side() != null) {
+            // EV-POST: the roar at a near thing, from the attacking side's people near that end
+            roarStart = now;
+            roarSide = e.type() == MatchEventType.SAVE ? e.side().other() : e.side();
+            roarX = e.x();
+            if (shake != null && e.type() == MatchEventType.WOODWORK) {
+                shake.kick(1.0, 0.25);
+            }
+            return false;
         }
         if (shake != null) {
             if (e.type() == MatchEventType.FOUL && (e.foulKind() == 2 || e.foulKind() == 3)) {
@@ -94,6 +110,28 @@ public final class GoalMoment {
         }
         double rise = Math.min(1, a / 0.2);
         return near * rise * (1 - a / CHEER_S);
+    }
+
+    /**
+     * EV-POST: how hard the people at metre {@code x} along the pitch roar 0..{@link #ROAR_PEAK} at the last near thing
+     * (the woodwork, a near miss, a big save): loudest at that end, fading with distance and over {@link #ROAR_S}. The
+     * side whose people roar is {@link #roarSide()}.
+     */
+    public double roar(double x, double now) {
+        double a = now - roarStart;
+        if (roarSide == null || a < 0 || a >= ROAR_S) {
+            return 0;
+        }
+        double near = 1 - Math.abs(x - roarX) / CHEER_REACH_M;
+        if (near <= 0) {
+            return 0;
+        }
+        return ROAR_PEAK * near * Math.min(1, a / 0.15) * (1 - a / ROAR_S);
+    }
+
+    /** EV-POST: the attacking side of the last near thing (its people roar), null none yet. */
+    public Team roarSide() {
+        return roarSide;
     }
 
     public Team side() {

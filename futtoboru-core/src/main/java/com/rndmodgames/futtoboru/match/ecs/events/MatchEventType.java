@@ -9,7 +9,10 @@ public enum MatchEventType {
     KICK_OFF(1),
     /** A kick (or header) at the goal mouth: actor = the shooter; data bit 0 = a header, bits 1.. = ball speed dm/s. */
     SHOT(2),
-    /** The keeper stopped a shot: actor = the keeper, other = the shooter; data = the ActionRecord outcome. */
+    /**
+     * The keeper stopped a shot: actor = the keeper, other = the shooter; data bits 0..7 = the ActionRecord outcome,
+     * bit 8 = a big save ({@link MatchEvent#BIG_SAVE}: a hard shot that was going in).
+     */
     SAVE(3),
     /**
      * A goal given: side = the side it counts for, actor = the last man to play the ball (an own goal when he is of
@@ -59,7 +62,20 @@ public enum MatchEventType {
     /** MD-02h: a free kick awarded (foul, handball, carrying, offside): side = the side taking it; data = LawRecord type. */
     FREE_KICK(18),
     /** MD-02h: at the break and at full time, one per side: side, data = ticks that side was last on the ball so far. */
-    BALL_CONTROL(19);
+    BALL_CONTROL(19),
+    /**
+     * EV-POST: the ball struck a post or the bar from the field while in play: side = the side attacking that goal,
+     * actor = its man who last played the ball (-1 when a defender touched it last), other = the defender who turned
+     * it onto the woodwork (-1 none); x, y = where it touched; data = the {@code FrameMember} ordinal (0 south post,
+     * 1 north post, 2 crossbar). Once per flight: the next touch or stoppage arms it again.
+     */
+    WOODWORK(20),
+    /**
+     * EV-POST: a shot that went over the goal line close to the frame, nobody touching it after the kick: side = the
+     * shooting side, actor = the shooter; x, y = where it crossed; data bit 0 = over the bar (else wide), bits 1.. =
+     * by how many centimetres it missed.
+     */
+    NEAR_MISS(21);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {
