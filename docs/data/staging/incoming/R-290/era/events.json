@@ -552,6 +552,1616 @@
   "notes": "R-290: 2010-11 Ukrainian Cup final, single match: Dynamo Kyiv 0-2 Shakhtar Donetsk (25 May 2011, 20:15 EEST, Yuvileiny Stadium, Sumy, attendance 27,800, referee Victor Svetsov (Odesa)). Scorers (listed under Shakhtar Donetsk): Eduardo 64'; Luiz Adriano 87'. Shakhtar's 7th title as printed. No extra time or shoot-out, half-time score, managers or line-ups printed. The match section was read from the page after offset 100,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
  },
  {
+  "id": "press-20120516-switzerland-swiss-cup-final-2011-12-basel-luzern",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-16",
+  "effective": "2012-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120516-switzerland-swiss-cup-final-2011-12-basel-luzern",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Swiss_Cup"
+  ],
+  "notes": "R-290: 2011-12 Swiss Cup final, single match: Basel 1-1 Luzern after extra time, penalty shoot-out 4-2 to Basel (16 May 2012, 20:30 CEST, Stade de Suisse, Bern, attendance 30,100, referee Daniel Wermelinger). Goals: Huggel (Basel) 56'; Puljić (Luzern) 67'. Shoot-out as printed: Basel scored Yapi Yapo, Streller, Zoua, Shaqiri; Luzern scored Renggli, Gygax and missed Ohayon, Stahel. Cards as printed: Basel Dragović 40' and G. Xhaka 90' (yellow); Luzern Wiss 57' and Gygax 90' (yellow). Managers: Heiko Vogel (Basel); Murat Yakin (Luzern). Basel XI: Yann Sommer; Markus Steinhöfer, David Abraham, Aleksandar Dragović (off 72'), Park Joo-Ho; Xherdan Shaqiri, Benjamin Huggel (captain, off 96'), Granit Xhaka, Valentin Stocker (off 73'); Alexander Frei, Marco Streller; substitutes used: Radoslav Kováč (72'), Jacques Zoua (73'), Gilles Yapi (96'). Luzern XI: David Zibung; Sally Sarr, Florian Stahel, Tomislav Puljić, Claudio Lustenberger; Alain Wiss, Michel Renggli, Adrian Winter, Xavier Hochstrasser (off 60'); Nelson Ferreira (off 104'), Dario Lezcano (off 95'); substitutes used: Daniel Gygax (60'), Jahmir Hyka (95'), Moshe Ohayon (104'). Half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120520-austria-austrian-cup-final-2011-12-red-bull-salzburg-ried",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-20",
+  "effective": "2012-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120520-austria-austrian-cup-final-2011-12-red-bull-salzburg-ried",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Austrian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Austrian Cup final, single match: FC Red Bull Salzburg 3-0 SV Ried (20 May 2012, 16:00, Ernst-Happel-Stadion, Vienna, attendance 16,000, referee Thomas Einwaller). Scorers (all Salzburg): Leonardo 10' (pen.), Schiemer 14', Hierländer 90'. No extra time or shoot-out printed. Half-time score, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120517-denmark-danish-cup-final-2011-12-horsens-copenhagen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-17",
+  "effective": "2012-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120517-denmark-danish-cup-final-2011-12-horsens-copenhagen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Danish_Cup"
+  ],
+  "notes": "R-290: 2011-12 Danish Cup final, single match: AC Horsens 0-1 F.C. Copenhagen (17 May 2012, 18:00 CEST, Parken, Copenhagen, attendance 21,963, referee Lars Christoffersen). Scorer: Claudemir 42' (listed under Copenhagen). No extra time or shoot-out printed. Half-time score, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20111106-norway-norwegian-cup-final-2011-brann-aalesund",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-11-06",
+  "effective": "2011-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111106-norway-norwegian-cup-final-2011-brann-aalesund",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Norwegian_Football_Cup"
+  ],
+  "notes": "R-290: 2011 Norwegian Cup final (calendar-year season), single match: Brann 1-2 Aalesund (6 November 2011, 13:15 CET, Ullevaal Stadion, Oslo, attendance 25,032, referee Svein-Erik Edvartsen (Hamar IL)). Scorers: Brann Korcsmár 21'; Aalesund Barrantes 19', 38'. Aalesund's second title as printed. No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120424-poland-polish-cup-final-2011-12-legia-warsaw-ruch-chorzow",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-04-24",
+  "effective": "2012-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120424-poland-polish-cup-final-2011-12-legia-warsaw-ruch-chorzow",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Polish_Cup"
+  ],
+  "notes": "R-290: 2011-12 Polish Cup final, single match: Legia Warsaw 3-0 Ruch Chorzów (24 April 2012, 18:00 CEST, Arena Kielce, Kielce, attendance 10,100, referee Hubert Siejewicz (Białystok)). Scorers (listed under Legia): Ljuboja 8', Radović 41', Żyro 56'. No extra time or shoot-out printed. Half-time score, managers and line-ups not printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120502-czech-republic-czech-cup-final-2011-12-sparta-prague-sigma-olomouc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-02",
+  "effective": "2012-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120502-czech-republic-czech-cup-final-2011-12-sparta-prague-sigma-olomouc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Czech_Cup"
+  ],
+  "notes": "R-290: 2011-12 Czech Cup final, single match: AC Sparta Prague 0-1 SK Sigma Olomouc (2 May 2012, 19:15, Stadion města Plzně, Plzeň, attendance 7,231, referee Michal Paták). Scorer: Vepřek 46' (the page does not state the scoring team; by the score it is Sigma's goal). No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120508-slovakia-slovak-cup-final-2011-12-senica-zilina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-08",
+  "effective": "2012-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120508-slovakia-slovak-cup-final-2011-12-senica-zilina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Slovak_Cup"
+  ],
+  "notes": "R-290: 2011-12 Slovak Cup final, single match: Senica 2-3 Žilina after extra time (8 May 2012, 12:30 CEST, Mestský štadión Bardejov, Bardejov, attendance 3,000, referee Ľubomír Samotný). Scorers: Senica Kóňa 11', 73'; Žilina Majtán 7', Barčík 49', Deza 104'. No shoot-out printed. Half-time score, managers and line-ups not printed. Only part of the page was read (from character offset 90,000 for the venue lines). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120509-croatia-croatian-cup-final-2011-12-osijek-dinamo-zagreb",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-09",
+  "effective": "2012-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120509-croatia-croatian-cup-final-2011-12-osijek-dinamo-zagreb",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Croatian_Football_Cup"
+  ],
+  "notes": "R-290: 2011-12 Croatian Cup final, two legs, event dated on the deciding second leg. First leg 2 May 2012, 19:00, Stadion Gradski vrt, Osijek, attendance 8,000, referee Vlado Svilokos (Sisak): Osijek 0-0 Dinamo Zagreb. Second leg 9 May 2012, 18:00, Stadion Maksimir, Zagreb, attendance 10,000, referee Ivan Bebek (Rijeka): Dinamo Zagreb 3-1 Osijek (Dinamo Kovačić 51', Bećiraj 63', Ibáñez 90+1'; Osijek column Vrsaljko 69' own goal). Aggregate printed: Dinamo Zagreb won 3-1. Half-time scores, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120516-serbia-serbian-cup-final-2011-12-red-star-borac-cacak",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-16",
+  "effective": "2012-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120516-serbia-serbian-cup-final-2011-12-red-star-borac-cacak",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Serbian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Serbian Cup final, single match: Red Star 2-0 Borac Čačak (16 May 2012, 20:00, Mladost stadium, Kruševac, attendance 11,000, referee Milorad Mažić). Scorers (both Red Star): Evandro 40', Borja 85'. Managers: Robert Prosinečki (Red Star); Slavko Vojičić (Borac). Red Star XI: 1 Boban Bajković (GK), 14 Nikola Mikić, 13 Nikola Maksimović, 3 Duško Tošić, 25 Filip Mladenović, 4 Srđan Mijailović, 15 Luka Milivojević (yellow 63', off 80'), 10 Evandro Goebel, 8 Darko Lazović, 17 Filip Kasalica (off 78'), 19 Cristian Borja (yellow 86', off 89'); substitutes used: 16 Luka Milunović (78'), 20 Cadú (80'), 29 Marko Vešović (89'). Borac Čačak XI: 16 Nikola Milojević (GK), 23 Bogdan Miličić (yellow 31'), 4 Aleksandar Ignjatović (yellow 39'), 44 Siniša Radanović, 88 Stevan Reljić, 24 Vasilije Prodanović (yellow 53'), 6 Stefan Spirovski (off 58'), 14 Marko Mugoša (off 70'), 77 Filip Knežević, 7 Jovan Radivojević (off 82'), 10 Marko Pavićević; substitutes used: 20 William Alves (58'), 19 Marko Zoćević (70'), 11 Miloš Živanović (82'). No extra time or shoot-out, half-time score printed. Read from the page after offset 90,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120523-romania-romanian-cup-final-2011-12-rapid-bucuresti-dinamo-bucuresti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-23",
+  "effective": "2012-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120523-romania-romanian-cup-final-2011-12-rapid-bucuresti-dinamo-bucuresti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-290: 2011-12 Cupa României final, single match: Rapid București 0-1 Dinamo București (23 May 2012, 21:00 EEST, Arena Națională, Bucharest, attendance 40,000, referee Daniele Orsato (Italy)). Scorer: Scarlatache (Dinamo) 58'. Bookings as printed: Rapid Grigorie 70', Oros 90+1'; Dinamo Scarlatache 68', Niculae 90+5', Naumovski (minute not printed). No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120501-hungary-hungarian-cup-final-2011-12-mtk-debrecen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-01",
+  "effective": "2012-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120501-hungary-hungarian-cup-final-2011-12-mtk-debrecen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Magyar_Kupa"
+  ],
+  "notes": "R-290: 2011-12 Magyar Kupa final, single match: MTK Budapest 3-3 Debreceni VSC after extra time, penalty shoot-out won 8-7 by Debrecen as the page's result line says (printed as 7-8) (1 May 2012, 18:00 UTC+2, Ferenc Puskás Stadium, Budapest, attendance 3,500, referee Zsolt Szabó). Goals as printed without team labels: Könyves 45', Ladányi 62', Zsidai 87', Bouadla 51', Szakály 55', 89'. Shoot-out kickers as printed without team labels: Vukmir (scored), Zsidai (scored), Vass (scored), Wolfe (missed), Kanta (scored), Szekeres (scored), Pál (scored), Könyves (scored), Kálnoki-Kis (missed); Szakály (scored), Nagy (scored), Bouadla (scored), Lucas (scored), Coulibaly (missed), Korhut (scored), Šimac (scored), Varga (scored), Mészáros (scored). Half-time score, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120516-bulgaria-bulgarian-cup-final-2011-12-lokomotiv-plovdiv-ludogorets",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-16",
+  "effective": "2012-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120516-bulgaria-bulgarian-cup-final-2011-12-lokomotiv-plovdiv-ludogorets",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Bulgarian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Bulgarian Cup final, single match: Lokomotiv Plovdiv 1-2 Ludogorets Razgrad (16 May 2012, 19:00 EET, Lazur Stadium, Burgas, attendance 13,103, referee Stanislav Todorov (Shumen)). Scorers: Lokomotiv Dakson 18'; Ludogorets Marcelinho 72', 79'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120516-cyprus-cypriot-cup-final-2011-12-ael-limassol-omonia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-16",
+  "effective": "2012-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120516-cyprus-cypriot-cup-final-2011-12-ael-limassol-omonia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Cypriot_Cup"
+  ],
+  "notes": "R-290: 2011-12 Cypriot Cup final, single match: AEL Limassol 0-1 Omonia (16 May 2012, 19:00 EEST, GSP Stadium, Nicosia, attendance 18,407, referee Felix Brych (Germany)). Scorer: Alves (Omonia) 16'. Red card: Ouon (AEL Limassol) 30'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120520-italy-coppa-italia-final-2011-12-juventus-napoli",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-20",
+  "effective": "2012-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120520-italy-coppa-italia-final-2011-12-juventus-napoli",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Coppa_Italia"
+  ],
+  "notes": "R-290: 2011-12 Coppa Italia final, single match: Juventus 0-2 Napoli (20 May 2012, 21:00 CEST, Stadio Olimpico, Rome, attendance 61,803, referee Christian Brighi). Scorers (both Napoli): Edinson Cavani 63' (pen.), Marek Hamšík 83'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 130,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120525-spain-copa-del-rey-final-2011-12-athletic-bilbao-barcelona",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-25",
+  "effective": "2012-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120525-spain-copa-del-rey-final-2011-12-athletic-bilbao-barcelona",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Copa_del_Rey"
+  ],
+  "notes": "R-290: 2011-12 Copa del Rey final, single match: Athletic Bilbao 0-3 Barcelona (25 May 2012, 22:00 CEST, Vicente Calderón, Madrid, attendance 54,850, referee David Fernández Borbalán (Andalusia)). Scorers (Barcelona): Pedro 3', 25' and Messi 20'. Half-time score, extra time, shoot-out, managers and line-ups not printed in the part read (page read from offset 160,000 to 260,000). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120512-germany-dfb-pokal-final-2011-12-borussia-dortmund-bayern-munich",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-12",
+  "effective": "2012-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120512-germany-dfb-pokal-final-2011-12-borussia-dortmund-bayern-munich",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_DFB-Pokal"
+  ],
+  "notes": "R-290: 2011-12 DFB-Pokal final, single match: Borussia Dortmund 5-2 Bayern Munich (12 May 2012, 20:00 CEST, Olympiastadion, Berlin, attendance 75,708, referee Peter Gagelmann (Bremen)). Scorers: Dortmund Kagawa 3', Hummels 41' (pen.), Lewandowski 45+1', 58', 81'; Bayern Robben 25' (pen.), Ribéry 75'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120428-france-coupe-de-france-final-2011-12-lyon-quevilly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-04-28",
+  "effective": "2012-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120428-france-coupe-de-france-final-2011-12-lyon-quevilly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Coupe_de_France"
+  ],
+  "notes": "R-290: 2011-12 Coupe de France final, single match: Lyon 1-0 Quevilly (28 April 2012, 20:45 CEST, Stade de France, Saint-Denis, attendance 76,229, referee Hervé Piccirillo (Île-de-France)). Scorer: López (Lyon) 28'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120408-netherlands-knvb-cup-final-2011-12-psv-heracles-almelo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-04-08",
+  "effective": "2012-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120408-netherlands-knvb-cup-final-2011-12-psv-heracles-almelo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_KNVB_Cup"
+  ],
+  "notes": "R-290: 2011-12 KNVB Cup final, single match: PSV Eindhoven 3-0 Heracles Almelo (8 April 2012, 18:00, De Kuip, Rotterdam, attendance 50,000, referee Pol van Boekel). Scorers (all in the PSV row): Toivonen 31', Mertens 56', Lens 63'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120520-portugal-taca-de-portugal-final-2011-12-academica-sporting",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-20",
+  "effective": "2012-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120520-portugal-taca-de-portugal-final-2011-12-academica-sporting",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-290: 2011-12 Taça de Portugal final, single match: Académica 1-0 Sporting CP (20 May 2012, 17:00 UTC+1, Estádio Nacional, Oeiras, attendance 37,522, referee Paulo Baptista (Portalegre)). Scorer: Marinho (Académica de Coimbra) 4'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120324-belgium-belgian-cup-final-2011-12-lokeren-kortrijk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-03-24",
+  "effective": "2012-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120324-belgium-belgian-cup-final-2011-12-lokeren-kortrijk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Belgian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Belgian Cup final, single match: Lokeren 1-0 Kortrijk (24 March 2012, 20:30 CET, King Baudouin Stadium, Brussels, attendance not printed, referee Jérôme Efong Nzolo). Scorer: Hamdi Harbaoui 77' (listed beneath Lokeren's entry; the page does not state his team explicitly). No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120428-greece-greek-cup-final-2011-12-atromitos-olympiacos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-04-28",
+  "effective": "2012-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120428-greece-greek-cup-final-2011-12-atromitos-olympiacos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Greek_Football_Cup"
+  ],
+  "notes": "R-290: 2011-12 Greek Cup final, single match: Atromitos 1-2 Olympiacos after extra time (28 April 2012, 20:30 EEST, Olympic Stadium, Marousi, attendance 41,500, referee Ilias Spathas (Piraeus)). Scorers: Atromitos Iglesias 76'; Olympiacos Djebbour 29', Fuster 119'. No shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120516-turkey-turkish-cup-final-2011-12-bursaspor-fenerbahce",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-16",
+  "effective": "2012-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120516-turkey-turkish-cup-final-2011-12-bursaspor-fenerbahce",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Turkish_Cup"
+  ],
+  "notes": "R-290: 2011-12 Turkish Cup final, single match: Bursaspor 0-4 Fenerbahçe (16 May 2012, 20:30 EEST, Ankara 19 Mayıs Stadium, Ankara, attendance 19,500, referee Bülent Yıldırım). Scorers as printed (teams not labelled; the score makes all four Fenerbahçe goals): C. Erkin 2', Baroni 45', S. Şentürk 58', Alex 77'. No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120509-russia-russian-cup-final-2011-12-dynamo-moscow-rubin-kazan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-09",
+  "effective": "2012-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120509-russia-russian-cup-final-2011-12-dynamo-moscow-rubin-kazan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Russian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Russian Cup final, single match: Dynamo Moscow 0-1 Rubin Kazan (9 May 2012, 15:00, Tsentralnyi Stadion, Yekaterinburg, attendance 27,000, referee Mikhail Vilkov). Scorer: R. Eremenko 78' (Rubin Kazan). Managers printed: Sergei Silkin (line-up listed first) and Kurban Berdyev (line-up listed second); the page does not label which line-up belongs to which team (Eremenko, the Rubin scorer, appears in line-up 1). Line-up 1 (manager Sergei Silkin): Sergey Ryzhikov (GK), Oleg Kuzmin, Cristian Ansaldi, César Navas, Roman Sharonov, Aleksandr Ryazantsev, Roman Eremenko, Gökdeniz Karadeniz, Bibras Natcho, Nelson Haedo Valdez, Vladimir Dyadyun; substitutes Alireza Haghighi, Vitali Kaleshin, Salvatore Bocchetti (87'), Pyotr Bystrov (90+'), Pyotr Nemov (90+'), Nikita Bocharov, Sergei Davydov (90'). Line-up 2 (manager Kurban Berdyev): Anton Shunin (GK), Igor Shitov (off 63'), Leandro Fernández, Vladimir Granat, Vladimir Rykov, Balázs Dzsudzsák, Zvjezdan Misimović (off 82'), Aleksandr Samedov, Igor Semshov, Andriy Voronin (captain), Kevin Kurányi; substitutes Yevgeni Frolov, Alexandru Epureanu (63'), Pavel Nyakhaychyk, Christian Noboa, Aleksandr Sapeta, Aleksandr Kokorin (82'), Fyodor Smolov. No extra time or shoot-out, half-time score printed. Read from the page after offset 70,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20120506-ukraine-ukrainian-cup-final-2011-12-metalurh-donetsk-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-05-06",
+  "effective": "2012-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120506-ukraine-ukrainian-cup-final-2011-12-metalurh-donetsk-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011%E2%80%9312_Ukrainian_Cup"
+  ],
+  "notes": "R-290: 2011-12 Ukrainian Cup final, single match: Metalurh Donetsk 1-2 Shakhtar Donetsk after extra time (6 May 2012, 19:30 EEST, NSC Olimpiyskiy, Kyiv, attendance 47,314, referee Anatoliy Abdula (Kharkiv)). Scorers: Metalurh Morozyuk 68'; Shakhtar Teixeira 23', Kucher 104'. No shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 90,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130520-switzerland-swiss-cup-final-2012-13-basel-grasshopper",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-20",
+  "effective": "2013-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130520-switzerland-swiss-cup-final-2012-13-basel-grasshopper",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Swiss_Cup"
+  ],
+  "notes": "R-290: 2012-13 Swiss Cup final, single match: FC Basel 1-1 Grasshoppers Zürich after extra time, penalty shoot-out 4-3 to Grasshoppers (20 May 2013, 16:00, Stade de Suisse, Wankdorf, Bern, attendance 27,290, referee Stephan Studer). Goals: Steinhöfer (Basel) 71'; Hajrović (Grasshoppers) 75'. Cards: Schär (Basel) 28', Gashi (Grasshoppers) 29', Dragović (Basel) 57', Elneny (Basel) 91'. Shoot-out as printed: Basel Schär (scored), F. Frei (missed), Steinhöfer (scored), Díaz (scored), Bobadilla (missed); Grasshoppers Salatić (scored), Hajrović (scored), Lang (missed), Feltscher (scored), Vilotić (scored). Managers: Murat Yakin (Basel); Uli Forte (Grasshoppers). Basel XI: Yann Sommer; Kay Voser (off 60'), Fabian Schär, Aleksandar Dragović, Park Joo-Ho; Fabian Frei, Marcelo Díaz, Mohamed Elneny, Serey Die (off 106'), Valentin Stocker; Marco Streller (captain, off 69'); substitutes used: Markus Steinhöfer (60'), Raúl Bobadilla (69'), David Degen (106'). Grasshoppers XI: Roman Bürki; Michael Lang, Milan Vilotić, Stéphane Grichting, Moritz Bauer; Amir Abrashi (off 95'), Vero Salatić, Izet Hajrović, Shkëlzen Gashi (off 100'), Steven Zuber (off 66'); Anatole Ngamukol; substitutes used: Frank Feltscher (66'), Nzuzi Toko (95'), Nassim Ben Khalifa (100'). Half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130530-austria-austrian-cup-final-2012-13-austria-wien-pasching",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-30",
+  "effective": "2013-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130530-austria-austrian-cup-final-2012-13-austria-wien-pasching",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Austrian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Austrian Cup final, single match: Austria Wien 0-1 Pasching (30 May 2013, 16:30 CEST, Ernst-Happel-Stadion, Vienna, attendance 16,500, referee Rene Eisner). Scorer: Daniel Sobkova 47' (Pasching). Managers: Peter Stöger (Austria Wien); Gerald Baumgartner (Pasching). Austria Wien XI: 13 Heinz Lindner (GK), 30 Fabian Koch (off 78'), 4 Kaja Rogulj (yellow 58'), 14 Manuel Ortlechner (captain), 27 Emir Dilaver, 25 James Holland (yellow 63'), 10 Alexander Grünwald (off 65'), 17 Florian Mader (off 54'), 20 Alexander Gorgon, 16 Philipp Hosiner, 11 Tomáš Jun; substitutes: 1 Pascal Grünwald, 5 Lukas Rotpuller, 8 Tomáš Šimkovič (on 54', yellow 90+3'), 19 Marko Stanković (on 78'), 42 Roman Kienast (on 65'). Pasching XI: 23 Hans-Peter Berger (GK), 6 Daniel Kerschbaumer (yellow 84'), 15 Martin Grasegger, 21 Davorin Kablar (captain), 5 Mark Prettenthaler (yellow 41'), 16 Thomas Krammer (yellow 6', off 81'), 13 Marco Perchtold, 17 Daniel Sobkova (goal 47', off 79'), 22 Philipp Schobesberger (off 70'), 20 Ivan Kovačec, 11 Nacho Casanova; substitutes: 1 Michael Höfler, 19 Stefan Petrović (on 79'), 18 Markus Blutsch, 8 Ali Hamdemir (on 70'), 9 Lukas Mössner (on 81'). No extra time or shoot-out or half-time score printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130509-denmark-danish-cup-final-2012-13-randers-esbjerg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-09",
+  "effective": "2013-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130509-denmark-danish-cup-final-2012-13-randers-esbjerg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Danish_Cup"
+  ],
+  "notes": "R-290: 2012-13 Danish Cup final, single match: Randers FC 0-1 Esbjerg fB (9 May 2013, 15:00 CEST, Parken, Copenhagen, attendance 26,194, referee Kenn Hansen). Scorer: Youssef Toutouh 55' (listed under Esbjerg). No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20121125-norway-norwegian-cup-final-2012-hoedd-tromsoe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-11-25",
+  "effective": "2012-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121125-norway-norwegian-cup-final-2012-hoedd-tromsoe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_Norwegian_Football_Cup"
+  ],
+  "notes": "R-290: 2012 Norwegian Cup final (calendar-year season), single match: Hødd 1-1 Tromsø after extra time, shoot-out score printed 4-2 (the page text read does not say which team won it; the page summary lists Hødd as champions with their 1st title and Tromsø as runners-up) (25 November 2012, 13:15 CET, Ullevaal Stadion, Oslo, attendance 24,217, referee Kjetil Sælen (Arna-Bjørnar)). Scorers as printed without team labels: Sellin 62', Ciss 87'. Half-time score, managers and line-ups not printed. Read from the page after offset 200,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130508-poland-polish-cup-final-2012-13-slask-wroclaw-legia-warsaw",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-08",
+  "effective": "2013-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130508-poland-polish-cup-final-2012-13-slask-wroclaw-legia-warsaw",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Polish_Cup"
+  ],
+  "notes": "R-290: 2012-13 Polish Cup final, two legs, event dated on the deciding second leg. First leg 2 May 2013, 18:30 CEST, Stadion Miejski, Wrocław, attendance 35,000, referee Szymon Marciniak (Płock): Śląsk Wrocław 0-2 Legia Warsaw (Saganowski 32', 44', both Legia). Second leg 8 May 2013, 20:30 CEST, Pepsi Arena, Warsaw, attendance 29,416, referee Paweł Gil (Lublin): Legia Warsaw 0-1 Śląsk Wrocław (Żewłakow 2' own goal, in the Śląsk column). Aggregate printed: Legia Warsaw won 2-1 (16th title as printed). The page's intro says the cup ended on 3 May 2013 with the final while its calendar lists 2 and 8 May 2013 (conflict not resolved here). Half-time scores, managers and line-ups not printed. Read from the page after offset 100,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130517-czech-republic-czech-cup-final-2012-13-jablonec-mlada-boleslav",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-17",
+  "effective": "2013-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130517-czech-republic-czech-cup-final-2012-13-jablonec-mlada-boleslav",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Czech_Cup"
+  ],
+  "notes": "R-290: 2012-13 Czech Cup final, single match: FK Baumit Jablonec 2-2 FK Mladá Boleslav after extra time, penalty shoot-out printed 5-4 (17 May 2013, 20:15, Letní stadion, Chomutov, attendance 3,000, referee Radek Příhoda). Goals as printed without team labels: Hubník 19', Zahustel 29', Kopic 83', Chramosta 45'. Shoot-out kickers as printed without team labels: Piták (missed), Loučka (scored), Novák (scored), Daniel Rossi (scored), Vaněk (scored), Kopic (scored), Ondřejka (missed), Jarolím (scored), Šćuk (scored), Bořil (scored), Chramosta (scored), Johana (missed). Half-time score, managers and line-ups not printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130501-slovakia-slovak-cup-final-2012-13-zilina-slovan-bratislava",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-01",
+  "effective": "2013-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130501-slovakia-slovak-cup-final-2012-13-zilina-slovan-bratislava",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Slovak_Cup"
+  ],
+  "notes": "R-290: 2012-13 Slovak Cup final, single match: MŠK Žilina 0-2 Slovan Bratislava (1 May 2013, 16:00 CEST, Štadión MFK Ružomberok, Ružomberok, attendance 3,410, referee Peter Kráľovič). Scorers (both Slovan): Žofčák 27', Peltier 49'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 80,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130522-croatia-croatian-cup-final-2012-13-hajduk-split-lokomotiva",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-22",
+  "effective": "2013-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130522-croatia-croatian-cup-final-2012-13-hajduk-split-lokomotiva",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Croatian_Football_Cup"
+  ],
+  "notes": "R-290: 2012-13 Croatian Cup final, two legs, event dated on the deciding second leg. First leg 8 May 2013, 19:30, Stadion Poljud, Split, attendance 20,000, referee Andrej Burilo (Osijek): Hajduk Split 2-1 Lokomotiva (Hajduk Maglica 65', Kouassi 69'; Lokomotiva Antolić 53'). Second leg 22 May 2013, 20:15, Stadion Maksimir, Zagreb, attendance 12,000, referee Ante Vučemilović (Osijek): Lokomotiva 3-3 Hajduk Split (Lokomotiva Šitum 8', Kramarić 70', Bručić 90+3'; Hajduk Vuković 44', Sušić 50', Stojanović 72'). Aggregate printed: Hajduk Split won 5-4. Half-time scores, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130508-serbia-serbian-cup-final-2012-13-jagodina-vojvodina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-08",
+  "effective": "2013-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130508-serbia-serbian-cup-final-2012-13-jagodina-vojvodina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Serbian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Serbian Cup final, single match: Jagodina 1-0 Vojvodina (8 May 2013, 20:30, Partizan Stadium, Belgrade, attendance 15,000, referee Milorad Mažić). Scorer: Milan Đurić (Jagodina) 15' (pen.). No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 80,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130601-romania-romanian-cup-final-2012-13-petrolul-ploiesti-cfr-cluj",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-06-01",
+  "effective": "2013-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130601-romania-romanian-cup-final-2012-13-petrolul-ploiesti-cfr-cluj",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-290: 2012-13 Cupa României final, single match: Petrolul Ploiești 1-0 CFR Cluj (1 June 2013, 20:45 EET, Arena Națională, Bucharest, attendance 29,343, referee Pavel Cristian Balaj). Scorer: Bokila 8' (the page does not label the scoring team; by the score it is Petrolul's goal). No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130522-hungary-hungarian-cup-final-2012-13-debrecen-gyor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-22",
+  "effective": "2013-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130522-hungary-hungarian-cup-final-2012-13-debrecen-gyor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Magyar_Kupa"
+  ],
+  "notes": "R-290: 2012-13 Magyar Kupa final, single match: Debrecen 2-1 Győr (22 May 2013, 20:00 CEST, Bozsik József Stadion, Budapest, attendance 4,500, referee Viktor Kassai). Scorers: Debrecen Coulibaly 51', 87'; Győr Andrić 17'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130515-bulgaria-bulgarian-cup-final-2012-13-beroe-levski-sofia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-15",
+  "effective": "2013-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130515-bulgaria-bulgarian-cup-final-2012-13-beroe-levski-sofia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Bulgarian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Bulgarian Cup final, single match: Beroe 3-3 Levski Sofia after extra time, penalty shoot-out printed 3-1 (the page does not state the winner explicitly) (15 May 2013, 17:30 EET, Gradski stadion, Lovech, attendance 7,800, referee Tsvetan Krastev). Scorers: Beroe Martins 16', 28', Andonov 79'; Levski Yordanov 24', Silva 81', Rodrigues 87'. Shoot-out as printed: Sayoud, Krumov and Silva missed; Ivanov, Stoychev, Elias and Angelov scored (team labels not printed). Half-time score, managers and line-ups not printed. Read from the page between offsets 60,000 and 160,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130522-cyprus-cypriot-cup-final-2012-13-ael-limassol-apollon-limassol",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-22",
+  "effective": "2013-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130522-cyprus-cypriot-cup-final-2012-13-ael-limassol-apollon-limassol",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Cypriot_Cup"
+  ],
+  "notes": "R-290: 2012-13 Cypriot Cup final, single match: AEL Limassol 1-2 Apollon Limassol after extra time (22 May 2013, 19:00 EEST, Tsirion Stadium, Limassol, attendance 13,000, referee Damir Skomina (Slovenia)). Scorers as listed: AEL Vouho 135'; Apollon Cardozo 95', Surdu 118' (pen.); the page also lists Vouho (pen.) 83' under AEL with an unexplained red X icon. No shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130526-italy-coppa-italia-final-2012-13-roma-lazio",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-26",
+  "effective": "2013-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130526-italy-coppa-italia-final-2012-13-roma-lazio",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Coppa_Italia"
+  ],
+  "notes": "R-290: 2012-13 Coppa Italia final, single match: Roma 0-1 Lazio (26 May 2013, 18:00 CEST, Stadio Olimpico, Rome, attendance 70,000, referee Daniele Orsato). Scorer: Senad Lulić (Lazio) 71'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 130,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130517-spain-copa-del-rey-final-2012-13-real-madrid-atletico-madrid",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-17",
+  "effective": "2013-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130517-spain-copa-del-rey-final-2012-13-real-madrid-atletico-madrid",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013_Copa_del_Rey_Final"
+  ],
+  "notes": "R-290: 2012-13 Copa del Rey final, single match: Real Madrid 1-2 Atlético Madrid after extra time (17 May 2013, 21:30 CEST, Santiago Bernabéu Stadium, Madrid, attendance 80,000, referee Carlos Clos Gómez). Scorers: Real Madrid Ronaldo 14'; Atlético Madrid Costa 35', Miranda 98'. No shoot-out or half-time score printed. Managers: José Mourinho (Real Madrid); Diego Simeone (Atlético Madrid). The fetch summariser assigned the line-up blocks to teams using the page's scorer and manager details, because the team headings in the page text were out of order. Real Madrid XI: 25 Diego López (GK), 15 Michael Essien, 18 Raúl Albiol, 4 Sergio Ramos (captain), 5 Fábio Coentrão, 14 Xabi Alonso, 6 Sami Khedira, 10 Mesut Özil, 19 Luka Modrić, 7 Cristiano Ronaldo, 9 Karim Benzema; substitutes: 1 Iker Casillas, 11 Ricardo Carvalho, 17 Álvaro Arbeloa, 8 Kaká, 21 José Callejón, 22 Ángel Di María, 20 Gonzalo Higuaín. Atlético Madrid XI: 13 Thibaut Courtois (GK), 20 Juanfran, 2 Diego Godín, 23 Miranda, 3 Filipe Luís, 4 Mario Suárez, 14 Gabi (captain), 6 Koke, 10 Arda Turan, 19 Diego Costa, 9 Radamel Falcao; substitutes: 25 Sergio Asenjo, 18 Cata Díaz, 5 Tiago, 7 Adrián, 8 Raúl García, 11 Cristian Rodríguez, 30 Óliver. Source is the separate page 2013 Copa del Rey Final; the 2012-13 season page's own final text was cut off. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130601-germany-dfb-pokal-final-2012-13-bayern-munich-vfb-stuttgart",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-06-01",
+  "effective": "2013-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130601-germany-dfb-pokal-final-2012-13-bayern-munich-vfb-stuttgart",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_DFB-Pokal"
+  ],
+  "notes": "R-290: 2012-13 DFB-Pokal final, single match: Bayern Munich 3-2 VfB Stuttgart (1 June 2013, 20:00 CEST, Olympiastadion, Berlin, attendance 74,420, referee Manuel Gräfe (Berlin)). Scorers: Bayern Thomas Müller 37' (pen.), Mario Gómez 48', 61'; Stuttgart Martin Harnik 71', 80'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 90,000 and 190,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130531-france-coupe-de-france-final-2012-13-bordeaux-evian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-31",
+  "effective": "2013-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130531-france-coupe-de-france-final-2012-13-bordeaux-evian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Coupe_de_France"
+  ],
+  "notes": "R-290: 2012-13 Coupe de France final, single match: Bordeaux 3-2 Evian (31 May 2013, 20:45 CEST, Stade de France, Saint-Denis, attendance 77,000, referee Fredy Fautrel (Basse Normandie)). Scorers: Bordeaux Diabaté 39', 89', Saivet 53'; Evian Sagbo 51', Dja Djédjé 70'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130509-netherlands-knvb-cup-final-2012-13-az-psv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-09",
+  "effective": "2013-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130509-netherlands-knvb-cup-final-2012-13-az-psv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_KNVB_Cup"
+  ],
+  "notes": "R-290: 2012-13 KNVB Cup final, single match: AZ 2-1 PSV Eindhoven (9 May 2013, 18:00, De Kuip, Rotterdam, attendance 50,000, referee Björn Kuipers). Scorers: AZ Adam Maher 12', Jozy Altidore 14'; PSV Jürgen Locadia 31'. No extra time or shoot-out, half-time score, managers or line-ups printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130509-belgium-belgian-cup-final-2012-13-cercle-brugge-genk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-09",
+  "effective": "2013-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130509-belgium-belgian-cup-final-2012-13-cercle-brugge-genk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Belgian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Belgian Cup final, single match: Cercle Brugge 0-2 Genk (9 May 2013, 20:45 CEST, King Baudouin Stadium, Brussels, attendance 43,000, referee Johan Verbist). Scorers (both Genk): Bennard Yao Kumordzi 85', Jelle Vossen 89'. No extra time or shoot-out, half-time score, managers or line-ups printed (the page only links to line-ups). Read from the page after offset 90,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130511-greece-greek-cup-final-2012-13-asteras-tripolis-olympiacos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-11",
+  "effective": "2013-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130511-greece-greek-cup-final-2012-13-asteras-tripolis-olympiacos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Greek_Football_Cup"
+  ],
+  "notes": "R-290: 2012-13 Greek Cup final, single match: Asteras Tripolis 1-3 Olympiacos after extra time (11 May 2013, 20:30 EEST, Olympic Stadium, Marousi (Athens), attendance 28,980, referee Athanasios Giachos (Chios)). Scorers: Asteras Rayo 14'; Olympiacos Fuster 42', Djebbour 98', Abdoun 119' (pen.). No shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 120,000 and 220,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130522-turkey-turkish-cup-final-2012-13-fenerbahce-trabzonspor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-22",
+  "effective": "2013-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130522-turkey-turkish-cup-final-2012-13-fenerbahce-trabzonspor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Turkish_Cup"
+  ],
+  "notes": "R-290: 2012-13 Turkish Cup final, single match: Fenerbahçe v Trabzonspor, printed score 1-0 (the page's listing does not label the team of the scorer; the teams are those named in the page's final listing) (22 May 2013, 20:45 EEST, Ankara 19 Mayıs Stadium, Ankara, attendance 18,250, referee Fırat Aydınus). Scorer: Sow 9' (team not labelled in the listing). Man of the Match: Moussa Sow. No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130601-russia-russian-cup-final-2012-13-cska-moscow-anzhi-makhachkala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-06-01",
+  "effective": "2013-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130601-russia-russian-cup-final-2012-13-cska-moscow-anzhi-makhachkala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Russian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Russian Cup final, single match: CSKA Moscow 1-1 Anzhi Makhachkala after extra time, penalty shoot-out 4-3 (1 June 2013, 13:30 UTC+4, Akhmat-Arena, Grozny, attendance 28,000, referee Aleksandr Egorov). Scorers as printed without team labels: Musa 7', Diarra 74'. Shoot-out as printed without team labels: Mamayev (scored), V. Berezutski (scored), Musa (missed), Vágner Love (scored), Doumbia (scored); Boussoufa (scored), Zhirkov (missed), Willian (scored), Jucilei (missed), Eto'o (scored). Managers printed after the line-up blocks: Leonid Slutsky (after the first block), Guus Hiddink (after the second). Block 1 (printed under the heading Anzhi on the page; the page does not otherwise label the blocks): Igor Akinfeev (captain, GK), Aleksei Berezutski, Kirill Nababkin, Vasili Berezutski, Georgi Schennikov, Pontus Wernbloom (sent off 87'), Rasmus Elm (off 78'), Keisuke Honda (off 67'), Alan Dzagoev (off 99'), Vágner Love, Ahmed Musa; substitutes Sergei Chepchugov, Viktor Vasin, Pyotr Ten, Mark González, Pavel Mamayev (99'), Aleksandrs Cauņa (67'), Seydou Doumbia (78'). Block 2 (no heading printed): Vladimir Gabulov (GK), Ali Gadzhibekov, João Carlos (off 46'), Rasim Tagirbekov (off 62'), Ewerton, Jucilei, Lassana Diarra (off 115'), Mbark Boussoufa (booked 80'), Willian, Yuri Zhirkov (booked 90'), Samuel Eto'o (captain); substitutes Yevgeny Pomazan, Kamil Agalarov, Emir Spahić, Oleg Shatov (62'), Mehdi Carcela, Odil Ahmedov (115'), Lacina Traoré (46', booked 77'). Half-time score not printed. Read from the page after offset 70,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20130522-ukraine-ukrainian-cup-final-2012-13-shakhtar-donetsk-chornomorets-odesa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-05-22",
+  "effective": "2013-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130522-ukraine-ukrainian-cup-final-2012-13-shakhtar-donetsk-chornomorets-odesa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012%E2%80%9313_Ukrainian_Cup"
+  ],
+  "notes": "R-290: 2012-13 Ukrainian Cup final, single match: Shakhtar Donetsk 3-0 Chornomorets Odesa (22 May 2013, kick-off not printed, Metalist Stadium, Kharkiv, attendance 40,003, referee Yevhen Aranovskiy (Kyiv)). Scorers (all Shakhtar): Fernandinho 41', Alex Teixeira 53', Taison 73'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 90,000 and 190,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140421-switzerland-swiss-cup-final-2013-14-zuerich-basel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-04-21",
+  "effective": "2014-04-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140421-switzerland-swiss-cup-final-2013-14-zuerich-basel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Swiss_Cup"
+  ],
+  "notes": "R-290: 2013-14 Swiss Cup final, single match: FC Zürich 2-0 FC Basel after extra time (21 April 2014, 14:00, Stade de Suisse, Wankdorf, Bern, attendance 23,312, referee Patrick Graf). Scorer: Mario Gavranović (Zürich) 110', 114'. No shoot-out. Managers: Urs Meier (Zürich); Murat Yakin (Basel). Zürich XI: David Da Costa; Jorge Teixeira, Ivan Kecojević, Berat Djimsiti; Oliver Buff, Philippe Koch (captain), Davide Chiumiento, Yassine Chikhaoui, Avi Rikan; Mario Gavranović, Franck Etoundi; substitutes printed: Davide Mariani, Armando Sadiku, Asmir Kajević. Basel XI: Yann Sommer; Naser Aliji, Marek Suchý, Gastón Sauro, Behrang Safari; Serey Die, Mohamed Elneny, Davide Callà, Fabian Frei, Valentin Stocker (captain); Giovanni Sio; substitutes printed: Matías Delgado, Arlind Ajeti, Marcelo Díaz. Cards as printed: Zürich Chikhaoui 61', Buff 83', Kecojević 95' (booked); Basel Elneny 62' (booked), Sauro sent off 66' (straight red), Sio booked 77' and sent off 99' (second booking), Serey Die booked 102'. Half-time score not printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140518-austria-austrian-cup-final-2013-14-red-bull-salzburg-st-poelten",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-18",
+  "effective": "2014-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140518-austria-austrian-cup-final-2013-14-red-bull-salzburg-st-poelten",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Austrian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Austrian Cup final, single match: Red Bull Salzburg 4-2 St. Pölten (18 May 2014, 16:30, Wörthersee Stadion, Klagenfurt, attendance 11,700, referee Christian Dintar). Scorers: Salzburg Klein 36', Kampl 42', Soriano 63', 67'; St. Pölten Jano 40', Noël 70'. Managers: Roger Schmidt (Salzburg); Gerald Baumgartner (St. Pölten). Salzburg XI: 31 Péter Gulácsi (GK), 6 Christian Schwegler, 36 Martin Hinteregger, 5 André Ramalho, 17 Andreas Ulmer, 24 Christoph Leitgeb (off 77'), 13 Stefan Ilsanker, 8 Florian Klein, 44 Kevin Kampl, 27 Alan (off 58'), 26 Jonatan Soriano (off 87'); substitutes: 33 Alexander Walke, 15 Franz Schiemer, 14 Valon Berisha (on 58'), 22 Stefan Hierländer (on 77'), 37 Valentino Lazaro, 11 Marco Meilinger, 23 Robert Žulj (on 87'). St. Pölten XI: 40 Patrick Kostner (GK), 25 Andreas Dober, 15 Martin Grasegger, 5 Tomasz Wisio, 23 Marcel Holzmann, 4 Peter Brandl (off 30'), 10 Jano, 12 Bernhard Fucik (off 53'), 7 Konstantin Kerschbaumer (off 80'), 11 Dominik Hofbauer, 9 Mirnel Sadović; substitutes: 32 Lukas Schwaiger, 3 Michael Huber, 8 Michael Ambichl, 20 Lukas Kragl (on 30'), 22 Osman Bozkurt (on 80'), 21 Jannick Schibany, 16 Gary Noël (on 53'). Extra time, shoot-out and half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140515-denmark-danish-cup-final-2013-14-aab-copenhagen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-15",
+  "effective": "2014-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140515-denmark-danish-cup-final-2013-14-aab-copenhagen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Danish_Cup"
+  ],
+  "notes": "R-290: 2013-14 Danish Cup final, single match: AaB 4-2 FC Copenhagen (15 May 2014, 20:00 CEST, Parken Stadium, Copenhagen, attendance 27,380, referee Jakob Kehlet). Scorers: AaB Rasmus Thelander 41', 44', Jakob Ahlmann 72', Søren Frederiksen 74'; Copenhagen Andreas Cornelius 18', Rúrik Gíslason 89'. No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140502-poland-polish-cup-final-2013-14-zaglebie-lubin-zawisza-bydgoszcz",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-02",
+  "effective": "2014-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140502-poland-polish-cup-final-2013-14-zaglebie-lubin-zawisza-bydgoszcz",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Polish_Cup"
+  ],
+  "notes": "R-290: 2013-14 Polish Cup final, single match: Zagłębie Lubin 0-0 Zawisza Bydgoszcz after extra time, penalty shoot-out won 6-5 by Zawisza Bydgoszcz (2 May 2014, 18:30 CEST, Stadion Narodowy, Warsaw, attendance 37,120, referee Jarosław Przybył (Kluczbork)). No goals in regular or extra time. Shoot-out as printed: Zagłębie Bílek (scored), Piech (scored), Błąd (scored), Čotra (missed), Vidanov (scored), Guldan (scored), Bonecki (missed); Zawisza Dudek (scored), Drygas (scored), Kadú (scored), Álvarinho (scored), Gevorgyan (scored), Luís Carlos (scored), Lewczuk (scored). Half-time score, managers and line-ups not printed. Read from the page after offset 100,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140517-czech-republic-czech-cup-final-2013-14-sparta-prague-viktoria-plzen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-17",
+  "effective": "2014-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140517-czech-republic-czech-cup-final-2013-14-sparta-prague-viktoria-plzen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Czech_Cup"
+  ],
+  "notes": "R-290: 2013-14 Czech Cup final, single match: Sparta Prague 1-1 Viktoria Plzeň, penalty shoot-out won 8-7 by Sparta Prague (17 May 2014, 18:45, Eden Arena, Prague, attendance 11,752, referee Miroslav Zelinka). Scorers: Plzeň Radim Řezník 79'; Sparta Josef Hušbauer 90+5' (pen.). Shoot-out as printed: Plzeň's Milan Petržela had his penalty saved by Tomáš Vaclík; further misses are listed for Ondřej Švejdík and Lukáš Mareček (first list) and Václav Procházka and Roman Hubník (second list). Extra time not mentioned on the page text read. Half-time score, managers and line-ups not printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140501-slovakia-slovak-cup-final-2013-14-slovan-bratislava-kosice",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-01",
+  "effective": "2014-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140501-slovakia-slovak-cup-final-2013-14-slovan-bratislava-kosice",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Slovak_Cup"
+  ],
+  "notes": "R-290: 2013-14 Slovak Cup final, single match: Slovan Bratislava 1-2 Košice (1 May 2014, 18:20 CEST, Stadium Myjava, Myjava, attendance 2,647, referee Miroslav Jaška). Scorers: Slovan Vittek 6'; Košice Diaby 31', Bukata 74'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 80,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140513-croatia-croatian-cup-final-2013-14-dinamo-zagreb-rijeka",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-13",
+  "effective": "2014-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140513-croatia-croatian-cup-final-2013-14-dinamo-zagreb-rijeka",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Croatian_Football_Cup"
+  ],
+  "notes": "R-290: 2013-14 Croatian Cup final, two legs, event dated on the deciding second leg. First leg 7 May 2014, 18:00, Stadion Maksimir, Zagreb, attendance 10,324, referee Zlatko Šimčić (Koprivnica): Dinamo Zagreb 0-1 Rijeka (Tomečak 40', Rijeka). Second leg 13 May 2014, 20:00, Stadion Kantrida, Rijeka, attendance 11,000, referee Domagoj Ljubičić (Osijek): Rijeka 2-0 Dinamo Zagreb (Mitrović 34', Kvržić 81', both Rijeka). Aggregate printed: Rijeka won 3-0. The page's calendar lists the final as played on 7 and 21 May 2014 while the second-leg details give 13 May 2014 (conflict left as printed). Half-time scores, managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140507-serbia-serbian-cup-final-2013-14-vojvodina-jagodina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-07",
+  "effective": "2014-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140507-serbia-serbian-cup-final-2013-14-vojvodina-jagodina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Serbian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Serbian Cup final, single match: Vojvodina 2-0 Jagodina (7 May 2014, 20:00, Partizan Stadium, Belgrade, attendance not printed, referee Boško Jovanetić). Scorers: Alivodić 41', Babić 52' (the page text read does not label the scorers' team; by the score both are Vojvodina goals). No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 80,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140523-romania-romanian-cup-final-2013-14-steaua-bucuresti-astra-giurgiu",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-23",
+  "effective": "2014-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140523-romania-romanian-cup-final-2013-14-steaua-bucuresti-astra-giurgiu",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-290: 2013-14 Cupa României final, single match: Steaua București 0-0 Astra Giurgiu after extra time, penalty shoot-out printed 2-4 on the page's listing with Steaua as the home side (the summariser also gave it as Astra Giurgiu 4-2 Steaua) (23 May 2014, 21:00 EEST, Arena Națională, Bucharest, attendance 48,201, referee Ovidiu Haţegan). No goals in regular or extra time. Shoot-out as printed: Steaua Keșerü (scored), Varela (missed), Pintilii (missed), Szukała (scored); Astra Laban (scored), Júnior Morais (scored), Cristescu (missed), Budescu (scored), Yazalde (scored). Half-time score, managers and line-ups not printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140525-hungary-hungarian-cup-final-2013-14-ujpest-diosgyor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-25",
+  "effective": "2014-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140525-hungary-hungarian-cup-final-2013-14-ujpest-diosgyor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Magyar_Kupa"
+  ],
+  "notes": "R-290: 2013-14 Magyar Kupa final, single match: Újpest 1-1 Diósgyőr, penalty shoot-out printed 4-3 (25 May 2014, 19:00 CEST, Ferenc Puskás Stadium, Budapest, attendance 22,000, referee Péter Solymosi); the page names Újpest as champions (9th title) and Diósgyőr as runners-up. Goals as printed without team labels: Litauszki 6', Bacsa 90'. Shoot-out as printed without team labels: scored Vasiljević, Litauszki, Tshibuabua, Simon, Kostić, Bacsa, Barczi; missed William Alves, Husić. Half-time score, managers and line-ups not printed. Read from the page after offset 100,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140515-bulgaria-bulgarian-cup-final-2013-14-botev-plovdiv-ludogorets",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-15",
+  "effective": "2014-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140515-bulgaria-bulgarian-cup-final-2013-14-botev-plovdiv-ludogorets",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Bulgarian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Bulgarian Cup final, single match: Botev Plovdiv 0-1 Ludogorets Razgrad (15 May 2014, 19:15 EEST, Lazur Stadium, Burgas, attendance 13,250, referee Georgi Yordanov (Gabrovo)). Scorer: Bezjak (Ludogorets) 58'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 60,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140521-cyprus-cypriot-cup-final-2013-14-ermis-aradippou-apoel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-21",
+  "effective": "2014-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140521-cyprus-cypriot-cup-final-2013-14-ermis-aradippou-apoel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Cypriot_Cup"
+  ],
+  "notes": "R-290: 2013-14 Cypriot Cup final, single match: Ermis Aradippou 0-2 APOEL (21 May 2014, 19:00 EET, GSP Stadium, Nicosia, attendance 11,463, referee Christos Nicolaides). Scorers (both APOEL): De Vincenti 6', Sheridan 28'. No extra time or shoot-out, half-time score, managers or line-ups printed. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140503-italy-coppa-italia-final-2013-14-fiorentina-napoli",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-03",
+  "effective": "2014-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140503-italy-coppa-italia-final-2013-14-fiorentina-napoli",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Coppa_Italia"
+  ],
+  "notes": "R-290: 2013-14 Coppa Italia final, single match: Fiorentina 1-3 Napoli (3 May 2014, 21:45 CEST, Stadio Olimpico, Rome, attendance 65,000, referee Daniele Orsato). Scorers: Fiorentina Vargas 28'; Napoli Insigne 11', 17', Mertens 90+2'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 130,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140415-spain-copa-del-rey-final-2013-14-real-madrid-barcelona",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-04-15",
+  "effective": "2014-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140415-spain-copa-del-rey-final-2013-14-real-madrid-barcelona",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Copa_del_Rey"
+  ],
+  "notes": "R-290: 2013-14 Copa del Rey final, single match: Real Madrid 2-1 Barcelona (15 April 2014 as the page prints it, 21:30 CEST, Mestalla, Valencia, attendance 52,953, referee Mateu Lahoz (Valencian committee)). Scorers: Real Madrid Di María 11', Bale 85'; Barcelona Bartra 68'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 160,000 and 260,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140517-germany-dfb-pokal-final-2013-14-borussia-dortmund-bayern-munich",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-17",
+  "effective": "2014-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140517-germany-dfb-pokal-final-2013-14-borussia-dortmund-bayern-munich",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_DFB-Pokal"
+  ],
+  "notes": "R-290: 2013-14 DFB-Pokal final, single match: Borussia Dortmund 0-2 Bayern Munich after extra time (17 May 2014, 20:00 CEST, Olympiastadion, Berlin, attendance 76,197, referee Florian Meyer). Scorers (both Bayern): Arjen Robben 107', Thomas Müller 120+3'. No shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 90,000 and 190,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140503-france-coupe-de-france-final-2013-14-rennes-guingamp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-03",
+  "effective": "2014-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140503-france-coupe-de-france-final-2013-14-rennes-guingamp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Coupe_de_France"
+  ],
+  "notes": "R-290: 2013-14 Coupe de France final, single match: Rennes 0-2 Guingamp (3 May 2014, 20:45 CEST, Stade de France, Saint-Denis, attendance 80,000, referee Tony Chapron (Rhône-Alpes)). Scorers (both Guingamp): Jonathan Martins Pereira 37', Mustapha Yatabaré 46'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 70,000 and 170,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140420-netherlands-knvb-cup-final-2013-14-pec-zwolle-ajax",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-04-20",
+  "effective": "2014-04-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140420-netherlands-knvb-cup-final-2013-14-pec-zwolle-ajax",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_KNVB_Cup"
+  ],
+  "notes": "R-290: 2013-14 KNVB Cup final, single match: PEC Zwolle 5-1 Ajax (20 April 2014, 18:00, De Kuip, Rotterdam, attendance 42,500, referee Bas Nijhuis); PEC Zwolle's 1st title as printed. Scorers: PEC Zwolle Thomas 8', 12', Fernandez 22', 34', van Polen 50'; Ajax van Rhijn 3'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 100,000 and 200,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140518-portugal-taca-de-portugal-final-2013-14-benfica-rio-ave",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-18",
+  "effective": "2014-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140518-portugal-taca-de-portugal-final-2013-14-benfica-rio-ave",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-290: 2013-14 Taça de Portugal final, single match: Benfica 1-0 Rio Ave (18 May 2014, 17:00 WEST, Estádio Nacional, Oeiras, attendance 37,150, referee Carlos Xistra (Castelo Branco)). Scorer: Gaitán (Benfica) 20'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 150,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140322-belgium-belgian-cup-final-2013-14-lokeren-zulte-waregem",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-03-22",
+  "effective": "2014-03-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140322-belgium-belgian-cup-final-2013-14-lokeren-zulte-waregem",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Belgian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Belgian Cup final, single match: Lokeren 1-0 Zulte Waregem (22 March 2014, 20:30 CET, King Baudouin Stadium, Brussels, attendance 40,000, referee Luc Wouters). Scorer: Scholz (Lokeren) 57'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the main article linked on the season page, between offsets 90,000 and 190,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140426-greece-greek-cup-final-2013-14-panathinaikos-paok",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-04-26",
+  "effective": "2014-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140426-greece-greek-cup-final-2013-14-panathinaikos-paok",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Greek_Football_Cup"
+  ],
+  "notes": "R-290: 2013-14 Greek Cup final, single match: Panathinaikos 4-1 PAOK (26 April 2014, 20:00 EEST, Athens Olympic Stadium, Marousi, attendance 44,356, referee Anastassios Kakos (Corfu)). Scorers: Panathinaikos Berg 15', 50', 88' and Karelis 54'; PAOK Vukić 70' (pen.). No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page after offset 120,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140507-turkey-turkish-cup-final-2013-14-galatasaray-eskisehirspor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-07",
+  "effective": "2014-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140507-turkey-turkish-cup-final-2013-14-galatasaray-eskisehirspor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Turkish_Cup"
+  ],
+  "notes": "R-290: 2013-14 Turkish Cup final, single match: Galatasaray 1-0 Eskişehirspor (7 May 2014, 20:00 EEST, Konya Atatürk Stadium, Konya, attendance 22,456, referee Hüseyin Göçek). Scorer: Sneijder 70' (the extracted text does not label his team). Man of the Match: Wesley Sneijder. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 100,000 and 200,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140508-russia-russian-cup-final-2013-14-krasnodar-rostov",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-08",
+  "effective": "2014-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140508-russia-russian-cup-final-2013-14-krasnodar-rostov",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Russian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Russian Cup final, single match: Krasnodar 0-0 Rostov after extra time, penalty shoot-out 5-6 (Krasnodar 5, Rostov 6) (8 May 2014, 18:30, Anzhi-Arena, Kaspiysk, attendance 19,500, referee Sergei Karasev). No goals in regular or extra time. Shoot-out takers as printed without team labels: Granqvist (scored), Abreu (scored), Laborde (scored), Joãozinho (scored), Ari (scored), Sigurðsson (missed), Gazinskiy (missed); Milić (scored), Poloz (scored), Dyakov (scored), Sinama Pongolle (scored), Dzyuba (scored), Gațcan (missed), Lolo (scored). Half-time score, managers and line-ups not printed. Read from the page after offset 70,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20140515-ukraine-ukrainian-cup-final-2013-14-dynamo-kyiv-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-05-15",
+  "effective": "2014-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140515-ukraine-ukrainian-cup-final-2013-14-dynamo-kyiv-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Ukrainian_Cup"
+  ],
+  "notes": "R-290: 2013-14 Ukrainian Cup final, single match: Dynamo Kyiv 2-1 Shakhtar Donetsk (15 May 2014, 20:00, Vorskla imeni Butovskoho, Poltava, attendance 9,700, referee Yuriy Mozharovskyi (Lviv)). Goals as printed without team labels: Kucher (own goal) 40', Vida 43', Douglas Costa 57'. No extra time or shoot-out, half-time score, managers or line-ups printed. Read from the page between offsets 90,000 and 190,000. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
   "id": "press-20110525-switzerland-swiss-super-league-2010-11-table",
   "kind": "authority",
   "authority": "press",
