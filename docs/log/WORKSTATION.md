@@ -955,3 +955,4 @@
 - 2026-12-03 · MERGE · R-378 @ 626663e8, R-379 @ 3bade168, folded · finals XIs + CWC finals + Wales/NI friendlies, SA second divisions 2026; validate 0 errors; branches deleted (D49). CLAIM R-381 SA second-division clubs 2026, R-382 British Isles clubs in Europe 2018-25.
 - 2026-12-03 · MERGE · R-380 @ b5fbbcb8, folded · 289 births, 14 dupes merged; ages 0; validate 0 errors; branch deleted (D49). CLAIM R-383 European calendar-year leagues 2026.
 - 2026-12-03 · FIX · FIX-DAYORDER (D31) · Jenkins #342 red on `DayOrderTest` only (#341's other reds were FIX-RED-338, now green): B3's GRD-01a added the daily step `ground-works` before `discipline` without recording it in `day_order.txt` → line added. Test + guards green. Note to B3: a new day step updates day_order.txt in the same branch.
+- 2026-12-03 · MERGE · R-381 @ fd1c2f4c, folded · 15 SA clubs, Vinotinto rename; validate 0 errors; branch deleted (D49). CLAIM R-384 Bolivian clubs.

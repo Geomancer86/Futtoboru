@@ -29,3 +29,12 @@ Sonnet. Fetch tool only (es/en.wikipedia.org `action=raw` page text; link lists 
 ## Next
 1. Bolivian departmental league pages (and the Copa Bolivia 2026 page) for the club-article links of the ~38 unlinked Bolivian names.
 2. Re-read the unfinished competitions after 9 Dec (R-379 follow-up).
+
+## Fold (R-381, 2026-12-03)
+- `incoming/R-381/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

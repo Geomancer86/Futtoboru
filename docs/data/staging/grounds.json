@@ -25513,5 +25513,112 @@
     ],
     "notes": "R-374: Surakarta; capacity 20,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
     "capacity": 20000
+  },
+  {
+    "id": "estadio-alejandro-serrano-aguilar",
+    "name": "Estadio Alejandro Serrano Aguilar",
+    "description": "Stadium of Cuenca, Ecuador; capacity 16,540, opened 3 November 1945 (infobox).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Cuenca_Juniors"
+    ],
+    "notes": "R-381: es Wikipedia Cuenca Juniors page: capacity and opening date from the infobox; coordinates not read.",
+    "capacity": 16540,
+    "opened": 1945
+  },
+  {
+    "id": "estadio-reales-tamarindos",
+    "name": "Estadio Reales Tamarindos",
+    "description": "Stadium of Portoviejo, Ecuador; opened 4 October 1970; capacity 21,000 (infobox) or 25,000 (text).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Deportiva_Universitaria_de_Portoviejo"
+    ],
+    "notes": "R-381: es Wikipedia LDU Portoviejo page: the page gives two capacities (21,000 infobox citing the FEF, 25,000 in the stadium section); owned by the Federación Deportiva de Manabí; coordinates not read.",
+    "capacity": 21000,
+    "opened": 1970
+  },
+  {
+    "id": "estadio-etho-vega",
+    "name": "Estadio Etho Vega",
+    "description": "Stadium of Santo Domingo de los Tsáchilas, Ecuador; capacity 10,172, opened 3 July 1993.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sociedad_Deportivo_Santo_Domingo"
+    ],
+    "notes": "R-381: es Wikipedia Santo Domingo page: capacity and opening date from the page; address Avenida Los Anturios; coordinates not read.",
+    "capacity": 10172,
+    "opened": 1993
+  },
+  {
+    "id": "estadio-doctor-ruben-ramirez",
+    "name": "Estadio Dr. Rubén Ramírez",
+    "description": "Ground of 3 de Noviembre in the San Pablo district of Asunción; capacity about 1,500, opened 1970.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_3_de_Noviembre"
+    ],
+    "notes": "R-381: es Wikipedia 3 de Noviembre page: named after a former club president; coordinates not read.",
+    "capacity": 1500,
+    "opened": 1970
+  },
+  {
+    "id": "estadio-general-bruguez-paraguari",
+    "name": "Estadio General Bruguez",
+    "description": "Ground of Paraguarí Atlético Club in Paraguarí; capacity about 2,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Paraguar%C3%AD_Atl%C3%A9tico_Club"
+    ],
+    "notes": "R-381: es Wikipedia Paraguarí Atlético Club page: opening date not printed (the page says the ground will be renovated and expanded); coordinates not read.",
+    "capacity": 2000
+  },
+  {
+    "id": "estadio-isidro-roussillon-pascottini",
+    "name": "Estadio Isidro Roussillón Pascottini",
+    "description": "Ground of Club Doctor Benjamín Aceval in Villa Hayes, Paraguay; capacity about 5,000, opened 2008.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Dr._Benjam%C3%ADn_Aceval"
+    ],
+    "notes": "R-381: es Wikipedia Benjamín Aceval page; coordinates not read.",
+    "capacity": 5000,
+    "opened": 2008
+  },
+  {
+    "id": "estadio-manuel-flores-huanuni",
+    "name": "Estadio Manuel Flores",
+    "description": "Ground of Empresa Minera Huanuni in Huanuni, Oruro, Bolivia (3,970 m); capacity 10,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Empresa_Minera_Huanuni"
+    ],
+    "notes": "R-381: es Wikipedia Empresa Minera Huanuni page: opening date not printed; coordinates not read.",
+    "capacity": 10000
+  },
+  {
+    "id": "estadio-jose-lorgio-zambrano-trinidad",
+    "name": "Estadio José Lorgio Zambrano",
+    "description": "Ground of Universitario del Beni in the Fátima zone of Trinidad, Bolivia (nickname Yoyo); capacity about 8,000, opened 1971.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Universitario_del_Beni"
+    ],
+    "notes": "R-381: es Wikipedia Universitario del Beni page; coordinates not read.",
+    "capacity": 8000,
+    "opened": 1971
+  },
+  {
+    "id": "estadio-la-quema",
+    "name": "Estadio La Quema",
+    "description": "Ground of Acassuso in Boulogne Sur Mer, San Isidro, Buenos Aires; capacity 1,500, opened 1983.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Acassuso"
+    ],
+    "notes": "R-381: en Wikipedia Acassuso page: municipal land granted in 1977, stadium opened 1983, home games resumed there in 2025; coordinates not read.",
+    "capacity": 1500,
+    "opened": 1983
+  },
+  {
+    "id": "estadio-ferrocarril-midland",
+    "name": "Estadio Ferrocarril Midland",
+    "description": "Ground of Ferrocarril Midland in Libertad, Merlo Partido, Buenos Aires; capacity 3,600.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Ferrocarril_Midland"
+    ],
+    "notes": "R-381: en Wikipedia Ferrocarril Midland page: opening date not printed; coordinates not read.",
+    "capacity": 3600
   }
 ]
