@@ -242,5 +242,77 @@
       "diego-costa-1988"
     ],
     "notes": "R-287: the XI, substitutes used and named unused substitutes of the match sc-2010 as printed on https://en.wikipedia.org/wiki/2010_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "darren-randolph-1865",
+      "tom-hateley-1989",
+      "stephen-craigan-1976",
+      "shaun-hutchinson-1990",
+      "steven-hammell-1982",
+      "gavin-gunning-1991",
+      "chris-humphrey-1987",
+      "keith-lasley-1979",
+      "steve-jennings-1984",
+      "jamie-murphy-1989",
+      "john-sutton-1983",
+      "lee-hollis-1986",
+      "francis-jeffers-1981",
+      "steve-jones-1865",
+      "steven-saunders-1865",
+      "ross-forbes-1989"
+    ],
+    "ground": "fir-park",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2011-0521-scottish-cup-final-motherwell-celtic as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "fraser-forster-1988",
+      "mark-wilson-1979",
+      "glenn-loovens-1983",
+      "daniel-majstorovic-1977",
+      "emilio-izaguirre-1986",
+      "scott-brown-1985",
+      "ki-sung-yueng-1989",
+      "charlie-mulgrew-1986",
+      "kris-commons-1983",
+      "georgios-samaras-1985",
+      "gary-hooper-1988",
+      "lukasz-zaluska-1982",
+      "anthony-stokes-1988",
+      "cha-du-ri-1980",
+      "paddy-mccourt-1983",
+      "james-forrest-1991",
+      "thomas-rogne-1990",
+      "joe-ledley-1987",
+      "beram-kayal-1988"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2011-0521-scottish-cup-final-motherwell-celtic, 2011-0320-scottish-league-cup-final-celtic-rangers as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "neil-alexander-1978",
+      "steven-whittaker-1984",
+      "david-weir-1970",
+      "madjid-bougherra-1982",
+      "sasa-papac-1980",
+      "steven-naismith-1986",
+      "maurice-edu-1986",
+      "steven-davis-1985",
+      "gregg-wylde-1991",
+      "kyle-lafferty-1987",
+      "nikica-jelavic-1985",
+      "kyle-hutton-1991",
+      "vladimir-weiss-1865",
+      "el-hadji-diouf-1981",
+      "allan-mcgregor-1982",
+      "david-healy-1979"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2011-0320-scottish-league-cup-final-celtic-rangers as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
   }
 ]
