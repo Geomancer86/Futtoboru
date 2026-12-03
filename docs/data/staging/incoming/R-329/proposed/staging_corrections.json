@@ -1,0 +1,383 @@
+[
+  {
+    "kind": "club",
+    "id": "clapton-orient",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Glyn Cricket Club",
+        "from": 1881,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Eagle Cricket Club",
+        "from": 1886,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1888,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Clapton Orient",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "R-329: the page also prints Leyton Orient after the Second World War (year not printed), Orient F.C. in 1966 and Leyton Orient again in 1987; the first three are given with years here, the later renames are in the notes"
+  },
+  {
+    "kind": "club",
+    "id": "clapton-orient",
+    "field": "notes",
+    "old": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City.",
+    "new": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City. R-329: the club page read confirms Leyton Orient is the same club: renamed Leyton Orient after the Second World War (year not printed), Orient F.C. in 1966 and Leyton Orient again in 1987; Brisbane Road since 1937 (capacity 9,271), staged as `brisbane-road`; Lea Bridge Road 1930-37; Football League 1905-2017, National League champions 2018-19, League Two champions 2022-23; FA Cup semi-finalists 1977-78. The modern name Leyton Orient is carried here, never a second id.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "scunthorpe-united",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Scunthorpe United",
+        "from": 1899,
+        "to": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      },
+      {
+        "name": "Scunthorpe & Lindsey United",
+        "from": 1910,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      },
+      {
+        "name": "Scunthorpe United",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-329: page prints 1910 merger with North Lindsey United and the dropped '& Lindsey' in 1958"
+  },
+  {
+    "kind": "club",
+    "id": "scunthorpe-united",
+    "field": "notes",
+    "old": "R-136: formed in 1899 as Scunthorpe United; merged with North Lindsey United in 1910 to become Scunthorpe & Lindsey United ('& Lindsey' dropped in 1958); joined the Midland League in 1912 and turned professional; Midland League champions 1926-27 and 1938-39, runners-up 1947-48; accepted into the Third Division North in 1950 'ahead of Workington and Wigan Athletic'; first League match v Shrewsbury Town. Nickname 'The Iron' (also 'The Nuts' early on). Old Show Ground 1899-1988.",
+    "new": "R-136: formed in 1899 as Scunthorpe United; merged with North Lindsey United in 1910 to become Scunthorpe & Lindsey United ('& Lindsey' dropped in 1958); joined the Midland League in 1912 and turned professional; Midland League champions 1926-27 and 1938-39, runners-up 1947-48; accepted into the Third Division North in 1950 'ahead of Workington and Wigan Athletic'; first League match v Shrewsbury Town. Nickname 'The Iron' (also 'The Nuts' early on). Old Show Ground 1899-1988. R-329: the club page read confirms the staged name Scunthorpe & Lindsey United became Scunthorpe United in 1958 (same club): Glanford Park since 1988 (capacity 9,088, staged as `glanford-park`); Third Division North 1957-58 and League One 2006-07 champions; out of the Football League in 2022 after 72 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "burslem-port-vale",
+    "field": "notes",
+    "old": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892.",
+    "new": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "chesterfield-town",
+    "field": "notes",
+    "old": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire.",
+    "new": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire. R-329: the club page read (see RESEARCH.md): the present Chesterfield FC is described by its infobox as dated 24 April 1919 (council-formed Chesterfield Municipal, Chesterfield FC from December 1920), so it is staged as its own id `chesterfield-fc` and not as a rename of this 1884 Chesterfield Town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "wimbledon-old-centrals",
+    "field": "notes",
+    "old": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide.",
+    "new": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide. R-329: for the later clubs see `milton-keynes-dons` (formed 2004 after the relocation) and `afc-wimbledon` (founded 30 May 2002 by supporters); each page read, neither merged into this id.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "aldershot",
+    "field": "notes",
+    "old": "R-119: founded in 1926 as Aldershot Town FC after sports journalist Jack White persuaded council officials that the garrison town needed a professional club; joined the Southern League in 1927 (first game a 4-0 win over Grays Athletic before 3,500); elected to the Football League in 1932 in place of Thames; first League season 1932-33 (17th in the Third Division South, 36 points), then 14th in 1933-34 and 18th in 1934-35. Played at the Recreation Ground. Wound up in the High Court on 31 July 1990 (order lifted 7 August); out of business and resigned from the League on 25 March 1992. Election date and vote count not on the page.",
+    "new": "R-119: founded in 1926 as Aldershot Town FC after sports journalist Jack White persuaded council officials that the garrison town needed a professional club; joined the Southern League in 1927 (first game a 4-0 win over Grays Athletic before 3,500); elected to the Football League in 1932 in place of Thames; first League season 1932-33 (17th in the Third Division South, 36 points), then 14th in 1933-34 and 18th in 1934-35. Played at the Recreation Ground. Wound up in the High Court on 31 July 1990 (order lifted 7 August); out of business and resigned from the League on 25 March 1992. Election date and vote count not on the page. R-329: Aldershot Town (founded spring 1992) is staged as the separate id `aldershot-town`; the page describes it as a new club formed after this one collapsed, at the same ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldershot_Town_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "rotherham-county",
+    "field": "notes",
+    "old": "R-104: founded 1877 as Thornhill FC (later Thornhill United), renamed Rotherham County in 1905; Midland League from 1903 (champions four times, 1911-12 to 1914-15); Millmoor from 1907; elected to the Football League in 1919. Best finish 16th in the Second Division in 1921-22 (per the page; the staged table prints Rotherham County 16th, 39 points). Relegated from the Second Division in 1922-23 (21st, 35 points) and 22nd in the Third Division North in 1924-25; merged with Rotherham Town in 1925 to form Rotherham United.",
+    "new": "R-104: founded 1877 as Thornhill FC (later Thornhill United), renamed Rotherham County in 1905; Midland League from 1903 (champions four times, 1911-12 to 1914-15); Millmoor from 1907; elected to the Football League in 1919. Best finish 16th in the Second Division in 1921-22 (per the page; the staged table prints Rotherham County 16th, 39 points). Relegated from the Second Division in 1922-23 (21st, 35 points) and 22nd in the Third Division North in 1924-25; merged with Rotherham Town in 1925 to form Rotherham United. R-329: merged in 1925 with Rotherham Town to form Rotherham United (staged `rotherham-united`).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "rotherham-town",
+    "field": "notes",
+    "old": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896.",
+    "new": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896. R-329: merged in 1925 with Rotherham County to form Rotherham United (staged `rotherham-united`).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "peterborough-city",
+    "field": "notes",
+    "old": "R-76: table-only record. Newly elected to Division Two B 1909-10 (fourth, 4-2-4); left at the season's end.",
+    "new": "R-76: table-only record. Newly elected to Division Two B 1909-10 (fourth, 4-2-4); left at the season's end. R-329: not the later Peterborough United of 1934 (staged `peterborough-united`; its page names Peterborough & Fletton United as its predecessor, bankrupt in 1932).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "fleetwood-rangers",
+    "field": "notes",
+    "old": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read.",
+    "new": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read. R-329: the Fleetwood Town page names Fleetwood Rangers (1890s) among the earlier Fleetwood clubs but does not say the 1997 club continues it; the present club is staged as `fleetwood-town`.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "druids",
+    "field": "notes",
+    "old": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger.",
+    "new": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger. R-329: Cefn Druids (staged `cefn-druids`) claims descent from this club; its page says Druids FC ceased after the First World War when it merged with Rhosymedre; not merged.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+    ],
+    "notes": "R-329 note added"
+  },
+  {
+    "kind": "club",
+    "id": "videoton",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Vadásztölténygyári SK",
+        "from": 1941,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári MOVE Vadásztölténygyár Sport és Kultur Egyesület",
+        "from": 1942,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vadásztölténygyári SE",
+        "from": 1947,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvári Dolgozók SE",
+        "from": 1948,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vadásztölténygyári Vasas SK",
+        "from": 1950,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vasas SC",
+        "from": 1957,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári VT Vasas",
+        "from": 1962,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton Sport Club",
+        "from": 1968,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton-Waltham SC",
+        "from": 1990,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton-Waltham FC",
+        "from": 1991,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Parmalat FC",
+        "from": 1993,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár-Parmalat FC",
+        "from": 1995,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár Parmalat '96 FC",
+        "from": 1996,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC Fehérvár",
+        "from": 1996,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "FC Fehérvár",
+        "from": 2004,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC",
+        "from": 2009,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "MOL Vidi FC",
+        "from": 2018,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "MOL Fehérvár FC",
+        "from": 2019,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár FC",
+        "from": 2023,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC Fehérvár",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+    ],
+    "notes": "R-329: the Fehérvár FC page prints this continuous list of names from 1941 to the present, years as printed (the page's list has no entries for 1944-47 or 1956-57)"
+  },
+  {
+    "kind": "club",
+    "id": "videoton",
+    "field": "notes",
+    "old": "R-214: founded 1941 (year only on the page) as Székesfehérvári Vadásztölténygyár SK in Székesfehérvár; named Videoton Sport Club 1968-90; UEFA Cup finalists 1985 (lost 1-3 on aggregate to Real Madrid). Home ground in 1985 Sóstói Stadion, capacity 14,201 in the infobox and 14,300 in the stadium section (not reconciled); its record attendance came in the 1985 UEFA Cup final first leg. The page was read to 100,000 of 146,332 characters.",
+    "new": "R-214: founded 1941 (year only on the page) as Székesfehérvári Vadásztölténygyár SK in Székesfehérvár; named Videoton Sport Club 1968-90; UEFA Cup finalists 1985 (lost 1-3 on aggregate to Real Madrid). Home ground in 1985 Sóstói Stadion, capacity 14,201 in the infobox and 14,300 in the stadium section (not reconciled); its record attendance came in the 1985 UEFA Cup final first leg. The page was read to 100,000 of 146,332 characters. R-329: settled: the page 'Fehérvár FC' (title as read) presents Videoton, Fehérvár, MOL Vidi and MOL Fehérvár as one club founded in 1941, so the 2010-11, 2014-15 and 2017-18 champions printed as Videoton, Vidi, MOL Vidi, MOL Fehérvár and Fehérvár are all this id. Sóstói Stadion opened 1967 (capacity 14,201 infobox, 14,300 stadium section); the rebuilt MOL Aréna Sóstó opened in 2018 and was renamed Sóstói Stadion again on 1 July 2023. Honours: NB I 2010-11, 2014-15, 2017-18; Magyar Kupa 2005-06 and 2018-19; UEFA Cup runners-up 1984-85. Blue and red. Page read to 100,000 of 146,332 characters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+    ],
+    "notes": "R-329 note added"
+  }
+]
