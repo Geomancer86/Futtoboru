@@ -458,6 +458,7 @@ public final class Signings {
             WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
             TurnProfessional.aiDaily(game, now, root); // AMATEUR-PRO (D31): AI clubs put paid terms to their amateurs
+            BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
     }
