@@ -9596,9 +9596,10 @@
     "name": "Mladost Stadium",
     "description": "Ground of Napredak Kruševac, capacity 10,331 as printed.",
     "sources": [
-      "https://en.wikipedia.org/wiki/FK_Napredak_Kru%C5%A1evac"
+      "https://en.wikipedia.org/wiki/FK_Napredak_Kru%C5%A1evac",
+      "https://en.wikipedia.org/wiki/FK_Trayal_Kruševac"
     ],
-    "notes": "R-252: built 1976 with an initial capacity of 25,000, now 10,331 as printed; coordinates not read.",
+    "notes": "R-252: built 1976 with an initial capacity of 25,000, now 10,331 as printed; coordinates not read. R-359: Kruševac; capacity 10,331; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 10331,
     "opened": 1976
   },
@@ -18523,9 +18524,10 @@
     "name": "Stade de Colovray",
     "description": "Stade de Colovray, Stade Nyonnais ground.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Stade_Nyonnais"
+      "https://en.wikipedia.org/wiki/Stade_Nyonnais",
+      "https://fr.wikipedia.org/wiki/Stade_Nyonnais"
     ],
-    "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+    "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive). R-359: Nyon; capacity 7,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 7200,
     "opened": 1991
   },
@@ -21028,9 +21030,10 @@
     "name": "City Stadium Odžaci",
     "description": "City Stadium Odžaci, Tekstilac Odžaci ground.",
     "sources": [
-      "https://en.wikipedia.org/wiki/FK_Tekstilac_Od%C5%BEaci"
+      "https://en.wikipedia.org/wiki/FK_Tekstilac_Od%C5%BEaci",
+      "https://en.wikipedia.org/wiki/FK_Tekstilac_Odžaci"
     ],
-    "notes": "R-352: Odžaci; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "notes": "R-352: Odžaci; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. R-359: Odžaci; capacity 3,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 3000
   },
   {
@@ -22233,9 +22236,10 @@
     "name": "Bat Yam Municipal Stadium",
     "description": "Bat Yam Municipal Stadium, Ironi Modi'in ground.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ironi_Modi%27in_F.C."
+      "https://en.wikipedia.org/wiki/Ironi_Modi%27in_F.C.",
+      "https://en.wikipedia.org/wiki/F.C._Kafr_Qasim"
     ],
-    "notes": "R-356: Bat Yam; named as Ironi Modi'in's ground on the page; capacity 3,100; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "notes": "R-356: Bat Yam; named as Ironi Modi'in's ground on the page; capacity 3,100; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. R-359: Bat Yam; capacity 2,800; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 3100
   },
   {
@@ -23200,5 +23204,404 @@
     "notes": "R-360: infobox capacity (the text gives 9,000) and opening as printed on the club page; coordinates not read.",
     "capacity": 10000,
     "opened": 1910
+  },
+  {
+    "id": "stadion-v-kvapilove-ulici-tabor",
+    "name": "Stadion v Kvapilově ulici",
+    "description": "Stadion v Kvapilově ulici, Táborsko ground.",
+    "sources": [
+      "https://cs.wikipedia.org/wiki/FC_Silon_Táborsko"
+    ],
+    "notes": "R-359: Tábor; capacity 2,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "stadion-v-kollarove-ulici-vlasim",
+    "name": "Stadion v Kollárově ulici",
+    "description": "Stadion v Kollárově ulici, Vlašim ground.",
+    "sources": [
+      "https://cs.wikipedia.org/wiki/FC_Graffin_Vlašim"
+    ],
+    "notes": "R-359: Vlašim; capacity 1,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1200
+  },
+  {
+    "id": "stadion-za-mistnim-nadrazim-prostejov",
+    "name": "Stadion Za Místním nádražím",
+    "description": "Stadion Za Místním nádražím, Prostějov ground.",
+    "sources": [
+      "https://cs.wikipedia.org/wiki/1._SK_Prostějov"
+    ],
+    "notes": "R-359: Prostějov; capacity 3,500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3500
+  },
+  {
+    "id": "stadion-miejski-rzeszow",
+    "name": "Stadion Miejski w Rzeszowie",
+    "description": "Stadion Miejski w Rzeszowie, Stal Rzeszów ground.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Stal_Rzeszów_(piłka_nożna)"
+    ],
+    "notes": "R-359: Rzeszów; capacity 11,547 seated; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 11547
+  },
+  {
+    "id": "yunist-stadium-volochysk",
+    "name": "Yunist Stadium",
+    "description": "Yunist Stadium, Ahrobiznes Volochysk ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ahrobiznes_Volochysk"
+    ],
+    "notes": "R-359: Volochysk; capacity 2,700; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2700
+  },
+  {
+    "id": "stadionul-iuliu-bodola",
+    "name": "Stadionul Iuliu Bodola",
+    "description": "Stadionul Iuliu Bodola, Bihor Oradea ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/FC_Bihor_Oradea"
+    ],
+    "notes": "R-359: Oradea; 11,067 seats in the infobox, the stadium section gives different figures; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 11067
+  },
+  {
+    "id": "mounthawk-park",
+    "name": "Mounthawk Park",
+    "description": "Mounthawk Park, Kerry ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kerry_F.C._(Ireland)"
+    ],
+    "notes": "R-359: Tralee; capacity 1,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1200
+  },
+  {
+    "id": "edmond-machtens-stadium",
+    "name": "Edmond Machtens Stadium",
+    "description": "Edmond Machtens Stadium, RWDM Brussels ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RWDM47"
+    ],
+    "notes": "R-359: Molenbeek; capacity 12,266; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12266
+  },
+  {
+    "id": "worthersee-stadion",
+    "name": "Wörthersee Stadion",
+    "description": "Wörthersee Stadion, Austria Klagenfurt ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Austria_Klagenfurt_(2007)"
+    ],
+    "notes": "R-359: Klagenfurt; capacity 32,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 32000
+  },
+  {
+    "id": "huber-arena-wels",
+    "name": "HUBER Arena Wels",
+    "description": "HUBER Arena Wels, Hertha Wels ground.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/FC_Hertha_Wels"
+    ],
+    "notes": "R-359: Wels; capacity 3,000; the text names HUBER Arena Wels and the infobox eww Stadion; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "stadionul-municipal-bacau",
+    "name": "Stadionul Municipal",
+    "description": "Stadionul Municipal, FCM Bacău ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/FCM_Bacău"
+    ],
+    "notes": "R-359: Bacău; 17,500 seats, in disrepair per the page; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 17500
+  },
+  {
+    "id": "estadio-dr-machado-de-matos",
+    "name": "Estádio Dr. Machado de Matos",
+    "description": "Estádio Dr. Machado de Matos, Felgueiras ground.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Futebol_Clube_de_Felgueiras_1932"
+    ],
+    "notes": "R-359: Felgueiras; capacity 7,540; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7540
+  },
+  {
+    "id": "estadio-do-lusitania-de-lourosa",
+    "name": "Estádio do Lusitânia de Lourosa FC",
+    "description": "Estádio do Lusitânia de Lourosa FC, Lusitânia de Lourosa ground.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Lusitânia_Futebol_Clube"
+    ],
+    "notes": "R-359: Lourosa; capacity 4,900 seated, reduced from about 8,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4900
+  },
+  {
+    "id": "estadio-carlos-osorio",
+    "name": "Estádio Carlos Osório",
+    "description": "Estádio Carlos Osório, Oliveirense ground.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/União_Desportiva_Oliveirense"
+    ],
+    "notes": "R-359: Oliveira de Azeméis; capacity 1,750 seated; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1750
+  },
+  {
+    "id": "stadion-grunfeld-rapperswil",
+    "name": "Stadion Grünfeld",
+    "description": "Stadion Grünfeld, Rapperswil-Jona ground.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/FC_Rapperswil-Jona"
+    ],
+    "notes": "R-359: Rapperswil-Jona; capacity 2,500 (800 seated); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "stade-de-la-fontenette",
+    "name": "Stade de la Fontenette",
+    "description": "Stade de la Fontenette, Étoile Carouge ground.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Étoile_Carouge_Football_Club"
+    ],
+    "notes": "R-359: Carouge; capacity 4,110; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4110
+  },
+  {
+    "id": "szentlorinc-se-sporttelep",
+    "name": "Szentlőrinc SE Sporttelep",
+    "description": "Szentlőrinc SE Sporttelep, Szentlőrinc ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szentlőrinci_SE"
+    ],
+    "notes": "R-359: Szentlőrinc; capacity 1,020; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1020
+  },
+  {
+    "id": "acre-municipal-stadium",
+    "name": "Acre Municipal Stadium",
+    "description": "Acre Municipal Stadium, Hapoel Acre ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Acre_F.C."
+    ],
+    "notes": "R-359: Acre; capacity 5,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "stadium-fk-proleter",
+    "name": "Stadium FK Proleter",
+    "description": "Stadium FK Proleter, Kabel ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Kabel"
+    ],
+    "notes": "R-359: Novi Sad; capacity 1,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1200
+  },
+  {
+    "id": "priboj-city-stadium",
+    "name": "Priboj City Stadium",
+    "description": "Priboj City Stadium, FAP ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_FAP"
+    ],
+    "notes": "R-359: Priboj; capacity 10,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10000
+  },
+  {
+    "id": "dubocica-stadium",
+    "name": "Dubočica Stadium",
+    "description": "Dubočica Stadium, Dubočica ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dubočica"
+    ],
+    "notes": "R-359: Leskovac; capacity 8,136; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8136
+  },
+  {
+    "id": "stadium-fk-bezanija",
+    "name": "Stadium FK Bežanija",
+    "description": "Stadium FK Bežanija, Ušće Novi Beograd ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Ušće"
+    ],
+    "notes": "R-359: Novi Beograd; capacity 1,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1200
+  },
+  {
+    "id": "stadium-dragan-dzajic-ub",
+    "name": "Stadium Dragan Džajić",
+    "description": "Stadium Dragan Džajić, Jedinstvo Ub ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jedinstvo_Ub"
+    ],
+    "notes": "R-359: Ub; capacity 4,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4000
+  },
+  {
+    "id": "stadionul-1-mai-slatina",
+    "name": "Stadionul 1 Mai",
+    "description": "Stadionul 1 Mai, Slatina ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/CSM_Slatina"
+    ],
+    "notes": "R-359: Slatina; 10,000 seats; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10000
+  },
+  {
+    "id": "stadionul-comunal-tunari",
+    "name": "Stadionul Comunal (Tunari)",
+    "description": "Stadionul Comunal (Tunari), Tunari ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/CS_Tunari"
+    ],
+    "notes": "R-359: Tunari; 1,700 seats; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1700
+  },
+  {
+    "id": "stadionul-stefan-dobay",
+    "name": "Stadionul Ștefan Dobay",
+    "description": "Stadionul Ștefan Dobay, Dumbrăvița ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/ACS_Dumbrăvița"
+    ],
+    "notes": "R-359: Dumbrăvița; the infobox gives 600 seats and the text 1,000, so no capacity is staged; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chrysoupoli-municipal-stadium",
+    "name": "Municipal Stadium of Chrysoupoli",
+    "description": "Municipal Stadium of Chrysoupoli, Nestos Chrysoupoli ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nestos_Chrysoupoli_F.C."
+    ],
+    "notes": "R-359: Chrysoupoli; capacity 5,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "kampaniakos-stadium",
+    "name": "Kampaniakos Stadium",
+    "description": "Kampaniakos Stadium, Kampaniakos ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kampaniakos_F.C."
+    ],
+    "notes": "R-359: Chalastra; capacity 670; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 670
+  },
+  {
+    "id": "makedonikos-stadium",
+    "name": "Makedonikos Stadium",
+    "description": "Makedonikos Stadium, Makedonikos ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Makedonikos_F.C."
+    ],
+    "notes": "R-359: Capacity 7,500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7500
+  },
+  {
+    "id": "markopoulo-municipal-stadium",
+    "name": "Municipal Stadium of Markopoulo",
+    "description": "Municipal Stadium of Markopoulo, Marko ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marko_F.C."
+    ],
+    "notes": "R-359: Markopoulo; capacity 3,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "theodorio-koinotiko-nisou",
+    "name": "Theodorio Koinotiko",
+    "description": "Theodorio Koinotiko, MEAP Nisou ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MEAP_Nisou"
+    ],
+    "notes": "R-359: Nisou; capacity 1,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "akrotiri-community-stadium",
+    "name": "Akrotiri Community Stadium",
+    "description": "Akrotiri Community Stadium, APEA Akrotiri ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/APEA_Akrotiri"
+    ],
+    "notes": "R-359: Akrotiri; capacity 1,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "leventeio-stadio-kato-deftera",
+    "name": "Leventeio Stadio Ethnikou Defteras",
+    "description": "Leventeio Stadio Ethnikou Defteras, Iraklis Gerolakkou ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iraklis_Gerolakkou"
+    ],
+    "notes": "R-359: Kato Deftera; capacity 1,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "sotira-municipal-stadium",
+    "name": "Sotira Municipal Stadium",
+    "description": "Sotira Municipal Stadium, Achyronas-Onisilos ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Achyronas-Onisilos",
+      "https://en.wikipedia.org/wiki/Achyronas_Liopetriou"
+    ],
+    "notes": "R-359: Sotira; capacity 2,500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "stadionul-trans-sil",
+    "name": "Stadionul Trans-Sil",
+    "description": "Stadionul Trans-Sil, ASA Târgu Mureș ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/FC_ASA_Târgu_Mureș"
+    ],
+    "notes": "R-359: Târgu Mureș; 8,250 seats; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8250
+  },
+  {
+    "id": "gjilan-city-stadium",
+    "name": "Gjilan City Stadium",
+    "description": "Gjilan City Stadium, Drita ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Drita"
+    ],
+    "notes": "R-359: Gjilan; the infobox prints 9,000 and the stadium section 10,000, so no capacity is staged; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "xhemail-ibishi-stadium",
+    "name": "Xhemail Ibishi Stadium",
+    "description": "Xhemail Ibishi Stadium, Flamurtari ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Flamurtari"
+    ],
+    "notes": "R-359: Capacity 5,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "stade-um-dribbel",
+    "name": "Stade Um Dribbel",
+    "description": "Stade Um Dribbel, Käerjeng ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UN_Käerjéng_97"
+    ],
+    "notes": "R-359: Bascharage; capacity 2,500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "mestsky-futbalovy-stadion-dubnica",
+    "name": "Mestský futbalový štadión (Dubnica)",
+    "description": "Mestský futbalový štadión (Dubnica), Dubnica ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dubnica"
+    ],
+    "notes": "R-359: Dubnica nad Váhom; capacity 5,450; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5450
+  },
+  {
+    "id": "laagri-stadium",
+    "name": "Laagri Stadium",
+    "description": "Laagri Stadium, Harju ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+    ],
+    "notes": "R-359: Laagri; capacity 500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
   }
 ]

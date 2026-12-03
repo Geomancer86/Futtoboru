@@ -20,3 +20,24 @@ Chrudim (the cs page FK Chrudim is the futsal club; the football club's page not
 ## Next
 1. R-359b: the open names above (San Marino, Luxembourg, North Macedonia, Welsh clubs first), each with a title tried once in the local-language edition.
 2. Alias check of the new Serbian and Greek ids against the Serbian/Greek clubs staged in R-352.
+
+## Fold (R-359, 2026-12-03)
+- `incoming/R-359/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 48 new, 0 identical, 2 differing, 0 squads unioned
+- `grounds.json`: 40 new, 0 identical, 4 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 48 new, 0 identical, 2 differing, 0 squads unioned
+- `text/es/history.json`: 48 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `fc-stade-nyonnais` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `fk-tekstilac-odzaci` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `stade-de-colovray` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `bat-yam-municipal-stadium` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `mladost-stadium-krusevac` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `city-stadium-odzaci` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - text/en/history.json: club `fc-stade-nyonnais` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `fk-tekstilac-odzaci` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `fc-stade-nyonnais` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `fk-tekstilac-odzaci` differs (the longer text kept, sources unioned)

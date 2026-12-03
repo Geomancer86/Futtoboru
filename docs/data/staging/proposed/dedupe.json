@@ -9882,5 +9882,137 @@
     ],
     "notes": "PM scan: same last name and same full birth date 2002-03-03 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "giovanni-fabbian-2003",
+    "drop": "giovanni-fabbian-acf-fiorentina-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Fabbian",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 2003-01-14 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "benjamin-nygren-2001",
+    "drop": "benjamin-nygren-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benjamin_Nygren",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 2001-07-08 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "yang-hyun-jun-2002",
+    "drop": "yang-hyun-jun-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yang_Hyun-jun",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 2002-05-25 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-rodriguez-1997",
+    "drop": "carlos-rodriguez-cf-monterrey-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Rodr%C3%ADguez_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 1997-01-03 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "erik-lira-2000",
+    "drop": "erik-lira-cruz-azul-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89rik_Lira",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 2000-05-08 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "roger-ibanez-1998",
+    "drop": "roger-ibanez-al-ahli-saudi-fc-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Iba%C3%B1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 1998-11-23 as the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-mathias-al-ahli-saudi-fc-1865",
+    "drop": "ricardo-mathias-sport-club-internacional-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
+      "https://en.wikipedia.org/wiki/Ricardo_Mathias"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2006-07-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "santiago-simon-deportivo-toluca-1865",
+    "drop": "santiago-simon-river-plate-buenos-aires-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season",
+      "https://en.wikipedia.org/wiki/Santiago_Simón"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-06-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "franco-romero-deportivo-toluca-1865",
+    "drop": "franco-romero-defensa-y-justicia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Defensa_y_Justicia_season",
+      "https://en.wikipedia.org/wiki/Franco_Romero_(footballer,_born_2000)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-04-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "isaac-atletico-mineiro-1865",
+    "drop": "isaac-hellas-verona-fbc-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Hellas_Verona_FC_season",
+      "https://en.wikipedia.org/wiki/Isaac_(footballer,_born_March_2004)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2004-03-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "santiago-hidalgo-toulouse-fc-1865",
+    "drop": "santiago-hidalgo-club-atletico-independiente-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Independiente_season",
+      "https://en.wikipedia.org/wiki/Santiago_Hidalgo"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2005-02-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "emil-holm-juventus-1865",
+    "drop": "emil-holm-bologna-fc-1909-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Bologna_FC_1909_season",
+      "https://en.wikipedia.org/wiki/Emil_Holm_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-05-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

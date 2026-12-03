@@ -29,3 +29,9 @@ Era splits: 0. Dedupe rows: 6 (Fabbian, Nygren, Yang Hyun-jun, Carlos Rodríguez
 
 ## Not reached
 See the final report of the lane; MLS, Chile, Colombia, A-League, Norway, Saudi, Africa and the Brazilian/Argentine leftovers follow in the next batch.
+
+## Fold (R-358, 2026-12-03)
+- `incoming/R-358/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 985 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
