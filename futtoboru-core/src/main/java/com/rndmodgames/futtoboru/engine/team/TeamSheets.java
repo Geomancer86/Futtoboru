@@ -244,6 +244,9 @@ public final class TeamSheets {
                 }
             }
             TeamSelector.fillEmpty(frozen, fit, null);
+            // FIX-FR8: the first eleven comes first: places still empty while men on the second sheet are fit take
+            // them (the second eleven is then picked from the men left), so a side with eleven fit men fields eleven
+            TeamSelector.fillEmpty(frozen, available(club), null);
         } else {
             frozen = aiPick(match, club, root);
             if (store) {
