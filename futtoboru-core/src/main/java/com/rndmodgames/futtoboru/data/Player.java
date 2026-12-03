@@ -167,6 +167,34 @@ public class Player implements Serializable {
     /** VH-5a: in a retreat until the end of this day ({@code Availability}). Optional in saves. */
     private java.time.LocalDateTime retreatUntil;
 
+    /**
+     * VH-3a: his hidden constitution, 0..100 ({@code engine.injuries.Constitution}); null reads as the value his id would
+     * give him. Optional in saves. Never shown as a number.
+     */
+    private Double constitution;
+
+    /**
+     * VH-3a: his hidden temperament, 0..100, steady to hot-headed ({@code engine.discipline.Temperament}); null reads as
+     * the value his id would give him. Optional in saves. Never shown as a number.
+     */
+    private Double temperament;
+
+    public Double getConstitution() {
+        return constitution;
+    }
+
+    public void setConstitution(Double constitution) {
+        this.constitution = constitution;
+    }
+
+    public Double getTemperament() {
+        return temperament;
+    }
+
+    public void setTemperament(Double temperament) {
+        this.temperament = temperament;
+    }
+
     public Double getDrinkHabit() {
         return drinkHabit;
     }

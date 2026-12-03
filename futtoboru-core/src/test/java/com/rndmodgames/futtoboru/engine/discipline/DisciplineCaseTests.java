@@ -47,6 +47,7 @@ class DisciplineCaseTests extends BaseTest {
         holmes = preston.getPlayers().get(3);
         for (Player p : preston.getPlayers()) {
             p.setSpirits(null);
+            p.setTemperament(50.0); // VH-3a: the pins are for a man of ordinary temper
             p.setInjury(null);
             p.setSuspendedUntil(null);
         }

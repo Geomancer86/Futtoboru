@@ -164,7 +164,9 @@ class InfluenzaTests extends BaseTest {
             for (Player p : Influenza.daily(game, d.atStartOfDay(), root, null, List.of(wave), Influenza::placeOf)) {
                 assertEquals(InjuryKind.INFLUENZA, p.getInjury().getKindEnum());
                 int days = p.getInjury().getDaysOut();
-                assertTrue(days >= wave.minDays() && days <= wave.maxDays());
+                // VH-3a: the wave's range, scaled by his constitution (x0.7 to x1.3)
+                assertTrue(days >= Math.max(1, (int) Math.floor(wave.minDays() * 0.7))
+                        && days <= (int) Math.ceil(wave.maxDays() * 1.3), "days abed: " + days);
                 assertFalse(Availability.isAvailable(p), "abed: off the sheet");
                 for (Club c : ContractManager.uniqueClubs(game)) {
                     if (c.getPlayers().contains(p)) {

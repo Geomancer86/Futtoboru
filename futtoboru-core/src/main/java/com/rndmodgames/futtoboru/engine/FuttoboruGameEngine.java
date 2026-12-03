@@ -987,6 +987,9 @@ public class FuttoboruGameEngine {
         // VH-5a: Mondays, every man's drink habit drifts; a pledge runs out or is broken (a letter for the player's club)
         step("drink.habits", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkHabits.weekly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // VH-3a: Mondays, every man's constitution drifts (age, illness, drink, a light training week)
+        step("constitution", () -> com.rndmodgames.futtoboru.engine.injuries.Constitution.weekly(
+                gameInstance.getCurrentGame(), newDate));
         // VH-6a: Tuesdays an observer may bring a rumour of a man's drinking; watches end; unanswered rumours lapse (AI clubs answer at once)
         step("drink.rumours", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkRumours.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));

@@ -159,12 +159,32 @@ public final class Influenza {
                 if (messages != null && club == game.getCurrentClub()) {
                     boolean arrived = day.equals(wave.arrivalIn(place.id()));
                     if (arrived || !struck.isEmpty()) {
-                        messages.deliverMessage(letter(club, place, struck, day, arrived));
+                        Message letter = letter(club, place, struck, day, arrived);
+                        String notes = constitutionNotes(game, struck);
+                        if (!notes.isEmpty()) {
+                            letter.setPlainTextMessage(letter.getPlainTextMessage() + "\n" + notes);
+                        }
+                        messages.deliverMessage(letter);
                     }
                 }
             }
         }
         return all;
+    }
+
+    /** VH-3a: the trainer's note on each man struck whom the club's judges have seen enough of (a word, no number). */
+    static String constitutionNotes(SaveGame game, List<Player> struck) {
+        StringBuilder out = new StringBuilder();
+        for (Player p : struck) {
+            if (com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown.known(game, p)) {
+                if (out.length() > 0) {
+                    out.append("\n");
+                }
+                out.append(LanguageModLoader.format("drink_note_line", InjuryManager.nameOf(p),
+                        LanguageModLoader.getValue(Constitution.wordKey(p))));
+            }
+        }
+        return out.toString();
     }
 
     /** One club's day under a wave: a draw per man in squad order; at least eleven stay fit. */
@@ -185,7 +205,7 @@ public final class Influenza {
             if (draw >= chance(wave, p, day) || available && fit <= Availability.SIDE) {
                 continue;
             }
-            int days = wave.minDays() + rng.nextInt(wave.maxDays() - wave.minDays() + 1);
+            int days = Constitution.scaleDays(p, wave.minDays() + rng.nextInt(wave.maxDays() - wave.minDays() + 1));
             p.setInjury(new PlayerInjury(InjuryKind.INFLUENZA, day.atStartOfDay(), days, null));
             if (available) {
                 fit--;
@@ -197,7 +217,7 @@ public final class Influenza {
 
     /** A man's chance today: the wave's daily chance times his age and condition factors. */
     static double chance(Wave wave, Player p, LocalDate day) {
-        return wave.dailyChance() * ageFactor(p, day) * conditionFactor(p);
+        return wave.dailyChance() * ageFactor(p, day) * conditionFactor(p) * Constitution.illnessFactor(p); // VH-3a
     }
 
     static double ageFactor(Player p, LocalDate day) {

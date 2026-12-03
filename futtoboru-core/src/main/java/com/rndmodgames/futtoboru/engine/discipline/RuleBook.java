@@ -196,7 +196,7 @@ public final class RuleBook {
         }
         for (Player p : club.getPlayers()) {
             if (p != null) {
-                Spirits.shift(p, d);
+                Spirits.shift(p, Temperament.swing(p, d)); // VH-3a: a hot head takes a strict book harder
             }
         }
     }
@@ -264,7 +264,7 @@ public final class RuleBook {
         if (!RELEASE.equals(decision)) {
             p.setSuspendedUntil(DisciplineCases.nextMatchDay(club, today));
         }
-        Spirits.shift(p, DisciplineCases.rules().get("out-spirits"));
+        Spirits.shift(p, Temperament.swing(p, DisciplineCases.rules().get("out-spirits"))); // VH-3a
         c.setDecision(decision);
         return votes;
     }

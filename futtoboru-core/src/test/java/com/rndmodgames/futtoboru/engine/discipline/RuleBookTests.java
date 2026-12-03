@@ -47,6 +47,7 @@ class RuleBookTests extends BaseTest {
         preston = game.getCurrentClub();
         for (Player p : preston.getPlayers()) {
             p.setSpirits(null);
+            p.setTemperament(50.0); // VH-3a: the pins are for a man of ordinary temper
             p.setInjury(null);
             p.setSuspendedUntil(null);
         }
@@ -204,6 +205,7 @@ class RuleBookTests extends BaseTest {
         members(other, 0.1);
         for (Player p : other.getPlayers()) {
             p.setSpirits(null);
+            p.setTemperament(50.0); // VH-3a: the pins are for a man of ordinary temper
             p.setInjury(null);
         }
         DisciplineCase c = DisciplineCases.offence(game, other, wednesday, sure, application.random(), messages());

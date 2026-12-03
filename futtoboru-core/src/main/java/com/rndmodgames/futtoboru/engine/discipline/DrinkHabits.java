@@ -94,7 +94,7 @@ public final class DrinkHabits {
     // ------------------------------------------------------------------------------------------------ the habit
 
     /** @return a value in [0,1) from the id and a salt: no random stream, the same every run (splitmix64) */
-    static double hash(long id, long salt) {
+    public static double hash(long id, long salt) {
         long z = id * 0x9E3779B97F4A7C15L + salt * 0xBF58476D1CE4E5B9L + 0x632BE59BD9B4E019L;
         z = (z ^ (z >>> 30)) * 0xBF58476D1CE4E5B9L;
         z = (z ^ (z >>> 27)) * 0x94D049BB133111EBL;
