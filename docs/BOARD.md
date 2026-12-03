@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| DOC-E06 (FUT-03 asked): E-06 status in ROADMAP/MATCH_ENGINE_ECS/STATUS up to date with today's landings + Friday playtest checklist for ECS worlds (docs only) | WORKSTATION | `ws/DOC-E06` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | RES-01b second eleven, part 2: trialists and local sides — the second eleven fields men on trial and plays local clubs/works sides, a route to spot and sign local talent; AI clubs too | BOOK3PRO | `b3/RES-01b` | 2026-12-03 |
 | GD-PACK Java GameData learns the staged season-pack fields ahead of the 16 Dec core push: season.json cup edition `format`, history.json (season_history incl. `adjustment` points), squad `moves`, the football-league-second competition/edition; loader + tests, no gamedata/core edits | BOOK3PRO | `b3/GD-PACK` | 2026-12-03 |
