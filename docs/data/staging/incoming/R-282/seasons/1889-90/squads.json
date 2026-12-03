@@ -1,0 +1,98 @@
+[
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "james-parkinson-1862",
+      "james-mcnee-1865",
+      "jim-cassidy-1865",
+      "peter-bullough-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James McNee; James Parkinson; Jim Cassidy. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Peter Bullough (1888-1892). Items: https://www.wikidata.org/wiki/Q7173053",
+    "ground": "pikes-lane"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "joe-barr-1865",
+      "jack-shields-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields; Joe Barr. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "walter-roulstone-1864"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "ground": "racecourse-ground"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865",
+      "john-irving-1865",
+      "frank-smallman-1865",
+      "jack-robinson-1870"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Jack Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q459002",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "harry-offer-1869",
+      "james-meggs-1865",
+      "humphrey-barbour-1865",
+      "bill-julian-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "william-calder-1869",
+      "ned-stringer-1865",
+      "charlie-howlett-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "bramall-lane"
+  },
+  {
+    "club": "accrington",
+    "players": [
+      "alexander-barbour-1862",
+      "john-b-kirkham-1869",
+      "john-mclellan-1863",
+      "john-stevenson-1862",
+      "jonathan-wilkinson-1859",
+      "jonty-entwistle-1868",
+      "luther-pemberton-1864",
+      "pat-gallocher-1865"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Alexander Barbour (1888-1890); John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Jonathan Wilkinson (1888-1890); Jonty Entwistle (1889-1890); Luther Pemberton (1888-1890); Pat Gallocher (1889-1892). Items: https://www.wikidata.org/wiki/Q4718306 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q6274781 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6705615 https://www.wikidata.org/wiki/Q7143475",
+    "ground": "thorneyholme-road"
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "bethell-robinson-1861"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q4897928",
+    "ground": "barley-bank"
+  },
+  {
+    "club": "bootle",
+    "players": [
+      "andrew-watson-1856",
+      "hugh-galbraith-1866",
+      "jack-l-jones-1869",
+      "bob-mcfarlane-1850"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892); Hugh Galbraith (1889-1890); Jack L. Jones (1886-1890); Bob McFarlane (1888-1890). Items: https://www.wikidata.org/wiki/Q2846767 https://www.wikidata.org/wiki/Q4933344 https://www.wikidata.org/wiki/Q5930872 https://www.wikidata.org/wiki/Q6113547",
+    "ground": "hawthorne-road"
+  }
+]
