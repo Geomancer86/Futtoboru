@@ -30,12 +30,14 @@ import com.rndmodgames.futtoboru.match.ecs.view.InterpolationPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MarksPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
+import com.rndmodgames.futtoboru.match.ecs.view.ParticlePass;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PoseSource;
 import com.rndmodgames.futtoboru.match.ecs.view.ShadowPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LightPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
+import com.rndmodgames.futtoboru.match.ecs.view.VfxEventPass;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
@@ -130,6 +132,7 @@ public final class MatchSystems {
         poses[2 + extraPoses.length] = new OfficialPose();
         InterpolationPass interpolation = world.addDrawPass(new InterpolationPass(world, poses));
         world.addDrawPass(new CameraPass(frame, interpolation));
+        world.addDrawPass(new VfxEventPass(frame, interpolation));
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
         world.addDrawPass(new MarksPass(frame, interpolation));
@@ -142,6 +145,7 @@ public final class MatchSystems {
         world.addDrawPass(new LabelPass(frame, interpolation));
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));
+        world.addDrawPass(new ParticlePass(frame));
         world.addDrawPass(new FogPass(frame));
         world.addDrawPass(new LightPass(frame));
     }
