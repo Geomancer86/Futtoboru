@@ -206,6 +206,38 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** DESK-PRESET: the Your start step carries the desk dial (Secretary's desk first) and its why line, fitting */
+    @Test
+    void deskPresetDialFitsAndFollowsThePick() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, screen.choices().deskPreset());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                for (com.rndmodgames.futtoboru.engine.inbox.DeskPreset p
+                        : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.values()) {
+                    screen.pickDesk(p.ordinal());
+                    screen.buildStepNow(NewCareerScreen.START, false);
+                    String where = size[0] + "x" + size[1] + " desk " + p.id();
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Actor dial = screen.stage().getRoot().findActor("desk-dial");
+                    assertNotNull(dial, where + ": desk dial");
+                    Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                    assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS,
+                            where + ": the dial ends past the step column");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("desk-why");
+                    assertNotNull(why, where + ": desk why line");
+                    assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(p.whyKey()),
+                            why.getText().toString(), where);
+                    assertFalse(why.getText().toString().isBlank(), where);
+                    assertEquals(p, screen.choices().deskPreset(), where);
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
     @Test
     void gridColumnsComeFromTheWidth() {
         assertEquals(1, FlowGrid.columns(0f, 190f, 8f)); // at least one

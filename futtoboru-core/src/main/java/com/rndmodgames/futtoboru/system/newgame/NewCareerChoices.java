@@ -39,6 +39,19 @@ public final class NewCareerChoices {
     /** SET-PRESET: the Realism preset dial (Historical by default, Custom after a hand change of a governed row) */
     private RealismPreset preset = RealismPreset.DEFAULT;
 
+    /** DESK-PRESET (D57 Q-G2): who answers which desk from the first day (Secretary's desk by default) */
+    private com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset =
+            com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
+
+    public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset() {
+        return deskPreset;
+    }
+
+    public NewCareerChoices deskPreset(com.rndmodgames.futtoboru.engine.inbox.DeskPreset preset) {
+        this.deskPreset = preset != null ? preset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
+        return this;
+    }
+
     /** E06-PLUMB: true when the world plays its matches on the ECS engine ({@link WorldOptions#ECS_BY_DEFAULT}) */
     private boolean ecsEngine = WorldOptions.ECS_BY_DEFAULT;
 
