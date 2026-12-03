@@ -13,7 +13,7 @@ Sonnet. Fetch tool only (es.wikipedia.org; pt.wikipedia.org for Brazil); no bot 
 - Remaining unsure pairs not worked (country-name coincidences with other countries, left as R-354 listed them): Colegiales, Colón, Racing (C), 3 de Febrero, Guadalajara, San Luis, Independiente (CG), River Plate (PY), San Lorenzo (PY), Santos (PE), Bolívar (VE), Monagas B and Puerto Cabello B (reserve sides, no record), Barquisimeto.
 
 ## (2) Club records written
-See clubs.json (the count is in the commit message and the final report). Countries done so far: Argentina, Brazil, Peru; all other countries still open.
+See clubs.json (the count is in the commit message and the final report). Countries done so far: Argentina, Brazil, Peru, Colombia, Chile, Uruguay, Ecuador, Venezuela (a few each); Paraguay and Bolivia still open.
 
 ## Gaps and next
 - Pages that gave a 404 under the title tried: Asociación_Deportiva_Cajamarca, Comerciantes_Fútbol_Club, Club_Almirante_Brown_(Arrecifes), Club_Atlético_Agropecuario_Argentino, Defensores_Unidos_(Zárate), Estudiantes (Buenos Aires), Gimnasia y Tiro, Tristán Suárez, Club_Gimnasia_y_Esgrima_(Mendoza): need other titles via the clubs' own list pages.

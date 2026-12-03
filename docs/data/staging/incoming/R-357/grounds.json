@@ -285,5 +285,122 @@
   ],
   "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
   "capacity": 10000
+ },
+ {
+  "id": "estadio-villa-concha",
+  "name": "Estadio Villa Concha",
+  "description": "Ground of Real Santander in Piedecuesta, Santander; capacity 5,500, opened 28 December 2019 (infobox).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Santander"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 5500,
+  "opened": 2019
+ },
+ {
+  "id": "estadio-municipal-de-mosquera",
+  "name": "Estadio Municipal de Mosquera",
+  "description": "Ground of Real Cundinamarca in Mosquera, Cundinamarca; capacity 5,440, opened 8 February 2026.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 5440,
+  "opened": 2026
+ },
+ {
+  "id": "estadio-municipal-leonel-sanchez-lineros",
+  "name": "Estadio Municipal Leonel Sánchez Lineros",
+  "description": "Ground of Deportes Recoleta, Avenida Recoleta 3005, Recoleta, Santiago; capacity 2,000 (1,000 before 2023); remodelled in 2018.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Recoleta"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 2000
+ },
+ {
+  "id": "estadio-municipal-joaquin-munoz-garcia",
+  "name": "Estadio Municipal Joaquín Muñoz García",
+  "description": "Ground of Deportes Santa Cruz in Santa Cruz, O'Higgins; capacity 3,000.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 3000
+ },
+ {
+  "id": "estadio-municipal-de-la-troncal",
+  "name": "Estadio Municipal de La Troncal",
+  "description": "Ground of 9 de Octubre in La Troncal, Cañar; capacity 4,000, opened 2006.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 4000,
+  "opened": 2006
+ },
+ {
+  "id": "estadio-luis-rivero",
+  "name": "Estadio Luis Rivero",
+  "description": "Former ground of La Luz in Aires Puros, Montevideo (José Batlle y Ordóñez street by the Arroyo Miguelete); capacity 3,000; demolished after the club lost the site.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Luz_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 3000
+ },
+ {
+  "id": "estadio-gerardo-leon-pozo",
+  "name": "Estadio Gerardo León Pozo",
+  "description": "Ground of Gualaceo Sporting Club in Gualaceo, Azuay; capacity 2,791.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 2791
+ },
+ {
+  "id": "estadio-cesar-acuna-peralta",
+  "name": "Estadio César Acuña Peralta",
+  "description": "Ground of Universidad César Vallejo in Huanchaco, Trujillo; capacity 2,000, opened 12 April 2025.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 2000,
+  "opened": 2025
+ },
+ {
+  "id": "estadio-victor-montoya-segura",
+  "name": "Estadio Víctor Montoya Segura",
+  "description": "Ground of ADA Jaén in Jaén, Cajamarca; capacity 9,000, opened 1962.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Agropecuaria"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 9000,
+  "opened": 1962
+ },
+ {
+  "id": "estadio-jorge-basadre-tacna",
+  "name": "Estadio Jorge Basadre (Tacna)",
+  "description": "Ground in Tacna used by Bentín Tacna Heroica; opened 1954 as Estadio Modelo de Tacna, renamed in 2004; capacity 20,000 (infobox) or 25,000 (text).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Bent%C3%ADn_Tacna_Heroica"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 20000,
+  "opened": 1954
+ },
+ {
+  "id": "estadio-ricardo-tulio-maya",
+  "name": "Estadio Ricardo Tulio Maya",
+  "description": "Ground of Angostura in Ciudad Bolívar; capacity 5,000, opened 2007.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Angostura_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 5000,
+  "opened": 2007
  }
 ]

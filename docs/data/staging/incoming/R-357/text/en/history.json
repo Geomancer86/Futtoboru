@@ -309,6 +309,126 @@
    "sources": [
     "https://pt.wikipedia.org/wiki/Amazonas_Futebol_Clube"
    ]
+  },
+  "real-santander": {
+   "hook": "A celeste-and-white club of Piedecuesta, in the Colombian second division every year since 2007.",
+   "history": [
+    "Real Santander was founded in 2006 (the page gives 17 January in the infobox and a professional start on 18 December), with roots in Floridablanca. It plays in celeste and white as the Albicelestes and spent 2018-21 under the name Real San Andrés.",
+    "It has played the Categoría Primera B since 2007 without reaching the top flight, its best finish being second in 2017-I. Its home is the Estadio Villa Concha, opened on 28 December 2019."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Santander"
+   ]
+  },
+  "real-cundinamarca": {
+   "hook": "A Cundinamarca club founded in 2023 on a bought franchise, runner-up of the Primera B in 2025-II.",
+   "history": [
+    "Real Cundinamarca was founded officially on 10 July 2023 at Soacha as Real Soacha Cundinamarca, taking over a franchise whose line the page traces back to Valledupar F.C.; it moved to Bogotá and its present name on 24 January 2024 and now plays at Mosquera.",
+    "It has played the Primera B since 2023 and finished runner-up in 2025-II; its Estadio Municipal de Mosquera opened on 8 February 2026."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+   ]
+  },
+  "deportes-recoleta": {
+   "hook": "A Santiago municipal club founded in 2014, Segunda División champion in 2021 and in the Primera B since 2022.",
+   "history": [
+    "Deportes Recoleta was founded on 23 January 2014 in the Santiago commune of Recoleta, on the wish of its mayor, Daniel Jadue, who gave the job to the coach Fabián Marzuca. It plays in white and blue as the Albiazules.",
+    "It won the Tercera División B in 2015, was runner-up of the Tercera A in 2016, won the Segunda División Profesional in 2021 and has played the Primera B since 2022 at the Estadio Municipal Leonel Sánchez."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Recoleta"
+   ]
+  },
+  "deportes-santa-cruz-chile": {
+   "hook": "The Unionistas of Santa Cruz, O'Higgins, founded in 1913 as Unión Comercio, Segunda División champion in 2018.",
+   "history": [
+    "Deportes Santa Cruz was founded on 25 May 1913 as Unión Comercio Football Club; the page names Joaquín Muñoz García, a Spaniard from Málaga, as its founder. It was Club Unión Santa Cruz from 2 March 1983 and has used its present name since 1998.",
+    "It won the Tercera División in 1991 and the Segunda División Profesional in 2018, and has been in the Primera B from 2019, after earlier spells in 1983-87 and 1992-97."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+   ]
+  },
+  "9-de-octubre-futbol-club": {
+   "hook": "A Guayaquil club of 1912, three times Serie A runner-up, now based in La Troncal.",
+   "history": [
+    "9 de Octubre was founded on 25 August 1912 as Club Sport 9 de Octubre and refounded on 18 April 1926 as the Asociación Deportiva Nueve de Octubre in Guayaquil; it has been 9 de Octubre Fútbol Club since 2018. It plays in celeste and white as the Octubrinos.",
+    "It was Serie A runner-up in 1965, 1983 and 1984, was promoted to the Serie B in 2019 after winning the Guayas Segunda Categoría, and now plays from La Troncal, in the Estadio Municipal opened in 2006."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+   ]
+  },
+  "la-luz-futbol-club": {
+   "hook": "The green-and-white merengues of Aires Puros, Montevideo, founded in 1929, one top-flight season in 2023.",
+   "history": [
+    "La Luz was founded on 19 April 1929 by men who met at a cantina in the Aires Puros neighbourhood of Montevideo, and plays in green and white. For a time from 1999 it was known as La Luz Tacurú, after an agreement with the Salesian movement Tacurú.",
+    "It won the Divisional Extra in 1933 and the Intermedia in 1962, took the Primera C several times, played one Primera División season, in 2023, and has no ground since losing its Estadio Luis Rivero."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/La_Luz_F%C3%BAtbol_Club"
+   ]
+  },
+  "gualaceo-sporting-club": {
+   "hook": "A small club of the Azuay highlands, founded in 2000, in the Ecuadorian top flight in 2022-23.",
+   "history": [
+    "Gualaceo Sporting Club was founded on 2 April 2000 in Gualaceo, Azuay, as Gualaceños de Corazón and took its present name for the 2004 season. It wears green, yellow and blue and plays at the 2,791-seat Estadio Gerardo León Pozo.",
+    "It won the national Segunda Categoría in 2014, spent 2015-21 in the Serie B (runner-up in 2021), played the Serie A in 2022 and 2023 and has been back in the Serie B since 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+   ]
+  },
+  "club-deportivo-universidad-cesar-vallejo": {
+   "hook": "The orange Poetas of Trujillo, founded in 1996 by César Acuña, in the top flight until 2024.",
+   "history": [
+    "Universidad César Vallejo was founded on 6 January 1996 in Trujillo by César Acuña Peralta. It plays in orange and dark blue and is known as the Poetas and the Naranja del Norte.",
+    "It won the Copa Perú in 2003, debuted in the Primera División in 2004, won the Torneo del Inca in 2015 and the Segunda División in 2018, went down in 2024 and plays the Liga 2 from 2025, with a new Estadio César Acuña Peralta opened on 12 April 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+   ]
+  },
+  "asociacion-deportiva-agropecuaria": {
+   "hook": "The green-and-yellow Auriverdes of Jaén, founded in 1953 at a school, Copa Perú champion in 2023.",
+   "history": [
+    "ADA, the Asociación Deportiva Agropecuaria, was founded on 12 May 1953 in Jaén, Cajamarca, growing out of the Alfonso Villanueva Pinillos school. It plays in green and yellow as the Auriverdes at the Estadio Víctor Montoya Segura, opened in 1962.",
+    "It won the Copa Perú in 2023 and the Cajamarca departmental league seven times between 1982 and 2023, and has played the Liga 2 since 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Agropecuaria"
+   ]
+  },
+  "bentin-tacna-heroica": {
+   "hook": "A Tacna club founded in 2014 in Alto de la Alianza, Copa Perú champion in 2024 and in the Liga 2 from 2025.",
+   "history": [
+    "Bentín Tacna Heroica was founded on 14 October 2014 in the Alto de la Alianza district of Tacna, with Guillermo León Martínez as first president. It plays in blue and is called the Vendaval Azul.",
+    "It has played the Copa Perú since 2016, won the Tacna departmental league in 2023 and 2024 and the Copa Perú in 2024, and made its Liga 2 debut on 18 April 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bent%C3%ADn_Tacna_Heroica"
+   ]
+  },
+  "angostura-futbol-club": {
+   "hook": "The Torbellino Auriazul of Ciudad Bolívar, founded in 2007, Segunda División champion in 2022.",
+   "history": [
+    "Angostura Fútbol Club was founded on 1 December 2007 in Ciudad Bolívar and plays in blue and yellow at the Estadio Ricardo Tulio Maya, opened in 2007.",
+    "It played the third division in 2008-09, then the Segunda División from 2009-10, which it won in 2022, and had two Primera División seasons, 2023 and 2024, before returning to the second division in 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Angostura_F%C3%BAtbol_Club"
+   ]
+  },
+  "real-frontera-sport-club": {
+   "hook": "A small Táchira border club founded in 2011, in the Venezuelan second division since 2016.",
+   "history": [
+    "Real Frontera Sport Club was founded on 14 January 2011 in San Antonio de Táchira by Javier Moreno and has its seat in San Cristóbal. It is known as the Azulgranas and plays at a small ground of 800 seats.",
+    "It made its professional debut in the third division on 16 August 2015 and in 2016 bought the REDI Colón franchise to play in the Segunda División, where it has stayed."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+   ]
   }
  }
 }

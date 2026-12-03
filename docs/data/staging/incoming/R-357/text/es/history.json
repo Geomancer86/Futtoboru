@@ -309,6 +309,126 @@
    "sources": [
     "https://pt.wikipedia.org/wiki/Amazonas_Futebol_Clube"
    ]
+  },
+  "real-santander": {
+   "hook": "Un club albiceleste de Piedecuesta, en la segunda división colombiana todos los años desde 2007.",
+   "history": [
+    "Real Santander se fundó en 2006 (la página da el 17 de enero en la ficha y el inicio profesional el 18 de diciembre), con raíces en Floridablanca. Viste de celeste y blanco como los Albicelestes y entre 2018 y 2021 se llamó Real San Andrés.",
+    "Juega la Categoría Primera B desde 2007 sin llegar a la máxima categoría; su mejor puesto fue el segundo en 2017-I. Su casa es el estadio Villa Concha, inaugurado el 28 de diciembre de 2019."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Santander"
+   ]
+  },
+  "real-cundinamarca": {
+   "hook": "Un club de Cundinamarca fundado en 2023 sobre una ficha comprada, subcampeón de la Primera B en 2025-II.",
+   "history": [
+    "Real Cundinamarca se fundó oficialmente el 10 de julio de 2023 en Soacha como Real Soacha Cundinamarca, al heredar una ficha que la página remonta al Valledupar F.C.; se trasladó a Bogotá y adoptó su nombre actual el 24 de enero de 2024 y hoy juega en Mosquera.",
+    "Disputa la Primera B desde 2023 y fue subcampeón en 2025-II; su estadio Municipal de Mosquera se inauguró el 8 de febrero de 2026."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+   ]
+  },
+  "deportes-recoleta": {
+   "hook": "Un club municipal de Santiago fundado en 2014, campeón de la Segunda División en 2021 y en la Primera B desde 2022.",
+   "history": [
+    "Deportes Recoleta se fundó el 23 de enero de 2014 en la comuna santiaguina de Recoleta, por deseo de su alcalde, Daniel Jadue, que encargó la tarea al entrenador Fabián Marzuca. Viste de blanco y azul como los Albiazules.",
+    "Ganó la Tercera División B en 2015, fue subcampeón de la Tercera A en 2016, ganó la Segunda División Profesional en 2021 y juega la Primera B desde 2022 en el estadio Municipal Leonel Sánchez."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Recoleta"
+   ]
+  },
+  "deportes-santa-cruz-chile": {
+   "hook": "Los Unionistas de Santa Cruz, O'Higgins, fundados en 1913 como Unión Comercio y campeones de la Segunda División en 2018.",
+   "history": [
+    "Deportes Santa Cruz se fundó el 25 de mayo de 1913 como Unión Comercio Football Club; la página nombra como fundador a Joaquín Muñoz García, un español de Málaga. Fue Club Unión Santa Cruz desde el 2 de marzo de 1983 y usa su nombre actual desde 1998.",
+    "Ganó la Tercera División en 1991 y la Segunda División Profesional en 2018, y está en la Primera B desde 2019, tras pasos anteriores en 1983-87 y 1992-97."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+   ]
+  },
+  "9-de-octubre-futbol-club": {
+   "hook": "Un club guayaquileño de 1912, tres veces subcampeón de la Serie A, hoy con sede en La Troncal.",
+   "history": [
+    "9 de Octubre se fundó el 25 de agosto de 1912 como Club Sport 9 de Octubre y se refundó el 18 de abril de 1926 como Asociación Deportiva Nueve de Octubre en Guayaquil; es 9 de Octubre Fútbol Club desde 2018. Viste de celeste y blanco y son los Octubrinos.",
+    "Fue subcampeón de la Serie A en 1965, 1983 y 1984, ascendió a la Serie B en 2019 tras ganar la Segunda Categoría del Guayas y hoy juega desde La Troncal, en el estadio Municipal inaugurado en 2006."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+   ]
+  },
+  "la-luz-futbol-club": {
+   "hook": "Los merengues verdes de Aires Puros, Montevideo, fundados en 1929, con una temporada en Primera en 2023.",
+   "history": [
+    "La Luz se fundó el 19 de abril de 1929 por hombres reunidos en una cantina del barrio Aires Puros de Montevideo, y viste de verde y blanco. Desde 1999 se llamó un tiempo La Luz Tacurú, por un acuerdo con el movimiento salesiano Tacurú.",
+    "Ganó la Divisional Extra en 1933 y la Intermedia en 1962, se llevó varias veces la Primera C, jugó una temporada de Primera División, la de 2023, y no tiene cancha desde que perdió su estadio Luis Rivero."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/La_Luz_F%C3%BAtbol_Club"
+   ]
+  },
+  "gualaceo-sporting-club": {
+   "hook": "Un pequeño club del Azuay, fundado en 2000, en la Serie A de Ecuador en 2022-23.",
+   "history": [
+    "Gualaceo Sporting Club se fundó el 2 de abril de 2000 en Gualaceo, Azuay, como Gualaceños de Corazón y adoptó su nombre actual para la temporada 2004. Viste de verde, amarillo y azul y juega en el estadio Gerardo León Pozo, de 2.791 plazas.",
+    "Ganó la Segunda Categoría nacional en 2014, pasó 2015-21 en la Serie B (subcampeón en 2021), jugó la Serie A en 2022 y 2023 y está de vuelta en la Serie B desde 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+   ]
+  },
+  "club-deportivo-universidad-cesar-vallejo": {
+   "hook": "Los Poetas naranjas de Trujillo, fundados en 1996 por César Acuña, en Primera hasta 2024.",
+   "history": [
+    "La Universidad César Vallejo se fundó el 6 de enero de 1996 en Trujillo por César Acuña Peralta. Viste de naranja y azul oscuro y es conocida como los Poetas y la Naranja del Norte.",
+    "Ganó la Copa Perú en 2003, debutó en Primera División en 2004, ganó el Torneo del Inca en 2015 y la Segunda División en 2018, descendió en 2024 y juega la Liga 2 desde 2025, con un nuevo estadio César Acuña Peralta inaugurado el 12 de abril de 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+   ]
+  },
+  "asociacion-deportiva-agropecuaria": {
+   "hook": "Los Auriverdes de Jaén, fundados en 1953 en una escuela, campeones de la Copa Perú en 2023.",
+   "history": [
+    "ADA, la Asociación Deportiva Agropecuaria, se fundó el 12 de mayo de 1953 en Jaén, Cajamarca, a partir del colegio Alfonso Villanueva Pinillos. Viste de verde y amarillo como los Auriverdes y juega en el estadio Víctor Montoya Segura, inaugurado en 1962.",
+    "Ganó la Copa Perú en 2023 y la liga departamental de Cajamarca siete veces entre 1982 y 2023, y juega la Liga 2 desde 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Agropecuaria"
+   ]
+  },
+  "bentin-tacna-heroica": {
+   "hook": "Un club de Tacna fundado en 2014 en Alto de la Alianza, campeón de la Copa Perú en 2024 y en la Liga 2 desde 2025.",
+   "history": [
+    "Bentín Tacna Heroica se fundó el 14 de octubre de 2014 en el distrito de Alto de la Alianza, en Tacna, con Guillermo León Martínez como primer presidente. Viste de azul y es el Vendaval Azul.",
+    "Juega la Copa Perú desde 2016, ganó la liga departamental de Tacna en 2023 y 2024 y la Copa Perú en 2024, y debutó en la Liga 2 el 18 de abril de 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bent%C3%ADn_Tacna_Heroica"
+   ]
+  },
+  "angostura-futbol-club": {
+   "hook": "El Torbellino Auriazul de Ciudad Bolívar, fundado en 2007 y campeón de la Segunda División en 2022.",
+   "history": [
+    "Angostura Fútbol Club se fundó el 1 de diciembre de 2007 en Ciudad Bolívar y viste de azul y amarillo en el estadio Ricardo Tulio Maya, inaugurado en 2007.",
+    "Jugó la tercera división en 2008-09 y luego la Segunda División desde 2009-10, que ganó en 2022, y tuvo dos temporadas en Primera División, 2023 y 2024, antes de volver a la segunda categoría en 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Angostura_F%C3%BAtbol_Club"
+   ]
+  },
+  "real-frontera-sport-club": {
+   "hook": "Un pequeño club fronterizo del Táchira, fundado en 2011 y en la segunda división venezolana desde 2016.",
+   "history": [
+    "Real Frontera Sport Club se fundó el 14 de enero de 2011 en San Antonio del Táchira por Javier Moreno y tiene su sede en San Cristóbal. Es conocido como los Azulgranas y juega en un campo pequeño de 800 plazas.",
+    "Debutó como profesional en la tercera división el 16 de agosto de 2015 y en 2016 compró la ficha del REDI Colón para jugar en la Segunda División, donde se ha mantenido."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+   ]
   }
  }
 }

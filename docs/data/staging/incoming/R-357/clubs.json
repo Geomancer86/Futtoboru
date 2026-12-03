@@ -538,5 +538,207 @@
   ],
   "notes": "R-357: pt Wikipedia: founded 23 May 2019 in the Zona Leste of Manaus, Amazonas; the idea led by Wesley Couto with Willian Abreu and Roberto Peggy (not named as founders); yellow and black; Onça-pintada. Estádio Carlos Zamith, capacity 10,000, and the Arena da Amazônia, 45,000 (openings not printed). Campeonato Amazonense Série B 2019, Série A 2023 and 2025; Série C 2023. First 100,000 of 152,478 characters read. The tables' Amazonas is this club (there is also staged tucanes-de-amazonas-fc, a Venezuelan club, other country).",
   "founded": 2019
+ },
+ {
+  "id": "real-santander",
+  "name": "Real Santander",
+  "fullName": "Club Real Santander S.A.",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Santander"
+  ],
+  "notes": "R-357: es Wikipedia: Piedecuesta, Santander; the infobox gives 17 January 2006 as founding, the history section says it turned professional on 18 December 2006 (conflict); origins in Floridablanca around 2002 (founders not printed); celeste and white; Albicelestes. The club registration traces earlier names Santa Rosa de Cabal F.C. (1995), Cartago F.C. and Atlético Córdoba (1996-99), Unión Soacha (2000-01), Pumas de Casanare (2002-06) (no nameHistory: franchise lineage, not printed as this club). Called Real San Andrés from 2018 (1 November 2018, a move) and Real Santander again for 2021. Ground Estadio Villa Concha, capacity 5,500, opened 28 December 2019. Categoría Primera B from 2007, no Primera A season; best finish 2nd, Apertura 2017. First 100,000 of 109,363 characters read.",
+  "founded": 2006,
+  "nameHistory": [
+   {
+    "name": "Real San Andrés",
+    "from": 2018,
+    "to": 2021,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Santander"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "real-cundinamarca",
+  "name": "Real Cundinamarca",
+  "fullName": "Real Cundinamarca",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+  ],
+  "notes": "R-357: es Wikipedia: founded officially 10 July 2023 (presented at Soacha, Cundinamarca) and recognised by Dimayor on 1 August 2023 (the infobox date); founders and colours not printed; Cundi. Named Real Soacha Cundinamarca in 2023 and Real Cundinamarca from 24 January 2024 when it moved to Bogotá (2024-25); now Mosquera, Cundinamarca. The page traces the franchise to Valledupar F.C. (2004-2023) and Dimerco Real Popayán (2003) (not names of this id). Ground Estadio Municipal de Mosquera, capacity 5,440, opened 8 February 2026. Primera B from 2023; runner-up 2025-II; no title.",
+  "founded": 2023,
+  "nameHistory": [
+   {
+    "name": "Real Soacha Cundinamarca",
+    "from": 2023,
+    "to": 2024,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deportes-recoleta",
+  "name": "Deportes Recoleta",
+  "fullName": "Club de Deportes Recoleta S.A.D.P.",
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Recoleta"
+  ],
+  "notes": "R-357: es Wikipedia: Recoleta, Santiago; founded 23 January 2014 (place and founders not printed; the mayor Daniel Jadue wanted a club in 2013 and gave the task to coach Fabián Marzuca); kits white (home) and blue (away), no official colours stated; Reco, Albiazules, Textileros. Ground Estadio Municipal Leonel Sánchez Lineros, Avenida Recoleta 3005, capacity 2,000 (raised from 1,000 in 2023), remodelled 2018. Tercera B champion 2015, Tercera A runner-up 2016, Segunda División Profesional champion 2021, Primera B from 2022. First 100,000 characters read.",
+  "founded": 2014
+ },
+ {
+  "id": "deportes-santa-cruz-chile",
+  "name": "Deportes Santa Cruz",
+  "fullName": "Club de Deportes Santa Cruz S.A.D.P.",
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+  ],
+  "notes": "R-357: es Wikipedia: Santa Cruz, Región de O'Higgins; founded 25 May 1913 as Unión Comercio Football Club (place not printed); Joaquín Muñoz García, a Spaniard from Málaga, named as founder, with Sergio Cabrera Andrade and Leoncio González in the merger that created the club; white shirt with a blue cross (home), blue (alternate); Unionistas, Comerciantes. Names: Unión Comercio (1913), Club Unión Santa Cruz (2 March 1983), Unión Santa Cruz (by 1991), Deportes Santa Cruz (1998). Ground Estadio Municipal Joaquín Muñoz García, capacity 3,000 (opening not printed). Primera B 1983-87, 1992-97 and from 2019; Tercera División champion 1991; Segunda División Profesional champion 2018. Not santa-cruz-futebol-clube (Brazil). First 100,000 of 118,798 characters read.",
+  "founded": 1913,
+  "nameHistory": [
+   {
+    "name": "Unión Comercio Football Club",
+    "from": 1913,
+    "to": 1983,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+    ]
+   },
+   {
+    "name": "Club Unión Santa Cruz",
+    "from": 1983,
+    "to": 1998,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9-de-octubre-futbol-club",
+  "name": "9 de Octubre",
+  "fullName": "9 de Octubre Fútbol Club",
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: founded 25 August 1912 as Club Sport 9 de Octubre in Guayaquil (the page does not print the founding place or the founders); refounded 18 April 1926 as Asociación Deportiva Nueve de Octubre on Urdaneta and Santa Elena streets (now Lorenzo de Garaycoa), Guayaquil; 9 de Octubre Fútbol Club from 2018; celeste and white; Octubrinos, El Súper 9. Now based in La Troncal, Cañar. Ground Estadio Municipal de La Troncal, capacity 4,000, opened 2006 (some matches at Los Chirijos, Milagro). Serie A runner-up 1965, 1983, 1984; Serie A 1994-95 and 2020-22 (promoted 1994 and 2020, relegated 1995 and 2022); Serie B from 2023; Segunda Categoría del Guayas 2019. First 100,000 of 254,055 characters read.",
+  "founded": 1912,
+  "nameHistory": [
+   {
+    "name": "Asociación Deportiva Nueve de Octubre",
+    "from": 1926,
+    "to": 2018,
+    "sources": [
+     "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "la-luz-futbol-club",
+  "name": "La Luz",
+  "fullName": "La Luz Football Club",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Luz_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: Montevideo (Aires Puros neighbourhood); founded 19 April 1929 by men who met at a cantina in Aires Puros (names not printed); green and white; Los merengues de Aires Puros. Called La Luz Tacurú while an agreement with the Salesian movement Tacurú lasted from 1999 (no end year printed). No ground now; former Estadio Luis Rivero (capacity 3,000, by the Arroyo Miguelete; opening not printed; demolished). Primera División one season (2023); Segunda División 27 seasons; Divisional Extra 1933, Intermedia 1962, Primera C four titles listed (1976, 1992, 2001, 2003). First 100,000 of 158,057 characters read.",
+  "founded": 1929
+ },
+ {
+  "id": "gualaceo-sporting-club",
+  "name": "Gualaceo",
+  "fullName": "Gualaceo Sporting Club",
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+  ],
+  "notes": "R-357: es Wikipedia: Gualaceo, Azuay; founded 2 April 2000 (place and founders not printed) as Gualaceños de Corazón, which it kept until the 2004 season before taking its present name; green, yellow and blue; El Guala. Ground Estadio Gerardo León Pozo, capacity 2,791 (opening not printed). Segunda Categoría 2000-2014 (title 2014); Serie B 2015-21 (runner-up 2021) and from 2024; Serie A 2022-23. Only the lead of the page was summarised.",
+  "founded": 2000,
+  "nameHistory": [
+   {
+    "name": "Gualaceños de Corazón",
+    "from": 2000,
+    "to": 2004,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-deportivo-universidad-cesar-vallejo",
+  "name": "Universidad César Vallejo",
+  "fullName": "Club Deportivo Universidad César Vallejo",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+  ],
+  "notes": "R-357: es Wikipedia: Trujillo, La Libertad; founded 6 January 1996 in Trujillo by César Acuña Peralta; orange and dark blue; Los Poetas, La Naranja del Norte. Name changes not printed (the badge changed in 2013 and the inscription in 2015). Ground Estadio César Acuña Peralta, Huanchaco, capacity 2,000, opened 12 April 2025. Primera División debut 2004; Copa Perú 2003; Torneo del Inca 2015; Segunda División champion 2018; relegated 2024, Liga 2 from 2025. This is the tables' UCV (not the Moquegua branch, which became club-deportivo-moquegua). First 100,000 of 206,750 characters read.",
+  "founded": 1996
+ },
+ {
+  "id": "asociacion-deportiva-agropecuaria",
+  "name": "ADA Jaén",
+  "fullName": "Asociación Deportiva Agropecuaria",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Agropecuaria"
+  ],
+  "notes": "R-357: es Wikipedia: Jaén, Cajamarca; founded 12 May 1953 in Jaén (founders not printed; it originated at the school Alfonso Villanueva Pinillos, \"ex Agropecuario\"); green and yellow; Auriverdes. A page banner says the official name has been Club ADA Jaén Sociedad Anónima since 2025 (no nameHistory entry: no printed day). Ground Estadio Víctor Montoya Segura, capacity 9,000, opened 1962. Copa Perú 2023; Liga 2 from 2024; no Primera División season; Cajamarca departmental league 7 titles (1982 to 2023).",
+  "founded": 1953
+ },
+ {
+  "id": "bentin-tacna-heroica",
+  "name": "Bentín Tacna Heroica",
+  "fullName": "Club Deportivo Esther Grande de Bentín de Tacna Heroica",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Bent%C3%ADn_Tacna_Heroica"
+  ],
+  "notes": "R-357: es Wikipedia: Tacna; founded 14 October 2014 in the district of Alto de la Alianza, Tacna, by Guillermo León Martínez (first president; other founders not printed); blue home, white away; Vendaval Azul. Grounds Estadio Jorge Basadre (opened 1954, renamed 2004; capacity 20,000 in the infobox and 25,000 in the text) and Estadio Joel Gutiérrez (25,000, first used 18 April 2025 for the Liga 2 debut). Copa Perú 2024; Tacna departmental league 2023 and 2024; Liga 2 from 2025 (the page also mentions a Liga 3 in 2024, a conflict).",
+  "founded": 2014
+ },
+ {
+  "id": "angostura-futbol-club",
+  "name": "Angostura",
+  "fullName": "Angostura Fútbol Club",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Angostura_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: Ciudad Bolívar, Bolívar state; founded 1 December 2007 in Ciudad Bolívar (founders not printed); blue and yellow; Torbellino Auriazul. Ground Estadio Ricardo Tulio Maya, capacity 5,000, opened 2007. Third division 2008-09; Segunda División 2009-10 to 2022 and 2025 (champion 2022); Primera División 2023 and 2024. First 100,000 of 115,757 characters read.",
+  "founded": 2007
+ },
+ {
+  "id": "real-frontera-sport-club",
+  "name": "Real Frontera",
+  "fullName": "Real Frontera Sport Club",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+  ],
+  "notes": "R-357: es Wikipedia: seat in San Cristóbal, Táchira; founded 14 January 2011 in San Antonio de Táchira by Javier Moreno (president and founder); colours not printed; Azulgranas. Ground Estadio IUT (renamed for matches), capacity 800 (opening not printed). Tercera División 2015 (professional debut 16 August 2015, 0-0 v FA San Camilo); in 2016 it acquired the REDI Colón franchise for the Segunda División, where it has played since. No titles printed.",
+  "founded": 2011
  }
 ]
