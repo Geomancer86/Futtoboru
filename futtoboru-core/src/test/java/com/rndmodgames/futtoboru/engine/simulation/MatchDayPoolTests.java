@@ -51,11 +51,34 @@ public class MatchDayPoolTests extends BaseTest {
             long t = System.nanoTime();
             List<MatchOutcome> parallel = sim.computeAll(prepared);
             parMs = Math.min(parMs, (System.nanoTime() - t) / 1_000_000);
-            assertEquals(sequential, parallel, "run " + run);
+            assertEquals(keys(sequential), keys(parallel), "run " + run);
         }
         System.out.println("E-19a matchday of " + prepared.size() + " ECS matches: sequential " + seqMs
                 + " ms, parallel (best of 8) " + parMs + " ms, " + Runtime.getRuntime().availableProcessors()
                 + " processors");
+    }
+
+    /** MatchInjury has no equals (a mutable save record): compare outcomes with their injuries written out by value. */
+    private static List<String> keys(List<MatchOutcome> outcomes) {
+        List<String> out = new ArrayList<>();
+        for (MatchOutcome o : outcomes) {
+            out.add(o.toString().replaceAll("MatchInjury@[0-9a-f]+", "I") + " | " + injuries(o.homeInjuries())
+                    + " | " + injuries(o.awayInjuries()));
+        }
+        return out;
+    }
+
+    private static String injuries(List<com.rndmodgames.futtoboru.data.MatchInjury> list) {
+        if (list == null) {
+            return "null";
+        }
+        StringBuilder sb = new StringBuilder();
+        for (com.rndmodgames.futtoboru.data.MatchInjury i : list) {
+            sb.append(i.getPersonId()).append('/').append(i.getKind()).append('/').append(i.getMinute()).append('/')
+                    .append(i.getReturnedMinute()).append('/').append(i.getDaysOut()).append('/').append(i.getCall())
+                    .append('/').append(i.getInPlay()).append(';');
+        }
+        return sb.toString();
     }
 
     @Test
