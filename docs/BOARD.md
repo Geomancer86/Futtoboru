@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | FIX-CAL-DRAWS (D31): ECS calibration contract red on develop (draws 21.2% vs band) — bisect + fix | WORKSTATION | `ws/FIX-CAL-DRAWS` | 2026-12-03 |
-| SET-PRESET: realism preset dial on the New Career World step (Historical default, D48), per SETTINGS_V2 §3 | WORKSTATION | `ws/SET-PRESET` | 2026-12-03 |
 | DEL-01a: inbox delegation scorers for discipline + supporters' unrest letters (InboxDelegate, word+stars), per INBOX_DELEGATION §10 item 6 / GAP_1.0 §5 | WORKSTATION | `ws/DEL-01a` | 2026-12-03 |
 | POLISH-01 (D31 leftovers): pre-match officials walk out from the ground's own pavilion (STANDS-01); world-seed badge on save header + load list (NG-WORLD); inbox letter action button to ChangeListener (NP-03) | WORKSTATION | `ws/POLISH-01` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
