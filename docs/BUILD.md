@@ -62,6 +62,14 @@ once to create them (stage "Viewer shots"), then `VIEWER_SHOTS` alone compares (
 `xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -pl futtoboru-core -Dtest=ViewerShotRegressionTest -Dtest.excludedGroups=smoke,soak -DargLine="-Dfuttoboru.shots.baseline=$HOME/.futtoboru/viewer-shots -Dfuttoboru.shots.update=true" test`
 (drop `update=true` to compare). Refresh the same way after an intended look change.
 
+## Drift probe (DIV-00, Jenkins only, advisory)
+`DriftProbe` (tag `drift`, out of every tier) plays seeded AI-only careers from 1888-89 and compares each season with
+the real history (`docs/data/results_*.csv`, `facup_*.csv`; D17, test code only): table order, goals per game, champion's
+share, cup winners, money spread, squad sizes, new players. Bands are placeholder (D30); it never fails, rows go AMBER/RED.
+"Futtoboru DEV" -> Build with Parameters: tick `RUN_DRIFT` (`DRIFT_SEEDS`, `DRIFT_SEASONS`); stage "Drift" (UNSTABLE at
+worst) archives `futtoboru-core/target/drift/drift-report.md` + `.json`. By hand: `./mvnw -B -q -pl futtoboru-core
+-Dtest=DriftProbe -Ddrift.seeds=1 -Ddrift.seasons=1 test`.
+
 ## Viewer benchmark on a real GL (E-21k, dev only)
 `java -cp futtoboru-desktop/target/futtoboru-desktop-*-jar-with-dependencies.jar com.rndmodgames.desktop.ViewerBenchmarkLauncher`
 (after `./mvnw -B -DskipTests package`; `-Dfuttoboru.bench.warmup=120 -Dfuttoboru.bench.frames=1200`, `-Dfuttoboru.bench.show=true`

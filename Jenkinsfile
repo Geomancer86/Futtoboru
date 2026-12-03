@@ -52,6 +52,13 @@ pipeline {
             description: 'Run pytest tools/data and tools/data/validate.py (needs python3 + pytest on the agent)'
         )
         booleanParam(
+            name: 'RUN_DRIFT',
+            defaultValue: false,
+            description: 'DIV-00: run the drift probe (DriftProbe): AI-only careers from 1888-89, measured against the real history. Advisory (UNSTABLE at worst); report in the artifacts at futtoboru-core/target/drift/drift-report.md'
+        )
+        string(name: 'DRIFT_SEEDS', defaultValue: '4', description: 'With RUN_DRIFT: seeded careers to play')
+        string(name: 'DRIFT_SEASONS', defaultValue: '2', description: 'With RUN_DRIFT: seasons per career (history exists for 1888-89 and 1889-90)')
+        booleanParam(
             name: 'VIEWER_SHOTS',
             defaultValue: false,
             description: 'E-21l: run ViewerShotRegressionTest under xvfb against the llvmpipe baselines in ~/.futtoboru/viewer-shots on the agent (docs/BUILD.md)'
@@ -244,6 +251,38 @@ pipeline {
                         }
                         if (lines) {
                             currentBuild.description = lines.join('; ')
+                        }
+                    }
+                }
+            }
+        }
+
+        // DIV-00: the drift probe, only when asked (RUN_DRIFT). Advisory: a broken probe marks the build UNSTABLE, never red,
+        // and the probe itself never fails on a band (it marks rows AMBER or RED in target/drift/drift-report.md)
+        stage('Drift') {
+            when { expression { params.RUN_DRIFT } }
+            steps {
+                timeout(time: 120, unit: 'MINUTES') {
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'UNSTABLE') {
+                        script {
+                            def args = "-B -ntp test -pl futtoboru-core -Dtest=DriftProbe -Dsurefire.failIfNoSpecifiedTests=false -Ddrift.seeds=${params.DRIFT_SEEDS} -Ddrift.seasons=${params.DRIFT_SEASONS}"
+                            if (isUnix()) {
+                                sh "chmod +x mvnw; if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a ./mvnw ${args}; else ./mvnw ${args}; fi"
+                            } else {
+                                bat "mvnw.cmd ${args}"
+                            }
+                        }
+                    }
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'futtoboru-core/target/drift/**', allowEmptyArchive: true
+                    script {
+                        def f = 'futtoboru-core/target/drift/drift-summary.txt'
+                        if (fileExists(f)) {
+                            def line = readFile(f).readLines()[0]
+                            currentBuild.description = currentBuild.description ? "${currentBuild.description}; ${line}" : line
                         }
                     }
                 }
