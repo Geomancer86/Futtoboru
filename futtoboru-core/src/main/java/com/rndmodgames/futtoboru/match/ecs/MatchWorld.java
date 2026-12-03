@@ -48,6 +48,7 @@ public final class MatchWorld {
     private int nextIndex;
     private SpawnRole lastRole;
     private boolean drawGuard;
+    private DrawObserver drawObserver;
 
     /**
      * @param random the match fork ({@code game.random().fork("match:" + key)}); systems take named sub-forks
@@ -156,6 +157,10 @@ public final class MatchWorld {
     public void draw(FrameContext frame) {
         for (int i = 0; i < drawPasses.size(); i++) {
             DrawPass pass = drawPasses.get(i);
+            DrawObserver watch = drawObserver;
+            if (watch != null) {
+                watch.beforePass(pass);
+            }
             if (drawGuard) {
                 long before = stateHash();
                 pass.draw(frame);
@@ -165,7 +170,15 @@ public final class MatchWorld {
             } else {
                 pass.draw(frame);
             }
+            if (watch != null) {
+                watch.afterPass(pass);
+            }
         }
+    }
+
+    /** E-21k: watch every draw pass (frame profile); {@code null} for none. */
+    public void setDrawObserver(DrawObserver observer) {
+        this.drawObserver = observer;
     }
 
     /** Simplest viewer loop for one frame: the clock's steps, then one draw. Returns the number of ticks run. */
