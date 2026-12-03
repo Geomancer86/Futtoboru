@@ -102,6 +102,12 @@ public class ShortlistScreenTable extends VisTable {
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        // REC-READ: the order of the steps, once, above the list
+        VisLabel steps = new VisLabel(text("rec_read_steps_order"));
+        steps.setWrap(true);
+        steps.setName("rec-read-steps");
+        steps.setColor(UiTheme.color("text.secondary"));
+        this.add(steps).left().width(UiTheme.size("text.wrap")).row();
 
         VisTable top = new VisTable(true);
         VisTextButton back = new VisTextButton(text("shortlist_back"));
@@ -221,7 +227,16 @@ public class ShortlistScreenTable extends VisTable {
             VisTable nameLine = new VisTable();
             nameLine.add(name).left().padRight(UiTheme.space("sm"));
             nameLine.add(report).left();
-            rows.add(nameLine).left().minWidth(UiTheme.size("col.label"));
+            // REC-READ: why he is listed and the next step, on a dim line under his name
+            VisTable nameCell = new VisTable();
+            nameCell.add(nameLine).left().row();
+            RecruitmentSteps.Next next = RecruitmentSteps.next(RecruitmentSteps.state(save, currentClub, p, true, today));
+            VisLabel step = new VisLabel(RecruitmentSteps.line(RecruitmentSteps.whyListedKey(e.getSource()), next));
+            step.setWrap(true);
+            step.setName("rec-read-step");
+            step.setColor(UiTheme.color("text.secondary"));
+            nameCell.add(step).left().width(UiTheme.size("col.label"));
+            rows.add(nameCell).left().top().minWidth(UiTheme.size("col.label"));
             rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
                     : "-")).left();
             rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
@@ -327,6 +342,12 @@ public class ShortlistScreenTable extends VisTable {
         VisTextButton send = new VisTextButton(text("watch_trip_button"));
         String why = SpendConfirm.whyNot(currentClub, fare);
         send.setDisabled(why != null || who.isEmpty());
+        // REC-READ: the reason on the greyed button
+        if (why != null) {
+            UiTooltips.tipText(send, why);
+        } else if (who.isEmpty()) {
+            UiTooltips.tip(send, "rec_read_why_no_watcher");
+        }
         send.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -482,6 +503,7 @@ public class ShortlistScreenTable extends VisTable {
             final int cost = paper.costPence();
             String why = SpendConfirm.whyNot(currentClub, cost);
             place.setDisabled(why != null);
+            UiTooltips.tipText(place, why); // REC-READ: the reason on the greyed button
             place.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

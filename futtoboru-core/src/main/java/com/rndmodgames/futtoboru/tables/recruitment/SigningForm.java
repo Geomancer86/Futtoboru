@@ -76,6 +76,7 @@ public final class SigningForm {
         VisLabel kind = new VisLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
         t.add(kind).left().row();
+        help(t, "rec_read_help_kind");
 
 
         if (draft.isPaid()) {
@@ -88,10 +89,14 @@ public final class SigningForm {
                     () -> Signings.stepWage(draft, STEP), refresh)).left();
             t.add(button(LanguageModLoader.format("negotiation_step_more", money(BIG_STEP * 12)),
                     () -> Signings.stepWage(draft, BIG_STEP), refresh)).left().row();
-            int ask = SigningForecast.about(SigningForecast.estimatedAsk(save, club, man, today.toLocalDate()));
+            help(t, "rec_read_help_wage");
+            int typical = SigningForecast.estimatedAsk(save, club, man, today.toLocalDate());
             if (draft.isSemiProfessional()) {
-                ask = SigningForecast.about((int) Math.ceil(ask * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE));
+                typical = (int) Math.ceil(typical * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE);
             }
+            int ask = SigningForecast.about(typical);
+            t.add(expects(typical)).left().colspan(4).row();
+            t.add(voteRisk(save, club, draft)).left().colspan(4).row();
             int suggested = NegotiationView.suggestedPence(ask, club);
             VisTextButton his = button(LanguageModLoader.format("negotiation_his_ask", money(suggested)),
                     () -> Signings.stepWage(draft, suggested / 12 - draft.getWeeklyPence() / 12), refresh);
@@ -107,23 +112,27 @@ public final class SigningForm {
                     ? LanguageModLoader.format("signing_form_summer", money(draft.getSummerPence()))
                     : text("signing_form_no_summer"))).left();
             t.add(button(text("signing_toggle"), () -> Signings.toggleSummer(draft), refresh)).left().colspan(3).row();
+            help(t, "rec_read_help_summer");
             t.add(new VisLabel(draft.getJob() != null
                     ? LanguageModLoader.format("signing_form_job", text(Signings.jobKey(draft.getJob())),
                             money(draft.getJobPence()))
                     : text("signing_form_no_job"))).left();
             t.add(button(text("signing_change"), () -> Signings.nextJob(draft), refresh)).left().colspan(3).row();
+            help(t, "rec_read_help_job");
             VisLabel signingOn = new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence())));
             com.rndmodgames.futtoboru.ui.UiTooltips.term(signingOn, "signing_form_signing_on"); // QOL-06
             t.add(signingOn).left();
             t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP), refresh)).left()
                     .colspan(2).row();
+            help(t, "rec_read_help_signing_on");
         } else {
             t.add(new VisLabel(LanguageModLoader.format("signing_form_expenses", money(draft.getExpensesPence()))))
                     .left();
             t.add(button(text("signing_less"), () -> Signings.stepExpenses(draft, -EXPENSES_STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepExpenses(draft, EXPENSES_STEP), refresh)).left()
                     .colspan(2).row();
+            help(t, "rec_read_help_expenses");
         }
         VisLabel terms = new VisLabel(Signings.terms(draft));
         terms.setWrap(true);
@@ -318,6 +327,39 @@ public final class SigningForm {
         }
         line.append(' ').append(text(f.likelyKey()));
         return line.toString();
+    }
+
+    /** REC-READ: a short muted help line under a term's row, the width of the form */
+    private static void help(VisTable t, String key) {
+        VisLabel l = new VisLabel(text(key));
+        l.setWrap(true);
+        l.setName("terms-help");
+        l.setColor(UiTheme.color("text.muted"));
+        t.add(l).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+    }
+
+    /** REC-READ: "He expects 9s to 13s a week": his public ask with the spread of a man's hidden wants */
+    static VisLabel expects(int typicalAsk) {
+        TermsReadout.Band b = TermsReadout.band(typicalAsk);
+        VisLabel l = new VisLabel(LanguageModLoader.format("rec_read_expects", money(b.lo() * 12), money(b.hi() * 12)));
+        l.setName("terms-expects");
+        l.setWrap(true);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "rec_read_expects_tip");
+        return l;
+    }
+
+    /** REC-READ: "Committee vote: a close thing, likely refused" with its stars (the chance the wage goes through) */
+    static VisTable voteRisk(SaveGame save, Club club, Offer draft) {
+        VisTable v = new VisTable(true);
+        v.setName("terms-vote-risk");
+        TermsReadout.VoteRisk risk = TermsReadout.risk(
+                Committee.previewSigning(save, club, Shortlists.pounds(draft.getWeeklyPence())));
+        VisLabel l = new VisLabel(LanguageModLoader.format("rec_read_vote", text(risk.key())));
+        l.setColor(UiTheme.color(risk.halves() >= 6 ? "text.secondary" : "state.warning"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "rec_read_vote_tip");
+        v.add(l).left();
+        v.add(new StarRating(risk.rating())).left();
+        return v;
     }
 
     private static Offer copy(Offer d) {
