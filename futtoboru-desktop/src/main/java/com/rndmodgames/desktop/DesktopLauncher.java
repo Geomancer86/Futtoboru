@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.system.CrashReport;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.LogFile;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
 
 /**
  * RndModGames Desktop Launcher v1
@@ -94,14 +95,15 @@ public class DesktopLauncher {
         
         // Set window title with build information
         configuration.setTitle(BuildInfo.getBuildInfoString());
-        configuration.useVsync(true);
-        
-        // Limits FPS to the refresh rate of the currently active monitor.
-        configuration.setForegroundFPS(Lwjgl3ApplicationConfiguration.getDisplayMode().refreshRate);
-        
-        // If you remove the above line and set Vsync to false, you can get unlimited FPS, which can be
-        // useful for testing performance, but can also be very stressful to some hardware.
-        // You may also need to configure GPU drivers to fully disable Vsync; this can cause screen tearing.
+        Lwjgl3Preferences saved = new Lwjgl3Preferences(PreferencesManager.PREFERENCES_NAME, PreferencesManager.PREFERENCES_DIR);
+
+        // SET-QOL: VSync (on by default) and the frame limit from Settings; unlimited with VSync on keeps the
+        // monitor's refresh rate, as before. Settings changes them live through Gdx.graphics.
+        boolean vsync = DisplayOptions.vsync(saved.getString(PreferencesManager.SETTINGS_VSYNC_PREF, null));
+        configuration.useVsync(vsync);
+        configuration.setForegroundFPS(DisplayOptions.foregroundFps(
+                saved.getString(PreferencesManager.SETTINGS_FRAME_LIMIT_PREF, null), vsync,
+                Lwjgl3ApplicationConfiguration.getDisplayMode().refreshRate));
 
         // Auto UI scale follows the monitor's OS scale (Windows 200% -> 2x); GLFW is initialized by getDisplayMode()
         UiScale.setSystemScale(readMonitorContentScale());
@@ -109,7 +111,6 @@ public class DesktopLauncher {
 
         // U-03a / D18: one source for the window size, the saved preference (default and minimum 1280x720), so
         // Futtoboru.create() does not resize the window a second time
-        Lwjgl3Preferences saved = new Lwjgl3Preferences(PreferencesManager.PREFERENCES_NAME, PreferencesManager.PREFERENCES_DIR);
         int[] size = UiScale.windowSize(saved.getString(PreferencesManager.SETTINGS_RESOLUTION_PREF, null));
         configuration.setWindowedMode(size[0], size[1]);
         configuration.setWindowSizeLimits(UiScale.MIN_WIDTH, UiScale.MIN_HEIGHT, -1, -1);

@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
+import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
 import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -90,6 +91,10 @@ public class SettingsScreen implements Screen {
     static final String WINDOW = "window_mode";
     static final String RESOLUTION = "resolution";
     static final String UI_SCALE = "ui_scale";
+    /** SET-QOL: VSync and the frame limit (Display), autosave (Gameplay) */
+    static final String VSYNC = "vsync";
+    static final String FRAME_LIMIT = "frame_limit";
+    static final String AUTOSAVE = "autosave_mode";
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
     /** CRAM-ACC: the Accessibility tab rows (reduce motion lives there too) */
@@ -229,6 +234,11 @@ public class SettingsScreen implements Screen {
         model.add(TAB_DISPLAY, WINDOW, WINDOWED, Futtoboru.FULLSCREEN ? FULLSCREEN : WINDOWED);
         model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
         model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
+        boolean hasPrefs = prefs != null && prefs.prefs != null;
+        model.add(TAB_DISPLAY, VSYNC, Boolean.toString(DisplayOptions.DEFAULT_VSYNC),
+                Boolean.toString(hasPrefs ? prefs.getVSync() : DisplayOptions.DEFAULT_VSYNC));
+        model.add(TAB_DISPLAY, FRAME_LIMIT, DisplayOptions.DEFAULT_FRAME_LIMIT,
+                hasPrefs ? prefs.getFrameLimit() : DisplayOptions.DEFAULT_FRAME_LIMIT);
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
         model.add(TAB_MATCH, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
         model.add(TAB_MATCH, MatchGraphics.QUALITY, MatchGraphics.AUTO,
@@ -248,6 +258,7 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
                 GameOptions.figuresMode().name());
         model.add(TAB_GAMEPLAY, MONEY_FORMAT, GameOptions.DEFAULT_MONEY_FORMAT.name(), GameOptions.moneyFormat().name());
+        model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -396,6 +407,18 @@ public class SettingsScreen implements Screen {
         uiScaleChoice = skin.segmented(scales, uiScaleIndex(Float.parseFloat(model.get(UI_SCALE))),
                 i -> change(UI_SCALE, scaleValue(i <= 0 ? UiScale.AUTO : UiScale.PRESET_SCALES[i - 1])));
         row(pane, UI_SCALE, text("ui_scale"), uiScaleChoice, text("ui_scale_help"));
+
+        // SET-QOL: VSync and the frame limit (applied live)
+        row(pane, VSYNC, text("settings_vsync"), toggle(VSYNC), text("settings_vsync_help"));
+        String[] limits = new String[DisplayOptions.FRAME_LIMITS.size()];
+        for (int i = 0; i < limits.length; i++) {
+            String fps = DisplayOptions.FRAME_LIMITS.get(i);
+            limits[i] = "0".equals(fps) ? text("settings_frame_limit_unlimited") : fps;
+        }
+        ShellChoice limit = skin.segmented(limits,
+                Math.max(0, DisplayOptions.FRAME_LIMITS.indexOf(DisplayOptions.frameLimit(model.get(FRAME_LIMIT)))),
+                i -> change(FRAME_LIMIT, DisplayOptions.FRAME_LIMITS.get(i)));
+        row(pane, FRAME_LIMIT, text("settings_frame_limit"), limit, text("settings_frame_limit_help"));
     }
 
     private void buildLook(Table pane) {
@@ -455,6 +478,17 @@ public class SettingsScreen implements Screen {
         ShellChoice money = skin.segmented(moneyLabels, GameOptions.MoneyFormat.parse(model.get(MONEY_FORMAT)).ordinal(),
                 i -> change(MONEY_FORMAT, moneyFormats[i].name()));
         row(pane, MONEY_FORMAT, text("settings_money_format"), money, text("settings_money_format_help"));
+
+        // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
+        GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
+        String[] autosaveLabels = new String[autosaveModes.length];
+        for (int i = 0; i < autosaveModes.length; i++) {
+            autosaveLabels[i] = text(autosaveModes[i].labelKey());
+        }
+        ShellChoice autosave = skin.segmented(autosaveLabels,
+                GameOptions.AutosaveMode.parse(model.get(AUTOSAVE)).ordinal(),
+                i -> change(AUTOSAVE, autosaveModes[i].name()));
+        row(pane, AUTOSAVE, text("settings_autosave"), autosave, text("settings_autosave_help"));
 
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
@@ -802,6 +836,14 @@ public class SettingsScreen implements Screen {
             break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
+            break;
+        case AUTOSAVE:
+            game.preferences.updateAutosaveMode(GameOptions.AutosaveMode.parse(value));
+            break;
+        case VSYNC:
+        case FRAME_LIMIT:
+            // both saved and put in use together, whichever of the two changed
+            game.preferences.updateFrameRate(Boolean.parseBoolean(model.get(VSYNC)), model.get(FRAME_LIMIT));
             break;
         default:
             if (MatchGraphics.SWITCHES.contains(key)) {

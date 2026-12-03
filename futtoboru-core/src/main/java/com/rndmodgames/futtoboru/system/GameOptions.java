@@ -88,6 +88,75 @@ public final class GameOptions {
     }
 
     public static final MoneyFormat DEFAULT_MONEY_FORMAT = MoneyFormat.SD;
+
+    /**
+     * SET-QOL: how often the game saves itself to the rotating autosave slots (the last two kept), at the start of
+     * the chosen period and on a season rollover. Monthly by default; the player's named saves are never touched.
+     */
+    public enum AutosaveMode {
+        OFF, MONTHLY, WEEKLY;
+
+        /** {@code autosave_mode_off}, {@code autosave_mode_monthly}, {@code autosave_mode_weekly} */
+        public String labelKey() {
+            return "autosave_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static AutosaveMode parse(String saved) {
+            if (saved != null) {
+                for (AutosaveMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_AUTOSAVE_MODE;
+        }
+    }
+
+    public static final AutosaveMode DEFAULT_AUTOSAVE_MODE = AutosaveMode.MONTHLY;
+    private static volatile AutosaveMode autosaveMode = DEFAULT_AUTOSAVE_MODE;
+
+    /** SET-QOL: the speeds of the watched match; the last one picked is used for the next match */
+    private static final double[] WATCH_SPEEDS = { 1, 2, 4 };
+    public static final double DEFAULT_WATCH_SPEED = 1;
+
+    /** @return the speeds of the watched match (1x, 2x, 4x) */
+    public static double[] watchSpeeds() {
+        return WATCH_SPEEDS.clone();
+    }
+
+    /** a saved watch speed ("1", "2", "4"); 1x when null or unknown */
+    public static double parseWatchSpeed(String saved) {
+        if (saved == null) {
+            return DEFAULT_WATCH_SPEED;
+        }
+        double v;
+        try {
+            v = Double.parseDouble(saved.trim());
+        } catch (NumberFormatException e) {
+            return DEFAULT_WATCH_SPEED; // a damaged value: the default
+        }
+        for (double speed : WATCH_SPEEDS) {
+            if (speed == v) {
+                return speed;
+            }
+        }
+        return DEFAULT_WATCH_SPEED;
+    }
+
+    /** the stored form of a watch speed ("1", "2", "4"; an unknown speed is stored as 1) */
+    public static String watchSpeedValue(double speed) {
+        return Integer.toString((int) parseWatchSpeed(Double.toString(speed)));
+    }
+
+    public static AutosaveMode autosaveMode() {
+        return autosaveMode;
+    }
+
+    public static void setAutosaveMode(AutosaveMode mode) {
+        autosaveMode = mode != null ? mode : DEFAULT_AUTOSAVE_MODE;
+    }
     private static volatile MoneyFormat moneyFormat = DEFAULT_MONEY_FORMAT;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
@@ -364,6 +433,7 @@ public final class GameOptions {
         followMode = preferences.getFollowMode();
         tickerMode = preferences.getTickerMode();
         tickerSpeed = preferences.getTickerSpeed();
+        autosaveMode = preferences.getAutosaveMode();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -378,6 +448,7 @@ public final class GameOptions {
         followMode = DEFAULT_FOLLOW_MODE;
         tickerMode = DEFAULT_TICKER_MODE;
         tickerSpeed = DEFAULT_TICKER_SPEED;
+        autosaveMode = DEFAULT_AUTOSAVE_MODE;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }
