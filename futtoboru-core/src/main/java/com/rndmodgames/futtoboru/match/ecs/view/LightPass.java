@@ -86,7 +86,7 @@ public final class LightPass extends EntitySystem implements DrawPass {
         lights.begin((int) q.knob(MODULE, CAP_KNOB));
         double darkness = washAlpha / LightGrade.MAX_ALPHA;
         PitchGeometry pitch = view.pitch();
-        if (pitch != null) {
+        if (pitch != null && view.exhibition()) { // E-04: an ordinary dusk has no pitch lamps
             lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, ViewLights.lampFade(darkness));
         }
         if (particles != null) {

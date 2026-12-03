@@ -100,6 +100,7 @@ class ViewLightsTest {
         GraphicsQuality q = GraphicsQuality.load();
         ViewFrame view = new ViewFrame(q);
         view.setDaylight(DECEMBER, Double.NaN, Double.NaN);
+        view.setExhibition(true);
         LightPass pass = new LightPass(view);
         long fullTime = (long) (90 * 60 / view.tickSeconds());
 
@@ -124,6 +125,23 @@ class ViewLightsTest {
         view.begin(0.016, 0, fullTime);
         pass.draw(null);
         assertEquals((int) q.knob(LightPass.MODULE, LightPass.CAP_KNOB), pass.lights().size(), "capped at medium");
+    }
+
+    @Test
+    void anOrdinaryDuskHasNoPitchLampsAnExhibitionNightHas() {
+        GraphicsQuality q = GraphicsQuality.load();
+        q.select(GraphicsQuality.HIGH);
+        ViewFrame view = new ViewFrame(q);
+        view.setDaylight(DECEMBER, Double.NaN, Double.NaN);
+        LightPass pass = new LightPass(view);
+        view.begin(0.016, 0, (long) (90 * 60 / view.tickSeconds()));
+        pass.draw(null);
+        assertTrue(pass.alpha() > 0.5);
+        assertEquals(0, pass.lights().size(), "ordinary dusk: no lamps, the flat wash stays");
+        assertFalse(pass.mapDrawn());
+        view.setExhibition(true);
+        pass.draw(null);
+        assertEquals(LightPass.LAMPS, pass.lights().size(), "exhibition dusk: lamps");
     }
 
     @Test
