@@ -1,0 +1,78 @@
+[
+ {
+  "club": "juventus",
+  "players": [
+   "gianluigi-buffon-1978",
+   "andrea-barzagli-1981",
+   "leonardo-bonucci-1987",
+   "giorgio-chiellini-1984",
+   "dani-alves-1983",
+   "miralem-pjanic-1990",
+   "sami-khedira-1987",
+   "alex-sandro-1991",
+   "paulo-dybala-1993",
+   "gonzalo-higuain-1987",
+   "mario-mandzukic-1986",
+   "juan-cuadrado-1988",
+   "claudio-marchisio-1986",
+   "mario-lemina-1993",
+   "neto-1989",
+   "medhi-benatia-1987",
+   "stephan-lichtsteiner-1984",
+   "kwadwo-asamoah-1988"
+  ],
+  "notes": "R-296: the XI, substitutes used and named unused substitutes of the match 2017-0603-champions-league-final-real-madrid-juventus as printed on the page named in the match event."
+ },
+ {
+  "club": "madrid-fc",
+  "players": [
+   "keylor-navas-1986",
+   "dani-carvajal-1992",
+   "sergio-ramos-1986",
+   "raphael-varane-1993",
+   "marcelo-1988",
+   "casemiro-1992",
+   "toni-kroos-1990",
+   "luka-modric-1985",
+   "isco-1992",
+   "karim-benzema-1987",
+   "cristiano-ronaldo-1985",
+   "gareth-bale-1989",
+   "marco-asensio-1996",
+   "alvaro-morata-1992",
+   "kiko-casilla-1986",
+   "nacho-1990",
+   "danilo-1991",
+   "mateo-kovacic-1994",
+   "lucas-vazquez-1991",
+   "james-rodriguez-1991",
+   "ruben-yanez-1993",
+   "marcos-llorente-1995"
+  ],
+  "notes": "R-296: the XI, substitutes used and named unused substitutes of the match 2017-0603-champions-league-final-real-madrid-juventus as printed on the page named in the match event. R-296: the XI, substitutes used and named unused substitutes of the match 2016-0809-uefa-super-cup-real-madrid-sevilla as printed on the page named in the match event."
+ },
+ {
+  "club": "sevilla-fc",
+  "players": [
+   "sergio-rico-1993",
+   "nicolas-pareja-1984",
+   "daniel-carrico-1988",
+   "timothee-kolodziejczak-1991",
+   "vicente-iborra-1988",
+   "hiroshi-kiyotake-1989",
+   "franco-vazquez-1989",
+   "steven-nzonzi-1988",
+   "mariano-sevilla-1865",
+   "luciano-vietto-1993",
+   "vitolo-1989",
+   "adil-rami-1985",
+   "yevhen-konoplyanka-1989",
+   "matias-kranevitter-1993",
+   "david-soria-1993",
+   "sergio-escudero-1865",
+   "pablo-sarabia-1992",
+   "wissam-ben-yedder-1990"
+  ],
+  "notes": "R-296: the XI, substitutes used and named unused substitutes of the match 2016-0809-uefa-super-cup-real-madrid-sevilla as printed on the page named in the match event."
+ }
+]
