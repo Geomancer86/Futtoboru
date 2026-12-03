@@ -660,8 +660,9 @@ public final class Signings {
                 best = amateurChoice(game, club, best, ranked, now);
             }
             if (Trials.aiTrial(game, club, best, now, root, judges)
+                    || TrialDays.aiDay(game, club, best, now, root, judges)
                     || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
-                continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
+                continue; // SCT-02/R-06b/SCT-01 (D31): a trial in a friendly, a trial day, else the trainer goes
             }
             Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
             if (pro) {

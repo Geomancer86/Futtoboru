@@ -546,9 +546,21 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** The player's ratings for the body and ball simulation, playing at {@code slot}'s position. */
     static AthleteInputs inputs(Player p, Position slot, MatchFixture fixture) {
+        return inputs(p, slot, fixture.kickOff());
+    }
+
+    /**
+     * R-06b: the man's ratings for a trial scene on {@code day}, on the same scale as his ratings in a watched match
+     * (the rated-scale offset applied), playing at {@code slot}.
+     */
+    public static AthleteInputs sceneInputs(Player p, Position slot, java.time.LocalDateTime day) {
+        return shifted(inputs(p, slot, day), -RATED_SCALE_OFFSET);
+    }
+
+    private static AthleteInputs inputs(Player p, Position slot, java.time.LocalDateTime kickOff) {
         double age = 25;
-        if (p.getPerson() != null && p.getPerson().getBirthDate() != null && fixture.kickOff() != null) {
-            long years = ChronoUnit.YEARS.between(p.getPerson().getBirthDate(), fixture.kickOff());
+        if (p.getPerson() != null && p.getPerson().getBirthDate() != null && kickOff != null) {
+            long years = ChronoUnit.YEARS.between(p.getPerson().getBirthDate(), kickOff);
             if (years >= 14 && years <= 60) {
                 age = years;
             }
