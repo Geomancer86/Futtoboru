@@ -600,6 +600,7 @@ public class SettingsScreen implements Screen {
         matchSwitch(pane, MatchGraphics.CARRIER_RING, "settings_match_gfx_carrier_ring");
         matchSwitch(pane, MatchGraphics.GROUND, "settings_match_gfx_ground");
         matchSwitch(pane, MatchGraphics.SHAKE, "settings_match_gfx_shake");
+        matchSwitch(pane, MatchGraphics.PLATE, "settings_match_gfx_plate");
         // FUT-03 C-04: the light map could not be made on this machine; the match keeps today's flat dusk
         if (LightMap.failed()) {
             row(pane, null, text("settings_match_gfx_light"), new Label(text("settings_match_light_unavailable"),
