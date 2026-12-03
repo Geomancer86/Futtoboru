@@ -1,0 +1,177 @@
+"""PREP-DRY: dry-run PACK-89..92. Promotes ONE staged season into a temp copy of gamedata (never the real core).
+
+Copies `gamedata/` to <out>, adds the season's `season.json`, `history.json`, `squads.json` (and `results.json` if
+staged) under `core/seasons/<season>/`, plus every record they need that core lacks, taken from the staging pack: clubs,
+grounds, people (and their `text/en/history.json` entries), competitions named by an edition. Then numbers the new
+records with assign_ids on the COPY (the real ids.json is never touched) and runs the full validator on the copy.
+The copy is a complete gamedata tree: a Java test can load it with `GameData` (see StagedPackDryRunTests).
+
+Usage:  python tools/data/staging.py promote --season 1889-90 --dry-run --out DIR   (same as this module's main)
+Exit code 1 when the copy has validator errors or a needed record is missing from staging too (a blocker).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import assign_ids  # noqa: E402
+import season_rules  # noqa: E402
+import validate  # noqa: E402
+
+DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
+SEASON_FILES = ["season.json", "history.json", "squads.json", "results.json"]
+KIND_FILE = {"club": "clubs.json", "ground": "grounds.json", "person": "people.json",
+             "competition": "competitions.json"}
+
+
+class Result:
+    def __init__(self):
+        self.added: dict[str, list[str]] = {k: [] for k in KIND_FILE}
+        self.files: list[str] = []
+        self.blockers: list[str] = []
+        self.numbered = 0
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+
+
+def _read(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _write(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
+def _ids(records) -> set:
+    return {r.get("id") for r in records if isinstance(r, dict)}
+
+
+def _needs(season_dir: Path) -> dict[str, set]:
+    """Ids of clubs, grounds, people and competitions the staged season files point at."""
+    need = {k: set() for k in KIND_FILE}
+    for sf in sorted(season_dir.glob("*.json")):
+        data = _read(sf)
+        if sf.name == "squads.json":
+            for sq in data:
+                need["club"].add(sq.get("club"))
+                if sq.get("ground"):
+                    need["ground"].add(sq["ground"])
+                need["person"].update(sq.get("players") or [])
+                for m in sq.get("moves") or []:
+                    need["person"].add(m.get("person"))
+                    need["club"].update(c for c in (m.get("from"), m.get("to")) if c)
+        elif sf.name == "season.json":
+            for ed in data.get("editions", []):
+                need["competition"].add(ed.get("competition"))
+                need["club"].update(ed.get("participants") or [])
+        elif sf.name == "history.json":
+            for h in data:
+                need["club"].update(h.get("clubs") or [])
+    for k in need:
+        need[k].discard(None)
+    return need
+
+
+def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False) -> Result:
+    """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it."""
+    res = Result()
+    season_dir = staging / "seasons" / season
+    if not (season_dir / "season.json").exists():
+        res.blockers.append(f"no staged season `{season}` ({season_dir / 'season.json'} missing)")
+        return res
+    if out.exists():
+        shutil.rmtree(out)
+    shutil.copytree(root, out)
+    core = out / "core"
+    if (core / "seasons" / season).exists():
+        res.blockers.append(f"core already has seasons/{season}")
+        return res
+
+    manifest = _read(core / "pack.json")
+    for name in SEASON_FILES:
+        src = season_dir / name
+        if src.exists():
+            (core / "seasons" / season).mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src, core / "seasons" / season / name)
+            manifest["files"].append(f"seasons/{season}/{name}")
+            res.files.append(name)
+    manifest["seasons"].append(season)
+    _write(core / "pack.json", manifest)
+
+    need = _needs(season_dir)
+    for kind, fname in KIND_FILE.items():
+        core_recs = _read(core / fname)
+        have = _ids(core_recs)
+        sp = staging / fname
+        staged = {r["id"]: r for r in (_read(sp) if sp.exists() else []) if isinstance(r, dict) and r.get("id")}
+        for rid in sorted(need[kind] - have):
+            if rid in staged:
+                core_recs.append(staged[rid])
+                res.added[kind].append(rid)
+            else:
+                res.blockers.append(f"{kind} `{rid}` is used by seasons/{season} but is in neither core nor staging")
+        if res.added[kind]:
+            _write(core / fname, core_recs)
+    # staged English history text for the records just added
+    tp = staging / "text" / "en" / "history.json"
+    if tp.exists():
+        staged_text, core_text = _read(tp), _read(core / "text" / "en" / "history.json")
+        for kind in ("club", "person"):
+            for rid in res.added[kind]:
+                body = staged_text.get(kind, {}).get(rid)
+                if body is not None:
+                    core_text.setdefault(kind, {})[rid] = body
+        _write(core / "text" / "en" / "history.json", core_text)
+
+    res.numbered = len(assign_ids.assign(out, write=True, strict=False))
+    before = season_rules.STRICT_SQUAD_DUPLICATES
+    season_rules.STRICT_SQUAD_DUPLICATES = before or strict  # --strict: the PACK-89 flip, tried on the copy only
+    try:
+        rep = validate.validate(out)
+    finally:
+        season_rules.STRICT_SQUAD_DUPLICATES = before
+    res.errors, res.warnings = list(rep.errors), list(rep.warnings)
+    return res
+
+
+def render(season: str, res: Result, out: Path) -> list[str]:
+    lines = [f"PACK dry run {season} -> {out}",
+             f"  season files copied: {', '.join(res.files) or 'none'}",
+             "  records added from staging: " + ", ".join(f"{len(v)} {k}" for k, v in res.added.items()),
+             f"  runtime numbers assigned on the copy: {res.numbered}"]
+    lines += [f"BLOCKER {b}" for b in res.blockers]
+    lines += [f"ERROR   {e}" for e in res.errors]
+    if res.warnings:
+        import staging
+        lines.append("warnings by kind:")
+        lines += staging.summarise(res.warnings, False)[:12]
+    lines.append(f"{len(res.blockers)} blockers, {len(res.errors)} validator errors, {len(res.warnings)} warnings")
+    return lines
+
+
+def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False) -> int:
+    res = promote_season(season, staging, root, out, strict)
+    print("\n".join(render(season, res, out)))
+    return 1 if res.blockers or res.errors else 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--season", required=True)
+    ap.add_argument("--dry-run", action="store_true", required=True, help="always: the real core is never written")
+    ap.add_argument("--out", type=Path, required=True, help="folder for the temp gamedata copy (replaced)")
+    ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
+    ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT, help="the gamedata folder holding core")
+    ap.add_argument("--strict", action="store_true", help="STRICT_SQUAD_DUPLICATES on for the validation")
+    a = ap.parse_args(argv)
+    return run(a.season, a.staging, a.root, a.out, a.strict)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

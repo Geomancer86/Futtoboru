@@ -1,0 +1,90 @@
+"""Tests for promote_season.py (PREP-DRY): the dry-run promotion of one staged season into a temp gamedata copy."""
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import promote_season as pseason  # noqa: E402
+import staging as st  # noqa: E402
+import validate  # noqa: E402
+
+PERSON = {"id": "tiny-man-1865", "firstName": "Tiny", "lastName": "Man", "born": "1865", "country": "england",
+          "confidence": "placeholder", "sources": ["https://example.org/p"]}
+CLUB = {"id": "tiny-town", "name": "Tiny Town", "country": "england", "sources": ["https://example.org/c"]}
+
+
+def put(root, rel, data):
+    p = root / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+
+def core_digest():
+    h = hashlib.sha256()
+    for p in sorted(validate.DEFAULT_ROOT.rglob("*")):
+        if p.is_file():
+            h.update(p.as_posix().encode() + p.read_bytes())
+    return h.hexdigest()
+
+
+def season_staging(tmp_path, with_club=True, dupes=False):
+    d = tmp_path / "stg"
+    put(d, "clubs.json", [CLUB] if with_club else [])
+    put(d, "grounds.json", [])
+    put(d, "competitions.json", [])
+    put(d, "people.json", [PERSON])
+    put(d, "text/en/history.json", {"person": {"tiny-man-1865": {"bio": "A tiny man.", "sources": ["https://example.org/p"]}}})
+    put(d, "seasons/1889-90/season.json",
+        {"id": "1889-90", "name": "1889-90 Season", "description": "t", "start": "1889-04-01T04:00:00",
+         "sources": ["https://example.org/s"], "countries": ["england"], "editions": []})
+    squads = [{"club": "tiny-town", "players": ["tiny-man-1865"]}]
+    if dupes:
+        squads.append({"club": "everton", "players": ["tiny-man-1865"]})
+    put(d, "seasons/1889-90/squads.json", squads)
+    return d
+
+
+def test_copies_the_season_and_its_records_and_never_touches_core(tmp_path):
+    before = core_digest()
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", season_staging(tmp_path), validate.DEFAULT_ROOT, out)
+    assert res.blockers == []
+    assert res.added["club"] == ["tiny-town"] and res.added["person"] == ["tiny-man-1865"]
+    assert res.numbered == 3  # club, person, season
+    assert (out / "core" / "seasons" / "1889-90" / "squads.json").exists()
+    manifest = json.loads((out / "core" / "pack.json").read_text(encoding="utf-8"))
+    assert "1889-90" in manifest["seasons"] and "seasons/1889-90/squads.json" in manifest["files"]
+    ids = json.loads((out / "core" / "ids.json").read_text(encoding="utf-8"))["ids"]
+    assert "tiny-man-1865" in ids["person"] and "tiny-town" in ids["club"]
+    assert core_digest() == before
+
+
+def test_a_club_in_neither_core_nor_staging_is_a_blocker(tmp_path):
+    res = pseason.promote_season("1889-90", season_staging(tmp_path, with_club=False), validate.DEFAULT_ROOT,
+                                 tmp_path / "out")
+    assert any("club `tiny-town`" in b for b in res.blockers)
+
+
+def test_unknown_season_is_a_blocker(tmp_path):
+    res = pseason.promote_season("1899-00", season_staging(tmp_path), validate.DEFAULT_ROOT, tmp_path / "out")
+    assert res.blockers and not res.files
+
+
+def test_strict_flags_a_double_squad_man_and_restores_the_flag(tmp_path):
+    stg = season_staging(tmp_path, dupes=True)
+    flag = pseason.season_rules.STRICT_SQUAD_DUPLICATES
+    lax = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "a")
+    strict = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "b", strict=True)
+    assert not any("no sourced `moves`" in e for e in lax.errors)
+    assert any("no sourced `moves`" in e for e in strict.errors)
+    assert pseason.season_rules.STRICT_SQUAD_DUPLICATES == flag
+
+
+def test_staging_promote_command_runs_and_reports(tmp_path, capsys):
+    stg = season_staging(tmp_path)
+    code = st.main(["promote", "--season", "1889-90", "--dry-run", "--out", str(tmp_path / "o"),
+                    "--staging", str(stg)])
+    assert code == 0
+    assert "0 blockers, 0 validator errors" in capsys.readouterr().out
