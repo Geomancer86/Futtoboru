@@ -52,6 +52,9 @@ public final class TurnProfessional {
     public static final String TOO_SOON = "turnpro_too_soon";
     public static final String IN_RETAINED_LIST = "turnpro_retained";
 
+    /** bundle key prefix of a refusal reason ({@link ContractTerms.Odds#cause}) */
+    static final String REFUSED_KEY = "turnpro_refused_";
+
     /** a semi-professional's wage as a share of a professional's (placeholder, D30) */
     public static final double SEMI_SHARE = 0.5;
     /** days before the same amateur is put paid terms again after a refusal (placeholder) */
@@ -234,7 +237,7 @@ public final class TurnProfessional {
             case ACCEPTED:
                 return LanguageModLoader.format("turnpro_result_accepted", terms(t));
             case REFUSED:
-                return LanguageModLoader.getValue("turnpro_refused_" + (r.reason() != null ? r.reason() : "elsewhere"));
+                return LanguageModLoader.getValue(REFUSED_KEY + (r.reason() != null ? r.reason() : "elsewhere"));
             case VOTED_DOWN:
                 return LanguageModLoader.format("terms_result_voted_down", Money.format(t.weekly()));
             default:

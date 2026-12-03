@@ -711,10 +711,11 @@ public class PlayerDetailScreenTable extends VisTable {
                                 com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.Result r =
                                         com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.offer(save, mine,
                                                 man, terms, save.getGameDate(), futtoboru.random());
-                                com.rndmodgames.futtoboru.ui.UiDialogs.info(b.getStage(),
+                                com.badlogic.gdx.scenes.scene2d.Stage stage = b.getStage();
+                                updateDynamicComponents(man); // the page first: it rebuilds, and would close the answer
+                                com.rndmodgames.futtoboru.ui.UiDialogs.info(stage,
                                         LanguageModLoader.getValue("turnpro_title"),
                                         com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.answer(r, terms));
-                                updateDynamicComponents(man);
                             });
                 }
             });
