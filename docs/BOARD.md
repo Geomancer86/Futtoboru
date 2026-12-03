@@ -14,8 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ECS-INJ (D31): on ECS matches the engine's contact injuries become the stored injury list (days out, trainer lines, hurt list) so stats and list agree; instant matches unchanged | WORKSTATION | `ws/ECS-INJ` | 2026-12-03 |
 | STAT-01 (FUT-03 handed, MATCH-06 consumer): per-man and per-side match stats from ECS events on the result/report/player pages (passes, tackles, shots, saves, distance if logged), words + stars; instant matches keep today's view | WORKSTATION | `ws/STAT-01` | 2026-12-03 |
 | ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
-| STAT-01 (FUT-03 handed, MATCH-06 consumer): per-man and per-side match stats from ECS events, words + stars; instant view unchanged | WORKSTATION | `ws/STAT-01` | 2026-12-03 |
-| ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons + prune/compact logs | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
