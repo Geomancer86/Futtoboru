@@ -27,6 +27,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | VIEW-DIVE: FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders) | WORKSTATION | `ws/VIEW-DIVE` | 2026-12-03 |
 | IQ-ATTR-2: FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs | WORKSTATION | `ws/IQ-ATTR-2` | 2026-12-03 |
 | STARS-FIX: D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop | WORKSTATION | `ws/STARS-FIX` | 2026-12-03 |
+| ENG-MEN1: FUT-03 wave 'Between men' part 1 (result-changing, serial): B-03 pass safety race + weight, B-05 close control, B-04 tackle + B-16 trips/pushes/handball | WORKSTATION | `ws/ENG-MEN1` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
