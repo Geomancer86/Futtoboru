@@ -39,6 +39,19 @@ public final class NewCareerChoices {
     /** SET-PRESET: the Realism preset dial (Historical by default, Custom after a hand change of a governed row) */
     private RealismPreset preset = RealismPreset.DEFAULT;
 
+    /** E06-PLUMB: true when the world plays its matches on the ECS engine ({@link WorldOptions#ECS_BY_DEFAULT}) */
+    private boolean ecsEngine = WorldOptions.ECS_BY_DEFAULT;
+
+    /** E06-PLUMB: true when the new world plays on the ECS engine, false for the instant result */
+    public boolean ecsEngine() {
+        return ecsEngine;
+    }
+
+    public NewCareerChoices ecsEngine(boolean ecs) {
+        this.ecsEngine = ecs;
+        return this;
+    }
+
     public RealismPreset preset() {
         return preset;
     }

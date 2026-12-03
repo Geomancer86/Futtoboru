@@ -3,6 +3,8 @@ package com.rndmodgames.futtoboru.engine.simulation;
 import java.util.Locale;
 
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
  * Which {@link MatchEngine} plays the game's matches (E-17a, D33-1): {@code -Dfuttoboru.match.engine=instant|ecs},
@@ -47,13 +49,29 @@ public final class MatchEngines {
     }
 
     /**
-     * MATCH-02: a new engine of the selected kind for the game: the instant result's interval words follow the
-     * secretary's orders for his club ({@code playerClubId}, null: none) and the AI rule for every other side
-     * ({@link IntervalWords#hook}).
+     * E06-PLUMB: the engine id a game plays on: {@code ecs} when its world was made with the ECS engine
+     * ({@link WorldOptions#MATCH_ENGINE}) or Settings / the flag select it; else the instant result.
      */
-    public static MatchEngine forGame(Long playerClubId) {
-        return MatchEngine.ECS.equals(selected) ? new EcsMatchEngineAdapter()
-                : new InstantMatchEngine(IntervalWords.hook(playerClubId, null));
+    public static String idFor(SaveGame game) {
+        if (MatchEngine.ECS.equals(selected)) {
+            return MatchEngine.ECS;
+        }
+        String world = game != null ? game.getWorld().get(WorldOptions.MATCH_ENGINE) : null;
+        return MatchEngine.ECS.equals(world) ? MatchEngine.ECS : MatchEngine.INSTANT;
+    }
+
+    /** E06-PLUMB: a new engine for {@code game} ({@link #idFor}), the instant one with the MATCH-02 interval hook. */
+    public static MatchEngine forGame(SaveGame game) {
+        if (MatchEngine.ECS.equals(idFor(game))) {
+            return new EcsMatchEngineAdapter();
+        }
+        com.rndmodgames.futtoboru.data.Club mine = game != null ? game.getCurrentClub() : null;
+        return new InstantMatchEngine(IntervalWords.hook(mine != null ? mine.getId() : null, null));
+    }
+
+    /** E06-PLUMB: {@link #watchAvailable()} for a game: its world or Settings plays on the ECS engine. */
+    public static boolean watchAvailableIn(SaveGame game) {
+        return MatchEngine.ECS.equals(idFor(game));
     }
 
     /** A new engine for {@code id} ({@link #parse} rules). */

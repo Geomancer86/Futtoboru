@@ -26,7 +26,8 @@ import com.rndmodgames.futtoboru.system.Log;
 /**
  * Plays one match of the game (P2-2, E-17a): freezes both team sheets on the match at kick-off (G-01,
  * {@link TeamSheets#kickOff}), asks its {@link MatchEngine} for the score and scorers ({@link InstantMatchEngine} by
- * default, the ECS engine with {@code -Dfuttoboru.match.engine=ecs}, see {@link MatchEngines}), writes them into the
+ * default, the ECS engine when the world was made with it or Settings selects it, see {@link MatchEngines}, and the
+ * instant result again as the fallback when the ECS engine fails, E06-PLUMB), writes them into the
  * {@link Match}, then adds the goal minutes and the gate. Everything that follows from a result is
  * {@link MatchResultRecorder#record(Match)}.
  *
@@ -51,7 +52,7 @@ public class MatchSimulator {
      *             the order the day's matches are played
      */
     public MatchSimulator(Futtoboru gameInstance, RandomSource root) {
-        this(gameInstance, root, MatchEngines.forGame(playerClubIdOf(gameInstance.getCurrentGame())));
+        this(gameInstance, root, MatchEngines.forGame(gameInstance.getCurrentGame()));
     }
 
     /** MATCH-02: the secretary's club, whose interval word follows his orders; null when he has none. */
@@ -297,7 +298,24 @@ public class MatchSimulator {
      * random stream, so the day's matches may be computed in any order or in parallel with the same results.
      */
     public MatchOutcome compute(Prepared p) {
-        return engine.play(p.fixture, root.fork("match:" + p.matchKey));
+        if (engine instanceof InstantMatchEngine) {
+            return engine.play(p.fixture, root.fork("match:" + p.matchKey));
+        }
+        try {
+            return engine.play(p.fixture, root.fork("match:" + p.matchKey));
+        } catch (RuntimeException | AssertionError | StackOverflowError e) {
+            // E06-PLUMB: the instant result is the fallback, so a match the ECS engine cannot build or play never
+            // stops the season; it is played on the same stream as an instant match would be
+            Log.warn(Log.ENGINE_MATCH, "MatchSimulator", "Engine " + engine.id() + " failed on match " + p.matchKey
+                    + " (" + e + "), playing the instant result");
+            return fallback(p);
+        }
+    }
+
+    /** E06-PLUMB: the instant result of a prepared match (the fallback when the selected engine fails). */
+    MatchOutcome fallback(Prepared p) {
+        return new InstantMatchEngine(IntervalWords.hook(playerClubIdOf(currentGame), null))
+                .play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
     /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
