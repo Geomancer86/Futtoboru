@@ -31,3 +31,14 @@ Champions and promoted clubs of the R-354 events: all now have an id (new this b
 - es titles that gave 404: Asociación_Deportiva_Cajamarca, Comerciantes_Fútbol_Club, Club_Almirante_Brown_(Arrecifes), Club_Atlético_Agropecuario_Argentino, Defensores_Unidos_(Zárate), Defensores_de_Belgrano_(Villa_Ramallo), Club_Gimnasia_y_Esgrima_(Mendoza), Orsomarso, Inter_Palmira, Cerrito_Football_Club, Club_Deportivo_12_de_Junio, Sportivo_Encarnación, Independiente_Juniors, Héroes_de_Falcón_Fútbol_Club. The opensearch API of es.wikipedia returned the neighbourhood page for Cerrito, not a club; titles need another route (the league pages' links).
 - All records read the first 100,000 characters of each page only; the Palmarés sections were often cut off, so honours lists are partial. Coordinates not read.
 - Next: R-357b for the 55 above (Bolivia first: 21 clubs, es pages of the 2025 Copa Simón Bolívar groups), then the Deportivo Miranda/Italchacao and Quilmes style name chains for the older clubs.
+
+## Fold (R-357, 2026-12-03)
+- `incoming/R-357/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 56 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 49 new, 0 identical, 2 differing, 0 squads unioned
+- `text/en/history.json`: 56 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 56 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `estadio-pablo-comelli` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `estadio-jorge-basadre-tacna` differs from the top-level record (top-level kept, sources/notes merged)
