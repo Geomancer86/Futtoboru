@@ -2,8 +2,6 @@ package com.rndmodgames.localization;
 
 import java.io.File;
 import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
 import java.io.Reader;
 import java.io.StringReader;
 import java.nio.ByteBuffer;
@@ -34,6 +32,7 @@ import com.rndmodgames.futtoboru.system.Log;
  * (id, name, base language, optional locale tag) and a {@code BaseBundle_<id>.properties}. A key missing from a pack
  * falls back to its base language, then to English (UK). A pack whose id is a built-in language's only overrides the
  * keys it defines. A bad pack is skipped with one log line, never a crash. Format: {@code docs/MODDING.md}.
+ * BUNDLE-FRAG: the language fragments ({@link BundleFragments}) sit over each built-in bundle.
  *
  * NOTE: The bundle needs to be preloaded while loading the game assets or will be null here
  *
@@ -68,6 +67,8 @@ public class LanguageModLoader {
 	/** MOD-01: the override pack of the loaded built-in bundle's language, if any */
 	private static LanguagePack baseOverride;
 	private static File loadedFolder;
+	/** BUNDLE-FRAG: the built-in bundle id loaded ("en_us"...), whose fragments sit over the bundle */
+	private static String loadedId = "";
 
 	/** MOD-01: one player language pack */
 	static final class LanguagePack {
@@ -130,6 +131,7 @@ public class LanguageModLoader {
 		I18NBundle.setExceptionOnMissingKey(false);
 
 		String loaded = bundle != null && bundle.getLocale() != null ? bundle.getLocale().toString() : "";
+		loadedId = loaded.toLowerCase(Locale.ROOT);
 		LanguagePack chosen = languageId == null ? null : packs.get(languageId.toLowerCase(Locale.ROOT));
 		activePack = chosen != null && !chosen.override ? chosen : null;
 		baseOverride = packs.get(loaded.toLowerCase(Locale.ROOT));
@@ -346,6 +348,14 @@ public class LanguageModLoader {
 	    }
 	    I18NBundle bundle = baseBundle;
 	    if (bundle != null) {
+	        // BUNDLE-FRAG: the language's fragments (and the English (UK) fragments for keys it lacks)
+	        String value = BundleFragments.layer(loadedId.isEmpty() ? BundleFragments.FALLBACK : loadedId)
+	                .getProperty(key);
+	        if (value != null && !value.isEmpty()) {
+	            return value;
+	        }
+	    }
+	    if (bundle != null) {
 	        String value = bundle.get(key);
 	        if (value != null && !value.isEmpty() && !value.equals("???" + key + "???")) {
 	            return value;
@@ -377,7 +387,7 @@ public class LanguageModLoader {
 
 	private static synchronized Properties fallback() {
 	    if (fallback == null) {
-	        fallback = classpathBundle("en_us");
+	        fallback = BundleFragments.builtIn("en_us");
 	    }
 	    return fallback;
 	}
@@ -385,20 +395,8 @@ public class LanguageModLoader {
 	/** MOD-01: the last fallback of a language pack's missing key */
 	private static synchronized Properties englishUk() {
 	    if (englishUk == null) {
-	        englishUk = classpathBundle("en_uk");
+	        englishUk = BundleFragments.builtIn("en_uk");
 	    }
 	    return englishUk;
-	}
-
-	private static Properties classpathBundle(String id) {
-	    Properties properties = new Properties();
-	    try (InputStream in = LanguageModLoader.class.getResourceAsStream("/mods/language/BaseBundle_" + id + ".properties")) {
-	        if (in != null) {
-	            properties.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-	        }
-	    } catch (IOException e) {
-	        Log.info(Log.DATA_LOADING, "fallback language bundle unreadable: " + e.getMessage());
-	    }
-	    return properties;
 	}
 }
