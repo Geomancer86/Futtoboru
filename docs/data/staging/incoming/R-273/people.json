@@ -1,0 +1,14 @@
+[
+  {
+    "id": "mario-sosa-1910",
+    "firstName": "Mario",
+    "lastName": "Sosa",
+    "born": "1910",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: 1938 World Cup squad of Cuba (club printed 'Iberia Havana'); only the birth year is printed on the squads page (no other staged man of this name was found)."
+  }
+]

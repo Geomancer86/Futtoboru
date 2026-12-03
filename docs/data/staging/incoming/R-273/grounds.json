@@ -1,0 +1,149 @@
+[
+  {
+    "id": "estadio-nacional-chelato-ucles",
+    "name": "Estadio Nacional Chelato Uclés",
+    "description": "National stadium and home of Olimpia and Motagua, capacity 35,000 as printed on both club pages.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Olimpia",
+      "https://en.wikipedia.org/wiki/F.C._Motagua"
+    ],
+    "notes": "R-273: Inaugurated 15 March 1948 with a baseball game between Honduras and Cuba (Olimpia page); the football opening date is not printed; built while Tiburcio Carías Andino was president. City and coordinates not read.",
+    "capacity": 35000,
+    "opened": 1948
+  },
+  {
+    "id": "estadio-francisco-morazan-san-pedro-sula",
+    "name": "Estadio Francisco Morazán",
+    "description": "Home of Real España in San Pedro Sula, capacity 20,000; Platense used it 1987-92.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_C.D._Espa%C3%B1a",
+      "https://en.wikipedia.org/wiki/Platense_F.C."
+    ],
+    "notes": "R-273: Opening date not printed ('since its creation' the home of Real España); coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "estadio-yankel-rosenthal",
+    "name": "Estadio Yankel Rosenthal",
+    "description": "Home of Marathón in San Pedro Sula; the infobox says 15,000, the body text 7,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Marath%C3%B3n"
+    ],
+    "notes": "R-273: Capacity conflict kept as printed (infobox 15,000); opening date not printed; a rebuild due for 2007 was postponed to 2009.",
+    "capacity": 15000
+  },
+  {
+    "id": "estadio-excelsior-puerto-cortes",
+    "name": "Estadio Excelsior",
+    "description": "Home of Platense in Puerto Cortés, capacity 7,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Platense_F.C."
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 7500
+  },
+  {
+    "id": "estadio-nilmo-edwards",
+    "name": "Estadio Nilmo Edwards",
+    "description": "Home of Vida in La Ceiba, capacity 18,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D.S._Vida"
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 18000
+  },
+  {
+    "id": "stade-sylvio-cator",
+    "name": "Stade Sylvio Cator",
+    "description": "Port-au-Prince stadium used by Violette (20,000 on its page), Racing CH (15,000) and Aigle Noir (15,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Violette_AC",
+      "https://en.wikipedia.org/wiki/Racing_Club_Ha%C3%AFtien",
+      "https://en.wikipedia.org/wiki/Aigle_Noir_AC"
+    ],
+    "notes": "R-273: Capacity conflict between the three club pages kept as printed (Violette's 20,000); opening and city not printed on these pages; coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "stade-petion-ville",
+    "name": "Stade Pétion-Ville",
+    "description": "Home of Don Bosco in Pétion-Ville, capacity 5,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Bosco_FC"
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "stade-de-ngor",
+    "name": "Stade de Ngor",
+    "description": "Home of ASC Diaraf, capacity 3,000 in the infobox (the text calls the home 'Stade de Diaraf').",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Jaraaf"
+    ],
+    "notes": "R-273: Opening not printed; location not printed; coordinates not read.",
+    "capacity": 3000
+  },
+  {
+    "id": "stade-demba-diop",
+    "name": "Stade Demba Diop",
+    "description": "Dakar stadium listed as the home of ASC Jeanne d'Arc, capacity 20,000 (the page text names Stade Léopold Sédar Senghor instead).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Jeanne_d%27Arc"
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "ljudski-vrt",
+    "name": "Ljudski vrt",
+    "description": "Maribor's ground, capacity 11,709 seats as printed (after the 2021 West Stand renovation).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Maribor"
+    ],
+    "notes": "R-273: Renovated and opened in 1952; Maribor's first match there 25 June 1961 against Mladost Zabok; a 20,000 attendance on 8 July 1973 (promotion play-off, 3-1) is given as the record; coordinates not read.",
+    "capacity": 11709,
+    "opened": 1952
+  },
+  {
+    "id": "bezigrad-stadium",
+    "name": "Bežigrad Stadium",
+    "description": "Home of Olimpija Ljubljana (1945-2005), capacity 8,211 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 8211
+  },
+  {
+    "id": "bonifika-stadium",
+    "name": "Bonifika Stadium",
+    "description": "Koper's ground, built 1948, reconstructed 2010, capacity 4,047 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Koper"
+    ],
+    "notes": "R-273: Built 1948 (the page); coordinates not read.",
+    "capacity": 4047,
+    "opened": 1948
+  },
+  {
+    "id": "nova-gorica-sports-park",
+    "name": "Nova Gorica Sports Park",
+    "description": "Gorica's ground in Nova Gorica, capacity 3,100.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ND_Gorica"
+    ],
+    "notes": "R-273: Date it became the home not printed; coordinates not read.",
+    "capacity": 3100
+  },
+  {
+    "id": "fazanerija-city-stadium",
+    "name": "Fazanerija City Stadium",
+    "description": "Mura's ground in Murska Sobota, capacity 3,782.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Mura"
+    ],
+    "notes": "R-273: Opening not printed; coordinates not read.",
+    "capacity": 3782
+  }
+]

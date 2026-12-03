@@ -1,0 +1,495 @@
+[
+  {
+    "id": "cd-olimpia",
+    "name": "Olimpia",
+    "fullName": "Club Deportivo Olimpia (Nacional Olimpia)",
+    "country": "honduras",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Los Leones",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D._Olimpia"
+        ]
+      },
+      {
+        "name": "Los Albos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D._Olimpia"
+        ]
+      },
+      {
+        "name": "Los Merengues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D._Olimpia"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Olimpia"
+    ],
+    "notes": "R-273: founded 12 June 1912 as Nacional Olimpia, a baseball club; nicknames Los Leones, Los Albos, Los Merengues, Rey de Copas; home Estadio Nacional Chelato Uclés (35,000), inaugurated 15 March 1948 with a baseball game; Liga Nacional titles 1966-67, 1967-68, 1969-70, 1971-72, 1977-78, 1982-83, 1984-85, 1986-87, 1987-88, 1989-90, 1992-93, 1995-96, 1996-97, 1998-99 and 2000-01 Apertura within the staged years; CONCACAF Champions' Cup 1972 and 1988; lost the 2000 final to LA Galaxy 3-2.",
+    "founded": 1912
+  },
+  {
+    "id": "fc-motagua",
+    "name": "Motagua",
+    "fullName": "Fútbol Club Motagua",
+    "country": "honduras",
+    "origin": "merger",
+    "nicknames": [
+      {
+        "name": "Ciclón Azul",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/F.C._Motagua"
+        ]
+      },
+      {
+        "name": "Azul Profundo",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/F.C._Motagua"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Motagua"
+    ],
+    "notes": "R-273: founded 29 August 1928 by the merger of América, Honduras Atlética and Águila; dark blue, for the Motagua River; nicknames Ciclón Azul, Águilas, Azul Profundo, Los Mimados; Estadio Nacional Chelato Uclés (35,000); titles 1968-69, 1970-71, 1973-74, 1978-79, 1991-92, 1997-98 A and C, 1999-2000 A and C, 2001-02 A (to 2002; 20 in all on the page). The page counts 1993 and 1995 Honduran Cups in its text but only as runners-up in its honours list.",
+    "founded": 1928
+  },
+  {
+    "id": "real-cd-espana",
+    "name": "Real España",
+    "fullName": "Real Club Deportivo España",
+    "country": "honduras",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Los Aurinegros",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Real_C.D._Espa%C3%B1a"
+        ]
+      },
+      {
+        "name": "La Máquina",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Real_C.D._Espa%C3%B1a"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_C.D._Espa%C3%B1a"
+    ],
+    "notes": "R-273: founded 14 July 1929 at the Escuela Ramón Rosa, San Pedro Sula, as Club Deportivo España; black and yellow, Los Aurinegros, La Máquina; Estadio Francisco Morazán (20,000); league titles 1974, 1975, 1976, 1980, 1988, 1990, 1993 (the page's 1993-94 'seventh championship') before 2002; Honduran Cup 1972 and 1992; 'Real' granted by King Juan Carlos I.",
+    "founded": 1929
+  },
+  {
+    "id": "cd-marathon",
+    "name": "Marathón",
+    "fullName": "Club Deportivo Marathón",
+    "country": "honduras",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "El Monstruo Verde",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D._Marath%C3%B3n"
+        ]
+      },
+      {
+        "name": "Los Panzas Verdes",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D._Marath%C3%B3n"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Marath%C3%B3n"
+    ],
+    "notes": "R-273: founded 25 November 1925 in San Pedro Sula by Eloy Montes and friends; nicknames El Monstruo Verde, Los Panzas Verdes, Verdolagas; Estadio Yankel Rosenthal (15,000 in the infobox, 7,000 in the body text); league titles 1979-80, 1985-86, Clausura 2002.",
+    "founded": 1925
+  },
+  {
+    "id": "platense-puerto-cortes",
+    "name": "Platense (Puerto Cortés)",
+    "fullName": "Platense Fútbol Club",
+    "country": "honduras",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Tiburones Blancos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Platense_F.C."
+        ]
+      },
+      {
+        "name": "Escualos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Platense_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Platense_F.C."
+    ],
+    "notes": "R-273: founded 4 July 1960 in the Campo Rojo neighbourhood of Puerto Cortés (called Platense Sport Club in the history section); nicknames Tiburones Blancos, Escualos; Estadio Excelsior (7,500); first champions of the professional Liga Nacional, 1965-66, and Clausura 2000-01; one of the ten original members (1964).",
+    "founded": 1960
+  },
+  {
+    "id": "cds-vida",
+    "name": "Vida",
+    "fullName": "Club Deportivo Social Vida",
+    "country": "honduras",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Los Rojiblancos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.D.S._Vida"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D.S._Vida"
+    ],
+    "notes": "R-273: founded 14 October 1940 in La Ceiba, Atlántida, after a split in the board of C.D. Atlántida; Los Rojiblancos; Estadio Nilmo Edwards (18,000); league titles 1981-82 and 1983-84; Honduran Amateur League 1962, national tournament 1964 (beating Salamar); Champions' Cup entries 1963 and 1972-85.",
+    "founded": 1940
+  },
+  {
+    "id": "universidad-honduras",
+    "name": "Universidad",
+    "fullName": "Universidad (Honduras)",
+    "country": "honduras",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Liga_Nacional_de_F%C3%BAtbol_Profesional_de_Honduras"
+    ],
+    "notes": "R-273: club of the 1982 World Cup men Salomón Nazar, Efraín Gutiérrez and Juan Cruz (printed only as 'Universidad' on the squads page); the league page lists Universidad among the clubs with no professional title. No club page was read: founding, ground and history not staged."
+  },
+  {
+    "id": "violette-ac",
+    "name": "Violette AC",
+    "fullName": "Violette Athletic Club",
+    "country": "haiti",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Le Vieux Tigre",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Violette_AC"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Violette_AC"
+    ],
+    "notes": "R-273: founded 18 May 1918 (place and founders not printed); Le Vieux Tigre; Stade Sylvio Cator (20,000); league titles 1939, 1957, 1968, 1983, 1994-95, 1999 before 2002; Coupe d'Haïti 1939 and 1951; CONCACAF Champions' Cup 1984 (awarded).",
+    "founded": 1918
+  },
+  {
+    "id": "racing-club-haitien",
+    "name": "Racing CH",
+    "fullName": "Racing Club Haïtien",
+    "country": "haiti",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Le Vieux Lion",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Racing_Club_Ha%C3%AFtien"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racing_Club_Ha%C3%AFtien"
+    ],
+    "notes": "R-273: founded 23 March 1923 (infobox); Le Vieux Lion; Stade Sylvio Cator (15,000 here); league titles 1938, 1941, 1946, 1947, 1954, 1958, 1962, 1963, 1966, 1967, 1969, 2000, 2002 C per the honours list (the history text says 11, the honours list 14); Coupe d'Haïti 1941 and 1944; CONCACAF Champions' Cup 1963.",
+    "founded": 1923
+  },
+  {
+    "id": "aigle-noir-ac",
+    "name": "Aigle Noir",
+    "fullName": "Aigle Noir Athlétique Club",
+    "country": "haiti",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aigle_Noir_AC"
+    ],
+    "notes": "R-273: founded 27 June 1951 (place not printed), Bel Air, Port-au-Prince; league titles 1953, 1955, 1970; Coupe d'Haïti 1960; home Parc de la Paix, Stade Sylvio Cator (15,000) since the 2010 earthquake.",
+    "founded": 1951
+  },
+  {
+    "id": "don-bosco-fc",
+    "name": "Don Bosco",
+    "fullName": "Don Bosco FC",
+    "country": "haiti",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Bosco_FC"
+    ],
+    "notes": "R-273: founded 31 March 1963, based in Pétion-Ville; Stade Pétion-Ville (5,000); first league title 1971, Ouverture 2003.",
+    "founded": 1963
+  },
+  {
+    "id": "victory-sc-haiti",
+    "name": "Victory SC",
+    "fullName": "Victory SC (Haiti)",
+    "country": "haiti",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne"
+    ],
+    "notes": "R-273: club of goalkeeper Henri Françillon in the 1974 World Cup squad ('Victory' on the squads page); the Ligue Haïtienne page counts one title for Victory SC (year not printed). No club page was read: founding and ground not staged."
+  },
+  {
+    "id": "centro-gallego-cuba",
+    "name": "Centro Gallego",
+    "fullName": "Centro Gallego (Havana)",
+    "country": "cuba",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: champions of Cuba 1931, 1932, 1937-40, 1945 and 1947 on the league page (8 as stated); seven men of the 1938 World Cup squad at the club (Alonzo, Carvajales, Chorens, Fernández, Magriñá, Rodríguez, Tuñas); no club page was read, so founding date and ground are not staged."
+  },
+  {
+    "id": "juventud-asturiana-cuba",
+    "name": "Juventud Asturiana",
+    "fullName": "Juventud Asturiana (Cuba)",
+    "country": "cuba",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: champions of Cuba 1927, 1933, 1935, 1936, 1941, 1944 and 1948 (7 titles); 1938 World Cup men Joaquín Arias and Jacinto Barquín; no club page was read, so founding and ground are not staged."
+  },
+  {
+    "id": "hispano-america-cuba",
+    "name": "Hispano América",
+    "fullName": "Hispano América (Cuba)",
+    "country": "cuba",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: champions of Cuba 1915, 1919, 1920, 1921 and 1950 (5 titles); 1938 World Cup men Juan Ayra and Carlos Oliveira; no club page was read."
+  },
+  {
+    "id": "iberia-havana",
+    "name": "Iberia (Havana)",
+    "fullName": "Real Iberia (Iberia Havana)",
+    "country": "cuba",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: printed as 'Iberia Havana' on the 1938 squads page and as 'Real Iberia' on the league page, which says the 8 Real Iberia titles (1917, 1918, 1922, 1923, 1926, 1928, 1929, 1934) include 'Iberia' (treated as one club here); 1938 World Cup men Pedro Bergés, Pedro Ferrer, Héctor Socorro and Mario Sosa; no club page was read."
+  },
+  {
+    "id": "asc-diaraf",
+    "name": "ASC Diaraf",
+    "fullName": "Association Sportive et Culturelle Jaraaf (Diaraf)",
+    "country": "senegal",
+    "origin": "other",
+    "nameHistory": [
+      {
+        "name": "Foyer France Sénégal",
+        "from": 1933,
+        "to": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/ASC_Jaraaf"
+        ]
+      },
+      {
+        "name": "ASC Diaraf",
+        "from": 1969,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/ASC_Jaraaf"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Jaraaf"
+    ],
+    "notes": "R-273: page title ASC Jaraaf (Diaraf and Jaraaf are spellings of a Serer name); body text: founded 9 May 1933 in Dakar as Foyer France Sénégal, which until 1968 or 1969 carried that name; on 20 September 1969 it merged with Espoirs de Dakar (the infobox gives this date as founding); white and green kit, blue and white logo; Stade de Ngor (3,000, infobox), 'Stade de Diaraf' in the text; league titles 1968 (as Foyer France), 1970, 1975-77, 1982, 1989, 1995, 2000 before 2002; cups 1967, 1970, 1973, 1982, 1983, 1985, 1991, 1993-95. The page's honours count (13) differs from the body text.",
+    "founded": 1933
+  },
+  {
+    "id": "asc-jeanne-darc",
+    "name": "ASC Jeanne d'Arc",
+    "fullName": "Association Sportive et Culturelle Jeanne d'Arc (Dakar)",
+    "country": "senegal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Jeanne_d%27Arc"
+    ],
+    "notes": "R-273: founded 23 April 1923 (infobox; place not printed); Stade Demba Diop (20,000) in the infobox, Stade Léopold Sédar Senghor in the text; league titles 1960, 1969, 1973, 1985, 1986, 1988, 1999, 2001, 2002; Senegalese Cup 1962, 1969, 1974, 1980, 1984, 1987; CAF Cup finalist 1998; relegated in 1995.",
+    "founded": 1923
+  },
+  {
+    "id": "nk-maribor",
+    "name": "Maribor",
+    "fullName": "Nogometni klub Maribor",
+    "country": "slovenia",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Vijoličasti",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Maribor"
+        ]
+      },
+      {
+        "name": "Vijolice",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Maribor"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Maribor"
+    ],
+    "notes": "R-273: founded 12 December 1960 by officials and players of NK Branik Maribor; purple, yellow and white, Vijoličasti; Ljudski vrt (renovated and opened 1952, 11,709 seats since the 2021 West Stand); Slovenian titles 1996-97 to 2001-02 (seven in a row to 2002-03), Slovenian Cup 1992 and 1993-94; Yugoslav First League 1967-72.",
+    "founded": 1960
+  },
+  {
+    "id": "nk-olimpija-ljubljana",
+    "name": "Olimpija Ljubljana (1945-2005)",
+    "fullName": "Nogometni klub Olimpija Ljubljana (1945-2005)",
+    "country": "slovenia",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Zeleno-beli",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Enotnost",
+        "from": 1945,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        ]
+      },
+      {
+        "name": "Odred",
+        "from": 1948,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        ]
+      },
+      {
+        "name": "Triglav",
+        "from": 1961,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        ]
+      },
+      {
+        "name": "Olimpija",
+        "from": 1962,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+    ],
+    "notes": "R-273: founded 1945 as NK Enotnost (Odred 1948, Triglav 1961, Olimpija 1962-2005); green and white, Zeleno-beli; Bežigrad Stadium (8,211); Slovenian titles 1991-92 to 1994-95, Yugoslav Second League 1964-65 (West) and 1988-89, Slovenian Republic League 1946-47, 1952, 1961-62, 1986-87; dissolved 2005. The club claimed descent from Ilirija (1911) in the 1990s; the later club of the same name is a separate club, not staged.",
+    "founded": 1945
+  },
+  {
+    "id": "fc-koper",
+    "name": "Koper",
+    "fullName": "FC Koper (Capodistria)",
+    "country": "slovenia",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Rumeno-modri",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Koper"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Koper"
+    ],
+    "notes": "R-273: founded 1920 as Circolo sportivo Capodistriano; first colours black and white, now yellow and blue (Rumeno-modri); Bonifika Stadium (4,047 today); Slovenian Republic League 1984-85, 1987-88; Second League 1999-2000.",
+    "founded": 1920
+  },
+  {
+    "id": "nd-gorica",
+    "name": "Gorica",
+    "fullName": "Nogometno društvo Gorica",
+    "country": "slovenia",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Plavo-beli",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/ND_Gorica"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ND_Gorica"
+    ],
+    "notes": "R-273: founded October 1947 as FD Gorica in Šempeter pri Gorici; the Plavo-beli; Nova Gorica Sports Park (3,100); first Slovenian champions 1995-96 (as HIT Gorica), Slovenian Cup 2000-01 and 2001-02, Supercup 1996.",
+    "founded": 1947
+  },
+  {
+    "id": "nk-mura",
+    "name": "Mura",
+    "fullName": "Nogometni klub Mura",
+    "country": "slovenia",
+    "origin": "other",
+    "nicknames": [
+      {
+        "name": "Črno-beli",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Mura"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Mura"
+    ],
+    "notes": "R-273: founded 16 August 1924 in Murska Sobota; Črno-beli; Fazanerija City Stadium (3,782); Slovenian Republic League 1969-70; Slovenian Cup 1994-95; PrvaLiga runners-up 1993-94 and 1997-98.",
+    "founded": 1924
+  }
+]
