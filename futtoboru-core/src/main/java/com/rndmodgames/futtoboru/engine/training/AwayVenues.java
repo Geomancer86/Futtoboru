@@ -141,8 +141,13 @@ public final class AwayVenues {
      * over the price; null when not even the inn.
      */
     public static String aiPick(Club club, Match tie, int days, double purseTimes) {
+        return aiPick(club, tie, days, purseTimes, null);
+    }
+
+    /** TR-6a: as {@link #aiPick(Club, Match, int, double)}, the tier the tie asks for moved by the club's profile. */
+    public static String aiPick(Club club, Match tie, int days, double purseTimes, String profile) {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        int from = TIERS.indexOf(tier(aiWant(tie)));
+        int from = TIERS.indexOf(tier(TrainingProfiles.tierFor(profile, aiWant(tie))));
         for (int i = from; i >= 0; i--) {
             Tier t = TIERS.get(i);
             int total = stayPence(club, t, days) + Training.awayWagesPence(club, days);

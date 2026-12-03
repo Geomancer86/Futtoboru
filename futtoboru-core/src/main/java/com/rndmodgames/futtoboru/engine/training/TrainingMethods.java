@@ -373,13 +373,19 @@ public final class TrainingMethods {
      * {@code purseWeeklyPence} for the whole regime. A club without a trainer is advised nothing (the neutral methods).
      */
     public static Map<String, String> advise(SaveGame game, Club club, int year, long purseWeeklyPence) {
+        return advise(game, club, year, purseWeeklyPence, java.util.Set.of());
+    }
+
+    /** TR-6a: as {@link #advise(SaveGame, Club, int, long)}, skipping {@code skip} kinds (the neutral method stays). */
+    public static Map<String, String> advise(SaveGame game, Club club, int year, long purseWeeklyPence,
+            java.util.Set<String> skip) {
         Map<String, String> out = new LinkedHashMap<>();
         boolean trainer = StaffRoles.trainerOf(game, club) != null;
         int men = squadSize(club);
         long left = purseWeeklyPence;
         for (String kind : KINDS) {
             Method best = neutral(kind);
-            if (trainer) {
+            if (trainer && !skip.contains(kind)) {
                 double bestValue = value(best);
                 for (Method m : available(kind, year)) {
                     long cost = (long) m.costPence() * men;
@@ -401,16 +407,22 @@ public final class TrainingMethods {
 
     /** @return the advice for the purse of the club's balance ({@link #AI_PURSE_SHARE} of it a week) */
     public static Map<String, String> adviceFor(SaveGame game, Club club, int year) {
+        return adviceFor(game, club, year, null);
+    }
+
+    /** TR-6a: the advice for the purse and the kinds a profile spends on (null: the plain advice). */
+    public static Map<String, String> adviceFor(SaveGame game, Club club, int year, String profile) {
         double balance = club.getClubBalance() != null ? club.getClubBalance().doubleValue() : 0;
         // FIX-AIDEBT3: a pound is 240 pence (it was reckoned at 100, a purse of 0.42 % of the balance)
-        return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * AI_PURSE_SHARE)));
+        return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * AI_PURSE_SHARE
+                * TrainingProfiles.purseTimes(profile))), TrainingProfiles.skipKinds(profile));
     }
 
     /** AI clubs: the regime is the trainer's advice within the purse (the player's own rules, D31). */
     static void aiSet(SaveGame game, Club club, int year) {
         ClubTraining t = Training.of(club);
         t.getRegime().clear();
-        for (Map.Entry<String, String> e : adviceFor(game, club, year).entrySet()) {
+        for (Map.Entry<String, String> e : adviceFor(game, club, year, TrainingProfiles.of(club)).entrySet()) {
             if (!neutral(e.getKey()).id().equals(e.getValue())) {
                 t.getRegime().put(e.getKey(), e.getValue());
             }
