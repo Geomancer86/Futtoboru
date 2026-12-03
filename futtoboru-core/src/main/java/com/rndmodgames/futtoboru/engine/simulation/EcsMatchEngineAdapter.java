@@ -44,6 +44,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   winner and his choice; the day's wind ({@link #windOf}) drifts the ball in flight. The toss goes on the outcome
  *   for the report and the feed.
  * - Scorers: the last player of the scoring side to play the ball; an own goal has no scorer.
+ * - Penalty kicks (ECS-PEN-TAKER, from 1891): the frozen sheet's penalty man takes them while on the field, else the
+ *   next by MATCH-05's rule ({@link #penaltyOrder}); each kick goes on the outcome credited to its taker.
  * - Injuries (G-02, E-17): a man on the fixture's injury list starts weakened, by the share of the match he is worth
  *   less ({@link #hurtShare}: a passenger from his minute on, a man carried off nothing while off and a passenger if
  *   he came back; a knock costs nothing); his body ratings (speed, acceleration, dexterity, stamina, endurance,
@@ -221,14 +223,89 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null, null, null, null,
-                profile.encode(), toss);
+                profile.encode(), toss, penalties(home, away, r));
+    }
+
+    /**
+     * ECS-PEN-TAKER: the penalty kicks the engine played (its PENALTY events), credited to the man who took each, in
+     * MATCH-05's form: a scored kick points at its goal among the side's goals ({@code goalIndex}). Null when none.
+     */
+    static List<PenaltyKicks.Kick> penalties(Eleven home, Eleven away, EcsMatchResult r) {
+        List<PenaltyKicks.Kick> kicks = new ArrayList<>();
+        int[] goals = new int[2];
+        for (MatchEvent e : r.events().events()) {
+            if (e.type() == MatchEventType.GOAL && e.side() != null) {
+                goals[e.side().ordinal()]++;
+                continue;
+            }
+            if (e.type() != MatchEventType.PENALTY || e.side() == null) {
+                continue;
+            }
+            boolean isHome = e.side() == Team.HOME;
+            int slot = MatchEvent.refSlot(e.actor());
+            List<Long> ids = (isHome ? home : away).personIds;
+            Long taker = slot >= 0 && slot < ids.size() ? ids.get(slot) : null;
+            PenaltyKicks.Result result = e.penaltyResult() == MatchEvent.PENALTY_SCORED ? PenaltyKicks.Result.SCORED
+                    : e.penaltyResult() == MatchEvent.PENALTY_SAVED ? PenaltyKicks.Result.SAVED
+                            : PenaltyKicks.Result.MISSED;
+            kicks.add(new PenaltyKicks.Kick(e.minute(), isHome, taker, result,
+                    result == PenaltyKicks.Result.SCORED ? goals[e.side().ordinal()] : -1));
+        }
+        return kicks.isEmpty() ? null : kicks;
+    }
+
+    /**
+     * ECS-PEN-TAKER: the sheet slots in the order they take a penalty kick, by MATCH-05's rule
+     * ({@link PenaltyKicks#taker}): the man the frozen sheet names first when he is on it, then the rest of the eleven
+     * by {@link PenaltyKicks#skill} (ties to the lower player id); stand-ins never. The engine gives the kick to the
+     * first of them still on the field. Empty before the laws have the penalty kick (nothing changes before 1891).
+     */
+    static List<Integer> penaltyOrder(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Map<Long, Player> squad,
+            MatchFixture fixture) {
+        if (gameSheet == null || !PenaltyKicks.inForce(fixture)) {
+            return List.of();
+        }
+        List<Integer> slots = new ArrayList<>();
+        List<Player> men = new ArrayList<>();
+        Long chosen = gameSheet.getPenaltyTakerId();
+        int chosenSlot = -1;
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = gameSheet.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            if (p == null || p.getPerson() == null) {
+                continue;
+            }
+            if (chosenSlot < 0 && id.equals(chosen)) {
+                chosenSlot = s;
+                continue;
+            }
+            slots.add(s);
+            men.add(p);
+        }
+        Integer[] idx = new Integer[slots.size()];
+        for (int k = 0; k < idx.length; k++) {
+            idx[k] = k;
+        }
+        java.util.Arrays.sort(idx, (a, b) -> {
+            int c = Double.compare(PenaltyKicks.skill(men.get(b)), PenaltyKicks.skill(men.get(a)));
+            return c != 0 ? c : Long.compare(men.get(a).getId(), men.get(b).getId());
+        });
+        List<Integer> order = new ArrayList<>();
+        if (chosenSlot >= 0) {
+            order.add(chosenSlot);
+        }
+        for (Integer k : idx) {
+            order.add(slots.get(k));
+        }
+        return order;
     }
 
     /** The engine's input for the fixture with these two sides, on a still day with the engine's own coin. */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
         return new EcsMatchInput(fixture.matchKey(),
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), 0.0, HALF_MINUTES,
-                new EcsMatchInput.Side(home.sheet, home.style), new EcsMatchInput.Side(away.sheet, away.style),
+                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder),
+                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder),
                 fixture.neutral(), home.attendance);
     }
 
@@ -313,12 +390,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final TeamStyle style;
         final List<Long> personIds;
         final int attendance;
+        /** ECS-PEN-TAKER: sheet slots in penalty-taking order ({@link #penaltyOrder}); empty before 1891. */
+        final List<Integer> penaltyOrder;
 
-        private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance) {
+        private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
+                List<Integer> penaltyOrder) {
             this.sheet = sheet;
             this.style = style;
             this.personIds = personIds;
             this.attendance = attendance;
+            this.penaltyOrder = penaltyOrder;
         }
 
         /**
@@ -333,8 +414,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 d = EngineSnapshot.decode(EngineSnapshot.encode(expectedAttendance(fixture), home.sheet, home.style,
                         away.sheet, away.style));
             }
-            return new Eleven[] { new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance()),
-                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance()) };
+            return new Eleven[] {
+                    new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder),
+                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -357,7 +439,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
-                    expectedAttendance(fixture));
+                    expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture));
         }
     }
 

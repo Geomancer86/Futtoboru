@@ -26,12 +26,18 @@ public final class AiSetup {
     }
 
     /** One side's choices before the match (no tactics changes during it yet). */
-    public record Side(Shape shape, TeamStyle style) {
+    public record Side(Shape shape, TeamStyle style, int[] penaltyOrder) {
 
         public Side {
             if (shape == null || style == null) {
                 throw new IllegalArgumentException("shape and style are required");
             }
+            penaltyOrder = penaltyOrder == null ? new int[0] : penaltyOrder.clone();
+        }
+
+        /** ECS-PEN-TAKER: no penalty order (the nearest outfielder takes a penalty kick). */
+        public Side(Shape shape, TeamStyle style) {
+            this(shape, style, null);
         }
     }
 
@@ -51,8 +57,12 @@ public final class AiSetup {
         for (int i = 0; i < n; i++) {
             players.get(i).add(new PerceptionComponent(n));
         }
-        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends));
-        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends));
+        TeamTacticsComponent h = new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends);
+        h.penaltyOrder = home.penaltyOrder();
+        world.spawn(SpawnRole.TEAM).add(h);
+        TeamTacticsComponent a = new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends);
+        a.penaltyOrder = away.penaltyOrder();
+        world.spawn(SpawnRole.TEAM).add(a);
         Entity ball = balls.get(0);
         if (ball.getComponent(PossessionComponent.class) == null) {
             ball.add(new PossessionComponent());
