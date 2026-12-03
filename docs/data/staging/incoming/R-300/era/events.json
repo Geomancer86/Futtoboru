@@ -1286,5 +1286,1040 @@
       "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cypriot_First_Division"
     ],
     "notes": "R-300: Cypriot First Division 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 APOEL 26 20-3-3 72-25 63 pts; 2 Apollon Limassol 26 18-7-1 67-15 61 pts; 3 Anorthosis Famagusta 26 16-8-2 41-17 56 pts; 4 AEK Larnaca 26 16-5-5 57-24 53 pts; 5 AEL Limassol 26 14-6-6 35-17 48 pts; 6 Omonia 26 13-5-8 51-38 44 pts; 7 Doxa Katokopias 26 10-4-12 35-40 34 pts; 8 Ermis Aradippou 26 9-3-14 35-49 30 pts; 9 Pafos FC 26 6-8-12 23-38 26 pts; 10 Nea Salamis Famagusta 26 6-6-14 28-46 24 pts; 11 Alki Oroklini 26 6-5-15 30-57 23 pts; 12 Olympiakos Nicosia 26 4-8-14 22-55 20 pts; 13 Aris Limassol (R) 26 3-7-16 19-49 16 pts; 14 Ethnikos Achna (R) 26 1-5-20 19-64 8 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 APOEL (C) 36 27-5-4 92-35 86 pts; 2 Apollon Limassol 36 25-7-4 90-26 82 pts; 3 Anorthosis Famagusta 36 19-12-5 53-29 69 pts; 4 AEK Larnaca 36 20-8-8 74-39 68 pts; 5 AEL Limassol 36 17-7-12 47-38 58 pts; 6 Omonia 36 14-5-17 58-60 47 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 36 matches): 7 Nea Salamis Famagusta 36 14-6-16 53-55 48 pts; 8 Ermis Aradippou 36 14-4-18 50-64 46 pts; 9 Doxa Katokopias 36 14-4-18 54-63 46 pts; 10 Pafos FC 36 11-9-16 36-51 42 pts; 11 Alki Oroklini 36 11-6-19 48-73 39 pts; 12 Olympiakos Nicosia (R) 36 5-9-22 34-81 24 pts. Checked in code (Relegation round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches (14 clubs), then championship round (top six, cumulative 36) and relegation round (cumulative 36); first match 19 August 2017, last match 13 May 2018 (the page says the season ended on 13 May 2018); champions APOEL (27th title); top scorer Matt Derbyshire (Omonia) 23 goals; Olympiakos Nicosia, Aris Limassol and Ethnikos Achna relegated; the only footnote is a head-to-head note for Ermis and Doxa, no points deduction printed; the page was read only to character 100,000 of 152,841. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150520-italy-coppa-italia-final-2014-15-juventus-lazio",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-italy-coppa-italia-final-2014-15-juventus-lazio",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Coppa_Italia_Final"
+    ],
+    "notes": "R-300: 2014-15 Coppa Italia final (67th final), single match: Juventus 2-1 Lazio after extra time (20 May 2015, 20:45 CEST, Stadio Olimpico, Rome, attendance 60,000, referee Daniele Orsato). Scorers: Chiellini 11', Matri 97' (Juventus); Radu 4' (Lazio). Half-time score and shoot-out not printed. Juventus XI (printed order, captain Chiellini): Marco Storari; Andrea Barzagli; Leonardo Bonucci; Giorgio Chiellini; Stephan Lichtsteiner; Andrea Pirlo; Arturo Vidal; Paul Pogba; Patrice Evra; Fernando Llorente; Carlos Tevez. Lazio XI (captain Radu): Etrit Berisha; Stefan de Vrij; Santiago Gentiletti; Stefan Radu; Dusan Basta; Marco Parolo; Danilo Cataldi; Senad Lulic; Antonio Candreva; Miroslav Klose; Felipe Anderson. Substitutions as printed: Matri on 84' (for Llorente), Pereyra on 78' (for Pogba), Padoin on 115' (for Lichtsteiner); Lazio: Maurício on 71' (for Radu), Djordjevic on 83' (for Klose), Keita on 105' (for de Vrij). Managers: Massimiliano Allegri; Stefano Pioli. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160521-italy-coppa-italia-final-2015-16-milan-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-21",
+    "effective": "2016-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160521-italy-coppa-italia-final-2015-16-milan-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Coppa_Italia_Final"
+    ],
+    "notes": "R-300: 2015-16 Coppa Italia final (68th final), single match: Milan 0-1 Juventus after extra time (21 May 2016, 20:45 CEST, Stadio Olimpico, Rome, attendance 72,698, referee Gianluca Rocchi). Scorer: Alvaro Morata 110' (Juventus), who came on at 108'. No shoot-out; half-time score not printed. Milan XI (captain Riccardo Montolivo): Gianluigi Donnarumma; Davide Calabria; Cristian Zapata; Alessio Romagnoli; Mattia De Sciglio; Riccardo Montolivo; Juraj Kucka; Andrea Poli; Keisuke Honda; Carlos Bacca; Giacomo Bonaventura. Juventus XI (captain Giorgio Chiellini): Neto; Daniele Rugani; Andrea Barzagli; Giorgio Chiellini; Stephan Lichtsteiner; Mario Lemina; Hernanes; Paul Pogba; Patrice Evra; Paulo Dybala; Mario Mandzukic. Substitutions as printed: Milan Niang on 84' (for Poli), Mauri on 108' (for Montolivo), Balotelli on 112' (for Kucka); Juventus Alex Sandro on 62' (for Evra), Cuadrado on 75' (for Lichtsteiner), Morata on 108' (for Hernanes). Managers: Cristian Brocchi; Massimiliano Allegri. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170517-italy-coppa-italia-final-2016-17-juventus-lazio",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-17",
+    "effective": "2017-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170517-italy-coppa-italia-final-2016-17-juventus-lazio",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Coppa_Italia_Final"
+    ],
+    "notes": "R-300: 2016-17 Coppa Italia final, single match: Juventus 2-0 Lazio (17 May 2017, 21:00 CEST, Stadio Olimpico, Rome, attendance 64,098, referee Paolo Tagliavento). Scorers: Dani Alves 12', Bonucci 24' (Juventus). Half-time score, extra time and shoot-out not printed. Juventus XI (captain Chiellini): Neto; Andrea Barzagli; Leonardo Bonucci; Giorgio Chiellini; Dani Alves; Claudio Marchisio; Tomas Rincon; Alex Sandro; Paulo Dybala; Mario Mandzukic; Gonzalo Higuain. Lazio XI (captain Lucas Biglia): Thomas Strakosha; Wallace; Stefan de Vrij; Bastos; Dusan Basta; Marco Parolo; Lucas Biglia; Sergej Milinkovic-Savic; Senad Lulic; Ciro Immobile; Keita Balde. Substitutions as printed: Juventus Lemina for Dybala 78'; Lazio Radu for Parolo 21', Felipe Anderson for Bastos 53', Luis Alberto for de Vrij 69'. Managers: Massimiliano Allegri; Simone Inzaghi. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180509-italy-coppa-italia-final-2017-18-juventus-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-09",
+    "effective": "2018-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180509-italy-coppa-italia-final-2017-18-juventus-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Coppa_Italia_Final"
+    ],
+    "notes": "R-300: 2017-18 Coppa Italia final, single match: Juventus 4-0 Milan (9 May 2018, 21:00 CEST, Stadio Olimpico, Rome, attendance 64,983, referee Antonio Damato). Scorers: Benatia 56' and 64', Douglas Costa 61', Kalinic 76' (own goal, Milan player) as printed. Half-time score not printed; no extra time or shoot-out listed. Juventus XI (captain Buffon): Gianluigi Buffon; Juan Cuadrado; Andrea Barzagli; Medhi Benatia; Kwadwo Asamoah; Sami Khedira; Miralem Pjanic; Blaise Matuidi; Paulo Dybala; Douglas Costa; Mario Mandzukic. Milan XI (captain Leonardo Bonucci): Gianluigi Donnarumma; Davide Calabria; Leonardo Bonucci; Alessio Romagnoli; Ricardo Rodriguez; Franck Kessie; Manuel Locatelli; Giacomo Bonaventura; Suso; Patrick Cutrone; Hakan Calhanoglu. Substitutions as printed: Juventus Bernardeschi 73', Higuain 83', Marchisio 87'; Milan Kalinic 62', Borini 67', Montolivo 80'. Managers: Massimiliano Allegri; Gennaro Gattuso. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-spain-copa-del-rey-final-2014-15-athletic-bilbao-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-spain-copa-del-rey-final-2014-15-athletic-bilbao-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_del_Rey_Final"
+    ],
+    "notes": "R-300: 2014-15 Copa del Rey final, single match: Athletic Bilbao 1-3 Barcelona (30 May 2015, 21:30 CEST, Camp Nou, Barcelona, attendance 99,354, referee Carlos Velasco Carballo). Half-time 2-0 to Barcelona (lead paragraph). Scorers: Messi 20' and 74', Neymar 36' (Barcelona); Inaki Williams 79' (Athletic). Man of the Match Messi. Athletic XI (captain Andoni Iraola): Iago Herrerin; Unai Bustinza; Xabier Etxeita; Aymeric Laporte; Mikel Balenziaga; Mikel San Jose; Benat Etxebarria; Andoni Iraola; Mikel Rico; Inaki Williams; Aritz Aduriz. Barcelona XI (captain Andres Iniesta): Marc-Andre ter Stegen; Dani Alves; Gerard Pique; Javier Mascherano; Jordi Alba; Ivan Rakitic; Sergio Busquets; Andres Iniesta; Lionel Messi; Luis Suarez; Neymar. Substitutions as printed: Barcelona Xavi on 56', Mathieu on 77', Pedro on 78'; Athletic Susaeta on 58', Iturraspe on 74', Ibai on 75'. Managers: Ernesto Valverde; Luis Enrique. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160522-spain-copa-del-rey-final-2015-16-barcelona-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-22",
+    "effective": "2016-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160522-spain-copa-del-rey-final-2015-16-barcelona-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Copa_del_Rey_Final"
+    ],
+    "notes": "R-300: 2015-16 Copa del Rey final, single match: Barcelona 2-0 Sevilla after extra time (22 May 2016, 21:30 CEST, Vicente Calderon, Madrid, attendance 54,907, referee Carlos del Cerro Grande). Scorers: Jordi Alba 97', Neymar 120+2' (Barcelona). Half-time score and shoot-out not printed. Barcelona XI (captain Iniesta): ter Stegen; Dani Alves; Pique; Mascherano; Jordi Alba; Rakitic; Busquets; Iniesta; Messi; Neymar; Luis Suarez. Sevilla XI (captain Coke): Sergio Rico; Mariano; Daniel Carrico; Adil Rami; Sergio Escudero; Grzegorz Krychowiak; Vicente Iborra; Coke; Ever Banega; Vitolo; Kevin Gameiro. Substitutions as printed: Barcelona Mathieu on 46' (for Rakitic), Rafinha 57' (for Suarez), Sergi Roberto 120' (for Alba); Sevilla Konoplyanka 80' (for Mariano), Llorente 106' (for Iborra). Managers: Luis Enrique; Unai Emery. The page was read only to character 100,000 of 112,250. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-spain-copa-del-rey-final-2016-17-barcelona-alaves",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-spain-copa-del-rey-final-2016-17-barcelona-alaves",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Copa_del_Rey_Final"
+    ],
+    "notes": "R-300: 2016-17 Copa del Rey final, single match: Barcelona 3-1 Alaves (27 May 2017, 21:30 CEST, Vicente Calderon, Madrid, attendance 45,000, referee Carlos Clos Gomez). Scorers: Messi 30', Neymar 45', Alcacer 45+3' (Barcelona); Hernandez 33' (Alaves). Half-time score, extra time and shoot-out not printed. Barcelona XI (captain Iniesta): Cillessen; Mascherano; Pique; Umtiti; Alba; Busquets; Rakitic; Iniesta; Messi; Neymar; Alcacer. Alaves XI (captain Manu Garcia): Pacheco; Vigaray; Ely; Feddal; Femenia; Hernandez; Mendez; Llorente; Manu Garcia; Ibai Gomez; Deyverson. Substitutions as printed: Barcelona Andre Gomes for Mascherano 11', Aleix Vidal for Rakitic 83'; Alaves Camarasa for Mendez 59', Sobrino for Ibai Gomez 60', Romero for Hernandez 79'. Managers: Luis Enrique; Mauricio Pellegrino. The page was read only to character 100,000 of 101,973. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180421-spain-copa-del-rey-final-2017-18-sevilla-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-04-21",
+    "effective": "2018-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180421-spain-copa-del-rey-final-2017-18-sevilla-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Copa_del_Rey_Final"
+    ],
+    "notes": "R-300: 2017-18 Copa del Rey final, single match: Sevilla 0-5 Barcelona (21 April 2018, 21:30 CEST, Metropolitano Stadium, Madrid, attendance 62,623, referee Jesus Gil Manzano). Scorers: Luis Suarez 14' and 40', Messi 31', Iniesta 52', Coutinho 69' (pen.) (all Barcelona). Half-time score, extra time and shoot-out not printed. Sevilla XI (captain Escudero): David Soria; Jesus Navas; Gabriel Mercado; Clement Lenglet; Sergio Escudero; Steven Nzonzi; Ever Banega; Pablo Sarabia; Franco Vazquez; Joaquin Correa; Luis Muriel. Barcelona XI (captain Iniesta): Jasper Cillessen; Sergi Roberto; Gerard Pique; Samuel Umtiti; Jordi Alba; Philippe Coutinho; Ivan Rakitic; Sergio Busquets; Andres Iniesta; Lionel Messi; Luis Suarez. Substitutions as printed: Sevilla Sandro Ramirez 46', Layun 82', Nolito 86'; Barcelona Paulinho 76', Dembele 82', Denis Suarez 88'. Managers: Vincenzo Montella; Ernesto Valverde. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-germany-dfb-pokal-final-2014-15-borussia-dortmund-vfl-wolfsburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-germany-dfb-pokal-final-2014-15-borussia-dortmund-vfl-wolfsburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_DFB-Pokal_Final"
+    ],
+    "notes": "R-300: 2014-15 DFB-Pokal final, single match: Borussia Dortmund 1-3 VfL Wolfsburg (30 May 2015, 20:00 CEST, Olympiastadion, Berlin, attendance 75,815, referee Felix Brych; assistants Mark Borsch, Stefan Lupp). Scorers: Aubameyang 5' (Dortmund); Luiz Gustavo 22', De Bruyne 33', Dost 38' (Wolfsburg). Half-time score, extra time and shoot-out not printed. Dortmund XI (captain Hummels): Langerak; Durm; Subotic; Hummels; Schmelzer; Kehl; Gundogan; Mkhitaryan; Kagawa; Reus; Aubameyang. Wolfsburg XI (captain Benaglio): Benaglio; Vieirinha; Klose; Naldo; Rodriguez; Arnold; Luiz Gustavo; Caligiuri; De Bruyne; Perisic; Dost. Substitutions as printed: Dortmund Piszczek and Blaszczykowski on 68', Immobile on 79'; Wolfsburg Guilavogui on 74', Schurrle on 81', Trasch on 85'. Managers: Jurgen Klopp; Dieter Hecking. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160521-germany-dfb-pokal-final-2015-16-bayern-munich-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-21",
+    "effective": "2016-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160521-germany-dfb-pokal-final-2015-16-bayern-munich-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_DFB-Pokal_Final"
+    ],
+    "notes": "R-300: 2015-16 DFB-Pokal final, single match: Bayern Munich 0-0 Borussia Dortmund after extra time, Bayern won 4-3 on penalties (21 May 2016, 20:00 CEST, Olympiastadion, Berlin, attendance 74,322, referee Marco Fritz). Shoot-out scorers as printed: Bayern Vidal, Lewandowski, Muller, Douglas Costa; Dortmund Kagawa, Aubameyang, Reus (minutes not printed). Half-time score not printed. Bayern XI (manager Pep Guardiola, captain Lahm): Neuer; Lahm; Kimmich; Boateng; Alaba; Vidal; Douglas Costa; Muller; Thiago; Ribery; Lewandowski. Dortmund XI (manager Thomas Tuchel, captain Hummels): Burki; Sokratis; Sven Bender; Hummels; Piszczek; Castro; Weigl; Schmelzer; Mkhitaryan; Aubameyang; Reus. Substitutions as printed: Bayern Coman 108' (for Ribery); Dortmund Durm 70' (for Schmelzer), Ginter 78' (for Hummels), Kagawa 106' (for Castro). The summary reported the team headers out of order relative to the line-up lists and assigned the XIs by the managers; the page was read only to character 100,000 of 101,664. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-germany-dfb-pokal-final-2016-17-eintracht-frankfurt-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-germany-dfb-pokal-final-2016-17-eintracht-frankfurt-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_DFB-Pokal_Final"
+    ],
+    "notes": "R-300: 2016-17 DFB-Pokal final, single match: Eintracht Frankfurt 1-2 Borussia Dortmund (27 May 2017, 20:00 CEST, Olympiastadion, Berlin, attendance 74,322, referee Deniz Aytekin). Scorers: Rebic 29' (Frankfurt); Dembele 8', Aubameyang 67' (pen.) (Dortmund). Half-time score, extra time and shoot-out not printed. Frankfurt XI (captain Chandler): Hradecky; Hector; Abraham; Vallejo; Chandler; Medojevic; Gacinovic; Oczipka; Fabian; Rebic; Seferovic. Dortmund XI (captain Schmelzer): Burki; Bartra; Sokratis; Schmelzer; Ginter; Piszczek; Dembele; Kagawa; Guerreiro; Aubameyang; Reus. Substitutions as printed: Frankfurt Tawatha 56', Meier 72', Blum 79'; Dortmund Pulisic and Castro 46', Durm 76'. Managers: Niko Kovac; Thomas Tuchel. The page was read only to character 100,000 of 106,487. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180519-germany-dfb-pokal-final-2017-18-bayern-munich-eintracht-frankfurt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180519-germany-dfb-pokal-final-2017-18-bayern-munich-eintracht-frankfurt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_DFB-Pokal_Final"
+    ],
+    "notes": "R-300: 2017-18 DFB-Pokal final, single match: Bayern Munich 1-3 Eintracht Frankfurt (19 May 2018, 20:00 CEST, Olympiastadion, Berlin, attendance 74,322, referee Felix Zwayer). Scorers: Lewandowski 53' (Bayern); Rebic 11' and 82', Gacinovic 90+6' (Frankfurt). Half-time score, extra time and shoot-out not printed. Man of the Match Rebic. Bayern XI (captain Muller): Sven Ulreich; Joshua Kimmich; Niklas Sule; Mats Hummels; David Alaba; Javi Martinez; James Rodriguez; Thiago; Thomas Muller; Robert Lewandowski; Franck Ribery. Frankfurt XI (captain Abraham): Lukas Hradecky; Danny da Costa; David Abraham; Carlos Salcedo; Jetro Willems; Makoto Hasebe; Omar Mascarell; Jonathan de Guzman; Marius Wolf; Ante Rebic; Kevin-Prince Boateng. Substitutions as printed: Bayern Tolisso 64', Coman 70', Wagner 87'; Frankfurt Gacinovic 60', Russ 74', Haller 89'. Managers: Jupp Heynckes; Niko Kovac. The page was read only to character 100,000 of 120,301. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-france-coupe-de-france-final-2014-15-auxerre-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-france-coupe-de-france-final-2014-15-auxerre-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Coupe_de_France_Final"
+    ],
+    "notes": "R-300: 2014-15 Coupe de France final, single match: Auxerre 0-1 Paris Saint-Germain (30 May 2015, 21:00 CEST, Stade de France, Saint-Denis, attendance 80,000, referee Antony Gautier). Scorer: Edinson Cavani 64'. Half-time score, extra time and shoot-out not printed. Auxerre XI (captain Puygrenier): Donovan Leon; Ruben Aguilar; Sebastien Puygrenier; Thomas Fontaine; Karim Djellabi; Remi Mulumba; Jamel Ait Ben Idir; Gregory Berthier; Frederic Sammaritano; Amara Baby; Cheick Diarra. PSG XI (captain Thiago Silva): Nicolas Douchez; Gregory van der Wiel; Thiago Silva; David Luiz; Maxwell; Thiago Motta; Marco Verratti; Blaise Matuidi; Lucas; Edinson Cavani; Zlatan Ibrahimovic. Substitutions as printed: Auxerre Nabab 80', Viale 82', Vincent 86'; PSG Lavezzi 73'. Managers: Jean-Luc Vannuchi; Laurent Blanc. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160521-france-coupe-de-france-final-2015-16-marseille-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-21",
+    "effective": "2016-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160521-france-coupe-de-france-final-2015-16-marseille-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Coupe_de_France_Final"
+    ],
+    "notes": "R-300: 2015-16 Coupe de France final, single match: Olympique de Marseille 2-4 Paris Saint-Germain (21 May 2016, 21:00 CEST, Stade de France, Saint-Denis, attendance 80,000, referee Clement Turpin). Scorers: Matuidi 2', Ibrahimovic 47' (pen.), Cavani 57', Ibrahimovic 82' (PSG); Thauvin 12', Batshuayi 87' (Marseille). Half-time score, extra time and shoot-out not printed. Managers as printed: Franck Passi (Marseille), Laurent Blanc (PSG). Line-ups are not staged: the summary could not tell from the page which of the two printed XIs belonged to which club. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-france-coupe-de-france-final-2016-17-angers-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-france-coupe-de-france-final-2016-17-angers-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Coupe_de_France_Final"
+    ],
+    "notes": "R-300: 2016-17 Coupe de France final, single match: Angers 0-1 Paris Saint-Germain (27 May 2017, 21:00 CEST, Stade de France, Saint-Denis, attendance 78,000, referee Benoit Bastien). Scorer: Issa Cissokho 90+1' (own goal, Angers player) as printed. Half-time score, extra time and shoot-out not printed. Angers XI (captain not printed): Alexandre Letellier; Issa Cissokho; Ismael Traore; Romain Thomas; Vincent Manceau; Cheikh N'Doye; Baptiste Santamaria; Thomas Mangani; Nicolas Pepe; Famara Diedhiou; Karl Toko Ekambi. PSG XI (captain Thiago Silva): Alphonse Areola; Serge Aurier; Marquinhos; Thiago Silva; Maxwell; Marco Verratti; Thiago Motta; Blaise Matuidi; Angel Di Maria; Edinson Cavani; Julian Draxler. Substitutions as printed: Angers Bamba for Diedhiou 63', Tait for Pepe 84', Berigaud for Santamaria 90+2'; PSG Pastore for Draxler 72'. Managers: Stephane Moulin; Unai Emery. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180508-france-coupe-de-france-final-2017-18-les-herbiers-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-08",
+    "effective": "2018-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180508-france-coupe-de-france-final-2017-18-les-herbiers-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Coupe_de_France_Final"
+    ],
+    "notes": "R-300: 2017-18 Coupe de France final, single match: Les Herbiers VF 0-2 Paris Saint-Germain (8 May 2018, 21:05 CEST, Stade de France, Saint-Denis, attendance 73,772, referee Mikael Lesage). Scorers: Giovani Lo Celso 26', Edinson Cavani 74' (pen.). Half-time score, extra time and shoot-out not printed. Les Herbiers (Championnat National, third tier; first final) XI (captain Sebastien Flochon): Matthieu Pichot; Romuald Marie; Diaranke Fofana; Guillaume Dequaire; Adrien Pagerie; Valentin Vanbaleghem; Rodrigue Bongongui; Sebastien Flochon; Pierre Germann; Joachim Eickmayer; Kevin Rocheteau. PSG XI (captain Thiago Silva): Kevin Trapp; Dani Alves; Thiago Silva; Marquinhos; Yuri Berchiche; Giovani Lo Celso; Thiago Motta; Adrien Rabiot; Kylian Mbappe; Edinson Cavani; Angel Di Maria. Substitutions as printed: Les Herbiers Dabasse 62', Gboho 63', Couturier 88'; PSG Draxler 68', Meunier 86', Pastore 86'. Managers: Stephane Masala; Unai Emery. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150607-switzerland-swiss-cup-final-2014-15-basel-sion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-07",
+    "effective": "2015-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150607-switzerland-swiss-cup-final-2014-15-basel-sion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Swiss_Cup"
+    ],
+    "notes": "R-300: 2014-15 Swiss Cup final, single match: FC Basel 0-3 FC Sion (7 June 2015, 14:00, St. Jakob-Park, Basel, attendance 35,674 sold out, referee Nikolaj Hanni). Scorers: Konate 18', Fernandes 50', Carlitos 60' (all Sion). The second half began after a 15-minute delay caused by pyrotechnics in the Sion fan sector. Basel XI (captain Streller): Germano Vailati; Taulant Xhaka; Fabian Schar; Marek Suchy; Adama Traore; Fabian Frei; Shkelzen Gashi; Mohamed Elneny; Luca Zuffi; Davide Calla; Marco Streller. Sion XI (captain Xavier Kouassi): Andris Vanins; Elsad Zverotic; Leo Lacroix; Reto Ziegler; Pa Modou Jagne; Carlitos; Xavier Kouassi; Vero Salatic; Edimilson Fernandes; Ebenezer Assifuah; Pape Moussa Konate. Substitutions as printed: Basel Hamoudi 53', Delgado 74', Ajeti 75'; Sion Perrier 73', Follonier 75', Christofi 85'. Managers: Paulo Sousa; Didier Tholot. The page was read only to character 100,000 of 100,694. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160529-switzerland-swiss-cup-final-2015-16-lugano-zurich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-29",
+    "effective": "2016-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160529-switzerland-swiss-cup-final-2015-16-lugano-zurich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Swiss_Cup"
+    ],
+    "notes": "R-300: 2015-16 Swiss Cup final, single match: FC Lugano 0-1 FC Zurich (29 May 2016, 16:15, Letzigrund, Zurich, attendance 21,500, referee Alain Bieri). Scorer: Sangone Sarr 40' (Zurich). Half-time score, extra time and shoot-out not printed. Lugano XI (captain Antoine Rey): Mirko Salvi; Frederic Veseli; Niko Datkovic; Orlando Urbano; Goran Jozinovic; Jonathan Sabbatini; Mario Piccinocchi; Antoine Rey; Ezgjan Alioski; Anastasios Donis; Mattia Bottani. Zurich XI (captain Gilles Yapi Yapo): Anthony Favre; Alain Nef; Ivan Kecojevic; Burim Kukeli; Philippe Koch; Sangone Sarr; Gilles Yapi Yapo; Vinicius; Oliver Buff; Kevin Bua; Aleksandr Kerzhakov. Substitutions as printed: Lugano Tosetti 56', Crnigoj 60', Rossi 70'; Zurich Grgic 20', Cabral 52', Chiumiento 74'. Managers: Zdenek Zeman; Uli Forte. The page was read only to character 100,000 of 126,715. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170525-switzerland-swiss-cup-final-2016-17-basel-sion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-25",
+    "effective": "2017-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170525-switzerland-swiss-cup-final-2016-17-basel-sion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Swiss_Cup"
+    ],
+    "notes": "R-300: 2016-17 Swiss Cup final, single match: FC Basel 3-0 FC Sion (25 May 2017, 16:00, Stade de Geneve, Lancy, attendance 26,500, referee Stephan Klossner). Scorers: Delgado 47', Traore 62', Lang 89' (Basel). Half-time 0-0 (taken from a source citation title on the page). Extra time and shoot-out not printed. Basel XI (manager Urs Fischer, captain Matias Delgado): Tomas Vaclik; Michael Lang; Marek Suchy; Manuel Akanji; Adama Traore; Taulant Xhaka; Luca Zuffi; Mohamed Elyounoussi; Matias Delgado; Renato Steffen; Seydou Doumbia. Sion XI (manager Sebastien Fournier, captain Elsad Zverotic): Anton Mitryushkin; Nicolas Luchinger; Elsad Zverotic; Reto Ziegler; Pa Modou Jagne; Gregory Karlen; Vero Salatic; Kevin Constant; Chadrac Akolo; Moussa Konate; Joaquim Adao. Substitutions as printed: Basel Serey Die 81', Janko 88', Fransson 90+3'; Sion Carlitos 63', Mujangi Bia 70', Itaperuna 79'. The page was read only to character 100,000 of 109,518. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180527-switzerland-swiss-cup-final-2017-18-zurich-young-boys",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-27",
+    "effective": "2018-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180527-switzerland-swiss-cup-final-2017-18-zurich-young-boys",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Swiss_Cup"
+    ],
+    "notes": "R-300: 2017-18 Swiss Cup final, single match: FC Zurich 2-1 Young Boys (27 May 2018, 14:00 CEST, Stade de Suisse, Bern, attendance 30,000, referee Adrien Jaccottet). Scorers: Frey 11', Marchesano 75' (Zurich); Sulejmani 80' (Young Boys). Half-time score, extra time, shoot-out, line-ups, substitutions and managers not printed. The page was read only to character 100,000 of 126,715. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150603-austria-austrian-cup-final-2014-15-austria-wien-red-bull-salzburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-03",
+    "effective": "2015-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150603-austria-austrian-cup-final-2014-15-austria-wien-red-bull-salzburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Austrian_Cup"
+    ],
+    "notes": "R-300: 2014-15 Austrian Cup final, single match: Austria Wien 0-2 Red Bull Salzburg after extra time (3 June 2015, 20:30, Worthersee Stadion, Klagenfurt, attendance 16,200, referee Oliver Drachta). Scorers: Jonathan Soriano 95', Felipe Pires 108' (Salzburg). Half-time score and shoot-out not printed. Austria Wien XI: Heinz Lindner; Fabian Koch; Lukas Rotpuller; Patrizio Stronati; Markus Suttner; Mario Leitgeb; Christian Ramsebner; Alexander Gorgon; Alexander Grunwald; David de Paula; Marko Kvasina. Salzburg XI: Peter Gulacsi; Benno Schmitz; Martin Hinteregger; Duje Caleta-Car; Peter Ankersen; Andre Ramalho; Naby Keita; Valon Berisha; Takumi Minamino; Marcel Sabitzer; Jonathan Soriano. Managers: Andreas Ogris; Adi Hutter. Read from offset 100,000 of a 183,240-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160519-austria-austrian-cup-final-2015-16-admira-wacker-modling-red-bull-salzburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-19",
+    "effective": "2016-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160519-austria-austrian-cup-final-2015-16-admira-wacker-modling-red-bull-salzburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Austrian_Cup"
+    ],
+    "notes": "R-300: 2015-16 Austrian Cup final, single match: Admira Wacker Modling 0-5 Red Bull Salzburg (19 May 2016 in the match section, 19:30, Worthersee Stadion, Klagenfurt, attendance 10,200, referee Robert Schorgenhofer; the page introduction gives 20 May 2016, a conflict left as printed; the event uses the match-section date). Scorers: Soriano 7', 65', 86'; Keita 28'; Laimer 73' (Salzburg). Half-time score, extra time and shoot-out not printed. Managers: Ernst Baumeister (Admira); Oscar Garcia (Salzburg). Line-ups are not staged: the summary could not label the printed XIs by club directly. Read from offset 120,000 of a 197,481-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170601-austria-austrian-cup-final-2016-17-rapid-wien-red-bull-salzburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-01",
+    "effective": "2017-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170601-austria-austrian-cup-final-2016-17-rapid-wien-red-bull-salzburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Austrian_Cup"
+    ],
+    "notes": "R-300: 2016-17 Austrian Cup final, single match: SK Rapid Wien 1-2 Red Bull Salzburg (1 June 2017, 20:30 CEST, Worthersee Stadion, Klagenfurt, attendance 20,200, referee Markus Hameter). Scorers: Joelinton 56' (Rapid); Hwang Hee-chan 51', Samassekou 85' (Salzburg). Half-time score, extra time and shoot-out not printed. Rapid XI: Tobias Knoflach; Mario Pavelic; Christopher Dibon; Maximilian Wober; Thomas Schrammel; Stefan Schwab; Stephan Auer; Tamas Szanto; Louis Schaub; Thomas Murg; Joelinton. Salzburg XI: Cican Stankovic; Stefan Lainer; Andre Wisdom; Paulo Miranda; Andreas Ulmer; Valentino Lazaro; Konrad Laimer; Diadie Samassekou; Valon Berisha; Hwang Hee-chan; Wanderson. Managers: Goran Djuricin; Oscar Garcia. Read from offset 123,000 of a 203,856-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180509-austria-austrian-cup-final-2017-18-sturm-graz-red-bull-salzburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-09",
+    "effective": "2018-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180509-austria-austrian-cup-final-2017-18-sturm-graz-red-bull-salzburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Austrian_Cup"
+    ],
+    "notes": "R-300: 2017-18 Austrian Cup final, single match: Sturm Graz 1-0 Red Bull Salzburg after extra time (9 May 2018, 13:30, Worthersee Stadion, Klagenfurt, attendance 27,100, referee Harald Lechner). Scorer: Stefan Hierlander 112' (Sturm Graz). Half-time score, line-ups and managers not printed; no shoot-out recorded. Read from offset 133,000 of a 213,551-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150514-denmark-danish-cup-final-2014-15-vestsjaelland-copenhagen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-14",
+    "effective": "2015-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150514-denmark-danish-cup-final-2014-15-vestsjaelland-copenhagen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Danish_Cup"
+    ],
+    "notes": "R-300: 2014-15 Danish Cup final, single match: FC Vestsjaelland 2-3 FC Copenhagen after extra time (14 May 2015, 16:00, Parken, Copenhagen, attendance 24,095, referee Dennis Mogensen). Scorers: Vellios 31', D. Sorensen 88' (Vestsjaelland); Nilsson 46', Sigurdarson 54', Olsen 102' (Copenhagen). Half-time score, shoot-out, line-ups and managers not printed. The page was read only to character 100,000 of 112,285. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160505-denmark-danish-cup-final-2015-16-copenhagen-agf",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-05",
+    "effective": "2016-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160505-denmark-danish-cup-final-2015-16-copenhagen-agf",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Danish_Cup"
+    ],
+    "notes": "R-300: 2015-16 Danish Cup final, single match: Copenhagen 2-1 AGF (5 May 2016, 17:00 CEST, Telia Parken, Copenhagen, attendance 35,828, referee Mads-Kristoffer Kristoffersen). Scorers: Jorgensen 29', Kvist 78' (Copenhagen); Duncan 45' (AGF). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 127,000 of a 207,282-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170525-denmark-danish-cup-final-2016-17-copenhagen-brondby",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-25",
+    "effective": "2017-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170525-denmark-danish-cup-final-2016-17-copenhagen-brondby",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Danish_Cup"
+    ],
+    "notes": "R-300: 2016-17 Danish Cup final, single match: F.C. Copenhagen 3-1 Brondby (25 May 2017, 17:00, Parken Stadion, Copenhagen, attendance 32,140, referee Jens Maae). Scorers: Andreas Cornelius 51' and 85', Federico Santander 83' (Copenhagen); Teemu Pukki 61' (Brondby). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 187,000 of a 267,924-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180510-denmark-danish-cup-final-2017-18-brondby-silkeborg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-10",
+    "effective": "2018-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180510-denmark-danish-cup-final-2017-18-brondby-silkeborg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Danish_Cup"
+    ],
+    "notes": "R-300: 2017-18 Danish Cup final, single match: Brondby IF 3-1 Silkeborg IF (10 May 2018, 12:00, Parken, Copenhagen, attendance 31,027, referee Anders Poulsen). Scorers: Rocker 35', Wilczek 41' and 91' (Brondby); Skhirtladze 33' (Silkeborg). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 156,000 of a 236,089-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20141123-norway-norwegian-cup-final-2014-molde-odd",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-11-23",
+    "effective": "2014-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141123-norway-norwegian-cup-final-2014-molde-odd",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Norwegian_Football_Cup"
+    ],
+    "notes": "R-300: 2014 Norwegian Cup final, single match: Molde 2-0 Odd (23 November 2014, 13:15 CET, Ullevaal Stadion, Oslo, attendance 26,582, referee Dag Vidar Hafsas). Scorers: Fredrik Gulbrandsen 73', Mohamed Elyounoussi 89' (Molde). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 215,000 of a 295,103-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20151122-norway-norwegian-cup-final-2015-rosenborg-sarpsborg-08",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-11-22",
+    "effective": "2015-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151122-norway-norwegian-cup-final-2015-rosenborg-sarpsborg-08",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Norwegian_Football_Cup"
+    ],
+    "notes": "R-300: 2015 Norwegian Cup final, single match: Rosenborg 2-0 Sarpsborg 08 (22 November 2015, 13:15 CET, Ullevaal Stadion, Oslo, attendance 26,507, referee Ken Henry Johnsen). Scorers: Helland 22', Jensen 40' (Rosenborg; Rosenborg's 10th cup title as printed in the infobox). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 212,000 of a 291,881-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20171203-norway-norwegian-cup-final-2017-lillestrom-sarpsborg-08",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-03",
+    "effective": "2017-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171203-norway-norwegian-cup-final-2017-lillestrom-sarpsborg-08",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Norwegian_Football_Cup"
+    ],
+    "notes": "R-300: 2017 Norwegian Cup final, single match: Lillestrom 3-2 Sarpsborg 08 (3 December 2017, 13:15 CET, Ullevaal Stadion, Oslo, attendance 25,091, referee Ola Hobber Nilsen; Lillestrom's 6th cup title as printed). Scorers: Mikalsen 2', Haakenstad 12', Kippe 59' (Lillestrom); Mortensen 24', Kippe 64' (own goal) (Sarpsborg 08, the second as printed with Kippe named for both). Half-time score, extra time, shoot-out, line-ups and managers not printed. Read from offset 192,000 of a 271,185-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150502-poland-polish-cup-final-2014-15-lech-poznan-legia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-02",
+    "effective": "2015-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150502-poland-polish-cup-final-2014-15-lech-poznan-legia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Polish_Cup"
+    ],
+    "notes": "R-300: 2014-15 Polish Cup final, single match: Lech Poznan 1-2 Legia Warsaw (2 May 2015, 16:00 CEST, Stadion Narodowy, Warsaw, attendance 45,322, referee Daniel Stefanski; Legia's record 17th title as printed). Scorers as printed: Jodlowiec 20' (listed as an own goal for Lech), Jodlowiec 30' and Saganowski 54' (Legia); the summary's attribution of the scorers is unclear and is left as printed. Half-time score, extra time and shoot-out not printed. Lech XI: Gostomski; Kedziora; Arajuuri; Kaminski; Douglas; Tralka; Linetty; Kownacki; Hamalainen; Pawlowski; Sadayev. Legia XI: Kuciak; Broz; Rzezniczak; Astiz; Brzyski; Jodlowiec; Vrdoljak; Guilherme; Duda; Kucharczyk; Saganowski. Managers: Maciej Skorza (Lech); Henning Berg (Legia). Read from offset 100,000 of a 185,093-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160502-poland-polish-cup-final-2015-16-lech-poznan-legia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-02",
+    "effective": "2016-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160502-poland-polish-cup-final-2015-16-lech-poznan-legia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Polish_Cup"
+    ],
+    "notes": "R-300: 2015-16 Polish Cup final, single match: Lech Poznan 0-1 Legia Warsaw (2 May 2016, 16:00 CEST, Stadion Narodowy, Warsaw, attendance 48,563, referee Szymon Marciniak). Scorer: Aleksandar Prijovic 69' (Legia). Half-time score, extra time and shoot-out not printed. Lech XI (captain Lukasz Tralka): Jasmin Buric; Tomasz Kedziora; Paulus Arajuuri; Marcin Kaminski; Tamas Kadar; Lukasz Tralka; Abdul Aziz Tetteh; Gergo Lovrencsics; Karol Linetty; Szymon Pawlowski; Dawid Kownacki; manager Jan Urban. Legia XI (captain Michal Pazdan): Arkadiusz Malarz; Artur Jedrzejczyk; Igor Lewczuk; Michal Pazdan; Adam Hlousek; Ondrej Duda; Ariel Borysiuk; Tomasz Jodlowiec; Michal Kucharczyk; Aleksandar Prijovic; Nemanja Nikolic; manager Stanislav Cherchesov. Read from offset 100,000 of a 182,954-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170502-poland-polish-cup-final-2016-17-lech-poznan-arka-gdynia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-02",
+    "effective": "2017-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170502-poland-polish-cup-final-2016-17-lech-poznan-arka-gdynia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Polish_Cup"
+    ],
+    "notes": "R-300: 2016-17 Polish Cup final, single match: Lech Poznan 1-2 Arka Gdynia after extra time (2 May 2017, 16:00 CEST, Stadion Narodowy, Warsaw, attendance 43,760, referee Tomasz Musial). Scorers: Lukasz Tralka 119' (Lech); Rafal Siemaszko 107', Luka Zarandia 111' (Arka). Half-time score and shoot-out not printed. Lech XI: Jasmin Buric; Tomasz Kedziora; Jan Bednarek; Lasse Nielsen; Volodymyr Kostevych; Lukasz Tralka; Maciej Gajos; Darko Jevtic; Radoslaw Majewski; Dawid Kownacki; Marcin Robak. Arka XI: Pavels Steinbors; Tadeusz Socha; Krzysztof Sobieraj; Michal Marcjanik; Marcin Warcholak; Antoni Lukasiewicz; Adam Marciniak; Marcus da Silva; Mateusz Szwoch; Miroslav Bozok; Przemyslaw Trytko. Managers: Nenad Bjelica (Lech); Leszek Ojrzynski (Arka). Read from offset 196,000 of a 275,537-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180502-poland-polish-cup-final-2017-18-arka-gdynia-legia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-02",
+    "effective": "2018-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180502-poland-polish-cup-final-2017-18-arka-gdynia-legia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Polish_Cup"
+    ],
+    "notes": "R-300: 2017-18 Polish Cup final, single match: Arka Gdynia 1-2 Legia Warsaw (2 May 2018, 16:00 CEST, Stadion Narodowy, Warsaw, attendance 47,037, referee Piotr Lasyk; Legia's 19th cup as printed). Scorers as printed: Soldecki 90+9'; Niezgoda 12'; Cafu 29' (club of each not stated in the reading; the result is 1-2). Half-time score, extra time and shoot-out not printed. Managers: Leszek Ojrzynski (Arka); Dean Klafuric (Legia). Line-ups are not staged: the summary's two printed XIs did not match the clubs of the scorers. Read from offset 188,000 of a 267,152-character page. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150503-netherlands-knvb-cup-final-2014-15-groningen-pec-zwolle",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-03",
+    "effective": "2015-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150503-netherlands-knvb-cup-final-2014-15-groningen-pec-zwolle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_KNVB_Cup"
+    ],
+    "notes": "R-300: 2014-15 KNVB Cup final, single match: FC Groningen beat PEC Zwolle (score printed in the reading as 0-2, which lists the club order differently from the winner; Rusnak scored at 64' and 75') on 3 May 2015, 18:00, De Kuip, Rotterdam. Attendance, referee, half-time score, extra time, shoot-out, line-ups and managers not printed in the part read (page read to character 100,000 of 159,888). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-portugal-taca-de-portugal-final-2014-15-sporting-cp-braga",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-portugal-taca-de-portugal-final-2014-15-sporting-cp-braga",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-300: 2014-15 Taca de Portugal final, single match: Sporting CP 2-2 Braga after extra time, Sporting won 3-1 on penalties (31 May 2015, Estadio Nacional, Oeiras). Kick-off, attendance, referee, scorers, line-ups and managers not printed in the part read (page read to character 100,000 of 255,638). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150322-belgium-belgian-cup-final-2014-15-club-brugge-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-03-22",
+    "effective": "2015-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150322-belgium-belgian-cup-final-2014-15-club-brugge-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Belgian_Cup"
+    ],
+    "notes": "R-300: 2014-15 Belgian Cup final, single match: Club Brugge 2-1 Anderlecht (22 March 2015, 18:30 CET, King Baudouin Stadium, Brussels, referee Serge Gumienny; attendance not printed). Scorers: Tom De Sutter 12', Lior Refaelov 90+2' (Club Brugge); Aleksandar Mitrovic 89' (Anderlecht). Half-time score, extra time, shoot-out, line-ups and managers not printed (page read to character 100,000 of 128,794). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150527-czech-republic-czech-cup-final-2014-15-jablonec-slovan-liberec",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-27",
+    "effective": "2015-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150527-czech-republic-czech-cup-final-2014-15-jablonec-slovan-liberec",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Czech_Cup"
+    ],
+    "notes": "R-300: 2014-15 Czech Cup final, single match: Baumit Jablonec 1-1 Slovan Liberec after extra time, Liberec won 3-1 on penalties (27 May 2015 in the match section, the introduction gives 26 May: a conflict left as printed; 18:00, Mestsky stadion, Mlada Boleslav, attendance 4,382, referee Zbynek Proske). Goals as printed: Dolezal 38' and Bakos 86' (the page does not say which side each played for). Half-time score, line-ups and managers not printed (page read to character 100,000 of 100,937). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150520-croatia-croatian-cup-final-2014-15-dinamo-zagreb-rnk-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-croatia-croatian-cup-final-2014-15-dinamo-zagreb-rnk-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Croatian_Football_Cup"
+    ],
+    "notes": "R-300: 2014-15 Croatian Cup final, single match (as printed in the part read): Dinamo Zagreb 0-0 RNK Split after extra time, Dinamo won the shoot-out 4-2 (20 May 2015, 20:00, Stadion Maksimir, Zagreb, attendance 11,124, referee Ivan Bebek). Shoot-out scorers as printed: Angelo Henriquez, Jeremy Taravel, Josip Pivaric, Paulo Machado (Dinamo); Tomislav Barbaric, Antonio Mrsic (Split); Marko Rog and Slavko Blagojevic missed. Half-time score, line-ups and managers not printed (page read to character 100,000 of 107,738). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150520-serbia-serbian-cup-final-2014-15-cukaricki-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-serbia-serbian-cup-final-2014-15-cukaricki-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Serbian_Cup"
+    ],
+    "notes": "R-300: 2014-15 Serbian Cup final, single match: Cukaricki 1-0 Partizan (20 May 2015, 20:30, Stadion Crvena zvezda, Belgrade, attendance 10,000, referee Vlado Glodjovic). Scorer: Slavoljub Srnic 38' (Cukaricki). Half-time score, extra time, shoot-out, line-ups and managers not printed (page read to character 100,000 of 117,951). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-romania-cupa-romaniei-final-2014-15-universitatea-cluj-steaua-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-romania-cupa-romaniei-final-2014-15-universitatea-cluj-steaua-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-300: 2014-15 Cupa Romaniei final, single match: Universitatea Cluj 0-3 Steaua Bucuresti (31 May 2015; the venue line was cut off at 'Buchare', so venue and city are only partly printed). Kick-off, attendance, referee, scorers, line-ups and managers not printed in the part read; no extra time or shoot-out shown (page read to character 100,000 of 153,551). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150520-hungary-magyar-kupa-final-2014-15-ferencvaros-videoton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-hungary-magyar-kupa-final-2014-15-ferencvaros-videoton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Magyar_Kupa"
+    ],
+    "notes": "R-300: 2014-15 Magyar Kupa final, single match: Ferencvarosi TC 4-0 Videoton FC (20 May 2015, 20:00 CEST, Groupama Arena, the city not printed in the final section; the introduction places the final at the Ferenc Puskas Stadium, Budapest; attendance 15,127, referee Zoltan Ivanyi). Scorers: Varga 53', Batik 60', Lamah 68', Szolnoki 86' (own goal, Videoton player) as printed. Half-time score, extra time, shoot-out, line-ups and managers not printed (page read to character 100,000 of 120,364). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-bulgaria-bulgarian-cup-final-2014-15-levski-sofia-cherno-more-varna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-bulgaria-bulgarian-cup-final-2014-15-levski-sofia-cherno-more-varna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Bulgarian_Cup"
+    ],
+    "notes": "R-300: 2014-15 Bulgarian Cup final, single match: Levski Sofia 1-2 Cherno More Varna after extra time (30 May 2015, 20:00 EEST, Lazur Stadium, Burgas, attendance 13,910, referee Ivaylo Stoyanov). Scorers as printed: Anete 72', Bacari 90+2', Coureur 119' (the page does not say which side each belonged to). Half-time score, shoot-out, line-ups and managers not printed (page read to character 100,000 of 137,205). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150520-cyprus-cypriot-cup-final-2014-15-apoel-ael-limassol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-cyprus-cypriot-cup-final-2014-15-apoel-ael-limassol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Cypriot_Cup"
+    ],
+    "notes": "R-300: 2014-15 Cypriot Cup final, single match: APOEL 4-2 AEL Limassol (20 May 2015, 19:00 EET, GSZ Stadium, Larnaca, attendance 10,177, referee Pavel Kralovec of the Czech Republic). Scorers: De Vincenti 31', Efrem 45' and 53', Riise 60' (APOEL); Sema 11', Sielis 90' (AEL). Half-time score, extra time, shoot-out, line-ups and managers not printed (page read to character 100,000). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
   }
 ]
