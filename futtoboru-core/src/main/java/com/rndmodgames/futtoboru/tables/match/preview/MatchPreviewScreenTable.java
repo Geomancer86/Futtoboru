@@ -146,7 +146,6 @@ public class MatchPreviewScreenTable extends VisTable {
             return false;
         }
         showingOpposition = false;
-        Log.info(Log.UI_MENU, "MatchPreview", "Back to the match from the other side");
         updateDynamicComponents();
         return true;
     }
@@ -562,7 +561,6 @@ public class MatchPreviewScreenTable extends VisTable {
         confirm.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                Log.info(Log.UI_MENU, "MatchPreview", "Orders to the captain confirmed: " + sheet);
                 CaptainOrders.confirm(sheet, match);
                 ordersOpen = false;
                 updateDynamicComponents();
@@ -623,7 +621,6 @@ public class MatchPreviewScreenTable extends VisTable {
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    Log.info(Log.UI_MENU, "MatchPreview", "Word to the men: " + kind);
                     if (DressingRoomWord.choose(match, mine, kind)) {
                         wordOpen = false;
                         updateDynamicComponents();
@@ -679,7 +676,6 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     private void openStep(MatchHub.Step step) {
-        Log.info(Log.UI_MENU, "MatchPreview", "Hub step " + step);
         MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
         if (step == MatchHub.Step.CAPTAIN_ORDERS) {
             ordersOpen = !ordersOpen; // MD-01c: the card opens in place; a second press folds it
@@ -855,7 +851,6 @@ public class MatchPreviewScreenTable extends VisTable {
                 b.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
-                        Log.info(Log.UI_MENU, "MatchPreview", "Sent " + o.role() + " to watch " + other.getName());
                         if (OppositionWatch.send(save, mine, match, o.key(), save.getGameDate(),
                                 Futtoboru.randomOf(game)) != null) {
                             updateDynamicComponents();
@@ -925,8 +920,6 @@ public class MatchPreviewScreenTable extends VisTable {
                 b.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
-                        Log.info(Log.UI_MENU, "MatchPreview", "Sent " + who.role() + " ahead to watch "
-                                + o.opponent().getName());
                         if (OppositionWatch.send(save, mine, o.ours(), who.key(), save.getGameDate(),
                                 Futtoboru.randomOf(game)) != null) {
                             updateDynamicComponents();
@@ -999,7 +992,6 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /** MD-01e: remembers {@code mode} and plays the match that way (the top bar's Match Result reads the choice). */
     private void follow(GameOptions.FollowMode mode) {
-        Log.info(Log.UI_MENU, "MatchPreview", "Play match, follow: " + mode);
         if (game.preferences != null) {
             game.preferences.updateFollowMode(mode);
         } else {

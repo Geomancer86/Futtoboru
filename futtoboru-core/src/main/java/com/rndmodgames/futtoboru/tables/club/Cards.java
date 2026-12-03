@@ -7,7 +7,6 @@ import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.screens.MenuScreen;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 
@@ -121,7 +120,6 @@ public final class Cards {
             skin = ShellSkin.acquire();
             return skin.badge(MenuScreen.initials(clubName), skin.headingStyle, size);
         } catch (RuntimeException | LinkageError e) {
-            Log.info(Log.UI_CLUB, "Cards", "No badge: " + e.getMessage());
             return null;
         } finally {
             if (skin != null) {

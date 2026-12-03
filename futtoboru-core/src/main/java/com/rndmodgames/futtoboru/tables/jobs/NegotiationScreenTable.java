@@ -23,7 +23,6 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -169,8 +168,6 @@ public class NegotiationScreenTable extends VisTable {
             info(stage, LanguageModLoader.getValue("jobs_counter_rejected_title"),
                     LanguageModLoader.format("jobs_counter_rejected_text", terms,
                             LanguageModLoader.getValue(jobManager.lastCounterWhy())));
-        } else {
-            Log.info(Log.UI_JOBS, "NegotiationScreenTable", "Counter-offer could not be made");
         }
         backToOffers();
     }

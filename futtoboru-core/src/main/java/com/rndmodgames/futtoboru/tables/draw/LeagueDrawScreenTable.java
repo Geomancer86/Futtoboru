@@ -24,7 +24,6 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * League Draw Screen Table v1.0
@@ -299,48 +298,30 @@ public class LeagueDrawScreenTable extends VisTable {
      */
     private void markDrawMessageAsComplete() {
         if (currentGame == null || currentGame.getAllMessages() == null) {
-            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: ERROR - currentGame or getAllMessages is null");
             return;
         }
-        
-        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Searching for draw message to mark as complete...");
-        Log.info(Log.UI_DRAW, "Total messages: " + currentGame.getAllMessages().size());
-        
+
         // Find the draw message and mark it as read and non-mandatory
-        boolean found = false;
         for (com.rndmodgames.futtoboru.data.Message message : currentGame.getAllMessages()) {
             if (message != null) {
                 String messageType = message.getMessageType();
                 boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
-                
-                Log.info(Log.UI_DRAW, "Checking message: Type=" + messageType + ", Mandatory=" + isMandatory + 
-                                 ", Read=" + message.getIsRead() + ", Title=" + message.getTitle());
-                
-                if (messageType != null && 
+
+                if (messageType != null &&
                     (messageType.equals("LEAGUE_DRAW") || 
                      messageType.equals("FIXTURE_DRAW")) &&
                     isMandatory) {
                     
                     message.setIsRead(true);
                     message.setIsMandatory(false);  // No longer blocks time advancement
-                    found = true;
-                    
-                    Log.info(Log.UI_DRAW, "========================================");
-                    Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Marked draw message as complete!");
-                    Log.info(Log.UI_DRAW, "Message ID: " + message.getId());
-                    Log.info(Log.UI_DRAW, "Message Title: " + message.getTitle());
-                    Log.info(Log.UI_DRAW, "IsRead: " + message.getIsRead());
-                    Log.info(Log.UI_DRAW, "IsMandatory: " + message.getIsMandatory());
-                    Log.info(Log.UI_DRAW, "========================================");
-                    
+
                     // Create post-draw message with league info
                     createPostDrawMessage(selectedLeague);
                     
                     // Update UI button state by triggering getNextGameAction check
                     if (game != null && game.getGameEngine() != null) {
                         // Force refresh of button state
-                        int nextAction = game.getGameEngine().getNextGameAction();
-                        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Next game action after marking complete: " + nextAction);
+                        game.getGameEngine().getNextGameAction();
                     }
                     
                     // Update top menu button immediately
@@ -349,22 +330,13 @@ public class LeagueDrawScreenTable extends VisTable {
                         com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable topMenu = 
                             menuManager.getTopMenu();
                         if (topMenu != null) {
-                            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Refreshing top menu button state");
                             topMenu.setMainContainerButton();
-                        } else {
-                            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - topMenu is null, button state may not refresh");
                         }
-                    } else {
-                        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - menuManager is null, button state may not refresh");
                     }
                     
                     break;
                 }
             }
-        }
-        
-        if (!found) {
-            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - No mandatory draw message found to mark as complete!");
         }
     }
     
@@ -421,8 +393,6 @@ public class LeagueDrawScreenTable extends VisTable {
         
         // Deliver immediately
         messageManager.deliverMessage(postDrawMessage);
-        
-        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Created post-draw message with " + totalFixtures + " fixtures");
     }
 }
 
