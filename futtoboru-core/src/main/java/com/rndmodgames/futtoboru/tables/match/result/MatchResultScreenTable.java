@@ -705,9 +705,17 @@ public class MatchResultScreenTable extends VisTable {
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
         this.add(goalsTable(report)).padTop(UiTheme.space("xs")).row();
 
-        // F-06: the ratings of both XIs, the man of the match highlighted
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_ratings_heading"))).width(column).padTop(UiTheme.space("md")).row();
-        this.add(ratingsTable(match)).padTop(UiTheme.space("xs")).row();
+        // F-06: the ratings of both XIs, the man of the match highlighted. STAT-01: a match with stored events shows
+        // each man's count from its log beside his mark instead; an instant match keeps the ratings alone
+        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats men =
+                com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.of(match);
+        if (men == null) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_ratings_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(ratingsTable(match)).padTop(UiTheme.space("xs")).row();
+        } else {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_men_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(MenCountTable.of(game, match, homeClub, awayClub, men)).width(column).padTop(UiTheme.space("xs")).row();
+        }
 
         // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
         // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
@@ -734,6 +742,15 @@ public class MatchResultScreenTable extends VisTable {
         paragraph.setWrap(true);
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        // STAT-01: the reporter's count of the men (most shots, the busiest keeper, balls won, passes found)
+        String count = men == null ? null : MenCountTable.reportLine(game.getSession().getGame(), match, men);
+        if (count != null) {
+            VisLabel countLine = new VisLabel(count);
+            countLine.setName(MenCountTable.REPORT_NAME);
+            countLine.setWrap(true);
+            countLine.setAlignment(Align.left);
+            reportTable.add(countLine).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        }
         // REF-01: who refereed and stood as umpires, and how the referee ruled on the disputed goal the report tells
         VisLabel officials = new VisLabel(OfficialsText.reportSentence(
                 MatchOfficials.of(game.getSession().getGame(), match), homeClub.getName(), awayClub.getName(),
