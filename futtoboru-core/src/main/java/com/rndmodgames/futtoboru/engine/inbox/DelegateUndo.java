@@ -22,7 +22,8 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
  * <p>What can be undone, by the category's rule ({@code inbox/delegation.json}):
  * <ul>
  * <li><b>Recruitment</b>: the men he added or let go return to the letter, while each is still to be had (not signed
- * by a club or gone from the pools).</li>
+ * by a club or gone from the pools). DEL-01d: only his men; a man the secretary answered by hand first keeps that
+ * answer.</li>
  * <li><b>Trainer applicants, declined</b>: the letter is open again while the search waits and a man is still free.
  * An <b>engaged</b> trainer has the club's word: not undone.</li>
  * <li><b>Friendly invitations</b>: the other club has his answer (an accepted match is on the calendar).</li>
@@ -120,7 +121,7 @@ public final class DelegateUndo {
         DataRecord rule = DelegationCatalog.ruleFor(letter);
         if (rule != null && "recruitment".equals(DelegationCatalog.idOf(rule))) {
             for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
-                if (settled(e) && Shortlists.man(game, e.getPlayer()) != null) {
+                if (settledByHim(letter, e) && Shortlists.man(game, e.getPlayer()) != null) {
                     e.setStatus(ShortlistEntry.OFFERED);
                 }
             }
@@ -134,6 +135,9 @@ public final class DelegateUndo {
         letter.setHandledWhy(null);
         letter.setHandledOn(null);
         letter.setHandledWeighed(null);
+        letter.setHandledMen(null);
+        letter.setHandledMark(null);
+        letter.setHandledVerdict(null);
         letter.setDelegationTakenBack(Boolean.TRUE);
         Log.info(Log.ENGINE_GAME, "DelegateUndo", "the secretary took \"" + letter.getTitle() + "\" back from the "
                 + who);
@@ -144,10 +148,22 @@ public final class DelegateUndo {
         return e != null && (ShortlistEntry.LISTED.equals(e.getStatus()) || ShortlistEntry.IGNORED.equals(e.getStatus()));
     }
 
+    /**
+     * DEL-01d: true when the delegate settled this man: a man the secretary answered by hand before he handed the
+     * letter over keeps the secretary's answer. A letter answered before the men were kept falls back to every
+     * settled man.
+     */
+    private static boolean settledByHim(Message letter, ShortlistEntry e) {
+        if (!settled(e)) {
+            return false;
+        }
+        return letter.getHandledMen() == null || letter.getHandledMen().contains(e.getPlayer());
+    }
+
     /** @return true when at least one man the delegate settled is still to be had (in the pools, unsigned) */
     private static boolean anyManToHave(SaveGame game, Message letter) {
         for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
-            if (settled(e) && Shortlists.man(game, e.getPlayer()) != null) {
+            if (settledByHim(letter, e) && Shortlists.man(game, e.getPlayer()) != null) {
                 return true;
             }
         }

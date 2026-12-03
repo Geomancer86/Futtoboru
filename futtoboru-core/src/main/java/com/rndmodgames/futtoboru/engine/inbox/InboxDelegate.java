@@ -270,8 +270,11 @@ public final class InboxDelegate {
         }
         Choice c = s.choose(game, club, delegate, letter, root);
         List<Weighed> weighed = s.weigh(game, club, delegate, letter, root, c); // DEL-01c: before the answer lands
+        List<Long> offered = DelegateTrust.offeredMen(game, letter); // DEL-01d: the men his answer settles
+        Integer mark = DelegateTrust.markOf(game, letter); // DEL-01d: what his answer is judged against later
         s.apply(game, club, letter, c, root, messages);
         stamp(letter, delegate, c);
+        DelegateTrust.kept(game, club, letter, c, offered, mark);
         letter.setHandledOn(game.getGameDate());
         List<String> stored = new ArrayList<>();
         for (Weighed w : weighed) {

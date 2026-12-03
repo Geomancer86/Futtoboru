@@ -44,10 +44,12 @@ public final class DeskRows {
      * @param byHim    letters of this kind answered by a delegate this month
      * @param byYou    letters of this kind answered by the secretary himself this month
      * @param eligible the men the data lets him hand it to, in the club's observer order
+     * @param trustWhy DEL-01d: why the secretary sees the delegate's judging so (a {@link WhyLine} spec, "His last
+     *                 three signings all held their places"), null when nothing of his has been judged yet
      */
     public record Row(String ruleId, String scope, String key, String categoryKey, Observer delegate,
             PerceptionStars.Rating judging, DelegationPolicy policy, boolean lapsed, int byHim, int byYou,
-            List<Observer> eligible) {
+            List<Observer> eligible, String trustWhy) {
     }
 
     private DeskRows() {
@@ -78,9 +80,12 @@ public final class DeskRows {
             DelegationPolicy policy = InboxDelegate.policyFor(game, club, scope, key);
             Observer delegate = policy != null ? resolve(policy, eligible) : null;
             int[] counts = counts(game, club, rule, today);
-            out.add(new Row(DelegationCatalog.idOf(rule), scope, key, categoryKey(key), delegate,
-                    delegate != null ? judging(delegate, DelegationCatalog.idOf(rule)) : PerceptionStars.NONE, policy,
-                    policy != null && delegate == null, counts[0], counts[1], eligible));
+            String id = DelegationCatalog.idOf(rule);
+            out.add(new Row(id, scope, key, categoryKey(key), delegate,
+                    delegate != null ? judging(game, club.getId(), delegate, id) : PerceptionStars.NONE, policy,
+                    policy != null && delegate == null, counts[0], counts[1], eligible,
+                    delegate != null ? DelegateTrust.why(DelegateTrust.recent(game, club.getId(), delegate, id))
+                            : null));
         }
         return out;
     }
@@ -109,6 +114,18 @@ public final class DeskRows {
      *         craft; men: his whole eye), a range as wide as the secretary's acquaintance with him
      */
     public static PerceptionStars.Rating judging(Observer man, String ruleId) {
+        return judging(man, ruleId, DelegateTrust.Drift.NONE);
+    }
+
+    /**
+     * DEL-01d: as {@link #judging(Observer, String)}, after the trust drift of his record for that kind at his club:
+     * picks that turned out well narrow the range, poor ones widen it and pull it down ({@link DelegateTrust#drift}).
+     */
+    public static PerceptionStars.Rating judging(SaveGame game, Long clubId, Observer man, String ruleId) {
+        return judging(man, ruleId, DelegateTrust.drift(DelegateTrust.recent(game, clubId, man, ruleId)));
+    }
+
+    static PerceptionStars.Rating judging(Observer man, String ruleId, DelegateTrust.Drift drift) {
         StaffJudgement j = man != null ? man.judgement() : null;
         if (j == null) {
             return PerceptionStars.NONE;
@@ -118,7 +135,8 @@ public final class DeskRows {
             case "trainer-applicants" -> j.getPhysical();
             default -> (j.getPhysical() + j.getTechnical() + j.getMental() + j.getKeeper()) / 4f;
         };
-        float half = Observers.TRAINER.equals(man.role()) ? TRAINER_HALF : COMMITTEE_HALF;
+        float half = DelegateTrust.half(Observers.TRAINER.equals(man.role()) ? TRAINER_HALF : COMMITTEE_HALF, drift);
+        centre = Math.max(Perception.MIN, centre - (drift != null ? drift.shift() : 0f));
         float lo = Math.max(Perception.MIN, centre - half);
         float hi = Math.min(Perception.MAX, centre + half);
         return PerceptionStars.of(Perception.seen(lo, hi, centre));

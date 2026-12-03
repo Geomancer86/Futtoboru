@@ -26,6 +26,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Group;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.inbox.DelegateTrust;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -59,7 +61,8 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * DEL-01c (docs/design/INBOX_DELEGATION.md §7, §6.4): headless on the v0.6.1 autumn save, at 1280x720 and 2560x1440:
  * the secretary's-desk overview builds and fits, a "Hand to" button sets the standing order and "Answer them myself"
  * revokes it; on a letter the trainer answered, "Why he chose" opens the options he weighed, and "Answer it myself
- * instead" takes the answer back so the letter waits for the secretary's own buttons again.
+ * instead" takes the answer back so the letter waits for the secretary's own buttons again. DEL-01d: the trust why line
+ * under a delegate's stars and his eye in the letter's picker.
  */
 @Tag("slow")
 class DeskOverviewScreenTest {
@@ -115,6 +118,7 @@ class DeskOverviewScreenTest {
     @AfterEach
     void clearPolicies() {
         game.getDelegationPolicies().clear();
+        game.getDelegateRecords().clear();
     }
 
     @AfterAll
@@ -229,6 +233,40 @@ class DeskOverviewScreenTest {
                 stage.dispose();
             }
         }
+    }
+
+    /** DEL-01d: the delegate's run of good picks shows as the one-line why under his stars, and fits */
+    @Test
+    void theTrustWhyLineShowsUnderHisStarsAtBothSizes() {
+        Club mine = game.getCurrentClub();
+        Observer trainer = trainer(mine);
+        InboxDelegate.setPolicy(game, mine, DelegationPolicy.SCOPE_CATEGORY, "RECRUITMENT", trainer,
+                game.getGameDate());
+        for (int i = 0; i < 3; i++) {
+            DelegateTrust.note(game, mine.getId(), DelegateTrust.keyOf(trainer), "recruitment", DelegateTrust.HELD);
+        }
+        for (int[] size : SIZES) {
+            Stage stage = stageOf(size);
+            try {
+                DeskOverview desk = new DeskOverview(game, root);
+                desk.setWidth(stage.getWidth());
+                stage.addActor(desk);
+                stage.act(0f);
+                desk.layout();
+                Label why = (Label) deepFind(desk, DeskOverview.TRUST_NAME + "recruitment");
+                assertNotNull(why, "the why line on the recruitment row");
+                assertEquals("His last three signings all held their places.", why.getText().toString());
+                assertNull(deepFind(desk, DeskOverview.TRUST_NAME + "friendly-invitation"), "none where nobody answers");
+                assertTrue(desk.getMinWidth() <= stage.getWidth() + 1, size[0] + "x" + size[1] + ": fits");
+            } finally {
+                stage.dispose();
+            }
+        }
+        // the letter's picker shows the same eye for the kind
+        Message letter = candidateLetter(mine, trainer);
+        VisTable picker = InboxDelegationActions.of(game, letter, root, () -> {
+        });
+        assertNotNull(deepFind(picker, InboxDelegationActions.EYE_NAME + trainer.key()), "his eye in the picker");
     }
 
     // ------------------------------------------------------------------------------------------------ helpers

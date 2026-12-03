@@ -282,6 +282,12 @@ playtest — without needing a new judgement model for discipline or unrest.
    spread already widens with distance.
 10. Delegation **trust drift**: a delegate who picks well narrows the player's view of his judging stars over a season
     (he reads his own man closely), and a run of poor picks widens it — ties into `Perception` exposure.
+    **DEL-01d built** it: the day step `inbox.trust` (`DelegateTrust.daily`) judges each delegated letter once when its
+    outcome is plain (a signing who holds a place / is released or never plays; a repeat offence or a clean spell; the
+    supporters' mood after a petition answer; an unhappy man staying or leaving; the engaged trainer's points share).
+    Outcomes go to a per-club, per-delegate, per-kind `DelegateRecord` (optional save list, newest six kept); good ones
+    narrow his judging range on the Desk, the Responsibilities card and the "Hand to" picker, poor ones widen it and pull
+    it down (`placeholder`, D30); the Desk row adds the one-line why. The undo now puts back only the men he settled.
 
 ## 11. Decisions for the producer (recommended defaults)
 
