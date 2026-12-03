@@ -228,9 +228,9 @@ public final class FrameProfile implements DrawObserver {
     /** The group of a pass by its class name. */
     public static String groupOf(String passName) {
         return switch (passName) {
-            case "SkylinePass", "PitchPass", "MarksPass", "ShadowPass", "TouchlinePass.Buildings" -> PITCH;
-            case "CrowdPass", "CrowdPass.Near" -> CROWD;
-            case "TouchlinePass", "ActorPass" -> ACTORS;
+            case "SkylinePass", "PitchPass", "MarksPass", "ShadowPass", "TouchlinePass.Buildings", "StandsPass" -> PITCH;
+            case "CrowdPass", "CrowdPass.Near", "StandsPass.Near" -> CROWD;
+            case "TouchlinePass", "StandsPass.Front", "ActorPass" -> ACTORS;
             case "LabelPass", "WeatherPass", "FogPass" -> OVERLAYS;
             default -> OTHER;
         };
