@@ -1,0 +1,40 @@
+{
+  "id": "1894-95",
+  "name": "1894-95 Season",
+  "description": "ROLL-TESTS fixture: a staged season whose cup edition carries a small invented entry format (placeholder).",
+  "start": "1894-04-01T04:00:00",
+  "sources": [
+    "fixture (invented for the rollover test)"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "fa-cup-1894-95",
+      "competition": "fa-cup",
+      "name": "1894-95 FA Cup",
+      "participants": [
+        "everton",
+        "preston-north-end"
+      ],
+      "sources": [
+        "fixture (invented for the rollover test)"
+      ],
+      "format": {
+        "qualifyingRounds": 1,
+        "properClubs": 8,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": false,
+          "count": 0,
+          "confidence": "placeholder"
+        },
+        "sources": [
+          "fixture (invented for the rollover test)"
+        ]
+      }
+    }
+  ]
+}
