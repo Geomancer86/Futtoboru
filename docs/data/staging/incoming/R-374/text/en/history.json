@@ -1,0 +1,645 @@
+{
+  "club": {
+    "johor-darul-tazim": {
+      "hook": "The Southern Tigers of Johor Bahru, Malaysian champions every year from 2014.",
+      "history": [
+        "Founded in 1972 in Pasir Gudang as PKENJ FC, the club was taken over by Johor Corporation in 1996 and became Johor Darul Ta'zim in 2013.",
+        "It won its first league title in 2014 and by 2026 had won twelve in a row, playing at the 40,000-seat Sultan Ibrahim Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Johor_Darul_Ta'zim_F.C."
+      ]
+    },
+    "gol-gohar-sirjan": {
+      "hook": "An Iranian club from Sirjan, owned by a mining company, that won the Azadegan League in 2018-19.",
+      "history": [
+        "The Gol Gohar company founded the club in 1988, and the Gol Gohar Sirjan Sports Club was formally established in 1997.",
+        "It first reached the Azadegan League in 2007, won it in 2018-19 and moved up to the Persian Gulf Pro League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gol_Gohar_Sirjan_F.C."
+      ]
+    },
+    "chadormalou-ardakan": {
+      "hook": "An Iranian club from Ardakan founded in 2021 that reached the top flight in 2024.",
+      "history": [
+        "Chadormalou bought Qashqai F.C. in 2021 and took over its Azadegan League place.",
+        "It finished seventh in its first season and won promotion to the Persian Gulf Pro League on 10 June 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chadormalou_Ardakan_S.C."
+      ]
+    },
+    "fajr-sepasi": {
+      "hook": "A Shiraz club founded in 1988 that won the Hazfi Cup in 2000-01.",
+      "history": [
+        "Founded as Behzad and later named after the war dead Majid Sepasi, it was bought by Sepah Pasdaran in 1991.",
+        "It won the Azadegan League in 2020-21 and again in 2024-25 and plays at the Pars Shiraz Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fajr_Sepasi_Shiraz_F.C."
+      ]
+    },
+    "kheybar-khorramabad": {
+      "hook": "An Iranian club from Khorramabad, established in 1984.",
+      "history": [
+        "It won the Azadegan League in 2023-24 and reached the Hazfi Cup final in 1986-87.",
+        "As of 2025 it plays in the Persian Gulf Pro League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Kheybar_Khorramabad"
+      ]
+    },
+    "paykan-fc": {
+      "hook": "A car-maker's club from Tehran, founded in 1967 by Mahmoud Khayami.",
+      "history": [
+        "Backed by the Iran Khodro factory, it won the Tehran City League in 1969 and the Iran Championship Cup in 1968.",
+        "It was dissolved in 1970 after trouble between players and management and plays at the Shahid Dastgerdi Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paykan_F.C."
+      ]
+    },
+    "shams-azar": {
+      "hook": "A club from Qazvin founded in 2012 that won the Azadegan League in 2022-23.",
+      "history": [
+        "It bought the licence of Kaveh F.C. in September 2012 to enter the 2013-14 Iranian 2nd Division.",
+        "In its first Persian Gulf League season it finished eighth."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shams_Azar_F.C."
+      ]
+    },
+    "aluminium-arak": {
+      "hook": "An Arak club founded in 2001 and owned by the Iranian Aluminium Company.",
+      "history": [
+        "It has carried six names, from PAS Arak to Shahrdari Arak and back to Aluminium Arak in 2014.",
+        "It won League 2 in 2014-15 and finished second in the Azadegan League in 2019-20."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aluminium_Arak_F.C."
+      ]
+    },
+    "mes-rafsanjan": {
+      "hook": "A copper-industry club from Rafsanjan, founded in 1995.",
+      "history": [
+        "It reached the Hazfi Cup semi-final in 2008-09 after beating Foolad and Esteghlal.",
+        "It won the Azadegan League in 2019-20, was promoted in 2020 and was Hazfi Cup runner-up in 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mes_Rafsanjan_F.C."
+      ]
+    },
+    "fc-qizilqum-zarafshon": {
+      "hook": "A mining-town club founded in 1967 as Progress, third in the Uzbek League in 2002.",
+      "history": [
+        "It debuted in the Uzbek League in 2000 and finished eleventh.",
+        "Its best finish was third in 2002, behind runners-up Neftchi Fergana."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Qizilqum_Zarafshon"
+      ]
+    },
+    "fc-andijon": {
+      "hook": "An Andijan club that won the Uzbekistan Cup for the first time in 2024.",
+      "history": [
+        "Formed in 1964 as Spartak, it has also been Andijanez, Navruz and Andijan UzDaewoo Auto.",
+        "The 2024 Cup win, 3-2 over Navbahor, took it into the 2025-26 AFC Champions League Two."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Andijon"
+      ]
+    },
+    "xorazm-fk-urganch": {
+      "hook": "A club from Urgench in Khorezm, in the Uzbek top flight since 1994.",
+      "history": [
+        "It began as Jaykhun in 1989, replacing Khanki in the Soviet Second League.",
+        "As Dynamo it won the Khorazm Region championship in 1993 and became the region's first Pro League club in 1994."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Khorazm"
+      ]
+    },
+    "fc-bunyodkor": {
+      "hook": "A Tashkent club founded in 2005 that won five Uzbek League titles.",
+      "history": [
+        "It won the First League at its first attempt in 2006 and was runner-up in its first top-flight season.",
+        "It reached the 2008 AFC Champions League semi-final and plays at the 34,000-seat Bunyodkor Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Bunyodkor"
+      ]
+    },
+    "fc-kokand-1912": {
+      "hook": "A club from Kokand, founded in 1912 as what its page calls Central Asia's first football team.",
+      "history": [
+        "It entered the Uzbekistan Higher League in 1992 as Temiryulchi.",
+        "After not existing in 2010-2011 it was revived in 2012 as Kokand 1912."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kokand_1912"
+      ]
+    },
+    "fc-mashal": {
+      "hook": "A club from Mubarek whose best Uzbek League finish is second place in 2005.",
+      "history": [
+        "It joined the Uzbekistan First League in 1993 and went up after the 1994 season.",
+        "It was relegated after 2012 and came back in 2013, playing at the 11,000-seat Bahrom Vafoev Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Mash'al"
+      ]
+    },
+    "al-shahaniya-sc": {
+      "hook": "A Qatari club from Al-Shahaniya, founded in 1996 as Al-Nasr.",
+      "history": [
+        "It moved to Al-Shahaniya in 2001, where it got its own stadium and headquarters.",
+        "It was renamed Al Shahaniya in 2004 to better represent the region."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Shahaniya_SC"
+      ]
+    },
+    "umm-salal-sc": {
+      "hook": "A Qatari club formed in 1979 as Al-Tadamun, winner of the Emir of Qatar Cup in 2008.",
+      "history": [
+        "It was reformed in 1996 and renamed Umm Salal in 2004.",
+        "It reached the Qatar Stars League for 2006-07 and won the Qatari Stars Cup in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Umm_Salal_SC"
+      ]
+    },
+    "ajman-club": {
+      "hook": "An Ajman club formed in 1974 by merging three local sides, winner of the UAE President Cup in 1983-84.",
+      "history": [
+        "Al Shoala, Al Hilal and Al Nasr joined to form it on 5 November 1974.",
+        "It won the second division in 2010-11 and 2016-17 and plays at Ajman Stadium (5,141)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ajman_Club"
+      ]
+    },
+    "khor-fakkan-club": {
+      "hook": "A Khor Fakkan club founded in 1981 as Al Khaleej, winner of the UAE Federation Cup in 1993-94.",
+      "history": [
+        "It was rebranded Khorfakkan in June 2017 with a new name and logo.",
+        "It won the UAE Division One in 2018-19 and returned to the top flight in 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khor_Fakkan_Club"
+      ]
+    },
+    "es-zarzis": {
+      "hook": "A club from Zarzis in southern Tunisia, founded in 1934 and Tunisia Cup winner in 2005.",
+      "history": [
+        "Haj Ali Bouchhioua founded it in 1934 and its colours are yellow, red and black.",
+        "It plays in the Tunisian Ligue Professionnelle 1 at the Abdessalam Kazouz Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ES_Zarzis"
+      ]
+    },
+    "es-metlaoui": {
+      "hook": "A mining-town club from Métlaoui, founded in 1950, known as the Lions of the Mines.",
+      "history": [
+        "Its colours are red and yellow.",
+        "It won the Tunisian Ligue Professionnelle 2 in 2013."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ES_Métlaoui"
+      ]
+    },
+    "js-el-omrane": {
+      "hook": "A Tunis club founded in 1943 that reached the Tunisian top flight for the first time in 2024.",
+      "history": [
+        "It topped Ligue Professionnelle 2 Group A in 2023-24.",
+        "It beat Espérance de Zarzis 2-1 in the Ligue 2 final on 28 June 2024 and plays at the Chedly Zouiten Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JS_El_Omrane"
+      ]
+    },
+    "as-marsa": {
+      "hook": "A La Marsa club founded in 1939 as Club Musulman, five times Tunisian Cup winner.",
+      "history": [
+        "It won the Cup in 1961, 1977, 1984, 1990 and 1994 and the League Cup in 2007.",
+        "It was promoted from Ligue 2 in 2025 and plays at the Abdelaziz Chtioui Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Marsa"
+      ]
+    },
+    "ca-bizertin": {
+      "hook": "A Bizerte club founded in 1928, four times Tunisian champion and 1988 African Cup Winners' Cup winner.",
+      "history": [
+        "It was the first Tunisian club to win an African trophy.",
+        "It won the league in 1944-45, 1945-46, 1948-49 and 1983-84 and plays at the 15 October Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CA_Bizertin"
+      ]
+    },
+    "js-kairouan": {
+      "hook": "A Kairouan club founded in 1942 that won its only Tunisian championship in 1976-77.",
+      "history": [
+        "It formed the year after Stade Kairouanais dissolved.",
+        "It was relegated in 2020-21, returned for 2025-26 and went down again after finishing 14th."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JS_Kairouan"
+      ]
+    },
+    "as-soliman": {
+      "hook": "A Soliman club founded in 1960 that reached the Tunisian top flight in 2018-19.",
+      "history": [
+        "It won promotion by finishing first in Group A of 2018-19.",
+        "Its best league finish is fourth in 2020-21 and it plays at the 3,000-seat Soliman Municipal Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Soliman"
+      ]
+    },
+    "as-gabes": {
+      "hook": "A Gabès club founded in 1978, in red and black.",
+      "history": [
+        "It plays in the Tunisian Ligue Professionnelle 1.",
+        "Its home is the Gabès Municipal Stadium, which holds 15,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Gabès"
+      ]
+    },
+    "js-saoura": {
+      "hook": "A Béchar club re-established in 2008 that was Algerian Ligue 1 runner-up in 2015-16 and 2017-18.",
+      "history": [
+        "It started in the Bechar Regional League and rose through the divisions to Ligue 1 in 2012-13.",
+        "It was the first club from the southwest in the Algerian top flight."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JS_Saoura"
+      ]
+    },
+    "olympique-akbou": {
+      "hook": "An Akbou club founded in 1936 that reached the Algerian top flight in 2024.",
+      "history": [
+        "It was bought by Karim Takka in 2018 and climbed five divisions in six years.",
+        "It won Ligue 2 in 2023-24 and was promoted to Ligue 1 on 11 May 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympique_Akbou"
+      ]
+    },
+    "usm-khenchela": {
+      "hook": "A Khenchela club founded in 1943 that returned to the Algerian top flight in 2022 after almost 50 years.",
+      "history": [
+        "It was promoted to Ligue 2 on 5 August 2020.",
+        "It reached Ligue 1 on 21 May 2022 and plays at the Amar Hamam Stadium, its home since 1962."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/USM_Khenchela"
+      ]
+    },
+    "es-ben-aknoun": {
+      "hook": "An Algiers club founded in 1935 that first reached the Algerian top flight in 2023.",
+      "history": [
+        "It was promoted to Ligue 2 in August 2020 and to Ligue 1 in June 2023.",
+        "It went down in June 2024 and came back in April 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ES_Ben_Aknoun"
+      ]
+    },
+    "cs-constantine": {
+      "hook": "A Constantine club founded in 1898 as Iqbal Association, Algerian champion in 1996-97 and 2017-18.",
+      "history": [
+        "It was Chabab Mécanique de Constantine from 1977 to 1987.",
+        "It plays at the 22,968-seat Chahid Hamlaoui Stadium, opened in 1976."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Constantine"
+      ]
+    },
+    "mb-rouissat": {
+      "hook": "A club from Rouissat in Ouargla Province, founded in 1964.",
+      "history": [
+        "It returned to Ligue 2 in June 2024 after twenty years.",
+        "On 17 May 2025 it won promotion to Ligue 1 for the first time."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MB_Rouissat"
+      ]
+    },
+    "aso-chlef": {
+      "hook": "A Chlef club founded in 1947 by the city's Algerian Muslim community, Algerian champion in 2010-11.",
+      "history": [
+        "It began as Association Sportive d'Orléansville and was Asnam Sportive Olympique after 1962.",
+        "Its first title was the 2005 Algerian Cup, and it won the league in 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASO_Chlef"
+      ]
+    },
+    "paradou-ac": {
+      "hook": "An Algiers club founded in 1994 by a group of friends, a top-flight side for nine seasons from 2017.",
+      "history": [
+        "Its first match was a 3-2 Wilaya Cup win in September 1994.",
+        "It won Ligue 2 in 2016-17 and was relegated in May 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paradou_AC"
+      ]
+    },
+    "es-mostaganem": {
+      "hook": "A Mostaganem club founded in 1940 that returned to Algerian Ligue 1 in 2024 after 25 years.",
+      "history": [
+        "It was twice Algerian Cup runner-up, in 1962-63 and 1964-65.",
+        "It won Ligue 2 in 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ES_Mostaganem"
+      ]
+    },
+    "mc-el-bayadh": {
+      "hook": "An El Bayadh club founded in 1936 as Mouloudia Club Gereyville.",
+      "history": [
+        "It was promoted to Ligue 2 on 30 June 2021.",
+        "It reached Ligue 1 on 21 May 2022 and plays at the 15,000-seat Zakaria Medjdoub Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MC_El_Bayadh"
+      ]
+    },
+    "pt-prachuap": {
+      "hook": "A Prachuap Khiri Khan club founded in 2009 that won the Thai League Cup in 2019.",
+      "history": [
+        "It won the Southern Region of Regional League Division 2 in 2014 and went up to the second tier.",
+        "In 2019 it beat Buriram United on penalties for its first major honour."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PT_Prachuap_F.C."
+      ]
+    },
+    "rayong-fc": {
+      "hook": "A Rayong province club founded in 2009 that has twice reached the Thai top flight.",
+      "history": [
+        "It finished third in the 2019 Thai League 2 and was promoted, but finished last in 2020 and went down.",
+        "It came third again in 2023-24 and won promotion through the play-offs on away goals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rayong_F.C."
+      ]
+    },
+    "ayutthaya-united": {
+      "hook": "An Ayutthaya club formed in 2007 as Sena Municipality, promoted to Thai League 1 in 2025.",
+      "history": [
+        "It took the name Ayutthaya United after promotion to the regional division.",
+        "It finished runner-up in the 2024-25 Thai League 2 and went up for the first time on 26 April 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayutthaya_United_F.C."
+      ]
+    },
+    "uthai-thani-fc": {
+      "hook": "An Uthai Thani club founded in 1937 as the Royal Thai Air Force club and rebranded in 2020.",
+      "history": [
+        "It won the 2021-22 Thai League 3, beating Krabi 3-1 in the final.",
+        "It was promoted in 2023 and finished seventh in its first Thai League 1 season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uthai_Thani_F.C."
+      ]
+    },
+    "lamphun-warriors": {
+      "hook": "A Lamphun club founded in 2011 that won Thai League 3 and Thai League 2 in successive seasons.",
+      "history": [
+        "It won the third tier in 2020-21 and the second tier in 2021-22.",
+        "It finished eighth in 2024-25 and lost the Thai League Cup final 2-0 to Buriram United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lamphun_Warriors_F.C."
+      ]
+    },
+    "sukhothai-fc": {
+      "hook": "A Sukhothai club founded in 2009 that co-won the Thai FA Cup in 2016.",
+      "history": [
+        "It won the Regional League Northern Division in 2014 and finished third in the 2015 Thai Division 1.",
+        "In its first top-flight season, 2016, it was seventh and its Cup win took it into the 2017 AFC Champions League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sukhothai_F.C."
+      ]
+    },
+    "nakhon-ratchasima-fc": {
+      "hook": "A Nakhon Ratchasima club formed in 1999 and twice winner of Thailand's second tier.",
+      "history": [
+        "It won the 2014 Thai Division 1 under coach Sugao Kambe, its first major honour.",
+        "It was Thai FA Cup runner-up in 2022 and won the 2023-24 Thai League 2."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nakhon_Ratchasima_F.C."
+      ]
+    },
+    "kanchanaburi-power": {
+      "hook": "A Kanchanaburi club established in 2017, runner-up in the 2024 Thai FA Cup.",
+      "history": [
+        "It lost the 2024 Cup final to Bangkok United 4-2 on penalties after a 1-1 draw.",
+        "It reached Thai League 1 in 2025 but finished 16th and was relegated in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kanchanaburi_Power_F.C."
+      ]
+    },
+    "punjab-fc": {
+      "hook": "A Mohali club that won the 2022-23 I-League and was the first I-League champion promoted to the Indian Super League.",
+      "history": [
+        "Roundglass Sports bought the I-League club Minerva Punjab in April 2020 and rebranded it.",
+        "It became Punjab FC in July 2023 and won its first Indian Super League match in December 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Punjab_FC"
+      ]
+    },
+    "northeast-united-fc": {
+      "hook": "A Guwahati club founded in 2014 for the first Indian Super League season, Durand Cup winner in 2024 and 2025.",
+      "history": [
+        "It won its first major trophy, the 2024 Durand Cup, by beating Mohun Bagan on penalties.",
+        "It retained the Durand Cup in 2025 with a 6-1 win over Diamond Harbour."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NorthEast_United_FC"
+      ]
+    },
+    "inter-kashi-fc": {
+      "hook": "A Varanasi club founded in 2023, the first professional club from Uttar Pradesh in a national league.",
+      "history": [
+        "It finished fourth in the 2023-24 I-League.",
+        "After appeals it was declared 2024-25 I-League champion on 18 July 2025 and promoted to the Indian Super League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Kashi_FC"
+      ]
+    },
+    "odisha-fc": {
+      "hook": "A Bhubaneswar club founded in 2014 as Delhi Dynamos, Indian Super Cup winner in 2023.",
+      "history": [
+        "It moved to Bhubaneswar and became Odisha FC before the 2019-20 season.",
+        "It won the 2023 Super Cup, beating Bengaluru FC 2-1 in the final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Odisha_FC"
+      ]
+    },
+    "sc-delhi": {
+      "hook": "A club founded in 2019 as Hyderabad FC that moved to New Delhi in 2025 and became Sporting Club Delhi.",
+      "history": [
+        "It was formed to replace FC Pune City in the Indian Super League.",
+        "It won its only league title in 2021-22, beating Kerala Blasters on penalties in the final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Delhi"
+      ]
+    },
+    "chennaiyin-fc": {
+      "hook": "A Chennai club founded in 2014, twice Indian Super League champion, in 2015 and 2017-18.",
+      "history": [
+        "It won the 2015 final by beating FC Goa 3-2 in Goa.",
+        "It lost the 2019-20 final 3-1 to ATK, played behind closed doors."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chennaiyin_FC"
+      ]
+    },
+    "ikorodu-city-fc": {
+      "hook": "An Ikorodu club founded in 2022 that reached the Nigerian top flight in 2024.",
+      "history": [
+        "It spent three seasons in the Nigeria National League.",
+        "It won promotion to the NPFL through the NNL play-offs in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ikorodu_City_F.C."
+      ]
+    },
+    "nasarawa-united-fc": {
+      "hook": "A Lafia club founded in 2003 when Nasarawa State took over Black Stars of Gombe.",
+      "history": [
+        "It reached the Nigerian Premier League in 2004-05.",
+        "Money troubles in 2009-10 brought a five-month suspension."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nasarawa_United_F.C."
+      ]
+    },
+    "abia-warriors-fc": {
+      "hook": "An Umuahia club founded in 1993 as NEPA FC.",
+      "history": [
+        "It was Ejoor Babes from 1994 and Abia Warriors from 1996.",
+        "It was called Orji Uzor Kalu FC from 2005 to 2010 and reached the Premier League in August 2013."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abia_Warriors_F.C."
+      ]
+    },
+    "barau-fc": {
+      "hook": "A Kano State club set up by Senator Barau Jibrin that reached the Nigerian top flight in 2025.",
+      "history": [
+        "It climbed from the third tier to the Nigeria National League by beating Yoca Crocodiles FC.",
+        "It reached the NPFL for the first time by finishing second in the 2025 NNL Super 8 play-offs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barau_F.C."
+      ]
+    },
+    "katsina-united-fc": {
+      "hook": "A Katsina club founded in 1994 that was three times Nigerian FA Cup runner-up in the 1990s.",
+      "history": [
+        "It was disbanded after relegation in 2001 and re-established in 2009 as Spotlights FC.",
+        "It took back the Katsina United name in February 2016 and returned to the top flight that October."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Katsina_United_F.C."
+      ]
+    },
+    "kun-khalifat-fc": {
+      "hook": "An Owerri club established in 2020 by Michael Amaefula, known as the Pride of Imo State.",
+      "history": [
+        "It began in the Nigeria Nationwide League One.",
+        "It won promotion to the National League in 2021, swapped that place, and regained it in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kun_Khalifat_FC"
+      ]
+    },
+    "warri-wolves-fc": {
+      "hook": "A Warri club that grew out of the Nigerian Ports Authority team.",
+      "history": [
+        "It was based in Lagos from 2003 to 2007 and returned to Warri in April 2007 under a deal with the Delta State government.",
+        "As Division 1B champions it won promotion to the 2009 Premier League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Warri_Wolves_F.C."
+      ]
+    },
+    "niger-tornadoes-fc": {
+      "hook": "A Minna club founded in 1977 that won the Nigerian FA Cup in 2000.",
+      "history": [
+        "It was relegated in 2012 and won promotion back in 2015.",
+        "It lost the 2017 FA Cup final to Akwa United on penalties."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Niger_Tornadoes_F.C."
+      ]
+    },
+    "kano-pillars-fc": {
+      "hook": "A Kano club formed in 1990 from three local sides, four times Nigerian Premier League champion.",
+      "history": [
+        "It won the league in 2007-08, 2012, 2013 and 2014.",
+        "It was relegated in July 2022 after losing an appeal against a three-point deduction."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kano_Pillars_F.C."
+      ]
+    },
+    "kwara-united-fc": {
+      "hook": "An Ilorin club with roots in a 1974 water-corporation team, Federation Cup winner in 2025.",
+      "history": [
+        "The Kwara State government bought Ibadan's Exide Club in 1997 and moved it to Ilorin.",
+        "It returned to the top flight in 2019 and won its first major trophy, the Federation Cup, in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kwara_United_F.C."
+      ]
+    },
+    "el-kanemi-warriors-fc": {
+      "hook": "A Maiduguri club founded in 1986, four times Nigerian FA Cup winner.",
+      "history": [
+        "It won the Cup in 1991, 1992, 2024 and 2026.",
+        "It was promoted again in June 2024, then beat Abia Warriors 2-0 to win the Federation Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/El-Kanemi_Warriors_F.C."
+      ]
+    },
+    "bayelsa-united-fc": {
+      "hook": "A Yenagoa club founded in 2000 that won the Nigerian Premier League in 2009.",
+      "history": [
+        "The title qualified it for the 2010 CAF Champions League.",
+        "It was relegated in 2010 by one point and again in 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayelsa_United_F.C."
+      ]
+    },
+    "wikki-tourists-fc": {
+      "hook": "A Bauchi club founded in 1991 that won the Nigerian FA Cup in 1998.",
+      "history": [
+        "It won the Nigeria National League in 2011.",
+        "It returned to the NPFL in 2025 and was relegated in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wikki_Tourists_F.C."
+      ]
+    }
+  },
+  "person": {}
+}
