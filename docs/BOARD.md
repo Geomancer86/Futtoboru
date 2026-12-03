@@ -23,6 +23,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | ENG-SHOT: FUT-03 wave 'Shot and save' (result-changing, serial): B-01 keeper dives, B-02 shot placement/power/lane, A-11 contact solver iterations (producer: add now) | WORKSTATION | `ws/ENG-SHOT` | 2026-12-03 |
+| CAL-SHOT: FUT-03 CAL pass for waves AI stage 1 + Shot and save (ecs-0.25): bring goals/game, H/D/A, stronger-side, 0-0s back into bands via data knobs | WORKSTATION | `ws/CAL-SHOT` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
