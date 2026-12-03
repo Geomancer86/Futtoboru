@@ -47,6 +47,8 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private double replayAt;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private HalfTimeScene halfTime;
+    private GoalCelebration celebration;
     private TrainerLife trainers;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
@@ -136,6 +138,12 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         if (outro != null && outro.active()) {
             outro.apply(this);
         }
+        if (halfTime != null && halfTime.active()) {
+            halfTime.apply(this);
+        }
+        if (celebration != null) {
+            celebration.apply(this, frame.viewSeconds(), world.tickSeconds());
+        }
         placeHelped();
     }
 
@@ -167,6 +175,16 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     /** ANIM-04: the full-time scene that overrides the drawn positions while it plays. */
     void setOutro(PostMatchScene scene) {
         this.outro = scene;
+    }
+
+    /** ANIM-05: the half-time scene that overrides the drawn positions while it plays. */
+    void setHalfTime(HalfTimeScene scene) {
+        this.halfTime = scene;
+    }
+
+    /** ANIM-05: the scorer's team-mates who come to shake his hand (drawn positions only). */
+    void setCelebration(GoalCelebration celebration) {
+        this.celebration = celebration;
     }
 
     /**

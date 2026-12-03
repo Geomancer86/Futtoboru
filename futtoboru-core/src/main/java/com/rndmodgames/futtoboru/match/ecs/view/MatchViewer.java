@@ -25,6 +25,7 @@ public final class MatchViewer {
     private boolean replayAtMatchSpeed;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private HalfTimeScene halfTime;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -61,6 +62,7 @@ public final class MatchViewer {
         if (interpolation == null) {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
+        interpolation.setCelebration(frame.celebration());
         this.step = () -> {
             tick.run();
             interpolation.capture();
@@ -83,6 +85,10 @@ public final class MatchViewer {
         if (outroOn && replayClip == null) {
             outro.advance(frameSeconds);
         }
+        boolean halfOn = halfTime != null && halfTime.active();
+        if (halfOn && replayClip == null) {
+            halfTime.advance(frameSeconds);
+        }
         if (replayClip != null && !paused) {
             replayAt += frameSeconds * (replayAtMatchSpeed ? clock.speed() : 1.0) / world.tickSeconds();
             if (replayAt >= replayClip.size() - 1) {
@@ -90,14 +96,14 @@ public final class MatchViewer {
             }
         }
         boolean replaying = replayClip != null;
-        int steps = paused || replaying || introOn || outroOn ? 0 : clock.runFrame(frameSeconds, step);
+        int steps = paused || replaying || introOn || outroOn || halfOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
         frame.setReplaying(replaying);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
-        frame.begin(frameSeconds, paused || replaying || introOn || outroOn ? 1.0 : clock.alpha(), world.tickCount());
+        frame.begin(frameSeconds, paused || replaying || introOn || outroOn || halfOn ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;
     }
@@ -130,6 +136,21 @@ public final class MatchViewer {
 
     public PostMatchScene outro() {
         return outro;
+    }
+
+    /**
+     * ANIM-05: shows the half-time scene: no ticks run and the scene overrides the drawn positions of the players,
+     * officials and trainers until it ends or is skipped; it meets the simulation's positions again at its end.
+     * {@code null} for none.
+     */
+    public void setHalfTime(HalfTimeScene scene) {
+        this.halfTime = scene;
+        frame.setHalfTime(scene);
+        interpolation.setHalfTime(scene);
+    }
+
+    public HalfTimeScene halfTime() {
+        return halfTime;
     }
 
     /** The poses of the last ~20 s of ticks run through this viewer. */
