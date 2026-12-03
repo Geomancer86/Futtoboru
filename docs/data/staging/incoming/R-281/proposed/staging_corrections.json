@@ -1,6 +1,84 @@
 [
  {
   "kind": "person",
+  "id": "abel-vieytez-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1942-12-07",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Abel_Vieytez",
+   "https://www.wikidata.org/wiki/Q3603437",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds river-plate-buenos-aires (staged 1966); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "abel-vieytez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Abel_Vieytez",
+   "https://www.wikidata.org/wiki/Q3603437",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "alberto-jose-poletti-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1946-07-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alberto_Jos%C3%A9_Poletti",
+   "https://www.wikidata.org/wiki/Q26924469",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds estudiantes-la-plata (staged 1968,1969); age 22-23"
+ },
+ {
+  "kind": "person",
+  "id": "alberto-jose-poletti-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alberto_Jos%C3%A9_Poletti",
+   "https://www.wikidata.org/wiki/Q26924469",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "alberto-mario-gonzalez-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1941-08-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+   "https://www.wikidata.org/wiki/Q980161",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). boca-juniors in club list (staged boca-juniors 1963); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "alberto-mario-gonzalez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+   "https://www.wikidata.org/wiki/Q980161",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "alejandro-acha-1865",
   "field": "born",
   "old": "1865",
@@ -27,6 +105,58 @@
  },
  {
   "kind": "person",
+  "id": "alex-dias-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1972-05-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_Dias",
+   "https://www.wikidata.org/wiki/Q2832937",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds cruzeiro-esporte-clube,fluminense-football-club,sao-paulo-futebol-clube,vasco-da-gama (staged 2006); age 34-34"
+ },
+ {
+  "kind": "person",
+  "id": "alex-dias-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_Dias",
+   "https://www.wikidata.org/wiki/Q2832937",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "alex-silva-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1985-03-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_Silva_(footballer,_born_1985)",
+   "https://www.wikidata.org/wiki/Q439450",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds cruzeiro-esporte-clube,sao-paulo-futebol-clube (staged 2006); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "alex-silva-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_Silva_(footballer,_born_1985)",
+   "https://www.wikidata.org/wiki/Q439450",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "amado-arana-1865",
   "field": "born",
   "old": "1865",
@@ -47,6 +177,32 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Amado_Arana",
    "https://www.wikidata.org/wiki/Q115812974",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "angel-clemente-rojas-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1944-08-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%81ngel_Clemente_Rojas",
+   "https://www.wikidata.org/wiki/Q3577001",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). boca-juniors in club list (staged boca-juniors 1963); age 19-19"
+ },
+ {
+  "kind": "person",
+  "id": "angel-clemente-rojas-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%81ngel_Clemente_Rojas",
+   "https://www.wikidata.org/wiki/Q3577001",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -131,6 +287,58 @@
  },
  {
   "kind": "person",
+  "id": "daniel-bayo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1940-10-25",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Daniel_Carlos_Bayo",
+   "https://www.wikidata.org/wiki/Q5798196",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds river-plate-buenos-aires (staged 1966); age 26-26"
+ },
+ {
+  "kind": "person",
+  "id": "daniel-bayo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Daniel_Carlos_Bayo",
+   "https://www.wikidata.org/wiki/Q5798196",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "diego-lugano-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1980-11-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diego_Lugano",
+   "https://www.wikidata.org/wiki/Q373547",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds sao-paulo-futebol-clube (staged 2005,2006); age 25-26"
+ },
+ {
+  "kind": "person",
+  "id": "diego-lugano-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diego_Lugano",
+   "https://www.wikidata.org/wiki/Q373547",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "domingo-careaga-1865",
   "field": "born",
   "old": "1865",
@@ -157,6 +365,32 @@
  },
  {
   "kind": "person",
+  "id": "eduardo-lujan-manera-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1944-08-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eduardo_Manera",
+   "https://www.wikidata.org/wiki/Q3719824",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds estudiantes-la-plata (staged 1969); age 25-25"
+ },
+ {
+  "kind": "person",
+  "id": "eduardo-lujan-manera-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eduardo_Manera",
+   "https://www.wikidata.org/wiki/Q3719824",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "eduardo-teus-1865",
   "field": "born",
   "old": "1865",
@@ -177,6 +411,32 @@
   "sources": [
    "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D9%88%D8%A7%D8%B1%D8%AF%D9%88_%D8%AA%D9%8A%D9%88%D8%B3",
    "https://www.wikidata.org/wiki/Q18715845",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "edwin-cox-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-08-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Cox_(footballer)",
+   "https://www.wikidata.org/wiki/Q10270915",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds fluminense-football-club (staged 1906,1907,1908); age 20-22"
+ },
+ {
+  "kind": "person",
+  "id": "edwin-cox-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edwin_Cox_(footballer)",
+   "https://www.wikidata.org/wiki/Q10270915",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -235,6 +495,32 @@
  },
  {
   "kind": "person",
+  "id": "fabio-santos-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1985-09-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F%C3%A1bio_Santos_(footballer,_born_1985)",
+   "https://www.wikidata.org/wiki/Q2316179",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds cruzeiro-esporte-clube,gremio-porto-alegre,santos-futebol-clube,sao-paulo-futebol-clube (staged 2005); age 20-20"
+ },
+ {
+  "kind": "person",
+  "id": "fabio-santos-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F%C3%A1bio_Santos_(footballer,_born_1985)",
+   "https://www.wikidata.org/wiki/Q2316179",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "federico-revuelto-1865",
   "field": "born",
   "old": "1865",
@@ -281,6 +567,32 @@
   "sources": [
    "https://arz.wikipedia.org/wiki/%D9%81%D9%8A%D8%AF%D9%8A%D9%84_%D9%88%D8%B1%D9%8A%D8%A7%D8%B1%D8%AA",
    "https://www.wikidata.org/wiki/Q1411240",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "francisco-olazar-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-07-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Francisco_Olazar",
+   "https://www.wikidata.org/wiki/Q971741",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds racing-club-avellaneda (staged 1916,1917); age 31-32"
+ },
+ {
+  "kind": "person",
+  "id": "francisco-olazar-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Francisco_Olazar",
+   "https://www.wikidata.org/wiki/Q971741",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -339,6 +651,110 @@
  },
  {
   "kind": "person",
+  "id": "geraldo-da-silva-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1936-04-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geraldo_Jos%C3%A9",
+   "https://www.wikidata.org/wiki/Q10289068",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). palestra-italia-sao-paulo in club list (staged palestra-italia-sao-paulo 1961); age 25-25"
+ },
+ {
+  "kind": "person",
+  "id": "geraldo-da-silva-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geraldo_Jos%C3%A9",
+   "https://www.wikidata.org/wiki/Q10289068",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "geraldo-scalera-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1942-02-25",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Geraldo_Scalera",
+   "https://www.wikidata.org/wiki/Q61000679",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). palestra-italia-sao-paulo in club list (staged palestra-italia-sao-paulo 1968); age 26-26"
+ },
+ {
+  "kind": "person",
+  "id": "geraldo-scalera-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Geraldo_Scalera",
+   "https://www.wikidata.org/wiki/Q61000679",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "geraldo-scotto-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1934-09-11",
+  "sources": [
+   "https://pl.wikipedia.org/wiki/Geraldo_Scotto",
+   "https://www.wikidata.org/wiki/Q660710",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). palestra-italia-sao-paulo in club list (staged palestra-italia-sao-paulo 1961); age 27-27"
+ },
+ {
+  "kind": "person",
+  "id": "geraldo-scotto-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://pl.wikipedia.org/wiki/Geraldo_Scotto",
+   "https://www.wikidata.org/wiki/Q660710",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "hector-zerrillo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1941-01-01",
+  "sources": [
+   "https://it.wikipedia.org/wiki/H%C3%A9ctor_Zerrillo",
+   "https://www.wikidata.org/wiki/Q16563788",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds club-atletico-independiente (staged 1964); age 23-23"
+ },
+ {
+  "kind": "person",
+  "id": "hector-zerrillo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://it.wikipedia.org/wiki/H%C3%A9ctor_Zerrillo",
+   "https://www.wikidata.org/wiki/Q16563788",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "helder-postiga-1865",
   "field": "born",
   "old": "1865",
@@ -365,6 +781,32 @@
  },
  {
   "kind": "person",
+  "id": "horacio-costa-santos-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-01-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hor%C3%A1cio_da_Costa",
+   "https://www.wikidata.org/wiki/Q10298306",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds fluminense-football-club (staged 1906); age 26-26"
+ },
+ {
+  "kind": "person",
+  "id": "horacio-costa-santos-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hor%C3%A1cio_da_Costa",
+   "https://www.wikidata.org/wiki/Q10298306",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "isidro-rovira-espanyol-1865",
   "field": "born",
   "old": "1865",
@@ -385,6 +827,32 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Isidro_Rovira",
    "https://www.wikidata.org/wiki/Q11926917",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jair-rosa-pinto-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1921-03-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jair_(footballer,_born_1921)",
+   "https://www.wikidata.org/wiki/Q978042",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds santos-futebol-clube,sao-paulo-futebol-clube,vasco-da-gama (staged 1959); age 38-38"
+ },
+ {
+  "kind": "person",
+  "id": "jair-rosa-pinto-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jair_(footballer,_born_1921)",
+   "https://www.wikidata.org/wiki/Q978042",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -651,6 +1119,32 @@
  },
  {
   "kind": "person",
+  "id": "juan-alberto-oleinicki-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1939",
+  "sources": [
+   "https://pl.wikipedia.org/wiki/Juan_Oleinicki",
+   "https://www.wikidata.org/wiki/Q16563726",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds estudiantes-la-plata (staged 1963); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "juan-alberto-oleinicki-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://pl.wikipedia.org/wiki/Juan_Oleinicki",
+   "https://www.wikidata.org/wiki/Q16563726",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "juan-arzuaga-1865",
   "field": "born",
   "old": "1865",
@@ -697,6 +1191,58 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Juan_Astorquia",
    "https://www.wikidata.org/wiki/Q47489482",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "juan-c-guzman-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1941-07-21",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Juan_Carlos_Guzm%C3%A1n",
+   "https://www.wikidata.org/wiki/Q3810796",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds club-atletico-independiente,river-plate-buenos-aires (staged 1964,1965); age 23-24"
+ },
+ {
+  "kind": "person",
+  "id": "juan-c-guzman-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Juan_Carlos_Guzm%C3%A1n",
+   "https://www.wikidata.org/wiki/Q3810796",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "juan-gayol-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1916",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Juan_Gayol",
+   "https://www.wikidata.org/wiki/Q11728773",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds newells-old-boys (staged 1941); age 25-25"
+ },
+ {
+  "kind": "person",
+  "id": "juan-gayol-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Juan_Gayol",
+   "https://www.wikidata.org/wiki/Q11728773",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -833,6 +1379,58 @@
  },
  {
   "kind": "person",
+  "id": "marcelo-boeck-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1984-11-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcelo_Boeck",
+   "https://www.wikidata.org/wiki/Q737296",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds sport-club-internacional-porto-alegre (staged 2006); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "marcelo-boeck-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcelo_Boeck",
+   "https://www.wikidata.org/wiki/Q737296",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "marco-antonio-sao-paulo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1978-10-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Ant%C3%B4nio_(footballer,_born_1978)",
+   "https://www.wikidata.org/wiki/Q6757441",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds sao-paulo-futebol-clube (staged 2005); age 27-27"
+ },
+ {
+  "kind": "person",
+  "id": "marco-antonio-sao-paulo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Ant%C3%B4nio_(footballer,_born_1978)",
+   "https://www.wikidata.org/wiki/Q6757441",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "mario-rodrigues-joao-1865",
   "field": "born",
   "old": "1865",
@@ -853,6 +1451,58 @@
   "sources": [
    "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
    "https://www.wikidata.org/wiki/Q3869207",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "pablo-jerez-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1984-07-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Jerez",
+   "https://www.wikidata.org/wiki/Q7121654",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). boca-juniors in club list (staged boca-juniors 2003,2004); age 19-20"
+ },
+ {
+  "kind": "person",
+  "id": "pablo-jerez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Jerez",
+   "https://www.wikidata.org/wiki/Q7121654",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "paulo-almeida-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1981-04-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulo_Almeida",
+   "https://www.wikidata.org/wiki/Q2011790",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds santos-futebol-clube (staged 2003); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "paulo-almeida-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulo_Almeida",
+   "https://www.wikidata.org/wiki/Q2011790",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -963,6 +1613,32 @@
  },
  {
   "kind": "person",
+  "id": "reginaldo-araujo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1977-10-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reginaldo_Ara%C3%BAjo",
+   "https://www.wikidata.org/wiki/Q7308932",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds santos-futebol-clube,sao-paulo-futebol-clube (staged 2003); age 26-26"
+ },
+ {
+  "kind": "person",
+  "id": "reginaldo-araujo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reginaldo_Ara%C3%BAjo",
+   "https://www.wikidata.org/wiki/Q7308932",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "remigio-iza-1865",
   "field": "born",
   "old": "1865",
@@ -1015,6 +1691,32 @@
  },
  {
   "kind": "person",
+  "id": "ricardo-pepe-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Ricardo_Pepe",
+   "https://www.wikidata.org/wiki/Q3934330",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds racing-club-avellaneda (staged 1913,1917); age 17-21"
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-pepe-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Ricardo_Pepe",
+   "https://www.wikidata.org/wiki/Q3934330",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "ricardo-quaresma-1865",
   "field": "born",
   "old": "1865",
@@ -1041,6 +1743,32 @@
  },
  {
   "kind": "person",
+  "id": "roberto-colautti-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1982-05-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roberto_Colautti",
+   "https://www.wikidata.org/wiki/Q952054",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). boca-juniors in club list (staged boca-juniors 2003); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "roberto-colautti-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roberto_Colautti",
+   "https://www.wikidata.org/wiki/Q952054",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "robustiano-bilbao-1865",
   "field": "born",
   "old": "1865",
@@ -1061,6 +1789,110 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Robustiano_Bilbao",
    "https://www.wikidata.org/wiki/Q12266640",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "roque-avallay-club-atletico-independiente-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1945-12-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roque_Avallay",
+   "https://www.wikidata.org/wiki/Q6112052",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds club-atletico-independiente,newells-old-boys,racing-club-avellaneda (staged 1965-66); age 20-21"
+ },
+ {
+  "kind": "person",
+  "id": "roque-avallay-club-atletico-independiente-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roque_Avallay",
+   "https://www.wikidata.org/wiki/Q6112052",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "ruben-magdalena-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1942-03-30",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+   "https://www.wikidata.org/wiki/Q21208682",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). boca-juniors in club list (staged boca-juniors 1963); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "ruben-magdalena-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+   "https://www.wikidata.org/wiki/Q21208682",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "ruben-oswaldo-diaz-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1946-01-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panadero_D%C3%ADaz",
+   "https://www.wikidata.org/wiki/Q7376515",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds racing-club-avellaneda (staged 1967); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "ruben-oswaldo-diaz-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panadero_D%C3%ADaz",
+   "https://www.wikidata.org/wiki/Q7376515",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "rubens-cardoso-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1976-09-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rubens_Cardoso",
+   "https://www.wikidata.org/wiki/Q4399058",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds gremio-porto-alegre,santos-futebol-clube,sport-club-internacional-porto-alegre (staged 2003,2006,2007); age 27-31"
+ },
+ {
+  "kind": "person",
+  "id": "rubens-cardoso-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rubens_Cardoso",
+   "https://www.wikidata.org/wiki/Q4399058",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -1145,6 +1977,32 @@
  },
  {
   "kind": "person",
+  "id": "thiago-ribeiro-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1986-02-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Ribeiro",
+   "https://www.wikidata.org/wiki/Q1031999",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds cruzeiro-esporte-clube,santos-futebol-clube,sao-paulo-futebol-clube (staged 2006,2009); age 20-23"
+ },
+ {
+  "kind": "person",
+  "id": "thiago-ribeiro-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Ribeiro",
+   "https://www.wikidata.org/wiki/Q1031999",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "vicente-piera-1865",
   "field": "born",
   "old": "1865",
@@ -1165,6 +2023,58 @@
   "sources": [
    "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D9%86%D8%AA%D9%8A_%D8%A8%D9%8A%D9%8A%D8%B1%D8%A7",
    "https://www.wikidata.org/wiki/Q961112",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "victor-ramos-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1958-09-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%ADctor_Ramos_(footballer,_born_1958)",
+   "https://www.wikidata.org/wiki/Q3051668",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds newells-old-boys (staged 1988); age 30-30"
+ },
+ {
+  "kind": "person",
+  "id": "victor-ramos-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%ADctor_Ramos_(footballer,_born_1958)",
+   "https://www.wikidata.org/wiki/Q3051668",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "wason-renteria-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1985-07-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wason_Renter%C3%ADa",
+   "https://www.wikidata.org/wiki/Q972750",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds santos-futebol-clube,sport-club-internacional-porto-alegre (staged 2006); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "wason-renteria-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wason_Renter%C3%ADa",
+   "https://www.wikidata.org/wiki/Q972750",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
