@@ -159,6 +159,28 @@ class CupEntryTests {
         assertEquals(clubs.get(11).getId(), entry.exempt().get(0), "top of the table first");
     }
 
+    /** GD-PACK: an edition's format replaces the placeholders; no format is the same entry as before */
+    @Test
+    void theSeasonPacksFormatSteersTheEntry() {
+        world(60);
+        List<Club> lastEntrants = clubs.subList(0, 32);
+        List<Match> run = playedBracket(lastEntrants);
+        CompetitionEdition last = edition(lastEntrants);
+        CupEntry.Entry plain = CupEntry.next(game, last, run, 4);
+        CupEntry.Entry same = CupEntry.next(game, last, run, 4, null);
+        assertEquals(plain.entrants(), same.entrants());
+        assertEquals(plain.qualifyingRounds(), same.qualifyingRounds());
+
+        // 8 exempt, a first round proper of 16, at most one qualifying round: 8 places, 16 slots for the others
+        com.rndmodgames.futtoboru.system.data.CupFormat format = new com.rndmodgames.futtoboru.system.data.CupFormat(1,
+                16, "previous-run", "R2", true, 8, "placeholder");
+        CupEntry.Entry e = CupEntry.next(game, last, run, 4, format);
+        assertEquals(8, e.exempt().size());
+        assertEquals(1, e.qualifyingRounds());
+        assertEquals(8, e.places());
+        assertEquals(24, e.entrants().size(), "8 exempt + the 16 slots of one qualifying round for 8 places");
+    }
+
     @Test
     void qualifyingRoundsFitTheEntry() {
         world(60);

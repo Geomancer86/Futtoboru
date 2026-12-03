@@ -35,7 +35,7 @@ class ReferenceDataGuardTest {
     private static final String START_PATH = "com/rndmodgames/futtoboru/system/DatabaseLoader.java";
     static final Pattern READS = Pattern.compile("records\\s*\\(\\s*\"result\"|\\bReferenceResults\\b|results\\.json");
     /** Season-pack reference beyond the results: AGM history, edition participants, edition records. */
-    static final Pattern PACK_READS = Pattern.compile("records\\s*\\(\\s*\"season_history\"|seasons/[^\"]*history\\.json"
+    static final Pattern PACK_READS = Pattern.compile("records\\s*\\(\\s*\"season_history\"|\\bSeasonHistory\\b|seasons/[^\"]*history\\.json"
             + "|\\brefs?\\s*\\(\\s*\"participants\"|GameData\\.EDITION\\b");
 
     @Test
@@ -86,6 +86,7 @@ class ReferenceDataGuardTest {
         assertTrue(PACK_READS.matcher("data.get(GameData.EDITION, id)").find());
         assertTrue(PACK_READS.matcher("data.records(\"season_history\", null)").find());
         assertTrue(PACK_READS.matcher("\"core/seasons/1889-90/history.json\"").find());
+        assertTrue(PACK_READS.matcher("SeasonHistory.adjustments(data, s, e)").find(), "the typed reader too (GD-PACK)");
         assertTrue(!PACK_READS.matcher("\"text/en/history.json\"").find(), "club history texts are not AGM reference");
         assertTrue(!PACK_READS.matcher("edition.getParticipantClubsIds()").find(), "the save's own lists are play");
     }
