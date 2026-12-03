@@ -185,6 +185,47 @@ class CrowdMomentsTest {
         assertTrue(wf.left() > 0, "the beaten away pocket thins");
     }
 
+    @Test
+    void fansWhoLeftStayGoneAfterALateEqualiser() {
+        MatchViewer v = viewer(SpriteViewerTest.bodiesWorld());
+        v.view().setMatchState(85 / 90.0, 2, 0, 1, false);
+        frames(v, 30);
+        CrowdPass far = farOf(v);
+        int goneAt85 = far.left();
+        assertTrue(goneAt85 > 0, "some have left by 85'");
+        boolean[] was = new boolean[far.figures()];
+        boolean[] walking = new boolean[far.figures()];
+        for (int i = 0; i < was.length; i++) {
+            was[i] = far.gone(i);
+            walking[i] = !far.gone(i) && far.shownY(i) > far.figureY(i) + 1e-4
+                    && far.stand(i) == CrowdMoments.FAR;
+        }
+        v.view().setMatchState(88 / 90.0, 2, 1, 1, false);
+        frames(v, 30);
+        for (int i = 0; i < was.length; i++) {
+            if (was[i]) {
+                assertTrue(far.gone(i), "figure " + i + " left at 85' and stays gone after the equaliser");
+            }
+            if (walking[i] && !far.gone(i)) {
+                assertTrue(far.shownY(i) > far.figureY(i) + 1e-4, "a man on his way out does not walk back");
+            }
+        }
+        assertTrue(far.left() >= goneAt85);
+        assertEquals(0, far.slumped() - countWalking(far), "the staying crowd no longer slumps at 1-1");
+        assertInBounds(v, far);
+    }
+
+    /** Figures still on their way out (shown away from their place, not gone). */
+    private static int countWalking(CrowdPass p) {
+        int n = 0;
+        for (int i = 0; i < p.figures(); i++) {
+            if (!p.gone(i) && (p.shownX(i) != p.figureX(i) || p.shownY(i) != p.figureY(i))) {
+                n++;
+            }
+        }
+        return n;
+    }
+
     // ---- cup climax -------------------------------------------------------------------------------------------------
 
     private static MatchViewer climax(boolean cup, long seed) {

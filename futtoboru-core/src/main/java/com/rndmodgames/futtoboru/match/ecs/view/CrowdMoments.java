@@ -68,6 +68,8 @@ public final class CrowdMoments {
         public boolean cheer;
         /** Slumped (behind late on): no animation, sits a pixel lower. */
         public boolean slump;
+        /** Walking home: metres walked so far (0 when not leaving); {@link #gone} once past {@link #LEAVE_M}. */
+        public double walked;
         /** A hat or paper in the air above him: height (metres) and offset along the pitch; NaN when none. */
         public double tossZ = Double.NaN;
         public double tossX;
@@ -82,6 +84,7 @@ public final class CrowdMoments {
             slump = false;
             tossZ = Double.NaN;
             tossX = 0;
+            walked = 0;
             moved = false;
         }
 
@@ -153,6 +156,7 @@ public final class CrowdMoments {
                     walked += s.sinceWhistle * LEAVE_AFTER_WHISTLE_M_PER_S;
                 }
                 if (walked > 0) {
+                    out.walked = walked;
                     if (walked >= LEAVE_M) {
                         out.gone = true;
                         return;
@@ -203,7 +207,7 @@ public final class CrowdMoments {
     }
 
     /** Moves a figure away from the pitch by {@code metres}. */
-    private static void away(int stand, double x0, double metres, Pose out) {
+    static void away(int stand, double x0, double metres, Pose out) {
         switch (stand) {
         case FAR:
             out.y += metres;
@@ -215,6 +219,23 @@ public final class CrowdMoments {
             out.x += x0 > 0 ? metres : -metres;
             break;
         }
+    }
+
+    /**
+     * D31 latch: a figure who started for home keeps walking at {@link #LEAVE_AFTER_WHISTLE_M_PER_S} however the score
+     * goes next, and once gone stays gone. {@code walkedBefore} metres at view time {@code since} seconds ago.
+     */
+    public static void keepLeaving(int stand, double x0, double y0, double walkedBefore, double since, Pose out) {
+        out.reset(x0, y0);
+        double walked = walkedBefore + Math.max(0, since) * LEAVE_AFTER_WHISTLE_M_PER_S;
+        out.walked = walked;
+        out.slump = true;
+        if (walked >= LEAVE_M) {
+            out.gone = true;
+            return;
+        }
+        away(stand, x0, walked, out);
+        out.moved = true;
     }
 
     /** A per-figure number 0..1 from the crowd seed (SplitMix64 of seed, stand, index and a salt). */

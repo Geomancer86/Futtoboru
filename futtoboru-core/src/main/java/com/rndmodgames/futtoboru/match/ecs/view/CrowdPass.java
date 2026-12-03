@@ -93,6 +93,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private float[] shownXs = new float[0];
     private float[] shownYs = new float[0];
     private boolean[] gone = new boolean[0];
+    /** D31 latch: metres a leaver had walked and the view time he was last seen leaving (NaN: never left). */
+    private float[] walkedM = new float[0];
+    private double[] walkedAt = new double[0];
     private final CrowdMoments.State moments = new CrowdMoments.State();
     private final CrowdMoments.Pose pose = new CrowdMoments.Pose();
     private int moved;
@@ -177,6 +180,15 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         for (int i = 0; i < count; i++) {
             double cheer = moment.cheer(xs[i], now);
             CrowdMoments.pose(st, stands[i], i, xs[i], ys[i], Math.max(0, cheer), pose);
+            double latched = Double.isNaN(walkedAt[i]) ? 0
+                    : walkedM[i] + Math.max(0, now - walkedAt[i]) * CrowdMoments.LEAVE_AFTER_WHISTLE_M_PER_S;
+            if (pose.walked > 0 && pose.walked >= latched) {
+                walkedM[i] = (float) pose.walked;
+                walkedAt[i] = now;
+            } else if (!Double.isNaN(walkedAt[i])) {
+                // he had started for home: the score changing again does not bring him back (D31)
+                CrowdMoments.keepLeaving(stands[i], xs[i], ys[i], walkedM[i], now - walkedAt[i], pose);
+            }
             gone[i] = pose.gone;
             shownXs[i] = (float) pose.x;
             shownYs[i] = (float) pose.y;
@@ -376,7 +388,10 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             shownXs = new float[n];
             shownYs = new float[n];
             gone = new boolean[n];
+            walkedM = new float[n];
+            walkedAt = new double[n];
         }
+        java.util.Arrays.fill(walkedAt, Double.NaN);
     }
 
     /** Sprite table from the crowd sheet (once per sprite source). */
