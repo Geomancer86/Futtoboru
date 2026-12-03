@@ -59,13 +59,17 @@ public class SquadScreenTable extends VisTable{
     PlayersListTable playersList;
     VisScrollPane playersScrollPane;
 
-    // G-01: the Players / Team Sheet tabs
+    // G-01: the Players / Team Sheet tabs; CMP-UI-02: the Depth tab (the squad by the 2-3-5 lines)
     private final VisTextButton playersTab = new VisTextButton(LanguageModLoader.getValue("team_sheet_players_tab"),
             UiTheme.style("button.toggle"));
     private final VisTextButton teamSheetTab = new VisTextButton(LanguageModLoader.getValue("team_sheet"),
             UiTheme.style("button.toggle"));
+    private final VisTextButton depthTab = new VisTextButton(LanguageModLoader.getValue("squad_depth_tab"),
+            UiTheme.style("button.toggle"));
     private final TeamSheetEditor teamSheetEditor = new TeamSheetEditor();
     private final VisScrollPane teamSheetScrollPane = UiScroll.vertical(teamSheetEditor);
+    private SquadDepthTable depthTable;
+    private VisScrollPane depthScrollPane;
     private Cell<Actor> contentCell;
     /** RET-02a: "Engagements" while the list is closed, "Retained list (9 to decide)" while open */
     private final VisTextButton retainedListButton = new VisTextButton(
@@ -132,8 +136,13 @@ public class SquadScreenTable extends VisTable{
         this.add(summary).left().padBottom(UiTheme.space("xs"));
         this.row();
 
-        // G-01: Players | Team Sheet
-        ButtonGroup<VisTextButton> tabs = new ButtonGroup<>(playersTab, teamSheetTab);
+        // CMP-UI-02: the depth view (built now that game is set)
+        depthTable = new SquadDepthTable(game);
+        depthScrollPane = UiScroll.vertical(depthTable);
+        depthScrollPane.setFadeScrollBars(false);
+
+        // G-01 / CMP-UI-02: Players | Team Sheet | Depth
+        ButtonGroup<VisTextButton> tabs = new ButtonGroup<>(playersTab, teamSheetTab, depthTab);
         tabs.setMinCheckCount(1);
         tabs.setMaxCheckCount(1);
         playersTab.setChecked(true);
@@ -145,9 +154,11 @@ public class SquadScreenTable extends VisTable{
         };
         playersTab.addListener(switchTab);
         teamSheetTab.addListener(switchTab);
+        depthTab.addListener(switchTab);
         VisTable tabRow = new VisTable(true);
         tabRow.add(playersTab);
         tabRow.add(teamSheetTab);
+        tabRow.add(depthTab);
         this.add(tabRow).left();
         this.row();
         teamSheetScrollPane.setFadeScrollBars(false);
@@ -192,7 +203,22 @@ public class SquadScreenTable extends VisTable{
         }
     }
 
+    /** CMP-UI-02: shows the squad-depth tab (the squad by the lines of the 2-3-5). */
+    public void showDepth() {
+        depthTab.setChecked(true);
+        if (displayedClub != null) {
+            showTab();
+        }
+    }
+
     private void showTab() {
+        if (depthTab.isChecked()) {
+            if (displayedClub != null) {
+                depthTable.show(displayedClub);
+            }
+            contentCell.setActor(depthScrollPane);
+            return;
+        }
         if (teamSheetTab.isChecked()) {
             if (displayedClub != null) {
                 boolean own = TeamSheets.isManaged(displayedClub, game.getSession().getGame());
