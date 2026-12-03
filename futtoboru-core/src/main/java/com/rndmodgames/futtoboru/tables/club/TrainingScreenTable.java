@@ -28,6 +28,8 @@ import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.training.AwayVenues;
 import com.rndmodgames.futtoboru.engine.training.SessionLead;
+import com.rndmodgames.futtoboru.engine.team.MatchFitness;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -125,6 +127,15 @@ public class TrainingScreenTable extends VisTable {
         double condition = Training.meanCondition(club, rules);
         row(body, text("training_squad_condition"), text(Training.conditionKey(condition)),
                 PerceptionStars.onScale(condition, Training.CONDITION_STAR_CUTS));
+        // TR-3a: how fresh and how sharp the men are for Saturday, and what the weather did to today's work
+        double fatigue = Fatigue.mean(club);
+        row(body, text("training_squad_freshness"), text(Fatigue.wordKey(fatigue)), Fatigue.freshStars(fatigue));
+        double edge = Fatigue.meanEdge(club, current.getGameDate().toLocalDate());
+        row(body, text("training_squad_sharpness"), text(MatchFitness.wordKey(edge)), MatchFitness.stars(edge));
+        Fatigue.Ground ground = Fatigue.groundOn(game.random(), club, current.getGameDate().toLocalDate());
+        if (ground != Fatigue.Ground.FINE) {
+            wrap(body, text(ground == Fatigue.Ground.FROST ? "training_ground_frost" : "training_ground_heavy"));
+        }
         trainerPost(body, current, club);
         market(body, current);
 
@@ -674,8 +685,8 @@ public class TrainingScreenTable extends VisTable {
             wrap(body, text("training_reports_none"));
             return;
         }
-        for (String key : new String[] { "training_col_week", "training_col_condition", "training_col_effect",
-                "training_col_injuries" }) {
+        for (String key : new String[] { "training_col_week", "training_col_condition", "training_col_fatigue",
+                "training_col_effect", "training_col_injuries" }) {
             VisLabel col = new VisLabel(text(key));
             col.setColor(UiTheme.color("text.secondary"));
             body.add(col).left().minWidth(UiTheme.size("col.label"));
@@ -691,6 +702,8 @@ public class TrainingScreenTable extends VisTable {
                     : "";
             body.add(new VisLabel(week + special)).left();
             body.add(new VisLabel(r.getCondition() != null ? text(Training.conditionKey(r.getCondition()))
+                    : text("training_condition_pending"))).left();
+            body.add(new VisLabel(r.getFatigue() != null ? text(Fatigue.wordKey(r.getFatigue()))
                     : text("training_condition_pending"))).left();
             body.add(new VisLabel(text(Training.effectKey(r)))).left();
             body.add(new VisLabel(r.getInjuries() == 0 ? text("training_injuries_none")
