@@ -836,3 +836,4 @@
 - 2026-12-03 · CLAIM · CAL-MEN2 · FUT-03 CAL pass for Between men part 2 (ecs-0.29): goals histogram/blowouts, H/D/A, passes back in band; contract green
 - 2026-12-03 · CLAIM · VIEW-DRAWCALLS · D31: ViewerBenchmarkTest.drawCallsStayUnderTheCeiling red on develop (ActorPass 52 vs ceiling 43)
 - 2026-12-03 · MERGE · R-328 @ 178fcebd, folded (5 corrections) · 40 South American clubs, Quilmes + Itagüí settled; validate 0 errors; branch deleted (D49). CLAIM R-331 British Isles 2025-26.
+- 2026-12-03 · MERGE · VIEW-DRAWCALLS @ 4b2abe7a · D31: match atlas pages 2048 -> 4096 (kit 2x + head-overlay sheets were split across pages): ActorPass 52 -> 1 draw call/frame, Touchline 6 -> 1, total 71 -> 14.6; ceilings tightened (3/4/22). GL_MAX_TEXTURE_SIZE fallback to 2048 on small GPUs (ViewArt.atlasPage, tested). View-only. Branch deleted (D49).
