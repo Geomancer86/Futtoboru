@@ -863,3 +863,4 @@
 - 2026-12-03 · MERGE · R-346 @ 0400c182, R-345 @ 6299b013, folded · 6 dedupes, Red Bull Bragantino, 4 SA squads, 66 European clubs; old Bragantino 2025 row dropped, Zelarayán → armenia; validate 0 errors; branches deleted (D49). CLAIM R-348 European club gap 7, R-349 placeholder births.
 - 2026-12-03 · MERGE · R-347 @ 47986684, folded · 24 club squads 2025-26 (672 entries, 563 men); dupes 0, ages 0; validate 0 errors; branch deleted (D49). CLAIM R-350 European second divisions 2025-26.
 - 2026-12-03 · MERGE · R-349 @ 190b8a69, R-348 @ 8f116193, folded · 199 births, 78 clubs; placeholder_born_dupes pass 2 → 34 men merged in all; year-less nameHistory held (validate caught 3 errors); validate 0 errors; branches deleted (D49). CLAIM R-351 births part 2, R-352 European club gap 8.
+- 2026-12-03 · MERGE · R-350 @ 4eed7f8b, folded · 27 second-division seasons 2025-26; validate 0 errors; branch deleted (D49). CLAIM R-353 second-division clubs.
