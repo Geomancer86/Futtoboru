@@ -39,6 +39,11 @@ public final class ActionCommand implements Component, HashedComponent {
     public long resultTick;
     /** B-16: this armed action has had its one instinctive-handball check (an outfielder; reset by {@link #set}). */
     public boolean handChecked;
+    /**
+     * B-14: the restart this action takes ({@code RestartType} ordinal), -1 in play: the taker's set-piece rating
+     * shares in its accuracy. Set by the AI after {@link #set} (which clears it).
+     */
+    public int setPiece = -1;
 
     /** Arms an action for {@code armTicks} ticks (use {@code ActionParams.armTicks} for the default). */
     public ActionCommand set(ActionIntent intent, double targetX, double targetY, double targetZ, double power,
@@ -55,6 +60,7 @@ public final class ActionCommand implements Component, HashedComponent {
         this.armTicksLeft = intent == ActionIntent.NONE ? 0 : armTicks;
         this.result = intent == ActionIntent.NONE ? RESULT_NONE : RESULT_PENDING;
         this.handChecked = false;
+        this.setPiece = -1;
         return this;
     }
 
@@ -85,5 +91,6 @@ public final class ActionCommand implements Component, HashedComponent {
         h.mix("act.result", result);
         h.mix("act.resultTick", resultTick);
         h.mix("act.handChecked", handChecked ? 1 : 0);
+        h.mix("act.setPiece", setPiece);
     }
 }

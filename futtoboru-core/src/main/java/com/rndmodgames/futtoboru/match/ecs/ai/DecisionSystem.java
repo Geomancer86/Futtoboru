@@ -36,8 +36,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * Decisions (E-15, §4.1): each player, at the think rate (10 Hz, staggered by player like perception), turns his
  * beliefs ({@link PerceptionComponent}) into a {@link MoveCommand} and, near the ball, an {@link ActionCommand}.
  *
- * <p><b>Roles.</b> Every player guesses how soon each player reaches the ball (believed ball, constant deceleration;
- * his team-mates' and opponents' believed positions). The quickest of his side goes for it; when the other side has it
+ * <p><b>Roles.</b> A-07 (ENG-MEN2): once per think round each side ranks its men by time to the ball from one shared
+ * lagged snapshot, and each man compares his own time, as he misjudges it, against his mates' ({@link AiReading#shareRanking}).
+ * Before, every player guessed every time from his own beliefs. The quickest of his side goes for it; when the other side has it
  * a second man presses in a dribbling side ({@link AiParams#chasersDribbling}); the rest hold their slot in the shape
  * or support. The keeper has his own logic.
  *
@@ -108,6 +109,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private MatchRoster.Slice players;
     private ImmutableArray<Entity> teams;
     private ImmutableArray<Entity> balls;
+    /** A-07: the engine, to find the perception system (its lagged snapshot) once both are added. */
+    private Engine engine;
+    private boolean perceptionLinked;
 
     public DecisionSystem(MatchWorld world, PitchGeometry pitch) {
         super(SystemPriority.DECISION);
@@ -126,6 +130,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         players = c.world.roster().slice(PerceptionSystem.family());
         teams = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
         balls = engine.getEntitiesFor(Families.all(BallComponent.class, PlayStateComponent.class));
+        this.engine = engine;
     }
 
     @Override
@@ -145,6 +150,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         if (c.poss == null || !play.started || play.restartType() == null) {
             return; // the laws set up the kick-off at the end of the first tick
         }
+        if (!perceptionLinked && engine != null) {
+            reading.setPerception(engine.getSystem(PerceptionSystem.class), think); // A-07
+            perceptionLinked = true;
+        }
         long tick = c.world.tickCount();
         c.injuries();
         c.profiles(); // S1-07: brain profile by the slot line he plays now and the club style
@@ -156,10 +165,18 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     Team other = tactics[t].team == Team.HOME ? Team.AWAY : Team.HOME;
                     TeamTalk.Effect talk = tactics[t].applyTalk(play.goals(tactics[t].team) - play.goals(other));
                     if (talk != null && talk.reserveDelta() != 0) {
+                        // B-14: the talk goes through the best leader on the field
+                        double lead = 0;
+                        for (int i = 0; i < c.cached; i++) {
+                            if (c.side[i] == t && c.onField(i) && c.skill[i].leadership > lead) {
+                                lead = c.skill[i].leadership;
+                            }
+                        }
+                        double delta = talk.reserveDelta() * (1 + c.p.leadershipTalkGain * (lead - 0.5));
                         for (int i = 0; i < c.cached; i++) {
                             if (c.side[i] == t) {
                                 AthleteComponent a = c.athlete[i];
-                                a.reserve = Math.max(0, Math.min(1, a.reserve + talk.reserveDelta()));
+                                a.reserve = Math.max(0, Math.min(1, a.reserve + delta));
                             }
                         }
                     }

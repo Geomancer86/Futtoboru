@@ -59,10 +59,18 @@ public final class AthleteComponent implements Component, HashedComponent {
         double accel = lerp(p.accelMin, p.accelMax, acc);
         double fragility = (1 + Math.max(0, in.age() - p.fragilityAgeFrom) * p.fragilityPerYear)
                 * (1 + (p.fragilityAtZeroCondition - 1) * (1 - in.condition()));
-        return new AthleteComponent(in.position(), lerp(p.topSpeedMin, p.topSpeedMax, speed), accel,
+        AthleteComponent a = new AthleteComponent(in.position(), lerp(p.topSpeedMin, p.topSpeedMax, speed), accel,
                 accel * p.decelOverAccel, lerp(p.turnStandingMin, p.turnStandingMax, agility),
                 lerp(p.turnAtTopMin, p.turnAtTopMax, agility), strength, 0.5 * strength + 0.5 * agility,
                 0.7 + 0.6 * unit(in.stamina(), p), 0.7 + 0.6 * unit(in.endurance(), p), fragility);
+        a.reserve = startReserve(in.condition(), p);
+        return a;
+    }
+
+    /** B-14: the match reserve at kick-off from his condition (full at or above the fit level). */
+    public static double startReserve(double condition, BodyParams p) {
+        double shortfall = Math.max(0, p.conditionFitLevel - condition) / p.conditionFitLevel;
+        return 1 - p.conditionReserveLoss * shortfall;
     }
 
     /**

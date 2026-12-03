@@ -247,7 +247,7 @@ class MatchWorldTest {
      * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
      * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x993f97908c78afd3L; // ENG-MEN1 (ecs-0.27): pass race, close control, tackle, trips/pushes/handball
+    static final long GOLDEN_SHORT_PLAY = 0x6feb2018f263992dL; // ENG-MEN2 (ecs-0.29): B-14 skill shares, set-piece tag, previous touch hashed; A-07 shared ranking; B-07 steering
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

@@ -210,6 +210,65 @@ public final class AiParams {
     public double[] bandWithinM = {};
     public int[] bandEvery = {};
 
+    // ---- B-14 the ratings (ENG-MEN2, placeholder D30) ----------------------------------------------------------------
+    // Each gain is the change at the top of the scale against an average man (share 0.5): factor 1 + gain x (u - 0.5),
+    // so an average man plays as before ENG-MEN2.
+
+    /** Perception noise: x (1 + gain x (0.5 - perception)) x (1 + gain x (0.5 - sharp concentration)). */
+    public double perceptionNoiseGain = 0.8, concentrationNoiseGain = 0.6;
+    /** Concentration falls with fatigue: sharp = concentration x (1 - loss x (1 - match reserve)). */
+    public double concentrationFatigueLoss = 0.5;
+    /** Courage: the tackle score against a shoulder charge. */
+    public double courageTackleGain = 0.6;
+    /** Determination: how much of the cruising pace lost to an empty reserve he keeps (0.5: half at the top). */
+    public double determinationPaceGain = 1.0;
+    /** Leadership: the half-time talk's reserve effect, by the best leadership on the field. */
+    public double leadershipTalkGain = 0.8;
+    /** Positioning: he sprints back to his place from {@code positioningRecoverM x (1.5 - positioning)} away, m. */
+    public double positioningRecoverM = 10;
+    /** Teamwork: the utility of every pass. */
+    public double teamworkPassGain = 0.5;
+    /** One-twos: the return pass to the man who passed to him, within {@code oneTwoWindowS}; by both men's rating. */
+    public double oneTwoGain = 0.8, oneTwoWindowS = 3.0;
+    /** Marking: the weight of the goal-side mark against the shape anchor. */
+    public double markingWeightGain = 0.6;
+    /** Area control: the keeper punches a high ball when an opponent is within {@code 2.5 m x (1.5 - areaControl)}. */
+    public double areaControlCrowdM = 2.5;
+    /** Rushing out: the margin (s) by which he must beat the quickest opponent to a loose ball, worst to best. */
+    public double rushMarginWorstS = 0.4, rushMarginBestS = 0.0;
+    /** Area positioning: how far out on the ball's line he stands, x (1 + gain x (u - 0.5)). */
+    public double areaPositioningGain = 0.5;
+
+    /**
+     * B-14: the perception noise factor of a man with these perception and concentration shares and this match
+     * reserve (1 for an average fresh man): his concentration falls as he tires (producer, FUT-03 B-06H).
+     */
+    public double perceptionScale(double perception, double concentration, double reserve) {
+        double sharp = concentration * (1 - concentrationFatigueLoss * (1 - reserve));
+        double f = (1 + perceptionNoiseGain * (0.5 - perception)) * (1 + concentrationNoiseGain * (0.5 - sharp));
+        return f < 0.2 ? 0.2 : f;
+    }
+
+    // ---- A-07 one ball ranking per side (ENG-MEN2, producer option B, placeholder D30) --------------------------------
+
+    /**
+     * Each man misjudges his own time to the ball against the side's shared ranking by this much (1 sigma, s), times
+     * his {@link #perceptionScale}: two men may go for one ball, or none.
+     */
+    public double rankSelfSigmaS = 0.12;
+
+    // ---- B-07 steering (ENG-MEN2, placeholder D30) ----------------------------------------------------------------
+
+    /**
+     * Separation from team-mates closer than {@code separationM} (the push grows as they close, up to
+     * {@code separationWeight} of his pace) and a step round any standing man on his straight path within
+     * {@code avoidLookM}, cleared by {@code avoidClearM}. The main target keeps priority: the sum is renormalised to
+     * his pace.
+     */
+    public double separationM = 2.0, separationWeight = 0.5, avoidLookM = 4.0, avoidClearM = 1.0, avoidWeight = 0.6;
+    /** Steering only off the ball: a target nearer the ball than this runs straight (the contest), m. */
+    public double steerFromBallM = 6.0;
+
     /** E-19e: true when the ranges are set (a far man may skip thinks). */
     public boolean banded() {
         return bandEvery.length > 0;
@@ -273,6 +332,15 @@ public final class AiParams {
                 && shieldValue >= 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
                 && tackleClearM >= 0, "between men");
         req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
+        req(perceptionNoiseGain >= 0 && concentrationNoiseGain >= 0 && concentrationFatigueLoss >= 0
+                && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
+                && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0
+                && teamworkPassGain >= 0 && teamworkPassGain < 2 && oneTwoGain >= 0 && oneTwoWindowS >= 0
+                && markingWeightGain >= 0 && areaControlCrowdM >= 0 && areaPositioningGain >= 0
+                && areaPositioningGain < 2, "ratings (B-14)");
+        req(rankSelfSigmaS >= 0, "shared ranking (A-07)");
+        req(separationM >= 0 && separationWeight >= 0 && steerFromBallM >= 0 && avoidLookM >= 0 && avoidClearM >= 0 && avoidWeight >= 0,
+                "steering (B-07)");
         return this;
     }
 

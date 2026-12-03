@@ -191,6 +191,17 @@ public final class ActionParams {
      */
     public double handballChanceMax = 0.08, handballChanceMin = 0.01;
 
+    /**
+     * B-14 (ENG-MEN2, placeholder D30): the share of a specialist rating in the skill a kick, header or punch is played
+     * with (the rest is the action's own skill): a restart's taker by {@code freeKicks}, {@code cornerKicks},
+     * {@code penaltyKicks} or {@code throwIns}; a shot from beyond {@code longShotFromM} by {@code longShots}; a shot at
+     * a ball above {@code trickShotMinZ} by {@code trickShots}; the jump of a header by {@code jumping}; a keeper's
+     * punch by {@code punching}.
+     */
+    public double setPieceShare = 0.5, longShotShare = 0.5, trickShotShare = 0.5, jumpingShare = 0.5,
+            punchingShare = 0.5;
+    public double longShotFromM = 20, trickShotMinZ = 0.3;
+
     /** B-03: the arrival speed of a ground pass struck at {@code power} 0..1, m/s. */
     public double groundArrival(double power) {
         if (power <= 0.5) {
@@ -219,6 +230,9 @@ public final class ActionParams {
 
     /** Throws on values the engine cannot run with. Returns this. */
     public ActionParams validate() {
+        req(setPieceShare >= 0 && setPieceShare <= 1 && longShotShare >= 0 && longShotShare <= 1 && trickShotShare >= 0
+                && trickShotShare <= 1 && jumpingShare >= 0 && jumpingShare <= 1 && punchingShare >= 0
+                && punchingShare <= 1 && longShotFromM >= 0 && trickShotMinZ >= 0, "specialist shares (B-14)");
         req(footReachM > 0 && footMaxZ > 0 && headReachM > 0 && headMaxZ > headMinZ && headMinZ > 0, "reach");
         req(jumpMaxM >= jumpMinM && jumpMinM >= 0 && handReachM > 0 && handMaxZ > 0, "jump/hands");
         req(keeperJumpMaxM >= keeperJumpMinM && keeperJumpMinM >= 0, "keeper jump");

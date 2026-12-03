@@ -202,9 +202,17 @@ public final class BodyParams {
     /** Fragility = base x age factor x condition factor (D). */
     public double fragilityAgeFrom = 30, fragilityPerYear = 0.06, fragilityAtZeroCondition = 2.0;
 
+    /**
+     * B-14 real condition (placeholder, D30): a man below {@code conditionFitLevel} (0..1; 0.8 is the training rules'
+     * start, "a fit man") starts the match with less reserve, {@code 1 - conditionReserveLoss x shortfall / level}.
+     */
+    public double conditionFitLevel = 0.8, conditionReserveLoss = 0.5;
+
     /** Throws on values the engine cannot run with. Returns this. */
     public BodyParams validate() {
         req(ratingMax > ratingMin, "rating range");
+        req(conditionFitLevel > 0 && conditionFitLevel <= 1 && conditionReserveLoss >= 0
+                && conditionReserveLoss <= 1, "condition reserve");
         req(topSpeedMin > 0 && topSpeedMax >= topSpeedMin && accelMin > 0 && accelMax >= accelMin, "speed/accel");
         req(decelOverAccel > 0 && turnStandingMin > 0 && turnAtTopMin > 0, "turn/decel");
         req(massByPosition.length == Position.values().length && radiusByPosition.length == massByPosition.length,

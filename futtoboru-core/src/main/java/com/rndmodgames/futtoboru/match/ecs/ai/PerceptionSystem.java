@@ -14,6 +14,8 @@ import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 
@@ -28,8 +30,9 @@ import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
  * <li>Noise on position and velocity grows with distance; behind his back (outside the view cone) it is
  * {@link AiParams#behindFactor} times larger. Uniform noise with the sigma of the parameter, counter-based on the
  * player's own {@code ai:perception:<index>} fork seed (A-06): a refresh stores the lagged snapshot and the ball
- * belief, and each belief about another man is computed when first read ({@link PerceptionComponent}). A perception
- * rating (E-01) will scale it later; everyone sees alike for now.</li>
+ * belief, and each belief about another man is computed when first read ({@link PerceptionComponent}). B-14: his
+ * perception and concentration ratings scale it, and his concentration falls as his match reserve empties
+ * ({@link AiParams#perceptionScale}).</li>
  * </ul>
  * Only players with a {@link PerceptionComponent} take part (worlds without AI are untouched). No allocation per tick
  * once the player set is fixed.
@@ -52,6 +55,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private BodyComponent[] body = new BodyComponent[0];
     private PerceptionComponent[] perception = new PerceptionComponent[0];
     private InjuryComponent[] injury = new InjuryComponent[0];
+    private SkillComponent[] skill = new SkillComponent[0];
+    private AthleteComponent[] athlete = new AthleteComponent[0];
     /** A-06: the seed of each player's {@code ai:perception:<index>} fork, the key of his counter-based noise. */
     private long[] seed = new long[0];
     /** [history][4 * n]: x, y, vx, vy per player. */
@@ -59,6 +64,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     /** [history][6]: ball centre x, y, z (lowest point) and velocity. */
     private final double[][] pastBall;
     private long recorded;
+    /** A-07: the ring slot of this tick's lagged snapshot (what a refresh this tick reads), -1 before the first. */
+    private int lagged = -1;
 
     public PerceptionSystem(MatchWorld world) {
         super(SystemPriority.PERCEPTION);
@@ -113,6 +120,7 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
 
         long back = Math.min(reaction, recorded - 1);
         int from = (int) ((tick - back) % history);
+        lagged = from;
         int phase = (int) (tick % think);
         int stagger = 0;
         boolean banded = p.banded();
@@ -127,9 +135,25 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
                 continue; // E-19e: far from the ball, he re-reads the field less often
             }
             BodyComponent me = body[i];
+            SkillComponent sk = skill[i];
+            AthleteComponent ath = athlete[i];
+            double scale = p.perceptionScale(sk.perception, sk.concentration, ath != null ? ath.reserve : 1);
             perception[i].refresh(p, i, past[from], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back,
-                    pastBall[from]);
+                    pastBall[from], scale);
         }
+    }
+
+    /**
+     * A-07: this tick's lagged snapshot of the players (x, y, vx, vy per perceiver, in roster order), the one every
+     * refresh this tick reads; null before the first tick. Read only.
+     */
+    double[] laggedPlayers() {
+        return lagged < 0 ? null : past[lagged];
+    }
+
+    /** A-07: this tick's lagged ball (centre x, y, z and velocity); null before the first tick. Read only. */
+    double[] laggedBall() {
+        return lagged < 0 ? null : pastBall[lagged];
     }
 
     /** E-19e: square distance from a man to the true ball (the same in perception and decision this tick). */
@@ -227,6 +251,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         body = players.body;
         perception = players.perception;
         injury = players.injury;
+        skill = players.skill;
+        athlete = players.athlete;
         seed = new long[n];
         past = new double[history][4 * n];
         for (int i = 0; i < n; i++) {
@@ -237,6 +263,7 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             }
         }
         recorded = 0;
+        lagged = -1;
         cached = n;
     }
 }

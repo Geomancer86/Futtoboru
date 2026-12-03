@@ -1,5 +1,8 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
+import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 
@@ -52,20 +55,87 @@ final class AiReading {
         return Math.max(line, ball);
     }
 
+    /** A-07: the lagged snapshot's source (null: the present truth, for worlds without perception). */
+    private PerceptionSystem perceptionSystem;
+    /** A-07: think period in ticks (one ranking per side per round of thinks). */
+    private int think = 1;
+
+    void setPerception(PerceptionSystem ps, int thinkEveryTicks) {
+        this.perceptionSystem = ps;
+        this.think = Math.max(1, thinkEveryTicks);
+    }
+
     /**
-     * Quick time-to-ball for every player from i's beliefs: sets {@link AiContext#rank} (team-mates quicker than him,
-     * keeper left out of the outfield ranking), and for the keeper only {@link AiContext#tMateBest} and
-     * {@link AiContext#tOppBest}; his own run target in ix, iy.
+     * A-07 (FUT-03, producer option B): once per think round, one time to the ball per man for each side, from the
+     * shared lagged snapshot (the one perception reads this tick, without any man's noise): one quadratic per man
+     * instead of one per man per thinker. Each man's own time as he misjudges it adds counter-based noise
+     * ({@link AiParams#rankSelfSigmaS} times his {@link AiParams#perceptionScale}) keyed on his {@code ai:rank} fork
+     * and the round, so two men may go for one ball, or none. Stored on each {@link BrainComponent} (hashed). No draws.
+     */
+    void shareRanking(long tick) {
+        long round = tick / think;
+        int n = c.cached;
+        if (n == 0 || c.brain[0].rankRound == round) {
+            return;
+        }
+        double[] snap = perceptionSystem != null ? perceptionSystem.laggedPlayers() : null;
+        double[] sb = perceptionSystem != null ? perceptionSystem.laggedBall() : null;
+        double bx;
+        double by;
+        double bz;
+        double vx;
+        double vy;
+        if (snap != null && sb != null && snap.length >= 4 * n) {
+            bx = sb[0];
+            by = sb[1];
+            bz = sb[2];
+            vx = sb[3];
+            vy = sb[4];
+        } else {
+            snap = null;
+            bx = c.ball.x;
+            by = c.ball.y;
+            bz = c.ball.z;
+            vx = c.ball.vx;
+            vy = c.ball.vy;
+        }
+        double scale = bz > 0.3 ? 0.85 : 0.7; // the ball slows: plan with part of its speed (as quickTime)
+        double bvx = vx * scale;
+        double bvy = vy * scale;
+        double bvv = bvx * bvx + bvy * bvy;
+        for (int j = 0; j < n; j++) {
+            BrainComponent br = c.brain[j];
+            br.rankRound = round;
+            if (!c.onField(j)) {
+                br.rankTime = AiGeometry.INF;
+                br.rankSelf = AiGeometry.INF;
+                continue;
+            }
+            double px = snap != null ? snap[4 * j] : c.body[j].x;
+            double py = snap != null ? snap[4 * j + 1] : c.body[j].y;
+            double t = p.startDelayS + AiGeometry.solve(bx - px, by - py, bvx, bvy, bvv, c.sprint(j), 0.8);
+            br.rankTime = t;
+            if (t >= AiGeometry.INF) {
+                br.rankSelf = t;
+                continue;
+            }
+            SkillComponent sk = c.skill[j];
+            double sigma = p.rankSelfSigmaS * p.perceptionScale(sk.perception, sk.concentration, c.athlete[j].reserve);
+            long k = SplittableRandomSource.mix64(c.rankSeed[j] + (round + 1) * SplittableRandomSource.GOLDEN_GAMMA);
+            br.rankSelf = t + sigma * PerceptionSystem.unit(k >>> 11);
+        }
+    }
+
+    /**
+     * Who of his side gets to the ball first, from the side's shared ranking (A-07, {@link #shareRanking}): sets
+     * {@link AiContext#rank} (team-mates quicker than his own misjudged time, keeper left out of the outfield
+     * ranking), and for the keeper only {@link AiContext#tMateBest} and {@link AiContext#tOppBest}; his own run
+     * target in ix, iy from his beliefs.
      */
     void ranking(int i, boolean keeper) {
         PerceptionComponent pc = c.perception[i];
-        // E-19b-b: the believed ball's planning velocity and its square are the same for every man i ranks: computed
-        // once per ranking with the very operations quickTime/solve use, so every time is bit-identical
-        double scale = pc.ballZ > 0.3 ? 0.85 : 0.7;
-        double bvx = pc.ballVx * scale;
-        double bvy = pc.ballVy * scale;
-        double bvv = bvx * bvx + bvy * bvy;
-        double tMe = quickTime(pc, pc.x(i), pc.y(i), c.sprint(i), bvx, bvy, bvv);
+        shareRanking(c.world.tickCount());
+        double tMe = c.brain[i].rankSelf;
         intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
         double tMeR = tMe - c.incumbentLead(i);
         int rank = 0;
@@ -89,7 +159,7 @@ final class AiReading {
                     continue;
                 }
             }
-            double t = quickTime(pc, pc.x(j), pc.y(j), c.sprint(j), bvx, bvy, bvv);
+            double t = c.brain[j].rankTime;
             if (c.side[j] == c.side[i]) {
                 // B-06H exit hysteresis: a man already going for the ball ranks with his head start
                 double tr = t - c.incumbentLead(j);
@@ -190,15 +260,6 @@ final class AiReading {
     double quickTime(PerceptionComponent pc, double px, double py, double speed) {
         double scale = pc.ballZ > 0.3 ? 0.85 : 0.7; // the ball slows: plan with part of its speed
         return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, pc.ballVx * scale, pc.ballVy * scale, speed, 0.8);
-    }
-
-    /**
-     * {@link #quickTime(PerceptionComponent, double, double, double)} with the ball's planning velocity
-     * ({@code bvx, bvy} = ball velocity x scale) and {@code bvv = bvx * bvx + bvy * bvy} hoisted by the caller: the same
-     * operations in the same order, so the same result bit for bit.
-     */
-    double quickTime(PerceptionComponent pc, double px, double py, double speed, double bvx, double bvy, double bvv) {
-        return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, bvx, bvy, bvv, speed, 0.8);
     }
 
     /** Where (ix, iy) and when he meets the believed ball, with constant deceleration (three refinements). */

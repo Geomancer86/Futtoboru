@@ -5,6 +5,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
+import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
@@ -122,7 +123,8 @@ final class OnBallRole {
         double ax = pc.ballX - pc.x(carrier);
         double ay = pc.ballY - pc.y(carrier);
         double exposed = Math.sqrt(ax * ax + ay * ay);
-        double tackleScore = c.skill[i].tackling * (p.tackleBase + Math.min(1, exposed));
+        double tackleScore = c.skill[i].tackling * (p.tackleBase + Math.min(1, exposed))
+                * (1 + p.courageTackleGain * (c.skill[i].courage - 0.5)); // B-14: courage goes in
         if (tackleScore <= c.athlete[i].strength01 * p.tackleChargeBias) {
             return false;
         }
@@ -287,7 +289,9 @@ final class OnBallRole {
         // pass, along the ground or lofted
         double wGround = rnd.nextDouble() * p.whim;
         double wLofted = rnd.nextDouble() * p.whim;
-        double style = tc.style == TeamStyle.COMBINATION ? p.passStyleCombination : p.passStyleDribbling;
+        double style = (tc.style == TeamStyle.COMBINATION ? p.passStyleCombination : p.passStyleDribbling)
+                * (1 + p.teamworkPassGain * (sk.teamwork - 0.5)); // B-14: teamwork gives the pass
+        int giver = giver(i); // B-14 one-twos: the man who just passed to him gets the return
         double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
                 + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM();
         for (int j = 0; j < c.cached; j++) {
@@ -320,6 +324,9 @@ final class OnBallRole {
             double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
             double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
+            if (c.index[j] == giver) {
+                u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
+            }
             consider(u + wGround + stickJ, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
             if (dp > 15) {
                 double ul = p.wLoft * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
@@ -562,6 +569,24 @@ final class OnBallRole {
     }
 
     /** S1-06: the stick bonus when this option (not a dribble) is his current choice, else 0. */
+    /**
+     * B-14: the creation index of the team-mate whose pass reached player i within {@link AiParams#oneTwoWindowS}
+     * (the last touch, or the one before i's own touches), -1 when none.
+     */
+    private int giver(int i) {
+        PossessionComponent ps = c.poss;
+        int me = c.index[i];
+        int pass = ActionIntent.PASS.ordinal();
+        long now = c.world.tickCount();
+        int side = c.side[i];
+        if (ps.lastTouchIndex != me) {
+            return ps.lastTouchTeam == side && ps.lastTouchIntent == pass && ps.lastTouchIndex >= 0
+                    && now - ps.lastTouchTick <= c.oneTwoWindowTicks ? ps.lastTouchIndex : -1;
+        }
+        return ps.prevTouchTeam == side && ps.prevTouchIntent == pass && ps.prevTouchIndex >= 0
+                && now - ps.prevTouchTick <= c.oneTwoWindowTicks ? ps.prevTouchIndex : -1;
+    }
+
     private static double sticky(BrainComponent brain, double stick, ActionIntent intent, int mate) {
         return brain.isChoice(intent, mate, 0, 0) ? stick : 0;
     }

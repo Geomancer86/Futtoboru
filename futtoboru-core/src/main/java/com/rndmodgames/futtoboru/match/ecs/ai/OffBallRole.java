@@ -112,14 +112,16 @@ final class OffBallRole {
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
                 double mx = pc.x(mark) + ux / n * p.markGoalSideM;
                 double my = pc.y(mark) + uy / n * p.markGoalSideM;
-                double w = c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT];
+                double w = AiGeometry.clamp01(c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT]
+                        * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
                 tx = ax + (mx - ax) * w;
                 ty = ay + (my - ay) * w;
             }
         }
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
-        c.go(i, tx, ty, (far > 10 || danger) && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+        double recover = p.positioningRecoverM * (1.5 - c.skill[i].positioning); // B-14: positioning
+        c.go(i, tx, ty, (far > recover || danger) && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
     }
 
     /**

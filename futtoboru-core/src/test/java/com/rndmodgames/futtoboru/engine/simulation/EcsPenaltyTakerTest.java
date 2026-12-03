@@ -25,8 +25,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * ECS-PEN-TAKER: in an ECS match under the 1891 laws the penalty kick goes to the side's penalty man (the first of its
  * order still on the field), the kick is logged with its taker and result, the same seed plays the same match, and a
  * match before the 1891 laws is bit for bit what it was with or without an order. Seeds found by search (stub sides,
- * dry ground; re-found by CAL-MEN1, ecs-0.28): seed 17 gives the home side a kick in the 71st minute; in seed 384 home
- * slot 9 is carried off in the 8th and the home side has a kick in the 65th (before: seed 38, off in the
+ * dry ground; re-found by ENG-MEN2, ecs-0.29): seed 5 gives the home side a kick in the 79th minute; in seed 136 home
+ * slot 9 is carried off in the 8th and the home side has a kick in the 23rd (CAL-MEN1: seeds 17, 384) (before: seed 38, off in the
  * 15th, kick in the 66th). A match-AI change moves these: re-find a seed by scanning seeds for a
  * home CARRIED_OFF of slot 9 followed by a home PENALTY (the rule check below holds whatever the play).
  */
@@ -56,18 +56,18 @@ class EcsPenaltyTakerTest {
     @Test
     void theChosenManTakesThePenaltyAndAnotherOrderAnotherMan() {
         EcsMatchEngine e = engineAt(SEASON_1891);
-        EcsMatchResult nine = e.play(input(17, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(17));
+        EcsMatchResult nine = e.play(input(5, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(5));
         List<MatchEvent> k9 = kicks(nine, Team.HOME);
-        assertFalse(k9.isEmpty(), "seed 17 gives the home side a penalty kick");
+        assertFalse(k9.isEmpty(), "seed 5 gives the home side a penalty kick");
         assertEquals(9, MatchEvent.refSlot(k9.get(0).actor()), "the chosen man steps up");
-        assertEquals(71, k9.get(0).minute());
+        assertEquals(79, k9.get(0).minute());
         for (MatchEvent k : nine.events().of(MatchEventType.PENALTY)) {
             int r = k.penaltyResult();
             assertTrue(r == MatchEvent.PENALTY_SCORED || r == MatchEvent.PENALTY_SAVED
                     || r == MatchEvent.PENALTY_MISSED, k.toString());
         }
         // the order is read only at the kick: the match is the same up to it, and the other man takes it
-        EcsMatchResult five = e.play(input(17, List.of(5), List.of(7, 2)), RandomSource.seeded(17));
+        EcsMatchResult five = e.play(input(5, List.of(5), List.of(7, 2)), RandomSource.seeded(5));
         List<MatchEvent> k5 = kicks(five, Team.HOME);
         assertFalse(k5.isEmpty());
         assertEquals(5, MatchEvent.refSlot(k5.get(0).actor()));
@@ -76,21 +76,21 @@ class EcsPenaltyTakerTest {
 
     @Test
     void aTakerOffTheFieldFallsBackToTheNextOfTheOrder() {
-        EcsMatchResult r = engineAt(SEASON_1891).play(input(384, List.of(9, 3), List.of(7, 2)),
-                RandomSource.seeded(384));
+        EcsMatchResult r = engineAt(SEASON_1891).play(input(136, List.of(9, 3), List.of(7, 2)),
+                RandomSource.seeded(136));
         // the rule, for every home kick: slot 9 takes it unless he was carried off before it, then slot 3
         Integer nineOffAt = r.events().of(MatchEventType.INJURY).stream()
                 .filter(e -> e.actor() == MatchEvent.ref(Team.HOME.ordinal(), 9) && e.severity() == MatchEvent.CARRIED_OFF)
                 .map(MatchEvent::minute).findFirst().orElse(null);
         List<MatchEvent> k = kicks(r, Team.HOME);
-        assertFalse(k.isEmpty(), "seed 384 gives the home side a penalty kick");
+        assertFalse(k.isEmpty(), "seed 136 gives the home side a penalty kick");
         boolean fellBack = false;
         for (MatchEvent kick : k) {
             boolean off = nineOffAt != null && nineOffAt < kick.minute();
             assertEquals(off ? 3 : 9, MatchEvent.refSlot(kick.actor()), "kick at " + kick.minute() + "': first of the order on the field");
             fellBack |= off;
         }
-        assertTrue(fellBack, "seed 384: home slot 9 is carried off before a home kick (re-find the seed if the AI changed)");
+        assertTrue(fellBack, "seed 136: home slot 9 is carried off before a home kick (re-find the seed if the AI changed)");
     }
 
     /**
@@ -141,8 +141,8 @@ class EcsPenaltyTakerTest {
     @Test
     void sameSeedSameMatch() {
         EcsMatchEngine e = engineAt(SEASON_1891);
-        EcsMatchResult a = e.play(input(17, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(17));
-        EcsMatchResult b = e.play(input(17, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(17));
+        EcsMatchResult a = e.play(input(5, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(5));
+        EcsMatchResult b = e.play(input(5, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(5));
         assertEquals(a.finalStateHash(), b.finalStateHash());
         assertEquals(a.events().encode(), b.events().encode());
     }
@@ -150,8 +150,8 @@ class EcsPenaltyTakerTest {
     @Test
     void before1891TheOrderChangesNoBit() {
         EcsMatchEngine e = engineAt(SEASON_1888);
-        EcsMatchResult with = e.play(input(17, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(17));
-        EcsMatchResult without = e.play(input(17, List.of(), List.of()), RandomSource.seeded(17));
+        EcsMatchResult with = e.play(input(5, List.of(9, 3), List.of(7, 2)), RandomSource.seeded(5));
+        EcsMatchResult without = e.play(input(5, List.of(), List.of()), RandomSource.seeded(5));
         assertEquals(without.finalStateHash(), with.finalStateHash());
         assertEquals(without.events().encode(), with.events().encode());
         assertTrue(with.events().of(MatchEventType.PENALTY).isEmpty(), "no penalty kick in 1888-89");

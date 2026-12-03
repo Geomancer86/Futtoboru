@@ -119,7 +119,7 @@ final class KeeperRole {
         // come out for a loose ball near goal when he is there first
         double tKeeper = loose && depth < p.keeperRushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
         if (loose && depth < p.keeperRushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
-                && tKeeper < c.tOppBest - 0.2) {
+                && tKeeper < c.tOppBest - AiGeometry.lerp(p.rushMarginWorstS, p.rushMarginBestS, c.skill[i].rushingOut)) {
             c.go(i, c.ix, c.iy, c.sprint(i));
             if (d < 3 && pc.ballZ < 2.5 && !ac.armed()) {
                 armSave(i, d);
@@ -172,7 +172,9 @@ final class KeeperRole {
         PerceptionComponent pc = c.perception[i];
         BodyComponent b = c.body[i];
         int s = c.tactics[c.side[i]].attackSign;
-        boolean crowded = r.nearestOpponent(pc, c.side[i], b.x, b.y) < 2.5;
+        // B-14: a keeper who commands his area catches among bodies; a timid one punches
+        boolean crowded = r.nearestOpponent(pc, c.side[i], b.x, b.y)
+                < p.areaControlCrowdM * (1.5 - c.skill[i].areaControl);
         if (pc.ballZ > 1.9 && crowded) {
             c.act[i].set(ActionIntent.KEEPER_PUNCH, c.clampX(b.x + s * 25), pc.ballY >= 0 ? c.hw * 0.7 : -c.hw * 0.7,
                     0, 1, c.armTicks);
@@ -190,7 +192,8 @@ final class KeeperRole {
         double ux = pc.ballX - gx;
         double uy = pc.ballY;
         double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-        double out = AiGeometry.clamp(0.12 * n, 0.8, 5);
+        double out = AiGeometry.clamp(0.12 * n * (1 + p.areaPositioningGain * (c.skill[i].areaPositioning - 0.5)),
+                0.8, 5); // B-14: area positioning narrows the angle
         double tx = gx + ux / n * out;
         double ty = AiGeometry.clamp(uy / n * out, -c.postY, c.postY);
         c.go(i, tx, ty, Math.min(c.athlete[i].topSpeed * 0.7, 0.5 + 2 * AiGeometry.dist(b.x, b.y, tx, ty)));
