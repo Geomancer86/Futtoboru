@@ -503,27 +503,16 @@ public class LeagueFixtureGenerator {
             throw new RuntimeException(error);
         }
         
-        if (club.getPlayers().isEmpty()) {
-            String error = errorPrefix + "\n  REASON: club.getPlayers() is EMPTY (0 players)\n  FIX: Club needs at least 11 players";
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, error);
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", error);
-            throw new RuntimeException(error);
-        }
-        
+        // SAVE-02 (D31): a squad short of eleven no longer stops the game. The next season's fixtures are drawn in the
+        // close season, after the engagements ended (30 April), when a club (the player's above all) may not have
+        // re-engaged its men yet; it has the summer to find them. The fixtures are the clubs' calendar, not the men's.
         int playerCount = club.getPlayers().size();
         Log.info(Log.ENGINE_SCHEDULING, "    Players: " + playerCount);
-        
         if (playerCount < 11) {
-            String error = errorPrefix + "\n  REASON: Only " + playerCount + " players (need at least 11)\n  FIX: Add more players to the club";
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, error);
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", error);
-            throw new RuntimeException(error);
+            Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", clubName + " (ID: " + clubId + ") has "
+                    + playerCount + " players at the fixture draw; it keeps its fixtures");
         }
-        
+
         Log.info(Log.ENGINE_SCHEDULING, "    Checking stadium...");
         // Check if club has stadium
         if (club.getStadium() == null) {
