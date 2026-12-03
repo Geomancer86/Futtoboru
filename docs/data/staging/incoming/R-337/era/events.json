@@ -1,0 +1,265 @@
+[
+  {
+    "id": "press-20250623-fifa-club-world-cup-2025-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-23",
+    "effective": "2025-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "united-states",
+        "brazil",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250623-fifa-club-world-cup-2025-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_A"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group A (Al Ahly, Inter Miami, Palmeiras, Porto), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Palmeiras 3 1 2 0 4-2 5; Inter Miami 3 1 2 0 4-3 5; Porto 3 0 2 1 5-6 2; Al Ahly 3 0 2 1 4-6 2. Table checked in code against the six scores. (1) 14 June 2025, 8:00 pm EDT, Hard Rock Stadium, Miami Gardens: Al Ahly 0-0 Inter Miami. Goals: none. Attendance 60,927. Referee Alireza Faghani (Australia). Coaches José Riveiro (Al Ahly), Javier Mascherano (Inter Miami). Al Ahly XI: El Shenawy (c); Mohamed Hany; Dari; Yasser Ibrahim; Ahmed Nabil Koka; Hamdy Fathy; Marwan Attia; Ben Romdhane; Trézéguet; Wessam Abou Ali; Emam Ashour. Inter Miami XI: Ustari; Ian Fray; Tomás Avilés; Falcón; Noah Allen; Tadeo Allende; Federico Redondo; Busquets; Telasco Segovia; Messi (c); Luis Suárez. || (2) 15 June 2025, 6:00 pm EDT, MetLife Stadium, East Rutherford: Palmeiras 0-0 Porto. Goals: none. Attendance 46,275. Referee Saíd Martínez (Honduras). Coaches Abel Ferreira (Palmeiras), Martín Anselmi (Porto). Palmeiras XI: Weverton; Giay; Gustavo Gómez (c); Murilo; Felipe Anderson; Richard Ríos; Aníbal Moreno; Piquerez; Estêvão; Vitor Roque; Maurício. Porto XI: Cláudio Ramos; Martim Fernandes; Zé Pedro; Marcano (c); João Mário; Alan Varela; Gabri Veiga; Francisco Moura; Fábio Vieira; Samu Aghehowa; Rodrigo Mora. || (3) 19 June 2025, 12:00 pm EDT, MetLife Stadium, East Rutherford: Palmeiras 2-0 Al Ahly. Goals: Wessam Abou Ali 49' (own goal); José Manuel López 59'; play stopped at 63' for weather (1:29 pm EDT) and resumed 2:15 pm EDT. Attendance 35,179. Referee Anthony Taylor (England). Coaches Abel Ferreira, José Riveiro. Palmeiras XI: Weverton; Giay; Gustavo Gómez; Murilo; Estêvão; Richard Ríos; Aníbal Moreno; Piquerez; Raphael Veiga; Vitor Roque; Facundo Torres. Al Ahly XI: El Shenawy (c); Mohamed Hany; Yasser Ibrahim; Dari; Yahya Attiyat Allah; Marwan Attia; Hamdy Fathy; Ben Romdhane; Zizo; Trézéguet; Wessam Abou Ali. || (4) 19 June 2025, 3:00 pm EDT, Mercedes-Benz Stadium, Atlanta: Inter Miami 2-1 Porto. Goals: Samu Aghehowa 8' (pen., Porto); Telasco Segovia 47' and Lionel Messi 54' (Inter Miami). Attendance 31,783. Referee Cristián Garay (Chile). Coaches Javier Mascherano, Martín Anselmi. Porto XI: Cláudio Ramos; Martim Fernandes (off 59'); Zé Pedro; Marcano (c, off 87'); João Mário; Alan Varela (off 74'); Fábio Vieira; Francisco Moura (off 87'); Gabri Veiga (off 59'); Samu Aghehowa; Rodrigo Mora. The Inter Miami XI was cut off in the text read; Inter Miami substitutes printed: Tomás Avilés 62', Federico Redondo 71', Fafà Picault 79', Jordi Alba 79'. || (5) 23 June 2025, 9:00 pm EDT, Hard Rock Stadium, Miami Gardens: Inter Miami 2-2 Palmeiras. Goals: Allende 16', Suárez 65' (Inter Miami); Paulinho 80', Maurício 87' (Palmeiras). Attendance 60,914. Referee Szymon Marciniak (Poland). Coaches Javier Mascherano, Abel Ferreira. Inter Miami XI: Ustari; Weigandt; Avilés; Falcón; Noah Allen; Allende; Redondo; Busquets; Segovia; Messi (c); Suárez. Palmeiras XI: Weverton; Marcos Rocha; Gustavo Gómez (c); Murilo; Piquerez; Richard Ríos; Lucas Evangelista; Estêvão; Raphael Veiga; Facundo Torres; José Manuel López. || (6) 23 June 2025, 9:00 pm EDT, MetLife Stadium, East Rutherford: Porto 4-4 Al Ahly. Goals: Rodrigo Mora 23', William Gomes 50', Samu Aghehowa 53', Pepê 89' (Porto); Wessam Abou Ali 15', 45+2' (pen.), 51', Ben Romdhane 64' (Al Ahly). Attendance 39,893. Referee Jesús Valenzuela (Venezuela). Coaches Martín Anselmi, José Riveiro. Porto XI: Cláudio Ramos; Stephen Eustáquio; Zé Pedro; Marcano (c); João Mário; Alan Varela; William Gomes; Francisco Moura; Fábio Vieira; Danny Namaso; Rodrigo Mora. Al Ahly XI: El Shenawy (c); Mohamed Hany; Dari; Ahmed Ramadan; Ahmed Nabil Koka; Hamdy Fathy; Ben Romdhane; Zizo; Hussein El Shahat; Wessam Abou Ali; Trézéguet. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250623-fifa-club-world-cup-2025-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-23",
+    "effective": "2025-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "brazil",
+        "france",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250623-fifa-club-world-cup-2025-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_B"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group B (Atlético Madrid, Botafogo, Paris Saint-Germain, Seattle Sounders), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Paris Saint-Germain 3 2 0 1 6-1 6; Botafogo 3 2 0 1 3-2 6; Atlético Madrid 3 2 0 1 4-5 6; Seattle Sounders 3 0 0 3 2-7 0 (the three teams on six points were separated by head-to-head results, per the page footnote). Table checked in code against the six scores. (1) 15 June 2025, 12:00 pm PDT, Rose Bowl, Pasadena: Paris Saint-Germain 4-0 Atlético Madrid. Goals: Fabián Ruiz 19', Vitinha 45+1', Mayulu 87', Lee Kang-in 90+7' (pen.). Attendance 80,619. Referee István Kovács (Romania). Coaches Luis Enrique, Diego Simeone. XIs printed on the page but not carried by the text read; Lenglet sent off 78' (second yellow). || (2) 15 June 2025, 7:00 pm PDT, Lumen Field, Seattle: Botafogo 2-1 Seattle Sounders. Goals: Jair Cunha 28', Igor Jesus 44' (Botafogo); Cristian Roldan 75' (Seattle). Attendance 30,151. Referee Glenn Nyberg (Sweden). Coaches Renato Paiva, Brian Schmetzer. XIs not carried by the text read. || (3) 19 June 2025, 3:00 pm PDT, Lumen Field, Seattle: Seattle Sounders 1-3 Atlético Madrid. Goals: Rusnák 50' (Seattle); Barrios 11' and 55', Witsel 47' (Atlético). Attendance 51,636. Referee Yael Falcón (Argentina). Coaches Brian Schmetzer, Diego Simeone. XIs not carried by the text read. || (4) 19 June 2025, 6:00 pm PDT, Rose Bowl, Pasadena: Paris Saint-Germain 0-1 Botafogo. Goals: Igor Jesus 36' (Botafogo). Attendance 53,699. Referee Drew Fischer (Canada). Coaches Luis Enrique, Renato Paiva. Paris Saint-Germain XI: Donnarumma; Hakimi (c); Lucas Beraldo; Pacho; Lucas Hernandez; Vitinha; Zaïre-Emery; Mayulu; Doué; Gonçalo Ramos; Kvaratskhelia. Botafogo XI: John; Vitinho; Jair Cunha; Alexander Barboza; Alex Telles; Gregore; Allan; Marlon Freitas (c); Artur; Igor Jesus; Jefferson Savarino. Lineup blocks sat under swapped headings; attributed by the printed managers. || (5) 23 June 2025, 12:00 pm PDT, Lumen Field, Seattle: Seattle Sounders 0-2 Paris Saint-Germain. Goals: Kvaratskhelia 35', Hakimi 66' (PSG). Attendance 50,628. Referee Cristián Garay (Chile). Coaches Brian Schmetzer, Luis Enrique. Seattle Sounders XI: Frei (c); Alex Roldán; Ragen; Jon Bell; Nouhou; Obed Vargas; Cristian Roldan; Ryan Kent; Rusnák; Rothrock; Jesús Ferreira. Paris Saint-Germain XI: Donnarumma; Hakimi; Marquinhos (c); Pacho; Nuno Mendes; Vitinha; João Neves; Fabián Ruiz; Doué; Mayulu; Kvaratskhelia. Lineup blocks sat under swapped headings; attributed by the printed managers. || (6) 23 June 2025, 12:00 pm PDT, Rose Bowl, Pasadena: Atlético Madrid 1-0 Botafogo. Goals: Antoine Griezmann 87'. Attendance 22,992. Referee César Ramos (Mexico). Coaches Diego Simeone, Renato Paiva. Atlético Madrid XI: Oblak (c); Marcos Llorente; Le Normand; Lenglet; Javi Galán; Giuliano Simeone; De Paul; Pablo Barrios; Gallagher; Sørloth; Julián Álvarez. Botafogo XI: John; Vitinho; Jair Cunha; Alexander Barboza; Alex Telles; Gregore; Allan; Marlon Freitas (c); Artur; Igor Jesus; Jefferson Savarino. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250624-fifa-club-world-cup-2025-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "new-zealand",
+        "germany",
+        "portugal",
+        "argentina",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-fifa-club-world-cup-2025-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_C"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group C (Auckland City, Bayern Munich, Benfica, Boca Juniors), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Benfica 3 2 1 0 9-2 7; Bayern Munich 3 2 0 1 12-2 6; Boca Juniors 3 0 2 1 4-5 2; Auckland City 3 0 1 2 1-17 1. Table checked in code against the six scores. (1) 15 June 2025, 12:00 pm EDT, TQL Stadium, Cincinnati: Bayern Munich 10-0 Auckland City. Goals: Coman 6', 21'; Boey 18'; Olise 20', 45+3'; Müller 45', 89'; Musiala 67', 73' (pen.), 84'. Attendance 21,152. Referee Issa Sy (Senegal). Coaches Vincent Kompany, Ivan Vicelich (interim). Bayern Munich XI: Neuer (c); Boey; Tah; Stanišić; Guerreiro; Kimmich; Pavlović; Olise; Müller; Coman; Kane. Auckland City XI: Tracey; Mitchell; den Heijer; Boxall; Murati; Lobo; Yoo; Garriga; Ilich (c); Manickum; Bevan. || (2) 16 June 2025, 6:00 pm EDT, Hard Rock Stadium, Miami Gardens: Boca Juniors 2-2 Benfica. Goals: Otamendi 21' (own goal, credited to Boca), Battaglia 27' (Boca); Di María 45+3' (pen.), Otamendi 84' (Benfica). Attendance 55,574. Referee César Ramos (Mexico). Coaches Miguel Ángel Russo, Bruno Lage. Boca Juniors XI: Marchesín; Advíncula; Figal; Ayrton Costa; Blanco; Battaglia; Herrera; Palacios; Zenón; Merentiel (c); Velasco. Benfica XI: Trubin; Dahl; António Silva; Otamendi (c); Carreras; Florentino Luís; Renato Sanches; Di María; Aursnes; Bruma; Pavlidis. Reds printed: Herrera (Boca) 45', Belotti (Benfica) 70', Figal (Boca) 88'. The page also prints Herrera off 20' with a red at 45'; the text read does not resolve this. || (3) 20 June 2025, 12:00 pm EDT, Inter&Co Stadium, Orlando: Benfica 6-0 Auckland City. Goals: Di María 45+8' (pen.) and 90+8', Pavlidis 53', Sanches 63', Barreiro 76', 78'. Attendance 6,730. Referee Salman Falahi (Qatar). Coaches Bruno Lage, Paul Posa. Benfica XI: Trubin; Aursnes; António Silva; Otamendi (c); Carreras; Barreiro; Kökçü; Di María; Prestianni; Aktürkoğlu; Pavlidis. Auckland City XI: Garrow; Mitchell; den Heijer; Boxall; Bell; Lagos; Yoo; Zhou Tong; Ilich (c); Zeb; Bevan. Interrupted at half-time for weather (1:06 pm EDT), resumed 3:20 pm EDT. || (4) 20 June 2025, 9:00 pm EDT, Hard Rock Stadium, Miami Gardens: Bayern Munich 2-1 Boca Juniors. Goals: Kane 18', Olise 84' (Bayern); Merentiel 66' (Boca). Attendance 63,587. Referee Alireza Faghani (Australia). Coaches Vincent Kompany, Miguel Ángel Russo. Boca Juniors XI: Marchesín; Advíncula; Di Lollo; Ayrton Costa; Blanco; Battaglia; Belmonte; Zenón; Palacios; Velasco; Merentiel (c). The Bayern XI was cut off in the text read (printed: Neuer, Laimer, Tah, Stanišić, Guerreiro, Kimmich, Goretzka, Olise, Gnabry...). || (5) 24 June 2025, 2:00 pm CDT, Geodis Park, Nashville: Auckland City 1-1 Boca Juniors. Goals: Christian Gray 52' (Auckland); Garrow 26' (own goal, credited to Boca). Attendance 16,899. Referee Glenn Nyberg (Sweden). Coaches Paul Posa, Miguel Ángel Russo. Auckland City XI: Garrow; Gray; Mitchell; Boxall; Murati; Lagos; Yoo; Garriga; Ilich (c); Manickum; Bevan. Boca Juniors XI: Marchesín; Advíncula; Di Lollo; Pellegrino; Blanco; Battaglia; Palacios; Velasco; Zeballos; Cavani (c); Merentiel. Weather stoppage at 54', resumed 4:10 pm. || (6) 24 June 2025, 3:00 pm EDT, Bank of America Stadium, Charlotte: Benfica 1-0 Bayern Munich. Goals: Andreas Schjelderup 13'. Attendance 33,287. Referee François Letexier (France). Coaches Bruno Lage, Vincent Kompany. Benfica XI: Trubin; Aursnes; António Silva; Otamendi (c); Dahl; Renato Sanches; Barreiro; Di María; Prestianni; Schjelderup; Pavlidis. Bayern Munich XI: Neuer (c); Boey; Upamecano; Stanišić; Guerreiro; Palhinha; Pavlović; Sané; Bischof; Gnabry; Müller. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250624-fifa-club-world-cup-2025-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-24",
+    "effective": "2025-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "tunisia",
+        "brazil",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250624-fifa-club-world-cup-2025-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_D"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group D (Chelsea, Espérance de Tunis, Flamengo, Los Angeles FC), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Flamengo 3 2 1 0 6-2 7; Chelsea 3 2 0 1 6-3 6; Espérance de Tunis 3 1 0 2 1-5 3; Los Angeles FC 3 0 1 2 1-4 1. Table checked in code against the six scores. (1) 16 June 2025, 3:00 pm EDT, Mercedes-Benz Stadium, Atlanta: Chelsea 2-0 Los Angeles FC. Goals: Pedro Neto 34', Enzo Fernández 79'. Attendance 22,137. Referee Jesús Valenzuela (Venezuela). Coaches Enzo Maresca, Steve Cherundolo. Chelsea XI: Robert Sánchez; Reece James (c); Adarabioyo; Colwill; Cucurella; Lavia; Caicedo; Cole Palmer; Pedro Neto; Nicolas Jackson; Madueke. Los Angeles FC XI: Lloris; Palencia; Aaron Long (c); Segura; Hollingshead; Igor Jesus; Delgado; Tillman; Ordaz; Ebobisse; Bouanga. || (2) 16 June 2025, 9:00 pm EDT, Lincoln Financial Field, Philadelphia: Flamengo 2-0 Espérance de Tunis. Goals: Arrascaeta 17', Luiz Araújo 70'. Attendance 25,797. Referee Danny Makkelie (Netherlands). Coaches Filipe Luís, Maher Kanzari. Flamengo XI: Rossi; Varela; Léo Ortiz; Léo Pereira; Ayrton Lucas; Pulgar; Jorginho; Luiz Araújo; Arrascaeta; Gerson (c); Pedro. Espérance de Tunis XI: Ben Saïd; Mohamed Ben Ali; Meriah (c); Tougai; Ben Hamida; Guenichi; Ogbelu; Yan Sasse; Jebali; Belaïli; Rodrigo Rodrigues. Lineup blocks sat under swapped headings; attributed by the printed managers. || (3) 20 June 2025, 2:00 pm EDT, Lincoln Financial Field, Philadelphia: Flamengo 3-1 Chelsea. Goals: Bruno Henrique 62', Danilo 65', Wallace Yan 83' (Flamengo); Pedro Neto 13' (Chelsea). Attendance 54,019. Referee Iván Barton (El Salvador). Coaches Filipe Luís, Enzo Maresca. Flamengo XI: Rossi; Wesley França; Danilo; Léo Pereira; Ayrton Lucas; Pulgar; Jorginho; Gerson (c); Arrascaeta; Luiz Araújo; Plata. Chelsea XI: Robert Sánchez; Gusto; Chalobah; Colwill; Cucurella; Reece James (c); Caicedo; Enzo Fernández; Cole Palmer; Delap; Pedro Neto. Nicolas Jackson came on 64' and was sent off 68'. || (4) 20 June 2025, 5:00 pm CDT, Geodis Park, Nashville: Los Angeles FC 0-1 Espérance de Tunis. Goals: Youcef Belaïli 70' (Espérance). Attendance 13,651. Referee Espen Eskås (Norway). Coaches Steve Cherundolo, Maher Kanzari. Espérance de Tunis XI: Ben Saïd; Mohamed Ben Ali; Meriah (c); Tougai; Ben Hamida; Guenichi; Ogbelu; Mokwana; Konaté; Belaïli; Rodrigo Rodrigues. The LAFC XI was only partly printed (Tillman, David Martínez, Giroud, Bouanga named). || (5) 24 June 2025, 9:00 pm EDT, Camping World Stadium, Orlando: Los Angeles FC 1-1 Flamengo. Goals: Bouanga 84' (LAFC); Wallace Yan 86' (Flamengo). Attendance 32,933. Referee Salman Falahi (Qatar). Coaches Steve Cherundolo, Filipe Luís. Los Angeles FC XI: Lloris; Marlon; Aaron Long (c); Segura; Palencia; Igor Jesus; Delgado; Hollingshead; Dilrosun; Bouanga; David Martínez. Flamengo XI: Rossi; Varela; Léo Ortiz; Danilo; Alex Sandro; Evertton Araújo; Allan; Luiz Araújo; Arrascaeta (c); Everton; Pedro. Delgado sent off 89'. || (6) 24 June 2025, 9:00 pm EDT, Lincoln Financial Field, Philadelphia: Espérance de Tunis 0-3 Chelsea. Goals: Tosin Adarabioyo 45+3', Liam Delap 45+5', Tyrique George 90+7' (Chelsea; the list printed no team labels). Attendance 32,967. Referee Yael Falcón (Argentina). Coaches Maher Kanzari, Enzo Maresca. Espérance de Tunis XI: Ben Saïd; Mohamed Ben Ali; Meriah (c); Tougai; Ben Hamida; Guenichi; Ogbelu; Mokwana; Yan Sasse; Konaté; Jabri. Chelsea XI: Filip Jörgensen; Acheampong; Adarabioyo; Badiashile; Gusto; Lavia; Nkunku; Enzo Fernández (c); Dewsbury-Hall; Delap; Madueke. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250625-fifa-club-world-cup-2025-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-25",
+    "effective": "2025-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "mexico",
+        "argentina",
+        "japan",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250625-fifa-club-world-cup-2025-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_E"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group E (Inter Milan, Monterrey, River Plate, Urawa Red Diamonds), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Inter Milan 3 2 1 0 5-2 7; Monterrey 3 1 2 0 5-1 5; River Plate 3 1 1 1 3-3 4; Urawa Red Diamonds 3 0 0 3 2-9 0. Table checked in code against the six scores. (1) 17 June 2025, 12:00 pm PDT, Lumen Field, Seattle: River Plate 3-1 Urawa Red Diamonds. Goals: Colidio 12', Driussi 48', Meza 73' (River); Matsuo 58' (pen., Urawa). Attendance 11,974. Referee Felix Zwayer (Germany). Coaches Marcelo Gallardo, Maciej Skorża. River Plate XI: Armani; Montiel; Pezzella; Martínez Quarta; Acuña; Enzo Pérez; Ignacio Fernández; Castaño; Mastantuono; Driussi; Colidio. Urawa Red Diamonds XI: Nishikawa; Ishihara; Danilo Boza; Høibråten; Naganuma; Gustafson; Yasui; Kaneko; Matheus Sávio; Ryōma Watanabe; Matsuo. Lineup blocks sat under swapped headings; attributed by the printed managers. || (2) 17 June 2025, 6:00 pm PDT, Rose Bowl, Pasadena: Monterrey 1-1 Inter Milan. Goals: Ramos 25' (Monterrey); Lautaro Martínez 42' (Inter). Attendance 40,311. Referee Wilton Sampaio (Brazil). Coaches Domènec Torrent, Cristian Chivu. Monterrey XI: Andrada; Medina; Sergio Ramos (c); Víctor Guzmán; Ricardo Chávez; Canales; Jorge Rodríguez; Óliver Torres; Arteaga; Berterame; Ocampos. Inter Milan XI: Sommer; Pavard; Acerbi; Bastoni; Darmian; Barella; Asllani; Mkhitaryan; Carlos Augusto; Lautaro Martínez (c); Sebastiano Esposito. || (3) 21 June 2025, 12:00 pm PDT, Lumen Field, Seattle: Inter Milan 2-1 Urawa Red Diamonds. Goals: Lautaro Martínez 78', Carboni 90+2' (Inter); Ryōma Watanabe 11' (Urawa). Attendance 25,090. Referee Dahane Beida (Mauritania). Coaches Cristian Chivu, Maciej Skorża. Inter Milan XI: Sommer; Darmian; de Vrij; Carlos Augusto; Luis Henrique; Asllani; Barella; Dimarco; Sebastiano Esposito; Lautaro Martínez (c); Zalewski. Urawa Red Diamonds XI: Nishikawa; Ishihara; Danilo Boza; Høibråten (c); Naganuma; Yasui; Gustafson; Kaneko; Matheus Sávio; Ryōma Watanabe; Matsuo. || (4) 21 June 2025, 6:00 pm PDT, Rose Bowl, Pasadena: River Plate 0-0 Monterrey. Goals: none. Attendance 57,393. Referee Slavko Vinčić (Slovenia). Coaches Marcelo Gallardo, Domènec Torrent. River Plate XI: Armani; Montiel; Martínez Quarta; Paulo Díaz; Acuña; Enzo Pérez; Castaño; Galoppo; Mastantuono; Colidio; Meza (block under the Monterrey heading, no manager printed there). Monterrey XI: Andrada; Érick Aguirre; Medina; Sergio Ramos (c); Arteaga; Jorge Rodríguez; Deossa; Canales; Corona; Berterame; Ocampos. Castaño sent off 90+1' (second yellow). || (5) 25 June 2025, 6:00 pm PDT, Lumen Field, Seattle: Inter Milan 2-0 River Plate. Goals: Pio Esposito 72', Bastoni 90+3'. Attendance 45,135. Referee Ilgiz Tantashev (Uzbekistan). Coaches Cristian Chivu, Marcelo Gallardo. Inter Milan XI: Sommer; Darmian; Acerbi; Bastoni; Dumfries; Barella; Asllani; Mkhitaryan; Dimarco; Lautaro Martínez (c); Pio Esposito. River Plate XI: Armani (c); Montiel; Martínez Quarta; Paulo Díaz; Acuña; Kranevitter; Meza; Aliendro; Mastantuono; Borja; Colidio. Reds: Martínez Quarta 65', Montiel 90+5' (second yellow). || (6) 25 June 2025, 6:00 pm PDT, Rose Bowl, Pasadena: Urawa Red Diamonds 0-4 Monterrey. Goals: Nelson Deossa 30', Berterame 34' and 90+7', Corona 39'. Attendance 14,312. Referee Felix Zwayer (Germany). Coaches Maciej Skorża, Domènec Torrent. Urawa Red Diamonds XI: Nishikawa; Sekine (c); Danilo Boza; Høibråten; Naganuma; Yasui; Gustafson; Kaneko; Ryōma Watanabe; Matheus Sávio; Matsuo. Monterrey XI: Andrada; Ricardo Chávez; Medina; Sergio Ramos (c); Luis Reyes; Ambríz; Deossa; Óliver Torres; Corona; Berterame; Alfonso Alvarado. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250625-fifa-club-world-cup-2025-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-25",
+    "effective": "2025-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "brazil",
+        "south-africa",
+        "south-korea",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250625-fifa-club-world-cup-2025-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_F"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group F (Borussia Dortmund, Fluminense, Mamelodi Sundowns, Ulsan HD), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Borussia Dortmund 3 2 1 0 5-3 7; Fluminense 3 1 2 0 4-2 5; Mamelodi Sundowns 3 1 1 1 4-4 4; Ulsan HD 3 0 0 3 2-6 0. Table checked in code against the six scores. (1) 17 June 2025, 12:00 pm EDT, MetLife Stadium, East Rutherford: Fluminense 0-0 Borussia Dortmund. Goals: none. Attendance 34,736. Referee Ilgiz Tantashev (Uzbekistan). Coaches Renato Gaúcho, Niko Kovač. Fluminense XI: Fábio; Samuel Xavier; Thiago Silva (c); Freytes; Renê; Hércules; Nonato; Martinelli; Jhon Arias; Everaldo; Canobbio. Borussia Dortmund XI: Kobel; Süle; Anton; Bensebaini; Ryerson; Sabitzer; Groß; Svensson; Brandt (c); Guirassy; Adeyemi. Lineup blocks sat under swapped headings; attributed by the printed managers. || (2) 17 June 2025, 7:05 pm EDT, Inter&Co Stadium, Orlando: Ulsan HD 0-1 Mamelodi Sundowns. Goals: Iqraam Rayners 36'. Attendance 3,412. Referee Clément Turpin (France). Coaches Kim Pan-gon, Miguel Cardoso. Ulsan HD XI: Jo Hyeon-woo; Trojak; Seo Myung-gwan; Kim Young-gwon (c); Ludwigson; Lee Chung-yong; Jung Woo-young; Bojanić; Ko Seung-beom; Um Won-sang; Erick Farias. Mamelodi Sundowns XI: Ronwen Williams; Mudau; Kekana; Cupido; Lunga; Allende; Mokoena; Lucas Ribeiro; Arthur Sales; Zwane (c); Rayners. || (3) 21 June 2025, 12:00 pm EDT, TQL Stadium, Cincinnati: Mamelodi Sundowns 3-4 Borussia Dortmund. Goals: Lucas Ribeiro 11', Rayners 62', Mothiba 90' (Sundowns); Nmecha 16', Guirassy 34', Jobe Bellingham 45', Mudau 59' (own goal) (Dortmund). Attendance 14,006. Referee Juan Gabriel Benítez (Paraguay). Coaches Miguel Cardoso, Niko Kovač. Mamelodi Sundowns XI: Williams; Mudau; Cupido; Kekana; Lunga; Allende; Mokoena; Lucas Ribeiro; Zwane (c); Matthews; Rayners. Borussia Dortmund XI: Kobel; Süle; Anton; Bensebaini; Yan Couto; Nmecha; Groß; Svensson; Brandt (c); Guirassy; Jobe Bellingham. || (4) 21 June 2025, 6:00 pm EDT, MetLife Stadium, East Rutherford: Fluminense 4-2 Ulsan HD. Goals: Jhon Arias 27', Nonato 66', Freytes 83', Keno 90+2' (Fluminense); Lee Jin-hyun 37', Um Won-sang 45+3' (Ulsan). Attendance 29,321. Referee Michael Oliver (England). Coaches Renato Gaúcho, Kim Pan-gon. Ulsan HD XI: Jo Hyeon-woo; Trojak; Kim Young-gwon (c); Lee Jae-ik; Kang Sang-woo; Ludwigson; Lee Jin-hyun; Bojanić; Ko Seung-beom; Um Won-sang; Erick Farias. The Fluminense XI was not printed in the part read (a first block of Fábio, Guga, Thiago Silva, Freytes, Gabriel Fuentes, Hércules, Martinelli, Jhon Arias, Ganso, Kevin Serna, Germán Cano sat under the Ulsan heading with no manager, so it is not attributed). || (5) 25 June 2025, 3:00 pm EDT, TQL Stadium, Cincinnati: Borussia Dortmund 1-0 Ulsan HD. Goals: Daniel Svensson 36'. Attendance 8,239. Referee Tori Penso (United States). Coaches Niko Kovač, Kim Pan-gon. Borussia Dortmund XI: Kobel (c); Yan Couto; Anton; Bensebaini; Ryerson; Nmecha; Groß; Svensson; Jobe Bellingham; Guirassy; Adeyemi. Ulsan HD XI: Jo Hyeon-woo; Kang Sang-woo; Trojak; Kim Young-gwon (c); Lee Jae-ik; Bojanić; Kim Min-hyeok; Lee Jin-hyun; Lacava; Erick Farias; Ludwigson. || (6) 25 June 2025, 3:00 pm EDT, Hard Rock Stadium, Miami Gardens: Mamelodi Sundowns 0-0 Fluminense. Goals: none. Attendance 14,312. Referee Anthony Taylor (England). Coaches Miguel Cardoso, Renato Gaúcho. Mamelodi Sundowns XI: Williams; Mudau; Cupido; Kekana; Lunga; Mokoena; Allende; Lucas Ribeiro; Zwane (c); Matthews; Rayners. Fluminense XI: Fábio; Samuel Xavier; Ignácio; Freytes; Renê; Hércules; Nonato; Martinelli; Jhon Arias (c); Germán Cano; Canobbio. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250626-fifa-club-world-cup-2025-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-26",
+    "effective": "2025-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates",
+        "italy",
+        "england",
+        "morocco",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250626-fifa-club-world-cup-2025-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_G"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group G (Al Ain, Juventus, Manchester City, Wydad AC), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Manchester City 3 3 0 0 13-2 9; Juventus 3 2 0 1 11-6 6; Al Ain 3 1 0 2 2-12 3; Wydad AC 3 0 0 3 2-8 0. Table checked in code against the six scores. (1) 18 June 2025, 12:00 pm EDT, Lincoln Financial Field, Philadelphia: Manchester City 2-0 Wydad AC. Goals: Foden 2', Doku 42'. Attendance 37,446. Referee Ramon Abatti (Brazil). Coaches Pep Guardiola, Mohamed Amine Benhachem. Manchester City XI: Ederson (c); Rico Lewis; Vitor Reis; Aké; Nico O'Reilly; Savinho; Foden; Reijnders; Doku; Cherki; Marmoush. Wydad AC XI: Benabid; Guilherme Ferreira; Boutouil; Meijers; Moufi; Zemraoui; El Moubarik; Moufid; Amrabat (c); Mailula; Lorch. Rico Lewis sent off 88'. Lineup blocks sat under swapped headings; attributed by the printed managers. || (2) 18 June 2025, 9:00 pm EDT, Audi Field, Washington, D.C.: Al Ain 0-5 Juventus. Goals: Kolo Muani 11' and 45+4', Conceição 21' and 58', Yıldız 31'. Attendance 18,161. Referee Tori Penso (United States). Coaches Vladimir Ivić, Igor Tudor. Al Ain XI: Rui Patrício; Ratnik; Ramy Rabia; Autonne; Traoré; Zabala; Kaku; Park Yong-woo; Palacios; Laba (c); Rahimi. Juventus XI: Di Gregorio; Kalulu; Savona; Kelly; Alberto Costa; McKennie (c); Thuram; Cambiaso; Conceição; Kolo Muani; Yıldız. || (3) 22 June 2025, 12:00 pm EDT, Lincoln Financial Field, Philadelphia: Juventus 4-1 Wydad AC. Goals: Boutouil 6' (own goal), Yıldız 16' and 69', Vlahović 90+4' (pen.) (Juventus); Lorch 25' (Wydad). Attendance 31,975. Referee Saíd Martínez (Honduras). Coaches Igor Tudor, Mohamed Amine Benhachem. Juventus XI: Di Gregorio; Kalulu; Savona; Kelly; Alberto Costa; McKennie (c); Thuram; Cambiaso; Conceição; Kolo Muani; Yıldız. Wydad AC XI: Benabid; Guilherme Ferreira; Boutouil; Meijers; Moufi; El Moubarik; Zemraoui; Moufid; Amrabat (c); Samuel Obeng; Lorch. || (4) 22 June 2025, 9:00 pm EDT, Mercedes-Benz Stadium, Atlanta: Manchester City 6-0 Al Ain. Goals: Gündoğan 8' and 73', Echeverri 27', Haaland 45+5' (pen.), Bobb 84', Cherki 89'. Attendance 40,392. Referee Mustapha Ghorbal (Algeria). Coaches Pep Guardiola, Vladimir Ivić. Al Ain XI: Khalid Eisa (c); Niang; Park Yong-woo; Ramy Rabia; Jašić; Zabala; Chadli; Yahia Nader; Traoré; Mohammed Abbas; Rahimi. The Manchester City XI was only partly printed (Haaland, Echeverri named); an earlier block (Ortega, Khusanov, Akanji, Gvardiol, Matheus Nunes, Nico González, Gündoğan, Aït-Nouri, Bernardo Silva) carried no manager and is not attributed. || (5) 26 June 2025, 3:00 pm EDT, Camping World Stadium, Orlando: Juventus 2-5 Manchester City. Goals: Koopmeiners 11', Vlahović 84' (Juventus); Doku 9', Kalulu 26' (own goal), Haaland 52', Foden 69', Savinho 75' (City). Attendance 54,320. Referee Clément Turpin (France). Coaches Igor Tudor, Pep Guardiola. Juventus XI: Di Gregorio; Kalulu; Savona; Kelly; Alberto Costa; Locatelli (c); McKennie; Kostić; Nicolás González; Vlahović; Koopmeiners. Manchester City XI: Ederson; Matheus Nunes; Rúben Dias; Akanji; Aït-Nouri; Rodri; Bernardo Silva (c); Reijnders; Savinho; Marmoush; Doku. || (6) 26 June 2025, 3:00 pm EDT, Audi Field, Washington, D.C.: Wydad AC 1-2 Al Ain. Goals: Mailula 4' (Wydad); Laba 45+1' (pen.), Kaku 50' (Al Ain). Attendance 10,785. Referee Drew Fischer (Canada). Coaches Mohamed Amine Benhachem, Vladimir Ivić. Wydad AC XI: Benabid; Moufid; Guilherme Ferreira; Harkass; Boucheta; Zemraoui; El Moubarik; Amrabat (c); Mailula; Lorch; Omar Al Somah. Al Ain XI: Rui Patrício; Yahya Ben Khaleq; Park Yong-woo; Ramy Rabia; Jašić; Zabala; Kaku; Traoré; Palacios; Laba (c); Rahimi. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250626-fifa-club-world-cup-2025-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-26",
+    "effective": "2025-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "mexico",
+        "spain",
+        "austria",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250626-fifa-club-world-cup-2025-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_H"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025, Group H (Al Hilal, Pachuca, Real Madrid, Red Bull Salzburg), six matches, United States, 14-26 June 2025. Final table as printed (P W D L GF-GA Pts): Real Madrid 3 2 1 0 7-2 7; Al Hilal 3 1 2 0 3-1 5; Red Bull Salzburg 3 1 1 1 2-4 4; Pachuca 3 0 0 3 2-7 0. Table checked in code against the six scores. (1) 18 June 2025, 3:00 pm EDT, Hard Rock Stadium, Miami Gardens: Real Madrid 1-1 Al Hilal. Goals: Gonzalo García 34' (Real Madrid); Rúben Neves 41' (pen., Al Hilal). Attendance 62,415. Referee Facundo Tello (Argentina). Coaches Xabi Alonso, Simone Inzaghi. Real Madrid XI: Courtois; Alexander-Arnold; Huijsen; Asencio; Fran García; Tchouaméni; Valverde (c); Jude Bellingham; Rodrygo; Gonzalo García; Vinícius Júnior. Al Hilal XI: Bounou; Cancelo; Al-Tombakti; Koulibaly; Renan Lodi; Rúben Neves; Milinković-Savić; Salem Al-Dawsari (c); Malcom; Marcos Leonardo; Nasser Al-Dawsari. Lineup blocks sat under swapped headings; attributed by the printed managers. || (2) 18 June 2025, 6:00 pm EDT, TQL Stadium, Cincinnati: Pachuca 1-2 Red Bull Salzburg. Goals: Bryan González 56' (Pachuca); Gloukh 42', Onisiwo 76' (Salzburg). Attendance 5,282. Referee Mustapha Ghorbal (Algeria). Coaches Jaime Lozano, Thomas Letsch. Pachuca XI: Carlos Moreno; Luis Rodríguez; Bauermann; Federico Pereira; Bryan González; Elías Montiel; Pedraza; Alexéi Domínguez; Palavecino; Kenedy; Rondón (c). Red Bull Salzburg XI: Zawieschitzky; Lainer; Gadou; Rasmussen; Krätzig; Nene; Bidstrup (c); Sulzbacher; Gloukh; Edmund Baidoo; Ratkov. Stopped at 54' for weather (7:13 pm EDT), resumed 8:50 pm EDT. Lineup blocks sat under swapped headings; attributed by the printed managers. || (3) 22 June 2025, 3:00 pm EDT, Bank of America Stadium, Charlotte: Real Madrid 3-1 Pachuca. Goals: Jude Bellingham 35', Arda Güler 43', Valverde 70' (Real Madrid); Elías Montiel 80' (Pachuca). Attendance 70,248. Referee Ramon Abatti (Brazil). Coaches Xabi Alonso, Jaime Lozano. Real Madrid XI: Courtois; Alexander-Arnold; Asencio; Huijsen; Fran García; Tchouaméni; Arda Güler; Jude Bellingham; Valverde (c); Gonzalo García; Vinícius Júnior. Pachuca XI: Carlos Moreno; Luis Rodríguez; Bauermann; Federico Pereira; Bryan González; Elías Montiel; Alan Bautista; Alexéi Domínguez; Palavecino; Kenedy; Rondón (c). Asencio sent off 7' (red). || (4) 22 June 2025, 6:00 pm EDT, Audi Field, Washington, D.C.: Red Bull Salzburg 0-0 Al Hilal. Goals: none. Attendance 16,167. Referee Wilton Sampaio (Brazil). Coaches Thomas Letsch, Simone Inzaghi. Al Hilal XI: Bounou; Cancelo; Al-Tombakti; Koulibaly; Renan Lodi; Rúben Neves; Milinković-Savić; Nasser Al-Dawsari; Malcom; Marcos Leonardo; Salem Al-Dawsari (c). The Salzburg XI was cut off in the text read. || (5) 26 June 2025, 8:00 pm CDT, Geodis Park, Nashville: Al Hilal 2-0 Pachuca. Goals: Salem Al-Dawsari 22', Marcos Leonardo 90+5'. Attendance 14,147. Referee Danny Makkelie (Netherlands). Coaches Simone Inzaghi, Jaime Lozano. Al Hilal XI: Bounou; Cancelo; Al-Tombakti; Koulibaly; Renan Lodi; Rúben Neves; Milinković-Savić; Nasser Al-Dawsari; Malcom; Marcos Leonardo; Salem Al-Dawsari (c). Pachuca XI: Sebastián Jurado; Bauermann; Sergio Barreto; Federico Pereira; Carlos Sánchez; Elías Montiel; Palavecino; Alonso Aceves; Alexéi Domínguez; Rondón (c); Kenedy. || (6) 26 June 2025, 9:00 pm EDT, Lincoln Financial Field, Philadelphia: Red Bull Salzburg 0-3 Real Madrid. Goals: Vinícius 40', Valverde 45+3', Gonzalo García 84'. Attendance 64,811. Referee Dahane Beida (Mauritania). Coaches Thomas Letsch, Xabi Alonso. Red Bull Salzburg XI: Zawieschitzky; Lainer (c); Gadou; Rasmussen; Krätzig; Nene; Soumaila Diabate; Mamady Diambou; Gloukh; Edmund Baidoo; Ratkov. Real Madrid XI: Courtois; Rüdiger; Tchouaméni; Huijsen; Alexander-Arnold; Valverde (c); Arda Güler; Fran García; Jude Bellingham; Gonzalo García; Vinícius Júnior. Source: the group's own page, read through the fetch tool (a small model summarised each page; some lineup blocks sat under the other team's heading, attributed by the printed manager), so scores, scorers, attendances and line-ups are unverified. Event date = last matchday of the group."
+  },
+  {
+    "id": "press-20250705-fifa-club-world-cup-2025-quarter-final-real-madrid-v-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-07-05",
+    "effective": "2025-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250705-fifa-club-world-cup-2025-quarter-final-real-madrid-v-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_Real_Madrid_CF_season"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025 quarter-final, 5 July 2025 (kick-off 16:00 UTC-4), MetLife Stadium, East Rutherford: Real Madrid 3-2 Borussia Dortmund. Goals as printed: G. García 10', F. García 20', Mbappé 90+4' (Real Madrid); Beier 90+3', Guirassy 90+8' (pen.) (Dortmund). Attendance 76,611. Referee Ramon Abatti (Brazil). Huijsen sent off 90+5' (straight red). Source: the Real Madrid 2024-25 season page, read through the fetch tool (a small model summarised it; the scorer list carried no team labels, so the side of each named scorer is the club the name belongs to), unverified. No line-ups or coaches were printed; the knockout-stage page text did not carry this match."
+  },
+  {
+    "id": "press-20250709-fifa-club-world-cup-2025-semi-final-paris-saint-germain-v-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-07-09",
+    "effective": "2025-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250709-fifa-club-world-cup-2025-semi-final-paris-saint-germain-v-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_Real_Madrid_CF_season"
+    ],
+    "notes": "R-337: FIFA Club World Cup 2025 semi-final, 9 July 2025 (kick-off 15:10 UTC-4), MetLife Stadium, East Rutherford: Paris Saint-Germain 4-0 Real Madrid. Goals as printed: Fabián 6' and 24', Dembélé 9', Ramos 87' (surnames as printed; no first names for Fabián and Ramos). Attendance 77,542. Referee Szymon Marciniak (Poland). The summary text adds that it ended Real Madrid's tournament and was the last match for Modrić and Vázquez, with Carvajal and Militão back from long knee injuries. Source: the Real Madrid 2024-25 season page, read through the fetch tool (a small model summarised it; the scorer list carried no team labels, so the side of each named scorer is the club the name belongs to), unverified. No line-ups or coaches were printed; the knockout-stage page text did not carry this match."
+  }
+]
