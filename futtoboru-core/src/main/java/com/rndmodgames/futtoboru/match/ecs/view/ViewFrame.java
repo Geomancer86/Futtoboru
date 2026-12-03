@@ -85,6 +85,7 @@ public final class ViewFrame implements FrameContext {
     private HalfTimeScene halfTime;
     private final GoalCelebration celebration;
     private boolean exhibition;
+    private com.rndmodgames.futtoboru.data.ExhibitionPlan plan;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -386,6 +387,20 @@ public final class ViewFrame implements FrameContext {
 
     public void setExhibition(boolean exhibition) {
         this.exhibition = exhibition;
+        if (!exhibition) {
+            plan = null;
+        }
+    }
+
+    /** C-05: the lamp plan of the night (null on a normal match, or an exhibition with no plan: the default lamps). */
+    public com.rndmodgames.futtoboru.data.ExhibitionPlan exhibitionPlan() {
+        return plan;
+    }
+
+    /** Sets the plan and so the exhibition flag (a null plan clears both). */
+    public void setExhibitionPlan(com.rndmodgames.futtoboru.data.ExhibitionPlan plan) {
+        this.plan = plan;
+        this.exhibition = plan != null;
     }
 
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
