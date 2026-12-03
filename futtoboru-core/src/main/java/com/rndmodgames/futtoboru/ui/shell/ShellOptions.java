@@ -48,6 +48,7 @@ public final class ShellOptions {
         AccessOptions.setTextSize(preferences.getTextSize());
         AccessOptions.setHighContrast(preferences.getHighContrast());
         AccessOptions.setColourBlindSafe(preferences.getColourBlindSafe());
+        AccessOptions.setLargeBall(preferences.getLargeBall());
     }
 
     /** tests */

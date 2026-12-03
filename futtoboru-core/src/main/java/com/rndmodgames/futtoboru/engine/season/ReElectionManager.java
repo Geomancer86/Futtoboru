@@ -13,7 +13,6 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
-import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
@@ -300,9 +299,10 @@ public class ReElectionManager {
         for (Long id : vote.getRetiringIds()) {
             if (!vote.getElectedIds().contains(id)) {
                 Club out = clubs.get(id);
-                league.getLeagueClubs().removeIf(c -> c != null && id.equals(c.getId()));
-                if (out != null && out.getCurrentLeague() == league) {
-                    out.setCurrentLeague(null);
+                if (out != null) {
+                    Leagues.leave(league, out);
+                } else {
+                    league.getLeagueClubs().removeIf(c -> c != null && id.equals(c.getId()));
                 }
                 Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", (out != null ? out.getName() : id)
                         + " not re-elected: leaves " + league.getName());
@@ -311,8 +311,7 @@ public class ReElectionManager {
         for (Long id : vote.getElectedIds()) {
             Club in = clubs.get(id);
             if (in != null && !vote.getRetiringIds().contains(id)) {
-                league.getLeagueClubs().add(in);
-                in.setCurrentLeague(league);
+                Leagues.join(save(), league, in); // ALL-01a: the one-league rule, it leaves any other league
                 Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", in.getName() + " elected to " + league.getName());
             }
         }
@@ -466,7 +465,7 @@ public class ReElectionManager {
 
     // ------------------------------------------------------------------------------------------------- the rule
 
-    /** The rule from the data: the League's competition record (by the game's competition of the same name). */
+    /** The rule from the data: the League's competition record, by the league's data id (ALL-01a). */
     private ReElectionRule ruleFromData(League league) {
         return ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataIdOf(league));
     }
@@ -484,21 +483,9 @@ public class ReElectionManager {
     /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */
     public static final String TOP_DIVISION_CLUBS = "league.topDivisionClubs";
 
-    /** The data id of the League's competition (the game's competition of the same name), or null. */
+    /** The data id of the League's competition ({@link Leagues#dataIdOf}: its own id; by name for an older league). */
     private String dataIdOf(League league) {
-        if (save() != null && save().getAllLeagues() != null) {
-            for (Competition c : save().getAllLeagues()) {
-                if (c != null && c.getDataId() != null && c.getName() != null && c.getName().equals(league.getName())) {
-                    return c.getDataId();
-                }
-            }
-        }
-        for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
-            if (c != null && c.getDataId() != null && c.getName() != null && c.getName().equals(league.getName())) {
-                return c.getDataId();
-            }
-        }
-        return null;
+        return Leagues.dataIdOf(save(), league);
     }
 
     // ------------------------------------------------------------------------------------------------ messages

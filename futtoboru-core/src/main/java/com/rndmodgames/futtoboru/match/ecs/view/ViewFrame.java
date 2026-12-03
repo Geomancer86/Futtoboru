@@ -67,6 +67,7 @@ public final class ViewFrame implements FrameContext {
     private boolean cupClimax;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
+    private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
@@ -78,6 +79,7 @@ public final class ViewFrame implements FrameContext {
     static final int FALLBACK_HOME = KitColours.NEUTRAL_LIGHT;
     static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
+    private PostMatchScene outro;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -108,6 +110,11 @@ public final class ViewFrame implements FrameContext {
         return frameSeconds;
     }
 
+    /** FUT-03 D-06: the ball trail and squash state (view only). */
+    public BallAids ballAids() {
+        return ballAids;
+    }
+
     @Override
     public double viewSeconds() {
         return viewSeconds;
@@ -133,6 +140,15 @@ public final class ViewFrame implements FrameContext {
 
     void setIntro(PreMatchScene intro) {
         this.intro = intro;
+    }
+
+    /** ANIM-04: the full-time scene being drawn, or null. */
+    public PostMatchScene outro() {
+        return outro;
+    }
+
+    void setOutro(PostMatchScene outro) {
+        this.outro = outro;
     }
 
     public boolean paused() {

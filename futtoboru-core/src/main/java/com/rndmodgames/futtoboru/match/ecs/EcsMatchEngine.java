@@ -149,6 +149,9 @@ public final class EcsMatchEngine {
         private boolean wasDead;
         /** F-12b: the live count behind the watched stats panel (the result's stats come from the log, MD-02h). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
+        /** A-02: the state hash at kick-off and after every minute (reads only, so no simulated bit moves). */
+        private final StateTrail trail;
+        private final long ticksPerMinute;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
@@ -156,6 +159,14 @@ public final class EcsMatchEngine {
             this.rng = rng;
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
             this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
+            this.ticksPerMinute = 60L * params.tickHz;
+            this.trail = new StateTrail(params.tickHz);
+            trail.add(s.world().stateHash());
+        }
+
+        /** A-02: the state hash at kick-off and after each minute played so far (see {@link StateTrail}). */
+        public StateTrail trail() {
+            return trail;
         }
 
         public MatchWorld world() {
@@ -336,6 +347,9 @@ public final class EcsMatchEngine {
                 }
             }
             wasDead = dead;
+            if (done % ticksPerMinute == 0) {
+                trail.add(s.world().stateHash());
+            }
             if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
                 talked = true;
                 for (Team t : autoTalks) {

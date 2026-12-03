@@ -21,6 +21,7 @@
     "discipline/rules.json",
     "countries.json",
     "engine/ticks.json",
+    "era/atmosphere.json",
     "era/baseline.json",
     "era/events.json",
     "fans.json",

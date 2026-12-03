@@ -12,7 +12,6 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
-import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
@@ -23,6 +22,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
@@ -316,16 +316,36 @@ public class AuthorityScreenTable extends VisTable {
         return "";
     }
 
-    /** the authority's leagues: a label/value row (the top-level league) */
+    /** Prefix of the names of the league rows' name labels (the row's index follows), for the headless test. */
+    public static final String LEAGUE_ROW_NAME = "authority-league-";
+
+    /** the authority's leagues (ALL-01a: every one): a label/value row each, the Football League first */
     private void listActiveLeagues(VisTable leaguesListTable) {
-        Authority main = currentGame.getMainAuthority();
         leaguesListTable.defaults().left();
-        if (main.getLeagues().isEmpty()) {
+        List<League> leagues = leaguesInOrder(currentGame);
+        if (leagues.isEmpty()) {
             leaguesListTable.add(CompetitionUi.dim(text("authority_no_leagues")));
-        } else {
-            leaguesListTable.add(CompetitionUi.dim(text("top_level_league"))).width(UiTheme.size("col.label"));
-            leaguesListTable.add(new VisLabel(main.getLeagues().get(0).getName()));
+            return;
         }
+        League top = topLeague(currentGame);
+        for (int i = 0; i < leagues.size(); i++) {
+            League league = leagues.get(i);
+            leaguesListTable.add(CompetitionUi.dim(text(league == top ? "top_level_league" : "authority_other_league")))
+                    .width(UiTheme.size("col.label"));
+            VisLabel name = new VisLabel(league.getName());
+            name.setName(LEAGUE_ROW_NAME + i);
+            leaguesListTable.add(name).row();
+        }
+    }
+
+    /** ALL-01a: the main authority's leagues, the Football League first, the others in the authority's order. */
+    static List<League> leaguesInOrder(SaveGame game) {
+        List<League> out = new java.util.ArrayList<>(Leagues.all(game));
+        League top = topLeague(game);
+        if (top != null && out.remove(top)) {
+            out.add(0, top);
+        }
+        return out;
     }
 
     /** The clubs of the current season ({@link #seasonClubs}), each with its year and source link. */
@@ -345,11 +365,17 @@ public class AuthorityScreenTable extends VisTable {
         }
     }
 
-    /** @return the authority's top league, or null before it is founded (April 1888) */
+    /**
+     * @return the authority's top league (ALL-01a: the Football League by id, else the first), or null before it is
+     *         founded (April 1888)
+     */
     static League topLeague(SaveGame game) {
-        Authority main = game != null ? game.getMainAuthority() : null;
-        return main != null && main.getLeagues() != null && !main.getLeagues().isEmpty() ? main.getLeagues().get(0)
-                : null;
+        League fl = Leagues.footballLeague(game);
+        if (fl != null) {
+            return fl;
+        }
+        List<League> all = Leagues.all(game);
+        return all.isEmpty() ? null : all.get(0);
     }
 
     /**

@@ -21,6 +21,7 @@ import java.util.regex.Pattern;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.badlogic.gdx.utils.SerializationException;
+import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
 
 /**
  * Game data v2 (P2-4): reads the JSON packs under {@code gamedata/} (decision D14).
@@ -508,6 +509,10 @@ public class GameData {
     private final List<String> eraEvents = new ArrayList<>();
     private final List<String> eraEventsWhere = new ArrayList<>();
     private EraProfile era;
+    /** E-02: era/atmosphere.json of every pack in load order, built once after them. */
+    private final List<String> atmosphereFiles = new ArrayList<>();
+    private final List<String> atmosphereWhere = new ArrayList<>();
+    private AtmosphereEra atmosphere = AtmosphereEra.EMPTY;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -939,12 +944,22 @@ public class GameData {
         } else if (f.equals("era/events.json")) {
             eraEvents.add(text);
             eraEventsWhere.add(where);
+        } else if (f.equals("era/atmosphere.json")) {
+            atmosphereFiles.add(text);
+            atmosphereWhere.add(where);
         } else {
-            report.error(where, "unknown era file (only era/baseline.json and era/events.json)");
+            report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json)");
         }
     }
 
     private void buildEra() {
+        if (!atmosphereFiles.isEmpty()) {
+            try {
+                atmosphere = AtmosphereEra.parse(atmosphereFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", atmosphereWhere), "atmosphere era: " + e.getMessage());
+            }
+        }
         if (eraBaseline == null) {
             if (!eraEvents.isEmpty()) {
                 report.error(eraEventsWhere.get(0), "era events without an era/baseline.json");
@@ -965,6 +980,11 @@ public class GameData {
      */
     public EraProfile era() {
         return era;
+    }
+
+    /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */
+    public AtmosphereEra atmosphere() {
+        return atmosphere;
     }
 
     /** A text entry read from {@code text/<lang>/history.json}, waiting for its key to be resolved. */

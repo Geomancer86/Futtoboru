@@ -194,4 +194,42 @@ class KitColoursTest {
         assertEquals(LabelPass.Mode.BALL, LabelPass.Mode.parse(null));
         assertEquals(LabelPass.Mode.BALL, LabelPass.Mode.parse("nonsense"));
     }
+
+    @Test
+    void theLuminanceFloorTellsLightFromDarkAndLikeFromLike() {
+        assertTrue(KitColours.clash(0xE8E4D6, 0xD8D8C8, false), "two creams are one shirt");
+        assertFalse(KitColours.clash(0xE8E4D6, 0x2C3456, false), "white against navy");
+        assertTrue(KitColours.lightness(0xFFFFFF) > 99 && KitColours.lightness(0x000000) < 1);
+    }
+
+    @Test
+    void sameLightnessButFarApartHuesDoNotClashForNormalSight() {
+        // a mid red and a mid green are the classic confusion pair; a normal eye tells them apart
+        int red = 0xA83C28;
+        int green = 0x3C8A28;
+        assertFalse(KitColours.clash(red, green, false));
+    }
+
+    @Test
+    void colourBlindSafeAlsoChecksHowADeutanAndProtanSeeThem() {
+        int red = 0xB03030;
+        int green = 0x2E8B2E;
+        assertFalse(KitColours.clash(red, green, false), "told apart by a normal eye");
+        assertTrue(KitColours.clash(red, green, true), "red and green collapse for a deutan or a protan");
+        // light against dark stays apart for everyone
+        assertFalse(KitColours.clash(0xE8E4D6, 0x2C3456, true));
+        assertFalse(KitColours.clash(-1, 0xE8E4D6, true), "unknown never clashes");
+    }
+
+    @Test
+    void theClashRuleReadsTheAccessibilityOption() {
+        try {
+            com.rndmodgames.futtoboru.ui.shell.AccessOptions.setColourBlindSafe(true);
+            assertTrue(KitColours.clash(0xB03030, 0x2E8B2E));
+            com.rndmodgames.futtoboru.ui.shell.AccessOptions.setColourBlindSafe(false);
+            assertFalse(KitColours.clash(0xB03030, 0x2E8B2E));
+        } finally {
+            com.rndmodgames.futtoboru.ui.shell.AccessOptions.reset();
+        }
+    }
 }

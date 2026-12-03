@@ -23,6 +23,7 @@ public final class AccessOptions {
     private static String textSize = NORMAL;
     private static boolean highContrast;
     private static boolean colourBlindSafe;
+    private static boolean largeBall;
 
     private static final Color BLUE_LIGHT = Color.valueOf("5aa9ff");
     private static final Color BLUE_DARK = Color.valueOf("1f5fa8");
@@ -74,6 +75,15 @@ public final class AccessOptions {
         colourBlindSafe = on;
     }
 
+    /** FUT-03 D-06: the ball drawn larger in the match viewer (view only) */
+    public static boolean largeBall() {
+        return largeBall;
+    }
+
+    public static void setLargeBall(boolean on) {
+        largeBall = on;
+    }
+
     /** what a skin made now looks like (text size and contrast): a changed key means the skin is made again */
     public static String skinKey() {
         return textSize + (highContrast ? "+hc" : "");
@@ -84,6 +94,7 @@ public final class AccessOptions {
         textSize = NORMAL;
         highContrast = false;
         colourBlindSafe = false;
+        largeBall = false;
     }
 
     // ------------------------------------------------------------------ colours
