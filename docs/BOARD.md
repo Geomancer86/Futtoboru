@@ -20,8 +20,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | VAL-03 validator rules + a --pack-ready report per season (squad sizes, sources, calendar, members, reference vs play) for PACK-89..92 (GAP-1.0b card 2) | BOOK3PRO | 3/VAL-03 | 2026-12-03 |
 | FIX-APPLICANTS plausible League applicants and winners: amateur old-boys/southern clubs dont apply, standing weighs gates/ground; folds in LG-1892h (career bot 1888-1893) and keeps the Alliance able to carry on (D31) | BOOK3PRO | 3/FIX-APPLICANTS | 2026-12-03 |
-| LG-1892h seeded PlayerBot career 1888 → May 1893 with the 1892 era stubbed (two ballots, two divisions, test matches, the Alliance): invariants (one league per club, sizes ≤ rule, INV-01), determinism; @Tag slow (LEAGUE_1892.md) | BOOK3PRO | `b3/LG-1892h` | 2026-12-03 |
-| FOLD-92 fold the incoming research folders (ALL-00, ALL-1892, RS-90, RS-90b, RS-91, RS-92) into the staging pack proper, resolving conflicts, so PACK-89..92 start from one place (GAP-1.0b card 1); staging only | BOOK3PRO | 3/FOLD-92 | 2026-12-03 |
 | B3 engine/graphics (producer: more viewer life): ANIM-06 keeper punt/drop-kick + goal kick + throw-in run-up → ANIM-07 shoulder-charge impact (both men stagger/brace; limp, sprint, ball bounce squash already done by WS VIEW-POSES2/VIEW-BALL) — view-only | BOOK3PRO | `b3/ANIM-06`, `b3/ANIM-07` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
@@ -42,6 +40,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-VOICES: FUT-03 B-19 Voices on the pitch (result-changing, serial): shouts, captain relay, appeals, crowd-noise field, home-umpire bias to 1891-92, bench orders era-gated | WORKSTATION | `ws/ENG-VOICES` | 2026-12-03 |
 | VIEW-PATCHES: FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only) | WORKSTATION | `ws/VIEW-PATCHES` | 2026-12-03 |
 | CAL-C: FUT-03 CAL pass for wave 'Team and era' (ecs-0.35): AI-S2 BTs, AI-S3 GOAP+IQ, ENG-TEAM1/2, VOICES - contract green, shout volume to design | WORKSTATION | `ws/CAL-C` | 2026-12-03 |
+| PIN-FIX: D31: RetainedAdviceTests.theSplitChangesNoOutcome hash red on develop (suspect IQ-ATTR-2 ContractTerms.ability) | WORKSTATION | `ws/PIN-FIX` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
