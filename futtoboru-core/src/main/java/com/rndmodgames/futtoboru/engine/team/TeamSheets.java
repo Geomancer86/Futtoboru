@@ -286,6 +286,9 @@ public final class TeamSheets {
         if (p.getAwayUntil() != null) {
             return Availability.Reason.AWAY; // MOR-02
         }
+        if (p.isCallUpActive()) {
+            return Availability.Reason.CALLED_UP; // CALL-UP
+        }
         return p.getInjury() != null ? Availability.Reason.INJURED : Availability.Reason.AVAILABLE;
     }
 

@@ -185,6 +185,40 @@ public class Player implements Serializable {
         this.awayUntil = awayUntil;
     }
 
+    /**
+     * CALL-UP (D44): the day of the international he is chosen for, and its data id; set when the letter goes out,
+     * cleared the day after the match by {@code CallUps.daily}. Optional in saves.
+     */
+    private java.time.LocalDateTime callUpDate;
+    private String callUpMatch;
+    /** CALL-UP: true on the match day itself (he is away with his country and cannot play). Optional in saves. */
+    private Boolean callUpActive;
+
+    public java.time.LocalDateTime getCallUpDate() {
+        return callUpDate;
+    }
+
+    public String getCallUpMatch() {
+        return callUpMatch;
+    }
+
+    /** Chooses him for the international {@code match} on {@code date} (both null clear the call-up). */
+    public void setCallUp(java.time.LocalDateTime date, String match) {
+        this.callUpDate = date;
+        this.callUpMatch = match;
+        if (date == null) {
+            this.callUpActive = null;
+        }
+    }
+
+    public boolean isCallUpActive() {
+        return Boolean.TRUE.equals(callUpActive);
+    }
+
+    public void setCallUpActive(boolean active) {
+        this.callUpActive = active ? Boolean.TRUE : null;
+    }
+
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
     private java.time.LocalDateTime lastWordOn;
 

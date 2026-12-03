@@ -97,6 +97,8 @@ public class GameData {
     public static final String SPIRITS_RULE = "spirits-rule";
     // DIS-01 discipline rules
     public static final String DISCIPLINE_RULE = "discipline-rule";
+    // CAL-01e club running-cost figures
+    public static final String FINANCE_RULE = "finance-rule";
     // RET-02b retained-list advice weights
     public static final String ADVICE_RULE = "advice-rule";
     // DATA-INST founding institutions and patrons of clubs (loading is a no-op until a pack ships the files)
@@ -107,7 +109,7 @@ public class GameData {
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            ADVICE_RULE, INSTITUTION, CLUB_LINK);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -408,6 +410,9 @@ public class GameData {
                 "homeRefusePenalty", "num", "interviewMinutes", "num", "perShilling", "num", "declineBelow", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
+        spec("finance_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
+                "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -415,6 +420,10 @@ public class GameData {
                 "share", "num!", "minDays", "int!", "maxDays", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         spec("influenza_arrival", "region", "str!", "date", "date!");
+        // CALL-UP (D44): an international match day; a capped man is called away from his club that day
+        spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
+                "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -471,8 +480,10 @@ public class GameData {
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
+        PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
+        PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
@@ -1664,9 +1675,16 @@ public class GameData {
             checkSourced(v, where);
             checkInfluenza(v, where);
             return;
+        case "international_match":
+            checkSourced(v, where);
+            if (v.getString("home", "").equals(v.getString("away", null))) {
+                report.error(where, "a side cannot play itself");
+            }
+            return;
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
+        case "finance_rule":
         case "advice_rule":
             checkSourced(v, where);
             return;

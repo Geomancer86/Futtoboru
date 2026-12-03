@@ -309,6 +309,11 @@ out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since,
 of a squad laid low over it (0..1), `minDays`..`maxDays` abed. All `placeholder` (D30) with sources for the waves'
 existence and spread. A man struck gets `Player.injury` of kind `influenza` (no match roll, not in `injuries.json`).
 
+`internationals/home_championship.json` (CALL-UP, D44, spec `international_match`, no runtime ids): one record per
+Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
+`placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
+(D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,
@@ -328,6 +333,8 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 `morale/rules.json` (pack level, `spirits-rule`: `id`, `value`, `confidence`; ids 1084-1096), all `placeholder`: `level`, `min`, `max`, `drift`, `picked`, `left-out`, `win`, `loss`, `wage-short`, `wage-met`, `fine`, `long-injury-days`, `long-injury` (read by `Spirits`, MOR-01a). Save: `Player.spirits` (optional, absent reads as level).
 
 `discipline/rules.json` (pack level, `discipline-rule`: `id`, `value`, `confidence`; ids 1097-1111), all `placeholder`: the rate (`man-week-rate`, `low-spirits-weight`, `first-month-days`), the answer (`reply-days`, `low-spirits-below`, `lenient`, `accept-gain`, `out-spirits`), the fine band (`fine-min`, `fine-max`, `fine-step`, `repeat-days`) and the offence-kind weights (`kind-absence`, `kind-late-train`, `kind-drink`; kinds sourced in kind). Read by `DisciplineCases` (DIS-01). Save: `SaveGame.disciplineCases`, `Player.suspendedUntil`, `Match.homeOutIds/awayOutIds` (all optional).
+
+`finances/rules.json` (pack level, `finance-rule`: `id`, `value`, `confidence`; ids 1168-1190), all `placeholder` (CAL-01e, the 1888 constants `ExpenseCalculator` had): ground-value shares a year (`ground-upkeep-share` 0.05, `pitch-upkeep-share` 0.02), fallbacks (`default-ground-value`, `default-ground-capacity`), weekly pounds as min/max draw bands (`kit-*` per man, `trainer-*`, `groundsman-*`, `admin-*`, `medical-*`, `insurance-*`, `training-*`, `entertainment-*`), `capacity-per-groundsman`, `secretary-wage` (1.50) and `close-season-admin` (0.5). Read by `FinanceRules` (code defaults equal the shipped values).
 
 `contracts/advice.json` (pack level, `advice-rule`: `id`, `value`, `confidence`; ids 1112-1150), all `placeholder`: the retained-list advice (RET-02b). Trainer thresholds (`form-*`, `*-share`, `age-*`, `condition-poor-below`, `long-injury-days`, `spirits-low-below`) and weights (`w-<reason>`), his verdict cuts (`trainer-keep-from`, `trainer-cheap-from`, `cheap-wage-share`); committee thresholds (`wage-low-upto`, `wage-high-from`, `crowd-*-tier`) and weights that only order its reasons (its verdict is `CommitteeView`, the 1 May rule). Read by `engine/contracts/RetainedAdvice`.
 

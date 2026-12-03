@@ -10,8 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | AIP-02 (D31 bug, crossing into B3 recruitment, logged): AI clubs sign men at a believable rate (DIV-00: 0.33/club/season), find the cause, fix, measure | WORKSTATION | `ws/AIP-02` | 2026-12-03 |
-| CALL-UP (D44): international call-ups: a capped man leaves for a Home Championship Saturday (letter, unavailable, reputation), every club; dates from a fixture/placeholder until R-11 is promoted after 15 Dec | WORKSTATION | `ws/CALL-UP` | 2026-12-03 |
-| CAL-01e: ExpenseCalculator 1888 constants (secretary/trainer wage, ground-value shares) into a finance rules JSON, behaviour unchanged | WORKSTATION | `ws/CAL-01e` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |

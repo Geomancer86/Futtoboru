@@ -30,7 +30,9 @@ public final class Availability {
         /** DIS-02: suspended by the FA commission (a letter with dates) */
         FA_SUSPENDED("availability_fa_suspended"),
         /** MOR-02: gone home, unhappy */
-        AWAY("availability_away");
+        AWAY("availability_away"),
+        /** CALL-UP (D44): away with his country for an international on that day */
+        CALLED_UP("availability_called_up");
 
         private final String labelKey;
 
@@ -107,6 +109,10 @@ public final class Availability {
                 || !date.toLocalDate().isAfter(player.getAwayUntil().toLocalDate()))) {
             return new Status(Reason.AWAY, null, 1);
         }
+        if (player != null && player.getCallUpDate() != null && (date == null ? player.isCallUpActive()
+                : date.toLocalDate().equals(player.getCallUpDate().toLocalDate()))) {
+            return new Status(Reason.CALLED_UP, null, 1);
+        }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
         }
@@ -121,12 +127,13 @@ public final class Availability {
     /**
      * Today's availability without a date: he is out while he has an injury record (the daily recovery clears it on
      * the day he is fit, before that day's matches), he is suspended by the club (DIS-01, cleared the day after the
-     * match he is left out of) or his registration is pending (R-07: approved on the day, before
+     * match he is left out of), he is away with his country (CALL-UP, the match day only) or his registration is pending (R-07: approved on the day, before
      * that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
      */
     public static boolean isAvailable(Player player) {
         return player != null && player.getInjury() == null && player.getRegistrationDue() == null
-                && player.getSuspendedUntil() == null && player.getFaBanUntil() == null && player.getAwayUntil() == null;
+                && player.getSuspendedUntil() == null && player.getFaBanUntil() == null && player.getAwayUntil() == null
+                && !player.isCallUpActive();
     }
 
     /** @return the club's men available on that day, in squad order */
