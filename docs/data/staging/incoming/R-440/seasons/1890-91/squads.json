@@ -1,0 +1,16 @@
+[
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "teddy-may-1865"
+    ],
+    "notes": "R-440: Wikipedia Teddy_May lists Nottingham Forest 1890-1891 in the Football Alliance (Edward Henry May, born Hull)."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "teddy-brayshaw-1864"
+    ],
+    "notes": "R-440: national-football-teams.com prints Teddy Brayshaw (born 6 Oct 1863) among The Wednesday Sheffield 1890/91 (https://www.national-football-teams.com/club/9794/1890_1/The_Wednesday_Sheffield.html); Wikidata P54 span 1884-1891. Core id teddy-brayshaw-1864 is the one already in the 1889-90 squad (staged duplicate teddy-brayshaw-1863 not used)."
+  }
+]
