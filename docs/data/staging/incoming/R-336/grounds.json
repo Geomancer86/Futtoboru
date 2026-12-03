@@ -1,0 +1,135 @@
+[
+  {
+    "id": "stadion-zdezele-celje",
+    "name": "Stadion Z'dežele",
+    "description": "Ground of NK Celje in Celje, capacity 13,059 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Celje"
+    ],
+    "notes": "R-336: R-336: first match at the venue in September 2003 (opening year not printed as such); capacity 13,059 reached in 2008; called Arena Petrol until renamed in 2017; coordinates not read.",
+    "capacity": 13059
+  },
+  {
+    "id": "sabah-arena",
+    "name": "Sabah Arena",
+    "description": "Ground of Sabah FC in Mardakan, Baku, capacity 6,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabah_FC_(Azerbaijan)"
+    ],
+    "notes": "R-336: R-336: capacity 6,500 (infobox) and 6,502 (stadium section); linked on the page as Dalga Arena; opening year and coordinates not printed.",
+    "capacity": 6500
+  },
+  {
+    "id": "azersun-arena",
+    "name": "Azersun Arena",
+    "description": "Ground of Qarabağ FK in Baku, capacity 5,800 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+    ],
+    "notes": "R-336: R-336: opened June 2015 as printed; coordinates not read.",
+    "capacity": 5800,
+    "opened": 2015
+  },
+  {
+    "id": "stadion-pod-bijelim-brijegom",
+    "name": "Stadion pod Bijelim Brijegom",
+    "description": "Ground of HŠK Zrinjski Mostar in Mostar, capacity 7,255 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+    ],
+    "notes": "R-336: R-336: capacity 7,255 in the infobox, 9,000 seats in the stadium section; opened 1958 as printed; coordinates not read.",
+    "capacity": 7255,
+    "opened": 1958
+  },
+  {
+    "id": "municipal-stadium-hincesti",
+    "name": "Municipal Stadium (Hîncești)",
+    "description": "Ground of FC Petrocub Hîncești in Hîncești, capacity 1,633 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Petrocub_Hîncești"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 1633
+  },
+  {
+    "id": "egnatia-arena",
+    "name": "Egnatia Arena",
+    "description": "Ground of KF Egnatia in Rrogozhinë, capacity 5,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Egnatia"
+    ],
+    "notes": "R-336: R-336: the page says the club first played on the newly named Arena Egnatia on 17 February 2021; opening year not printed; coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "terrain-zac-klengbousbierg",
+    "name": "Terrain ZAC Klengbousbierg",
+    "description": "Ground of FC Atert Bissen in Bissen, capacity 1,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 1500
+  },
+  {
+    "id": "mikheil-meskhi-stadium",
+    "name": "Mikheil Meskhi Stadium",
+    "description": "Ground of FC Iberia 1999 in Tbilisi, capacity 27,223 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 27223
+  },
+  {
+    "id": "yerevan-football-academy-stadium",
+    "name": "Yerevan Football Academy Stadium",
+    "description": "Ground of FC Ararat-Armenia in Yerevan, capacity 1,428 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 1428
+  },
+  {
+    "id": "darius-ir-gireno-stadium",
+    "name": "Darius and Girėnas Stadium",
+    "description": "Ground of FK Kauno Žalgiris in Kaunas, capacity 15,026 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+    ],
+    "notes": "R-336: R-336: the club moved there in 2015; opening year not printed; coordinates not read.",
+    "capacity": 15026
+  },
+  {
+    "id": "skonto-stadium-riga",
+    "name": "Skonto Stadium",
+    "description": "Ground of Riga FC in Riga, capacity 8,087 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riga_FC"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 8087
+  },
+  {
+    "id": "vare-areena",
+    "name": "Väre Areena",
+    "description": "Ground of KuPS in Kuopio, capacity 5,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+    ],
+    "notes": "R-336: R-336: the page names two venues (Väre Areena in the infobox, Kuopio Football Stadium in the lead); capacity 5,000 (2,700 seated); opening year not printed; coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "vikingsvollur",
+    "name": "Víkingsvöllur",
+    "description": "Ground of Víkingur Reykjavík in Fossvogur, Reykjavík, capacity 1,450 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Víkingur_Reykjavík"
+    ],
+    "notes": "R-336: R-336: capacity 1,450 (infobox), around 2,000 at most, around 1,200 seats; constructed 2004, completed 2005 (the opened year uses the completion year); coordinates not read.",
+    "capacity": 1450,
+    "opened": 2005
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "nk-celje",
+    "name": "Celje",
+    "fullName": "Nogometni klub Celje",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Celje"
+    ],
+    "notes": "R-336: page prints founded 28 December 1919 as SK Celje (also I. SSK Celje); names: NK Kladivar from 1946 (after Fizkulturno drustvo Celje and Sportno drustvo Olimp merged, year not stated; Kladivar merged with Zeleznicar Celje in 1967), Ingrad-Kladivar Celje by 1990-91, NK Publikum 1992 to February 2007, NK Celje from February 2007 (the years of the earlier names are as the page lists them; SK Celje to 1946 is not dated separately). Slovenian champions 2019-20, 2023-24 and 2025-26 (first of 10), cup 2004-05 and 2024-25; Slovenian Republic League 1963-64. Page read to 100,000 of 168,804 characters.",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "SK Celje",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Celje"
+        ]
+      },
+      {
+        "name": "NK Kladivar",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Celje"
+        ]
+      },
+      {
+        "name": "NK Publikum",
+        "from": 1992,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Celje"
+        ]
+      },
+      {
+        "name": "NK Celje",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Celje"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sabah-fc-azerbaijan",
+    "name": "Sabah",
+    "fullName": "Sabah Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabah_FC_(Azerbaijan)"
+    ],
+    "notes": "R-336: page prints founded 8 September 2017, based in Mardakan; no former names printed. Azerbaijan Premier League champions 2025-26 (first title; runners-up 2022-23); Azerbaijan Cup 2024-25 and 2025-26. Sabah Arena (linked as Dalga Arena): capacity 6,500 in the infobox, 6,502 in the stadium section, opening year not printed. Page read to 100,000 of 119,594 characters.",
+    "founded": 2017
+  },
+  {
+    "id": "qarabag-fk",
+    "name": "Qarabağ",
+    "fullName": "Qarabağ Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+    ],
+    "notes": "R-336: page prints Aghdam origin, now plays in Baku; infobox founded 1951 as Mehsul and 1987 as Qarabag; Sefeq 1977 (the page says the side was reborn under this name), Kooperator 1982-1987; Qarabag-Azersun for two seasons after 2001 (exact years not printed, not staged as a nameHistory row). Twelve league titles (the 12th and fourth in a row in 2024-25), eight cups; second in the 2025-26 Premier League (not champions; Sabah won it). Azersun Arena capacity 5,800, opened June 2015; earlier grounds: the Imarat Stadium in Aghdam (destroyed in the war), Guzanli Olympic Stadium (years not printed). Page read to 100,000 of 251,926 characters.",
+    "founded": 1951,
+    "nameHistory": [
+      {
+        "name": "Məhsul",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+        ]
+      },
+      {
+        "name": "Şəfəq",
+        "from": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+        ]
+      },
+      {
+        "name": "Kooperator",
+        "from": 1982,
+        "to": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+        ]
+      },
+      {
+        "name": "Qarabağ",
+        "from": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hsk-zrinjski-mostar",
+    "name": "Zrinjski Mostar",
+    "fullName": "Hrvatski športski klub Zrinjski Mostar",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+    ],
+    "notes": "R-336: page prints founded 1905 as Dacki sportski klub (to 1912), Gimnazijski nogometni klub Zrinjski from 1912, Hercegovac formed 1917 (end year not printed), Zrinjski revived 1922; banned in 1914 (lifted 1917) and from 1945 to 1992, reformed in Medjugorje in 1992 (the second nameHistory row has no end year because the page prints none). Premier League of Bosnia and Herzegovina nine titles (2004-05, 2008-09, 2013-14, 2015-16 to 2017-18, 2021-22, 2022-23, 2024-25), Cup 2007-08, 2022-23, 2023-24 and 2025-26 (the cup final against Velez Mostar is staged as an event), 2025-26 league: second of 10 per the infobox. Stadion pod Bijelim Brijegom: capacity 7,255 (infobox) or 9,000 seats (stadium section), opened 1958. Page read to 100,000 of 180,788 characters.",
+    "founded": 1905,
+    "nameHistory": [
+      {
+        "name": "Đački športski klub",
+        "from": 1905,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+        ]
+      },
+      {
+        "name": "Gimnazijski nogometni klub Zrinjski",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-petrocub-hincesti",
+    "name": "Petrocub Hîncești",
+    "fullName": "Fotbal Club Petrocub Hîncești",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Petrocub_Hîncești"
+    ],
+    "notes": "R-336: page prints founded 27 November 1999 in the infobox (a category says 1994: left as printed in this note); no former names printed. Moldovan Liga champions 2023-24 and 2025-26 (31 played, 22 won, 7 drawn, 2 lost, 73 points in 2025-26), Cupa Moldovei 2019-20 and 2023-24, Divizia B 2004-05 and 2013-14. Municipal Stadium capacity 1,633, opening not printed. Page read to 100,000 characters.",
+    "founded": 1999
+  },
+  {
+    "id": "kf-egnatia",
+    "name": "Egnatia",
+    "fullName": "Klubi i Futbollit Egnatia",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Egnatia"
+    ],
+    "notes": "R-336: page prints founded 15 September 1962 in the infobox and 15 September 1934 as 22 Shtatori Rrogozhine in the text (not reconciled); names 22 Shtatori 1962-91, Vullneti Rrogozhine 1991-98, Egnatia from 1998. Kategoria Superiore 2023-24, 2024-25 and 2025-26; Albanian Cup 2022-23 and 2023-24, lost the 2024-25 and 2025-26 finals; Supercup 2024. Egnatia Arena capacity 5,000, first used on 17 February 2021 (opening year not printed as such).",
+    "founded": 1962,
+    "nameHistory": [
+      {
+        "name": "22 Shtatori",
+        "from": 1962,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Egnatia"
+        ]
+      },
+      {
+        "name": "Vullneti Rrogozhinë",
+        "from": 1991,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Egnatia"
+        ]
+      },
+      {
+        "name": "Egnatia",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Egnatia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-atert-bissen",
+    "name": "Atert Bissen",
+    "fullName": "Football Club Atert Bissen",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+    ],
+    "notes": "R-336: page prints founded 24 June 1945 in the infobox and 1917 as FC Jeunesse Bissen in the history (both left as printed); FC Jeunesse Bissen 1917, dissolved 1923; Red Star Bissen 1929, dissolved 1934; FC 42 Bissen 1942, renamed on 2 June 1946 (the new name is not printed with a year in the page text read, so no row for Atert). Luxembourg National Division champions 2025-26 (first title). Terrain ZAC Klengbousbierg capacity 1,500, opening not printed.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "FC Jeunesse Bissen",
+        "from": 1917,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+        ]
+      },
+      {
+        "name": "Red Star Bissen",
+        "from": 1929,
+        "to": 1934,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+        ]
+      },
+      {
+        "name": "FC 42 Bissen",
+        "from": 1942,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-iberia-1999",
+    "name": "Iberia 1999",
+    "fullName": "Football Club Iberia 1999",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+    ],
+    "notes": "R-336: page prints founded 20 August 1999 as Saburtalo (Saburtalo District, Tbilisi); renamed Iberia 1999 for the 2024 season (announced 27 February 2024). Erovnuli Liga 2018, 2024 and 2025 (2025: 24 won, 8 drawn, 4 lost, 80 points), Erovnuli Liga 2 2014-15, Georgian Cup 2019, 2021, 2023. Mikheil Meskhi Stadium capacity 27,223, opening not printed.",
+    "founded": 1999,
+    "nameHistory": [
+      {
+        "name": "Saburtalo",
+        "from": 1999,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+        ]
+      },
+      {
+        "name": "Iberia 1999",
+        "from": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-ararat-armenia",
+    "name": "Ararat-Armenia",
+    "fullName": "Football Club Ararat-Armenia",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+    ],
+    "notes": "R-336: page prints founded 2017 (exact date not printed) as FC Avan Academy, renamed Ararat-Moskva in early 2018, Ararat-Armenia after promotion (year not printed, so Ararat-Moskva has no end year here); the page says the club was reorganised after FC Ararat Moscow was denied a certificate. Armenian Premier League 2018-19, 2019-20 and 2025-26 (27 played, 18 won, 6 drawn, 3 lost, 60 points), Armenian Cup 2023-24, Supercup 2019 and 2024. Yerevan Football Academy Stadium capacity 1,428, opening not printed. Page read to 100,000 of 125,120 characters.",
+    "founded": 2017,
+    "nameHistory": [
+      {
+        "name": "Avan Academy",
+        "from": 2017,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+        ]
+      },
+      {
+        "name": "Ararat-Moskva",
+        "from": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-kauno-zalgiris",
+    "name": "Kauno Žalgiris",
+    "fullName": "Futbolo Klubas Kauno Žalgiris",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+    ],
+    "notes": "R-336: page prints founded 2004 (infobox and lead) as FM Spyris, 2005 in the History section; FM Aiscaiai Kaunas 2010 (one season), FK Spyris Kaunas in 2015 (A Lyga debut), FK Kauno Zalgiris from 2016 (the years of FM Spyris after 2010 are not printed, so the rows have gaps; the page says it became a section of BC Zalgiris). A Lyga champions 2025 (first league title; 36 matches, 22 won, 9 drawn, 5 lost, 75 points); runners-up 2022; the page also prints a 2026 title, cup and Supercup, left out here. Darius and Girenas Stadium capacity 15,026, club moved there in 2015, opening not printed.",
+    "founded": 2004,
+    "nameHistory": [
+      {
+        "name": "FM Spyris",
+        "from": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+        ]
+      },
+      {
+        "name": "FM Aisčiai Kaunas",
+        "from": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+        ]
+      },
+      {
+        "name": "FK Spyris Kaunas",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+        ]
+      },
+      {
+        "name": "FK Kauno Žalgiris",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "riga-fc",
+    "name": "Riga FC",
+    "fullName": "Riga Football Club",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riga_FC"
+    ],
+    "notes": "R-336: page prints founded 30 April 2014 (infobox); played the 2015 season as FC Caramba/Dinamo (licence of FC Caramba; legal name Riga Dinamo Football Club) after a merger of FC Caramba and Dinamo Riga, adopted Riga FC after promotion following 2015. Latvian Higher League 2018, 2019, 2020 and 2025, Latvian Cup 2018 and 2023, First League 2015. Not the same club as staged Skonto Riga (`skonto-riga`) though it plays at the Skonto Stadium, capacity 8,087, opening not printed. Page read to 100,000 of 172,426 characters.",
+    "founded": 2014,
+    "nameHistory": [
+      {
+        "name": "FC Caramba/Dinamo",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Riga_FC"
+        ]
+      },
+      {
+        "name": "Riga FC",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Riga_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kuopion-palloseura",
+    "name": "KuPS",
+    "fullName": "Kuopion Palloseura",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+    ],
+    "notes": "R-336: page prints officially founded 16 March 1923 at Kuopion Seurahuone; the abbreviation changed from KPS to KuPS in 1935 (not a separate name). Finnish champions 1956, 1958, 1966, 1974, 1976, 2019, 2024 and 2025 (eighth title in 2025; cup runners-up 2025), Finnish Cup 1968, 1989, 2021, 2022 and a fifth win implied by the 2024 double. Ground: the infobox names Väre Areena and the lead the Kuopio Football Stadium, capacity 5,000 (2,700 seated), opening not printed. Page read to 100,000 of 150,833 characters.",
+    "founded": 1923
+  },
+  {
+    "id": "knattspyrnufelagid-vikingur",
+    "name": "Víkingur Reykjavík",
+    "fullName": "Knattspyrnufélagið Víkingur",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Víkingur_Reykjavík"
+    ],
+    "notes": "R-336: page prints founded 21 April 1908, Fossvogur, Reykjavik; no former names. Men's football: eight national championships (not all seasons listed; the page mentions a title two years after 1918, 1924, 1981-83 and 1991) and five cups, the first in 1971 (1-0 v UBK Kopavogur); the page does not print the 2025 title (the staged 2025 champions event is the source of that), and its infobox league position line refers to 2026. Vikingsvollur (Vikin): capacity 1,450 in the infobox (around 2,000 with side stands, around 1,200 seats elsewhere), constructed 2004 and completed 2005. Page read to 100,000 of 122,981 characters.",
+    "founded": 1908
+  }
+]

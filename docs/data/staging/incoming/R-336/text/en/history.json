@@ -1,0 +1,134 @@
+{
+  "club": {
+    "nk-celje": {
+      "hook": "The Celje club, Slovenian champions in 2019-20, 2023-24 and 2025-26.",
+      "history": [
+        "NK Celje was founded on 28 December 1919 as SK Celje. After the war it played as NK Kladivar, as NK Publikum from 1992 and again as NK Celje from February 2007.",
+        "It won the Slovenian cup in 2004-05 and 2024-25 and the league in 2019-20, 2023-24 and 2025-26. Its ground is the Stadion Z'dežele, capacity 13,059."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Celje"
+      ]
+    },
+    "sabah-fc-azerbaijan": {
+      "hook": "A young Baku-area club, Azerbaijani champions in 2025-26.",
+      "history": [
+        "Sabah was founded on 8 September 2017 and is based in Mardakan, Azerbaijan.",
+        "It won the Azerbaijan Premier League for the first time in 2025-26 and the Azerbaijan Cup in 2024-25 and 2025-26. It plays at the Sabah Arena, capacity 6,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabah_FC_(Azerbaijan)"
+      ]
+    },
+    "qarabag-fk": {
+      "hook": "The club from Aghdam in Karabakh, based in Baku since the war and Azerbaijan's most successful side of the 2010s.",
+      "history": [
+        "Qarabağ began in 1951 as Məhsul and took the name Qarabağ in 1987. Its home town of Aghdam was lost in the war and its Imarat Stadium destroyed, and the club now plays in Baku.",
+        "The page lists twelve league titles, the latest in 2024-25, and eight cups. Since June 2015 it has played at the Azersun Arena, capacity 5,800."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+      ]
+    },
+    "hsk-zrinjski-mostar": {
+      "hook": "The Croat club of Mostar, nine times champion of Bosnia and Herzegovina.",
+      "history": [
+        "Zrinjski was founded in 1905 as the Đački športski klub, a student side, and became Gimnazijski nogometni klub Zrinjski in 1912. It was banned in 1914 and again from 1945 to 1992, and was reformed in Međugorje in 1992.",
+        "It has won the Premier League nine times, the latest in 2024-25, and the Bosnian cup in 2007-08, 2022-23, 2023-24 and 2025-26. It plays at the Stadion pod Bijelim Brijegom, opened in 1958."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+      ]
+    },
+    "fc-petrocub-hincesti": {
+      "hook": "The Hîncești club, Moldovan champions in 2023-24 and 2025-26.",
+      "history": [
+        "Petrocub Hîncești was founded on 27 November 1999 according to its infobox. It plays in the town of Hîncești at the Municipal Stadium, capacity 1,633.",
+        "It won the Moldovan league in 2023-24 and 2025-26, the second time with 22 wins, 7 draws and 2 defeats, and the Moldovan cup in 2019-20 and 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Petrocub_Hîncești"
+      ]
+    },
+    "kf-egnatia": {
+      "hook": "The club of Rrogozhinë, Albanian champions in 2023-24, 2024-25 and 2025-26.",
+      "history": [
+        "Egnatia was founded in Rrogozhinë as 22 Shtatori, was Vullneti Rrogozhinë from 1991 to 1998 and has been Egnatia since 1998. The page gives both 1962 and 1934 as the founding year.",
+        "It won the Kategoria Superiore in 2023-24, 2024-25 and 2025-26 and the Albanian cup in 2022-23 and 2023-24. It plays at the Egnatia Arena, capacity 5,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Egnatia"
+      ]
+    },
+    "fc-atert-bissen": {
+      "hook": "The Bissen club, Luxembourg champions for the first time in 2025-26.",
+      "history": [
+        "FC Atert Bissen's infobox gives 24 June 1945 as its founding, while its history begins in 1917 as FC Jeunesse Bissen, dissolved in 1923. Red Star Bissen followed in 1929 and was dissolved in 1934, and FC 42 Bissen was founded in 1942 and renamed on 2 June 1946.",
+        "It won the National Division in 2025-26, its first title. It plays at the Terrain ZAC Klengbousbierg, capacity 1,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+      ]
+    },
+    "fc-iberia-1999": {
+      "hook": "The Tbilisi club once called Saburtalo, Georgian champions in 2018, 2024 and 2025.",
+      "history": [
+        "The club was founded on 20 August 1999 as Saburtalo in Tbilisi's Saburtalo District and was renamed Iberia 1999 for the 2024 season.",
+        "It won the Erovnuli Liga in 2018, 2024 and 2025, the last with 24 wins, 8 draws and 4 defeats. Its ground is the Mikheil Meskhi Stadium, capacity 27,223."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+      ]
+    },
+    "fc-ararat-armenia": {
+      "hook": "A Yerevan club founded in 2017 that won three Armenian titles by 2026.",
+      "history": [
+        "Ararat-Armenia was founded in 2017 as FC Avan Academy and became Ararat-Moskva in early 2018. The page says it was reorganised after FC Ararat Moscow in Russia was refused a certificate.",
+        "It won the Armenian Premier League in 2018-19, 2019-20 and 2025-26 and the Armenian Cup in 2023-24. It plays at the Yerevan Football Academy Stadium, capacity 1,428."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+      ]
+    },
+    "fk-kauno-zalgiris": {
+      "hook": "A Kaunas club formed in the 2000s as FM Spyris, Lithuanian champions in 2025.",
+      "history": [
+        "Kauno Žalgiris was founded as FM Spyris in Kaunas, in 2004 or 2005 depending on the page section, was FM Aisčiai Kaunas for one season in 2010 and FK Spyris Kaunas when it reached the A Lyga in 2015. It has been FK Kauno Žalgiris since 2016.",
+        "It won the league in 2025 with 22 wins, 9 draws and 5 defeats, its first title. It plays at the Darius and Girėnas Stadium, capacity 15,026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+      ]
+    },
+    "riga-fc": {
+      "hook": "A Riga club formed in 2014 from FC Caramba and Dinamo Rīga, Latvian champion four times.",
+      "history": [
+        "Riga FC was registered in April 2014 and played the 2015 season as FC Caramba/Dinamo, after the merger of FC Caramba and Dinamo Rīga. It took the name Riga FC after promotion to the top flight.",
+        "It won the Latvian Higher League in 2018, 2019, 2020 and 2025 and the Latvian cup in 2018 and 2023. It plays at the Skonto Stadium, capacity 8,087."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Riga_FC"
+      ]
+    },
+    "kuopion-palloseura": {
+      "hook": "The Kuopio club, Finnish champions eight times, most recently in 2025.",
+      "history": [
+        "KuPS was founded on 16 March 1923 in Kuopio and has used the abbreviation KuPS since 1935. It plays at the Väre Areena, capacity 5,000.",
+        "It won the Finnish championship in 1956, 1958, 1966, 1974, 1976, 2019, 2024 and 2025. It also won the Finnish cup in 1968, 1989, 2021 and 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+      ]
+    },
+    "knattspyrnufelagid-vikingur": {
+      "hook": "The Fossvogur club of Reykjavík, founded in 1908.",
+      "history": [
+        "Víkingur was founded on 21 April 1908 and is based in the Fossvogur district of Reykjavík. Its men's side won eight national titles, one of them two years after 1918, and five cups, the first in 1971.",
+        "It plays at the Víkingsvöllur, built in 2004 and completed in 2005, capacity 1,450. The club's men's handball side has eight national titles."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Víkingur_Reykjavík"
+      ]
+    }
+  }
+}
