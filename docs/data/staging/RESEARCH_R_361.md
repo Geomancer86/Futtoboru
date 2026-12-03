@@ -19,3 +19,9 @@ Model: Sonnet 5.5. Files: `proposed/staging_corrections.json` (born, country, co
 
 ## Next
 Remaining ~880 placeholders sit in clubs whose pages carry them as mononyms or plain text; a birth source other than a wiki link (club official site squad pages with day-precision births) would be the next idea.
+
+## Fold (R-361, 2026-12-03)
+- `incoming/R-361/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 115 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -10014,5 +10014,16 @@
     ],
     "notes": "PM scan: same last name and same full birth date 2000-05-13 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "stopira-1988",
+    "drop": "stopira-sport-clube-uniao-torreense-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stopira",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-361: same name and same full birth date 1988-05-20.",
+    "applied": true
   }
 ]

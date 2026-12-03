@@ -370155,11 +370155,13 @@
     "id": "alexander-meyer-1865",
     "firstName": "Alexander",
     "lastName": "Meyer",
-    "born": "1865",
+    "born": "1991-04-13",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/Alexander_Meyer_(footballer,_born_1991)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-317: Alexander Meyer appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
   },
@@ -382009,11 +382011,13 @@
     "id": "andrey-santos-1865",
     "firstName": "Andrey",
     "lastName": "Santos",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "2004-05-03",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2026_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/2026_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Andrey_Santos",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-331: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at (england; nationality not read). Named in press-20260516-fa-cup-final-chelsea-manchester-city."
   },
@@ -388828,9 +388832,12 @@
     "country": "cape-verde",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Stopira"
     ],
-    "notes": "R-330: 2026 FIFA World Cup squad of Cape Verde (shirt 2, DF; club Torreense (POR) as printed on the squads page; birth date as printed there)."
+    "notes": "R-330: 2026 FIFA World Cup squad of Cape Verde (shirt 2, DF; club Torreense (POR) as printed on the squads page; birth date as printed there). Merged duplicate stopira-sport-clube-uniao-torreense-1865. R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
   {
     "id": "diney-1995",
@@ -392563,12 +392570,13 @@
     "id": "tomas-aviles-inter-miami-cf-1865",
     "firstName": "Tomás",
     "lastName": "Avilés",
-    "born": "1865-01-01",
-    "country": "united-states",
-    "confidence": "placeholder",
+    "born": "2004-02-03",
+    "country": "argentina",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025_Leagues_Cup_final"
+      "https://en.wikipedia.org/wiki/2025_Leagues_Cup_final",
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Avil%C3%A9s"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20250831-leagues-cup-2025-final-seattle-sounders-v-inter-miami. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -393900,12 +393908,13 @@
     "id": "pedro-goncalves-sporting-clube-de-portugal-1865",
     "firstName": "Pedro",
     "lastName": "Gonçalves",
-    "born": "1865-01-01",
+    "born": "1998-06-28",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Pedro_Gon%C3%A7alves"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -393913,12 +393922,13 @@
     "id": "lucas-paes-sport-clube-uniao-torreense-1865",
     "firstName": "Lucas",
     "lastName": "Paes",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "1997-12-17",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Lucas_Paes"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -393926,12 +393936,13 @@
     "id": "david-bruno-sport-clube-uniao-torreense-1865",
     "firstName": "David",
     "lastName": "Bruno",
-    "born": "1865-01-01",
+    "born": "1992-02-14",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/David_Bruno"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -393939,25 +393950,13 @@
     "id": "mohamed-ali-diadie-sport-clube-uniao-torreense-1865",
     "firstName": "Mohamed",
     "lastName": "Ali Diadié",
-    "born": "1865-01-01",
+    "born": "2004-10-22",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
-    ],
-    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
-  },
-  {
-    "id": "stopira-sport-clube-uniao-torreense-1865",
-    "firstName": "",
-    "lastName": "Stopira",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Mohamed_Ali_Diadi%C3%A9"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -393965,12 +393964,13 @@
     "id": "javi-vazquez-sport-clube-uniao-torreense-1865",
     "firstName": "Javi",
     "lastName": "Vázquez",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2000-09-24",
+    "country": "spain",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Javi_V%C3%A1zquez_(footballer,_born_2000)"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394004,12 +394004,13 @@
     "id": "luis-quintero-sport-clube-uniao-torreense-1865",
     "firstName": "Luis",
     "lastName": "Quintero",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2004-10-12",
+    "country": "spain",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Luis_Quintero"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394017,12 +394018,13 @@
     "id": "costinha-sport-clube-uniao-torreense-1865",
     "firstName": "",
     "lastName": "Costinha",
-    "born": "1865-01-01",
+    "born": "1992-08-25",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Costinha_(footballer,_born_1992)"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394030,12 +394032,13 @@
     "id": "dany-jean-sport-clube-uniao-torreense-1865",
     "firstName": "Dany",
     "lastName": "Jean",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2002-11-28",
+    "country": "haiti",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Dany_Jean"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394043,12 +394046,13 @@
     "id": "kevin-zohi-sport-clube-uniao-torreense-1865",
     "firstName": "Kévin",
     "lastName": "Zohi",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "1996-12-19",
+    "country": "mali",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/2026_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/K%C3%A9vin_Zohi"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394346,13 +394350,14 @@
     "id": "maksym-tatarenko-fc-chernihiv-1865",
     "firstName": "Maksym",
     "lastName": "Tatarenko",
-    "born": "1865-01-01",
+    "born": "1999-05-07",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Maksym_Tatarenko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394360,13 +394365,14 @@
     "id": "yehor-kartushov-fc-chernihiv-1865",
     "firstName": "Yehor",
     "lastName": "Kartushov",
-    "born": "1865-01-01",
+    "born": "1991-01-05",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Yehor_Kartushov"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394374,13 +394380,14 @@
     "id": "oleksiy-zenchenko-fc-chernihiv-1865",
     "firstName": "Oleksiy",
     "lastName": "Zenchenko",
-    "born": "1865-01-01",
+    "born": "1996-10-17",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Oleksiy_Zenchenko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394388,13 +394395,14 @@
     "id": "anatoliy-romanchenko-fc-chernihiv-1865",
     "firstName": "Anatoliy",
     "lastName": "Romanchenko",
-    "born": "1865-01-01",
+    "born": "2001-05-19",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Anatoliy_Romanchenko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394416,13 +394424,14 @@
     "id": "pavlo-shushko-fc-chernihiv-1865",
     "firstName": "Pavlo",
     "lastName": "Shushko",
-    "born": "1865-01-01",
+    "born": "2000-05-07",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Pavlo_Shushko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394430,13 +394439,14 @@
     "id": "artur-bybik-fc-chernihiv-1865",
     "firstName": "Artur",
     "lastName": "Bybik",
-    "born": "1865-01-01",
+    "born": "2001-07-27",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Artur_Bybik"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394444,13 +394454,14 @@
     "id": "yehor-shalfyeyev-fc-chernihiv-1865",
     "firstName": "Yehor",
     "lastName": "Shalfyeyev",
-    "born": "1865-01-01",
+    "born": "1998-10-03",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Yehor_Shalfyeyev"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394458,13 +394469,14 @@
     "id": "maksym-serdyuk-fc-chernihiv-1865",
     "firstName": "Maksym",
     "lastName": "Serdyuk",
-    "born": "1865-01-01",
+    "born": "2002-05-21",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Maksym_Serdyuk"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394472,13 +394484,14 @@
     "id": "andriy-porokhnya-fc-chernihiv-1865",
     "firstName": "Andriy",
     "lastName": "Porokhnya",
-    "born": "1865-01-01",
+    "born": "1997-02-17",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Andriy_Porokhnya"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394486,13 +394499,14 @@
     "id": "denys-bezborodko-fc-chernihiv-1865",
     "firstName": "Denys",
     "lastName": "Bezborodko",
-    "born": "1865-01-01",
+    "born": "1994-05-31",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Denys_Bezborodko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394542,13 +394556,14 @@
     "id": "kristian-bilovar-dynamo-kyiv-1865",
     "firstName": "Kristian",
     "lastName": "Bilovar",
-    "born": "1865-01-01",
+    "born": "2001-02-05",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Kristian_Bilovar"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394612,13 +394627,14 @@
     "id": "shola-ogundana-dynamo-kyiv-1865",
     "firstName": "Shola",
     "lastName": "Ogundana",
-    "born": "1865-01-01",
-    "country": "ukraine",
-    "confidence": "placeholder",
+    "born": "2005-02-22",
+    "country": "nigeria",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Shola_Ogundana"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394640,13 +394656,14 @@
     "id": "matviy-ponomarenko-dynamo-kyiv-1865",
     "firstName": "Matviy",
     "lastName": "Ponomarenko",
-    "born": "1865-01-01",
+    "born": "2006-01-11",
     "country": "ukraine",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Ukrainian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_Cup",
+      "https://en.wikipedia.org/wiki/Matviy_Ponomarenko"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260520-ukraine-ukrainian-cup-final-2025-26-chernihiv-dynamo-kyiv. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394668,13 +394685,14 @@
     "id": "gedson-fernandes-spartak-moscow-1865",
     "firstName": "Gedson",
     "lastName": "Fernandes",
-    "born": "1865-01-01",
-    "country": "russia",
-    "confidence": "placeholder",
+    "born": "1999-01-09",
+    "country": "portugal",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Russian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup",
+      "https://en.wikipedia.org/wiki/Gedson_Fernandes"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-russia-russian-cup-final-2025-26-spartak-moscow-krasnodar. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394696,13 +394714,14 @@
     "id": "nail-umyarov-spartak-moscow-1865",
     "firstName": "Nail",
     "lastName": "Umyarov",
-    "born": "1865-01-01",
+    "born": "2000-06-27",
     "country": "russia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Russian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup",
+      "https://en.wikipedia.org/wiki/Nail_Umyarov"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-russia-russian-cup-final-2025-26-spartak-moscow-krasnodar. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394738,13 +394757,14 @@
     "id": "marquinhos-spartak-moscow-1865",
     "firstName": "",
     "lastName": "Marquinhos",
-    "born": "1865-01-01",
-    "country": "russia",
-    "confidence": "placeholder",
+    "born": "1999-10-23",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Russian_Cup_final",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_Cup",
+      "https://en.wikipedia.org/wiki/Marquinhos_(footballer,_born_1999)"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-russia-russian-cup-final-2025-26-spartak-moscow-krasnodar. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394864,12 +394884,13 @@
     "id": "kai-mckenzie-lyle-fc-ferizaj-1865",
     "firstName": "Kai",
     "lastName": "McKenzie-Lyle",
-    "born": "1865-01-01",
-    "country": "kosovo",
-    "confidence": "placeholder",
+    "born": "1997-11-30",
+    "country": "guyana",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup",
+      "https://en.wikipedia.org/wiki/Kai_McKenzie-Lyle"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260521-kosovo-kosovar-cup-final-2025-26-ferizaj-dukagjini. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394890,12 +394911,13 @@
     "id": "kosovar-sadiki-fc-ferizaj-1865",
     "firstName": "Kosovar",
     "lastName": "Sadiki",
-    "born": "1865-01-01",
+    "born": "1998-08-27",
     "country": "kosovo",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup",
+      "https://en.wikipedia.org/wiki/Kosovar_Sadiki"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260521-kosovo-kosovar-cup-final-2025-26-ferizaj-dukagjini. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -394929,12 +394951,13 @@
     "id": "alban-shabani-fc-ferizaj-1865",
     "firstName": "Alban",
     "lastName": "Shabani",
-    "born": "1865-01-01",
+    "born": "2000-05-18",
     "country": "kosovo",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup",
+      "https://en.wikipedia.org/wiki/Alban_Shabani"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260521-kosovo-kosovar-cup-final-2025-26-ferizaj-dukagjini. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -395046,12 +395069,13 @@
     "id": "elton-basriu-kf-dukagjini-1865",
     "firstName": "Elton",
     "lastName": "Basriu",
-    "born": "1865-01-01",
-    "country": "kosovo",
-    "confidence": "placeholder",
+    "born": "1987-08-03",
+    "country": "albania",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kosovar_Cup",
+      "https://en.wikipedia.org/wiki/Elton_Basriu"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260521-kosovo-kosovar-cup-final-2025-26-ferizaj-dukagjini. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -395882,12 +395906,13 @@
     "id": "gabriel-slonina-chelsea-1865",
     "firstName": "Gabriel",
     "lastName": "Slonina",
-    "born": "1865-01-01",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "2004-05-15",
+    "country": "united-states",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final",
+      "https://en.wikipedia.org/wiki/Gabriel_Slonina"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20250713-fifa-club-world-cup-2025-final-chelsea-v-paris-saint-germain. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -401145,11 +401170,13 @@
     "id": "shim-mheuka-chelsea-1865",
     "firstName": "Shim",
     "lastName": "Mheuka",
-    "born": "1865-01-01",
+    "born": "2007-10-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Chelsea_F.C._season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/Shim_Mheuka",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -402252,11 +402279,13 @@
     "id": "tommy-setford-royal-arsenal-1865",
     "firstName": "Tommy",
     "lastName": "Setford",
-    "born": "1865-01-01",
+    "born": "2006-03-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/Tommy_Setford",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -402931,11 +402960,13 @@
     "id": "nuno-santos-sporting-clube-de-portugal-1865",
     "firstName": "Nuno",
     "lastName": "Santos",
-    "born": "1865-01-01",
+    "born": "1995-02-13",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Nuno_Santos_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -402968,11 +402999,13 @@
     "id": "souleymane-faye-sporting-clube-de-portugal-1865",
     "firstName": "Souleymane",
     "lastName": "Faye",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2003-02-08",
+    "country": "senegal",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Souleymane_Faye_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403006,11 +403039,13 @@
     "id": "luis-guilherme-sporting-clube-de-portugal-1865",
     "firstName": "Luis",
     "lastName": "Guilherme",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2006-02-09",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Luis_Guilherme",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403018,11 +403053,13 @@
     "id": "diego-callai-sporting-clube-de-portugal-1865",
     "firstName": "Diego",
     "lastName": "Callai",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
+    "born": "2004-07-18",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Diego_Callai",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403030,11 +403067,13 @@
     "id": "joao-simoes-sporting-clube-de-portugal-1865",
     "firstName": "João",
     "lastName": "Simões",
-    "born": "1865-01-01",
+    "born": "2007-01-06",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Sim%C3%B5es_(footballer,_born_2007)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403068,11 +403107,13 @@
     "id": "francisco-silva-sporting-clube-de-portugal-1865",
     "firstName": "Francisco",
     "lastName": "Silva",
-    "born": "1865-01-01",
+    "born": "2005-11-20",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Sporting_CP_season",
+      "https://en.wikipedia.org/wiki/Francisco_Silva_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403266,11 +403307,13 @@
     "id": "yan-couto-borussia-dortmund-1865",
     "firstName": "Yan",
     "lastName": "Couto",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "2002-06-03",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+      "https://en.wikipedia.org/wiki/Yan_Couto",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403342,11 +403385,13 @@
     "id": "samuele-inacio-borussia-dortmund-1865",
     "firstName": "Samuele",
     "lastName": "Inacio",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "2008-04-02",
+    "country": "italy",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+      "https://en.wikipedia.org/wiki/Samuele_In%C3%A1cio",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403354,11 +403399,13 @@
     "id": "mathis-albert-borussia-dortmund-1865",
     "firstName": "Mathis",
     "lastName": "Albert",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "2009-05-21",
+    "country": "united-states",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+      "https://en.wikipedia.org/wiki/Mathis_Albert",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403366,11 +403413,13 @@
     "id": "almugera-kabar-borussia-dortmund-1865",
     "firstName": "Almugera",
     "lastName": "Kabar",
-    "born": "1865-01-01",
+    "born": "2006-02-06",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+      "https://en.wikipedia.org/wiki/Almugera_Kabar",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },
@@ -403378,11 +403427,13 @@
     "id": "luca-reggiani-borussia-dortmund-1865",
     "firstName": "Luca",
     "lastName": "Reggiani",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "2008-01-09",
+    "country": "italy",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_Dortmund_season",
+      "https://en.wikipedia.org/wiki/Luca_Reggiani",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-341: in the first-team squad of the club's 2025-26 season page. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club (or none/several matched). Country = the nation of the club (nationality not read)."
   },

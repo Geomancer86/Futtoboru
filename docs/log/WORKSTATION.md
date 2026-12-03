@@ -876,3 +876,4 @@
 - 2026-12-03 · CLAIM · CAL-C · FUT-03 CAL pass for wave 'Team and era' (ecs-0.35): AI-S2 BTs, AI-S3 GOAP+IQ, ENG-TEAM1/2, VOICES - contract green, shout volume to design
 - 2026-12-03 · MERGE · R-357 @ 8960c6df, folded · 56 South American second-division clubs; 2 club duplicates merged; validate 0 errors; branch deleted (D49). CLAIM R-360 South American second-division clubs part 2.
 - 2026-12-03 · MERGE · R-360 @ c598f32f, R-358 @ 321a70bf, R-359 @ 2d0fab66, folded · 32 SA clubs, 401 births, 50 European clubs + 7 nameHistory rows; 12 dupes merged; ages 0; validate 0 errors; branches deleted (D49). CLAIM R-361 births part 5, R-362 Libertadores/Sudamericana 2026, R-363 UEFA league-phase results 2025-26.
+- 2026-12-03 · MERGE · R-361 @ d9c004f0, folded · 47 births, 1 dedupe; births via wiki links exhausted, lane paused; validate 0 errors; branch deleted (D49). CLAIM R-364 international tournaments 2025-26.
