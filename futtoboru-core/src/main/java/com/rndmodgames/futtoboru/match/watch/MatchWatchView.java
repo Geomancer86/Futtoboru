@@ -348,6 +348,11 @@ public final class MatchWatchView {
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium()));
+        // STANDS-01: the ground's own stands (pavilion, covered stand, banks) from the view-side descriptor
+        frame.setStands(com.rndmodgames.futtoboru.match.ecs.view.GroundStands.forMatch(
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
+                id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
+                homeClub.getStadium()));
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {

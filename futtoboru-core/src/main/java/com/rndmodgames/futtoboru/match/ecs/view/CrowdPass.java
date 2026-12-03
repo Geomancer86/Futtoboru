@@ -106,6 +106,11 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private int builtSize = -1;
     private int builtCapacity = -1;
     private PitchGeometry builtPitch;
+    private GroundStands.Layout builtStands;
+    /** STANDS-01: section of each figure ({@link GroundStands.Section#index}; -1 on the generic crowd). */
+    private short[] sections = new short[0];
+    private double[] sectionFills = new double[0];
+    private boolean builtWet;
     private int builtMagnification = -1;
     private double builtViewScale = -1;
 
@@ -306,13 +311,19 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         PitchGeometry pitch = view.pitch();
         int size = view.crowdSize();
         int cap = view.crowdCapacity();
-        if (size == builtSize && cap == builtCapacity && pitch == builtPitch) {
+        GroundStands.Layout layout = view.stands();
+        if (size == builtSize && cap == builtCapacity && pitch == builtPitch && layout == builtStands) {
             return;
         }
         builtSize = size;
         builtCapacity = cap;
         builtPitch = pitch;
+        builtStands = layout;
         builtMagnification = -1;
+        if (layout != null) {
+            buildStands(layout, pitch, size, cap);
+            return;
+        }
         double share = CrowdLayout.standFill(near ? CrowdLayout.NEAR : CrowdLayout.MAIN, size, cap);
         double endShare = near ? 0 : CrowdLayout.standFill(CrowdLayout.END, size, cap);
         Random rng = new Random(view.crowdSeed());
@@ -383,6 +394,110 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         }
     }
 
+    /**
+     * STANDS-01: places from the ground's stands. Each section (a structure or a side's open part) holds its share of
+     * the gate ({@link GroundStands#fills}; covered places first on a wet day): rows = round(maxRows x fill) of the
+     * section's kind, filled from the rope outward, each row at density = fill. Same order as the generic crowd (far
+     * to near by ground line, the ends after the far side) and the same seeded draws per place.
+     */
+    private void buildStands(GroundStands.Layout layout, PitchGeometry pitch, int size, int cap) {
+        builtWet = VfxCatalog.Ground.of(view.surface(), view.wetness()) == VfxCatalog.Ground.WET;
+        sectionFills = GroundStands.fills(layout, size, cap, builtWet);
+        int n = layout.sections().size();
+        int[] rows = new int[n];
+        double[] density = new double[n];
+        for (GroundStands.Section sec : layout.sections()) {
+            double f = sectionFills[sec.index];
+            if (sec.side == GroundStands.Side.NEAR) {
+                f *= CrowdLayout.FULL[CrowdLayout.NEAR]; // the near line stays thin: it must not hide the play
+            }
+            density[sec.index] = f;
+            rows[sec.index] = CrowdLayout.rows(sec.maxRows(), f);
+        }
+        Random rng = new Random(view.crowdSeed());
+        double hlSide = pitch.halfLength() + END_M;
+        double hw = pitch.halfWidth();
+        int places = (int) Math.ceil(2 * hlSide / PLACE_M);
+        GroundStands.Side line = near ? GroundStands.Side.NEAR : GroundStands.Side.FAR;
+        // the section at each place along the touchline, and the most rows any of them draws
+        short[] at = new short[places];
+        int maxRows = 0;
+        int total = 0;
+        for (int k = 0; k < places; k++) {
+            GroundStands.Section sec = layout.at(line, -hlSide + (k + 0.5) * PLACE_M, pitch);
+            at[k] = (short) (sec == null ? -1 : sec.index);
+            int r = sec == null ? 0 : rows[sec.index];
+            maxRows = Math.max(maxRows, r);
+            total += r;
+        }
+        int endRows = near ? 0 : (int) Math.floor(2 * hw / ROW_M) + 1;
+        int endMax = 0;
+        if (!near) {
+            for (GroundStands.Section sec : layout.sections()) {
+                if (sec.side.end()) {
+                    endMax = Math.max(endMax, rows[sec.index]);
+                }
+            }
+        }
+        ensure(total + endRows * endMax * 2);
+        count = 0;
+        // far to near (descending y): the far side from its back row, the near line from the touchline outward
+        for (int r = maxRows - 1; r >= 0; r--) {
+            double y = near ? -(hw + NEAR_FRONT_M + (maxRows - 1 - r) * NEAR_ROW_M) : hw + FAR_FRONT_M + r * ROW_M;
+            int row = near ? maxRows - 1 - r : r;
+            double offset = (r & 1) * PLACE_M * 0.5;
+            for (int k = 0; k < places; k++) {
+                int sec = at[k];
+                if (sec < 0 || row >= rows[sec]) {
+                    continue;
+                }
+                place(rng, sec, density[sec], -hlSide + k * PLACE_M + offset, y, near ? NEAR_ROW_M : ROW_M,
+                        near ? CrowdMoments.NEAR : CrowdMoments.FAR);
+            }
+        }
+        // behind both goals, back to front by ground line; each end's depth is its section's rows
+        double hlGoal = pitch.halfLength();
+        for (int r = 0; r < endRows; r++) {
+            double y = hw - r * ROW_M;
+            double offset = (r & 1) * PLACE_M * 0.5;
+            for (int side = 0; side < 2; side++) {
+                GroundStands.Section sec = layout.at(side == 0 ? GroundStands.Side.LEFT : GroundStands.Side.RIGHT, y,
+                        pitch);
+                if (sec == null) {
+                    continue;
+                }
+                double dir = side == 0 ? -1 : 1;
+                for (int j = rows[sec.index] - 1; j >= 0; j--) {
+                    place(rng, sec.index, density[sec.index], dir * (hlGoal + GOAL_FRONT_M + j * PLACE_M + offset), y,
+                            ROW_M, CrowdMoments.END);
+                }
+            }
+        }
+    }
+
+    /** One place: the seeded draws of the generic crowd; a figure when the fill draw is under the density. */
+    private void place(Random rng, int section, double density, double x, double y, double rowM, int stand) {
+        double fill = rng.nextDouble();
+        double jx = (rng.nextDouble() - 0.5) * PLACE_M * 0.6;
+        double jy = (rng.nextDouble() - 0.5) * rowM * 0.3;
+        int look = rng.nextInt(LOOKS);
+        float phase = rng.nextFloat();
+        float threshold = 0.15f + 0.7f * rng.nextFloat();
+        float roll = rng.nextFloat();
+        if (fill >= density) {
+            return;
+        }
+        xs[count] = (float) (x + jx);
+        ys[count] = (float) (y + jy);
+        looks[count] = (byte) look;
+        phases[count] = phase;
+        thresholds[count] = threshold;
+        rolls[count] = roll;
+        stands[count] = (byte) stand;
+        sections[count] = (short) section;
+        count++;
+    }
+
     private void ensure(int n) {
         if (xs.length < n) {
             xs = new float[n];
@@ -398,7 +513,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             gone = new boolean[n];
             walkedM = new float[n];
             walkedAt = new double[n];
+            sections = new short[n];
         }
+        java.util.Arrays.fill(sections, (short) -1);
         java.util.Arrays.fill(walkedAt, Double.NaN);
     }
 
@@ -509,6 +626,21 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     /** Stand of figure {@code i} ({@link CrowdMoments#FAR}, {@link CrowdMoments#NEAR}, {@link CrowdMoments#END}). */
     public int stand(int i) {
         return stands[i];
+    }
+
+    /** STANDS-01: the stands section of figure {@code i} ({@link GroundStands.Section#index}; -1 generic crowd). */
+    public int section(int i) {
+        return sections[i];
+    }
+
+    /** STANDS-01: how full each stands section is (by index) as last built; empty on the generic crowd. */
+    public double[] sectionFills() {
+        return builtStands == null ? new double[0] : sectionFills.clone();
+    }
+
+    /** STANDS-01: whether the last build counted the day as wet (covered places fill first). */
+    public boolean builtWet() {
+        return builtWet;
     }
 
     /** Whether figure {@code i} had gone home in the last frame. */

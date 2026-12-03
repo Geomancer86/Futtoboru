@@ -40,10 +40,14 @@ public final class SystemPriority {
     public static final int DRAW_SHADOWS = 1150;
     /** Touchline buildings behind the far bank (T1: pavilion, shed, tent, carriage, telegraph pole). */
     public static final int DRAW_TOUCHLINE_BACK = 1170;
+    /** STANDS-01: the ground's stands behind the far crowd (banks, back walls, roofs). */
+    public static final int DRAW_STANDS_BACK = 1171;
     /** Crowd along the far touchline (behind the players in a three-quarter view). */
     public static final int DRAW_CROWD_BACK = 1180;
     /** Far touchline strip in front of the bank (T1: rope, press table, committee, trainer, pressman, constable). */
     public static final int DRAW_TOUCHLINE = 1190;
+    /** STANDS-01: posts, rails and eave boards in front of the far crowd. */
+    public static final int DRAW_STANDS_FRONT = 1191;
     /** Players, officials, ball and goal frames, depth-sorted together. */
     public static final int DRAW_ACTORS = 1200;
     /** The ball in the air above heads. */
@@ -56,6 +60,8 @@ public final class SystemPriority {
     /** VFX-01: mud, dust, frost, header puffs, breath and woodwork spray ({@code ParticlePass}), after the rain pass. */
     public static final int DRAW_VFX = 1351;
     /** Crowd along the near touchline (in front of the players). */
+    /** STANDS-01: posts and rails of a near-side structure, just before the near crowd. */
+    public static final int DRAW_STANDS_NEAR = 1399;
     public static final int DRAW_CROWD_FRONT = 1400;
     /** Rain, snow, fog, cloud shadows. */
     public static final int DRAW_ATMOSPHERE = 1500;
