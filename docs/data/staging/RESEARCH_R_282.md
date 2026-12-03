@@ -265,3 +265,54 @@ Offline source letter: E English, S Scottish, I Irish, W Welsh, A amateur/univer
 1. Wikidata sweep (same query as here) for the clubs not queried: Newton Heath, Royal Arsenal, Small Heath, Everton, Sunderland, Aston Villa, Wolves, Blackburn, Sheffield United, Hibernian, Queen's Park, St Mirren, Clyde and the Scottish, Irish and Welsh sides; plus a P27 (nationality) pass and Wikipedia-page birth checks for the 24 Wikidata-sweep men.
 2. A licensed British Newspaper Archive pass (producer decision): Football Alliance 1889-92 and the 1892-93 Second Division clubs first (the clubs with the most empty squads).
 3. Wikipedia player pages of men with Football Alliance careers whose infobox lists a club the squads lack (Accrington, Darwen, Bootle, Crewe): read the pages to confirm years and fill nationality.
+
+## Fold (R-282, 2026-12-02)
+- `incoming/R-282/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 38 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 4 new, 0 identical, 5 differing, 4 squads unioned
+- `seasons/1890-91/squads.json`: 5 new, 0 identical, 12 differing, 12 squads unioned
+- `seasons/1891-92/squads.json`: 4 new, 0 identical, 11 differing, 11 squads unioned
+- `seasons/1892-93/squads.json`: 2 new, 0 identical, 13 differing, 13 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `doncaster-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)

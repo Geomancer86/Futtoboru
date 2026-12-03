@@ -350,5 +350,36 @@
       "tom-maley-1865"
     ],
     "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1889_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "jack-shields-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "billy-bridgewater-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "billy-mcowen-1871"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187",
+    "ground": "barley-bank"
   }
 ]

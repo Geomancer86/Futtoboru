@@ -257,9 +257,13 @@
       "bob-roberts-1864",
       "jimmy-turner-1865",
       "kenny-davenport-1862",
-      "alexander-barbour-1862"
+      "alexander-barbour-1862",
+      "james-parkinson-1862",
+      "james-mcnee-1865",
+      "jim-cassidy-1865",
+      "peter-bullough-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James McNee; James Parkinson; Jim Cassidy. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Peter Bullough (1888-1892). Items: https://www.wikidata.org/wiki/Q7173053"
   },
   {
     "club": "accrington",
@@ -277,9 +281,14 @@
       "john-stevenson-1862",
       "james-tattersall-1864",
       "bob-brand-1865",
-      "jonathan-wilkinson-1864"
+      "jonathan-wilkinson-1864",
+      "alexander-barbour-1862",
+      "john-b-kirkham-1869",
+      "jonathan-wilkinson-1859",
+      "jonty-entwistle-1868",
+      "luther-pemberton-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: 1889-90 men from Wikipedia player pages (Billy_Barbour, Arthur_Wilkinson_(footballer), John_B._Kirkham, Pat_Gallocher, Tom_Pendergast_(footballer), John_McLellan_(footballer), John_Stevenson_(footballer,_born_1861), James_Tattersall, Bob_Brand (2 League games, mostly Sunderland Albion), Jonathan_Wilkinson_(footballer) (1 game)); goalkeeper John Lindsay was already here. Core birth years differ from Wikipedia for Arthur Wilkinson (1865 vs 1868) and Jonathan Wilkinson (1864 vs Q2 1859): not changed. Still partial (full squad needs Football League Players Records)."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: 1889-90 men from Wikipedia player pages (Billy_Barbour, Arthur_Wilkinson_(footballer), John_B._Kirkham, Pat_Gallocher, Tom_Pendergast_(footballer), John_McLellan_(footballer), John_Stevenson_(footballer,_born_1861), James_Tattersall, Bob_Brand (2 League games, mostly Sunderland Albion), Jonathan_Wilkinson_(footballer) (1 game)); goalkeeper John Lindsay was already here. Core birth years differ from Wikipedia for Arthur Wilkinson (1865 vs 1868) and Jonathan Wilkinson (1864 vs Q2 1859): not changed. Still partial (full squad needs Football League Players Records). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Alexander Barbour (1888-1890); John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Jonathan Wilkinson (1888-1890); Jonty Entwistle (1889-1890); Luther Pemberton (1888-1890); Pat Gallocher (1889-1892). Items: https://www.wikidata.org/wiki/Q4718306 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q6274781 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6705615 https://www.wikidata.org/wiki/Q7143475"
   },
   {
     "club": "derby-county",
@@ -292,7 +301,7 @@
       "john-lees-1865",
       "walter-roulstone-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
   },
   {
     "club": "sheffield-wednesday",
@@ -317,9 +326,13 @@
     "ground": "hawthorne-road",
     "players": [
       "bob-mcfarlane-1866",
-      "walter-evans-1867"
+      "walter-evans-1867",
+      "andrew-watson-1856",
+      "hugh-galbraith-1866",
+      "jack-l-jones-1869",
+      "bob-mcfarlane-1850"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Bob McFarlane: Bootle 1888-90 (Wikipedia Bob_McFarlane_(footballer,_died_1898)). Thin: source ceiling. R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Bob McFarlane: Bootle 1888-90 (Wikipedia Bob_McFarlane_(footballer,_died_1898)). Thin: source ceiling. R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892); Hugh Galbraith (1889-1890); Jack L. Jones (1886-1890); Bob McFarlane (1888-1890). Items: https://www.wikidata.org/wiki/Q2846767 https://www.wikidata.org/wiki/Q4933344 https://www.wikidata.org/wiki/Q5930872 https://www.wikidata.org/wiki/Q6113547"
   },
   {
     "club": "crewe-alexandra",
@@ -337,8 +350,10 @@
   {
     "club": "darwen",
     "ground": "barley-bank",
-    "players": [],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "players": [
+      "bethell-robinson-1861"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q4897928"
   },
   {
     "club": "grimsby-town",
@@ -941,5 +956,48 @@
       "john-challen-1863"
     ],
     "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "joe-barr-1865",
+      "jack-shields-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields; Joe Barr. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865",
+      "john-irving-1865",
+      "frank-smallman-1865",
+      "jack-robinson-1870"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Jack Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q459002",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "harry-offer-1869",
+      "james-meggs-1865",
+      "humphrey-barbour-1865",
+      "bill-julian-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "william-calder-1869",
+      "ned-stringer-1865",
+      "charlie-howlett-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "bramall-lane"
   }
 ]

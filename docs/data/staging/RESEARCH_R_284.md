@@ -38,3 +38,8 @@ Same-man pairs for the PM (same name, same birth, dated id already staged; the d
 1. Single-name men (Brazilian and Spanish nicknames) through the pt/es article linked from the match page that printed them.
 2. The 16 part (a) men: es/pt/de articles do not exist; only the en articles could confirm (needs a brief change: allow the en article when it names the club and the birth).
 3. Clubs already queried by R-281 but with first names that differ by accent (Wikidata `skos:altLabel` and es/pt labels, not queried here).
+
+## Fold (R-284, 2026-12-02)
+- `incoming/R-284/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
