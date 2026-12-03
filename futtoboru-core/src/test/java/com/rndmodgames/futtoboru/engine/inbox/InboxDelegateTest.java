@@ -173,6 +173,46 @@ class InboxDelegateTest extends BaseTest {
         g.getDelegationPolicies().clear();
     }
 
+    @Test
+    void aBusyWeekNeverFoldsALetterTheDelegateMustAnswer() {
+        // NP-03: a week flooded with notices; the letter awaiting an answer stays in the tray and the policy answers it
+        java.time.LocalDate today = g.getGameDate().toLocalDate();
+        List<Message> notices = new java.util.ArrayList<>();
+        for (int i = 0; i < 10; i++) {
+            Message n = new Message();
+            n.setId(g.getIdAllocator().nextId());
+            n.setCategory(MessageCategory.AUTHORITY);
+            n.setMessageType("AUTHORITY_ANNOUNCEMENT");
+            n.setTitle("Notice " + i);
+            n.setMessageTime(g.getGameDate());
+            n.setIsRead(false);
+            g.getAllMessages().add(n);
+            notices.add(n);
+        }
+        Player strong = pick(true);
+        Perception.watch(g, trainer.key(), strong, WatchTrips.MINUTES);
+        Message letter = candidateLetter(strong);
+        ReplyMarks.mark(letter, today.plusDays(14));
+
+        com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(g, today);
+        assertTrue(notices.stream().anyMatch(n -> n.getFoldedInto() != null), "the flood folded into a digest");
+        assertTrue(letter.getFoldedInto() == null && !Boolean.TRUE.equals(letter.getIsFiled()),
+                "the letter wanting an answer is never folded");
+        assertTrue(ReplyMarks.awaiting(g, letter, today));
+
+        g.getDelegationPolicies().clear();
+        g.getDelegationPolicies().add(new DelegationPolicy(mine.getId(), DelegationPolicy.SCOPE_CATEGORY,
+                "RECRUITMENT", DelegationPolicy.ROLE_TRAINER, null, g.getGameDate()));
+        assertTrue(InboxDelegate.applyStandingPolicies(g, today, root) >= 1, "the policy still answers it");
+        assertTrue(letter.wasDelegated());
+        com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(g, today);
+        assertTrue(letter.getFoldedInto() == null, "an answered (stamped) letter is not folded either");
+        g.getDelegationPolicies().clear();
+        g.getAllMessages().removeAll(notices);
+        g.getAllMessages().removeIf(m -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.MSG_DIGEST
+                .equals(m.getMessageType()));
+    }
+
     // --------------------------------------------------------------------------------------- AI-club path (DELEG-02)
 
     @Test

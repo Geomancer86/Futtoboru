@@ -46,6 +46,7 @@ public class Message implements Serializable {
     private Long handledByPersonId;  // the delegate who answered (null = the player, or unanswered)
     private String handledByRole;    // "trainer"/"committee" when the delegate was a role, for the label
     private String handledChoiceKey; // the chosen option's bundle key, for the "why" line
+    private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
         return id;
@@ -249,5 +250,13 @@ public class Message implements Serializable {
     /** DELEG-01: true when a delegate (not the player) answered this letter. */
     public boolean wasDelegated() {
         return handledByPersonId != null || handledByRole != null;
+    }
+
+    public Long getFoldedInto() {
+        return foldedInto;
+    }
+
+    public void setFoldedInto(Long foldedInto) {
+        this.foldedInto = foldedInto;
     }
 }
