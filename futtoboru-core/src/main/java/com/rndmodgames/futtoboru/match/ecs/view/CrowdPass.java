@@ -40,7 +40,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
 
     public static final String MODULE = "crowd";
     public static final String KNOB_ANIMATED = "animated";
-    /** CROWD-MOMENTS: hats and papers thrown at a goal (0 at low quality, on at medium and above). */
+    /** CROWD-MOMENTS: caps, hats, sticks, umbrellas and handkerchiefs thrown at a goal (0 at low quality, on at medium and above). */
     public static final String KNOB_TOSS = "toss";
     /** Spectators that fill every place on both sides. */
     public static final int CAPACITY = 16000;
@@ -244,7 +244,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             double sy = cam.screenY(fy, 0) - (pose.slump ? 1 : 0);
             if (toss) {
                 tossed(batch, art.white(), looks[i], cam.screenX(fx + pose.tossX, fy), cam.screenY(fy, pose.tossZ),
-                        choice, mag);
+                        choice, mag, pose.tossKind, pose.tossAge);
             }
             ActorSprites.Sprite[] frames = table == null ? null : table[looks[i]][m];
             if (frames == null || frames.length == 0) {
@@ -272,6 +272,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         s.halfWidth = view.pitch().halfWidth();
         s.neutral = view.crowdNeutral();
         s.toss = quality.knobs(MODULE).contains(KNOB_TOSS) && quality.knob(MODULE, KNOB_TOSS) > 0;
+        s.hatShare = view.tossShare(0);
+        s.stickShare = view.tossShare(1);
+        s.handkerchiefShare = view.tossShare(2);
         s.goalAge = moment.secondsSince(now);
         s.goalForHome = moment.side() == Team.HOME;
         s.progress = view.matchProgress();
@@ -281,7 +284,20 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         s.fullTime = view.fullTime();
         s.sinceWhistle = view.sinceWhistle();
         s.cupClimax = view.cupClimax();
+        s.bigGoal = bigGoal(s);
         return s;
+    }
+
+    /**
+     * C-09: a big goal: in a cup final or semi-final, or one that levels the score or takes the lead in the last
+     * ten minutes (the state already counts the goal).
+     */
+    static boolean bigGoal(CrowdMoments.State s) {
+        if (s.cupClimax) {
+            return true;
+        }
+        int lead = s.goalForHome ? s.homeGoals - s.awayGoals : s.awayGoals - s.homeGoals;
+        return s.period >= 2 && s.progress >= CrowdMoments.LATE && (lead == 0 || lead == 1);
     }
 
     /**
@@ -569,20 +585,51 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     }
 
     private static final int[] HATS = { ArtMath.SOOT, ArtMath.COAL, ArtMath.WOOD_DK };
-    private static final int PAPER = 0xEDE6D2;
+    private static final int[] CAPS = { 0x5A4A3A, 0x3E4A5A, 0x6A5030 };
+    private static final int HANDKERCHIEF = 0xEDE6D2;
+    private static final int STICK = 0x6B4A2A;
+    private static final int UMBRELLA = 0x2A2A30;
 
-    /** A hat (dark brim and crown) or a paper (a light square) in the air. */
-    private static void tossed(Batch batch, TextureRegion white, int look, double sx, double sy, int choice, int mag) {
+    /** A cap or hat, stick, umbrella or handkerchief in the air; the stick and umbrella turn with their age. */
+    private static void tossed(Batch batch, TextureRegion white, int look, double sx, double sy, int choice, int mag,
+            int kind, double age) {
         float k = SpriteScale.texel(choice) / (float) mag;
         float x = SpriteScale.snap(sx, mag);
         float y = SpriteScale.snap(sy, mag);
-        if (look % 3 == 0) {
-            ViewColors.set(batch, PAPER, 1f);
-            batch.draw(white, x - k, y, 2 * k, 2 * k);
-        } else {
-            ViewColors.set(batch, HATS[look % HATS.length], 1f);
-            batch.draw(white, x - 2 * k, y, 4 * k, k);
-            batch.draw(white, x - k, y + k, 2 * k, k);
+        boolean turn = ((int) Math.floor(age * 5)) % 2 == 0;
+        switch (kind) {
+        case CrowdMoments.TOSS_STICK:
+            ViewColors.set(batch, STICK, 1f);
+            if (turn) {
+                batch.draw(white, x - k, y, k, 4 * k);
+            } else {
+                batch.draw(white, x - 2 * k, y + k, 4 * k, k);
+            }
+            break;
+        case CrowdMoments.TOSS_UMBRELLA:
+            ViewColors.set(batch, UMBRELLA, 1f);
+            batch.draw(white, x - 2 * k, y + 2 * k, 4 * k, k);
+            batch.draw(white, x - k, y + 3 * k, 2 * k, k);
+            ViewColors.set(batch, STICK, 1f);
+            batch.draw(white, x, y, k, 2 * k);
+            break;
+        case CrowdMoments.TOSS_HANDKERCHIEF:
+            ViewColors.set(batch, HANDKERCHIEF, 1f);
+            batch.draw(white, x - k, y, turn ? 3 * k : 2 * k, turn ? 2 * k : 3 * k);
+            break;
+        default:
+            // a cap (light, flat) for one in three, otherwise a hat (dark brim and crown)
+            if (look % 3 == 0) {
+                ViewColors.set(batch, CAPS[look % CAPS.length], 1f);
+                batch.draw(white, x - 2 * k, y, 4 * k, k);
+                batch.draw(white, x - k, y + k, 2 * k, k);
+                batch.draw(white, x - 3 * k, y, k, k);
+            } else {
+                ViewColors.set(batch, HATS[look % HATS.length], 1f);
+                batch.draw(white, x - 2 * k, y, 4 * k, k);
+                batch.draw(white, x - k, y + k, 2 * k, k);
+            }
+            break;
         }
         ViewColors.white(batch);
     }
@@ -658,7 +705,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         return left;
     }
 
-    /** Hats and papers in the air (in view) in the last frame. */
+    /** Tossed things in the air (in view) in the last frame. */
     public int tossing() {
         return tossing;
     }

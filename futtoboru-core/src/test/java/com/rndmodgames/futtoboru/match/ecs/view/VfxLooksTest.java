@@ -21,7 +21,8 @@ class VfxLooksTest {
         String map = "{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"}";
         return "{\"schemaVersion\":" + schema + ",\"emitters\":{\"e\":{" + BASE + extra + "}},\"events\":{"
                 + "\"BOUNCE\":" + map + ",\"HEADER\":" + map + ",\"BREATH\":" + map + ",\"WOODWORK\":" + map
-                + ",\"PUDDLE\":" + map + "}}";
+                + ",\"PUDDLE\":" + map + ",\"SLIDE\":" + map + ",\"CHARGE\":" + map + ",\"SHOT\":" + map
+                + ",\"STEP_WET\":" + map + ",\"SAVE_DIVE\":" + map + "}}";
     }
 
     private static ParticlePass pass(String json, ViewFrame frame) {

@@ -9,13 +9,17 @@ import com.badlogic.ashley.core.EntitySystem;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
+import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
+import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 
 /**
  * VFX-01 (E-21d, rule 3): turns what the match did into view events for {@link ParticlePass}, read only, once per
@@ -39,6 +43,17 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     /** Men whose breath is followed (players and officials; any beyond are skipped). */
     static final int MAX_MEN = 64;
     private static final double BALL_RADIUS = 0.11;
+    /** C-10: speed lost in one tick (m/s) that throws up turf as a slide, and the drop of a full-strength one. placeholder (D30) */
+    static final double SLIDE_DROP = 2.5;
+    static final double SLIDE_FULL_DROP = 8.0;
+    /** A shot's foot speed (m/s) at full strength; the keeper's incoming speed that counts as a dive. placeholder (D30) */
+    static final double SHOT_FULL_SPEED = 28.0;
+    static final double DIVE_MIN_SPEED = 9.0;
+    /** A man in water splashes on every this many ticks of his own (staggered by his index); lowest speed (m/s) to splash. */
+    static final int STEP_EVERY_TICKS = 9;
+    static final double STEP_MIN_SPEED = 2.0;
+    /** At most this many slides and steps per tick (the ring holds 64). */
+    static final int MAX_MOTION_EVENTS = 4;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -48,6 +63,9 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private int lastGroundContacts = -1;
     private long lastFrameContacts = -1;
     private final long[] breathSlot = new long[MAX_MEN];
+    private final double[] lastVx = new double[MAX_MEN];
+    private final double[] lastVy = new double[MAX_MEN];
+    private final long[] lastMotionTick = new long[MAX_MEN];
     private double cold;
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
@@ -55,6 +73,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         this.view = view;
         this.interpolation = interpolation;
         Arrays.fill(breathSlot, Long.MIN_VALUE);
+        Arrays.fill(lastMotionTick, Long.MIN_VALUE);
     }
 
     @Override
@@ -110,8 +129,23 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             }
             lastFrameContacts = frames;
         }
+        readMotion(emit, seed, tick, now);
+        ContactSystem contacts = getEngine().getSystem(ContactSystem.class);
+        if (emit && contacts != null) {
+            for (int k = 0; k < contacts.contactCount(); k++) {
+                ContactRecord c = contacts.contact(k);
+                if (!c.aCharged && !c.bCharged) {
+                    continue;
+                }
+                // the charger drives along the normal from him to the other man
+                double sign = c.aCharged ? 1 : -1;
+                view.vfx().push(VfxCatalog.Event.CHARGE, c.x, c.y, 0.9, 0.3 + c.closingSpeed / 8, sign * c.nx,
+                        sign * c.ny, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.CHARGE, k), now);
+            }
+        }
         ActionSystem actions = getEngine().getSystem(ActionSystem.class);
         if (emit && actions != null) {
+            readActions(actions, seed, tick, now);
             int n = 0;
             for (int k = 0; k < actions.recordCount(); k++) {
                 ActionRecord r = actions.record(k);
@@ -123,6 +157,70 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
                         0.3 + speed / FULL_SPEED, r.afterVx, r.afterVy,
                         VfxEvents.seedOf(seed, tick, VfxCatalog.Event.HEADER, n++), now);
             }
+        }
+    }
+
+    /** C-10: shots struck and keepers going to ground, from the tick's action records. */
+    private void readActions(ActionSystem actions, long seed, long tick, double now) {
+        int shots = 0;
+        int dives = 0;
+        for (int k = 0; k < actions.recordCount(); k++) {
+            ActionRecord r = actions.record(k);
+            if (r.outcome == ActionRecord.KICKED && r.intent == ActionIntent.SHOT) {
+                view.vfx().push(VfxCatalog.Event.SHOT, r.beforeX, r.beforeY, 0.05, r.footSpeed / SHOT_FULL_SPEED,
+                        -r.afterVx, -r.afterVy, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.SHOT, shots++), now);
+            } else if (r.handled && (r.outcome == ActionRecord.CAUGHT || r.outcome == ActionRecord.PARRIED
+                    || r.outcome == ActionRecord.PUNCHED)
+                    && (r.incomingSpeed >= DIVE_MIN_SPEED || r.beforeZ < 0.5)) {
+                view.vfx().push(VfxCatalog.Event.SAVE_DIVE, r.beforeX, r.beforeY, 0.05,
+                        r.incomingSpeed / FULL_SPEED, r.afterVx, r.afterVy,
+                        VfxEvents.seedOf(seed, tick, VfxCatalog.Event.SAVE_DIVE, dives++), now);
+            }
+        }
+    }
+
+    /**
+     * C-10: slides (the {@link MarksPass#brakeDrop} detector on each man's last tick) and, on wet ground, strides into
+     * standing water. Per man, once per simulation tick; a function of the tick only.
+     */
+    private void readMotion(boolean emit, long seed, long tick, double now) {
+        MarksPass marks = getEngine().getSystem(MarksPass.class);
+        boolean water = view.surface() != Surface.FROZEN && view.wetness() >= PitchConditions.DAMP;
+        double ts = view.tickSeconds();
+        int slides = 0;
+        int steps = 0;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            IdentityComponent id = ids.get(t.entity);
+            if (id == null || id.index < 0 || id.index >= MAX_MEN || (id.role != SpawnRole.HOME_PLAYER
+                    && id.role != SpawnRole.AWAY_PLAYER)) {
+                continue;
+            }
+            int m = id.index;
+            if (t.tick() < 0 || t.tick() == lastMotionTick[m]) {
+                continue;
+            }
+            double vx = (t.currX() - t.prevX()) / ts;
+            double vy = (t.currY() - t.prevY()) / ts;
+            boolean known = lastMotionTick[m] != Long.MIN_VALUE && t.tick() - lastMotionTick[m] == 1;
+            if (emit && known) {
+                double drop = MarksPass.brakeDrop(lastVx[m], lastVy[m], vx, vy);
+                if (drop >= SLIDE_DROP && slides < MAX_MOTION_EVENTS) {
+                    view.vfx().push(VfxCatalog.Event.SLIDE, t.currX(), t.currY(), 0.05,
+                            Math.min(1, drop / SLIDE_FULL_DROP), lastVx[m], lastVy[m],
+                            VfxEvents.seedOf(seed, tick, VfxCatalog.Event.SLIDE, m), now);
+                    slides++;
+                } else if (water && marks != null && steps < MAX_MOTION_EVENTS && Math.hypot(vx, vy) >= STEP_MIN_SPEED
+                        && (t.tick() + m) % STEP_EVERY_TICKS == 0 && marks.footLanded(t.currX(), t.currY())) {
+                    view.vfx().push(VfxCatalog.Event.STEP_WET, t.currX(), t.currY(), 0.03,
+                            Math.min(1, Math.hypot(vx, vy) / 8), vx, vy,
+                            VfxEvents.seedOf(seed, tick, VfxCatalog.Event.STEP_WET, m), now);
+                    steps++;
+                }
+            }
+            lastVx[m] = vx;
+            lastVy[m] = vy;
+            lastMotionTick[m] = t.tick();
         }
     }
 

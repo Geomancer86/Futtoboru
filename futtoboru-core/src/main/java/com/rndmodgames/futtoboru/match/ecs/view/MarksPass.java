@@ -315,7 +315,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             if (speed > TURN_MIN_SPEED && oldSpeed > TURN_MIN_SPEED) {
                 turn = Math.abs(Math.atan2(vx * lastVy[i] - vy * lastVx[i], vx * lastVx[i] + vy * lastVy[i]));
             }
-            if (oldSpeed - speed > BRAKE_DROP && oldSpeed > TURN_MIN_SPEED) {
+            if (brakeDrop(lastVx[i], lastVy[i], vx, vy) > 0) {
                 addDecal(SKID, t.currX(), t.currY(), Math.atan2(lastVy[i], lastVx[i]), 0.8 + 0.1 * oldSpeed);
             } else if (turn > TURN_ANGLE) {
                 addDecal(SKID, t.currX(), t.currY(), Math.atan2(vy, vx) + Math.PI / 2, 0.7);
@@ -659,6 +659,21 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         }
         ripple[k] = RIPPLE_SECONDS;
         return true;
+    }
+
+    /**
+     * C-10: a man's foot comes down at (x, y): whether it lands in standing water (a splash), and the puddle ripples.
+     * Read by {@link VfxEventPass}; false on dry or frozen ground.
+     */
+    public boolean footLanded(double x, double y) {
+        return ballLanded(x, y);
+    }
+
+    /** C-10: speed lost between two ticks (m/s) when it counts as a brake or slide, else 0; the brake detector of readMotion. */
+    public static double brakeDrop(double oldVx, double oldVy, double vx, double vy) {
+        double oldSpeed = Math.hypot(oldVx, oldVy);
+        double drop = oldSpeed - Math.hypot(vx, vy);
+        return oldSpeed > TURN_MIN_SPEED && drop > BRAKE_DROP ? drop : 0;
     }
 
     /** Puddle cells drawn in the last frame (0 headless). */
