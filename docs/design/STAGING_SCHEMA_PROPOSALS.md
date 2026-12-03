@@ -131,3 +131,8 @@ club); `fc-swarovski-tirol` vs `fc-tirol-innsbruck`; `universitatea-craiova` vs 
 Erciyesspor (names swapped in 2004). Two ids can be merged later by an alias (`aliases.json`), never split, so this is the
 safe default. **Decide:** keep two ids (default), or merge per case into the successor the game shows.
 
+## 10. National-side squads (open, producer call)
+
+Squad rows need a club, so men who appear only in a national-team XI (AFCON, Arab Cup, Asian Cup, Nations League) get no squad row; R-376 had 419 such placeholder men and the PM did not fold them (orphans; ids listed in RESEARCH_R_376.md). The 2026 World Cup rows (R-330) placed each squad man under his club instead.
+Options: (A) keep club-only squads and stage national-team men only when a club row places them (current); (B) add a national-side squad file per tournament (`seasons/<s>/national_squads.json`: {country, competition, players}) so XI men have a home; (C) a `nationalCaps` list on the person. Recommendation: B, small and additive.
+

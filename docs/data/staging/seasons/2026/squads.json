@@ -44,9 +44,10 @@
   {
     "club": "aek-athens",
     "players": [
-      "orbelin-pineda-1996"
+      "orbelin-pineda-1996",
+      "lovro-majer-1998"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   },
   {
     "club": "aek-larnaca",
@@ -162,9 +163,10 @@
       "fabinho-1993",
       "hassan-kadesh-1992",
       "houssem-aouar-1998",
-      "saleh-al-shehri-1993"
+      "saleh-al-shehri-1993",
+      "youssef-en-nesyri-1997"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   },
   {
     "club": "al-jazira-club",
@@ -1245,9 +1247,10 @@
     "players": [
       "dominik-kotarski-2000",
       "elias-achouri-1999",
-      "junnosuke-suzuki-2003"
+      "junnosuke-suzuki-2003",
+      "alex-kral-1998"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   },
   {
     "club": "fc-krasnodar",
@@ -2117,9 +2120,10 @@
       "dan-burn-1992",
       "malick-thiaw-2001",
       "nick-woltemade-2002",
-      "yoane-wissa-1996"
+      "yoane-wissa-1996",
+      "lewis-hall-2004"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   },
   {
     "club": "newton-heath",
@@ -2486,9 +2490,10 @@
       "david-raum-1998",
       "nicolas-seiwald-2001",
       "xaver-schlager-1997",
-      "yan-diomande-2006"
+      "yan-diomande-2006",
+      "amadou-haidara-1998"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   },
   {
     "club": "rc-celta-de-vigo",
@@ -4607,5 +4612,28 @@
       "panagiotis-tachtsidis-1991"
     ],
     "notes": "R-370: Remo squad information (main squad, loans and mid-season leavers) of the 2026 Clube do Remo season page (calendar-year season 2026; first-team squad table as printed, copied by a small model from the wikitext, so unverified); lists only men not already in the 2026 row."
+  },
+  {
+    "club": "arsenal-de-sarandi",
+    "players": [
+      "ben-white-1997",
+      "myles-lewis-skelly-2006"
+    ],
+    "notes": "R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
+  },
+  {
+    "club": "everton-vina-del-mar",
+    "players": [
+      "james-garner-2001",
+      "jarrad-branthwaite-2002"
+    ],
+    "notes": "R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "jawad-el-yamiq-1992"
+    ],
+    "notes": "R-376: men of national-side XIs and printed substitutes (AFCON 2025, Arab Cup 2025, Nations League 2025 Finals, Nations League 2026-27 England/Scotland) whose Wikidata club statement covers the match date; club as at the match; calendar-year season; appended to the club row of that year, not a full club squad."
   }
 ]

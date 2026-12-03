@@ -445440,5 +445440,839 @@
       "https://en.wikipedia.org/wiki/2017_CAF_Champions_League_final"
     ],
     "notes": "R-375: named in the XI/substitutes of a staged final (press-20171028-caf-cl-2017-final-first-leg-al-ahly-wydad-ac) for Wydad AC as printed. No Wikidata birth with an exact label and that club in his club list: 1865 placeholder (Burnley precedent). Country = club country, not nationality."
+  },
+  {
+    "id": "soufiane-bouftini-1994",
+    "firstName": "Soufiane",
+    "lastName": "Bouftini",
+    "born": "1994-05-03",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of morocco (press-20251202-arab-cup-2025-group-b-morocco-v-comoros, press-20251205-arab-cup-2025-group-b-oman-v-morocco); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-05-03 and a senior morocco national-team statement; country = the national side."
+  },
+  {
+    "id": "ibroihim-djoudja-1994",
+    "firstName": "Ibroihim",
+    "lastName": "Djoudja",
+    "born": "1994-05-06",
+    "country": "comoros",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of comoros (press-20251202-arab-cup-2025-group-b-morocco-v-comoros, press-20251205-arab-cup-2025-group-b-comoros-v-saudi-arabia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-05-06 and a senior comoros national-team statement; country = the national side."
+  },
+  {
+    "id": "djigui-diarra-1995",
+    "firstName": "Djigui",
+    "lastName": "Diarra",
+    "born": "1995-02-27",
+    "country": "mali",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_A"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of mali (press-20251222-afcon-2025-group-a-mali-v-zambia, press-20251226-afcon-2025-group-a-morocco-v-mali); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-02-27 and a senior mali national-team statement; country = the national side."
+  },
+  {
+    "id": "dorgeles-nene-2002",
+    "firstName": "Dorgeles",
+    "lastName": "Nene",
+    "born": "2002-12-23",
+    "country": "mali",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_A"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of mali (press-20251222-afcon-2025-group-a-mali-v-zambia, press-20251229-afcon-2025-group-a-comoros-v-mali); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2002-12-23 and a senior mali national-team statement; country = the national side."
+  },
+  {
+    "id": "nathan-gassama-2001",
+    "firstName": "Nathan",
+    "lastName": "Gassama",
+    "born": "2001-01-05",
+    "country": "mali",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_A"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of mali (press-20251226-afcon-2025-group-a-morocco-v-mali, press-20251229-afcon-2025-group-a-comoros-v-mali); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2001-01-05 and a senior mali national-team statement; country = the national side."
+  },
+  {
+    "id": "amadou-haidara-1998",
+    "firstName": "Amadou",
+    "lastName": "Haidara",
+    "born": "1998-01-31",
+    "country": "mali",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2026 national-side XI/substitutes of mali (press-20260109-afcon-2025-quarter-final-mali-v-senegal); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1998-01-31 and a senior mali national-team statement; country = the national side."
+  },
+  {
+    "id": "mohau-nkota-2004",
+    "firstName": "Mohau",
+    "lastName": "Nkota",
+    "born": "2004-11-09",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of south-africa (press-20251222-afcon-2025-group-b-south-africa-v-angola, press-20251229-afcon-2025-group-b-zimbabwe-v-south-africa); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2004-11-09 and a senior south-africa national-team statement; country = the national side."
+  },
+  {
+    "id": "hugo-marques-1986",
+    "firstName": "Hugo",
+    "lastName": "Marques",
+    "born": "1986-01-15",
+    "country": "angola",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of angola (press-20251222-afcon-2025-group-b-south-africa-v-angola, press-20251226-afcon-2025-group-b-angola-v-zimbabwe); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1986-01-15 and a senior angola national-team statement; country = the national side."
+  },
+  {
+    "id": "zito-luvumbo-2002",
+    "firstName": "Zito",
+    "lastName": "Luvumbo",
+    "born": "2002-03-09",
+    "country": "angola",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of angola (press-20251222-afcon-2025-group-b-south-africa-v-angola, press-20251226-afcon-2025-group-b-angola-v-zimbabwe); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2002-03-09 and a senior angola national-team statement; country = the national side."
+  },
+  {
+    "id": "gelson-dala-1996",
+    "firstName": "Gelson",
+    "lastName": "Dala",
+    "born": "1996-07-13",
+    "country": "angola",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of angola (press-20251222-afcon-2025-group-b-south-africa-v-angola, press-20251226-afcon-2025-group-b-angola-v-zimbabwe); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-07-13 and a senior angola national-team statement; country = the national side."
+  },
+  {
+    "id": "daniel-msendami-2000",
+    "firstName": "Daniel",
+    "lastName": "Msendami",
+    "born": "2000-10-24",
+    "country": "zimbabwe",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of zimbabwe (press-20251222-afcon-2025-group-b-egypt-v-zimbabwe, press-20251229-afcon-2025-group-b-zimbabwe-v-south-africa); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2000-10-24 and a senior zimbabwe national-team statement; country = the national side."
+  },
+  {
+    "id": "macauley-bonne-1995",
+    "firstName": "Macauley",
+    "lastName": "Bonne",
+    "born": "1995-10-26",
+    "country": "zimbabwe",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of zimbabwe (press-20251222-afcon-2025-group-b-egypt-v-zimbabwe, press-20251226-afcon-2025-group-b-angola-v-zimbabwe); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-10-26 and a senior zimbabwe national-team statement; country = the national side."
+  },
+  {
+    "id": "knowledge-musona-1990",
+    "firstName": "Knowledge",
+    "lastName": "Musona",
+    "born": "1990-06-21",
+    "country": "zimbabwe",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_B",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of zimbabwe (press-20251226-afcon-2025-group-b-angola-v-zimbabwe); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1990-06-21 and a senior zimbabwe national-team statement; country = the national side."
+  },
+  {
+    "id": "bright-osayi-samuel-1997",
+    "firstName": "Bright",
+    "lastName": "Osayi-Samuel",
+    "born": "1997-12-31",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of nigeria (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251227-afcon-2025-group-c-nigeria-v-tunisia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1997-12-31 and a senior nigeria national-team statement; country = the national side."
+  },
+  {
+    "id": "semi-ajayi-1993",
+    "firstName": "Semi",
+    "lastName": "Ajayi",
+    "born": "1993-11-09",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of nigeria (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251227-afcon-2025-group-c-nigeria-v-tunisia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-11-09 and a senior nigeria national-team statement; country = the national side."
+  },
+  {
+    "id": "victor-osimhen-1998",
+    "firstName": "Victor",
+    "lastName": "Osimhen",
+    "born": "1998-12-29",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of nigeria (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251227-afcon-2025-group-c-nigeria-v-tunisia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1998-12-29 and a senior nigeria national-team statement; country = the national side."
+  },
+  {
+    "id": "shomari-kapombe-1992",
+    "firstName": "Shomari",
+    "lastName": "Kapombe",
+    "born": "1992-01-28",
+    "country": "tanzania",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of tanzania (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251230-afcon-2025-group-c-tanzania-v-tunisia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1992-01-28 and a senior tanzania national-team statement; country = the national side."
+  },
+  {
+    "id": "mohamed-husseini-1996",
+    "firstName": "Mohamed",
+    "lastName": "Husseini",
+    "born": "1996-11-01",
+    "country": "tanzania",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of tanzania (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251227-afcon-2025-group-c-uganda-v-tanzania); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-11-01 and a senior tanzania national-team statement; country = the national side."
+  },
+  {
+    "id": "simon-msuva-1993",
+    "firstName": "Simon",
+    "lastName": "Msuva",
+    "born": "1993-10-02",
+    "country": "tanzania",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of tanzania (press-20251223-afcon-2025-group-c-nigeria-v-tanzania, press-20251227-afcon-2025-group-c-uganda-v-tanzania); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-10-02 and a senior tanzania national-team statement; country = the national side."
+  },
+  {
+    "id": "feisal-salum-1998",
+    "firstName": "Feisal",
+    "lastName": "Salum",
+    "born": "1998-01-11",
+    "country": "tanzania",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of tanzania (press-20251227-afcon-2025-group-c-uganda-v-tanzania, press-20251230-afcon-2025-group-c-tanzania-v-tunisia); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1998-01-11 and a senior tanzania national-team statement; country = the national side."
+  },
+  {
+    "id": "jamal-salim-1995",
+    "firstName": "Jamal",
+    "lastName": "Salim",
+    "born": "1995-05-27",
+    "country": "uganda",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of uganda (press-20251223-afcon-2025-group-c-tunisia-v-uganda); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-05-27 and a senior uganda national-team statement; country = the national side."
+  },
+  {
+    "id": "allan-okello-2000",
+    "firstName": "Allan",
+    "lastName": "Okello",
+    "born": "2000-07-04",
+    "country": "uganda",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_C",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of uganda (press-20251223-afcon-2025-group-c-tunisia-v-uganda, press-20251227-afcon-2025-group-c-uganda-v-tanzania); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2000-07-04 and a senior uganda national-team statement; country = the national side."
+  },
+  {
+    "id": "saturnin-allagbe-1993",
+    "firstName": "Saturnin",
+    "lastName": "Allagbé",
+    "born": "1993-11-22",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-11-22 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "olivier-verdon-1995",
+    "firstName": "Olivier",
+    "lastName": "Verdon",
+    "born": "1995-10-05",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-10-05 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "sessi-d-almeida-1995",
+    "firstName": "Sessi",
+    "lastName": "D'Almeida",
+    "born": "1995-11-20",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-11-20 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "rodolfo-aloko-2006",
+    "firstName": "Rodolfo",
+    "lastName": "Aloko",
+    "born": "2006-12-26",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2006-12-26 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "dodo-dokou-2004",
+    "firstName": "Dodo",
+    "lastName": "Dokou",
+    "born": "2004-05-04",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2004-05-04 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "jodel-dossou-1992",
+    "firstName": "Jodel",
+    "lastName": "Dossou",
+    "born": "1992-03-17",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251223-afcon-2025-group-d-democratic-republic-of-the-congo-v-benin, press-20260105-afcon-2025-round-of-16-egypt-v-benin); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1992-03-17 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "steve-mounie-1994",
+    "firstName": "Steve",
+    "lastName": "Mounié",
+    "born": "1994-09-29",
+    "country": "benin",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of benin (press-20251227-afcon-2025-group-d-benin-v-botswana, press-20251230-afcon-2025-group-d-benin-v-senegal); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-09-29 and a senior benin national-team statement; country = the national side."
+  },
+  {
+    "id": "goitseone-phoko-1994",
+    "firstName": "Goitseone",
+    "lastName": "Phoko",
+    "born": "1994-12-13",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-12-13 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "mosha-gaolaolwe-1993",
+    "firstName": "Mosha",
+    "lastName": "Gaolaolwe",
+    "born": "1993-12-25",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-12-25 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "mothusi-johnson-1997",
+    "firstName": "Mothusi",
+    "lastName": "Johnson",
+    "born": "1997-07-28",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1997-07-28 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "lebogang-ditsele-1996",
+    "firstName": "Lebogang",
+    "lastName": "Ditsele",
+    "born": "1996-04-20",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-04-20 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "gape-mohutsiwa-1997",
+    "firstName": "Gape",
+    "lastName": "Mohutsiwa",
+    "born": "1997-03-20",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1997-03-20 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "kabelo-seakanyeng-1993",
+    "firstName": "Kabelo",
+    "lastName": "Seakanyeng",
+    "born": "1993-06-25",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-06-25 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "omaatla-kebatho-1993",
+    "firstName": "Omaatla",
+    "lastName": "Kebatho",
+    "born": "1993-06-16",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-06-16 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "thabang-sesinyi-1992",
+    "firstName": "Thabang",
+    "lastName": "Sesinyi",
+    "born": "1992-10-15",
+    "country": "botswana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_D",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of botswana (press-20251223-afcon-2025-group-d-senegal-v-botswana, press-20251227-afcon-2025-group-d-benin-v-botswana); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1992-10-15 and a senior botswana national-team statement; country = the national side."
+  },
+  {
+    "id": "jesus-owono-2001",
+    "firstName": "Jesús",
+    "lastName": "Owono",
+    "born": "2001-03-01",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2001-03-01 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "carlos-akapo-1993",
+    "firstName": "Carlos",
+    "lastName": "Akapo",
+    "born": "1993-03-12",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-03-12 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "iban-salvador-1995",
+    "firstName": "Iban",
+    "lastName": "Salvador",
+    "born": "1995-12-11",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1995-12-11 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "omar-mascarell-1993",
+    "firstName": "Omar",
+    "lastName": "Mascarell",
+    "born": "1993-02-02",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-02-02 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "pablo-ganet-1994",
+    "firstName": "Pablo",
+    "lastName": "Ganet",
+    "born": "1994-11-04",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-11-04 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "loren-zuniga-2003",
+    "firstName": "Loren",
+    "lastName": "Zúñiga",
+    "born": "2003-01-18",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2003-01-18 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "jose-machin-1996",
+    "firstName": "José",
+    "lastName": "Machín",
+    "born": "1996-08-14",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-08-14 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "charles-ondo-2003",
+    "firstName": "Charles",
+    "lastName": "Ondo",
+    "born": "2003-10-22",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251231-afcon-2025-group-e-equatorial-guinea-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2003-10-22 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "jannick-buyla-1998",
+    "firstName": "Jannick",
+    "lastName": "Buyla",
+    "born": "1998-10-06",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251224-afcon-2025-group-e-burkina-faso-v-equatorial-guinea, press-20251231-afcon-2025-group-e-equatorial-guinea-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1998-10-06 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "pedro-obiang-1992",
+    "firstName": "Pedro",
+    "lastName": "Obiang",
+    "born": "1992-03-27",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1992-03-27 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "josete-miranda-1998",
+    "firstName": "Josete",
+    "lastName": "Miranda",
+    "born": "1998-07-22",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1998-07-22 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "jose-nabil-ondo-2005",
+    "firstName": "José Nabil",
+    "lastName": "Ondo",
+    "born": "2005-11-23",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251228-afcon-2025-group-e-equatorial-guinea-v-sudan, press-20251231-afcon-2025-group-e-equatorial-guinea-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2005-11-23 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "alex-balboa-2001",
+    "firstName": "Álex",
+    "lastName": "Balboa",
+    "born": "2001-03-06",
+    "country": "equatorial-guinea",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of equatorial-guinea (press-20251231-afcon-2025-group-e-equatorial-guinea-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2001-03-06 and a senior equatorial-guinea national-team statement; country = the national side."
+  },
+  {
+    "id": "ismael-bennacer-1997",
+    "firstName": "Ismaël",
+    "lastName": "Bennacer",
+    "born": "1997-12-01",
+    "country": "algeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of algeria (press-20251224-afcon-2025-group-e-algeria-v-sudan, press-20251228-afcon-2025-group-e-algeria-v-burkina-faso); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1997-12-01 and a senior algeria national-team statement; country = the national side."
+  },
+  {
+    "id": "youcef-atal-1996",
+    "firstName": "Youcef",
+    "lastName": "Atal",
+    "born": "1996-05-17",
+    "country": "algeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_E",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_D"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of algeria (press-20251203-arab-cup-2025-group-d-algeria-v-sudan, press-20251206-arab-cup-2025-group-d-bahrain-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-05-17 and a senior algeria national-team statement; country = the national side."
+  },
+  {
+    "id": "yassine-benzia-1994",
+    "firstName": "Yassine",
+    "lastName": "Benzia",
+    "born": "1994-09-08",
+    "country": "algeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of algeria (press-20251203-arab-cup-2025-group-d-algeria-v-sudan, press-20251206-arab-cup-2025-group-d-bahrain-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1994-09-08 and a senior algeria national-team statement; country = the national side."
+  },
+  {
+    "id": "adam-ounas-1996",
+    "firstName": "Adam",
+    "lastName": "Ounas",
+    "born": "1996-11-11",
+    "country": "algeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of algeria (press-20251203-arab-cup-2025-group-d-algeria-v-sudan, press-20251209-arab-cup-2025-group-d-algeria-v-iraq); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1996-11-11 and a senior algeria national-team statement; country = the national side."
+  },
+  {
+    "id": "amir-sayoud-1990",
+    "firstName": "Amir",
+    "lastName": "Sayoud",
+    "born": "1990-08-31",
+    "country": "algeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Arab_Cup"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of algeria (press-20251203-arab-cup-2025-group-d-algeria-v-sudan, press-20251206-arab-cup-2025-group-d-bahrain-v-algeria); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1990-08-31 and a senior algeria national-team statement; country = the national side."
+  },
+  {
+    "id": "bruno-langa-1997",
+    "firstName": "Bruno",
+    "lastName": "Langa",
+    "born": "1997-10-31",
+    "country": "mozambique",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_F",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of mozambique (press-20251224-afcon-2025-group-f-ivory-coast-v-mozambique, press-20251228-afcon-2025-group-f-gabon-v-mozambique); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1997-10-31 and a senior mozambique national-team statement; country = the national side."
+  },
+  {
+    "id": "junior-tchamadeu-2003",
+    "firstName": "Junior",
+    "lastName": "Tchamadeu",
+    "born": "2003-12-22",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_F",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_knockout_stage"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of cameroon (press-20251224-afcon-2025-group-f-cameroon-v-gabon, press-20251228-afcon-2025-group-f-ivory-coast-v-cameroon); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 2003-12-22 and a senior cameroon national-team statement; country = the national side."
+  },
+  {
+    "id": "bruno-ecuele-manga-1988",
+    "firstName": "Bruno Ecuele",
+    "lastName": "Manga",
+    "born": "1988-07-16",
+    "country": "gabon",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_Group_F",
+      "https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-376: named in the 2025 national-side XI/substitutes of gabon (press-20251224-afcon-2025-group-f-cameroon-v-gabon, press-20251228-afcon-2025-group-f-gabon-v-mozambique); Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1988-07-16 and a senior gabon national-team statement; country = the national side."
   }
 ]
