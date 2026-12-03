@@ -152,6 +152,53 @@ public class Player implements Serializable {
         this.suspendedUntil = suspendedUntil;
     }
 
+    /**
+     * VH-5a: his hidden drink habit, 0..100 ({@code engine.discipline.DrinkHabits}); null reads as the habit his id
+     * would give him (generated once, the same every run). Optional in saves. Never shown as a number.
+     */
+    private Double drinkHabit;
+
+    /** VH-5a: the day he took the pledge or came out of a retreat; null when not pledged. Optional in saves. */
+    private java.time.LocalDateTime pledgeOn;
+
+    /** VH-5a: "pledge" or "retreat" (how strong the promise is). Optional in saves. */
+    private String pledgeKind;
+
+    /** VH-5a: in a retreat until the end of this day ({@code Availability}). Optional in saves. */
+    private java.time.LocalDateTime retreatUntil;
+
+    public Double getDrinkHabit() {
+        return drinkHabit;
+    }
+
+    public void setDrinkHabit(Double drinkHabit) {
+        this.drinkHabit = drinkHabit;
+    }
+
+    public java.time.LocalDateTime getPledgeOn() {
+        return pledgeOn;
+    }
+
+    public void setPledgeOn(java.time.LocalDateTime pledgeOn) {
+        this.pledgeOn = pledgeOn;
+    }
+
+    public String getPledgeKind() {
+        return pledgeKind;
+    }
+
+    public void setPledgeKind(String pledgeKind) {
+        this.pledgeKind = pledgeKind;
+    }
+
+    public java.time.LocalDateTime getRetreatUntil() {
+        return retreatUntil;
+    }
+
+    public void setRetreatUntil(java.time.LocalDateTime retreatUntil) {
+        this.retreatUntil = retreatUntil;
+    }
+
     /** DIS-02: the FA commission has suspended him; he cannot play until the end of this day. Optional in saves. */
     private java.time.LocalDateTime faBanUntil;
 
