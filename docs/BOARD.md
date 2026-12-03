@@ -41,6 +41,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | VIEW-PATCHES: FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only) | WORKSTATION | `ws/VIEW-PATCHES` | 2026-12-03 |
 | CAL-C: FUT-03 CAL pass for wave 'Team and era' (ecs-0.35): AI-S2 BTs, AI-S3 GOAP+IQ, ENG-TEAM1/2, VOICES - contract green, shout volume to design | WORKSTATION | `ws/CAL-C` | 2026-12-03 |
 | PIN-FIX: D31: RetainedAdviceTests.theSplitChangesNoOutcome hash red on develop (suspect IQ-ATTR-2 ContractTerms.ability) | WORKSTATION | `ws/PIN-FIX` | 2026-12-03 |
+| ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
