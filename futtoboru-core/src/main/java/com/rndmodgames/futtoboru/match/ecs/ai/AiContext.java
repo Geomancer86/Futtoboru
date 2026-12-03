@@ -89,6 +89,8 @@ final class AiContext {
     boolean[] believesOffside = new boolean[0];
     /** A forward's run beyond the line lasts until this tick. */
     long[] runUntil = new long[0];
+    /** B-08: each man's marking duty (AI player order of the opponent he takes), -1 none ({@link UnitDefence}). */
+    int[] duty = new int[0];
     int[] index = new int[0];
     /** E-21-PUSH: the men on the ground this tick ({@link #gatherLying}). */
     private int[] lying = new int[0];
@@ -202,6 +204,39 @@ final class AiContext {
         senseEff = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.effective(sk.sense, athlete[i].reserve,
                 sk.condition, sk.concentration, p.senseConcentrationLoss);
         senseBand = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.band(senseEff, p.senseLow, p.senseHigh);
+    }
+
+    /**
+     * B-11 heading readiness: whether player j heads a dropping ball at (x, y) rather than bring it down: the season's
+     * readiness ({@code RulesProfile#headingReadiness}) x {@link AiParams#headingReadinessScale} x his heading and his
+     * courage, lower with a wet heavy ball, a little higher in either box; willing at {@link AiParams#headWillAt}.
+     * Character, not a dice roll: the same man in the same spot always chooses the same.
+     */
+    boolean willHead(int j, double x, double y) {
+        SkillComponent sk = skill[j];
+        double u = world.params().rules.headingReadiness() * p.headingReadinessScale * (0.6 + 0.8 * sk.heading)
+                * (0.7 + 0.6 * sk.courage) * (1 - p.wetHeadingLoss * ball.saturation);
+        if (Math.abs(x) > hl - ap.penaltyAreaDepthM && Math.abs(y) < ap.penaltyAreaHalfWidthM) {
+            u += p.headBoxBonus;
+        }
+        return u >= p.headWillAt;
+    }
+
+    /**
+     * B-11: the height a cross or corner from a set piece comes in at, aimed at (tx, ty) by side {@code team}: header
+     * height when a man of the side who heads ({@link #willHead}) is within 6 m of it, lower when none is.
+     */
+    double crossZ(int team, double tx, double ty) {
+        if (!p.aerial) {
+            return 1.7;
+        }
+        for (int j = 0; j < cached; j++) {
+            if (side[j] == team && onField(j) && !athlete[j].isKeeper()
+                    && AiGeometry.dist(body[j].x, body[j].y, tx, ty) < 6 && willHead(j, tx, ty)) {
+                return p.crossHighZ;
+            }
+        }
+        return p.crossLowZ;
     }
 
     long secondsToTicks(double s) {

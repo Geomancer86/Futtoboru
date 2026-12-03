@@ -102,6 +102,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final OffBallRole offBall;
     private final KeeperRole keeper;
     private final SetPieceRole setPiece;
+    /** B-08: the marking duties. */
+    private final UnitDefence unit;
+    /** B-09 / B-10: support spots, the goalmouth, carriers. */
+    private final SupportSpots spots;
     private final int think;
     private final int thinks;
 
@@ -122,6 +126,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         this.offBall = new OffBallRole(c);
         this.keeper = new KeeperRole(c, reading);
         this.setPiece = new SetPieceRole(c, reading, offBall, keeper);
+        this.unit = new UnitDefence(c);
+        this.spots = new SupportSpots(c, reading);
         this.think = world.params().thinkEveryTicks;
         this.thinks = world.params().thinksPerCycle;
     }
@@ -158,6 +164,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         long tick = c.world.tickCount();
         c.injuries();
         c.profiles(); // S1-07: brain profile by the slot line he plays now and the club style
+        unit.duties(); // B-08: marking duties (rebuilt only when shapes or men change)
         for (int t = 0; t < 2; t++) {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
             if (play.stopped()) {
@@ -185,6 +192,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         phases(tick);
+        spots.update(tick); // B-09 / B-10: each side's support spots, goalmouth runs, the man on the ball
         c.plans.housekeeping(!play.inPlay() || c.poss.held); // S3-03: a dead or held ball ends every plan
         if (play.fullTime()) {
             for (int i = 0; i < c.cached; i++) {
@@ -212,6 +220,21 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
+    }
+
+    /**
+     * B-08 test hook: the original slot of the opponent that side {@code team}'s man of original slot {@code slot} has
+     * as his marking duty, -1 none.
+     */
+    int dutySlot(int team, int slot) {
+        int i = c.member[team][slot];
+        int j = i < 0 || i >= c.duty.length ? -1 : c.duty[i];
+        return j < 0 ? -1 : c.body[j].slot;
+    }
+
+    /** B-09 / B-10 test hook: the body (original slot, team, place) of AI player {@code i}. */
+    BodyComponent bodyOf(int i) {
+        return c.body[i];
     }
 
     /** B-06H S3-06: GOAP plans made by both sides so far this match (the bench reports it per match). */
@@ -263,6 +286,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             if (holder >= 0 && holder != i) {
                 brain.clear();
                 c.plans.drop(i);
+                if (c.side[holder] != c.side[i] && offBall.rushKeeper(i, holder, tick)) {
+                    return; // B-10: the forward sent to rush the keeper charges him as he holds it
+                }
                 offBall.anchor(i, slot, c.side[holder] == c.side[i], pc.ballX, pc.ballY);
                 c.go(i, c.ax, c.ay, c.cruise(i));
             }

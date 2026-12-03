@@ -326,9 +326,27 @@ returned one-two; `SHOOT` is never planned (the shot is utility's and breaks a p
 (a one-step plan is utility's own pick); planners are the man on the ball or the ball coming to him, rank <=
 `planMaxRank` (2); a man with no plan re-plans at his review period; a partner (`RECEIVE`) runs to his spot
 (`planTx/planTy`), the one-two giver to the space 12 m ahead for `planRunS`. Counters `PlanBoard.plans` (planner runs),
-`made`, `madeBy[]`, `done[]` (hashed); the bench prints planner runs a match. B-09 has not landed: S3-07 (support
-spots feeding the symbols) is open; the symbols read raw believed positions. Numbers in `AiParams` (stage 3 and sense
-blocks) are placeholders for CAL-C.
+`made`, `madeBy[]`, `done[]` (hashed); the bench prints planner runs a match. Numbers in `AiParams` (stage 3 and
+sense blocks) are placeholders for CAL-C.
+
+**Shipped (ENG-TEAM1, `ecs-0.33`): S3-07 and B-08 to B-11.** `ai/SupportSpots` (B-09): once a tick each side tracks
+its man on the ball and since when; while it has confirmed possession it rebuilds its spots every `spotEveryS` from
+the shared lagged snapshot: a 7 x 7 grid ahead of the ball kept onside, scored by pass safety (a race) x a passing
+distance, openness, progress, a shot and (combination) the wing triangle; the best three (one for a dribbling side,
+whose backers-up stay) go to the nearest forwards, who keep a spot that moves less than `spotKeepM`. Spots, kinds, men,
+carrier and rusher live on `TeamPhaseComponent` (hashed). Runs in behind fire on the carrier facing upfield and his
+time on the ball (scaled by sense), at most `maxRunners` a side; no coin. S3-07: with live spots `MATE_SHORT_OPEN`,
+`MATE_RETURN_READY` and `CUTBACK_MATE` read only the spot men, at their spots, and a plan partner runs to his spot.
+B-10: wide in the last third the spots are the near and far post plus one forward sent to rush the keeper (charges him
+as he gathers or holds; from 1892 only while he plays it); the crosser scores near post, far post and a low ball across
+by who is and will be there, defenders and the keeper. B-11: the man going for an aerial ball walks its arc for the
+first point he can reach and play it (head if willing by `RulesProfile.headingReadiness` x heading x courage, less wet;
+chest as it drops; feet), arms the header or the chest control there; `ActionSystem` reaches the chest band for a
+dropping ball and decides a header contest by jump reach; crosses and set-piece crosses come in lower when nobody near
+the target heads. B-08: `ai/UnitDefence` assigns marking duties from the `marking` block of `brains.json` (wing halves
+on the wingers, centre half on the centre forward, backs on the inside forwards, placeholder for lane T); the first
+defender jockeys goal-side unless his commit score (base, tackling, a covering mate) says go in; the cover man holds
+the ball-goal line. All new numbers are `AiParams` / `ActionParams` placeholders for the wave's CAL pass.
 
 ## 7. Football sense in the engine
 

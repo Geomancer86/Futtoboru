@@ -34,6 +34,27 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
     public final com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard board =
             new com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard();
 
+    /** B-09 / B-10: the side's support spots, at most this many. */
+    public static final int SPOTS = 3;
+    /** Spot kinds: a support spot (B-09), the near and far post, rushing the keeper (B-10). */
+    public static final int SPOT_SUPPORT = 0, SPOT_NEAR_POST = 1, SPOT_FAR_POST = 2, SPOT_RUSH = 3;
+    /**
+     * B-09 support spots (FUT-03 "team and era"): while the side has the ball, the best few spots ahead of it (world
+     * x, y), their kind, the man sent to each (AI player order, -1 none), how many are live and the tick they were
+     * chosen (-1 never). Rebuilt a few times a second by {@code SupportSpots}.
+     */
+    public final double[] spotX = new double[SPOTS], spotY = new double[SPOTS];
+    public final int[] spotKind = new int[SPOTS];
+    public final int[] spotMan = {-1, -1, -1};
+    public int spotCount;
+    public long spotTick = -1;
+    /** B-09 runs: the side's man on the ball (AI player order, -1 none) and since when. */
+    public int carrier = -1;
+    public long carrierSince;
+    /** B-10: the forward sent to rush the opposing keeper (AI player order, -1 none) and until when. */
+    public int rusher = -1;
+    public long rushUntil;
+
     public TeamPhaseComponent(int team) {
         this.team = team;
     }
@@ -60,6 +81,16 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
             ownerTeam = streakTeam;
             ownerSince = tick;
         }
+    }
+
+    /** B-09: the spot (0..SPOTS-1) player {@code i} is sent to, -1 none. */
+    public int spotOf(int i) {
+        for (int k = 0; k < spotCount; k++) {
+            if (spotMan[k] == i) {
+                return k;
+            }
+        }
+        return -1;
     }
 
     /** Confirmed possession from this side's view: 1 ours, -1 theirs, 0 nobody. */
@@ -92,5 +123,17 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
         h.mix("phase.streak", streakCount);
         h.mix("phase.touches", seenTouches);
         board.hashInto(h);
+        for (int k = 0; k < SPOTS; k++) {
+            h.mix("phase.spotX", spotX[k]);
+            h.mix("phase.spotY", spotY[k]);
+            h.mix("phase.spotKind", spotKind[k]);
+            h.mix("phase.spotMan", spotMan[k]);
+        }
+        h.mix("phase.spotCount", spotCount);
+        h.mix("phase.spotTick", spotTick);
+        h.mix("phase.carrier", carrier);
+        h.mix("phase.carrierSince", carrierSince);
+        h.mix("phase.rusher", rusher);
+        h.mix("phase.rushUntil", rushUntil);
     }
 }

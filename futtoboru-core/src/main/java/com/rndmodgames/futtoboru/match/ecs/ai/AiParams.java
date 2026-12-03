@@ -134,6 +134,80 @@ public final class AiParams {
     /** A plan partner needs at least this effective sense (mid). */
     public double partnerMinSense = 0.35;
 
+    // ---- B-08 defending as a unit (FUT-03 "team and era", option A; placeholder under D30, the wave CAL tunes) ----
+    /**
+     * Unit defending on: the first defender jockeys or commits, the cover man holds the ball-goal line, markers take
+     * their duty man ({@code brains.json} marking). Off: the pre-B-08 chasers and nearest-man marks.
+     */
+    public boolean unitDefending = true;
+    /**
+     * The first defender jockeys (holds {@code jockeyGoalSideM} goal-side of the carrier, matching his pace, no charge
+     * and no tackle) unless his commit score reaches {@code commitAt}: {@code commitBase + commitTackling x tackling
+     * + commitSupport} (a mate covering behind him: within {@code coverSupportM} of the ball and {@code coverLaneM} of
+     * the ball-goal line). A jockey holds at least {@code jockeyHoldS}; a heavy touch (the ball nearer him than the
+     * carrier by {@code jockeyPounceM}) or the ball within {@code dangerM} of his goal ends it at once.
+     */
+    public double jockeyGoalSideM = 2.0, jockeyHoldS = 0.6, jockeyPounceM = 0.9;
+    public double commitBase = 0.35, commitTackling = 0.4, commitSupport = 0.3, commitAt = 0.6;
+    public double coverSupportM = 12, coverLaneM = 5, dangerM = 30;
+    /** The opposing dribbler: their man nearest the ball within this, the other side having played it last, m. */
+    public double dribblerM = 3.5;
+    /** The cover man (second defender) stands on the line from the ball to his goal, this far goal-side of it, m. */
+    public double coverBehindM = 6;
+    /**
+     * A marker follows his duty man while that man is within {@code dutyRadiusM} of the marker's anchor; the mark's
+     * weight against the anchor is {@code dutyWeight x (1 + markingWeightGain x (marking - 0.5))}.
+     */
+    public double dutyRadiusM = 30, dutyWeight = 0.6;
+
+    // ---- B-09 support spots and runs (FUT-03 "team and era", option A; placeholder under D30) -------------------
+    /**
+     * Support spots on: while a side has the ball it scores a coarse grid ahead of it ({@code spotCols} x
+     * {@code spotRows}, columns {@code spotColStepM} apart from {@code spotBehindM} behind the ball, rows across the
+     * width) every {@code spotEveryS}, and sends its nearest forwards to the best {@code spotsCombination} (one for a
+     * dribbling side, whose backers-up stay) spots, at least {@code spotSepM} apart. A spot's value: pass safety (a
+     * race, the ball at {@code spotPassMps}) x distance from the carrier, plus openness, progress, a shot from there and,
+     * for a combination side, the wing triangle ({@code triangleBonus}: 4-14 m ahead, 6-14 m across). A man keeps his
+     * spot when a new one lies within {@code spotKeepM} of it. Off: anchors, the short option and the run coin.
+     */
+    public boolean supportSpots = true;
+    public double spotEveryS = 0.25;
+    public int spotsCombination = 3, spotsDribbling = 1, spotCols = 7, spotRows = 7;
+    public double spotColStepM = 6, spotBehindM = 4, spotSepM = 9, spotKeepM = 8, spotPassMps = 12;
+    public double spotSafeW = 1.0, spotOpenW = 0.5, spotProgressW = 0.6, spotShotW = 0.8, triangleBonus = 0.3;
+    /**
+     * B-09 runs: a forward with no spot sets off in behind when the carrier faces upfield (facing x attack sign at
+     * least {@code runFacingCos}) and has had the ball {@code runTriggerS x (1.5 - Football sense)}; at most
+     * {@code maxRunners} of a side at once (no coin; the phase's run knob above 0 allows runs).
+     */
+    public double runFacingCos = 0.5, runTriggerS = 0.8;
+    public int maxRunners = 1;
+
+    // ---- B-10 crosses, the goalmouth and rushing the keeper (placeholder under D30) --------------------------------
+    /**
+     * Goalmouth on: when the side has the ball within {@code crossZoneM} of the goal line and more than
+     * {@code crossWideM} from the middle, two forwards run for the near and far post ({@code postDepthM} out,
+     * {@code nearPostM} / {@code farPostM} across) and one is sent to rush the keeper for {@code rushS} (charge him as
+     * he gathers within {@code rushChargeM}; from 1892 only while he plays the ball). The crosser picks the near post,
+     * the far post or a low ball across by who is and will be there ({@code crossLeadS} ahead), the defenders and the
+     * keeper; the ball comes in at {@code crossHighZ} for men who head, lower ({@code crossLowZ}) for men who do not.
+     */
+    public boolean goalmouth = true;
+    public double crossZoneM = 30, crossWideM = 12, postDepthM = 5, nearPostM = 3, farPostM = 4, rushS = 3.0,
+            rushChargeM = 6, crossLeadS = 0.8, crossHighZ = 1.7, crossLowZ = 1.0;
+
+    // ---- B-11 heading and the aerial duel, era-weighted (placeholder under D30) ------------------------------------
+    /**
+     * Aerial play on: the man going for a ball in the air looks along its arc ({@code aerialLookS} in steps of
+     * {@code aerialStepS}) for the first point he can reach in time where he can play it: with the head if he is
+     * willing (the season's heading readiness x {@code headingReadinessScale} x heading x courage, less with a wet
+     * ball by {@code wetHeadingLoss}, plus {@code headBoxBonus} in either box, at least {@code headWillAt}), else on the
+     * chest as it drops, else at his feet.
+     */
+    public boolean aerial = true;
+    public double aerialLookS = 2.4, aerialStepS = 0.1, headingReadinessScale = 1.0, wetHeadingLoss = 0.4,
+            headBoxBonus = 0.15, headWillAt = 0.5;
+
     // ---- shape -----------------------------------------------------------------------------------------------------
 
     /** How far the block follows the ball along the pitch, share of the ball's position (attacking / defending). */
@@ -243,6 +317,11 @@ public final class AiParams {
      */
     public double closeControlM = 3.0, touchPowerOpen = 0.7, touchPowerTightWorst = 0.3, touchPowerTightBest = 0.05;
     public double dribbleLookM = 3.0, dribbleSpaceM = 6.0, shieldValue = 0.55;
+    /**
+     * FIX-BYLINE (ENG-TEAM1, D, placeholder D30): with less than this many metres to a line along his touch, a dribbler
+     * plays it at the tight power, slows in proportion and the dribble's score falls by up to half, m.
+     */
+    public double lineRoomM = 8;
     /**
      * B-04 the tackle (D, placeholder D30): a defender within {@code tackleRangeM} of a ball at the opposing carrier's
      * feet lunges for it instead of charging when {@code tackling x (tackleBase + exposed)} beats
@@ -396,7 +475,7 @@ public final class AiParams {
         req(passRaceOppSpeedMps > 0 && passRaceReachM >= 0 && passRaceSpanS > 0 && passArrivalPerM >= 0
                 && passArrivalMaxMps > 0 && closeControlM > 0 && touchPowerOpen >= 0 && touchPowerOpen <= 1
                 && touchPowerTightWorst >= 0 && touchPowerTightBest >= 0 && dribbleLookM > 0 && dribbleSpaceM > 0
-                && shieldValue >= 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
+                && shieldValue >= 0 && lineRoomM > 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
                 && tackleClearM >= 0, "between men");
         req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
         req(trees != null && spotReachedM > 0 && mateFreeM >= 0 && retreatMarginM >= 0 && keeperChargeM >= 0
@@ -416,6 +495,16 @@ public final class AiParams {
                 && markingWeightGain >= 0 && areaControlCrowdM >= 0 && areaPositioningGain >= 0
                 && areaPositioningGain < 2, "ratings (B-14)");
         req(rankSelfSigmaS >= 0, "shared ranking (A-07)");
+        req(spotEveryS > 0 && spotsCombination >= 0 && spotsCombination <= 3 && spotsDribbling >= 0
+                && spotsDribbling <= 3 && spotCols >= 1 && spotRows >= 2 && spotColStepM > 0 && spotPassMps > 0
+                && spotSepM >= 0 && spotKeepM >= 0 && maxRunners >= 0, "support spots (B-09)");
+        req(crossZoneM >= 0 && crossWideM >= 0 && rushS >= 0 && rushChargeM >= 0 && crossLeadS >= 0
+                && crossHighZ >= crossLowZ && crossLowZ >= 0, "goalmouth (B-10)");
+        req(aerialLookS > 0 && aerialStepS > 0 && headingReadinessScale >= 0 && wetHeadingLoss >= 0
+                && wetHeadingLoss <= 1 && headWillAt >= 0, "aerial (B-11)");
+        req(jockeyGoalSideM >= 0 && jockeyHoldS >= 0 && jockeyPounceM >= 0 && commitAt >= 0 && coverSupportM >= 0
+                && coverLaneM >= 0 && dangerM >= 0 && dribblerM >= 0 && coverBehindM >= 0 && dutyRadiusM >= 0 && dutyWeight >= 0
+                && dutyWeight <= 1, "unit defending (B-08)");
         req(separationM >= 0 && separationWeight >= 0 && steerFromBallM >= 0 && avoidLookM >= 0 && avoidClearM >= 0 && avoidWeight >= 0,
                 "steering (B-07)");
         return this;

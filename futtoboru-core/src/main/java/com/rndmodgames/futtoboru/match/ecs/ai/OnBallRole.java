@@ -76,6 +76,9 @@ final class OnBallRole {
     }
 
     void onBall(int i, boolean ourBall) {
+        if (!ourBall && p.unitDefending && jockey(i)) {
+            return; // B-08: the first defender holds goal-side of the carrier instead of diving in
+        }
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         double d = AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY);
@@ -86,7 +89,9 @@ final class OnBallRole {
             withBall(i, d);
             return;
         }
-        if (headable && d <= b.radius + ap.headReachM + 1.2 && !c.act[i].armed()) {
+        if (p.aerial && !low) {
+            aerial(i); // B-11: meet the ball in the air where he can play it, head or chest, by his readiness
+        } else if (headable && d <= b.radius + ap.headReachM + 1.2 && !c.act[i].armed()) {
             header(i);
         } else if (!low && !headable && d < 2.5 && pc.ballVz < 0 && !c.act[i].armed()) {
             // a dropping ball between foot and head: cushion it down when it comes into reach
@@ -100,10 +105,148 @@ final class OnBallRole {
     }
 
     void press(int i) {
+        if (p.unitDefending && cover(i)) {
+            return; // B-08: the second defender covers on the ball-goal line
+        }
         c.go(i, c.ix, c.iy, c.sprint(i));
         if (!tackle(i)) {
             chargeCarrier(i);
         }
+    }
+
+    /**
+     * B-08 the first defender: with an opposing carrier on the ball (as he believes it) he chooses to jockey or
+     * commit. Commit (charge, tackle, go for the ball: the pre-B-08 play) when his score reaches
+     * {@link AiParams#commitAt}: a base (1888 men went in), his tackling, a mate covering behind him. Otherwise he
+     * jockeys: {@link AiParams#jockeyGoalSideM} goal-side of the carrier on the carrier-goal line, at the carrier's
+     * pace, holding it at least {@link AiParams#jockeyHoldS}; a heavy touch (the ball nearer him than the carrier by
+     * {@link AiParams#jockeyPounceM}) or the ball within {@link AiParams#dangerM} of his goal ends it at once. A loose
+     * ball is always a race. Beliefs only, no draws. True while he jockeys.
+     */
+    private boolean jockey(int i) {
+        BrainComponent brain = c.brain[i];
+        PerceptionComponent pc = c.perception[i];
+        if (pc.ballZ > ap.footMaxZ * 0.9) {
+            brain.jockeyUntil = 0;
+            return false;
+        }
+        int carrier = dribbler(i);
+        if (carrier < 0) {
+            brain.jockeyUntil = 0;
+            return false;
+        }
+        int s = c.tactics[c.side[i]].attackSign;
+        double gx = -s * c.hl;
+        double cx = pc.x(carrier);
+        double cy = pc.y(carrier);
+        BodyComponent me = c.body[i];
+        // a heavy touch: the ball nearer him than the carrier by the pounce margin
+        boolean pounce = AiGeometry.dist(me.x, me.y, pc.ballX, pc.ballY) + p.jockeyPounceM
+                < AiGeometry.dist(cx, cy, pc.ballX, pc.ballY);
+        boolean danger = c.hl + s * pc.ballX < p.dangerM; // within dangerM of his own goal line: he must go in
+        long tick = c.world.tickCount();
+        if (pounce || danger) {
+            brain.jockeyUntil = 0;
+            return false;
+        }
+        if (tick >= brain.jockeyUntil) {
+            double score = p.commitBase + p.commitTackling * c.skill[i].tackling
+                    + (covered(i, gx) ? p.commitSupport : 0);
+            if (score >= p.commitAt) {
+                brain.jockeyUntil = 0;
+                return false;
+            }
+            brain.jockeyUntil = tick + c.secondsToTicks(p.jockeyHoldS);
+        }
+        double ux = gx - cx;
+        double uy = -cy;
+        double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
+        double tx = c.clampX(cx + ux / n * p.jockeyGoalSideM);
+        double ty = c.clampY(cy + uy / n * p.jockeyGoalSideM);
+        BodyComponent b = c.body[i];
+        double far = AiGeometry.dist(b.x, b.y, tx, ty);
+        double cv = Math.sqrt(pc.vx(carrier) * pc.vx(carrier) + pc.vy(carrier) * pc.vy(carrier));
+        c.go(i, tx, ty, far > 3 ? c.sprint(i) : Math.min(c.sprint(i), cv + 0.5));
+        c.act[i].cancel();
+        return true;
+    }
+
+    /**
+     * B-08: the opposing dribbler as {@code i} believes him: the other side played the ball last and he is their man
+     * nearest the believed ball, within {@link AiParams#dribblerM} of it (a dribbler pushes it a few metres ahead);
+     * -1 none (a loose ball, or ours).
+     */
+    private int dribbler(int i) {
+        if (c.poss.lastTouchTeam < 0 || c.poss.lastTouchTeam == c.side[i]) {
+            return -1;
+        }
+        PerceptionComponent pc = c.perception[i];
+        int carrier = -1;
+        double best = p.dribblerM * p.dribblerM;
+        for (int j = 0; j < c.cached; j++) {
+            if (c.side[j] == c.side[i] || !c.onField(j)) {
+                continue;
+            }
+            double dx = pc.x(j) - pc.ballX;
+            double dy = pc.y(j) - pc.ballY;
+            double d2 = dx * dx + dy * dy;
+            if (d2 < best) {
+                best = d2;
+                carrier = j;
+            }
+        }
+        return carrier;
+    }
+
+    /** B-08: a team-mate of i (not the keeper) stands goal-side of the ball near its line to goal x = gx. */
+    private boolean covered(int i, double gx) {
+        PerceptionComponent pc = c.perception[i];
+        double bx = pc.ballX;
+        double by = pc.ballY;
+        double reach2 = p.coverSupportM * p.coverSupportM;
+        for (int j = 0; j < c.cached; j++) {
+            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.athlete[j].isKeeper()) {
+                continue;
+            }
+            double mx = pc.x(j);
+            double my = pc.y(j);
+            double dx = mx - bx;
+            double dy = my - by;
+            if (dx * dx + dy * dy > reach2 || (mx - bx) * (gx - bx) <= 0) {
+                continue; // too far, or not goal-side of the ball
+            }
+            if (AiGeometry.segmentDist(mx, my, bx, by, gx, 0) < p.coverLaneM) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * B-08 the cover man (second defender): with an opposing carrier on a low ball he takes the point
+     * {@link AiParams#coverBehindM} goal-side of the ball on its line to his goal; he still lunges or charges if the
+     * carrier comes within reach. A loose ball he chases (the pre-B-08 press). True if he covers.
+     */
+    private boolean cover(int i) {
+        PerceptionComponent pc = c.perception[i];
+        if (pc.ballZ > ap.footMaxZ * 0.9 || dribbler(i) < 0 ) {
+            return false;
+        }
+        int s = c.tactics[c.side[i]].attackSign;
+        double gx = -s * c.hl;
+        double ux = gx - pc.ballX;
+        double uy = -pc.ballY;
+        double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
+        double back = Math.min(p.coverBehindM, n * 0.5);
+        double tx = c.clampX(pc.ballX + ux / n * back);
+        double ty = c.clampY(pc.ballY + uy / n * back);
+        BodyComponent b = c.body[i];
+        double far = AiGeometry.dist(b.x, b.y, tx, ty);
+        c.go(i, tx, ty, far > 4 ? c.sprint(i) : c.cruise(i));
+        if (!tackle(i)) {
+            chargeCarrier(i);
+        }
+        return true;
     }
 
     /**
@@ -225,6 +368,76 @@ final class OnBallRole {
             c.move[i].charge = true;
             c.move[i].toward(b.x, b.y, pc.x(carrier), pc.y(carrier), c.sprint(i));
         }
+    }
+
+    /**
+     * B-11 the aerial ball: he looks along the believed arc ({@link AiParams#aerialLookS} in steps of
+     * {@link AiParams#aerialStepS}, gravity only) for the first point he can reach in time where he can play it: with
+     * the head (between the head band's foot and his jump top) if he is willing ({@link AiContext#willHead}), else on the chest
+     * as it drops, else at his feet once it is low. He runs there ({@link AiContext#ix}, {@code iy}) and arms the
+     * header or the chest control when the meeting is within an armed action's wait. Nothing reachable: the ground
+     * intercept from the ranking stands. Beliefs only, no draws, no allocation.
+     */
+    private void aerial(int i) {
+        BodyComponent b = c.body[i];
+        PerceptionComponent pc = c.perception[i];
+        double g = c.world.params().gravity;
+        double speed = c.sprint(i);
+        double top = jumpTop(c.skill[i]);
+        boolean will = c.willHead(i, pc.ballX, pc.ballY);
+        double reachH = b.radius + ap.headReachM;
+        double reachC = b.radius + ap.chestReachM;
+        double reachF = b.radius + ap.footReachM;
+        int steps = (int) (p.aerialLookS / p.aerialStepS);
+        for (int k = 0; k <= steps; k++) {
+            double t = k * p.aerialStepS;
+            double bz = pc.ballZ + pc.ballVz * t - 0.5 * g * t * t;
+            if (bz < 0) {
+                return; // it lands first: the ground intercept stands
+            }
+            double px = pc.ballX + pc.ballVx * t;
+            double py = pc.ballY + pc.ballVy * t;
+            if (Math.abs(px) > c.hl || Math.abs(py) > c.hw) {
+                return; // over a line first
+            }
+            double vzt = pc.ballVz - g * t;
+            int kind;
+            double reach;
+            if (will && bz >= ap.headMinZ && bz <= top) {
+                kind = 0;
+                reach = reachH;
+            } else if (vzt < 0 && bz > ap.footMaxZ && bz <= ap.chestMaxZ) {
+                kind = 1;
+                reach = reachC;
+            } else if (vzt < 0 && bz <= ap.footMaxZ * 0.9) {
+                kind = 2;
+                reach = reachF;
+            } else {
+                continue;
+            }
+            double need = Math.max(0, AiGeometry.dist(b.x, b.y, px, py) - reach);
+            if (need > speed * Math.max(0, t - p.startDelayS)) {
+                continue;
+            }
+            c.ix = c.clampX(px);
+            c.iy = c.clampY(py);
+            if (t * c.world.params().tickHz <= c.armTicks && !c.act[i].armed()) {
+                if (kind == 0) {
+                    header(i);
+                } else if (kind == 1) {
+                    // B-11: brought down on the chest as it drops (Dini's dead band between foot and head)
+                    c.act[i].set(ActionIntent.DRIBBLE_TOUCH, b.x + c.tactics[c.side[i]].attackSign * 3, b.y, 0, 0.2,
+                            c.armTicks);
+                }
+            }
+            return;
+        }
+    }
+
+    /** B-11: the top of a man's header reach, standing tall and jumping (as {@code ActionSystem} reaches), m. */
+    private double jumpTop(SkillComponent sk) {
+        return ap.headMaxZ + AiGeometry.lerp(ap.jumpMinM, ap.jumpMaxM, sk.heading + (sk.jumping - sk.heading)
+                * ap.jumpingShare);
     }
 
     private void header(int i) {
@@ -375,13 +588,31 @@ final class OnBallRole {
         // cross from wide in the last third
         double wCross = rnd.nextDouble() * p.whim;
         if (fwd > hl - 28 && Math.abs(by) > 15) {
-            int inBox = attackersNear(i, gx - s * 9, 0, 12);
-            double u = p.wCross * t.uCross * (0.5 + 0.5 * sk.technique) * (inBox > 0 ? 1 : 0.3);
+            double cx = gx - s * 7;
+            double cy = by > 0 ? -2 : 2;
+            double cz = 1.7;
+            double cq;
+            ActionIntent ci = ActionIntent.CROSS;
+            double cPower = 0.5;
+            if (p.goalmouth) {
+                // B-10: near post, far post or a low ball across, by who is and will be there
+                cq = crossTarget(i, bx, by, s);
+                cx = crossX;
+                cy = crossY;
+                cz = crossZ;
+                if (crossLow) {
+                    ci = ActionIntent.PASS;
+                    cPower = crossPower;
+                }
+            } else {
+                cq = attackersNear(i, gx - s * 9, 0, 12) > 0 ? 1 : 0;
+            }
+            double u = p.wCross * t.uCross * (0.5 + 0.5 * sk.technique) * (0.3 + 0.7 * cq);
             double cb = plans.bonus(i, ActionIntent.CROSS, -1, false, 0, 0); // S3-05: the channel run's cross
             if (cb > 0 && u > stepU) {
                 stepU = u;
             }
-            consider(u + wCross + cb + sticky(brain, stick, ActionIntent.CROSS, -1), ActionIntent.CROSS, -1, gx - s * 7, by > 0 ? -2 : 2, 1.7, 0.5);
+            consider(u + wCross + cb + sticky(brain, stick, ci, -1), ci, -1, cx, cy, cz, cPower);
         }
 
         // clear from the own third
@@ -453,9 +684,20 @@ final class OnBallRole {
                 goY = by - ddy * 0.45;
             }
         }
+        // FIX-BYLINE (found by B-08: an unpressed dribbler ran the ball over the goal line, ~30 goal kicks a match):
+        // near a line along his touch he plays it short and slows down, and such a dribble is worth less than a
+        // cross or a pass
+        double room = roomAlong(bx, by, ddx, ddy);
+        double dribbleSpeed = c.sprint(i);
+        double roomShare = 1;
+        if (dPower > 0 && room < p.lineRoomM) {
+            roomShare = room / p.lineRoomM;
+            dPower = Math.min(dPower, tight);
+            dribbleSpeed = Math.max(1.5, dribbleSpeed * roomShare);
+        }
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
         double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * bestV)
-                * (1 - p.dribblePressurePenalty * pressure) + simple;
+                * (1 - p.dribblePressurePenalty * pressure) * (0.5 + 0.5 * roomShare) + simple;
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;
@@ -482,10 +724,82 @@ final class OnBallRole {
 
         ac.set(bestIntent, bestX, bestY, bestZ, bestPower, c.armTicks);
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
-            c.go(i, goX, goY, c.sprint(i));
+            c.go(i, goX, goY, dribbleSpeed);
         } else {
             c.go(i, bx, by, Math.max(c.cruise(i), 0.75 * c.athlete[i].topSpeed));
         }
+    }
+
+    // B-10: the chosen cross (no allocation)
+    private double crossX, crossY, crossZ, crossPower;
+    private boolean crossLow;
+
+    /**
+     * B-10 the cross: scores the near post, the far post and a low ball across the goalmouth on his beliefs: team-mates
+     * there now or arriving ({@link AiParams#crossLeadS} ahead), room from the defenders, and for a high ball the keeper's
+     * reach (a ball dropping on him is his). The near and far post come in at {@link AiParams#crossHighZ} when a man
+     * who heads ({@link AiContext#willHead}) is there, else at {@link AiParams#crossLowZ}; the low ball is a ground pass raced
+     * like any other. The best goes to {@link #crossX} etc.; returns its value 0..1. Beliefs only, no draws.
+     */
+    private double crossTarget(int i, double bx, double by, int s) {
+        PerceptionComponent pc = c.perception[i];
+        double side = by >= 0 ? 1 : -1;
+        int k = r.opponentKeeper(i);
+        boolean keeper = k >= 0 && c.onField(k);
+        double kx = keeper ? pc.x(k) : s * c.hl;
+        double ky = keeper ? pc.y(k) : 0;
+        double best = -1;
+        for (int cand = 0; cand < 3; cand++) {
+            double tx;
+            double ty;
+            if (cand == 0) {
+                tx = s * (c.hl - p.postDepthM);
+                ty = side * p.nearPostM;
+            } else if (cand == 1) {
+                tx = s * (c.hl - p.postDepthM - 1);
+                ty = -side * p.farPostM;
+            } else {
+                tx = s * (c.hl - 9);
+                ty = -side * 1.0;
+            }
+            double men = 0;
+            boolean header = false;
+            for (int j = 0; j < c.cached; j++) {
+                if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.athlete[j].isKeeper()) {
+                    continue;
+                }
+                double mx = pc.x(j) + pc.vx(j) * p.crossLeadS;
+                double my = pc.y(j) + pc.vy(j) * p.crossLeadS;
+                double dm = AiGeometry.dist(mx, my, tx, ty);
+                if (dm < 5) {
+                    men += 1 - dm / 5;
+                    header |= c.willHead(j, tx, ty);
+                }
+            }
+            double room = 0.4 + 0.6 * AiGeometry.clamp01(r.nearestGathered(tx, ty) / 4);
+            double v;
+            double z;
+            double power = 0.5;
+            if (cand < 2) {
+                double kp = AiGeometry.clamp01(1 - AiGeometry.dist(kx, ky, tx, ty) / 5);
+                v = Math.min(1, men) * room * (1 - 0.7 * kp);
+                z = header ? p.crossHighZ : p.crossLowZ;
+            } else {
+                double lane = passRace(bx, by, tx, ty, AiGeometry.dist(bx, by, tx, ty));
+                power = passPower;
+                v = Math.min(1, men) * room * lane;
+                z = 0;
+            }
+            if (v > best) {
+                best = v;
+                crossX = tx;
+                crossY = ty;
+                crossZ = z;
+                crossLow = cand == 2;
+                crossPower = power;
+            }
+        }
+        return AiGeometry.clamp01(best);
     }
 
     /**
@@ -581,6 +895,22 @@ final class OnBallRole {
                 ap.passArrivalMps + p.passArrivalPerM * Math.max(0, d - p.passArrivalFromM));
         double a = p.rollDecelBelief;
         return Math.min(2.5, (Math.sqrt(arrive * arrive + 2 * a * d) - arrive) / a);
+    }
+
+    /** FIX-BYLINE: metres from (x, y) along the unit direction (dx, dy) to the nearest goal or touch line. */
+    private double roomAlong(double x, double y, double dx, double dy) {
+        double room = AiGeometry.INF;
+        if (dx > 1e-9) {
+            room = (c.hl - x) / dx;
+        } else if (dx < -1e-9) {
+            room = (-c.hl - x) / dx;
+        }
+        if (dy > 1e-9) {
+            room = Math.min(room, (c.hw - y) / dy);
+        } else if (dy < -1e-9) {
+            room = Math.min(room, (-c.hw - y) / dy);
+        }
+        return Math.max(0, room);
     }
 
     /** B-05: the gathered opponent nearest (x, y). */

@@ -3,6 +3,16 @@
   "confidence": "placeholder",
   "sources": [],
   "notes": "B-06H stage 1 (docs/design/MATCH_AI_HYBRID.md 3.1, 4): phase parameter sets (the shape knobs each team phase plays with) and brain profiles by slot line and club style. Stage 1 ships every phase set at the engine's pre-B-06H values and every profile at the design table's holds and hysteresis, stick 0.15, dribble hold 0.4 s and utility 1.0; the CAL pass tunes them (D30 placeholder).",
+  "marking": {
+    "lateralShare": 0.45,
+    "duties": {
+      "HALF_BACK": ["RIGHT_WING", "LEFT_WING", "CENTRE_FORWARD"],
+      "FULL_BACK": ["INSIDE_RIGHT", "INSIDE_LEFT", "CENTRE_FORWARD"]
+    },
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "B-08 (FUT-03 'team and era', option A): marking duties when the other side has the ball. Each position takes the first opposing position of its list that stands on its own side of the field (the opponent's kick-off spot, mirrored, within lateralShare of half the width of his own) and is not taken yet; halves first, then backs. The 2-3-5 reading here (wing halves on the wingers, the centre half on the centre forward, full backs on the inside forwards) is the usual account of the pyramid; which line took the wing men in 1888 is research for lane T (D30 placeholder)."
+  },
   "phases": {
     "BUILD_UP": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
     "FINAL_THIRD": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},

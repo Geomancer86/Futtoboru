@@ -105,6 +105,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private long dropped;
     private long totalActions;
     private long laceStrikes;
+    /** B-10 / B-11 counters ({@link #headers()}). */
+    private long headers, aerialDuels, chestControls, crosses;
     private long laceCuts;
 
     /** A-09: the actors' shared roster slice. */
@@ -281,6 +283,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             executed[i] = true;
             if (played) {
                 missed(i);
+                if (command[i].intent == ActionIntent.HEADER) {
+                    aerialDuels++; // B-11: out-jumped
+                }
                 finish(command[i], ActionCommand.RESULT_CONTESTED, tick);
                 continue;
             }
@@ -400,6 +405,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             }
             if (cmd.intent == ActionIntent.TACKLE) {
                 d -= lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling); // B-04: the lunging foot
+            } else if (cmd.intent == ActionIntent.HEADER) {
+                // B-11 the aerial duel: won by reach at the meeting tick, not by who stands nearest: each metre of
+                // jump above the ball's height counts as aerialReachWeight metres nearer (body contact: ContactSystem)
+                d -= a.aerialReachWeight * Math.max(0, jumpTop(i) - ball.z);
             }
             int at = c++;
             while (at > 0 && candDist[at - 1] > d) {
@@ -515,9 +524,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
-                SkillComponent hs = skill[i];
-                double top = a.headMaxZ
-                        + lerp(a.jumpMinM, a.jumpMaxM, hs.heading + (hs.jumping - hs.heading) * a.jumpingShare) * f;
+                double top = a.headMaxZ + (jumpTop(i) - a.headMaxZ) * f;
                 return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
             case TACKLE: // B-04: only while lunging, with the longer foot
                 if (poss.held || b.lungeTicks <= 0) {
@@ -532,8 +539,22 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
+                if (intent == ActionIntent.DRIBBLE_TOUCH && ball.state == BallComponent.AIR && ball.vz < 0
+                        && ball.z > a.footMaxZ * f && !athlete[i].isKeeper()) {
+                    // B-11: a dropping ball between foot and head brought down on the chest (Dini's dead band)
+                    return d <= b.radius + a.chestReachM * f && ball.z <= a.chestMaxZ * f ? d : NOT_IN_REACH;
+                }
                 return d <= b.radius + a.footReachM * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
         }
+    }
+
+    /**
+     * B-11: the top of player i's header reach standing tall and jumping, m: the head band's top plus his jump
+     * (worst to best by heading, {@link ActionParams#jumpingShare} of it by jumping).
+     */
+    private double jumpTop(int i) {
+        SkillComponent hs = skill[i];
+        return a.headMaxZ + lerp(a.jumpMinM, a.jumpMaxM, hs.heading + (hs.jumping - hs.heading) * a.jumpingShare);
     }
 
     private static final int THROW_IN_RESTART = RestartType.THROW_IN.ordinal();
@@ -638,6 +659,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz, t0, cmd.spin, planMass, surface);
             }
             kick(i, ball, sk, factor, kRef, footMax, cmd.spin);
+            if (intent == ActionIntent.CROSS) {
+                crosses++;
+            }
             endRecord(ActionRecord.KICKED, ball, lastFoot, lastImpulse, mine, steps);
         } else if (intent == ActionIntent.DRIBBLE_TOUCH) {
             if (mine) {
@@ -648,6 +672,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 ball.state = BallComponent.AIR;
                 endRecord(ActionRecord.BOUNCED, ball, 0, ball.massKg * a.bounceSpeedMps, true, steps);
             } else {
+                if (ball.z > a.footMaxZ) {
+                    chestControls++; // B-11: brought down on the chest
+                }
                 touch(i, ball, cmd, sat, incoming);
                 endRecord(ActionRecord.TOUCHED, ball, 0, lastImpulse, false, 0);
             }
@@ -663,6 +690,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz, d / maxOut, 0, ball.massKg, surface);
             capSolved(maxOut);
             redirect(ball, s.heading, factor, 0);
+            headers++;
             ActionRecord r = endRecord(ActionRecord.HEADED, ball, 0, lastImpulse, false, 0);
             laceCheck(i, sat, r);
         } else if (intent == ActionIntent.KEEPER_CATCH) {
@@ -1189,5 +1217,26 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
 
     public long laceCuts() {
         return laceCuts;
+    }
+
+    /**
+     * B-10 / B-11 (FUT-03 "team and era"): headers played, aerial duels (a header beaten to the ball by another man's
+     * jump the same tick), balls brought down on the chest and crosses kicked, so far this match. Counters only
+     * (advisory bands), never read by the simulation.
+     */
+    public long headers() {
+        return headers;
+    }
+
+    public long aerialDuels() {
+        return aerialDuels;
+    }
+
+    public long chestControls() {
+        return chestControls;
+    }
+
+    public long crosses() {
+        return crosses;
     }
 }

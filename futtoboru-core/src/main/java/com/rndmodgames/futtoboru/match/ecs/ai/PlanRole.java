@@ -207,6 +207,12 @@ final class PlanRole {
         for (int k = 0; k < Planner.MAX_DEPTH; k++) {
             cut |= steps[k] == FootballActions.CUT_BACK;
         }
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[c.side[i]];
+        int k = p.supportSpots ? ph.spotOf(mate) : -1;
+        if (k >= 0 && ph.spotKind[k] != com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.SPOT_RUSH) {
+            mx = ph.spotX[k]; // S3-07 (B-09): the partner runs to his support spot
+            my = ph.spotY[k];
+        }
         if (cut) {
             mx = s * (c.hl - 11); // toward the penalty spot, from behind the ball's line
             my = 0.6 * my;
@@ -369,6 +375,9 @@ final class PlanRole {
             double bestShort = -1e9;
             double bestReturn = -1e9;
             double bestCut = 1e9;
+            // S3-07 (B-09): with live support spots the mates are read at their spots, and only the men sent to one
+            com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[side];
+            boolean spots = p.supportSpots && ph.spotCount > 0;
             for (int j = 0; j < c.cached; j++) {
                 if (j == i || c.side[j] != side || !c.onField(j) || c.athlete[j].isKeeper()) {
                     continue;
@@ -377,6 +386,14 @@ final class PlanRole {
                 double my = pc.y(j);
                 if (Math.abs(mx - gx) < 18 && Math.abs(my) < 20) {
                     crossTarget = true; // a mate in the goalmouth
+                }
+                if (spots) {
+                    int k = ph.spotOf(j);
+                    if (k < 0 || ph.spotKind[k] == com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.SPOT_RUSH) {
+                        continue;
+                    }
+                    mx = ph.spotX[k];
+                    my = ph.spotY[k];
                 }
                 SkillComponent sj = c.skill[j];
                 if (p.sense && senseOf(j) < p.partnerMinSense) {

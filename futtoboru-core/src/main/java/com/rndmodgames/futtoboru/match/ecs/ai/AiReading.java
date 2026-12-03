@@ -60,6 +60,16 @@ final class AiReading {
     /** A-07: think period in ticks (one ranking per side per round of thinks). */
     private int think = 1;
 
+    /** B-09: this tick's shared lagged snapshot of the men (x, y, vx, vy each, AI order), null before perception. */
+    double[] snapPlayers() {
+        return perceptionSystem != null ? perceptionSystem.laggedPlayers() : null;
+    }
+
+    /** B-09: this tick's shared lagged ball (x, y, z, vx, vy, ...), null before perception. */
+    double[] snapBall() {
+        return perceptionSystem != null ? perceptionSystem.laggedBall() : null;
+    }
+
     void setPerception(PerceptionSystem ps, int thinkEveryTicks) {
         this.perceptionSystem = ps;
         this.think = Math.max(1, thinkEveryTicks);

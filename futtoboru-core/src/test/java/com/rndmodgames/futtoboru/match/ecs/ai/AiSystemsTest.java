@@ -326,6 +326,7 @@ class AiSystemsTest {
         p.ai = new AiParams();
         p.ai.brains = brains;
         p.ai.plans = false; // stage 3 plans come from the profiles' plan lists (GoapPlansTest)
+        p.ai.unitDefending = false; // B-08 duties come from the file's marking block (TeamAndEraTest)
         return p;
     }
 

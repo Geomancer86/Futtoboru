@@ -36,6 +36,12 @@ public final class ActionParams {
     public double handReachM = 0.75, handMaxZ = 2.10;
     /** Extra keeper reach in height from a jump, worst / best handling, m (D). */
     public double keeperJumpMinM = 0.20, keeperJumpMaxM = 0.50;
+    /**
+     * B-11 (FUT-03 "team and era", D, placeholder D30): a dropping ball between foot and head height is brought down
+     * on the chest (a dribble touch) up to {@code chestMaxZ}, within {@code chestReachM} beyond the body circle; in an
+     * aerial duel each metre a man's jump top clears the ball counts as {@code aerialReachWeight} metres nearer.
+     */
+    public double chestMaxZ = 1.35, chestReachM = 0.25, aerialReachWeight = 1.0;
     /** Reach multiplier while stumbling (D). */
     public double stumbleReachFactor = 0.6;
 
@@ -237,6 +243,7 @@ public final class ActionParams {
                 && punchingShare <= 1 && longShotFromM >= 0 && trickShotMinZ >= 0, "specialist shares (B-14)");
         req(footReachM > 0 && footMaxZ > 0 && headReachM > 0 && headMaxZ > headMinZ && headMinZ > 0, "reach");
         req(jumpMaxM >= jumpMinM && jumpMinM >= 0 && handReachM > 0 && handMaxZ > 0, "jump/hands");
+        req(chestMaxZ >= footMaxZ && chestMaxZ <= headMaxZ && chestReachM >= 0 && aerialReachWeight >= 0, "chest/duel");
         req(keeperJumpMaxM >= keeperJumpMinM && keeperJumpMinM >= 0, "keeper jump");
         req(stumbleReachFactor > 0 && stumbleReachFactor <= 1, "stumble reach");
         req(controlSpeedMax >= controlSpeedMin && controlSpeedMin > 0, "control");
