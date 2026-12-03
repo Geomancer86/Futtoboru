@@ -15,6 +15,14 @@
     "ground": "pikes-lane"
   },
   {
+    "club": "burslem-port-vale",
+    "players": [
+      "john-nash-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
     "club": "derby-county",
     "players": [
       "walter-roulstone-1864",
@@ -23,6 +31,24 @@
     ],
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
     "ground": "racecourse-ground"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "jimmy-massey-1869",
+      "billy-bridgewater-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater; Jim Massey. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865",
+      "john-irving-1865",
+      "frank-smallman-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+    "ground": "john-o-gaunts"
   },
   {
     "club": "preston-north-end",

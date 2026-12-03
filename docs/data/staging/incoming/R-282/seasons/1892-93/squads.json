@@ -31,5 +31,14 @@
     ],
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
     "ground": "racecourse-ground"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "jimmy-massey-1869",
+      "billy-bridgewater-1865",
+      "william-hopewell-1864"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater; Jim Massey; William Hopewell. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
   }
 ]

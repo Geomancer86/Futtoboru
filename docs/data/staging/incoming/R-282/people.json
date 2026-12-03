@@ -140,5 +140,43 @@
       "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
     ],
     "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "tom-kisbey-1865",
+    "firstName": "Tom",
+    "lastName": "Kisbey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jimmy-massey-1869",
+    "firstName": "Jimmy",
+    "lastName": "Massey",
+    "born": "1869-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Massey",
+      "https://www.wikidata.org/wiki/Q6200724",
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+    ],
+    "notes": "Listed as Jim Massey on the Doncaster Rovers players list; Wikidata Q6200724 Jimmy Massey, birth date 1869-01-26 (club list holds Doncaster Rovers). Years at club from the club players list."
+  },
+  {
+    "id": "jack-shields-1865",
+    "firstName": "Jack",
+    "lastName": "Shields",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
   }
 ]
