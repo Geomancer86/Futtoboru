@@ -25,3 +25,17 @@ The fetch tool returns a model summary of each page, not raw text; every group t
 ## Next
 1. R-307b: league champions 2019-22 with tables (the eleven leagues above) and pandemic one-liners, clubs from club pages.
 2. R-307c: nationality (Wikidata P27) and birth pass for the 86 placeholders; Club World Cup 2020/2022 finals; Sudamericana 2019 semi-finals.
+
+## Fold (R-307, 2026-12-03)
+- `incoming/R-307/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 98 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 132 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2019/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2020/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2021/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2022/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `lautaro-martinez-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leandro-paredes-1994` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `matias-vina-1997` differs from the top-level record (top-level kept, sources/notes merged)
