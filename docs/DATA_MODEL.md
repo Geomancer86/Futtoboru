@@ -33,6 +33,25 @@ futtoboru-core/src/main/resources/gamedata/
 What changes from season to season (ground, balance, squad) lives in the season folder; what is permanent
 (a club, a person) lives once at pack level. A player who moves or plays several seasons is one person.
 
+### Mod packs: `<game folder>/mods/data/<pack>/` (MOD-01b, D56)
+Optional packs (later season packs such as pack A 1893-98, third-party mods) ship as folders next to the saves, not
+in the jar. `GameData` reads them after the classpath packs, in folder-name order; each folder is a pack with the core
+layout: its own `pack.json` (`id` = the folder name; third-party mods use `author.slug`), and its **own `ids.json`**
+with a number range no loaded pack uses (the next free block of 100 000: `python tools/data/assign_ids.py --mod
+<folder>`). A pack may add seasons (`seasons/<id>/season.json`, rules only unless in `startSeasons`), squads in another
+pack's season (its clubs in the 1888-89 start world), clubs, grounds, people, competitions, era `events.json` (never a
+second `baseline.json`) and `startSeasons` (appended; the first loaded start season stays the default).
+- **Skipped as a whole** (one error in the `DataReport`, the game starts without it): no or invalid `pack.json`, `id`
+  not its folder name, a listed file missing or not JSON, no `ids.json`, a range overlapping a loaded pack's. A folder
+  without `pack.json` is ignored (warning). **Inside a loaded pack** a broken record is skipped as in core, and a
+  record whose id a loaded pack already has is the broken one (core always wins). An era events file that the era
+  profile refuses is left out on its own (the core era stays).
+- **Saves:** the header's `packs` list names every pack read. Loading a save whose pack is not installed gives
+  `LoadResult.Status.MISSING_PACK` with the pack ids (bundle text `save_missing_pack`), never a crash.
+- **Checks:** `python tools/data/validate.py --mod <folder>` (a pack folder or a folder of them) runs the same rules
+  after core; an era message key missing from the game's bundles is a warning for a mod (a language pack, MOD-01, can
+  give the text), an error in core. Test fixture: `futtoboru-core/src/test/resources/mods-fixtures/data/`.
+
 ## Identity
 - **Data ids** are lower-case slugs, unique per kind, compared ignoring case: `preston-north-end`, `deepdale`,
   `fa-cup-1888-89`. People: `first-last-birthyear` (`fred-dewhurst-1863`), with `-2` when taken.
