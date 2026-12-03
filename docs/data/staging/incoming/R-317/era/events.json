@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "press-20221101-ucl-2022-23-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-01",
+    "effective": "2022-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221101-ucl-2022-23-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group A (a group with a British club (Liverpool, Rangers): only the 2 matches between the others are staged, no table): 4 Oct 2022: Ajax 1-6 Napoli | 12 Oct 2022: Napoli 4-2 Ajax. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221101-ucl-2022-23-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-01",
+    "effective": "2022-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221101-ucl-2022-23-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group B: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Porto, Club Brugge, Bayer Leverkusen, Atlético Madrid. 7 Sep 2022: Atlético Madrid 2-1 Porto | 7 Sep 2022: Club Brugge 1-0 Bayer Leverkusen | 13 Sep 2022: Porto 0-4 Club Brugge | 13 Sep 2022: Bayer Leverkusen 2-0 Atlético Madrid | 4 Oct 2022: Porto 2-0 Bayer Leverkusen | 4 Oct 2022: Club Brugge 2-0 Atlético Madrid | 12 Oct 2022: Atlético Madrid 0-0 Club Brugge | 12 Oct 2022: Bayer Leverkusen 0-3 Porto | 26 Oct 2022: Club Brugge 0-4 Porto | 26 Oct 2022: Atlético Madrid 2-2 Bayer Leverkusen | 1 Nov 2022: Porto 2-1 Atlético Madrid | 1 Nov 2022: Bayer Leverkusen 0-0 Club Brugge. Final table (printed): Porto 6 4 0 2 12 7 12; Club Brugge 6 3 2 1 7 4 11; Bayer Leverkusen 6 1 2 3 4 8 5; Atlético Madrid 6 1 2 3 5 9 5. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221101-ucl-2022-23-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-01",
+    "effective": "2022-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221101-ucl-2022-23-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group C: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Bayern Munich, Inter Milan, Barcelona, Viktoria Plzeň. 7 Sep 2022: Barcelona 5-1 Viktoria Plzeň | 7 Sep 2022: Inter Milan 0-2 Bayern Munich | 13 Sep 2022: Viktoria Plzeň 0-2 Inter Milan | 13 Sep 2022: Bayern Munich 2-0 Barcelona | 4 Oct 2022: Bayern Munich 5-0 Viktoria Plzeň | 4 Oct 2022: Inter Milan 1-0 Barcelona | 12 Oct 2022: Barcelona 3-3 Inter Milan | 12 Oct 2022: Viktoria Plzeň 2-4 Bayern Munich | 26 Oct 2022: Inter Milan 4-0 Viktoria Plzeň | 26 Oct 2022: Barcelona 0-3 Bayern Munich | 1 Nov 2022: Bayern Munich 2-0 Inter Milan | 1 Nov 2022: Viktoria Plzeň 2-4 Barcelona. Final table (printed): Bayern Munich 6 6 0 0 18 2 18; Inter Milan 6 3 1 2 10 7 10; Barcelona 6 2 1 3 12 12 7; Viktoria Plzeň 6 0 0 6 5 24 0. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221101-ucl-2022-23-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-01",
+    "effective": "2022-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221101-ucl-2022-23-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group D (a group with a British club (Tottenham Hotspur): only the 6 matches between the others are staged, no table): 7 Sep 2022: Eintracht Frankfurt 0-3 Sporting CP | 13 Sep 2022: Marseille 0-1 Eintracht Frankfurt | 4 Oct 2022: Marseille 4-1 Sporting CP | 12 Oct 2022: Sporting CP 0-2 Marseille | 26 Oct 2022: Eintracht Frankfurt 2-1 Marseille | 1 Nov 2022: Sporting CP 1-2 Eintracht Frankfurt. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221102-ucl-2022-23-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-02",
+    "effective": "2022-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "croatia",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221102-ucl-2022-23-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group E (a group with a British club (Chelsea): only the 6 matches between the others are staged, no table): 6 Sep 2022: Red Bull Salzburg 1-1 Milan | 14 Sep 2022: Milan 3-1 Dinamo Zagreb | 5 Oct 2022: Red Bull Salzburg 1-0 Dinamo Zagreb | 11 Oct 2022: Dinamo Zagreb 1-1 Red Bull Salzburg | 25 Oct 2022: Dinamo Zagreb 0-4 Milan | 2 Nov 2022: Milan 4-0 Red Bull Salzburg. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221102-ucl-2022-23-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-02",
+    "effective": "2022-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221102-ucl-2022-23-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group F (a group with a British club (Celtic): only the 6 matches between the others are staged, no table): 6 Sep 2022: RB Leipzig 1-4 Shakhtar Donetsk | 14 Sep 2022: Real Madrid 2-0 RB Leipzig | 5 Oct 2022: Real Madrid 2-1 Shakhtar Donetsk | 11 Oct 2022: Shakhtar Donetsk 1-1 Real Madrid | 25 Oct 2022: RB Leipzig 3-2 Real Madrid | 2 Nov 2022: Shakhtar Donetsk 0-4 RB Leipzig. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221102-ucl-2022-23-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-02",
+    "effective": "2022-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221102-ucl-2022-23-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group G (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 6 Sep 2022: Borussia Dortmund 3-0 Copenhagen | 14 Sep 2022: Copenhagen 0-0 Sevilla | 5 Oct 2022: Sevilla 1-4 Borussia Dortmund | 11 Oct 2022: Borussia Dortmund 1-1 Sevilla | 25 Oct 2022: Sevilla 3-0 Copenhagen | 2 Nov 2022: Copenhagen 1-1 Borussia Dortmund. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20221102-ucl-2022-23-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-11-02",
+    "effective": "2022-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "israel",
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221102-ucl-2022-23-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23 group H: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Benfica, Paris Saint-Germain, Juventus, Maccabi Haifa. 6 Sep 2022: Paris Saint-Germain 2-1 Juventus | 6 Sep 2022: Benfica 2-0 Maccabi Haifa | 14 Sep 2022: Juventus 1-2 Benfica | 14 Sep 2022: Maccabi Haifa 1-3 Paris Saint-Germain | 5 Oct 2022: Juventus 3-1 Maccabi Haifa | 5 Oct 2022: Benfica 1-1 Paris Saint-Germain | 11 Oct 2022: Maccabi Haifa 2-0 Juventus | 11 Oct 2022: Paris Saint-Germain 1-1 Benfica | 25 Oct 2022: Paris Saint-Germain 7-2 Maccabi Haifa | 25 Oct 2022: Benfica 4-3 Juventus | 2 Nov 2022: Juventus 1-2 Paris Saint-Germain | 2 Nov 2022: Maccabi Haifa 1-6 Benfica. Final table (printed): Benfica 6 4 2 0 16 7 14; Paris Saint-Germain 6 4 2 0 16 7 14; Juventus 6 1 0 5 9 13 3; Maccabi Haifa 6 1 0 5 7 21 3. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230315-ucl-2022-23-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-03-15",
+    "effective": "2023-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "germany",
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230315-ucl-2022-23-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23, round of 16: 4 ties staged, 1 tie(s) with a British club skipped. 15 Feb 2023: Club Brugge 0-2 Benfica; 7 Mar 2023: Benfica 5-1 Club Brugge => aggregate (computed) Club Brugge 1-7 Benfica || 21 Feb 2023: Eintracht Frankfurt 0-2 Napoli; 15 Mar 2023: Napoli 3-0 Eintracht Frankfurt => aggregate (computed) Eintracht Frankfurt 0-5 Napoli || 22 Feb 2023: Inter Milan 1-0 Porto; 14 Mar 2023: Porto 0-0 Inter Milan => aggregate (computed) Inter Milan 1-0 Porto || 14 Feb 2023: Paris Saint-Germain 0-1 Bayern Munich; 8 Mar 2023: Bayern Munich 2-0 Paris Saint-Germain => aggregate (computed) Paris Saint-Germain 0-3 Bayern Munich. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230419-ucl-2022-23-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-04-19",
+    "effective": "2023-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230419-ucl-2022-23-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23, quarter-finals: 2 ties staged, 0 tie(s) with a British club skipped. 11 Apr 2023: Benfica 0-2 Inter Milan; 19 Apr 2023: Inter Milan 3-3 Benfica => aggregate (computed) Benfica 3-5 Inter Milan || 12 Apr 2023: Milan 1-0 Napoli; 18 Apr 2023: Napoli 1-1 Milan => aggregate (computed) Milan 2-1 Napoli. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230516-ucl-2022-23-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-16",
+    "effective": "2023-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230516-ucl-2022-23-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2022-23, semi-finals: 1 ties staged, 0 tie(s) with a British club skipped. 10 May 2023: Milan 0-2 Inter Milan; 16 May 2023: Inter Milan 1-0 Milan => aggregate (computed) Milan 0-3 Inter Milan. The final (Manchester City 1-0 Inter Milan, 10 Jun 2023, Istanbul) involves an English club and is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231212-ucl-2023-24-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-12",
+    "effective": "2023-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "germany",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231212-ucl-2023-24-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group A (a group with a British club (Manchester United): only the 6 matches between the others are staged, no table): 20 Sep 2023: Galatasaray 2-2 Copenhagen | 3 Oct 2023: Copenhagen 1-2 Bayern Munich | 24 Oct 2023: Galatasaray 1-3 Bayern Munich | 8 Nov 2023: Bayern Munich 2-1 Galatasaray | 29 Nov 2023: Bayern Munich 0-0 Copenhagen | 12 Dec 2023: Copenhagen 1-0 Galatasaray. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231212-ucl-2023-24-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-12",
+    "effective": "2023-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231212-ucl-2023-24-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group B (a group with a British club (Arsenal): only the 6 matches between the others are staged, no table): 20 Sep 2023: Sevilla 1-1 Lens | 3 Oct 2023: PSV Eindhoven 2-2 Sevilla | 24 Oct 2023: Lens 1-1 PSV Eindhoven | 8 Nov 2023: PSV Eindhoven 1-0 Lens | 29 Nov 2023: Sevilla 2-3 PSV Eindhoven | 12 Dec 2023: Lens 2-1 Sevilla. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231212-ucl-2023-24-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-12",
+    "effective": "2023-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231212-ucl-2023-24-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group C: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Real Madrid, Napoli, Braga, Union Berlin. 20 Sep 2023: Real Madrid 1-0 Union Berlin | 20 Sep 2023: Braga 1-2 Napoli | 3 Oct 2023: Union Berlin 2-3 Braga | 3 Oct 2023: Napoli 2-3 Real Madrid | 24 Oct 2023: Braga 1-2 Real Madrid | 24 Oct 2023: Union Berlin 0-1 Napoli | 8 Nov 2023: Napoli 1-1 Union Berlin | 8 Nov 2023: Real Madrid 3-0 Braga | 29 Nov 2023: Real Madrid 4-2 Napoli | 29 Nov 2023: Braga 1-1 Union Berlin | 12 Dec 2023: Napoli 2-0 Braga | 12 Dec 2023: Union Berlin 2-3 Real Madrid. Final table (printed): Real Madrid 6 6 0 0 16 7 18; Napoli 6 3 1 2 10 9 10; Braga 6 1 1 4 6 12 4; Union Berlin 6 0 2 4 6 10 2. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231212-ucl-2023-24-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-12",
+    "effective": "2023-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231212-ucl-2023-24-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group D: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Real Sociedad, Inter Milan, Benfica, Red Bull Salzburg. 20 Sep 2023: Real Sociedad 1-1 Inter Milan | 20 Sep 2023: Benfica 0-2 Red Bull Salzburg | 3 Oct 2023: Red Bull Salzburg 0-2 Real Sociedad | 3 Oct 2023: Inter Milan 1-0 Benfica | 24 Oct 2023: Inter Milan 2-1 Red Bull Salzburg | 24 Oct 2023: Benfica 0-1 Real Sociedad | 8 Nov 2023: Real Sociedad 3-1 Benfica | 8 Nov 2023: Red Bull Salzburg 0-1 Inter Milan | 29 Nov 2023: Benfica 3-3 Inter Milan | 29 Nov 2023: Real Sociedad 0-0 Red Bull Salzburg | 12 Dec 2023: Inter Milan 0-0 Real Sociedad | 12 Dec 2023: Red Bull Salzburg 1-3 Benfica. Final table (printed): Real Sociedad 6 3 3 0 7 2 12; Inter Milan 6 3 3 0 8 5 12; Benfica 6 1 1 4 7 11 4; Red Bull Salzburg 6 1 1 4 4 8 4. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231213-ucl-2023-24-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-13",
+    "effective": "2023-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231213-ucl-2023-24-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group E (a group with a British club (Celtic): only the 6 matches between the others are staged, no table): 19 Sep 2023: Lazio 1-1 Atlético Madrid | 4 Oct 2023: Atlético Madrid 3-2 Feyenoord | 25 Oct 2023: Feyenoord 3-1 Lazio | 7 Nov 2023: Lazio 1-0 Feyenoord | 28 Nov 2023: Feyenoord 1-3 Atlético Madrid | 13 Dec 2023: Atlético Madrid 2-0 Lazio. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231213-ucl-2023-24-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-13",
+    "effective": "2023-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231213-ucl-2023-24-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group F (a group with a British club (Newcastle United): only the 6 matches between the others are staged, no table): 19 Sep 2023: Paris Saint-Germain 2-0 Borussia Dortmund | 4 Oct 2023: Borussia Dortmund 0-0 Milan | 25 Oct 2023: Paris Saint-Germain 3-0 Milan | 7 Nov 2023: Milan 2-1 Paris Saint-Germain | 28 Nov 2023: Milan 1-3 Borussia Dortmund | 13 Dec 2023: Borussia Dortmund 1-1 Paris Saint-Germain. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231213-ucl-2023-24-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-13",
+    "effective": "2023-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "serbia",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231213-ucl-2023-24-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group G (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 19 Sep 2023: Young Boys 1-3 RB Leipzig | 4 Oct 2023: Red Star Belgrade 2-2 Young Boys | 25 Oct 2023: RB Leipzig 3-1 Red Star Belgrade | 7 Nov 2023: Red Star Belgrade 1-2 RB Leipzig | 28 Nov 2023: Young Boys 2-0 Red Star Belgrade | 13 Dec 2023: RB Leipzig 2-1 Young Boys. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231213-ucl-2023-24-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-13",
+    "effective": "2023-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "portugal",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231213-ucl-2023-24-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 group H: all 12 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Barcelona, Porto, Shakhtar Donetsk, Antwerp. 19 Sep 2023: Barcelona 5-0 Antwerp | 19 Sep 2023: Shakhtar Donetsk 1-3 Porto | 4 Oct 2023: Antwerp 2-3 Shakhtar Donetsk | 4 Oct 2023: Porto 0-1 Barcelona | 25 Oct 2023: Barcelona 2-1 Shakhtar Donetsk | 25 Oct 2023: Antwerp 1-4 Porto | 7 Nov 2023: Shakhtar Donetsk 1-0 Barcelona | 7 Nov 2023: Porto 2-0 Antwerp | 28 Nov 2023: Shakhtar Donetsk 1-0 Antwerp | 28 Nov 2023: Barcelona 2-1 Porto | 13 Dec 2023: Porto 5-3 Shakhtar Donetsk | 13 Dec 2023: Antwerp 3-2 Barcelona. Final table (printed): Barcelona 6 4 0 2 12 6 12; Porto 6 4 0 2 15 8 12; Shakhtar Donetsk 6 3 0 3 10 12 9; Antwerp 6 1 0 5 6 17 3. The away team of the last match (13 Dec 2023, Antwerp 3-2) was cut off in the text the summariser returned; it is entered as Barcelona because the page's own match-report link for it reads Antwerp v Barcelona; the printed table is equal to the computed one with it. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240313-ucl-2023-24-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-03-13",
+    "effective": "2024-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240313-ucl-2023-24-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24, round of 16: 6 ties staged, 2 tie(s) with a British club skipped. 21 Feb 2024: Napoli 1-1 Barcelona; 12 Mar 2024: Barcelona 3-1 Napoli => aggregate (computed) Napoli 2-4 Barcelona || 14 Feb 2024: Paris Saint-Germain 2-0 Real Sociedad; 5 Mar 2024: Real Sociedad 1-2 Paris Saint-Germain => aggregate (computed) Paris Saint-Germain 4-1 Real Sociedad || 20 Feb 2024: Inter Milan 1-0 Atlético Madrid; 13 Mar 2024: Atlético Madrid 2-1 Inter Milan (a.e.t.; Atlético Madrid won 3-2 on penalties) => aggregate (computed) Inter Milan 2-2 Atlético Madrid || 20 Feb 2024: PSV Eindhoven 1-1 Borussia Dortmund; 13 Mar 2024: Borussia Dortmund 2-0 PSV Eindhoven => aggregate (computed) PSV Eindhoven 1-3 Borussia Dortmund || 14 Feb 2024: Lazio 1-0 Bayern Munich; 5 Mar 2024: Bayern Munich 3-0 Lazio => aggregate (computed) Lazio 1-3 Bayern Munich || 13 Feb 2024: RB Leipzig 0-1 Real Madrid; 6 Mar 2024: Real Madrid 1-1 RB Leipzig => aggregate (computed) RB Leipzig 1-2 Real Madrid. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240416-ucl-2023-24-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-04-16",
+    "effective": "2024-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240416-ucl-2023-24-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24, quarter-finals: 2 ties staged, 2 tie(s) with a British club skipped. 10 Apr 2024: Atlético Madrid 2-1 Borussia Dortmund; 16 Apr 2024: Borussia Dortmund 4-2 Atlético Madrid => aggregate (computed) Atlético Madrid 4-5 Borussia Dortmund || 10 Apr 2024: Paris Saint-Germain 2-3 Barcelona; 16 Apr 2024: Barcelona 1-4 Paris Saint-Germain => aggregate (computed) Paris Saint-Germain 6-4 Barcelona. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240508-ucl-2023-24-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-08",
+    "effective": "2024-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240508-ucl-2023-24-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24, semi-finals: 2 ties staged, 0 tie(s) with a British club skipped. 1 May 2024: Borussia Dortmund 1-0 Paris Saint-Germain; 7 May 2024: Paris Saint-Germain 0-1 Borussia Dortmund => aggregate (computed) Borussia Dortmund 2-0 Paris Saint-Germain || 30 Apr 2024: Bayern Munich 2-2 Real Madrid; 8 May 2024: Real Madrid 2-1 Bayern Munich => aggregate (computed) Bayern Munich 3-4 Real Madrid. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240919-ucl-2024-25-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-09-19",
+    "effective": "2024-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240919-ucl-2024-25-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 1 (window printed on the main tournament page: 17-19 September 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Juventus 3-1 PSV Eindhoven | Bayern Munich 9-2 Dinamo Zagreb | Real Madrid 3-1 VfB Stuttgart | Sporting CP 2-0 Lille | Sparta Prague 3-0 Red Bull Salzburg | Bologna 0-0 Shakhtar Donetsk | Club Brugge 0-3 Borussia Dortmund | Paris Saint-Germain 1-0 Girona | Feyenoord 0-4 Bayer Leverkusen | Red Star Belgrade 1-2 Benfica | Monaco 2-1 Barcelona | Atlético Madrid 2-1 RB Leipzig | Brest 2-1 Sturm Graz. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20241002-ucl-2024-25-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-10-02",
+    "effective": "2024-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241002-ucl-2024-25-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 2 (window printed on the main tournament page: 1-2 October 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Red Bull Salzburg 0-4 Brest | VfB Stuttgart 1-1 Sparta Prague | Bayer Leverkusen 1-0 Milan | Barcelona 5-0 Young Boys | Inter Milan 4-0 Red Star Belgrade | PSV Eindhoven 1-1 Sporting CP | Shakhtar Donetsk 0-3 Atalanta | Girona 2-3 Feyenoord | Dinamo Zagreb 2-2 Monaco | Lille 1-0 Real Madrid | RB Leipzig 2-3 Juventus | Sturm Graz 0-1 Club Brugge | Benfica 4-0 Atlético Madrid. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20241023-ucl-2024-25-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-10-23",
+    "effective": "2024-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "croatia",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241023-ucl-2024-25-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 3 (window printed on the main tournament page: 22-23 October 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Milan 3-1 Club Brugge | Monaco 5-1 Red Star Belgrade | Girona 2-0 Slovan Bratislava | Juventus 0-1 VfB Stuttgart | Paris Saint-Germain 1-1 PSV Eindhoven | Real Madrid 5-2 Borussia Dortmund | Sturm Graz 0-2 Sporting CP | Brest 1-1 Bayer Leverkusen | Atlético Madrid 1-3 Lille | Young Boys 0-1 Inter Milan | Barcelona 4-1 Bayern Munich | Red Bull Salzburg 0-2 Dinamo Zagreb | Benfica 1-3 Feyenoord. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20241106-ucl-2024-25-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-06",
+    "effective": "2024-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241106-ucl-2024-25-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 4 (window printed on the main tournament page: 5-6 November 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): PSV Eindhoven 4-0 Girona | Slovan Bratislava 1-4 Dinamo Zagreb | Bologna 0-1 Monaco | Borussia Dortmund 1-0 Sturm Graz | Lille 1-1 Juventus | Real Madrid 1-3 Milan | Shakhtar Donetsk 2-1 Young Boys | Sparta Prague 1-2 Brest | Feyenoord 1-3 Red Bull Salzburg | Red Star Belgrade 2-5 Barcelona | Paris Saint-Germain 1-2 Atlético Madrid | VfB Stuttgart 0-2 Atalanta | Bayern Munich 1-0 Benfica. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20241127-ucl-2024-25-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-27",
+    "effective": "2024-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241127-ucl-2024-25-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 5 (window printed on the main tournament page: 26-27 November 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Sparta Prague 0-6 Atlético Madrid | Slovan Bratislava 2-3 Milan | Bayer Leverkusen 5-0 Red Bull Salzburg | Young Boys 1-6 Atalanta | Barcelona 3-0 Brest | Bayern Munich 1-0 Paris Saint-Germain | Inter Milan 1-0 RB Leipzig | Red Star Belgrade 5-1 VfB Stuttgart | Sturm Graz 1-0 Girona | Monaco 2-3 Benfica | Bologna 1-2 Lille | Dinamo Zagreb 0-3 Borussia Dortmund | PSV Eindhoven 3-2 Shakhtar Donetsk. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20241211-ucl-2024-25-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-11",
+    "effective": "2024-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241211-ucl-2024-25-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 6 (window printed on the main tournament page: 10-11 December 2024; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Atalanta 2-3 Real Madrid | Bayer Leverkusen 1-0 Inter Milan | Club Brugge 2-1 Sporting CP | Red Bull Salzburg 0-3 Paris Saint-Germain | Shakhtar Donetsk 1-5 Bayern Munich | Brest 1-0 PSV Eindhoven | Atlético Madrid 3-1 Slovan Bratislava | Lille 3-2 Sturm Graz | Milan 2-1 Red Star Belgrade | Borussia Dortmund 2-3 Barcelona | Feyenoord 4-2 Sparta Prague | Benfica 0-0 Bologna | VfB Stuttgart 5-1 Young Boys. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250122-ucl-2024-25-league-phase-matchday-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-01-22",
+    "effective": "2025-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250122-ucl-2024-25-league-phase-matchday-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 7 (window printed on the main tournament page: 21-22 January 2025; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 13 matches without a British club (the other 5 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Atalanta 5-0 Sturm Graz | Atlético Madrid 2-1 Bayer Leverkusen | Bologna 2-1 Borussia Dortmund | Club Brugge 0-0 Juventus | Red Star Belgrade 2-3 PSV Eindhoven | Slovan Bratislava 1-3 VfB Stuttgart | Benfica 4-5 Barcelona | Shakhtar Donetsk 2-0 Brest | RB Leipzig 2-1 Sporting CP | Milan 1-0 Girona | Sparta Prague 0-1 Inter Milan | Feyenoord 3-0 Bayern Munich | Real Madrid 5-1 Red Bull Salzburg. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250129-ucl-2024-25-league-phase-matchday-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-01-29",
+    "effective": "2025-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250129-ucl-2024-25-league-phase-matchday-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase, matchday 8 (window printed on the main tournament page: 29 January 2025; the match pages read gave no per-match dates, so every match is dated at the window's last day here): the 14 matches without a British club (the other 4 involve Liverpool, Manchester City, Arsenal, Aston Villa or Celtic and are not staged): Bayer Leverkusen 2-0 Sparta Prague | Borussia Dortmund 3-1 Shakhtar Donetsk | Young Boys 0-1 Red Star Belgrade | Barcelona 2-2 Atalanta | Bayern Munich 3-1 Slovan Bratislava | Inter Milan 3-0 Monaco | Red Bull Salzburg 1-4 Atlético Madrid | Dinamo Zagreb 2-1 Milan | Juventus 0-2 Benfica | Lille 6-1 Feyenoord | Sturm Graz 1-0 RB Leipzig | Sporting CP 1-1 Bologna | Brest 0-3 Real Madrid | VfB Stuttgart 1-4 Paris Saint-Germain. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250129-ucl-2024-25-league-phase-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-01-29",
+    "effective": "2025-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "spain",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250129-ucl-2024-25-league-phase-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 league phase final table as printed (36 clubs, 8 matches each; positions 1-8 to the round of 16, 9-24 to the knockout phase play-offs, 25-36 out), recomputed in code from all 144 results read (P, W, D, L, GF, GA, Pts): every row equal. Order printed: 1 Liverpool, 2 Barcelona, 3 Arsenal, 4 Inter Milan, 5 Atlético Madrid, 6 Bayer Leverkusen, 7 Lille, 8 Aston Villa, 9 Atalanta, 10 Borussia Dortmund, 11 Real Madrid, 12 Bayern Munich, 13 Milan, 14 PSV Eindhoven, 15 Paris Saint-Germain, 16 Benfica, 17 Monaco, 18 Brest, 19 Feyenoord, 20 Juventus, 21 Celtic, 22 Manchester City, 23 Sporting CP, 24 Club Brugge, 25 Dinamo Zagreb, 26 VfB Stuttgart, 27 Shakhtar Donetsk, 28 Bologna, 29 Red Star Belgrade, 30 Sturm Graz, 31 Sparta Prague, 32 RB Leipzig, 33 Girona, 34 Red Bull Salzburg, 35 Slovan Bratislava, 36 Young Boys. Real Madrid and Bayern Munich level on points, goal difference, goals scored, away goals and wins: the page ranks them on away wins (Real Madrid 2, Bayern Munich 1). Table (club P W D L GF GA Pts): Liverpool 8 7 0 1 17 5 21 ; Barcelona 8 6 1 1 28 13 19 ; Arsenal 8 6 1 1 16 3 19 ; Inter Milan 8 6 1 1 11 1 19 ; Atlético Madrid 8 6 0 2 20 12 18 ; Bayer Leverkusen 8 5 1 2 15 7 16 ; Lille 8 5 1 2 17 10 16 ; Aston Villa 8 5 1 2 13 6 16 ; Atalanta 8 4 3 1 20 6 15 ; Borussia Dortmund 8 5 0 3 22 12 15 ; Real Madrid 8 5 0 3 20 12 15 ; Bayern Munich 8 5 0 3 20 12 15 ; Milan 8 5 0 3 14 11 15 ; PSV Eindhoven 8 4 2 2 16 12 14 ; Paris Saint-Germain 8 4 1 3 14 9 13 ; Benfica 8 4 1 3 16 12 13 ; Monaco 8 4 1 3 13 13 13 ; Brest 8 4 1 3 10 11 13 ; Feyenoord 8 4 1 3 18 21 13 ; Juventus 8 3 3 2 9 7 12 ; Celtic 8 3 3 2 13 14 12 ; Manchester City 8 3 2 3 18 14 11 ; Sporting CP 8 3 2 3 13 12 11 ; Club Brugge 8 3 2 3 7 11 11 ; Dinamo Zagreb 8 3 2 3 12 19 11 ; VfB Stuttgart 8 3 1 4 13 17 10 ; Shakhtar Donetsk 8 2 1 5 8 16 7 ; Bologna 8 1 3 4 4 9 6 ; Red Star Belgrade 8 2 0 6 13 22 6 ; Sturm Graz 8 2 0 6 5 14 6 ; Sparta Prague 8 1 1 6 7 21 4 ; RB Leipzig 8 1 0 7 8 15 3 ; Girona 8 1 0 7 5 13 3 ; Red Bull Salzburg 8 1 0 7 5 27 3 ; Slovan Bratislava 8 0 0 8 7 27 0 ; Young Boys 8 0 0 8 3 24 0. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250219-ucl-2024-25-knockout-phase-play-offs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-02-19",
+    "effective": "2025-02-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250219-ucl-2024-25-knockout-phase-play-offs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25, knockout phase play-offs: 6 ties staged, 2 tie(s) with a British club skipped. 11 Feb 2025: Brest 0-3 Paris Saint-Germain; 19 Feb 2025: Paris Saint-Germain 7-0 Brest => aggregate (computed) Brest 0-10 Paris Saint-Germain || 12 Feb 2025: Club Brugge 2-1 Atalanta; 18 Feb 2025: Atalanta 1-3 Club Brugge => aggregate (computed) Club Brugge 5-2 Atalanta || 11 Feb 2025: Juventus 2-1 PSV Eindhoven; 19 Feb 2025: PSV Eindhoven 3-1 Juventus (a.e.t.) => aggregate (computed) Juventus 3-4 PSV Eindhoven || 12 Feb 2025: Monaco 0-1 Benfica; 18 Feb 2025: Benfica 3-3 Monaco => aggregate (computed) Monaco 3-4 Benfica || 11 Feb 2025: Sporting CP 0-3 Borussia Dortmund; 19 Feb 2025: Borussia Dortmund 0-0 Sporting CP => aggregate (computed) Sporting CP 0-3 Borussia Dortmund || 12 Feb 2025: Feyenoord 1-0 Milan; 18 Feb 2025: Milan 1-1 Feyenoord => aggregate (computed) Feyenoord 2-1 Milan. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250312-ucl-2024-25-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-03-12",
+    "effective": "2025-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250312-ucl-2024-25-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25, round of 16: 5 ties staged, 3 tie(s) with a British club skipped. 4 Mar 2025: Real Madrid 2-1 Atlético Madrid; 12 Mar 2025: Atlético Madrid 1-0 Real Madrid (a.e.t.; Real Madrid won 4-2 on penalties) => aggregate (computed) Real Madrid 2-2 Atlético Madrid || 5 Mar 2025: Benfica 0-1 Barcelona; 11 Mar 2025: Barcelona 3-1 Benfica => aggregate (computed) Benfica 1-4 Barcelona || 4 Mar 2025: Borussia Dortmund 1-1 Lille; 12 Mar 2025: Lille 1-2 Borussia Dortmund => aggregate (computed) Borussia Dortmund 3-2 Lille || 5 Mar 2025: Bayern Munich 3-0 Bayer Leverkusen; 11 Mar 2025: Bayer Leverkusen 0-2 Bayern Munich => aggregate (computed) Bayern Munich 5-0 Bayer Leverkusen || 5 Mar 2025: Feyenoord 0-2 Inter Milan; 11 Mar 2025: Inter Milan 2-1 Feyenoord => aggregate (computed) Feyenoord 1-4 Inter Milan. The page's round-of-16 summary lists the Liverpool-Paris Saint-Germain second leg as 1-0 to Liverpool but the match report as Liverpool 0-1 Paris Saint-Germain; that tie has an English club and is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250416-ucl-2024-25-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-04-16",
+    "effective": "2025-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250416-ucl-2024-25-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25, quarter-finals: 2 ties staged, 2 tie(s) with a British club skipped. 8 Apr 2025: Bayern Munich 1-2 Inter Milan; 16 Apr 2025: Inter Milan 2-2 Bayern Munich => aggregate (computed) Bayern Munich 3-4 Inter Milan || 9 Apr 2025: Barcelona 4-0 Borussia Dortmund; 15 Apr 2025: Borussia Dortmund 3-1 Barcelona => aggregate (computed) Barcelona 5-3 Borussia Dortmund. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250506-ucl-2024-25-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-06",
+    "effective": "2025-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250506-ucl-2024-25-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25, semi-finals: 1 ties staged, 1 tie(s) with a British club skipped. 30 Apr 2025: Barcelona 3-3 Inter Milan; 6 May 2025: Inter Milan 4-3 Barcelona (a.e.t.) => aggregate (computed) Barcelona 6-7 Inter Milan. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240601-ucl-2023-24-final-borussia-dortmund-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-01",
+    "effective": "2024-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240601-ucl-2023-24-final-borussia-dortmund-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: UEFA Champions League 2023-24 final: Borussia Dortmund 0-2 Real Madrid. 1 Jun 2024, kick-off 20:00 (UTC+1), Wembley Stadium, London, attendance 86,212, referee Slavko Vinčić (Slovenia); half-time score not given on the page. Goals: Dani Carvajal 74', Vinícius Júnior 83' (Real Madrid). Yellow cards: Nico Schlotterbeck 40', Marcel Sabitzer 43', Mats Hummels 79' (Dortmund), Vinícius Júnior 35' (Real Madrid). Man of the match: Dani Carvajal. Borussia Dortmund XI (manager Edin Terzić; captain Emre Can): Gregor Kobel, Julian Ryerson, Mats Hummels, Nico Schlotterbeck, Ian Maatsen, Emre Can, Marcel Sabitzer, Jadon Sancho, Julian Brandt, Karim Adeyemi, Niclas Füllkrug. Substitutes used: Marco Reus (72', for Karim Adeyemi), Donyell Malen (80', for Emre Can), Sébastien Haller (80', for Julian Brandt), Jamie Bynoe-Gittens (87', for Jadon Sancho). Named substitutes not used: Alexander Meyer, Marcel Lotka, Niklas Süle, Salih Özcan, Felix Nmecha, Marius Wolf, Kjell Wätjen, Youssoufa Moukoko. Real Madrid XI (manager Carlo Ancelotti; captain Nacho): Thibaut Courtois, Dani Carvajal, Antonio Rüdiger, Nacho, Ferland Mendy, Eduardo Camavinga, Federico Valverde, Toni Kroos, Jude Bellingham, Rodrygo, Vinícius Júnior. Substitutes used: Joselu (85', for Jude Bellingham), Luka Modrić (85', for Toni Kroos), Éder Militão (90', for Rodrygo), Lucas Vázquez (90+4', for Vinícius Júnior). Named substitutes not used: Andriy Lunin, Kepa Arrizabalaga, David Alaba, Fran García, Aurélien Tchouaméni, Dani Ceballos, Brahim Díaz, Arda Güler. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250531-ucl-2024-25-final-paris-saint-germain-inter-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-31",
+    "effective": "2025-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250531-ucl-2024-25-final-paris-saint-germain-inter-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: UEFA Champions League 2024-25 final: Paris Saint-Germain 5-0 Inter Milan. 31 May 2025, kick-off 21:00 (UTC+2), Allianz Arena, Munich, attendance 64,327, referee István Kovács (Romania); the page prints no half-time line (the first-half statistics are not used here). Goals (all PSG): Achraf Hakimi 12', Désiré Doué 20' and 63', Khvicha Kvaratskhelia 73', Senny Mayulu 86'. Yellow cards: Hakimi 90', Doué 65' (PSG); Nicola Zalewski 56', Simone Inzaghi (manager) 58', Marcus Thuram 69', Francesco Acerbi 71' (Inter). Man of the match: Désiré Doué. Paris Saint-Germain XI (manager Luis Enrique; captain Marquinhos): Gianluigi Donnarumma, Achraf Hakimi, Marquinhos, Willian Pacho, Nuno Mendes, João Neves, Vitinha, Fabián Ruiz, Désiré Doué, Ousmane Dembélé, Khvicha Kvaratskhelia. Substitutes used: Bradley Barcola (66', for Désiré Doué), Lucas Hernández (78', for Nuno Mendes), Gonçalo Ramos (84', for Khvicha Kvaratskhelia), Warren Zaïre-Emery (84', for João Neves), Senny Mayulu (84', for Fabián Ruiz). Named substitutes not used: Matvey Safonov, Arnau Tenas, Presnel Kimpembe, Lucas Beraldo, Lee Kang-in, Ibrahim Mbaye. Inter Milan XI (manager Simone Inzaghi; captain Lautaro Martínez): Yann Sommer, Benjamin Pavard, Francesco Acerbi, Alessandro Bastoni, Denzel Dumfries, Nicolò Barella, Hakan Çalhanoğlu, Henrikh Mkhitaryan, Federico Dimarco, Marcus Thuram, Lautaro Martínez. Substitutes used: Yann Bisseck (53', for Benjamin Pavard), Nicola Zalewski (53', for Federico Dimarco), Matteo Darmian (62', for Henrikh Mkhitaryan), Carlos Augusto (62', for Yann Bisseck), Kristjan Asllani (70', for Hakan Çalhanoğlu; the page's narrative gives 69'). Named substitutes not used: Raffaele Di Gennaro, Josep Martínez, Stefan de Vrij, Davide Frattesi, Piotr Zieliński, Marko Arnautović, Mehdi Taremi. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230531-europa-league-2022-23-final-sevilla-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-31",
+    "effective": "2023-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230531-europa-league-2022-23-final-sevilla-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: UEFA Europa League 2022-23 final: Sevilla 1-1 Roma after extra time; Sevilla won 4-1 on penalties. 31 May 2023, kick-off 21:00 (UTC+2), Puskás Aréna, Budapest, attendance 61,476, referee Anthony Taylor (England). Goals: Paulo Dybala 35' (Roma), Gianluca Mancini 55' (own goal, for Sevilla); no goals in extra time. Penalty shoot-out: Sevilla Lucas Ocampos scored, Erik Lamela scored, Ivan Rakitić scored, Gonzalo Montiel scored; Roma Bryan Cristante scored, Gianluca Mancini missed, Roger Ibañez missed. Cards as printed: Sevilla yellow Rafa Mir 36', Rakitić 65', Lamela 109', Ocampos 120+10', Joan Jordán 120', Montiel 120+4'; Roma yellow Matić 21', Pellegrini 45', Mancini 48', Cristante 65', Zeki Çelik 74', Zalewski 105', Karsdorp 120+10', manager José Mourinho 120'; no red card. Man of the match: Yassine Bounou. The page prints a booking for Sevilla's Rafa Mir (36') and Roma's Rick Karsdorp (120+10') although neither is in the XI or the substitutes list as read, and gives no half-time score line; nothing is inferred. Sevilla XI (manager José Luis Mendilibar; captain Jesús Navas): Yassine Bounou, Jesús Navas, Loïc Badé, Nemanja Gudelj, Alex Telles, Fernando, Ivan Rakitić, Lucas Ocampos, Óliver Torres, Bryan Gil, Youssef En-Nesyri. Substitutes used: Gonzalo Montiel (94'), Karim Rekik (95'), Suso (46'), Erik Lamela (46'), Marcão (120+8'), Joan Jordán (120+8'), Alejandro Gómez (120+8'); pairings not printed (off: Jesús Navas 94', Alex Telles 95', Óliver Torres 46', Bryan Gil 46', Nemanja Gudelj 120+8', Fernando 120+8'). Named substitutes not used: Marko Dmitrović, Alberto Flores, Tanguy Nianzou, Manu Bueno. Roma XI (manager José Mourinho; captain Lorenzo Pellegrini): Rui Patrício, Gianluca Mancini, Chris Smalling, Roger Ibañez, Zeki Çelik, Bryan Cristante, Nemanja Matić, Leonardo Spinazzola, Lorenzo Pellegrini, Paulo Dybala, Tammy Abraham. Substitutes used: Georginio Wijnaldum (68'), Andrea Belotti (74'), Nicola Zalewski (91'), Diego Llorente (106'), Stephan El Shaarawy (106'), Edoardo Bove (120'); pairings not printed (off: Paulo Dybala 68', Tammy Abraham 74', Zeki Çelik 91', Leonardo Spinazzola 106', Lorenzo Pellegrini 106', Nemanja Matić 120'). Named substitutes not used: Pietro Boer, Mile Svilar, Mady Camara, Cristian Volpato, Benjamin Tahirović. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240522-europa-league-2023-24-final-atalanta-bayer-leverkusen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-22",
+    "effective": "2024-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240522-europa-league-2023-24-final-atalanta-bayer-leverkusen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: UEFA Europa League 2023-24 final: Atalanta 3-0 Bayer Leverkusen. 22 May 2024, kick-off 20:00 (UTC+1), Aviva Stadium, Dublin, attendance 47,135, referee István Kovács (Romania); the page prints no half-time line. Goals (all Atalanta): Ademola Lookman 12', 26', 75'. Yellow cards: Berat Djimsiti 22', Gianluca Scamacca 35', Davide Zappacosta 60', Teun Koopmeiners 70' (Atalanta); Florian Wirtz 35', Edmond Tapsoba 67', Andrich 73' (Leverkusen). Man of the match: Ademola Lookman. Atalanta XI (manager Gian Piero Gasperini; captain Berat Djimsiti): Juan Musso, Berat Djimsiti, Isak Hien, Sead Kolašinac, Davide Zappacosta, Éderson, Teun Koopmeiners, Matteo Ruggeri, Charles De Ketelaere, Gianluca Scamacca, Ademola Lookman. Substitutes used: Scalvini (46', for Kolašinac), Pašalić (57', for De Ketelaere), Hateboer (84'), Touré (84'), Tolói (90+1', for Ruggeri); the page does not pair the two 84' substitutes (Zappacosta and Scamacca went off at 84'). Named substitutes not used: Carnesecchi, Rossi, Holm, de Roon, Bakker, Adopo, Miranchuk. Bayer Leverkusen XI (manager Xabi Alonso; captain Jonathan Tah): Matěj Kovář, Josip Stanišić, Jonathan Tah, Edmond Tapsoba, Piero Hincapié, Jeremie Frimpong, Granit Xhaka, Exequiel Palacios, Álex Grimaldo, Florian Wirtz, Amine Adli. Substitutes used: Boniface (46', for Stanišić), Hložek (68'), Andrich (68'), Tella (81'), Schick (81'); the page does not pair the 68' pair (Palacios and Grimaldo went off) or the 81' pair (Frimpong and Wirtz went off). Named substitutes not used: Hradecký, Lomb, Kossounou, Arthur, Hofmann, Puerta, Iglesias. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240529-conference-league-2023-24-final-olympiacos-fiorentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-29",
+    "effective": "2024-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240529-conference-league-2023-24-final-olympiacos-fiorentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: UEFA Europa Conference League 2023-24 final: Olympiacos 1-0 Fiorentina after extra time. 29 May 2024, kick-off 22:00 (UTC+3), Agia Sophia Stadium, Athens, attendance 26,842, referee Artur Soares Dias (Portugal); the page prints no half-time line. Goal: Ayoub El Kaabi 116' (Olympiacos). Yellow cards: Daniel Podence 28', Stevan Jovetić 94', Alexandros Paschalakis 95' (unused substitute), Ayoub El Kaabi 117' (Olympiacos); Lucas Martínez Quarta 42', Christian Kouamé 79', Cristiano Biraghi 99' (Fiorentina). Man of the match: Ayoub El Kaabi. Olympiacos XI (manager José Luis Mendilibar; captain Kostas Fortounis): Konstantinos Tzolakis, Rodinei, Panagiotis Retsos, David Carmo, Francisco Ortega, Santiago Hezze, Vicente Iborra, Daniel Podence, Chiquinho, Kostas Fortounis, Ayoub El Kaabi. Substitutes used: Quini (91', for Francisco Ortega), André Horta (77', for Chiquinho), Stevan Jovetić (73', for Kostas Fortounis), Georgios Masouras (106', for Daniel Podence), Youssef El-Arabi (120+2', for Ayoub El Kaabi). Named substitutes not used: Alexandros Paschalakis, Athanasios Papadoudis, Omar Richards, Apostolopoulos, Andreas Ntoi, Sotiris Alexandropoulos, João Carvalho. Fiorentina XI (manager Vincenzo Italiano; captain Cristiano Biraghi): Pietro Terracciano, Dodô, Nikola Milenković, Lucas Martínez Quarta, Cristiano Biraghi, Arthur, Rolando Mandragora, Nicolás González, Giacomo Bonaventura, Christian Kouamé, Andrea Belotti. Substitutes used: M'Bala Nzola (59', for Andrea Belotti), Alfred Duncan (74', for Arthur), Antonín Barák (82', for Giacomo Bonaventura), Jonathan Ikoné (82', for Christian Kouamé), Luca Ranieri (106', for Cristiano Biraghi), Lucas Beltrán (106', for Nicolás González). Named substitutes not used: Oliver Christensen, Davide Faraoni, Michael Kayode, Fabiano Parisi, Maxime Lopez, Gino Infantino. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220810-super-cup-2022-real-madrid-eintracht-frankfurt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-08-10",
+    "effective": "2022-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220810-super-cup-2022-real-madrid-eintracht-frankfurt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: UEFA Super Cup 2022: Real Madrid 2-0 Eintracht Frankfurt. 10 Aug 2022, kick-off 22:00 (UTC+3), Olympic Stadium, Helsinki, attendance 31,042, referee Michael Oliver (England); the page prints no half-time line. Goals: David Alaba 37', Karim Benzema 65' (Real Madrid). Yellow card: Lucas Alario 90+2' (Frankfurt); no red card. Man of the match: Casemiro. Real Madrid XI (manager Carlo Ancelotti; captain Karim Benzema): Thibaut Courtois, Dani Carvajal, Éder Militão, David Alaba, Ferland Mendy, Luka Modrić, Casemiro, Toni Kroos, Federico Valverde, Karim Benzema, Vinícius Júnior. Substitutes used: Rodrygo (67', for Luka Modrić), Eduardo Camavinga (76', for Federico Valverde), Antonio Rüdiger (85'), Aurélien Tchouaméni (85'), Dani Ceballos (85'); the three 85' substitutes are not paired on the page (Carvajal, Kroos and Vinícius Júnior went off at 85'). Named substitutes not used: Andriy Lunin, Jesús Vallejo, Nacho, Lucas Vázquez, Eden Hazard, Marco Asensio, Mariano. Eintracht Frankfurt XI (manager Oliver Glasner; captain Sebastian Rode): Kevin Trapp, Almamy Touré, Tuta, Evan Ndicka, Ansgar Knauff, Djibril Sow, Sebastian Rode, Christopher Lenz, Daichi Kamada, Rafael Santos Borré, Jesper Lindstrøm. Substitutes used: Mario Götze (58'), Randal Kolo Muani (58'), Lucas Alario (70'); pairings not printed (off: Sebastian Rode 58', Jesper Lindstrøm 58', Almamy Touré 70'). Named substitutes not used: Jens Grahl, Diant Ramaj, Hrvoje Smolčić, Timothy Chandler, Kristijan Jakić, Makoto Hasebe, Faride Alidou, Jens Petter Hauge. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240814-super-cup-2024-real-madrid-atalanta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-08-14",
+    "effective": "2024-08-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240814-super-cup-2024-real-madrid-atalanta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: UEFA Super Cup 2024: Real Madrid 2-0 Atalanta. 14 Aug 2024, kick-off 21:00 (UTC+2), Stadion Narodowy, Warsaw, attendance 56,042, referee Sandro Schärer (Switzerland), half-time 0-0. Goals: Federico Valverde 59', Kylian Mbappé 68' (Real Madrid). Yellow cards: Jude Bellingham 35', Vinícius Júnior 42' (Real Madrid); Éderson 9', Berat Djimsiti 64' (Atalanta). Man of the match: Jude Bellingham. Real Madrid XI (manager Carlo Ancelotti; captain Dani Carvajal): Thibaut Courtois, Dani Carvajal, Éder Militão, Antonio Rüdiger, Ferland Mendy, Federico Valverde, Aurélien Tchouaméni, Rodrygo, Jude Bellingham, Vinícius Júnior, Kylian Mbappé. Substitutes used: Luka Modrić (76', for Rodrygo), Brahim Díaz (83', for Kylian Mbappé), Lucas Vázquez (88'), Arda Güler (88'), Dani Ceballos (88'); the three 88' substitutes are not paired on the page (Carvajal, Bellingham and Vinícius Júnior went off at 88'). Named substitutes not used: Andriy Lunin, Fran González, Jesús Vallejo, Fran García, Jacobo Ramón, Eduardo Camavinga, Endrick. Atalanta XI (manager Gian Piero Gasperini; captain Marten de Roon): Juan Musso, Berat Djimsiti, Isak Hien, Sead Kolašinac, Davide Zappacosta, Marten de Roon, Éderson, Matteo Ruggeri, Mario Pašalić, Charles De Ketelaere, Ademola Lookman. Substitutes used: Ben Godfrey (62'), Mateo Retegui (62'), Mitchel Bakker (71', for Sead Kolašinac), Marco Palestra (90'), Alberto Manzoni (90'); the 62' and 90' pairs are not paired on the page (Zappacosta and De Ketelaere off at 62', Hien and Pašalić off at 90'). Named substitutes not used: Marco Carnesecchi, Francesco Rossi, Pietro Comi, Pietro Tornaghi, Ibrahim Sulemana, Federico Cassa, Dominic Vavassori. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230618-nations-league-2023-final-croatia-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-18",
+    "effective": "2023-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230618-nations-league-2023-final-croatia-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: UEFA Nations League 2022-23 final: Croatia 0-0 Spain after extra time; Spain won 5-4 on penalties. 18 Jun 2023, kick-off 20:45 (UTC+2), De Kuip, Rotterdam, attendance 41,110, referee Felix Zwayer (Germany); no goals in 90 minutes or extra time; the page prints no half-time line. Penalty shoot-out: Croatia Vlašić scored, Brozović scored, Modrić scored, Majer missed, Perišić scored, Petković missed; Spain Joselu scored, Rodri scored, Merino scored, Asensio scored, Laporte missed, Carvajal scored. Yellow cards: Petković 90+2' (Croatia); Gavi 81', Nacho 96', Rodri 97' (Spain). Man of the match: Marcelo Brozović. The page lists no unused substitutes. Croatia XI (manager Zlatko Dalić; captain Luka Modrić): Dominik Livaković, Josip Juranović, Josip Šutalo, Martin Erlić, Ivan Perišić, Marcelo Brozović, Luka Modrić, Mateo Kovačić, Mario Pašalić, Luka Ivanušec, Andrej Kramarić. Substitutes used: Bruno Petković (61', for Mario Pašalić), Nikola Vlašić (78', for Luka Ivanušec), Lovro Majer (90+1', for Andrej Kramarić), Josip Stanišić (112', for Josip Juranović). Spain XI (manager Luis de la Fuente; captain Jordi Alba): Unai Simón, Jesús Navas, Robin Le Normand, Aymeric Laporte, Jordi Alba, Rodri, Fabián Ruiz, Marco Asensio, Gavi, Yéremy Pino, Álvaro Morata. Substitutes used: Ansu Fati (66'), Joselu (66'), Mikel Merino (78', for Fabián Ruiz), Nacho (78', for Robin Le Normand), Dani Olmo (87', for Gavi), Dani Carvajal (97', for Jesús Navas); the 66' pair is not paired on the page (Pino and Morata went off). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250608-nations-league-2024-25-final-portugal-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-08",
+    "effective": "2025-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250608-nations-league-2024-25-final-portugal-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: UEFA Nations League 2024-25 final: Portugal 2-2 Spain after extra time; Portugal won 5-3 on penalties. 8 Jun 2025, kick-off 21:00 (UTC+2), Allianz Arena (Munich Football Arena), Munich, attendance 65,852, referee Sandro Schärer (Switzerland); the page prints no half-time line; no goals in extra time. Goals: Martín Zubimendi 21', Mikel Oyarzabal 45' (Spain); Nuno Mendes 26', Cristiano Ronaldo 61' (Portugal). Penalty shoot-out: Portugal Gonçalo Ramos, Vitinha, Bruno Fernandes, Nuno Mendes, Rúben Neves all scored; Spain Mikel Merino, Álex Baena, Isco scored, Álvaro Morata missed (saved by Diogo Costa). Cards: Portugal Gonçalo Inácio 19', Pedro Neto 82', Nuno Mendes 100'; Spain Fabián Ruiz 33', Robin Le Normand 90+1', Álex Baena 100', Pedro Porro 110'. Man of the match: Nuno Mendes. The page lists only the substitutes who came on. Portugal XI (manager Roberto Martínez; captain Cristiano Ronaldo): Diogo Costa, João Neves, Rúben Dias, Gonçalo Inácio, Nuno Mendes, Bernardo Silva, Vitinha, Pedro Neto, Bruno Fernandes, Francisco Conceição, Cristiano Ronaldo. Substitutes used: Nélson Semedo (46'), Rúben Neves (46'), Renato Veiga (74'), Rafael Leão (74'), Gonçalo Ramos (88'), Diogo Jota (106'); pairings: the 46' pair for João Neves and Francisco Conceição, the 74' pair for Gonçalo Inácio and Bernardo Silva, Gonçalo Ramos for Cristiano Ronaldo (88'), Diogo Jota for Pedro Neto (106'), as printed without the order within each pair. Spain XI (manager Luis de la Fuente; captain Unai Simón): Unai Simón, Óscar Mingueza, Robin Le Normand, Dean Huijsen, Marc Cucurella, Pedri, Martín Zubimendi, Fabián Ruiz, Lamine Yamal, Mikel Oyarzabal, Nico Williams. Substitutes used: Isco (75'), Mikel Merino (75'), Pedro Porro (92'), Álex Baena (92'), Yéremy Pino (106', for Lamine Yamal), Álvaro Morata (111', for Mikel Oyarzabal); the 75' pair is not paired on the page (Pedri and Fabián Ruiz went off), nor the 92' pair (Mingueza and Nico Williams went off). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  }
+]
