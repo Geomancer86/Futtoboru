@@ -1,4 +1,4 @@
-# Research 1889-90 (HIST-01, D42)
+﻿# Research 1889-90 (HIST-01, D42)
 
 Staged in this folder; `python tools/data/validate_staging.py` passes (0 errors). Era truth over volume: a thin squad
 beats a guessed one.
@@ -88,3 +88,17 @@ Remaining gaps and flags:
   conflicts); Jim Smith (Wednesday goalkeeper) is `jim-smith-1863`, real surname Clarke; Woolhouse is in the Cup final XI
   though his Wikipedia career table starts 1891.
 - Everton (20), West Brom (20), Burnley (21) and Small Heath (22) count the placeholders, so they overstate the real squad.
+
+## RS-89 (gap fill, 2026-12-02)
+Reference data: `docs/data/results_1889-90.csv` (132 League rows, table recomputed equal to the published one),
+`docs/data/facup_1889-90.csv` (152 rows: 4 qualifying rounds + proper rounds; entry/exemptions) and
+`docs/data/RESULTS_1889-90.md` (cup entry, exempt clubs, 1889 and 1890 League meetings with the 1889 votes).
+Squads: Accrington 3 -> 13 men (core ids reused for 9, 1 new man `thomas-pendergast-1870`, unverified, Wikipedia),
+Derby County +3 (all core ids), Sunderland Albion +1 (Bob Brand). Every man sourced on a Wikipedia player page, birth data
+as there; core birth years left alone where Wikipedia differs (Arthur Wilkinson 1865/1868, Jonathan Wilkinson 1864/Q2 1859).
+Gaps left (no source reached; 11v11 and footballfacts squad pages are 403/empty): Darwen and Long Eaton Rangers (no
+named man for 1889-90), Bootle (2), Birmingham St George's (2), Bolton (7) and Wolves (8) squads, Derby and Accrington
+full squads (Joyce's Players' Records needed). Named but not staged (no birth data): Sawers, McKechnie, Bob Roberts
+(Sunderland Albion). League meeting dates, attendances other than Burnley's, cup scratchings and
+semi-final venues unknown. Cup clubs without a staged club record (proposed slugs in the CSV): most qualifying-round
+clubs; promotion of those is for the PACK lane.
