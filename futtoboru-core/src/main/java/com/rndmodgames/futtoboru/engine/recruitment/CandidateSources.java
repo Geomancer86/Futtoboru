@@ -76,6 +76,8 @@ public final class CandidateSources {
     static final double AGENT_A_WEEK = 0.05;
     /** an AI club places an advert on a close-season Monday (placeholder) */
     static final double AI_ADVERT_A_WEEK = 0.06;
+    /** AIP-02: an AI club short of men worth an offer advertises at most this often (days, placeholder D30) */
+    static final int AI_ADVERT_EVERY_DAYS = 28;
     /** an AI club pays an agent when this many fees are in its balance, half the time (placeholders) */
     static final int AI_AGENT_FEES_IN_HAND = 10;
     static final double AI_AGENT_PAYS = 0.5;
@@ -354,6 +356,16 @@ public final class CandidateSources {
         if (rng.nextDouble() >= AI_ADVERT_A_WEEK) {
             return;
         }
+        Newspaper paper = aiPaper(club, now, rng);
+        if (paper == null) {
+            return;
+        }
+        List<String> lines = wantedLines();
+        placeAdvert(game, club, paper.dataId(), lines.get(rng.nextInt(lines.size())), now, root);
+    }
+
+    /** a paper of the club's region founded by then, else any; null when there is none */
+    private static Newspaper aiPaper(Club club, LocalDateTime now, RandomSource rng) {
         PoolRegion own = CandidatePools.regionOf(club);
         List<Newspaper> papers = new ArrayList<>();
         for (Newspaper n : newspapers(now)) {
@@ -364,12 +376,33 @@ public final class CandidateSources {
         if (papers.isEmpty()) {
             papers.addAll(newspapers(now));
         }
-        if (papers.isEmpty()) {
-            return;
+        return papers.isEmpty() ? null : papers.get(rng.nextInt(papers.size()));
+    }
+
+    /**
+     * AIP-02: an AI club with no man on its list worth an offer advertises for one at any time of year, as the
+     * player's secretary can: for {@code line} (null: any man), at most once in {@link #AI_ADVERT_EVERY_DAYS} days, if
+     * it has the paper's price in hand (not on the bank's facility, unlike {@link #placeAdvert}'s own check).
+     *
+     * @return the advert, or null when none was placed
+     */
+    static Advert aiAdvertFor(SaveGame game, Club club, Position.Line line, LocalDateTime now, RandomSource root) {
+        if (game == null || club == null || club.getId() == null || now == null || data() == null) {
+            return null;
         }
-        Newspaper paper = papers.get(rng.nextInt(papers.size()));
-        List<String> lines = wantedLines();
-        placeAdvert(game, club, paper.dataId(), lines.get(rng.nextInt(lines.size())), now, root);
+        for (Advert a : game.getAdverts()) {
+            if (club.getId().equals(a.getClub()) && a.getPlaced() != null
+                    && a.getPlaced().plusDays(AI_ADVERT_EVERY_DAYS).isAfter(now)) {
+                return null;
+            }
+        }
+        Newspaper paper = aiPaper(club, now, root.fork("recruit:src:ai-advert-for:" + clubKey(club) + ":"
+                + now.toLocalDate()));
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        if (paper == null || balance.compareTo(Shortlists.pounds(paper.costPence())) < 0) {
+            return null;
+        }
+        return placeAdvert(game, club, paper.dataId(), line == null ? Advert.ANY : line.name(), now, root);
     }
 
     // --------------------------------------------------------------------------------------------- 3. tips

@@ -594057,343 +594057,1561 @@
     "notes": "R-354: Segunda División de Venezuela 2025 (Liga FUTVE 2): champions Trujillanos (second title), runners-up Titanes; the infobox prints '28 de marzo' to '16 de noviembre' with no year (event dated to that end by the page title's year, month certainty). Promoted to the Primera División as printed: Yaracuyanos (1st) and Anzoátegui (2nd); the year of that promotion table is not stated. Relegated from the Primera División: Angostura F.C. and Inter de Barinas (per the page's table of descended clubs). 16 clubs in two geographic groups of eight, top four of each to quarter-finals, semi-finals and a final; the page also says the two short-tournament winners meet in a two-legged 'Final Absoluta'. No points deduction printed. Knockouts as printed (ida, vuelta): quarter-finals Dynamo Puerto 1-0 Marítimo de La Guaira (10 Oct), Marítimo 1-1 Dynamo Puerto (18 Oct); Real Frontera 0-1 Trujillanos (11 Oct), Trujillanos 0-0 Real Frontera (19 Oct); Aragua 0-0 Deportivo Miranda (12 Oct), Deportivo Miranda 2-1 Aragua (19 Oct); Titanes 1-0 Barquisimeto (12 Oct), Barquisimeto 2-1 Titanes (18 Oct). Semi-finals: Dynamo Puerto 0-1 Trujillanos (25 Oct), Trujillanos 3-0 Dynamo Puerto (2 Nov; 4-0 on aggregate); Titanes 3-0 Deportivo Miranda (26 Oct), Deportivo Miranda 2-2 Titanes (2 Nov; 2-5). The final section of the page is empty: no date, venue or score of the final (or Final Absoluta) is printed; the champion is taken from the infobox/historical table. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). Two printed rows fail the checks and are left as printed: Angostura 5-7-16 gives 22 points, printed 27; Real Frontera 28 played but 11-5-2 (printed) gives 18 (the 38 points agree with 11 wins and 5 draws, so the printed 2 losses may be 12; not inferred). Other rows hold. Grupo Oriental (club W-D-L GF-GA Pts, 28 matches each): 1 Deportivo Miranda 14-12-2 43-23 54; 2 Marítimo 13-9-6 54-25 48; 3 Dynamo Puerto 13-8-7 33-21 47; 4 Aragua 8-11-9 23-19 35; 5 Bolívar 8-10-10 23-36 34; 6 Mineros de Guayana 7-11-10 25-32 32; 7 Monagas B 8-4-16 33-53 28; 8 Angostura 5-7-16 25-50 27. Grupo Occidental: 1 Trujillanos 16-8-4 33-15 56; 2 Barquisimeto 14-8-6 40-23 50; 3 Titanes 12-7-9 42-33 43; 4 Real Frontera 11-5-2 42-42 38; 5 Atlético El Vigía 11-4-13 35-32 37; 6 Héroes de Falcón 8-8-12 33-42 32; 7 Academia Puerto Cabello B 6-8-14 23-39 26; 8 Ureña 5-10-13 28-50 25. Page prints 'Monagas \"B\"' and 'Academia Puerto Cabello \"B\"' (reserve sides), staged without quotes. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
   },
   {
-    "id": "press-1889-alliance-founding-ballot",
+    "id": "press-20250918-ucl-2025-26-league-phase-matchday-1",
     "kind": "authority",
     "authority": "press",
-    "announced": "1889-05-01",
-    "effective": "1889-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.press-1889-alliance-founding-ballot",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance",
-      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
-    ],
-    "notes": "Founding ballot, May 1889. Nine founder clubs agreed to form the league (which nine is not printed); Crewe Alexandra, Nottingham Forest and Walsall Town Swifts were elected by ballot for the last places over Long Eaton Rangers, Halliwell and Witton; Sunderland Albion missed the meeting and was assumed not to be playing; Long Eaton Rangers and Witton tied and chairman Harry Mitchell (Birmingham St George's) gave his casting vote to Long Eaton; Albion still played. The Wikipedia text is internally uneven about Long Eaton (unsuccessful vs given a place). Meeting place: Midland Hotel, Derby (Wikipedia Football_Alliance) but the1888letter names the Douglas Hotel, Manchester for the post-Combination meeting: unresolved. Exact date not found (placeholder 1 May 1889). Contemporary press cited by Wikipedia but not read: Derby Daily Telegraph 10 May 1889 \"A Rival Football League\"; Nottinghamshire Guardian 18 May 1889; Sheffield Independent 29 May 1889 \"The Football Alliance\"; Sheffield & Rotherham Independent 14 May 1889 p. 8 \"Cricket & Football Notes\". President: John Holmes (also president of The Wednesday)."
-  },
-  {
-    "id": "press-1889-alliance-albion-points-award",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1889-09-01",
-    "effective": "1889-09-01",
-    "dateCertainty": "season",
-    "effects": [],
-    "message": {
-      "key": "era.press-1889-alliance-albion-points-award",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
-      "https://rsssf.org/tablese/engfootalliancehist.html"
-    ],
-    "notes": "1889-90: Birmingham St George's beat Sunderland Albion 5-3 but the Alliance ruled the referee improperly appointed and ordered a replay; St George's refused and the two points went to Albion (28 pts, 21 played each). Match date not found."
-  },
-  {
-    "id": "press-1890-alliance-reelection-seven-applied",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1890-05-01",
-    "effective": "1890-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.press-1890-alliance-reelection-seven-applied",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
-    ],
-    "notes": "End of 1889-90: the bottom four (Walsall Town Swifts, Small Heath, Long Eaton Rangers, Nottingham Forest) sought re-election and could not vote; seven clubs applied; Stoke (out of the League) was admitted and the other three were re-elected; Long Eaton went to the Midland League. Meeting date not found. Existing press-1890-alliance-stoke-joins covers Stoke. Same spring the League refused five Alliance applicants (Bootle, Darwen, Grimsby, Newton Heath, Sunderland Albion): https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League."
-  },
-  {
-    "id": "press-1890-alliance-forest-points-deducted",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1890-09-01",
-    "effective": "1890-09-01",
-    "dateCertainty": "season",
-    "effects": [],
-    "message": {
-      "key": "era.press-1890-alliance-forest-points-deducted",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance"
-    ],
-    "notes": "1890-91: Nottingham Forest lost two points for fielding an unregistered player (25 to 23). Date not found."
-  },
-  {
-    "id": "press-1891-alliance-elects-ardwick-burton-lincoln",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1891-05-01",
-    "effective": "1891-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.press-1891-alliance-elects-ardwick-burton-lincoln",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-    ],
-    "notes": "End of 1890-91: with Stoke and Darwen elected to the League and Sunderland Albion gone, the bottom four were re-elected and eight clubs applied for three places; Ardwick, Burton Swifts and Lincoln City were elected, Lincoln by one vote over Sheffield United. Meeting date and the other vote totals not found."
-  },
-  {
-    "id": "press-1891-sunderland-albion-leave-alliance",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1891-05-01",
-    "effective": "1891-09-01",
-    "dateCertainty": "month",
-    "effects": [],
-    "message": {
-      "key": "era.press-1891-sunderland-albion-leave-alliance",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
-      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
-    ],
-    "notes": "Sunderland Albion left the Alliance for the Northern League after 1890-91. Reason: the Alliance wanted half the visitors' train fares paid (Wikipedia Football_Alliance) or 75% with a 50% offer refused (Wikipedia Sunderland_Albion_F.C.): the two pages differ. The club wound up in May 1892 for want of a 500 pound guarantee."
-  },
-  {
-    "id": "press-1891-alliance-grimsby-st-georges-points-deducted",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1891-09-01",
-    "effective": "1891-09-01",
-    "dateCertainty": "season",
-    "effects": [],
-    "message": {
-      "key": "era.press-1891-alliance-grimsby-st-georges-points-deducted",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
-    ],
-    "notes": "1891-92: Grimsby Town and Birmingham St George's each lost two points for fielding ineligible players (Grimsby 18 to 16, St George's 13 to 11). Date not found. St George's did not apply to the League and was wound up in debt."
-  },
-  {
-    "id": "press-1890-alliance-stoke-friendly-fine",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1890-09-01",
-    "effective": "1891-05-01",
-    "dateCertainty": "season",
-    "effects": [],
-    "message": {
-      "key": "era.press-1890-alliance-stoke-friendly-fine",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance"
-    ],
-    "notes": "Stoke arranged a friendly with Notts County on the date of an Alliance match at Nottingham Forest; the Alliance fined Stoke 10 pounds, Stoke refused to pay and was threatened with expulsion. Date and outcome not found (the Wikipedia text gives no date; 1890-91 is the one Alliance season Stoke played, so the season is placed there)."
-  },
-  {
-    "id": "league-1892-alliance-second-division-resolved",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1892-03-23",
-    "effective": "1892-03-23",
+    "announced": "2025-09-18",
+    "effective": "2025-09-18",
     "dateCertainty": "day",
     "scope": {
-      "competitions": [
-        "football-league"
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
       ]
     },
     "effects": [],
     "message": {
-      "key": "era.league-1892-alliance-second-division-resolved",
+      "key": "era.press-20250918-ucl-2025-26-league-phase-matchday-1",
       "newsOnly": true
     },
     "confidence": "unverified",
     "sources": [
-      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
     ],
-    "notes": "League meeting in Birmingham, 23 March 1892: 'it was resolved that the Alliance would form the new Second Division for the next season' (Dave Twydell, quoted by the1888letter; Twydell's book not read). Proposer and vote not found. A decision in principle: the clubs themselves were still elected at the May annual meeting (league-1892-first-division-sixteen)."
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 1 of 8 (16 Sep 2025 to 18 Sep 2025), 18 matches as printed on the match boxes of the league phase page: Athletic Bilbao 0-2 Arsenal (16 Sep 2025, San Mamés, Bilbao, attendance 51,059; goals Arsenal: Martinelli 72; Trossard 87); PSV Eindhoven 1-3 Union Saint-Gilloise (16 Sep 2025, Philips Stadion, Eindhoven, attendance 35,000; goals PSV Eindhoven: Van Bommel 90 / Union Saint-Gilloise: David 9 (pen.); Ait El Hadj 39; Mac Allister 81); Juventus 4-4 Borussia Dortmund (16 Sep 2025, Juventus Stadium, Turin, attendance 41,497; goals Juventus: Yıldız 63; Vlahović 67, 90+4; Kelly 90+6 / Borussia Dortmund: Adeyemi 52; Nmecha 65; Couto 74; Bensebaini 86 (pen.)); Real Madrid 2-1 Marseille (16 Sep 2025, Bernabéu (stadium), Madrid, attendance 74,610; goals Real Madrid: Mbappé 29 (pen.), 81 (pen.) / Marseille: Weah 22); Benfica 2-3 Qarabağ (16 Sep 2025, Estádio da Luz, Lisbon, attendance 53,257; goals Benfica: Barrenechea 6; Pavlidis 16 / Qarabağ: Andrade 30; Durán 48; Kashchuk 86); Tottenham Hotspur 1-0 Villarreal (16 Sep 2025, Tottenham Hotspur Stadium, London, attendance 54,755; goals Tottenham Hotspur: Luiz Júnior 4 (o.g.)); Olympiacos 0-0 Pafos (17 Sep 2025, Karaiskakis Stadium, Piraeus, attendance 32,050; no goals); Slavia Prague 2-2 Bodø/Glimt (17 Sep 2025, Fortuna Arena, Prague, attendance 18,922; goals Slavia Prague: Mbodji 23, 74 / Bodø/Glimt: Bassi 78; Fet 90); Ajax 0-2 Inter Milan (17 Sep 2025, Johan Cruyff Arena, Amsterdam, attendance 52,288; goals Inter Milan: Thuram 42, 47); Bayern Munich 3-1 Chelsea (17 Sep 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Chalobah 20 (o.g.); Kane 27 (pen.), 63 / Chelsea: Palmer 29); Liverpool 3-2 Atlético Madrid (17 Sep 2025, Anfield, Liverpool, attendance 59,507; goals Liverpool: Robertson 4; Salah 6; Van Dijk 90+2 / Atlético Madrid: Llorente 45+3, 81); Paris Saint-Germain 4-0 Atalanta (17 Sep 2025, Parc des Princes, Paris, attendance 47,151; goals Paris Saint-Germain: Marquinhos 3; Kvaratskhelia 39; Mendes 51; Ramos 90+1); Club Brugge 4-1 Monaco (18 Sep 2025, Jan Breydel Stadium, Bruges, attendance 25,007; goals Club Brugge: Tresoldi 32; Onyedika 39; Vanaken 42; Diakhon 75 / Monaco: Fati 90+1); Copenhagen 2-2 Bayer Leverkusen (18 Sep 2025, Parken Stadium, Copenhagen, attendance 34,504; goals Copenhagen: Larsson 9; Robert 87 / Bayer Leverkusen: Grimaldo 82; Hatzidiakos 90+1 (o.g.)); Eintracht Frankfurt 5-1 Galatasaray (18 Sep 2025, Waldstadion, Frankfurt, attendance 58,700; goals Eintracht Frankfurt: Sánchez 37 (o.g.); Uzun 45+2; Singo 45+4 (o.g.); Burkardt 66; Knauff 75 / Galatasaray: Akgün 8); Manchester City 2-0 Napoli (18 Sep 2025, City of Manchester Stadium, Manchester, attendance 49,531; goals Manchester City: Haaland 56; Doku 65); Newcastle United 1-2 Barcelona (18 Sep 2025, St James' Park, Newcastle upon Tyne, attendance 52,084; goals Newcastle United: Gordon 90 / Barcelona: Rashford 58, 67); Sporting CP 4-1 Kairat (18 Sep 2025, Estádio José Alvalade, Lisbon, attendance 38,696; goals Sporting CP: Trincão 44, 65; Alisson 67; Quenda 68 / Kairat: Edmilson 86). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
   },
   {
-    "id": "league-1892-first-division-sixteen",
+    "id": "press-20251001-ucl-2025-26-league-phase-matchday-2",
     "kind": "authority",
-    "authority": "football-league",
-    "announced": "1892-05-13",
-    "effective": "1892-09-01",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.topDivisionClubs",
-        "op": "set",
-        "value": 16
-      }
-    ],
-    "message": {
-      "key": "era.league-1892-first-division-sixteen"
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_Alliance",
-      "https://www.stevesfootballstats.uk/football_league_history.html",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
-    ],
-    "notes": "The 1892 annual meeting enlarged the League (from 1892-93 the First Division) from 14 to 16 clubs and formed a Second Division of 12 (Steve's Football Stats: 'it was agreed to have a 16-club First Division and a 12-strong Second Division'). Day: the meeting was reported by the Sheffield Independent of Saturday 14 May 1892 p. 7 'The Football League' (cited by Wikipedia Football_Alliance, not read) and playupliverpool files its Field Sports item under 13 May 1892, so Friday 13 May 1892 is inferred, certainty month. Place not found. The Second Division size (12) and test matches need baseline params that core lacks (league.secondDivisionClubs, league.testMatchPairs: see proposed/league_1892_reference.json); core league-1892-second-division already sets league.divisions 2 and league.promotion TEST_MATCHES."
-  },
-  {
-    "id": "league-1892-wba-excused-reelection",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1892-05-13",
-    "effective": "1892-05-13",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1892-wba-excused-reelection",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
-    ],
-    "notes": "West Bromwich Albion finished in the bottom four of 1891-92 but were excused re-election as FA Cup holders, so three clubs retired (Accrington, Stoke, Darwen) and five First Division places were filled at the vote (3 retiring + 2 new). Reference only (D17): in the game the exemption is a rule (LEAGUE_1892.md), never this outcome."
-  },
-  {
-    "id": "league-1893-first-test-matches",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1893-04-22",
-    "effective": "1893-04-22",
+    "authority": "press",
+    "announced": "2025-10-01",
+    "effective": "2025-10-01",
     "dateCertainty": "day",
     "scope": {
-      "competitions": [
-        "football-league"
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
       ]
     },
     "effects": [],
     "message": {
-      "key": "era.league-1893-first-test-matches",
+      "key": "era.press-20251001-ucl-2025-26-league-phase-matchday-2",
       "newsOnly": true
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_test_matches",
-      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
     ],
-    "notes": "First test matches, 22 April 1893, one-off games on neutral grounds between the bottom three of the First Division and the top three of the Second: Small Heath 1-1 Newton Heath (Victoria Ground; replay 27 Apr at Olive Grove, Newton Heath 5-2), Darwen 3-2 Notts County (Hyde Road), Sheffield United 1-0 Accrington (Castle Ground per the season page, Trent Bridge per the test-match pages). Winners 'considered for election' to the First Division (Wikipedia test matches page, no inline citation) or 'politely invited' (the1888letter). Darwen and Sheffield United went up, Notts County down; Accrington resigned from the League. Who proposed the system and when: not found. Same rule to 1895; a four-club mini league 1896-98; ended 1898. Reference outcomes are never read by play (D17)."
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 2 of 8 (30 Sep 2025 to 1 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Atalanta 2-1 Club Brugge (30 Sep 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 21,950; goals Atalanta: Samardžić 74 (pen.); Pašalić 87 / Club Brugge: Tzolis 38); Kairat 0-5 Real Madrid (30 Sep 2025, Central Stadium, Almaty, attendance 22,788; goals Real Madrid: Mbappé 25 (pen.), 52, 73; Camavinga 83; Brahim 90+3); Atlético Madrid 5-1 Eintracht Frankfurt (30 Sep 2025, Metropolitano Stadium, Madrid, attendance 59,401; goals Atlético Madrid: Raspadori 4; Le Normand 33; Griezmann 45+1; Simeone 70; Alvarez 82 (pen.) / Eintracht Frankfurt: Burkardt 57); Chelsea 1-0 Benfica (30 Sep 2025, Stamford Bridge, London, attendance 38,636; goals Chelsea: Ríos 18 (o.g.)); Inter Milan 3-0 Slavia Prague (30 Sep 2025, San Siro, Milan, attendance 62,317; goals Inter Milan: L. Martínez 30, 65; Dumfries 34); Bodø/Glimt 2-2 Tottenham Hotspur (30 Sep 2025, Aspmyra Stadion, Bodø, attendance 7,988; goals Bodø/Glimt: Hauge 53, 66 / Tottenham Hotspur: Van de Ven 68; Gundersen 89 (o.g.)); Galatasaray 1-0 Liverpool (30 Sep 2025, Rams Park, Istanbul, attendance 50,651; goals Galatasaray: Osimhen 16 (pen.)); Marseille 4-0 Ajax (30 Sep 2025, Stade Vélodrome, Marseille, attendance 65,771; goals Marseille: Paixão 6, 12; Greenwood 26; Aubameyang 52); Pafos 1-5 Bayern Munich (30 Sep 2025, Alphamega Stadium, Limassol, attendance 9,187; goals Pafos: Oršić 45 / Bayern Munich: Kane 15, 34; Guerreiro 20; Jackson 31; Olise 68); Qarabağ 2-0 Copenhagen (1 Oct 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 30,250; goals Qarabağ: Zoubir 28; Addai 83); Union Saint-Gilloise 0-4 Newcastle United (1 Oct 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,038; goals Newcastle United: Woltemade 17; Gordon 43 (pen.), 64 (pen.); Barnes 80); Arsenal 2-0 Olympiacos (1 Oct 2025, Emirates Stadium, London, attendance 56,820; goals Arsenal: Martinelli 12; Saka 90+2); Monaco 2-2 Manchester City (1 Oct 2025, Stade Louis II, Monaco, attendance 11,275; goals Monaco: Teze 18; Dier 90 (pen.) / Manchester City: Haaland 15, 44); Bayer Leverkusen 1-1 PSV Eindhoven (1 Oct 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: Kofane 65 / PSV Eindhoven: Saibari 72); Borussia Dortmund 4-1 Athletic Bilbao (1 Oct 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Svensson 28; Chukwuemeka 50; Guirassy 82; Brandt 90+1 / Athletic Bilbao: Guruzeta 61); Barcelona 1-2 Paris Saint-Germain (1 Oct 2025, Estadi Olímpic Lluís Companys, Barcelona, attendance 50,207; goals Barcelona: Torres 19 / Paris Saint-Germain: Mayulu 38; Ramos 90); Napoli 2-1 Sporting CP (1 Oct 2025, Stadio Diego Armando Maradona, Naples, attendance 47,364; goals Napoli: Højlund 36, 79 / Sporting CP: Suárez 62 (pen.)); Villarreal 2-2 Juventus (1 Oct 2025, Estadio de la Cerámica, Villarreal, attendance 20,087; goals Villarreal: Mikautadze 18; Veiga 90 / Juventus: Gatti 49; Conceição 56). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
   },
   {
-    "id": "league-1891-sunderland-points-deducted",
+    "id": "press-20251022-ucl-2025-26-league-phase-matchday-3",
     "kind": "authority",
-    "authority": "football-league",
-    "announced": "1891-01-01",
-    "effective": "1891-01-01",
-    "dateCertainty": "year",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1891-sunderland-points-deducted",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
-    ],
-    "notes": "RS-90: Sunderland, in their first League season, were deducted two points for fielding an unregistered player (Wikipedia, citing Rothmans Football Yearbook 1970-71); they finished 7th on 23 points (25 before the deduction, which docs/data/results_1890-91.csv reproduces). The date of the ruling is not sourced: year placeholder."
-  },
-  {
-    "id": "league-1891-election-ballot-votes",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1891-06-01",
-    "effective": "1891-09-01",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1891-election-ballot-votes",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
-    ],
-    "notes": "RS-90: the summer 1891 ballot (four League clubs seeking re-election, six outsiders applying): Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby County 6, West Bromwich Albion 6, Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0. All four League clubs re-elected; Darwen and Stoke elected; the League grew to 14. Companion to core league-1891-fourteen-clubs and staged league-1891-stoke-darwen-elected. Day of the meeting not sourced. Single source (Wikipedia): check against Athletic News / Field Sports before promotion."
-  },
-  {
-    "id": "league-1892-sunderland-first-title",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1892-04-23",
-    "effective": "1892-04-23",
-    "dateCertainty": "month",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1892-sunderland-first-title",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
-      "https://stevesfootballstats.uk/football_league_1891-92.html"
-    ],
-    "notes": "RS-91: Sunderland, in their second League season, won the 1891-92 title with 42 points (21 wins, 5 defeats, no draws, 93 goals; John Campbell 32 league goals, the season's top scorer), five points ahead of Preston; the last match was Darwen 1-7 Sunderland on 23 Apr 1892. The day the title was clinched is not sourced: month certainty."
-  },
-  {
-    "id": "press-1892-darwen-112-goals-against",
-    "kind": "rule",
     "authority": "press",
-    "announced": "1892-04-23",
-    "effective": "1892-04-23",
-    "dateCertainty": "month",
+    "announced": "2025-10-22",
+    "effective": "2025-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
     "effects": [],
     "message": {
-      "key": "era.press-1892-darwen-112-goals-against",
+      "key": "era.press-20251022-ucl-2025-26-league-phase-matchday-3",
       "newsOnly": true
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
     ],
-    "notes": "RS-91: Darwen conceded 112 goals in 26 matches (4.3 a game, 34 more than the next worst, Accrington 78), won 4 and finished with 11 points, last. Final-table fact (the table is the source, the CSV reproduces it); the date is the last matchday, 23 Apr 1892."
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 3 of 8 (21 Oct 2025 to 22 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Barcelona 6-1 Olympiacos (21 Oct 2025, Estadi Olímpic Lluís Companys, Barcelona, attendance 46,264; goals Barcelona: López 7, 39, 76; Yamal 68 (pen.); Rashford 74, 79 / Olympiacos: El Kaabi 54 (pen.)); Kairat 0-0 Pafos (21 Oct 2025, Central Stadium, Almaty, attendance 16,478; no goals); Arsenal 4-0 Atlético Madrid (21 Oct 2025, Emirates Stadium, London, attendance 59,200; goals Arsenal: Gabriel 57; Martinelli 64; Gyökeres 67, 70); Bayer Leverkusen 2-7 Paris Saint-Germain (21 Oct 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: García 38, 54 (pen.) / Paris Saint-Germain: Pacho 7; Doué 41, 45+3; Kvaratskhelia 44; Mendes 50; Dembélé 66; Vitinha 90); Copenhagen 2-4 Borussia Dortmund (21 Oct 2025, Parken Stadium, Copenhagen, attendance 35,058; goals Copenhagen: Anton 33 (o.g.); Daðason 90 / Borussia Dortmund: Nmecha 20, 76; Bensebaini 61 (pen.); Silva 87); Newcastle United 3-0 Benfica (21 Oct 2025, St James' Park, Newcastle upon Tyne, attendance 52,073; goals Newcastle United: Gordon 32; Barnes 70, 83); PSV Eindhoven 6-2 Napoli (21 Oct 2025, Philips Stadion, Eindhoven, attendance 34,700; goals PSV Eindhoven: Buongiorno 35 (o.g.); Saibari 38; Man 54, 80; Pepi 87; Driouech 89 / Napoli: McTominay 31, 86); Union Saint-Gilloise 0-4 Inter Milan (21 Oct 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,632; goals Inter Milan: Dumfries 41; L. Martínez 45+1; Çalhanoğlu 53 (pen.); Esposito 76); Villarreal 0-2 Manchester City (21 Oct 2025, Estadio de la Cerámica, Villarreal, attendance 20,539; goals Manchester City: Haaland 17; Silva 40); Athletic Bilbao 3-1 Qarabağ (22 Oct 2025, San Mamés, Bilbao, attendance 50,471; goals Athletic Bilbao: Guruzeta 40, 88; Navarro 70 / Qarabağ: Andrade 1); Galatasaray 3-1 Bodø/Glimt (22 Oct 2025, Rams Park, Istanbul, attendance 45,275; goals Galatasaray: Osimhen 33; Akgün 60 (only two of the three goals listed in the read) / Bodø/Glimt: Helmersen 75); Monaco 0-0 Tottenham Hotspur (22 Oct 2025, Stade Louis II, Monaco, attendance 11,365; no goals); Atalanta 0-0 Slavia Prague (22 Oct 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 22,152; no goals); Chelsea 5-1 Ajax (22 Oct 2025, Stamford Bridge, London, attendance 38,947; goals Chelsea: Guiu 18; Caicedo 27; Fernández 45 (pen.); Estêvão 45+6 (pen.); George 48 / Ajax: Weghorst 33 (pen.)); Eintracht Frankfurt 1-5 Liverpool (22 Oct 2025, Waldstadion, Frankfurt, attendance 58,700; goals Eintracht Frankfurt: Kristensen 26 / Liverpool: Ekitike 35; Van Dijk 39; Konaté 44; Gakpo 66; Szoboszlai 70); Bayern Munich 4-0 Club Brugge (22 Oct 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Karl 5; Kane 14; Díaz 34; Jackson 79); Real Madrid 1-0 Juventus (22 Oct 2025, Santiago Bernabéu, Madrid, attendance 76,521; goals Real Madrid: Bellingham 57); Sporting CP 2-1 Marseille (22 Oct 2025, Estádio José Alvalade, Lisbon, attendance 46,766; goals Sporting CP: Catamo 69; Alisson 86 / Marseille: Paixão 14). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251105-ucl-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-05",
+    "effective": "2025-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251105-ucl-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 4 of 8 (4 Nov 2025 to 5 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Slavia Prague 0-3 Arsenal (4 Nov 2025, Fortuna Arena, Prague, attendance 19,222; goals Arsenal: Saka 32 (pen.); Merino 46, 68); Napoli 0-0 Eintracht Frankfurt (4 Nov 2025, Stadio Diego Armando Maradona, Naples, attendance 45,840; no goals); Atlético Madrid 3-1 Union Saint-Gilloise (4 Nov 2025, Metropolitano Stadium, Madrid, attendance 59,347; goals Atlético Madrid: Alvarez 39; Gallagher 72; Llorente 90+6 / Union Saint-Gilloise: Sykes 80); Bodø/Glimt 0-1 Monaco (4 Nov 2025, Aspmyra Stadion, Bodø, attendance 7,842; goals Monaco: Balogun 43); Juventus 1-1 Sporting CP (4 Nov 2025, Juventus Stadium, Turin, attendance 40,729; goals Juventus: Vlahović 34 / Sporting CP: Araújo 12); Liverpool 1-0 Real Madrid (4 Nov 2025, Anfield, Liverpool, attendance 59,916; goals Liverpool: Mac Allister 61); Olympiacos 1-1 PSV Eindhoven (4 Nov 2025, Karaiskakis Stadium, Piraeus, attendance 32,570; goals Olympiacos: Martins 17 / PSV Eindhoven: Pepi 90+3); Paris Saint-Germain 1-2 Bayern Munich (4 Nov 2025, Parc des Princes, Paris, attendance 45,747; goals Paris Saint-Germain: Neves 74 / Bayern Munich: Díaz 4, 32); Tottenham Hotspur 4-0 Copenhagen (4 Nov 2025, Tottenham Hotspur Stadium, London, attendance 49,565; goals Tottenham Hotspur: Johnson 19; Odobert 51; Van de Ven 64; Palhinha 67); Pafos 1-0 Villarreal (5 Nov 2025, Alphamega Stadium, Limassol, attendance 6,314; goals Pafos: Luckassen 46); Qarabağ 2-2 Chelsea (5 Nov 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 30,887; goals Qarabağ: Andrade 29; Janković 39 (pen.) / Chelsea: Estêvão 16; Garnacho 53); Ajax 0-3 Galatasaray (5 Nov 2025, Johan Cruyff Arena, Amsterdam, attendance 51,000; goals Galatasaray: Osimhen 59, 66 (pen.), 78 (pen.)); Club Brugge 3-3 Barcelona (5 Nov 2025, Jan Breydel Stadium, Bruges, attendance 27,037; goals Club Brugge: Tresoldi 6; Forbs 17, 63 / Barcelona: Torres 8; Yamal 61; Tzolis 77 (o.g.)); Inter Milan 2-1 Kairat (5 Nov 2025, San Siro, Milan, attendance 69,983; goals Inter Milan: L. Martínez 45; Carlos Augusto 67 / Kairat: Arad 55); Manchester City 4-1 Borussia Dortmund (5 Nov 2025, City of Manchester Stadium, Manchester, attendance 50,513; goals Manchester City: Foden 22, 57; Haaland 29; Cherki 90+1 / Borussia Dortmund: Anton 72); Newcastle United 2-0 Athletic Bilbao (5 Nov 2025, St James' Park, Newcastle upon Tyne, attendance 51,923; goals Newcastle United: Burn 11; Joelinton 49); Marseille 0-1 Atalanta (5 Nov 2025, Stade Vélodrome, Marseille, attendance 64,319; goals Atalanta: Samardžić 90); Benfica 0-1 Bayer Leverkusen (5 Nov 2025, Estádio da Luz, Lisbon, attendance 55,796; goals Bayer Leverkusen: Schick 65). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251126-ucl-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-26",
+    "effective": "2025-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251126-ucl-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 5 of 8 (25 Nov 2025 to 26 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Ajax 0-2 Benfica (25 Nov 2025, Johan Cruyff Arena, Amsterdam, attendance 51,154; goals Benfica: Dahl 6; Barreiro 90); Galatasaray 0-1 Union Saint-Gilloise (25 Nov 2025, Rams Park, Istanbul, attendance 45,444; goals Union Saint-Gilloise: David 57); Borussia Dortmund 4-0 Villarreal (25 Nov 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Guirassy 45+2, 54; Adeyemi 58; Svensson 90+5); Chelsea 3-0 Barcelona (25 Nov 2025, Stamford Bridge, London, attendance 39,323; goals Chelsea: Koundé 27 (o.g.); Estêvão 55; Delap 73); Bodø/Glimt 2-3 Juventus (25 Nov 2025, Aspmyra Stadion, Bodø, attendance 7,824; goals Bodø/Glimt: Blomberg 27; Fet 87 (pen.) / Juventus: Openda 48; McKennie 59; David 90+1); Manchester City 0-2 Bayer Leverkusen (25 Nov 2025, City of Manchester Stadium, Manchester, attendance 50,592; goals Bayer Leverkusen: Grimaldo 23; Schick 54); Marseille 2-1 Newcastle United (25 Nov 2025, Stade Vélodrome, Marseille, attendance 64,521; goals Marseille: Aubameyang 46, 50 / Newcastle United: Barnes 6); Slavia Prague 0-0 Athletic Bilbao (25 Nov 2025, Fortuna Arena, Prague, attendance 19,169; no goals); Napoli 2-0 Qarabağ (25 Nov 2025, Stadio Diego Armando Maradona, Naples, attendance 32,019; goals Napoli: McTominay 65; Janković 72 (o.g.)); Copenhagen 3-2 Kairat (26 Nov 2025, Parken Stadium, Copenhagen, attendance 30,231; goals Copenhagen: Daðason 26; Larsson 59 (pen.); Robert 73 / Kairat: Satpayev 81; Baybek 90); Pafos 2-2 Monaco (26 Nov 2025, Alphamega Stadium, Limassol, attendance 8,347; goals Pafos: David Luiz 18; Salisu 88 (o.g.) / Monaco: Minamino 5; Balogun 26); Arsenal 3-1 Bayern Munich (26 Nov 2025, Emirates Stadium, London, attendance 58,780; goals Arsenal: Timber 22; Madueke 69; Martinelli 77 / Bayern Munich: Karl 32); Atlético Madrid 2-1 Inter Milan (26 Nov 2025, Metropolitano Stadium, Madrid, attendance 68,069; goals Atlético Madrid: Alvarez 9; Giménez 90+3 / Inter Milan: Zieliński 54); Eintracht Frankfurt 0-3 Atalanta (26 Nov 2025, Waldstadion, Frankfurt, attendance 59,500; goals Atalanta: Lookman 60; Éderson 62; De Ketelaere 65); Liverpool 1-4 PSV Eindhoven (26 Nov 2025, Anfield, Liverpool, attendance 59,964; goals Liverpool: Szoboszlai 16 / PSV Eindhoven: Perišić 6 (pen.); Til 56; Driouech 73, 90+1); Olympiacos 3-4 Real Madrid (26 Nov 2025, Karaiskakis Stadium, Piraeus, attendance 32,325; goals Olympiacos: Chiquinho 8; Taremi 52; El Kaabi 81 / Real Madrid: Mbappé 22, 24, 29, 60); Paris Saint-Germain 5-3 Tottenham Hotspur (26 Nov 2025, Parc des Princes, Paris, attendance 47,574; goals Paris Saint-Germain: Vitinha 45, 53, 76 (pen.); Fabián 59; Pacho 65 / Tottenham Hotspur: Richarlison 35; Kolo Muani 50, 73); Sporting CP 3-0 Club Brugge (26 Nov 2025, Estádio José Alvalade, Lisbon, attendance 41,634; goals Sporting CP: Quenda 24; Suárez 31; Trincão 70). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251210-ucl-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-10",
+    "effective": "2025-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251210-ucl-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 6 of 8 (9 Dec 2025 to 10 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Kairat 0-1 Olympiacos (9 Dec 2025, Astana Arena, Astana, attendance 19,463; goals Olympiacos: Martins 73); Bayern Munich 3-1 Sporting CP (9 Dec 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Gnabry 65; Karl 69; Tah 77 / Sporting CP: Kimmich 54 (o.g.)); Monaco 1-0 Galatasaray (9 Dec 2025, Stade Louis II, Monaco, attendance 9,887; goals Monaco: Balogun 68); Atalanta 2-1 Chelsea (9 Dec 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 20,685; goals Atalanta: Scamacca 55; De Ketelaere 83 / Chelsea: João Pedro 25); Barcelona 2-1 Eintracht Frankfurt (9 Dec 2025, Camp Nou, Barcelona, attendance 38,439; goals Barcelona: Koundé 50, 53 / Eintracht Frankfurt: Knauff 21); Inter Milan 0-1 Liverpool (9 Dec 2025, San Siro, Milan, attendance 73,892; goals Liverpool: Szoboszlai 88 (pen.)); PSV Eindhoven 2-3 Atlético Madrid (9 Dec 2025, Philips Stadion, Eindhoven, attendance 34,800; goals PSV Eindhoven: Til 10; Pepi 85 / Atlético Madrid: Alvarez 37; Hancko 52; Sørloth 56); Union Saint-Gilloise 2-3 Marseille (9 Dec 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,214; goals Union Saint-Gilloise: Khalaily 5, 71 / Marseille: Paixão 15; Greenwood 41, 58); Tottenham Hotspur 3-0 Slavia Prague (9 Dec 2025, Tottenham Hotspur Stadium, London, attendance 47,281; goals Tottenham Hotspur: Zima 26 (o.g.); Kudus 50 (pen.); Simons 79 (pen.)); Qarabağ 2-4 Ajax (10 Dec 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 31,090; goals Qarabağ: Durán 10; Silva 47 / Ajax: Dolberg 39; Gloukh 79, 90; Gaaei 83); Villarreal 2-3 Copenhagen (10 Dec 2025, Estadio de la Cerámica, Villarreal, attendance 17,023; goals Villarreal: Comesaña 47; Oluwaseyi 56 / Copenhagen: Elyounoussi 2; Achouri 48; Cornelius 90); Athletic Bilbao 0-0 Paris Saint-Germain (10 Dec 2025, San Mamés, Bilbao, attendance 51,772; no goals); Bayer Leverkusen 2-2 Newcastle United (10 Dec 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: Guimarães 13 (o.g.); Grimaldo 88 / Newcastle United: Gordon 51 (pen.); Miley 74); Borussia Dortmund 2-2 Bodø/Glimt (10 Dec 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Brandt 18, 51 / Bodø/Glimt: Aleesami 42; Hauge 75); Club Brugge 0-3 Arsenal (10 Dec 2025, Jan Breydel Stadium, Bruges, attendance 26,464; goals Arsenal: Madueke 25, 47; Martinelli 56); Juventus 2-0 Pafos (10 Dec 2025, Juventus Stadium, Turin, attendance 40,336; goals Juventus: McKennie 67; David 73); Real Madrid 1-2 Manchester City (10 Dec 2025, Bernabéu, Madrid, attendance 76,977; goals Real Madrid: Rodrygo 28 / Manchester City: O'Reilly 35; Haaland 43 (pen.)); Benfica 2-0 Napoli (10 Dec 2025, Estádio da Luz, Lisbon, attendance 54,353; goals Benfica: Ríos 20; Barreiro 49). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260121-ucl-2025-26-league-phase-matchday-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-21",
+    "effective": "2026-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260121-ucl-2025-26-league-phase-matchday-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 7 of 8 (20 Jan 2026 to 21 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Kairat 1-4 Club Brugge (20 Jan 2026, Astana Arena, attendance 11,324; goals Kairat: Sadybekov 90+2 / Club Brugge: Stanković 32; Vanaken 38; Vermant 74; Mechele 84); Bodø/Glimt 3-1 Manchester City (20 Jan 2026, Aspmyra Stadion, attendance 8,016; goals Bodø/Glimt: Høgh 22, 24; Hauge 58 / Manchester City: Cherki 60); Copenhagen 1-1 Napoli (20 Jan 2026, Parken Stadium, attendance 35,022; goals Copenhagen: Larsson 72 / Napoli: McTominay 39); Inter Milan 1-3 Arsenal (20 Jan 2026, San Siro, attendance 72,649; goals Inter Milan: Sučić 18 / Arsenal: Gabriel Jesus 10, 31; Gyökeres 84); Olympiacos 2-0 Bayer Leverkusen (20 Jan 2026, Karaiskakis Stadium, attendance 32,400; goals Olympiacos: Costinha 2; Taremi 45+1); Real Madrid 6-1 Monaco (20 Jan 2026, Bernabéu, attendance 73,599; goals Real Madrid: Mbappé 5, 26; Mastantuono 51; Kehrer 55 (o.g.); Vinícius 63; Bellingham 80 / Monaco: Teze 72); Sporting CP 2-1 Paris Saint-Germain (20 Jan 2026, Estádio José Alvalade, attendance 51,428; goals Sporting CP: Suárez 74, 90 / Paris Saint-Germain: Kvaratskhelia 79); Tottenham Hotspur 2-0 Borussia Dortmund (20 Jan 2026, Tottenham Hotspur Stadium, attendance 52,713; goals Tottenham Hotspur: Romero 14; Solanke 37); Villarreal 1-2 Ajax (20 Jan 2026, Estadio de la Cerámica, attendance 14,023; goals Villarreal: Oluwaseyi 49 / Ajax: Gloukh 61; Edvardsen 90); Galatasaray 1-1 Atlético Madrid (21 Jan 2026, Rams Park, attendance 48,443; goals Galatasaray: Llorente 20 (o.g.) / Atlético Madrid: Simeone 4); Qarabağ 3-2 Eintracht Frankfurt (21 Jan 2026, Tofiq Bahramov Republican Stadium, attendance 27,820; goals Qarabağ: Durán 4, 80; Mustafazade 90+4 / Eintracht Frankfurt: Uzun 10; Chaïbi 78 (pen.)); Atalanta 2-3 Athletic Bilbao (21 Jan 2026, Stadio Atleti Azzurri d'Italia, attendance 21,462; goals Atalanta: Scamacca 16; Krstović 88 / Athletic Bilbao: Guruzeta 58; Serrano 70; Navarro 74); Chelsea 1-0 Pafos (21 Jan 2026, Stamford Bridge, attendance 30,774; goals Chelsea: Caicedo 78); Bayern Munich 2-0 Union Saint-Gilloise (21 Jan 2026, Allianz Arena, attendance 66,000; goals Bayern Munich: Kane 52, 55 (pen.)); Juventus 2-0 Benfica (21 Jan 2026, Juventus Stadium, attendance 41,626; goals Juventus: Thuram 55; McKennie 64); Newcastle United 3-0 PSV Eindhoven (21 Jan 2026, St James' Park, attendance 52,076; goals Newcastle United: Wissa 8; Gordon 30; Barnes 65); Marseille 0-3 Liverpool (21 Jan 2026, Stade Vélodrome, attendance 65,631; goals Liverpool: Szoboszlai 45+1; Rulli 72 (o.g.); Gakpo 90+3); Slavia Prague 2-4 Barcelona (21 Jan 2026, Fortuna Arena, attendance 19,242; goals Slavia Prague: Kušej 10; Lewandowski 44 (o.g.) / Barcelona: López 34, 42; Olmo 63; Lewandowski 71). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260128-ucl-2025-26-league-phase-matchday-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-28",
+    "effective": "2026-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260128-ucl-2025-26-league-phase-matchday-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 8 of 8 (28 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Ajax 1-2 Olympiacos (28 Jan 2026, Johan Cruyff Arena, attendance 51,719; goals Ajax: Dolberg 69 (pen.) / Olympiacos: Martins 52; Hezze 79); Arsenal 3-2 Kairat (28 Jan 2026, Emirates Stadium, attendance 50,200; goals Arsenal: Gyökeres 3; Havertz 15; Martinelli 36 / Kairat: Jorginho 7 (pen.); Ricardinho 90+4); Monaco 0-0 Juventus (28 Jan 2026, Stade Louis II, attendance 10,287; no goals); Athletic Bilbao 2-3 Sporting CP (28 Jan 2026, San Mamés, attendance 52,065; goals Athletic Bilbao: Sancet 3; Guruzeta 28 / Sporting CP: Diomande 12; Trincão 62; Alisson 90+4); Atlético Madrid 1-2 Bodø/Glimt (28 Jan 2026, Metropolitano Stadium, attendance 58,910; goals Atlético Madrid: Sørloth 15 / Bodø/Glimt: Sjøvold 34; Høgh 59); Bayer Leverkusen 3-0 Villarreal (28 Jan 2026, BayArena, attendance 30,210; goals Bayer Leverkusen: Tillman 12, 35; Grimaldo 57); Borussia Dortmund 0-2 Inter Milan (28 Jan 2026, Westfalenstadion, attendance 81,365; goals Inter Milan: Dimarco 81; Diouf 90+4); Club Brugge 3-0 Marseille (28 Jan 2026, Jan Breydel Stadium, attendance 26,361; goals Club Brugge: Diakhon 4; Vermant 11; Stanković 79); Eintracht Frankfurt 0-2 Tottenham Hotspur (28 Jan 2026, Waldstadion, attendance 58,000; goals Tottenham Hotspur: Kolo Muani 47; Solanke 77); Barcelona 4-1 Copenhagen (28 Jan 2026, Camp Nou, attendance 44,609; goals Barcelona: Lewandowski 48; Yamal 60; Raphinha 69 (pen.); Rashford 85 / Copenhagen: Daðason 4); Liverpool 6-0 Qarabağ (28 Jan 2026, Anfield, attendance 60,043; goals Liverpool: Mac Allister 15, 61; Wirtz 21; Salah 50; Ekitike 57; Chiesa 90); Manchester City 2-0 Galatasaray (28 Jan 2026, City of Manchester Stadium, attendance 35,259; goals Manchester City: Haaland 11; Cherki 29); Pafos 4-1 Slavia Prague (28 Jan 2026, Alphamega Stadium, attendance 5,109; goals Pafos: Dragomir 17; Bruno 53; Anderson 84; Oršić 87 / Slavia Prague: Chaloupek 44); Paris Saint-Germain 1-1 Newcastle United (28 Jan 2026, Parc des Princes, attendance 47,637; goals Paris Saint-Germain: Vitinha 8 / Newcastle United: Willock 45+2); PSV Eindhoven 1-2 Bayern Munich (28 Jan 2026, Philips Stadion, attendance 35,000; goals PSV Eindhoven: Saibari 78 / Bayern Munich: Musiala 58; Kane 84); Union Saint-Gilloise 1-0 Atalanta (28 Jan 2026, Constant Vanden Stock Stadium, attendance 15,010; goals Union Saint-Gilloise: Khalaily 70); Benfica 4-2 Real Madrid (28 Jan 2026, Estádio da Luz, Lisbon, attendance 64,305; goals Benfica: Schjelderup 36, 54; Pavlidis 45+5 (pen.); Trubin 90+8 / Real Madrid: Mbappé 30, 58); Napoli 2-3 Chelsea (28 Jan 2026, Stadio Diego Armando Maradona, Naples, attendance 46,513; goals Napoli: Vergara 33; Højlund 43 / Chelsea: Fernández 19 (pen.); João Pedro 61, 82). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20250925-uel-2025-26-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-09-25",
+    "effective": "2025-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250925-uel-2025-26-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 1 of 8 (24 Sep 2025 to 25 Sep 2025), 18 matches as printed on the match boxes of the league phase page: Midtjylland 2-0 Sturm Graz (24 Sep 2025, MCH Arena, Herning, attendance 8,331; goals Midtjylland: Christensen 7 (o.g.); Diao 88); PAOK 0-0 Maccabi Tel Aviv (24 Sep 2025, Toumba Stadium, Thessaloniki, attendance 19,667; no goals); Red Star Belgrade 1-1 Celtic (24 Sep 2025, Red Star Stadium, Belgrade, attendance 35,721; goals Red Star Belgrade: Arnautović 65 / Celtic: Iheanacho 55); Dinamo Zagreb 3-1 Fenerbahçe (24 Sep 2025, Stadion Maksimir, Zagreb, attendance 13,926; goals Dinamo Zagreb: Beljo 21, 50; Bakrar 90+5 / Fenerbahçe: Szymański 25); Malmö 1-2 Ludogorets Razgrad (24 Sep 2025, Stadion, Malmö, attendance 11,478; goals Malmö: Berg Johnsen 78 / Ludogorets Razgrad: Stanić 8 (pen.); Bile 23); Nice 1-2 Roma (24 Sep 2025, Allianz Riviera, Nice, attendance 23,089; goals Nice: Moffi 77 (pen.) / Roma: Ndicka 52; Mancini 55); Real Betis 2-2 Nottingham Forest (24 Sep 2025, La Cartuja, Seville, attendance 57,257; goals Real Betis: Bakambu 15; Antony 85 / Nottingham Forest: Igor Jesus 18, 23); Braga 1-0 Feyenoord (24 Sep 2025, Estádio Municipal, Braga, attendance 12,769; goals Braga: Navarro 79); SC Freiburg 2-1 Basel (24 Sep 2025, Europa-Park Stadion, Freiburg im Breisgau, attendance 34,300; goals SC Freiburg: Osterhage 31; Eggestein 57 / Basel: Otele 84); Go Ahead Eagles 0-1 FCSB (25 Sep 2025, De Adelaarshorst, Deventer, attendance 9,578; goals FCSB: Miculescu 13); Lille 2-1 Brann (25 Sep 2025, Stade Pierre-Mauroy, Villeneuve-d'Ascq, attendance 17,529; goals Lille: Igamane 54; Giroud 80 / Brann: Magnússon 60); Aston Villa 1-0 Bologna (25 Sep 2025, Villa Park, Birmingham, attendance 30,909; goals Aston Villa: McGinn 13); Young Boys 1-4 Panathinaikos (25 Sep 2025, Stadion Wankdorf, Bern, attendance 20,023; goals Young Boys: Janko 25 / Panathinaikos: Świderski 10; Zaroury 13, 19, 68); Red Bull Salzburg 0-1 Porto (25 Sep 2025, Red Bull Arena, Salzburg, attendance 9,993; goals Porto: William Gomes 90+3); Utrecht 0-1 Lyon (25 Sep 2025, Stadion Galgenwaard, Utrecht, attendance 22,083; goals Lyon: Tessmann 75); Ferencváros 1-1 Viktoria Plzeň (25 Sep 2025, Ferencváros Stadion, Budapest, attendance 16,117; goals Ferencváros: Pešić 90+4 / Viktoria Plzeň: Durosinmi 16); Rangers 0-1 Genk (25 Sep 2025, Ibrox Stadium, Glasgow, attendance 37,898; goals Genk: Oh Hyeon-gyu 55); VfB Stuttgart 2-1 Celta Vigo (25 Sep 2025, MHPArena, Stuttgart, attendance 58,000; goals VfB Stuttgart: Bouanani 51; El Khannouss 68 / Celta Vigo: Iglesias 86). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251002-uel-2025-26-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-02",
+    "effective": "2025-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251002-uel-2025-26-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 2 of 8 (2 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Roma 0-1 Lille (2 Oct 2025, Stadio Olimpico, Rome, attendance 61,561; goals Lille: Haraldsson 6); Bologna 1-1 SC Freiburg (2 Oct 2025, Stadio Renato Dall'Ara, Bologna, attendance 24,428; goals Bologna: Orsolini 29 / SC Freiburg: Adamu 57 (pen.)); Celtic 0-2 Braga (2 Oct 2025, Celtic Park, Glasgow, attendance 46,232; goals Braga: Horta 20; Martínez 85); Viktoria Plzeň 3-0 Malmö (2 Oct 2025, Doosan Arena, Plzeň, attendance 10,811; goals Viktoria Plzeň: Vydra 34; Durosinmi 44; Spáčil 53); Fenerbahçe 2-1 Nice (2 Oct 2025, Şükrü Saracoğlu Stadium, Istanbul, attendance 35,523; goals Fenerbahçe: Aktürkoğlu 3, 25 / Nice: Kevin Carlos 37 (pen.)); FCSB 0-2 Young Boys (2 Oct 2025, Arena Națională, Bucharest, attendance 25,056; goals Young Boys: Monteiro 11, 36); Panathinaikos 1-2 Go Ahead Eagles (2 Oct 2025, Olympic Stadium, Athens, attendance 18,808; goals Panathinaikos: Świderski 55 / Go Ahead Eagles: Smit 75, 82); Ludogorets Razgrad 0-2 Real Betis (2 Oct 2025, Huvepharma Arena, Razgrad, attendance 5,844; goals Real Betis: Lo Celso 31; Son 53 (o.g.)); Brann 1-0 Utrecht (2 Oct 2025, Brann Stadion, Bergen, attendance 15,366; goals Brann: Magnússon 41); Basel 2-0 VfB Stuttgart (2 Oct 2025, St. Jakob-Park, Basel, attendance 33,650; goals Basel: Ajeti 3; Shaqiri 84); Porto 2-1 Red Star Belgrade (2 Oct 2025, Estádio do Dragão, Porto, attendance 42,812; goals Porto: William Gomes 8 (pen.); Mora 89 / Red Star Belgrade: Kostov 32); Feyenoord 0-2 Aston Villa (2 Oct 2025, De Kuip, Rotterdam, attendance 42,634; goals Aston Villa: Buendía 61; McGinn 79); Genk 0-1 Ferencváros (2 Oct 2025, Cegeka Arena, Genk, attendance 10,630; goals Ferencváros: Varga 44); Maccabi Tel Aviv 1-3 Dinamo Zagreb (2 Oct 2025, TSC Arena, Bačka Topola, Serbia, attendance 255; goals Maccabi Tel Aviv: Abu Farchi 14 / Dinamo Zagreb: Lisica 16; Ljubičić 19, 72); Nottingham Forest 2-3 Midtjylland (2 Oct 2025, City Ground, West Bridgford, attendance 29,323; goals Nottingham Forest: Ndoye 22; Wood 90+3 (pen.) / Midtjylland: Diao 18; Bech 24; Byskov 88); Lyon 2-0 Red Bull Salzburg (2 Oct 2025, Parc Olympique Lyonnais, Décines-Charpieu, attendance 31,767; goals Lyon: Satriano 11; Kluivert 57); Celta Vigo 3-1 PAOK (2 Oct 2025, Balaídos, Vigo, attendance 20,849; goals Celta Vigo: Aspas 45+2; Iglesias 53; Swedberg 70 / PAOK: Giakoumakis 37); Sturm Graz 2-1 Rangers (2 Oct 2025, Liebenauer Stadium, Graz, attendance 15,532; goals Sturm Graz: Horvat 7; Kiteishvili 35 / Rangers: Gassama 49). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251023-uel-2025-26-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-23",
+    "effective": "2025-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251023-uel-2025-26-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 3 of 8 (23 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Red Bull Salzburg 2-3 Ferencváros (23 Oct 2025, Red Bull Arena, Salzburg, attendance 8,342; goals Red Bull Salzburg: Baidoo 13; Vertessen 72 / Ferencváros: Varga 50; Zachariassen 56; Yusuf 58); Fenerbahçe 1-0 VfB Stuttgart (23 Oct 2025, Şükrü Saracoğlu Stadium, Istanbul, attendance 38,891; goals Fenerbahçe: Aktürkoğlu 34 (pen.)); FCSB 1-2 Bologna (23 Oct 2025, Arena Națională, Bucharest, attendance 27,643; goals FCSB: Bîrligea 54 / Bologna: Odgaard 9; Dallinga 12); Go Ahead Eagles 2-1 Aston Villa (23 Oct 2025, De Adelaarshorst, Deventer, attendance 9,598; goals Go Ahead Eagles: Suray 42; Deijl 61 / Aston Villa: Guessand 4); Genk 0-0 Real Betis (23 Oct 2025, Cegeka Arena, Genk, attendance 16,780; no goals); Lyon 2-0 Basel (23 Oct 2025, Parc Olympique Lyonnais, Décines-Charpieu, attendance 35,860; goals Lyon: Tolisso 3; Moreira 90); Braga 2-0 Red Star Belgrade (23 Oct 2025, Estádio Municipal, Braga, attendance 10,056; goals Braga: Navarro 22; Dorgeles 72); Brann 3-0 Rangers (23 Oct 2025, Brann Stadion, Bergen, attendance 15,800; goals Brann: Kornvig 40; Sørensen 55; Holm 79); Feyenoord 3-1 Panathinaikos (23 Oct 2025, De Kuip, Rotterdam, attendance 37,169; goals Feyenoord: Read 45+3; Hadj Moussa 55; Larin 90 / Panathinaikos: Świderski 18); Roma 1-2 Viktoria Plzeň (23 Oct 2025, Stadio Olimpico, Rome, attendance 52,263; goals Roma: Dybala 54 (pen.) / Viktoria Plzeň: Adu 20; Souaré 22); Young Boys 3-2 Ludogorets Razgrad (23 Oct 2025, Stadion Wankdorf, Bern, attendance 17,526; goals Young Boys: Raveloson 45; Fassnacht 53; Bedia 63 (pen.) / Ludogorets Razgrad: Stanić 26; Yordanov 90+2); Celtic 2-1 Sturm Graz (23 Oct 2025, Celtic Park, Glasgow, attendance 48,278; goals Celtic: Scales 61; Nygren 64 / Sturm Graz: Horvat 15); Lille 3-4 PAOK (23 Oct 2025, Stade Pierre-Mauroy, Villeneuve-d'Ascq, attendance 23,666; goals Lille: André 57; Igamane 68, 78 / PAOK: Meïté 18; Živković 23, 74; Konstantelias 42); Maccabi Tel Aviv 0-3 Midtjylland (23 Oct 2025, TSC Arena, Bačka Topola, Serbia, attendance 487; goals Midtjylland: Djú 44, 84; Billing 71); Malmö 1-1 Dinamo Zagreb (23 Oct 2025, Stadion, Malmö, attendance 14,212; goals Malmö: Lewicki 45+1 / Dinamo Zagreb: Varela 90+6); Nottingham Forest 2-0 Porto (23 Oct 2025, City Ground, West Bridgford, attendance 29,195; goals Nottingham Forest: Gibbs-White 19 (pen.); Igor Jesus 77 (pen.)); Celta Vigo 2-1 Nice (23 Oct 2025, Balaídos, Vigo, attendance 20,631; goals Celta Vigo: Aspas 2; Oppong 75 (o.g.) / Nice: Cho 16); SC Freiburg 2-0 Utrecht (23 Oct 2025, Europa-Park Stadion, Freiburg, attendance 34,195; goals SC Freiburg: Suzuki 20; Grifo 45). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251106-uel-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-06",
+    "effective": "2025-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251106-uel-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 4 of 8 (6 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Red Bull Salzburg 2-0 Go Ahead Eagles (6 Nov 2025, Red Bull Arena, attendance 10,852; goals Red Bull Salzburg: Vertessen 59; Terzić 80); Basel 3-1 FCSB (6 Nov 2025, St. Jakob-Park, attendance 21,925; goals Basel: Shaqiri 19 (pen.), 73 (pen.); Salah 88 / FCSB: Olaru 57); Midtjylland 3-1 Celtic (6 Nov 2025, MCH Arena, attendance 10,387; goals Midtjylland: Erlić 33; Gogorza 35; Djú 41 / Celtic: Hatate 81 (pen.)); Utrecht 1-1 Porto (6 Nov 2025, Stadion Galgenwaard, attendance 23,053; goals Utrecht: Rodríguez 48 / Porto: Sainz 66); Red Star Belgrade 1-0 Lille (6 Nov 2025, Red Star Stadium, attendance 32,711; goals Red Star Belgrade: Arnautović 85 (pen.)); Dinamo Zagreb 0-3 Celta Vigo (6 Nov 2025, Stadion Maksimir, attendance 19,431; goals Celta Vigo: Durán 4, 44; S. Domínguez 28 (o.g.)); Malmö 0-1 Panathinaikos (6 Nov 2025, Stadion, Malmö, attendance 12,531; goals Panathinaikos: Đuričić 85); Nice 1-3 SC Freiburg (6 Nov 2025, Allianz Riviera, attendance 15,274; goals Nice: Kevin Carlos 25 / SC Freiburg: Manzambi 29; Grifo 39 (pen.); Scherhant 42); Sturm Graz 0-0 Nottingham Forest (6 Nov 2025, Liebenauer Stadium, attendance 16,192; no goals); Aston Villa 2-0 Maccabi Tel Aviv (6 Nov 2025, Villa Park, attendance 29,429; goals Aston Villa: Maatsen 45+1; Malen 59 (pen.)); Bologna 0-0 Brann (6 Nov 2025, Stadio Renato Dall'Ara, attendance 22,508; no goals); Viktoria Plzeň 0-0 Fenerbahçe (6 Nov 2025, Doosan Arena, attendance 11,090; no goals); Ferencváros 3-1 Ludogorets Razgrad (6 Nov 2025, Ferencváros Stadion, attendance 18,789; goals Ferencváros: Kanichowsky 32; Cadu 53; Joseph 87 / Ludogorets Razgrad: Son 78); PAOK 4-0 Young Boys (6 Nov 2025, Toumba Stadium, attendance 21,608; goals PAOK: Bianco 54; Giakoumakis 67; Konstantelias 72; Baba 76); Rangers 0-2 Roma (6 Nov 2025, Ibrox Stadium, attendance 41,847; goals Roma: Soulé 13; Pellegrini 36); Real Betis 2-0 Lyon (6 Nov 2025, La Cartuja, Seville, attendance 55,836; goals Real Betis: Ezzalzouli 30; Antony 35); Braga 3-4 Genk (6 Nov 2025, Estádio Municipal, Braga, attendance 11,265; goals Braga: Zalazar 30, 71; Navarro 86 / Genk: Heymans 45+2; Sor 48; Oh Hyeon-gyu 59; Medina 72); VfB Stuttgart 2-0 Feyenoord (6 Nov 2025, MHPArena, attendance 60,000; goals VfB Stuttgart: El Khannouss 84; Undav 90+1). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251127-uel-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-27",
+    "effective": "2025-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251127-uel-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 5 of 8 (27 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Roma 2-1 Midtjylland (27 Nov 2025, Stadio Olimpico, attendance 61,653; goals Roma: El Aynaoui 7; El Shaarawy 83 / Midtjylland: Paulinho 86); Aston Villa 2-1 Young Boys (27 Nov 2025, Villa Park, attendance 32,158; goals Aston Villa: Malen 27, 42 / Young Boys: Monteiro 90); Porto 3-0 Nice (27 Nov 2025, Estádio do Dragão, attendance 37,254; goals Porto: Veiga 1, 33; Aghehowa 61 (pen.)); Viktoria Plzeň 0-0 SC Freiburg (27 Nov 2025, Doosan Arena, attendance 10,182; no goals); Fenerbahçe 1-1 Ferencváros (27 Nov 2025, Şükrü Saracoğlu Stadium, attendance 37,898; goals Fenerbahçe: Talisca 69 / Ferencváros: Varga 66); Feyenoord 1-3 Celtic (27 Nov 2025, De Kuip, attendance 31,582; goals Feyenoord: Ueda 11 / Celtic: Yang Hyun-jun 31; Hatate 43; Nygren 82); Lille 4-0 Dinamo Zagreb (27 Nov 2025, Stade Pierre-Mauroy, attendance 22,146; goals Lille: Correia 21; Mukau 36; Igamane 69; André 86); PAOK 1-1 Brann (27 Nov 2025, Toumba Stadium, attendance 16,005; goals PAOK: Ivanušec 64 / Brann: Kornvig 89); Ludogorets Razgrad 3-2 Celta Vigo (27 Nov 2025, Huvepharma Arena, attendance 4,779; goals Ludogorets Razgrad: Stanić 11 (pen.), 49, 62 (pen.) / Celta Vigo: Durán 70; El-Abdellaoui 90+6); Bologna 4-1 Red Bull Salzburg (27 Nov 2025, Stadio Renato Dall'Ara, attendance 21,025; goals Bologna: Odgaard 26; Dallinga 51; Bernardeschi 53; Orsolini 86 / Red Bull Salzburg: Vertessen 33); Red Star Belgrade 1-0 FCSB (27 Nov 2025, Red Star Stadium, attendance 26,054; goals Red Star Belgrade: Duarte 50); Go Ahead Eagles 0-4 VfB Stuttgart (27 Nov 2025, De Adelaarshorst, attendance 9,448; goals VfB Stuttgart: Leweling 20, 35; El Khannouss 59; Bouanani 90+3); Genk 2-1 Basel (27 Nov 2025, Cegeka Arena, attendance 13,104; goals Genk: Oh Hyeon-gyu 14; Karetsas 45+2 / Basel: Otele 57); Maccabi Tel Aviv 0-6 Lyon (27 Nov 2025, TSC Arena, Bačka Topola, attendance 320; goals Lyon: Abner 4; Tolisso 25, 51, 53; Niakhaté 35 (pen.); Karabec 62); Nottingham Forest 3-0 Malmö (27 Nov 2025, City Ground, attendance 28,941; goals Nottingham Forest: Yates 27; Kalimuendo 44; Milenković 59); Panathinaikos 2-1 Sturm Graz (27 Nov 2025, Olympic Stadium, Athens, attendance 21,013; goals Panathinaikos: Świderski 18; Calabria 74 / Sturm Graz: Kiteishvili 34); Rangers 1-1 Braga (27 Nov 2025, Ibrox Stadium, attendance 38,014; goals Rangers: Tavernier 45+3 (pen.) / Braga: Martínez 69); Real Betis 2-1 Utrecht (27 Nov 2025, La Cartuja, attendance 46,170; goals Real Betis: Hernández 42; Ezzalzouli 50 / Utrecht: Rodríguez 55). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251211-uel-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-11",
+    "effective": "2025-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251211-uel-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 6 of 8 (11 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Young Boys 1-0 Lille (11 Dec 2025, Stadion Wankdorf, attendance 20,168; goals Young Boys: Maleš 61); Midtjylland 1-0 Genk (11 Dec 2025, MCH Arena, attendance 9,820; goals Midtjylland: Cho Gue-sung 17); Utrecht 1-2 Nottingham Forest (11 Dec 2025, Stadion Galgenwaard, attendance 22,865; goals Utrecht: Van der Hoorn 73 / Nottingham Forest: Kalimuendo 52; Igor Jesus 88); Ferencváros 2-1 Rangers (11 Dec 2025, Ferencváros Stadion, attendance 19,567; goals Ferencváros: Ötvös 45+5; Varga 72 / Rangers: Miovski 27); Dinamo Zagreb 1-3 Real Betis (11 Dec 2025, Stadion Maksimir, attendance 11,437; goals Dinamo Zagreb: Galešić 89 / Real Betis: Domínguez 31 (o.g.); Riquelme 34; Antony 38); Nice 0-1 Braga (11 Dec 2025, Allianz Riviera, attendance 12,169; goals Braga: Víctor 28); Ludogorets Razgrad 3-3 PAOK (11 Dec 2025, Huvepharma Arena, attendance 6,433; goals Ludogorets Razgrad: Stanić 33; Verdon 70; Chochev 77 / PAOK: Despodov 39; Vogliacco 48; Mythou 90); Sturm Graz 0-1 Red Star Belgrade (11 Dec 2025, Liebenauer Stadium, attendance 16,077; goals Red Star Belgrade: Ivanić 55); VfB Stuttgart 4-1 Maccabi Tel Aviv (11 Dec 2025, MHPArena, attendance 57,000; goals VfB Stuttgart: Assignon 24; Tomás 37; Mittelstädt 50 (pen.); Vagnoman 90+4 / Maccabi Tel Aviv: Revivo 52); Celtic 0-3 Roma (11 Dec 2025, Celtic Park, attendance 56,188; goals Roma: Scales 6 (o.g.); Ferguson 36, 45+1); Porto 2-1 Malmö (11 Dec 2025, Estádio do Dragão, attendance 33,364; goals Porto: Aghehowa 30, 36 / Malmö: Moura 90+5 (o.g.)); Basel 1-2 Aston Villa (11 Dec 2025, St. Jakob-Park, attendance 27,509; goals Basel: Daniliuc 34 / Aston Villa: Guessand 12; Tielemans 53); FCSB 4-3 Feyenoord (11 Dec 2025, Arena Națională, attendance 22,857; goals FCSB: Ngezana 11; Toma 54; Thiam 87; Tănase 90+5 / Feyenoord: Tengstedt 41; Timber 44; Sauer 51); Lyon 2-1 Go Ahead Eagles (11 Dec 2025, Parc Olympique Lyonnais, attendance 26,403; goals Lyon: Moreira 3; Šulc 11 / Go Ahead Eagles: Smit 6); Panathinaikos 0-0 Viktoria Plzeň (11 Dec 2025, Olympic Stadium, Athens, attendance 17,335; no goals); Celta Vigo 1-2 Bologna (11 Dec 2025, Balaídos, attendance 20,302; goals Celta Vigo: Zaragoza 17 / Bologna: Bernardeschi 66 (pen.), 74); SC Freiburg 1-0 Red Bull Salzburg (11 Dec 2025, Europa-Park Stadion, attendance 31,016; goals SC Freiburg: Lienhart 50); Brann 0-4 Fenerbahçe (11 Dec 2025, Brann Stadion, attendance 15,620; goals Fenerbahçe: Aktürkoğlu 5; Talisca 36, 44, 65). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260122-uel-2025-26-league-phase-matchday-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-22",
+    "effective": "2026-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260122-uel-2025-26-league-phase-matchday-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 7 of 8 (22 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Bologna 2-2 Celtic (22 Jan 2026, Stadio Renato Dall'Ara, attendance 23,791; goals Bologna: Dallinga 58; Rowe 72 / Celtic: Hatate 6; Trusty 40); Young Boys 0-1 Lyon (22 Jan 2026, Stadion Wankdorf, attendance 22,746; goals Lyon: Maitland-Niles 45+1); Viktoria Plzeň 1-1 Porto (22 Jan 2026, Doosan Arena, attendance 11,108; goals Viktoria Plzeň: Červ 6 / Porto: Gül 90); Fenerbahçe 0-1 Aston Villa (22 Jan 2026, Şükrü Saracoğlu Stadium, attendance 41,414; goals Aston Villa: Sancho 25); Feyenoord 3-0 Sturm Graz (22 Jan 2026, De Kuip, attendance 32,858; goals Feyenoord: Watanabe 5; Hadj Moussa 68; Borges 90); Malmö 0-1 Red Star Belgrade (22 Jan 2026, Stadion, Malmö, attendance 16,852; goals Red Star Belgrade: Kostov 16); PAOK 2-0 Real Betis (22 Jan 2026, Toumba Stadium, attendance 22,221; goals PAOK: Živković 67; Giakoumakis 86 (pen.)); SC Freiburg 1-0 Maccabi Tel Aviv (22 Jan 2026, Europa-Park Stadion, attendance 17,956; goals SC Freiburg: Matanović 82); Brann 3-3 Midtjylland (22 Jan 2026, Brann Stadion, attendance 15,385; goals Brann: Holm 19; Kornvig 68 (pen.); Soltvedt 90+10 (pen.) / Midtjylland: Erlić 4, 70; Júnior Brumado 31); Roma 2-0 VfB Stuttgart (22 Jan 2026, Stadio Olimpico, attendance 65,183; goals Roma: Pisilli 40, 90+3); Red Bull Salzburg 3-1 Basel (22 Jan 2026, Red Bull Arena, attendance 6,741; goals Red Bull Salzburg: Alajbegović 4, 12; Krätzig 35 / Basel: Agbonifo 56); Ferencváros 1-1 Panathinaikos (22 Jan 2026, Ferencváros Stadion, attendance 17,879; goals Ferencváros: Yusuf 62 (pen.) / Panathinaikos: Zaroury 86); Dinamo Zagreb 4-1 FCSB (22 Jan 2026, Stadion Maksimir, attendance 9,040; goals Dinamo Zagreb: Bakrar 7; Beljo 11, 71; Kulenović 90+3 / FCSB: Bîrligea 42); Nice 3-1 Go Ahead Eagles (22 Jan 2026, Allianz Riviera, attendance 13,037; goals Nice: Vanhoutte 10; Gouveia 41, 59 / Go Ahead Eagles: Stokkers 68); Rangers 1-0 Ludogorets Razgrad (22 Jan 2026, Ibrox Stadium, attendance 37,105; goals Rangers: Diomande 33); Celta Vigo 2-1 Lille (22 Jan 2026, Balaídos, attendance 20,015; goals Celta Vigo: Swedberg 1; Starfelt 69 / Lille: Giroud 86); Braga 1-0 Nottingham Forest (22 Jan 2026, Estádio Municipal, Braga, attendance 12,377; goals Braga: Yates 54 (o.g.)); Utrecht 0-2 Genk (22 Jan 2026, Stadion Galgenwaard, attendance 21,416; goals Genk: El Ouahdi 54; Heymans 83 (pen.)). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260129-uel-2025-26-league-phase-matchday-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-29",
+    "effective": "2026-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260129-uel-2025-26-league-phase-matchday-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 8 of 8 (29 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Aston Villa 3-2 Red Bull Salzburg (29 Jan 2026, Villa Park, attendance 37,457; goals Aston Villa: Rogers 64; Mings 76; Jimoh-Aloba 87 / Red Bull Salzburg: Lindelöf 33 (o.g.); Yeo 49); Celtic 4-2 Utrecht (29 Jan 2026, Celtic Park, attendance 55,559; goals Celtic: Nygren 6; Viergever 10 (o.g.); Engels 19 (pen.); Trusty 66 / Utrecht: De Wit 44; Blake 62); Porto 3-1 Rangers (29 Jan 2026, Estádio do Dragão, attendance 38,213; goals Porto: Mora 27; Moura 36; Fernandez 41 (o.g.) / Rangers: Gassama 6); Basel 0-1 Viktoria Plzeň (29 Jan 2026, St. Jakob-Park, attendance 20,454; goals Viktoria Plzeň: Panoš 39); Midtjylland 2-0 Dinamo Zagreb (29 Jan 2026, MCH Arena, attendance 8,297; goals Midtjylland: Şimşir 49; Bak 74); Red Star Belgrade 1-1 Celta Vigo (29 Jan 2026, Red Star Stadium, attendance 39,116; goals Red Star Belgrade: Duarte 89 / Celta Vigo: López 88); FCSB 1-1 Fenerbahçe (29 Jan 2026, Arena Națională, attendance 27,751; goals FCSB: Cisotti 71 / Fenerbahçe: Yüksek 19); Go Ahead Eagles 0-0 Braga (29 Jan 2026, De Adelaarshorst, attendance 9,480; no goals); Genk 2-1 Malmö (29 Jan 2026, Cegeka Arena, attendance 11,450; goals Genk: Heymans 45 (pen.); Karetsas 82 / Malmö: Ali 4); Lille 1-0 SC Freiburg (29 Jan 2026, Stade Pierre-Mauroy, attendance 22,583; goals Lille: Giroud 90+2 (pen.)); Maccabi Tel Aviv 0-3 Bologna (29 Jan 2026, TSC Arena, Bačka Topola, attendance 81; goals Bologna: Rowe 35; Orsolini 47; Pobega 90+4); Nottingham Forest 4-0 Ferencváros (29 Jan 2026, City Ground, attendance 26,304; goals Nottingham Forest: Ötvös 17 (o.g.); Igor Jesus 21, 55; McAtee 90 (pen.)); Lyon 4-2 PAOK (29 Jan 2026, Parc Olympique Lyonnais, attendance 26,149; goals Lyon: Himbert 34; Merah 55; Karabec 88; Gomes Rodríguez 90+3 / PAOK: Giakoumakis 20; Meïté 66); Panathinaikos 1-1 Roma (29 Jan 2026, Olympic Stadium, Athens, attendance 27,432; goals Panathinaikos: Taborda 58 / Roma: Ziółkowski 80); Ludogorets Razgrad 1-0 Nice (29 Jan 2026, Huvepharma Arena, attendance 4,792; goals Ludogorets Razgrad: Stanić 42); Real Betis 2-1 Feyenoord (29 Jan 2026, La Cartuja, attendance 42,688; goals Real Betis: Antony 17; Ezzalzouli 32 / Feyenoord: Tengstedt 77); Sturm Graz 1-0 Brann (29 Jan 2026, Liebenauer Stadium, attendance 19,752; goals Sturm Graz: Kiteishvili 85); VfB Stuttgart 3-2 Young Boys (29 Jan 2026, MHPArena, attendance 57,000; goals VfB Stuttgart: Undav 6; Demirović 7; Andrés 90 / Young Boys: Gigović 42; Lauper 57). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251002-uecl-2025-26-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-02",
+    "effective": "2025-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251002-uecl-2025-26-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 1 of 6 (2 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Dynamo Kyiv 0-2 Crystal Palace (2 Oct 2025, Arena Lublin, Lublin, attendance 6,839; goals Crystal Palace: Muñoz 31; Nketiah 58); Lausanne-Sport 3-0 Breiðablik (2 Oct 2025, Stade de la Tuilière, Lausanne, attendance 9,154; goals Lausanne-Sport: Lekweiry 7; Bair 11; Diakité 33); Noah 1-0 Rijeka (2 Oct 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 11,500; goals Noah: Mulahusejnović 6); Zrinjski Mostar 5-0 Lincoln Red Imps (2 Oct 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 4,200; goals Zrinjski Mostar: Bilbija 12; Dujmović 22; Jakovljević 40; Damașcan 69; Mikić 85); Jagiellonia Białystok 1-0 Hamrun Spartans (2 Oct 2025, Stadion Miejski, Białystok, attendance 17,469; goals Jagiellonia Białystok: Imaz 57); Lech Poznań 4-1 Rapid Wien (2 Oct 2025, Poznań Stadium, Poznań, attendance 24,779; goals Lech Poznań: Palma 13; Ishak 21; Ismaheel 45+2; Bengtsson 77 / Rapid Wien: Radulović 64); KuPS 1-1 Drita (2 Oct 2025, Tammelan Stadion, Tampere, attendance 2,129; goals KuPS: Parzyszek 74 / Drita: Dabiqaj 80); Omonia 0-1 Mainz 05 (2 Oct 2025, GSP Stadium, Nicosia, attendance 12,548; goals Mainz 05: Amiri 75 (pen.)); Rayo Vallecano 2-0 Shkëndija (2 Oct 2025, Campo de Fútbol de Vallecas, Madrid, attendance 8,842; goals Rayo Vallecano: López 28; Pérez 32); Aberdeen 2-3 Shakhtar Donetsk (2 Oct 2025, Pittodrie Stadium, Aberdeen, attendance 15,504; goals Aberdeen: Karlsson 8 (pen.); Devlin 69 / Shakhtar Donetsk: Nazaryna 39; Ferreira 54; Pedrinho 60); Sparta Prague 4-1 Shamrock Rovers (2 Oct 2025, Stadion Letná, Prague, attendance 17,104; goals Sparta Prague: Sadílek 33; Suchomel 44; Sørensen 50; Haraslín 90 / Shamrock Rovers: Mandroiu 82); Fiorentina 2-0 Sigma Olomouc (2 Oct 2025, Stadio Artemio Franchi, Florence, attendance 8,149; goals Fiorentina: Piccoli 27; Ndour 90+5); AEK Larnaca 4-0 AZ (2 Oct 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 3,404; goals AEK Larnaca: Rubio 25; Bajić 54; Ivanović 73; Rohdén 83); Legia Warsaw 0-1 Samsunspor (2 Oct 2025, Polish Army Stadium, Warsaw, attendance 18,712; goals Samsunspor: Musaba 10); Celje 3-1 AEK Athens (2 Oct 2025, Stadion Z'dežele, Celje, attendance 7,420; goals Celje: Kovačević 34, 55, 80 / AEK Athens: Kutesa 7); Raków Częstochowa 2-0 Universitatea Craiova (2 Oct 2025, Zagłębie Sports Park, Sosnowiec, attendance 6,557; goals Raków Częstochowa: Pieńko 47; Repka 80); Shelbourne 0-0 BK Häcken (2 Oct 2025, Tallaght Stadium, Dublin, attendance 5,675; no goals); Slovan Bratislava 1-2 Strasbourg (2 Oct 2025, Tehelné pole, Bratislava, attendance 15,204; goals Slovan Bratislava: Ibrahim 64 / Strasbourg: Yirajang 26 (o.g.); Ouattara 41). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251023-uecl-2025-26-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-23",
+    "effective": "2025-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251023-uecl-2025-26-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 2 of 6 (23 Oct 2025), 18 matches as printed on the match boxes of the league phase page: AEK Athens 6-0 Aberdeen (23 Oct 2025, Agia Sophia Stadium, Athens, attendance 20,921; goals AEK Athens: Koïta 11, 18; Eliasson 27; Marin 55; Jović 81; Kutesa 87); BK Häcken 2-2 Rayo Vallecano (23 Oct 2025, Gamla Ullevi, Gothenburg, attendance 6,408; goals BK Häcken: Lindberg 41; Brusberg 55 / Rayo Vallecano: Á. García 15; Rațiu 90+13 (pen.)); Breiðablik 0-0 KuPS (23 Oct 2025, Laugardalsvöllur, Reykjavík, attendance 821; no goals); Shakhtar Donetsk 1-2 Legia Warsaw (23 Oct 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 13,936; goals Shakhtar Donetsk: Meirelles 61 / Legia Warsaw: Augustyniak 16, 90+4); Drita 1-1 Omonia (23 Oct 2025, Fadil Vokrri Stadium, Pristina, attendance 2,250; goals Drita: Manaj 12 / Omonia: Masouras 45+1); Rijeka 1-0 Sparta Prague (23 Oct 2025, Stadion Rujevica, Rijeka, attendance 3,578; goals Rijeka: Adu-Adjei 75); Shkëndija 1-0 Shelbourne (23 Oct 2025, Toše Proeski Arena, Skopje, attendance 2,051; goals Shkëndija: Barrett 90+1 (o.g.)); Strasbourg 1-1 Jagiellonia Białystok (23 Oct 2025, Stade de la Meinau, Strasbourg, attendance 21,748; goals Strasbourg: Panichelli 79 / Jagiellonia Białystok: Stojinović 53); Rapid Wien 0-3 Fiorentina (23 Oct 2025, Allianz Stadion, Vienna, attendance 24,641; goals Fiorentina: Ndour 9; Džeko 48; Guðmundsson 88); AZ 1-0 Slovan Bratislava (23 Oct 2025, AFAS Stadion, Alkmaar, attendance 12,086; goals AZ: Mijnans 44); Mainz 05 1-0 Zrinjski Mostar (23 Oct 2025, Mewa Arena, Mainz, attendance 30,200; goals Mainz 05: Weiper 24); Crystal Palace 0-1 AEK Larnaca (23 Oct 2025, Selhurst Park, London, attendance 23,038; goals AEK Larnaca: Bajić 51); Hamrun Spartans 0-1 Lausanne-Sport (23 Oct 2025, National Stadium, Ta' Qali, attendance 3,198; goals Lausanne-Sport: Diakité 38); Lincoln Red Imps 2-1 Lech Poznań (23 Oct 2025, Europa Sports Park, Gibraltar, attendance 1,208; goals Lincoln Red Imps: Gómez 33; Rutjens 88 / Lech Poznań: Ishak 77 (pen.)); Samsunspor 3-0 Dynamo Kyiv (23 Oct 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 13,580; goals Samsunspor: Musaba 2; Mouandilmadji 34; Holse 62); Shamrock Rovers 0-2 Celje (23 Oct 2025, Tallaght Stadium, Dublin, attendance 6,076; goals Celje: Kovačević 33, 40); Sigma Olomouc 1-1 Raków Częstochowa (23 Oct 2025, Andrův stadion, Olomouc, attendance 8,136; goals Sigma Olomouc: Král 83 / Raków Częstochowa: Svarnas 90); Universitatea Craiova 1-1 Noah (23 Oct 2025, Ion Oblemenco Stadium, Craiova, attendance 18,004; goals Universitatea Craiova: Etim 38 / Noah: Mulahusejnović 73). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251106-uecl-2025-26-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-06",
+    "effective": "2025-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251106-uecl-2025-26-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 3 of 6 (6 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Mainz 05 2-1 Fiorentina (6 Nov 2025, Mewa Arena, Mainz, attendance 30,300; goals Mainz 05: Hollerbach 68; Lee Jae-sung 90+5 / Fiorentina: Sohm 16); Sparta Prague 0-0 Raków Częstochowa (6 Nov 2025, Stadion Letná, Prague, attendance 17,688; no goals); AEK Athens 1-1 Shamrock Rovers (6 Nov 2025, Agia Sophia Stadium, Athens, attendance 20,210; goals AEK Athens: Jović 90 (pen.) / Shamrock Rovers: Burke 21 (pen.)); AEK Larnaca 0-0 Aberdeen (6 Nov 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 4,770; no goals); Shakhtar Donetsk 2-0 Breiðablik (6 Nov 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 5,252; goals Shakhtar Donetsk: Bondarenko 28; Kauã Elias 65); Noah 1-2 Sigma Olomouc (6 Nov 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 10,000; goals Noah: Mulahusejnović 21 / Sigma Olomouc: Slavíček 10; Sylla 24); KuPS 3-1 Slovan Bratislava (6 Nov 2025, Tammelan Stadion, Tampere, attendance 2,875; goals KuPS: Antwi 41; Parzyszek 48; Oksanen 81 / Slovan Bratislava: Marcelli 3); Celje 2-1 Legia Warsaw (6 Nov 2025, Stadion Z'dežele, Celje, attendance 8,000; goals Celje: Iosifov 72; Karničnik 77 / Legia Warsaw: Urbański 17); Samsunspor 3-0 Hamrun Spartans (6 Nov 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 17,600; goals Samsunspor: Holse 18; Kılınç 58; Mouandilmadji 77); BK Häcken 1-2 Strasbourg (6 Nov 2025, Gamla Ullevi, Gothenburg, attendance 4,082; goals BK Häcken: Dembe 61 / Strasbourg: Enciso 21; Godo 60); Crystal Palace 3-1 AZ (6 Nov 2025, Selhurst Park, London, attendance 21,459; goals Crystal Palace: Lacroix 22; Sarr 45+4 (the read also showed a minute 57 for the template, not attributed) / AZ: Mijnans 54); Lausanne-Sport 1-1 Omonia (6 Nov 2025, Stade de la Tuilière, Lausanne, attendance 9,873; goals Lausanne-Sport: Bair 40 / Omonia: Neophytou 34); Dynamo Kyiv 6-0 Zrinjski Mostar (6 Nov 2025, Arena Lublin, Lublin, attendance 1,576; goals Dynamo Kyiv: Popov 21; Guerrero 56; Kabayev 59; Buyalskyi 67; Yarmolenko 78; Blănuță 83); Shkëndija 1-1 Jagiellonia Białystok (6 Nov 2025, Toše Proeski Arena, Skopje, attendance 2,411; goals Shkëndija: Latifi 49 / Jagiellonia Białystok: Lozano 90+10); Lincoln Red Imps 1-1 Rijeka (6 Nov 2025, Europa Sports Park, Gibraltar, attendance 1,194; goals Lincoln Red Imps: Gómez 83 / Rijeka: Fruk 41); Rayo Vallecano 3-2 Lech Poznań (6 Nov 2025, Campo de Fútbol de Vallecas, Madrid, attendance 10,029; goals Rayo Vallecano: Palazón 58; De Frutos 83; García 90+4 / Lech Poznań: Palma 11; Kozubal 39); Shelbourne 0-1 Drita (6 Nov 2025, Tallaght Stadium, Dublin, attendance 4,503; goals Drita: Ajzeraj 57); Rapid Wien 0-1 Universitatea Craiova (6 Nov 2025, Allianz Stadion, Vienna, attendance 23,457; goals Universitatea Craiova: Romanchuk 37). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251127-uecl-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-27",
+    "effective": "2025-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251127-uecl-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 4 of 6 (27 Nov 2025), 18 matches as printed on the match boxes of the league phase page: AZ 2-0 Shelbourne (27 Nov 2025, AFAS Stadion, Alkmaar, attendance 15,210; goals AZ: De Wit 70; Jensen 86); Hamrun Spartans 3-1 Lincoln Red Imps (27 Nov 2025, National Stadium, Ta' Qali, attendance 2,134; goals Hamrun Spartans: El Fanis 65; Smajlagić 74; Ćorić 90+2 / Lincoln Red Imps: Lopes 57); Zrinjski Mostar 2-1 BK Häcken (27 Nov 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 3,100; goals Zrinjski Mostar: Ćuže 78; Bilbija 82 / BK Häcken: Andersen 40); Lech Poznań 2-0 Lausanne-Sport (27 Nov 2025, Poznań Stadium, Poznań, attendance 19,728; goals Lech Poznań: Ismaheel 67; Agnero 90+5); Omonia 2-0 Dynamo Kyiv (27 Nov 2025, GSP Stadium, Nicosia, attendance 8,979; goals Omonia: Semedo 34 (pen.); Neophytou 59); Raków Częstochowa 4-1 Rapid Wien (27 Nov 2025, Zagłębie Sports Park, Sosnowiec, attendance 8,457; goals Raków Częstochowa: Brunes 27 (pen.); Diaby-Fadiga 40, 51, 53 / Rapid Wien: Antiste 75); Sigma Olomouc 2-1 Celje (27 Nov 2025, Andrův stadion, Olomouc, attendance 7,267; goals Sigma Olomouc: Ghali 8, 42 / Celje: Vidović 29); Universitatea Craiova 1-0 Mainz 05 (27 Nov 2025, Ion Oblemenco Stadium, Craiova, attendance 24,284; goals Universitatea Craiova: Al Hamlawi 67 (pen.)); Slovan Bratislava 2-1 Rayo Vallecano (27 Nov 2025, Tehelné pole, Bratislava, attendance 16,502; goals Slovan Bratislava: Kashia 49; Yirajang 52 / Rayo Vallecano: Pérez 24); Aberdeen 1-1 Noah (27 Nov 2025, Pittodrie Stadium, Aberdeen, attendance 15,060; goals Aberdeen: Nisbet 45 / Noah: Mulahusejnović 52); Fiorentina 0-1 AEK Athens (27 Nov 2025, Stadio Artemio Franchi, Florence, attendance 10,964; goals AEK Athens: Gaćinović 35); Breiðablik 2-2 Samsunspor (27 Nov 2025, Laugardalsvöllur, Reykjavík, attendance 950; goals Breiðablik: Ingvarsson 6; Kristinsson 72 / Samsunspor: Mouandilmadji 20, 55); Drita 1-0 Shkëndija (27 Nov 2025, Fadil Vokrri Stadium, Pristina, attendance 6,935; goals Drita: Manaj 20); Rijeka 0-0 AEK Larnaca (27 Nov 2025, Stadion Rujevica, Rijeka, attendance 5,461; no goals); Jagiellonia Białystok 1-0 KuPS (27 Nov 2025, Stadion Miejski, Białystok, attendance 12,369; goals Jagiellonia Białystok: Pululu 51); Legia Warsaw 0-1 Sparta Prague (27 Nov 2025, Polish Army Stadium, Warsaw, attendance 17,743; goals Sparta Prague: Preciado 41); Strasbourg 2-1 Crystal Palace (27 Nov 2025, Stade de la Meinau, Strasbourg, attendance 29,528; goals Strasbourg: Emegha 53; El Mourabet 77 / Crystal Palace: Mitchell 35); Shamrock Rovers 1-2 Shakhtar Donetsk (27 Nov 2025, Tallaght Stadium, Dublin, attendance 9,226; goals Shamrock Rovers: Malley 87 / Shakhtar Donetsk: Kauã Elias 23; Nazaryna 77). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251211-uecl-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-11",
+    "effective": "2025-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251211-uecl-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 5 of 6 (11 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Fiorentina 2-1 Dynamo Kyiv (11 Dec 2025, Stadio Artemio Franchi, Florence, attendance 8,750; goals Fiorentina: Kean 18; Guðmundsson 74 / Dynamo Kyiv: Mykhaylenko 55); BK Häcken 1-1 AEK Larnaca (11 Dec 2025, Gamla Ullevi, Gothenburg, attendance 4,412; goals BK Häcken: Hammar 90+4 / AEK Larnaca: Helander 65 (o.g.)); Breiðablik 3-1 Shamrock Rovers (11 Dec 2025, Laugardalsvöllur, Reykjavík, attendance 1,003; goals Breiðablik: Margeirsson 35; Ómarsson 74; K. Jónsson 90+2 / Shamrock Rovers: Burke 32); Drita 0-3 AZ (11 Dec 2025, Fadil Vokrri Stadium, Pristina, attendance 2,231; goals AZ: Mijnans 17; Jensen 58; Sadiq 90); Noah 2-1 Legia Warsaw (11 Dec 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 8,500; goals Noah: Aiás 57; Mulahusejnović 84 / Legia Warsaw: Rajović 3); Jagiellonia Białystok 1-2 Rayo Vallecano (11 Dec 2025, Stadion Miejski, Białystok, attendance 17,534; goals Jagiellonia Białystok: Imaz 44 / Rayo Vallecano: Camello 6; Espino 61); Shkëndija 2-0 Slovan Bratislava (11 Dec 2025, Toše Proeski Arena, Skopje, attendance 1,497; goals Shkëndija: Bajrić 33 (o.g.); Spahiu 45+1); Samsunspor 1-2 AEK Athens (11 Dec 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 19,382; goals Samsunspor: Moukoudi 4 (o.g.) / AEK Athens: Marin 52; Koita 63); Universitatea Craiova 1-2 Sparta Prague (11 Dec 2025, Ion Oblemenco Stadium, Craiova, attendance 20,210; goals Universitatea Craiova: Nsimba 79 / Sparta Prague: Rrahmani 50; Ryneš 89); Aberdeen 0-1 Strasbourg (11 Dec 2025, Pittodrie Stadium, Aberdeen, attendance 15,404; goals Strasbourg: Godo 35); Hamrun Spartans 0-2 Shakhtar Donetsk (11 Dec 2025, National Stadium, Ta' Qali, attendance 2,578; goals Shakhtar Donetsk: Meirelles 61; Isaque 64); Rijeka 3-0 Celje (11 Dec 2025, Stadion Rujevica, Rijeka, attendance 5,693; goals Rijeka: Adu-Adjei 55; Petrovič 71; Fruk 78); Lech Poznań 1-1 Mainz 05 (11 Dec 2025, Poznań Stadium, Poznań, attendance 28,139; goals Lech Poznań: Ishak 41 (pen.) / Mainz 05: Kawasaki 28); KuPS 0-0 Lausanne-Sport (11 Dec 2025, Tammelan Stadion, Tampere, attendance 2,274; no goals); Lincoln Red Imps 2-1 Sigma Olomouc (11 Dec 2025, Europa Sports Park, Gibraltar, attendance 686; goals Lincoln Red Imps: Koutný 19 (o.g.); Pozo 73 / Sigma Olomouc: Vašulín 8); Raków Częstochowa 1-0 Zrinjski Mostar (11 Dec 2025, Zagłębie Sports Park, Sosnowiec, attendance 7,254; goals Raków Częstochowa: Brunes 45+5 (pen.)); Shelbourne 0-3 Crystal Palace (11 Dec 2025, Tallaght Stadium, Dublin, attendance 10,134; goals Crystal Palace: Uche 11; Nketiah 25; Yéremy 37); Rapid Wien 0-1 Omonia (11 Dec 2025, Allianz Stadion, Vienna, attendance 17,714; goals Omonia: Neophytou 19). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251218-uecl-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-18",
+    "effective": "2025-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251218-uecl-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 6 of 6 (18 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Mainz 05 2-0 Samsunspor (18 Dec 2025, Mewa Arena, Mainz, attendance 33,000; goals Mainz 05: Widmer 44; Amiri 48 (pen.)); Sparta Prague 3-0 Aberdeen (18 Dec 2025, Stadion Letná, Prague, attendance 14,343; goals Sparta Prague: Mercado 16; Haraslín 29; Kuol 66); AEK Athens 3-2 Universitatea Craiova (18 Dec 2025, Agia Sophia Stadium, Athens, attendance 26,021; goals AEK Athens: Vida 65; Kutesa 90+8; Jović 90+14 (pen.) / Universitatea Craiova: Baiaram 30; Cicâldău 59); AEK Larnaca 1-0 Shkëndija (18 Dec 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 3,269; goals AEK Larnaca: Angielski 83); AZ 0-0 Jagiellonia Białystok (18 Dec 2025, AFAS Stadion, Alkmaar, attendance 13,017; no goals); Crystal Palace 2-2 KuPS (18 Dec 2025, Selhurst Park, London, attendance 21,306; goals Crystal Palace: Uche 5; Devenny 76 / KuPS: Parzyszek 50; Cissé 53); Shakhtar Donetsk 0-0 Rijeka (18 Dec 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 4,367; no goals); Dynamo Kyiv 2-0 Noah (18 Dec 2025, Arena Lublin, Lublin, attendance 640; goals Dynamo Kyiv: Kabayev 27; Ponomarenko 50); Lausanne-Sport 1-0 Fiorentina (18 Dec 2025, Stade de la Tuilière, Lausanne, attendance 11,971; goals Lausanne-Sport: Sigua 58); Zrinjski Mostar 1-1 Rapid Wien (18 Dec 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 5,601; goals Zrinjski Mostar: Cvetković 90+3 (o.g.) / Rapid Wien: Schaub 11); Legia Warsaw 4-1 Lincoln Red Imps (18 Dec 2025, Polish Army Stadium, Warsaw, attendance 9,429; goals Legia Warsaw: Čolak 21; Kapustka 62; Rajović 70; Bichakhchyan 83 / Lincoln Red Imps: De Barr 89); Celje 0-0 Shelbourne (18 Dec 2025, Stadion Z'dežele, Celje, attendance 5,240; no goals); Omonia 0-1 Raków Częstochowa (18 Dec 2025, GSP Stadium, Nicosia, attendance 10,327; goals Raków Częstochowa: Repka 49); Strasbourg 3-1 Breiðablik (18 Dec 2025, Stade de la Meinau, Strasbourg, attendance 24,416; goals Strasbourg: Nanasi 11; Godo 80; Enciso 90+4 / Breiðablik: Gunnlaugsson 37); Rayo Vallecano 3-0 Drita (18 Dec 2025, Campo de Fútbol de Vallecas, Madrid, attendance 9,300; goals Rayo Vallecano: Lejeune 33; Gumbau 66; Espino 83); Shamrock Rovers 3-1 Hamrun Spartans (18 Dec 2025, Tallaght Stadium, Dublin, attendance 5,810; goals Shamrock Rovers: Burke 14 (pen.); Grant 45+4; McGovern 90+3 / Hamrun Spartans: Koffi 20); Sigma Olomouc 1-2 Lech Poznań (18 Dec 2025, Andrův stadion, Olomouc, attendance 6,267; goals Sigma Olomouc: Král 84 / Lech Poznań: Ishak 35; Ishak 45+1 (pen.)); Slovan Bratislava 1-0 BK Häcken (18 Dec 2025, Tehelné pole, Bratislava, attendance 7,879; goals Slovan Bratislava: Blackman 85). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260212-copa-libertadores-2026-qualifying-first-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-02-12",
+    "effective": "2026-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260212-copa-libertadores-2026-qualifying-first-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying first stage: 3 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. E1 (3 and 10 February): The Strongest 2-1 Deportivo Táchira first leg, Deportivo Táchira 1-0 The Strongest second leg; aggregate 2-2 (3-5 p); Deportivo Táchira advance. Venue, attendance, scorers: not printed. || E2 (5 and 12 February): Juventud 0-1 Universidad Católica (Ecuador) first leg, Universidad Católica (Ecuador) 3-4 Juventud second leg; aggregate 4-4 (4-3 p); Juventud advance. Venue, attendance, scorers: not printed. || E3 (4 and 11 February): 2 de Mayo 1-0 Alianza Lima first leg, Alianza Lima 1-1 2 de Mayo second leg; aggregate 2-1; 2 de Mayo advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260226-copa-libertadores-2026-qualifying-second-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-02-26",
+    "effective": "2026-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260226-copa-libertadores-2026-qualifying-second-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying second stage: 8 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. C1 (19 and 26 February): Juventud 0-0 Guaraní first leg, Guaraní 1-2 Juventud second leg; aggregate 2-1; Juventud advance. Venue, attendance, scorers: not printed. || C2 (19 and 26 February): Deportivo Táchira 0-1 Deportes Tolima first leg, Deportes Tolima 0-1 Deportivo Táchira second leg; aggregate 1-1 (0-3 p); Deportes Tolima advance. Venue, attendance, scorers: not printed. || C3 (17 and 24 February): 2 de Mayo 2-2 Sporting Cristal first leg, Sporting Cristal 0-0 2 de Mayo second leg; aggregate 2-2 (4-5 p); Sporting Cristal advance. Venue, attendance, scorers: not printed. || C4 (18 and 25 February): Barcelona 0-1 Argentinos Juniors first leg, Argentinos Juniors 0-1 Barcelona second leg; aggregate 1-1 (5-4 p); Barcelona advance. Venue, attendance, scorers: not printed. || C5 (18 and 25 February): Nacional Potosí 1-0 Botafogo first leg, Botafogo 2-0 Nacional Potosí second leg; aggregate 1-2; Botafogo advance. Venue, attendance, scorers: not printed. || C6 (17 and 24 February): Carabobo 1-0 Huachipato first leg, Huachipato 1-2 Carabobo second leg; aggregate 3-1; Carabobo advance. Venue, attendance, scorers: not printed. || C7 (18 and 25 February): O'Higgins 1-0 Bahia first leg, Bahia 2-1 O'Higgins second leg; aggregate 2-2 (4-3 p); O'Higgins advance. Venue, attendance, scorers: not printed. || C8 (17 and 24 February): Liverpool 1-2 Independiente Medellín first leg, Independiente Medellín 0-0 Liverpool second leg; aggregate 1-2; Independiente Medellín advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260312-copa-libertadores-2026-qualifying-third-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-03-12",
+    "effective": "2026-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260312-copa-libertadores-2026-qualifying-third-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying third stage: 4 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. G1 (5 and 12 March): Juventud 1-1 Independiente Medellín first leg, Independiente Medellín 2-1 Juventud second leg; aggregate 2-3; Independiente Medellín advance. Venue, attendance, scorers: not printed. || G2 (4 and 11 March): O'Higgins 1-0 Deportes Tolima first leg, Deportes Tolima 2-0 O'Higgins second leg; aggregate 1-2; Deportes Tolima advance. Venue, attendance, scorers: not printed. || G3 (4 and 11 March): Carabobo 0-1 Sporting Cristal first leg, Sporting Cristal 1-2 Carabobo second leg; aggregate 2-2 (2-3 p); Sporting Cristal advance. Venue, attendance, scorers: not printed. || G4 (3 and 10 March): Barcelona 1-1 Botafogo first leg, Botafogo 0-1 Barcelona second leg; aggregate 2-1; Barcelona advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group A, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Flamengo 6 5 1 0 14-2 16; Estudiantes 6 2 3 1 6-5 9; Independiente Medellín 6 2 1 3 6-11 7; Cusco 6 0 1 5 4-12 1. Note: Independiente Medellín v Flamengo (7 May) was suspended at 0-0 in the 5th minute after disturbances by Medellín fans, abandoned after a one-hour wait, CONMEBOL confirmed its cancellation and its Disciplinary Commission awarded Flamengo a 3-0 win (page footnotes). (1) 2026-04-08, Estadio Atanasio Girardot, Medellín: Independiente Medellín 1-1 Estudiantes. Goals: home F. Chaverra 63'; away Palacios 4'. Referee Alexis Herrera (Venezuela). || (2) 2026-04-08, Estadio Garcilaso, Cusco: Cusco 0-2 Flamengo. Goals: away Bruno Henrique 59', De Arrascaeta 90+2'. Referee Derlis López (Paraguay). || (3) 2026-04-14, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 2-1 Cusco. Goals: home Farías 28', Palacios 48'; away Colitto 31'. Referee José Cabero (Chile). || (4) 2026-04-16, Estádio do Maracanã, Rio de Janeiro: Flamengo 4-1 Independiente Medellín. Goals: home Lucas Paquetá 15', Bruno Henrique 45', De Arrascaeta 49', Pedro 90+6'; away González 40'. Attendance 55,311. Referee Andrés Matonte (Uruguay). || (5) 2026-04-29, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 1-1 Flamengo. Goals: home Carrillo 55'; away Luiz Araújo 33'. Referee Piero Maza (Chile). || (6) 2026-04-30, Estadio Atanasio Girardot, Medellín: Independiente Medellín 1-0 Cusco. Goals: home Fydriszewski 87'. Referee Gery Vargas (Bolivia). || (7) 2026-05-06, Estadio Garcilaso, Cusco: Cusco 1-1 Estudiantes. Goals: home Colitto 37'; away Palacios 58'. Referee Guillermo Guerrero (Ecuador). || (8) 2026-05-07, Estadio Atanasio Girardot, Medellín: Independiente Medellín 0-3 Flamengo. Awarded, no goals (see group note). Referee Jesús Valenzuela (Venezuela). || (9) 2026-05-20, Estádio do Maracanã, Rio de Janeiro: Flamengo 1-0 Estudiantes. Goals: home Pedro 65'. Referee Esteban Ostojich (Uruguay). || (10) 2026-05-20, Estadio Garcilaso, Cusco: Cusco 2-3 Independiente Medellín. Goals: home Choi 78', Fuentes 90+4'; away Fydriszewski 13', Perlaza 90+1', Serna 90+7'. Referee Fernando Véjar (Chile). || (11) 2026-05-26, Estádio do Maracanã, Rio de Janeiro: Flamengo 3-0 Cusco. Goals: home Bruno Henrique 80', 84', Lucas Paquetá 90+1' (pen.). Referee José Burgos (Uruguay). || (12) 2026-05-26, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 1-0 Independiente Medellín. Goals: home Amondarain 90+1'. Referee Juan Gabriel Benítez (Paraguay)."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia",
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group B, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Coquimbo Unido 6 3 1 2 8-6 10; Deportes Tolima 6 2 2 2 7-6 8; Nacional 6 2 2 2 7-9 8; Universitario 6 1 3 2 5-6 6. Note: Tolima and Nacional level on 8 points; page footnote: head-to-head goal difference Deportes Tolima +1, Nacional -1. (1) 2026-04-07, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 0-0 Universitario. Goals: none. Referee Wilton Sampaio (Brazil). || (2) 2026-04-08, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 1-1 Nacional. Goals: home Fernández 90+5'; away Coates 22'. Referee Raphael Claus (Brazil). || (3) 2026-04-14, Estadio Gran Parque Central, Montevideo: Nacional 3-1 Deportes Tolima. Goals: home Gómez 48', Coates 64', López 87'; away Rovira 80'. Referee Yael Falcón Pérez (Argentina). || (4) 2026-04-14, Estadio Monumental, Lima: Universitario 0-2 Coquimbo Unido. Goals: away Zavala 13', Johansen 49'. Referee Ramon Abatti (Brazil). || (5) 2026-04-28, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 3-0 Coquimbo Unido. Goals: home Guzmán 59' (pen.), Sandoval 66', González 78'. Referee Anderson Daronco (Brazil). || (6) 2026-04-29, Estadio Monumental, Lima: Universitario 4-2 Nacional. Goals: home Fara 40', Valera 46', Alzugaray 81', Carabalí 90+1'; away Gómez 14' (pen.), Silvera 71'. Referee Carlos Benítez (Paraguay). || (7) 2026-05-06, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 3-0 Nacional. Goals: home Sandoval 45+7' (pen.), Mosquera 78', González 89'. Referee Raphael Claus (Brazil). || (8) 2026-05-07, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 2-1 Universitario. Goals: home Vadalá 50', 72'; away Valera 33'. Referee Maximiliano Ramírez (Argentina). || (9) 2026-05-19, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 3-0 Deportes Tolima. Goals: home Fernández 27', Zavala 45+4', Johansen 55'. Referee Wilton Sampaio (Brazil). || (10) 2026-05-20, Estadio Gran Parque Central, Montevideo: Nacional 0-0 Universitario. Goals: none. Referee Darío Herrera (Argentina). || (11) 2026-05-26, Estadio Gran Parque Central, Montevideo: Nacional 1-0 Coquimbo Unido. Goals: home Gómez 7'. Referee Paulo Zanovelli (Brazil). || (12) 2026-05-26, Estadio Monumental, Lima: Universitario 0-0 Deportes Tolima. Goals: none. Referee Maximiliano Ramírez (Argentina)."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group C, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Independiente Rivadavia 6 5 1 0 15-6 16; Fluminense 6 2 2 2 7-7 8; Bolívar 6 1 2 3 6-8 5; Deportivo La Guaira 6 0 3 3 6-13 3. Note: The page marks the Mendoza venue (note 2) and the Santa Cruz de la Sierra venue (note 3) with footnotes whose text the fetch did not print. (1) 2026-04-07, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 1-0 Bolívar. Scorers as printed, sides not printed: Lampe 1' (o.g.). Referee José Cabero (Chile). || (2) 2026-04-07, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 0-0 Fluminense. Goals: none. Referee José Burgos (Uruguay). || (3) 2026-04-14, Estadio Hernando Siles, La Paz: Bolívar 1-1 Deportivo La Guaira. Goals: home Romero 79'; away Londoño 29'. Referee Anthony Díaz (Ecuador). || (4) 2026-04-15, Estádio do Maracanã, Rio de Janeiro: Fluminense 1-2 Independiente Rivadavia. Goals: home Arana 10'; away Sartori 37', Arce 51'. Attendance 27,058. Referee Jhon Ospina (Colombia). || (5) 2026-04-30, Estadio Hernando Siles, La Paz: Bolívar 2-0 Fluminense. Goals: home Robson Matheus 6', 61'. Referee Derlis López (Paraguay). || (6) 2026-04-30, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 4-1 Deportivo La Guaira. Goals: home Arce 27', 45+2', 64', Villa 45' (pen.); away Ortiz 32'. Referee Augusto Menéndez (Peru). || (7) 2026-05-06, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 1-1 Bolívar. Goals: home Meza 31'; away Justiniano 90+4'. Referee Bryan Loayza (Ecuador). || (8) 2026-05-06, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 1-1 Fluminense. Goals: home Arce 66'; away John Kennedy 90+1'. Referee Gustavo Tejera (Uruguay). || (9) 2026-05-19, Estádio do Maracanã, Rio de Janeiro: Fluminense 2-1 Bolívar. Goals: home Acosta 6', John Kennedy 70'; away Melgar 24'. Referee Andrés Matonte (Uruguay). || (10) 2026-05-21, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 2-4 Independiente Rivadavia. Goals: home Osio 29', Castellanos 80'; away Arce 20', 60', 76', Villa 34'. Referee Mario Díaz de Vivar (Paraguay). || (11) 2026-05-27, Estádio do Maracanã, Rio de Janeiro: Fluminense 3-1 Deportivo La Guaira. Goals: home Savarino 10' (pen.), Hércules 28', Canobbio 66'; away Londoño 12'. Referee José Cabero (Chile). || (12) 2026-05-27, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Bolívar 1-3 Independiente Rivadavia. Goals: home Cauteruccio 55'; away Bucca 45+7', Villa 90+2', Crego 90+5'. Referee Guillermo Guerrero (Ecuador)."
+  },
+  {
+    "id": "press-20260528-copa-libertadores-2026-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-libertadores-2026-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group D, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Universidad Católica 6 4 1 1 8-4 13; Cruzeiro 6 3 2 1 8-3 11; Boca Juniors 6 2 1 3 6-5 7; Barcelona 6 1 0 5 2-12 3.  (1) 2026-04-07, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 0-1 Cruzeiro. Goals: away Matheus Pereira 53'. Referee Juan Gabriel Benítez (Paraguay). || (2) 2026-04-07, Claro Arena, Santiago: Universidad Católica 1-2 Boca Juniors. Goals: home Díaz 83'; away Paredes 16', Bareiro 65'. Referee Gustavo Tejera (Uruguay). || (3) 2026-04-14, La Bombonera, Buenos Aires: Boca Juniors 3-0 Barcelona. Goals: home Di Lollo 39', Ascacíbar 81', Herrera 90+4'. Referee Wilmar Roldán (Colombia). || (4) 2026-04-15, Mineirão, Belo Horizonte: Cruzeiro 1-2 Universidad Católica. Goals: home Matheus Pereira 60' (pen.); away Giani 29', Martínez 90+4'. Attendance 43,929. Referee Carlos Betancur (Colombia). || (5) 2026-04-28, Mineirão, Belo Horizonte: Cruzeiro 1-0 Boca Juniors. Goals: home Villarreal 83'. Referee Esteban Ostojich (Uruguay). || (6) 2026-04-29, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 1-2 Universidad Católica. Goals: home Céliz 79'; away Zampedri 17', Montes 22'. Referee Roberto Pérez (Peru). || (7) 2026-05-05, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 1-0 Boca Juniors. Goals: home Villalba 73'. Referee Carlos Betancur (Colombia). || (8) 2026-05-06, Claro Arena, Santiago: Universidad Católica 0-0 Cruzeiro. Goals: none. Referee Andrés Rojas (Colombia). || (9) 2026-05-19, La Bombonera, Buenos Aires: Boca Juniors 1-1 Cruzeiro. Goals: home Merentiel 15'; away Fagner 54'. Referee Jesús Valenzuela (Venezuela). || (10) 2026-05-21, Claro Arena, Santiago: Universidad Católica 2-0 Barcelona. Goals: home Zampedri 77', 84'. Referee Juan Gabriel Benítez (Paraguay). || (11) 2026-05-28, La Bombonera, Buenos Aires: Boca Juniors 0-1 Universidad Católica. Goals: away Montes 34'. Referee Wilmar Roldán (Colombia). || (12) 2026-05-28, Mineirão, Belo Horizonte: Cruzeiro 4-0 Barcelona. Goals: home Matheus Pereira 5', 71', Christian 52', Sinisterra 55'. Referee Andrés Matonte (Uruguay)."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group E, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Corinthians 6 3 2 1 8-4 11; Platense 6 3 1 2 8-7 10; Santa Fe 6 2 2 2 6-7 8; Peñarol 6 0 3 3 4-8 3. Note: The fetch could not tell the scorers' sides in four matches; those scorers are listed without sides. (1) 2026-04-09, Estadio Ciudad de Vicente López, Florida: Platense 0-2 Corinthians. Scorers as printed, sides not printed: Kayke 53', Yuri Alberto 70'. Referee Piero Maza (Chile). || (2) 2026-04-09, Estadio El Campín, Bogotá: Santa Fe 1-1 Peñarol. Scorers as printed, sides not printed: Olivera 20', Arezo 59'. Referee Jesús Valenzuela (Venezuela). || (3) 2026-04-15, Neo Química Arena, São Paulo: Corinthians 2-0 Santa Fe. Scorers as printed, sides not printed: Raniele 51', Gustavo Henrique 80'. Attendance 39,371. Referee Juan Gabriel Benítez (Paraguay). || (4) 2026-04-16, Estadio Campeón del Siglo, Montevideo: Peñarol 1-2 Platense. Goals: home Arezo 58'; away Mainero 22', Zapiola 63' (pen.). Referee Derlis López (Paraguay). || (5) 2026-04-29, Estadio Ciudad de Vicente López, Florida: Platense 2-1 Santa Fe. Goals: home Nasif 57', Mendía 63'; away Fagúndez 90+4'. Referee Alexis Herrera (Venezuela). || (6) 2026-04-30, Neo Química Arena, São Paulo: Corinthians 2-0 Peñarol. Scorers as printed, sides not printed: Gustavo Henrique 11', Lingard 25'. Referee Cristian Garay (Chile). || (7) 2026-05-06, Estadio El Campín, Bogotá: Santa Fe 1-1 Corinthians. Goals: home Rodallega 59'; away Gustavo Henrique 90+3'. Referee Kevin Ortega (Peru). || (8) 2026-05-07, Estadio Ciudad de Vicente López, Florida: Platense 1-1 Peñarol. Goals: home Lagos 39'; away Batista 29'. Referee Juan Gabriel Benítez (Paraguay). || (9) 2026-05-19, Estadio El Campín, Bogotá: Santa Fe 2-1 Platense. Goals: home Scarpeta 48', Rodallega 71'; away Lotti 73'. Referee Cristian Garay (Chile). || (10) 2026-05-21, Estadio Campeón del Siglo, Montevideo: Peñarol 1-1 Corinthians. Goals: home Olivera 19'; away Labyad 63'. Referee Piero Maza (Chile). || (11) 2026-05-27, Estadio Campeón del Siglo, Montevideo: Peñarol 0-1 Santa Fe. Goals: away Zapata 13'. Referee Kevin Ortega (Peru). || (12) 2026-05-27, Neo Química Arena, São Paulo: Corinthians 0-2 Platense. Goals: away Zapiola 21' (pen.), 57'. Referee Alexis Herrera (Venezuela)."
+  },
+  {
+    "id": "press-20260528-copa-libertadores-2026-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia",
+        "paraguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-libertadores-2026-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group F, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Cerro Porteño 6 4 1 1 6-2 13; Palmeiras 6 3 2 1 10-5 11; Sporting Cristal 6 2 0 4 6-9 6; Junior 6 1 1 4 5-11 4. Note: Page footnotes: Junior played its home matches at Estadio Jaime Morón León, Cartagena, because Estadio Metropolitano Roberto Meléndez, Barranquilla was closed for remodelling to host the 2026 Copa Sudamericana final; referee Facundo Tello (Argentina), first assigned to Junior v Palmeiras, was replaced by Maximiliano Ramírez; Sporting Cristal v Cerro Porteño was moved from Estadio Nacional to Estadio Alejandro Villanueva and then to Estadio Miguel Grau, Callao, after Villanueva was closed for safety reasons on 3 April 2026; Sporting Cristal played its home matches v Junior and Palmeiras at Estadio Alejandro Villanueva instead of Estadio Alberto Gallardo (CONMEBOL requirements). (1) 2026-04-08, Estadio Jaime Morón León, Cartagena: Junior 1-1 Palmeiras. Goals: home Gutiérrez 10' (pen.); away Sosa 56'. Referee Maximiliano Ramírez (Argentina). || (2) 2026-04-08, Estadio Miguel Grau, Callao: Sporting Cristal 1-0 Cerro Porteño. Goals: home Vizeu 82'. Referee Darío Herrera (Argentina). || (3) 2026-04-14, Estadio General Pablo Rojas, Asunción: Cerro Porteño 1-0 Junior. Goals: home Torres 57'. Referee Esteban Ostojich (Uruguay). || (4) 2026-04-16, Allianz Parque, São Paulo: Palmeiras 2-1 Sporting Cristal. Scorers as printed, sides not printed: Murilo 27', López 80' (pen.), J. González 41'. Attendance 35,118. Referee Piero Maza (Chile). || (5) 2026-04-28, Estadio Alejandro Villanueva, Lima: Sporting Cristal 2-0 Junior. Scorers as printed, sides not printed: S. González 52', Cabellos 90+1'. Attendance 7,847. Referee Maximiliano Ramírez (Argentina). || (6) 2026-04-29, Estadio General Pablo Rojas, Asunción: Cerro Porteño 1-1 Palmeiras. Goals: home Carlos Miguel 72' (o.g.); away Arias 33'. Referee Gustavo Tejera (Uruguay). || (7) 2026-05-05, Estadio Alejandro Villanueva, Lima: Sporting Cristal 0-2 Palmeiras. Scorers as printed, sides not printed: López 32', Sosa 50'. Referee Darío Herrera (Argentina). || (8) 2026-05-07, Estadio Jaime Morón León, Cartagena: Junior 0-1 Cerro Porteño. Goals: away Vegetti 13'. Referee Piero Maza (Chile). || (9) 2026-05-20, Nubank Parque, São Paulo: Palmeiras 0-1 Cerro Porteño. Goals: away Vegetti 48'. Referee Yael Falcón Pérez (Argentina). || (10) 2026-05-20, Estadio Jaime Morón León, Cartagena: Junior 3-2 Sporting Cristal. Scorers as printed, sides not printed: Muriel 9', 36', Pérez 28', Yotún 45+5', Cazonatti 56'. Referee Leandro Rey Hilfer (Argentina). || (11) 2026-05-28, Nubank Parque, São Paulo: Palmeiras 4-1 Junior. Scorers as printed, sides not printed: Arias 6', 45', Allan 40', Muriel 36', Andreas Pereira 51'. Referee Cristian Garay (Chile). || (12) 2026-05-28, Estadio General Pablo Rojas, Asunción: Cerro Porteño 2-0 Sporting Cristal. Scorers as printed, sides not printed: Vegetti 51', C. Domínguez 67' (pen.). Referee Piero Maza (Chile)."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group G, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): LDU Quito 6 4 0 2 8-5 12; Mirassol 6 4 0 2 7-4 12; Lanús 6 3 0 3 3-7 9; Always Ready 6 1 0 5 7-9 3. Note: Page footnote: Always Ready v Mirassol was moved to Estadio La Huerta, Asunción (Paraguay), due to civil unrest in Bolivia. (1) 2026-04-07, Estadio Municipal de Villa Ingenio, El Alto: Always Ready 0-1 LDU Quito. Goals: away Villamil 90+4'. Referee Carlos Ortega. || (2) 2026-04-08, Estádio José Maria de Campos Maia, Mirassol: Mirassol 1-0 Lanús. Goals: home João Victor 60'. Attendance 6,595. Referee Jhon Ospina. || (3) 2026-04-14, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 2-0 Mirassol. Scorers as printed, sides not printed: Y. Quiñónez 6', Quintero 34'. Referee Roberto Pérez. || (4) 2026-04-16, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 Always Ready. Goals: home Valois 67'. Referee Alexis Herrera. || (5) 2026-04-28, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 LDU Quito. Goals: home Cardozo 74'. Referee José Cabero. || (6) 2026-04-29, Estádio José Maria de Campos Maia, Mirassol: Mirassol 2-0 Always Ready. Scorers as printed, sides not printed: Eduardo 10', Alesson 80'. Referee Carlos Ortega. || (7) 2026-05-05, Estadio Municipal de Villa Ingenio, El Alto: Always Ready 4-0 Lanús. Scorers as printed, sides not printed: Gómez 26', Triverio 45', Amoroso 46', Suárez 89'. Referee Roberto Pérez. || (8) 2026-05-07, Estádio José Maria de Campos Maia, Mirassol: Mirassol 2-0 LDU Quito. Scorers as printed, sides not printed: Oliveira 47', Reinaldo 61' (pen.). Referee Alexis Herrera. || (9) 2026-05-19, Estadio La Huerta, Asunción (Paraguay): Always Ready 1-2 Mirassol. Scorers as printed, sides not printed: Maraude 75', Shaylon 11', Nathan Fogaça 82'. Referee José Burgos. || (10) 2026-05-20, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 2-0 Lanús. Scorers as printed, sides not printed: Peña Biafore 74' (o.g.), Cornejo 90+1'. Referee Andrés Rojas. || (11) 2026-05-26, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 3-2 Always Ready. Scorers as printed, sides not printed: Y. Quiñónez 7', Deyverson 77', 89', Triverio 18', Nava 40'. Referee Fernando Véjar. || (12) 2026-05-26, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 Mirassol. Goals: home Medina 22'. Referee Carlos Benítez."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "ecuador",
+        "paraguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group H, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Independiente del Valle 6 4 1 1 11-6 13; Rosario Central 6 4 1 1 9-1 13; Universidad Central 6 3 0 3 7-11 9; Libertad 6 0 0 6 4-13 0. Note: Independiente del Valle and Rosario Central level on 13 points; page footnote: head-to-head points Independiente del Valle 4, Rosario Central 1. (1) 2026-04-09, Estadio Olímpico de la UCV, Caracas: Universidad Central 3-1 Libertad. Scorers as printed, sides not printed: Cuesta 30', Murillo 88', Solé 90+6' (pen.), Melgarejo 61'. Referee Flavio de Souza. || (2) 2026-04-09, Estadio Gigante de Arroyito, Rosario: Rosario Central 0-0 Independiente del Valle. Goals: none. Referee Wilmar Roldán. || (3) 2026-04-15, Estadio La Huerta, Asunción: Libertad 0-1 Rosario Central. Goals: away Copetti 83'. Referee Raphael Claus. || (4) 2026-04-15, Estadio Banco Guayaquil, Quito: Independiente del Valle 3-1 Universidad Central. Scorers as printed, sides not printed: Alcívar 44', González 45+5', 63', Bolívar 21'. Referee Jordi Espinoza. || (5) 2026-04-28, Estadio La Huerta, Asunción: Libertad 2-3 Independiente del Valle. Goals: home Melgarejo 37', 85' (pen.); away González 33', 51', 65'. Referee Carlos Betancur. || (6) 2026-04-28, Estadio Olímpico de la UCV, Caracas: Universidad Central 0-3 Rosario Central. Scorers as printed, sides not printed: Ovando 35', Di María 53' (pen.), Copetti 90+3'. Referee José Burgos. || (7) 2026-05-05, Estadio Gigante de Arroyito, Rosario: Rosario Central 1-0 Libertad. Goals: home Ovando 57'. Referee Wilton Sampaio. || (8) 2026-05-05, Estadio Olímpico de la UCV, Caracas: Universidad Central 2-0 Independiente del Valle. Scorers as printed, sides not printed: Zapata 54', Cuesta 67'. Referee Gery Vargas. || (9) 2026-05-19, Estadio Gigante de Arroyito, Rosario: Rosario Central 4-0 Universidad Central. Scorers as printed, sides not printed: Véliz 22', Pizarro 39', Di María 71', Ruben 88'. Referee Flavio de Souza. || (10) 2026-05-19, Estadio Banco Guayaquil, Quito: Independiente del Valle 4-1 Libertad. Scorers as printed, sides not printed: Sornoza 38', González 43', Lerma 64', Reasco 90+5', Melgarejo 45+3'. Referee Anderson Daronco. || (11) 2026-05-27, Estadio Banco Guayaquil, Quito: Independiente del Valle 1-0 Rosario Central. Goals: home Sornoza 64' (pen.). Referee Raphael Claus. || (12) 2026-05-27, Estadio La Huerta, Asunción: Libertad 0-1 Universidad Central. Goals: away Cuesta 62'. Referee Rafael Klein."
+  },
+  {
+    "id": "press-20260305-copa-sudamericana-2026-first-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-03-05",
+    "effective": "2026-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile",
+        "colombia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260305-copa-sudamericana-2026-first-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana",
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2026"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), first stage: sixteen single-leg ties between the lowest-ranked domestic-cup sides of the ten associations, 3-5 March 2026, scores and dates as printed by the es page (the en page prints scores only; the winners join the group stage). Sides listed as home first. Bolivia 1, 2026-03-03: Independiente Petrolero 0-0 Guabirá (3-2 p on penalties). Venue, attendance, scorers: not printed. || Bolivia 2, 2026-03-04: Blooming 3-0 San Antonio Bulo Bulo. Venue, attendance, scorers: not printed. || Chile 1, 2026-03-04: Universidad de Chile 1-2 Palestino. Venue, attendance, scorers: not printed. || Chile 2, 2026-03-03: Cobresal 1-1 Audax Italiano (2-3 p on penalties). Venue, attendance, scorers: not printed. || Colombia 1, 2026-03-04: Atlético Nacional 1-3 Millonarios. Venue, attendance, scorers: not printed. || Colombia 2, 2026-03-05: América de Cali 2-1 Atlético Bucaramanga. Venue, attendance, scorers: not printed. || Ecuador 1, 2026-03-04: Deportivo Cuenca 3-0 Libertad. Venue, attendance, scorers: not printed. || Ecuador 2, 2026-03-05: Orense 0-1 Macará. Venue, attendance, scorers: not printed. || Paraguay 1, 2026-03-05: Nacional 1-1 Recoleta (4-5 p on penalties). Venue, attendance, scorers: not printed. || Paraguay 2, 2026-03-04: Sportivo Trinidense 0-1 Olimpia. Venue, attendance, scorers: not printed. || Peru 1, 2026-03-03: Alianza Atlético 2-0 Deportivo Garcilaso. Venue, attendance, scorers: not printed. || Peru 2, 2026-03-05: Cienciano 1-1 Melgar (5-4 p on penalties). Venue, attendance, scorers: not printed. || Uruguay 1, 2026-03-03: Montevideo City Torque 1-0 Defensor Sporting. Venue, attendance, scorers: not printed. || Uruguay 2, 2026-03-05: Boston River 1-0 Racing. Venue, attendance, scorers: not printed. || Venezuela 1, 2026-03-03: Academia Puerto Cabello 0-0 Monagas (5-3 p on penalties). Venue, attendance, scorers: not printed. || Venezuela 2, 2026-03-04: Caracas 0-0 Metropolitanos (4-3 p on penalties). Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260528-copa-sudamericana-2026-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia",
+        "ecuador",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-sudamericana-2026-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group A, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Macará 6 2 4 0 6-3 10; Tigre 6 2 3 1 8-5 9; América de Cali 6 2 3 1 6-5 9; Alianza Atlético 6 0 2 4 2-9 2. Note: Page footnote: head-to-head points Tigre 4, América de Cali 1 (both on 9 points). The page lists Escobar's own goal in Macará v América de Cali without naming his club. (1) 2026-04-07, Estadio Miguel Grau, Callao: Alianza Atlético 1-1 Tigre. Goals: home Robaldo 73'; away Russo 9'. Attendance 1,267. Referee Paulo Zanovelli (Brazil). || (2) 2026-04-09, Estadio Bellavista, Ambato: Macará 1-1 América de Cali. Scorers as printed, sides not printed: Escobar 12' (o.g.), Valencia 24'. Referee Carlos Benítez (Paraguay). || (3) 2026-04-15, Estadio Pascual Guerrero, Cali: América de Cali 2-1 Alianza Atlético. Goals: home Valencia 44', Guzmán 55' (pen.); away Muñoz 31'. Referee Anderson Daronco (Brazil). || (4) 2026-04-16, Estadio José Dellagiovanna, Victoria: Tigre 0-1 Macará. Goals: away Paz 54'. Referee Rafael Klein (Brazil). || (5) 2026-04-30, Estadio José Dellagiovanna, Victoria: Tigre 2-0 América de Cali. Goals: home Garay 14', Russo 28'. Referee Mathías De Armas (Uruguay). || (6) 2026-04-30, Estadio Miguel Grau, Callao: Alianza Atlético 0-2 Macará. Goals: away Posse 4', Miranda 34'. Referee David Ojeda (Paraguay). || (7) 2026-05-06, Estadio Bellavista, Ambato: Macará 2-2 Tigre. Goals: home Zenobio 38' (o.g.), Posse 75'; away Romero 17', 51'. Referee Paulo Zanovelli (Brazil). || (8) 2026-05-06, Estadio Miguel Grau, Callao: Alianza Atlético 0-2 América de Cali. Goals: away Murillo 56', Ángel 68' (pen.). Referee Ramon Abatti (Brazil). || (9) 2026-05-19, Estadio Pascual Guerrero, Cali: América de Cali 1-1 Tigre. Goals: home Ángel 53'; away Romero 11'. Referee Bruno Arleu (Brazil). || (10) 2026-05-21, Estadio Bellavista, Ambato: Macará 0-0 Alianza Atlético. Goals: none. Referee Matheus Candançan (Brazil). || (11) 2026-05-28, Estadio Pascual Guerrero, Cali: América de Cali 0-0 Macará. Goals: none. Referee Mario Díaz de Vivar (Paraguay). || (12) 2026-05-28, Estadio José Dellagiovanna, Victoria: Tigre 2-0 Alianza Atlético. Goals: home Saralegui 47', Barrionuevo 77'. Referee David Ojeda (Paraguay)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group B, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Atlético Mineiro 6 3 1 2 8-6 10; Cienciano 6 2 2 2 5-7 8; Juventud 6 1 4 1 10-7 7; Academia Puerto Cabello 6 2 1 3 6-9 7. Note: Page footnote: head-to-head points Juventud 4, Academia Puerto Cabello 1 (both on 7 points). (1) 2026-04-08, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 2-1 Atlético Mineiro. Goals: home Castillo 16', Ramos 39'; away Dudu 27'. Referee Yael Falcón Pérez (Argentina). || (2) 2026-04-09, Estadio Centenario, Montevideo: Juventud 1-1 Cienciano. Goals: home Roldán 36'; away Garcés 88'. Referee Bryan Loayza (Ecuador). || (3) 2026-04-16, Arena MRV, Belo Horizonte: Atlético Mineiro 2-1 Juventud. Goals: home Bernard 43', Cassierra 90'; away F. Pérez 55'. Attendance 18,120. Referee Carlos Ortega (Colombia). || (4) 2026-04-16, Estadio Garcilaso, Cusco: Cienciano 2-0 Academia Puerto Cabello. Goals: home Garcés 11', Hohberg 79'. Referee Ivo Méndez (Bolivia). || (5) 2026-04-29, Estadio Centenario, Montevideo: Juventud 4-0 Academia Puerto Cabello. Goals: home Mimbacas 6', 45+1' (pen.), Roldán 25', Lago 45+3'. Referee Nazareno Arasa (Argentina). || (6) 2026-04-29, Estadio Garcilaso, Cusco: Cienciano 1-0 Atlético Mineiro. Goals: home Bandiera 30'. Referee Yael Falcón Pérez (Argentina). || (7) 2026-05-05, Estadio Centenario, Montevideo: Juventud 2-2 Atlético Mineiro. Goals: home Lago 78', M. Pérez 87'; away Minda 37', Vitor Hugo 77'. Referee Leandro Rey Hilfer (Argentina). || (8) 2026-05-05, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 3-0 Cienciano. Goals: home González 33', Flores 49', Castillo 60'. Referee Derlis Benítez (Paraguay). || (9) 2026-05-21, Arena MRV, Belo Horizonte: Atlético Mineiro 2-0 Cienciano. Goals: home Renan Lodi 27', Bernard 39'. Referee Carlos Ortega (Colombia). || (10) 2026-05-21, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 1-1 Juventud. Goals: home Flores 26'; away Peralta 6'. Referee Diego Ulloa (Colombia). || (11) 2026-05-27, Arena MRV, Belo Horizonte: Atlético Mineiro 1-0 Academia Puerto Cabello. Goals: home Bernard 62'. Referee Leandro Rey Hilfer (Argentina). || (12) 2026-05-27, Estadio Garcilaso, Cusco: Cienciano 1-1 Juventud. Goals: home Becerra 20'; away Cecchini 62'. Referee Yael Falcón Pérez (Argentina)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile",
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group C, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): São Paulo 6 3 3 0 6-1 12; O'Higgins 6 3 1 2 8-6 10; Millonarios 6 2 2 2 7-7 8; Boston River 6 1 0 5 5-12 3.  (1) 2026-04-07, Estadio El Teniente, Rancagua: O'Higgins 2-0 Millonarios. Goals: home Castillo 12', González 83'. Referee Roberto Pérez (Peru). || (2) 2026-04-07, Estadio Centenario, Montevideo: Boston River 0-1 São Paulo. Goals: away Bobadilla 61'. Referee Leandro Rey Hilfer (Argentina). || (3) 2026-04-14, Estádio do Morumbi, São Paulo: São Paulo 2-0 O'Higgins. Goals: home Luciano 8', Artur 55'. Attendance 19,990. Referee Darío Herrera (Argentina). || (4) 2026-04-15, Estadio El Campín, Bogotá: Millonarios 1-0 Boston River. Goals: home Quintero 84'. Attendance 28,597. Referee Guillermo Guerrero (Ecuador). || (5) 2026-04-28, Estadio El Campín, Bogotá: Millonarios 0-0 São Paulo. Goals: none. Referee Juan Gabriel Benítez (Paraguay). || (6) 2026-04-28, Estadio El Teniente, Rancagua: O'Higgins 2-0 Boston River. Goals: home Sarrafiore 4', González 59'. Referee Augusto Aragón (Ecuador). || (7) 2026-05-07, Estadio Centenario, Montevideo: Boston River 2-4 Millonarios. Goals: home Hornos 18', González 75'; away Contreras 50' (pen.), 85', L. Castro 81' (pen.), B. Castro 90+6'. Referee Carlos Gariano (Argentina). || (8) 2026-05-07, Estadio El Teniente, Rancagua: O'Higgins 0-0 São Paulo. Goals: none. Referee Yael Falcón Pérez (Argentina). || (9) 2026-05-19, Estádio do Morumbi, São Paulo: São Paulo 1-1 Millonarios. Goals: home Luciano 9'; away Cabezas Hurtado 81'. Referee Kevin Ortega (Peru). || (10) 2026-05-20, Estadio Centenario, Montevideo: Boston River 3-2 O'Higgins. Goals: home Muñoa 21', González 41', Ramírez 65'; away Vecino 48', Castillo 78'. Referee Ivo Méndez (Bolivia). || (11) 2026-05-26, Estádio do Morumbi, São Paulo: São Paulo 2-0 Boston River. Scorers as printed, sides not printed: Artur 5', Acosta 18' (o.g.). Referee Augusto Menéndez (Peru). || (12) 2026-05-26, Estadio El Campín, Bogotá: Millonarios 1-2 O'Higgins. Goals: home Contreras 54'; away Yáñez 7', Robledo 38'. Referee Darío Herrera (Argentina)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group D, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Recoleta 6 1 5 0 6-5 8; Santos 6 1 4 1 8-6 7; San Lorenzo 6 1 4 1 6-5 7; Deportivo Cuenca 6 1 3 2 3-7 6.  (1) 2026-04-08, Estadio Defensores del Chaco, Asunción: Recoleta 1-1 San Lorenzo. Goals: home Wlk 13'; away Auzmendi 17'. Referee Cristian Garay (Chile). || (2) 2026-04-08, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 1-0 Santos. Scorers as printed, sides not printed: Brazão 60' (o.g.). Referee Gery Vargas (Bolivia). || (3) 2026-04-14, Estádio Urbano Caldeira, Santos: Santos 1-1 Recoleta. Goals: home Neymar 4'; away Ortiz 45+1' (pen.). Attendance 9,648. Referee Fernando Véjar (Chile). || (4) 2026-04-16, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 2-0 Deportivo Cuenca. Goals: home Romaña 62', Tripichio 72'. Referee Yender Herrera (Venezuela). || (5) 2026-04-28, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 1-1 Santos. Goals: home Cuello 27'; away Gabriel 33'. Referee Jhon Ospina (Colombia). || (6) 2026-04-28, Estadio Defensores del Chaco, Asunción: Recoleta 0-0 Deportivo Cuenca. Goals: none. Referee Jordi Espinoza (Peru). || (7) 2026-05-05, Estadio Río Parapití, Pedro Juan Caballero: Recoleta 1-1 Santos. Goals: home Galeano 86'; away Neymar 41'. Referee Cristian Garay (Chile). || (8) 2026-05-05, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 0-0 San Lorenzo. Goals: none. Referee José Cabero (Chile). || (9) 2026-05-19, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 2-2 Recoleta. Scorers as printed, sides not printed: Cardozo 26' (o.g.), González 56', Ríos 12', Noguera 37'. Referee Roberto Pérez (Peru). || (10) 2026-05-20, Estádio Urbano Caldeira, Santos: Santos 2-2 San Lorenzo. Goals: home Bontempo 1', Gabriel 45+2'; away De Ritis 72', Auzmendi 85'. Referee Alexis Herrera (Venezuela). || (11) 2026-05-26, Estádio Urbano Caldeira, Santos: Santos 3-0 Deportivo Cuenca. Scorers as printed, sides not printed: Gabriel 14', Ferrero 49' (o.g.), Bontempo 56'. Referee Jhon Ospina (Colombia). || (12) 2026-05-26, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 0-1 Recoleta. Goals: away Wlk 37'. Referee Carlos Ortega (Colombia)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group E, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Botafogo 6 5 1 0 15-5 16; Caracas 6 2 3 1 9-9 9; Racing 6 2 2 2 11-9 8; Independiente Petrolero 6 0 0 6 3-15 0. Note: Page footnotes 9 and 10 (Racing home matches played with attendance 0; Independiente Petrolero v Botafogo moved to Estadio La Huerta, Asunción) were not printed in the text read; the page shows attendance 0 for the three Racing home matches (note 9). The scorers of Caracas v Botafogo are listed without sides. (1) 2026-04-07, Estadio Olímpico Patria, Sucre: Independiente Petrolero 1-3 Racing. Goals: home Thomaz 45+8' (pen.); away G. Sosa 27', Martirena 37', Fernández 90+4'. Referee Augusto Menéndez (Peru). || (2) 2026-04-09, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 1-1 Caracas. Goals: home Cabral 50'; away Correa 43'. Attendance 11,931. Referee Kevin Ortega (Peru). || (3) 2026-04-15, Estadio Olímpico de la UCV, Caracas: Caracas 1-0 Independiente Petrolero. Goals: home Correa 55'. Referee Bryan Loayza (Ecuador). || (4) 2026-04-15, El Cilindro, Avellaneda: Racing 2-3 Botafogo. Goals: home S. Sosa 4', Martínez 64'; away Cabral 23', Júnior Santos 41', Danilo 90+3'. Attendance 0. Referee Cristian Garay (Chile). || (5) 2026-04-28, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 3-0 Independiente Petrolero. Goals: home Ponte 15', Montoro 62', Newton 77'. Referee Fernando Véjar (Chile). || (6) 2026-04-29, Estadio Olímpico de la UCV, Caracas: Caracas 1-1 Racing. Goals: home Yendis 46'; away Pérez 42'. Referee Andrés Matonte (Uruguay). || (7) 2026-05-05, Estadio Olímpico Patria, Sucre: Independiente Petrolero 2-3 Caracas. Goals: home Rivas 55', J. Cristaldo 58'; away Rodríguez 4' (o.g.), Fernández 15', Correa 67'. Referee Joel Alarcón (Peru). || (8) 2026-05-06, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 2-1 Racing. Goals: home Di Cesare 19' (o.g.), Danilo 74'; away Martínez 49'. Referee Wilmar Roldán (Colombia). || (9) 2026-05-20, Estadio La Huerta, Asunción: Independiente Petrolero 0-3 Botafogo. Scorers as printed, sides not printed: Medina 24', Barrera 82', Gutiérrez 87' (o.g.). Referee Guillermo Guerrero (Ecuador). || (10) 2026-05-21, El Cilindro, Avellaneda: Racing 2-2 Caracas. Goals: home Martirena 5', Martínez 37' (pen.); away Rojas 1' (o.g.), Gudiño 74'. Attendance 0. Referee Jhon Ospina (Colombia). || (11) 2026-05-27, El Cilindro, Avellaneda: Racing 2-0 Independiente Petrolero. Goals: home Vergara 18', Miljevic 59'. Attendance 0. Referee Augusto Aragón (Ecuador). || (12) 2026-05-27, Estadio Olímpico de la UCV, Caracas: Caracas 1-3 Botafogo. Scorers as printed, sides not printed: Ramos 36' (o.g.), Ramos 61', Kauan Toledo 72', Correa 90+2'. Referee Carlos Betancur (Colombia)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group F, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Montevideo City Torque 6 4 1 1 11-5 13; Grêmio 6 3 2 1 8-3 11; Deportivo Riestra 6 1 2 3 4-10 5; Palestino 6 0 3 3 1-6 3. Note: The page marks the Riestra (Buenos Aires) and Montevideo City Torque (Estadio Centenario) venues with footnotes 11 and 12 whose text the fetch did not print. (1) 2026-04-08, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 0-0 Palestino. Goals: none. Referee Guillermo Guerrero (Ecuador). || (2) 2026-04-08, Estadio Centenario, Montevideo: Montevideo City Torque 1-0 Grêmio. Goals: home Agüero 49'. Referee Augusto Aragón (Ecuador). || (3) 2026-04-14, Arena do Grêmio, Porto Alegre: Grêmio 1-0 Deportivo Riestra. Goals: home Amuzu 87'. Attendance 13,518. Referee Gery Vargas (Bolivia). || (4) 2026-04-14, Estadio Municipal de La Cisterna, Santiago: Palestino 0-2 Montevideo City Torque. Goals: away Rodríguez 11', Gallegos 63' (o.g.). Referee Derlis Benítez (Paraguay). || (5) 2026-04-29, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 2-1 Montevideo City Torque. Goals: home Randazzo 26', 40'; away Silvera 19'. Referee Bryan Loayza (Ecuador). || (6) 2026-04-29, Estadio Municipal de La Cisterna, Santiago: Palestino 0-0 Grêmio. Goals: none. Referee Guillermo Guerrero (Ecuador). || (7) 2026-05-05, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 0-3 Grêmio. Goals: away Carlos Vinícius 30' (pen.), Amuzu 59', Braithwaite 73'. Referee Mario Díaz de Vivar (Paraguay). || (8) 2026-05-06, Estadio Centenario, Montevideo: Montevideo City Torque 1-0 Palestino. Goals: home Pizzichillo 51'. Referee Yender Herrera (Venezuela). || (9) 2026-05-19, Estadio Centenario, Montevideo: Montevideo City Torque 4-1 Deportivo Riestra. Goals: home Arce 8' (o.g.), Goitía 28' (o.g.), Rodríguez 57', Agüero 89'; away Díaz 61'. Referee Augusto Aragón (Ecuador). || (10) 2026-05-20, Arena do Grêmio, Porto Alegre: Grêmio 2-0 Palestino. Goals: home Braithwaite 4', Pavon 68'. Referee Carlos Benítez (Paraguay). || (11) 2026-05-26, Arena do Grêmio, Porto Alegre: Grêmio 2-2 Montevideo City Torque. Goals: home Gabriel Mec 47', Carlos Vinícius 89' (pen.); away Rodríguez 37', Pizzichillo 83'. Referee Jesús Valenzuela (Venezuela). || (12) 2026-05-26, Estadio Municipal de La Cisterna, Santiago: Palestino 1-1 Deportivo Riestra. Goals: home Da Silva 42'; away Randazzo 28'. Referee Michael Espinoza (Peru)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group G, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Olimpia 6 4 1 1 10-6 13; Vasco da Gama 6 3 1 2 10-6 10; Audax Italiano 6 2 1 3 7-9 7; Barracas Central 6 0 3 3 2-8 3. Note: Page notes on venue changes mention Barracas Central at Estadio Florencio Sola and Olimpia at Estadio Defensores del Chaco. Several scorers were listed by the page without a side; they are listed without sides. (1) 2026-04-07, Estadio Florencio Sola, Banfield: Barracas Central 0-0 Vasco da Gama. Goals: none. Referee Carlos Betancur (Colombia). || (2) 2026-04-08, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 0-2 Olimpia. Scorers as printed, sides not printed: Lezcano 23', Alfaro 35'. Referee Andrés Matonte (Uruguay). || (3) 2026-04-14, Estádio São Januário, Rio de Janeiro: Vasco da Gama 1-2 Audax Italiano. Scorers as printed, sides not printed: Brenner 45+3', Vadulli 62', Troyansky 86' (pen.). Attendance 13,084. Referee Hernán Heras (Uruguay). || (4) 2026-04-15, Estadio Defensores del Chaco, Asunción: Olimpia 0-0 Barracas Central. Goals: none. Referee Andrés Rojas (Colombia). || (5) 2026-04-28, Estadio Florencio Sola, Banfield: Barracas Central 1-1 Audax Italiano. Goals: home Bogarín 42'; away Loyola 90+5'. Referee Kevin Ortega (Peru). || (6) 2026-04-30, Estádio São Januário, Rio de Janeiro: Vasco da Gama 3-0 Olimpia. Goals: home Rodríguez 39', Nuno Moreira 51', Adson 55'. Referee Jesús Valenzuela (Venezuela). || (7) 2026-05-06, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 1-2 Vasco da Gama. Scorers as printed, sides not printed: Saldivia 5' (o.g.), Spinelli 64' (pen.), França 71'. Referee Jhon Ospina (Colombia). || (8) 2026-05-06, Estadio Florencio Sola, Banfield: Barracas Central 1-2 Olimpia. Scorers as printed, sides not printed: Morales 9', Cardozo 34', Franco 90'. Referee Andrés Matonte (Uruguay). || (9) 2026-05-19, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 2-0 Barracas Central. Goals: home Piña 45', Coelho 88'. Referee Gery Vargas (Bolivia). || (10) 2026-05-20, Estadio Defensores del Chaco, Asunción: Olimpia 3-1 Vasco da Gama. Scorers as printed, sides not printed: Gamarra 67', Sandoval 85', Ferreira 90+4', Cuesta 45+4'. Referee Wilmar Roldán (Colombia). || (11) 2026-05-27, Estadio Defensores del Chaco, Asunción: Olimpia 3-1 Audax Italiano. Scorers as printed, sides not printed: Rodríguez 71', Quintana 72', Cardozo 75', Cáceres 66' (o.g.). Referee Gustavo Tejera (Uruguay). || (12) 2026-05-27, Estádio São Januário, Rio de Janeiro: Vasco da Gama 3-0 Barracas Central. Goals: home Adson 32', 45+2', Rojas 55'. Referee Esteban Ostojich (Uruguay)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group H, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): River Plate 6 4 2 0 9-3 14; Red Bull Bragantino 6 3 1 2 12-5 10; Carabobo 6 3 0 3 6-5 9; Blooming 6 0 1 5 3-17 1. Note: Page note 15: the Blooming v River Plate match was moved from 9 April to 8 April. (1) 2026-04-08, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 1-1 River Plate. Goals: home Vásquez 53'; away Driussi 35'. Referee Andrés Rojas (Colombia). || (2) 2026-04-09, Estadio Misael Delgado, Valencia: Carabobo 1-0 Red Bull Bragantino. Goals: home Neira 9'. Referee Hernán Heras (Uruguay). || (3) 2026-04-15, Estadio Monumental, Buenos Aires: River Plate 1-0 Carabobo. Goals: home Driussi 66'. Referee Kevin Ortega (Peru). || (4) 2026-04-16, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 3-2 Blooming. Goals: home Fernando 16' (pen.), Pitta 64', 90+6'; away Hinojosa 45+1', Villarroel 53' (pen.). Attendance 2,358. Referee Carlos Benítez (Paraguay). || (5) 2026-04-30, Estadio Misael Delgado, Valencia: Carabobo 2-0 Blooming. Goals: home Tortolero 6', 39'. Referee Anthony Díaz (Ecuador). || (6) 2026-04-30, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 0-1 River Plate. Goals: away Martínez Quarta 90+3'. Referee Wilmar Roldán (Colombia). || (7) 2026-05-07, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 0-6 Red Bull Bragantino. Scorers as printed, sides not printed: Rodriguinho 5', 61', Gustavo Neves 11', Eduardo Sasha 45', Gustavo Marques 49', Fernando 59'. Referee Augusto Menéndez (Peru). || (8) 2026-05-07, Estadio Misael Delgado, Valencia: Carabobo 1-2 River Plate. Scorers as printed, sides not printed: Núñez 77' (pen.), Meza 59', Salas 90+6'. Referee Derlis López (Paraguay). || (9) 2026-05-20, Estadio Monumental, Buenos Aires: River Plate 1-1 Red Bull Bragantino. Goals: home Pereyra 90+3'; away Alix Vinicius 35'. Referee Gustavo Tejera (Uruguay). || (10) 2026-05-21, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 0-2 Carabobo. Goals: away Ramírez 10', Mendoza 56'. Referee Mathías De Armas (Uruguay). || (11) 2026-05-27, Estadio Monumental, Buenos Aires: River Plate 3-0 Blooming. Scorers as printed, sides not printed: Salas 57', Vera 72' (pen.), Silva 84'. Referee Roberto Pérez (Peru). || (12) 2026-05-27, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 2-0 Carabobo. Scorers as printed, sides not printed: Pitta 76', Fernando 90+3'. Referee Andrés Rojas (Colombia)."
+  },
+  {
+    "id": "press-20260730-copa-sudamericana-2026-knockout-round-play-offs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-07-30",
+    "effective": "2026-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260730-copa-sudamericana-2026-knockout-round-play-offs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana",
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2026"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), knockout round play-offs (windows 21-23 and 28-30 July 2026): eight two-leg ties between group runners-up and Copa Libertadores group third-placed sides; dates, venues, scorers and referees from the es page, aggregates from the en page; home team first in each leg. Bolívar v Grêmio: (1) 23 July 2026, 18:00 (UTC-4), Estadio Hernando Siles, La Paz: Bolívar 3-2 Grêmio (2-2 at half-time). Scorers as printed, sides not printed: Cauteruccio 2', Matheus 18', Asprilla 58', Villasanti 16', Tetê 23'. Referee Roberto Pérez, VAR Diego Haro. (2) 30 July 2026, 19:00 (UTC-3), Arena do Grêmio, Porto Alegre: Grêmio 0-1 Bolívar (0-0). Asprilla 16'. Referee Piero Maza, VAR Rodrigo Carvajal. Aggregate Bolívar 4-2 (the en page); Bolívar advance. Attendance not printed. || Sporting Cristal v Red Bull Bragantino: (1) 22 July 2026, 19:30 (UTC-5), Estadio Nacional, Lima: Sporting Cristal 0-0 Bragantino. Goals: none. Referee Leandro Rey Hilfer, VAR Silvio Trucco. (2) 29 July 2026, 21:30 (UTC-3), Estadio Cícero de Souza Marques, Bragança Paulista: Bragantino 1-0 Sporting Cristal (0-0). Pedro Henrique 59'. Referee Esteban Ostojich, VAR Andrés Cunha. Aggregate Bragantino 1-0 (the en page); Bragantino advance. Attendance not printed. || Independiente Medellín v Vasco da Gama: (1) 22 July 2026, 17:00 (UTC-5), Estadio Atanasio Girardot, Medellín: Independiente Medellín 2-2 Vasco da Gama (1-0). Goals as printed: Medellín Montano 45+4' and 72'; Vasco Varela 46' (o.g.) and Spinelli 86' (the es page's list; sides as the fetch read them). Referee Piero Maza, VAR José Cabero. (2) 29 July 2026, 19:00 (UTC-3), Estádio São Januário, Rio de Janeiro: Vasco da Gama 1-0 Independiente Medellín (1-0). Mendes 85'. Referee Nicolás Ramírez, VAR Héctor Paletta. Aggregate Vasco da Gama 3-2 (the en page prints it as Medellín 2-3 Vasco); Vasco advance. Attendance not printed. || Boca Juniors v O'Higgins: (1) 23 July 2026, 21:30 (UTC-3), La Bombonera, Buenos Aires: Boca Juniors 1-0 O'Higgins (1-0). Merentiel 44'. Referee Andrés Matonte, VAR Christian Ferreyra. (2) 30 July 2026, 20:30 (UTC-4), Estadio El Teniente, Rancagua: O'Higgins 1-0 Boca Juniors (0-0), F. González 72'; aggregate 1-1, Boca win 4-3 on penalties. Penalties as printed: O'Higgins F. González scored, Castillo scored, Vecino off target, Pavez saved, Brizuela scored; Boca Paredes scored, Merentiel scored, Figal scored, Aranda saved, Blanco scored. Referee Wílmar Roldán, VAR David Rodríguez. Boca advance. Attendance not printed. || Nacional v Tigre: (1) 21 July 2026, 19:00 (UTC-3), Estadio Gran Parque Central, Montevideo: Nacional 0-3 Tigre (0-2). Goals Tigre Elías 2', Russo 45+4', Cabrera 90'. Referee Carlos Betancur. (2) 28 July 2026, 19:00 (UTC-3), Estadio José Dellagiovanna, Victoria: Tigre 1-2 Nacional (0-1). Tigre López 82'; Nacional Gómez 11', Silvera 31'. Referee Flavio de Souza, VAR Wagner Reway. Aggregate Tigre 4-2 (the en page lists Nacional 2-4 Tigre); Tigre advance. Attendance not printed. The page does not print the country of Nacional; the first-leg venue is Estadio Gran Parque Central, Montevideo. || Santa Fe v Caracas: (1) 23 July 2026, 19:30 (UTC-5), Estadio El Campín, Bogotá: Santa Fe 2-0 Caracas (1-0). Rodallega 30', Fagúndez 84'. Referee Guillermo Guerrero, VAR Franklin Congo. (2) 30 July 2026, 19:00 (UTC-4), Estadio Metropolitano de Lara, Cabudare: Caracas 0-3 Santa Fe (0-2). Bustos 56', Figueroa 77' (o.g.), Fagúndez 83'. Referee Anderson Daronco, VAR Pablo Gonçalves. Aggregate Santa Fe 5-0; Santa Fe advance. Attendance not printed. || Lanús v Cienciano: (1) 22 July 2026, 21:30 (UTC-3), Estadio Ciudad de Lanús-Néstor Díaz Pérez, Lanús: Lanús 2-0 Cienciano (1-0). Watson 35', Carrera 90+5'. Referee Alexis Herrera, VAR Carlos Orbe. (2) 29 July 2026, 19:30 (UTC-5), Estadio Inca Garcilaso de la Vega, Cusco: Cienciano 4-0 Lanús (3-0). Garcés 7' and 45+1'; Hohberg 40' and 90+5'. Referee Carlos Betancur, VAR Mauricio Pérez. Aggregate Cienciano 4-2; Cienciano advance. Attendance not printed. || Universidad Central v Santos: (1) 21 July 2026, 20:30 (UTC-4), Estadio Misael Delgado, Valencia: Universidad Central 1-4 Santos (0-1). Goals as printed, sides not printed: Bontempo 35', Menino 57', Thaciano 67', Rony 84', Ruiz 87'. Referee Gery Vargas (Bolivia), VAR Jorge Justiniano. (2) 28 July 2026, 21:30 (UTC-3), Estádio Urbano Caldeira, Santos: Santos 4-2 Universidad Central (1-1). Goals as printed, sides not printed: Sosa 1', Terceros 39', Gabriel Barbosa 56', Gabriel Menino 65', Mottes 72', Rony 90+5'. Referee Carlos Benítez (Paraguay). Aggregate Santos 8-3; Santos advance. Attendance not printed."
   }
 ]
