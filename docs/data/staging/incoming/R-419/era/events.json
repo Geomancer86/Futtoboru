@@ -1370,5 +1370,473 @@
       "https://bluecorrespondent.co.uk/1891-92/april1892.html"
     ],
     "notes": "Football Association meeting (late Apr 1892, reported in the Everton pages): the Liverpool club was affiliated; the new club was to release the Everton name, drop the legal action and pay Everton 250 pounds; the Everton dispute was reported settled. A letter from Geo. Mahon disputed a stand price of 1,600 pounds, stating the committee's only suggestion was 400 pounds. Egan benefit match gates 'close upon 33 pounds 10s'. Report date only. Unverified."
+  },
+  {
+    "id": "press-1892-gate-everton-burton-swifts-0502",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-05-02",
+    "effective": "1892-05-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-burton-swifts-0502",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ],
+    "notes": "Friendly, Everton 3-3 Burton Swifts at Everton's ground, reported 2 May 1892 (Liverpool Mercury); the Cricket and Football Field puts a Burton Swifts game on 30 Apr, so one match with two dates is possible. Attendance as printed: 'about 5,000 spectators' (Mercury); Kent put through his own goal. Played 'against the sun and wind'. Unverified."
+  },
+  {
+    "id": "press-1892-everton-annual-meeting-limited-company",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-05-17",
+    "effective": "1892-05-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-everton-annual-meeting-limited-company",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ],
+    "notes": "Everton annual meeting reported by the Liverpool Mercury 18 May 1892, Mr Mahon presiding, Mr Molyneux secretary: credit balance 877 pounds 2s (the Mercury of 14 May prints a balance in hand of 875 pounds 2s 1d); members resolved to form a limited liability company, 2,500 ordinary shares at 1 pound and 100 mortgage debenture bonds at 10 pounds (Athletic News words the bonds as '100 pounds Debenture Mortgage Bonds at 10 pounds'); chairman and committee re-elected. Balance sheet (Mercury 14 May): balance brought forward 1,792 pounds; gate receipts 5,747 pounds; away receipts 502 pounds; expenditure 7,749 pounds including 4,038 pounds player wages. Unverified."
+  },
+  {
+    "id": "press-1892-everton-signings-releases-may",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-05-04",
+    "effective": "1892-05-04",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-everton-signings-releases-may",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ],
+    "notes": "Everton players, May 1892 pages: Jack Bell of Dumbarton reported engaged (Lancashire Evening Post 4 May; Nuggets 7 May); Joe Marsden sent his papers and signed for two years (Nuggets); Riddle McLean returned from Everton, future uncertain; Johnny Holt possibly returning to Blackpool; Holt and Chadwick in dispute with the club over their benefit match; the new Liverpool club reported to have engaged Smith, Wyllie and Clifford. Report dates only. Unverified."
+  },
+  {
+    "id": "press-1892-gate-wrexham-everton-0507",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-05-07",
+    "effective": "1892-05-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-wrexham-everton-0507",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ],
+    "notes": "Wrexham 2-0 Everton at Wrexham Racecourse, Sat 7 May 1892, referee Mr T. E. Thomas (Chirk) (Wrexham Advertiser). Competition not stated (friendly); no attendance printed in the extract. Unverified."
+  },
+  {
+    "id": "press-1889-gate-newton-heath-everton-0502",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-02",
+    "effective": "1889-05-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-newton-heath-everton-0502",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendly (post-season), Newton Heath 1-1 Everton, Thu 2 May 1889 (Liverpool Mercury), referee T. Hulme (Bolton). Attendance as printed: 'about 4,000 spectators'. Unverified."
+  },
+  {
+    "id": "press-1889-gate-everton-notts-rangers-bolton-0506",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-06",
+    "effective": "1889-05-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-notts-rangers-bolton-0506",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendlies at Anfield, Mon 6 May 1889 (Liverpool Mercury): Everton 1-0 Notts Rangers (Parry), 'some 5,000 spectators'; Everton 1-0 Bolton Wanderers (Armitt), 'quite 5,000 spectators'. Both figures as printed; the two matches may be one double bill or the Mercury may be reporting two Mondays. Unverified."
+  },
+  {
+    "id": "press-1889-gate-ulster-everton-0511",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-11",
+    "effective": "1889-05-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-ulster-everton-0511",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendly, Ulster 0-2 Everton at Belfast, Sat 11 May 1889 (Cricket and Football Field). Attendance as printed: 'about three thousand spectators'. Unverified."
+  },
+  {
+    "id": "press-1889-gate-everton-darwen-0520",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-20",
+    "effective": "1889-05-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-darwen-0520",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendly, Everton 2-0 Darwen at Anfield, Mon 20 May 1889 (Liverpool Mercury). Attendance as printed: 'the strength of 7,000'. A later Cricket and Football Field report (25 May) mentions Briscoe scoring the first goal against Darwen from a Fecitt pass, final score not printed, so a second Darwen match is possible. Unverified."
+  },
+  {
+    "id": "press-1889-gate-everton-preston-north-end-0521",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-21",
+    "effective": "1889-05-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-preston-north-end-0521",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendly, Everton 1-3 Preston North End (the champions) at Anfield, Tue 21 May 1889 (Liverpool Mercury); Geary scored Everton's goal near the end. Attendance as printed: 'numbering about 10,000' (Mercury); 'quite 10,000' (Mickey Free column, Nuggets). Everton were 20 minutes late to the field, says the column. Unverified."
+  },
+  {
+    "id": "press-1889-gate-everton-accrington-0525",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-25",
+    "effective": "1889-05-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-accrington-0525",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Friendly (close of the season), Everton 1-0 Accrington at Anfield, Sat 25 May 1889 (Chadwick, second half). Attendance as printed: 'probably 6.000' (Cricket and Football Field); 'about 7,000' (Liverpool Mercury). Threatening morning then 'delightfully fine' (Athletic News). No penalty or sending-off. Unverified."
+  },
+  {
+    "id": "press-1889-sunderland-albion-deposit-case-everton",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-05-04",
+    "effective": "1889-05-04",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-sunderland-albion-deposit-case-everton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
+    ],
+    "notes": "Liverpool County Court, May 1889: a 35 pound deposit case over a scratched March fixture involving Sunderland Albion (Everton pages). Also: Everton rule XII requires the annual meeting 'within fourteen days after the close of the season'; Almond's registration held by Blackburn Rovers who had not released it, Townley facing the same registration issue; Fred Geary's expected move to Everton reported. The page prints no AGM, balance sheet or League annual-meeting figures. Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-notts-county-0502",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-02",
+    "effective": "1890-05-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-notts-county-0502",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 0-1 Notts County (Hospital Saturday Fund), Fri 2 May 1890 (as dated in the page). Attendance as printed: 'before 4,000 spectators' (Liverpool Mercury); 'About 3,500 spectators' (Nottingham Evening Post). Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-darwen-0503",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-03",
+    "effective": "1890-05-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-darwen-0503",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 5-0 Darwen, Sat 3 May 1890. Attendance as printed: 'Six thousand spectators' (Lancashire Evening Post); 'quite 7,000' (Liverpool Mercury, 5 May); 'about 7,000' (Athletic News). Afternoon 'far too hot for football' (Athletic News). Unverified."
+  },
+  {
+    "id": "press-1890-gate-sunderland-albion-everton-0510",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-10",
+    "effective": "1890-05-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-sunderland-albion-everton-0510",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Sunderland Albion 0-4 Everton, Sat 10 May 1890 (reported 12 May). Attendance as printed: 'over 10,000' (Liverpool Mercury); 'fully 8,000' (Sunderland Daily Echo). Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-burnley-0512",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-12",
+    "effective": "1890-05-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-burnley-0512",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 0-0 Burnley, Mon 12 May 1890 (Lancashire Evening Post, Tue 13 May). Attendance as printed: '8,000 spectators' (Liverpool Mercury); 'about 6,000' (Lancashire Evening Post). Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-sunderland-albion-0517",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-17",
+    "effective": "1890-05-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-sunderland-albion-0517",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 5-0 Sunderland Albion, Sat 17 May 1890. Attendance as printed: 'quite 10,000 spectators' (Liverpool Mercury); 'close upon 8,000' (Sunderland Daily Echo and Athletic News). 'Splendid' weather (Echo). Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-bolton-wanderers-0521",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-21",
+    "effective": "1890-05-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-bolton-wanderers-0521",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 1-0 Bolton Wanderers at Anfield, Wed 21 May 1890 (Liverpool Mercury). Attendance as printed: 'nearly 3,000 spectators' in heavy rain. Holt cautioned by referee Mr Bentley for fouling an opponent; the Athletic News said the deliberate kick might have justified a sending-off, which the referee did not order. Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-birmingham-st-georges-0524",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-24",
+    "effective": "1890-05-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-birmingham-st-georges-0524",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 4-0 Birmingham St George's, Sat 24 May 1890. Attendance as printed: 'about 5,000' at Anfield (Liverpool Mercury); 'about 6,000' at the Everton ground (Liverpool Courier). Very hot, glaring sun. Unverified."
+  },
+  {
+    "id": "press-1890-gate-everton-bootle-0526",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-26",
+    "effective": "1890-05-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-bootle-0526",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Friendly (post-season), Everton 5-0 Bootle, Mon 26 May 1890 (Liverpool Mercury, 27 May). Attendance as printed: 'Over 10,000'. Angus made his debut in goal. Unverified."
+  },
+  {
+    "id": "press-1890-everton-retained-signed-may",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-05-20",
+    "effective": "1890-05-20",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-everton-retained-signed-may",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/may1890.html"
+    ],
+    "notes": "Everton players, May 1890 pages: Bob Smalley retained after a Monday committee meeting; Cox left for Notts Forest (Lancashire Evening Post says Smalley was offered '4 pounds a week' at Nottingham); Angus 'booked for Everton for next season'; Geary under 'a two years' engagement'; Campbell (formerly of Bootle) a new signing; committee dinner on 20 May honoured president J. Houlding with gold medals for the district cup; summer drainage of the Everton pitch planned (Athletic News). The page prints no annual-meeting or balance-sheet figures. Unverified."
+  },
+  {
+    "id": "press-1891-gate-everton-blackburn-rovers-0501",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-05-01",
+    "effective": "1891-05-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-blackburn-rovers-0501",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html"
+    ],
+    "notes": "Friendly (post-season), Everton 9-0 Blackburn Rovers, Fri 1 May 1891 (Liverpool Mercury): at Anfield, 'quite 4,000 spectators'; a Football Chips item places the match at Ewood Park, which conflicts. Unverified."
+  },
+  {
+    "id": "press-1891-gate-everton-paisley-abercorn-0504",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-05-04",
+    "effective": "1891-05-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-paisley-abercorn-0504",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html"
+    ],
+    "notes": "Friendly (post-season), Everton 6-1 Paisley Abercorn (Hospital Fund benefit), Mon 4 May 1891 (Liverpool Mercury). Attendance as printed: 'about 5,000' along the ropes. Unverified."
+  },
+  {
+    "id": "press-1891-gate-everton-moss-end-swifts-0511",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-05-11",
+    "effective": "1891-05-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-moss-end-swifts-0511",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html"
+    ],
+    "notes": "Friendly (post-season), Everton 2-0 Moss End Swifts (Stanley Hospital), Mon 11 May 1891 (Liverpool Mercury). Attendance as printed: 'little over 2,000'. Unverified."
+  },
+  {
+    "id": "press-1891-everton-annual-meeting-1890-91-accounts",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-05-15",
+    "effective": "1891-05-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-everton-annual-meeting-1890-91-accounts",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html"
+    ],
+    "notes": "Everton annual meeting, 15 May 1891 (end of 1890-91): accounts passed unanimously; Mr Houlding re-elected president and Mr Wilson treasurer; a reserve fund agreed (the Echo reports a proposed 300 pounds, Athletic News 500 pounds); 30 pound testimonial for the treasurer. Figures as printed: club balance 1,792 pounds 8s 1d; total receipts 8,398 pounds 14s 8d; wages 2,548 pounds 11s 4d (Liverpool Mercury) against 2,848 pounds 11s 4d (Athletic News). Season totals differ between Blue Review (played 65, for 190, against 72) and Football Chips (66, 193, 74). Everton's bid for the Lancashire League failed and the club was elected to the Combination. League Cup and Liverpool Cup presented at College Hall 8 May. Hannah returning to Renton with a testimonial raised. Players listed for next season include R. Kelso and S. Thompson. Unverified."
+  },
+  {
+    "id": "press-1893-gate-everton-sunderland-friendly-0501",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-05-01",
+    "effective": "1893-05-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-sunderland-friendly-0501",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/may1893.html"
+    ],
+    "notes": "Friendly, Everton 1-3 Sunderland at Goodison Park, Mon 1 May 1893 (Chadwick; Gillespie 2 and J. Hannah). Attendance as printed: '12,000' (Yorkshire Herald); '10,000' (Liverpool Daily Post and Sunderland Daily Echo). The Cricket and Football Field (6 May) is headed 'Sunderland Win For The Third Time This Season'. Unverified."
+  },
+  {
+    "id": "press-1893-everton-season-record-groves-fee-athletic-sports",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-05-08",
+    "effective": "1893-05-08",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-everton-season-record-groves-fee-athletic-sports",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/may1893.html"
+    ],
+    "notes": "Everton, May 1893 pages. Season record (Athletic News, 8 May): first team 62 played, 32 won, 18 lost, 12 drawn, goals 147 for 108 against; Combination 57 played, 47 won, 5 lost, 5 drawn, goals 269 for 32. Groves (West Bromwich Albion): Daily Post (1 May) says Everton offered 50 pounds, refused; Athletic News (22 May) says the secretary forwarded a cheque for 60 pounds on 29 Apr; Scottish Referee (8 May) a rumour of 75 pounds; a League sub-committee declined to decide and was to report to the League meeting the following Friday (the page does not report that meeting). Finances: Athletic News estimates the balance 'to 3,000 pounds' (ground and stand costs capital); the Million (6 May) says the club needed '10,000 pounds a year' and gates averaged 'no less than 16,500' for twelve leading matches; no formal balance sheet. Athletic sports at Goodison Park 27 May: crowd 'estimated between seven and eight thousand' (Athletic News), prizes valued at 165 pounds (Mercury). Director Mr Jackson's resignation reported 29-30 May. Report dates only. Unverified."
   }
 ]

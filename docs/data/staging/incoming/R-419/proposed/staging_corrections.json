@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1892-penalty-bolton-everton-geary-missed",
+    "field": "announced",
+    "old": "1892-11-05",
+    "new": "1892-10-29",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html",
+      "https://bluecorrespondent.co.uk/1892-93/november1892.html"
+    ],
+    "notes": "R-419: Bolton 4-1 Everton with Geary's missed penalty was Sat 29 Oct 1892 (Field and Evening Post headed 29 Oct; Mercury and Athletic News of 31 Oct: 'on Saturday'). The November page's 5 Nov items are Derby County 1-6 Everton. The 29-oct twin event is the same incident and can be dropped by the PM.",
+    "applied": false
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-penalty-bolton-everton-geary-missed",
+    "field": "effective",
+    "old": "1892-11-05",
+    "new": "1892-10-29",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-penalty-bolton-everton-geary-missed",
+    "field": "notes",
+    "old": "League, Bolton Wanderers v Everton at Pikes Lane, Sat 5 Nov 1892, referee Mr Lewis. Cricket and Football Field: 'a penalty was given against the Wanderers' after a dispute involving Matthews and Geary; Geary's kick was missed; Lancashire Evening Post: Mr. Lewis gave 'a penalty kick against the Wanderers'. Fred Geary (Everton), missed. League match, 1892-93.",
+    "new": "League, Bolton Wanderers v Everton at Pikes Lane, Sat 29 Oct 1892 (date corrected in R-419: the Cricket and Football Field and Lancashire Evening Post items carry the heading 'Saturday 29 October 1892', the Mercury and Athletic News of Mon 31 Oct say 'on Saturday'; on 5 Nov Everton played Derby County, won 6-1; same incident as press-1892-penalty-bolton-everton-geary-missed-29-oct), referee Mr Lewis. Cricket and Football Field: 'a penalty was given against the Wanderers' after a dispute involving Matthews and Geary; Geary's kick was missed; Lancashire Evening Post: Mr. Lewis gave 'a penalty kick against the Wanderers'. Fred Geary (Everton), missed. League match, 1892-93.",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "applied": false
+  }
+]
