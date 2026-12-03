@@ -1,0 +1,25 @@
+[
+  {
+    "kind": "person",
+    "id": "william-almond-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Almond",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-424: same man as Wikipedia \"Willie Almond\" (William Almond, Blackburn, Tottenham Hotspur 1895-97, Northwich Victoria 1893-94): span confirmed by a page, confidence lifted."
+  },
+  {
+    "kind": "person",
+    "id": "william-almond-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-04-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Almond"
+    ],
+    "notes": "R-424: Wikipedia \"Willie Almond\": born 5 April 1868 in Blackburn (the 1865 value was the placeholder year)."
+  }
+]

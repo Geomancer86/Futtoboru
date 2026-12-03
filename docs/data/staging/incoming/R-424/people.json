@@ -1,0 +1,26 @@
+[
+  {
+    "id": "thomas-tierney-1875",
+    "firstName": "Thomas",
+    "lastName": "Tierney",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Tierney"
+    ],
+    "notes": "R-424: Wikipedia \"Tommy Tierney\" (Thomas Timothy Tierney, born 1875 in Chester): Northwich Victoria 1893-94 (4 league apps, 1 goal), then Chorley, Blackburn Rovers 1895-97. Year of birth only."
+  },
+  {
+    "id": "robert-roberts-crewe-alexandra-1865",
+    "firstName": "Robert",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
+    ],
+    "notes": "R-424: Wikipedia \"Robert Roberts (footballer, born 1865)\": Welsh outside-left born 1865 in Rhosllannerchrugog, Crewe Alexandra 1892-94 (38 league apps, 17 goals over two seasons; no per-season split), retired summer 1894, died 1 Oct 1945 in Crewe; 2 Wales caps (1891, 1893). Club-suffixed id: staged robert-roberts-1866 (WBA 1891, wales, born 1866-08-06 from national-football-teams.com) may be the same man but the birth years differ, so not merged."
+  }
+]
