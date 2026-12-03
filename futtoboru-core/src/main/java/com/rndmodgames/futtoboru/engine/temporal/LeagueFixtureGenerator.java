@@ -209,6 +209,12 @@ public class LeagueFixtureGenerator {
             Log.info(Log.ENGINE_SCHEDULING, "Last Match: " + allMatches.get(allMatches.size() - 1).getId());
         }
         
+        // ALL-01a: every league match carries its league's competition, so two leagues' tables never mix
+        Long competitionId = com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(game(), league);
+        for (Match match : allMatches) {
+            match.setCompetitionId(competitionId);
+        }
+
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
         scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate);
         

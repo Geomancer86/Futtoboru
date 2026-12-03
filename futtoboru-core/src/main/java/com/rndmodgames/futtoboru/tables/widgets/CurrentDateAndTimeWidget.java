@@ -49,9 +49,10 @@ public class CurrentDateAndTimeWidget extends VisTable {
         updateDynamicComponents();
         
         // Date Value Label
-        // PT-FIX-SQUASH: the long date may shrink (ends in "...") so the top bar never asks for more than the window
+        // PT-FIX-SQUASH: the top bar never asks for more than the window; UX-SWEEP: the club name and the facts give
+        // way ("..."), the date is shown whole (it lost its year at 1280x720)
         dateValueLabel.setEllipsis(true);
-        this.add(dateValueLabel).right().minWidth(com.rndmodgames.futtoboru.ui.UiTheme.size("col.wide"));
+        this.add(dateValueLabel).right();
 
         // U-20 polish: no time line. The game advances a day at a time (FuttoboruGameEngine.continueGame), so the
         // clock always read the start hour ("4:00 AM"); add timeValueLabel back here when the game has times of day.

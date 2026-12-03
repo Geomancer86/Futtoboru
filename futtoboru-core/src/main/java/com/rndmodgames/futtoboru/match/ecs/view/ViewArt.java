@@ -36,6 +36,7 @@ public final class ViewArt implements Disposable {
     private TextureRegion pitchRegion;
     private TextureRegion skylineRegion;
     private TextureRegion ellipse;
+    private final TextureRegion[] looks = new TextureRegion[VfxCatalog.Look.values().length];
     private final TextureRegion[] balls = new TextureRegion[BALL_MAX - BALL_MIN + 1];
 
     public ViewArt(PitchGeometry pitch, PitchArt.Style style, long groundSeed, ActorSprites sprites) {
@@ -63,6 +64,13 @@ public final class ViewArt implements Disposable {
         ellipse = upload(ellipsePixels(ELLIPSE_W, ELLIPSE_H), ELLIPSE_W, ELLIPSE_H, true);
         for (int d = BALL_MIN; d <= BALL_MAX; d++) {
             balls[d - BALL_MIN] = upload(ballPixels(d), d, d, true);
+        }
+        int[] size = new int[2];
+        for (VfxCatalog.Look look : VfxCatalog.Look.values()) {
+            int[] px = lookPixels(look, size);
+            if (px != null) {
+                looks[look.ordinal()] = upload(px, size[0], size[1], true);
+            }
         }
         sprites.load(atlas);
     }
@@ -137,6 +145,57 @@ public final class ViewArt implements Disposable {
             px[(d / 2 - 1) * d + cx] = 0xFF000000 | ArtMath.CREAM;
         }
         return px;
+    }
+
+    /** C-06: the white particle looks (0xAARRGGBB), tinted by the emitter: soft dot, flake, scrap, spark. */
+    static int[] lookPixels(VfxCatalog.Look look, int[] size) {
+        int w;
+        int h;
+        switch (look) {
+            case DOT -> {
+                w = 8;
+                h = 8;
+            }
+            case FLAKE -> {
+                w = 5;
+                h = 5;
+            }
+            case SCRAP -> {
+                w = 4;
+                h = 2;
+            }
+            case SPARK -> {
+                w = 6;
+                h = 2;
+            }
+            default -> {
+                return null; // SQUARE is the white piece
+            }
+        }
+        size[0] = w;
+        size[1] = h;
+        int[] px = new int[w * h];
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                double dx = (x + 0.5 - w / 2.0) / (w / 2.0);
+                double dy = (y + 0.5 - h / 2.0) / (h / 2.0);
+                double a;
+                switch (look) {
+                    case DOT -> a = Math.max(0, 1 - Math.sqrt(dx * dx + dy * dy));
+                    case FLAKE -> a = Math.abs(dx) + Math.abs(dy) <= 1.0 ? 1 : 0;
+                    case SPARK -> a = Math.max(0, 1 - Math.abs(dx) * 0.9) * 0.9;
+                    default -> a = 1;
+                }
+                px[y * w + x] = ((int) Math.round(Math.min(1, a) * 255) << 24) | 0xFFFFFF;
+            }
+        }
+        return px;
+    }
+
+    /** The atlas piece of a particle look (the white square for {@code SQUARE}); after {@link #load()}. */
+    public TextureRegion look(VfxCatalog.Look look) {
+        TextureRegion r = looks[look.ordinal()];
+        return r != null ? r : white;
     }
 
     // ---- pieces --------------------------------------------------------------------------------------------------

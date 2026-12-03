@@ -143,7 +143,7 @@ class Anim02Test {
         assertFalse(PoseCues.decision(r), "a throw-in is not signalled");
         r.type = LawRecord.GOAL;
         assertTrue(PoseCues.decision(r));
-        assertEquals(Cue.values().length - 1, Cue.SIGNAL.ordinal(), "new cues are appended (replay stores ordinals)");
+        assertEquals(Cue.BOUNCE.ordinal() + 2, Cue.SIGNAL.ordinal(), "new cues are appended (replay stores ordinals)");
     }
 
     private static ActorSprites.Pose official(int index) {

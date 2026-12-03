@@ -269,6 +269,7 @@ public final class GameplayRun {
         noErrors();
         String w = where();
         GameInvariants.oneClubPerMan(w, bot.game());
+        GameInvariants.oneLeaguePerClub(w, bot.game());
         GameInvariants.todaysSides(w, bot.game(), fit, today);
         // INV-01: something to press at every stop, no stuck letter or offer queue
         GameInvariants.noDeadEnd(w, bot.game(), bot.app.getGameEngine().getNextGameAction());

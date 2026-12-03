@@ -1038,7 +1038,7 @@ public class ContractManager {
         return false;
     }
 
-    /** The wage band of a club for a season (league clubs: those of a league of the game's main authority). */
+    /** The wage band of a club for a season (league clubs: those of the Football League, ALL-01a). */
     public ContractBand bandOf(Club club, int season) {
         return bandOf(game(), club, season);
     }
@@ -1060,33 +1060,17 @@ public class ContractManager {
                 league).getStanding();
     }
 
+    /** ALL-01a: true once the Football League (by id, not any league) has its clubs. */
     static boolean hasLeagueClubs(SaveGame g) {
-        if (g == null || g.getMainAuthority() == null || g.getMainAuthority().getLeagues() == null) {
-            return false;
-        }
-        for (League league : g.getMainAuthority().getLeagues()) {
-            if (league != null && league.getLeagueClubs() != null && !league.getLeagueClubs().isEmpty()) {
-                return true;
-            }
-        }
-        return false;
+        return com.rndmodgames.futtoboru.engine.season.Leagues.footballLeagueFormed(g);
     }
 
+    /** ALL-01a: a League club is a member of the Football League (by id); another league's club is not. */
     public static boolean isLeagueClub(SaveGame g, Club club) {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }
-        for (League league : g.getMainAuthority().getLeagues()) {
-            if (league == null || league.getLeagueClubs() == null) {
-                continue;
-            }
-            for (Club c : league.getLeagueClubs()) {
-                if (c != null && club.getId().equals(c.getId())) {
-                    return true;
-                }
-            }
-        }
-        return false;
+        return com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeague(g, club);
     }
 
     /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order */
