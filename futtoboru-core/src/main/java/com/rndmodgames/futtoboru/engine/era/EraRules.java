@@ -52,6 +52,14 @@ public final class EraRules {
     }
 
     /**
+     * ERA-1891-VIEW: true when the referee is on the field and the umpires are linesmen on {@code date} ({@code
+     * rules.officials} not {@code UMPIRES_AND_REFEREE}; IFAB June 1891, from 1891-92). A null date is 1888-89: false.
+     */
+    public static boolean refereeOnField(LocalDate date) {
+        return date != null && !"UMPIRES_AND_REFEREE".equals(at(date).getString("rules.officials"));
+    }
+
+    /**
      * FROST-01: the multiplier on the frozen-ground chance on {@code date} ({@code weather.frostShare}); 1 (off) when
      * the era data sets none, so seeded results do not move outside the 1890-91 hard winter.
      */

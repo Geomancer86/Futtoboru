@@ -780,8 +780,10 @@ public class MatchResultScreenTable extends VisTable {
         MatchOfficials.Crew crew = MatchOfficials.of(save, match);
         java.util.Map<String, Integer> seen = MatchOfficials.exposure(save, save.getCurrentClub());
         OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub), crew.homeUmpire(), save.getCurrentClub(), seen);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub), crew.awayUmpire(), save.getCurrentClub(), seen);
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew.linesmen()), crew.homeUmpire(),
+                save.getCurrentClub(), seen);
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew.linesmen()), crew.awayUmpire(),
+                save.getCurrentClub(), seen);
     }
 
     /** MD-01h: the full-time lines of the captain and the trainer; empty when the match is not the secretary's */

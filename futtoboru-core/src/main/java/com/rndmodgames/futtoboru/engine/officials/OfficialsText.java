@@ -24,7 +24,8 @@ public final class OfficialsText {
     public static List<String> keys() {
         List<String> keys = new ArrayList<>(List.of("official_name", "official_name_town", "official_verdict",
                 "official_referee", "official_umpire_of", "official_eye_tail", "official_heading",
-                "official_umpire_own", "report_officials", "report_referee_stood", "report_referee_denied"));
+                "official_umpire_own", "report_officials", "report_referee_stood", "report_referee_denied",
+                "official_linesman_of", "report_officials_lm", "report_referee_stood_lm", "report_referee_denied_lm"));
         for (int i = 1; i <= 5; i++) {
             keys.add("official_manner_" + i);
             keys.add("official_eye_" + i);
@@ -62,7 +63,7 @@ public final class OfficialsText {
         }
         MatchVoices.Picker picker = new MatchVoices.Picker(facts.matchKey(), text);
         out.add(new MatchVoices.Line(0, MatchVoices.Voice.REFEREE, MatchVoices.Side.NONE,
-                picker.pick("referee_kickoff", 0, crew.referee().surname(), crew.referee().town(),
+                picker.pick(crew.linesmen() ? "referee_kickoff_lm" : "referee_kickoff", 0, crew.referee().surname(), crew.referee().town(),
                         crew.homeUmpire().surname(), facts.home(), crew.awayUmpire().surname(), facts.away())));
         if (facts.play() != null) {
             for (MatchFacts.Incident i : facts.play().incidents()) {
@@ -89,7 +90,8 @@ public final class OfficialsText {
         String attackers = attackersHome ? facts.home() : facts.away();
         return new MatchVoices.Line(minute, MatchVoices.Voice.REFEREE,
                 attackersHome ? MatchVoices.Side.HOME : MatchVoices.Side.AWAY,
-                picker.pick(stood ? "referee_appeal_stood" : "referee_appeal_denied", minute, appealing.surname(),
+                picker.pick((stood ? "referee_appeal_stood" : "referee_appeal_denied") + (crew.linesmen() ? "_lm" : ""),
+                        minute, appealing.surname(),
                         defenders, crew.referee().surname(), attackers),
                 true);
     }
@@ -119,10 +121,12 @@ public final class OfficialsText {
      */
     public static String reportSentence(MatchOfficials.Crew crew, String home, String away, Boolean disputed,
             Function<String, String> text) {
-        String s = fill(text.apply("report_officials"), name(crew.referee(), text), name(crew.homeUmpire(), text),
-                home, name(crew.awayUmpire(), text), away);
+        // ERA-1891-VIEW: from 1891-92 the referee has charge on the field and the club men run the lines
+        String lm = crew.linesmen() ? "_lm" : "";
+        String s = fill(text.apply("report_officials" + lm), name(crew.referee(), text),
+                name(crew.homeUmpire(), text), home, name(crew.awayUmpire(), text), away);
         if (disputed != null) {
-            s += " " + fill(text.apply(disputed ? "report_referee_stood" : "report_referee_denied"),
+            s += " " + fill(text.apply((disputed ? "report_referee_stood" : "report_referee_denied") + lm),
                     crew.referee().surname());
         }
         return s;

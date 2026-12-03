@@ -26,14 +26,16 @@ public final class OfficialLabels {
         return o == null ? null : text.apply("watch_official_label").replace("{0}", o.surname());
     }
 
-    /** @return "Referee", or "Preston's umpire" for an umpire; null for no such man */
+    /** @return "Referee", or "Preston's umpire" ("Preston's linesman" from 1891-92); null for no such man */
     public static String role(MatchOfficials.Crew crew, int official, String homeName, String awayName,
             Function<String, String> text) {
         Official o = at(crew, official);
         if (o == null) {
             return null;
         }
+        // ERA-1891-VIEW: from 1891-92 the club men run the lines ("Preston's linesman")
+        String key = crew.linesmen() ? "official_linesman_of" : "official_umpire_of";
         return official == 0 ? text.apply("official_referee")
-                : text.apply("official_umpire_of").replace("{0}", official == 1 ? homeName : awayName);
+                : text.apply(key).replace("{0}", official == 1 ? homeName : awayName);
     }
 }

@@ -283,6 +283,7 @@ public final class MatchWatchView {
         // the men on the pitch
         this.crew = MatchOfficials.of(match, homeClub, awayClub);
         this.text.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
+        this.text.linesmen(crew.linesmen()); // ERA-1891-VIEW: the referee on the field, two linesmen, from 1891-92
         this.voices.officials(crew, awayClub.getName());
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 

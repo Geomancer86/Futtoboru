@@ -307,7 +307,7 @@ public final class LiveVoices {
         refereeSpoke = true;
         Official ref = crew.referee();
         out.add(new Line(e.tick(), e.minute(), Voice.REFEREE, Side.NONE,
-                picker.pick("referee_kickoff", e.minute(), ref.surname(), ref.town() != null ? ref.town() : "",
+                picker.pick(crew.linesmen() ? "referee_kickoff_lm" : "referee_kickoff", e.minute(), ref.surname(), ref.town() != null ? ref.town() : "",
                         crew.homeUmpire().surname(), homeName, crew.awayUmpire().surname(),
                         awayName != null ? awayName : ""),
                 MatchEventLevel.KEY));
