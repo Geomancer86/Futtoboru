@@ -22,5 +22,243 @@
   "notes": "R-277: Founded 22 February 1891 in Calcutta (origins 1887 as Jubilee Club by Khan Bahadur Aminul Islam, then Crescent Club, Hamidia Club). Cooch Behar Cup 1902, 1906, 1909; Calcutta League premier division 1933; five straight Calcutta titles 1934-38; IFA Shield 1936 and 1941; Durand Cup 1940 (first civilian winner); Federation Cup 1983-84 and 1984-85; founding member of the National Football League 1996. Grounds: Mohammedan Sporting Ground (15,000 infobox, 25,000 body), Kishore Bharati Krirangan 12,000, Salt Lake Stadium 85,000, Kalyani Stadium 20,000.",
   "fullName": "Mohammedan Sporting Club",
   "founded": 1891
+ },
+ {
+  "id": "al-ain-fc",
+  "name": "Al Ain",
+  "country": "united-arab-emirates",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Ain_FC"
+  ],
+  "notes": "R-277: Founded August 1968 in Al Ain by local players, Bahraini exchange students and the Sudanese community; merged 1974 with the breakaway Al Tadhamun to form Al Ain Sports Club. League titles to 2002: 1976-77, 1980-81, 1983-84, 1992-93, 1997-98, 1999-2000, 2001-02; Gulf Club Champions Cup 2001. Stadium in Al Sarouj from 1971 (Sheikh Khalifa International Stadium from 1978; 12,000 after a 2002 renovation). Mohammed bin Zayed Al Nahyan club president from 1979.",
+  "fullName": "Al-Ain Football Club",
+  "founded": 1968
+ },
+ {
+  "id": "al-shabab-riyadh",
+  "name": "Al-Shabab",
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Shabab_FC_(Riyadh)"
+  ],
+  "notes": "R-277: Founded 1947 in Riyadh as Shabab Al-Riyadh (the page calls it the first football club in Riyadh, begun before 1947); renamed Al-Shabab in 1967 after Al Najmah and Al Marekh merged into it. League titles 1990-91, 1991-92, 1992-93 (first to win three in a row); Crown Prince Cup 1993, 1996, 1999; Federation Cup 1988, 1989; Asian Club Championship runners-up 1992-93; Asian Cup Winners' Cup 2001. Al-Shabab Club Stadium, Riyadh, 13,537. The page is inconsistent on whether the 1955 or the 1960 King Saud Cup was its first cup.",
+  "fullName": "Al-Shabab Saudi Football Club",
+  "founded": 1947
+ },
+ {
+  "id": "al-ahli-saudi-fc",
+  "name": "Al-Ahli (Saudi Arabia)",
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC"
+  ],
+  "notes": "R-277: Founded 1937 in Jeddah after students of Al-Falah School proposed the club. Saudi league titles 1962-63, 1965-66, 1968-69, 1970-71, 1971-72, 1972-73, 1977-78, 1983-84 (the page lists these under the Saudi Pro League; seven in the 1960s-70s including five in a row, per its text); King's Cup 1969, 1977, 1978, 1979, 1983; Crown Prince Cup 1957, 1970, 1998, 2002; Gulf Club Champions Cup 1985; lost the 1985-86 Asian Club Championship final to Daewoo Royals 1-3 after extra time. Didi coach 1977-81, Tele Santana 1983-85. Grounds listed today: King Abdullah Sports City 62,345; Prince Abdullah Al-Faisal Sports City 27,000.",
+  "fullName": "Al Ahli Saudi Football Club",
+  "founded": 1937
+ },
+ {
+  "id": "qatar-sc",
+  "name": "Qatar SC",
+  "country": "qatar",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qatar_SC"
+  ],
+  "notes": "R-277: Doha club formed by a merger of Al-Oruba and Al Nasour: the infobox and lead say 1959, the history section 1972 (a contradiction kept as printed); named Al Esteqlal from 1972 and Qatar SC from 1981. League 1966-67 to 1970-71, 1972-73, 1976-77; Emir of Qatar Cup 1966-71, 1971-72, 1973-74, 1975-76; Crown Prince Cup 2002. Suheim bin Hamad Stadium, 13,000. In 1974 Al Sadd hired Qatar SC's coach Hassan Othman and 14 players.",
+  "fullName": "Qatar Sports Club"
+ },
+ {
+  "id": "al-rayyan-sc",
+  "name": "Al-Rayyan",
+  "country": "qatar",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Rayyan_SC"
+  ],
+  "notes": "R-277: Founded 1967 by the merger of Old Al Rayyan and Nusoor Club; first coach Ashour Salem (Sudan). In the Q-League from 1972-73; relegated 1974-75 after a mass brawl with Al Sadd fans and players, promoted the next season; league titles 1975-76, 1977-78, 1981-82, 1983-84 (negative goal difference), 1985-86, 1989-90, 1994-95; Emir Cup 1998-99. First relegation 1987-88, back after one season. Ahmad bin Ali Stadium opened 2003 (outside the period).",
+  "fullName": "Al-Rayyan Sports Club",
+  "founded": 1967
+ },
+ {
+  "id": "muharraq-club",
+  "name": "Muharraq",
+  "country": "bahrain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muharraq_Club"
+  ],
+  "notes": "R-277: Founded 1928 in Muharraq, Bahrain (no separate founding place printed); \"the red wolf\". League titles to 2002: 1956-57, 1957-58, 1959-60 to 1966-67, 1969-70, 1970-71, 1972-73, 1973-74, 1975-76, 1979-80, 1982-83, 1983-84, 1985-86, 1987-88, 1990-91, 1991-92, 1994-95, 1998-99, 2000-01, 2001-02 (the page lists 26 with 2002; the league page prints the 2002 season separately). King's Cup 34 through 2002; Super Cup 1995. Al Muharraq Stadium, 10,000. Big rivalry with Al-Ahli Club.",
+  "fullName": "Al-Muharraq Sports Club",
+  "founded": 1928
+ },
+ {
+  "id": "al-faisaly-amman",
+  "name": "Al-Faisaly (Amman)",
+  "country": "jordan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Faisaly_SC_(Amman)"
+  ],
+  "notes": "R-277: Founded 10 August 1932 as Al-Ashbal Club, Amman (no separate place printed). League titles to 2002 as its page lists them: 1944, 1945, 1959-66, 1970-74, 1976, 1977, 1983, 1985, 1986, 1988-90, 1992, 1993, 1999-2001; FA Cup 1980, 1981, 1983, 1987, 1989, 1992-95, 1998, 1999, 2001. In 1941 a charity lottery raised 3,700 Jordanian dinars to buy land near Jabal Amman; committee members met army chief John Bagot Glubb about selling tickets to army units. Amman International Stadium, built 1964, opened 1968, capacity 17,619 today.",
+  "fullName": "Al-Faisaly Sports Club",
+  "founded": 1932
+ },
+ {
+  "id": "al-wehdat-sc",
+  "name": "Al-Wehdat",
+  "country": "jordan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Wehdat_SC"
+  ],
+  "notes": "R-277: Founded 10 March 1956 as Al-Wehdat Youth Center in the Palestinian refugee camp of Al-Wehdat, Amman; Al-Wehdat Sports Club from 1974; Al-Diffatain 1986-89 (citation needed). Second division 1975, promoted, relegated in its first top-flight season and promoted again; league 1980, 1987, 1991, 1994-97; FA Cup 1982, 1985, 1988, 1996, 1997, 2000. First Asian Club Championship 1989-90. First met Al-Faisaly 28 November 1976. King Abdullah II Stadium, 13,265 today.",
+  "fullName": "Al-Wehdat Sports Club",
+  "founded": 1956
+ },
+ {
+  "id": "al-jaish-sc-syria",
+  "name": "Al-Jaish (Syria)",
+  "country": "syria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Jaish_SC_(Syria)"
+  ],
+  "notes": "R-277: Founded 1947 as Al-Jaish SC, Syrian Army Sports Club, Damascus (no separate founding place printed). League 1972-73, 1975-76, 1978-79, 1984-85, 1985-86, 1997-98, 1998-99, 2000-01, 2001-02, 2002-03; Syrian Cup 1967, 1986, 1997, 1998, 2000, 2002; Arab Club Champions Cup runners-up 1999, 2000. Al-Fayhaa Stadium 12,000; Abbasiyyin Stadium 30,000 after a March 2011 renovation.",
+  "fullName": "Al-Jaish Sport Club",
+  "founded": 1947
+ },
+ {
+  "id": "al-karamah-sc",
+  "name": "Al-Karamah",
+  "country": "syria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Karamah_SC"
+  ],
+  "notes": "R-277: Founded 1928 in Homs as the Khaled bin Al-Walid Club during the French mandate; the page says clubs of Homs were merged on 18 August 1972 into Al-Karama after the decree of 18 February 1971 regulating sports. League 1974-75, 1982-83, 1983-84, 1995-96; Syrian Cup 1982-83, 1986-87, 1994-95, 1995-96. 1983-84 cup semi-final against Al-Ittihad ruled lost after fan rioting. Khalid ibn al-Walid Stadium 32,000 (after a 2004 renovation) and Baba Amr Stadium 25,000 as the infobox prints them.",
+  "fullName": "Al-Karamah Sport Club",
+  "founded": 1928
+ },
+ {
+  "id": "nejmeh-sc",
+  "name": "Nejmeh",
+  "country": "lebanon",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nejmeh_SC"
+  ],
+  "notes": "R-277: Founded 10 March 1945 in Beirut by Druze and Sunni communities of Ras Beirut, first president Anis Radwan; licence applied for 4 March 1947 and issued 28 April; name Nejmeh (The Star) chosen 11 October 1945. Second Division 1950-51; first league season 1953-54; first trophy the FA Cup, 31 October 1971, 3-1 v Safa; league 1972-73, 1974-75, 1999-2000, 2001-02; Arab Club Champions Cup runners-up 1981-82 (lost to Al-Shorta). Rafic Hariri Stadium (named 2005), 5,000; earlier a sand field on land number 704 in Ras Beirut.",
+  "fullName": "Nejmeh Sporting Club",
+  "founded": 1945
+ },
+ {
+  "id": "sepahan-sc",
+  "name": "Sepahan",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sepahan_S.C."
+  ],
+  "notes": "R-277: Founded 5 October 1953 in Isfahan as Shahin Isfahan with help from Mahmoud Hariri, linked to Shahin FC of Tehran; renamed Sepahan in 1967 when the Isfahan branch stopped because of problems in Tehran; local Isfahan leagues after 1979 until 1993; Siman-e-Sepahan cement factory bought it in 1993 (Azadegan League to 2000); Foolad Mobarakeh bought it in 2000. The page says Shahin won the 1963 Iranian championship as the Isfahan representative (1-1 v Tehran XI). 2001-02 ninth in the Pro League and Hazfi Cup semi-final; Iran Pro League champions 2002-03. Naghsh-e Jahan Stadium opened 2003 (outside the period).",
+  "fullName": "Foolad Mobarakeh Sepahan Sport Club",
+  "founded": 1953
+ },
+ {
+  "id": "saipa-fc",
+  "name": "Saipa",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saipa_F.C."
+  ],
+  "notes": "R-277: Founded 1 February 1989 when the car maker SAIPA bought a fourth-division side in Tehran's city league and renamed it (founding city not printed; Karaj-based by 1991). Took the Shipping Department team's shares in 1991, won the Tehran city championship and Tehran Super Cup 1993; Azadegan League and Hazfi Cup double in 1993-94 and league again 1994-95; relegated 1995, promoted 1996. Shahid Dastgerdi Stadium 8,250 today. The page's account of Ali Daei joining in 2001 is internally inconsistent.",
+  "fullName": "Saipa Football Club",
+  "founded": 1989
+ },
+ {
+  "id": "selangor-fa",
+  "name": "Selangor",
+  "country": "malaysia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Selangor_FA"
+  ],
+  "notes": "R-277: State side of Selangor: the Selangor Association Football League founded 6 May 1906 (infobox: unofficial founding 1906, official 1921); SAFL and the Selangor FA (1926) merged 22 February 1936 into the Football Association of Selangor. First Malaya Cup match 20 August 1921 v Penang; first trophy the 1922 Malaya Cup (3-2 v Singapore); 28 Malaysia Cup wins to 2002 as the page lists; Malaysian League and Malaysia Cup double 1984 (the first in Malaysia); Semi-Pro League Division 1 1989, 1990; Premier League 1 2000; runners-up in the first Asian Champion Club Tournament 1967. Grounds: Selangor Club Field 1921-30; Stadium Merdeka 1957-94 (20,000); Shah Alam Stadium opened 16 July 1994 (80,372). Harun Idris president 1961-83.",
+  "fullName": "Selangor Football Association",
+  "founded": 1921
+ },
+ {
+  "id": "bec-tero-sasana-fc",
+  "name": "BEC Tero Sasana",
+  "country": "thailand",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BEC_Tero_Sasana_F.C."
+  ],
+  "notes": "R-277: Founded 1992 as the Sasana Witthaya School football team by Worawi Makudi (place not printed); renamed Tero Sasana in 1996 when Makudi and Brian L. Marcar of BEC-TERO Entertainment joined forces, and BEC-Tero Sasana in 1998 under BEC World. Entered the Thai league in 1996 (12th of 18); 3rd in 1998 and 1999; champions 2000 and 2001-02 (the page labels differ); Kor Royal Cup 2000. 2002-03 AFC Champions League runners-up (beat Pakhtakor 3-2 on aggregate, lost the final to Al Ain). No home ground printed for the period.",
+  "fullName": "BEC Tero Sasana Football Club",
+  "founded": 1992
+ },
+ {
+  "id": "south-china-aa",
+  "name": "South China",
+  "country": "china",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_China_AA"
+  ],
+  "notes": "R-277: Hong Kong club. The page says the Chinese Football Team was founded in 1904 by Chinese students including Mok Hing and Tong Fuk Cheung and renamed South China FC in 1910 (infobox 1910; the South China AA name from the 1920s, \"around 1920-22\"). First Division titles through 1999-2000 as listed (36 on the page, from 1923-24); Far Eastern Games football champions 1917 and 1919 representing the Republic of China; \"Chinese only policy\" ended by members' vote 2 November 1981; riot after a draw with Caroline Hill on 6 June 1982; lost the 1993-94 Asian Cup Winners' Cup final to Al-Qadsiah 6-2 on aggregate. Home: Happy Valley Recreation Ground / South China AA-Jockey Club Stadium (no capacity printed). Hong Kong is staged under country china (no hong-kong slug).",
+  "fullName": "South China Athletic Association"
+ },
+ {
+  "id": "happy-valley-aa",
+  "name": "Happy Valley",
+  "country": "china",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Happy_Valley_AA"
+  ],
+  "notes": "R-277: Hong Kong club formed unofficially after the Second World War by five former schoolmates at Overseas Chinese University in Taichung (Ng Kai Chi, Cheung Bing Fat, Cheung Bing Hung, Xie Gun Yang, Yip Wing Tim); registered with the HKFA in 1950; Third A Division 1957-58, Second Division 1958-59, runners-up in its first First Division season; withdrew after the 1967 riots, rejoined 1968 via the Third Division and returned in 1970. First Division 1964-65, 1988-89, 1998-99, 2000-01. No ground or capacity printed for the period.",
+  "fullName": "Happy Valley Athletic Association",
+  "founded": 1950
+ },
+ {
+  "id": "singapore-armed-forces-fc",
+  "name": "Singapore Armed Forces",
+  "country": "singapore",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Singapore_Armed_Forces_FC"
+  ],
+  "notes": "R-277: Formed 1975 as the Singapore Armed Forces Sports Association so national servicemen could play competitive football (place not printed); President's Cup 1975, 1984, 1986; National Football League and President's Cup double 1978; one of eight clubs picked for the S.League; SAFFC from 1996; S.League champions 1997, 1998, 2000, 2002, runners-up 1996, 1999, 2001; Singapore Cup 1999. Left the National Football League in 1996 and returned in 1999; Fandi Ahmad head coach from 1999. Jurong Stadium until 2000; Choa Chu Kang Stadium from 2001, 4,268.",
+  "fullName": "Singapore Armed Forces Football Club",
+  "founded": 1975
+ },
+ {
+  "id": "shanghai-shenhua",
+  "name": "Shanghai Shenhua",
+  "country": "china",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shanghai_Shenhua"
+  ],
+  "notes": "R-277: Predecessor founded 1 November 1951 as a semi-professional side named East China (a name used since 1910 at the National Games); renamed for the province in 1957; fully professional 10 December 1993 with the sponsor Shenhua (Yu Zhifei); Shanghai Shenhua SVA SMEG in 2001. Runners-up in the 1951 league; Jia-A titles 1961, 1962 as the page honours list says, 1995 (second professional-era title per its text); relegated 1980, promoted 1981; Chinese FA Cup 1991 (first trophy in 29 years) and 1998; Xu Genbao first professional manager 1994. Home: Hongkou Football Stadium 1995, Shanghai Stadium from 1998, 72,436 (current).",
+  "fullName": "Shanghai Shenhua Football Club",
+  "founded": 1951
+ },
+ {
+  "id": "shandong-taishan",
+  "name": "Shandong Luneng",
+  "country": "china",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shandong_Taishan_F.C."
+  ],
+  "notes": "R-277: Predecessor the Shandong Provincial team founded 10 April 1956; professional club established 2 December 1993 as Shandong Taishan, Shandong Jinan Taishan in January 1994, Jinan Taishan General April 1995, Shandong Luneng January 1998 (Shandong Electric Power Group). Relegated 1989 and 1990, third-tier title 1991, top flight from 1994; Chinese FA Cup 1995; first foreign coach Kim Jung-nam 1998; first league title 1999 under Slobodan Santrac with the cup double (the cup win later tainted by a match-fixing controversy, fined one million yuan); fourth in 2002. Jinan Olympic Sports Center Stadium 56,808 (current).",
+  "fullName": "Shandong Taishan Football Club",
+  "founded": 1956
  }
 ]
