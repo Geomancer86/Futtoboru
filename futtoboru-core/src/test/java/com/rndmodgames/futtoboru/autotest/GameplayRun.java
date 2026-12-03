@@ -79,6 +79,17 @@ public final class GameplayRun {
         public static Plan of(long seed) {
             Plan p = new Plan();
             p.seed = seed;
+            if (PlayerBot.onEcs()) {
+                // ECS-CAREER: a bot career on the ECS engine (-Dbot.engine=ecs) plays every match of the world on it;
+                // 1888-89 measured ~1.3 s a day mean, 16.5 s on the 2 Feb 1889 Saturday (16 threads): the instant
+                // result's budgets would stop the run on time alone, not on a broken invariant
+                p.msPerDayBudget = 3_000;
+                p.msMaxDay = 60_000;
+                // ECS results are more lopsided (seed 1888: H/D/A 63/16/19 %): 6 dismissals in 1888-89 (Derby County
+                // twice, Sheffield Wednesday in-season; Bolton, Everton, Notts County at the annual meeting), each
+                // through G-05's warnings, the 5-6 FIX-AGM measured before FIX-ECO
+                p.dismissalsPerSeason = 6;
+            }
             return p;
         }
     }
