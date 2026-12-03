@@ -338,3 +338,4 @@
 - 2026-12-03 · CLAIM · RS-91 (RES-01 waits for ALL-01e: both touch friendlies).
 - 2026-12-03 · MERGE · RS-91 @ df0d033d · docs/data/results_1891-92.csv (182, reproduces the table; Bolton 1-2 Villa from Wikipedia), league_table_1891-92.csv, facup_1891-92.csv (41 rows, void ties marked), staging incoming RS-91 (members + how elected, squads +4 reused ids, 2 era events), docs/data/history/SEASON_1891-92.md. 1891-92 squads 195 men all sourced, 6 of 14 clubs at ≥ 14. Wayback copy of wolvescompletehistory works (surnames only; unmatched list in the doc). PLACEHOLDERS.md regenerated (394).
 - 2026-12-03 · CLAIM · LG-1892b.
+- 2026-12-03 · NOTE · BOARD: the open-claims table had lost B3's live rows (ALL-01e, POST-01/RS-91 swaps) in a rewrite; stale AGE-01 (done) and STAT-WIDGETS (merged) rows replaced by the live claims ALL-01e and LG-1892b.
