@@ -1,0 +1,52 @@
+{
+  "status": "R-413 (D57): follow-up to R-411. Source additions and evidence for the League money rows (ids from proposed/era_money_R-411.json) plus one evidence list. No new param values: nothing found changes a number. Snippets come from archive.org's own full-text search API (archive.org/services/search/beta/page_production, fetch tool); the books named are borrow-only, so only the search snippet (a few lines) was read, never the page. Money in pence (GBP 1 = 240d).",
+  "sourceAdditions": [
+    {
+      "targetId": "league-1888-visitor-guarantee-twelve-pounds",
+      "addConfidenceNote": "stays unverified; the rule line is now printed by a second, independent route (Inglis)",
+      "sources": [
+        "https://archive.org/details/leaguefootballme0000ingl"
+      ],
+      "notes": "Simon Inglis, League Football and the Men Who Made It (1988), archive.org id leaguefootballme0000ingl, as shown by archive.org full-text search snippets: '9. Each club shall take its own gate receipts, but' ... 'shall pay its opponents a sum of GBP 12.' ... '(This rule, with the guarantee reduced from GBP 15 to GBP 12, was again opposed' (snippet ends there). So the numbered rule list of the League's first rules, as printed by the centenary history, has the GBP 12 wording of the1888letter, and it says the GBP 15 -> GBP 12 reduction happened before or with the rule list and that the rule 'was again opposed' by members. The snippets do not give the date of the meeting, the proposer, or what followed 'opposed' (not read: borrow-only). Whether the guarantee changed after 1888-89 is NOT answered: no snippet and no free page says it did or did not."
+    },
+    {
+      "targetId": "league-1890-minimum-admission-sixpence",
+      "sources": [
+        "https://archive.org/details/isbn_0855277971"
+      ],
+      "notes": "Tony Mason, Association Football and English Society 1863-1915 (1980), archive.org id isbn_0855277971, archive.org full-text snippets: 'The Football League decided in 1890 that for clubs in membership the minimum charge for admission' (snippet ends there: the figure is NOT in the part read) and, in the notes, 'Football League Management Committee Minutes 28 March 1890'. The second snippet is a notes-list line; it is not shown to belong to the same note as the first, so 28 March 1890 is a LEAD for the date, not the date. Johnes and Taylor's 'from its beginnings in the 1880s' (historyandpolicy.org) is the other side of the conflict; Mason (a second, independent historian) agrees with Northumbria/Inglis on 1890, so 1890 stays and 'from its beginnings' is the looser claim. Evidence that a League-match price was already a higher tariff than friendlies by Feb 1891: Everton press quotes at bluecorrespondent.co.uk (Liverpool Courier 21 Feb 1891: 'there is a cheerful disposition to pay the higher tariff for League games'; Liverpool Mercury, June 1893: 'could not afford to pay a shilling at the League matches', the club's own price, not the League minimum). Club precedent: Preston North End raised its minimum admission from 3d to 6d for the visits of Aston Villa and Queen's Park in 1887 (Berry and Allman, 100 Years at Deepdale, archive id 100-years-at-deepdale, full text read), so a 6d price existed at club level before the League rule."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence-everton-1890-visitors-paid",
+      "topic": "visitors' share, 1889-90 (does the flat GBP 12 describe what was paid?)",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1889-90/june1890.html"
+      ],
+      "confidence": "unverified",
+      "text": "Everton 1889-90 balance sheet (Athletic News, 9 June 1890): 'Amounts paid to visiting clubs, GBP 900 4s 6d' (Daily Post, 6 June 1890: 'amount paid to visiting teams GBP 900'). Everton's chairman at the club AGM (Daily Post, 10 June 1890): they paid GBP 900 to visiting clubs and received only about GBP 400-440 for away matches; 'they somewhat paid as much as GBP 70 or GBP 100, while they did not usually receive more than GBP 40 or GBP 50'; and 'when they played away they did not received so much as they gave in shared gates'. Athletic News 9 June 1890: 'travelling expenses are exceptionally heavy owing to so many guarantee matches away.' Reading: by 1889-90 an Everton home match paid visitors a share far above GBP 12 (GBP 900 over a season; the club did not print how many matches the sum covers, and friendlies and cup ties may be inside it). So a flat GBP 12 did not describe what visitors received at Everton in 1889-90 as the chairman put it; the rule that replaced or amended it is not printed in the pages read. Do not read a number from this."
+    },
+    {
+      "id": "evidence-fa-cup-gate-later-rules",
+      "topic": "FA Cup gate division (NOT found for 1888-93)",
+      "sources": [
+        "https://archive.org/details/footballassocia00alcogoog",
+        "https://archive.org/details/officialhistoryo0000geof",
+        "https://archive.org/details/historyoflancash0000cesu"
+      ],
+      "confidence": "unverified",
+      "text": "No free text for 1888-93 was found. Later rules, outside the window and NOT to be staged as period rules: C. W. Alcock, Football: The Association Game, new edition 1906 (archive id footballassocia00alcogoog, full view, read): Challenge Cup rule 26: (1) before the Competition Proper, equally between the competing clubs; (2) in the Competition Proper excluding semi-final and final, 'five per cent. of the gross gates shall be paid to the Association, and the balance equally divided between the Competing Clubs'; (3) semi-finals and final go to the Council's General Account, balance 'pro rata as to the net gate receipts of each particular Tie' (rule 30). Undated snippets from Geoffrey Green, The Official History of the F.A. Cup (archive id officialhistoryo0000geof, borrow-only, snippets only): 'In the Semi-Final and Final rounds The Football Association took all the gate receipts, but paid travelling' ...; and several 'net gate receipts of each tie be divided as follows' lists (33 1/3 per cent to each club and to a pool; 5 per cent to the FA; 25/50/25 per cent) whose years were NOT shown by the snippets. The Lancashire FA history 1878-1928 (archive id historyoflancash0000cesu, snippets only) has 'The Association takes 20 per cent of the nett gate receipts' for county cup ties and one third in county semi-finals (county rule, 1928). Practice found: Luton v Norwich CEYMS 1893 and Reading 1891 (R-411). Semi-final gate sizes 1891 (25,000 Bramall Lane; 21,774 Victoria Ground) are attendances, not money."
+    },
+    {
+      "id": "evidence-baring-1890",
+      "topic": "Baring crisis dates from a period book (see staging_corrections.json)",
+      "sources": [
+        "https://archive.org/stream/chroniclesofbank00turnuoft/chroniclesofbank00turnuoft_djvu.txt",
+        "https://archive.org/details/phasesofpanicsbr00wool"
+      ],
+      "confidence": "secondary",
+      "text": "Chronicles of the Bank of England (1897), ch. XVIII: Baring position made known Saturday 8 Nov 1890; City meeting and guarantee fund Friday 14 Nov 1890 (GBP 4,000,000 at once, later over GBP 15,000,000); guarantee deed dated by 'the 15th of November, 1890'. Phases of panics (1896) snippet: Bank rate to 6 per cent 7 Nov 1890 until 4 Dec 1890."
+    }
+  ]
+}

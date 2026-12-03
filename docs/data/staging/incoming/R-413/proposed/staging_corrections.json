@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1890-baring-crisis",
+    "field": "notes",
+    "old": "Barings, overexposed to Argentine and Uruguayan debt, was rescued by a Bank of England-led consortium (Governor William Lidderdale; Gibbs). The fetched Wikipedia page gives 1890 only; the mid-November date is from general knowledge and not confirmed there. Links to the Argentina events already staged (R-16).",
+    "new": "Barings, overexposed to Argentine and Uruguayan debt, was rescued by a Bank of England-led consortium (Governor William Lidderdale; Gibbs). Period source (R-413): 'Chronicles of the Bank of England' (1897; archive.org full view, chapter XVIII, pp. 266-267) prints 'It was on Saturday, November 8th, that the critical position in which the great house of Baring' stood was made known in confidence to the Bank's directors, and 'On the afternoon of Friday, November 14th, a meeting of the chief commercial men of the City was held', where guarantees of GBP 4,000,000 were subscribed before it separated (later over GBP 15,000,000). The guarantee deed counts liabilities 'existing on the night of the 15th of November, 1890' and a three-year liquidation 'commencing the 15th of November, 1890'. So 15 Nov 1890 is a printed date (the guarantee's cut-off night), not general knowledge; the day the public learnt of it is not printed in the pages read. Links to the Argentina events already staged (R-16).",
+    "sources": [
+      "https://archive.org/stream/chroniclesofbank00turnuoft/chroniclesofbank00turnuoft_djvu.txt"
+    ],
+    "notes": "R-413: replaces the 'general knowledge' wording. Author not read off a title page; cite as Chronicles of the Bank of England (1897). 'Phases of panics' (1896, archive id phasesofpanicsbr00wool) snippet: Bank rate raised 'on 7th November, 1890, until 4th December', agreeing with R-411's table. Date field unchanged (15 Nov stays)."
+  }
+]
