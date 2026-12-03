@@ -75,9 +75,17 @@ public class CommitteeScreenTable extends VisTable {
         // the secretary's standing: who, the confidence in words, warnings
         VisTable standing = Cards.card();
         Person secretary = c.getSecretaryId() != null ? personById(currentGame, c.getSecretaryId()) : null;
-        Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"), secretary != null
-                ? (secretary.getName() + " " + secretary.getLastname()).trim()
-                : LanguageModLoader.getValue("committee_secretary_none"));
+        if (secretary != null) {
+            // UI-LINKS-A (LINK-02): the secretary's name opens his person page
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() == null ? null
+                    : game.getGameEngine().getMainMenuManager();
+            Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"),
+                    com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, secretary,
+                            (secretary.getName() + " " + secretary.getLastname()).trim()));
+        } else {
+            Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"),
+                    LanguageModLoader.getValue("committee_secretary_none"));
+        }
         // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)
         VisLabel confidenceLabel = new VisLabel(LanguageModLoader.getValue("committee_confidence"));
         confidenceLabel.setColor(UiTheme.color("text.secondary"));

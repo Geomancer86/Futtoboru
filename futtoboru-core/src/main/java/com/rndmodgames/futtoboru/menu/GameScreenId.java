@@ -60,7 +60,10 @@ public enum GameScreenId {
     // BUG-12: the men the committee would sign on 1 May (from its letter)
     SIGNING_PROPOSAL(10013),
     // UI-REG: registrations pending, rivals' approaches, our offers and watch trips (read-only; from the menu)
-    REGISTRATIONS(50000);
+    REGISTRATIONS(50000),
+
+    // UI-LINKS-A (LINK-03): a read-only country/nation page, reached from any nationality link (no menu entry)
+    COUNTRY(50001);
 
     private final int id;
 

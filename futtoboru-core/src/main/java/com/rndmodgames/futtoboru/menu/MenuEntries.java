@@ -91,7 +91,9 @@ public final class MenuEntries {
             Map.entry(GameScreenId.LEAGUE_DRAW, GameScreenId.INBOX),
             Map.entry(GameScreenId.CUP_DRAW, GameScreenId.INBOX),
             Map.entry(GameScreenId.MATCH_PREVIEW, GameScreenId.SCHEDULE),
-            Map.entry(GameScreenId.MATCH_RESULT, GameScreenId.SCHEDULE));
+            Map.entry(GameScreenId.MATCH_RESULT, GameScreenId.SCHEDULE),
+            // UI-LINKS-A (LINK-03): the country page is reached from a nationality link, most often on a person page
+            Map.entry(GameScreenId.COUNTRY, GameScreenId.PERSON_DETAILS));
 
     private MenuEntries() {
     }
