@@ -60,9 +60,20 @@ public final class StartingTerms {
         }
         reservesOnExpenses(club, band);
         if (homeGames > 0 && economy != null && club.getStadium() != null && club.getStadium().getCapacity() != null) {
-            cutToMeans(club, weeklyMeans(club.getStadium().getCapacity(), economy, homeGames));
+            cutToMeans(club, weeklyMeans(club, club.getStadium().getCapacity(), economy, homeGames));
         }
         return ContractTerms.wageBill(club, false);
+    }
+
+    /**
+     * FIX-AIDEBT2 (D31): {@link #weeklyMeans(int, ClubEconomy, int)} on the gate the club counts, not the gate paid:
+     * the share its ground and gatemen lose at a mean crowd ({@code GateLeakage.expectedShare}, GRD-02) is taken off
+     * the gates first. Before, every committee planned its wages on takings it never booked. Any club alike.
+     */
+    static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames) {
+        double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(club,
+                (int) Math.round(capacity * MEAN_FILL));
+        return weeklyMeans(capacity, economy, homeGames, 1.0 - leak);
     }
 
     /** The men beyond the band's squad size (the weakest) on amateur terms. */
@@ -87,7 +98,11 @@ public final class StartingTerms {
 
     /** What a club may pay its professionals a playing week: {@link #WAGE_SHARE} of its expected receipts */
     static BigDecimal weeklyMeans(int capacity, ClubEconomy economy, int homeGames) {
-        BigDecimal gates = BigDecimal.valueOf(homeGames * capacity * MEAN_FILL * economy.getLeagueAdmissionPence())
+        return weeklyMeans(capacity, economy, homeGames, 1.0);
+    }
+
+    private static BigDecimal weeklyMeans(int capacity, ClubEconomy economy, int homeGames, double counted) {
+        BigDecimal gates = BigDecimal.valueOf(homeGames * capacity * MEAN_FILL * counted * economy.getLeagueAdmissionPence())
                 .divide(PENCE_PER_POUND, 4, RoundingMode.HALF_UP);
         BigDecimal receipts = gates.add(economy.getSubscriptions());
         return receipts.multiply(BigDecimal.valueOf(WAGE_SHARE))
@@ -180,6 +195,6 @@ public final class StartingTerms {
         }
         ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
                 ContractManager.standingOf(g, club, season));
-        return weeklyMeans((int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
+        return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
     }
 }

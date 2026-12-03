@@ -122,6 +122,16 @@ public final class GateLeakage {
     }
 
     /**
+     * FIX-AIDEBT2: the share a committee expects to lose at a gate of {@code crowd}, for planning its wages: its own
+     * gatemen once they are named, the middle of the draw before. Any club alike.
+     */
+    public static double expectedShare(Club club, int crowd) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        int h = c != null && c.getGatemenHonesty() != null ? c.getGatemenHonesty() : (HONESTY_LOW + HONESTY_HIGH) / 2;
+        return share(club, h, crowd);
+    }
+
+    /**
      * One day's sale at the club's own ground: the share lost is taken off what was paid and added to the match's
      * missing gate. A neutral venue loses nothing to the club's gatemen.
      *
