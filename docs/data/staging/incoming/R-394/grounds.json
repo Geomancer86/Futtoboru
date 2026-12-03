@@ -1,0 +1,107 @@
+[
+  {
+    "id": "estadio-italo-del-cima-rio",
+    "name": "Estádio Ítalo Del Cima",
+    "description": "Estádio Ítalo Del Cima, Rua Artur Rios, Campo Grande, Rio de Janeiro; home of Campo Grande Atlético Clube; capacity 18,000, once 25,000.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campo_Grande_Atl%C3%A9tico_Clube"
+    ],
+    "notes": "R-394: Opened April 1960 on land donated by the Del Cima family; enlarged and reinaugurated 29 October 1978 (Flamengo 5-2, 15,311 paying). Coordinates not read.",
+    "opened": 1960,
+    "capacity": 18000
+  },
+  {
+    "id": "estadio-ary-de-oliveira-e-souza-campos",
+    "name": "Estádio Ary de Oliveira e Souza",
+    "description": "Estádio Ary de Oliveira e Souza (\"Aryzão\"), Campos dos Goytacazes; home of Goytacaz Futebol Clube; capacity 5,800.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Goytacaz_Futebol_Clube"
+    ],
+    "notes": "R-394: Opened 9 January 1938 as printed; the page gives two different opening matches (2-1 v Internacional in one section, 3-1 v Americano in another) and two attendance records (14,708 in 1986 v 14,996 in 1978). Coordinates not read.",
+    "opened": 1938,
+    "capacity": 5800
+  },
+  {
+    "id": "estadio-decio-vitta-americana",
+    "name": "Estádio Municipal Décio Vitta",
+    "description": "Estádio Municipal Décio Vitta (\"Riobrancão\"), Americana, São Paulo; home of Rio Branco Esporte Clube; capacity 16,300.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Rio_Branco_Esporte_Clube"
+    ],
+    "notes": "R-394: Construction 1971-1977; first official match 1 May 1977 as printed; capacity raised to 16,300 in 2009. Coordinates not read.",
+    "opened": 1977,
+    "capacity": 16300
+  },
+  {
+    "id": "estadio-mario-martins-pereira-sao-jose-dos-campos",
+    "name": "Estádio Municipal Doutor Mário Martins Pereira",
+    "description": "Estádio Municipal Doutor Mário Martins Pereira, São José dos Campos; home of São José Esporte Clube; capacity 12,500 (infobox).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_Esporte_Clube"
+    ],
+    "notes": "R-394: Opened 15 March 1970 (Atletico Mineiro v Internacional, friendly); the infobox gives capacity 12,500 but the history section says about 16,500; attendance record 22,000 (1987). Coordinates not read.",
+    "opened": 1970,
+    "capacity": 12500
+  },
+  {
+    "id": "guru-nanak-stadium-ludhiana",
+    "name": "Guru Nanak Stadium",
+    "description": "Guru Nanak Stadium, Ludhiana, Punjab; home ground of JCT; capacity 30,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JCT_F.C."
+    ],
+    "notes": "R-394: Opening year not printed. The page also mentions the Guru Gobind Singh Stadium, Jalandhar, for some home matches. Coordinates not read.",
+    "capacity": 30000
+  },
+  {
+    "id": "guru-gobind-singh-stadium-jalandhar",
+    "name": "Guru Gobind Singh Stadium",
+    "description": "Guru Gobind Singh Stadium, Jalandhar, Punjab; home of Border Security Force Sporting Club; capacity 22,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Border_Security_Force_Sporting_Club"
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 22000
+  },
+  {
+    "id": "estadio-alejandro-ponce-noboa-guayaquil",
+    "name": "Estadio Alejandro Ponce Noboa",
+    "description": "Estadio Alejandro Ponce Noboa, Guayaquil; home of Club Deportivo Profesional Filanbanco; capacity 3,500.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_de_Filanbanco"
+    ],
+    "notes": "R-394: Opened 14 May 1995 as printed; the capacity cites a 2016 archived federation page. Coordinates not read.",
+    "opened": 1995,
+    "capacity": 3500
+  },
+  {
+    "id": "stadion-der-freundschaft-frankfurt-oder",
+    "name": "Stadion der Freundschaft",
+    "description": "Stadion der Freundschaft, Frankfurt (Oder); ground of FC Vorwärts Frankfurt; capacity 12,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vorw%C3%A4rts_Frankfurt"
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 12000
+  },
+  {
+    "id": "jackie-robinson-field-los-angeles",
+    "name": "Jackie Robinson Field",
+    "description": "Jackie Robinson Field, Los Angeles; ground of Maccabee Los Angeles; capacity 10,820.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maccabee_Los_Angeles"
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 10820
+  },
+  {
+    "id": "dunaferr-arena-dunaujvaros",
+    "name": "Dunaferr Arena",
+    "description": "Dunaferr Arena, Dunaújváros; stadium of Dunaújvárosi Kohász; capacity 12,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duna%C3%BAjv%C3%A1ros_FC_(1952)"
+    ],
+    "notes": "R-394: Opening year not printed. Coordinates not read.",
+    "capacity": 12000
+  }
+]
