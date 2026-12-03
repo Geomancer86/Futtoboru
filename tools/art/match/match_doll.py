@@ -16,8 +16,10 @@ right), 4 = N (away), 6 = W; odd numbers are the diagonals.
 """
 from __future__ import annotations
 
+import json
 import math
 from array import array
+from pathlib import Path
 
 PI = 3.141592653589793
 TAU = 2.0 * PI
@@ -91,10 +93,22 @@ def rot_z(v, a):
 BODY = {"thigh": .43, "shin": .43, "ankle": .07, "torso": .5, "neck": .06, "headR": .135, "upper": .29,
         "fore": .27, "hipW": .12, "shW": .215, "foot": .21}
 
-# frames per animation
-FRAMES = {"idle": 4, "run": 8, "kick": 4, "header": 3, "charge": 8, "fall": 4, "injured": 4, "celebrate": 4,
-          "throwin": 2, "catch": 3, "punch": 3, "dive": 3, "walk": 8, "dribble": 8, "tackle": 4, "trap": 3,
-          "appeal": 3, "dejected": 4, "bounce": 4, "attend": 3}
+# Keyframed poses (D-16) live in poses.json beside this file: one entry per frame, joint angles only.
+POSES_FILE = Path(__file__).resolve().parent / "poses.json"
+
+
+def load_poses(path: Path = POSES_FILE) -> dict:
+    """{state: [frame dict, ...]} from the JSON file; lists become tuples (the rasteriser indexes joints)."""
+    raw = json.loads(path.read_text(encoding="utf-8"))["poses"]
+    return {st: [{k: (tuple(v) if isinstance(v, list) else v) for k, v in fr.items()} for fr in frames]
+            for st, frames in raw.items()}
+
+
+KEYED = load_poses()
+
+# frames per animation: cyclic states are formulas below, keyed states count their frames in poses.json
+FRAMES = {"idle": 4, "run": 8, "charge": 8, "injured": 4, "celebrate": 4, "walk": 8, "dribble": 8, "dejected": 4}
+FRAMES.update({st: len(frames) for st, frames in KEYED.items()})
 
 
 def pose(state: str, t: float) -> dict:
@@ -103,9 +117,10 @@ def pose(state: str, t: float) -> dict:
     P = {"legL": (0.03, 0.06), "legR": (-0.03, 0.06), "armL": (0.05, 0.2, 0.2), "armR": (0.05, 0.2, 0.2),
          "lean": 0.0, "roll": 0.0, "pitch": 0.0, "jump": 0.0, "ground": True}
 
-    def f(n):
-        return int(math.floor(t * n + 1e-6))
-
+    if state in KEYED:
+        frames = KEYED[state]
+        P.update(frames[int(math.floor(t * len(frames) + 1e-6))])
+        return P
     if state == "idle":
         b = S(t * TAU)
         P["armL"] = (0.05 + 0.03 * b, 0.2, 0.2)
@@ -127,38 +142,11 @@ def pose(state: str, t: float) -> dict:
         P["legL"], P["legR"] = leg(ph), leg(ph + PI)
         P["armL"] = (-0.3 * S(ph), 0.3, 0.1)
         P["armR"] = (0.3 * S(ph), 0.3, 0.1)
-    elif state == "kick":
-        k = f(4)
-        if k == 0:
-            P.update(legR=(-0.85, 1.45), legL=(0.15, 0.15), armL=(0.5, 0.4, 0.7), armR=(-0.4, 0.4, 0.55))
-        elif k == 1:
-            P.update(legR=(0.4, 0.3), legL=(0.1, 0.15), armL=(-0.3, 0.4, 0.75), armR=(0.3, 0.4, 0.6), lean=-0.05)
-        else:
-            P.update(legR=(1.25, 0.1), legL=(0.0, 0.2), armL=(-0.6, 0.3, 0.85), armR=(0.5, 0.3, 0.7), lean=-0.18)
-    elif state == "header":
-        k = f(3)
-        if k == 0:
-            P.update(legL=(0.4, 0.85), legR=(0.4, 0.85), armL=(-0.5, 0.6, 0.2), armR=(-0.5, 0.6, 0.2), lean=0.3)
-        elif k == 1:
-            P.update(jump=0.36, ground=False, legL=(-0.15, 0.9), legR=(0.05, 0.7), armL=(0.4, 0.5, 0.7),
-                     armR=(0.4, 0.5, 0.7), lean=-0.12)
-        else:
-            P.update(jump=0.42, ground=False, legL=(-0.25, 0.95), legR=(0.0, 0.7), armL=(0.2, 0.5, 0.9),
-                     armR=(0.2, 0.5, 0.9), lean=0.32)
     elif state == "charge":  # shoulder charge (fair in 1888)
         ph = t * TAU
         P["legL"] = (0.6 * S(ph), 0.3 + 0.9 * max(0.0, C(ph)))
         P["legR"] = (0.6 * S(ph + PI), 0.3 + 0.9 * max(0.0, C(ph + PI)))
         P.update(armL=(-0.2, 1.6, 0.05), armR=(0.3, 1.0, 0.35), lean=0.25, roll=0.34)
-    elif state == "fall":
-        k = f(4)
-        if k == 0:
-            P.update(legL=(0.6, 0.4), legR=(-0.6, 1.0), armL=(0.7, 0.3, 0.5), armR=(0.5, 0.3, 0.6), lean=0.5)
-        elif k == 1:
-            P.update(legL=(0.2, 0.5), legR=(-0.3, 0.6), armL=(1.3, 0.2, 0.4), armR=(1.2, 0.2, 0.4), pitch=0.85)
-        else:
-            P.update(legL=(0.1, 0.3), legR=(-0.1 + 0.1 * (k - 2), 0.2), armL=(1.6, 0.1, 0.75),
-                     armR=(1.5, 0.1, 0.6 + 0.1 * (k - 2)), pitch=1.52)
     elif state == "injured":  # on his back, clutching a knee
         w = S(t * TAU) * 0.15
         P.update(pitch=-1.5, legL=(1.1 + w, 1.8 + w), legR=(0.1, 0.1), armL=(1.25 + w, 0.7, 0.12),
@@ -167,41 +155,6 @@ def pose(state: str, t: float) -> dict:
         b = abs(S(t * TAU))
         P.update(armL=(2.85, 0.1, 0.38), armR=(2.85, 0.1, 0.38), jump=0.14 * b, ground=False,
                  legL=(0.1, 0.5 * b), legR=(-0.05, 0.5 * b))
-    elif state == "throwin":  # two-handed, from behind the head (1882 law)
-        k = f(2)
-        if k == 0:
-            P.update(armL=(2.75, 0.95, 0.18), armR=(2.75, 0.95, 0.18), lean=-0.15)
-        else:
-            P.update(armL=(1.65, 0.1, 0.15), armR=(1.65, 0.1, 0.15), lean=0.15)
-        P.update(legL=(0.25, 0.1), legR=(-0.2, 0.1))
-    elif state == "catch":  # keeper: reach, take, clutch to the chest
-        k = f(3)
-        if k == 0:
-            P.update(armL=(1.9, 0.2, 0.25), armR=(1.9, 0.2, 0.25), legL=(0.2, 0.3), legR=(-0.1, 0.3), lean=0.1)
-        elif k == 1:
-            P.update(armL=(1.45, 0.6, 0.2), armR=(1.45, 0.6, 0.2), legL=(0.15, 0.25), legR=(-0.05, 0.25))
-        else:
-            P.update(armL=(0.75, 1.75, 0.22), armR=(0.75, 1.75, 0.22), legL=(0.1, 0.2), legR=(-0.05, 0.2),
-                     lean=0.18)
-    elif state == "punch":  # keeper: two-fisted punch clear (keepers could be charged, so they punched)
-        k = f(3)
-        if k == 0:
-            P.update(armL=(0.7, 1.9, 0.15), armR=(0.7, 1.9, 0.15), legL=(0.4, 0.8), legR=(0.3, 0.8), lean=0.1)
-        elif k == 1:
-            P.update(armL=(2.55, 0.05, 0.12), armR=(2.55, 0.05, 0.12), jump=0.28, ground=False,
-                     legL=(-0.1, 0.7), legR=(0.1, 0.5), lean=-0.1)
-        else:
-            P.update(armL=(2.2, 0.3, 0.3), armR=(2.2, 0.3, 0.3), jump=0.12, ground=False, legL=(0.0, 0.4),
-                     legR=(0.1, 0.3), lean=0.05)
-    elif state == "dive":  # keeper: spring, fly arms first along the heading, land flat
-        k = f(3)
-        if k == 0:
-            P.update(armL=(2.3, 0.2, 0.3), armR=(2.3, 0.2, 0.3), legL=(0.3, 0.6), legR=(-0.4, 0.5), lean=0.3)
-        elif k == 1:
-            P.update(pitch=1.25, jump=0.55, ground=False, armL=(2.85, 0.1, 0.15), armR=(2.85, 0.1, 0.15),
-                     legL=(0.1, 0.2), legR=(-0.1, 0.3))
-        else:
-            P.update(pitch=1.52, armL=(2.85, 0.1, 0.18), armR=(2.85, 0.1, 0.18), legL=(0.1, 0.1), legR=(-0.05, 0.15))
     elif state == "dribble":  # run with the ball at the feet: shorter stride, head down, arms out for balance
         ph = t * TAU
 
@@ -211,45 +164,10 @@ def pose(state: str, t: float) -> dict:
         P["armL"] = (-0.45 * S(ph), 0.9, 0.38)
         P["armR"] = (0.45 * S(ph), 0.9, 0.38)
         P["lean"] = 0.3
-    elif state == "tackle":  # 1888 standing tackle / hack: plant, stab the leg at the ball, no slide
-        k = f(4)
-        if k == 0:
-            P.update(legR=(0.5, 0.6), legL=(-0.05, 0.3), armL=(0.3, 0.4, 0.8), armR=(0.3, 0.4, 0.8), lean=0.15)
-        elif k == 1:
-            P.update(legR=(1.1, 0.2), legL=(-0.25, 0.75), armL=(0.2, 0.4, 0.9), armR=(0.4, 0.4, 0.85), lean=0.22)
-        elif k == 2:
-            P.update(legR=(1.25, 0.12), legL=(-0.3, 0.85), armL=(0.1, 0.4, 0.95), armR=(0.5, 0.4, 0.9), lean=0.28)
-        else:
-            P.update(legR=(0.5, 0.5), legL=(0.05, 0.3), armL=(0.3, 0.4, 0.7), armR=(0.3, 0.4, 0.7), lean=0.12)
-    elif state == "trap":  # first touch: the foot meets the ball and gives with it
-        k = f(3)
-        if k == 0:
-            P.update(legR=(0.95, 0.55), legL=(0.0, 0.15), armL=(0.3, 0.4, 0.65), armR=(0.3, 0.4, 0.55), lean=-0.1)
-        elif k == 1:
-            P.update(legR=(0.6, 0.95), legL=(0.0, 0.2), armL=(0.3, 0.4, 0.6), armR=(0.25, 0.4, 0.5), lean=-0.02)
-        else:
-            P.update(legR=(0.15, 0.3), legL=(0.05, 0.15), armL=(0.2, 0.3, 0.4), armR=(0.2, 0.3, 0.35), lean=0.1)
-    elif state == "appeal":  # an arm raised to the umpire (no whistle, no cards: the captains appealed)
-        k = f(3)
-        if k == 0:
-            P.update(armR=(1.9, 0.3, 0.25), lean=-0.03)
-        elif k == 1:
-            P.update(armR=(2.9, 0.12, 0.2), armL=(0.1, 0.3, 0.3), lean=-0.06)
-        else:
-            P.update(armR=(2.95, 0.05, 0.18), armL=(0.0, 1.4, 0.5), lean=-0.08)
-        P.update(legL=(0.08, 0.1), legR=(-0.08, 0.1))
     elif state == "dejected":  # after conceding: head down, shoulders sagging, hands on the hips
         b = S(t * TAU)
         P.update(armL=(0.1 + 0.03 * b, 0.2, 0.14), armR=(0.1 - 0.03 * b, 0.2, 0.14), lean=0.3 + 0.02 * b,
                  legL=(0.03, 0.06), legR=(-0.03, 0.06))
-    elif state == "bounce":  # keeper bouncing the ball before the kick-out: one hand pumps, the other holds
-        k = f(4)
-        pump = ((0.5, 0.1), (0.3, 0.1), (0.05, 0.25), (0.3, 0.1))[k]
-        P.update(armR=(pump[0], pump[1], 0.2), armL=(0.9, 1.3, 0.2), lean=0.15, legL=(0.1, 0.12), legR=(-0.1, 0.12))
-    elif state == "attend":  # ANIM-02: the trainer kneels to the downed man, sponge hand forward
-        k = f(3)
-        sponge = (0.5, 0.9, 0.5)[k]
-        P.update(legL=(1.15, 2.1), legR=(0.25, 2.0), armR=(sponge, 0.5, 0.2), armL=(0.8, 0.9, 0.2), lean=0.45)
     return P
 
 
