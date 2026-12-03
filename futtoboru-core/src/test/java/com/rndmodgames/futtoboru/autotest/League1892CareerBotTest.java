@@ -93,9 +93,31 @@ class League1892CareerBotTest extends BaseTest {
         // (test-match replays: 12 May), so the clubs' May annual meetings fall inside 1892-93; seed 1888: 6
         p.dismissalsPerSeason = 7;
         p.setup = League1892CareerBotTest::stub1892;
+        long t0 = System.currentTimeMillis();
         p.afterDay = r -> {
             if (probe != null && r.bot.today().equals(PROBE)) {
                 probe[0] = GameFingerprint.of(r.bot.game()).toString();
+            }
+            if (r.bot.today().getDayOfMonth() == 1) {
+                // ECS-CAREER2: the run's progress (wall time per month; the ECS career runs ~10 min a season)
+                System.out.println("LG-1892h " + r.bot.today() + " " + (System.currentTimeMillis() - t0) + " ms");
+            }
+        };
+        p.onFailure = r -> {
+            StringBuilder sb = new StringBuilder("FAILED on ").append(r.bot.today()).append(": ").append(r.failure)
+                    .append('\n').append("dismissals by season ").append(r.dismissalsBySeason).append('\n');
+            for (String line : r.seasonLines) {
+                sb.append(line).append('\n');
+            }
+            League fl = Leagues.footballLeague(r.bot.game());
+            if (fl != null) {
+                sb.append(elections(r.bot.game(), fl)).append(membership(r.bot.game())).append('\n');
+            }
+            System.out.println(sb);
+            try {
+                write(sb.toString());
+            } catch (IOException e) {
+                throw new java.io.UncheckedIOException(e);
             }
         };
         return GameplayRun.play(p);
