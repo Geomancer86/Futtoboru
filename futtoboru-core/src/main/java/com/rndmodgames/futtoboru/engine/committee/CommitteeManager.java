@@ -709,6 +709,25 @@ public final class CommitteeManager {
 
     // ------------------------------------------------------------------------------------------ the season
 
+    /** The cup ties a club played in a season: {played, won}. Test matches (LG-1892g) are not cup ties. */
+    static int[] cupTally(Club club, LocalDateTime from, LocalDateTime today) {
+        int played = 0;
+        int won = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH || m.isTestMatch()
+                    || m.getMatchDateTime() == null || m.getMatchDateTime().isBefore(from)
+                    || m.getMatchDateTime().isAfter(today) || m.getHomeGoals() == null || m.getAwayGoals() == null) {
+                continue;
+            }
+            played++;
+            boolean home = club.getId().equals(m.getHomeClubId());
+            if (home ? m.getHomeGoals() > m.getAwayGoals() : m.getAwayGoals() > m.getHomeGoals()) {
+                won++;
+            }
+        }
+        return new int[] { played, won };
+    }
+
     /** The season's expectations judged: confidence moves, the player's club gets the review. */
     static void review(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
             MessageManager messages) {
@@ -735,20 +754,9 @@ public final class CommitteeManager {
         lines.append(LanguageModLoader.format(balanceMet ? "committee_review_balance_met" : "committee_review_balance_missed",
                 Money.format(balance))).append('\n');
         if (c.getCupTiesExpected() > 0) {
-            int played = 0;
-            int won = 0;
-            for (Match m : club.getPlayedMatches()) {
-                if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH
-                        || m.getMatchDateTime() == null || m.getMatchDateTime().isBefore(from)
-                        || m.getMatchDateTime().isAfter(today) || m.getHomeGoals() == null || m.getAwayGoals() == null) {
-                    continue;
-                }
-                played++;
-                boolean home = club.getId().equals(m.getHomeClubId());
-                if (home ? m.getHomeGoals() > m.getAwayGoals() : m.getAwayGoals() > m.getHomeGoals()) {
-                    won++;
-                }
-            }
+            int[] tally = cupTally(club, from, today);
+            int played = tally[0];
+            int won = tally[1];
             if (played > 0) {
                 boolean met = won >= c.getCupTiesExpected();
                 delta += met ? 3 : -4;

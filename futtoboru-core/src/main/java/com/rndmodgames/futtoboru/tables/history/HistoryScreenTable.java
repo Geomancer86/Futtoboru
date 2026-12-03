@@ -15,7 +15,9 @@ import com.rndmodgames.futtoboru.history.HistoryEntry;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.season.MeetingReport;
 import com.rndmodgames.futtoboru.engine.season.SeasonPage;
+import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.Log;
@@ -87,6 +89,7 @@ public class HistoryScreenTable extends VisTable {
             none.setWrap(true);
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm")).row();
+            addMeetings(); // LG-1892g: a meeting is on the record before the first table is final
             return;
         }
 
@@ -125,6 +128,7 @@ public class HistoryScreenTable extends VisTable {
             honours.row();
         }
         content.add(honours).left().pad(UiTheme.space("xs")).row();
+        addMeetings(); // LG-1892g
 
         if (selected != null) {
             content.addSeparator().pad(UiTheme.space("xs")).row();
@@ -132,6 +136,57 @@ public class HistoryScreenTable extends VisTable {
                     + t(selected.cup ? "history_results" : "history_final_table") + " (" + sourceLabel(selected) + ")");
             content.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
         }
+    }
+
+    /** LG-1892g: the annual meetings this game held (ballot one, and ballot two for the Second Division) and the test matches. */
+    private void addMeetings() {
+        SaveGame save = game.getSession().getGame();
+        List<MeetingReport.Meeting> meetings = MeetingReport.held(save);
+        TestMatchReport.Series tests = TestMatchReport.latest(save);
+        if (meetings.isEmpty() && tests == null) {
+            return;
+        }
+        if (!meetings.isEmpty()) {
+            heading(t("history_meetings"));
+            for (MeetingReport.Meeting m : meetings) {
+                content.add(prose(LanguageModLoader.format("history_meeting_title", m.league().getName(), m.season()),
+                        "text.primary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("xs")).row();
+                content.add(prose(LanguageModLoader.format("history_ballot_one", m.one().places(), names(m.one().elected()),
+                        names(m.one().left())), "text.secondary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                if (m.two() != null) {
+                    content.add(prose(LanguageModLoader.format("history_ballot_two", m.two().places(),
+                            names(m.two().elected()), names(m.two().left())), "text.secondary")).left().width(UiTheme.size("text.wrap"))
+                            .padLeft(UiTheme.space("md")).row();
+                }
+                if (m.excused() != null) {
+                    content.add(prose(LanguageModLoader.format("history_meeting_excused", m.excused()), "text.secondary"))
+                            .left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                }
+            }
+        }
+        if (tests != null) {
+            heading(LanguageModLoader.format("history_testmatches", tests.season()));
+            for (TestMatchReport.Tie tie : tests.ties()) {
+                StringBuilder scores = new StringBuilder();
+                for (TestMatchReport.Game g : tie.games()) {
+                    scores.append(scores.length() > 0 ? "; " : "").append(g.played() ? g.score() : g.when());
+                }
+                String line = LanguageModLoader.format("history_testmatch_line", tie.first() + " v " + tie.second(),
+                        scores + (tie.meaning() != null ? ". " + tie.meaning() : ""));
+                content.add(prose(line, "text.secondary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+            }
+        }
+    }
+
+    private static String names(List<String> clubs) {
+        return clubs.isEmpty() ? t("history_ballot_nobody") : String.join(", ", clubs);
+    }
+
+    private VisLabel prose(String text, String colour) {
+        VisLabel label = new VisLabel(text);
+        label.setWrap(true);
+        label.setColor(UiTheme.color(colour));
+        return label;
     }
 
     /** AN-01: one line a season the club has a page for: "1888-89: the season page". */

@@ -17,6 +17,8 @@ import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.season.MeetingReport;
+import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -170,7 +172,9 @@ public final class WeeklyPaper {
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
                 "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
-                "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere",
+                "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
+                "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
+                "paper_test_arranged", "paper_test_result", "paper_test_decided",
                 "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
@@ -199,7 +203,10 @@ public final class WeeklyPaper {
         }
         LocalDate from = monday.minusDays(7);
         List<Match> week = weekMatches(own, leagues, from);
-        if (week.isEmpty()) {
+        StringBuilder news = new StringBuilder(); // LG-1892g: the meeting and the test matches, two sections
+        meetings(news, from);
+        testMatches(news, from);
+        if (week.isEmpty() && news.length() == 0) {
             return null;
         }
         League league = leagues.get(0);
@@ -209,7 +216,9 @@ public final class WeeklyPaper {
         }
 
         StringBuilder out = new StringBuilder();
-        section(out, "paper_results");
+        if (!facts.isEmpty()) {
+            section(out, "paper_results");
+        }
         for (int i = 0; i < facts.size() && i < MAX_RESULTS; i++) {
             out.append(resultLine(facts.get(i))).append('\n');
         }
@@ -217,6 +226,7 @@ public final class WeeklyPaper {
         table(out, league, own);
         leading(out, league);
         otherLeagues(out, league);
+        out.append(news);
         talkingPoints(out, week, facts);
         gates(out, week);
         committee(out, own);
@@ -316,6 +326,106 @@ public final class WeeklyPaper {
                 out.append(t("paper_table_gap")).append('\n');
             }
             out.append(tableRow(at + 1, own)).append('\n');
+        }
+    }
+
+    /**
+     * LG-1892g: the annual meetings held in the week (ballot one, and ballot two when the Second Division was filled),
+     * read from the save's own votes. The May meetings fall in the close season, when no paper is printed: the first
+     * paper of September carries them once (a number of the paper already holding the line is not repeated).
+     */
+    private void meetings(StringBuilder out, LocalDate from) {
+        LocalDate since = monday.getMonthValue() == 9 ? LocalDate.of(monday.getYear(), 5, 1) : from;
+        List<String> lines = new ArrayList<>();
+        for (MeetingReport.Meeting m : MeetingReport.held(game)) {
+            if (m.held() == null || m.held().isBefore(since) || !m.held().isBefore(monday)) {
+                continue;
+            }
+            String one = t("paper_meeting_one", m.league().getName(), m.one().places(), m.season(),
+                    names(m.one().elected()), names(m.one().left()));
+            if (alreadyPrinted(one)) {
+                continue;
+            }
+            lines.add(one);
+            if (m.two() != null) {
+                lines.add(t("paper_meeting_two", m.two().places(), names(m.two().elected()), names(m.two().left())));
+            }
+            if (m.excused() != null) {
+                lines.add(t("paper_meeting_excused", m.excused()));
+            }
+        }
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_meetings");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    private String names(List<String> clubs) {
+        return clubs.isEmpty() ? t("paper_meeting_nobody") : String.join(", ", clubs);
+    }
+
+    private boolean alreadyPrinted(String line) {
+        if (game.getAllMessages() == null) {
+            return false;
+        }
+        for (Message m : game.getAllMessages()) {
+            if (m != null && MSG_TYPE.equals(m.getMessageType()) && m.getPlainTextMessage() != null
+                    && m.getPlainTextMessage().contains(line)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * LG-1892g: the test matches between the divisions: the ties once arranged (while none is played), each result of
+     * the week with its replays, and who goes up and down once every tie is decided. No table is mixed: the divisions
+     * keep their own tables above.
+     */
+    private void testMatches(StringBuilder out, LocalDate from) {
+        TestMatchReport.Series series = TestMatchReport.latest(game);
+        if (series == null) {
+            return;
+        }
+        List<String> lines = new ArrayList<>();
+        boolean anyPlayed = false;
+        LocalDate last = null;
+        boolean allDecided = true;
+        for (TestMatchReport.Tie tie : series.ties()) {
+            allDecided &= tie.meaning() != null;
+            for (TestMatchReport.Game g : tie.games()) {
+                anyPlayed |= g.played();
+                last = last == null || g.day().isAfter(last) ? g.day() : last;
+                if (g.played() && !g.day().isBefore(from) && g.day().isBefore(monday)) {
+                    lines.add(t("paper_test_result", g.when(), g.score()));
+                }
+            }
+        }
+        if (!anyPlayed) {
+            for (TestMatchReport.Tie tie : series.ties()) {
+                String when = tie.games().isEmpty() ? "" : tie.games().get(0).when();
+                lines.add(t("paper_test_arranged", tie.first(), tie.tie().getFirstPlace(),
+                        series.firstDivision().getName(), tie.second(), tie.tie().getSecondPlace(),
+                        series.secondDivision().getName(), tie.ground(), when));
+            }
+        }
+        if (anyPlayed && allDecided && last != null && !last.isBefore(from) && last.isBefore(monday)) {
+            lines.add(t("paper_test_decided"));
+            for (TestMatchReport.Tie tie : series.ties()) {
+                lines.add(tie.meaning());
+            }
+        }
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_testmatches");
+        for (String line : lines) {
+            out.append(line).append('\n');
         }
     }
 
