@@ -483,7 +483,7 @@ public class LoadGameDialog extends VisDialog {
     private static boolean startLoaded(Futtoboru game, Stage stage, LoadResult result) {
         if (!result.isLoaded()) {
             if (stage != null) {
-                UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(result.getStatus()));
+                UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), SaveSlotRow.reason(result));
             }
             return false;
         }

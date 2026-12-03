@@ -1,0 +1,21 @@
+{
+  "id": "fixture.season-pack",
+  "name": "MOD-01b test fixture: one later season, one club, one era event",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1893-94"
+  ],
+  "startSeasons": [
+    "1893-94"
+  ],
+  "files": [
+    "clubs.json",
+    "era/events.json",
+    "grounds.json",
+    "ids.json",
+    "people.json",
+    "seasons/1888-89/squads.json",
+    "seasons/1893-94/season.json"
+  ]
+}

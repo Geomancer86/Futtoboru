@@ -70,7 +70,7 @@ the first League Saturday is 8 Sep, so use Continue to event and the pre-season 
 | 3.2 | Play your cup ties. If drawn level, check the replay. | Replays are fixed; semi-finals and the final are at neutral grounds (Bramall Lane, Alexandra Recreation Ground, Kennington Oval). | A semi or final is at a club's own ground. |
 | 3.3 | Inbox: read era letters (laws, rules, a league or association notice). | Short, dated, in period language. | Modern wording, a wrong year, or a broken link. |
 | 3.4 | Committee after the cup run and a bad month. | Confidence reflects both; a team sheet the committee overrules comes with a letter saying why. | A change with no letter. |
-| 3.5 | Settings > Match engine: choose "New (beta)". Then Match Preview > Watch match. | The match plays with a chronicle view; Pause, Play, Skip to result work; the final score matches the Result screen. | A crash, a frozen view, or a score that changes after Skip. (Skip this step if the button is absent.) |
+| 3.5 | (New engine is the default since D53.) Match Preview > Watch match. | The match plays with a chronicle view; Pause, Play, Skip to result work; the final score matches the Result screen. | A crash, a frozen view, or a score that changes after Skip. (Skip this step if the button is absent.) |
 | 3.6 | Squad: look at the Fans column; open a long-serving man. | Fan tier (Unknown, Squad player, Local favourite, Crowd idol, Club hero, Legend) and a fan meter on his page. | Tiers jump up or down without a reason. |
 | 3.7 | History: pick a finished earlier season (reference) and a View. | Final tables and winners; source marked Real or Played. | A table is empty, or today's season shows as reference. |
 | 3.8 | April: Inbox letter "Retained list". Squad > Retained List: keep some men, drop others. | The list opens on its date; choices show Retained / Not retained. | A man cannot be changed, or the list never opens. |
@@ -137,7 +137,7 @@ headings in Inbox. Play 5-8 as a League club; the Alliance path is variant B.
 | 7.3 | Competitions, spring 1891: the Alliance table and its meeting letter. | Its bottom four seek re-election and may not vote; League losers can apply; the champion gets a flag, no money. | Champion paid money, or too few clubs with no "not founded / lapsed" letter. |
 | 7.4 | Team Sheet in Aug 1891, then after 1 Sep 1891. | No "Penalty kicks" picker before 1 Sep 1891; after it a picker (default "- (the best on the day)"), your choice kept. | Picker earlier, or it forgets the man. |
 | 7.5 | League matches on the instant result, Sep-Dec 1891; Match Result reports. | Now and then "<club> were given a penalty kick under the new law ..." scored, saved or wide; about one match in four, rarely two. | Penalties before Sep 1891, or several in most matches. |
-| 7.6 | Settings > Match engine: New (beta). Match Preview "The officials" card, Watch match. | The referee is on the pitch, umpires flag, goals have nets, your taker takes the penalty and the others stand back. | No referee, no nets, or another man takes your kick. |
+| 7.6 | (New engine, the default.) Match Preview "The officials" card, Watch match. | The referee is on the pitch, umpires flag, goals have nets, your taker takes the penalty and the others stand back. | No referee, no nets, or another man takes your kick. |
 | 7.7 | Alliance club only (variant B): arrange a Saturday friendly on an Alliance date. | Schedule warns "Your Alliance match against ... is that day"; if sent, letter "The Alliance fines the club" (£10) and the match is put back. | A fine with no letter, or an AI club books over a fixture. |
 | 7.8 | Save Game (`sitting7`). | As before. | Save fails. |
 
@@ -170,12 +170,22 @@ New Game, seed 1888, a club outside the League (for example Nottingham Forest or
 | B.7 | Alliance champion (if you win). | A flag letter, no money; History has the Alliance's own entry. | Prize money paid, or History shows only the League. |
 | B.8 | Save Game (`variantB`) each 1 May, Quit, Load. | As 5.5. | Load differs. |
 
-## Variant E: an ECS world (playtest Fri 4 Dec 2026, E-06)
-The physics engine is still opt-in; this run tells the producer whether it can become the default (E-06).
-Start: New Game, seed 1888, any League club; on the World step set **Match engine of this world** to **New (beta)**
-(the summary shows the badge; it cannot be changed once the career begins). Every match in this world, AI ones too,
-plays on the new engine. Save as `ecsworld` at each stop. On the match day hub pick **Watch (beta)** to watch.
-Tick each line; note the fixture next to any that fails.
+## Variant E: the default game on the new engine (playtest Fri 4 Dec 2026)
+Since D53 (3 Dec) the physics engine (ECS) is the **default** for every match and every career; the classic instant
+result is still pickable as **Classic** on the New Game World step (it cannot be changed once the career begins).
+**The run (FUT-04 Gameplay M6, producer Q-G4):** New Game, seed 1888, a **mid-table League club** (e.g. Bolton,
+Notts County or Stoke), leave the engine on **New**, play to **mid-October 1888**. Time **three League weeks** (Monday to
+Monday) and count the decisions and the stops in each. Save as `ecsworld` at each stop. On the match day hub pick
+**Watch** to watch. Tick each line; note the fixture next to any that fails.
+
+**The five questions (answer on one page at the end)**
+1. Decisions: how many real choices did each timed week give (target 3-6), and how many letters only needed reading?
+2. The why: after a watched match, did the result's why line agree with what you saw on the pitch?
+3. Reading: what could you not read or understand (Candidates, contract terms, a greyed control, a star rating)?
+4. Too much: which prompt or letter would you rather hand to a committee man?
+5. Football: did the watched match read as 1888 football? Where (if anywhere) did you miss sound?
+
+**Old saves:** load a save from before 3 Dec once: one letter says the club now plays on the new engine; played results unchanged.
 
 **Watched matches** (watch at least three, one wet or windy if the calendar gives one)
 - [ ] AI: men keep a shape, pass into space and to feet, play one-twos and cut-backs, two men jump for high balls. Good: it reads as football, not a swarm round the ball.
@@ -185,7 +195,7 @@ Tick each line; note the fixture next to any that fails.
 - [ ] Orders (O): at half time every order is open; at a dead ball only the era's ones (1888: shape and style at the break only). Each shows words + stars and a why tooltip. Good: the side visibly changes after the order.
 - [ ] Next incident (N): jumps to the next goal, disputed goal, injury, sending-off or penalty in the same match. Good: the score and clock agree with the ticker afterwards.
 - [ ] Each man (M): the stats panel switches to each man's shots, saves, fouls and offsides. Good: the men add up to the side's totals.
-- [ ] Space pause, 1 2 4 speed, S stats, Esc menu all work; the note "Match engine: ECS (beta)" is shown.
+- [ ] Space pause, 1 2 4 speed, S stats, Esc menu all work; the match engine note is shown.
 
 **Around the match**
 - [ ] Trial day (R-06): Candidates or Shortlist, Trial day on a man (not on a match day). Good: the trainer's letter comes, Watch the trial day plays the drills, and the letter's words match what you saw.

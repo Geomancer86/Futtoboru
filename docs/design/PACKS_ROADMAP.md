@@ -12,7 +12,7 @@ D42-D44, D52. Decisions marked **Q-n** are the producer's.
 | Dynamic in a career | already designed and partly built: later packs give rules on their dates, newcomer men (`from`) to the pools, clubs on their `founded` date; the save's own votes decide members (SEASON_PACKS §1, §5). |
 | 1.0 content | start 1888-89; packs 1889-90..1892-93 promote on 16 Dec (B3, GAP-1.0c §3); 1.0 waits for E-06 (D52 Q-5 B). After May 1893 the career goes "beyond the packs". |
 | Staging | 273 season folders, ~70k records, every region 1888-Dec 2026, but only **4 seasons have the playable shape** (`season.json` + `history.json`). Most later material is news events, tables and partial squads (World Cup squads by club). Near-complete start states: 1892-93 (87% sourced, generator fills), **2025-26** (140 clubs, 3,898 men, 84% sourced; big five + 18 more leagues' top clubs). |
-| Not built | per-pack pipeline after 1893; any start season but 1888-89; calendar-year seasons (Argentina, D43); rules after 1891 in code (penalty area, offside 1925, substitutes, points, transfer fees and windows, etc.); a mod/pack folder loader (MOD-01b, reserve card). |
+| Not built | per-pack pipeline after 1893; any start season but 1888-89; calendar-year seasons (Argentina, D43); rules after 1891 in code (penalty area, offside 1925, substitutes, points, transfer fees and windows, etc.). The pack folder loader is built (MOD-01b, 3 Dec: `<game>/mods/data/<pack>/`, DATA_MODEL "Mod packs"). |
 
 ## 2. What one pack costs (from GAP-1.0c lane sizes)
 | Pack kind | Needs | Lanes (45 min) |

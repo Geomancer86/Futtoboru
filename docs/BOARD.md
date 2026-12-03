@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WHY-ECS (FUT-04 bug, D31): on ECS worlds the result why reads the played match; pre-match causes second, 'on paper' | WORKSTATION | `ws/WHY-ECS` | 2026-12-03 |
-| ERA-KIT (FUT-04 bug, D31): viewer uses the real season's kits, neutral kit for unknown clubs | WORKSTATION | `ws/ERA-KIT` | 2026-12-03 |
-| STAR-PIXEL (FUT-04 bug, D31): pixel-shape stars drawn at size, no linear squeeze | WORKSTATION | `ws/STAR-PIXEL` | 2026-12-03 |
+| CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
+| DESK-PRESET (D57 Q-G2): desk presets at New Career, default Secretary's desk | WORKSTATION | `ws/DESK-PRESET` | 2026-12-03 |
+| FILLER-MARK (D57 Q-H3): filler mark + source lines on money/era tooltips | WORKSTATION | `ws/FILLER-MARK` | 2026-12-03 |
+| BUNDLE-FRAG (D57 Q-V4): per-lane language fragments + fold tool | WORKSTATION | `ws/BUNDLE-FRAG` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| MOD-01b pack-folder loader (D56): packs in `<game>/mods/data/<pack>/` load after core, validated like core, save header lists packs; first step to pack A (1893-98) | WORKSTATION | `ws/MOD-01b` | 2026-12-03 |
 | SAVE-93 (GAP-1.0d card 6): save size and load time of the seed 1888 career on 1 May 1893 (ECS and instant worlds) against the 1.0 rule <= 30 MB; what grows per season; trim only if over | BOOK3PRO | `b3/SAVE-93` | 2026-12-03 |
 | CAL-PROBE (GAP-1.0d card 4, input for WS CAL-E per D55 Q-9 A): ECS career harness prints per-season goals (open play / penalties / set pieces), H/D/A, mean XI ratings, sendings-off, injuries next to the real per-season bands; harness only | BOOK3PRO | `b3/CAL-PROBE` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
@@ -23,13 +23,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | B3 grounds (producer pick, chained one lane): GRD-VIS ground works drawn (stands/banking/fence in viewer + ground art, saved per ground) → STANDS-ALL stands + locations for the ~28 generic grounds → WEAR-01 season-long pitch wear → PITCH-01 per-ground pitch size/slope/surface in engine (E-12, result-changing: CAL with WS) + viewer | BOOK3PRO | `b3/GRD-VIS`, `b3/STANDS-ALL`, `b3/WEAR-01`, `b3/PITCH-01` | 2026-12-03 |
-| SAVE-FIX-062 (producer pulled forward over B3's v0.6.2 park, 2026-12-03): develop red on 5 "a second save is the same text" round-trip tests from the pro/semi-pro TurnProfessional feature + Signings/Perception/CandidateSources — find the non-deterministic serialization, make all 5 round-trip; green develop before Friday's jar. **B3: stand down on SAVE-FIX-062, WS has it.** | WORKSTATION | `ws/SAVE-FIX-062` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-| WORKSTATION | SAVE-FIX-062 | the save/serialization round-trip path + the new save fields in `engine/contracts/**` (TurnProfessional) and `engine/recruitment/**` (Signings/Perception/CandidateSources); **B3 stand down on SAVE-FIX-062** — until it merges |
 | WORKSTATION | UI-LINKS-A (D54) | `menu/MainMenuManager`, `menu/GameScreenId`, `menu/MenuEntries`(+Tests), `tables/widgets/PlayerLink`(→EntityLink), `tables/person/PersonDetailsScreenTable`, new `tables/country/*` — until UI-LINKS-A merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)

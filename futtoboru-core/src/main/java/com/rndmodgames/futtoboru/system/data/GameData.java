@@ -38,6 +38,12 @@ import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
  * renamed record (old id in {@code aliases.json}) inherits the old id's number. A record with no number (a pack
  * without registry, or a record added without running {@code tools/data/assign_ids.py}) gets a temporary one from
  * {@link IdAllocator#DERIVED_START}, with a warning. Objects built at load from the data continue that range.
+ *
+ * MOD-01b (D56): after the classpath packs, the data packs in the player's {@code <game folder>/mods/data/<pack>/}
+ * folders load in folder-name order ({@link #setModsFolder}), each with its own {@code pack.json} and {@code ids.json}
+ * range and the same checks. A pack folder that cannot be loaded as a whole (no or bad {@code pack.json}, a listed
+ * file missing or not JSON, no {@code ids.json} or a number range that overlaps a loaded pack's) is reported and
+ * skipped; inside a pack, a broken record is skipped like a core one.
  */
 public class GameData {
 
@@ -535,6 +541,10 @@ public class GameData {
     /** spec name -> live records in load order (squads, names, modifiers...). */
     private final Map<String, List<DataRecord>> bySpec = new HashMap<>();
     private final List<String> packs = new ArrayList<>();
+    /** MOD-01b: the packs read from the mods folder (also in {@link #packs}), in load order. */
+    private final List<String> modPacks = new ArrayList<>();
+    /** MOD-01b: the mod pack folders found but skipped as a whole (the report says why). */
+    private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
     /** H-05: text entries read, waiting for their keys to be resolved. */
@@ -573,15 +583,44 @@ public class GameData {
         }
     }
 
-    /** Reads the packs shipped in the game ({@code gamedata/} on the classpath). */
+    /** MOD-01b: the data packs folder under the game folder (next to {@code savegames/} and {@code mods/language}) */
+    public static final String MODS_FOLDER = "mods/data";
+
+    /** MOD-01b: the folder {@link #loadDefault} reads mod packs from; null = none (tests, before the game starts) */
+    private static volatile File modsFolder;
+
+    /** MOD-01b: the player's data packs folder ({@code <game folder>/mods/data}) */
+    public static File modsFolder(File gameFolder) {
+        return new File(gameFolder, MODS_FOLDER);
+    }
+
+    /** MOD-01b: where {@link #loadDefault} reads mod packs from from now on (null: none) */
+    public static void setModsFolder(File folder) {
+        modsFolder = folder;
+    }
+
+    /** MOD-01b: the folder {@link #loadDefault} reads mod packs from, or null */
+    public static File getModsFolder() {
+        return modsFolder;
+    }
+
+    /** Reads the packs shipped in the game ({@code gamedata/} on the classpath), then the mod packs (MOD-01b). */
     public static GameData loadDefault() {
-        return load(new ClasspathSource("gamedata"));
+        return load(new ClasspathSource("gamedata"), modsFolder);
     }
 
     /** Reads every pack listed in {@code index.txt} of a source. Never throws for bad data. */
     public static GameData load(Source source) {
+        return load(source, null);
+    }
+
+    /**
+     * MOD-01b: reads every pack listed in {@code index.txt} of a source, then every pack folder of {@code mods} (each
+     * sub-folder holding a {@code pack.json}, in folder-name order). Never throws for bad data.
+     */
+    public static GameData load(Source source, File mods) {
         GameData data = new GameData();
-        data.read(source);
+        data.read(source, mods);
         return data;
     }
 
@@ -594,6 +633,16 @@ public class GameData {
     /** @return the packs read, in load order */
     public List<String> getPacks() {
         return Collections.unmodifiableList(packs);
+    }
+
+    /** MOD-01b: the packs read from the mods folder, in load order (also in {@link #getPacks}) */
+    public List<String> getModPacks() {
+        return Collections.unmodifiableList(modPacks);
+    }
+
+    /** MOD-01b: the mod pack folders skipped as a whole (each with an error in the report) */
+    public List<String> getSkippedMods() {
+        return Collections.unmodifiableList(skippedMods);
     }
 
     /** @return the live records of a kind (e.g. {@link #CLUB}) in load order */
@@ -930,7 +979,7 @@ public class GameData {
 
     // ---------------------------------------------------------------------------------------------- reading
 
-    private void read(Source source) {
+    private void read(Source source, File mods) {
         String index = source.read("index.txt");
         if (index == null) {
             report.error("index.txt", "missing (lists the packs to load)");
@@ -954,6 +1003,7 @@ public class GameData {
         for (String pack : packs) {
             readPack(source, pack);
         }
+        readMods(mods);
         buildEra();
         checkAliases();
         resolveReferences();
@@ -961,6 +1011,104 @@ public class GameData {
         checkLanguageTables();
         warnings();
         assignRuntimeIds();
+    }
+
+    /**
+     * MOD-01b: the pack folders of {@code mods} after the classpath packs, in folder-name order (stable on every
+     * machine). A folder without {@code pack.json} is not a data pack (ignored with a warning); a pack that fails
+     * {@link #checkModPack} is reported and skipped as a whole; the others are read like core.
+     */
+    private void readMods(File mods) {
+        if (mods == null || !mods.isDirectory()) {
+            return;
+        }
+        File[] dirs = mods.listFiles(File::isDirectory);
+        if (dirs == null) {
+            return;
+        }
+        Arrays.sort(dirs, (a, b) -> a.getName().compareTo(b.getName()));
+        FolderSource folder = new FolderSource(mods);
+        for (File dir : dirs) {
+            String pack = dir.getName();
+            if (!new File(dir, "pack.json").isFile()) {
+                report.warn(MODS_FOLDER + "/" + pack, "no pack.json: not a data pack, ignored");
+                continue;
+            }
+            String why = checkModPack(folder, pack);
+            if (why != null) {
+                report.error(pack + "/pack.json", "mod pack skipped: " + why);
+                skippedMods.add(pack);
+                continue;
+            }
+            packs.add(pack);
+            modPacks.add(pack);
+            readPack(folder, pack);
+        }
+    }
+
+    /** MOD-01b: why a mod pack cannot be loaded as a whole, or null when it can (records are checked as it loads) */
+    private String checkModPack(Source source, String pack) {
+        if (!ID_RE.matcher(pack).matches()) {
+            return "the folder name `" + pack + "` is not a pack id (lower-case slug, `author.slug` for a mod)";
+        }
+        for (String p : packs) {
+            if (p.equalsIgnoreCase(pack)) {
+                return "a pack `" + p + "` is already loaded";
+            }
+        }
+        JsonValue manifest = quietParse(source, pack + "/pack.json");
+        if (manifest == null || !manifest.isObject()) {
+            return "pack.json is not a valid JSON object";
+        }
+        if (!checkRecord(manifest, "pack", pack + "/pack.json", null)) {
+            return "pack.json has errors (above)";
+        }
+        if (!pack.equals(manifest.getString("id"))) {
+            return "id `" + manifest.getString("id") + "` differs from its folder `" + pack + "`";
+        }
+        boolean registry = false;
+        for (JsonValue f = manifest.get("files").child; f != null; f = f.next) {
+            String file = f.asString();
+            registry |= file.equals("ids.json");
+            if (source.read(pack + "/" + file) == null) {
+                return "`" + file + "` is listed but missing";
+            }
+            if (quietParse(source, pack + "/" + file) == null) {
+                return "`" + file + "` is not valid UTF-8 JSON";
+            }
+        }
+        if (!registry) {
+            return "no ids.json (a mod pack needs its own number range: python tools/data/assign_ids.py --mod <folder>)";
+        }
+        JsonValue ids = quietParse(source, pack + "/ids.json");
+        JsonValue range = ids.isObject() ? ids.get("range") : null;
+        if (range == null || !range.isArray() || range.size != 2 || !range.child.isLong() || !range.child.next.isLong()
+                || range.child.asLong() < IdAllocator.DATA_START || range.child.asLong() > range.child.next.asLong()
+                || range.child.next.asLong() > IdAllocator.REGISTRY_MAX) {
+            return "ids.json `range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX;
+        }
+        long first = range.child.asLong();
+        long last = range.child.next.asLong();
+        for (Map.Entry<String, Registry> r : registries.entrySet()) {
+            if (first <= r.getValue().last && r.getValue().first <= last) {
+                return "ids.json range [" + first + ", " + last + "] overlaps pack `" + r.getKey() + "` ["
+                        + r.getValue().first + ", " + r.getValue().last + "]";
+            }
+        }
+        return null;
+    }
+
+    /** MOD-01b: a file parsed without reporting (null when missing or not JSON) */
+    private static JsonValue quietParse(Source source, String path) {
+        String text = source.read(path);
+        if (text == null) {
+            return null;
+        }
+        try {
+            return new JsonReader().parse(text);
+        } catch (SerializationException e) {
+            return null;
+        }
     }
 
     private void readPack(Source source, String pack) {
@@ -1125,6 +1273,31 @@ public class GameData {
         } catch (RuntimeException e) {
             report.error(eraEventsWhere.isEmpty() ? eraBaselineWhere : String.join(", ", eraEventsWhere),
                     "era profile: " + e.getMessage());
+            era = eraWithoutBrokenFiles();
+        }
+    }
+
+    /**
+     * MOD-01b: the era from the baseline and each events file that parses with the ones kept before it (core first),
+     * so one broken mod file never takes the core's era with it; each file left out is reported. Null when the
+     * baseline itself fails.
+     */
+    private EraProfile eraWithoutBrokenFiles() {
+        List<String> kept = new ArrayList<>();
+        for (int i = 0; i < eraEvents.size(); i++) {
+            List<String> trial = new ArrayList<>(kept);
+            trial.add(eraEvents.get(i));
+            try {
+                EraProfile.parse(eraBaseline, trial);
+                kept.add(eraEvents.get(i));
+            } catch (RuntimeException e) {
+                report.error(eraEventsWhere.get(i), "era events skipped: " + e.getMessage());
+            }
+        }
+        try {
+            return EraProfile.parse(eraBaseline, kept);
+        } catch (RuntimeException e) {
+            return null;
         }
     }
 
@@ -2521,6 +2694,53 @@ public class GameData {
 
     // ---------------------------------------------------------------------------------------------- sources
 
+    /** MOD-01b: reads packs from a folder on disk (the player's {@code mods/data}); paths are relative to it. */
+    public static class FolderSource implements Source {
+
+        private final File root;
+
+        public FolderSource(File root) {
+            this.root = root;
+        }
+
+        @Override
+        public String read(String path) {
+            File f = new File(root, path);
+            if (!f.isFile()) {
+                return null;
+            }
+            try {
+                String text = new String(java.nio.file.Files.readAllBytes(f.toPath()), StandardCharsets.UTF_8);
+                return text.startsWith("﻿") ? text.substring(1) : text;
+            } catch (IOException e) {
+                return null;
+            }
+        }
+
+        @Override
+        public List<String> listJson(String folder) {
+            File dir = new File(root, folder);
+            if (!dir.isDirectory()) {
+                return null;
+            }
+            List<String> out = new ArrayList<>();
+            ClasspathSource.collect(dir, "", out);
+            return out;
+        }
+
+        @Override
+        public List<String> listFolders() {
+            List<String> out = new ArrayList<>();
+            File[] files = root.listFiles(File::isDirectory);
+            if (files != null) {
+                for (File f : files) {
+                    out.add(f.getName());
+                }
+            }
+            return out;
+        }
+    }
+
     /** Reads the data from the classpath (the game jar, or {@code target/classes} in development and tests). */
     public static class ClasspathSource implements Source {
 
@@ -2570,7 +2790,7 @@ public class GameData {
             return out;
         }
 
-        private static void collect(File dir, String prefix, List<String> out) {
+        static void collect(File dir, String prefix, List<String> out) {
             File[] files = dir.listFiles();
             if (files == null) {
                 return;

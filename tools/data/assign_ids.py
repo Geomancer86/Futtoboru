@@ -6,8 +6,10 @@ adds: a new record gets the next free number of its pack, an existing entry is n
 A renamed record (old id kept in aliases.json) needs nothing: it inherits the old id's number.
 A record removed for good: leave its entry and add its id to `retired` (by hand, in the same commit).
 
-Usage:  python tools/data/assign_ids.py [--root DIR] [--check]
+Usage:  python tools/data/assign_ids.py [--root DIR] [--check] [--mod FOLDER ...]
   --check  change nothing; exit 1 when some record has no number yet (for CI and the pre-push routine)
+  --mod    MOD-01b: number a mod data pack folder (or a folder of them) read after the root's packs; a mod without
+           ids.json gets the first free block of 100 000 numbers. Only the mod folders are written.
 """
 from __future__ import annotations
 
@@ -31,9 +33,10 @@ def new_registry(taken_ranges: list[tuple[int, int]]) -> dict:
     raise SystemExit("no free block of numbers left for a new pack")
 
 
-def assign(root: Path, write: bool = True, strict: bool = True) -> list[str]:
-    """Numbers every record that has none; returns `pack kind id -> number` lines. Writes only when `write`."""
-    s = validate.scan(root)
+def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list[str]:
+    """Numbers every record that has none; returns `pack kind id -> number` lines. Writes only when `write`.
+    `mods` (MOD-01b): mod pack folders read after the root's packs; then only their records are numbered."""
+    s = validate.scan(root, mods)
     if s.rep.errors and strict:
         raise SystemExit("fix these data errors first:\n  " + "\n  ".join(s.rep.errors))
     numbers = validate.record_numbers(s)
@@ -42,7 +45,7 @@ def assign(root: Path, write: bool = True, strict: bool = True) -> list[str]:
     changed: dict[str, dict] = {}
     added: list[str] = []
     for pack, kind, low, _where in s.records:
-        if (kind, low) in numbers:
+        if (kind, low) in numbers or (s.mod_packs and pack not in s.mod_packs):
             continue
         if pack not in s.registries:
             reg = new_registry(taken)
@@ -60,7 +63,7 @@ def assign(root: Path, write: bool = True, strict: bool = True) -> list[str]:
         added.append(f"{pack} {kind} `{low}` -> {n}")
     if write:
         for pack, reg in changed.items():
-            write_registry(root / pack, reg)
+            write_registry(s.pack_dirs.get(pack, root / pack), reg)
     return added
 
 
@@ -89,8 +92,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT)
     ap.add_argument("--check", action="store_true", help="change nothing, exit 1 if a record has no number")
+    ap.add_argument("--mod", type=Path, action="append", default=[], help="MOD-01b: a mod data pack folder to number")
     args = ap.parse_args()
-    added = assign(args.root, write=not args.check)
+    added = assign(args.root, write=not args.check, mods=args.mod)
     for line in added:
         print(("missing " if args.check else "added   ") + line)
     if args.check:

@@ -3,8 +3,11 @@ package com.rndmodgames.futtoboru.engine.report;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -20,6 +23,11 @@ import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
  * PT-C02b: the two or three things that decided a match, per side, read from what the instant result already used
@@ -28,6 +36,12 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
  * Codes: {@code short:N}, {@code out_of_position:N}, {@code jaded}, {@code stronger}, {@code weaker},
  * {@code regular_missing:<playerId>}, {@code bold_shape}; MOR-03: {@code low_spirits} / {@code good_heart} (the
  * eleven's mean spirits past {@link Spirits#WHY_LOW} / {@link Spirits#WHY_HIGH}). All thresholds are placeholders (D30).
+ * <p>
+ * WHY-ECS (Council FUT-04, D31): a match the ECS engine played (it has an event log) leads with what was played, read
+ * from its stored events and stats: {@code goals:<id>,<id>,og}, {@code decision:<minute>:r|u} (a referee's or the
+ * umpires' call that led to a goal), {@code men_lost:N}, {@code chances:<mine>:<theirs>}, {@code possession:<pct>},
+ * {@code weather:<Surface ordinal>}, after the wordless marker {@code played}; the pre-match causes follow, shown under
+ * "On paper". An instant match keeps its pre-match line alone.
  */
 public final class MatchWhy {
 
@@ -42,6 +56,32 @@ public final class MatchWhy {
     public static final String LOW_SPIRITS = "low_spirits";
     /** MOR-03: "the men were in good heart" (the eleven's mean spirits at or over {@code why-high}). */
     public static final String GOOD_HEART = "good_heart";
+
+    /** WHY-ECS: the played causes (an ECS match only). */
+    public static final String GOALS = "goals";
+    public static final String DECISION = "decision";
+    public static final String MEN_LOST = "men_lost";
+    public static final String CHANCES = "chances";
+    public static final String POSSESSION = "possession";
+    public static final String WEATHER = "weather";
+    /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
+    public static final String PLAYED = "played";
+    /** The kinds read from the played match; every other code is "on paper". */
+    public static final Set<String> PLAYED_KINDS = Set.of(PLAYED, GOALS, DECISION, MEN_LOST, CHANCES, POSSESSION,
+            WEATHER);
+    /** An own goal in a {@code goals:} code. */
+    static final String OWN_GOAL = "og";
+    /** A {@code decision:} the referee gave (else the umpires). */
+    static final String REFEREE = "r";
+    static final String UMPIRES = "u";
+    /** Played causes shown per side (D30: placeholder). */
+    public static final int MAX_PLAYED = 4;
+    /** More shots than the other side by at least this many before it counts as a cause (D30: placeholder). */
+    public static final int CHANCES_MARGIN = 3;
+    /** A side's share of the ball, in percent, before it counts as a cause (D30: placeholder). */
+    public static final int POSSESSION_MIN = 55;
+    /** A decision this many minutes before a goal or less led to it (D30: placeholder). */
+    public static final int DECISION_MINUTES = 2;
 
     /** Causes shown per side. */
     public static final int MAX_CAUSES = 3;
@@ -111,8 +151,122 @@ public final class MatchWhy {
         }
         Side h = sideOf(match, home, match.getHomeSheet());
         Side a = sideOf(match, away, match.getAwaySheet());
-        match.setHomeWhy(causes(h, a));
-        match.setAwayWhy(causes(a, h));
+        List<String> homeWhy = causes(h, a);
+        List<String> awayWhy = causes(a, h);
+        MatchEventLog log = MatchEvents.of(match);
+        if (log != null && log.size() > 0) { // WHY-ECS: what the player watched comes first
+            MatchStats stats = MatchStats.of(match);
+            homeWhy = withPlayed(played(match, log, stats, true), homeWhy);
+            awayWhy = withPlayed(played(match, log, stats, false), awayWhy);
+        }
+        match.setHomeWhy(homeWhy);
+        match.setAwayWhy(awayWhy);
+    }
+
+    /** WHY-ECS: the marker, the played causes, then the causes on paper. */
+    static List<String> withPlayed(List<String> played, List<String> paper) {
+        List<String> out = new ArrayList<>();
+        out.add(PLAYED);
+        out.addAll(played);
+        out.addAll(paper);
+        return out;
+    }
+
+    /**
+     * WHY-ECS: the played causes of one side of an ECS match, most telling first, at most {@link #MAX_PLAYED}: its
+     * goals and who made them, a call that led to one, men lost to injury, more chances, more of the ball, the ground
+     * it won on. {@code stats} may be null (no chances or possession then).
+     */
+    public static List<String> played(Match match, MatchEventLog log, MatchStats stats, boolean home) {
+        List<String> out = new ArrayList<>();
+        if (match == null || log == null) {
+            return out;
+        }
+        Team mine = home ? Team.HOME : Team.AWAY;
+        List<MatchEvent> events = log.events();
+        List<String> scorers = new ArrayList<>();
+        String decision = null;
+        for (MatchEvent e : events) {
+            if (e.type() != MatchEventType.GOAL || e.side() != mine) {
+                continue;
+            }
+            scorers.add(e.ownGoal() ? OWN_GOAL : String.valueOf(playerId(match, e.actor())));
+            if (decision == null) {
+                decision = decisionBefore(events, e, mine);
+            }
+        }
+        if (!scorers.isEmpty()) {
+            out.add(GOALS + ":" + String.join(",", scorers));
+        }
+        if (decision != null) {
+            out.add(decision);
+        }
+        Set<Integer> lost = new HashSet<>();
+        for (MatchEvent e : events) {
+            if (e.type() == MatchEventType.INJURY && e.side() == mine && e.severity() >= MatchEvent.PASSENGER) {
+                lost.add(e.actor() >= 0 ? e.actor() : -1 - lost.size());
+            }
+        }
+        if (!lost.isEmpty()) {
+            out.add(MEN_LOST + ":" + lost.size());
+        }
+        if (stats != null) {
+            int my = stats.value(MatchStats.Row.SHOTS, home);
+            int their = stats.value(MatchStats.Row.SHOTS, !home);
+            if (my != MatchStats.UNKNOWN && their != MatchStats.UNKNOWN && my - their >= CHANCES_MARGIN) {
+                out.add(CHANCES + ":" + my + ":" + their);
+            }
+            int ball = stats.value(MatchStats.Row.POSSESSION, home);
+            if (ball != MatchStats.UNKNOWN && ball >= POSSESSION_MIN && ball <= 100) {
+                out.add(POSSESSION + ":" + ball);
+            }
+        }
+        int hg = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
+        int ag = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
+        boolean won = home ? hg > ag : ag > hg;
+        int surface = log.surface();
+        if (won && surface > Surface.DRY.ordinal() && surface < Surface.values().length) {
+            out.add(WEATHER + ":" + surface);
+        }
+        return out.size() > MAX_PLAYED ? new ArrayList<>(out.subList(0, MAX_PLAYED)) : out;
+    }
+
+    /**
+     * The call that led to {@code goal} of {@code mine}, as a {@code decision:} code, or null: a disputed goal that
+     * stood, a penalty scored, or a free kick given its way (a foul by the other side, an offside upheld) up to
+     * {@link #DECISION_MINUTES} before it.
+     */
+    private static String decisionBefore(List<MatchEvent> events, MatchEvent goal, Team mine) {
+        for (MatchEvent e : events) {
+            if (e.tick() > goal.tick()) {
+                break;
+            }
+            if (e.side() == null || e.type() == null || e.minute() < goal.minute() - DECISION_MINUTES) {
+                continue;
+            }
+            boolean led = switch (e.type()) {
+                case DISPUTED_GOAL -> e.goalStood() && e.minute() >= goal.minute() - 1
+                        && (e.goalStood() == e.given() ? e.side() : e.side().other()) == mine;
+                case PENALTY -> e.side() == mine && e.penaltyResult() == MatchEvent.PENALTY_SCORED;
+                case FOUL -> e.given() && e.side() == mine.other();
+                case OFFSIDE_APPEAL -> e.given() && e.side() == mine;
+                default -> false;
+            };
+            if (led) {
+                boolean referee = e.type() == MatchEventType.PENALTY || e.refereeCalled();
+                return DECISION + ":" + goal.minute() + ":" + (referee ? REFEREE : UMPIRES);
+            }
+        }
+        return null;
+    }
+
+    /** The player id in the kick-off sheet slot a ref names, 0 when unknown. */
+    private static long playerId(Match match, int ref) {
+        Team team = MatchEvent.refTeam(ref);
+        int slot = MatchEvent.refSlot(ref);
+        TeamSheet sheet = team == null ? null : team == Team.HOME ? match.getHomeSheet() : match.getAwaySheet();
+        Long id = sheet != null && slot >= 0 && slot < TeamShape.SLOTS ? sheet.getPlayerId(slot) : null;
+        return id != null ? id : 0L;
     }
 
     private static Side sideOf(Match match, Club club, TeamSheet sheet) {
@@ -188,17 +342,122 @@ public final class MatchWhy {
         if (codes == null || codes.isEmpty()) {
             return null;
         }
-        List<String> parts = new ArrayList<>();
+        List<String> played = new ArrayList<>();
+        List<String> paper = new ArrayList<>();
+        boolean labelled = false; // WHY-ECS: an ECS match tells its causes before the kick-off "on paper"
         for (String code : codes) {
-            String text = text(code, nameOf);
-            if (text != null) {
-                parts.add(text);
+            if (code != null && isPlayed(code)) {
+                labelled = true;
+                String text = playedText(code, nameOf);
+                if (text != null) {
+                    played.add(text);
+                }
             }
         }
-        return parts.isEmpty() ? null : String.join(LanguageModLoader.getValue("match_why_separator"), parts);
+        for (String code : codes) {
+            if (code != null && !isPlayed(code)) {
+                String text = text(code, nameOf, labelled);
+                if (text != null) {
+                    paper.add(text);
+                }
+            }
+        }
+        String sep = LanguageModLoader.getValue("match_why_separator");
+        if (!labelled) {
+            return paper.isEmpty() ? null : String.join(sep, paper);
+        }
+        if (paper.isEmpty()) {
+            return played.isEmpty() ? null : String.join(sep, played);
+        }
+        if (played.isEmpty()) {
+            return LanguageModLoader.format("match_why_paper_only", String.join(sep, paper));
+        }
+        // WHY-ECS: what was played first, then the causes before the kick-off under "On paper"
+        return LanguageModLoader.format("match_why_with_paper", String.join(sep, played), String.join(sep, paper));
     }
 
-    private static String text(String code, Function<Long, String> nameOf) {
+    /** WHY-ECS: true for a code read from the played match (not from the sheets before it). */
+    public static boolean isPlayed(String code) {
+        int colon = code.indexOf(':');
+        return PLAYED_KINDS.contains(colon < 0 ? code : code.substring(0, colon));
+    }
+
+    private static String playedText(String code, Function<Long, String> nameOf) {
+        String[] parts = code.split(":");
+        String arg = parts.length > 1 ? parts[1] : null;
+        switch (parts[0]) {
+        case GOALS:
+            return arg == null ? null : goalsText(arg, nameOf);
+        case DECISION:
+            if (parts.length < 3) {
+                return null;
+            }
+            String minute = GameFormat.integer(parse(arg));
+            return REFEREE.equals(parts[2]) ? LanguageModLoader.format("match_why_decision_referee", minute)
+                    : LanguageModLoader.format("match_why_decision_umpires", minute);
+        case MEN_LOST:
+            long n = parse(arg);
+            return n <= 0 ? null : n == 1 ? LanguageModLoader.getValue("match_why_men_lost_one")
+                    : LanguageModLoader.format("match_why_men_lost", GameFormat.integer(n));
+        case CHANCES:
+            return parts.length < 3 ? null : LanguageModLoader.format("match_why_chances",
+                    GameFormat.integer(parse(arg)), GameFormat.integer(parse(parts[2])));
+        case POSSESSION:
+            return arg == null ? null : LanguageModLoader.format("match_why_possession", GameFormat.integer(parse(arg)));
+        case WEATHER:
+            int s = (int) parse(arg);
+            Surface ground = s > Surface.DRY.ordinal() && s < Surface.values().length ? Surface.values()[s] : null;
+            if (ground == null) {
+                return null;
+            }
+            return switch (ground) {
+                case WET -> LanguageModLoader.getValue("match_why_weather_wet");
+                case MUDDY -> LanguageModLoader.getValue("match_why_weather_muddy");
+                case FROZEN -> LanguageModLoader.getValue("match_why_weather_frozen");
+                default -> null;
+            };
+        default:
+            return null;
+        }
+    }
+
+    /** "goals from Goodall (2), Ross, an own goal" */
+    private static String goalsText(String list, Function<Long, String> nameOf) {
+        Map<String, Integer> byName = new LinkedHashMap<>();
+        int own = 0;
+        int unnamed = 0;
+        for (String id : list.split(",")) {
+            if (id.isBlank()) {
+                continue;
+            }
+            if (OWN_GOAL.equals(id)) {
+                own++;
+                continue;
+            }
+            long pid = parse(id);
+            String name = pid != 0 && nameOf != null ? nameOf.apply(pid) : null;
+            if (name == null) {
+                unnamed++;
+            } else {
+                byName.merge(name, 1, Integer::sum);
+            }
+        }
+        List<String> who = new ArrayList<>();
+        byName.forEach((name, n) -> who.add(n == 1 ? name
+                : LanguageModLoader.format("match_why_goal_brace", name, GameFormat.integer(n))));
+        if (unnamed > 0) {
+            who.add(unnamed == 1 ? LanguageModLoader.getValue("match_why_goal_unnamed_one")
+                    : LanguageModLoader.format("match_why_goal_unnamed", GameFormat.integer(unnamed)));
+        }
+        if (own > 0) {
+            who.add(own == 1 ? LanguageModLoader.getValue("match_why_own_goal_one")
+                    : LanguageModLoader.format("match_why_own_goal", GameFormat.integer(own)));
+        }
+        return who.isEmpty() ? null : LanguageModLoader.format("match_why_goals",
+                String.join(LanguageModLoader.getValue("match_why_list_separator"), who));
+    }
+
+    private static String text(String code, Function<Long, String> nameOf, boolean onPaper) {
         int colon = code.indexOf(':');
         String kind = colon < 0 ? code : code.substring(0, colon);
         String arg = colon < 0 ? null : code.substring(colon + 1);
@@ -217,7 +476,7 @@ public final class MatchWhy {
         case STRONGER:
             return LanguageModLoader.getValue("match_why_stronger");
         case WEAKER:
-            return LanguageModLoader.getValue("match_why_weaker");
+            return LanguageModLoader.getValue(onPaper ? "match_why_weaker_paper" : "match_why_weaker");
         case REGULAR_MISSING:
             String name = nameOf != null ? nameOf.apply(parse(arg)) : null;
             return name != null ? LanguageModLoader.format("match_why_regular_missing", name)

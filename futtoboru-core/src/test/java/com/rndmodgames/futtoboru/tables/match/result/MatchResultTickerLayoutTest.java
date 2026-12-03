@@ -425,6 +425,41 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * WHY-ECS: the why card of an ECS match won by the side weaker on paper names Goodall's goals first, then "On
+     * paper" the men short, with no raw key and inside the panel at 1280x720 and 2560x1440.
+     */
+    @Test
+    void theWhyCardOfAnEcsMatchLeadsWithThePlayAndFits() {
+        for (Player p : home.getPlayers()) {
+            p.setId(world.game.getIdAllocator().nextId());
+        }
+        Long goodall = home.getPlayers().get(0).getId();
+        match.setHomeWhy(List.of(MatchWhy.PLAYED, MatchWhy.GOALS + ":" + goodall + "," + goodall,
+                MatchWhy.CHANCES + ":9:4", MatchWhy.SHORT + ":3", MatchWhy.WEAKER));
+        match.setAwayWhy(List.of(MatchWhy.PLAYED, MatchWhy.GOALS + ":og", MatchWhy.STRONGER));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, false);
+                Group why = screen.findActor("result-why");
+                assertNotNull(why, where + ": the why card");
+                String t = text(why);
+                String goals = LanguageModLoader.format("match_why_goals",
+                        LanguageModLoader.format("match_why_goal_brace", "J. Goodall", "2"));
+                String paper = LanguageModLoader.format("match_why_paper_only", "").trim();
+                assertTrue(t.contains(goals), where + ": " + t);
+                assertTrue(t.indexOf(goals) < t.indexOf(paper), where + ": the play before the paper: " + t);
+                assertTrue(t.contains(LanguageModLoader.getValue("match_why_own_goal_one")), where + ": " + t);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void twoClubsWithNoKitSheetStillGetDistinctChips() {
         com.badlogic.gdx.graphics.Color[] chips = MatchResultScreenTable.chips(home, away, match);

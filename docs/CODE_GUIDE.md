@@ -46,7 +46,7 @@ Lookups left in `engine/` (`getCurrentGame(` + `DatabaseLoader.getInstance(`, 2 
 
 ## Game data
 `GameData` loads the packs listed in `gamedata/index.txt` (today `core/`: clubs, people, competitions, `seasons/<id>/`,
-`era/`, `recruitment/`, `text/`...). Ids: stable string ids, renames via `aliases.json`, runtime numbers from
+`era/`, `recruitment/`, `text/`...), then the optional packs in `<game folder>/mods/data/<pack>/` (MOD-01b). Ids: stable string ids, renames via `aliases.json`, runtime numbers from
 `tools/data/assign_ids.py` into append-only `ids.json`, a source per record (see [DATA_MODEL.md](DATA_MODEL.md)).
 
 ## The day loop: `engine/FuttoboruGameEngine.continueGame()`

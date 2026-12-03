@@ -6,7 +6,9 @@ kind across all packs, and every record has a runtime number in its pack's appen
 `ids.json` registry (see `assign_ids.py`). Suspicious but possible data (a person at two clubs, a short
 squad, an odd age) is a warning: it goes to the human review, it doesn't block.
 
-Usage:  python tools/data/validate.py [--root DIR] [--quiet]
+Usage:  python tools/data/validate.py [--root DIR] [--quiet] [--mod FOLDER ...]
+  --mod  MOD-01b: also check a mod data pack folder (or a folder of them, e.g. <game>/mods/data) after the root's
+         packs, as the game loads it: same rules, plus its own ids.json number range
 Exit 1 when there is any error.
 """
 from __future__ import annotations
@@ -1566,8 +1568,10 @@ def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
                 rep.error(wa, f"active rows of `{ea}` overlap in region and event (also {wb})")
 
 
-def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list):
-    """H-06: era/baseline.json (the 1888-89 value of every parameter) and era/events.json (dated changes)."""
+def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list, mod_packs=frozenset()):
+    """H-06: era/baseline.json (the 1888-89 value of every parameter) and era/events.json (dated changes).
+    MOD-01b: a mod pack's event text may come from a language pack, so a key missing in the game's bundles is a
+    warning there (the game shows the key), an error in core."""
     params: dict[str, object] = {}   # "rules.penaltyKick" -> baseline value
     base_date = None
     if len(baselines) > 1:
@@ -1679,7 +1683,11 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                         for suffix in ("title", "body"):
                             text = texts.get(f"{key}.{suffix}")
                             if text is None:
-                                rep.error(f"{ew}.message", f"`{key}.{suffix}` missing or empty in {b}.properties")
+                                if where.split("/", 1)[0] in mod_packs:
+                                    rep.warn(f"{ew}.message", f"`{key}.{suffix}` not in the game's {b}.properties "
+                                             "(give it in a language pack, mods/language)")
+                                else:
+                                    rep.error(f"{ew}.message", f"`{key}.{suffix}` missing or empty in {b}.properties")
                                 continue
                             # G-11: every {n} in the text needs an arg, or the inbox would show "{n}"
                             for n in sorted({int(x) for x in re.findall(r"\{(\d+)\}", text)}):
@@ -2082,13 +2090,29 @@ class Scan:
         self.records: list[tuple[str, str, str, str]] = []  # (pack, kind, lower id, where) in load order
         self.registries: dict[str, tuple[dict, str]] = {}  # pack -> (ids.json content, where)
         self.packs: list[str] = []
+        self.pack_dirs: dict[str, Path] = {}  # pack -> its folder (core: root / pack; MOD-01b: the mod folder)
+        self.mod_packs: list[str] = []        # MOD-01b: the packs read from --mod folders, in load order
         self.squads_by_season: dict[str, list] = {}
         self.texts: dict[str, dict[str, set]] = {}   # language -> kind -> keys (text/<lang>/history.json)
         self.clubs: list[dict] = []
 
 
-def scan(root: Path = DEFAULT_ROOT) -> Scan:
-    """Reads and checks every pack (records, references, aliases); the registry is checked by `validate`."""
+def mod_folders(paths) -> list[Path]:
+    """MOD-01b: the mod pack folders of `paths`: a folder holding pack.json, else its sub-folders that hold one, in
+    folder-name order (the game's load order)."""
+    out: list[Path] = []
+    for p in paths or ():
+        p = Path(p)
+        if (p / "pack.json").is_file():
+            out.append(p)
+        elif p.is_dir():
+            out.extend(d for d in sorted(p.iterdir(), key=lambda d: d.name) if d.is_dir() and (d / "pack.json").is_file())
+    return out
+
+
+def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
+    """Reads and checks every pack (records, references, aliases); the registry is checked by `validate`.
+    `mods` (MOD-01b): mod pack folders read after the root's packs (see `mod_folders`)."""
     s = Scan(root)
     rep, ids, aliases = s.rep, s.ids, s.aliases
     refs: list[tuple[str, str, str]] = []
@@ -2126,8 +2150,23 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
             ids[kind][low] = where
             s.records.append((pack, kind, low, where))
 
-    for pack in packs:
-        pdir = root / pack
+    # MOD-01b: the mod pack folders after the root's packs, in folder-name order (as GameData reads <game>/mods/data)
+    to_read = [(p, root / p) for p in packs]
+    for d in mod_folders(mods):
+        name = d.name
+        if not ID_RE.match(name):
+            rep.error(f"{name}/pack.json", f"mod pack skipped: the folder name `{name}` is not a pack id "
+                                           "(lower-case slug, `author.slug` for a mod)")
+            continue
+        if any(name.lower() == p.lower() for p, _d in to_read):
+            rep.error(f"{name}/pack.json", f"mod pack skipped: a pack `{name}` is already loaded")
+            continue
+        to_read.append((name, d))
+        s.mod_packs.append(name)
+    s.packs = [p for p, _d in to_read]
+    s.pack_dirs = dict(to_read)
+
+    for pack, pdir in to_read:
         manifest = load_json(pdir / "pack.json", rep, f"{pack}/pack.json")
         if manifest is None:
             continue
@@ -2220,7 +2259,8 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
             if spec_name == "club":
                 s.clubs.extend(r for r in data if isinstance(r, dict))
             if spec_name == "squad":
-                squads_by_season[parts[1]] = data
+                # MOD-01b: a mod may add squads to a season of another pack (its clubs in the start season)
+                squads_by_season.setdefault(parts[1], []).extend(data)
                 for i, rec in enumerate(data):
                     check_squad_roles(rec, f"{where}[{i}]", rep)
             if spec_name == "result":
@@ -2242,7 +2282,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
 
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)
-    check_era(root, era_baselines, era_events, rep, refs)
+    check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
@@ -2264,12 +2304,17 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     return s
 
 
-def validate(root: Path = DEFAULT_ROOT) -> Report:
-    s = scan(root)
+def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
+    s = scan(root, mods)
     rep = s.rep
     if not s.packs:
         return rep
     check_registry(s)
+    # MOD-01b: the game skips a mod pack without its own number range
+    for pack in s.mod_packs:
+        if pack not in s.registries:
+            rep.error(f"{pack}/pack.json", "a mod pack needs its own ids.json (python tools/data/assign_ids.py --mod "
+                                           f"{s.pack_dirs[pack]})")
 
     # warnings for the human review
     people = {}
@@ -2529,15 +2574,17 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--root", type=Path, default=DEFAULT_ROOT)
     ap.add_argument("--quiet", action="store_true", help="print only errors and the summary")
+    ap.add_argument("--mod", type=Path, action="append", default=[],
+                    help="MOD-01b: a mod data pack folder (or a folder of them) to check after the root's packs")
     args = ap.parse_args()
-    rep = validate(args.root)
+    rep = validate(args.root, args.mod)
     for e in rep.errors:
         print(f"ERROR   {e}")
     if not args.quiet:
         for w in rep.warnings:
             print(f"warning {w}")
     print(f"{len(rep.errors)} errors, {len(rep.warnings)} warnings")
-    if args.root == DEFAULT_ROOT:
+    if args.root == DEFAULT_ROOT and not args.mod:
         print(f"placeholder register: {write_register(args.root)} unsourced data numbers (docs/data/PLACEHOLDERS.md)")
     return 1 if rep.errors else 0
 
