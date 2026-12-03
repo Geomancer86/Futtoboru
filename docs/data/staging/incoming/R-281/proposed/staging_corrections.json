@@ -261,6 +261,84 @@
  },
  {
   "kind": "person",
+  "id": "bolivar-cespedes-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-12-15",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%91%D0%BE%D0%BB%D0%B8%D0%B2%D0%B0%D1%80",
+   "https://www.wikidata.org/wiki/Q28099626",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds nacional-uruguay (staged 1902,1903); age 19-20"
+ },
+ {
+  "kind": "person",
+  "id": "bolivar-cespedes-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%91%D0%BE%D0%BB%D0%B8%D0%B2%D0%B0%D1%80",
+   "https://www.wikidata.org/wiki/Q28099626",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "carlos-carve-urioste-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-06-28",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B2%D0%B5_%D0%A3%D1%80%D0%B8%D0%BE%D1%81%D1%82%D0%B5,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+   "https://www.wikidata.org/wiki/Q28357304",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds nacional-uruguay (staged 1899,1902,1903); age 17-21"
+ },
+ {
+  "kind": "person",
+  "id": "carlos-carve-urioste-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B2%D0%B5_%D0%A3%D1%80%D0%B8%D0%BE%D1%81%D1%82%D0%B5,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+   "https://www.wikidata.org/wiki/Q28357304",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "carlos-cespedes-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884-12-31",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+   "https://www.wikidata.org/wiki/Q28099627",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds nacional-uruguay (staged 1902,1903); age 18-19"
+ },
+ {
+  "kind": "person",
+  "id": "carlos-cespedes-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+   "https://www.wikidata.org/wiki/Q28099627",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "cesar-peixoto-1865",
   "field": "born",
   "old": "1865",
@@ -469,6 +547,32 @@
  },
  {
   "kind": "person",
+  "id": "elgar-baeza-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1939-11-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elgar_Baeza",
+   "https://www.wikidata.org/wiki/Q9252668",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds nacional-uruguay (staged 1964); age 25-25"
+ },
+ {
+  "kind": "person",
+  "id": "elgar-baeza-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elgar_Baeza",
+   "https://www.wikidata.org/wiki/Q9252668",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "enrique-goiri-1865",
   "field": "born",
   "old": "1865",
@@ -593,6 +697,32 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Francisco_Olazar",
    "https://www.wikidata.org/wiki/Q971741",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "franz-hribar-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1909-06-05",
+  "sources": [
+   "https://cs.wikipedia.org/wiki/Franz_Hribar",
+   "https://www.wikidata.org/wiki/Q26492884",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds sk-rapid-wien (staged 1928-29,1929-30); age 19-21"
+ },
+ {
+  "kind": "person",
+  "id": "franz-hribar-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://cs.wikipedia.org/wiki/Franz_Hribar",
+   "https://www.wikidata.org/wiki/Q26492884",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -853,6 +983,32 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Jair_(footballer,_born_1921)",
    "https://www.wikidata.org/wiki/Q978042",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jorge-oyarbide-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1944-06-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jorge_Oyarbide",
+   "https://www.wikidata.org/wiki/Q11728271",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds defensor-montevideo,nacional-uruguay (staged 1964,1967); age 20-23"
+ },
+ {
+  "kind": "person",
+  "id": "jorge-oyarbide-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jorge_Oyarbide",
+   "https://www.wikidata.org/wiki/Q11728271",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -1197,6 +1353,32 @@
  },
  {
   "kind": "person",
+  "id": "juan-bautista-besuzzo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1913-01-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Besuzzo",
+   "https://www.wikidata.org/wiki/Q3810778",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds montevideo-wanderers-uruguay,river-plate-fc-montevideo (staged 1937); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "juan-bautista-besuzzo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Besuzzo",
+   "https://www.wikidata.org/wiki/Q3810778",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "juan-c-guzman-1865",
   "field": "born",
   "old": "1865-01-01",
@@ -1243,6 +1425,58 @@
   "sources": [
    "https://it.wikipedia.org/wiki/Juan_Gayol",
    "https://www.wikidata.org/wiki/Q11728773",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jupiter-crescio-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1930-05-09",
+  "sources": [
+   "https://de.wikipedia.org/wiki/J%C3%BApiter_Crescio",
+   "https://www.wikidata.org/wiki/Q19959220",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds curcc (staged 1960); age 30-30"
+ },
+ {
+  "kind": "person",
+  "id": "jupiter-crescio-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/J%C3%BApiter_Crescio",
+   "https://www.wikidata.org/wiki/Q19959220",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "karl-schneider-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1902-12-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karl_Schneider_(Austrian_footballer)",
+   "https://www.wikidata.org/wiki/Q1646731",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds fk-austria-wien (staged 1925-26); age 23-24"
+ },
+ {
+  "kind": "person",
+  "id": "karl-schneider-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karl_Schneider_(Austrian_footballer)",
+   "https://www.wikidata.org/wiki/Q1646731",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -1431,6 +1665,32 @@
  },
  {
   "kind": "person",
+  "id": "mario-gonzalez-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1950-05-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Gonz%C3%A1lez_(footballer,_born_1950)",
+   "https://www.wikidata.org/wiki/Q602241",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds curcc (staged 1970); age 20-20"
+ },
+ {
+  "kind": "person",
+  "id": "mario-gonzalez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Gonz%C3%A1lez_(footballer,_born_1950)",
+   "https://www.wikidata.org/wiki/Q602241",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "mario-rodrigues-joao-1865",
   "field": "born",
   "old": "1865",
@@ -1451,6 +1711,84 @@
   "sources": [
    "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
    "https://www.wikidata.org/wiki/Q3869207",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "miguel-nebel-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://ce.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C,_%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C",
+   "https://www.wikidata.org/wiki/Q18341698",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds nacional-uruguay (staged 1902); age 18-18"
+ },
+ {
+  "kind": "person",
+  "id": "miguel-nebel-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ce.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C,_%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C",
+   "https://www.wikidata.org/wiki/Q18341698",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "miguel-reznik-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1932",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Miguel_Reznik",
+   "https://www.wikidata.org/wiki/Q15835189",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds curcc (staged 1965); age 33-33"
+ },
+ {
+  "kind": "person",
+  "id": "miguel-reznik-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Miguel_Reznik",
+   "https://www.wikidata.org/wiki/Q15835189",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "omar-abreo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1928",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Omar_Abreo",
+   "https://www.wikidata.org/wiki/Q11798191",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds liverpool-montevideo (staged 1955); age 27-27"
+ },
+ {
+  "kind": "person",
+  "id": "omar-abreo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://it.wikipedia.org/wiki/Omar_Abreo",
+   "https://www.wikidata.org/wiki/Q11798191",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
@@ -1925,6 +2263,32 @@
  },
  {
   "kind": "person",
+  "id": "tabare-gonzalez-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1943-10-04",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Tabar%C3%A9_Gonz%C3%A1lez_(futbolista)",
+   "https://www.wikidata.org/wiki/Q19959614",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds curcc (staged 1966); age 23-23"
+ },
+ {
+  "kind": "person",
+  "id": "tabare-gonzalez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Tabar%C3%A9_Gonz%C3%A1lez_(futbolista)",
+   "https://www.wikidata.org/wiki/Q19959614",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
   "id": "telesforo-alvarez-1865",
   "field": "born",
   "old": "1865",
@@ -2049,6 +2413,32 @@
   "sources": [
    "https://en.wikipedia.org/wiki/V%C3%ADctor_Ramos_(footballer,_born_1958)",
    "https://www.wikidata.org/wiki/Q3051668",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "walter-probst-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1918-04-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Probst",
+   "https://www.wikidata.org/wiki/Q6056719",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). club list holds fk-austria-wien,hakoah-vienna,sk-rapid-wien (staged 1937-38); age 19-20"
+ },
+ {
+  "kind": "person",
+  "id": "walter-probst-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Probst",
+   "https://www.wikidata.org/wiki/Q6056719",
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-281: sourced birth"
