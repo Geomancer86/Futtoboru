@@ -44,6 +44,20 @@ each in `<outDir>/1x` (1280x720, UI scale 1x) and `<outDir>/2x` (2560x1440, 2x; 
 window). About 2 minutes. Saves go to a temp folder; preferences and Documents are not touched. Exit code 1 and
 `[tour] PROBLEM` lines when a stop failed. How to use the images: `docs/design/INTERFACE_GUIDE.md` section 8.
 
+## Viewer screenshot regression (E-21l)
+`ViewerShotRegressionTest` (`@Tag("slow")`, core, `match/ecs/view`) renders four fixed seeded scenes (dry noon, rain, fog,
+snow; weather comes from surface + wetness, there is no time-of-day yet) at 960x540 into an offscreen FrameBuffer in a
+hidden window, twice. A/A: both renders must be identical (determinism). Baseline: if one exists for this GL renderer, the
+render must match it (default tolerance 8 per channel on at most 0.5% of pixels; `-Dfuttoboru.shots.channelTol` /
+`.pixelTol`). No GL (no display/xvfb): skipped with a message. No baseline: A/A runs, the baseline part is skipped.
+Run: `./mvnw -B -q -pl futtoboru-core -Dtest=ViewerShotRegressionTest test` (xvfb-run on Linux). PNGs: `futtoboru-core/target/viewer-shots/run1|run2`.
+Baselines are game art, so they are never committed: they live in the gitignored `viewer-shots/baseline/<gl-renderer>/`
+at the repo root (or `-Dfuttoboru.shots.baseline=<dir>`, e.g. in `C:\gituttoboru-private`); one folder per GL renderer
+because pixels differ between drivers. Refresh after an intended look change:
+`./mvnw -B -q -pl futtoboru-core -Dtest=ViewerShotRegressionTest -DargLine="-Dfuttoboru.shots.update=true" test`.
+Compare any two folders or files by hand: `python tools/compare_shots.py <dirA> <dirB> [--diff <outDir>]` (stdlib only;
+`python -m pytest tools/test_compare_shots.py`).
+
 ## New machine (BOOK3PRO or any Windows PC), PowerShell
 ```
 java -version ; git --version
