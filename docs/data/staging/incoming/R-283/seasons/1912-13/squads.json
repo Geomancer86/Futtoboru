@@ -1,0 +1,152 @@
+[
+  {
+    "club": "hfc-haarlem",
+    "players": [
+      "piet-kaars-sijpesteijn-1865",
+      "ben-verweij-1895",
+      "dolf-van-der-nagel-1889",
+      "de-klerck-hfc-haarlem-1912-1865",
+      "jo-verweij-1865",
+      "cees-ten-cate-1865",
+      "h-seignette-hfc-haarlem-1912-1865",
+      "paul-van-delden-1865",
+      "jan-laan-1865",
+      "mannes-francken-1865",
+      "jacques-francken-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 25 May 1913, Het Houten Stadion, Amsterdam, Koninklijke HFC 4-1 DFC (ht 1-1): the XI as printed (captain Mannes Francken). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1912/13"
+  },
+  {
+    "club": "dfc-dordrecht",
+    "players": [
+      "barend-van-hemert-1865",
+      "van-houthem-dfc-dordrecht-1912-1865",
+      "corpeleijn-dfc-dordrecht-1912-1865",
+      "ferry-triebel-1865",
+      "dirk-lotsij-1865",
+      "arie-bijvoet-1891",
+      "chris-sunderman-1865",
+      "nico-bouvij-1892",
+      "aat-kleijn-1865",
+      "dolf-bouvij-1865",
+      "wiebe-feenstra-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 25 May 1913 lost 4-1 to Koninklijke HFC: the XI as printed (captain Dirk Lotsij). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1912/13"
+  },
+  {
+    "club": "union-saint-gilloise",
+    "players": [
+      "henri-leroy-1887",
+      "oscar-verbeeck-1891",
+      "edgard-poelmans-1883",
+      "georges-mathot-1886",
+      "emile-hanse-1892",
+      "joseph-thys-1888",
+      "albert-carion-1865",
+      "joseph-musch-1893",
+      "alphonse-heyman-1865",
+      "georges-hebdin-1865-2",
+      "pierre-vergeylen-1865"
+    ],
+    "notes": "R-283: Coupe de Belgique final 1 June 1913, Uccle, Union St-Gilloise 3-2 after extra time v CS Brugeois: the \"Titulaires\" XI. XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1912-1913"
+  },
+  {
+    "club": "cercle-brugge",
+    "players": [
+      "omer-baes-1889",
+      "dominique-baes-1893",
+      "ernest-patfoort-1865",
+      "celestin-nollet-1894",
+      "jozef-pruuost-1865",
+      "edmond-verbruggen-1882",
+      "charles-lahousse-1865",
+      "frans-van-houtte-1890",
+      "frans-lowyck-1894",
+      "louis-saeys-1887",
+      "florimond-vanhalme-1895"
+    ],
+    "notes": "R-283: Coupe de Belgique final 1 June 1913 lost 3-2 after extra time to Union St-Gilloise (the page names the club \"CS Brugeois\", staged as cercle-brugge): the \"Titulaires\" XI. XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1912-1913"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "franz-balzer-1865",
+      "eduard-bauer-1894",
+      "august-blaha-1865",
+      "fritz-brandstetter-1892",
+      "josef-brandstetter-1891",
+      "vinzenz-dittrich-1893",
+      "leopold-grundwald-1891",
+      "josef-hagler-1893",
+      "josef-jech-1886",
+      "josef-kaltenbrunner-1888",
+      "josef-klima-1865",
+      "josef-koceny-1865",
+      "johann-kowarik-1865",
+      "heinrich-korner-1865",
+      "richard-kuthan-1891",
+      "rudolf-kuhn-1865",
+      "gustav-putzendopler-1865",
+      "franz-schediwy-1865",
+      "josef-schediwy-1876",
+      "josef-tauschinsky-1865",
+      "anton-wegscheider-1889"
+    ],
+    "notes": "R-283: The champions of the Austrian championship 1912/13 as the de.wikipedia page lists them (Die Meistermannschaft); section leader Dionys Schönecker. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1912/13"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "gyula-ungar-1890",
+      "gyula-rumbold-1887",
+      "imre-payer-1888",
+      "janos-weinber-1888",
+      "sandor-brody-1884",
+      "zoltan-blum-1892",
+      "ferenc-weisz-1885",
+      "istvan-toth-potya-1891",
+      "mihaly-pataki-1893",
+      "imre-schlosser-1889",
+      "gaspar-borbas-1884",
+      "karoly-korody-1887",
+      "alajos-fritz-1885",
+      "jeno-medgyessy-1865",
+      "karoly-szeitler-1888",
+      "miklos-blum-ii-1894",
+      "endre-krizsan-1891",
+      "ferenc-manglitz-1865",
+      "jozsef-szandovits-1865"
+    ],
+    "notes": "R-283: The champions of the 1912-13 Hungarian championship as the hu.wikipedia season page lists the players (squad paragraph plus the \"also played\" clause). Source: https://hu.wikipedia.org/wiki/1912%E2%80%931913-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "miklos-binet-1865",
+      "gyula-biro-1890",
+      "ferenc-csudor-1886",
+      "laszlo-domonkos-1887",
+      "leo-ellinger-1865",
+      "gyula-kertesz-i-1888",
+      "vilmos-kertesz-1890",
+      "engelbert-klement-1894",
+      "gyula-klein-1865",
+      "miksa-knapp-1890",
+      "jeno-konrad-1894",
+      "lajos-kovacs-1894",
+      "izidor-kurschner-1885",
+      "joe-lane-1865",
+      "jozsef-nagy-1892",
+      "j-r-owen-mtk-budapest-1912-1865",
+      "bela-racz-1893",
+      "bela-revesz-1865",
+      "bela-sebestyen-i-1865",
+      "gyula-sebestyen-1890",
+      "karoly-szanto-1865",
+      "imre-taussig-1894",
+      "antal-vago-1891",
+      "ferenc-zsigo-1865"
+    ],
+    "notes": "R-283: The runners-up of the 1912-13 Hungarian championship as the hu.wikipedia season page lists the players; J. R. Owen is printed with initials only (tagged \"angol\" on the page). Source: https://hu.wikipedia.org/wiki/1912%E2%80%931913-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  }
+]
