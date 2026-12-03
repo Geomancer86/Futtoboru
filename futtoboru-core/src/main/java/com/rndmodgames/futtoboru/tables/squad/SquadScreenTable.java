@@ -200,6 +200,8 @@ public class SquadScreenTable extends VisTable{
                     Preseason.teamSheetOpened(game.getSession().getGame()); // RET-02a: the August item is done
                 }
                 teamSheetEditor.setMenuManager(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager());
+                java.time.LocalDateTime today = game.getSession().getGame().getGameDate(); // MATCH-05: the laws of the day
+                teamSheetEditor.setLawsDate(today != null ? today.toLocalDate() : null);
                 teamSheetEditor.show(displayedClub, own ? TeamSheets.standing(displayedClub) : TeamSheets.peek(displayedClub), own, null);
             }
             contentCell.setActor(teamSheetScrollPane);

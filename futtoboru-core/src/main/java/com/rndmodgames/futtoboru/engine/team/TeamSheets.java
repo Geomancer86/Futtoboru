@@ -168,6 +168,14 @@ public final class TeamSheets {
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
         CommitteeChange change = committeeChange(match, club, frozen, game, root);
         CommitteeNight.apply(frozen, change);
+        // MATCH-05: under the 1891 laws the sheet names its penalty man: the one chosen when he plays, else the best
+        // by attributes (every club by the same rule, D31); nothing is named before the laws have the kick
+        LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        if (day != null && com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(day.toLocalDate(), null)) {
+            Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(frozen, squadById(club));
+            frozen.setPenaltyTakerId(taker != null ? taker.getId() : null);
+        }
         List<Long> outIds = new ArrayList<>(); // MOR-01a: who could not play today (read by Spirits on Monday)
         if (club != null && club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
