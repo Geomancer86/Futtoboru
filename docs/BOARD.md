@@ -10,7 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| FIX-AIDEBT2 (D31, develop red): AiSigningRateTest AI debt guard fails in season 2 (summed AI debt £2,380 v £2,000) on develop without GRD-03a — find which merge moved it (GATE-02/GRD-02 gatemen/FAN-02/RES-02/TRN-02/MED-01/FLU-01...), fix the cause by rule, AI and player alike | BOOK3PRO | `b3/FIX-AIDEBT2` | 2026-12-03 |
+| FIX-AIDEBT3 (D31, FIX-AIDEBT2 leftovers): AiSigningRateTest seed 2 crashes (IndexOutOfBounds line 63: a season rolls over before the day-30 checkpoint) and seed 3 owes £2,023 v £2,000 — make the committees' means plan on GRD-03a rent and TRN-03a regime costs too, same rule AI and player | BOOK3PRO | `b3/FIX-AIDEBT3` | 2026-12-03 |
 | GRD-03b (parity GRD-03, after GRD-03a): the limited company (shares, shareholders' meeting, directors, era placeholders; Small Heath 1888 first) and the move of ground (search found → a new lease or a new ground built: cost, weeks, gates on the move); AI clubs the same | BOOK3PRO | `b3/GRD-03b` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
