@@ -1,0 +1,36 @@
+[
+  {
+    "club": "bury",
+    "players": [
+      "reuben-crowther-1865",
+      "sam-davies-1865",
+      "jack-edwards-bury-1865",
+      "john-gillespie-bury-1865",
+      "james-henderson-bury-1865",
+      "joe-kirkland-1865",
+      "barney-lee-bury-1865",
+      "george-mcnaughton-1865",
+      "jack-ostler-bury-1865",
+      "walter-park-1865",
+      "jonathan-white-bury-1865",
+      "john-lowe-1865",
+      "archie-montgomery-1865"
+    ],
+    "notes": "R-441: the squad table of the Wikipedia 1894-95 Bury season page (20 men with full names, positions, nationalities and apps; Billy Barbour, Joe Clegg, Tommy Davidson, George Ross, Tom Wyllie, Harry Millar, Jack Plant already staged; John Lowe and Archie Montgomery reused: the same page places them at Bury). Sources: https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+  },
+  {
+    "club": "burton-wanderers",
+    "players": [
+      "charlie-watts-1865"
+    ],
+    "notes": "R-441: Wikipedia Charlie Watts (footballer): Burton Wanderers 1894-96, 51 league apps (reuses the staged id: born 1870 Stockton-on-Tees). Source: https://en.wikipedia.org/wiki/Charlie_Watts_(footballer)"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "jimmy-brown-1869",
+      "jack-lord-1865"
+    ],
+    "notes": "R-441: Wikipedia List of Leicester City players (Jimmy Brown 1893-1899, Jack Lord 1891-1898) and the Jimmy Brown article. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+  }
+]
