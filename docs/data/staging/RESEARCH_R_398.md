@@ -34,3 +34,17 @@ Malaya (national team / referee nationality, not a club), United Team of Germany
 1. Ranks 56-120 of the R-392 list with the link titles from their season pages (Toronto Blizzard (NASL) target, Salgótarján, Jednota Trenčín, IFK Sundsvall, Wiener Sportclub, Pécs, Cuban and Brazilian interior clubs).
 2. Tampico (1950s-70s club) and Bandung Raya from league pages that link them.
 3. Coordinates for the 16 new grounds.
+
+## Fold (R-398, 2026-12-03)
+- `incoming/R-398/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 22 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 15 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 22 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 22 new, 0 identical, 1 differing, 0 squads unioned
+- `text/pt/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `el-sekka-el-hadid-sc` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `el-sekka-el-hadid-stadium-cairo` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `el-sekka-el-hadid-sc` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `el-sekka-el-hadid-sc` differs (the longer text kept, sources unioned)

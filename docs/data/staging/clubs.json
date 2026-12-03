@@ -13285,7 +13285,80 @@
       "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena",
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "R-195: founded 13 May 1903 in Jena by workers of the Carl Zeiss optics factory as the Fussball-Club der Firma Carl Zeiss; later SG Ernst Abbe Jena (1946), SG Carl Zeiss Jena (1949), BSG Motor Jena (1951), SC Motor Jena (1954) and FC Carl Zeiss Jena from 1966 when re-founded; DDR-Oberliga titles 1963, 1968, 1970; FDGB-Pokal 1960, 1972, 1974; home Ernst-Abbe-Sportfeld. Supplied seven men to the East Germany squad of 1974."
+    "notes": "R-195: founded 13 May 1903 in Jena by workers of the Carl Zeiss optics factory as the Fussball-Club der Firma Carl Zeiss; later SG Ernst Abbe Jena (1946), SG Carl Zeiss Jena (1949), BSG Motor Jena (1951), SC Motor Jena (1954) and FC Carl Zeiss Jena from 1966 when re-founded; DDR-Oberliga titles 1963, 1968, 1970; FDGB-Pokal 1960, 1972, 1974; home Ernst-Abbe-Sportfeld. Supplied seven men to the East Germany squad of 1974.",
+    "nameHistory": [
+      {
+        "name": "Fussball Club Carl Zeiss Jena e.V.",
+        "from": 1911,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1917
+      },
+      {
+        "name": "1. Sportverein Jena e.V.",
+        "from": 1917,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1946
+      },
+      {
+        "name": "SG Ernst Abbe Jena",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1948
+      },
+      {
+        "name": "SG Stadion Jena",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1949
+      },
+      {
+        "name": "SG Carl Zeiss Jena",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1951
+      },
+      {
+        "name": "BSG Mechanik Jena",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1951
+      },
+      {
+        "name": "BSG Motor Jena",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1954
+      },
+      {
+        "name": "SC Motor Jena",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ],
+        "to": 1966
+      },
+      {
+        "name": "FC Carl Zeiss Jena",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena"
+        ]
+      }
+    ]
   },
   {
     "id": "sint-truidense-vv",
@@ -13400,9 +13473,35 @@
     "country": "canada",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Toronto_Metros-Croatia"
+      "https://en.wikipedia.org/wiki/Toronto_Metros-Croatia",
+      "https://en.wikipedia.org/wiki/Toronto_Blizzard_(1971%E2%80%931984)"
     ],
-    "notes": "R-203: Joined the NASL in 1971 as the Toronto Metros (infobox 1971, navbox 1970); renamed Metros-Croatia in 1975 when Toronto Croatia of the National Soccer League bought 50%; Varsity Stadium 1971-78 (21,739 as printed) and Lamport Stadium in 1976; NASL champions 1976 (Soccer Bowl '76 v Minnesota Kicks, Eusebio among the players); Toronto Blizzard from 1 February 1979; dissolved 1984 per the infobox. Colours not named in the text."
+    "notes": "R-203: Joined the NASL in 1971 as the Toronto Metros (infobox 1971, navbox 1970); renamed Metros-Croatia in 1975 when Toronto Croatia of the National Soccer League bought 50%; Varsity Stadium 1971-78 (21,739 as printed) and Lamport Stadium in 1976; NASL champions 1976 (Soccer Bowl '76 v Minnesota Kicks, Eusebio among the players); Toronto Blizzard from 1 February 1979; dissolved 1984 per the infobox. Colours not named in the text.",
+    "nameHistory": [
+      {
+        "name": "Toronto Metros",
+        "from": 1971,
+        "to": 1975,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Toronto_Blizzard_(1971%E2%80%931984)"
+        ]
+      },
+      {
+        "name": "Toronto Metros-Croatia",
+        "from": 1975,
+        "to": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Toronto_Blizzard_(1971%E2%80%931984)"
+        ]
+      },
+      {
+        "name": "Toronto Blizzard",
+        "from": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Toronto_Blizzard_(1971%E2%80%931984)"
+        ]
+      }
+    ]
   },
   {
     "id": "minnesota-kicks",
@@ -30653,9 +30752,29 @@
     "country": "chile",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/San_Marcos_de_Arica"
+      "https://es.wikipedia.org/wiki/San_Marcos_de_Arica",
+      "https://es.wikipedia.org/wiki/Club_Deportivo_San_Marcos_de_Arica",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1982"
     ],
-    "notes": "R-325: es Wikipedia: founded 14 February 1978 in Arica as Norte-Arica (name proposed by Alberto Serrano, president of Norte Unido) by directors of Arica Portuario and Norte Unido; renamed Club de Deportes Arica on 4 March 1978; later Deportes Arica and Club Deportivo San Marcos de Arica (adopted in the Tercera División period, no date printed). Celeste, blue and white with red; El Santo, Bravos del Morro. Ground Estadio Carlos Dittborn, Arica, capacity 9,746, opened 15 April 1962. Segunda División Apertura 1981 (promoted; relegated 1985); Tercera División 2007; Primera B 2012 (promoted; the page conflicts on a 'tricampeonato'); Liguilla Pre-Sudamericana final 2015 (lost 6-5 on penalties to Universidad Católica); relegated 2018 and 2021. Rival Deportes Iquique. First 100,000 of 139,688 characters read. 1 season in the 2011-25 Chilean tables read."
+    "notes": "R-325: es Wikipedia: founded 14 February 1978 in Arica as Norte-Arica (name proposed by Alberto Serrano, president of Norte Unido) by directors of Arica Portuario and Norte Unido; renamed Club de Deportes Arica on 4 March 1978; later Deportes Arica and Club Deportivo San Marcos de Arica (adopted in the Tercera División period, no date printed). Celeste, blue and white with red; El Santo, Bravos del Morro. Ground Estadio Carlos Dittborn, Arica, capacity 9,746, opened 15 April 1962. Segunda División Apertura 1981 (promoted; relegated 1985); Tercera División 2007; Primera B 2012 (promoted; the page conflicts on a 'tricampeonato'); Liguilla Pre-Sudamericana final 2015 (lost 6-5 on penalties to Universidad Católica); relegated 2018 and 2021. Rival Deportes Iquique. First 100,000 of 139,688 characters read. 1 season in the 2011-25 Chilean tables read. R-398: Arica; the es page prints founded 14 February 1978 as Norte-Arica (name proposed by Alberto Serrano, president of Norte Unido), with the work attributed to leaders of Arica Portuario and Norte Unido; Club de Deportes Arica from 4 March 1978; San Marcos de Arica in 2005-2006 (the page says 'Deportes Arica cambió su nombre' and its lead calls the 2005 step a refounding; it treats them as one club). Colours sky blue, blue and white, red secondary; nicknames El Santo and Bravos del Morro. Segunda División Apertura 1981 and Segunda División 1981, Tercera División 2007, Primera B 2012, Segunda División 2019 (other titles' years not printed). Decision R-398: 'Deportes Arica' of the 1979-82 Chilean season pages links to this page. Ground Estadio Carlos Dittborn (staged estadio-carlos-dittborn, capacity 9,746, opened 15 April 1962, reopened 2011; the other staged id estadio-carlos-dittborn-arica carries 17,786). Page read only to 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. PM: merged parallel-lane duplicate `club-deportivo-san-marcos-de-arica`.",
+    "nameHistory": [
+      {
+        "name": "Norte-Arica",
+        "from": 1978,
+        "to": 1978,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_San_Marcos_de_Arica"
+        ]
+      },
+      {
+        "name": "Club de Deportes Arica",
+        "from": 1978,
+        "to": 2005,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_San_Marcos_de_Arica"
+        ]
+      }
+    ]
   },
   {
     "id": "cd-universidad-catolica-ecuador",
@@ -64585,10 +64704,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC",
-      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Egyptian_Premier_League"
+      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Egyptian_Premier_League",
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Egyptian_Premier_League"
     ],
     "founded": 1903,
-    "notes": "R-396: Cairo; founded 1903 (the page calls it the oldest football club in Egypt and the Middle East and says El Sekka El Hadid Club formed the first football team in Egypt in 1903); railways club (Sekka Hadid, short name SKH); no name changes printed; colours not named. Ground El Sekka El Hadid Stadium, capacity 25,000. A founder of the Egyptian Premier League (eighth of 11 in 1948-49, marked citation needed); 23 Premier League seasons up to 1992-93; relegated to the Third Division in 2009-10 (the page also lists it in the Second Division). Honours: Cairo League 1923-24 and 1925-26; Sultan Hussein Cup 1923-24 and 1935-36; Egypt Cup runners-up seven times (1922-23, 1923-24, 1935-36, 1936-37, 1945-46, 1950-51, 1963-64), no wins. The 1950-51 Egyptian Premier League page links El Sekka El Hadid to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+    "notes": "R-396: Cairo; founded 1903 (the page calls it the oldest football club in Egypt and the Middle East and says El Sekka El Hadid Club formed the first football team in Egypt in 1903); railways club (Sekka Hadid, short name SKH); no name changes printed; colours not named. Ground El Sekka El Hadid Stadium, capacity 25,000. A founder of the Egyptian Premier League (eighth of 11 in 1948-49, marked citation needed); 23 Premier League seasons up to 1992-93; relegated to the Third Division in 2009-10 (the page also lists it in the Second Division). Honours: Cairo League 1923-24 and 1925-26; Sultan Hussein Cup 1923-24 and 1935-36; Egypt Cup runners-up seven times (1922-23, 1923-24, 1935-36, 1936-37, 1945-46, 1950-51, 1963-64), no wins. The 1950-51 Egyptian Premier League page links El Sekka El Hadid to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. R-398: Cairo; the page prints founded 1903, formed mainly by British and Italian engineers of the railway maintenance workshops (names not printed); nickname Sekka Hadid; colours and name changes not printed. Cairo League 1923-24 and 1925-26, Sultan Hussein Cup 1923-24 and 1935-36, Egypt Cup runners-up 1922-23, 1923-24, 1935-36, 1936-37, 1945-46, 1950-51, 1963-64. 23 Premier League seasons as of 2010, the last in 1992-93 (no season list). The page is inconsistent on the current division (Second Division in the infobox, Third in the text). Hatnote: not to be confused with AS DPHB. Ground El Sekka El Hadid Stadium, capacity 25,000, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   },
   {
     "id": "larvik-turn-if",
@@ -64631,5 +64751,492 @@
       }
     ],
     "notes": "R-396: Istanbul; founded 1909 as Progres FC (Aydınoğlu Raşit Bey credited), renamed Altınordu İdman Yurdu in 1914. Colours red and navy blue; nickname not printed. Ground Papazın Çayırı (the page links it to the Şükrü Saracoğlu Stadium site; capacity not printed). Istanbul Football League champions 1916-17 and 1917-18; dissolved 1926, no merger printed. The Istanbul Football League page links Altınordu İdman Yurdu (and Progress FC, as shown) to this article. This record is the Istanbul club; the 1951 Turkish Championship and 1959-60 National League events that name Altınordu may mean a different club of the same name (not checked, no page read for it). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "rio-branco-atletico-clube",
+    "name": "Rio Branco",
+    "fullName": "Rio Branco Atlético Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rio_Branco_Atl%C3%A9tico_Clube"
+    ],
+    "notes": "R-398: Vitória metropolitan area, Espírito Santo (headquarters in Vitória, ground in Cariacica); the page prints founded 21 June 1913 by students Antonio Miguez, José Batista Pavão and Edmundo Martins at Rua 7 de Setembro 37, as Juventude e Vigor; Rio Branco Football Club (decided 10 February 1914, the crest section says 1917, so the page is inconsistent), Riobranquinho (printed as a 1939 refounding), Rio Branco Atlético Clube 1941. Colours green and yellow first, black and white from May 1917; nicknames Capa Preta and Brancão. Campeonato Capixaba 39 titles (1918 ... 2025), Copa ES 2016, Capixaba Série B 2005 and 2018. The page says 13 Série A editions without listing them (1984 and 1987 not printed). Decision R-398: the 1984 and 1987 Brasileiro rows (Rio Branco-ES) link to this page (Rio_Branco_Atlético_Clube); the Americana club stays rio-branco-esporte-clube-americana. Ground Estádio Kleber Andrade, Cariacica, capacity 21,152, built 1983. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1913
+  },
+  {
+    "id": "waitakere-city-fc",
+    "name": "Waitakere City",
+    "fullName": "Waitakere City Football Club",
+    "country": "new-zealand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waitakere_City_FC"
+    ],
+    "notes": "R-398: West Auckland; the page prints formed 1989 to represent West Auckland in the National Soccer League (citation needed), first at Western Springs, from the 1991 merger with Massey AFC at Fred Taylor Park, Whenuapai. NZ National Soccer League champions 1990, 1992, 1995, 1996, 1997 (runners-up 1993), Chatham Cup 1994, 1995, 1996 (runners-up 1999, 2004, 2013, 2016), NRFL Division 1 2016. Home black with thin white stripes. The infobox gives dissolved 2020; the lead says a merger with Norwest United in 2021 formed West Coast Rangers; the page does not reconcile them. Decision R-398: the two link targets of the Chatham Cup page (Waitakere_City_FC and Waitakere_City_F.C.) are one page (the second redirects to the first); waitakere-united is a different club (2004 franchise). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1989
+  },
+  {
+    "id": "ferikoy-sk",
+    "name": "Feriköy",
+    "fullName": "Feriköy Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feriköy_S.K."
+    ],
+    "notes": "R-398: Feriköy neighbourhood of Şişli, Istanbul; the page prints founded 1927; founders, colours, nicknames and name changes not printed. Turkish top league 1959 to 1968; no titles listed. After finishing 11th in Group 11 of the Regional Amateur League in 2010-11 it was relegated to the Istanbul Super Amateur League. Ground Eyüp Stadium (shared with Eyüpspor), capacity 3,000, opening not printed. Decision R-398: the two link targets of the 1963-64 league page (Feriköy_SK and Feriköy_S.K.) are one page (the first is a redirect to the second). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1927
+  },
+  {
+    "id": "union-deportiva-canarias",
+    "name": "Canarias",
+    "fullName": "Club Unión Deportiva Canarias",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Unión_Deportiva_Canarias",
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+    ],
+    "notes": "R-398: Caracas; the page prints founded 1963 (founders and colours not printed), nickname Los canarios. Venezuelan Primera División 1968, Copa Venezuela 1963 and 1968; one Copa Libertadores appearance (1969, first round) and one Cup Winners' Cup of the Americas (1970, first round); dissolved 1979. The 1969 Libertadores pages call the side Deportivo Canarias in match rows and list it as Unión Deportiva Canarias (CAN) in the teams table, whose link is this page. Grounds named by the page: Cocodrilos Sports Park and Estadio Olímpico de la UCV (capacities 15,000 and 30,000 as printed; the staged grounds estadio-olimpico-ucv and estadio-olimpico-de-la-ucv-caracas carry other figures), so no ground record is written. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1963
+  },
+  {
+    "id": "mikkelin-pallo-kissat",
+    "name": "MiPK Mikkeli",
+    "fullName": "Mikkelin Pallo-Kissat",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mikkelin_Pallo-Kissat",
+      "https://en.wikipedia.org/wiki/1975_Mestaruussarja"
+    ],
+    "notes": "R-398: Mikkeli; the page prints founded 1946 by footballers of the local club Vauhti (names not printed); nickname Kissat (The Cats); colours not named. Mestaruussarja seasons 11 (1962-64, 1971, 1974-79, 1981), Ykkönen 13, Kakkonen 6, lower-tier first places 1954, 1958, 1961, 1970, 1973. Financial trouble: final season 1983; Mikkelin Kissat was formed to continue; MiPK avoided bankruptcy and rejoined the Finnish FA in 1997; since 2016 Mikkelin Kissat uses the name Mikkelin Pallo-Kissat for its men's side (hatnote: not the same as Mikkelin Kissat, formed 1981). MP (staged mikkelin-palloilijat) is a local rival, not a merger. Ground Mikkelin Urheilupuisto (staged mikkelin-urheilupuisto-mikkeli), capacity 7,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1946
+  },
+  {
+    "id": "kpt-kuopio",
+    "name": "KPT Kuopio",
+    "fullName": "Koparit Kuopion Pallotoverit",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KPT_Kuopio",
+      "https://en.wikipedia.org/wiki/1975_Mestaruussarja"
+    ],
+    "notes": "R-398: Kuopio; the page (title Koparit, reached from KPT_Kuopio, which redirects there) prints founded 1931 as Kuopion Pallotoverit (KPT); founders, colours, nicknames not printed. 21 Mestaruussarja seasons between 1938 and 1987, no title; Finnish championship runners-up 1978 and 1981; Finnish Cup runners-up 1957 and 1978. Disbanded 1990 (lead and infobox); the season table notes a 1991 merger with Elo into FC Kuopio. Ground Väinölänniemi, capacity 12,000, opening not printed. KuPS (staged kuopion-palloseura) is a different club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1931
+  },
+  {
+    "id": "union-de-curtidores",
+    "name": "Unión de Curtidores",
+    "fullName": "Club Unión de Curtidores",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Unión_de_Curtidores",
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-398: León, Guanajuato; the page prints founded 15 August 1928; founders and colours not printed; nicknames Curtidores, Cuereros, La Franja, Garra Curtidora, El Unión. Honours: Segunda División 1982-83, Copa México de Segunda División 1971, Liga de Ascenso 1999. Primera División: the page mentions 1977-78 and 1979-80, relegation 1981, promotion 1982-83 and one season in 1984-85 (no full list). In 1943 the club and the state's club joined to create Unión-León, but Unión kept its name and colours. 1986-87: the board ended its professional teams and sold the franchises (to Chetumal/Quintana Roo and Zacatecas); 1999: the promotion franchise was sold to Puebla; 2014 sold to Chiapas F.C. to re-found Atlético Chiapas; July 2024 a planned return was not authorised. Ground Instituto Oviedo Náutico, León, capacity 1,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1928
+  },
+  {
+    "id": "deportivo-mandiyu",
+    "name": "Deportivo Mandiyú",
+    "fullName": "Club Deportivo Mandiyú",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-398: Corrientes; the page prints founded 14 December 1952 by textile workers of the Tipoiti factory as Club Deportivo Tipoiti, renamed Mandiyú because the AFA would not accept commercial names (year not printed); nicknames Algo and Algodonero; colours not printed. Primera B Nacional 1987-88, Torneo del Interior 1986, Liga Correntina 13 titles (1958 ... 2021). Primera División: promoted 1987-88, 3rd in the 1991 Clausura, 6th in the 1991 Apertura, relegated after the 1995 Clausura; disaffiliated from the Liga Correntina after the 1995 sale, returned 2010. The page's hatnote: this is the original club; the 1998-2016 Textil Mandiyú is another club. The 1989-90 league page links the table to Textil_Mandiyú and the scorers table to Deportivo_Mandiyú; the Primera years above are the original club. Ground José Antonio Romero Feris, capacity 15,700. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1952
+  },
+  {
+    "id": "madura-united",
+    "name": "Madura United",
+    "fullName": "Madura United Football Club",
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pelita_Jaya",
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+    ],
+    "notes": "R-398: Founded 1986 as Pelita Jaya (Jakarta, Lebak Bulus Stadium 1986-96), then moved with the sponsor's names (Solo, Cilegon, Purwakarta, Bandung, Karawang, Bekasi) and became Madura United on 10 January 2016, based in Pamekasan, Madura; founder not printed (Nirwan Dermawan Bakrie named only as founder of Pelita Jaya). Galatama/Liga 1 champions 1988-89, 1990, 1993-94 (runners-up 1986-87, 1987-88, 2023-24), Piala Utama 1992, Asian Club Championship third place 1990-91. The page (title Madura United F.C., reached from Pelita_Jaya, the link target of the 1990-91 Asian Club Championship page) lists the names above with years; its hatnote sends the 'Indonesian football club' sense of Pelita Jaya to Bandung Raya, so the line between the two is unsure (not resolved by this page; bandung-raya has no record). The 2015 Indonesia Super League was abandoned after the FIFA suspension. Ground Gelora Ratu Pamelingan, opened 18 November 2016, capacity 7,000 (infobox) or about 13,500 (stadium section). Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1986,
+    "nameHistory": [
+      {
+        "name": "Pelita Jaya",
+        "from": 1986,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Mastrans",
+        "from": 1997,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Bakrie",
+        "from": 1998,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Solo",
+        "from": 2000,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Krakatau Steel",
+        "from": 2002,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Jaya Purwakarta",
+        "from": 2006,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Jabar",
+        "from": 2008,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Jaya Karawang",
+        "from": 2009,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Pelita Bandung Raya",
+        "from": 2012,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Persipasi Bandung Raya",
+        "from": 2015,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      },
+      {
+        "name": "Madura United",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pelita_Jaya"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-iberoamericana",
+    "name": "Iberoamericana",
+    "fullName": "Club Universidad Iberoamericana",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Iberoamericana",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2001"
+    ],
+    "notes": "R-398: La Paz, Bolivia; the page (es) prints nickname Los Estudiantes, founders were staff of Club Bolívar and it worked as a kind of feeder side for Bolívar; founding year and colours not printed. Copa Simón Bolívar 2000 and Campeonato Paceño 2000, promoted and debuted in the Primera División in 2001; 8 top-flight seasons; relegated at the end of 2005-06, then played in the La Paz association and soon disappeared through accumulated debts (year not printed). Home Estadio Hernando Siles (staged estadio-hernando-siles-la-paz), Miraflores, 3,601 m; the page gives capacity 42,000 (infobox) and 45,143 (text). The page is marked as needing references (one cited source). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "raec-mons",
+    "name": "Mons",
+    "fullName": "Royal Albert Élisabeth Club de Mons",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RAEC_Mons_(1910)",
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division"
+    ],
+    "notes": "R-398: Mons, Hainaut; the page (title RAEC Mons (1910)) prints founded 11 April 1910 (name Albert-Elisabeth Club de Mons given 18 May 1910) by René Tondreau, Maurice Van Pel, Henri Lebailly and Fernand Courtois; nicknames Les Dragons and L'Albert; blue and white until September 1920, then red and white. 1923 merged with FC Baudoir (as AEC Mons); 1934 renamed Royal Albert Elisabeth Club Mons; 1988 merged with Royale Union Jemappes-Flénu. Second Division 2005-06, final round 2001-02 and 2010-11, Third Division 1948-49, 1984-85 (A), 1999-2000 (B), Fourth Division 1960-61. First promoted to the top flight in 2002, back in 2011, relegated 2014 (the page says three spells but lists no seasons). Liquidation placed 31 March 2015; dissolved 26 May 2015; a 2020 successor (Renaissance Mons 44, later RAEC Mons) has its own page (RAEC Mons (2015)), so is not this club. Ground Stade Charles Tondreau, capacity 8,000; the page says the club's ground opened on 25 September 1910 before 300 spectators, without saying when this stadium was built. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1910
+  },
+  {
+    "id": "football-inter-club-association",
+    "name": "FICA",
+    "fullName": "Football Inter Club Association",
+    "country": "haiti",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Inter_Club_Association",
+      "https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne"
+    ],
+    "notes": "R-398: Cap-Haïtien; the page prints founded 17 October 1972 by a group of young students; founding officers Dudré Génard (president), Paul Calixte (general secretary), Rev. Yvon Joseph C.S.C. and Eddie Figaro (treasurers), Hervé Calixte and Charles Vertilis (technical guides); nickname La Colombe; colours not printed. Ligue Haïtienne 7 titles (1989, 1990, 1994, 1998, 2001, 2015 C, 2016 C; the lead gives 1991 instead of 2016 C), Ligue du Nord 1975, Cap-Haïtien champion 1976, 1979, 1983; CONCACAF Champions' Cup 1990 (out in the second round, 1-4 on aggregate v Pinar del Río) and 1995 (withdrew). Ground Parc Saint-Victor, capacity 7,500, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1972
+  },
+  {
+    "id": "durban-city-fc-1959",
+    "name": "Durban City",
+    "fullName": "Durban City Football Club",
+    "country": "south-africa",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durban_City_F.C._(1959)",
+      "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+    ],
+    "notes": "R-398: Durban; the page prints founded May 1959 by Norman Elliott; blue and white hoops; nicknames Banana Boys and Golden Boys. The page prints FPL champions 1978 and NPSL champions 1982 and 1983 and does not list NFL titles (the NFL page gives them runners-up 1960 and champions 1961). Renamed Natal United after a sale on 27 July 1988, relegated and dissolved 29 July 1988. Hatnote: the club renamed in 2024 and formerly Maritzburg United is Durban City F.C. (2024), another club. Ground New Kingsmead, Durban; capacity and opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1959
+  },
+  {
+    "id": "highlands-park-fc-1959",
+    "name": "Highlands Park",
+    "fullName": "Highlands Park Football Club",
+    "country": "south-africa",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)",
+      "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+    ],
+    "notes": "R-398: Johannesburg (ground in Highlands North); the page prints founded November 1959; the parent Balfour Park Sports club was founded by Norman Lourie and Lucke Matus is credited with the vision of the football club; nickname The Lions of the North; colours not printed (players changed to orange in 1979). NFL champions 1960, 1962, 1964, 1965, 1966, 1968, 1975, 1977-78 (runners-up 1961, 1963, 1967, 1973, 1976), NPSL 1980, NFL Cup 1961, 1965, 1966, 1967, 1973, 1975. 1971 merged with Powerlines F.C. of Nigel (Highlands Power 1971-72); 1973 reverted; 1979 Dion Highlands; February 1980 Dion F.C.; the page also says newspapers used Dion Highlands in 1981-83, then Dion Cosmos ahead of 1983 and Jomo Cosmos ahead of 1984 (the years of Dion Cosmos and Jomo Cosmos are as printed 'ahead of'). Dissolved February 1983 when Jomo Sono bought the franchise; last professional match 12 February 1983 (0-2 v Orlando Pirates, BP Top Eight Cup final). Hatnote: not to be confused with Highlands Park F.C. or Highlands Park F.C. (1990). Ground Balfour Park Stadium, capacity 13,500. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1959,
+    "nameHistory": [
+      {
+        "name": "Highlands Power",
+        "from": 1971,
+        "to": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      },
+      {
+        "name": "Highlands Park",
+        "from": 1973,
+        "to": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      },
+      {
+        "name": "Dion Highlands",
+        "from": 1979,
+        "to": 1980,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      },
+      {
+        "name": "Dion",
+        "from": 1980,
+        "to": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      },
+      {
+        "name": "Dion Cosmos",
+        "from": 1983,
+        "to": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      },
+      {
+        "name": "Jomo Cosmos",
+        "from": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frigg-oslo-fk",
+    "name": "Frigg",
+    "fullName": "Frigg Oslo Fotballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frigg_Oslo_FK",
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-398: Majorstuen, Oslo; the page prints founded 17 May 1904 as Sportsklubben Frigg (founders not printed; the club grew out of Bislett, Fagerborg and Marienlyst); dark blue shirt with light blue sleeves and shoulders; the 1950s-60s side was called Stjernelaget. 1954 merged with Sportsklubben Varg; 1990 adopted the present name. Norwegian Cup 1914, 1916, 1921 (runners-up 1919, 1920, 1965); 15 top-flight seasons, last 1973; 1966-67 Fairs Cup first round, lost 2-6 on aggregate to Dunfermline Athletic. Men now in the Norwegian Third Division. Ground: Tørteberg kunstgress 2 opened 31 October 2020; the 1960s ground and capacity not printed. Bandy and women's handball sections also named. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1904
+  },
+  {
+    "id": "thurles-town-fc",
+    "name": "Thurles Town",
+    "fullName": "Thurles Town Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thurles_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_League_of_Ireland"
+    ],
+    "notes": "R-398: Thurles, County Tipperary; the page prints founded 1950 as Thurles Town A.F.C.; in 1977 it merged with Peake Villa to become Thurles Town F.C.; nickname The Town; founders, colours and honours not printed. League of Ireland 1977-78 to 1981-82 (best finish ninth in 1979-80; the 1977-78 table has it last of 16 with 10 points); withdrew from the League in 1982; the senior side now plays in the North Tipperary District League. Ground Thurles Greyhound Stadium; capacity and opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1950
+  },
+  {
+    "id": "turk-telekom-gsk",
+    "name": "Türk Telekomspor",
+    "fullName": "Türk Telekom Gençlik ve Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Türk_Telekom_GSK",
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig"
+    ],
+    "notes": "R-398: Ankara; the page (title Türk Telekom GSK, reached from Türk_Telekomspor) prints founded 1954 as Telspor, with the earlier name PTT (its basketball side played as PTT 1966-1973 and 1991-96); the current name adopted 1996; yellow and black under the PTT name; founders not printed. Turkish top league 1960-71 and 1972-73; second in Group B of the 1969 Balkans Cup; no trophies section. The page says the football section ceased to exist at the end of 2010-11 while the infobox still lists football (inconsistent); the basketball and volleyball sections continue. Ground Ankara Türk Telekom Stadı, capacity 2,000. 1960s league pages print the club as PTT or Türk Telekomspor; both are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1954
+  },
+  {
+    "id": "el-qanah-fc",
+    "name": "El Qanah",
+    "fullName": "El Qanah Football Club",
+    "country": "egypt",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Qanah_FC",
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Egyptian_Premier_League"
+    ],
+    "notes": "R-398: Ismailia; the page prints founded 1946 (infobox) and 1935 (history) - inconsistent, so no founded year; founders not named (a group of Ismailia-born contractors); names 'Badran Club' (1935) and 'El Qanah' (1948, after the club merged with the Suez Canal company); also called Canal SC and Suez Canal. Egypt Cup 1963-64, Second Division A 2025-26; the page says promoted for 1953-54 and 27 top-flight seasons (citation needed), no season list. Hatnote: not to be confused with Qena SC. Colours not printed. Ground Suez Canal Stadium, capacity 22,000 (compare the staged suez-canal-authority-stadium, same capacity; not matched). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "san-pedro-yugoslavs",
+    "name": "San Pedro Yugoslavs",
+    "fullName": "San Pedro Yugoslavs",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Pedro_Yugoslavs",
+      "https://en.wikipedia.org/wiki/1971_National_Challenge_Cup"
+    ],
+    "notes": "R-398: San Pedro, Los Angeles; the page prints active since the 1950s (no founding year, founders, colours or name changes), in the Greater Los Angeles Soccer League. National Challenge Cup runners-up 1971, 1972, 1984, 1986; 1987 CONCACAF Champions' Cup (withdrew, lost both qualifying matches). Ground not printed. 1971 final: lost 4-6 after extra time to New York Hota Bavarian SC at Rancho Cienega, Los Angeles. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chimia-ramnicu-valcea",
+    "name": "Chimia Râmnicu Vâlcea",
+    "fullName": "Clubul Sportiv Chimia Râmnicu Vâlcea",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea",
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Divizia_A"
+    ],
+    "notes": "R-398: Râmnicu Vâlcea, Vâlcea County; the page prints founded 1946; founders, colours, nicknames not printed; names with years as in nameHistory (Chimia Râmnicu Vâlcea 1967-94, FC Râmnicu Vâlcea 1994-2004). Liga II 1973-74 and 1977-78, Liga III 1970-71, Cupa României 1972-73. Divizia A 1974-75 (17th, relegated), 1978-79 to 1986-87 (best 8th in 1981-82; relegated 1986-87). Dissolved 2004 after financial problems. Hatnote: the page is about the original club; SCM Râmnicu Vâlcea is the phoenix club. Ground Municipal Stadium (Stadionul Municipal), capacity 10,000, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Vâlceana Râmnicu Vâlcea",
+        "from": 1946,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "CSM Râmnicu Vâlcea",
+        "from": 1947,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Flamura Roșie Râmnicu Vâlcea",
+        "from": 1956,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Unirea Râmnicu Vâlcea",
+        "from": 1957,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Șantierul Govora",
+        "from": 1958,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Chimia Govora",
+        "from": 1960,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Unirea Râmnicu Vâlcea",
+        "from": 1962,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Oltul Râmnicu Vâlcea",
+        "from": 1965,
+        "to": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "Chimia Râmnicu Vâlcea",
+        "from": 1967,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      },
+      {
+        "name": "FC Râmnicu Vâlcea",
+        "from": 1994,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mesquita-futebol-clube",
+    "name": "Mesquita",
+    "fullName": "Mesquita Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Mesquita_Futebol_Clube",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1987"
+    ],
+    "notes": "R-398: Mesquita, Rio de Janeiro state; the pt page prints founded 9 May 1920; founders, colours, name changes not printed; nicknames Tubarão da Baixada and Alvinegro. Carioca 3rd Division 1981, Copa Vale do Paraíba 1976. Relegated to the Carioca Série C in 2020. Ground Estádio Niélsen Louzada (Louzadão), capacity 6,000, opening not printed. The Carioca 1986 and 1987 tables link to this page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1920
   }
 ]

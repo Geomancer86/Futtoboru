@@ -1399,6 +1399,27 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_Esporte_Clube"
       ]
+    },
+    "rio-branco-atletico-clube": {
+      "hook": "O gigante capixaba de Vitória, com 39 títulos estaduais.",
+      "history": [
+        "O Rio Branco Atlético Clube foi fundado em 21 de junho de 1913, no centro de Vitória, no Espírito Santo, pelos estudantes Antonio Miguez, José Batista Pavão e Edmundo Martins, com o nome de Juventude e Vigor. Passou a chamar-se Rio Branco Football Club em 1914 (a página também dá 1917), vestiu verde e amarelo e, desde maio de 1917, preto e branco, e adotou o nome atual em 1941, depois de ser refundado em 1939 como Riobranquinho.",
+        "Apelidado de Capa Preta, o clube conquistou o Campeonato Capixaba 39 vezes, de 1918 a 2025, e a Copa ES em 2016. Joga no Estádio Kleber Andrade, em Cariacica, construído em 1983 com capacidade para 21.152 pessoas, e disputou o Campeonato Brasileiro da Série A nos anos 1980 (1984 e 1987)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rio_Branco_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "mesquita-futebol-clube": {
+      "hook": "O Tubarão da Baixada, clube pequeno do Rio na primeira divisão carioca dos anos 1980.",
+      "history": [
+        "O Mesquita Futebol Clube foi fundado em 9 de maio de 1920, em Mesquita, na Baixada Fluminense, no estado do Rio de Janeiro, e é apelidado de Tubarão da Baixada. Disputou a primeira divisão carioca em meados dos anos 1980 e foi oitavo em 1986.",
+        "O clube conquistou a terceira divisão carioca em 1981 e a Copa Vale do Paraíba em 1976, e foi rebaixado para a Série C em 2020. Joga no Estádio Niélsen Louzada, o Louzadão."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mesquita_Futebol_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1987"
+      ]
     }
   },
   "person": {

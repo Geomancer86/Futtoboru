@@ -29701,13 +29701,14 @@
       ]
     },
     "el-sekka-el-hadid-sc": {
-      "hook": "The railways club of Cairo, formed in 1903 and called the oldest football club in Egypt, seven times Egypt Cup runner-up.",
+      "hook": "Cairo's railway workers' club of 1903, once in the Egyptian top flight.",
       "history": [
-        "El Sekka El Hadid, the railways club of Cairo, says it formed the first football team in Egypt in 1903. It plays at the El Sekka El Hadid Stadium, which holds 25,000.",
-        "It won the Cairo League in 1923-24 and 1925-26 and the Sultan Hussein Cup in 1923-24 and 1935-36, and was seven times runner-up in the Egypt Cup without a win. It was a founder of the Egyptian Premier League and played there until 1992-93."
+        "El Sekka El Hadid, the railways club of Cairo, was founded in 1903, mainly by British and Italian engineers working in the railway maintenance workshops. It won the Cairo League in 1923-24 and 1925-26 and the Sultan Hussein Cup in 1923-24 and 1935-36.",
+        "It lost seven Egypt Cup finals between 1922-23 and 1963-64 and played 23 Premier League seasons, the last in 1992-93. Its ground, El Sekka El Hadid Stadium, holds 25,000."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC"
+        "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC",
+        "https://en.wikipedia.org/wiki/1960%E2%80%9361_Egyptian_Premier_League"
       ]
     },
     "larvik-turn-if": {
@@ -29738,6 +29739,234 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+      ]
+    },
+    "rio-branco-atletico-clube": {
+      "hook": "Capixaba giants from Vitória, 39 state titles.",
+      "history": [
+        "Rio Branco Atlético Clube was founded on 21 June 1913 in downtown Vitória by the students Antonio Miguez, José Batista Pavão and Edmundo Martins, under the name Juventude e Vigor. It became Rio Branco Football Club in 1914 (the page also gives 1917), played in green and yellow and then in black and white from May 1917, and took its present name in 1941 after a refounding as Riobranquinho in 1939.",
+        "Nicknamed Capa Preta, the club has won the Campeonato Capixaba 39 times, from 1918 to 2025, and the Copa ES in 2016. It plays at the Estádio Kleber Andrade in Cariacica, built in 1983 with room for 21,152, and took part in the Brasileiro Série A of the 1980s (the 1984 and 1987 editions)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rio_Branco_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "waitakere-city-fc": {
+      "hook": "West Auckland's national league champions of the 1990s.",
+      "history": [
+        "Waitakere City was formed in 1989 to represent West Auckland in the New Zealand National Soccer League. It began at Western Springs and moved to Fred Taylor Park in Whenuapai after a 1991 merger with Massey AFC.",
+        "The club won the national league in 1990, 1992, 1995, 1996 and 1997 and the Chatham Cup three years running from 1994 to 1996. It dropped out in 2020 and merged with Norwest United in 2021 to form West Coast Rangers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waitakere_City_FC"
+      ]
+    },
+    "ferikoy-sk": {
+      "hook": "An Istanbul club of Feriköy that played in the top league through the 1960s.",
+      "history": [
+        "Feriköy Spor Kulübü was founded in 1927 in the Feriköy neighbourhood of Şişli, Istanbul. It played in the Turkish top league from 1959 to 1968.",
+        "After the 1960s the club slipped down the pyramid and was relegated to the Istanbul Super Amateur League after the 2010-11 season. It shares the 3,000-seat Eyüp Stadium with Eyüpspor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Feriköy_S.K."
+      ]
+    },
+    "union-deportiva-canarias": {
+      "hook": "The Caracas side of the Canary community, Venezuelan champions in 1968.",
+      "history": [
+        "Unión Deportiva Canarias was founded in 1963 in Caracas and won the Copa Venezuela that same year. In 1968 it took both the Primera División and the Copa Venezuela, its only league title.",
+        "The title brought the club to the Copa Libertadores in 1969, where it went out in the first round, and to the Cup Winners' Cup of the Americas in 1970, again in the first round. It was dissolved in 1979."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unión_Deportiva_Canarias",
+        "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+      ]
+    },
+    "mikkelin-pallo-kissat": {
+      "hook": "The Cats of Mikkeli, a top-flight side of the 1960s and 1970s.",
+      "history": [
+        "Mikkelin Pallo-Kissat, MiPK, was founded in 1946 by footballers of the local club Vauhti who wanted a ball-games club of their own. Known as the Cats, it played eleven seasons in the Finnish top flight, in 1962-64, 1971, 1974-79 and 1981.",
+        "Money troubles ended its senior side after 1983, but MiPK escaped bankruptcy and rejoined the football association in 1997. It plays at the Mikkelin Urheilupuisto, where MP, its local rival, also plays."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mikkelin_Pallo-Kissat",
+        "https://en.wikipedia.org/wiki/1975_Mestaruussarja"
+      ]
+    },
+    "kpt-kuopio": {
+      "hook": "Kuopio's second club, twice a runner-up in the 1970s.",
+      "history": [
+        "Kuopion Pallotoverit, KPT, later Koparit, was founded in 1931 in Kuopio. It played 21 seasons in the Finnish top flight between 1938 and 1987 without winning the title, but finished second in 1978 and 1981 and lost the cup final in 1957 and 1978.",
+        "The club was disbanded in 1990; the season table records a merger with Elo into FC Kuopio in 1991. Its home was the Väinölänniemi stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KPT_Kuopio",
+        "https://en.wikipedia.org/wiki/1975_Mestaruussarja"
+      ]
+    },
+    "union-de-curtidores": {
+      "hook": "León's tanners' club, a top-flight regular of the 1970s.",
+      "history": [
+        "Unión de Curtidores was founded in León, Guanajuato, on 15 August 1928, the club of the city's tanning trade. Nicknamed La Franja, it played in the Mexican first division in the 1970s and early 1980s and reached the four-team final group of 1974-75.",
+        "In 1986-87 the board ended its professional teams and sold the franchises. The club won the Segunda División in 1982-83 and the Liga de Ascenso in 1999; the promotion franchise was sold that year to Puebla, and in 2014 another was sold to Chiapas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unión_de_Curtidores",
+        "https://en.wikipedia.org/wiki/1974%E2%80%9375_Mexican_Primera_Divisi%C3%B3n_season"
+      ]
+    },
+    "deportivo-mandiyu": {
+      "hook": "The cotton club of Corrientes that reached the Argentine first division in 1988.",
+      "history": [
+        "Club Deportivo Mandiyú was founded in Corrientes on 14 December 1952 by textile workers of the Tipoiti factory, and was first called Deportivo Tipoiti. It was renamed Mandiyú, the Guaraní word for cotton, when the AFA refused company names.",
+        "It won the Torneo del Interior in 1986, was promoted in 1987-88 and played in the first division until relegation after the 1995 Clausura, finishing third in the 1991 Clausura. After the 1995 sale it left the Liga Correntina; a separate club, Textil Mandiyú, was formed in 1998."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "madura-united": {
+      "hook": "Pelita Jaya, Indonesian champions of the Galatama, now playing as Madura United.",
+      "history": [
+        "Pelita Jaya was founded in 1986 in Jakarta and played at Lebak Bulus. It won the Galatama in 1988-89, 1990 and 1993-94, the Piala Utama in 1992, and finished third in the 1990-91 Asian Club Championship, beating April 25 on penalties in the third-place match.",
+        "After 1996 the club moved city and sponsor many times, among them Solo, Cilegon, Purwakarta, Bandung and Karawang, and became Madura United in January 2016, based in Pamekasan on Madura island."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pelita_Jaya",
+        "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+      ]
+    },
+    "club-iberoamericana": {
+      "hook": "A La Paz students' side tied to Bolívar that spent 2001 to 2006 in the top flight.",
+      "history": [
+        "Club Universidad Iberoamericana, known as Iberoamericana and nicknamed Los Estudiantes, was a La Paz club founded by staff of Club Bolívar and run as a kind of feeder side for it. It won the Copa Simón Bolívar and the La Paz championship in 2000.",
+        "Promoted, it made its Primera División debut in 2001 and stayed eight seasons in the top flight, playing at the Estadio Hernando Siles. It went down after 2005-06 and soon disappeared under its debts."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Iberoamericana",
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2001"
+      ]
+    },
+    "raec-mons": {
+      "hook": "The Dragons of Mons, a top-flight side of 2002-05 and 2011-14 that folded in 2015.",
+      "history": [
+        "Albert-Elisabeth Club de Mons was founded on 11 April 1910 by René Tondreau, Maurice Van Pel, Henri Lebailly and Fernand Courtois. It merged with FC Baudoir in 1923, became a royal club in 1934 and merged with Union Jemappes-Flénu in 1988. Its nicknames were Les Dragons and L'Albert.",
+        "The club first reached the Belgian First Division in 2002 and came back in 2011, going down again in 2014. Financial trouble brought liquidation in March 2015 and the club was dissolved on 26 May 2015. It played at the Stade Charles Tondreau."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RAEC_Mons_(1910)",
+        "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division"
+      ]
+    },
+    "football-inter-club-association": {
+      "hook": "The Doves of Cap-Haïtien, a student club turned Haitian champion of 1989 and 1990.",
+      "history": [
+        "Football Inter Club Association, FICA, was founded in Cap-Haïtien on 17 October 1972 by a group of young students, with Dudré Génard as its first president. Nicknamed La Colombe, it won the Ligue du Nord in 1975.",
+        "FICA won the Haitian championship in 1989 and 1990 and again in 1994, 1998 and 2001, and played the CONCACAF Champions' Cup in 1990. It plays at the Parc Saint-Victor."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Inter_Club_Association",
+        "https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne"
+      ]
+    },
+    "durban-city-fc-1959": {
+      "hook": "The Golden Boys of Durban, champions of the white National Football League in 1961.",
+      "history": [
+        "Durban City was founded in May 1959 by Norman Elliott and played in blue and white hoops. It was a leading side of the white National Football League, champions in 1961 and runners-up to Highlands Park in 1960.",
+        "The club won the FPL in 1978 and the NPSL in 1982 and 1983. It was sold in July 1988 and renamed Natal United, went down at the end of that season and was dissolved on 29 July 1988."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Durban_City_F.C._(1959)",
+        "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+      ]
+    },
+    "highlands-park-fc-1959": {
+      "hook": "The Lions of the North, eight times champions of the white National Football League.",
+      "history": [
+        "Highlands Park was founded in November 1959 in Johannesburg out of the Balfour Park Sports club and took the National Football League title in 1960, the first of eight, followed by 1962, 1964, 1965, 1966, 1968, 1975 and 1977-78. They also won the NFL Cup six times.",
+        "A 1971 merger with Powerlines of Nigel made them Highlands Power for a year. In 1979 they became Dion Highlands after a sponsorship deal, and in February 1983 the club was bought by Jomo Sono, whose side became Jomo Cosmos. Home was the Balfour Park Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)",
+        "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+      ]
+    },
+    "frigg-oslo-fk": {
+      "hook": "A Majorstuen club of Oslo, three times Norwegian Cup winners.",
+      "history": [
+        "Frigg was founded on 17 May 1904 as Sportsklubben Frigg in Oslo, out of the Bislett, Fagerborg and Marienlyst neighbourhoods. It won the Norwegian Cup in 1914, 1916 and 1921 and was runner-up in 1919, 1920 and 1965.",
+        "The 1950s and 1960s side, merged with Sportsklubben Varg in 1954, was called Stjernelaget, the Star Team. It played 15 top-flight seasons, the last in 1973, and lost to Dunfermline Athletic in the 1966-67 Fairs Cup. It took its present name in 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frigg_Oslo_FK",
+        "https://en.wikipedia.org/wiki/1966%E2%80%9367_Inter-Cities_Fairs_Cup"
+      ]
+    },
+    "thurles-town-fc": {
+      "hook": "Tipperary's League of Ireland club of 1977 to 1982.",
+      "history": [
+        "Thurles Town was founded in 1950 as Thurles Town A.F.C. and in 1977 merged with Peake Villa, taking the name Thurles Town F.C. It was elected to the League of Ireland for 1977-78.",
+        "The club spent five seasons in the League, finishing last in its first and ninth in 1979-80, its best, and withdrew in 1982. It played at the Thurles Greyhound Stadium and today plays in the North Tipperary District League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thurles_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1977%E2%80%9378_League_of_Ireland"
+      ]
+    },
+    "turk-telekom-gsk": {
+      "hook": "The Ankara telecom workers' club that played in the Turkish top league in the 1960s.",
+      "history": [
+        "Türk Telekom GSK was founded in 1954 in Ankara as Telspor and played under the name PTT, in yellow and black, in the 1960s. Its football side was in the Turkish top league from 1960 to 1971 and again in 1972-73.",
+        "The club took its present name in 1996. Its football section is said to have ended after 2010-11, while basketball and volleyball continue; the home ground is the Ankara Türk Telekom Stadı."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Türk_Telekom_GSK",
+        "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig"
+      ]
+    },
+    "el-qanah-fc": {
+      "hook": "The Suez Canal club of Ismailia, Egypt Cup winners of 1963-64.",
+      "history": [
+        "El Qanah, the Canal club of Ismailia, began as Badran Club in 1935 (the infobox says 1946), formed by local contractors, and took the name El Qanah in 1948 after joining forces with the Suez Canal company. It won the Egypt Cup in 1963-64.",
+        "The page counts 27 seasons in the Egyptian top flight, from 1953-54. The club plays at the Suez Canal Stadium and was promoted back to the Premier League for 2026-27."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Qanah_FC",
+        "https://en.wikipedia.org/wiki/1960%E2%80%9361_Egyptian_Premier_League"
+      ]
+    },
+    "san-pedro-yugoslavs": {
+      "hook": "The Yugoslav community's club of San Pedro, four times a US Open Cup runner-up.",
+      "history": [
+        "The San Pedro Yugoslavs were a Los Angeles soccer club of the Yugoslav community in San Pedro, active from the 1950s in the Greater Los Angeles Soccer League. They lost four National Challenge Cup finals, in 1971, 1972, 1984 and 1986.",
+        "They entered the 1987 CONCACAF Champions' Cup but withdrew after losing both qualifying matches."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/San_Pedro_Yugoslavs",
+        "https://en.wikipedia.org/wiki/1971_National_Challenge_Cup"
+      ]
+    },
+    "chimia-ramnicu-valcea": {
+      "hook": "The chemical works' club of Râmnicu Vâlcea, a Romanian Cup winner of 1973.",
+      "history": [
+        "Chimia Râmnicu Vâlcea was founded in 1946 as Vâlceana and went through ten names before it was Chimia in 1967. It won the Romanian Cup in 1973 and the second division in 1973-74 and 1977-78.",
+        "It played ten seasons in the Divizia A, from 1974-75 and from 1978-79 to 1986-87, with an eighth place in 1981-82 as its best. Renamed FC Râmnicu Vâlcea in 1994, it was dissolved in 2004 after financial problems."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea",
+        "https://en.wikipedia.org/wiki/1974%E2%80%9375_Divizia_A"
+      ]
+    },
+    "mesquita-futebol-clube": {
+      "hook": "The Shark of the Baixada, a small Rio club of the 1980s Carioca first division.",
+      "history": [
+        "Mesquita Futebol Clube was founded on 9 May 1920 in Mesquita, in the Baixada Fluminense of Rio de Janeiro state, and is nicknamed Tubarão da Baixada. It played in the Carioca first division in the mid-1980s, finishing eighth in 1986.",
+        "The club won the Carioca third division in 1981 and the Copa Vale do Paraíba in 1976, and was relegated to the Série C in 2020. It plays at the Estádio Niélsen Louzada, the Louzadão."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mesquita_Futebol_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1987"
       ]
     }
   },
