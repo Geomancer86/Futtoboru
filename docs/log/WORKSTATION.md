@@ -753,3 +753,4 @@
 - 2026-12-03 · MERGE · VIEW-SKY @ 3588ad40 · FUT-03 C-12 + E-04: CloudPass drifts with sim wind (read-only via ViewFrame.setWind), clouds high+ only; SkylineLamps gas-lamp dots on the skyline at dusk, lamplighter fade, skyline.lamps knob; no pitch lamps. Not yet: sun shadows dimming under cloud, era/per-ground lamp data. Branch deleted (D49).
 - 2026-12-03 · CLAIM · VIEW-POST · FUT-03 C-13 post grade per weather/hour + vignette + period plate, D-10 replay newsprint frame + sepia (FBO fallback)
 - 2026-12-03 · CLAIM · VIEW-TOUCHLINE · FUT-03 E-09 touchline life by season (era-gated)
+- 2026-12-03 · MERGE · R-295 @ 0a25934d (partial), folded (3 merges) · South America 2015-18; inferred Centenario score noted; validate 0 errors; branch deleted (D49). CLAIM R-298 South America tables 2015-18 + clubs.
