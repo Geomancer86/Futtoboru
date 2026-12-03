@@ -107,7 +107,8 @@ public final class ActionParams {
      * ({@code LawsParams.umpirePartisanship}). D: tuned by the E-20 harness to 1888-89's split (home 2.67 / away 1.77
      * goals, H/D/A 59/17/24 %); without it the ECS played no home advantage (H/D/A 45/16/39, away 2.58 goals).
      * CAL-01b: 0.3 to 0.45 on the RAT-01 squads (better men make less noise, so the same gain was worth less; H/D/A
-     * 54/19/27 at 0.3, 58/19/24 at 0.45 over 528 matches).
+     * 54/19/27 at 0.3, 58/19/24 at 0.45 over 528 matches). CAL-MEN1 (placeholder D30): the data's clock
+     * (engine/ticks.json) plays 0.55 after the "between men" wave (contract 53 % home wins at 0.45, 61 % at 0.55).
      */
     public double awayNoiseGain = 0.45;
 

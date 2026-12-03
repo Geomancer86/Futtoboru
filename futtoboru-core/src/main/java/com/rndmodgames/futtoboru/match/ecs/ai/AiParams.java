@@ -171,6 +171,8 @@ public final class AiParams {
      * best dribbling) with a man on him; each of the nine touch directions over the half circle toward goal (and one
      * back) is scored by the space {@code dribbleLookM} along it (full at {@code dribbleSpaceM}) and its progress; a
      * shield (the ball rolled away from the nearest man, the body between) scores {@code shieldValue} x closeness.
+     * CAL-MEN1 (placeholder D30): the data's clock (engine/ticks.json) plays dribbleSpaceM 4.7 (the strongest goals
+     * knob of the wave: 5.0 / 6.0 / 7.0 gave 4.71 / 4.11 / 3.80 goals a game in the E-20 harness).
      */
     public double closeControlM = 3.0, touchPowerOpen = 0.7, touchPowerTightWorst = 0.3, touchPowerTightBest = 0.05;
     public double dribbleLookM = 3.0, dribbleSpaceM = 6.0, shieldValue = 0.55;
