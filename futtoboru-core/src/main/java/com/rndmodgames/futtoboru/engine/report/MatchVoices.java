@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
@@ -160,14 +161,24 @@ public final class MatchVoices {
      * @param play       ECS-PARITY: the reporter's lines of the match's own events when the ECS engine played it
      *                   ({@link MatchVoices#playLines}: shots, saves, corners, fouls, offsides, the woodwork, men
      *                   hurt), empty for an instant match
+     * @param press      CMP-02: what the reporter's period sentences of an instant match are written from, null for
+     *                   none (they are told only when {@code play} is empty)
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
             double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
-            MatchToss toss, List<MatchFacts.Penalty> penalties, List<Line> play) {
+            MatchToss toss, List<MatchFacts.Penalty> penalties, List<Line> play, Press press) {
 
         public Input {
             penalties = penalties == null ? List.of() : List.copyOf(penalties);
             play = play == null ? List.of() : List.copyOf(play);
+        }
+
+        /** without the reporter's period sentences */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
+                MatchToss toss, List<MatchFacts.Penalty> penalties, List<Line> play) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, injuries,
+                    toss, penalties, play, null);
         }
 
         /** without the ECS events (an instant match) */
@@ -208,31 +219,52 @@ public final class MatchVoices {
         /** the same match with this bench */
         public Input withBench(Bench b) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
-                    injuries, toss, penalties, play);
+                    injuries, toss, penalties, play, press);
         }
 
         /** MD-01i: the same match with these injuries */
         public Input withInjuries(List<Injury> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    list, toss, penalties, play);
+                    list, toss, penalties, play, press);
         }
 
         /** MATCH-04: the same match with this toss */
         public Input withToss(MatchToss t) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, t, penalties, play);
+                    injuries, t, penalties, play, press);
         }
 
         /** MATCH-05: the same match with these penalty kicks */
         public Input withPenalties(List<MatchFacts.Penalty> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, toss, list, play);
+                    injuries, toss, list, play, press);
         }
 
         /** ECS-PARITY: the same match with these lines of its own events */
         public Input withPlay(List<Line> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, toss, penalties, list);
+                    injuries, toss, penalties, list, press);
+        }
+
+        /** CMP-02: the same match with these facts for the reporter's period sentences */
+        public Input withPress(Press p) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    injuries, toss, penalties, play, p);
+        }
+    }
+
+    /**
+     * CMP-02: what the reporter's period sentences of an instant match are written from, all stored on the match.
+     *
+     * @param homeWhy the home side's {@link MatchWhy} codes, a missing regular's id already turned into his surname
+     * @param awayWhy the away side's, the same way
+     * @param referee the referee's surname (REF-01), null when unknown (no line at the whistle)
+     */
+    public record Press(List<String> homeWhy, List<String> awayWhy, String referee) {
+
+        public Press {
+            homeWhy = homeWhy == null ? List.of() : List.copyOf(homeWhy);
+            awayWhy = awayWhy == null ? List.of() : List.copyOf(awayWhy);
         }
     }
 
@@ -251,6 +283,18 @@ public final class MatchVoices {
     static final int HALF = 45;
     /** Days out from which the trainer speaks of weeks laid up. placeholder (D30) */
     static final int LONG_LAYOFF = 14;
+
+    /**
+     * CMP-02: the reporter's period sentences ({@code voices_press_<token>_1..3}): the opening from a side's first
+     * why code, the second half from the why codes and the ground, a goal's place in the game, a man carried off or
+     * back on, and the whistle.
+     */
+    static final String[] PRESS_TOKENS = { "short", "out_of_position", "regular_missing", "stronger", "good_heart",
+            "low_spirits", "bold_shape", "jaded", "pressed", "ground_fine", "ground_wet", "ground_heavy",
+            "ground_frozen", "brace", "hattrick", "equaliser", "turned", "down", "back", "whistle", "comeback",
+            "rout" };
+    /** CMP-02: a winning margin from which the reporter calls it a rout. placeholder (D30) */
+    static final int ROUT = 4;
 
     /** Variants per token: the keys are {@code voices_<token>_1 .. _n}. */
     static final Map<String, Integer> VARIANTS = new LinkedHashMap<>();
@@ -339,6 +383,10 @@ public final class MatchVoices {
         VARIANTS.put("referee_appeal_denied", 2);
         // ECS-PARITY: a corner of an ECS match (the touchline reporter has no line for it)
         VARIANTS.put("corner", 3);
+        // CMP-02: the reporter's period sentences of an instant match (stored facts and why codes only)
+        for (String t : PRESS_TOKENS) {
+            VARIANTS.put("press_" + t, 3);
+        }
     }
 
     /** order of the lines inside one minute */
@@ -427,9 +475,24 @@ public final class MatchVoices {
                 : playLines(log, facts.matchKey(), facts.home(), facts.away(),
                         ref -> MatchEvents.surname(game, match, ref), MatchOfficials.of(match, homeClub, awayClub),
                         LanguageModLoader::getValue);
+        // CMP-02: an instant match gets the reporter's period sentences, from its why codes and its referee
+        Press press = log != null ? null : pressOf(match, homeClub, awayClub);
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
                 facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries,
-                MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match), play);
+                MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match), play, press);
+    }
+
+    /** CMP-02: the stored facts of a played match the reporter's period sentences are written from */
+    static Press pressOf(Match match, Club homeClub, Club awayClub) {
+        String referee = null;
+        try {
+            MatchOfficials.Crew crew = MatchOfficials.of(match, homeClub, awayClub);
+            referee = crew != null && crew.referee() != null ? crew.referee().surname() : null;
+        } catch (RuntimeException e) {
+            referee = null; // no officials pool (headless tools): no line at the whistle
+        }
+        return new Press(homeClub != null ? whyNames(match.getHomeWhy(), TeamSheets.squadById(homeClub)) : List.of(),
+                awayClub != null ? whyNames(match.getAwayWhy(), TeamSheets.squadById(awayClub)) : List.of(), referee);
     }
 
     /** ECS-PARITY: the event kinds the voices already tell from the result (goals, kicks, the whistles, the toss). */
@@ -503,26 +566,32 @@ public final class MatchVoices {
             orders = CaptainOrders.confirmed(sheet, match) ? Orders.KEPT
                     : CaptainOrders.given(sheet, match) ? Orders.CHANGED : Orders.NONE;
         }
-        List<String> why = new ArrayList<>();
-        List<String> codes = home ? match.getHomeWhy() : match.getAwayWhy();
-        if (codes != null) {
-            for (String code : codes) {
-                if (code == null) {
-                    continue;
-                }
-                if (code.startsWith(MatchWhy.REGULAR_MISSING + ":")) {
-                    Player p = squad.get(parseLong(code.substring(code.indexOf(':') + 1)));
-                    String name = p != null ? surname(p) : null;
-                    if (name != null) {
-                        why.add(MatchWhy.REGULAR_MISSING + ":" + name);
-                    }
-                } else {
-                    why.add(code);
-                }
-            }
-        }
+        List<String> why = whyNames(home ? match.getHomeWhy() : match.getAwayWhy(), squad);
         return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurtOf(match, club, home),
                 IntervalWord.parse(home ? match.getHomeIntervalWord() : match.getAwayIntervalWord()));
+    }
+
+    /** a side's stored why codes, a missing regular's id turned into his surname (dropped when he is unknown) */
+    private static List<String> whyNames(List<String> codes, Map<Long, Player> squad) {
+        List<String> why = new ArrayList<>();
+        if (codes == null) {
+            return why;
+        }
+        for (String code : codes) {
+            if (code == null) {
+                continue;
+            }
+            if (code.startsWith(MatchWhy.REGULAR_MISSING + ":")) {
+                Player p = squad.get(parseLong(code.substring(code.indexOf(':') + 1)));
+                String name = p != null ? surname(p) : null;
+                if (name != null) {
+                    why.add(MatchWhy.REGULAR_MISSING + ":" + name);
+                }
+            } else {
+                why.add(code);
+            }
+        }
+        return why;
     }
 
     /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
@@ -629,6 +698,34 @@ public final class MatchVoices {
         }
     }
 
+    /** CMP-02: the reporter's word on how the ground played after the interval, null when unknown. */
+    static String groundToken(int surface) {
+        if (surface < 0 || surface >= Surface.values().length) {
+            return null;
+        }
+        return switch (Surface.values()[surface]) {
+            case FROZEN -> "press_ground_frozen";
+            case MUDDY -> "press_ground_heavy";
+            case WET -> "press_ground_wet";
+            default -> "press_ground_fine";
+        };
+    }
+
+    /** CMP-02: the men a side was short by, from its {@code short:N} why code (0 with none) */
+    static int shortBy(List<String> why) {
+        for (String code : why) {
+            if (code.startsWith(MatchWhy.SHORT + ":")) {
+                return (int) Math.max(0, Math.min(TeamShape.SLOTS - 1, parseLong(code.substring(code.indexOf(':') + 1))));
+            }
+        }
+        return 0;
+    }
+
+    /** CMP-02: a side the reporter may say pressed: the better men or the better heart (its why codes) */
+    static boolean pressedBy(List<String> why) {
+        return why.contains(MatchWhy.STRONGER) || why.contains(MatchWhy.GOOD_HEART);
+    }
+
     /** The gate token, null when the gate is unknown. */
     static String gateToken(int attendance, int capacity) {
         if (attendance <= 0) {
@@ -712,8 +809,15 @@ public final class MatchVoices {
                         pick("ends_wind", HALF, homeWith ? in.home() : in.away()));
             }
             addKey(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
+            if (pressing() && in.press().referee() != null) { // CMP-02: the referee ends it, before the result
+                add(in.length(), O_FULL, Voice.REPORTER, Side.NONE, pick("press_whistle", in.length(),
+                        in.press().referee()));
+            }
             full(home, away);
             windTold(goals);
+            if (pressing()) {
+                press(goals, halfHome, halfAway, home, away);
+            }
             if (in.bench() != null) {
                 bench(in.bench(), halfHome, halfAway, home, away);
             }
@@ -966,6 +1070,149 @@ public final class MatchVoices {
                 }
             }
             return null;
+        }
+
+        /** CMP-02: the reporter's period sentences belong to an instant match (an ECS match tells its own play) */
+        private boolean pressing() {
+            return in.press() != null && in.play().isEmpty();
+        }
+
+        /** CMP-02: a minute in {@code [from, from + span)} for one kind of sentence, a hash of the match: no draw */
+        private int pressMinute(String kind, int from, int span) {
+            return Math.min(in.length() - 1, from + Math.floorMod(hash(in.matchKey(), "press_at_" + kind, 0), span));
+        }
+
+        /**
+         * CMP-02: the reporter's period sentences, each from a stored fact: each side's first telling why code at the
+         * kick-off, a goal's place in the game (a brace, three goals, level again, the game turned about), a man
+         * carried off for good or back on, the ground and the why codes after the interval (a side that "pressed"
+         * had the better men or the better heart and won the second half), and how it ended (from behind, a rout).
+         * Nothing is told that the instant result did not record: no shot, save or chance.
+         */
+        private void press(List<Goal> goals, int halfHome, int halfAway, int home, int away) {
+            Press p = in.press();
+            int[] men = { TeamShape.SLOTS - shortBy(p.homeWhy()), TeamShape.SLOTS - shortBy(p.awayWhy()) };
+            // the kick-off: each side's first why code the reporter can see from the ropes
+            int open = pressMinute("open", 2, 8);
+            opening(p.homeWhy(), true, men[0], open);
+            opening(p.awayWhy(), false, men[1], open);
+            // the goals' place in the game
+            int h = 0;
+            int a = 0;
+            boolean homeTrailed = false;
+            boolean awayTrailed = false;
+            Map<String, Integer> tally = new HashMap<>();
+            for (Goal g : goals) {
+                boolean wasBehind = g.home() ? h < a : a < h;
+                if (g.home()) {
+                    h++;
+                } else {
+                    a++;
+                }
+                String club = g.home() ? in.home() : in.away();
+                String other = g.home() ? in.away() : in.home();
+                Side side = g.home() ? Side.HOME : Side.AWAY;
+                int count = 0;
+                if (g.scorer() != null) {
+                    count = tally.merge((g.home() ? "h:" : "a:") + g.scorer(), 1, Integer::sum);
+                }
+                boolean trailed = g.home() ? homeTrailed : awayTrailed;
+                String line = null;
+                if (count == 3) {
+                    line = pick("press_hattrick", g.minute(), g.scorer(), club);
+                } else if (trailed && !wasBehind && (g.home() ? h > a : a > h)) {
+                    line = pick("press_turned", g.minute(), club, other);
+                } else if (h == a) {
+                    line = pick("press_equaliser", g.minute(), club, other, h, a);
+                } else if (count == 2) {
+                    line = pick("press_brace", g.minute(), g.scorer(), club);
+                }
+                if (line != null) {
+                    add(g.minute(), O_CHEER, Voice.REPORTER, side, line);
+                }
+                homeTrailed |= h < a;
+                awayTrailed |= a < h;
+            }
+            // a man carried off for good leaves his side short (no substitutes); one back on is told when he returns
+            List<Injury> hurt = new ArrayList<>(in.injuries() != null ? in.injuries() : List.of());
+            hurt.removeIf(i -> i == null || i.hurt() == null || i.hurt().kind() != InjuryKind.CARRIED_OFF);
+            hurt.sort(Comparator.comparingInt(i -> i.hurt().minute()));
+            for (Injury i : hurt) {
+                Hurt x = i.hurt();
+                String club = i.home() ? in.home() : in.away();
+                Side side = i.home() ? Side.HOME : Side.AWAY;
+                if (x.back() == null) {
+                    int left = Math.max(1, --men[i.home() ? 0 : 1]);
+                    int minute = Math.max(1, Math.min(in.length(), x.minute()));
+                    add(minute, O_INJURY, Voice.REPORTER, side, pick("press_down", minute, club, left));
+                } else {
+                    int minute = Math.max(1, Math.min(in.length(), x.back()));
+                    add(minute, O_INJURY, Voice.REPORTER, side, pick("press_back", minute, man(x), club));
+                }
+            }
+            // after the interval: who pressed (the why codes and the second half's goals agree), the ground, tired legs
+            int secondHome = home - halfHome;
+            int secondAway = away - halfAway;
+            if (secondHome > secondAway && pressedBy(p.homeWhy())) {
+                int at = pressMinute("pressed", HALF + 5, 8);
+                add(at, O_SPELL, Voice.REPORTER, Side.HOME, pick("press_pressed", at, in.home(), in.away()));
+            } else if (secondAway > secondHome && pressedBy(p.awayWhy())) {
+                int at = pressMinute("pressed", HALF + 5, 8);
+                add(at, O_SPELL, Voice.REPORTER, Side.AWAY, pick("press_pressed", at, in.away(), in.home()));
+            }
+            String ground = groundToken(in.surface());
+            if (ground != null) {
+                int at = pressMinute("ground", HALF + 13, 8);
+                add(at, O_SPELL, Voice.REPORTER, Side.NONE, pick(ground, at));
+            }
+            int tired = pressMinute("jaded", HALF + 21, 10);
+            if (p.homeWhy().contains(MatchWhy.JADED)) {
+                add(tired, O_SPELL, Voice.REPORTER, Side.HOME, pick("press_jaded", tired, in.home()));
+            }
+            if (p.awayWhy().contains(MatchWhy.JADED)) {
+                add(tired, O_SPELL, Voice.REPORTER, Side.AWAY, pick("press_jaded", tired, in.away()));
+            }
+            // how it ended: from behind, or a rout
+            int end = in.length();
+            if (home != away) {
+                boolean homeWon = home > away;
+                String winner = homeWon ? in.home() : in.away();
+                String loser = homeWon ? in.away() : in.home();
+                Side side = homeWon ? Side.HOME : Side.AWAY;
+                if (homeWon ? homeTrailed : awayTrailed) {
+                    add(end, O_WIND_FULL, Voice.REPORTER, side, pick("press_comeback", end, winner, loser));
+                } else if (Math.abs(home - away) >= ROUT) {
+                    add(end, O_WIND_FULL, Voice.REPORTER, side, pick("press_rout", end, winner, loser));
+                }
+            }
+        }
+
+        /** CMP-02: the first why code of a side the reporter tells at the kick-off, if any */
+        private void opening(List<String> why, boolean home, int men, int minute) {
+            String club = home ? in.home() : in.away();
+            String other = home ? in.away() : in.home();
+            Side side = home ? Side.HOME : Side.AWAY;
+            for (String code : why) {
+                int colon = code.indexOf(':');
+                String kind = colon < 0 ? code : code.substring(0, colon);
+                String arg = colon < 0 ? "" : code.substring(colon + 1);
+                String line = switch (kind) {
+                    case MatchWhy.SHORT -> pick("press_short", minute, club, men);
+                    case MatchWhy.OUT_OF_POSITION -> arg.isEmpty() ? null
+                            : pick("press_out_of_position", minute, club, arg);
+                    case MatchWhy.REGULAR_MISSING -> arg.isEmpty() ? null
+                            : pick("press_regular_missing", minute, club, arg);
+                    case MatchWhy.STRONGER -> pick("press_stronger", minute, club, other);
+                    case MatchWhy.GOOD_HEART -> pick("press_good_heart", minute, club);
+                    case MatchWhy.LOW_SPIRITS -> pick("press_low_spirits", minute, club);
+                    case MatchWhy.BOLD_SHAPE -> pick("press_bold_shape", minute, club, other);
+                    default -> null; // jaded is told late on; weaker is the other side's stronger
+                };
+                if (line != null) {
+                    add(minute, O_DERBY, Voice.REPORTER, side, line);
+                    return;
+                }
+            }
         }
 
         private String man(Hurt h) {

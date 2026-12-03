@@ -330,6 +330,57 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * CMP-02: an instant match whose stronger home side (Preston) won the second half against a tired Everton: the
+     * ticker tells the reporter's period sentences (the kick-off, who pressed, the ground, tired legs, the referee
+     * at the whistle) as their minute comes, with no raw key, inside the panel at both sizes.
+     */
+    @Test
+    void anInstantMatchTellsTheReportersPeriodSentencesAndFits() {
+        match.setHomeWhy(List.of(MatchWhy.STRONGER));
+        match.setAwayWhy(List.of(MatchWhy.WEAKER, MatchWhy.JADED));
+        MatchVoices.Input in = MatchVoices.inputOf(world.game, match, null);
+        assertNotNull(in.press(), "an instant match carries the reporter's facts");
+        List<MatchVoices.Line> press = new ArrayList<>(MatchVoices.lines(in));
+        press.removeAll(MatchVoices.lines(in.withPress(null)));
+        assertTrue(press.size() >= 4, "kick-off, pressed, ground, tired legs, whistle: " + press);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                List<MatchVoices.Line> seen = new ArrayList<>();
+                boolean shown = false;
+                for (int step = 0; step < 88; step++) {
+                    screen.advanceTicker(MinuteTicker.SECONDS / 90f);
+                    settle(stage);
+                    for (MatchVoices.Line l : screen.tickerLinesNow()) {
+                        if (!seen.contains(l)) {
+                            seen.add(l);
+                        }
+                    }
+                    String all = text(screen);
+                    for (MatchVoices.Line l : press) {
+                        shown |= all.contains(l.text());
+                    }
+                    if (step % 22 == 0) {
+                        assertNoRawKeys(screen, where + " step " + step);
+                        assertFits(stage, screen, where + " step " + step);
+                    }
+                }
+                assertTrue(shown, where + ": a period sentence is on the screen");
+                for (MatchVoices.Line l : press) {
+                    if (l.minute() < 85) {
+                        assertTrue(seen.contains(l), where + ": told at its minute: " + l);
+                    }
+                }
+                assertFits(stage, screen, where + " late on");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void theSameMatchReadsTheSameOnTheTicker() {
         List<String> first = linesAtFullTicker();
