@@ -3165,5 +3165,123 @@
    "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
   ],
   "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "maxi-pereira-1984",
+  "firstName": "Maxi",
+  "lastName": "Pereira",
+  "born": "1984-06-08",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxi_Pereira",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Uruguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1984-06-08 from Wikidata Q214886 (SPARQL, exact English label 'Maxi Pereira', footballer, full club statements p:P54/ps:P54 include Uruguay men's national football team, Club Atlético Peñarol, S.L. Benfica, FC Porto); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "sebastian-coates-1990",
+  "firstName": "Sebastián",
+  "lastName": "Coates",
+  "born": "1990-10-07",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebastián_Coates",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Uruguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1990-10-07 from Wikidata Q311941 (SPARQL, exact English label 'Sebastián Coates', footballer, full club statements p:P54/ps:P54 include Uruguay men's national football team, Club Nacional de Football, Sporting CP); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "ivan-piris-1989",
+  "firstName": "Iván",
+  "lastName": "Piris",
+  "born": "1989-03-10",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iván_Piris",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1989-03-10 from Wikidata Q83192 (SPARQL, exact English label 'Iván Piris', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Club Libertad, Cerro Porteño, AS Roma); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "elvis-marecos-1980",
+  "firstName": "Elvis",
+  "lastName": "Marecos",
+  "born": "1980-02-15",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elvis_Marecos",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1980-02-15 from Wikidata Q5368203 (SPARQL, exact English label 'Elvis Marecos', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Club Olimpia, Club Guaraní, Cobreloa); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "pablo-zeballos-1986",
+  "firstName": "Pablo",
+  "lastName": "Zeballos",
+  "born": "1986-03-04",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Zeballos",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1986-03-04 from Wikidata Q1356652 (SPARQL, exact English label 'Pablo Zeballos', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Cerro Porteño, Club Libertad, Botafogo F.R.); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "marcelo-estigarribia-1987",
+  "firstName": "Marcelo",
+  "lastName": "Estigarribia",
+  "born": "1987-09-21",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcelo_Estigarribia",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1987-09-21 from Wikidata Q456893 (SPARQL, exact English label 'Marcelo Estigarribia', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Juventus FC, Cerro Porteño, Newell's Old Boys); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "hernan-perez-1989",
+  "firstName": "Hernán",
+  "lastName": "Pérez",
+  "born": "1989-02-25",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hernán_Pérez",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1989-02-25 from Wikidata Q1340644 (SPARQL, exact English label 'Hernán Pérez', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Club Libertad, Villarreal CF, Real Valladolid); Wikipedia article title assumed from the name. Country = the national team of the final."
+ },
+ {
+  "id": "alvaro-gonzalez-uruguay-1865",
+  "firstName": "Álvaro",
+  "lastName": "González",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final",
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011"
+  ],
+  "notes": "R-288: Uruguay's right-sided midfielder (shirt 20) in the 2011 Copa América final as printed. Birth not sourced (the Wikidata label 'Álvaro González' returned no man with a Uruguay entry): placeholder. Country = the national team of the final."
  }
 ]
