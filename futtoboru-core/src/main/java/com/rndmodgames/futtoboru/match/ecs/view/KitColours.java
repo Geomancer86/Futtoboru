@@ -2,20 +2,31 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 
 import java.util.List;
 
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
+
 /**
  * MD-02b: telling the two sides apart (docs/design/MATCH_DAY.md 2.2). One colour distance for the whole viewer and the
  * scoreboard chips, and the kit-clash rule: when the two sides' shirts are too close the visitors change, into their
  * change sheet when the index has one, otherwise into a neutral shirt (the away sheet's shirt pixels recoloured at
- * load). Who changed in 1888 and by what rule is not sourced: the threshold and the neutral colours are
- * {@code placeholder} (D30), for the D42 research track. Pure Java, 0xRRGGBB colours; tested headless.
+ * load). Who changed in 1888 and by what rule is not sourced: the thresholds and the neutral colours are
+ * {@code placeholder} (D30), for the D42 research track. FUT-03 D-05: two shirts clash when they are too close in
+ * lightness (a floor on the L* gap) unless their hues are far apart; with colour-blind-safe on, the same test is also run
+ * on how a deutan and a protan eye see them. Pure Java, 0xRRGGBB colours; tested headless.
  */
 public final class KitColours {
 
     /**
-     * Below this {@link #distance} between their {@link #tone}s two shirts clash (about a quarter of the 1888-89 League
-     * pairings: white against white-and-blue, the two red-and-white stripes...). placeholder (D30)
+     * Two shirt {@link #tone}s whose lightness (CIE L*, 0-100) differs by less than this clash, unless they are
+     * {@link #HUE_APART} (white against white-and-blue, the two red-and-white stripes...). placeholder (D30)
      */
-    public static final double CLASH_DISTANCE = 120;
+    public static final double LUMINANCE_FLOOR = 18;
+    /** {@link #distance} at which two shirts of the same lightness still read as different colours. placeholder (D30) */
+    public static final double HUE_APART = 200;
+    /** Linear-RGB matrices of how a deutan and a protan eye see a colour (Vienot, Brettel, Mollon 1999). */
+    private static final double[][] DEUTAN = { { 0.29275, 0.70725, 0 }, { 0.29275, 0.70725, 0 },
+            { -0.02234, 0.02234, 1 } };
+    private static final double[][] PROTAN = { { 0.10889, 0.89111, 0 }, { 0.10889, 0.89111, 0 },
+            { 0.00447, -0.00447, 1 } };
     /** How much the ground colour of a sash or spots shirt counts against the other colours. placeholder (D30) */
     static final double GROUND_WEIGHT = 3;
     /** The neutral change shirts: cream, and charcoal for when the home side wears light. placeholder (D30) */
@@ -93,9 +104,58 @@ public final class KitColours {
         return sheet == null ? -1 : tone(sheet.colours(), sheet.pattern());
     }
 
-    /** Whether two shirt tones are too close to tell apart ({@link #CLASH_DISTANCE}); unknown never clashes. */
+    /**
+     * Whether two shirt tones are too close to tell apart ({@link #LUMINANCE_FLOOR}); unknown never clashes. Reads
+     * {@link AccessOptions#colourBlindSafe()} for the deutan and protan check.
+     */
     public static boolean clash(int toneA, int toneB) {
-        return distance(toneA, toneB) < CLASH_DISTANCE;
+        return clash(toneA, toneB, AccessOptions.colourBlindSafe());
+    }
+
+    /** {@link #clash(int, int)} with the colour-blind check given (tests). */
+    public static boolean clash(int toneA, int toneB, boolean colourBlindSafe) {
+        if (toneA < 0 || toneB < 0) {
+            return false;
+        }
+        if (clashSeen(toneA, toneB)) {
+            return true;
+        }
+        return colourBlindSafe && (clashSeen(simulate(toneA, DEUTAN), simulate(toneB, DEUTAN))
+                || clashSeen(simulate(toneA, PROTAN), simulate(toneB, PROTAN)));
+    }
+
+    private static boolean clashSeen(int a, int b) {
+        return Math.abs(lightness(a) - lightness(b)) < LUMINANCE_FLOOR && distance(a, b) < HUE_APART;
+    }
+
+    /** CIE L* (0-100) of an sRGB colour. */
+    public static double lightness(int rgb) {
+        double y = 0.2126 * linear(rgb >> 16 & 0xFF) + 0.7152 * linear(rgb >> 8 & 0xFF) + 0.0722 * linear(rgb & 0xFF);
+        return y > 216.0 / 24389 ? 116 * Math.cbrt(y) - 16 : y * 24389 / 27;
+    }
+
+    /** How a deutan or protan eye sees an sRGB colour (the matrix rows act on linear RGB). */
+    private static int simulate(int rgb, double[][] m) {
+        double r = linear(rgb >> 16 & 0xFF);
+        double g = linear(rgb >> 8 & 0xFF);
+        double b = linear(rgb & 0xFF);
+        return rgb(gamma(m[0][0] * r + m[0][1] * g + m[0][2] * b), gamma(m[1][0] * r + m[1][1] * g + m[1][2] * b),
+                gamma(m[2][0] * r + m[2][1] * g + m[2][2] * b));
+    }
+
+    /** The colour-blind-safe simulation, exposed for tests: {@code deutan} or protan. */
+    static int simulated(int rgb, boolean deutan) {
+        return simulate(rgb, deutan ? DEUTAN : PROTAN);
+    }
+
+    private static double linear(int c8) {
+        double c = c8 / 255.0;
+        return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+    }
+
+    private static int gamma(double l) {
+        double c = Math.max(0, Math.min(1, l));
+        return (int) Math.round(255 * (c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055));
     }
 
     /** The neutral shirt farther from {@code against} (the home shirt's tone). */
