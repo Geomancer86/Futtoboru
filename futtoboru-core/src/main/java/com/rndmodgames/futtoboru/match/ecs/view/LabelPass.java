@@ -14,7 +14,7 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 
 /**
- * LABELS band, after the actors: the ball carrier's surname as a small pixel label above him, and, for the man under
+ * LABELS band, after the actors and the dusk grade (C-14): the ball carrier's surname as a small pixel label above him, and, for the man under
  * the pointer ({@link ViewFrame#setPointer}), his name and position. Names come from {@link ViewFrame#names()}; with
  * none set (headless, the debug viewer) the pass does nothing. Reads interpolated positions and the body's team and
  * slot, writes nothing in the simulation. {@link #carrierLabel()} and {@link #hoverLabel()} expose the choice.
@@ -51,6 +51,8 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private static final int INK = 0x1A1612;
     private static final int PAPER = 0xF2ECDC;
     private static final int GAP = 3;
+    /** the ball's drawn size, metres (as {@code ActorPass}) */
+    private static final double BALL_DRAWN_M = 0.6;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -82,6 +84,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         hoverLabel = null;
         carrier = -1;
         hover = -1;
+        ballOutline();
         ActorLabels.Names names = view.names();
         if (names == null) {
             return;
@@ -122,6 +125,35 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         if (hoverLabel != null) {
             label(batch, white, hover, hoverLabel);
         }
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /**
+     * C-14: a 1 px dark outline round the ball, drawn after the dusk grade with the labels, so the ball keeps its edge
+     * in the evening light.
+     */
+    private void ballOutline() {
+        if (!view.draws()) {
+            return;
+        }
+        ViewTransform ball = ball();
+        if (ball == null) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        int size = Math.max(3, (int) Math.round(BALL_DRAWN_M * cam.scale(ball.y)));
+        float x = Math.round(cam.screenX(ball.x, ball.y) - size / 2.0) - 1;
+        float y = Math.round(cam.screenY(ball.y, Math.max(0, ball.z))) - 1;
+        float w = size + 2;
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        batch.begin();
+        ViewColors.set(batch, INK, 0.6f);
+        batch.draw(white, x, y, w, 1);
+        batch.draw(white, x, y + w - 1, w, 1);
+        batch.draw(white, x, y + 1, 1, w - 2);
+        batch.draw(white, x + w - 1, y + 1, 1, w - 2);
         ViewColors.white(batch);
         batch.end();
     }
