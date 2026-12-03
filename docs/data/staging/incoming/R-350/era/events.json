@@ -550,5 +550,74 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Cypriot_Second_Division"
     ],
     "notes": "R-350: Cypriot Second Division 2025-26: champions Nea Salamis Famagusta (listed Nea Salamina in the infobox). Season 12 September 2025 to 25 April 2026. Promoted as printed: Nea Salamis Famagusta, Karmiotissa and Omonia 29M. Relegated: Ethnikos Latsion, AEZ Zakakiou, Achyronas-Onisilos. Karmiotissa were deducted 3 points (noted under the regular-season table, which was not read). Top scorer Steve Ambri, 20 goals. Play-offs: not printed. The two final-round tables (updated 25 April 2026, 14 matches each) carry points brought forward from the regular season, so only P = W+D+L and the order were checked in code; the points were not checked against 3W+D.  Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Promotion round table (club W-D-L GF-GA Pts): 1 Nea Salamis Famagusta 11-2-1 29-10 76; 2 Karmiotissa 8-5-1 29-11 53; 3 Omonia 29M 7-6-1 30-18 53; 4 PAEEK 4-5-5 19-23 46; 5 Doxa Katokopias 4-3-7 13-23 42; 6 Ayia Napa 4-3-7 22-28 41; 7 ASIL Lysi 2-2-10 18-37 31; 8 MEAP Nisou 2-2-10 13-23 29. Relegation round table (club W-D-L GF-GA Pts): 1 Chalkanoras Idaliou 8-4-2 24-11 45; 2 Spartakos Kitiou 7-2-5 27-16 39; 3 APEA Akrotiri 6-3-5 19-15 39; 4 Digenis Akritas Morphou 5-4-5 22-20 39; 5 Iraklis Gerolakkou 6-6-2 16-11 37; 6 Ethnikos Latsion 5-3-6 17-18 30; 7 AEZ Zakakiou 4-4-6 21-29 26; 8 Achyronas-Onisilos 0-4-10 12-38 8. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20251130-norway-obos-ligaen-2025-champions-lillestrom",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-30",
+    "effective": "2025-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251130-norway-obos-ligaen-2025-champions-lillestrom",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Norwegian_First_Division"
+    ],
+    "notes": "R-350: First Division (OBOS-ligaen, Norway) 2025: champions Lillestrøm (first title; 16 clubs, 30 matches). Season 31 March to 8 November 2025 (play-offs excluded). Promoted as printed: Lillestrøm, Start and Aalesund (play-off winners, marked O, P). Relegated: Mjøndalen and Skeid. Raufoss were deducted 1 point. Top scorers Lucas Haren and Thomas Lehne Olsen, 20 goals each per the infobox; the scorers table lists Olsen with 3 goals, unresolved on the page. Date = the last play-off day as printed. Promotion play-offs (single legs) as printed: first round 22 November 2025 Egersund 3-2 Ranheim; second round 26 November Aalesund 3-1 a.e.t. Egersund; third round 30 November Kongsvinger 4-5 a.e.t. Aalesund. Relegation play-off (14th place Moss v Second Division play-off winners Brattvåg, two legs): 23 November 2025 Moss 2-1 Brattvåg; 29 November Brattvåg 2-1 a.e.t. Moss with a shoot-out listed as 2-4; the page does not clearly state who won the shoot-out or the tie, but marks Moss (O) in the table as play-off winners. Page read to character 100,000 of 144,946. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table (club W-D-L GF-GA Pts): 1 Lillestrøm 25-5-0 87-18 80; 2 Start 16-7-7 58-35 55; 3 Kongsvinger 15-9-6 61-42 54; 4 Aalesund 14-10-6 56-35 52; 5 Egersund 15-7-8 51-38 52; 6 Ranheim 14-6-10 48-48 48; 7 Lyn 14-5-11 48-37 47; 8 Sogndal 12-7-11 49-48 43; 9 Odd 8-9-13 37-50 33; 10 Hødd 8-9-13 34-52 33; 11 Stabæk 7-10-13 45-53 31; 12 Åsane 7-10-13 38-53 31; 13 Raufoss 7-9-14 43-56 29; 14 Moss 7-7-16 41-65 28; 15 Mjøndalen 6-7-17 36-71 25; 16 Skeid 2-9-19 35-66 15. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20260523-russia-first-league-2025-26-champions-rodina-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-23",
+    "effective": "2026-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260523-russia-first-league-2025-26-champions-rodina-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Russian_First_League"
+    ],
+    "notes": "R-350: Russian First League 2025-26: champions Rodina Moscow (18 clubs, 34 matches; level on 68 points with Fakel Voronezh as printed). Season 19 July 2025 to 23 May 2026 (infobox); the body text says the regular season ended 16 May 2026 and the promotion play-offs concluded 23 May 2026. Promoted as printed: Rodina Moscow and Fakel Voronezh. Relegated to the Second League: Chernomorets Novorossiysk, Sokol Saratov, Chayka Peschanokopskoye. Ural Yekaterinburg and Rotor Volgograd (marked Q) took part in the Premier League play-offs, scores and dates not printed. Top scorer Artyom Maksimenko (Rodina Moscow), 17 goals. No points deduction printed.  Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table (club W-D-L GF-GA Pts): 1 Rodina Moscow 19-11-4 58-28 68; 2 Fakel Voronezh 20-8-6 44-22 68; 3 Ural Yekaterinburg 18-7-9 51-31 61; 4 Rotor Volgograd 15-11-8 47-26 56; 5 KAMAZ Naberezhnye Chelny 12-13-9 46-34 49; 6 Yenisey Krasnoyarsk 13-10-11 37-35 49; 7 Spartak Kostroma 12-13-9 46-41 49; 8 Shinnik Yaroslavl 11-15-8 34-28 48; 9 Torpedo Moscow 12-10-12 37-39 46; 10 Chelyabinsk 10-14-10 42-40 44; 11 Neftekhimik Nizhnekamsk 10-13-11 40-41 43; 12 SKA-Khabarovsk 10-12-12 37-45 42; 13 Arsenal Tula 8-15-11 42-44 39; 14 Volga Ulyanovsk 9-10-15 35-48 37; 15 Ufa 9-10-15 32-40 37; 16 Chernomorets Novorossiysk 9-8-17 37-49 35; 17 Sokol Saratov 5-11-18 16-44 26; 18 Chayka Peschanokopskoye 5-7-22 30-76 22. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20251107-ireland-league-of-ireland-first-division-2025-champions-dundalk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-07",
+    "effective": "2025-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251107-ireland-league-of-ireland-first-division-2025-champions-dundalk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_League_of_Ireland_First_Division"
+    ],
+    "notes": "R-350: League of Ireland First Division 2025: champions Dundalk (third title; 10 clubs, 36 matches except Finn Harps and Kerry on 35 as printed), clinched on 10 October with a 3-0 win over Finn Harps. Season 14 February to 17 October 2025. Promoted as printed: Dundalk. Relegated: not printed. No points deduction printed. Top scorer Barry Coffey (Cobh Ramblers), 26 goals. Date = the promotion/relegation play-off. Play-offs as printed: semi-finals (24 and 28 October 2025) Treaty United 1-0 Cobh Ramblers and Cobh Ramblers 1-1 Treaty United a.e.t. (2-1 on aggregate for Treaty United); UCD 0-1 Bray Wanderers and Bray Wanderers 3-2 UCD (4-2 on aggregate for Bray); final 2 November 2025 Bray Wanderers 1-0 Treaty United; promotion/relegation play-off 7 November 2025 Bray Wanderers 1-2 Waterford. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table (club W-D-L GF-GA Pts): 1 Dundalk 23-10-3 74-31 79; 2 Cobh Ramblers 21-6-9 70-38 69; 3 Bray Wanderers 20-2-14 63-53 62; 4 UCD 17-8-11 50-40 59; 5 Treaty United 13-9-14 51-48 48; 6 Longford Town 12-9-15 43-59 45; 7 Wexford 12-8-16 42-51 44; 8 Finn Harps 8-12-15 42-55 36; 9 Kerry 8-9-18 38-58 33; 10 Athlone Town 3-11-22 29-69 20. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
   }
 ]
