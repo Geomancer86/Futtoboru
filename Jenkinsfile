@@ -68,6 +68,11 @@ pipeline {
             defaultValue: false,
             description: 'With VIEWER_SHOTS: (re)write those baselines instead of comparing (only after an intended look change)'
         )
+        booleanParam(
+            name: 'RUN_SONAR',
+            defaultValue: false,
+            description: 'SonarQube analysis of develop (project "futtoboru" on the build VM SonarQube) after a coverage tier (slow/full/daily). The nightly daily run does it by itself. Advisory: never fails the build'
+        )
     }
 
     tools {
@@ -194,6 +199,31 @@ pipeline {
             post {
                 always {
                     junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*ViewerShotRegressionTest.xml', allowEmptyResults: true
+                }
+            }
+        }
+
+        stage('Sonar') {
+            // SonarQube Community analyses one branch only: develop. Needs the JaCoCo XML of a coverage tier (slow/full/daily).
+            when {
+                expression {
+                    isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME &&
+                        (env.TIER == 'daily' || (params.RUN_SONAR && env.TIER in ['slow', 'full']))
+                }
+            }
+            steps {
+                // advisory: a Sonar outage or a scanner error marks this stage UNSTABLE, never the verdict
+                catchError(buildResult: 'SUCCESS', stageResult: 'UNSTABLE') {
+                    timeout(time: 30, unit: 'MINUTES') {
+                        // the SonarQube server + token come from Jenkins (Manage Jenkins -> System -> SonarQube servers)
+                        withSonarQubeEnv('SonarQube') {
+                            sh '''
+                                ./mvnw -B -ntp org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar \
+                                    -Dsonar.projectKey=futtoboru -Dsonar.projectName=Futtoboru \
+                                    -Dsonar.projectVersion=$GIT_COMMIT_SHORT -Dsonar.scm.revision=$GIT_COMMIT_FULL
+                            '''
+                        }
+                    }
                 }
             }
         }
