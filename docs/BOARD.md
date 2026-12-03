@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SET-QOL: Autosave Off/Monthly/Weekly + VSync, frame limit, pixel size, remember last match speed, per SETTINGS_V2 §4 + MATCH_AUDIO_GRAPHICS §5.1 (MP-02 rest) | WORKSTATION | `ws/SET-QOL` | 2026-12-03 |
 | NG-WORLD: world seed field (DIV-02) + "research depth" word + stars for the start season (DIV-03) on New Career, per WORLD_DIVERGENCE §10 | WORKSTATION | `ws/NG-WORLD` | 2026-12-03 |
 | NP-03: weekly cap on informational letters + a "quiet week" line (engine/messages, tables/inbox), per PLAY_FIRST §NP-03 | WORKSTATION | `ws/NP-03` | 2026-12-03 |
-| VIEW-OVERHEAD: ball above heads at DRAW_OVERHEAD (view-only), per MATCH_VIEWER_PLAN §2 | WORKSTATION | `ws/VIEW-OVERHEAD` | 2026-12-03 |
 | VIEW-SURFACE: pitch wear + cloud shadows (view-only), per MATCH_VIEWER_PLAN E-21 | WORKSTATION | `ws/VIEW-SURFACE` | 2026-12-03 |
 | STANDS-01: grandstand/pavilion structures per ground from a view-side gfx ground descriptor (no core edit) seating their share of the crowd, per MATCH_CROWD_POLISH §1 | WORKSTATION | `ws/STANDS-01` | 2026-12-03 |
 | MATCH-04: the toss + wind/frost/mud in the instant result (placeholder numbers, re-pin seeded expectations), per PARITY_GAPS_PLAN Long | WORKSTATION | `ws/MATCH-04` | 2026-12-03 |
