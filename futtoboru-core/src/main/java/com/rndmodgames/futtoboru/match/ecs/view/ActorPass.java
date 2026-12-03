@@ -91,6 +91,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         super(SystemPriority.DRAW_ACTORS);
         this.view = view;
         this.interpolation = interpolation;
+        interpolation.setTrainers(view.trainers());
     }
 
     @Override
@@ -126,6 +127,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         int officials = 0;
         ballView = null;
         overheadBall = null;
+        feedTrainers();
+        interpolation.placeHelped();
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
@@ -151,7 +154,6 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             entry(id.role == SpawnRole.BALL ? BALL : ACTOR, i, kit, -t.y, id.index);
         }
         feedCues();
-        feedTrainers();
         PitchGeometry pitch = view.pitch();
         for (int k = 0; k < 4; k++) {
             entry(POST, k, 0, -postY(pitch, k), 100_000 + k);
@@ -298,8 +300,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 continue;
             }
             key[team] = k;
-            x[team] = t.x;
-            y[team] = t.y;
+            x[team] = t.currX();
+            y[team] = t.currY();
             carried[team] = inj.carriedOff;
         }
         for (int team = 0; team < 2; team++) {
@@ -406,6 +408,18 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         placeholder(batch, art.white(), id.role, kit, Math.round(sx), Math.round(sy), scale, direction, step);
     }
 
+    /** ANIM-03: the man a trainer helps off walks (the walk frames, slowly) instead of lying where the sim left him. */
+    private static void helped(ActorSprites.Pose p, double vx, double vy) {
+        p.down = false;
+        p.injury = 0;
+        p.vx = vx;
+        p.vy = vy;
+        if (vx != 0 || vy != 0) {
+            p.facing = Math.atan2(vy, vx);
+            p.hasFacing = true;
+        }
+    }
+
     /** Fills the reused pose of one actor: view position, and read-only copies of its body or ball state. */
     ActorSprites.Pose pose(ViewTransform t, IdentityComponent id, int kit, double scale) {
         ActorSprites.Pose p = pose.clear();
@@ -428,6 +442,14 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (clip != null && t.liveIndex < clip.entities()) {
             // E-21j-FIX: a replay draws each man from what was recorded with the frame, not from his live body
             clip.fillPose(interpolation.replayAt(), t.liveIndex, p, view.tickSeconds());
+            if (clip.hasTrainers()) {
+                for (int team = 0; team < 2; team++) {
+                    if ((int) clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_MAN) == id.index) {
+                        helped(p, clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_MVX),
+                                clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_MVY));
+                    }
+                }
+            }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
@@ -445,6 +467,11 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.injury = injury == null ? 0 : injury.state;
             MoveCommand cmd = commands.get(t.entity);
             p.charge = cmd != null && cmd.charge;
+            for (int team = 0; team < 2; team++) {
+                if (view.trainers().helpKey(team) == id.index) {
+                    helped(p, view.trainers().helpVx(team), view.trainers().helpVy(team));
+                }
+            }
             PoseCues cues = view.cues();
             p.cue = cues.cue(id.index, view.viewSeconds());
             p.cueAge = cues.age(id.index, view.viewSeconds());

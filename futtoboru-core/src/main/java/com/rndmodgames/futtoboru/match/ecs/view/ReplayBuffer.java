@@ -42,8 +42,9 @@ public final class ReplayBuffer {
     private long written;
     /** ANIM-02: the two trainers per frame, {@link #TRAINER} floats each (x, y, animation, direction). */
     private float[] trainers;
-    public static final int TRAINER = 4;
-    public static final int T_X = 0, T_Y = 1, T_ANIM = 2, T_DIR = 3;
+    public static final int TRAINER = 9;
+    /** ANIM-03 adds the man he helps off: his key (-1 none), drawn position and velocity. */
+    public static final int T_X = 0, T_Y = 1, T_ANIM = 2, T_DIR = 3, T_MAN = 4, T_MX = 5, T_MY = 6, T_MVX = 7, T_MVY = 8;
 
     /** Floats of pose state per entity per frame. */
     public static final int VIEW = 11;
@@ -96,6 +97,11 @@ public final class ReplayBuffer {
                 trainers[o + T_Y] = (float) life.y(team);
                 trainers[o + T_ANIM] = life.anim(team);
                 trainers[o + T_DIR] = life.dir(team);
+                trainers[o + T_MAN] = life.helpKey(team);
+                trainers[o + T_MX] = (float) life.helpX(team);
+                trainers[o + T_MY] = (float) life.helpY(team);
+                trainers[o + T_MVX] = (float) life.helpVx(team);
+                trainers[o + T_MVY] = (float) life.helpVy(team);
             }
         }
         ticks[slot] = tick;

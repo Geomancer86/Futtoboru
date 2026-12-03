@@ -9,6 +9,10 @@ import java.util.Set;
  * the simulation helps him beyond the touchline after 20 s) the trainer walks on to him, kneels and attends, and when the
  * man has been helped off (his body now lies beyond the line) walks to him, stays a moment, and walks back. Nothing here
  * reaches the simulation: it only reads where the man is. {@link ReplayBuffer} records the result per tick.
+ *
+ * <p>ANIM-03: the simulation lays the carried-off man beyond the line in one tick. Here he is drawn where he lay and
+ * helped to the simulation's spot at {@link #HELPED_MPS} (the trainer beside him); only then do the drawn and the
+ * simulated position meet again. The trainers' benches (placeholder spots) are on opposite touchlines: home far, away near.
  */
 public final class TrainerLife {
 
@@ -27,6 +31,8 @@ public final class TrainerLife {
     public static final double HOME_X = -7;
     public static final double AWAY_X = 7;
     public static final double BEHIND_M = TouchlinePass.PEOPLE_M;
+    /** ANIM-03: the pace of a man helped off (a limp, below the walking pace), m/s. */
+    public static final double HELPED_MPS = 1.2;
 
     private static final int REST = 0, GO = 1, ATTENDING = 2, ESCORT = 3, STAYING = 4, BACK = 5;
 
@@ -38,6 +44,17 @@ public final class TrainerLife {
     private final double[] clock = new double[2];
     private final double[] speed = new double[2];
     private final Set<Integer> seen = new HashSet<>();
+    /** ANIM-03: the man being helped off, per team: key (-1 none), drawn position, velocity, target and last lying spot. */
+    private final int[] helpKey = { -1, -1 };
+    private final double[] helpX = new double[2];
+    private final double[] helpY = new double[2];
+    private final double[] helpVx = new double[2];
+    private final double[] helpVy = new double[2];
+    private final double[] helpToX = new double[2];
+    private final double[] helpToY = new double[2];
+    private final double[] lastX = new double[2];
+    private final double[] lastY = new double[2];
+    private final boolean[] lastKnown = new boolean[2];
     private double halfLength = 55;
     private double halfWidth = 35;
     private boolean placed;
@@ -48,8 +65,35 @@ public final class TrainerLife {
         this.halfWidth = halfWidth;
         if (!placed) {
             placed = true;
-            y[0] = y[1] = halfWidth + BEHIND_M;
+            y[0] = spotY(0);
+            y[1] = spotY(1);
         }
+    }
+
+    /** Y of the bench of {@code team}: home behind the far touchline, away behind the near one. */
+    public double spotY(int team) {
+        return (team == 0 ? 1 : -1) * (halfWidth + BEHIND_M);
+    }
+
+    /** The man the trainer of {@code team} is helping off (drawn at {@link #helpX}, {@link #helpY}); -1 none. */
+    public int helpKey(int team) {
+        return helpKey[team];
+    }
+
+    public double helpX(int team) {
+        return helpX[team];
+    }
+
+    public double helpY(int team) {
+        return helpY[team];
+    }
+
+    public double helpVx(int team) {
+        return helpVx[team];
+    }
+
+    public double helpVy(int team) {
+        return helpVy[team];
     }
 
     /** The man the trainer of {@code team} is with, -1 at rest. */
@@ -73,7 +117,7 @@ public final class TrainerLife {
      */
     public void update(double dt, int team, int key, double mx, double my, boolean carried) {
         double spotX = team == 0 ? HOME_X : AWAY_X;
-        double spotY = halfWidth + BEHIND_M;
+        double spotY = spotY(team);
         speed[team] = 0;
         switch (state[team]) {
             case REST -> {
@@ -86,10 +130,18 @@ public final class TrainerLife {
                 if (carried) {
                     state[team] = ESCORT;
                     clock[team] = 0;
+                    helpKey[team] = man[team];
+                    helpX[team] = lastKnown[team] ? lastX[team] : mx;
+                    helpY[team] = lastKnown[team] ? lastY[team] : my;
+                    helpToX[team] = mx;
+                    helpToY[team] = my;
                     break;
                 }
+                lastX[team] = mx;
+                lastY[team] = my;
+                lastKnown[team] = true;
                 double tx = mx;
-                double ty = my + (my >= 0 ? BESIDE_M : -BESIDE_M); // from the touchline side
+                double ty = my + (spotY > 0 ? BESIDE_M : -BESIDE_M); // from his bench's side
                 if (state[team] == GO && walk(team, tx, ty, GO_MPS * dt, dt)) {
                     state[team] = ATTENDING;
                 }
@@ -99,21 +151,23 @@ public final class TrainerLife {
             }
             case ESCORT -> {
                 clock[team] += dt;
-                double tx = mx;
-                double ty = my + (my >= 0 ? -BESIDE_M : BESIDE_M); // from the field side of the man
-                double dist = Math.hypot(tx - x[team], ty - y[team]);
-                if (walk(team, tx, ty, dist / Math.max(1e-6, ESCORT_S - clock[team]) * dt, dt) || clock[team] >= ESCORT_S) {
-                    x[team] = tx;
-                    y[team] = ty;
+                helpOff(team, dt);
+                double tx = helpX[team] + BESIDE_M * 0.75;
+                double ty = helpY[team] + (helpToY[team] >= 0 ? -BESIDE_M : BESIDE_M); // field side of the man
+                boolean moving = helpKey[team] >= 0;
+                if (walk(team, tx, ty, GO_MPS * dt, dt) && !moving) {
                     state[team] = STAYING;
                     clock[team] = 0;
-                    face(team, mx - tx, my - ty);
+                    face(team, helpToX[team] - tx, helpToY[team] - ty);
+                } else if (moving && speed[team] == 0 && dt > 0) {
+                    speed[team] = HELPED_MPS; // beside him, at his pace
                 }
             }
             case STAYING -> {
                 clock[team] += dt;
                 if (clock[team] >= STAY_S) {
                     seen.add(man[team]);
+                    lastKnown[team] = false;
                     state[team] = BACK;
                 }
             }
@@ -121,13 +175,40 @@ public final class TrainerLife {
                 if (walk(team, spotX, spotY, BACK_MPS * dt, dt)) {
                     state[team] = REST;
                     man[team] = -1;
-                    dir[team] = IndexActorSprites.direction(-Math.PI / 2); // facing the pitch
+                    dir[team] = facePitch(team);
                 }
             }
         }
         if (state[team] == REST && dir[team] == 0 && key < 0) {
-            dir[team] = IndexActorSprites.direction(-Math.PI / 2);
+            dir[team] = facePitch(team);
         }
+    }
+
+    private int facePitch(int team) {
+        return IndexActorSprites.direction(team == 0 ? -Math.PI / 2 : Math.PI / 2);
+    }
+
+    /** Moves the drawn man toward the simulation's spot at {@link #HELPED_MPS}; he is free of the trainer there. */
+    private void helpOff(int team, double dt) {
+        helpVx[team] = 0;
+        helpVy[team] = 0;
+        if (helpKey[team] < 0) {
+            return;
+        }
+        double dx = helpToX[team] - helpX[team];
+        double dy = helpToY[team] - helpY[team];
+        double d = Math.hypot(dx, dy);
+        double step = HELPED_MPS * dt;
+        if (d <= step || d < 1e-9) {
+            helpX[team] = helpToX[team];
+            helpY[team] = helpToY[team];
+            helpKey[team] = -1;
+            return;
+        }
+        helpX[team] += dx / d * step;
+        helpY[team] += dy / d * step;
+        helpVx[team] = dx / d * HELPED_MPS;
+        helpVy[team] = dy / d * HELPED_MPS;
     }
 
     /** Moves up to {@code step} m toward the point; true on arrival. */
