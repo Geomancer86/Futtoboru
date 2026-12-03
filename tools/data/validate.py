@@ -308,8 +308,15 @@ SPECS = {
     # DELEG-01: one record per delegable inbox category/messageType (who may answer it, the AI default)
     "delegation_rule": {"id": ("str", True), "scope": ("str", True), "key": ("str", True),
                         "eligible": ("strs", True), "default": ("str", True), "delegable": ("bool", True),
+                        "weights": ("obj:delegation_weights", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
+    # DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
+    "delegation_weights": {"absence": ("num", False), "lateTrain": ("num", False), "drink": ("num", False),
+                           "repeat": ("num", False), "faPending": ("num", False), "worthScale": ("num", False),
+                           "ownMinutes": ("num", False), "gapDays": ("num", False), "replyDays": ("num", False),
+                           "hearGain": ("num", False), "promiseGain": ("num", False), "standGain": ("num", False),
+                           "lapseLoss": ("num", False), "strengthScale": ("num", False)},
     "language_rate": {"area": ("ref:area", False), "countries": ("refs:country", False), "bornFrom": ("int", True),
                       "bornUntil": ("int", True), "speaks": ("shares:language", False),
                       "only": ("shares:language", False), "signsMen": ("num", False), "signsWomen": ("num", False),

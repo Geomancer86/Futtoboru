@@ -260,7 +260,10 @@ playtest — without needing a new judgement model for discipline or unrest.
 
 ### After 1.0 / later
 6. The **discipline, unrest and trainer-applicant** scorers (they need a star-scored "which answer is best" model, more
-   design than plumbing).
+   design than plumbing). **DEL-01a built** discipline (DIS-01 letters, gravity + an FA commission pending, vs. the man's
+   worth through the delegate's own eyes) and **supporters' petitions** (a new FAN-01 letter: hear / promise / stand, vs.
+   the eleven's standing as he sees it), with the stamp's one-line "why"; AI clubs get neither letter (answered at once).
+   Left: MOR-02 a man's unrest and trainer applicants.
 7. The full **secretary's-desk overview** page, the undo window everywhere the engine allows, and per-letter "why he
    chose" expandable reasoning.
 8. A **`negotiator` role / committee delegate** for contract and approach haggling (needs the role to exist first).

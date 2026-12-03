@@ -56,7 +56,7 @@ public final class Perception {
     static final double SIGMA_MAX = 20.0;
     public static final float MIN = StaffJudgement.MIN;
     public static final float MAX = StaffJudgement.MAX;
-    static final String SCOTLAND = "scotland";
+    public static final String SCOTLAND = "scotland";
 
     /** The four judging groups of {@link StaffJudgement}. */
     public enum Group {
@@ -373,7 +373,7 @@ public final class Perception {
         return new Range(l, h, Math.max(l, Math.min(h, (float) (centre / n))), true);
     }
 
-    static boolean isKeeper(Player p) {
+    public static boolean isKeeper(Player p) {
         return p.getPosition() == Position.GOALKEEPER;
     }
 

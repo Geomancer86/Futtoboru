@@ -393,7 +393,12 @@ public class GameData {
                 "strs!", "notes", "str");
         // DELEG-01: one record per delegable inbox category/messageType (who may answer it, the AI default)
         spec("delegation_rule", "id", "str!", "scope", "str!", "key", "str!", "eligible", "strs!", "default", "str!",
-                "delegable", "bool!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "delegable", "bool!", "weights", "obj:delegation_weights", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
+        // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
+        spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",
+                "num", "worthScale", "num", "ownMinutes", "num", "gapDays", "num", "replyDays", "num", "hearGain",
+                "num", "promiseGain", "num", "standGain", "num", "lapseLoss", "num", "strengthScale", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",

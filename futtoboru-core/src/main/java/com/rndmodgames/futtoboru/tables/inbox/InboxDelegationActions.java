@@ -13,6 +13,8 @@ import com.rndmodgames.futtoboru.data.DelegationPolicy;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
+import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
@@ -34,6 +36,8 @@ public final class InboxDelegationActions {
     public static final String HAND_TO_NAME = "deleg-hand-to";
     public static final String HANDLE_ALL_NAME = "deleg-handle-all";
     public static final String STAMP_NAME = "deleg-stamp";
+    /** DEL-01a: the delegate's one-line reason under the stamp */
+    public static final String WHY_NAME = "deleg-why";
     /** a delegate button is named this + the observer's key */
     public static final String DELEGATE_NAME = "deleg-to-";
 
@@ -42,6 +46,15 @@ public final class InboxDelegationActions {
 
     /** @return the delegation controls for this letter, or null when there is nothing to show */
     public static VisTable of(SaveGame game, Message letter, RandomSource root, Runnable refresh) {
+        return of(game, letter, root, null, refresh);
+    }
+
+    /**
+     * DEL-01a: as {@link #of(SaveGame, Message, RandomSource, Runnable)}, with the game's {@link MessageManager} so a
+     * delegated answer's follow-up letter (a discipline or petition reply) arrives like a hand answer's.
+     */
+    public static VisTable of(SaveGame game, Message letter, RandomSource root, MessageManager messages,
+            Runnable refresh) {
         Club club = game != null ? game.getCurrentClub() : null;
         if (club == null || letter == null) {
             return null;
@@ -53,7 +66,16 @@ public final class InboxDelegationActions {
 
         // the answered-thread stamp (§7): who chose, and which option, whether auto or hand-delegated
         if (letter.wasDelegated()) {
-            t.add(stampLine(game, letter)).left().row();
+            t.add(stampLine(game, letter)).left().growX().row();
+            // DEL-01a: his one-line reason, in words + stars
+            String why = WhyLine.text(letter.getHandledWhy());
+            if (!why.isEmpty()) {
+                VisLabel whyLabel = new VisLabel(why);
+                whyLabel.setName(WHY_NAME);
+                whyLabel.setColor(UiTheme.color("text.secondary"));
+                whyLabel.setWrap(true);
+                t.add(whyLabel).left().growX().row();
+            }
             any = true;
         }
 
@@ -70,7 +92,7 @@ public final class InboxDelegationActions {
                 handleAll.setName(HANDLE_ALL_NAME);
 
                 for (Observer o : eligible) {
-                    t.add(delegateRow(game, club, letter, o, handleAll, root, refresh)).left().row();
+                    t.add(delegateRow(game, club, letter, o, handleAll, root, messages, refresh)).left().row();
                 }
                 t.add(handleAll).left().padTop(UiTheme.space("xxs")).row();
                 any = true;
@@ -80,7 +102,7 @@ public final class InboxDelegationActions {
     }
 
     private static VisTable delegateRow(SaveGame game, Club club, Message letter, Observer o, VisCheckBox handleAll,
-            RandomSource root, Runnable refresh) {
+            RandomSource root, MessageManager messages, Runnable refresh) {
         VisTable row = new VisTable(true);
         row.left();
         String roleWord = roleWord(InboxDelegate.roleOf(o));
@@ -97,7 +119,7 @@ public final class InboxDelegationActions {
         button.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                InboxDelegate.handleNow(game, club, o, letter, root);
+                InboxDelegate.handleNow(game, club, o, letter, root, messages);
                 if (handleAll.isChecked()) {
                     InboxDelegate.setPolicy(game, club, letter, o, game.getGameDate());
                 }

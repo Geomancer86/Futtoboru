@@ -46,6 +46,7 @@ public class Message implements Serializable {
     private Long handledByPersonId;  // the delegate who answered (null = the player, or unanswered)
     private String handledByRole;    // "trainer"/"committee" when the delegate was a role, for the label
     private String handledChoiceKey; // the chosen option's bundle key, for the "why" line
+    private String handledWhy;       // DEL-01a: the delegate's one-line reason (a WhyLine spec), null when none
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -245,6 +246,18 @@ public class Message implements Serializable {
 
     public void setHandledChoiceKey(String handledChoiceKey) {
         this.handledChoiceKey = handledChoiceKey;
+    }
+
+    /**
+     * DEL-01a: the delegate's one-line reason, stored as a language-free spec ({@code engine.inbox.WhyLine}: a bundle
+     * key and its arguments) so it reads in the player's language; null when none was given.
+     */
+    public String getHandledWhy() {
+        return handledWhy;
+    }
+
+    public void setHandledWhy(String handledWhy) {
+        this.handledWhy = handledWhy;
     }
 
     /** DELEG-01: true when a delegate (not the player) answered this letter. */
