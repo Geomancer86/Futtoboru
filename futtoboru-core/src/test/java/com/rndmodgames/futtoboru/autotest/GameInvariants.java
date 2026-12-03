@@ -333,6 +333,12 @@ public final class GameInvariants {
         }
     }
 
+    /** ALL-01a: the one-league rule, a club is listed by at most one league at a time. */
+    static void oneLeaguePerClub(String where, SaveGame game) {
+        List<Club> twice = com.rndmodgames.futtoboru.engine.season.Leagues.inTwoLeagues(game);
+        check(twice.isEmpty(), where, "clubs in two leagues: " + twice);
+    }
+
     /** Engagements: one running engagement per squad man, none for a man who left, no negative pay. */
     static void contracts(String where, SaveGame game, int runningSeason) {
         for (Club c : game.getAllClubs()) {

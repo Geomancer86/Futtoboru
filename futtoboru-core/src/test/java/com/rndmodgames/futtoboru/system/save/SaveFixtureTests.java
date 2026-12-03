@@ -101,4 +101,22 @@ class SaveFixtureTests {
         assertEquals(eleven, sheet.getPlayerIds());
         assertEquals(Long.valueOf(361L), sheet.getCaptainId());
     }
+
+    /**
+     * ALL-01a: a save made before league data ids has a league without one and league matches without a competition
+     * id; it still has its Football League (by name), Preston is a League club, its matches count as the League's.
+     */
+    @Test
+    void v061LeagueIsTheFootballLeague() throws IOException {
+        SaveGame game = decodeV061().getGame();
+        com.rndmodgames.futtoboru.data.League league = game.getMainAuthority().getLeagues().get(0);
+        assertEquals(null, league.getDataId(), "the old save has no league data id");
+        assertSame(league, com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(game));
+        assertEquals(com.rndmodgames.futtoboru.engine.season.Leagues.FOOTBALL_LEAGUE,
+                com.rndmodgames.futtoboru.engine.season.Leagues.dataIdOf(game, league));
+        assertTrue(com.rndmodgames.futtoboru.engine.contracts.ContractManager.isLeagueClub(game, game.getCurrentClub()));
+        assertSame(league, com.rndmodgames.futtoboru.engine.season.Leagues.ofMatchCompetition(game, null),
+                "a league match without a competition id is the Football League's");
+        assertTrue(com.rndmodgames.futtoboru.engine.season.Leagues.inTwoLeagues(game).isEmpty());
+    }
 }
