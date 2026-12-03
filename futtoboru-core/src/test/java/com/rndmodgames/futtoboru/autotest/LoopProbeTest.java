@@ -113,6 +113,41 @@ class LoopProbeTest {
     }
 
     @Test
+    void summaryCountsStopsAndReplyLettersInLeagueWeeks() {
+        LocalDate from = LocalDate.of(1888, 9, 3); // a Monday; three whole weeks
+        LocalDate to = LocalDate.of(1888, 9, 23);
+        List<Event> ev = new ArrayList<>();
+        decide(ev, from, "gate-price");
+        decide(ev, from.plusDays(5), "match-sheet");
+        ev.add(new Event(from.plusDays(5), Kind.STOP, "match_day"));
+        ev.add(new Event(from.plusDays(2), Kind.STOP, "reply_needed"));
+        ev.add(new Event(from.plusDays(2), Kind.REPLY, "injury"));
+        ev.add(new Event(from.plusDays(3), Kind.INFO, "letter"));
+        ev.add(new Event(from.plusDays(9), Kind.STOP, "important")); // week 2: no League match
+        ev.add(new Event(from.plusDays(19), Kind.STOP, "match_day")); // week 3
+        LoopProbe.Result r = LoopProbe.analyse("1888-89", ev, from, to, Map.of());
+        assertEquals(4, r.stops);
+        assertEquals(1, r.reply);
+        assertEquals(Map.of("match_day", 2, "reply_needed", 1, "important", 1), r.stopsByKind);
+        assertEquals(Map.of("injury", 1), r.replyByType);
+        assertEquals(2, r.weeks.get(0).stops());
+        assertEquals(1, r.weeks.get(0).reply());
+        assertEquals(19, r.deadDays, "decisions on two days only; stops and letters are not decisions");
+
+        LoopProbe.Summary s = LoopProbe.summary("default", r, List.of(from.plusDays(5), from.plusDays(19)));
+        assertEquals(2, s.weeks());
+        assertEquals(1.0, s.decisions(), 1e-9); // 2 then 0
+        assertEquals(0, s.minDecisions());
+        assertEquals(2, s.maxDecisions());
+        assertEquals(1.5, s.stops(), 1e-9);
+        assertEquals(1, s.minStops());
+        assertEquals(1, s.replyTotal());
+        assertEquals(0, s.emptyWeeks());
+        assertEquals("| default | 2 | 1.0 | 0 | 2 | 1.5 | 1-2 | 0.5 | 0-1 | 0.5 |", s.row());
+        assertEquals(0, LoopProbe.summary("none", r, List.of()).weeks());
+    }
+
+    @Test
     void decisionsPerWeekLine() {
         LocalDate from = LocalDate.of(1888, 9, 3); // a Monday; four whole weeks
         LocalDate to = LocalDate.of(1888, 9, 30);
