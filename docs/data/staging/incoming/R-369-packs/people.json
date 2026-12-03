@@ -1,0 +1,41 @@
+[
+  {
+    "id": "charles-bunyan-1869",
+    "firstName": "Charles",
+    "lastName": "Bunyan",
+    "born": "1869-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Bunyan_Sr.",
+      "https://www.wikidata.org/wiki/Q2958643"
+    ],
+    "notes": "Goalkeeper (Charles Bunyan Sr., 1869-1922). Wikipedia: Derby County 1889-1892 (9 league appearances for the spell, no season breakdown), born Campton, no exact date printed; birth date 1869-01-26 is Wikidata's."
+  },
+  {
+    "id": "arthur-hardy-1865",
+    "firstName": "Arthur",
+    "lastName": "Hardy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Hardy_(footballer)",
+      "https://www.wikidata.org/wiki/Q4798973"
+    ],
+    "notes": "Forward; Derby County 1891-1893 (3 league appearances, 1 goal) per Wikipedia. No birth date printed, 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "george-ekins-1871",
+    "firstName": "George",
+    "lastName": "Ekins",
+    "born": "1871-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ekins",
+      "https://www.wikidata.org/wiki/Q5538929"
+    ],
+    "notes": "Winger, born Gillingham 9 September 1871; Derby County 1891-1893, Burton Swifts 1893-95, Luton Town 1895-99 per Wikipedia."
+  }
+]
