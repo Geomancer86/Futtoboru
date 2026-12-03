@@ -10,10 +10,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
-| DAY-PERF: profile + cut the non-match day-loop cost (E19-SOAK: 3.8 s CPU/match incl. day processing vs 1000 ms budget); no ECS internals | WORKSTATION | `ws/DAY-PERF` | 2026-12-03 |
-| STAT-01 (FUT-03 handed, MATCH-06 consumer): per-man and per-side match stats from ECS events on the result/report/player pages (passes, tackles, shots, saves, distance if logged), words + stars; instant matches keep today's view | WORKSTATION | `ws/STAT-01` | 2026-12-03 |
 | ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | ECS-INJ2 (FUT-03 OK): on ECS skip InjuryRules' per-match pre-match roll in the adapter; injuries only from play; carried-in injuries keep availability rules; rewrite hurtMenStartTheEcsMatchWeakened (FUT-03 approved) | WORKSTATION | `ws/ECS-INJ2` | 2026-12-03 |
+| REF-01 (FUT-03 handed): named officials (referee + one umpire per side) per match so the report's umpire-partiality line names them; report side only | WORKSTATION | `ws/REF-01` | 2026-12-03 |
+| WATCH-QOL (FUT-03 handed): watch-screen QoL for ECS matches (speed keys, jump to next incident, side stats/men-count panel from STAT-01, key-events filter), headless tests | WORKSTATION | `ws/WATCH-QOL` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -22,13 +22,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
-| FROST-01 hard winter 1890-91 (producer Q-2 A): an era value raises frozen-ground odds (~3x, placeholder) between the dated frost events; default off until the era value enters core 16 Dec; AI and player alike | BOOK3PRO | `b3/FROST-01` | 2026-12-03 |
+| FIX-AIDEBT (D31, handed over by WS): AI season-end debt shifts by seed after AIP-02 (seeds 1/2/3 £1764/1461/2222 → £2346/1714/2042); confirm the cause (income divergence suspected) and fix | BOOK3PRO | `b3/FIX-AIDEBT` | 2026-12-03 |
 | CLUB-STAGE staged club records (sourced) for the FA Cup clubs the 1889-93 season packs name without a record: crusaders, heanor-town, loughborough, marlow, shankhouse, 93rd-highland-regiment, kidderminster; staging only | BOOK3PRO | `b3/CLUB-STAGE` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
+| PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

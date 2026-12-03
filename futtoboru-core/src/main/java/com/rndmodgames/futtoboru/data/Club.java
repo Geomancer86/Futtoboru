@@ -646,37 +646,23 @@ public class Club implements Serializable {
     }
     
     /**
-     * Get contract for a specific player
+     * Get contract for a specific player.
+     * DAY-PERF: a hot lookup (the recruitment judges call it per man per day), so it logs nothing; it used to build and
+     * print two debug lines per call, a third of the AI signings' cost.
      */
     public PlayerContract getContractForPlayer(Long playerId) {
         if (playerId == null) {
             Log.debug(Log.DATA_GENERATION, "Club", "getContractForPlayer called with null playerId for club: " + getName());
             return null;
         }
-        if (playerContracts == null || playerContracts.isEmpty()) {
-            Log.debug(Log.DATA_GENERATION, "Club", "No contracts found for club: " + getName() + " (playerContracts is " + 
-                (playerContracts == null ? "null" : "empty") + ")");
+        if (playerContracts == null) {
             return null;
         }
-        
-        Log.debug(Log.DATA_GENERATION, "Club", "Looking for contract for player ID " + playerId + 
-            " in club " + getName() + " (total contracts: " + playerContracts.size() + ")");
-        
         for (PlayerContract contract : playerContracts) {
             if (contract.getPlayerId() != null && contract.getPlayerId().equals(playerId)) {
-                Log.debug(Log.DATA_GENERATION, "Club", "Found contract ID " + contract.getId() + 
-                    " for player ID " + playerId);
                 return contract;
             }
         }
-        
-        Log.debug(Log.DATA_GENERATION, "Club", "No contract found for player ID " + playerId + 
-            " in club " + getName() + ". Contract player IDs: " + 
-            playerContracts.stream()
-                .map(c -> c.getPlayerId() != null ? c.getPlayerId().toString() : "null")
-                .reduce((a, b) -> a + ", " + b)
-                .orElse("none"));
-        
         return null;
     }
     
