@@ -578,6 +578,11 @@ public final class NewCareerBuilder {
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
 
+        // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
+        Club deskClub = currentGame.getCurrentClub();
+        int handed = choices.deskPreset().apply(currentGame, deskClub, currentGame.getGameStartDate());
+        Log.info(Log.UI_MENU, TAG, "desk preset " + choices.deskPreset().id() + ": " + handed + " desks handed on");
+
         // Step 13: the welcome letter (not fatal); no club: the unattached letter
         try {
             if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
