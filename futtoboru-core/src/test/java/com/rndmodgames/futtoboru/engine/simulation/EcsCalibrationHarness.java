@@ -181,6 +181,8 @@ class EcsCalibrationHarness extends BaseTest {
                         EcsMatchEngineAdapter.input(f, h, a, EcsMatchEngineAdapter.tossOf(f, rng)), rng);
                 com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem laws = live.world().engine()
                         .getSystem(com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem.class);
+                live.world().engine().getSystem(com.rndmodgames.futtoboru.match.ecs.body.ContactSystem.class)
+                        .countOverlaps(true); // PERF-1: the A-11 counters are opt-in
                 int gk = 0;
                 while (!live.finished()) {
                     live.tick();
