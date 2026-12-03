@@ -10048,5 +10048,258 @@
     "confidence": "probable",
     "sources": [],
     "notes": "PM: R-367 flag: possibly the same Dudu at Atlético Mineiro — probable only, needs a page check."
+  },
+  {
+    "keep": "caio-paulista-1998",
+    "drop": "caio-paulista-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Caio_Paulista"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1998-05-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "juan-nardoni-2002",
+    "drop": "juan-nardoni-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 2002-07-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "yago-pikachu-1992",
+    "drop": "yago-pikachu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Yago_Pikachu"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1992-06-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ze-ivaldo-1997",
+    "drop": "ze-ivaldo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Zé_Ivaldo"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1997-02-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "danilo-barbosa-1996",
+    "drop": "danilo-barbosa-botafogo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Copa_Libertadores_final",
+      "https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-02-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "lima-1996",
+    "drop": "lima-fluminense-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-06-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "rony-1995",
+    "drop": "rony-atletico-mineiro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Rony_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1995-05-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "angel-romero-1992",
+    "drop": "angel-romero-sport-club-corinthians-paulista-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1992-07-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "victor-luis-1993",
+    "drop": "victor-luis-vasco-da-gama-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1993-06-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "lucas-oliveira-1996",
+    "drop": "lucas-oliveira-vasco-da-gama-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-02-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "eduardo-1989",
+    "drop": "carlos-eduardo-cruzeiro-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Cruzeiro_EC_season",
+      "https://en.wikipedia.org/wiki/Carlos_Eduardo_(footballer,_born_1989)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1989-10-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "japa-2004",
+    "drop": "japa-cruzeiro-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Cruzeiro_EC_season",
+      "https://en.wikipedia.org/wiki/Japa_(footballer,_born_2004)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2004-01-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joao-lucas-1998",
+    "drop": "joao-lucas-gremio-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Grêmio_FBPA_season",
+      "https://en.wikipedia.org/wiki/João_Lucas_(footballer,_born_1998)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1998-03-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "carlinhos-1997",
+    "drop": "carlinhos-esporte-clube-vitoria-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Vitória_season",
+      "https://en.wikipedia.org/wiki/Carlinhos_(footballer,_born_1997)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-02-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "gabriel-taliari-1997",
+    "drop": "gabriel-taliari-esporte-clube-juventude-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Juventude_season",
+      "https://en.wikipedia.org/wiki/Gabriel_Taliari"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-04-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "matheus-alexandre-1999",
+    "drop": "matheus-alexandre-sport-club-do-recife-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season",
+      "https://en.wikipedia.org/wiki/Matheus_Alexandre"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1999-04-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ze-roberto-1993",
+    "drop": "ze-roberto-sport-club-do-recife-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season",
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Roberto_(footballer,_born_1993)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1993-09-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "moises-1996",
+    "drop": "moises-fortaleza-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/Mois%C3%A9s_(footballer,_born_1996)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-09-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "marllon-1992",
+    "drop": "marllon-ceara-sporting-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
+      "https://en.wikipedia.org/wiki/Marllon"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1992-04-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "willian-machado-1996",
+    "drop": "willian-machado-ceara-sporting-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
+      "https://en.wikipedia.org/wiki/Willian_Machado"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-11-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "antonio-galeano-2000",
+    "drop": "antonio-galeano-ceara-sporting-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
+      "https://en.wikipedia.org/wiki/Antonio_Galeano"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-03-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fernandinho-1997",
+    "drop": "fernandinho-ceara-sporting-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
+      "https://en.wikipedia.org/wiki/Fernandinho_(footballer,_born_July_1997)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-07-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "braian-cufre-1996",
+    "drop": "braian-cufre-club-atletico-central-cordoba-santiago-del-estero-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Central_Córdoba_de_Santiago_del_Estero_season",
+      "https://en.wikipedia.org/wiki/Braian_Cufr%C3%A9"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-12-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

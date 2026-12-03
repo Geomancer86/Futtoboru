@@ -27143,9 +27143,27 @@
     "country": "albania",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/SK_Dinamo_Tirana"
+      "https://en.wikipedia.org/wiki/SK_Dinamo_Tirana",
+      "https://en.wikipedia.org/wiki/FC_Dinamo_City"
     ],
-    "notes": "R-278: Founded 3 March 1950 by the Interior Ministry of Albania under the communist regime (no individual founders named); the page says the club is based in Durrës, having moved from Tirana, and renamed itself Dinamo City on 25 August 2023; KS Olimpik Tirana 1995-97; four consecutive titles 1950-1953 with a 25-match winning streak; the 1967 title (after 17 Nëntori was expelled three weeks from the end) is not recognised by UEFA. Grounds: Selman Stërmasi Stadium (Dinamo Stadium when opened, 7,308 infobox), Niko Dovana Stadium Durrës, Elbasan Arena since the 2023 rebrand. Honours list: 18 league titles, 15 cups. Page read to character 100,000 of 153,217."
+    "notes": "R-278: Founded 3 March 1950 by the Interior Ministry of Albania under the communist regime (no individual founders named); the page says the club is based in Durrës, having moved from Tirana, and renamed itself Dinamo City on 25 August 2023; KS Olimpik Tirana 1995-97; four consecutive titles 1950-1953 with a 25-match winning streak; the 1967 title (after 17 Nëntori was expelled three weeks from the end) is not recognised by UEFA. Grounds: Selman Stërmasi Stadium (Dinamo Stadium when opened, 7,308 infobox), Niko Dovana Stadium Durrës, Elbasan Arena since the 2023 rebrand. Honours list: 18 league titles, 15 cups. Page read to character 100,000 of 153,217.",
+    "nameHistory": [
+      {
+        "name": "KS Olimpik Tirana",
+        "from": 1995,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dinamo_City"
+        ]
+      },
+      {
+        "name": "Dinamo City",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dinamo_City"
+        ]
+      }
+    ]
   },
   {
     "id": "kf-vllaznia-shkoder",
@@ -53616,6 +53634,204 @@
     "notes": "R-365: Valledupar (Cesar); founded 16 January 2024 as Alianza F. C. and called Alianza Valledupar from 2025; successor of the 'disappeared' Alianza Petrolera (staged as `alianza-petrolera`), whose licence the owner and president Carlos Ferreira moved to Valledupar; the club's creation is credited to the local politician Ape Cuello (founders not named). Blue, white and red. First Primera A season 2024. Honours: none printed. Whether this is a continuation of `alianza-petrolera` or a separate club is a PM question; staged separately because the page gives a new foundation date. Stadium Armando Maestre Pavajeau (11,500, opened 1974). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
   },
   {
+    "id": "atletic-club-d-escaldes",
+    "name": "Atlètic Club d'Escaldes",
+    "fullName": "Atlètic Club d'Escaldes",
+    "founded": 2002,
+    "country": "andorra",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atl%C3%A8tic_Club_d%27Escaldes"
+    ],
+    "nicknames": [
+      {
+        "name": "L'Atlètic",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Atl%C3%A8tic_Club_d%27Escaldes"
+        ]
+      }
+    ],
+    "notes": "R-368: Escaldes-Engordany; founded 20 May 2002. Nickname L'Atlètic. Blue is the traditional colour; until 2015 yellow and blue stripes. Ground not named (the infobox lists only the Andorran federation stadiums; the 2026 ties against Mornar and Vaduz were played at the Estadi Nacional, Andorra la Vella). Honours: Primera Divisió 2022-23; Segona Divisió 2003-04 and 2018-19; Copa Constitució 2022 and 2026 (runners-up 2021, 2025); Supercopa Andorrana 2025. Founders and name changes not printed. Joined the Segona Divisió in 2002, promoted 2003-04, relegated 2006-07, back in the top flight in 2019. Played the 2026-27 UEFA Conference League first qualifying round (beat Mornar 4-2 on aggregate) and second qualifying round (lost to Vaduz 0-6). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-santa-coloma",
+    "name": "FC Santa Coloma",
+    "fullName": "Fútbol Club Santa Coloma",
+    "founded": 1986,
+    "country": "andorra",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+    ],
+    "nicknames": [
+      {
+        "name": "FCSC",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+        ]
+      },
+      {
+        "name": "Colomencs",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+        ]
+      },
+      {
+        "name": "Coloma",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+        ]
+      },
+      {
+        "name": "El Don",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+        ]
+      },
+      {
+        "name": "The Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Santa_Coloma"
+        ]
+      }
+    ],
+    "notes": "R-368: Santa Coloma, parish of Andorra la Vella; founded 1986 by a group of football enthusiasts representing the village in the former amateur National Football Tournament (no individuals named). Founder member of the Primera Divisió in 1995. Nicknames FCSC, Colomencs, Coloma, El Don, The Blues. All white since the Andorran Premier League was created; the original first kit was blue. Ground not printed (the infobox lists only the Andorran federation stadiums; the 2026 home ties were played at the Estadi Nacional, Andorra la Vella). Honours: Primera Divisió 13 (1994-95, 2000-01, 2002-03, 2003-04, 2007-08, 2009-10 to 2018-19 less 2011-12 and 2012-13 as printed: 2010-11, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19); Copa Constitució 10 (1991, 2001, 2003 to 2007, 2009, 2012, 2018); Supercopa Andorrana 7 (2003, 2005, 2007, 2008, 2015, 2017, 2019). Late 2017 a grassroots collaboration agreement with Villarreal CF; July 2022 acquired by Gold Star Sports Management Group led by Daniel Milstein. Name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "inter-club-d-escaldes",
+    "name": "Inter Club d'Escaldes",
+    "fullName": "Inter Club d'Escaldes",
+    "founded": 1991,
+    "country": "andorra",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Club_d%27Escaldes"
+    ],
+    "nicknames": [
+      {
+        "name": "Inter",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Club_d%27Escaldes"
+        ]
+      },
+      {
+        "name": "El Inter",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Club_d%27Escaldes"
+        ]
+      }
+    ],
+    "notes": "R-368: Escaldes-Engordany; founded 1991, founder member of the Primera Divisió in 1995. Blue and black. Nicknames Inter, El Inter, blau-i-negres. Ground not printed (federation stadiums; the home legs of 2026 were played at the Estadi Nacional, Andorra la Vella and at the Estadi de la FAF, Encamp). Relegated April 2015, back in May 2017. Honours: Primera Divisió 2019-20, 2020-21, 2021-22, 2024-25, 2025-26; Copa Constitució 2020, 2023, 2025 (runners-up 2002); Supercopa Andorrana 2020, 2021, 2022, 2023, 2026; Segona Divisió 2016-17. First European tournament the 2020-21 Champions League. Beat Drita on penalties in the 2026-27 Conference League play-off round (2-2, 4-2 on penalties), the page says the first Andorran club into the main phase of a European competition. Founders and name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-ballkani",
+    "name": "Ballkani",
+    "fullName": "Football Club Ballkani",
+    "founded": 1947,
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ballkani"
+    ],
+    "nicknames": [
+      {
+        "name": "Xhebrailat",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ballkani"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Rinia",
+        "from": 1947,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ballkani"
+        ]
+      }
+    ],
+    "notes": "R-368: Suhareka (Suva Reka), Kosovo; founded 1947 as Rinia by athletes (no names printed), registered 1952, KF Ballkani from 1965 after the Suhareka Chemical and Rubber Industry took ownership. Nickname Xhebrailat (the Gabriels). Colours not printed. Reached the Kosovo Provincial League in 1973-74 and played in the unofficial First League of Kosovo until 2000. Honours: Kosovo Superleague 2021-22, 2022-23, 2023-24; Kosovar Cup 2023-24 (runners-up 2019-20); Kosovar Supercup 2022 and 2024 (runners-up 2023). Coach Ilir Daja won the first title. The page says Ballkani were the first Kosovan club in a UEFA group stage, in 2022-23 and again 2023-24. Ground Theranda City Stadium, capacity printed as 3,000 in the infobox and 1,500 in the text (none staged; opening year and coordinates not printed). Beat Connah's Quay Nomads in the 2026-27 Conference League first qualifying round, then lost to Bohemians on penalties in the second. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "kf-malisheva",
+    "name": "Malisheva",
+    "fullName": "Klubi i Futbollit Malisheva",
+    "founded": 2016,
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Malisheva"
+    ],
+    "notes": "R-368: Malisheva, Kosovo; founded 2016 as a football school for young players, which became a competitive club in the Kosovo Third League; Second League by 2018-19, First League champions 2020-21 and promoted to the Superleague; fourth in 2023-24, third in 2024-25, second in 2025-26 (as printed). Ground Liman Gegaj Stadium, capacity 1,800 (opening year and coordinates not printed). Colours, nicknames, founders, name changes and honours not printed. Drilon Hazrollaj left for Rapid Bucharest and Etnik Brruti for Hajduk Split. Beat Vllaznia 6-2 on aggregate in the 2026-27 Conference League first qualifying round, then lost to Hibernian 3-4 on aggregate in the second. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-prishtina",
+    "name": "Prishtina",
+    "fullName": "Football Club Prishtina",
+    "founded": 1922,
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Prishtina"
+    ],
+    "nicknames": [
+      {
+        "name": "Plisat",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Prishtina"
+        ]
+      }
+    ],
+    "notes": "R-368: Pristina, Kosovo; founded 21 April 1922 as KF Kosova Prishtinë by high-school students (none named), and KF Prishtina from 15 July 1957. Names as printed: Kosovo (1922), then Proleter, Bashkimi and Kosova, then Prishtina; years for the middle names not printed. Nickname Plisat (the Clods). White and blue. Played mostly in the Yugoslav Second League after 1945, won it in 1982-83, then several seasons in the Yugoslav First League; first Independent League of Kosovo champions 1991-92. Honours as printed: Kosovo Superleague 11 (1991-92, 1995-96, 1996-97, 1999-00, 2000-01, 2003-04, 2007-08, 2008-09, 2011-12, 2012-13, 2020-21); Kosovar Supercup 11; Kosovo Province League 9; Kosovar Cup 9; Yugoslav Second League 1982-83; Albania Independence Cup 2013; Mitropa Cup runners-up 1983-84. UEFA debut in the Europa League 2017-18. Ground Fadil Vokrri Stadium, capacity 13,980 (opening year and coordinates not printed). Page read to character 100,000 of 198,847. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-spaeri",
+    "name": "Spaeri",
+    "fullName": "Football Club Spaeri",
+    "founded": 2017,
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Spaeri"
+    ],
+    "notes": "R-368: Tbilisi, Georgia; founded 2017 by five men working in the Special State Protection Service (names not printed), the team first made up mostly of that body's servicemen. Won Liga 4 in 2019 and Liga 3 in 2021 (promoted each time); Erovnuli Liga 2 runners-up 2022 and 2025 (2025 promoted to the Erovnuli Liga), third 2023; Regionuli Liga runners-up 2018 (East A); Tbilisi Open League 2017; Georgian Cup winners 2024; Georgian Super Cup runners-up 2025. Lost 0-7 on aggregate to Austria Wien in the 2025-26 Conference League second qualifying round. Ground Spaeri Stadium in an eastern suburb of Tbilisi, capacity 2,500, opened September 2018 (coordinates not printed). Colours, nicknames and name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "bfc-daugavpils",
+    "name": "Daugavpils",
+    "fullName": "Biedrība Futbola Centrs Daugavpils",
+    "founded": 2009,
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Daugavpils"
+    ],
+    "notes": "R-368: Daugavpils, Latvia; founded 11 December 2009 as BFC Daugava (the year of the change of name not printed). Latvian First League champions 2013 and 2018; plays in the Latvian Higher League. Ground Esplanādes stadions, capacity 700 on the club page and 575 on the 2025 Higher League page (none staged; opening year and coordinates not printed). Colours, nicknames and founders not printed. Not the same club as the dissolved Dinaburg FC (1996-2009) or FC Daugava (2001-2015) of the same city, whose pages were read for the check. Lost 3-4 on aggregate to Vllaznia in the 2025-26 Conference League first qualifying round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "us-mondorf-les-bains",
+    "name": "Mondorf-les-Bains",
+    "fullName": "US Mondorf-les-Bains",
+    "founded": 1915,
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Mondorf-les-Bains"
+    ],
+    "notes": "R-368: Mondorf-les-Bains, south-eastern Luxembourg; founded 1915 per the infobox (the page's categories also say 1925, unexplained), originating as a youth club. In the National Division since 2014-15; listed third of 16 in 2025-26; Luxembourg Cup runners-up 2015-16. Over 400 members, the largest sports club in the municipality. Ground Stade John Grün, capacity 3,600 (opening year and coordinates not printed). Colours, nicknames, founders and name changes not printed. Lost 2-3 on aggregate to Dinamo Tbilisi (after extra time in the second leg) in the 2026-27 Conference League first qualifying round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
     "id": "crusaders",
     "name": "Crusaders",
     "fullName": "Crusaders Football Club",
@@ -53788,5 +54004,2032 @@
       }
     ],
     "notes": "CLUB-STAGE (unverified): Kidderminster, Worcestershire. Formed in 1890 by the merger of Kidderminster Harriers (formed 1886 from an athletics and rugby club, association rules from 1886-87; Aggborough from 1887-88, earlier Chester Road) and Kidderminster Olympic (1887); both were founder members of the Birmingham and District League in 1889. Kidderminster F.C. ran on a full professional basis (professional, sourced) and joined the Midland League; debts of 369 pounds led it to resign and wind up in March 1891, after which Harriers returned as an amateur club in 1891-92. FA Cup 1890-91: four qualifying wins, then lost 1-3 away to Darwen; it protested the pitch, the tie was replayed and lost 0-13. Ground: Aggborough (capacity and opening date not found). Nicknames of the Harriers: the Carpetmen, the Reds. Colours not described. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
+  },
+  {
+    "id": "dalian-yingbo",
+    "name": "Dalian Yingbo",
+    "fullName": "Dalian Yingbo Football Club",
+    "founded": 2021,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalian_Yingbo_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Dalian Duxing",
+        "from": 2021,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dalian_Yingbo_F.C."
+        ]
+      },
+      {
+        "name": "Dalian Zhixing",
+        "from": 2023,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dalian_Yingbo_F.C."
+        ]
+      },
+      {
+        "name": "Dalian Yingbo",
+        "from": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dalian_Yingbo_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Dalian, Liaoning; founded 24 December 2021 (Chinese name 大连英博足球俱乐部) by former Dalian Shide players led by Chen Dong, first as Dalian Duxing; Dalian Zhixing from the start of the 2023 season; Dalian Yingbo from 29 January 2024 after its investors faced illegal fundraising charges, the club was auctioned in December 2023 and Tongshun Construction acquired it. Current sponsor name Dalian Yingbo Ocean Development. Honours as printed: Chinese Super League winners 2026; China League One runners-up 2024; China League Two runners-up 2023; CMCL play-off winners 2022. Ground Dalian Suoyuwan Football Stadium (Ganjingzi District, 63,677; opening year and coordinates not printed). Only the first 100,000 of 116,128 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "cavalry-fc",
+    "name": "Cavalry FC",
+    "fullName": "Cavalry Football Club",
+    "founded": 2018,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cavalry_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "Cavs",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cavalry_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Calgary, Alberta; announced 5 May 2018 as the second team to join the Canadian Premier League. Colours army green, Calgary red and black. Honours as printed: Canadian Premier League 2024 and 2026 (2026 final won 3-2 against Atletico Ottawa in November 2026); CPL Shield 2019, 2023, 2026. First CPL club to beat an MLS side in the Canadian Championship (Vancouver Whitecaps FC, 2019) and to win a CONCACAF Champions Cup match (February 2025). Ground ATCO Field (6,000; opening year and coordinates not printed). Only the first 100,000 of 138,303 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "forge-fc",
+    "name": "Forge FC",
+    "fullName": "Forge Football Club",
+    "founded": 2017,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forge_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Hammers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Forge_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Hamilton, Ontario; accepted for Canadian Premier League membership in 2017 (page dates the club to 6 May 2017) and unveiled as a league team in July 2018. Colours spark orange, platinum steel grey and waterfall white. Honours as printed: Canadian Premier League 2019, 2020, 2022, 2023; CPL Shield 2021, 2024, 2025; Canadian Championship 2026 (first CPL team to win it). First CPL side in both the CONCACAF League and the CONCACAF Champions League. Ground Hamilton Stadium (23,218; opened 2014 as Tim Hortons Field, renaming year not printed; coordinates not printed). Only the first 100,000 of 210,947 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "sacramento-republic-fc",
+    "name": "Sacramento Republic FC",
+    "fullName": "Sacramento Republic Football Club",
+    "founded": 2012,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sacramento_Republic_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "Republic",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sacramento_Republic_FC"
+        ]
+      },
+      {
+        "name": "The Quails",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sacramento_Republic_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Sacramento, California; founded 2012 by Warren Smith and Joe Wagoner, began play in 2014 at Hughes Stadium before moving to Bonney Field mid-season. Colours old glory red, maple and egg shell. Honours as printed: USL Championship 2014 (first season, coach Preki) and 2026 (beat Louisville City on penalties after a 1-1 final); Western Conference regular season 2016, 2023; U.S. Open Cup runners-up 2022 (lost 3-0 to Orlando City); USL Cup runners-up 2025. Kevin Nagle's group bought the club in 2017; an MLS expansion announced for 2023 was put on hold in February 2021. Ground Heart Health Park (11,569; Bonney Field 2014, Papa Murphy's Park from March 2017, renamed after a naming-rights deal of 5 May 2021; coordinates not printed). Only the first 100,000 of 165,383 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "st-louis-city-sc",
+    "name": "St. Louis City SC",
+    "fullName": "St. Louis City Soccer Club",
+    "founded": 2019,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Louis_City_SC"
+    ],
+    "notes": "R-371: St. Louis, Missouri; MLS approved the city as its 28th franchise on 20 August 2019 after earlier bids of 2007-2009 failed and voters rejected a 2017 stadium funding plan; a group led by Carolyn Kindle and members of the Taylor family relaunched the bid in 2018 without public money. Began play in 2023 (3-2 v Austin FC) and finished first in the Western Conference. Honours as printed: U.S. Open Cup 2026; Western Conference regular season 2023. Colour CITY Red. Ground Energizer Park (22,423; opening year and coordinates not printed). Only the first 100,000 of 151,639 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "buriram-united",
+    "name": "Buriram United",
+    "fullName": "Buriram United Football Club",
+    "founded": 1970,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Thunder Castle",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Provincial Electricity Authority Football Club",
+        "from": 1970,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+        ]
+      },
+      {
+        "name": "Buriram PEA",
+        "from": 2010,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+        ]
+      },
+      {
+        "name": "Buriram United",
+        "from": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Buriram, Thailand; founded 1970 as the PEA club of the Provincial Electricity Authority (Thai name สโมสรฟุตบอลบุรีรัมย์ ยูไนเต็ด); based in Ayutthaya from 2008 (first league title 2008 under Prapol Pongpanich); Newin Chidchob took over in 2009 and the club moved to Buriram. Honours as printed (the page list was truncated): Thai League 1 2008, 2011, 2013, 2015, 2017, 2018, 2021-22, 2022-23, 2025-26; Thai FA Cup 2011, 2021-22, 2022-23, 2025-26; ASEAN Club Championship 2024-25. Ground Chang Arena (32,600; opened 2011; 14.965952 N, 103.094555 E as printed). Only the first 100,000 of 280,691 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "incheon-united",
+    "name": "Incheon United",
+    "fullName": "Incheon United Football Club",
+    "founded": 2003,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Incheon_United_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "wolves",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Incheon_United_FC"
+        ]
+      },
+      {
+        "name": "survival king",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Incheon_United_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Incheon FC",
+        "from": 2003,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Incheon_United_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Incheon; founded 2003 as Incheon FC, partly spurred by the stadium built for the 2002 World Cup, and took the Incheon United name later that year (Korean 인천 유나이티드 프로축구단). Honours as printed: K League 1 runners-up 2005 (lost the championship final to Ulsan on aggregate, coach Chang Woe-ryong); K League 2 winners 2025; Korean FA Cup runners-up 2015. First relegation in 2024; first AFC Champions League campaign 2023-24. Traditional blue and black stripes. Ground Incheon Football Stadium (20,891; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-anyang",
+    "name": "FC Anyang",
+    "fullName": "Football Club Anyang",
+    "founded": 2013,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Anyang"
+    ],
+    "notes": "R-371: Anyang, Gyeonggi; city council ordinance of October 2012, officially founded 2 February 2013 (Korean 안양시민프로축구단); first match March 2013, a 1-1 draw with Goyang Hi. Anyang had hosted the LG Cheetahs from 1996 until they moved to Seoul in 2004 and became FC Seoul (a different club). Honours as printed: K League 2 winners 2024, first promotion to K League 1. Ground Anyang Sports Complex (17,143; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "bucheon-fc-1995",
+    "name": "Bucheon FC 1995",
+    "fullName": "Bucheon Football Club 1995",
+    "founded": 2007,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bucheon_FC_1995"
+    ],
+    "notes": "R-371: Bucheon; fans began a movement for a new team after Bucheon SK moved to Jeju in early 2006; named Bucheon FC 1995 on 25 October 2007 and officially founded on 1 December 2007, first in the K3 League in 2008; professional from December 2012 on joining the K League Challenge; first promotion to K League 1 in 2025 by beating Suwon FC in the play-offs after finishing third in K League 2. Honours: none printed. Ground Bucheon Stadium (34,456; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "gwangju-fc",
+    "name": "Gwangju FC",
+    "fullName": "Gwangju Football Club",
+    "founded": 2010,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gwangju_FC"
+    ],
+    "notes": "R-371: Gwangju; established in late 2010 as the K League's 16th club, first manager Choi Man-hee (Korean 광주시민프로축구단); relegated after 2012, back in the top flight for 2015. Honours as printed: K League 2 winners 2019 and 2022, runners-up 2014; Korea Cup runners-up 2025 (lost the final to Jeonbuk Hyundai Motors). Third in K League 1 in 2023 under Lee Jung-hyo; first citizen club to reach the AFC Champions League quarter-finals (2024-25). Ground Gwangju World Cup Stadium (40,245; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "chengdu-rongcheng",
+    "name": "Chengdu Rongcheng",
+    "fullName": "Chengdu Rongcheng Football Club",
+    "founded": 2018,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chengdu_Rongcheng_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Chengdu Better City",
+        "from": 2018,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chengdu_Rongcheng_F.C."
+        ]
+      },
+      {
+        "name": "Chengdu Rongcheng",
+        "from": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chengdu_Rongcheng_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Chengdu, Sichuan; founded 20 March 2018 as Chengdu Better City on the remains of the dissolved Chengdu Qbao (Chinese name 成都蓉城足球俱乐部), first coach Jose Carlos Granero; renamed Chengdu Rongcheng on 15 January 2021; promoted to the Chinese Super League in January 2022 via the play-offs, fifth in 2022, third in 2024; AFC Champions League Elite debut 2025-26 (lost 2-1 to Ulsan HD). Honours: none printed. Ground Phoenix Hill Football Stadium (50,695; moved in December 2022; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "yunnan-yukun",
+    "name": "Yunnan Yukun",
+    "fullName": "Yunnan Yukun Football Club",
+    "founded": 2021,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Yunnan Yukun Steel",
+        "from": 2021,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+        ]
+      },
+      {
+        "name": "Yuxi Yukun Steel",
+        "from": 2022,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+        ]
+      },
+      {
+        "name": "Yunnan Yukun",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Yuxi, Yunnan; founded 31 July 2021 as Yunnan Yukun Steel (Chinese name 云南玉昆足球俱乐部); Yuxi Yukun Steel in 2022 (won the 2022 CMCL, so entered China League Two); Yunnan Yukun from 2023; admitted to China League One in early 2024 after other clubs' withdrawals. Honours as printed: China League One champions 2024; CMCL champions 2022; first Yunnan club in the top flight in over two decades. Ground Yuxi Plateau Sports Center Stadium (30,300; opening year and coordinates not printed). Only the first 100,000 of 107,564 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "qingdao-west-coast",
+    "name": "Qingdao West Coast",
+    "fullName": "Qingdao West Coast Football Club",
+    "founded": 2007,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Qingdao Kangtaiyuan",
+        "from": 2007,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Kangtine",
+        "from": 2017,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Zhongchuang Hengtai",
+        "from": 2019,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Youth Island",
+        "from": 2021,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao West Coast",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Qingdao, Shandong; founded 20 August 2007 as a company team of a concrete firm; won the Qingdao City League in 2018, reached China League Two in 2019, fourth in 2021 and beat Beijing BIT in the play-offs for China League One; Qingdao West Coast from 2023, runners-up in China League One that year, in the Chinese Super League from 2024. Honours: none printed. Ground Qingdao West Coast University City Sports Center (20,000; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "chongqing-tonglianglong",
+    "name": "Chongqing Tonglianglong",
+    "fullName": "Chongqing Tonglianglong Football Club",
+    "founded": 2021,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chongqing_Tonglianglong_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Chongqing Youth",
+        "from": 2021,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chongqing_Tonglianglong_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Chongqing; founded 23 December 2021 with mostly youth players (Chinese name 重庆铜梁龙足球俱乐部), first as Chongqing Youth in the 2021 Chongqing Amateur Super League; lost the 2022 CMCL final to Yuxi Yukun Steel on penalties. Honours as printed: Chongqing Amateur Super League champions 2021; China League Two champions 2023; China League One runners-up 2025 (first promotion to the Chinese Super League, for 2026); CMCL runners-up 2022. Ground Longxing Football Stadium (60,000; opening year and coordinates not printed). Colours not printed in the text. Only the first 100,000 of 108,544 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "shenzhen-peng-city",
+    "name": "Shenzhen Peng City",
+    "fullName": "Shenzhen Peng City Football Club",
+    "founded": 2017,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shenzhen_Peng_City_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Sichuan Jiuniu",
+        "from": 2017,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shenzhen_Peng_City_F.C."
+        ]
+      },
+      {
+        "name": "Shenzhen Peng City",
+        "from": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shenzhen_Peng_City_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Shenzhen, Guangdong; founded 5 January 2017 in Chengdu as Sichuan Jiuniu (reached the national play-offs of the 2017 China Amateur Football League, then China League Two); bought in 2019 by City Football Group, UBTECH and China Sports Capital; promoted to China League One for 2020; its request to move to Changsha was denied; won China League One in 2023 and was promoted to the Chinese Super League; in January 2024 the Chinese Football Association approved the move to Shenzhen and the rebrand as Shenzhen Peng City. Honours: China League One 2023. Ground Shenzhen Sports Center Stadium (45,000; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "henan-fc",
+    "name": "Henan",
+    "fullName": "Henan Football Club",
+    "founded": 1958,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henan_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Red Devils",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Henan_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Henan Construction",
+        "from": 1994,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Henan_F.C."
+        ]
+      },
+      {
+        "name": "Henan Jianye",
+        "from": 2010,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Henan_F.C."
+        ]
+      },
+      {
+        "name": "Henan Songshan Longmen",
+        "from": 2021,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Henan_F.C."
+        ]
+      },
+      {
+        "name": "Henan",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Henan_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Zhengzhou, Henan; founded 1958 as the Henan provincial team (semi-professional); professional from 28 August 1994 as Henan Construction (the article body says 27 August 1994, so the two dates conflict); Henan Jianye from 2010, Henan Songshan Longmen from 2021, Henan from 2023 (Chinese name 河南足球俱乐部). Back in the top tier in 2006; best finish third in 2009, which led to its only AFC Champions League appearance in 2010; began the 2026 season with a six-point deduction for sporting-ethics violations. Honours as printed: second tier 1989, 2006, 2013; third tier 1982, 1999. Ground Hanghai Stadium (29,860; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "qingdao-hainiu",
+    "name": "Qingdao Hainiu",
+    "fullName": "Qingdao Hainiu Football Club",
+    "founded": 1990,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Hainiu",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Shandong Economic and Trade Commission",
+        "from": 1990,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Manatee",
+        "from": 1994,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Etsong Hainiu",
+        "from": 1997,
+        "to": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Beer",
+        "from": 2001,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Hademen",
+        "from": 2002,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Sbright",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Jonoon",
+        "from": 2005,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Handicraft City",
+        "from": 2007,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Shengwen Jonoon",
+        "from": 2008,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Jonoon",
+        "from": 2009,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      },
+      {
+        "name": "Qingdao Hainiu",
+        "from": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Qingdao, Shandong; founded 1990 as Shandong Economic and Trade Commission F.C. and Qingdao's first professional club from 1993 (31 December 1993 as Qingdao Hainiu F.C. per the infobox; Chinese name 青岛海牛足球俱乐部); the printed names run Qingdao Manatee 1994-96, Etsong Hainiu 1997 and 1998-2000, Beer 2001, Hademen 2002, Sbright 2003-04, Jonoon 2005-06, Handicraft City 2007, Shengwen Jonoon 2008, Jonoon 2009-2020, Hainiu from 2021 (the page table is flattened). Honours as printed: Chinese FA Cup 2002; Chinese Football Super Cup runners-up 2002; second tier champions 1994, runners-up 1993, 1996, 2022; third tier champions 1992, 2021; promoted in 2021 and 2022 to return to the Chinese Super League. Orange home and red away colours. Ground Qingdao Youth Football Stadium (50,000; opened 2023; coordinates not printed). Only the first 100,000 of 145,578 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "cong-an-hanoi",
+    "name": "Công An Hà Nội",
+    "fullName": "Công An Hà Nội Football Club",
+    "founded": 1956,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Wall",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+        ]
+      },
+      {
+        "name": "Đội bóng Thủ đô",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Công An Nhân Dân",
+        "from": 2008,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+        ]
+      },
+      {
+        "name": "Công An Hà Nội",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Hanoi; founded 10 October 1956 under the city's public security structure and dissolved in 2002 as printed; re-established on 7 April 2008 as Công An Nhân Dân (won the 2022 V.League 2) and rebranded Công An Hà Nội in 2022. Other nicknames printed: Đội bóng ngành Công an, Đại diện Thủ đô, Những chú ngựa, Đội bóng Hoàng Thành, Bà La Sát. Colours red, tangerine yellow and white (home kit dark blue until 2002). Honours as printed: V.League 1 1984, 2023, 2025-26 (runners-up 1980); V.League 2 2022; Vietnamese Cup 2024-25; Vietnamese Super Cup 2025, 2026; North Vietnam Football Championship 1957, 1964, 1969; ASEAN Club Championship runners-up 2024-25; AFC Champions League Elite league-phase debut after a 2026-27 preliminary-round win over Adelaide United. Ground Hàng Đẫy Stadium (22,500; the ground was Septo Field until renamed in 1958; opening year and coordinates not printed). Only the first 100,000 of 137,539 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "vancouver-fc",
+    "name": "Vancouver FC",
+    "fullName": "Vancouver Football Club",
+    "founded": 2022,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vancouver_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Eagles",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vancouver_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Langley, British Columbia; the Canadian Premier League awarded an expansion licence to SixFive Sports and Entertainment in November 2021; the page dates the club to 2 November 2022 (launch and branding); first coach Afshin Ghotbi (dismissed July 2025). Colours black, grey and red. Seventh of eight in 2023, first league match won against York United; reached the 2025 Canadian Championship final (lost to Vancouver Whitecaps FC) and qualified for the 2026 CONCACAF Champions Cup. Honours: none printed. Different club from the Vancouver Whitecaps. Ground Willoughby Stadium at Langley Events Centre (6,042 in the infobox, 6,137 in the body text; opening year and coordinates not printed). Only the first 100,000 of 119,960 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "inter-toronto-fc",
+    "name": "Inter Toronto FC",
+    "fullName": "Inter Toronto Football Club",
+    "founded": 2018,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Nine Stripes",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+        ]
+      },
+      {
+        "name": "Y9",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "York9 FC",
+        "from": 2018,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+        ]
+      },
+      {
+        "name": "York United FC",
+        "from": 2020,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+        ]
+      },
+      {
+        "name": "Inter Toronto FC",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Toronto, Ontario; founded 5 May 2018 as York9 FC (named after the nine municipalities of York Region), York United FC from December 2020, Inter Toronto FC from November 2025; played the CPL's inaugural match in April 2019 (1-1 with Forge FC); Game Plan Sports Group bought the club in November 2023. Colours Lake Ontario Blue, Trillium White, Sunrise Gold and Tower Stone. Honours: none printed. Ground York Lions Stadium (4,000; opening year and coordinates not printed). Only the first 100,000 of 158,417 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "hfx-wanderers-fc",
+    "name": "HFX Wanderers",
+    "fullName": "Halifax Wanderers Football Club",
+    "founded": 2018,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HFX_Wanderers_FC"
+    ],
+    "notes": "R-371: Halifax, Nova Scotia; accepted for Canadian Premier League membership in May 2018 (page dates the club to 5 May 2018) and unveiled as the league's third team, first coach Stephen Hart; owner Derek Martin of Sports & Entertainment Atlantic; first league match April 2019. Colours harbour blue, naval grey and aqua ocean. Honours as printed: Canadian Premier League runners-up 2020 (lost the final to Forge FC); best regular season third in 2023. A permanent city-built stadium proposal is under consideration. Ground Wanderers Grounds (7,500; opening year and coordinates not printed). Only the first 100,000 of 127,442 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "pacific-fc",
+    "name": "Pacific FC",
+    "fullName": "Pacific Football Club",
+    "founded": 2018,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pacific_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Tridents",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pacific_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Port City FC",
+        "from": 2018,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pacific_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Greater Victoria, British Columbia (the page's short description says Langford); began as Port City FC, one of four groups accepted by the Canadian Soccer Association in May 2018, granted a Vancouver Island club on 1 June 2018; Pacific FC unveiled in July 2018, first coach Michael Silberbauer; first CPL match April 2019. Colours purple, teal and white. Honours as printed: Canadian Premier League 2021 (beat Forge FC 1-0); CONCACAF League round of 16 in 2022. Ownership explored a sale in 2025; coach James Merriman dismissed in May 2026. Ground Starlight Stadium (6,000; opening year and coordinates not printed). Only the first 100,000 of 147,012 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-supra-du-quebec",
+    "name": "FC Supra du Québec",
+    "fullName": "Football Club Supra du Québec",
+    "founded": 2025,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Supra_du_Qu%C3%A9bec"
+    ],
+    "notes": "R-371: Laval, Quebec; the Canadian Premier League announced the expansion club on 24 September 2025 and it played as the league's ninth team from 2026; name, logo and colours honour the former Montreal Supra; ownership group Matt Rizzetta, Angelo Pasto, Stéphane Tétrault and Jean-François Chenail; first match 11 April 2026, a 3-2 win over Pacific FC. Colours not printed. Honours: none printed. Ground Stade Boréale (5,581; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "bg-pathum-united",
+    "name": "BG Pathum United",
+    "fullName": "BG Pathum United Football Club",
+    "founded": 1979,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Rabbits",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Bangkok Glass",
+        "from": 1979,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+        ]
+      },
+      {
+        "name": "BG Pathum United",
+        "from": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Pathum Thani province; traces its roots to a 1979 works team of the Bangkok Glass Factory (Bangkok Glass 1979-2018, BG Pathum United from 2018, Thai name สโมสรฟุตบอลบีจี ปทุม ยูไนเต็ด); in 2009 took over the league place and assets of the dissolved Krung Thai Bank and finished third in its top-flight debut; relegated in 2018. Honours as printed: Thai League 1 2020-21; Thai League 2 2019; Thai FA Cup 2014; Thai League Cup 2024; Thailand Champions Cup 2021, 2022 (the body text also mentions a Queen's Cup 2010 and Singapore Cup 2010). Ground True BG Stadium (14,814 on this page, 15,114 on the Bangkok United page; opening year and coordinates not printed). Only the first 100,000 of 267,447 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "bangkok-united",
+    "name": "Bangkok United",
+    "fullName": "True Bangkok United Football Club",
+    "founded": 1988,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangkok_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Bangkok Angels",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bangkok_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Bangkok University Football Club",
+        "from": 1988,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bangkok_United_F.C."
+        ]
+      },
+      {
+        "name": "Bangkok United",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bangkok_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Pathum Thani province; began in 1988 as a student team of Bangkok University's Rangsit campus (Bangkok University FC 1988-2008, Bangkok United from 2009). Honours as printed (list cut off): Thai League 1 (Thailand Premier League) 2006; Thai Division 1 League 2003; Thailand Champions Cup 2023; Thai FA Cup 2023-24; reached the 2017 Thai FA Cup final and the semi-finals of the 2025-26 AFC Champions League Two; relegated in 2010. Ground True BG Stadium (15,114; coordinates 14 00 02 N, 100 40 45 E as printed; opening year not printed). Only the first 100,000 of 188,374 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "chiangrai-united",
+    "name": "Chiangrai United",
+    "fullName": "Chiangrai United Football Club",
+    "founded": 2009,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Beetles",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Singha Chiangrai United",
+        "from": 2016,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+        ]
+      },
+      {
+        "name": "Leo Chiangrai United",
+        "from": 2021,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+        ]
+      },
+      {
+        "name": "Singha Chiangrai United",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Chiang Rai; founded 2009 (full date not printed), won the Regional League Northern Region in its first season, promoted to the top flight in 2010 and played its first top-tier season in 2011 (10th); first AFC Champions League in 2020. Honours as printed: Thai League 1 2019; Thai League 2 2010; Regional League Northern Region 2009; Thai FA Cup 2017, 2018, 2020-21; Thai League Cup 2018; Thailand Champions Cup 2018, 2020. Ground Singha Chiangrai Stadium (about 12,000; used since 2012; opening year and coordinates not printed). Only the first 100,000 of 128,866 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "chonburi-fc",
+    "name": "Chonburi",
+    "fullName": "Chonburi Football Club",
+    "founded": 1996,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chonburi_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Sharks",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chonburi_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Chonburi-Sannibat Samut Prakan",
+        "from": 1996,
+        "to": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chonburi_F.C."
+        ]
+      },
+      {
+        "name": "Chonburi",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chonburi_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Chonburi; grew out of the Assumption College Sriracha football team; 1996 (infobox) as Chonburi-Sannibat Samut Prakan, Chonburi from 2000 (the lead text says founded in 1997, which conflicts with the infobox). Honours as printed: Thai League 1 winners 2007 (runners-up 2008, 2009, 2011, 2012, 2014); Thai League 2 2024-25; Provincial League 2005; Thai FA Cup 2010, 2016; Kor Royal Cup 2007, 2009, 2011, 2012. Relegated in 2023-24 and promoted back in 2024-25. Ground Chonburi Stadium (8,680, the body text says 8,000; opened 2011; 13 20 11 N, 100 57 23 E as printed). Only the first 100,000 of 160,575 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "ratchaburi-fc",
+    "name": "Ratchaburi",
+    "fullName": "Ratchaburi Football Club",
+    "founded": 2004,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Dragons",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Ratchaburi Mitr Phol",
+        "from": 2012,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+        ]
+      },
+      {
+        "name": "Ratchaburi",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Ratchaburi; founded 2004 (full date not printed); the Nitikarnchana family took over in 2010 and Mitr Phol became sponsor in 2012 (Ratchaburi Mitr Phol 2012-2021, shortened back to Ratchaburi in 2022). Honours as printed: Thai League 3 2012; Thai League 4 2011; Thai FA Cup 2016 (shared); lost the 2019 final to Port; AFC Champions League debut 2021; quarter-finals of the 2025-26 AFC Champions League Two; third in the 2025-26 Thai League 1. Ground Ratchaburi Stadium (13,000 in the infobox, 10,000 seats in the history section; opened 2016; 13 31 18 N, 99 46 11 E as printed). Only the first 100,000 of 136,393 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "muangthong-united",
+    "name": "Muangthong United",
+    "fullName": "Muangthong United Football Club",
+    "founded": 1989,
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Kirins",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "FC Norgjorg Black Pearl",
+        "from": 2002,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+        ]
+      },
+      {
+        "name": "FC Globlex Norgjorg",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+        ]
+      },
+      {
+        "name": "Muangthong United",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Pak Kret, Nonthaburi province (Muang Thong Thani); founded 1989 as the Norgjorg Pittayanusorn School football team (end year not printed), taken over in 2007 by Siam Sport Syndicate, renamed Muangthong United and moved to Thunderdome Stadium. Honours from the history section (the honours list is cut off): Division 2 2007, Division 1 2008, Thai Premier League 2010 and 2012, Thai League 1 and League Cup double 2016, League Cup, Champions Cup and Mekong Club Championship 2017; AFC Champions League round of 16 in 2017. Relegated from Thai League 1 in 2025-26, its first relegation, after sponsor Siam Cement Group withdrew. Ground Thunderdome Stadium (15,000; 2007; 13 55 05 N, 100 32 51 E as printed). Only the first 100,000 of 152,475 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "louisville-city-fc",
+    "name": "Louisville City FC",
+    "fullName": "Louisville City Football Club",
+    "founded": 2014,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louisville_City_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "LouCity",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Louisville_City_FC"
+        ]
+      },
+      {
+        "name": "The Boys in Purple",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Louisville_City_FC"
+        ]
+      },
+      {
+        "name": "Los Morados",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Louisville_City_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Louisville, Kentucky; founded 4 June 2014 when Orlando City's USL franchise rights moved to Louisville; first USL season 2015. Colours purple, gold and white. Honours as printed: USL Cup 2017, 2018 and 2026 (the page lists the 2026 USL Cup as a win and also the 2026 Postseason Cup as runners-up; the Sacramento page says Louisville lost the 2026 final on penalties); Players' Shield 2024, 2025; Eastern Conference playoffs 2017, 2018, 2019, 2022, 2026; lost the 2019 final to Real Monarchs. Ground Lynn Family Stadium (15,304; opened 2020; coordinates not printed). Only the first 100,000 of 153,361 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "charleston-battery",
+    "name": "Charleston Battery",
+    "founded": 1993,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charleston_Battery"
+    ],
+    "nicknames": [
+      {
+        "name": "Black and Yellow",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charleston_Battery"
+        ]
+      },
+      {
+        "name": "Battery",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charleston_Battery"
+        ]
+      },
+      {
+        "name": "Holy City FC",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charleston_Battery"
+        ]
+      }
+    ],
+    "notes": "R-371: Charleston metropolitan area, South Carolina (current stadium in Mount Pleasant); formed in 1993 (day and month not printed) by local enthusiasts led by Tony Bakker; began in the USISL (USL from 1995), joined the A-League in 1997, own stadium from 1999 (Blackbaud Stadium, later MUSC Health Stadium, used 1999-2019). Colours black and yellow. Honours as printed: USISL Pro 1996; A-League 2003; USL Second Division 2010; USL Championship 2012, runners-up 2023; U.S. Open Cup runners-up 2008. Ground Patriots Point Soccer Complex, Mount Pleasant (3,900 (5,000) as printed; opened to limited fans during 2020; coordinates not printed). Only the first 100,000 of 169,443 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "detroit-city-fc",
+    "name": "Detroit City FC",
+    "fullName": "Detroit City Football Club",
+    "founded": 2012,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Detroit_City_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "Le Rouge",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Detroit_City_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Detroit, Michigan; started in 2012 by five Detroit residents to promote the city; NPSL until 2019, NISA in 2020 and 2021, USL Championship from 2022. Honours as printed (list cut off): Midwest Championship 2017; NPSL Members Cup 2019; Rust Belt Derby 2013-2015. Dark red or maroon home kits. A new stadium, AlumniFi Field, is planned for 2028. Ground Keyworth Stadium in Hamtramck, Michigan (7,933; opening year not printed). Only the first 100,000 of 214,666 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "pittsburgh-riverhounds-sc",
+    "name": "Pittsburgh Riverhounds SC",
+    "fullName": "Pittsburgh Riverhounds Soccer Club",
+    "founded": 1998,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pittsburgh_Riverhounds_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Hounds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pittsburgh_Riverhounds_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Pittsburgh, Pennsylvania; an ownership group led by Paul Heasley was awarded a USISL A-League expansion franchise on 11 March 1998 and the team began play in 1999; first chosen name Riverdogs, changed to Riverhounds in December 1998 after a legal threat from the Charleston RiverDogs; financial problems led to a drop in 2004, a season out in 2007 and a Chapter 11 filing in 2014; majority owner Tuffy Shallenberger. Honours as printed: USL Championship 2025 (beat FC Tulsa on penalties); Players' Shield 2023; Eastern Conference regular season 2019, 2023; Atlantic Division 2004. Ground F.N.B. Stadium (5,000; opened April 2013 as Highmark Stadium; year of renaming not printed; coordinates not printed). Only the first 100,000 of 182,896 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "rhode-island-fc",
+    "name": "Rhode Island FC",
+    "fullName": "Rhode Island Football Club",
+    "founded": 2019,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhode_Island_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "RIFC",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rhode_Island_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Pawtucket, Rhode Island; announced 2 December 2019 as a planned USL Championship team for a new stadium in Pawtucket; first season 2024 at Bryant University's Beirne Stadium. Amber and bay blue. Honours as printed: Eastern Conference playoffs 2024; USL Championship runners-up 2024 (lost the final 3-0 to Colorado Springs Switchbacks); lost the 2025 Eastern Conference final to Pittsburgh Riverhounds. Ground Centreville Bank Stadium (10,500; opened 2025; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "indy-eleven",
+    "name": "Indy Eleven",
+    "founded": 2013,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indy_Eleven"
+    ],
+    "nicknames": [
+      {
+        "name": "The Boys in Blue",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Indy_Eleven"
+        ]
+      }
+    ],
+    "notes": "R-371: Indianapolis, Indiana; founded 16 January 2013 as an expansion team, debuted in the NASL in 2014 and moved to the USL in 2018. Honours as printed: NASL Spring Championship 2016; the women's team won the 2023 USL W League. MLS expansion bids unsuccessful; the planned Eleven Park stadium is in doubt. Red, white and blue. Ground IU Michael A. Carroll Track & Soccer Stadium (10,524, expanded to 12,111; opening year and coordinates not printed). Only the first 100,000 of 169,615 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "birmingham-legion-fc",
+    "name": "Birmingham Legion FC",
+    "founded": 2017,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Legion_FC"
+    ],
+    "notes": "R-371: Birmingham, Alabama; franchise granted in August 2017 (infobox date 9 August 2017; the body also says established in August 2013), name announced January 2018 in tribute to Legion Field; the page gives the former names Birmingham Hammers (until 2018) and Legion FC (from 10 March 2019) without further explanation; began play in 2019 with a 2-0 loss to Bethlehem Steel FC; in 2023 beat Charlotte FC 1-0 in the U.S. Open Cup, its first win over an MLS side, then lost the quarter-final to Inter Miami. Honours: none printed. Ground Protective Stadium (47,100; used from the 2022 season; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "loudoun-united-fc",
+    "name": "Loudoun United FC",
+    "fullName": "Loudoun United Football Club",
+    "founded": 2018,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loudoun_United_FC"
+    ],
+    "notes": "R-371: Leesburg, Virginia; founded 18 July 2018 as D.C. United's reserve team (replacing the Richmond Kickers as its USL affiliate), debuted in the USL Championship in 2019; sold to Attain Sports and Entertainment in 2023, ending its role as D.C. United's reserve side (D.C. United kept a minority stake) and so no longer a reserve record; merged with Virginia Revolution Soccer Club in 2025 and added a USL2 side and a USL W League side for 2026. Black, red and white. Honours: none printed. Ground Segra Field (5,000; construction completed August 2019; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "new-mexico-united",
+    "name": "New Mexico United",
+    "founded": 2018,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Mexico_United"
+    ],
+    "nicknames": [
+      {
+        "name": "The Black and Yellow",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Mexico_United"
+        ]
+      },
+      {
+        "name": "The Kings of Chaos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Mexico_United"
+        ]
+      },
+      {
+        "name": "Roadrunners",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/New_Mexico_United"
+        ]
+      }
+    ],
+    "notes": "R-371: Albuquerque, New Mexico; announced as a USL expansion team on 6 June 2018, began play in 2019, succeeding earlier local sides (New Mexico Chiles, Albuquerque Geckos, Albuquerque Sol; none given as a former name). Yellow and black. Led the league in attendance in 2019 and reached the 2019 U.S. Open Cup quarter-finals after beating two MLS clubs. Honours as printed: Western Conference regular season 2024 and 2026 (the page describes the 2026 season as in progress, so the 2026 entry may be premature). Ground Isotopes Park, also listed as Rio Grande Credit Union Field at Isotopes Park (13,500; opening year and coordinates not printed). Only the first 100,000 of 126,649 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "lexington-sc",
+    "name": "Lexington SC",
+    "fullName": "Lexington Sporting Club",
+    "founded": 2021,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lexington_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "Greens",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lexington_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Lexington, Kentucky; the USL granted Tower Hill Sports an expansion team on 5 October 2021 (tentative name Lexington Pro Soccer; year not printed); name, colours and crest revealed in March 2022; played in USL League One from 2023 and joined the USL Championship for 2025; women's teams in the USL Super League and USL W League. Green. Honours: none printed. Ground Lexington SC Stadium (7,500; opened September 2024; coordinates not printed). Only the first 100,000 of 158,083 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-tulsa",
+    "name": "FC Tulsa",
+    "founded": 2013,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tulsa"
+    ],
+    "nicknames": [
+      {
+        "name": "Scissortails",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Tulsa"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Tulsa Roughnecks FC",
+        "from": 2013,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Tulsa"
+        ]
+      },
+      {
+        "name": "FC Tulsa",
+        "from": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Tulsa"
+        ]
+      }
+    ],
+    "notes": "R-371: Tulsa, Oklahoma; founded 18 December 2013 by the Hubbard brothers as Tulsa Roughnecks FC, a nod to the original NASL team (a different club, staged as `tulsa-roughnecks`); bought by the Craft family in 2019 and renamed FC Tulsa for the 2020 season. Orange and navy blue. Honours as printed: USL Championship runners-up 2025 (lost the final to Pittsburgh); Western Conference regular season and playoffs 2025. Ground ONEOK Field (9,180 in the infobox, a 7,833-seat stadium in the text; opened 2010; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "phoenix-rising-fc",
+    "name": "Phoenix Rising FC",
+    "fullName": "Phoenix Rising Football Club",
+    "founded": 2014,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Arizona United SC",
+        "from": 2014,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+        ]
+      },
+      {
+        "name": "Phoenix Rising FC",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Phoenix, Arizona; founded 13 March 2014 as Arizona United SC, taking the place of a folded Phoenix team; rebranded Phoenix Rising FC in 2016. Colours red, black, white, gold and grey. Honours as printed: USL Championship 2023 (runners-up 2018, finalist 2020); Players' Shield 2019; Western Conference playoffs 2018, 2020, 2023 and regular season 2019, 2021. Ground Phoenix Rising Soccer Stadium (10,000; in use 2023 to date; opening year and coordinates not printed). Only the first 100,000 of 192,888 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "orange-county-sc",
+    "name": "Orange County SC",
+    "fullName": "Orange County Soccer Club",
+    "founded": 1998,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orange_County_SC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Orange County SC",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Orange_County_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Irvine, California; the infobox says founded 1998, the lead says 2010 and the history section says founded in 1998 but announced as a USL Pro expansion franchise on 7 December 2010 (so the date is uncertain); founded by Ali Mansouri as the Los Angeles Blues (end year of that name not printed), began play in 2011, Orange County Blues SC around 2014, Orange County SC from September 2016 after the sale to James Keston. Honours as printed: USL Championship 2021; Western Conference playoffs 2021 and regular season 2015, 2018; reached the playoffs in 2024 and 2025. Ground Championship Soccer Stadium (5,000; opening year and coordinates not printed). Only the first 100,000 of 189,157 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "oakland-roots-sc",
+    "name": "Oakland Roots SC",
+    "fullName": "Oakland Roots Sports Club",
+    "founded": 2018,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakland_Roots_SC"
+    ],
+    "notes": "R-371: Oakland, California; founded July 2018 by Edreece Arghandiwal and Benno Nagel (\"Oakland First, Always\"), began in the National Independent Soccer Association and joined the USL Championship in 2021. Black and white with silver trim. Honours as printed: NISA Western Conference 2020; USL Western Conference semi-finals in 2021 and 2022; finished 10th in the conference in 2026 without reaching the playoffs. Ground Harbor Bay Performance Center (8,000 as printed; opening year and coordinates not printed). Only the first 100,000 of 180,916 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "las-vegas-lights-fc",
+    "name": "Las Vegas Lights FC",
+    "fullName": "Las Vegas Lights Football Club",
+    "founded": 2017,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Las_Vegas_Lights_FC"
+    ],
+    "notes": "R-371: Las Vegas, Nevada; announced as a USL expansion team on 11 August 2017, began play in 2018 at Cashman Field; USL affiliate of Los Angeles FC from 2021 to 2023, then independent; sold in January 2024 to an investor group led by former MLB player Jose Bautista; announced in 2026 that the season would be its last at Cashman Field. Blue, yellow and pink. Honours: none printed. Ground Cashman Field (9,334; opening year and coordinates not printed). Only the first 100,000 of 119,171 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "monterey-bay-fc",
+    "name": "Monterey Bay FC",
+    "fullName": "Monterey Bay Football Club",
+    "founded": 2021,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monterey_Bay_FC"
+    ],
+    "notes": "R-371: Monterey County, California (stadium in Seaside); the club continues the USL Championship franchise of the former Fresno FC, relocated by its owner (infobox date 1 February 2021, the body says 21 February 2021); began play in 2022 and finished 11th or 12th in each of its first four seasons. Colours Crisp Blue, Kelp Blue, Dune Yellow and white; nickname-style names Union, Crisp and Kelp. Partnerships with C.F. Pachuca and FC Schalke 04; women's team Monterey Bay Sirens for 2026. Honours: none printed. Ground Cardinale Stadium (6,000; opened 7 May 2022; the former name Freeman Stadium, years not printed; coordinates not printed). Only the first 100,000 of 142,433 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "the-cong-viettel",
+    "name": "Thể Công–Viettel",
+    "fullName": "Câu lạc bộ bóng đá Thể Công – Viettel",
+    "founded": 1954,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Red Tornado",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "The Soldiers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Thể Công",
+        "from": 1954,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Trường Sĩ Quan Lục Quân",
+        "from": 1965,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Thể Công",
+        "from": 1970,
+        "to": 1975,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Quân Đội",
+        "from": 1976,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Thể Công",
+        "from": 1999,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Thể Công–Viettel",
+        "from": 2005,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Thể Công",
+        "from": 2007,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      },
+      {
+        "name": "Viettel",
+        "from": 2010,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Hanoi; founded 23 September 1954 as a military sports unit under the defence establishment; relegated in 2004 and rebranded under Viettel, which took over management in 2009 and sold its playing slots, leaving the club to be rebuilt from its academy; promoted back in 2018. Red traditional colour. Honours as printed: V.League 1 / A1 1981-82, 1982-83, 1987, 1990, 1998, 2020; V.League 2 2007, 2018; Vietnamese Super Cup 1999; North Vietnam Football Championship 1955, 1956, 1958, 1967, 1971-1975; Hồng Hà League 1976-1978. Ground Mỹ Đình Stadium (40,200; opening year and coordinates not printed). Different club from `cong-an-hanoi`. Only the first 100,000 of 137,185 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "ninh-binh-fc",
+    "name": "Ninh Bình",
+    "fullName": "Ninh Bình Football Club",
+    "founded": 2015,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninh_Binh_FC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Phù Đổng",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ninh_Binh_FC"
+        ]
+      },
+      {
+        "name": "Phù Đổng Ninh Bình",
+        "from": 2023,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ninh_Binh_FC"
+        ]
+      },
+      {
+        "name": "Ninh Bình",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ninh_Binh_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Ninh Bình; founded in Hanoi in 2015 as Phù Đổng, moved its base to Ninh Bình Stadium in 2023 and took the name Phù Đổng Ninh Bình during the 2023-24 season; backed by LPBank; renamed Ninh Bình in June 2025 (nickname Đội bóng Cố đô Hoa Lư). Honours as printed: V.League 2 2024-25 (unbeaten); Second Division 2018, 2020; Third Division 2016; V.League 1 third place 2025-26; Vietnamese Cup runners-up 2025-26. Ground Ninh Bình Stadium (25,000; opened 2003; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "hanoi-fc",
+    "name": "Hà Nội FC",
+    "fullName": "Hanoi Football Club",
+    "founded": 2006,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hanoi_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Purple",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hanoi_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "T&T Hà Nội",
+        "from": 2006,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hanoi_FC"
+        ]
+      },
+      {
+        "name": "Hà Nội T&T",
+        "from": 2010,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hanoi_FC"
+        ]
+      },
+      {
+        "name": "Hà Nội",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hanoi_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Hanoi; formed 18 June 2006 by T&T Group as T&T Hanoi, reached the top flight in 2009 after consecutive promotions; renamed Hà Nội in 2016 when T&T Group handed it to the people of Hanoi (Hà Nội T&T 2010-2016). Honours as printed: V.League 1 2010, 2013, 2016, 2018, 2019, 2022; Vietnamese Cup 2019, 2020, 2022; Vietnamese Super Cup 2010, 2018, 2019, 2020, 2022; 2019 AFC Cup inter-zone play-off final; AFC Champions League group stage 2023-24. Ground Hàng Đẫy Stadium (22,000; the rebuilt stadium officially opened 24 August 1958; coordinates not printed). Only the first 100,000 of 152,096 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "thep-xanh-nam-dinh",
+    "name": "Thép Xanh Nam Định",
+    "fullName": "Thép Xanh Nam Định",
+    "founded": 1965,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+    ],
+    "nameHistory": [
+      {
+        "name": "Thanh Niên Nam Hà",
+        "from": 1965,
+        "to": 1982,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Công Nghiệp Hà Nam Ninh",
+        "from": 1982,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Nam Hà",
+        "from": 1991,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Nam Định",
+        "from": 1997,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Sông Đà Nam Định",
+        "from": 2003,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Mikado Nam Định",
+        "from": 2006,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Đạm Phú Mĩ Nam Định",
+        "from": 2007,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Megastar Nam Định",
+        "from": 2009,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Mikado Nam Định",
+        "from": 2011,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Nam Định",
+        "from": 2013,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Dược Nam Hà Nam Định",
+        "from": 2019,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Nam Định",
+        "from": 2021,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      },
+      {
+        "name": "Thép Xanh Nam Định",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+        ]
+      }
+    ],
+    "notes": "R-371: Nam Định ward, Ninh Bình; founded 1965 as Thanh Niên Nam Hà and renamed many times (printed list in nameHistory); nicknames Dũng-Sỹ Thành Nam and Hào khí Đông-A; light blue in recent years. Honours as printed: V.League 1 1985, 2023-24, 2024-25 (runners-up 2000-01, 2004); V.League 2 2017; Second League 2014; Vietnamese Cup 2007; Vietnamese Super Cup 2024; round of 16 of the 2024-25 AFC Champions League Two under coach Vũ Hồng Việt; enters 2026-27 as the defending V.League 1 champion (the page text reads as printed). Ground Thiên Trường Stadium (30,000; 2003 inauguration ceremony per the bibliography; coordinates not printed). Only the first 100,000 of 105,956 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "song-lam-nghe-an",
+    "name": "Sông Lam Nghệ An",
+    "fullName": "Sông Lam Nghệ An Football Club",
+    "founded": 1979,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+    ],
+    "nicknames": [
+      {
+        "name": "The Yellows",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      },
+      {
+        "name": "Đội bóng xứ Nghệ",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Sông Lam Nghệ Tĩnh",
+        "from": 1979,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      },
+      {
+        "name": "Sông Lam Nghệ An",
+        "from": 1992,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      },
+      {
+        "name": "PJICO Sông Lam Nghệ An",
+        "from": 2004,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      },
+      {
+        "name": "Sông Lam Nghệ An Petroleum Finance",
+        "from": 2007,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+        ]
+      }
+    ],
+    "notes": "R-371: Vinh (Thành Vinh ward), Nghệ An; founded 28 February 1979; the page traces its roots to an amateur team formed in 1973 by the Nghe Tinh Provincial Military Command, transferred to provincial management in 1979; renamed in 1994 and a professional unit under the provincial sports department. Other nicknames: Đội bóng thành Vinh, Đội bóng quê Bác, Đội bóng sông Lam. Honours as printed: V.League 1 1999-2000, 2000-01, 2011; Vietnamese Cup 2001-02, 2010, 2017; Vietnamese Super Cup 2000, 2001, 2002, 2011; Dunhill Cup 1998. Ground Vinh Stadium (20,000; opening year and coordinates not printed). Only the first 100,000 of 109,063 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "hoang-anh-gia-lai",
+    "name": "Hoàng Anh Gia Lai",
+    "fullName": "Hoang Anh Gia Lai Football Club",
+    "founded": 1976,
+    "country": "vietnam",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Highlanders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+        ]
+      },
+      {
+        "name": "HAGL",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+        ]
+      },
+      {
+        "name": "Đội bóng Phố Núi",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "LPBank Hoàng Anh Gia Lai",
+        "from": 2023,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Pleiku, Gia Lai; the page gives 1976 (as Gia Lai-Kon Tum FC) and 1991 (as Gia Lai Football Team after the province split); semi-professional from 2001 under Hoang Anh Gia Lai Group; signing the Thai striker Kiatisuk Senamuang helped win promotion and the 2003 and 2004 titles; sponsor-linked name LPBank-Hoang Anh Gia Lai from 2 November 2023, reverted to Hoang Anh Gia Lai FC in 2024. Honours as printed: V.League 1 2003, 2004, 2021 (the 2021 entry is printed on the page; unverified); Vietnamese Super Cup 2003, 2004; BTV Cup 2018; Quang Trung Emperor's Cup 2022. Ground Pleiku Stadium (12,000; in operation from October 2010; coordinates not printed). Only the first 100,000 of 128,290 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "mumbai-city-fc",
+    "name": "Mumbai City FC",
+    "fullName": "Mumbai City Football Club",
+    "founded": 2014,
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mumbai_City_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Islanders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mumbai_City_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Mumbai, Maharashtra; founded 30 August 2014 as one of eight franchises of the first Indian Super League; seventh in its debut season; City Football Group took over (2020-21) and divested in December 2025, returning ownership to the founding owners. Royal blue at founding, sky blue since 2020. Honours as printed: ISL League Winners' Shield 2020-21, 2022-23; ISL Cup 2020-21 and 2024. Ground Mumbai Football Arena (7,000; opening year and coordinates not printed). Only the first 100,000 of 176,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "bengaluru-fc",
+    "name": "Bengaluru FC",
+    "fullName": "Bengaluru Football Club",
+    "founded": 2013,
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bengaluru_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bengaluru_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Bengaluru, Karnataka; launched by JSW Sports on 20 July 2013 after winning a direct-entry bid for the I-League, first league match September 2013 at Bangalore Football Stadium, at Sree Kanteerava Stadium from 2014-15. Blue. Honours as printed: I-League 2013-14, 2015-16; Indian Super League 2018-19; Federation Cup 2015, 2017; Super Cup 2018; Durand Cup 2022; 2016 AFC Cup final. Ground Sree Kanteerava Stadium (25,810 in the infobox, 24,000 in the body text; opening year and coordinates not printed). Only the first 100,000 of 224,956 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-goa",
+    "name": "FC Goa",
+    "fullName": "Football Club Goa",
+    "founded": 2014,
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Goa"
+    ],
+    "nicknames": [
+      {
+        "name": "The Gaurs",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Goa"
+        ]
+      }
+    ],
+    "notes": "R-371: Fatorda, Goa; founded 26 August 2014 as an original Indian Super League franchise, first coach Zico and first marquee signing Robert Pires; Sergio Lobera led it to the 2018-19 ISL final. Blue and orange. Honours as printed: Indian Super Cup 2019 and 2025; ISL League Winners' Shield 2019-20; Durand Cup 2021. Ground Fatorda Stadium (19,000 in the infobox, design capacity 20,000 in the stadium section; opened 1989; coordinates not printed). Only the first 100,000 of 205,258 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "kerala-blasters-fc",
+    "name": "Kerala Blasters FC",
+    "fullName": "Kerala Blasters Football Club",
+    "founded": 2014,
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kerala_Blasters_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "Manjappada",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kerala_Blasters_FC"
+        ]
+      },
+      {
+        "name": "The Tuskers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kerala_Blasters_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Kochi, Kerala; formed 27 May 2014 as a franchise of the first Indian Super League (the name honours Sachin Tendulkar's nickname), first match October 2014; supporters group Manjappada (Yellow Army). Yellow and blue. Honours: none printed; ISL final runners-up three times (2014, 2016, 2022); eighth in 2025-26; ownership passed to Al Fursan Sports Investment in September 2026 as printed. Ground Jawaharlal Nehru Stadium, Kochi (41,000; opening year and coordinates not printed). Only the first 100,000 of 241,270 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "jamshedpur-fc",
+    "name": "Jamshedpur FC",
+    "fullName": "Jamshedpur Football Club",
+    "founded": 2017,
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Men of Steel",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+        ]
+      },
+      {
+        "name": "The Red Miners",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+        ]
+      },
+      {
+        "name": "The Men of Fire",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+        ]
+      }
+    ],
+    "notes": "R-371: Jamshedpur, Jharkhand; Tata Steel won the bid for the franchise in June 2017 and the club was founded 12 June 2017, first coach Steve Coppell; League Winners' Shield 2021-22 under Owen Coyle, its first major trophy; Super Cup runners-up April 2025; in 2026 it withdrew from the Indian Super League over financial concerns and Tata Steel transferred its ownership and league licence to Churchill Brothers FC in August 2026 (as printed). Colours not stated. Ground JRD Tata Sports Complex (24,424 for ISL matches, 40,000 for other sports; 1991 original build; coordinates not printed). Only the first 100,000 of 113,118 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "enyimba-fc",
+    "name": "Enyimba",
+    "fullName": "Enyimba Football Club",
+    "founded": 1976,
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enyimba_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Peoples' Elephant",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Enyimba_F.C."
+        ]
+      },
+      {
+        "name": "The Aba Warriors",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Enyimba_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Aba, Abia State; founded November 1976 as a state-owned team under Imo State, ownership passing to the Abia State government after Abia was created in 1991; promoted in 1993. Honours as printed: Nigerian Premier League 2001, 2002, 2003, 2005, 2007, 2009-10, 2015, 2019, 2023 (nine); Nigerian FA Cup 2005, 2009, 2013, 2014; National Second Division 1993; Nigerian Super Cup 2001, 2003, 2010, 2013; CAF Champions League 2003 and 2004 (first Nigerian winner); CAF Super Cup 2004, 2005. Ground Enyimba International Stadium (16,000, marked citation needed; opening year and coordinates not printed). Only the first 100,000 of 127,303 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "rivers-united-fc",
+    "name": "Rivers United",
+    "fullName": "Rivers United Football Club",
+    "founded": 2016,
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rivers_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The Pride of Rivers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rivers_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Port Harcourt, Rivers State; created in 2016 when the Rivers State government merged Dolphins F.C. and Sharks F.C. (predecessors, not former names); in the top flight since its first season; first CAF Champions League in 2017. Honours as printed: Nigerian league champions 2021-22 (record 77 points); runners-up 2016, 2024-25, 2025-26; third 2022-23. Ground Adokiye Amiesimaka Stadium (38,000 in the infobox, 40,000 after the 2020 renovation in the body; moved there in 2020; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "plateau-united-fc",
+    "name": "Plateau United",
+    "fullName": "Plateau United Football Club of Jos",
+    "founded": 1975,
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plateau_United_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "The peace boys",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Plateau_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "JIB Strikers",
+        "from": 1975,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Plateau_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-371: Jos; founded 1975 as JIB Strikers FC and known by that name until 1991; lost the Nigeria Cup finals of 1993 and 1998 and won it in 1999; continental debut 2000; first league title in 2017 under coach Kennedy Boboye. Honours as printed: Nigerian league 2017; Nigerian FA Cup 1999; Unity Preseason Tournament 2021; Plateau state FA cup \"6\" with seven years listed (2019-2025). Ground New Jos Stadium (44,000 in the infobox; the ownership section says up to 60,000 supporters; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "erbil-sc",
+    "name": "Erbil SC",
+    "fullName": "Erbil Sports Club",
+    "founded": 1968,
+    "country": "iraq",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erbil_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Yellow Castle",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erbil_SC"
+        ]
+      },
+      {
+        "name": "The Mother Club",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erbil_SC"
+        ]
+      },
+      {
+        "name": "The Emperor",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erbil_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Erbil, Kurdistan Region; founded 3 November 1968; top flight from 1987-88; two AFC Cup finals; relegated in 2016-17 and back after 2017-18. Honours as printed: Iraq Stars League 2006-07, 2007-08, 2008-09, 2011-12; Iraqi Premier Division League (second tier) 1998-99; Kurdistan Premier League 2009-10, 2011-12, 2015-16. Ground Franso Hariri Stadium (25,000; opening year and coordinates not printed). Only the first 100,000 of 136,062 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "duhok-sc",
+    "name": "Duhok SC",
+    "fullName": "Duhok Sports Club",
+    "founded": 1970,
+    "country": "iraq",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duhok_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "Mountain Hawks",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Duhok_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Duhok, Kurdistan Region; founded 14 December 1970 when three local teams merged; paused in the mid-1970s and reached the Second Division by 1978. Yellow and blue. Honours as printed: Iraq Stars League 2009-10; Iraq FA Cup 2024-25; Iraqi Premier Division League (second tier) 1997-98; First Division (third tier) 1994-95; Kurdistan Premier League 2006-07; GFF Gulf Club Champions League 2024-25 (first Iraqi winner). Ground Duhok Stadium (22,800 in the infobox, 25,000 after reconstruction; opened 1992; coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "al-karkh-sc",
+    "name": "Al-Karkh SC",
+    "fullName": "Al-Karkh Educational Sports Club",
+    "founded": 1963,
+    "country": "iraq",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Karkh_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "Canary",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Karkh_SC"
+        ]
+      }
+    ],
+    "notes": "R-371: Baghdad (Karkh); founded 1963; took over the top-flight place and properties of Al-Rasheed when that club was dissolved in 1990. Honours as printed: Iraqi Premier Division League (second tier) 2012-13, 2017-18; Iraq FA Cup 2021-22; Iraqi Super Cup runners-up 2022; IFA Shield runners-up 1996; its basketball section (traced to Al-Mansour) won 13 Iraqi Basketball Premier League titles. Ground Sharar Haidar Stadium (5,150; opening year and coordinates not printed). Only the first 100,000 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
   }
 ]

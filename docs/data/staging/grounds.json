@@ -23739,5 +23739,665 @@
     "capacity": 54812,
     "ownedByClub": false,
     "opened": 1933
+  },
+  {
+    "id": "fadil-vokrri-stadium",
+    "name": "Fadil Vokrri Stadium",
+    "description": "Fadil Vokrri Stadium, Pristina, Kosovo; capacity 13,980 as printed on the FC Prishtina page. Home of Prishtina; Drita and Ballkani played their 2026-27 European home legs there.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Prishtina"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed; the 2026 qualifying match boxes print it as Fadil Vokrri Stadium, Pristina. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 13980
+  },
+  {
+    "id": "theranda-city-stadium",
+    "name": "Theranda City Stadium",
+    "description": "Theranda City Stadium, Suhareka, Kosovo; home of Ballkani.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ballkani"
+    ],
+    "notes": "R-368: Capacity printed as 3,000 in the infobox and 1,500 in the body text, so none is staged; opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "liman-gegaj-stadium",
+    "name": "Liman Gegaj Stadium",
+    "description": "Liman Gegaj Stadium, Malisheva, Kosovo; capacity 1,800; home of Malisheva.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Malisheva"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed. The 2026 European home legs of Malisheva were printed at the Fadil Vokrri Stadium, Pristina (Hajvalia). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1800
+  },
+  {
+    "id": "spaeri-stadium",
+    "name": "Spaeri Stadium",
+    "description": "Spaeri Stadium, in an eastern suburb of Tbilisi, Georgia; capacity 2,500; opened September 2018; home of Spaeri.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Spaeri"
+    ],
+    "notes": "R-368: Coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500,
+    "opened": 2018
+  },
+  {
+    "id": "esplanades-stadions-daugavpils",
+    "name": "Esplanādes stadions",
+    "description": "Esplanādes stadions, Daugavpils, Latvia; home of BFC Daugavpils.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Daugavpils"
+    ],
+    "notes": "R-368: Capacity printed as 700 on the club page and 575 on the 2025 Latvian Higher League page, so none is staged; opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stade-john-grun",
+    "name": "Stade John Grün",
+    "description": "Stade John Grün, Mondorf-les-Bains, Luxembourg; capacity 3,600; home of US Mondorf-les-Bains.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Mondorf-les-Bains"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3600
+  },
+  {
+    "id": "atco-field",
+    "name": "ATCO Field",
+    "description": "ATCO Field, Calgary; home of Cavalry FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cavalry_FC"
+    ],
+    "notes": "R-371: Calgary, Alberta; capacity 6,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 6000
+  },
+  {
+    "id": "hamilton-stadium",
+    "name": "Hamilton Stadium",
+    "description": "Hamilton Stadium (opened 2014 as Tim Hortons Field), Hamilton, Ontario; home of Forge FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forge_FC"
+    ],
+    "notes": "R-371: Hamilton, Ontario; capacity 23,218 and opening year 2014 (as Tim Hortons Field) as printed on the club page; year of renaming and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 23218,
+    "opened": 2014
+  },
+  {
+    "id": "heart-health-park",
+    "name": "Heart Health Park",
+    "description": "Heart Health Park, Sacramento (Bonney Field, then Papa Murphy's Park); home of Sacramento Republic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sacramento_Republic_FC"
+    ],
+    "notes": "R-371: Sacramento, California; capacity 11,569 as printed; the page says Bonney Field was inaugurated 20 June 2014, renamed Papa Murphy's Park in March 2017 and Heart Health Park after a naming-rights deal of 5 May 2021; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 11569,
+    "opened": 2014
+  },
+  {
+    "id": "energizer-park",
+    "name": "Energizer Park",
+    "description": "Energizer Park, St. Louis, Missouri; home of St. Louis City SC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Louis_City_SC"
+    ],
+    "notes": "R-371: St. Louis, Missouri; capacity 22,423 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 22423
+  },
+  {
+    "id": "chang-arena",
+    "name": "Chang Arena",
+    "description": "Chang Arena, Buriram; home of Buriram United. Coordinates as printed: 14.965952 N, 103.094555 E.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+    ],
+    "notes": "R-371: Buriram, Thailand; capacity 32,600 and opening year 2011 as printed on the club page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 32600,
+    "opened": 2011
+  },
+  {
+    "id": "incheon-football-stadium",
+    "name": "Incheon Football Stadium",
+    "description": "Incheon Football Stadium, Incheon; home of Incheon United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Incheon_United_FC"
+    ],
+    "notes": "R-371: Incheon, South Korea; capacity 20,891 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20891
+  },
+  {
+    "id": "anyang-sports-complex",
+    "name": "Anyang Sports Complex",
+    "description": "Anyang Sports Complex, Anyang, Gyeonggi; home of FC Anyang.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Anyang"
+    ],
+    "notes": "R-371: Anyang, Gyeonggi; capacity 17,143 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 17143
+  },
+  {
+    "id": "bucheon-stadium",
+    "name": "Bucheon Stadium",
+    "description": "Bucheon Stadium, Bucheon; home of Bucheon FC 1995.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bucheon_FC_1995"
+    ],
+    "notes": "R-371: Bucheon, South Korea; capacity 34,456 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 34456
+  },
+  {
+    "id": "phoenix-hill-football-stadium",
+    "name": "Phoenix Hill Football Stadium",
+    "description": "Phoenix Hill Football Stadium, Chengdu; home of Chengdu Rongcheng.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chengdu_Rongcheng_F.C."
+    ],
+    "notes": "R-371: Chengdu, Sichuan; capacity 50,695 as printed on the club page; the club moved in in December 2022; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 50695
+  },
+  {
+    "id": "yuxi-plateau-sports-center-stadium",
+    "name": "Yuxi Plateau Sports Center Stadium",
+    "description": "Yuxi Plateau Sports Center Stadium, Yuxi, Yunnan; home of Yunnan Yukun.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+    ],
+    "notes": "R-371: Yuxi, Yunnan; capacity 30,300 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 30300
+  },
+  {
+    "id": "qingdao-west-coast-university-city-sports-center",
+    "name": "Qingdao West Coast University City Sports Center",
+    "description": "Qingdao West Coast University City Sports Center, Qingdao; home of Qingdao West Coast.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+    ],
+    "notes": "R-371: Qingdao, Shandong; capacity 20,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20000
+  },
+  {
+    "id": "longxing-football-stadium",
+    "name": "Longxing Football Stadium",
+    "description": "Longxing Football Stadium, Chongqing; home of Chongqing Tonglianglong.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chongqing_Tonglianglong_F.C."
+    ],
+    "notes": "R-371: Chongqing; capacity 60,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 60000
+  },
+  {
+    "id": "shenzhen-sports-center-stadium",
+    "name": "Shenzhen Sports Center Stadium",
+    "description": "Shenzhen Sports Center Stadium, Shenzhen; home of Shenzhen Peng City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shenzhen_Peng_City_F.C."
+    ],
+    "notes": "R-371: Shenzhen, Guangdong; capacity 45,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 45000
+  },
+  {
+    "id": "hanghai-stadium",
+    "name": "Hanghai Stadium",
+    "description": "Hanghai Stadium, Zhengzhou, Henan; home of Henan FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henan_F.C."
+    ],
+    "notes": "R-371: Zhengzhou, Henan; capacity 29,860 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 29860
+  },
+  {
+    "id": "qingdao-youth-football-stadium",
+    "name": "Qingdao Youth Football Stadium",
+    "description": "Qingdao Youth Football Stadium, Qingdao; home of Qingdao Hainiu.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+    ],
+    "notes": "R-371: Qingdao, Shandong; capacity 50,000 and opening year 2023 as printed on the club page; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 50000,
+    "opened": 2023
+  },
+  {
+    "id": "hang-day-stadium",
+    "name": "Hàng Đẫy Stadium",
+    "description": "Hàng Đẫy Stadium, Hanoi (called Septo Field until 1958); home of Công An Hà Nội.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+    ],
+    "notes": "R-371: Hanoi; capacity 22,500 as printed on the club page; the page says Septo Field was renamed Hàng Đẫy Stadium in 1958; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 22500
+  },
+  {
+    "id": "willoughby-stadium",
+    "name": "Willoughby Stadium",
+    "description": "Willoughby Stadium at the Langley Events Centre, Langley, British Columbia; home of Vancouver FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vancouver_FC"
+    ],
+    "notes": "R-371: Langley, British Columbia; capacity 6,042 in the infobox and 6,137 in the body text for the initial configuration; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 6042
+  },
+  {
+    "id": "york-lions-stadium",
+    "name": "York Lions Stadium",
+    "description": "York Lions Stadium, Toronto, Ontario; home of Inter Toronto FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+    ],
+    "notes": "R-371: Toronto, Ontario; capacity 4,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 4000
+  },
+  {
+    "id": "wanderers-grounds",
+    "name": "Wanderers Grounds",
+    "description": "Wanderers Grounds, Halifax, Nova Scotia; home of HFX Wanderers.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HFX_Wanderers_FC"
+    ],
+    "notes": "R-371: Halifax, Nova Scotia; capacity 7,500 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 7500
+  },
+  {
+    "id": "starlight-stadium",
+    "name": "Starlight Stadium",
+    "description": "Starlight Stadium, Langford, Greater Victoria; home of Pacific FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pacific_FC"
+    ],
+    "notes": "R-371: Greater Victoria, British Columbia; capacity 6,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 6000
+  },
+  {
+    "id": "stade-boreale",
+    "name": "Stade Boréale",
+    "description": "Stade Boréale, Laval, Quebec; home of FC Supra du Québec.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Supra_du_Qu%C3%A9bec"
+    ],
+    "notes": "R-371: Laval, Quebec; capacity 5,581 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5581
+  },
+  {
+    "id": "true-bg-stadium",
+    "name": "True BG Stadium",
+    "description": "True BG Stadium, Pathum Thani province; home of BG Pathum United and, as printed on its page, Bangkok United. Coordinates as printed on the Bangkok United page: 14 00 02 N, 100 40 45 E.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+    ],
+    "notes": "R-371: Pathum Thani province; capacity 14,814 on the BG Pathum United page and 15,114 on the Bangkok United page; opening year not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 14814
+  },
+  {
+    "id": "singha-chiangrai-stadium",
+    "name": "Singha Chiangrai Stadium",
+    "description": "Singha Chiangrai Stadium, Chiang Rai; home of Chiangrai United since 2012.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+    ],
+    "notes": "R-371: Chiang Rai; capacity approximately 12,000 as printed; the club has played there since 2012; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 12000
+  },
+  {
+    "id": "chonburi-stadium",
+    "name": "Chonburi Stadium",
+    "description": "Chonburi Stadium, Mueang Chonburi; home of Chonburi. Coordinates as printed: 13 20 11 N, 100 57 23 E.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chonburi_F.C."
+    ],
+    "notes": "R-371: Mueang Chonburi, Chonburi province; capacity 8,680 (the body text says 8,000); opening year 2011 as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 8680,
+    "opened": 2011
+  },
+  {
+    "id": "ratchaburi-stadium",
+    "name": "Ratchaburi Stadium",
+    "description": "Ratchaburi Stadium, Ratchaburi; home of Ratchaburi. Coordinates as printed: 13 31 18 N, 99 46 11 E.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+    ],
+    "notes": "R-371: Ratchaburi; capacity 13,000 (infobox; the history section gives 10,000 seats); opening year 2016 as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 13000,
+    "opened": 2016
+  },
+  {
+    "id": "thunderdome-stadium",
+    "name": "Thunderdome Stadium",
+    "description": "Thunderdome Stadium, Muang Thong Thani, Pak Kret; home of Muangthong United. Coordinates as printed: 13 55 05 N, 100 32 51 E.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+    ],
+    "notes": "R-371: Pak Kret, Nonthaburi; capacity 15,000 and year 2007 as printed (the year is the club's move there). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 15000,
+    "opened": 2007
+  },
+  {
+    "id": "lynn-family-stadium",
+    "name": "Lynn Family Stadium",
+    "description": "Lynn Family Stadium, Louisville, Kentucky; home of Louisville City FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louisville_City_FC"
+    ],
+    "notes": "R-371: Louisville, Kentucky; capacity 15,304 and opening year 2020 as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 15304,
+    "opened": 2020
+  },
+  {
+    "id": "patriots-point-soccer-complex",
+    "name": "Patriots Point Soccer Complex",
+    "description": "Patriots Point Soccer Complex, Mount Pleasant, South Carolina; home of the Charleston Battery.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charleston_Battery"
+    ],
+    "notes": "R-371: Mount Pleasant, South Carolina; capacity printed as 3,900 (5,000); the article says it opened to limited fans in the 2020 season; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 3900
+  },
+  {
+    "id": "keyworth-stadium",
+    "name": "Keyworth Stadium",
+    "description": "Keyworth Stadium, Hamtramck, Michigan; home of Detroit City FC. Coordinates as printed on the club page map link: 42.39222, -83.04889.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Detroit_City_FC"
+    ],
+    "notes": "R-371: Hamtramck, Michigan; capacity 7,933 as printed; opening year not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 7933
+  },
+  {
+    "id": "fnb-stadium-pittsburgh",
+    "name": "F.N.B. Stadium",
+    "description": "F.N.B. Stadium (opened 2013 as Highmark Stadium), Pittsburgh; home of Pittsburgh Riverhounds SC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pittsburgh_Riverhounds_SC"
+    ],
+    "notes": "R-371: Pittsburgh, Pennsylvania; capacity 5,000 and opening year 2013 (as Highmark Stadium) as printed; year of renaming and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5000,
+    "opened": 2013
+  },
+  {
+    "id": "centreville-bank-stadium",
+    "name": "Centreville Bank Stadium",
+    "description": "Centreville Bank Stadium, Pawtucket, Rhode Island; home of Rhode Island FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhode_Island_FC"
+    ],
+    "notes": "R-371: Pawtucket, Rhode Island; capacity 10,500 and opening year 2025 as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10500,
+    "opened": 2025
+  },
+  {
+    "id": "iu-michael-a-carroll-track-and-soccer-stadium",
+    "name": "IU Michael A. Carroll Track & Soccer Stadium",
+    "description": "IU Michael A. Carroll Track & Soccer Stadium, Indianapolis; home of Indy Eleven.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indy_Eleven"
+    ],
+    "notes": "R-371: Indianapolis, Indiana; capacity 10,524 (expanded to 12,111) as printed; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10524
+  },
+  {
+    "id": "protective-stadium",
+    "name": "Protective Stadium",
+    "description": "Protective Stadium, Birmingham, Alabama; home of Birmingham Legion FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Legion_FC"
+    ],
+    "notes": "R-371: Birmingham, Alabama; capacity 47,100 as printed; the page says the club began using it for its 2022 season (the year is not stated as the opening year); coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 47100,
+    "opened": 2022
+  },
+  {
+    "id": "segra-field",
+    "name": "Segra Field",
+    "description": "Segra Field, Leesburg, Virginia; home of Loudoun United FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loudoun_United_FC"
+    ],
+    "notes": "R-371: Leesburg, Virginia; capacity 5,000 as printed; construction completed August 2019; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5000,
+    "opened": 2019
+  },
+  {
+    "id": "isotopes-park",
+    "name": "Isotopes Park",
+    "description": "Isotopes Park (also listed as Rio Grande Credit Union Field at Isotopes Park), Albuquerque; home of New Mexico United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Mexico_United"
+    ],
+    "notes": "R-371: Albuquerque, New Mexico; capacity 13,500 as printed; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 13500
+  },
+  {
+    "id": "lexington-sc-stadium",
+    "name": "Lexington SC Stadium",
+    "description": "Lexington SC Stadium, Lexington, Kentucky; home of Lexington SC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lexington_SC"
+    ],
+    "notes": "R-371: Lexington, Kentucky; capacity 7,500 and opening year 2024 (September) as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 7500,
+    "opened": 2024
+  },
+  {
+    "id": "oneok-field",
+    "name": "ONEOK Field",
+    "description": "ONEOK Field, Tulsa, Oklahoma; home of FC Tulsa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tulsa"
+    ],
+    "notes": "R-371: Tulsa, Oklahoma; capacity 9,180 in the infobox (the text describes a 7,833-seat stadium); opening year 2010 as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 9180,
+    "opened": 2010
+  },
+  {
+    "id": "phoenix-rising-soccer-stadium",
+    "name": "Phoenix Rising Soccer Stadium",
+    "description": "Phoenix Rising Soccer Stadium, Phoenix, Arizona; home of Phoenix Rising FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+    ],
+    "notes": "R-371: Phoenix, Arizona; capacity 10,000 as printed; the article lists 2023 to the present as the years the club has used it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000
+  },
+  {
+    "id": "championship-soccer-stadium",
+    "name": "Championship Soccer Stadium",
+    "description": "Championship Soccer Stadium, Irvine, California; home of Orange County SC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orange_County_SC"
+    ],
+    "notes": "R-371: Irvine, California; capacity 5,000 as printed; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5000
+  },
+  {
+    "id": "harbor-bay-performance-center",
+    "name": "Harbor Bay Performance Center",
+    "description": "Harbor Bay Performance Center, home ground named for Oakland Roots SC on its club page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakland_Roots_SC"
+    ],
+    "notes": "R-371: Capacity 8,000 as printed on the club page; city, opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 8000
+  },
+  {
+    "id": "cashman-field",
+    "name": "Cashman Field",
+    "description": "Cashman Field, Downtown Las Vegas, a former baseball venue; home of Las Vegas Lights FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Las_Vegas_Lights_FC"
+    ],
+    "notes": "R-371: Las Vegas, Nevada; capacity 9,334 as printed; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 9334
+  },
+  {
+    "id": "cardinale-stadium",
+    "name": "Cardinale Stadium",
+    "description": "Cardinale Stadium (formerly Freeman Stadium), Seaside, California; home of Monterey Bay FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monterey_Bay_FC"
+    ],
+    "notes": "R-371: Seaside, California; capacity 6,000 as printed; opened 7 May 2022 per the page; former name Freeman Stadium (years not printed); coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 6000,
+    "opened": 2022
+  },
+  {
+    "id": "my-dinh-stadium",
+    "name": "Mỹ Đình Stadium",
+    "description": "Mỹ Đình Stadium, Hanoi; home of Thể Công–Viettel.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Cong-Viettel_FC"
+    ],
+    "notes": "R-371: Hanoi; capacity 40,200 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 40200
+  },
+  {
+    "id": "ninh-binh-stadium",
+    "name": "Ninh Bình Stadium",
+    "description": "Ninh Bình Stadium, Ninh Bình; home of Ninh Bình FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninh_Binh_FC"
+    ],
+    "notes": "R-371: Ninh Bình; capacity 25,000 and opening year 2003 as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 25000,
+    "opened": 2003
+  },
+  {
+    "id": "thien-truong-stadium",
+    "name": "Thiên Trường Stadium",
+    "description": "Thiên Trường Stadium, Nam Định; home of Thép Xanh Nam Định.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thep_Xanh_Nam_Dinh"
+    ],
+    "notes": "R-371: Nam Định; capacity 30,000 as printed; 2003 inauguration ceremony per a bibliography entry; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 30000,
+    "opened": 2003
+  },
+  {
+    "id": "vinh-stadium",
+    "name": "Vinh Stadium",
+    "description": "Vinh Stadium, Vinh, Nghệ An; home of Sông Lam Nghệ An.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Song_Lam_Nghe_An"
+    ],
+    "notes": "R-371: Vinh, Nghệ An; capacity 20,000 as printed; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20000
+  },
+  {
+    "id": "pleiku-stadium",
+    "name": "Pleiku Stadium",
+    "description": "Pleiku Stadium, Pleiku, Gia Lai; home of Hoàng Anh Gia Lai.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hoang_Anh_Gia_Lai_FC"
+    ],
+    "notes": "R-371: Pleiku, Gia Lai; capacity 12,000 and in operation from October 2010 as printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 12000,
+    "opened": 2010
+  },
+  {
+    "id": "mumbai-football-arena",
+    "name": "Mumbai Football Arena",
+    "description": "Mumbai Football Arena, Mumbai, Maharashtra.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mumbai_City_FC"
+    ],
+    "notes": "R-371: Mumbai, Maharashtra; capacity 7,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 7000
+  },
+  {
+    "id": "sree-kanteerava-stadium",
+    "name": "Sree Kanteerava Stadium",
+    "description": "Sree Kanteerava Stadium, Bengaluru, Karnataka.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bengaluru_FC"
+    ],
+    "notes": "R-371: Bengaluru, Karnataka; capacity 25,810 as printed on the club page; opening year and coordinates not printed. The body text cites 24,000 when the club moved there in 2014-15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 25810
+  },
+  {
+    "id": "fatorda-stadium",
+    "name": "Fatorda Stadium",
+    "description": "Fatorda Stadium, Fatorda, Goa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Goa"
+    ],
+    "notes": "R-371: Fatorda, Goa; capacity 19,000 as printed on the club page and opening year 1989;  coordinates not printed. The stadium section gives a design capacity of 20,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 19000,
+    "opened": 1989
+  },
+  {
+    "id": "jawaharlal-nehru-stadium-kochi",
+    "name": "Jawaharlal Nehru Stadium (Kochi)",
+    "description": "Jawaharlal Nehru Stadium (Kochi), Kochi, Kerala.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kerala_Blasters_FC"
+    ],
+    "notes": "R-371: Kochi, Kerala; capacity 41,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 41000
+  },
+  {
+    "id": "jrd-tata-sports-complex",
+    "name": "JRD Tata Sports Complex",
+    "description": "JRD Tata Sports Complex, Jamshedpur, Jharkhand.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+    ],
+    "notes": "R-371: Jamshedpur, Jharkhand; capacity 24,424 as printed on the club page and opening year 1991;  coordinates not printed. The page gives 40,000 for other sports. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 24424,
+    "opened": 1991
+  },
+  {
+    "id": "enyimba-international-stadium",
+    "name": "Enyimba International Stadium",
+    "description": "Enyimba International Stadium, Aba, Abia State.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enyimba_F.C."
+    ],
+    "notes": "R-371: Aba, Abia State; capacity 16,000 as printed on the club page; opening year and coordinates not printed. The page marks the figure citation needed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 16000
+  },
+  {
+    "id": "adokiye-amiesimaka-stadium",
+    "name": "Adokiye Amiesimaka Stadium",
+    "description": "Adokiye Amiesimaka Stadium, Port Harcourt, Rivers State.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rivers_United_F.C."
+    ],
+    "notes": "R-371: Port Harcourt, Rivers State; capacity 38,000 as printed on the club page; opening year and coordinates not printed. The body text says 40,000 after the 2020 renovation; the club moved there in 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 38000
+  },
+  {
+    "id": "new-jos-stadium",
+    "name": "New Jos Stadium",
+    "description": "New Jos Stadium, Jos.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plateau_United_F.C."
+    ],
+    "notes": "R-371: Jos; capacity 44,000 as printed on the club page; opening year and coordinates not printed. The ownership section says up to 60,000 supporters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 44000
+  },
+  {
+    "id": "franso-hariri-stadium",
+    "name": "Franso Hariri Stadium",
+    "description": "Franso Hariri Stadium, Erbil, Kurdistan Region.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erbil_SC"
+    ],
+    "notes": "R-371: Erbil, Kurdistan Region; capacity 25,000 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 25000
+  },
+  {
+    "id": "duhok-stadium",
+    "name": "Duhok Stadium",
+    "description": "Duhok Stadium, Duhok, Kurdistan Region.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duhok_SC"
+    ],
+    "notes": "R-371: Duhok, Kurdistan Region; capacity 22,800 as printed on the club page and opening year 1992;  coordinates not printed. The stadium section gives 25,000 after reconstruction. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 22800,
+    "opened": 1992
+  },
+  {
+    "id": "sharar-haidar-stadium",
+    "name": "Sharar Haidar Stadium",
+    "description": "Sharar Haidar Stadium, Baghdad.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Karkh_SC"
+    ],
+    "notes": "R-371: Baghdad; capacity 5,150 as printed on the club page; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5150
   }
 ]
