@@ -109,8 +109,8 @@ public final class InstantMatchEngine implements MatchEngine {
      * {@link IntervalHook} is called once in between with the {@link HalfTime} state.
      */
     public Halves playHalves(MatchFixture fixture, RandomSource random) {
-        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries());
-        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries());
+        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries(), fixture.kickOff());
+        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries(), fixture.kickOff());
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
@@ -203,7 +203,7 @@ public final class InstantMatchEngine implements MatchEngine {
         final double spirits;
         double form = 1.0;
 
-        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries) {
+        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff) {
             this.sheet = sheet;
             this.club = club;
             this.injuries = injuries;
@@ -211,7 +211,10 @@ public final class InstantMatchEngine implements MatchEngine {
             List<Player> onField = onField(sheet, club);
             this.men = onField.size();
             // G-09: the eleven's condition (training, matches) moves the side a little; no draw
-            this.condition = Training.sideFactor(onField, TrainingRules.of(DatabaseLoader.getInstance()));
+            // TR-3a: ... and so do his fatigue and his rust (a tired side, or one short of work)
+            this.condition = Training.sideFactor(onField, TrainingRules.of(DatabaseLoader.getInstance()))
+                    * com.rndmodgames.futtoboru.engine.training.Fatigue.sideFactor(onField,
+                            kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
         }

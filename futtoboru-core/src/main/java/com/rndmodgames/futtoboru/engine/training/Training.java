@@ -163,7 +163,8 @@ public final class Training {
         if (rules.template(CUP_WEEK) != null && nextCupTie(club, day, (int) rules.value("week-window-days")) != null) {
             return CUP_WEEK;
         }
-        if (rules.template(RECOVERY) != null && meanCondition(club, rules) < rules.value("condition-pivot")) {
+        if (rules.template(RECOVERY) != null && (meanCondition(club, rules) < rules.value("condition-pivot")
+                || Fatigue.mean(club) >= Fatigue.AI_RECOVER)) { // TR-3a: worn men are rested like jaded ones
             return RECOVERY;
         }
         return ERA_WEEK;
@@ -324,6 +325,15 @@ public final class Training {
      *         out): the session's (or the week away's) attributes, the intensity's share x the trainer's scale
      */
     public static TrainingDrift driftFor(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules) {
+        return driftFor(game, club, p, day, rules, Fatigue.Ground.FINE);
+    }
+
+    /**
+     * TR-3a: as {@link #driftFor(SaveGame, Club, Player, LocalDate, TrainingRules)} on a ground: frost cancels ball work
+     * (no drift) and softens a run's trained share ({@link Fatigue#FROST_RUN_GAIN}); not on a week away.
+     */
+    public static TrainingDrift driftFor(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules,
+            Fatigue.Ground ground) {
         if (p == null || !Availability.isAvailable(p)) {
             return null;
         }
@@ -357,9 +367,14 @@ public final class Training {
             return null;
         }
         String group = physical.isEmpty() ? TrainingRules.TECHNICAL : TrainingRules.PHYSICAL;
+        boolean frost = away == null && ground == Fatigue.Ground.FROST;
+        if (frost && TrainingRules.TECHNICAL.equals(group)) {
+            return null; // TR-3a: the ball work is off on a frozen ground
+        }
         TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
         double methods = TrainingRules.TECHNICAL.equals(group) ? fx.technicalDrift() : fx.physicalDrift();
-        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules) * methods);
+        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules) * methods
+                * (frost ? Fatigue.FROST_RUN_GAIN : 1.0));
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
     }
@@ -420,6 +435,8 @@ public final class Training {
         }
         if (cur != null) {
             cur.setCondition((float) meanCondition(club, rules));
+            cur.setFatigue((float) Fatigue.mean(club));
+            cur.setEdge((float) Fatigue.meanEdge(club, today.toLocalDate()));
             TrainingWeekReport before = t.getReports().isEmpty() ? null
                     : t.getReports().get(t.getReports().size() - 1);
             t.getReports().add(cur);
@@ -449,6 +466,11 @@ public final class Training {
         double decay = rules.value("condition-decay");
         TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
 
+        Fatigue.Ground ground = week == null ? Fatigue.groundOn(root, club, day) : Fatigue.Ground.FINE;
+        boolean physicalWork = activity != null && TrainingRules.PHYSICAL.equals(activity.group());
+        boolean cancelled = ground == Fatigue.Ground.FROST && activity != null
+                && TrainingRules.TECHNICAL.equals(activity.group()); // TR-3a: no ball work on a frozen ground
+        double strain = 0; // TR-3a: the day's fatigue strain per man (intensity x work x ground); 0 = a day off
         double drain = 0; // points a session costs a man (condition-session-drain x the intensity's strain)
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
         double flat = 0;
@@ -460,6 +482,10 @@ public final class Training {
             chance = week.injury() / span;
             report.addSession();
             report.setSpecial(away.getWeek());
+            strain = -rules.intensity(week.intensity()).injury(); // negative: a day away (TR-3a)
+        } else if (cancelled) {
+            report.addRest();
+            report.addFrostDay();
         } else if (activity != null) {
             TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
             boolean rest = TrainingRules.REST.equals(activity.group());
@@ -470,6 +496,18 @@ public final class Training {
             chance = rest ? 0 : activity.injury() * in.injury() * (technical ? fx.technicalInjury()
                     : fx.physicalInjury());
             drain = rest ? 0 : rules.value("condition-session-drain") * in.injury();
+            if (!rest) {
+                strain = in.injury() * ("sprints".equals(activity.id()) ? Fatigue.SPRINT_LOAD : 1.0);
+                if (physicalWork && ground == Fatigue.Ground.FROST) { // runs soften on hard ground
+                    gain *= Fatigue.FROST_RUN_GAIN;
+                    drain *= Fatigue.FROST_RUN_STRAIN;
+                    strain *= Fatigue.FROST_RUN_STRAIN;
+                    report.addFrostDay();
+                } else if (physicalWork && ground == Fatigue.Ground.HEAVY) { // a heavy ground makes running harder
+                    strain *= 1 + Fatigue.HEAVY_EXTRA;
+                    report.addHeavyDay();
+                }
+            }
             if (rest) {
                 report.addRest();
             } else {
@@ -498,6 +536,13 @@ public final class Training {
                 TrainingMethods.applyAway(game, club, p, day, rules); // sharpness and spirits of the change of air
             }
             setCondition(p, c);
+            if (fit && strain < 0) {
+                Fatigue.awayDay(p, day, -strain);
+            } else if (fit && strain > 0) {
+                Fatigue.trainingDay(p, day, strain);
+            } else {
+                Fatigue.restDay(p, day);
+            }
             TrainingMethods.applyDay(fx, p, day);
             if (fit && rng != null && rng.nextDouble() < chance) {
                 int lo = (int) rules.value("injury-min-days");
@@ -585,6 +630,7 @@ public final class Training {
             if (p != null) {
                 double factor = day != null ? MatchFitness.matchCostFactor(p, day) : 1.0;
                 setCondition(p, conditionOf(p, rules) - rules.value("condition-match") * factor);
+                Fatigue.afterMatch(club, p, day);
                 MatchFitness.played(p, day);
             }
         }
@@ -790,6 +836,16 @@ public final class Training {
         if (!men.isEmpty() && conditionOf(men.get(men.size() - 1), rules) >= 85) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_sharp", nameOf(men.get(men.size() - 1))));
         }
+        String fatigueLine = fatigueLine(report);
+        if (fatigueLine != null) {
+            out.append(' ').append(fatigueLine);
+        }
+        if (report.getFrostDays() > 0) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_frost"));
+        }
+        if (report.getHeavyDays() > 0) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_heavy"));
+        }
         Player lowSpirits = SpiritsWords.lowest(men);
         Player highSpirits = SpiritsWords.highest(men);
         if (lowSpirits != null && Spirits.of(lowSpirits) < Spirits.of(highSpirits)) {
@@ -819,6 +875,28 @@ public final class Training {
             out.append(' ').append(word);
         }
         return out.toString();
+    }
+
+    /**
+     * TR-3a: what the week's work leaves for Saturday, in words (never a number): a hard week the side will feel, men
+     * fresh but rusty from too little work, or fresh and sharp; null when the report has no fatigue (an older save) or
+     * the week was in between.
+     */
+    public static String fatigueLine(TrainingWeekReport report) {
+        if (report == null || report.getFatigue() == null) {
+            return null;
+        }
+        double f = report.getFatigue();
+        if (f >= Fatigue.CUTS[2]) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_hard");
+        }
+        if (f < Fatigue.CUTS[0]) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_rusty");
+        }
+        if (f < Fatigue.CUTS[1] && (report.getEdge() == null || report.getEdge() >= 90)) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_fresh");
+        }
+        return null;
     }
 
     /**

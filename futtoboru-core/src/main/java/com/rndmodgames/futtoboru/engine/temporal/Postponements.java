@@ -106,6 +106,24 @@ public final class Postponements {
         if (root == null || date == null || ground == null) {
             return null;
         }
+        Ground g = groundOn(root, date, ground);
+        CallOff c = verdict(g.weather(), root.fork("postpone:" + date + ":" + ground));
+        return c != null && g.hardFrost() && c.cause() == Cause.FROST ? new CallOff(c.cause(), c.byReferee(), true) : c;
+    }
+
+    /** The ground's weather on a date with FROST-01's hard-winter freeze applied, and whether that freeze made it. */
+    record Ground(MatchWeather weather, boolean hardFrost) {
+    }
+
+    /**
+     * TR-3a: the weather of {@code ground} on {@code date} as the day's matches and calls-off see it (FROST-01's extra
+     * frosts in a hard winter included), so the training ground freezes on the days the match grounds do.
+     */
+    public static MatchWeather weatherOn(RandomSource root, LocalDate date, String ground) {
+        return groundOn(root, date, ground).weather();
+    }
+
+    static Ground groundOn(RandomSource root, LocalDate date, String ground) {
         MatchWeather weather = MatchWeather.of(root, date, ground);
         double share = frostShare.applyAsDouble(date);
         boolean hard = false;
@@ -120,8 +138,7 @@ public final class Postponements {
         } else if (share > 1.0 && weather.surface() == Surface.FROZEN) {
             hard = true;
         }
-        CallOff c = verdict(weather, root.fork("postpone:" + date + ":" + ground));
-        return c != null && hard && c.cause() == Cause.FROST ? new CallOff(c.cause(), c.byReferee(), true) : c;
+        return new Ground(weather, hard);
     }
 
     private static boolean isWinter(LocalDate d) {
