@@ -3229,18 +3229,24 @@
       "marcos-senesi-1997",
       "rayan-2006",
       "ryan-christie-1995",
-      "tyler-adams-1999"
+      "tyler-adams-1999",
+      "justin-kluivert-1999"
     ],
-    "notes": "R-335: men of the 2026 FIFA World Cup squads whose printed club is 'Bournemouth (ENG)' on the squads page, matched to this staged club by name + country (alias check against staged and core clubs; see RESEARCH_R_335.md); calendar-year season 2026; not a full club squad. Men found by the fetch reading of the page and by the R-330 person notes; men the reading did not surface are listed in RESEARCH."
+    "notes": "R-335: men of the 2026 FIFA World Cup squads whose printed club is 'Bournemouth (ENG)' on the squads page, matched to this staged club by name + country (alias check against staged and core clubs; see RESEARCH_R_335.md); calendar-year season 2026; not a full club squad. Men found by the fetch reading of the page and by the R-330 person notes; men the reading did not surface are listed in RESEARCH. R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "al-ahli-saudi-fc",
     "players": [
       "ali-majrashi-19991002",
       "merih-demiral-1998",
-      "roger-ibanez-1998"
+      "roger-ibanez-1998",
+      "firas-al-buraikan-2000",
+      "ziyad-aljohani-2001",
+      "riyad-mahrez-1991",
+      "edouard-mendy-1992",
+      "ivan-toney-1996"
     ],
-    "notes": "R-335: men of the 2026 FIFA World Cup squads whose printed club is 'Al-Ahli (KSA)' on the squads page, matched to this staged club by name + country (alias check against staged and core clubs; see RESEARCH_R_335.md); calendar-year season 2026; not a full club squad. Men found by the fetch reading of the page and by the R-330 person notes; men the reading did not surface are listed in RESEARCH."
+    "notes": "R-335: men of the 2026 FIFA World Cup squads whose printed club is 'Al-Ahli (KSA)' on the squads page, matched to this staged club by name + country (alias check against staged and core clubs; see RESEARCH_R_335.md); calendar-year season 2026; not a full club squad. Men found by the fetch reading of the page and by the R-330 person notes; men the reading did not surface are listed in RESEARCH. R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "al-arabi-qatar",
@@ -3397,7 +3403,7 @@
       "futa-tokumura-2007",
       "kanji-kuwayama-2002"
     ],
-    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Machida Zelvia in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2026 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Machida Zelvia in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2026 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26. R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "sport-club-corinthians-paulista",
@@ -3426,6 +3432,616 @@
       "kaio-cesar-sport-club-corinthians-paulista-1865",
       "gui-negao-sport-club-corinthians-paulista-1865"
     ],
-    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Corinthians (São Paulo) in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2026 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Corinthians (São Paulo) in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2026 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26. R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "1-fc-union-berlin",
+    "players": [
+      "rani-khedira-1994"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "abha-club",
+    "players": [
+      "jurien-gaari-1993"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "ae-kifisia-fc",
+    "players": [
+      "jeremy-antonisse-2002",
+      "moises-ramirez-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "ael-larissa-fc",
+    "players": [
+      "dylan-batubinsika-1996",
+      "gael-kakuta-1991"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-bataeh-club",
+    "players": [
+      "diney-1995",
+      "azizjon-ganiev-1998"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-dhafra-fc",
+    "players": [
+      "ibrahim-bayesh-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-duhail-sc",
+    "players": [
+      "edmilson-junior-1994",
+      "sultan-al-brake-1996",
+      "salah-zakaria-1999",
+      "tahsin-jamshid-2006",
+      "adil-boulbina-2003",
+      "karim-boudiaf-1990",
+      "almoez-ali-1996"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-fayha-club",
+    "players": [
+      "orlando-mosquera-1994"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-hussein-sc-irbid",
+    "players": [
+      "yazeed-abulaila-1993",
+      "mahmoud-al-mardi-1993",
+      "rajaei-ayed-1993",
+      "salim-obaid-1992",
+      "mohammad-abu-ghoush-2005",
+      "saed-al-rosan-1997",
+      "ihsan-haddad-1994"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-karma-sc",
+    "players": [
+      "ahmed-maknzi-2001",
+      "aymen-hussein-1996",
+      "mohammad-abu-hashish-1995",
+      "ibrahim-sadeh-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-najma-sc-unaizah",
+    "players": [
+      "nabil-emad-1996",
+      "ali-jasim-2004"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-sailiya-sc",
+    "players": [
+      "ali-olwan-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-shamal-sc",
+    "players": [
+      "mohamed-manai-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-ula-fc",
+    "players": [
+      "mohammed-al-owais-1991"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "al-wakrah-sc",
+    "players": [
+      "lucas-mendes-1990",
+      "yusuf-abdurisag-1999",
+      "hamdy-fathy-1994",
+      "assim-madibo-1996"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "albirex-niigata",
+    "players": [
+      "jason-geria-1993"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "almere-city-fc",
+    "players": [
+      "ruben-providence-2001"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "atlanta-united-fc",
+    "players": [
+      "matias-galarza-2002",
+      "miguel-almiron-1994"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "austin-fc",
+    "players": [
+      "jayden-nelson-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "baniyas-sc",
+    "players": [
+      "otabek-shukurov-1996"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "braintree-town-fc",
+    "players": [
+      "tommy-smith-1990"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "cd-castellon",
+    "players": [
+      "brian-cipenga-1998",
+      "awer-mabil-1995"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "cd-plaza-amador",
+    "players": [
+      "alberto-quintero-1987",
+      "eric-davis-1991"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "cf-estrela-da-amadora-sad",
+    "players": [
+      "jovane-cabral-1998"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "charlotte-fc",
+    "players": [
+      "tim-ream-1987"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "colorado-springs-switchbacks-fc",
+    "players": [
+      "duke-lacroix-1993",
+      "garven-metusala-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "como-1907",
+    "players": [
+      "assane-diao-2005",
+      "nico-paz-2004",
+      "martin-baturina-2003"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "cultural-y-deportiva-leonesa",
+    "players": [
+      "homam-ahmed-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "daejeon-hana-citizen-fc",
+    "players": [
+      "kim-moon-hwan-1995"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "el-gouna-fc",
+    "players": [
+      "mohamed-alaa-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "el-paso-locomotive-fc",
+    "players": [
+      "carl-sainte-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "elche-cf",
+    "players": [
+      "david-affengruber-2001"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-akron-tolyatti",
+    "players": [
+      "gilson-benchimol-2001"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-astana",
+    "players": [
+      "ivan-basic-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-barcelona-atletic",
+    "players": [
+      "hamza-abdelkarim-2008"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-cincinnati",
+    "players": [
+      "miles-robinson-1997"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-cosmos-koblenz",
+    "players": [
+      "josue-duverger-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-dallas",
+    "players": [
+      "louicius-deedson-2001",
+      "herman-johansson-1997",
+      "petar-musa-1998"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-den-bosch",
+    "players": [
+      "kevin-felida-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-dynamo-makhachkala",
+    "players": [
+      "hazem-mastouri-1997"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-juarez",
+    "players": [
+      "jose-luis-rodriguez-1998"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-nasaf",
+    "players": [
+      "abduvohid-nematov-2001",
+      "sherzod-nasrullaev-1998",
+      "umar-eshmurodov-1992"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-nizhny-novgorod",
+    "players": [
+      "edgardo-farina-2001"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-noah",
+    "players": [
+      "timothy-fayulu-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-stade-nyonnais",
+    "players": [
+      "melvin-mastil-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-tatran-presov",
+    "players": [
+      "dominique-simon-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fc-vizela",
+    "players": [
+      "yassin-fortune-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fcv-dender-eh",
+    "players": [
+      "luc-de-fougerolles-2005",
+      "alireza-jahanbakhsh-1993"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fk-agmk",
+    "players": [
+      "avazbek-ulmasaliev-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fk-buxoro",
+    "players": [
+      "sherzod-esanov-2003"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fk-dinamo-samarqand",
+    "players": [
+      "azizbek-amonov-1997",
+      "jakhongir-urozov-2004"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "fk-neftchi-fergana",
+    "players": [
+      "farrukh-sayfiev-1991",
+      "jamshid-iskanderov-1993",
+      "botirali-ergashev-1995"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "frosinone-calcio",
+    "players": [
+      "fares-ghedjemis-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "gangwon-fc",
+    "players": [
+      "lee-gi-hyuk-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "gaziantep-fk",
+    "players": [
+      "nihad-mujakic-1998"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "gd-chaves",
+    "players": [
+      "vozinha-1986"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "gil-vicente-fc",
+    "players": [
+      "ghislain-konan-1995"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "igdir-fk",
+    "players": [
+      "ryan-mendes-1990",
+      "leandro-bacuna-1991"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "kalba-fc",
+    "players": [
+      "shahriyar-moghanlou-1994",
+      "saman-ghoddos-1993"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "ksk-beveren",
+    "players": [
+      "jearl-margaritha-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "malavan-fc",
+    "players": [
+      "danial-eiri-2003"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "mazatlan-fc",
+    "players": [
+      "yoel-barcenas-1993"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "miami-fc",
+    "players": [
+      "jurgen-locadia-1993",
+      "eloy-room-1989"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "nashville-sc",
+    "players": [
+      "ahmed-qasem-2003"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "neom-sc",
+    "players": [
+      "alaa-al-hejji-1995"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "pfc-navbahor-namangan",
+    "players": [
+      "utkir-yusupov-1991",
+      "ruslanbek-jiyanov-2001"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "polokwane-city-fc",
+    "players": [
+      "thabang-matuludi-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "port-fc-thailand",
+    "players": [
+      "rebin-sulaka-1992"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "renaissance-sportive-de-berkane",
+    "players": [
+      "munir-mohamedi-1989"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "san-diego-fc",
+    "players": [
+      "cj-dos-santos-2000",
+      "anibal-godoy-1990"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "sc-telstar",
+    "players": [
+      "tyrese-noslin-2002",
+      "tyrick-bodak-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "seinajoen-jalkapallokerho",
+    "players": [
+      "kelvin-pires-2000"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "shabab-al-ahli-dubai",
+    "players": [
+      "saeid-ezatolahi-1996"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "siwelele-fc",
+    "players": [
+      "ricardo-goss-1994"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "sport-clube-uniao-torreense",
+    "players": [
+      "stopira-1988"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "surkhon-termiz",
+    "players": [
+      "bekhruz-karimov-2007"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "terengganu-fc",
+    "players": [
+      "gervane-kastaneer-1996"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "turan-tovuz-pfk",
+    "players": [
+      "roderick-miller-1992"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "us-monastirienne",
+    "players": [
+      "raed-chikhaoui-2004"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "vvv-venlo",
+    "players": [
+      "trevor-doornbusch-1999"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "zed-fc",
+    "players": [
+      "mahmoud-saber-2001",
+      "tarek-alaa-2002"
+    ],
+    "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
   }
 ]

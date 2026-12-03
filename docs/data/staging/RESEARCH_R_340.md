@@ -25,3 +25,20 @@ Model: Sonnet 5.5. Every page read through the fetch tool (en.wikipedia.org club
 1. R-340B: the one missing Al-Ahli man and any men the summary missed (re-read the squads page by team with a different filter per window); a second source for the Dibba pair (Dibba Al-Hisn v Dibba Al-Fujairah).
 2. Grounds with conflicting printed capacity (Gaziantep, Kifisia, Nizhny Novgorod) from the stadium pages; coordinates for the 64 new grounds.
 3. The club-to-man link for the 2026 squads of clubs staged earlier whose rows hold only some men (R-335's 21 rows).
+
+## Fold (R-340, 2026-12-03)
+- `incoming/R-340/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 72 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 63 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/2026/squads.json`: 81 new, 0 identical, 4 differing, 2 squads unioned
+- `text/en/history.json`: 72 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 72 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `fc-astana` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `astana-arena` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `afc-bournemouth` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `al-ahli-saudi-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `machida-zelvia` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `sport-club-corinthians-paulista` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `fc-astana` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `fc-astana` differs (the longer text kept, sources unioned)
