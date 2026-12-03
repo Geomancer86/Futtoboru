@@ -266,10 +266,14 @@ SPECS = {
               # H-05: the club's fans' tier (0-5) of a player at the start of the season; missing = derived default
               "fanTiers": ("tiers:person", False),
               # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
-              "ratings": ("map:squad_rating", False)},
+              "ratings": ("map:squad_rating", False),
+              # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
+              "footballIq": ("map:squad_footballIq", False)},
     "squad_rating": {"tier": ("int", True), "roles": ("enums:rating_role", True), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
+    "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
+                         "notes": ("str", False)},
     "nationality_modifier": {"country": ("ref:country", True), "modifiers": ("attrs", True), "notes": ("str", False),
                              "footballingStrength": ("num", False)},
     "region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
@@ -736,7 +740,7 @@ def check_squad_roles(sq, where: str, rep: Report):
     if not isinstance(sq, dict):
         return
     players = sq.get("players") if isinstance(sq.get("players"), list) else []
-    for field in ("positions", "dribbling", "fanTiers", "ratings"):
+    for field in ("positions", "dribbling", "fanTiers", "ratings", "footballIq"):
         table = sq.get(field)
         if not isinstance(table, dict):
             continue
@@ -749,12 +753,12 @@ def check_squad_roles(sq, where: str, rep: Report):
                     rep.error(f"{where}.ratings.{pid}", f"tier {tier} is outside {RATING_TIER_MIN}-{RATING_TIER_MAX}")
                 if isinstance(src, str) and not src.strip():
                     rep.error(f"{where}.ratings.{pid}", "empty source (a rating needs its source)")
-            if field == "dribbling" and isinstance(x, dict):
+            if field in ("dribbling", "footballIq") and isinstance(x, dict):
                 val, src = x.get("value"), x.get("source")
                 if isinstance(val, int) and not isinstance(val, bool) and not ATTR_MIN <= val <= ATTR_MAX:
-                    rep.error(f"{where}.dribbling.{pid}", f"value {val} is outside {ATTR_MIN}-{ATTR_MAX}")
+                    rep.error(f"{where}.{field}.{pid}", f"value {val} is outside {ATTR_MIN}-{ATTR_MAX}")
                 if isinstance(src, str) and not src.strip():
-                    rep.error(f"{where}.dribbling.{pid}", "empty source (a sourced value needs its source)")
+                    rep.error(f"{where}.{field}.{pid}", "empty source (a sourced value needs its source)")
     positions = sq.get("positions") if isinstance(sq.get("positions"), dict) else {}
     for pid in players:
         if isinstance(pid, str) and pid not in positions:

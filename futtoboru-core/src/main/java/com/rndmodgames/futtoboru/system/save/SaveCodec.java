@@ -74,9 +74,10 @@ public final class SaveCodec {
 
     /**
      * The format written by this version of the game (2: players have {@code position} and {@code dribbling}, E-01;
-     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a).
+     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a;
+     * 4: players have {@code footballIq}, FUT-03 IQ-02).
      */
-    public static final int SAVE_VERSION = 3;
+    public static final int SAVE_VERSION = 4;
 
     static final String SAVE_VERSION_FIELD = "saveVersion";
 

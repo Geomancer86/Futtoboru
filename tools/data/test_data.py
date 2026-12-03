@@ -141,7 +141,9 @@ def test_removed_record_keeps_its_number_reserved(pack):
          lambda d: [sq.update(players=[p for p in sq["players"] if p != "fred-dewhurst-1863"],
                               positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"},
-                              ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"})
+                              ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"},
+                              footballIq={k: v for k, v in sq.get("footballIq", {}).items()
+                                          if k != "fred-dewhurst-1863"})
                     for sq in d])
     for lang in ("en", "es"):
         edit(pack / "core" / "text" / lang / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
@@ -275,6 +277,24 @@ def test_position_and_dribbling_typos_are_errors(pack):
     assert "`someone-else-1860` is not a player of this squad" in out
     assert "value 30 is outside 3-23" in out
     assert "empty source" in out
+
+
+def test_football_iq_rows_are_checked(pack):
+    """FUT-03 IQ-03: a squad's footballIq row is on the attribute scale, sourced, with a confidence."""
+    shipped = json.loads(ROOT.joinpath(*SQUADS).read_text(encoding="utf-8"))
+    rows = [(sq["club"], pid, x) for sq in shipped for pid, x in sq.get("footballIq", {}).items()]
+    assert rows and all(x["confidence"] == "placeholder" and x["source"].strip() for _, _, x in rows)
+
+    def bad(d):
+        first = d[0]["players"][0]
+        d[0]["footballIq"] = {first: {"value": 24, "source": "", "confidence": "guess"},
+                              "someone-else-1860": {"value": 12, "source": "x", "confidence": "placeholder"}}
+    edit(pack.joinpath(*SQUADS), bad)
+    out = errors(pack)
+    assert "footballIq" in out and "value 24 is outside 3-23" in out
+    assert "empty source" in out
+    assert "guess" in out
+    assert "`someone-else-1860` is not a player of this squad" in out
 
 
 def test_player_without_position_is_a_warning(pack):

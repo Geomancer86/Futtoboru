@@ -850,6 +850,7 @@ public class DatabaseLoader {
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
             Map<String, Position> positions = data.squadPositions(sq);
             Map<String, Integer> dribbling = data.squadDribbling(sq);
+            Map<String, Integer> footballIq = data.squadFootballIq(sq); // FUT-03 IQ-03
             // RAT-01 (D39): a sourced rating tier and role notes set the man's attributes; no entry = generated ones.
             // -Dfuttoboru.ratings=off ignores them (to compare with the generated squads)
             Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
@@ -877,6 +878,9 @@ public class DatabaseLoader {
                 if (dribbling.containsKey(personId)) {
                     player.setDribbling(dribbling.get(personId).floatValue());
                 }
+                if (footballIq.containsKey(personId)) {
+                    player.setFootballIq(footballIq.get(personId).floatValue());
+                }
                 club.getPlayers().add(player);
             }
             // E-01b: a squad player without a positions entry (a validator warning) gets the slot the squad is
@@ -889,6 +893,9 @@ public class DatabaseLoader {
                         rng.fork("player:" + p.getId()).fork("placeholder"));
                 if (dribbling.containsKey(e.getValue())) {
                     p.setDribbling(dribbling.get(e.getValue()).floatValue());
+                }
+                if (footballIq.containsKey(e.getValue())) {
+                    p.setFootballIq(footballIq.get(e.getValue()).floatValue());
                 }
             }
             if (filled > 0) {

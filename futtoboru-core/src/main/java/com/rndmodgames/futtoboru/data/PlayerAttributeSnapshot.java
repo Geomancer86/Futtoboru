@@ -42,6 +42,8 @@ public class PlayerAttributeSnapshot implements Serializable {
     private Float perception;
     private Float positioning;
     private Float teamwork;
+    /** FUT-03; null in snapshots of saves before it (read back as derived, see {@link #getAttributeValue}) */
+    private Float footballIq;
     
     /**
      * Technical Attributes
@@ -107,6 +109,7 @@ public class PlayerAttributeSnapshot implements Serializable {
         snapshot.setPerception(player.getPerception());
         snapshot.setPositioning(player.getPositioning());
         snapshot.setTeamwork(player.getTeamwork());
+        snapshot.setFootballIq(player.getFootballIq());
         
         snapshot.setDribbling(player.getDribbling());
         snapshot.setPassing(player.getPassing());
@@ -154,6 +157,10 @@ public class PlayerAttributeSnapshot implements Serializable {
             case "perception": return perception;
             case "positioning": return positioning;
             case "teamwork": return teamwork;
+            case "footballiq": case "football_iq": return footballIq != null ? footballIq
+                    // a snapshot saved before FUT-03: derived from its own attributes, as the save step does
+                    : com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator.deriveFootballIq(
+                            perception, positioning, teamwork, concentration);
             
             // Technical
             case "dribbling": return dribbling != null ? dribbling
@@ -253,6 +260,8 @@ public class PlayerAttributeSnapshot implements Serializable {
     
     public Float getTeamwork() { return teamwork; }
     public void setTeamwork(Float teamwork) { this.teamwork = teamwork; }
+    public Float getFootballIq() { return footballIq; }
+    public void setFootballIq(Float footballIq) { this.footballIq = footballIq; }
     
     // Technical attribute getters/setters
     public Float getPassing() { return passing; }
