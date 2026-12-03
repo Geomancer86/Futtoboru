@@ -27,3 +27,8 @@ Not tried (site avoided or time): Wikidata births, league champions, club pages.
 1. R-318b: Wikidata births for the finals' XIs (grep staged people by name + birth date first) and the nationality pass (P27).
 2. R-318c: league champions 2023-25 with tables checked in code (all ten countries, Paulista, Carioca, Brasileiro), clubs from club pages with en + es (+ pt) histories.
 3. Gaps: Libertadores 2023-25 semi-final details, 2024 preliminary third stage, Club World Cup 2025 semi-final and final.
+
+## Fold (R-318, 2026-12-03)
+- `incoming/R-318/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

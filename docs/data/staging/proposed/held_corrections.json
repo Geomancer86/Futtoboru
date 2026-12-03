@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "person",
+    "id": "lucas-melano-1993",
+    "field": "country",
+    "old": "argentina",
+    "new": "paraguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3560220",
+      "https://en.wikipedia.org/wiki/Lucas_Melano"
+    ],
+    "notes": "R-316 nationality pass: Wikidata Q3560220 gives one citizenship (P27): Paraguay; matched by exact English label (or alias) and birth date 1993-03-01 equal to the staged one (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows; the club list was not part of the query, the birth date carries the identity); the staged country was the club's country (nationality not read). Flag: Wikidata alone says Paraguay for Lucas Melano; check against a page before relying on it. PM: held — Wikidata alone gives Paraguay; staged sources place him with Argentina. Needs a page check before applying."
+  }
+]

@@ -178,3 +178,9 @@ A correction needs ONE Wikidata item matching label and staged birth date, ONE c
 1. Placeholder-birth men (1865 in the id, no date): Wikidata match by label + club list needed, or R-01 births first.
 2. England/Scotland/Wales men whose only Wikidata citizenship is the United Kingdom need the national team (P1532).
 - Albert Riera (1982-04-15): Wikidata Q215435 lists Slovenia only (looks wrong), not applied.
+
+## Fold (R-316, 2026-12-03)
+- `incoming/R-316/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/held_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 264 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
