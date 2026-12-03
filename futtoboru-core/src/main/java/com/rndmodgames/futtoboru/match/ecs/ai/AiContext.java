@@ -80,6 +80,8 @@ final class AiContext {
     /** B-06H: each player's behaviour record (detached, unhashed, if the world has none). */
     BrainComponent[] brain = new BrainComponent[0];
     RandomSource[] whims = new RandomSource[0];
+    /** B-06H stage 2: each player's {@code ai:bt:<index>} fork, the draws of his trees' {@code chance} nodes. */
+    RandomSource[] btRng = new RandomSource[0];
     /** A-07: the seed of each player's {@code ai:rank:<index>} fork, the key of his counter-based self-misjudgement. */
     long[] rankSeed = new long[0];
     /** The offside snapshot tick each player last judged himself on, and what he concluded (E-16b). */
@@ -471,6 +473,7 @@ final class AiContext {
         perception = players.perception;
         brain = new BrainComponent[n];
         whims = new RandomSource[n];
+        btRng = new RandomSource[n];
         rankSeed = new long[n];
         judgedSnapshot = new long[n];
         java.util.Arrays.fill(judgedSnapshot, -1);
@@ -497,6 +500,7 @@ final class AiContext {
             index[i] = players.index[i];
             side[i] = body[i].team.ordinal();
             whims[i] = world.random().fork("ai:decision:" + index[i]);
+            btRng[i] = world.random().fork("ai:bt:" + index[i]);
             rankSeed[i] = world.random().fork("ai:rank:" + index[i]).getSeed();
             if (athlete[i] == null || move[i] == null || act[i] == null) {
                 throw new IllegalStateException("an AI player needs athlete, move and action components");

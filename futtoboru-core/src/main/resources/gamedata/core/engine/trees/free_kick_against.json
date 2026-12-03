@@ -1,0 +1,13 @@
+{
+  "id": "free_kick_against",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-05, B-13 (MATCH_AI_HYBRID 5): defending a free kick: near the own goal the best header and the best marker guard the goalmouth; everybody stays the season's distance from the ball (six yards until 1913); the keeper keeps goal.",
+  "when": {"restart": "FREE_KICK", "side": "against"},
+  "positions": {"guard-near": [3.0, 2.0], "guard-far": [3.0, -2.0]},
+  "assign": {"guard-near": "best:heading", "guard-far": "best:marking"},
+  "others_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "holdPosition"}]},
+    {"act": "holdShape"}
+  ]}
+}

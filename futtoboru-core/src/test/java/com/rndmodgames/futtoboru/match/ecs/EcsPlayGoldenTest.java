@@ -52,6 +52,8 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * Re-pinned by ENG-MEN2 (FUT-03 "between men" part 2, ecs-0.29): B-14 all 21 ratings + real condition (hashed skill
  * shares, set-piece tag, previous touch), A-07 one shared ball ranking per side (hashed on the brain), B-07 steering;
  * all five matches move. No tuning.
+ * Re-pinned by AI-S2 (FUT-03 B-06H stage 2, ecs-0.31): behaviour trees for the restarts and the 1888 keeper (B-12,
+ * B-13; the tree cursor hashed on the brain); all five matches move. No tuning.
  * Re-pinned by CAL-MEN2 (FUT-03 CAL pass, ecs-0.30): worst keeper dive reach 0.10 to 0.22 m and trip appeal 0.2 to
  * 0.17 in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN1 (FUT-03 CAL pass, ecs-0.28): trip/push appeals 0.2/0.1, dribbleSpaceM 4.7 and awayNoiseGain
@@ -65,11 +67,11 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0xb837c0779778bdfcL;
-    static final long GOLDEN_PLAY_RAIN = 0x23456a2cf4fe4df6L;
+    static final long GOLDEN_PLAY_DRY = 0x50873013751f17eaL;
+    static final long GOLDEN_PLAY_RAIN = 0x9c22151952832f28L;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0xc660605ded827ad6L;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x987b7c24774426afL;
+    static final long GOLDEN_UNWATCHED_DRY = 0x4dc2648ade164730L;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x44f4d2ba3f8fba83L;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
@@ -104,7 +106,7 @@ class EcsPlayGoldenTest {
      * ECS-WIND (ecs-0.19): a gale down the ground, the home captain winning the toss and taking it at his back first.
      * DRY and RAIN above are still days with the engine's own coin, so ECS-WIND left them as they were.
      */
-    static final long GOLDEN_PLAY_GALE = 0x727703f1a1830943L;
+    static final long GOLDEN_PLAY_GALE = 0xe07b2852891efe81L;
 
     @Test
     void aGaleIsDeterministicAndPinnedByAGoldenHash() {

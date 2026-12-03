@@ -34,12 +34,30 @@ public final class BrainComponent implements Component, HashedComponent {
      */
     public double rankTime, rankSelf;
     public long rankRound = -1;
+    /**
+     * B-06H stage 2: the behaviour-tree cursor ({@code BtRunner}): the tree index in {@code BtLibrary} and the root he
+     * runs (-1 none), the leaf he is on (-1 start at the root) and since when; the named position he was assigned at
+     * this restart (-1 none); the restart the cursor belongs to (its ready tick, -1 none); the keeper's bounces in this
+     * spell of holding.
+     */
+    public int btTree = -1, btRoot = -1, btNode = -1, btSpot = -1;
+    public long btSince, btRestart = -1;
+    public int btBounces;
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
         role = Role.NONE;
         roleTarget = -1;
         clearChoice();
+    }
+
+    /** Leaves any behaviour tree (the ball back in play, a new restart): the next tree starts at its root. */
+    public void btEnd() {
+        btTree = -1;
+        btRoot = -1;
+        btNode = -1;
+        btSpot = -1;
+        btRestart = -1;
     }
 
     /** Forgets the on-ball choice (a new role, the ball lost): the next choice gets no stickiness. */
@@ -102,5 +120,12 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.rankTime", rankTime);
         h.mix("brain.rankSelf", rankSelf);
         h.mix("brain.rankRound", rankRound);
+        h.mix("brain.btTree", btTree);
+        h.mix("brain.btRoot", btRoot);
+        h.mix("brain.btNode", btNode);
+        h.mix("brain.btSpot", btSpot);
+        h.mix("brain.btSince", btSince);
+        h.mix("brain.btRestart", btRestart);
+        h.mix("brain.btBounces", btBounces);
     }
 }

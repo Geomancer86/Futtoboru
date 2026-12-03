@@ -1108,3 +1108,40 @@ def test_brains_two_profiles_for_one_line_is_an_error(pack):
     path = pack / "core" / "engine" / "brains.json"
     edit(path, lambda d: d["profiles"]["back"]["lines"].append("HALF"))
     assert "a second profile for HALF" in errors(pack)
+
+
+def test_tree_unknown_leaf_position_and_kind_are_errors(pack):
+    """B-06H stage 2: engine/trees/*.json: an unknown leaf, position, rating or a condition used as an action fails."""
+    path = pack / "core" / "engine" / "trees" / "corner_for.json"
+
+    def bad(d):
+        d["taker_tree"]["seq"][0] = {"act": "dance"}
+        d["taker_tree"]["seq"][2]["sel"][1] = {"act": "cornerTo:penalty-spot"}
+        d["taker"]["rating"] = "charisma"
+        d["others_tree"] = {"act": "restartReady"}
+        d["positions"]["edge"] = [99, 0]
+    edit(path, bad)
+    out = errors(pack)
+    assert "unknown leaf `dance`" in out
+    assert "unknown position `penalty-spot` for `cornerTo`" in out
+    assert "taker.rating: unknown rating `charisma`" in out
+    assert "`restartReady` is a condition, not an action" in out
+    assert "`positions.edge[0]` must be a number 0..60" in out
+
+
+def test_tree_two_trees_for_one_moment_is_an_error(pack):
+    path = pack / "core" / "engine" / "trees" / "corner_against.json"
+    edit(path, lambda d: d["when"].update({"side": "for"}))
+    assert "runs at the same moment as" in errors(pack)
+
+
+def test_tree_wait_and_arguments(pack):
+    path = pack / "core" / "engine" / "trees" / "keeper_1888.json"
+
+    def bad(d):
+        d["taker_tree"]["sel"][1]["seq"][2] = {"cond": "bouncesBelow:9"}
+        d["taker_tree"]["sel"][2] = {"wait": {"until": "release", "maxS": 2}}
+    edit(path, bad)
+    out = errors(pack)
+    assert "unknown argument `9` for `bouncesBelow`" in out
+    assert "`release` is an action, not a condition" in out

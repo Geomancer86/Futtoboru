@@ -247,6 +247,19 @@ law allows (`rushingOut` sets range, `areaPositioning` depth off his line).
 The trees for kick-off and throw-in first reproduce today's logic (S2-03) so the runner is proven before the routines
 change anything.
 
+**Shipped (AI-S2, `ecs-0.31`).** `match/ecs/ai/bt/` (`BtLeaves` registry, `BtCompiler`, `BtRunner` with parent links,
+`BtLibrary` reading every `engine/trees/*.json` the core `pack.json` lists); `SetPieceRole` is the leaf host. Ten trees:
+`kick_off`, `throw_in` (S2-03 plays the pre-tree match bit for bit when the throw-in names no taker rating),
+`goal_kick`, `corner_for`/`corner_against`, `free_kick_for`/`free_kick_against`, `penalty_for`/`penalty_against`,
+`keeper_1888`. As built: `when.restart` uses the `RestartType` names; positions are `[out, across]` (metres out from
+the goal line the side attacks, or defends for an `against` tree; across with + toward the ball's flank); a `wait`
+that reaches `maxS` succeeds; a tree that fails (an era gate off) hands the man to the built-in routine for that
+think, one that succeeds starts over at his next think while the ball is dead. Extra leaves beyond the sketch:
+`take:kickOff|throwIn` (the built-in routine), `kick:<aim>`, `crossTo`, `holdShape`, `zone`, `goalDirect`,
+`isKeeper`, keeper `opponentClose`/`spaceAhead`/`bouncesBelow`/`bounce`/`release`/`releaseNow`. S2-08 (the long-ball
+rush in his own half) is Java in `KeeperRole`, on while the keeper may handle in his own half and a keeper tree is
+loaded. Numbers in `AiParams` (stage 2 block) are placeholders for CAL-C.
+
 ## 6. GOAP short plans (stage 3, with B-09)
 
 Port of DarkBlade's `Planner` (forward A*, heuristic = goal symbols still missing, ties by action order then

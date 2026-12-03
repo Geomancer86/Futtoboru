@@ -1797,6 +1797,165 @@ def check_engine_brains(data, where: str, rep: Report):
                     rep.error(where, f"no profile for {line} {s}")
 
 
+# B-06H stage 2 behaviour trees: same lists as BtLeaves.java / BtCompiler.java
+TREE_CONDITIONS = {"restartReady": None, "rules.penalties": None, "rules.keeperHandsOwnHalf": None,
+                   "rules.keeperChargeProtected": None, "rules.directFreeKick": None, "mateFree": "position",
+                   "zone": ["near", "mid", "own"], "goalDirect": None, "isKeeper": None, "opponentClose": None,
+                   "spaceAhead": None, "holdDue": None, "bouncesBelow": ["0", "1", "2", "3", "4"]}
+TREE_ACTIONS = {"take": ["kickOff", "throwIn"], "goToBall": None,
+                "kick": ["goalKick", "shot", "clear", "cross", "pass", "penalty"], "cornerTo": "position",
+                "crossTo": "position", "holdPosition": None, "keeperStand": None, "penaltyStand": None,
+                "release": None, "releaseNow": None, "bounce": None, "holdShape": None}
+TREE_RATINGS = {"kicking", "technique", "heading", "handling", "dribbling", "tackling", "concentration", "jumping",
+                "courage", "determination", "leadership", "perception", "positioning", "teamwork", "longShots",
+                "trickShots", "oneTwos", "freeKicks", "cornerKicks", "penaltyKicks", "throwIns", "marking",
+                "areaControl", "punching", "rushingOut", "areaPositioning"}
+TREE_RESTARTS = {"KICK_OFF", "THROW_IN", "GOAL_KICK", "CORNER_KICK", "FREE_KICK", "PENALTY_KICK"}
+
+
+def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
+    """B-06H stage 2 (docs/design/MATCH_AI_HYBRID.md 5): one engine/trees/<id>.json behaviour tree: id = file name,
+    `when` (a restart type and side, or the keeper holding), taker (rating, slot lines, radius), named positions and
+    their `best:<rating>` assignment, and the node trees: known node kinds, leaves, arguments and positions,
+    conditions vs actions, numbers in range. At most one tree per moment. Same rules as BtCompiler.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("id", "when", "taker", "positions", "assign", "taker_tree", "others_tree", "confidence",
+                     "sources", "notes"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("id") != file_id:
+        rep.error(where, f"`id` must be the file name `{file_id}`")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, "`confidence` missing or unknown")
+    check_sourced(data, where, rep)
+    when = data.get("when")
+    keeper = False
+    side = None
+    if not isinstance(when, dict):
+        rep.error(where, "`when` must be an object")
+        when = {}
+    if "keeper" in when:
+        keeper = True
+        if when.get("keeper") != "holding":
+            rep.error(where, "`when.keeper` must be `holding`")
+        moment = "keeper"
+    else:
+        if when.get("restart") not in TREE_RESTARTS:
+            rep.error(where, f"`when.restart` must be one of {sorted(TREE_RESTARTS)}")
+        side = when.get("side")
+        if side not in ("for", "against"):
+            rep.error(where, "`when.side` must be `for` or `against`")
+        moment = (when.get("restart"), side)
+    if moment in slots:
+        rep.error(where, f"runs at the same moment as `{slots[moment]}`")
+    slots[moment] = file_id
+
+    def num(v, lo, hi, what):
+        if not is_num(v) or not lo <= v <= hi:
+            rep.error(where, f"`{what}` must be a number {lo}..{hi}")
+
+    taker = data.get("taker")
+    if taker is not None:
+        if keeper or side != "for":
+            rep.error(where, "only a restart side's tree names a taker")
+        if not isinstance(taker, dict):
+            rep.error(where, "`taker` must be an object")
+        else:
+            if taker.get("rating") not in TREE_RATINGS:
+                rep.error(where, f"taker.rating: unknown rating `{taker.get('rating')}`")
+            pool = taker.get("pool")
+            if not isinstance(pool, list) or not pool or not all(x in BRAIN_LINES for x in pool):
+                rep.error(where, f"`taker.pool` must list slot lines of {BRAIN_LINES}")
+            num(taker.get("nearM"), 1, 200, "taker.nearM")
+    positions = data.get("positions", {})
+    if not isinstance(positions, dict):
+        rep.error(where, "`positions` must map names to [out, across]")
+        positions = {}
+    for name, xy in positions.items():
+        if not isinstance(xy, list) or len(xy) != 2:
+            rep.error(where, f"position `{name}` must be [out, across]")
+            continue
+        num(xy[0], 0, 60, f"positions.{name}[0]")
+        num(xy[1], -45, 45, f"positions.{name}[1]")
+    assign = data.get("assign", {})
+    if not isinstance(assign, dict):
+        rep.error(where, "`assign` must be an object")
+        assign = {}
+    for name in positions:
+        a = assign.get(name)
+        if not isinstance(a, str) or not a.startswith("best:"):
+            rep.error(where, f"position `{name}` needs `assign` \"best:<rating>\"")
+        elif a[5:] not in TREE_RATINGS:
+            rep.error(where, f"assign.{name}: unknown rating `{a[5:]}`")
+    for name in assign:
+        if name not in positions:
+            rep.error(where, f"assign names unknown position `{name}`")
+
+    def leaf(text, cond: bool, w: str):
+        if not isinstance(text, str):
+            rep.error(w, "a leaf name is a string")
+            return
+        name, _, arg = text.partition(":")
+        table = TREE_CONDITIONS if name in TREE_CONDITIONS else TREE_ACTIONS if name in TREE_ACTIONS else None
+        if table is None:
+            rep.error(w, f"unknown leaf `{name}`")
+            return
+        if (table is TREE_CONDITIONS) != cond:
+            rep.error(w, f"`{text}` is {'an action' if cond else 'a condition'}, not "
+                         f"{'a condition' if cond else 'an action'}")
+        kind = table[name]
+        if kind is None:
+            if arg:
+                rep.error(w, f"leaf `{name}` takes no argument")
+        elif not arg:
+            rep.error(w, f"leaf `{name}` needs an argument")
+        elif kind == "position":
+            if arg not in positions:
+                rep.error(w, f"unknown position `{arg}` for `{name}`")
+        elif arg not in kind:
+            rep.error(w, f"unknown argument `{arg}` for `{name}`")
+
+    def node(v, w: str):
+        if not isinstance(v, dict) or len(v) != 1:
+            rep.error(w, "a node is an object with one key (seq, sel, not, cond, act, wait, chance)")
+            return
+        (k, body), = v.items()
+        if k in ("seq", "sel"):
+            if not isinstance(body, list) or not body:
+                rep.error(w, f"`{k}` needs a non-empty list")
+                return
+            for n, c in enumerate(body):
+                node(c, f"{w}.{k}[{n}]")
+        elif k == "not":
+            node(body, f"{w}.not")
+        elif k in ("cond", "act"):
+            leaf(body, k == "cond", w)
+        elif k == "wait":
+            if not isinstance(body, dict):
+                rep.error(w, "`wait` needs `s` or `until` + `maxS`")
+            elif "s" in body:
+                num(body["s"], 0, 60, "wait.s")
+            elif "until" in body:
+                leaf(body["until"], True, w)
+                num(body.get("maxS"), 0, 60, "wait.maxS")
+            else:
+                rep.error(w, "`wait` needs `s` or `until` + `maxS`")
+        elif k == "chance":
+            num(body.get("p") if isinstance(body, dict) else None, 0, 1, "chance.p")
+        else:
+            rep.error(w, f"unknown node kind `{k}`")
+
+    if "taker_tree" not in data and "others_tree" not in data:
+        rep.error(where, "a tree needs `taker_tree` or `others_tree`")
+    if keeper and "others_tree" in data:
+        rep.error(where, "the keeper's tree has only `taker_tree` (the man holding the ball)")
+    for root in ("taker_tree", "others_tree"):
+        if root in data:
+            node(data[root], f"{where} {root}")
+
+
 def load_json(path: Path, rep: Report, where: str):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -1832,6 +1991,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     squads_by_season = s.squads_by_season
     results: list[tuple[list, str, str]] = []  # (records, where, season): checked once every season.json is read
     era_baselines: list[tuple[object, str]] = []
+    tree_slots: dict = {}
     era_events: list[tuple[object, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
@@ -1901,8 +2061,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                     check_engine_ticks(data, where, rep, refs)
                 elif f == "engine/brains.json":
                     check_engine_brains(data, where, rep)
+                elif len(parts) == 3 and parts[1] == "trees" and parts[2].endswith(".json"):
+                    check_engine_tree(data, where, rep, parts[2][:-5], tree_slots)
                 else:
-                    rep.error(where, "unknown engine file (ticks.json, brains.json)")
+                    rep.error(where, "unknown engine file (ticks.json, brains.json, trees/<id>.json)")
                 continue
             if f == "aliases.json":
                 if not isinstance(data, dict):

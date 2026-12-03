@@ -905,8 +905,8 @@ public class GameData {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
                 continue;
             }
-            if (f.equals("engine/ticks.json") || f.equals("engine/brains.json")) {
-                continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles); checked by validate.py
+            if (f.equals("engine/ticks.json") || f.equals("engine/brains.json") || f.startsWith("engine/trees/")) {
+                continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);

@@ -1,0 +1,9 @@
+{
+  "id": "kick_off",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-03 (docs/design/MATCH_AI_HYBRID.md 5): the kick-off as the engine played it before trees: the kicker slot's man passes to the nearest mate, the rest stand in their own half.",
+  "when": {"restart": "KICK_OFF", "side": "for"},
+  "taker_tree": {"act": "take:kickOff"},
+  "others_tree": {"act": "holdPosition"}
+}
