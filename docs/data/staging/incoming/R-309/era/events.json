@@ -1,0 +1,901 @@
+[
+ {
+  "id": "press-2019-0504-premiership-champions-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-05-04",
+  "effective": "2019-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0504-premiership-champions-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Scottish_Premiership"
+  ],
+  "notes": "R-309: 2018-19 Scottish Premiership: champions Celtic (interim manager Neil Lennon as printed in the personnel table), eighth consecutive and 50th Scottish title overall, the page gives 4 May 2019 and names a 3-0 win over Aberdeen. Dundee relegated. Play-offs: quarter-final Inverness Caledonian Thistle beat Ayr United 4-2 on aggregate (3-1, 1-1); semi-final Dundee United beat Inverness 4-0 on aggregate (1-0, 3-0 as printed); final Dundee United v St Mirren 23 May 2019, leg scores cut off in the text read, St Mirren kept their place after a penalty shoot-out. Europe: Celtic Champions League first qualifying round; Rangers, Kilmarnock, Aberdeen Europa League first qualifying round. Top scorer Alfredo Morelos (Rangers) 18. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: St Johnstone 52 listed below Heart of Midlothian 51): 1 Celtic 27-6-5 77-20 87; 2 Rangers 23-9-6 82-27 78; 3 Kilmarnock 19-10-9 50-31 67; 4 Aberdeen 20-7-11 57-44 67; 5 Hibernian 14-12-12 51-39 54; 6 Heart of Midlothian 15-6-17 42-50 51; 7 St Johnstone 15-7-16 38-48 52; 8 Motherwell 15-6-17 46-56 51; 9 Livingston 11-11-16 42-44 44; 10 Hamilton Academical 9-6-23 28-75 33; 11 St Mirren 8-8-22 34-66 32; 12 Dundee 5-6-27 31-78 21. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0518-premiership-curtailed-celtic-champions-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-05-18",
+  "effective": "2020-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0518-premiership-curtailed-celtic-champions-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Scottish_Premiership"
+  ],
+  "notes": "R-309: 2019-20 Scottish Premiership: the season was suspended on 13 March 2020 because of COVID-19 and curtailed on 18 May 2020 after a club vote (date and details of the vote not printed); final positions were set by points per game. Champions Celtic (manager Neil Lennon), 51st Scottish title (printed as their 7th Premiership title), 30 games played, 2.67 points per game. Heart of Midlothian relegated; the play-offs were cancelled. Europe: Celtic Champions League first qualifying round; Rangers Europa League second qualifying round; Motherwell Europa League first qualifying round; a note says fourth-placed Aberdeen also qualified, the Scottish Cup place passing to the second-placed team. Top scorer Odsonne Edouard (Celtic) 22. Points per game printed: Celtic 2.67, Rangers 2.31, Motherwell 1.53, Aberdeen 1.50, Livingston 1.30, St Johnstone 1.24, Hibernian 1.23, Kilmarnock 1.10, St Mirren 0.97, Ross County 0.97, Hamilton 0.90, Hearts 0.77 (the table order follows points per game, so the order check below flags Hibernian 37 above St Johnstone 36 by points). Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Hibernian 37 listed below St Johnstone 36): 1 Celtic 26-2-2 89-19 80; 2 Rangers 21-4-4 64-19 67; 3 Motherwell 14-4-12 41-38 46; 4 Aberdeen 12-9-9 40-36 45; 5 Livingston 10-9-11 41-39 39; 6 St Johnstone 8-12-9 28-46 36; 7 Hibernian 9-10-11 42-49 37; 8 Kilmarnock 9-6-15 31-41 33; 9 St Mirren 7-8-15 24-41 29; 10 Ross County 7-8-15 29-60 29; 11 Hamilton Academical 6-9-15 30-50 27; 12 Heart of Midlothian 4-11-15 31-52 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0307-premiership-champions-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-03-07",
+  "effective": "2021-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0307-premiership-champions-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Scottish_Premiership"
+  ],
+  "notes": "R-309: 2020-21 Scottish Premiership: champions Rangers (manager Steven Gerrard), their 55th Scottish title and first Premiership title, clinched on 7 March 2021 (the match is not printed); unbeaten, 32 wins and 6 draws from 38 (the page's table: 102 points). Hamilton Academical relegated; Kilmarnock (11th) went to the play-off final (its result not printed in the part read). Championship-side play-off quarter-final Raith Rovers beat Dunfermline Athletic 2-0 on aggregate (0-0, 2-0); semi-final first leg Raith Rovers 0-3 Dundee. Europe: Rangers Champions League third qualifying round; Celtic Champions League second qualifying round; St Johnstone Europa League third qualifying round (Scottish Cup winners); Hibernian Europa Conference League second qualifying round. Top scorer Odsonne Edouard (Celtic) 18. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Rangers 32-6-0 92-13 102; 2 Celtic 22-11-5 78-29 77; 3 Hibernian 18-9-11 48-35 63; 4 Aberdeen 15-11-12 36-38 56; 5 St Johnstone 11-12-15 36-46 45; 6 Livingston 12-9-17 42-54 45; 7 St Mirren 11-12-15 37-45 45; 8 Motherwell 12-9-17 39-55 45; 9 Dundee United 10-14-14 32-50 44; 10 Ross County 11-6-21 35-66 39; 11 Kilmarnock 10-6-22 43-54 36; 12 Hamilton Academical 7-9-22 34-67 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0511-premiership-champions-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-11",
+  "effective": "2022-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0511-premiership-champions-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Scottish_Premiership"
+  ],
+  "notes": "R-309: 2021-22 Scottish Premiership: champions Celtic (manager Ange Postecoglou), the page says officially claimed on 11 May 2022 after a 1-1 draw with Dundee United. Dundee relegated; St Johnstone (11th) won the play-off final 6-2 on aggregate against Inverness Caledonian Thistle (2-2, 4-0, 20 and 23 May 2022); earlier rounds: Inverness beat Partick Thistle 3-1 on aggregate and Arbroath 5-3 on penalties after 0-0 and 0-0. Europe: Celtic Champions League group stage; Rangers Champions League third qualifying round; Hearts Europa League play-off round; Dundee United Europa Conference League third qualifying round; Motherwell Europa Conference League second qualifying round. Top scorers Giorgos Giakoumakis (Celtic) and Regan Charles-Cook (Ross County) 13 each. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Livingston 49 listed below Ross County 41): 1 Celtic 29-6-3 92-22 93; 2 Rangers 27-8-3 80-31 89; 3 Heart of Midlothian 17-10-11 54-44 61; 4 Dundee United 12-12-14 37-44 48; 5 Motherwell 12-10-16 42-61 46; 6 Ross County 10-11-17 47-61 41; 7 Livingston 13-10-15 41-46 49; 8 Hibernian 11-12-15 38-42 45; 9 St Mirren 10-14-14 33-51 44; 10 Aberdeen 10-11-17 41-46 41; 11 St Johnstone 8-11-19 24-51 35; 12 Dundee 6-11-21 34-64 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0426-championship-champions-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-04-26",
+  "effective": "2019-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0426-championship-champions-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Scottish_Championship"
+  ],
+  "notes": "R-309: 2018-19 Scottish Championship: champions Ross County (co-managers Steven Ferguson and Stuart Kettlewell), promoted, clinched with a 4-0 win over Queen of the South on 26 April 2019. Falkirk relegated to League One; Queen of the South (9th) won the Championship play-offs: semi-final beat Montrose 6-2 on aggregate (1-2, 5-0), final beat Raith Rovers 3-1 on aggregate (3-1 away, 0-0) and kept their place. Dundee United and Inverness took the Premiership play-offs (see the Premiership event). Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Ross County 21-8-7 63-34 71; 2 Dundee United 19-8-9 49-40 65; 3 Inverness Caledonian Thistle 14-14-8 48-40 56; 4 Ayr United 15-9-12 50-38 54; 5 Greenock Morton 11-13-12 36-45 46; 6 Partick Thistle 12-7-17 43-52 43; 7 Dunfermline Athletic 11-8-17 33-40 41; 8 Alloa Athletic 10-9-17 39-53 39; 9 Queen of the South 9-11-16 41-48 38; 10 Falkirk 9-11-16 37-49 38. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0415-championship-curtailed-dundee-united-champions-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-04-15",
+  "effective": "2020-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0415-championship-curtailed-dundee-united-champions-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Scottish_Championship"
+  ],
+  "notes": "R-309: 2019-20 Scottish Championship: the SPFL suspended all leagues on 13 March 2020 for COVID-19; the season was ended on a points-per-game basis, approved on 15 April 2020 as printed (the Premiership page gives a vote and a curtailment on 18 May 2020). Dundee United champions and promoted (manager Robbie Neilson), 28 games, 2.11 points per game; Partick Thistle relegated to League One (the page adds that Partick Thistle and Hearts sued the SPFL over their relegations and the lawsuit failed); play-offs cancelled. Points per game printed: United 2.11, Inverness 1.67, Dundee 1.52, Ayr 1.48, Arbroath 1.38, Dunfermline 1.32, Morton 1.29, Alloa 1.11, Queen of the South 1.00, Partick 0.96 (table ordered by points per game, so the order check flags Dunfermline 37 above Arbroath 36 by points). Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Dunfermline Athletic 37 listed below Arbroath 36): 1 Dundee United 18-5-5 52-22 59; 2 Inverness Caledonian Thistle 14-3-10 39-32 45; 3 Dundee 11-8-8 32-31 41; 4 Ayr United 12-4-11 38-35 40; 5 Arbroath 10-6-10 24-26 36; 6 Dunfermline Athletic 10-7-11 41-36 37; 7 Greenock Morton 10-6-12 45-52 36; 8 Alloa Athletic 7-10-11 33-43 31; 9 Queen of the South 7-7-14 28-40 28; 10 Partick Thistle 6-8-13 32-47 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0521-championship-champions-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-05-21",
+  "effective": "2021-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0521-championship-champions-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Scottish_Championship"
+  ],
+  "notes": "R-309: 2020-21 Scottish Championship (27 games each): champions and promoted Heart of Midlothian (manager Robbie Neilson), clinch date not printed (the event date is that of the last play-off leg printed, 21 May 2021). Dundee won the Premiership play-offs and are marked promoted (their semi-final first leg Raith Rovers 0-3 Dundee; the Premiership event gives the quarter-final). Alloa Athletic relegated. Championship play-offs: Morton beat Montrose 4-3 on aggregate (1-2, 3-1 a.e.t.), Airdrieonians beat Cove Rangers 4-3 on aggregate (1-1, 3-2 a.e.t.); final Greenock Morton beat Airdrieonians 4-0 on aggregate (1-0 on 18 May, 3-0 on 21 May 2021) and stayed in the Championship. Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Heart of Midlothian 17-6-4 63-24 57; 2 Dundee 12-9-6 49-40 45; 3 Raith Rovers 12-7-8 45-36 43; 4 Dunfermline Athletic 10-9-8 38-34 39; 5 Inverness Caledonian Thistle 8-12-7 36-31 36; 6 Queen of the South 9-5-13 38-51 32; 7 Arbroath 7-9-11 28-34 30; 8 Ayr United 6-11-10 31-37 29; 9 Greenock Morton 6-11-10 22-33 29; 10 Alloa Athletic 5-7-15 30-60 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0422-championship-champions-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-04-22",
+  "effective": "2022-04-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0422-championship-champions-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Scottish_Championship"
+  ],
+  "notes": "R-309: 2021-22 Scottish Championship: champions and promoted Kilmarnock (manager Derek McInnes, appointed 4 January 2022 after Tommy Wright), the title secured with a 2-1 comeback win over Arbroath in the penultimate match, dated 22 April 2022 from an attendance note. Queen of the South relegated; Dunfermline Athletic lost the Championship play-offs. Play-offs: Queen's Park beat Dunfermline 1-0 on aggregate (0-0, 1-0), Airdrieonians beat Montrose 6-5 on aggregate (0-1, 6-4 a.e.t.), final Queen's Park beat Airdrieonians 3-2 on aggregate (1-1, 2-1 a.e.t.; 12 and 15 May 2022). Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Kilmarnock 20-7-9 50-27 67; 2 Arbroath 17-14-5 54-28 65; 3 Inverness Caledonian Thistle 16-11-9 53-34 59; 4 Partick Thistle 14-10-12 46-40 52; 5 Raith Rovers 12-14-10 44-44 50; 6 Hamilton Academical 10-12-14 38-53 42; 7 Greenock Morton 9-13-14 36-47 40; 8 Ayr United 9-12-15 39-52 39; 9 Dunfermline Athletic 7-14-15 36-53 35; 10 Queen of the South 8-9-19 36-54 33. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-welsh-premier-league-champions-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-05-04",
+  "effective": "2019-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-welsh-premier-league-champions-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Welsh_Premier_League"
+  ],
+  "notes": "R-309: 2018-19 Welsh Premier League (after the split): champions The New Saints (head coach Scott Ruscoe), their 13th title, clinch date not printed (the event date 4 May 2019 is the printed date of the Welsh Cup final, not of the title). Europe: The New Saints Champions League first qualifying round; Connah's Quay Nomads Europa League first qualifying round; Barry Town United Europa League preliminary round. Europa League play-off for the third place: semi-finals Newtown 1-2 Bala Town (10 May 2019) and Caernarfon Town 2-3 Cardiff Metropolitan University (11 May), final Bala Town 1-1 Cardiff Met a.e.t. (19 May), Cardiff Met won 3-1 on penalties. Llandudno and Llanelli Town relegated. Carmarthen Town 3 points deducted for an ineligible player as printed (the deduction is applied in the check below). The printed table lists Cardiff Met with 51 points seventh. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Cardiff Metropolitan University 51 listed below Bala Town 44): 1 The New Saints 23-5-4 99-16 74; 2 Connah's Quay Nomads 19-5-8 76-33 62; 3 Barry Town United 17-5-10 54-51 56; 4 Caernarfon Town 13-7-12 45-47 46; 5 Newtown 13-7-12 53-56 46; 6 Bala Town 13-5-14 55-63 44; 7 Cardiff Metropolitan University 16-3-13 53-40 51; 8 Aberystwyth Town 13-5-14 44-61 44; 9 Carmarthen Town 12-6-14 49-53 39; 10 Cefn Druids 10-9-13 43-49 39; 11 Llandudno 5-7-20 33-65 22; 12 Llanelli Town 4-4-24 31-101 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0519-cymru-premier-cancelled-connahs-quay-champions-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-05-19",
+  "effective": "2020-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0519-cymru-premier-cancelled-connahs-quay-champions-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Cymru_Premier"
+  ],
+  "notes": "R-309: 2019-20 Cymru Premier: all games were suspended on 13 March 2020 because of COVID-19 and the league was cancelled on 19 May 2020; Connah's Quay Nomads (head coach Andy Morrison) were declared champions for the first time in their history; the page does not say whether points per game decided it, and the table is printed as of matches played on 7 March 2020 (teams on 25 to 26 games). Europe: Connah's Quay Champions League first qualifying round; The New Saints Europa League first qualifying round; Bala Town named as third-place finisher with a Europa League place in the text; Barry Town United Europa League preliminary round, taking the place of the European play-off winners because the Welsh Cup could not be completed. Carmarthen Town and Airbus UK Broughton marked relegated in the table. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Connah's Quay Nomads 16-8-2 47-19 56; 2 The New Saints 16-4-6 69-27 52; 3 Bala Town 15-4-7 53-23 49; 4 Barry Town United 12-6-7 35-29 42; 5 Caernarfon Town 11-5-10 36-38 38; 6 Newtown 10-5-10 25-30 35; 7 Cardiff Metropolitan University 9-8-8 30-29 35; 8 Cefn Druids 10-5-10 37-39 35; 9 Aberystwyth Town 7-6-13 36-55 27; 10 Penybont 5-6-14 29-48 21; 11 Carmarthen Town 4-6-15 28-49 18; 12 Airbus UK Broughton 4-5-17 28-67 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0529-cymru-premier-champions-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-05-29",
+  "effective": "2021-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0529-cymru-premier-champions-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Cymru_Premier"
+  ],
+  "notes": "R-309: 2020-21 Cymru Premier: champions Connah's Quay Nomads (head coach Andy Morrison; Manager of the Season), the league played 11-12 September 2020 to 29-31 May 2021 as printed (22 matches, then a split of top six and bottom six for ten); no relegation because the Cymru North and Cymru South seasons were cancelled. Europe: Connah's Quay Champions League first qualifying round; The New Saints Europa Conference League first qualifying round; third place Newtown by the play-offs (semi-finals 22 May Barry Town 1-3 Caernarfon Town, 23 May Penybont 0-1 Newtown; final 29 May Caernarfon Town 3-5 Newtown); the infobox also lists Bala Town for the Conference League (not explained). The date of the title is not printed; 29 May 2021 is the printed date of the play-off final. The table was summarised in an order that does not follow points (the code check lists it): read it as printed. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Newtown 42 listed below Caernarfon Town 37): 1 Connah's Quay Nomads 25-4-3 70-20 79; 2 The New Saints 24-5-3 84-17 77; 3 Bala Town 18-6-8 67-42 60; 4 Penybont 13-7-12 42-40 46; 5 Barry Town United 13-4-15 42-53 43; 6 Caernarfon Town 10-7-15 43-67 37; 7 Newtown 12-6-14 57-53 42; 8 Cardiff Metropolitan University 11-7-14 47-46 40; 9 Haverfordwest County 10-7-15 38-56 37; 10 Aberystwyth Town 8-9-15 47-53 33; 11 Flint Town United 10-2-20 38-58 32; 12 Cefn Druids 4-4-24 25-95 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0514-cymru-premier-champions-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-14",
+  "effective": "2022-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0514-cymru-premier-champions-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Cymru_Premier"
+  ],
+  "notes": "R-309: 2021-22 Cymru Premier: champions The New Saints (head coach Anthony Limbrick), clinch date not printed (the event date 14 May 2022 is the date of the Scottish Challenge Cup play-off final below). Connah's Quay Nomads were deducted 18 points for fielding an ineligible player in six matches. Barry Town United and Cefn Druids relegated. Europe: The New Saints Champions League first qualifying round; Bala Town and Newtown Europa Conference League first qualifying round. Scottish Challenge Cup play-offs: semi-finals 7 May 2022 Flint Town United 1-1 Penybont (Flint Town won 3-1 on penalties) and Caernarfon Town 1-0 Cardiff Met; final 14 May Caernarfon Town 2-1 Flint Town United a.e.t. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Cardiff Metropolitan University 42 listed below Penybont 40): 1 The New Saints 25-5-2 86-26 80; 2 Bala Town 16-11-5 67-37 59; 3 Newtown 15-6-11 50-35 51; 4 Caernarfon Town 13-4-15 46-53 43; 5 Flint Town United 12-6-14 51-53 42; 6 Penybont 10-10-12 49-57 40; 7 Cardiff Metropolitan University 10-12-10 35-38 42; 8 Aberystwyth Town 11-7-14 38-45 40; 9 Connah's Quay Nomads 15-11-6 44-18 38; 10 Haverfordwest County 10-8-14 45-46 38; 11 Barry Town United 8-7-17 31-47 31; 12 Cefn Druids 2-3-27 22-109 9. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0505-welsh-cup-final-connahs-quay-new-saints",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-05-05",
+  "effective": "2019-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0505-welsh-cup-final-connahs-quay-new-saints",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Welsh_Cup"
+  ],
+  "notes": "R-309: 2018-19 Welsh Cup final: Connah's Quay Nomads 0-3 The New Saints (the page prints '5 May'; the year 2019 comes from a BBC citation on the page; venue, scorers, attendance, referee and the European place not printed). Winners The New Saints. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0730-welsh-cup-cancelled-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-07-30",
+  "effective": "2020-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0730-welsh-cup-cancelled-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Welsh_Cup"
+  ],
+  "notes": "R-309: 2019-20 Welsh Cup: the Football Association of Wales postponed the remaining matches because of COVID-19 and cancelled them on 30 July 2020; the final section reads 'Cancelled' and the winner is not awarded. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0501-welsh-cup-final-penybont-new-saints",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-01",
+  "effective": "2022-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0501-welsh-cup-final-penybont-new-saints",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Welsh_Cup"
+  ],
+  "notes": "R-309: 2021-22 Welsh Cup final: Penybont 2-3 The New Saints, 1 May 2022, Cardiff City Stadium, attendance 2,417, referee Robert Jenkins. Scorers as printed: Jordan Williams 31' and 32', Declan McManus 59' (pen.) (TNS); Shaun MacDonald 85', Daniel Jefferies 90+1' (Penybont). European place gained not printed. The 2020-21 Welsh Cup was not played (the page lists the 2020 and 2021 finals unlinked and says the cup ran every year except the wars and the pandemic). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0413-nifl-premiership-champions-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-04-13",
+  "effective": "2019-04-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0413-nifl-premiership-champions-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_NIFL_Premiership"
+  ],
+  "notes": "R-309: 2018-19 NIFL Premiership: champions Linfield (their 5th Premiership title and 53rd Irish title), clinched on 13 April 2019 after a 0-0 draw with Crusaders left them 12 points clear with three games left. Newry City relegated; Ards lost the relegation play-off to Carrick Rangers 1-3 on aggregate (1-0 for Carrick on 3 May, 2-1 for Carrick at Ards on 6 May 2019); Carrick Rangers had beaten Portadown 2-0 in the pre play-off on 30 April. Europe: Linfield Champions League first qualifying round; Ballymena United Europa League preliminary round; Crusaders (Irish Cup) first qualifying round; Cliftonville via the play-offs. Manager not printed. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Linfield 26-7-5 77-27 85; 2 Ballymena United 24-6-8 83-47 78; 3 Glenavon 20-10-8 74-46 70; 4 Crusaders 20-5-13 68-55 65; 5 Cliftonville 19-4-15 70-66 61; 6 Coleraine 15-11-12 59-55 56; 7 Glentoran 13-10-15 58-53 49; 8 Institute 13-5-20 50-72 44; 9 Dungannon Swifts 11-9-18 44-65 42; 10 Warrenpoint Town 10-9-19 51-79 39; 11 Ards 6-9-23 31-63 27; 12 Newry City 6-5-27 31-68 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0623-nifl-premiership-curtailed-linfield-champions-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-06-23",
+  "effective": "2020-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0623-nifl-premiership-curtailed-linfield-champions-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_NIFL_Premiership"
+  ],
+  "notes": "R-309: 2019-20 NIFL Premiership: suspended on 13 March 2020 for COVID-19 with 31 of 38 rounds played; on 23 June 2020 the NIFL announced the season over and a points-per-game average set the final standings (every club had played 31 games, so it changed nothing). Champions Linfield (their 6th Premiership title and 54th Irish league title, second in a row), 2.23 points per game. Institute relegated (their appeal rejected by the Irish FA); the play-off was cancelled, so Warrenpoint Town stayed up. Europe: Linfield Champions League preliminary round; Coleraine Europa League preliminary round; Glentoran Europa League preliminary round as Irish Cup winners. Manager not printed. Ranking rules printed: points per game, then goal difference, goals scored, head-to-head points, head-to-head goal difference, lots. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Linfield 22-3-6 71-24 69; 2 Coleraine 19-8-4 64-24 65; 3 Crusaders 17-8-6 66-30 59; 4 Cliftonville 18-5-8 48-22 59; 5 Glentoran 17-7-7 60-33 58; 6 Larne 16-8-7 59-29 56; 7 Glenavon 10-5-16 46-71 35; 8 Carrick Rangers 10-2-19 34-47 32; 9 Dungannon Swifts 8-6-17 36-76 30; 10 Ballymena United 7-6-18 34-54 27; 11 Warrenpoint Town 5-3-23 26-85 18; 12 Institute 2-9-20 23-72 15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0605-nifl-premiership-champions-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-06-05",
+  "effective": "2021-06-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0605-nifl-premiership-champions-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_NIFL_Premiership"
+  ],
+  "notes": "R-309: 2020-21 NIFL Premiership: champions Linfield (7th Premiership title, 55th Irish title); clinch date and manager not printed (the event date 5 June 2021 is the printed date of the Europa Conference League play-off final). No relegation from the Premiership this season as printed. The table rows of Crusaders to Ballymena United are listed by the split groups; the summary's order is not strictly by points (code check below). Europe: Linfield Champions League first qualifying round (also the Irish Cup winners, so the cup place went down to third place Glentoran, note b); Coleraine and Glentoran Europa Conference League first qualifying round; play-offs 1 June 2021 Larne 2-1 Glenavon and Cliftonville 0-0 Crusaders a.e.t. (Cliftonville won 5-4 on penalties), final 5 June Larne 3-1 Cliftonville, Larne going through. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Glenavon 62 listed below Crusaders 54): 1 Linfield 24-6-8 83-38 78; 2 Coleraine 21-10-7 57-35 73; 3 Glentoran 20-11-7 65-32 71; 4 Larne 18-10-10 64-41 64; 5 Cliftonville 17-9-12 59-42 60; 6 Crusaders 16-6-16 62-50 54; 7 Glenavon 17-11-10 72-65 62; 8 Ballymena United 18-7-13 67-44 61; 9 Portadown 10-6-22 50-78 36; 10 Warrenpoint Town 9-9-20 38-74 36; 11 Carrick Rangers 5-8-25 35-92 23; 12 Dungannon Swifts 4-5-29 22-83 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0430-nifl-premiership-champions-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-04-30",
+  "effective": "2022-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0430-nifl-premiership-champions-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_NIFL_Premiership"
+  ],
+  "notes": "R-309: 2021-22 NIFL Premiership: champions Linfield (8th Premiership title, 56th Irish title), won on the final day of the season, which ended on 30 April 2022 as printed; manager not printed. The league split into top six and bottom six for the last five matches. Warrenpoint Town relegated; Portadown beat Annagh United 4-2 on aggregate in the play-off (3-2 away on 3 May, 1-0 on 6 May 2022) and stayed up. Europe: Linfield Champions League first qualifying round; Cliftonville Europa Conference League first qualifying round; Crusaders (Irish Cup) first qualifying round; Larne via the play-offs (10 May Glentoran 2-0 Glenavon, Larne 2-0 Coleraine; final 13 May Glentoran 2-4 Larne a.e.t.). The page's printed table has Glenavon 54 above Coleraine 51 in 6th and 7th as printed. Full table (W-D-L GF-GA Pts; checked in code (12 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): DEFECTS as printed, not corrected: order: Glenavon 54 listed below Coleraine 51): 1 Linfield 24-11-3 67-24 83; 2 Cliftonville 24-10-4 61-29 82; 3 Glentoran 21-8-9 68-44 71; 4 Crusaders 21-5-12 60-36 68; 5 Larne 17-11-10 61-39 62; 6 Coleraine 14-9-15 55-45 51; 7 Glenavon 15-9-14 54-50 54; 8 Ballymena United 16-5-17 46-52 53; 9 Dungannon Swifts 11-2-25 46-86 35; 10 Carrick Rangers 9-7-22 41-67 34; 11 Portadown 5-10-23 29-72 25; 12 Warrenpoint Town 6-3-29 35-79 21. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0504-irish-cup-final-crusaders-ballinamallard",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-05-04",
+  "effective": "2019-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0504-irish-cup-final-crusaders-ballinamallard",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Irish_Cup"
+  ],
+  "notes": "R-309: 2018-19 Irish Cup final: Crusaders 3-0 Ballinamallard United, 4 May 2019, Windsor Park, Belfast, attendance 5,744. Scorers as printed: Owens 6', Lowry 47', Clarke 53'. Winners Crusaders (European place not printed on the page read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0731-irish-cup-final-ballymena-glentoran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-07-31",
+  "effective": "2020-07-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0731-irish-cup-final-ballymena-glentoran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Irish_Cup"
+  ],
+  "notes": "R-309: 2019-20 Irish Cup final: Ballymena United 1-2 Glentoran a.e.t., 31 July 2020, Windsor Park, Belfast, attendance 500. Scorers as printed: O'Neill 22', McDaid 115' (Glentoran), Friel 48' (Ballymena United). Glentoran's 23rd win; qualified for the 2020-21 Europa League preliminary round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0521-irish-cup-final-larne-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-05-21",
+  "effective": "2021-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0521-irish-cup-final-larne-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Irish_Cup"
+  ],
+  "notes": "R-309: 2020-21 Irish Cup final: Larne 1-2 Linfield, 21 May 2021, Mourneview Park, Lurgan, attendance 1,000. Scorers as printed: Lavery 5', Cooper 32' (Linfield), Hughes 90+2' (Larne). Linfield's 44th title; having already qualified through the league, the cup berth for the 2021-22 Europa Conference League first qualifying round went to the third-placed league team. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0507-irish-cup-final-ballymena-crusaders",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-07",
+  "effective": "2022-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0507-irish-cup-final-ballymena-crusaders",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Irish_Cup"
+  ],
+  "notes": "R-309: 2021-22 Irish Cup final: Ballymena United 1-2 Crusaders a.e.t., 7 May 2022 (15:00 BST), Windsor Park, Belfast, attendance 7,598. Scorers as printed: Robbie Weir 9' (own goal, Ballymena column), Robinson 90+3', McMurray 120+1' (Crusaders). Crusaders' 5th win; qualified for the 2022-23 Europa Conference League first qualifying round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-1005-league-of-ireland-champions-2018",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-10-05",
+  "effective": "2018-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-1005-league-of-ireland-champions-2018",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_League_of_Ireland_Premier_Division"
+  ],
+  "notes": "R-309: 2018 League of Ireland Premier Division (calendar-year season): champions Dundalk (13th title, manager Stephen Kenny), clinched on 5 October 2018 after a 1-1 draw with St Patrick's Athletic. Bray Wanderers relegated; Limerick (9th) lost the relegation play-off to Finn Harps 0-3 on aggregate (0-1 on 29 October, 0-2 on 2 November 2018) (the page's overview contradicts this, saying the play-off was cancelled). Europe: Dundalk Champions League first qualifying round; Cork City and St Patrick's Athletic marked for the Europa League first qualifying round, the cup spot passing to the fifth-placed team because Waterford did not pass UEFA's three-year rule (the infobox lists Cork City, Shamrock Rovers and Waterford). Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Dundalk 27-6-3 85-20 87; 2 Cork City 24-5-7 71-27 77; 3 Shamrock Rovers 18-8-10 57-27 62; 4 Waterford 18-5-13 52-44 59; 5 St Patrick's Athletic 15-5-16 51-47 50; 6 Bohemians 13-9-14 52-45 48; 7 Sligo Rovers 12-6-18 38-50 42; 8 Derry City 13-3-20 47-70 42; 9 Limerick 7-6-23 25-75 27; 10 Bray Wanderers 5-3-28 23-96 18. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0923-league-of-ireland-champions-2019",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-09-23",
+  "effective": "2019-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0923-league-of-ireland-champions-2019",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_League_of_Ireland_Premier_Division"
+  ],
+  "notes": "R-309: 2019 League of Ireland Premier Division: champions Dundalk (14th title, manager Vinny Perth), won on 23 September 2019 after a 3-2 win over Shamrock Rovers (the page states the title was won that day). UCD relegated; Finn Harps (9th) beat Drogheda United 2-1 on aggregate in the relegation play-off (0-1 on 28 October, 2-0 a.e.t. on 1 November 2019). Europe: Dundalk Champions League first qualifying round; Shamrock Rovers (also FAI Cup winners), Bohemians and Derry City (the extra place) Europa League first qualifying round. Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Dundalk 27-5-4 73-18 86; 2 Shamrock Rovers 23-6-7 62-21 75; 3 Bohemians 17-9-10 47-28 60; 4 Derry City 15-12-9 56-34 57; 5 St Patrick's Athletic 14-10-12 29-35 52; 6 Waterford 12-7-17 46-53 43; 7 Sligo Rovers 10-12-14 38-47 42; 8 Cork City 9-10-17 29-49 37; 9 Finn Harps 7-7-22 26-64 28; 10 UCD 5-4-27 25-82 19. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-1024-league-of-ireland-champions-2020",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-10-24",
+  "effective": "2020-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-1024-league-of-ireland-champions-2020",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_League_of_Ireland_Premier_Division"
+  ],
+  "notes": "R-309: 2020 League of Ireland Premier Division: halted in mid-March 2020 for COVID-19, resumed on 31 July in an 18-match home-and-away format; spectators were not allowed after the first four weeks. Champions Shamrock Rovers (18th title, manager Stephen Bradley), unbeaten (15 wins, 3 draws), the title confirmed on 24 October 2020 when Finn Harps beat Bohemians 2-0. Cork City relegated directly; Shelbourne (9th) lost the play-off 0-1 to Longford Town on 15 November 2020. Europe: Shamrock Rovers Champions League first qualifying round; Bohemians and Dundalk Europa Conference League first qualifying round, and Sligo Rovers because Dundalk also won the FAI Cup. Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Shamrock Rovers 15-3-0 44-7 48; 2 Bohemians 12-1-5 23-12 37; 3 Dundalk 7-5-6 25-23 26; 4 Sligo Rovers 8-1-9 19-23 25; 5 Waterford 7-3-8 17-22 24; 6 St Patrick's Athletic 5-6-7 14-17 21; 7 Derry City 5-5-8 18-18 20; 8 Finn Harps 5-5-8 15-24 20; 9 Shelbourne 5-4-9 13-22 19; 10 Cork City 2-5-11 10-30 11. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-1029-league-of-ireland-champions-2021",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-10-29",
+  "effective": "2021-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-1029-league-of-ireland-champions-2021",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_League_of_Ireland_Premier_Division"
+  ],
+  "notes": "R-309: 2021 League of Ireland Premier Division: champions Shamrock Rovers (19th title, manager Stephen Bradley); the body text prints no clinch date, the event date 29 October 2021 comes from the page's reference list (articles of that date on the title against Finn Harps). Longford Town relegated; Waterford lost the play-off 1-2 to UCD on 26 November 2021 at Richmond Park. Europe: Shamrock Rovers Champions League first qualifying round; St Patrick's Athletic (also FAI Cup winners) Europa Conference League second qualifying round; Sligo Rovers and Derry City first qualifying round. Full table (W-D-L GF-GA Pts; checked in code (10 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Shamrock Rovers 24-6-6 59-28 78; 2 St Patrick's Athletic 18-8-10 56-42 62; 3 Sligo Rovers 16-9-11 43-32 57; 4 Derry City 14-12-10 49-42 54; 5 Bohemians 14-10-12 60-46 52; 6 Dundalk 13-9-14 44-46 48; 7 Drogheda United 12-8-16 45-43 44; 8 Finn Harps 11-11-14 44-52 44; 9 Waterford 12-6-18 36-56 42; 10 Longford Town 2-9-25 22-71 15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-1104-fai-cup-final-cork-dundalk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-04",
+  "effective": "2018-11-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-1104-fai-cup-final-cork-dundalk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_FAI_Cup"
+  ],
+  "notes": "R-309: 2018 FAI Cup final: Cork City 1-2 Dundalk, 4 November 2018 (16:40), Aviva Stadium, Dublin, attendance 30,412. Scorers as printed: Hoare 19' and McEleney 73' (Dundalk), Sadlier 21' (pen.) (Cork City). Dundalk's 11th title; entered the 2019-20 Europa League first qualifying round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-1103-fai-cup-final-dundalk-shamrock-rovers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-11-03",
+  "effective": "2019-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-1103-fai-cup-final-dundalk-shamrock-rovers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_FAI_Cup"
+  ],
+  "notes": "R-309: 2019 FAI Cup final: Dundalk 1-1 Shamrock Rovers a.e.t., Shamrock Rovers winning on penalties (printed 2-4), 3 November 2019 (15:30), Aviva Stadium, Dublin, attendance 33,111. Scorers as printed: Michael Duffy 90+3' and Aaron McEneff 89' (pen.) (the summary did not say for which side each scored). Shamrock Rovers' 25th title; the page says Derry City earned a 2020-21 Europa League place as a result. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-1206-fai-cup-final-shamrock-rovers-dundalk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-12-06",
+  "effective": "2020-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-1206-fai-cup-final-shamrock-rovers-dundalk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_FAI_Cup"
+  ],
+  "notes": "R-309: 2020 FAI Cup final: Shamrock Rovers 2-4 Dundalk a.e.t., 6 December 2020, Aviva Stadium, Dublin, behind closed doors (attendance 0). Scorers as printed: Aaron Greene 49', Roberto Lopes 74' (Shamrock Rovers); David McMillan 69', 72' (pen.), 117', Sean Hoare 111' (Dundalk). Dundalk's 12th title; automatic entry to the 2021-22 Europa Conference League first qualifying round. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-1128-fai-cup-final-st-patricks-bohemians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-11-28",
+  "effective": "2021-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-1128-fai-cup-final-st-patricks-bohemians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_FAI_Cup"
+  ],
+  "notes": "R-309: 2021 FAI Cup final: St Patrick's Athletic 1-1 Bohemians a.e.t., St Patrick's winning 4-3 on penalties, 28 November 2021, Aviva Stadium, Dublin, attendance 37,126. Scorers as printed: Chris Forrester 105+2' (St Patrick's), Rory Feely 107' (Bohemians). St Patrick's Athletic's 4th title; automatic entry to the 2022-23 Europa Conference League. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-1202-scottish-league-cup-final-celtic-aberdeen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-02",
+  "effective": "2018-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-1202-scottish-league-cup-final-celtic-aberdeen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Scottish_League_Cup"
+  ],
+  "notes": "R-309: 2018-19 Scottish League Cup final: Celtic 1-0 Aberdeen, 2 December 2018 (15:00), Hampden Park, Glasgow, attendance 50,936, referee Andrew Dallas. Scorer: Ryan Christie 45+5'. Celtic XI (manager Brendan Rodgers; captain Mikael Lustig): Scott Bain; Mikael Lustig; Dedryck Boyata (off 61'); Filip Benkovic; Kieran Tierney; Tom Rogic (off 64'); Callum McGregor; Ryan Christie; James Forrest (off 86'); Scott Sinclair; Odsonne Edouard. Substitutes used: Jozo Simunovic 61', Scott Brown 64', Olivier Ntcham 86'; named and not used (the page does not label them; read as the substitutes without a substitution entry): Craig Gordon, Leigh Griffiths, Cristian Gamboa, Jonny Hayes. Aberdeen XI (manager Derek McInnes; captain Graeme Shinnie): Joe Lewis; Shay Logan; Scott McKenna; Andrew Considine; Max Lowe; Dominic Ball; Graeme Shinnie; Niall McGinn (off 70'); Lewis Ferguson; Gary Mackay-Steven (off 45+2'); Sam Cosgrove (off 79'). Substitutes used: James Wilson 70', Connor McLennan 45+2', Bruce Anderson 79'; not used: Tomas Cerny, Stephen Gleeson, Scott Wright, Stevie May. Yellow cards: Rogic 59', Christie 50', Forrest 24' (Celtic); Logan 68', Ball 60', Ferguson 78', Cosgrove 78' (Aberdeen). Group winners: Ross County, St Johnstone, Hearts, Dunfermline Athletic, Ayr United, Livingston, Motherwell, Kilmarnock (groups A to H). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0525-scottish-cup-final-hearts-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-05-25",
+  "effective": "2019-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0525-scottish-cup-final-hearts-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_Scottish_Cup_Final"
+  ],
+  "notes": "R-309: 2018-19 Scottish Cup final: Heart of Midlothian 1-2 Celtic, 25 May 2019 (15:00), Hampden Park, Glasgow, attendance 49,434, referee Willie Collum. Scorers: Ryan Edwards 52' (Hearts); Odsonne Edouard 62' (pen.), 82' (Celtic, man of the match). The page calls the first half goalless. Hearts XI (manager Craig Levein; captain not printed): Zdenek Zlamal; Michael Smith; John Souttar; Christophe Berra; Aaron Hickey; Ryan Edwards; Peter Haring; Arnaud Djoum; Sean Clare; Steven MacLean; Jake Mulraney. Substitutes used: Craig Wighton 75' (for Clare), Uche Ikpeazu 78' (for MacLean), Oliver Bozanic 81' (for Haring); not used: Colin Doyle, Conor Shaughnessy, Harry Cochrane, Bobby Burns. Celtic XI (manager Neil Lennon; captain not printed): Scott Bain; Mikael Lustig; Jozo Simunovic; Kristoffer Ajer; Jonny Hayes; Scott Brown; Callum McGregor; James Forrest; Tom Rogic; Mikey Johnston; Odsonne Edouard. Substitutes used: Olivier Ntcham 70' (for Rogic), Scott Sinclair 72' (for Johnston), Nir Bitton 89' (for Hayes); not used: Dorus de Vries, Jeremy Toljan, Filip Benkovic, Karamoko Dembele. Yellow cards: Zlamal 61', Djoum 65', Ikpeazu 90+7' (Hearts); Bain 90+1', Brown 90+7' (Celtic). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-1208-scottish-league-cup-final-rangers-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-12-08",
+  "effective": "2019-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-1208-scottish-league-cup-final-rangers-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_Scottish_League_Cup"
+  ],
+  "notes": "R-309: 2019-20 Scottish League Cup final: Rangers 0-1 Celtic, 8 December 2019 (15:00), Hampden Park, Glasgow, attendance 51,117, referee Willie Collum. Scorer: Christopher Jullien 60' (Celtic). The page does not caption the two line-ups; they are matched to the teams by the manager labels. Rangers XI (manager Steven Gerrard; captain James Tavernier): Allan McGregor; James Tavernier; Connor Goldson; Filip Helander (off 84'); Borna Barisic; Glen Kamara (off 71'); Ryan Jack; Joe Aribo (off 74'); Scott Arfield; Ryan Kent; Alfredo Morelos. Substitutes used (on): Jermain Defoe 71', Nikola Katic 84', Barker 74' (first name not printed; the page pairs offs and ons by listing order); not used: Wes Foderingham, Sheyi Ojo, Jon Flanagan, Greg Stewart. Celtic XI (manager Neil Lennon; captain Scott Brown): Fraser Forster; Jeremie Frimpong; Christopher Jullien; Kristoffer Ajer; Jonny Hayes; Scott Brown; Callum McGregor; James Forrest (off 66'); Ryan Christie; Mohamed Elyounoussi (off 45'); Lewis Morgan (off 59'). Substitutes used: Nir Bitton 66', Mikey Johnston 45', Odsonne Edouard 59'; not used: Craig Gordon, Tom Rogic, Olivier Ntcham, Boli Bolingoli. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-1220-scottish-cup-final-celtic-hearts",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-12-20",
+  "effective": "2020-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-1220-scottish-cup-final-celtic-hearts",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Scottish_Cup_final"
+  ],
+  "notes": "R-309: 2019-20 Scottish Cup final, played behind closed doors (attendance 0): Celtic 3-3 Heart of Midlothian a.e.t., Celtic winning 4-3 on penalties, 20 December 2020 (14:15), Hampden Park, Glasgow, referee John Beaton. The final was set for 9 May 2020, postponed in the COVID-19 pandemic and rescheduled for 20 December on 21 July (the reason for December is not printed). Scorers: Ryan Christie 19', Odsonne Edouard 29' (pen.), Leigh Griffiths 105' (Celtic); Liam Boyce 48', Stephen Kingsley 67', Josh Ginnelly 111' (Hearts). Penalties scored: Griffiths, Callum McGregor, Mikey Johnston, Kristoffer Ajer (Celtic; Christie missed); Steven Naismith, Michael Smith, Olly Lee (Hearts; Kingsley and Craig Wighton missed). Celtic XI (manager Neil Lennon; captain Scott Brown): Conor Hazard; Kristoffer Ajer; Christopher Jullien; Shane Duffy; Greg Taylor; Scott Brown; Callum McGregor; Ryan Christie; David Turnbull; Mohamed Elyounoussi; Odsonne Edouard. Substitutes used: Tom Rogic 68' (for Turnbull); Jeremie Frimpong and Diego Laxalt 83' (for Taylor and Elyounoussi, the page does not pair them); Mikey Johnston 90' (for Duffy); Leigh Griffiths 97' (for Edouard); Ismaila Soro 105' (for Brown); not used: Patryk Klimala, Vasilis Barkas, Nir Bitton. Hearts XI (manager Robbie Neilson; captain Christophe Berra per the article text, although he is not in the XI printed): Craig Gordon; Michael Smith; Craig Halkett; Christophe Berra; Stephen Kingsley; Andy Irving; Andy Halliday; Jamie Walker; Steven Naismith; Aidy White; Liam Boyce. Substitutes used: Josh Ginnelly 57' (for Walker), Craig Wighton 70' (for Boyce), Olly Lee 82' (for White), Peter Haring 90' (for Halliday), Elliott Frear 109' (for Irving); not used: Ross Stewart, Jordan Roberts, Mihai Popescu, Euan Henderson. Yellow cards: Christie 65', Elyounoussi 71', Ajer 91', McGregor 107', Jullien 116' (Celtic); Gordon 29', Halliday 33', Walker 51', Naismith 62', Wighton 88' (Hearts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0228-scottish-league-cup-final-st-johnstone-livingston",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-02-28",
+  "effective": "2021-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0228-scottish-league-cup-final-st-johnstone-livingston",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_Scottish_League_Cup"
+  ],
+  "notes": "R-309: 2020-21 Scottish League Cup final: St Johnstone 1-0 Livingston, 28 February 2021 (14:00), Hampden Park, Glasgow, referee Don Robertson. Scorer: Rooney 32' (the surname is as printed; first name not printed). Attendance and the XIs are not printed on the season page read; the separate 2021 final page returned a disambiguation page only. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0522-scottish-cup-final-st-johnstone-hibernian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-05-22",
+  "effective": "2021-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0522-scottish-cup-final-st-johnstone-hibernian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Scottish_Cup_final"
+  ],
+  "notes": "R-309: 2020-21 Scottish Cup final, behind closed doors (attendance 0): St Johnstone 1-0 Hibernian, 22 May 2021 (14:00), Hampden Park, Glasgow, referee Nick Walsh. Scorer: Shaun Rooney 32'. The page's team headings sit out of line with the line-up blocks; the XIs are matched by the managers listed after them. St Johnstone XI (manager Callum Davidson; captain Jason Kerr): Zander Clark; Jason Kerr; Liam Gordon; Jamie McCart; Shaun Rooney; Ali McCann; Craig Bryson; Callum Booth; Glenn Middleton; David Wotherspoon; Chris Kane. Substitutes used: Murray Davidson 64' (for Bryson), James Brown 79' (for Rooney), Michael O'Halloran 82' (for Middleton); not used: Elliot Parish, Scott Tanser, Craig Conway, Stevie May, Guy Melamed, Liam Craig. Hibernian XI (manager Jack Ross; captain Paul Hanlon): Matt Macey; Paul McGinn; Ryan Porteous; Paul Hanlon; Josh Doig; Martin Boyle; Alex Gogic; Joe Newell; Jackson Irvine; Christian Doidge; Kevin Nisbet. Substitutes used: Jamie Murphy 56' (for Gogic), Melker Hallberg 72' (for Newell), Lewis Stevenson 76' (for Doig; listed as FW in the substitutes section, as printed); not used: Ofir Marciano, David Gray, Kyle Magennis, Drey Wright, Darren McGregor. Yellow cards (Hibernian): Irvine 44', McGinn 74', Porteous 87', Boyle 88'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-1219-scottish-league-cup-final-hibernian-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-12-19",
+  "effective": "2021-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-1219-scottish-league-cup-final-hibernian-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Scottish_League_Cup"
+  ],
+  "notes": "R-309: 2021-22 Scottish League Cup final: Hibernian 1-2 Celtic, 19 December 2021 (15:00), Hampden Park, Glasgow, attendance 48,540, referee John Beaton. Scorers: Hanlon 51' (Hibernian); Furuhashi 52' and 72' (Celtic) (surnames as printed). The XIs are not printed on the season page read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0521-scottish-cup-final-rangers-hearts",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-21",
+  "effective": "2022-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0521-scottish-cup-final-rangers-hearts",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Scottish_Cup_final"
+  ],
+  "notes": "R-309: 2021-22 Scottish Cup final: Rangers 2-0 Heart of Midlothian a.e.t., 21 May 2022 (15:00), Hampden Park, Glasgow, attendance 50,319, referee Willie Collum. Scorers: Ryan Jack 94', Scott Wright 97'; man of the match Calvin Bassey. Rangers XI (manager Giovanni van Bronckhorst; captain James Tavernier): Jon McLaughlin (off 119'); James Tavernier; Connor Goldson; Leon Balogun; Calvin Bassey; Steven Davis (off 81'); John Lundstram; Scott Arfield (off 81'); Amad (booked 59', off 63'); Joe Aribo (off 106'); Ryan Kent. Substitutes used: Ryan Jack 81' (for Davis), Glen Kamara 81' (for Arfield), Scott Wright 63' (for Amad), Fashion Sakala 106' (for Aribo), Allan McGregor 119' (for McLaughlin); not used: Leon King, Aaron Ramsey, Alex Lowry, James Sands, Cedric Itten, Kemar Roofe. Hearts XI (manager Robbie Neilson; captain Craig Gordon): Craig Gordon; John Souttar; Craig Halkett (booked 106'); Stephen Kingsley; Nathaniel Atkinson; Peter Haring (booked 4'); Cameron Devlin (off 106'); Alex Cochrane (off 100'); Liam Boyce (off 76'); Ellis Simms; Barrie McKay (off 82'). Substitutes used: Andy Halliday 76' (for Boyce), Josh Ginnelly 82' (for McKay), Gary Mackay-Steven 100' (for Cochrane), Aaron McEneff 106' (for Devlin); not used: Ross Stewart, Michael Smith, Taylor Moore, Toby Sibbick, Ben Woodburn (the page lists nine Hearts substitutes, not eleven). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ }
+]
