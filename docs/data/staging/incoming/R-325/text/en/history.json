@@ -1,0 +1,484 @@
+{
+  "club": {
+    "all-boys": {
+      "hook": "The white-and-black club of Floresta and Monte Castro in Buenos Aires.",
+      "history": [
+        "All Boys was founded in Floresta, Buenos Aires, on 15 March 1913 as All Boys Athletic Club by Vicente Cincotta, Jerónimo Siffredi and others; the founders had wanted the name Todos Muchachos. Its colours are white and black and it plays at the Estadio Islas Malvinas in Monte Castro (capacity 21,500, opened 28 September 1963).",
+        "The club has spent 19 seasons in the Primera División (1923-26, 1932-34, 1973-80 and 2010/11 to 2013/14), with a best finish of fourth in 1924, and won the Segunda División in 1972."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys"
+      ]
+    },
+    "club-atletico-belgrano": {
+      "hook": "The sky-blue club of Alberdi in Córdoba, founded by children in 1905.",
+      "history": [
+        "Belgrano of Córdoba was officially founded on 19 March 1905 on a vacant lot in the village of La Toma, now the Alberdi district, by a group of children (among them the five Lascano brothers) and an adult woman, Rosario Soria de Lascano. It wears sky blue with white and plays at the Julio César Villagra, the Gigante de Alberdi (capacity 38,500, opened 17 March 1929).",
+        "It was the first champion of the Liga Cordobesa in 1933, entered the national championship in 1968 and reached the Primera División for the first time in 1991. Its greatest rival is Talleres."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ]
+    },
+    "club-atletico-san-martin-san-juan": {
+      "hook": "The green-and-black club of San Juan, founded in a barber's shop in 1907.",
+      "history": [
+        "San Martín of San Juan was founded on 27 September 1907, in the barber shop of Octavio Alcota at the corner of 25 de Mayo and General Acha, by young members of Atlético de la Juventud. Its colours are green and black and it plays at the Estadio Ingeniero Hilario Sánchez (capacity 25,000, inaugurated 9 September 1951).",
+        "It won its first Liga Sanjuanina title in 1910 and its first AFA title, the Torneo del Interior, in 1995. It reached the Primera División in 2007, 2011, 2014 and 2024, and beat Boca Juniors 6-1 in 2013."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+      ]
+    },
+    "real-mamore": {
+      "hook": "The club of Trinidad, in Beni, born from a merger in 2006.",
+      "history": [
+        "Real Mamoré was founded on 1 January 2006 in Trinidad, Beni, after Municipal Trinidad and Real Mamoré merged. It plays at the Estadio Gran Mamoré (capacity 15,000) and is nicknamed El Turbión Beniano.",
+        "It won the Copa Simón Bolívar and the Beni championship in 2006, played in the Primera División from 2007 to 2012 with a best finish of sixth, and was relegated in 2012 after a 1-0 defeat to San José."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Real_Mamor%C3%A9"
+      ]
+    },
+    "nacional-potosi": {
+      "hook": "The red-white-and-black club of Potosí, founded in 1942.",
+      "history": [
+        "Nacional Potosí was founded on 8 April 1942 in Calle Chuquisaca, near the San Juan church in the east of the city of Potosí, with Aurelio Moreno as first president. Its colours are red, white and black and it plays at the Estadio Víctor Agustín Ugarte (capacity 32,105). Its rival is Real Potosí, the Clásico Potosino.",
+        "It won the Segunda División in 2008, reached third place in the Apertura 2019 as its best Primera finish, and qualified for the 2023 Copa Libertadores after finishing fourth in the 2022 cumulative table."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Nacional_Potos%C3%AD"
+      ]
+    },
+    "union-la-calera": {
+      "hook": "The red club of La Calera, the Cementeros, runner-up of Chile in 2020.",
+      "history": [
+        "Unión La Calera was founded on 26 January 1954 as Club de Deportes La Calera, from the local clubs Cóndor, Calera Comercio and Tifón, and later merged with Deportes Melón. It wears red and plays at the Estadio Municipal Nicolás Chahuán Nazar (capacity 9,200). Its main rival is San Luis de Quillota.",
+        "It reached the Primera División in 1961, 1984 and 2018. In 2020 it finished second, its best league result, which took it to the 2021 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uni%C3%B3n_La_Calera"
+      ]
+    },
+    "itagui-leones": {
+      "hook": "The green-and-yellow club of Itagüí, Antioquia, the Felinos.",
+      "history": [
+        "Itagüí Leones was founded on 15 February 1944, originally as Deportivo Rionegro, and refounded on 1 January 2015 under its present name. It plays in green and yellow at the Metropolitano Ciudad de Itagüí (capacity 12,000, opened 1994).",
+        "As Deportivo Rionegro it won the first Primera B tournament of 2008. It won the Primera B Finalización in 2017, was promoted, and played the Primera A in 2018, when it was relegated."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Itag%C3%BC%C3%AD_Leones_F%C3%BAtbol_Club"
+      ]
+    },
+    "patriotas-boyaca": {
+      "hook": "The Boyacá club founded in 2003 by the governor and a hardware owner.",
+      "history": [
+        "Patriotas was founded on 18 February 2003 as Patriotas G&J by the governor of Boyacá, Miguel Ángel Bermúdez, the Coldeportes director Jorge Armando García Vargas and the hardware businessman Óscar Ramírez. It wears red, green and white and plays at the Estadio La Independencia in Tunja (capacity 20,000, opened 1993). Its rival is Boyacá Chicó.",
+        "It reached the Primera A in 2011, ended Atlético Nacional's 29-match unbeaten run in 2013, was relegated in 2022, came back in 2023 and went down again in 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Patriotas_F%C3%BAtbol_Club"
+      ]
+    },
+    "alianza-petrolera": {
+      "hook": "The black-and-yellow club of Barrancabermeja, the oil port of Santander.",
+      "history": [
+        "Alianza Petrolera was founded in 1990 (24 October is the date in the infobox) in Barrancabermeja, Santander, and plays at the Estadio Daniel Villa Zapata (capacity 10,400, opened 1960). Its colours are black and yellow and its nicknames include La Máquina Amarilla and Refineros.",
+        "It won the Primera B in 2012 and was promoted. Its best Primera A finish is sixth, reached in 2015-II and 2023-I, and in 2023 it qualified for the 2024 Copa Sudamericana."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alianza_Petrolera"
+      ]
+    },
+    "mushuc-runa-sc": {
+      "hook": "The club of Ambato born from an indigenous savings cooperative.",
+      "history": [
+        "Mushuc Runa was founded on 2 January 2003 in Ambato, Tungurahua, out of a community savings cooperative of the Chibuleo indigenous people. Its colours are white, green and red and it plays at the Estadio Mushuc Runa COAC (capacity 8,200, opened 17 November 2018).",
+        "It was Serie B runner-up in 2012 and champion in 2018, then played its first international tournament, the 2019 Copa Sudamericana. Its best league finish is sixth, in 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mushuc_Runa_Sporting_Club"
+      ]
+    },
+    "imbabura-sc": {
+      "hook": "The club of Imbabura province, founded in a stocking factory in 1993.",
+      "history": [
+        "Imbabura Sporting Club was founded on 3 January 1993 in the Gardenia stocking factory in San Roque, Antonio Ante, owned by the club's president Luis Heriberto Aguirre and his wife Gardenia Recalde, which gave it the nickname Los Textileros. It plays at the Estadio Olímpico in Ibarra (capacity 17,300, opened 4 August 1988).",
+        "It won the Segunda Categoría in 1995 and the Serie B in 2006, which took it to the Serie A, and it was Serie B runner-up in 2010."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imbabura_Sporting_Club"
+      ]
+    },
+    "deportivo-capiata": {
+      "hook": "The club of Capiatá, founded in 2008 and in Primera a year later.",
+      "history": [
+        "Deportivo Capiatá was founded on 4 September 2008 from the clubs of the Liga Deportiva Capiateña. It plays in blue and yellow stripes at the Estadio Lic. Erico Galeano Segovia (capacity 15,000, opened 2009).",
+        "Promoted in 2013, it finished third in its first Primera Clausura and played the 2014 Copa Sudamericana, where it beat Boca Juniors 1-0 away before going out on penalties. It played the 2017 Copa Libertadores, was relegated in 2019 and won the Tercera División in 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_Capiat%C3%A1"
+      ]
+    },
+    "general-diaz-fbc": {
+      "hook": "The white eagles of Luque, in Primera from 2013 to 2020.",
+      "history": [
+        "General Díaz was founded on 22 September 1917 in Luque and is nicknamed the Águilas de Luque. It plays at the Estadio General Adrián Jara (capacity 4,000, opened in 1971 and expanded in 2013).",
+        "It won the División Intermedia in 2012 with 60 points and, in its first Primera season in 2013, qualified for the 2014 Copa Sudamericana, where Atlético Nacional beat it on away goals. It spent eight seasons in the top flight until 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_General_D%C3%ADaz"
+      ]
+    },
+    "sportivo-carapegua": {
+      "hook": "The red-and-white club of Carapeguá, born in 2010 from a union of local clubs.",
+      "history": [
+        "Sportivo Carapeguá was founded on 3 September 2010 as a union of the clubs of the Carapeguá league, in the Paraguarí department. It plays in red and white at the Municipal stadium of Carapeguá (capacity 10,000) and is nicknamed El Potro.",
+        "It was runner-up in the División Intermedia in 2011 and played the Primera División in 2012, finishing ninth in the Clausura. It won the UFI Tercera División in 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_Carapegu%C3%A1"
+      ]
+    },
+    "ayacucho-fc": {
+      "hook": "Ayacucho FC, founded as Inti Gas Deportes by a gas company owner in 2008.",
+      "history": [
+        "The club was founded on 9 August 2008 as Inti Gas Deportes, when businessman Rofilio Neyra, owner of Inti Gas, bought a Segunda División place from Olímpico Somos Perú. Based in Huamanga, it played first in Lima and then in Ica, and was renamed Ayacucho FC at its refoundation on 5 January 2015. Its colours are white and orange.",
+        "It reached the first division in 2008 and finished third in the 2020 Liga 1, its best result, which took it to the 2021 Copa Libertadores. It was relegated in 2022 and again in 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Inti_Gas_Deportes"
+      ]
+    },
+    "union-comercio": {
+      "hook": "The club of Nueva Cajamarca, in the Alto Mayo, built by market traders.",
+      "history": [
+        "Unión Comercio was founded on 31 January 2002 in Nueva Cajamarca, San Martín, by merchants of the central market who organised amateur tournaments. It plays in red, white and blue at the Estadio Carlos Vidaurre García in Tarapoto (capacity 8,000).",
+        "It won the Copa Perú in 2010 and was promoted, finished sixth in 2011 and a best fourth in 2014, and was relegated from Liga 1 in September 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uni%C3%B3n_Comercio"
+      ]
+    },
+    "el-tanque-sisley": {
+      "hook": "The green-and-black club of Carrasco Norte, a 1981 merger of El Tanque and Sisley.",
+      "history": [
+        "El Tanque Sisley was formed on 15 December 1981 by the merger of Club Atlético El Tanque (founded 17 March 1955 in Montevideo) and Centro Cultural y Deportivo Sisley (founded 16 April 1941). It wears green and black and plays at the Estadio Víctor Della Valle (capacity 2,500, opened 1 June 1983).",
+        "It reached the Primera División in 1991 and finished fifth in 2012-13, its best place, which took it to the 2013 Copa Sudamericana. It was relegated in 2016 and did not compete in 2018 because of unpaid debts."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/El_Tanque_Sisley"
+      ]
+    },
+    "zulia-fc": {
+      "hook": "The blue-and-black club of Maracaibo, founded in 2005 and a Copa Libertadores side by 2017.",
+      "history": [
+        "Zulia FC was founded on 30 June 2005 as Sport Zulia Fútbol Club and plays in Maracaibo at the Estadio José Encarnación Romero. Its colours, blue and black, follow the flag of Zulia state, and its nicknames are Negriazules and Petroleros.",
+        "It won the Segunda División in 2007-08, the Torneo Clausura and the Copa Venezuela in 2016 and the Copa Venezuela again in 2018, played the 2017 Copa Libertadores group stage and reached the quarter-finals of the 2019 Copa Sudamericana."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Zulia_F%C3%BAtbol_Club"
+      ]
+    },
+    "yaracuyanos-fc": {
+      "hook": "The club of San Felipe, Yaracuy, founded in 2006 by local football people.",
+      "history": [
+        "Yaracuyanos Fútbol Club was founded on 20 February 2006 in San Felipe, capital of Yaracuy state, by local football directors. It plays at the Estadio Florentino Oropeza (opened 1997) and is nicknamed Los colosos de Sorte.",
+        "Its best top-flight season was 2010-11, ninth overall with 50 points, which took it to the 2011 Copa Sudamericana. It was relegated in 2013-14 and won the Segunda División in 2019 and 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Yaracuyanos_F%C3%BAtbol_Club"
+      ]
+    },
+    "atletico-venezuela-cf": {
+      "hook": "The army-backed club of Caracas, founded in 2009 by an admiral.",
+      "history": [
+        "Atlético Venezuela was founded on 23 July 2009 in Caracas by Admiral Franklin Zeltzer, who was its first president. Its first colours were orange and black, later blue and red, those of the Bolivarian Army, and it plays at the Estadio Brígido Iriarte in El Paraíso (capacity 9,800).",
+        "It won the Segunda División in 2009/10 and 2011/12, setting a national record of 30 matches without defeat in the second, and made its Copa Sudamericana debut in 2017 with a 1-0 win at Palestino."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Venezuela_Club_de_F%C3%BAtbol"
+      ]
+    },
+    "botafogo-futebol-clube-ribeirao-preto": {
+      "hook": "The Pantera of Ribeirão Preto, formed in 1918 by three neighbourhood clubs.",
+      "history": [
+        "Botafogo Futebol Clube of Ribeirão Preto was founded on 12 October 1918 by the merger of three clubs of the Vila Tibério district: União Paulistano, Tiberense and Ideal. Its colours are red, white and black, and it plays at the Estádio Santa Cruz. Its great rival is Comercial, the Come-Fogo derby.",
+        "It won the Paulista Série A2 in 1927 and 1956 and the Série A3 in 2006, was Paulista runner-up in 2001, and won the national Série D in 2015."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Botafogo_Futebol_Clube_(Ribeir%C3%A3o_Preto)"
+      ]
+    },
+    "boavista-sport-club": {
+      "hook": "The green-and-white club of Saquarema, once called Barreira.",
+      "history": [
+        "Boavista Sport Club was founded on 14 October 1961 by Ademário Costa de Oliveira and Zilah Jósimo da Silva as Esporte Clube Barreira, and took its present name on 10 March 2004. It plays in green and white at the Estádio Elcyr Resende de Mendonça in Bacaxá, Saquarema, and is nicknamed Verdão de Saquarema.",
+        "It won the Carioca Série A2 in 2006 and the Taça Rio in 2014, and was runner-up of the Taça Guanabara in 2011, 2018 and 2020."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Boavista_Sport_Club"
+      ]
+    },
+    "duque-de-caxias-futebol-clube": {
+      "hook": "The Tricolor of the Baixada Fluminense, built in 2005 on the Tamoio club.",
+      "history": [
+        "Duque de Caxias Futebol Clube was founded on 8 March 2005 from the facilities of Tamoio Futebol Clube, itself founded in 1957 in Xerém. It plays at the Estádio Romário de Souza Faria, the Marrentão (capacity 3,334), and is nicknamed Gigante Tricolor da Baixada.",
+        "It reached the national Série B in 2008 and finished eighth in 2009, its best placing, but had the worst campaign in the competition's history in 2011, with two wins in 38 matches. It won the Copa Rio in 2013 and the Série B1 in 2023."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Duque_de_Caxias_Futebol_Clube"
+      ]
+    },
+    "macae-esporte-futebol-clube": {
+      "hook": "The Leão of Macaé, an oil-city club that won the Série C in 2014.",
+      "history": [
+        "Macaé Esporte Futebol Clube was founded on 17 July 1990 as Botafogo Futebol Clube, took the nickname Macaé Sports in 1999 and its present name in 2000. It plays at the Estádio Cláudio Moacyr de Azevedo, the Moacyrzão (capacity 15,000).",
+        "It won the Carioca Série B1 in 1998, was runner-up in the national Série D in 2009 and champion of the Série C in 2014, its first national title. It finished 17th in the 2015 Série B and was relegated in 2023."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Maca%C3%A9_Esporte_Futebol_Clube"
+      ]
+    },
+    "resende-futebol-clube": {
+      "hook": "The Alvinegro do Vale of Resende, in the top flight of Rio for fifteen years.",
+      "history": [
+        "Resende Futebol Clube was founded on 6 June 1909 in Resende, in the Paraíba valley of Rio de Janeiro state, and plays at the Estádio do Trabalhador (capacity 7,500). It is nicknamed Gigante do Vale and its mascot is the maned wolf. Its rival is Volta Redonda.",
+        "It won the Série A2 in 2007, reached the Taça Guanabara final in 2009, won the Copa Rio in 2014 and 2015 and the Taça Rio in 2022, and was relegated in 2023 after fifteen years in the top division."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Resende_Futebol_Clube"
+      ]
+    },
+    "sao-bernardo-futebol-clube": {
+      "hook": "The yellow-and-black Tigre do ABC, founded in 2004 by two deputies.",
+      "history": [
+        "São Bernardo Futebol Clube was founded on 20 December 2004 by the federal deputy Edinho Montemor and the state deputy Orlando Morando with five other partners. It plays in yellow and black at the Estádio Primeiro de Maio, the Primeirão (capacity 15,159), and its main rivals are Santo André, Água Santa and São Caetano.",
+        "It reached the Paulista top flight in 2011, won the Série A2 in 2012 and 2021 and the Copa Paulista in 2013 and 2021, was promoted to the national Série C in 2022 and to the Série B in 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_Futebol_Clube"
+      ]
+    },
+    "clube-atletico-linense": {
+      "hook": "The Elefante da Noroeste, the club of Lins, in the Paulista top flight in 1953 and again from 2010.",
+      "history": [
+        "Clube Atlético Linense was founded on 12 June 1927 in Lins, São Paulo, as Associação Esportiva e Recreativa Linense, and took its present name in 1930. It plays in red and white at the Estádio Municipal Gilberto Siqueira Lopes, the Gilbertão, opened in 1962 with a match against Botafogo of Ribeirão Preto.",
+        "It played its first top-flight season in 1953 and returned to the state elite in 2010 after 53 years, winning the Série A2 that year and the Copa Paulista in 2015. It was relegated in 2018."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Linense"
+      ]
+    },
+    "esporte-clube-noroeste": {
+      "hook": "The railway club of Bauru, founded by workers of the Noroeste line in 1910.",
+      "history": [
+        "Esporte Clube Noroeste was founded on 1 September 1910 in Bauru, São Paulo, as Sport Club Noroeste by employees of the Estrada de Ferro Noroeste do Brasil. It plays in red and white at the Estádio Alfredo de Castilho (capacity 18,866), and its traditional rivals are Marília and XV de Novembro de Jaú.",
+        "It won the Paulista Série A2 four times (1943, 1953, 1970, 1984) and the Série A3 in 1995 and 2022. Its best Paulista finish was fourth in 2006."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Noroeste"
+      ]
+    },
+    "rio-claro-futebol-clube": {
+      "hook": "The Galo Azul of Rio Claro, rival of Velo Clube in the Derby Rio-clarense.",
+      "history": [
+        "Rio Claro Futebol Clube was founded on 9 May 1909 by Bento Estevam de Siqueira, Constantino Carrocine, João Lambach and Professor Joaquim Arnold. It plays in blue and white at the Schmidtão (capacity 8,284). Its derby rival is Velo Clube, with 146 meetings: 53 wins for Velo, 49 for Rio Claro and 44 draws.",
+        "It won the Paulista Série A2 in 1928 and 1929, reached the top flight for the first time in 2006, and was Série A2 runner-up in 2013."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Rio_Claro_Futebol_Clube"
+      ]
+    },
+    "comercial-futebol-clube-ribeirao-preto": {
+      "hook": "The black-and-white Leão do Norte of Ribeirão Preto, founded by merchants in 1911.",
+      "history": [
+        "Comercial Futebol Clube was founded on 10 October 1911 in Ribeirão Preto by local merchants as Commercial Football Club and renamed in 1954. It plays in black and white at the Estádio Palma Travassos (capacity 18,277). Its biggest rival is Botafogo, in the Come-Fogo derby.",
+        "It won the Paulista Série A2 in 1958, took the interior title of the 1966 Paulista, and played the national top division in 1978 and 1979."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Comercial_Futebol_Clube_(Ribeir%C3%A3o_Preto)"
+      ]
+    },
+    "audax-rio-de-janeiro-esporte-clube": {
+      "hook": "The orange Audax of São João de Meriti, founded as Sendas in 2005.",
+      "history": [
+        "Audax Rio de Janeiro Esporte Clube was founded on 8 May 2005 as Sendas Esporte Clube, named after the supermarket chain, and took its present name in early 2011. Its first colours were orange, black and white. It is based in São João de Meriti and plays at the Estádio Elcyr Resende (capacity 8,000).",
+        "It won the Copa Rio in 2010, the Taça Corcovado in 2018 and the Série A2 in 2021, and finished last in the 2024 Carioca without a point."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Audax_Rio_de_Janeiro_Esporte_Clube"
+      ]
+    },
+    "cd-universidad-de-concepcion": {
+      "hook": "The yellow-and-blue university club of Concepción, in the top flight with two runner-up finishes.",
+      "history": [
+        "Universidad de Concepción football club was founded on 8 August 1994 under the presidency of Marcos Israel. It plays in yellow and blue at the Estadio Municipal Alcaldesa Ester Roa Rebolledo in Concepción (capacity 33,000, opened in 1962) and is nicknamed the Campanil. Its rivals are Deportes Concepción, Fernández Vial and Huachipato.",
+        "It won the Copa Chile in 2008-09 and 2014-15 and was runner-up in the Primera División in the 2007 Clausura and in 2018. It has played the Copa Libertadores (2004, 2018, 2019) and the Copa Sudamericana (2004, 2015, 2016)."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Universidad_de_Concepci%C3%B3n_(f%C3%BAtbol)"
+      ]
+    },
+    "sport-boys-warnes": {
+      "hook": "The blue club of Warnes, Santa Cruz, founded in 1954 and Apertura champion in 2015.",
+      "history": [
+        "Sport Boys was founded in August 1954 near Las Siete Calles in Santa Cruz de la Sierra by local merchants from Vallegrande and Camiri, and refounded on 23 August 2001 as Sport Boys Warnes. It plays in blue at the Estadio Samuel Vaca Jiménez in Warnes (capacity 9,000, opened 25 May 2010) and is nicknamed El Toro Warneño.",
+        "It reached the Primera División in 2013 after finishing second in the Nacional B, won the Apertura 2015, and played the 2017 Copa Libertadores, its first international tournament."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sport_Boys_Warnes"
+      ]
+    },
+    "tucanes-de-amazonas-fc": {
+      "hook": "The Amazonas club of Puerto Ayacucho, Segunda División champion in 2012-13.",
+      "history": [
+        "Tucanes de Amazonas Fútbol Club was founded on 23 August 2008 and was based in Puerto Ayacucho, Amazonas state, playing at the Estadio Antonio José de Sucre (capacity 10,000).",
+        "It won promotion in 2010-11 as Segunda División runner-up, was relegated after the 2011-12 season, won the Segunda División in 2012-13 and was relegated again after finishing last in the Adecuación 2015. The page records the club as disappeared on 8 March 2018."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tucanes_de_Amazonas_F%C3%BAtbol_Club"
+      ]
+    },
+    "utc-cajamarca": {
+      "hook": "The cream-shirted Gavilán del Norte of Cajamarca, a university club of 1964.",
+      "history": [
+        "UTC was founded on 14 July 1964 when administrative staff, teachers and students of the Universidad Técnica de Cajamarca decided to form a club. It plays in cream at the Estadio Héroes de San Ramón in Cajamarca (capacity 18,000, opened 1942). Its rival is Comerciantes Unidos, in the Clásico de Cajamarca.",
+        "It won the Copa Perú twice, the last time in 2012, which brought it back to the top flight after twenty years. Its best campaign, in 1985, took it to the 1986 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Universidad_T%C3%A9cnica_de_Cajamarca"
+      ]
+    },
+    "clube-atletico-penapolense": {
+      "hook": "The Pantera da Noroeste of Penápolis, rival of Linense, 50 km away.",
+      "history": [
+        "Clube Atlético Penapolense was founded on 16 November 1944 in Penápolis, São Paulo, by Feijó, with Godofredo Viana as first president. Its red, blue and white are the colours of the city's flag and it plays at the Estádio Municipal Tenente Carriço (capacity 8,769). Its biggest rival is Linense of Lins.",
+        "It won the Paulista Terceira Divisão in 2011, finished fourth in the Série A2 in 2012 and fourth in the Paulista in 2014, the year it also won the Troféu do Interior."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Penapolense"
+      ]
+    },
+    "uniautonoma-fc": {
+      "hook": "The university club of Barranquilla, Primera B champion in 2013.",
+      "history": [
+        "Uniautónoma was founded as a professional club on 1 November 2010, on the initiative of the rector Silvia Gette of the Universidad Autónoma del Caribe, and was first called Universidad Autónoma del Caribe Fútbol Club. It is nicknamed La U and Los Delfines del Caribe and plays at the Moderno Julio Torres in Barranquilla (capacity 2,200).",
+        "It won the Primera B in 2013 and played the Primera A in 2014 and 2015, with a best finish of sixteenth. Its rival is Junior."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uniaut%C3%B3noma_F%C3%BAtbol_Club"
+      ]
+    },
+    "cd-san-marcos-de-arica": {
+      "hook": "The Santo of Arica, the first professional club of the northern city, founded in 1978 as Norte-Arica.",
+      "history": [
+        "San Marcos de Arica was founded on 14 February 1978 as Norte-Arica by directors of Arica Portuario and Norte Unido, and was renamed Club de Deportes Arica a few weeks later. It plays at the Estadio Carlos Dittborn (capacity 9,746, opened 15 April 1962) and its rival is Deportes Iquique.",
+        "It reached the Primera División in 1981 and again in 2012 as Primera B champion, and in 2015 lost the Liguilla Pre-Sudamericana final to Universidad Católica on penalties, 6-5. It was relegated in 2018."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/San_Marcos_de_Arica"
+      ]
+    },
+    "cd-universidad-catolica-ecuador": {
+      "hook": "The blue university club of Quito, Copa Ecuador winner in 2025.",
+      "history": [
+        "Universidad Católica of Quito was founded on 15 May 1963 and plays in blue, light blue and white at the Olímpico Atahualpa (opened 25 November 1951). Its rival is Liga de Quito, in the Clásico Universitario, and its nicknames include Camaratta and Trencito Azul.",
+        "It was national runner-up in 1973 and 1979, finished third in 2021, its best campaign in 41 years, and won the Copa Ecuador in 2025, the first official title in its history."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica_del_Ecuador"
+      ]
+    },
+    "deportivo-quevedo": {
+      "hook": "The red-and-blue club of Quevedo, in Los Ríos, founded in 1952.",
+      "history": [
+        "Deportivo Quevedo was founded on 15 June 1952 under its first president David Osorio Landines and plays in red and blue at the Estadio 7 de Octubre (capacity 15,200). Its rivals are Santa Rita and San Camilo.",
+        "It reached the Ecuadorian top flight in 1985-86, won the Serie B three times (last in 2004), was Serie B runner-up in 2012 and was promoted, and went down again after the 2015 Serie B."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_Quevedo"
+      ]
+    },
+    "club-atletico-tucuman": {
+      "hook": "The Decano of the north, founded by English and local families in Tucumán in 1902.",
+      "history": [
+        "Atlético Tucumán was founded on 27 September 1902 in a house in calle Rivadavia, in the centre of San Miguel de Tucumán, with Agenor Albornoz as first president and Cecil Hill as vice-president. It wears sky-blue and white vertical stripes and plays at the Monumental José Fierro, opened on 21 May 1922 as the Grand Stadium. Its rival is San Martín, in the Clásico tucumano.",
+        "It won the Campeonato de Campeones in 1960 and the Primera B Nacional in 2008-09 and 2015, and played the Copa Libertadores in 2017. It lost the 2016-17 Copa Argentina final 2-1 to River."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+      ]
+    },
+    "club-atletico-central-cordoba-santiago-del-estero": {
+      "hook": "The Ferroviario of Santiago del Estero, Copa Argentina winner in 2024.",
+      "history": [
+        "Central Córdoba was founded on 3 June 1919 in Santiago del Estero, at the corner of Av. Belgrano and Sarmiento, by a group that included Alfredo Terrera and Cruciano Figueroa. It plays in black and white at the Estadio Alfredo Terrera (opened 21 October 1946) and, for most home matches, at the Estadio Único Madre de Ciudades (opened 4 March 2021). Its rivals are Güemes and Mitre.",
+        "It won the Torneo Federal A in 2018 and the 2024 Copa Argentina (1-0 against Vélez), the first title of its history, which put it into the Copa Libertadores and Copa Sudamericana of 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ]
+    },
+    "club-atletico-patronato": {
+      "hook": "The red-and-black club of Paraná, founded by a priest in 1914.",
+      "history": [
+        "Patronato de la Juventud Católica was founded on 1 February 1914 by Father Bartolomé Grella. It plays in red and black at the Estadio Presbítero Bartolomé Grella in Paraná (capacity 22,000, opened 30 May 1956). Its rival is Paraná, in the Clásico Paranaense.",
+        "It won the 1978 Torneo Regional, which took it to the Primera División, reached the top flight again through the 2015 Primera B Nacional playoffs, and won the Copa Argentina on 30 October 2022, qualifying for the 2023 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+      ]
+    },
+    "jaguares-de-cordoba": {
+      "hook": "The Felinos of Montería, a franchise moved from Sucre to Córdoba in 2012.",
+      "history": [
+        "Jaguares de Córdoba was founded on 5 December 2012, when the Sucre F.C. franchise was moved to Montería on the initiative of the city and the department, backed by regional companies. It plays at the Estadio Jaraguay (capacity 12,000, opened 3 November 2012).",
+        "It won the Primera B Apertura in 2014 and beat Deportes Quindío in the promotion final, made its Primera A debut in 2015, qualified for the 2018 Copa Sudamericana after reaching the 2017 quarter-finals, and was relegated in 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jaguares_de_C%C3%B3rdoba"
+      ]
+    },
+    "aguilas-doradas-rionegro": {
+      "hook": "The Equipo Dorado, born in Itagüí as Itagüí Ditaires and later of Pereira and Rionegro.",
+      "history": [
+        "Águilas Doradas was founded on 16 July 2008 and began in Itagüí as Itagüí Ditaires, and was later known as Itagüí Fútbol Club, Águilas Doradas Pereira, Rionegro Águilas and, from 22 January 2016, Águilas Doradas Rionegro. The franchise belongs to the Salazar Olano family. It plays at the Cincuentenario in Medellín (capacity 4,000, opened 1979).",
+        "It won the Primera B in 2010 and lost that year's Copa Colombia final to Deportivo Cali, reached its first Copa Sudamericana through the 2012 Finalización, and in 2023 topped the reclassification table with 93 points to earn its first Copa Libertadores place."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/%C3%81guilas_Doradas_Rionegro"
+      ]
+    },
+    "furia-novorizontino": {
+      "hook": "The Tigre do Vale of Novo Horizonte, founded in 2010 on the colours of an older club.",
+      "history": [
+        "Novorizontino, known earlier as Grêmio Novorizontino, was founded on 1 March 2010 in Novo Horizonte, São Paulo, and shares its yellow and black, mascot and anthem with an older club of the same name that closed in 1999. It plays at the Jorjão (capacity 12,398).",
+        "It won the Paulista Série A3 in 2014, reached the top flight in 2015, won the Troféu do Interior in 2021 and lost the 2026 Paulista final to Palmeiras."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Novorizontino"
+      ]
+    },
+    "associacao-ferroviaria-de-esportes": {
+      "hook": "The Locomotiva of Araraquara, founded in 1950 by an engineer.",
+      "history": [
+        "Associação Ferroviária de Esportes was founded on 12 April 1950 in Araraquara, São Paulo, at a meeting in the Clube 22 de Agosto hall, on the initiative of the engineer Antonio Tavares Pereira Lima, who also chose the name. It plays in maroon and white at the Fonte Luminosa (capacity 20,000) and its biggest rival is Botafogo of Ribeirão Preto.",
+        "It won the Paulista Série A2 in 1966 and 2015, the Copa Paulista in 2006 and 2017, and was national Série C runner-up in 1994. It was promoted to the Série B in 2024 and relegated in 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
+      ]
+    },
+    "academia-puerto-cabello-cf": {
+      "hook": "The Guerreros del Fortín of Puerto Cabello, in the top flight since 2017.",
+      "history": [
+        "Academia Puerto Cabello was founded in Puerto Cabello, Carabobo; the page gives 13 June 2014 as the founding date in its infobox and text and 21 January 2011 in its club data. It plays in dark blue with orange stripes at La Bombonerita (capacity 7,500, opened 29 June 2017).",
+        "Promoted to the second tier in 2015 and to the first in 2017, it finished second in the 2023 regular phase and fourth in the final phase, played the 2024 Copa Libertadores second phase, and was Clausura runner-up in 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Academia_Puerto_Cabello"
+      ]
+    }
+  }
+}
