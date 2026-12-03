@@ -13,6 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | FIX-AIDEBT2 (D31, develop red): AiSigningRateTest AI debt guard fails in season 2 (summed AI debt £2,380 v £2,000) on develop without GRD-03a — find which merge moved it (GATE-02/GRD-02 gatemen/FAN-02/RES-02/TRN-02/MED-01/FLU-01...), fix the cause by rule, AI and player alike | BOOK3PRO | `b3/FIX-AIDEBT2` | 2026-12-03 |
+| TRN-03a (parity, 1.0 list): the trainer's methods — walks, baths, diet, the week away (special training at a resort before a cup tie); what a better trainer changes; choices with cost and why; AI committees the same (TR-6 profiles); placeholders D30 | BOOK3PRO | `b3/TRN-03a` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
