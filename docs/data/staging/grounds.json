@@ -12361,5 +12361,42 @@
       "https://en.wikipedia.org/wiki/Tusker_F.C."
     ],
     "notes": "R-276: Opening date not printed; coordinates not read."
+  },
+  {
+    "id": "antonis-papadopoulos-stadium-larnaca",
+    "name": "Antonis Papadopoulos Stadium",
+    "opened": 1986,
+    "capacity": 10230,
+    "ownedByClub": false,
+    "description": "Larnaca stadium of Anorthosis Famagusta, a refugee club after the 1974 occupation of Famagusta; built 1983-86.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anorthosis_Famagusta_FC"
+    ],
+    "notes": "R-278: Capacity 10,230 all seated after reconditioning in 1998 (initial about 6,000, later about 13,000), as the club page prints today; coordinates not read. Original ground G.S.E. in Famagusta abandoned since 1974, capacity and opening not printed."
+  },
+  {
+    "id": "gsp-stadium-nicosia",
+    "name": "GSP Stadium",
+    "opened": 1999,
+    "capacity": 22859,
+    "ownedByClub": false,
+    "description": "Nicosia stadium used by APOEL and Omonia since 23 October 1999.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/APOEL_FC",
+      "https://en.wikipedia.org/wiki/AC_Omonia"
+    ],
+    "notes": "R-278: Capacity 22,859 as both club pages print; coordinates not read. Predecessors: Goal Stadium (Omonia 1948-53), old GSP Stadium (before 1978), Makario Stadium (1978-1999), capacities not printed."
+  },
+  {
+    "id": "loro-borici-stadium-shkoder",
+    "name": "Loro Boriçi Stadium",
+    "opened": 1952,
+    "capacity": 16000,
+    "ownedByClub": false,
+    "description": "Home of Vllaznia in Shkodër since 1952; reconstructed 2001 and rebuilt as an all-seater in 2016.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Vllaznia_Shkod%C3%ABr"
+    ],
+    "notes": "R-278: Capacity 16,000 (the lead gives 16,022; construction started 3 May 2015 for a planned 17,500) as printed today; coordinates not read."
   }
 ]

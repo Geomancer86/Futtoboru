@@ -487023,5 +487023,1123 @@
       "https://en.wikipedia.org/wiki/Angola_Cup"
     ],
     "notes": "R-276: Angola Cup (Taca de Angola) 2003: Interclube, runner-up Sagrada Esperanca (1-0 after extra time). Season as printed on the page; no day printed, year-end date."
+  },
+  {
+    "id": "press-1912-iceland-championship-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-iceland-championship-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Besta_deild_karla"
+    ],
+    "notes": "R-278: Iceland's national football championship (today Besta deild karla) was founded in 1912 as the Icelandic Championship; the page does not name the organiser. First season 1912, won by KR. Seasons 1912-1958 are listed as a single round, from 1959 as a double round; no play-offs are marked 1912-2002. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1947-0326-iceland-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-03-26",
+    "effective": "1947-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0326-iceland-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Iceland"
+    ],
+    "notes": "R-278: The Football Association of Iceland (KSÍ) was founded on 26 March 1947 (infobox), based in Reykjavík; it joined FIFA in 1947 and UEFA on 15 June 1954. Founding place, founders and the first international match not printed. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1960-iceland-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-31",
+    "effective": "1960-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-iceland-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Icelandic_Men's_Football_Cup"
+    ],
+    "notes": "R-278: The Icelandic men's football cup was founded in 1960; the organiser is not printed in the page text. First final: KR beat Fram (1960). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-iceland-champions-1912-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-iceland-champions-1912-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Besta_deild_karla"
+    ],
+    "notes": "R-278: Icelandic champions 1912-2002 as printed (champion only; runners-up and scores are not printed for any season; page text read to character 100,000 of 177,681): 1912 KR; 1913 Fram (no competition in 1913 and 1914; Fram awarded the title); 1914 Fram (no competition; Fram awarded the title); 1915 Fram; 1916 Fram; 1917 Fram; 1918 Fram; 1919 KR; 1920 Víkingur; 1921 Fram; 1922 Fram; 1923 Fram; 1924 Víkingur; 1925 Fram; 1926 KR; 1927 KR; 1928 KR; 1929 KR; 1930 Valur; 1931 KR; 1932 KR; 1933 Valur; 1934 KR; 1935 Valur; 1936 Valur; 1937 Valur; 1938 Valur; 1939 Fram; 1940 Valur; 1941 KR; 1942 Valur; 1943 Valur; 1944 Valur; 1945 Valur; 1946 Fram; 1947 Fram; 1948 KR; 1949 KR; 1950 KR; 1951 ÍA; 1952 KR; 1953 ÍA; 1954 ÍA; 1955 KR; 1956 Valur; 1957 ÍA; 1958 ÍA; 1959 KR; 1960 ÍA; 1961 KR; 1962 Fram; 1963 KR; 1964 Keflavík; 1965 KR; 1966 Valur; 1967 Valur; 1968 KR; 1969 Keflavík; 1970 ÍA; 1971 Keflavík; 1972 Fram; 1973 Keflavík; 1974 ÍA; 1975 ÍA; 1976 Valur; 1977 ÍA; 1978 Valur; 1979 ÍBV; 1980 Valur; 1981 Víkingur; 1982 Víkingur; 1983 ÍA; 1984 ÍA; 1985 Valur; 1986 Fram; 1987 Valur; 1988 Fram; 1989 KA; 1990 Fram; 1991 Víkingur; 1992 ÍA; 1993 ÍA; 1994 ÍA; 1995 ÍA; 1996 ÍA; 1997 ÍBV; 1998 ÍBV; 1999 KR; 2000 KR; 2001 ÍA; 2002 KR. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-iceland-cup-winners-1960-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-iceland-cup-winners-1960-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Icelandic_Men's_Football_Cup"
+    ],
+    "notes": "R-278: Icelandic men's cup finals 1960-2002 as printed (winner over runner-up, the runner-up taken from the page's lost-finals table; scores not printed): 1960 KR over Fram; 1961 KR over ÍA; 1962 KR over Fram; 1963 KR over ÍA; 1964 KR over ÍA; 1965 Valur over ÍA; 1966 KR over Valur; 1967 KR over Víkingur; 1968 ÍBV over KR-b; 1969 ÍBA over ÍA; 1970 Fram over ÍBV; 1971 Víkingur over Breiðablik; 1972 ÍBV over FH; 1973 Fram over Keflavík; 1974 Valur over ÍA; 1975 Keflavík over ÍA; 1976 Valur over ÍA; 1977 Valur over Fram; 1978 ÍA over Valur; 1979 Fram over Valur; 1980 Fram over ÍBV; 1981 ÍBV over Fram; 1982 ÍA over Keflavík; 1983 ÍA over ÍBV; 1984 ÍA over Fram; 1985 Fram over Keflavík; 1986 ÍA over Fram; 1987 Fram over Víðir; 1988 Valur over Keflavík; 1989 Fram over KR; 1990 Valur over KR; 1991 Valur over FH; 1992 Valur over KA; 1993 ÍA over Keflavík; 1994 KR over Grindavík; 1995 KR over Fram; 1996 ÍA over ÍBV; 1997 Keflavík over ÍBV; 1998 ÍBV over Leiftur; 1999 KR over ÍA; 2000 ÍA over ÍBV; 2001 Fylkir over KA; 2002 Fylkir over Fram. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1966-finland-mestaruussarja-champions-1951-1966",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-finland-mestaruussarja-champions-1951-1966",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+    ],
+    "notes": "R-278: Finnish Mestaruussarja champions 1951-1966 as printed (season champion, runners-up, third; no season marked not played, no play-offs or format notes in this range): 1951 KTP (runners-up VIFK, third TPK); 1952 KTP (runners-up VIFK, third Pyrkivä); 1953 VIFK (runners-up Jäntevä, third KuPS); 1954 Pyrkivä (runners-up KuPS, third HJK); 1955 KIF (runners-up FC Haka, third VIFK); 1956 KuPS (runners-up HJK, third KIF); 1957 HPS (runners-up FC Haka, third TPS); 1958 KuPS (runners-up HPS, third HIFK); 1959 HIFK (runners-up RU-38, third FC Haka); 1960 FC Haka (runners-up TPS, third KIF); 1961 HIFK (runners-up KIF, third FC Haka); 1962 FC Haka (runners-up Reipas Lahti, third TaPa); 1963 Reipas Lahti (runners-up FC Haka, third ÅIFK); 1964 HJK (runners-up KuPS, third KTP); 1965 FC Haka (runners-up HJK, third Reipas Lahti); 1966 KuPS (runners-up HJK, third FC Haka). Seasons 1967-1978 are staged by earlier batches (R-197 and others). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-finland-champions-1979-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-finland-champions-1979-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+    ],
+    "notes": "R-278: Finnish champions 1979-2002 as printed (champion, runners-up, third). The 1990 and 1991 seasons were played under the name Futisliiga, the rest under Veikkausliiga from 1990 as the page's headings give (Mestaruussarja 1979-1989, Veikkausliiga 1990-2002). 1979 OPS (runners-up KuPS, third HJK); 1980 OPS (runners-up FC Haka, third HJK); 1981 HJK (runners-up KPT, third FC Haka); 1982 Kuusysi (runners-up HJK, third FC Haka); 1983 Ilves (runners-up HJK, third FC Haka); 1984 Kuusysi (runners-up TPS, third Ilves); 1985 HJK (runners-up Ilves, third KePS); 1986 Kuusysi (runners-up TPS, third HJK); 1987 HJK (runners-up Kuusysi, third TPS); 1988 HJK (runners-up Kuusysi, third RoPS); 1989 Kuusysi (runners-up TPS, third RoPS); 1990 HJK (runners-up Kuusysi, third MP); 1991 Kuusysi (runners-up MP, third FC Haka); 1992 HJK (runners-up Kuusysi, third FC Jazz); 1993 FC Jazz (runners-up MyPa, third HJK); 1994 TPV (runners-up MyPa, third HJK); 1995 FC Haka (runners-up MyPa, third HJK); 1996 FC Jazz (runners-up MyPa, third TPS); 1997 HJK (runners-up VPS, third FinnPa); 1998 FC Haka (runners-up VPS, third PK-35); 1999 FC Haka (runners-up HJK, third MyPa); 2000 FC Haka (runners-up FC Jokerit, third MyPa); 2001 TamU (runners-up HJK, third MyPa); 2002 HJK (runners-up MyPa, third FC Haka). Seasons 1967-1978 are staged by earlier batches. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1955-finland-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-12-31",
+    "effective": "1955-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-finland-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Suomen_Cup"
+    ],
+    "notes": "R-278: The Finnish Cup (Suomen Cup) was founded in 1955, open to all member clubs of the Football Association of Finland; the organiser is not named beyond that. First final 1955: Haka 5-1 HPS. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-finland-cup-winners-1955-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-finland-cup-winners-1955-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Suomen_Cup"
+    ],
+    "notes": "R-278: Finnish Cup finals 1955-2002 as printed (winner score runner-up): 1955 Haka 5–1 HPS; 1956 Pallo-Pojat 2–1 TKT; 1957 IF Drott 2–1 aet KPT; 1958 KTP 4–1 KIF; 1959 Haka 2–1 HIFK; 1960 Haka 3–1 aet RU-38; 1961 KTP 5–2 Pallo-Pojat; 1962 HPS 5–0 RoPS; 1963 Haka 1–0 Reipas Lahti; 1964 Reipas Lahti 1–0 LaPa; 1965 Åbo IFK 1–0 TPS; 1966 HJK 6–1 KTP; 1967 KTP 2–0 Reipas Lahti; 1968 KuPS 2–1 KTP; 1969 Haka 2–0 Honka; 1970 MP 4–1 aet Reipas Lahti; 1971 MP 4–1 Sport; 1972 Reipas Lahti 2–0 VPS; 1973 Reipas Lahti 1–0 SePS; 1974 Reipas Lahti 1–0 OTP; 1975 Reipas Lahti 6–2 aet HJK; 1976 Reipas Lahti 2–0 Ilves; 1977 Haka 3–1 SePS; 1978 Reipas Lahti 3–1 and 1–1 KPT; 1979 Ilves 2–0 TPS; 1980 KTP 3–2 Haka; 1981 HJK 4–0 Kuusysi; 1982 Haka 3–2 KPV; 1983 Kuusysi 2–0 Haka; 1984 HJK 2–1 Kuusysi; 1985 Haka 2–2 aet, 2–1 on penalties HJK; 1986 RoPS 2–0 KePS; 1987 Kuusysi 5–4 OTP; 1988 Haka 1–0 OTP; 1989 KuPS 3–2 Haka; 1990 FC Ilves 2–1 HJK; 1991 TPS 0–0 aet, 5–3 on penalties Kuusysi; 1992 MyPa 2–0 FF Jaro; 1993 HJK 2–0 RoPS; 1994 TPS 2–1 HJK; 1995 MyPa 1–0 FC Jazz; 1996 HJK 0–0 aet, 4–3 on penalties TPS; 1997 Haka 2–1 aet TPS; 1998 HJK 3–2 PK-35; 1999 FC Jokerit 2–1 FF Jaro; 2000 HJK 1–0 Kotkan TP; 2001 Atlantis 1–0 Tampere United; 2002 Haka 4–1 Lahti. HJK's page lists its first cup in 1966 and 1981, 1984, 1993, 1996, 1998, 2000 among the wins, matching this list. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1911-finland-hjk-first-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-finland-hjk-first-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Helsingin_Jalkapalloklubi"
+    ],
+    "notes": "R-278: HJK Helsinki won its first Finnish championship in 1911 (its history section). HJK page honours list for the league: 1911, 1912, 1917, 1918, 1919, 1923, 1925, 1936, 1938, 1964, 1973, 1978, 1981, 1985, 1987, 1988, 1990, 1992, 1997, 2002, 2003. First European Cup match 1965-66 against Manchester United (lost 9-2 on aggregate); first Finnish Cup 1966; first Champions League group stage 1998-99; Töölö Football Stadium opened 2000 (capacity 10,770), the page also says Bolt Arena opened in 2000, inconsistent with its stadium section; the club's grounds: Kaisaniemi 1907-08, Eläintarha 1909-14, Töölön Pallokenttä 1915-98, Helsinki Olympic Stadium 1939-2000 (as printed). Club already staged as hjk-helsinki. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1908-1122-luxembourg-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-11-22",
+    "effective": "1908-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1122-luxembourg-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_Football_Federation"
+    ],
+    "notes": "R-278: The Luxembourg Football Federation (FLF) was founded on 22 November 1908 (infobox); it joined FIFA in 1910 and UEFA on 15 June 1954; headquarters Mondercange. Founding place and founders not printed. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1910-luxembourg-championship-first",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-luxembourg-championship-first",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_National_Division"
+    ],
+    "notes": "R-278: The Luxembourg national championship was first held in 1909-10 (won by Racing Club Luxembourg, runners-up US Hollerich) and has been played every year since except 1912-13 and the war years; the organiser is not named. Names: Luxembourgish Championship until 1913-14, Premier Division 1914-15 to 1931-32, Division of Honour 1932-33 to 1956-57, National Division from 1957-58; twelve teams before 2006, fourteen from 2006-07. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-luxembourg-champions-1910-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-luxembourg-champions-1910-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_National_Division"
+    ],
+    "notes": "R-278: Luxembourg champions 1909-10 to 2001-02 as printed (season: champion, runner-up; page read to character 100,000 of 150,043): 1909–10: Racing Club Luxembourg, runner-up US Hollerich; 1910–11: Sporting Club Luxembourg, runner-up Sporting Club Differdange; 1911–12: US Hollerich, runner-up Sporting Club Luxembourg; 1912–13: not held; 1913–14: US Hollerich, runner-up Sporting Club Luxembourg; 1914–15: US Hollerich, runner-up Jeunesse Esch; 1915–16: US Hollerich, runner-up Sporting Club Luxembourg; 1916–17: US Hollerich, runner-up Fola Esch; 1917–18: Fola Esch, runner-up US Hollerich; 1918–19: Sporting Club Luxembourg, runner-up Fola Esch; 1919–20: Fola Esch, runner-up Stade Dudelange; 1920–21: Jeunesse Esch, runner-up Fola Esch; 1921–22: Fola Esch, runner-up Union Luxembourg; 1922–23: Red Boys Differdange, runner-up Stade Dudelange; 1923–24: Fola Esch, runner-up Spora Luxembourg; 1924–25: Spora Luxembourg, runner-up Stade Dudelange; 1925–26: Red Boys Differdange, runner-up Spora Luxembourg; 1926–27: Union Luxembourg, runner-up Red Boys Differdange; 1927–28: Spora Luxembourg, runner-up Stade Dudelange; 1928–29: Spora Luxembourg, runner-up Fola Esch; 1929–30: Fola Esch, runner-up Spora Luxembourg; 1930–31: Red Boys Differdange, runner-up Spora Luxembourg; 1931–32: Red Boys Differdange, runner-up Progrès Niederkorn; 1932–33: Red Boys Differdange, runner-up Spora Luxembourg; 1933–34: Spora Luxembourg, runner-up Red Boys Differdange; 1934–35: Spora Luxembourg, runner-up Red Boys Differdange; 1935–36: Spora Luxembourg, runner-up Jeunesse Esch; 1936–37: Jeunesse Esch, runner-up Progrès Niederkorn; 1937–38: Spora Luxembourg, runner-up Jeunesse Esch; 1938–39: Stade Dudelange, runner-up US Dudelange; 1939–40: Stade Dudelange, runner-up US Dudelange; 1941–44: not held (World War II; the page says German authorities made Luxembourg teams play in the German championship); 1944–45: Stade Dudelange, runner-up Spora Luxembourg; 1945–46: Stade Dudelange, runner-up US Dudelange; 1946–47: Stade Dudelange, runner-up US Dudelange; 1947–48: Stade Dudelange, runner-up Union Luxembourg; 1948–49: Spora Luxembourg, runner-up Fola Esch; 1949–50: Stade Dudelange, runner-up National Schifflange; 1950–51: Jeunesse Esch, runner-up National Schifflange; 1951–52: National Schifflange, runner-up Spora Luxembourg; 1952–53: Progrès Niederkorn, runner-up Jeunesse Esch; 1953–54: Jeunesse Esch, runner-up Fola Esch; 1954–55: Stade Dudelange, runner-up Fola Esch; 1955–56: Spora Luxembourg, runner-up Stade Dudelange; 1956–57: Stade Dudelange, runner-up Jeunesse Esch; 1957–58: Jeunesse Esch, runner-up Red Boys Differdange; 1958–59: Jeunesse Esch, runner-up Spora Luxembourg; 1959–60: Jeunesse Esch, runner-up Stade Dudelange; 1960–61: Spora Luxembourg, runner-up Jeunesse Esch; 1961–62: Union Luxembourg, runner-up Alliance Dudelange; 1962–63: Jeunesse Esch, runner-up Union Luxembourg; 1963–64: Aris Bonnevoie, runner-up Union Luxembourg; 1964–65: Stade Dudelange, runner-up Union Luxembourg; 1965–66: Aris Bonnevoie, runner-up Union Luxembourg; 1966–67: Jeunesse Esch, runner-up Spora Luxembourg; 1967–68: Jeunesse Esch, runner-up US Rumelange; 1968–69: Avenir Beggen, runner-up Jeunesse Esch; 1969–70: Jeunesse Esch, runner-up US Rumelange; 1970–71: Union Luxembourg, runner-up Aris Bonnevoie; 1971–72: Aris Bonnevoie, runner-up US Rumelange; 1972–73: Jeunesse Esch, runner-up Union Luxembourg; 1973–74: Jeunesse Esch, runner-up Red Boys Differdange; 1974–75: Jeunesse Esch, runner-up Avenir Beggen; 1975–76: Jeunesse Esch, runner-up Red Boys Differdange; 1976–77: Jeunesse Esch, runner-up Progrès Niederkorn; 1977–78: Progrès Niederkorn, runner-up Jeunesse Esch; 1978–79: Red Boys Differdange, runner-up Progrès Niederkorn; 1979–80: Jeunesse Esch, runner-up Red Boys Differdange; 1980–81: Progrès Niederkorn, runner-up Red Boys Differdange; 1981–82: Avenir Beggen, runner-up Progrès Niederkorn; 1982–83: Jeunesse Esch, runner-up Avenir Beggen; 1983–84: Avenir Beggen, runner-up Red Boys Differdange; 1984–85: Jeunesse Esch, runner-up Red Boys Differdange; 1985–86: Avenir Beggen, runner-up Jeunesse Esch; 1986–87: Jeunesse Esch, runner-up Avenir Beggen; 1987–88: Jeunesse Esch, runner-up Spora Luxembourg; 1988–89: Spora Luxembourg, runner-up Jeunesse Esch; 1989–90: Union Luxembourg, runner-up Avenir Beggen; 1990–91: Union Luxembourg, runner-up Jeunesse Esch; 1991–92: Union Luxembourg, runner-up Avenir Beggen; 1992–93: Avenir Beggen, runner-up Union Luxembourg; 1993–94: Avenir Beggen, runner-up CS Grevenmacher; 1994–95: Jeunesse Esch, runner-up CS Grevenmacher; 1995–96: Jeunesse Esch, runner-up CS Grevenmacher; 1996–97: Jeunesse Esch, runner-up CS Grevenmacher; 1997–98: Jeunesse Esch, runner-up Union Luxembourg; 1998–99: Jeunesse Esch, runner-up F91 Dudelange; 1999–2000: F91 Dudelange, runner-up CS Grevenmacher; 2000–01: F91 Dudelange, runner-up CS Grevenmacher; 2001–02: F91 Dudelange, runner-up CS Grevenmacher. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1922-luxembourg-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-luxembourg-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_Cup"
+    ],
+    "notes": "R-278: The Luxembourg Cup: the infobox gives 1921 as founding year, the body text says it was first held in 1922 (the article does not reconcile the two); the organiser is not stated. First final 1921-22: Racing Club Luxembourg 2-0 Jeunesse Esch. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-luxembourg-cup-winners-1922-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-luxembourg-cup-winners-1922-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_Cup"
+    ],
+    "notes": "R-278: Luxembourg Cup finals 1921-22 to 2001-02 as printed (winner score runner-up; no final 1940-1944, World War II): 1921–22 Racing Club Luxembourg 2–0 Jeunesse Esch; 1922–23 Fola Esch 3–0 Union Luxembourg; 1923–24 Fola Esch 2–0 Red Boys Differdange; 1924–25 Red Boys Differdange 1–1 aet, 3–0 replay Spora Luxembourg; 1925–26 Red Boys Differdange 5–2 Union Luxembourg; 1926–27 Red Boys Differdange 3–2 Jeunesse Esch; 1927–28 Spora Luxembourg 2–2 aet, 3–3 aet, 5–2 replay Stade Dudelange; 1928–29 Red Boys Differdange 5–3 Spora Luxembourg; 1929–30 Red Boys Differdange 2–1 Spora Luxembourg; 1930–31 Red Boys Differdange 5–3 Spora Luxembourg; 1931–32 Spora Luxembourg 2–1 Red Boys Differdange; 1932–33 Progrès Niederkorn 4–1 Union Luxembourg; 1933–34 Red Boys Differdange 5–2 Spora Luxembourg; 1934–35 Jeunesse Esch 4–2 Red Boys Differdange; 1935–36 Red Boys Differdange 2–0 Stade Dudelange; 1936–37 Jeunesse Esch 3–0 Union Luxembourg; 1937–38 Stade Dudelange 1–0 National Schifflange; 1938–39 US Dudelange 2–1 Stade Dudelange; 1939–40 Spora Luxembourg 6–2 Stade Dudelange; 1944–45 Progrès Niederkorn 2–0 Spora Luxembourg; 1945–46 Jeunesse Esch 3–1 Progrès Niederkorn; 1946–47 Union Luxembourg 2–1 Stade Dudelange; 1947–48 Stade Dudelange 1–0 Red Boys Differdange; 1948–49 Stade Dudelange 1–0 Racing Rodange; 1949–50 Spora Luxembourg 5–1 Red Boys Differdange; 1950–51 SC Tétange 1–1 aet, 2–0 replay CS Grevenmacher; 1951–52 Red Boys Differdange 1–0 Red Star Merl; 1952–53 Red Boys Differdange 2–1 CS Grevenmacher; 1953–54 Jeunesse Esch 5–0 CS Grevenmacher; 1954–55 Fola Esch 1–1 aet, 4–1 replay Red Boys Differdange; 1955–56 Stade Dudelange 3–1 Progrès Niederkorn; 1956–57 Spora Luxembourg 2–1 Stade Dudelange; 1957–58 Red Boys Differdange 2–1 US Dudelange; 1958–59 Union Luxembourg 3–1 CS Grevenmacher; 1959–60 National Schifflange 3–0 Stade Dudelange; 1960–61 Alliance Dudelange 3–2 Union Luxembourg; 1961–62 Alliance Dudelange 1–0 Union Luxembourg; 1962–63 Union Luxembourg 2–1 Spora Luxembourg; 1963–64 Union Luxembourg 1–0 Aris Bonnevoie; 1964–65 Spora Luxembourg 1–0 Jeunesse Esch; 1965–66 Spora Luxembourg 2–0 Jeunesse Esch; 1966–67 Aris Bonnevoie 1–0 Union Luxembourg; 1967–68 US Rumelange 0–0 aet, 1–0 replay Aris Bonnevoie; 1968–69 Union Luxembourg 5–2 Alliance Dudelange; 1969–70 Union Luxembourg 1–0 Red Boys Differdange; 1970–71 Jeunesse Hautcharage 4–1 Jeunesse Esch; 1971–72 Red Boys Differdange 4–3 Aris Bonnevoie; 1972–73 Jeunesse Esch 3–2 Fola Esch; 1973–74 Jeunesse Esch 4–1 Avenir Beggen; 1974–75 US Rumelange 2–0 Jeunesse Esch; 1975–76 Jeunesse Esch 2–1 Aris Bonnevoie; 1976–77 Progrès Niederkorn 4–4 aet, 3–1 replay Red Boys Differdange; 1977–78 Progrès Niederkorn 2–1 Union Luxembourg; 1978–79 Red Boys Differdange 4–1 Aris Bonnevoie; 1979–80 Spora Luxembourg 3–2 Progrès Niederkorn; 1980–81 Jeunesse Esch 5–0 Olympique Eischen; 1981–82 Red Boys Differdange 2–1 US Rumelange; 1982–83 Avenir Beggen 4–2 Union Luxembourg; 1983–84 Avenir Beggen 4–1 Union Luxembourg; 1984–85 Red Boys Differdange 1–0 Jeunesse Esch; 1985–86 Union Luxembourg 4–1 Red Boys Differdange; 1986–87 Avenir Beggen 6–0 Spora Luxembourg; 1987–88 Jeunesse Esch 1–0 Avenir Beggen; 1988–89 Union Luxembourg 2–0 Avenir Beggen; 1989–90 Swift Hesperange 3–3 aet, 7–1 replay AS Differdange; 1990–91 Union Luxembourg 3–0 Jeunesse Esch; 1991–92 Avenir Beggen 1–0 CS Pétange; 1992–93 Avenir Beggen 5–2 F91 Dudelange; 1993–94 Avenir Beggen 3–1 F91 Dudelange; 1994–95 CS Grevenmacher 1–1 aet, 3–2 replay Jeunesse Esch; 1995–96 Union Luxembourg 3–1 Jeunesse Esch; 1996–97 Jeunesse Esch 2–0 Union Luxembourg; 1997–98 CS Grevenmacher 2–0 Avenir Beggen; 1998–99 Jeunesse Esch 3–0 FC Mondercange; 1999–2000 Jeunesse Esch 4–1 FC Mondercange; 2000–01 Etzella Ettelbruck 5–3 FC Wiltz 71; 2001–02 Avenir Beggen 1–0 F91 Dudelange. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1934-cyprus-fa-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-09-30",
+    "effective": "1934-09-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-cyprus-fa-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_First_Division"
+    ],
+    "notes": "R-278: The Cyprus Football Association (CFA) was formed in September 1934 (day not printed; the effective date is the month end); after it the championship and cup were held annually. First championship season 1934-35, won by Trust. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-cyprus-champions-1935-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-cyprus-champions-1935-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_First_Division"
+    ],
+    "notes": "R-278: Cypriot First Division champions 1934-35 to 2001-02 as printed (season: champion, runner-up; page read to character 100,000 of 126,332). Points: 2-1-0 for a win-draw-loss 1934-35 to 1959-60, 3-2-1 in 1960-61 to 1969-70, 2-1-0 1970-71 to 1990-91, 3-1-0 from 1991-92. 1934–35: Trust, runner-up Çetinkaya Türk; 1935–36: APOEL, runner-up Trust; 1936–37: APOEL, runner-up Trust; 1937–38: APOEL, runner-up Trust; 1938–39: APOEL, runner-up EPA Larnaca; 1939–40: APOEL, runner-up Pezoporikos Larnaca; 1940–41: AEL Limassol, runner-up APOEL; 1941–42: no champion printed (suspended, World War II); 1942–43: no champion or runner-up printed; 1943–44: no champion or runner-up printed; 1944–45: EPA Larnaca, runner-up APOEL; 1945–46: EPA Larnaca, runner-up APOEL; 1946–47: APOEL, runner-up EPA Larnaca; 1947–48: APOEL, runner-up AEL Limassol; 1948–49: APOEL, runner-up Anorthosis Famagusta; 1949–50: Anorthosis Famagusta, runner-up EPA Larnaca; 1950–51: Çetinkaya Türk, runner-up APOEL; 1951–52: APOEL, runner-up EPA Larnaca; 1952–53: AEL Limassol, runner-up Pezoporikos Larnaca; 1953–54: Pezoporikos Larnaca, runner-up APOEL; 1954–55: AEL Limassol, runner-up Pezoporikos Larnaca; 1955–56: AEL Limassol, runner-up APOEL; 1956–57: Anorthosis Famagusta, runner-up Pezoporikos Larnaca; 1957–58: Anorthosis Famagusta, runner-up Pezoporikos Larnaca; 1958–59: not held; 1959–60: Anorthosis Famagusta, runner-up Omonia; 1960–61: Omonia, runner-up Anorthosis Famagusta; 1961–62: Anorthosis Famagusta, runner-up Omonia; 1962–63: Anorthosis Famagusta, runner-up APOEL; 1963–64: championship abandoned; 1964–65: APOEL, runner-up Olympiakos Nicosia; 1965–66: Omonia, runner-up Olympiakos Nicosia; 1966–67: Olympiakos Nicosia, runner-up APOEL; 1967–68: AEL Limassol, runner-up Omonia; 1968–69: Olympiakos Nicosia, runner-up Omonia; 1969–70: EPA Larnaca, runner-up Pezoporikos Larnaca; 1970–71: Olympiakos Nicosia, runner-up Digenis Morphou; 1971–72: Omonia, runner-up EPA Larnaca; 1972–73: APOEL, runner-up Olympiakos Nicosia; 1973–74: Omonia, runner-up Pezoporikos Larnaca; 1974–75: Omonia, runner-up Enosis Neon Paralimni; 1975–76: Omonia, runner-up APOEL; 1976–77: Omonia, runner-up APOEL; 1977–78: Omonia, runner-up APOEL; 1978–79: Omonia, runner-up APOEL; 1979–80: APOEL, runner-up Omonia; 1980–81: Omonia, runner-up APOEL; 1981–82: Omonia, runner-up Pezoporikos Larnaca; 1982–83: Omonia, runner-up Anorthosis Famagusta; 1983–84: Omonia, runner-up Apollon Limassol; 1984–85: Omonia, runner-up APOEL; 1985–86: APOEL, runner-up Omonia; 1986–87: Omonia, runner-up APOEL; 1987–88: Pezoporikos Larnaca, runner-up APOEL; 1988–89: Omonia, runner-up Apollon Limassol; 1989–90: APOEL, runner-up Omonia; 1990–91: Apollon Limassol, runner-up Anorthosis Famagusta; 1991–92: APOEL, runner-up Anorthosis Famagusta; 1992–93: Omonia, runner-up Apollon Limassol; 1993–94: Apollon Limassol, runner-up Anorthosis Famagusta; 1994–95: Anorthosis Famagusta, runner-up Omonia; 1995–96: APOEL, runner-up Anorthosis Famagusta; 1996–97: Anorthosis Famagusta, runner-up Apollon Limassol; 1997–98: Anorthosis Famagusta, runner-up Omonia; 1998–99: Anorthosis Famagusta, runner-up Omonia; 1999–2000: Anorthosis Famagusta, runner-up Omonia; 2000–01: Omonia, runner-up Olympiakos Nicosia; 2001–02: APOEL, runner-up Anorthosis Famagusta. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1934-cyprus-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-cyprus-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_Cup"
+    ],
+    "notes": "R-278: The Cypriot Cup was founded in 1934 by the Cyprus Football Association. First final 1934-35: Trust beat APOEL (0-0, then 1-0 in a replay). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-cyprus-cup-winners-1935-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-cyprus-cup-winners-1935-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cypriot_Cup"
+    ],
+    "notes": "R-278: Cypriot Cup finals 1934-35 to 2001-02 as printed (winner score runner-up; 'POL' on the page is Pezoporikos Larnaca; rows the reading did not print are marked not printed, which may be reading gaps rather than seasons not held; page read to character 100,000 of 104,816): 1934–35 Trust 0–0, 1–0 replay APOEL; 1935–36 Trust 4–1 Çetinkaya Türk; 1936–37 APOEL 2–1 Trust; 1937–38 Trust 2–1 AEL Limassol; 1938–39 AEL Limassol 3–1 APOEL; 1939–40 AEL Limassol 3–1 Pezoporikos Larnaca; 1940–41 APOEL 2–1 AEL Limassol; 1941–42 not held (suspended, World War II); 1942–43 not printed; 1943–44 not printed; 1944–45 EPA Larnaca 3–1 APOEL; 1945–46 EPA Larnaca 2–1 APOEL; 1946–47 APOEL 4–1 Anorthosis; 1947–48 AEL Limassol 2–0 APOEL; 1948–49 Anorthosis 3–0 APOEL; 1949–50 EPA Larnaca 2–1 Anorthosis; 1950–51 APOEL 7–0 EPA Larnaca; 1951–52 Çetinkaya Türk 4–1 Pezoporikos Larnaca; 1952–53 EPA Larnaca 2–1 Çetinkaya Türk; 1953–54 Çetinkaya Türk 2–1 Pezoporikos Larnaca; 1954–55 EPA Larnaca 2–1 Pezoporikos Larnaca; 1955–56 not held; 1956–57 not printed; 1957–58 not printed; 1958–59 Anorthosis 1–0 AEL Limassol; 1959–60 not held; 1960–61 not printed; 1961–62 Anorthosis 5–2 Olympiakos Nicosia; 1962–63 APOEL 2–2, 1–0 replay Anorthosis; 1963–64 Anorthosis 3–0 APOEL; 1964–65 Omonia 5–1 Apollon Limassol; 1965–66 Apollon Limassol 4–2 Nea Salamina; 1966–67 Apollon Limassol 1–0 Alki Larnaca; 1967–68 APOEL 2–1 EPA Larnaca; 1968–69 APOEL 1–0 Omonia; 1969–70 Pezoporikos Larnaca 2–1 Alki Larnaca; 1970–71 Anorthosis 1–1, 1–0 replay Omonia; 1971–72 Omonia 3–1 aet Pezoporikos Larnaca; 1972–73 APOEL 1–0 Pezoporikos Larnaca; 1973–74 Omonia 2–0 Enosis Neon Paralimni; 1974–75 Anorthosis 3–2 Enosis Neon Paralimni; 1975–76 APOEL 6–0 Alki Larnaca; 1976–77 Olympiakos Nicosia 2–0 Alki Larnaca; 1977–78 APOEL 3–0 Olympiakos Nicosia; 1978–79 APOEL 1–0 aet AEL Limassol; 1979–80 Omonia 3–1 Alki Larnaca; 1980–81 Omonia 1–1, 3–0 replay Enosis Neon Paralimni; 1981–82 Omonia 2–2, 4–1 replay Apollon Limassol; 1982–83 Omonia 2–1 Enosis Neon Paralimni; 1983–84 APOEL 3–1 aet Pezoporikos Larnaca; 1984–85 AEL Limassol 1–0 EPA Larnaca; 1985–86 Apollon Limassol 2–0 APOEL; 1986–87 AEL Limassol 1–0 Apollon Limassol; 1987–88 Omonia 2–1 AEL Limassol; 1988–89 AEL Limassol 3–2 aet Aris Limassol; 1989–90 Nea Salamina 3–2 Omonia; 1990–91 Omonia 1–0 Olympiakos Nicosia; 1991–92 Apollon Limassol 1–0 Omonia; 1992–93 APOEL 4–1 Apollon Limassol; 1993–94 Omonia 1–0 aet Anorthosis; 1994–95 APOEL 4–2 Apollon Limassol; 1995–96 APOEL 2–0 aet AEK Larnaca; 1996–97 APOEL 2–0 Omonia; 1997–98 Anorthosis 3–1 Apollon Limassol; 1998–99 APOEL 2–0 Anorthosis; 1999–2000 Omonia 4–2 APOEL; 2000–01 Apollon Limassol 1–0 Nea Salamina; 2001–02 Anorthosis 1–0 Ethnikos Achna. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1909-malta-league-first-season",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-malta-league-first-season",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maltese_Premier_League"
+    ],
+    "notes": "R-278: Malta's national league was first contested in 1909-10 as the First Division, organised by the Malta Football Association; Floriana won it, Sliema Wanderers finished second after five games (Sliema page). Promotion and relegation were introduced in 1945-46 and the competition was renamed the Premier League in 1980. Clubs per season printed as 5 (1909-12), 8 (1912-13), 7 (1913-14), 6 (1914-17), 8 (1917-18), 5 (1918-19), 6 (1919-20), 9 (1920-21) and so on, down to 2 (1933-34), 7 (1934-35), 3 (1935-36), 4 (1936-45), 7 (1945-46), 8 (1946-64), 10 (1971-80), 8 (1980-88), 9 (1988-91), 10 (1991-2011). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-malta-champions-1910-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-malta-champions-1910-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maltese_Premier_League"
+    ],
+    "notes": "R-278: Maltese champions 1909-10 to 2001-02 as printed (champion only; the page prints no runners-up, no reasons for missing seasons and the list is compiled from each club's winning years, not a season-by-season table; 1910-11, 1915-16 and 1940-41 to 1943-44 are listed with no champion): 1909–10: Floriana; 1910–11: no champion printed; 1911–12: Floriana; 1912–13: Floriana; 1913–14: Ħamrun Spartans; 1914–15: Valletta; 1915–16: no champion printed; 1916–17: St. George's; 1917–18: Ħamrun Spartans; 1918–19: The King's Own Malta Regiment; 1919–20: Sliema Wanderers; 1920–21: Floriana; 1921–22: Floriana; 1922–23: Sliema Wanderers; 1923–24: Sliema Wanderers; 1924–25: Floriana; 1925–26: Sliema Wanderers; 1926–27: Floriana; 1927–28: Floriana; 1928–29: Floriana; 1929–30: Sliema Wanderers; 1930–31: Floriana; 1931–32: Valletta; 1932–33: Sliema Wanderers; 1933–34: Sliema Wanderers; 1934–35: Floriana; 1935–36: Sliema Wanderers; 1936–37: Floriana; 1937–38: Sliema Wanderers; 1938–39: Sliema Wanderers; 1939–40: Sliema Wanderers; 1940–41 to 1943–44: no champion printed; 1944–45: Valletta; 1945–46: Valletta; 1946–47: Ħamrun Spartans; 1947–48: Valletta; 1948–49: Sliema Wanderers; 1949–50: Floriana; 1950–51: Floriana; 1951–52: Floriana; 1952–53: Floriana; 1953–54: Sliema Wanderers; 1954–55: Floriana; 1955–56: Sliema Wanderers; 1956–57: Sliema Wanderers; 1957–58: Floriana; 1958–59: Valletta; 1959–60: Valletta; 1960–61: Hibernians; 1961–62: Floriana; 1962–63: Valletta; 1963–64: Sliema Wanderers; 1964–65: Sliema Wanderers; 1965–66: Sliema Wanderers; 1966–67: Hibernians; 1967–68: Floriana; 1968–69: Hibernians; 1969–70: Floriana; 1970–71: Sliema Wanderers; 1971–72: Sliema Wanderers; 1972–73: Floriana; 1973–74: Valletta; 1974–75: Floriana; 1975–76: Sliema Wanderers; 1976–77: Floriana; 1977–78: Valletta; 1978–79: Hibernians; 1979–80: Valletta; 1980–81: Hibernians; 1981–82: Hibernians; 1982–83: Ħamrun Spartans; 1983–84: Valletta; 1984–85: Rabat Ajax; 1985–86: Rabat Ajax; 1986–87: Ħamrun Spartans; 1987–88: Ħamrun Spartans; 1988–89: Sliema Wanderers; 1989–90: Valletta; 1990–91: Ħamrun Spartans; 1991–92: Valletta; 1992–93: Floriana; 1993–94: Hibernians; 1994–95: Hibernians; 1995–96: Sliema Wanderers; 1996–97: Valletta; 1997–98: Valletta; 1998–99: Valletta; 1999–2000: Birkirkara; 2000–01: Valletta; 2001–02: Hibernians. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1900-malta-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-12-31",
+    "effective": "1900-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-malta-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malta_Football_Association"
+    ],
+    "notes": "R-278: The Malta Football Association is printed as founded in 1900 (day, place and founders not printed); it joined FIFA in 1959 and UEFA in 1960, is headquartered at Ta' Qali, organised its first national league in 1909-10, and played its first international, a friendly against Austria in February 1957, losing 3-2. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1933-malta-fa-trophy-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-malta-fa-trophy-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maltese_FA_Trophy"
+    ],
+    "notes": "R-278: The Maltese FA Trophy is printed as founded in 1933, organised by the Malta Football Association; first final 1934-35, Sliema Wanderers 4-0 Floriana. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-malta-fa-trophy-finals-1935-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-malta-fa-trophy-finals-1935-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maltese_FA_Trophy"
+    ],
+    "notes": "R-278: Maltese FA Trophy finals 1934-35 to 2001-02 as printed (winner score runner-up; not held 1940-41 to 1943-44, World War II): 1934–35 Sliema Wanderers 4–0 Floriana; 1935–36 Sliema Wanderers 2–1 Floriana; 1936–37 Sliema Wanderers 2–0 St. George's; 1937–38 Floriana 2–1 Sliema Wanderers; 1938–39 Melita 4–0 Sliema Wanderers; 1939–40 Sliema Wanderers 3–2 Melita; 1944–45 Floriana 2–1 Sliema Wanderers; 1945–46 Sliema Wanderers 2–1 Ħamrun Spartans; 1946–47 Floriana 3–0 Valletta; 1947–48 Sliema Wanderers 2–2 aet, 1–0 replay Hibernians; 1948–49 Floriana 5–1 Sliema Wanderers; 1949–50 Floriana 3–1 St. George's; 1950–51 Sliema Wanderers 5–0 Hibernians; 1951–52 Sliema Wanderers 3–3 aet, 1–1 replay aet, 1–0 second replay Hibernians; 1952–53 Floriana 1–0 aet Sliema Wanderers; 1953–54 Floriana 5–1 Rabat Ajax; 1954–55 Floriana 1–0 Sliema Wanderers; 1955–56 Sliema Wanderers 1–0 Floriana; 1956–57 Floriana 2–0 Valletta; 1957–58 Floriana 2–0 Sliema Wanderers; 1958–59 Sliema Wanderers 1–1 aet, 1–0 replay Valletta; 1959–60 Valletta 3–0 Floriana; 1960–61 Floriana 2–0 Hibernians; 1961–62 Hibernians 1–0 Valletta; 1962–63 Sliema Wanderers 2–0 Hibernians; 1963–64 Valletta 1–0 Sliema Wanderers; 1964–65 Sliema Wanderers 4–2 Floriana; 1965–66 Floriana 2–1 Hibernians; 1966–67 Floriana 1–0 Hibernians; 1967–68 Sliema Wanderers 3–2 aet Hibernians; 1968–69 Sliema Wanderers 3–1 Ħamrun Spartans; 1969–70 Hibernians 2–1 Valletta; 1970–71 Hibernians 3–1 aet Sliema Wanderers; 1971–72 Floriana 3–1 Sliema Wanderers; 1972–73 Gżira United 0–0 aet, 2–0 replay aet Birkirkara; 1973–74 Sliema Wanderers 1–0 Floriana; 1974–75 Valletta 1–0 Hibernians; 1975–76 Floriana 2–0 (abandoned in the 86th minute) Valletta; 1976–77 Valletta 1–0 Floriana; 1977–78 Valletta 3–2 Floriana; 1978–79 Sliema Wanderers 2–1 Floriana; 1979–80 Hibernians 2–1 Sliema Wanderers; 1980–81 Floriana 2–1 Senglea; 1981–82 Hibernians 2–0 Sliema Wanderers; 1982–83 Ħamrun Spartans 2–0 Valletta; 1983–84 Ħamrun Spartans 0–0 aet, 1–0 replay aet Żurrieq; 1984–85 Żurrieq 0–0 aet, 2–1 replay Valletta; 1985–86 Rabat Ajax 2–0 Żurrieq; 1986–87 Ħamrun Spartans 2–1 Sliema Wanderers; 1987–88 Ħamrun Spartans 4–2 Floriana; 1988–89 Ħamrun Spartans 1–0 Floriana; 1989–90 Sliema Wanderers 1–0 Birkirkara; 1990–91 Valletta 2–1 aet Sliema Wanderers; 1991–92 Ħamrun Spartans 3–3 aet, 2–1 replay Valletta; 1992–93 Floriana 5–0 Sliema Wanderers; 1993–94 Floriana 2–1 Valletta; 1994–95 Valletta 1–0 aet Ħamrun Spartans; 1995–96 Valletta 0–0 aet, 1–0 replay Sliema Wanderers; 1996–97 Valletta 2–0 Hibernians; 1997–98 Hibernians 2–1 Valletta; 1998–99 Valletta 1–0 aet Birkirkara; 1999–2000 Sliema Wanderers 4–1 Birkirkara; 2000–01 Valletta 3–0 Birkirkara; 2001–02 Birkirkara 1–0 Sliema Wanderers. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1930-0606-albania-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-06-06",
+    "effective": "1930-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0606-albania-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Albania"
+    ],
+    "notes": "R-278: The Football Association of Albania (FSHF) was founded on 6 June 1930 as a branch of the Albanian Sports Federation, recognised by a royal decree of the government of King Zog I; the current form dates from February 1962; FIFA 16 June 1932, UEFA 15 June 1954; headquarters Tirana. Founding place and founders not printed. Slug note: staged with the core slug albania (the core country list has it). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1930-albania-national-championship-first",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-albania-national-championship-first",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kategoria_Superiore"
+    ],
+    "notes": "R-278: The Albanian National Championship (Kampionati Kombetar Shqiptar) was first played in 1930 under King Zog, organised by the Albanian Football Federation (infobox date 6 June 1930); name Kampionati Kombëtar Shqiptar 1930-2003, Kategoria Superiore from 2003. First champion Tirana, runner-up Skënderbeu. The page describes no format changes for 1930-2001-02. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-albania-champions-1930-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-albania-champions-1930-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kategoria_Superiore"
+    ],
+    "notes": "R-278: Albanian champions 1930 to 2001-02 as printed (season: champion, runner-up; page read to character 100,000 of 138,671). Discrepancies on the page: the table lists a 1949 champion while its summary note says 1949 was not played; the note says 1962 was not played while the table has 1962-63; 1939, 1940 and 1942 are played but not officially recognised; no 1967 row though the top scorers list includes 1967. 1930: Tirana, runner-up Skënderbeu; 1931: Tirana, runner-up Teuta; 1932: Tirana, runner-up Bashkimi Shkodran; 1933: Skënderbeu, runner-up Bashkimi Shkodran; 1934: Tirana, runner-up Skënderbeu; 1935: not played; 1936: Tirana, runner-up Vllaznia; 1937: Tirana, runner-up Vllaznia; 1938: not played; 1939: no champion in the table (played, not officially recognised; page text names Tirana); 1940: no champion in the table (played, not officially recognised; page text names Vllaznia); 1941: not played; 1942: no champion in the table (played, not officially recognised; page text names Tirana); 1943: not played; 1944: not played; 1945: Vllaznia, runner-up Tirana; 1946: Vllaznia, runner-up Flamurtari; 1947: Partizani, runner-up Vllaznia; 1948: Partizani, runner-up Flamurtari; 1949: Partizani (the summary note lists 1949 as not played), runner-up Vllaznia; 1950: Dinamo Tirana, runner-up Partizani; 1951: Dinamo Tirana, runner-up Partizani; 1952: Dinamo Tirana, runner-up Partizani; 1953: Dinamo Tirana, runner-up Partizani; 1954: Partizani, runner-up Dinamo Tirana; 1955: Dinamo Tirana, runner-up Partizani; 1956: Dinamo Tirana, runner-up Partizani; 1957: Partizani, runner-up Dinamo Tirana; 1958: Partizani, runner-up Besa; 1959: Partizani, runner-up 17 Nëntori; 1960: Dinamo Tirana, runner-up Partizani; 1961: Partizani, runner-up Dinamo Tirana; 1962–63: Partizani (the summary note lists 1962 as not played), runner-up Dinamo Tirana; 1963–64: Partizani, runner-up Dinamo City; 1964–65: 17 Nëntori, runner-up Partizani; 1965–66: 17 Nëntori, runner-up Partizani; 1966–67: Dinamo Tirana, runner-up 17 Nëntori; 1968: 17 Nëntori, runner-up Partizani; 1968–69: champion award not given; 1969–70: 17 Nëntori, runner-up Partizani; 1970–71: Partizani, runner-up Dinamo Tirana; 1971–72: Vllaznia, runner-up 17 Nëntori; 1972–73: Dinamo Tirana, runner-up Partizani; 1973–74: Vllaznia, runner-up Partizani; 1974–75: Dinamo Tirana, runner-up Vllaznia; 1975–76: Dinamo Tirana, runner-up 17 Nëntori; 1976–77: Dinamo Tirana, runner-up Skënderbeu; 1977–78: Vllaznia, runner-up Luftëtari; 1978–79: Partizani, runner-up 17 Nëntori; 1979–80: Dinamo Tirana, runner-up 17 Nëntori; 1980–81: Partizani, runner-up Dinamo Tirana; 1981–82: 17 Nëntori, runner-up Flamurtari; 1982–83: Vllaznia, runner-up Partizani; 1983–84: Labinoti (linked to KF Elbasani), runner-up 17 Nëntori; 1984–85: 17 Nëntori, runner-up Dinamo Tirana; 1985–86: Dinamo Tirana, runner-up Flamurtari; 1986–87: Partizani, runner-up Flamurtari; 1987–88: 17 Nëntori, runner-up Flamurtari; 1988–89: 17 Nëntori, runner-up Partizani; 1989–90: Dinamo Tirana, runner-up Partizani; 1990–91: Flamurtari, runner-up Partizani; 1991–92: Vllaznia, runner-up Partizani; 1992–93: Partizani, runner-up Teuta; 1993–94: Teuta, runner-up Tirana; 1994–95: Tirana, runner-up Teuta; 1995–96: Tirana, runner-up Teuta; 1996–97: Tirana, runner-up Vllaznia; 1997–98: Vllaznia, runner-up Tirana; 1998–99: Tirana, runner-up Vllaznia; 1999–2000: Tirana, runner-up Tomori; 2000–01: Vllaznia, runner-up Tirana; 2001–02: Dinamo Tirana, runner-up Tirana. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1939-albania-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-12-31",
+    "effective": "1939-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-albania-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albanian_Cup"
+    ],
+    "notes": "R-278: The Albanian Cup: the infobox gives 1938 as founding, the text says the competition started in 1939 as Kupa e Mbretit (the King's Cup); organiser not printed. First final 1938-39: Tirana beat Vllaznia (printed as RR). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-albania-cup-winners-1939-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-albania-cup-winners-1939-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albanian_Cup"
+    ],
+    "notes": "R-278: Albanian Cup finals 1938-39 to 2001-02 as printed (winner score runner-up; seasons not on the page's list were not held or not printed: 1940-47, 1955, 1956, 1959, 1966-67 and 1968-69 are absent, as is 1940-47; agg. = two legs): 1938–39 Tirana RR (round-robin as printed) Vllaznia; 1948 Partizani 5–2 Tirana; 1949 Partizani 1–0 Tirana; 1950 Dinamo Tirana 2–1 Partizani; 1951 Dinamo Tirana 3–2 Partizani; 1952 Dinamo Tirana 4–1 Tirana; 1953 Dinamo Tirana 2–0 Partizani; 1954 Dinamo Tirana 2–1 Partizani; 1957 Partizani 2–0 Lokomotiva Durrës; 1958 Partizani 4–0 Skënderbeu; 1960 Dinamo Tirana 2–0 agg. Flamurtari; 1961 Partizani 2–1 agg. Besa; 1962–63 Tirana 3–3 agg., 4–2 on penalties Besa; 1963–64 Partizani 3–0 Tomori; 1964–65 Vllaznia 1–0 Skënderbeu; 1965–66 Partizani 6–4 agg. Vllaznia; 1967–68 Partizani 4–1 Vllaznia; 1969–70 Partizani 4–1 agg. Vllaznia; 1970–71 Dinamo Tirana 2–0 Besa; 1971–72 Vllaznia 2–2 agg., 4–3 on penalties Besa; 1972–73 Partizani 1–0 Dinamo Tirana; 1973–74 Dinamo Tirana 1–0 Partizani; 1974–75 Elbasani 2–0 agg. Lokomotiva Durrës; 1975–76 Tirana 4–1 agg. Skënderbeu; 1976–77 Tirana 3–3 agg., 4–3 on penalties Dinamo Tirana; 1977–78 Dinamo Tirana 1–0 agg. Lushnja; 1978–79 Vllaznia 3–2 agg. Dinamo Tirana; 1979–80 Partizani 2–1 agg. Elbasani; 1980–81 Vllaznia 6–3 agg. Besa; 1981–82 Dinamo Tirana 3–3 agg. (away goals) Tirana; 1982–83 Tirana 1–0 Flamurtari; 1983–84 Tirana 2–1 Flamurtari; 1984–85 Flamurtari 2–1 Partizani; 1985–86 Tirana 3–1 Vllaznia; 1986–87 Vllaznia 4–3 agg. Flamurtari; 1987–88 Flamurtari 1–0 Partizani; 1988–89 Dinamo Tirana 0–0, 3–1 replay Partizani; 1989–90 Dinamo Tirana 1–1 aet, 4–2 on penalties Flamurtari; 1990–91 Partizani 1–1 aet, 4–3 on penalties Flamurtari; 1991–92 Elbasani 2–1 Besa; 1992–93 Partizani 1–0 Albpetrol; 1993–94 Tirana 1–0 agg. Teuta; 1994–95 Teuta 0–0 aet, 4–3 on penalties Tirana; 1995–96 Tirana 1–1 aet, 4–3 on penalties Flamurtari; 1996–97 Partizani 2–2 aet, 4–3 on penalties Flamurtari; 1997–98 Apolonia 1–0 Lushnja; 1998–99 Tirana 0–0 aet, 3–0 on penalties Vllaznia; 1999–2000 Teuta 0–0 aet, 5–4 on penalties Lushnja; 2000–01 Tirana 5–0 Teuta; 2001–02 Tirana 1–0 Dinamo Tirana. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1921-estonia-championship-first",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-estonia-championship-first",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meistriliiga"
+    ],
+    "notes": "R-278: The first Estonian football championship was played in 1921 as a knock-out tournament and became a league in 1929; the organiser is not named on the page. Names: A-klass 1921-1923, I klass 1924-1926, Liiduklass 1927-1940. First champion Sport Tallinn. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1944-estonia-champions-1921-1944",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-12-31",
+    "effective": "1944-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-estonia-champions-1921-1944",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meistriliiga"
+    ],
+    "notes": "R-278: Estonian champions 1921-1944 as printed (champion only; runners-up not printed): 1921: Sport Tallinn; 1922: Sport Tallinn; 1923: Kalev Tallinn; 1924: Sport Tallinn; 1925: Sport Tallinn; 1926: Tallinna Jalgpalli Klubi; 1927: Sport Tallinn; 1928: Tallinna Jalgpalli Klubi; 1929: Sport Tallinn (league format adopted); 1930: Kalev Tallinn; 1931: Sport Tallinn; 1932: Sport Tallinn; 1933: Sport Tallinn; 1934: Estonia Tallinn; 1935: Estonia Tallinn; 1936: Estonia Tallinn; 1937–38: Estonia Tallinn; 1938–39: Estonia Tallinn; 1939–40: Olümpia Tartu (first champion from outside Tallinn); 1941: not printed (not finished, war); 1942: PSR Tartu (unofficial, war years); 1943: Estonia Tallinn (unofficial, war years); 1944: not printed (not finished, war). The page continues with the Estonian SSR championship 1945-1991, not staged here. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1992-estonia-meistriliiga-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-12-31",
+    "effective": "1992-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-estonia-meistriliiga-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meistriliiga"
+    ],
+    "notes": "R-278: Estonia restored its independence in 1991 and the Meistriliiga was established in 1992 (the organiser and the original name are not printed); the number of teams varied from 8 to 14 until 2005. Champions and runners-up 1992 to 2002 as printed: 1992 Norma (Eesti Põlevkivi); 1992-93 Norma (Flora); 1993-94 Flora (Norma; level on 36 points, Flora won a play-off 5-2); 1994-95 Flora (Lantana-Marlekor); 1995-96 Lantana (Flora); 1996-97 Lantana (Flora); 1997-98 Flora (Tallinna Sadam); 1998 Flora (Tallinna Sadam); 1999 Levadia (Tulevik); 2000 Levadia (Flora); 2001 Flora (TVMK); 2002 Flora (Levadia). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-estonia-cup-finals-1938-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-estonia-cup-finals-1938-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estonian_Cup"
+    ],
+    "notes": "R-278: Estonian Cup finals (official seasons only; the cup was founded in 1938, the organiser is not stated; none was held officially 1940-1991, the unofficial finals of 1940, 1942 and 1943 are listed separately on the page and not staged): 1938 Sport 1-1 aet, 2-1 aet TJK (the page prints two scores without explanation); 1939 TJK 4-1 Kalev Tallinn; 1992-93 Nikol 0-0 (4-2 pens) Norma; 1993-94 Norma 4-1 Narva Trans; 1994-95 Flora 2-0 Lantana/Marlekor; 1995-96 Tallinna Sadam 2-0 Eesti Põlevkivi Jõhvi; 1996-97 Tallinna Sadam 3-2 Lantana; 1997-98 Flora 3-2 Lantana; 1998-99 Levadia Maardu 3-2 Viljandi Tulevik; 1999-2000 Levadia Maardu 2-0 Viljandi Tulevik; 2000-01 Narva Trans 1-0 aet Flora; 2001-02 Levadia Tallinn 2-0 Levadia Maardu. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1921-0619-latvia-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-06-19",
+    "effective": "1921-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-0619-latvia-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Football_Federation"
+    ],
+    "notes": "R-278: The Latvian Football Federation was founded on 19 June 1921 in Riga, initially as the Latvian Football Union (founders not stated); FIFA member 1922-1940 and again from 1992, UEFA from 1992; headquarters Riga. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1927-latvia-virsliga-first",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-latvia-virsliga-first",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Higher_League"
+    ],
+    "notes": "R-278: The first all-national, regular Latvian championship, the Virslīga, was organised in 1927, succeeding the Riga Football League and other regional leagues; the organiser is not named on the page. First champion Olimpija Liepāja. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-latvia-champions-1927-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-latvia-champions-1927-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Higher_League"
+    ],
+    "notes": "R-278: Latvian champions 1927-2002 as printed (champion only; the page prints no runners-up; the Soviet years 1945-1990 are the Latvian SSR championship; page read to character 100,000 of 139,094): 1927: Olimpija Liepāja; 1928: Olimpija Liepāja; 1929: Olimpija Liepāja; 1930: RFK Riga; 1931: RFK Riga; 1932: ASK Riga; 1933: Olimpija Liepāja; 1934: RFK Riga; 1935: RFK Riga; 1936: Olimpija Liepāja; 1937: not played; 1938: Olimpija Liepāja; 1939: Olimpija Liepāja; 1940: RFK Riga; 1941: not printed (tournament interrupted by fighting); 1942: ASK Riga (German occupation); 1943: ASK Riga (German occupation); 1944: ASK Riga (interrupted by fighting per the page); 1945: Dinamo Riga (Latvian SSR championship); 1946: Sarkanais Metalurgs Liepāja; 1947: Sarkanais Metalurgs Liepāja; 1948: SA Riga; 1949: Sarkanais Metalurgs Liepāja; 1950: AVN Riga; 1951: Sarkanais Metalurgs Liepāja; 1952: AVN Riga; 1953: Sarkanais Metalurgs Liepāja; 1954: Sarkanais Metalurgs Liepāja; 1955: Darba rezerves; 1956: Sarkanais Metalurgs Liepāja; 1957: Sarkanais Metalurgs Liepāja; 1958: Sarkanais Metalurgs Liepāja; 1959: RER Riga; 1960: SKA Riga; 1961: SKA Riga; 1962: SKA Riga; 1963: SKA Riga; 1964: SKA Riga; 1965: SKA Riga; 1966: ESR-Enerģija Riga; 1967: ESR-Enerģija Riga; 1968: Starts Brocēni; 1969: Venta Ventspils; 1970: VEF Riga; 1971: VEF Riga; 1972: Jūrnieks Riga; 1973: VEF Riga; 1974: VEF Riga; 1975: VEF Riga; 1976: Enerģija Riga; 1977: Enerģija Riga; 1978: Ķīmiķis Daugavpils; 1979: Elektrons Riga; 1980: Ķīmiķis Daugavpils; 1981: Elektrons Riga; 1982: Elektrons Riga; 1983: VEF Riga; 1984: Torpedo Riga; 1985: Alfa Riga; 1986: Torpedo Riga; 1987: Torpedo Riga; 1988: RAF Jelgava; 1989: RAF Jelgava; 1990: Gauja Valmiera; 1991: Skonto Riga (Latvian SSR championship per the page); 1992: Skonto Riga; 1993: Skonto Riga; 1994: Skonto Riga; 1995: Skonto Riga; 1996: Skonto Riga; 1997: Skonto Riga; 1998: Skonto Riga; 1999: Skonto Riga; 2000: Skonto Riga; 2001: Skonto Riga; 2002: Skonto Riga. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1937-latvia-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-latvia-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Football_Cup"
+    ],
+    "notes": "R-278: The Latvian Football Cup was founded in 1937, organised by the Latvian Football Federation; first final 1937 RFK 2-0 US Riga. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-latvia-cup-finals-1937-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-latvia-cup-finals-1937-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Football_Cup"
+    ],
+    "notes": "R-278: Latvian Cup finals 1937-2002 as printed (winner score runner-up; no final 1940-1942 and 1944-1945, abandoned; page club names as printed): 1937 RFK 2–0 US Riga; 1938 Rīgas Vilki 3–1 ASK; 1939 RFK 5–1 Olimpija Liepāja; 1943 ASK 0–2 (home), 4–2 (away), 3–0 (replay) Olimpija Liepāja; 1946 Daugava Liepāja 4–2 VEF; 1947 Daugava Liepāja 2–1 Daugava Rīga; 1948 Dinamo Liepāja 3–2 Dinamo Ventspils; 1949 Sarkanais Metalurgs 4–0 Spartaks Rīga; 1950 AVN 4–0 Sarkanais Metalurgs; 1951 AVN 6–2 Sarkanais Metalurgs; 1952 AVN 4–2 Sarkanais Metalurgs; 1953 Sarkanais Metalurgs 4–0 Dinamo Rīga; 1954 Sarkanais Metalurgs 2–2 (home), 5–1 (away) Darba Rezerves; 1955 Sarkanais Metalurgs 1–1 (home), 4–2 (away) Darba Rezerves; 1956 VEF 1–0 RER Riga; 1957 Dinamo Rīga 2–2 (home), 3–2 (away) Sarkanais Metalurgs; 1958 RER Riga 1–1 (home), 2–1 (away) Tosmare; 1959 ASK 7–0 Sloka; 1960 ASK 1–0 VEF; 1961 CSK 2–1 Daugavpils; 1962 LMR Liepāja 1–0 Kompresors; 1963 LMR Liepāja 2–0 RTP; 1964 Vulkāns Kuldīga 5–2 Tosmare; 1965 Baltika Liepāja 2–1 Kompresors; 1966 ASK 3–0 Baltika Liepāja; 1967 Jūras Osta 2–0 Elektrons; 1968 Starts Brocēni 3–2 Venta; 1969 Elektrons 1–1 (home), 3–1 (away) Venta; 1970 FK Jūrnieks 1–0 VEF; 1971 VEF 1–0 Elektrons; 1972 FK Jūrnieks 1–0 Pilots Rīga; 1973 Pilots Rīga 3–2 Starts Brocēni; 1974 Elektrons 1–0 VEF; 1975 Lielupe Jūrmala 2–1 VEF; 1976 Ķīmiķis Daugavpils 1–0 Lielupe Jūrmala; 1977 Elektrons 1–0 VEF; 1978 Elektrons 3–0 Radiotehniķis; 1979 Ķīmiķis Daugavpils 4–2 RPI; 1980 Elektrons 2–1 Enerģija Rīga; 1981 Elektrons 1–0 Ķīmiķis Daugavpils; 1982 Enerģija Rīga 2–1 Torpedo Rīga; 1983 Elektrons 1–0 Enerģija Rīga; 1984 Celtnieks Rīga 3–1 VEF; 1985 Celtnieks Rīga 3–0 VEF; 1986 Celtnieks Rīga 6–0 Gauja Valmiera; 1987 VEF 0–0 aet (3–2 pens) Torpedo Rīga; 1988 RAF Jelgava 1–0 Gauja Valmiera; 1989 Torpedo Rīga 1–0 Celtnieks Daugavpils; 1990 Daugava Rīga 0–0 aet (4–2 pens) Apgaismes Tehnika; 1991 Celtnieks Daugavpils 0–0 aet (3–1 pens) Forums Skonto; 1992 Skonto FC 1–0 aet Daugava-Kompar; 1993 RAF Jelgava 1–0 FK Pārdaugava; 1994 Olimpija Rīga 2–0 DAG Riga; 1995 Skonto FC 3–0 DAG Liepāja; 1996 RAF Jelgava 2–1 aet Skonto FC; 1997 Skonto FC 2–1 Dinaburg FC; 1998 Skonto FC 1–0 FHK Liepājas Metalurgs; 1999 FK Rīga 1–1 aet (6–5 pens) Skonto FC; 2000 Skonto FC 4–1 FHK Liepājas Metalurgs; 2001 Skonto FC 2–0 Dinaburg FC; 2002 Skonto FC 3–0 FHK Liepājas Metalurgs. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1922-lithuania-first-tournament",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-lithuania-first-tournament",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Lyga"
+    ],
+    "notes": "R-278: The first football tournament of independent Lithuania was held in 1922 and the first league was established in 1924 (the page names no organiser for these early competitions); the Lithuanian Football Federation was re-established in 1991. Names: Lietuvos Lyga 1991-1999, LFF Lyga 1999-2000, LFF A Lyga 2001-2003. First champion LFLS Kaunas (1922), runners-up LFLS Šančiai. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1922-lithuania-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-lithuania-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lithuanian_Football_Federation"
+    ],
+    "notes": "R-278: The Lithuanian Football Federation is printed as founded in 1922 (day, place and founders not stated); FIFA member 1923, UEFA 1992; headquarters Kaunas in the infobox but the text says it is based in Vilnius (inconsistent on the page). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1944-lithuania-champions-1922-1944",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-12-31",
+    "effective": "1944-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-lithuania-champions-1922-1944",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Lyga"
+    ],
+    "notes": "R-278: Lithuanian champions 1922-1944 as printed (season: champion, runner-up; the page marks 1924-26, 1928-30, 1934-35 and 1942-43 as having no unified league, decided by play-off or single game; 1942 and 1942-43 war years): 1922: LFLS Kaunas, runner-up LFLS Šančiai; 1923: LFLS Kaunas, runner-up KSK Kaunas; 1924: Kovas Kaunas, runner-up Sportverein Klaipėda; 1925: Kovas Kaunas, runner-up LFLS Šiauliai; 1926: Kovas Kaunas, runner-up KSS Klaipėda; 1927: LFLS Kaunas, runner-up Sportverein Pagėgiai; 1928: KSS Klaipėda, runner-up LFLS Kaunas; 1929: KSS Klaipėda, runner-up LFLS Kaunas; 1930: KSS Klaipėda, runner-up LFLS Kaunas; 1931: KSS Klaipėda, runner-up Kovas Kaunas; 1932: LFLS Kaunas, runner-up KSS Klaipėda; 1933: Kovas Kaunas, runner-up LFLS Kaunas; 1934: MSK Kaunas, runner-up LFLS Kaunas; 1935: Kovas Kaunas, runner-up KSS Klaipėda; 1936: Kovas Kaunas, runner-up LFLS Kaunas; 1937: KSS Klaipėda, runner-up Kovas Kaunas; 1937–38: KSS Klaipėda, runner-up LGSF Kaunas; 1938–39: LGSF Kaunas, runner-up Kovas Kaunas; 1939–40: competition abandoned; 1941: not finished (WWII; Spartakas Kaunas had the best record); 1942: LFLS Kaunas, runner-up MSK Panevėžys; 1942–43: Tauras Kaunas, runner-up MSK Panevėžys; 1943–44: not finished (WWII; Tauras Kaunas had the best record). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-lithuania-champions-1991-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-lithuania-champions-1991-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Lyga"
+    ],
+    "notes": "R-278: Lithuanian champions of the independent league 1991-2002 as printed (season: champion, runner-up; 1990 was a transitional season won by Sirijus Klaipėda, third Žalgiris Vilnius, with the Baltic League mentioned): 1991: Žalgiris Vilnius, runner-up Lietuvos Makabi Vilnius; 1991–92: Žalgiris Vilnius, runner-up Panerys Vilnius; 1992–93: Ekranas Panevėžys, runner-up Žalgiris Vilnius; 1993–94: ROMAR, runner-up Žalgiris-EBSW Vilnius; 1994–95: Inkaras-Grifas Kaunas, runner-up Žalgiris-EBSW Vilnius; 1995–96: Inkaras-Grifas Kaunas, runner-up Kareda-Sakalas Šiauliai; 1996–97: Kareda Šiauliai, runner-up Žalgiris Vilnius; 1997–98: Kareda Šiauliai, runner-up Žalgiris Vilnius; 1998–99: Žalgiris Vilnius, runner-up Kareda Šiauliai; 1999: Žalgiris Kaunas (linked to FBK Kaunas), runner-up Žalgiris Vilnius; 2000: FBK Kaunas, runner-up Žalgiris Vilnius; 2001: FBK Kaunas, runner-up Atlantas Klaipėda; 2002: FBK Kaunas, runner-up Atlantas Klaipėda. The Lithuanian SSR championship 1945-1990 (Spartakas Kaunas 1945 to Sirijus Klaipėda 1990) is on the same page and not staged here. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1924-lithuania-first-cups",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-lithuania-first-cups",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lithuanian_Football_Cup"
+    ],
+    "notes": "R-278: The Lithuanian Football Cup is printed as founded in 1924, organised by the Lithuanian Football Federation. Interwar cup finals as printed (tournament, winner score runner-up): 1924 Kooperacijos taurė LFLS Kaunas 2-1 Kovas Kaunas; 1925 Kooperacijos taurė LFLS Kaunas 3-2 Kovas Kaunas; 1925 Žiemos taurė KSK Kaunas 2-0 Kovas Kaunas; 1926 Kooperacijos taurė LFLS Kaunas 4-3 Kovas Kaunas; 1927 Pavasario taurė Makabi Kaunas 3-2 Kovas Kaunas; 1928 Florence Pavasario taurė LFLS Kaunas 2-0 Kovas Kaunas; 1929 Lietuvos aido taurė LFLS Kaunas 4-0 Makabi Kaunas; 1932 Sekminių taurė LFLS Kaunas 5-1 Kovas Kaunas; 1935 Lithuanian I Sports Festival MSK Kaunas 2-2 Tauras Kaunas; 1938 Lithuanian National Olympics KSS Klaipėda 2-0 LGSF Kaunas. Entries with no printed result (1926 Pavasario taurė, the Cup of Honour, the 1927 Lloyd Lithuania Cup) are left out. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-lithuania-cup-finals-1947-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-lithuania-cup-finals-1947-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lithuanian_Football_Cup"
+    ],
+    "notes": "R-278: Lithuanian Cup finals 1947-2002 (Tiesa Cup, later LFF Cup) as printed (winner score runner-up): 1947 Lokomotyvas Kaunas 3–2 Vėliava Šiauliai; 1948 Inkaras Kaunas 4–0 Lokomotyvas Kaunas; 1949 Inkaras Kaunas 1–0 Audiniai Kaunas; 1950 Elnias Šiauliai 4–0 Inkaras Kaunas; 1951 Inkaras Kaunas 2–0 Elnias Šiauliai; 1952 Karininkų namai Vilnius 1–0 Dinamo Vilnius; 1953 Lima Kaunas 4–2 Trinyčiai Klaipėda; 1954 Inkaras Kaunas 4–0 KPI Kaunas; 1955 KPI Kaunas 2–0 Linų audiniai Plungė; 1956 Raudonasis Spalis Kaunas 3–0 Raudonoji žvaigždė Vilnius; 1957 Elnias Šiauliai 2–0 MSK Panevėžys; 1958 FK Spartakas Vilnius 5–3 aet Melioratorius Kretinga; 1959 Elnias Šiauliai 2–0 KKI Kaunas; 1960 FK Panemunė Kaunas 2–1 Inkaras Kaunas; 1961 Cementininkas Akmenė 2–1 EAG Kėdainiai; 1962 Lima Kaunas 3–1 Šešupė Kapsukas; 1963 Saliutas Vilnius 1–0 FK Žalgiris Naujoji Vilnia; 1964 FK Minija Kretinga 3–2 Baltija Klaipėda; 1965 Inkaras Kaunas 4–2 Saliutas Vilnius; 1966 FK Žalgiris Naujoji Vilnia 0–0, 1–0 Saliutas Vilnius; 1967 Nevėžis Kėdainiai 2–1 FK Statyba Panevėžys; 1968 Nevėžis Kėdainiai 6–0 Pažanga Vilnius; 1969 Inkaras Kaunas 3–1 (2–0, 1–1) Vienybė Ukmergė; 1970 Nevėžis Kėdainiai 3–1 (0–0, 3–1) FK Minija Kretinga; 1971 Pažanga Vilnius 4–1 (1–0, 3–1) FK Statyba Panevėžys; 1972 Nevėžis Kėdainiai 4–3 (1–1, 3–2) Ekranas Panevėžys; 1973 Nevėžis Kėdainiai 1–0 Pažanga Vilnius; 1974 Statybininkas Šiauliai 2–1 Kelininkas Kaunas; 1975 Vienybė Ukmergė 3–0 Statybininkas Šiauliai; 1976 Kelininkas Kaunas 2–1 aet Sūduva Kapsukas; 1977 Granitas Klaipėda 2–0 Kelininkas Kaunas; 1978 Kelininkas Kaunas 2–0 Kooperatininkas Plungė; 1979 Kelininkas Kaunas 1–0 Atmosfera Mažeikiai; 1980 Kelininkas Kaunas 3–1 Banga Kaunas; 1981 Granitas Klaipėda 2–0 Banga Kaunas; 1982 Pažanga Vilnius 2–0 Nevėžis Kėdainiai; 1983 Granitas Klaipėda 2–1 aet SRT Vilnius; 1984 SRT Vilnius 2–2 (3–1 pens) Banga Kaunas; 1985 Ekranas Panevėžys 0–0 (4–3 pens) Banga Kaunas; 1986 Granitas Klaipėda 3–1 Banga Kaunas; 1987 SRT Vilnius 0–0 (5–4 pens) Inkaras Kaunas; 1988 FK Sirijus Klaipėda 3–2 Kelininkas Kaunas; 1989 Banga Kaunas 2–0 Tauras Tauragė; 1990 FK Sirijus Klaipėda 0–0 (4–3 pens) Žalgiris Vilnius; 1991 Žalgiris Vilnius 1–0 aet Tauras Šiauliai; 1991–92 Lietuvos Makabi Vilnius 1–0 Žalgiris Vilnius; 1992–93 Žalgiris Vilnius 1–0 FK Sirijus Klaipėda; 1993–94 Žalgiris Vilnius 4–2 Ekranas Panevėžys; 1994–95 Inkaras Kaunas 2–1 Žalgiris Vilnius; 1995–96 Kareda-Sakalas Šiauliai 2–0 Inkaras-Grifas Kaunas; 1996–97 Žalgiris Vilnius 1–0 Inkaras-Grifas Kaunas; 1997–98 Ekranas Panevėžys 1–0 FBK Kaunas; 1998–99 Kareda Šiauliai 3–0 aet FBK Kaunas; 1999–2000 Ekranas Panevėžys 1–0 Žalgiris Vilnius; 2000–01 Atlantas Klaipėda 1–0 Žalgiris Vilnius; 2001–02 FBK Kaunas 3–1 Sūduva Marijampolė. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1942-faroe-islands-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-12-31",
+    "effective": "1942-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-faroe-islands-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faroe_Islands_Premier_League"
+    ],
+    "notes": "R-278: Faroe Islands (no core country slug, so the scope is empty): the first Faroese national football league, the Meistaradeildin, was founded in 1942, organised by the Faroe Islands Sports Association until the Faroe Islands Football Association was created in 1979. Knockout format 1942-1946, league from 1947; named 1. deild from 1976 when promotion and relegation began. First champion KÍ (runner-up TB). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1979-0113-faroe-islands-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-01-13",
+    "effective": "1979-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0113-faroe-islands-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faroe_Islands_Football_Association"
+    ],
+    "notes": "R-278: Faroe Islands (no core country slug, so the scope is empty): the Faroe Islands Football Association (FSF) was founded on 13 January 1979 and took over the organisation of the cup; FIFA member 2 July 1988, UEFA 18 April 1990; headquarters Tórshavn. Founding place and founders not printed. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-faroe-islands-champions-1942-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-faroe-islands-champions-1942-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faroe_Islands_Premier_League"
+    ],
+    "notes": "R-278: Faroe Islands (no core country slug, so the scope is empty): champions 1942-2002 as printed (season: champion, runner-up; 'double' marks a league and cup double; clubs as abbreviated on the page: KÍ Klaksvík, TB Tvøroyri, HB Tórshavn, B36 Tórshavn, SÍ Sumba, VB Vágur, MB Miðvágur, ÍF Fuglafjørður, GÍ Gøta, B68 Toftir, B71 Sandoy, NSÍ Runavík): 1942: KÍ, runner-up TB; 1943: TB, runner-up MB; 1944: no tournament (lack of footballs during the British occupation); 1945: KÍ, runner-up SÍ; 1946: B36, runner-up VB; 1947: SÍ, runner-up KÍ; 1948: B36, runner-up HB; 1949: TB, runner-up HB; 1950: B36, runner-up TB; 1951: TB, runner-up KÍ; 1952: KÍ, runner-up TB; 1953: KÍ, runner-up HB; 1954: KÍ, runner-up HB; 1955: HB (double), runner-up TB; 1956: KÍ, runner-up TB; 1957: KÍ, runner-up VB; 1958: KÍ, runner-up HB; 1959: B36, runner-up KÍ; 1960: HB, runner-up B36; 1961: KÍ, runner-up B36; 1962: B36, runner-up KÍ; 1963: HB (double), runner-up KÍ; 1964: HB (double), runner-up B36; 1965: HB, runner-up B36; 1966: KÍ (double), runner-up HB; 1967: KÍ (double), runner-up HB; 1968: KÍ, runner-up B36; 1969: KÍ, runner-up HB; 1970: KÍ, runner-up HB; 1971: HB (double), runner-up KÍ; 1972: KÍ, runner-up HB; 1973: HB (double), runner-up KÍ; 1974: HB (double), runner-up KÍ; 1975: HB (double), runner-up KÍ; 1976: TB, runner-up HB; 1977: TB (double), runner-up HB; 1978: HB (double), runner-up TB; 1979: ÍF, runner-up TB; 1980: TB, runner-up HB; 1981: HB (double), runner-up TB; 1982: HB (double), runner-up TB; 1983: GÍ (double), runner-up HB; 1984: B68, runner-up TB; 1985: B68, runner-up HB; 1986: GÍ, runner-up HB; 1987: TB, runner-up HB; 1988: HB (double), runner-up B68; 1989: B71, runner-up HB; 1990: HB, runner-up B36; 1991: KÍ, runner-up B36; 1992: B68, runner-up GÍ; 1993: GÍ, runner-up HB; 1994: GÍ, runner-up HB; 1995: GÍ, runner-up HB; 1996: GÍ (double), runner-up KÍ; 1997: B36, runner-up HB; 1998: HB (double), runner-up KÍ; 1999: KÍ (double), runner-up GÍ; 2000: VB, runner-up HB; 2001: B36 (double), runner-up GÍ; 2002: HB, runner-up NSÍ. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1955-faroe-islands-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-12-31",
+    "effective": "1955-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-faroe-islands-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faroe_Islands_Cup"
+    ],
+    "notes": "R-278: Faroe Islands (no core country slug, so the scope is empty): the Faroe Islands Cup was first played in 1955; the organiser is not stated for 1955-1978, and in 1979 the Faroe Islands Football Association took over. First final 1955: HB 3-1 KÍ. The 1970 final was not played (KÍ refused to play it in Tórshavn, per the HB page). Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-faroe-islands-cup-finals-1955-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-faroe-islands-cup-finals-1955-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faroe_Islands_Cup",
+      "https://en.wikipedia.org/wiki/HB_T%C3%B3rshavn"
+    ],
+    "notes": "R-278: Faroe Islands (no core country slug, so the scope is empty): cup finals 1955-2002 as printed (winner score runner-up; 1970 not played; multi-leg finals 1974-1978 as printed, the page does not always say which side each secondary score belongs to and its 1974 aggregate, VB 7-5, does not match the listed scores): 1955 HB 3–1 KÍ; 1956 TB 5–2 VB; 1957 HB 1–0 KÍ; 1958 TB 5–3 HB; 1959 HB 1–0 B36; 1960 TB 3–0 HB; 1961 TB 2–0 B36; 1962 HB 2–1 aet TB; 1963 HB 7–1 B36; 1964 HB 3–3 aet, replay 4–3 aet B36; 1965 B36 3–2 HB; 1966 KÍ 4–2 HB; 1967 KÍ 6–2 B36; 1968 HB 2–1 B36; 1969 HB 2–0 B36; 1971 HB 9–0 TB; 1972 HB 6–1 B36; 1973 HB 3–1 KÍ; 1974 VB 4–0, second leg 3–5 HB; 1975 HB 5–2, second leg 2–2 ÍF; 1976 HB 1–0, second leg 3–0 KÍ; 1977 TB 1–3, second leg 3–0 VB; 1978 HB 1–2, further legs 2–1 and play-off 3–1 TB; 1979 HB 5–0 KÍ; 1980 HB 2–1 NSÍ; 1981 HB 5–1 TB; 1982 HB 2–1 ÍF; 1983 GÍ 5–1 Royn; 1984 HB 2–0 GÍ; 1985 GÍ 4–2 NSÍ; 1986 NSÍ 2–1 LÍF; 1987 HB 2–2 aet, replay 3–0 ÍF; 1988 HB 1–0 NSÍ; 1989 HB 1–1 aet, replay 2–0 B71; 1990 KÍ 6–1 GÍ; 1991 B36 1–0 HB; 1992 HB 1–0 KÍ; 1993 B71 1–1 aet, replay 2–1 HB; 1994 KÍ 2–1 B71; 1995 HB 3–1 B68; 1996 GÍ 2–2 aet, replay 5–3 aet HB; 1997 GÍ 6–0 VB; 1998 HB 2–0 KÍ; 1999 KÍ 3–1 B36; 2000 GÍ 1–0 HB; 2001 B36 1–0 KÍ; 2002 NSÍ 2–1 HB. Read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
   }
 ]

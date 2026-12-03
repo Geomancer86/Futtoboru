@@ -37,3 +37,12 @@ Sources: https://en.wikipedia.org/wiki/HB_T%C3%B3rshavn, https://en.wikipedia.or
 1. Club pages for the champion clubs named above that have no page yet (Luxembourg, Cyprus, Malta, Albania runners-up; Estonia Norma/Levadia/TVMK; Lithuania Kovas/Ekranas/Inkaras; Finland Haka/KuPS/Kuusysi), plus Faroe clubs once the slug exists.
 2. Soviet-era republic championships (Estonian, Latvian and Lithuanian SSR) and the Baltic League; runners-up and cup lists for the Maltese older cups.
 3. Federations: Estonian Football Association, Football Association of Finland deepening, KSÍ and FLF founders from the federations' own pages if fetchable.
+
+## Fold (R-278, 2026-12-02)
+- `incoming/R-278/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
