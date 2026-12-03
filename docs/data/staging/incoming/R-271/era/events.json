@@ -1625,5 +1625,624 @@
    "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_knockout_stage"
   ],
   "notes": "R-271: 2010 FIFA World Cup (South Africa), summary as the tournament page prints it: 32 teams, 64 matches at 10 venues in 9 cities; Spain won, 1-0 over the Netherlands after extra time (Iniesta 116', Soccer City, Johannesburg, 11 July 2010); third place Germany (3-2 v Uruguay, 10 July). Top scorers listed with 5 goals each: Diego Forlán (Uruguay), Thomas Müller (Germany), Wesley Sneijder (Netherlands), David Villa (Spain); the page reading did not print the tie-break (assists were not printed); the batch brief names Müller as top scorer and best young player (page: best young player Thomas Müller). Best player (Golden Ball label): Diego Forlán; best goalkeeper (Golden Glove label): Iker Casillas; fair play award: Spain. Host selection announced by Sepp Blatter on 15 May 2004 in Zürich; the qualification draw was held in Durban on 25 November 2007; the final draw date and place were not printed in the reading. Qualified teams as printed (FIFA ranking in brackets): AFC Australia 20, Japan 45, North Korea 105, South Korea 47; CAF Algeria 30, Cameroon 19, Ghana 32, Ivory Coast 27, Nigeria 21, South Africa 83 (hosts); CONCACAF Honduras 38, Mexico 17, United States 14; CONMEBOL Argentina 7, Brazil 1, Chile 18, Paraguay 31, Uruguay 16; OFC New Zealand 78; UEFA Denmark 36, England 8, France 9, Germany 6, Greece 13, Italy 5, Netherlands 4, Portugal 3, Serbia 15, Slovakia 34, Slovenia 25, Spain 2, Switzerland 24. The France squad strike was not reached in the page readings and is not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified."
+ },
+ {
+  "id": "press-2008-0906-world-cup-qualifier-andorra-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-09-06",
+  "effective": "2008-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "andorra",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-0906-world-cup-qualifier-andorra-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2008-09-06: Andorra 0-2 England at Barcelona, Estadio Olympic (as printed); attendance 10.300 (as printed); referee Cuneyt Cakir (Turkey). Goals: Joe Cole 49', Joe Cole 55'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 James; 2 Johnson; 3 A. Cole; 4 Barry; 5 Lescott; 6 Terry; 7 Walcott; 8 Lampard (off 79'); 9 Rooney; 10 Downing (off 45'); 11 Defoe (off 45'). England substitutes (on): Beckham 79', Joe Cole 45', Heskey 45'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2008-0910-world-cup-qualifier-croatia-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-09-10",
+  "effective": "2008-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-0910-world-cup-qualifier-croatia-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2008-09-10: Croatia 1-4 England at Zagreb, Maksimir Stadion; attendance 35.218 (as printed); referee Lubos Michel (Slovakia). Goals: Croatia: Mandzukic 77'. England: Walcott 26', 59', 81'; Rooney 63'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 James; 2 Brown; 3 A. Cole; 4 Barry; 5 Ferdinand; 6 Terry (off 88'); 7 Walcott (off 84'); 8 Lampard; 9 Heskey; 10 Rooney; 11 Joe Cole (off 56'). England substitutes (on): Upson 88', Beckham 84', Jenas 56'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2008-1011-world-cup-qualifier-england-v-kazakhstan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-10-11",
+  "effective": "2008-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "kazakhstan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-1011-world-cup-qualifier-england-v-kazakhstan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2008-10-11: England 5-1 Kazakhstan at London, Wembley Stadium; attendance 89.107 (as printed); referee Paul Allaerts (Belgium). Goals: England: Ferdinand 52', Kuchma 65' (own goal), Rooney 77', 86', Defoe 90'. Kazakhstan: Kukeyev 68'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 James; 2 Brown; 3 A. Cole; 4 Gerrard; 5 Ferdinand; 6 Upson; 7 Walcott (off 79'); 8 Lampard; 9 Heskey; 10 Rooney (off 87'); 11 Barry (off 45'). England substitutes (on): Beckham 79', Defoe 87', Wright-Phillips 45'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2008-1015-world-cup-qualifier-belarus-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-10-15",
+  "effective": "2008-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-1015-world-cup-qualifier-belarus-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2008-10-15: Belarus 1-3 England at Minsk, Dinamo Stadion; attendance 29.600 (as printed); referee Terje Hauge (Norway). Goals: Belarus: Sitko 28'. England: Gerrard 11', Rooney 50', 74'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 James; 2 Brown; 3 Bridge; 4 Gerrard; 5 Ferdinand; 6 Upson; 7 Walcott (off 68'); 8 Lampard; 9 Heskey (off 70'); 10 Rooney (off 88'); 11 Barry. England substitutes (on): Wright-Phillips 68', Crouch 70', Beckham 88'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-0401-world-cup-qualifier-england-v-ukraine",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-04-01",
+  "effective": "2009-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-0401-world-cup-qualifier-england-v-ukraine",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-04-01: England 2-1 Ukraine at London, Wembley Stadium; attendance 87.548 (as printed); referee Claus Bo Larsen (Denmark). Goals: England: Crouch 29', Terry 85'. Ukraine: Shevchenko 74'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 James; 2 Johnson; 3 A. Cole; 4 Barry; 5 Ferdinand (off 88'); 6 Terry; 7 Lennon (off 58'); 8 Lampard; 9 Crouch (off 79'); 10 Rooney; 11 Gerrard. England substitutes (on): Jagielka 88', Beckham 58', Wright-Phillips 79'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-0606-world-cup-qualifier-kazakhstan-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-06-06",
+  "effective": "2009-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "kazakhstan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-0606-world-cup-qualifier-kazakhstan-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-06-06: Kazakhstan 0-4 England at Almaty, Oralyk Tsentralnyi Stadion; attendance 23.281 (as printed); referee Kristinn Jakobsson (Iceland). Goals: Barry 40', Heskey 45', Rooney 73', Lampard 78' (penalty). England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 Green; 2 Johnson (off 75'); 3 A. Cole; 4 Barry; 5 Upson; 6 Terry; 7 Walcott (off 45'); 8 Lampard; 9 Heskey (off 81'); 10 Rooney; 11 Gerrard. England substitutes (on): Beckham 75', Wright-Phillips 45', Defoe 81'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-0610-world-cup-qualifier-england-v-andorra",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-06-10",
+  "effective": "2009-06-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "andorra",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-0610-world-cup-qualifier-england-v-andorra",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-06-10: England 6-0 Andorra at London, Wembley Stadium; attendance 57.897 (as printed); referee Bas Nijhuis (Netherlands). Goals: Rooney 4', 39'; Lampard 29'; Defoe 73', 76'; Crouch 81'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 Green; 2 Johnson; 3 A. Cole (off 63'); 4 Gerrard (off 45'); 5 Lescott; 6 Terry; 7 Beckham; 8 Lampard; 9 Crouch; 10 Rooney (off 45'); 11 Walcott. England substitutes (on): Bridge 63', Young 45', Defoe 45'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-0909-world-cup-qualifier-england-v-croatia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-09-09",
+  "effective": "2009-09-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-0909-world-cup-qualifier-england-v-croatia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-09-09: England 5-1 Croatia at London, Wembley Stadium; attendance 87.319 (as printed); referee Alberto Mallenco (Spain). Goals: England: Lampard 7' (penalty), 59'; Gerrard 18', 66'; Rooney 77'. Croatia: scorer not printed. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 Green; 2 Johnson; 3 A. Cole; 4 Gerrard (off 81'); 5 Upson; 6 Terry; 7 Lennon (off 80'); 8 Lampard; 9 Heskey (off 60'); 10 Rooney; 11 Barry. England substitutes (on): Milner 81', Beckham 80', Defoe 60'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-1010-world-cup-qualifier-ukraine-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-10-10",
+  "effective": "2009-10-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-1010-world-cup-qualifier-ukraine-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-10-10: Ukraine 0-1 England at Dnipropetrovsk, Dnipro Arena; attendance 31.000 (as printed); referee Damir Skomina (Slovenia). Goals: Ukraine: Nazarenko 29'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 Green; 2 Johnson; 3 A. Cole; 4 Gerrard (off 45'); 5 Ferdinand; 6 Terry; 7 Lennon (off 15'); 8 Lampard; 9 Heskey (off 72'); 10 Rooney; 11 Carrick. England substitutes (on): James 15', Milner 45', Carlton Cole 72'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-1014-world-cup-qualifier-england-v-belarus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-10-14",
+  "effective": "2009-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-1014-world-cup-qualifier-england-v-belarus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, 2009-10-14: England 3-0 Belarus at London, Wembley Stadium; attendance 76.897 (as printed); referee Lucilio Batista (Portugal). Goals: Crouch 4', 76'; Wright-Phillips 59'. England XI (manager Fabio Capello; shirt number and surname as printed, opponent line-up and substitutions not printed on the page): 1 Foster; 2 Johnson; 3 Bridge (off 78'); 4 Barry; 5 Ferdinand; 6 Terry; 7 Lennon (off 58'); 8 Lampard; 9 Crouch; 10 Agbonlahor (off 66'); 11 Wright-Phillips. England substitutes (on): Milner 78', Beckham 58', Carlton Cole 66'. Kick-off time not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-1-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "denmark",
+    "hungary",
+    "malta",
+    "portugal",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-1-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 1, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Denmark 10 6 3 1 16 5 21; Portugal 10 5 4 1 17 5 19; Sweden 10 5 3 2 13 5 18; Hungary 10 5 1 4 10 8 16; Albania 10 1 4 5 6 13 7; Malta 10 0 1 9 0 26 1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-2-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "greece",
+    "israel",
+    "latvia",
+    "luxembourg",
+    "moldova",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-2-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 2, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Switzerland 10 6 3 1 18 8 21; Greece 10 6 2 2 20 10 20; Latvia 10 5 2 3 18 15 17; Israel 10 4 4 2 20 10 16; Luxembourg 10 1 2 7 4 25 5; Moldova 10 0 3 7 6 18 3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-3-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "poland",
+    "san-marino",
+    "slovakia",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-3-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 3, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Slovakia 10 7 1 2 22 10 22; Slovenia 10 6 2 2 18 4 20; Czech Republic 10 4 4 2 17 6 16; Northern Ireland 10 4 3 3 13 9 15; Poland 10 3 2 5 19 14 11; San Marino 10 0 0 10 1 47 0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-4-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "finland",
+    "germany",
+    "liechtenstein",
+    "russia",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-4-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 4, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Germany 10 8 2 0 26 5 26; Russia 10 7 1 2 19 6 22; Finland 10 5 3 2 14 14 18; Wales 10 4 0 6 9 12 12; Azerbaijan 10 1 2 7 4 14 5; Liechtenstein 10 0 2 8 2 23 2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-5-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "armenia",
+    "belgium",
+    "bosnia-and-herzegovina",
+    "estonia",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-5-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 5, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Spain 10 10 0 0 28 5 30; Bosnia and Herzegovina 10 6 1 3 25 13 19; Turkey 10 4 3 3 13 10 15; Belgium 10 3 1 6 13 20 10; Estonia 10 2 2 6 9 24 8; Armenia 10 1 1 8 6 22 4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-6-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "andorra",
+    "belarus",
+    "croatia",
+    "england",
+    "kazakhstan",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-6-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 6, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): England 10 9 0 1 34 6 27; Ukraine 10 6 3 1 21 6 21; Croatia 10 6 2 2 19 13 20; Belarus 10 4 1 5 19 14 13; Kazakhstan 10 2 0 8 11 29 6; Andorra 10 0 0 10 3 39 0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-7-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "france",
+    "lithuania",
+    "romania",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-7-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 7, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Serbia 10 7 1 2 22 8 22; France 10 6 3 1 18 9 21; Austria 10 4 2 4 14 15 14; Lithuania 10 4 0 6 10 11 12; Romania 10 3 3 4 12 18 12; Faroe Islands 10 1 1 8 5 20 4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-8-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "cyprus",
+    "georgia",
+    "ireland",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-8-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 8, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Italy 10 7 3 0 18 7 24; Republic of Ireland 10 4 6 0 12 8 18; Bulgaria 10 3 5 2 17 13 14; Cyprus 10 2 3 5 14 16 9; Montenegro 10 1 6 3 9 14 9; Georgia 10 0 3 7 7 19 3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-group-9-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "iceland",
+    "netherlands",
+    "north-macedonia",
+    "norway",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-group-9-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying Group 9, final table as the page prints it (team, played, won, drawn, lost, goals for, goals against, points; the page reading gave no match dates for the group, so the event is staged at year certainty for the 2008-09 campaign): Netherlands 8 8 0 0 17 2 24; Norway 8 2 4 2 9 7 10; Scotland 8 3 1 4 6 11 10; Macedonia 8 2 1 5 5 11 7; Iceland 8 1 2 5 7 13 5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-results-british-irish",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-results-british-irish",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA qualifying, home results as the group grids print them (dates, scorers and away fixtures were not printed in the page reading): Northern Ireland (Group 3): v Slovakia 0-2; v Slovenia 1-0; v Czech Republic 0-0; v Poland 3-2; v San Marino 4-0. Wales (Group 4): v Germany 0-2; v Russia 1-3; v Finland 0-2; v Azerbaijan 1-0; v Liechtenstein 2-0. Republic of Ireland (Group 8): v Italy 2-2; v Bulgaria 1-1; v Cyprus 1-0; v Montenegro 0-0; v Georgia 2-1. Scotland (Group 9): v Netherlands 0-1; v Norway 0-0; v Macedonia 2-0; v Iceland 2-1. Away fixtures, dates, scorers and referees for the four sides were not reached. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-playoff-republic-of-ireland-v-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-playoff-republic-of-ireland-v-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA second-round play-off Republic of Ireland v France, as the qualification page reading printed it: Aggregate France 2-1 Republic of Ireland (France advance): first leg Republic of Ireland 0-1 France; second leg France 1-1 Republic of Ireland after extra time. The page reading printed no dates, scorers or venues for this tie and did not reach the lines about Henry's handball and Gallas's goal; they are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-playoff-portugal-v-bosnia-and-herzegovina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bosnia-and-herzegovina",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-playoff-portugal-v-bosnia-and-herzegovina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA second-round play-off Portugal v Bosnia and Herzegovina, as the qualification page reading printed it: Aggregate Portugal 2-0 Bosnia and Herzegovina (Portugal advance): first leg Portugal 1-0 Bosnia and Herzegovina; second leg printed as 1-0 for Bosnia and Herzegovina v Portugal in the reading, which does not reconcile with the printed aggregate (flagged); no dates or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-playoff-greece-v-ukraine",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "greece",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-playoff-greece-v-ukraine",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA second-round play-off Greece v Ukraine, as the qualification page reading printed it: Aggregate Greece 1-0 Ukraine (Greece advance): the reading printed the first leg as 0-0 and the second leg Ukraine 1-0, which does not reconcile with the printed aggregate (flagged); no dates or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
+ },
+ {
+  "id": "press-2009-world-cup-qualifier-uefa-playoff-russia-v-slovenia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-01-01",
+  "effective": "2009-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-world-cup-qualifier-uefa-playoff-russia-v-slovenia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-271: 2010 FIFA World Cup (South Africa), UEFA second-round play-off Russia v Slovenia, as the qualification page reading printed it: Aggregate 2-2, Slovenia advance on away goals: first leg Russia 2-1 Slovenia; second leg printed as Slovenia 0-1 Russia in the reading, which does not reconcile with the printed aggregate (flagged); no dates or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified; fields the reading did not print are marked not printed."
  }
 ]
