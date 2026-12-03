@@ -1,0 +1,762 @@
+[
+  {
+    "id": "david-brooks-1997",
+    "firstName": "David",
+    "lastName": "Brooks",
+    "born": "1997-07-08",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Brooks",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_A"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Wales, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "tyler-roberts-1999",
+    "firstName": "Tyler",
+    "lastName": "Roberts",
+    "born": "1999-01-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tyler_Roberts",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_phase"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Wales, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "shane-lowry-1989",
+    "firstName": "Shane",
+    "lastName": "Lowry",
+    "born": "1989-06-12",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shane_Lowry",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Perth Glory, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "scott-neville-1989",
+    "firstName": "Scott",
+    "lastName": "Neville",
+    "born": "1989-01-11",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scott_Neville",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Perth Glory, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "jake-brimmer-1998",
+    "firstName": "Jake",
+    "lastName": "Brimmer",
+    "born": "1998-04-03",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jake_Brimmer",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Perth Glory, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "andy-keogh-1986",
+    "firstName": "Andy",
+    "lastName": "Keogh",
+    "born": "1986-05-16",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Keogh",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Perth Glory, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "rhyan-grant-1991",
+    "firstName": "Rhyan",
+    "lastName": "Grant",
+    "born": "1991-02-26",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyan_Grant",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "aaron-calver-1996",
+    "firstName": "Aaron",
+    "lastName": "Calver",
+    "born": "1996-01-12",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aaron_Calver",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "siem-de-jong-1989",
+    "firstName": "Siem",
+    "lastName": "de Jong",
+    "born": "1989-01-28",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siem_de_Jong",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "alex-brosque-1983",
+    "firstName": "Alex",
+    "lastName": "Brosque",
+    "born": "1983-10-12",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Brosque",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "kosta-barbarouses-1990",
+    "firstName": "Kosta",
+    "lastName": "Barbarouses",
+    "born": "1990-02-19",
+    "country": "new-zealand",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kosta_Barbarouses",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "alexander-baumjohann-1987",
+    "firstName": "Alexander",
+    "lastName": "Baumjohann",
+    "born": "1987-01-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Baumjohann",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Sydney FC, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "harrison-delbridge-1992",
+    "firstName": "Harrison",
+    "lastName": "Delbridge",
+    "born": "1992-03-15",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrison_Delbridge",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "lachlan-wales-1997",
+    "firstName": "Lachlan",
+    "lastName": "Wales",
+    "born": "1997-10-19",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lachlan_Wales",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "connor-metcalfe-1999",
+    "firstName": "Connor",
+    "lastName": "Metcalfe",
+    "born": "1999-11-05",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Connor_Metcalfe",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "ramy-najjarine-2000",
+    "firstName": "Ramy",
+    "lastName": "Najjarine",
+    "born": "2000-04-23",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramy_Najjarine",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "moudi-najjar-2000",
+    "firstName": "Moudi",
+    "lastName": "Najjar",
+    "born": "2000-06-23",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moudi_Najjar",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "stefan-colakovski-2000",
+    "firstName": "Stefan",
+    "lastName": "Colakovski",
+    "born": "2000-04-20",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefan_Colakovski",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Melbourne City, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "leo-lacroix-1992",
+    "firstName": "Léo",
+    "lastName": "Lacroix",
+    "born": "1992-02-27",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Léo_Lacroix",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Western United, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "tomoki-imai-1990",
+    "firstName": "Tomoki",
+    "lastName": "Imai",
+    "born": "1990-11-29",
+    "country": "japan",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tomoki_Imai",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: birth date from Wikidata (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Western United, the side the page places him in; a Wikidata row without a club match was not used). Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his single Wikidata citizenship where one nation, else the nation of the club or side the page places him at (Wikidata gives the United Kingdom for Welsh men; the country is the side he played for)."
+  },
+  {
+    "id": "liam-reddy-1865",
+    "firstName": "Liam",
+    "lastName": "Reddy",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "dino-djulbic-1865",
+    "firstName": "Dino",
+    "lastName": "Djulbic",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "neil-kilkenny-1865",
+    "firstName": "Neil",
+    "lastName": "Kilkenny",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "juande-1865",
+    "firstName": "",
+    "lastName": "Juande",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "joel-chianese-1865",
+    "firstName": "Joel",
+    "lastName": "Chianese",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "diego-castro-1865",
+    "firstName": "Diego",
+    "lastName": "Castro",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "chris-ikonomidis-1865",
+    "firstName": "Chris",
+    "lastName": "Ikonomidis",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "brendon-santalab-1865",
+    "firstName": "Brendon",
+    "lastName": "Santalab",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Perth Glory as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Perth Glory in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "michael-zullo-1865",
+    "firstName": "Michael",
+    "lastName": "Zullo",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "joshua-brillante-1865",
+    "firstName": "Joshua",
+    "lastName": "Brillante",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "brandon-o-neill-1865",
+    "firstName": "Brandon",
+    "lastName": "O'Neill",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "adam-le-fondre-1865",
+    "firstName": "Adam",
+    "lastName": "Le Fondre",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "anthony-caceres-1865",
+    "firstName": "Anthony",
+    "lastName": "Cáceres",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "paulo-retre-1865",
+    "firstName": "Paulo",
+    "lastName": "Retre",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "luke-brattan-1865",
+    "firstName": "Luke",
+    "lastName": "Brattan",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "trent-buhagiar-1865",
+    "firstName": "Trent",
+    "lastName": "Buhagiar",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "tom-glover-1865",
+    "firstName": "Tom",
+    "lastName": "Glover",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "richard-windbichler-1865",
+    "firstName": "Richard",
+    "lastName": "Windbichler",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "adrian-luna-1865",
+    "firstName": "Adrián",
+    "lastName": "Luna",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "florin-berenguer-1865",
+    "firstName": "Florin",
+    "lastName": "Berenguer",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "craig-noone-1865",
+    "firstName": "Craig",
+    "lastName": "Noone",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "scott-galloway-1865",
+    "firstName": "Scott",
+    "lastName": "Galloway",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "rostyn-griffiths-1865",
+    "firstName": "Rostyn",
+    "lastName": "Griffiths",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "nuno-reis-1865",
+    "firstName": "Nuno",
+    "lastName": "Reis",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "scott-jamieson-1865",
+    "firstName": "Scott",
+    "lastName": "Jamieson",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "aiden-o-neill-1865",
+    "firstName": "Aiden",
+    "lastName": "O'Neill",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Melbourne City as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Melbourne City in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "tom-heward-belle-1865",
+    "firstName": "Tom",
+    "lastName": "Heward-Belle",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "ben-warland-1865",
+    "firstName": "Ben",
+    "lastName": "Warland",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "bobo-1865",
+    "firstName": "",
+    "lastName": "Bobô",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "harry-van-der-saag-1865",
+    "firstName": "Harry",
+    "lastName": "Van Der Saag",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "patrick-wood-1865",
+    "firstName": "Patrick",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Sydney FC as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Sydney FC in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "jamie-young-1865",
+    "firstName": "Jamie",
+    "lastName": "Young",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "ben-garuccio-1865",
+    "firstName": "Ben",
+    "lastName": "Garuccio",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "steven-lustica-1865",
+    "firstName": "Steven",
+    "lastName": "Lustica",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "dylan-wenzel-halls-1865",
+    "firstName": "Dylan",
+    "lastName": "Wenzel-Halls",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "connor-pain-1865",
+    "firstName": "Connor",
+    "lastName": "Pain",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "jerry-skotadis-1865",
+    "firstName": "Jerry",
+    "lastName": "Skotadis",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "adisu-bayew-1865",
+    "firstName": "Adisu",
+    "lastName": "Bayew",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "rhys-bozinovski-1865",
+    "firstName": "Rhys",
+    "lastName": "Bozinovski",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "dylan-pierias-1865",
+    "firstName": "Dylan",
+    "lastName": "Pierias",
+    "born": "1865",
+    "country": "australia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  }
+]
