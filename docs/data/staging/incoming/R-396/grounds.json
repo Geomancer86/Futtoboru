@@ -106,5 +106,68 @@
    "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
   ],
   "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "tunavallen-eskilstuna",
+  "name": "Tunavallen",
+  "description": "Home ground of IFK Eskilstuna in Eskilstuna; capacity 8,800; attendance record 22,491 (against GAIS, 1963).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/IFK_Eskilstuna"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "motala-idrottspark",
+  "name": "Motala Idrottspark",
+  "description": "Home ground of Motala AIF in Motala; capacity 8,500; record attendance 13,058 (against Örgryte IS, 1957-58).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motala_AIF"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sportplatz-spielmanngasse-wien",
+  "name": "Sportplatz Spielmanngasse",
+  "description": "Ground of Brigittenauer AC in Brigittenau, Vienna; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brigittenauer_AC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadion-frantiska-kloze-kladno",
+  "name": "Stadion Františka Kloze",
+  "description": "Home ground of SK Kladno in Kladno, named after the club legend František Kloz; capacity 4,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Kladno"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stade-josy-barthel-luxembourg",
+  "name": "Stade Josy Barthel",
+  "description": "Stadium in Luxembourg City, home of CA Spora Luxembourg; capacity 8,054.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CA_Spora_Luxembourg"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "el-sekka-el-hadid-stadium-cairo",
+  "name": "El Sekka El Hadid Stadium",
+  "description": "Home ground of El Sekka El Hadid SC in Cairo; capacity 25,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "lovisenlund-larvik",
+  "name": "Lovisenlund",
+  "description": "Football ground of Larvik Turn & IF in Larvik, Vestfold; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Larvik_Turn_%26_IF"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
  }
 ]

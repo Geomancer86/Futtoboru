@@ -249,6 +249,96 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
    ]
+  },
+  "ifk-eskilstuna": {
+   "hook": "Un club de Eskilstuna fundado en 1897 que ganó el campeonato sueco de 1921 y jugó en la Allsvenskan desde 1924.",
+   "history": [
+    "El IFK Eskilstuna se fundó el 9 de septiembre de 1897 y juega en el Tunavallen, con capacidad para 8800 espectadores. Ganó el Svenska Mästerskapet en 1921 y fue subcampeón en 1923.",
+    "Jugó en la Allsvenskan de 1924-25 a 1928-29, de 1930-31 a 1935-36 y en 1942-43, 1957-58 y 1964, con un quinto puesto como mejor clasificación en 1931-32. Descendió en 1957-58, la misma temporada que el Motala AIF."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IFK_Eskilstuna"
+   ]
+  },
+  "motala-aif": {
+   "hook": "Un club de Motala de 1907, el Maif, que jugó una sola temporada en la Allsvenskan, la de 1957-58.",
+   "history": [
+    "El Motala AIF se fundó el 29 de agosto de 1907 y juega en el Motala Idrottspark, con capacidad para 8500 espectadores. Su única temporada en la Allsvenskan fue la de 1957-58.",
+    "Ese año logró su récord de asistencia, 13 058 espectadores contra el Örgryte IS, pero descendió junto con el IFK Eskilstuna."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motala_AIF"
+   ]
+  },
+  "brigittenauer-ac": {
+   "hook": "Un club vienés del barrio de Brigittenau, fundado en 1925, subcampeón en 1927 y finalista de la copa en 1933.",
+   "history": [
+    "El Brigittenauer AC se fundó el 27 de agosto de 1925, vestía de negro, rojo y amarillo y jugaba en el Sportplatz Spielmanngasse. Ascendió en su primera temporada y fue subcampeón detrás del Admira en 1927.",
+    "Terminó último de la primera división en 1929 y otra vez en 1933, ganó la segunda división sin perder en 1931 y perdió la final de copa de 1933. Tras varias fusiones, el nombre desapareció en 2009."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brigittenauer_AC"
+   ]
+  },
+  "de-spartaan": {
+   "hook": "Un club de Ámsterdam fundado en 1903, finalista de la copa neerlandesa en 1926 y 1937, que se fusionó con el VVA en 1988.",
+   "history": [
+    "El De Spartaan se fundó el 20 de abril de 1903 y llegó dos veces a la final de la copa neerlandesa: perdió 5-2 ante el LONGA en 1926 y 1-0 ante el FC Eindhoven en 1937. Tres de sus jugadores fueron internacionales con los Países Bajos entre 1917 y 1923.",
+    "En 1988 se fusionó con el VVA, un club de 1901 que había llegado a la final de 1918, para formar el VVA/Spartaan, que juega en el Sportpark Jan van Galen."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VVA/Spartaan"
+   ]
+  },
+  "sk-kladno": {
+   "hook": "Un club industrial bohemio de Kladno, los Oceláři, en la primera división checoslovaca de 1925 a 1947 y cuartofinalista de la Copa Mitropa en 1934.",
+   "history": [
+    "El SK Kladno se fundó el 15 de febrero de 1903 en el hotel U Českého dvora y juega de azul y blanco en el Stadion Františka Kloze, con capacidad para 4000 personas. Durante gran parte del periodo comunista llevó el nombre de las acerías Poldi y SONP y volvió a llamarse SK Kladno en 1995.",
+    "Estuvo en la primera división sin interrupción de 1925 a 1947, fue tercero en 1933-34 y 1946-47 y en 1934 llegó a los cuartos de final de la Copa Mitropa, donde se enfrentó al Ferencváros. Alcanzó la primera liga checa en 2006 y se fusionó con el SK Spolana Neratovice en 2003."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Kladno"
+   ]
+  },
+  "ca-spora-luxembourg": {
+   "hook": "Un club de la ciudad de Luxemburgo formado en 1923, once veces campeón nacional y participante en la Copa de Europa de 1956-57.",
+   "history": [
+    "El Spora se formó en 1923 con la fusión del Racing Club Luxembourg y el Sporting Club Luxembourg y juega de azul y amarillo en el Stade Josy Barthel. Ganó once títulos de la División Nacional, el primero en 1924-25 y el último en 1988-89, y ocho Copas de Luxemburgo.",
+    "Jugó la Copa de Europa en 1956-57, donde empató 5-5 en el global con el Borussia Dortmund y perdió el desempate por 7-0, y de nuevo en 1961-62. En 2005 se fusionó con el CS Alliance 01 y el Union Luxembourg para formar el Racing FC Union Luxembourg."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/CA_Spora_Luxembourg"
+   ]
+  },
+  "el-sekka-el-hadid-sc": {
+   "hook": "El club ferroviario de El Cairo, formado en 1903 y considerado el club de fútbol más antiguo de Egipto, siete veces subcampeón de la Copa de Egipto.",
+   "history": [
+    "El Sekka El Hadid, el club de los ferrocarriles de El Cairo, afirma haber formado en 1903 el primer equipo de fútbol de Egipto. Juega en el estadio El Sekka El Hadid, con capacidad para 25 000 personas.",
+    "Ganó la Liga de El Cairo en 1923-24 y 1925-26 y la Copa Sultán Hussein en 1923-24 y 1935-36, y fue siete veces subcampeón de la Copa de Egipto sin ganarla nunca. Fue uno de los fundadores de la Liga Premier de Egipto y jugó en ella hasta 1992-93."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC"
+   ]
+  },
+  "larvik-turn-if": {
+   "hook": "Un club de gimnasia y deportes de Larvik, fundado en 1865, cuyo equipo de fútbol jugó en la máxima categoría en 1937-48 y 1952-62.",
+   "history": [
+    "El Larvik Turn & IF se fundó en 1865 como club de gimnasia y juega al fútbol desde 1906 en Lovisenlund, en Larvik. Su equipo de fútbol jugó en la máxima categoría en 1937-48 y 1952-62.",
+    "Llegó a la final de la Copa de Noruega en 1956 y perdió 2-1 ante el Skeid. La página le atribuye además tres títulos de liga, en 1953, 1955 y 1956, algo que no detalla con fuentes."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Larvik_Turn_%26_IF"
+   ]
+  },
+  "altinordu-idman-yurdu": {
+   "hook": "Un club de Estambul de 1909, nacido como Progres FC, campeón de la liga de Estambul en 1916-17 y 1917-18.",
+   "history": [
+    "El club se fundó en 1909 como Progres FC y pasó a llamarse Altınordu İdman Yurdu en 1914. Jugaba de rojo y azul marino en el Papazın Çayırı de Estambul.",
+    "Ganó la Liga de Estambul en 1916-17 y 1917-18 y se disolvió en 1926."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_%C4%B0dman_Yurdu"
+   ]
   }
  },
  "person": {}

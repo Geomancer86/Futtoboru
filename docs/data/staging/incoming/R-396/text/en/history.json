@@ -249,6 +249,96 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
    ]
+  },
+  "ifk-eskilstuna": {
+   "hook": "An Eskilstuna club founded in 1897 that won the Swedish championship in 1921 and played in Allsvenskan from 1924.",
+   "history": [
+    "IFK Eskilstuna was founded on 9 September 1897 and plays at Tunavallen, which holds 8,800. It won the Svenska Mästerskapet in 1921 and was runner-up in 1923.",
+    "It played in Allsvenskan from 1924-25 to 1928-29, from 1930-31 to 1935-36, and in 1942-43, 1957-58 and 1964, with a best finish of fifth in 1931-32. It was relegated in 1957-58, the year it shared with Motala AIF."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IFK_Eskilstuna"
+   ]
+  },
+  "motala-aif": {
+   "hook": "A Motala club of 1907, the Maif, that played one season in Allsvenskan, 1957-58.",
+   "history": [
+    "Motala AIF was founded on 29 August 1907 and plays at the Motala Idrottspark, which holds 8,500. Its one Allsvenskan season was 1957-58.",
+    "That year it set its attendance record of 13,058 against Örgryte IS, but it was relegated together with IFK Eskilstuna."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motala_AIF"
+   ]
+  },
+  "brigittenauer-ac": {
+   "hook": "A Vienna club from Brigittenau, founded in 1925, runner-up in 1927 and a cup finalist in 1933.",
+   "history": [
+    "Brigittenauer AC was founded on 27 August 1925, wore black, red and yellow and played at the Sportplatz Spielmanngasse. It was promoted in its first season and was runner-up to Admira in 1927.",
+    "It finished last in the first division in 1929 and again in 1933, won the second division unbeaten in 1931 and lost the 1933 cup final. After several mergers the name disappeared in 2009."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brigittenauer_AC"
+   ]
+  },
+  "de-spartaan": {
+   "hook": "An Amsterdam club founded in 1903, beaten finalist of the KNVB Cup in 1926 and 1937, fused with VVA in 1988.",
+   "history": [
+    "De Spartaan was founded on 20 April 1903 and reached the KNVB Cup final twice, losing 5-2 to LONGA in 1926 and 1-0 to FC Eindhoven in 1937. Three of its players were capped by the Netherlands between 1917 and 1923.",
+    "In 1988 it fused with VVA, a club of 1901 that had reached the final of 1918, to form VVA/Spartaan, which plays at Sportpark Jan van Galen."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VVA/Spartaan"
+   ]
+  },
+  "sk-kladno": {
+   "hook": "A Bohemian steelworks club from Kladno, the Oceláři, in the Czechoslovak top flight from 1925 to 1947 and a Mitropa Cup quarter-finalist in 1934.",
+   "history": [
+    "SK Kladno was founded on 15 February 1903 in the hotel U Českého dvora and plays in blue and white at the Stadion Františka Kloze, which holds 4,000. It carried the names of the Poldi and SONP steelworks for much of the Communist period and returned to SK Kladno in 1995.",
+    "It was in the top division without a break from 1925 to 1947, finished third in 1933-34 and 1946-47, and in 1934 reached the Mitropa Cup quarter-finals, where it met Ferencváros. It reached the Czech First League in 2006 and merged with SK Spolana Neratovice in 2003."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Kladno"
+   ]
+  },
+  "ca-spora-luxembourg": {
+   "hook": "A Luxembourg City club formed in 1923, eleven times national champion and a European Cup entrant in 1956-57.",
+   "history": [
+    "Spora was formed in 1923 when Racing Club Luxembourg and Sporting Club Luxembourg merged, and plays in blue and yellow at the Stade Josy Barthel. It won eleven National Division titles, the first in 1924-25 and the last in 1988-89, and eight Luxembourg Cups.",
+    "It played in the European Cup in 1956-57, drawing 5-5 on aggregate with Borussia Dortmund before losing the play-off 7-0, and again in 1961-62. In 2005 it merged with CS Alliance 01 and Union Luxembourg to form Racing FC Union Luxembourg."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/CA_Spora_Luxembourg"
+   ]
+  },
+  "el-sekka-el-hadid-sc": {
+   "hook": "The railways club of Cairo, formed in 1903 and called the oldest football club in Egypt, seven times Egypt Cup runner-up.",
+   "history": [
+    "El Sekka El Hadid, the railways club of Cairo, says it formed the first football team in Egypt in 1903. It plays at the El Sekka El Hadid Stadium, which holds 25,000.",
+    "It won the Cairo League in 1923-24 and 1925-26 and the Sultan Hussein Cup in 1923-24 and 1935-36, and was seven times runner-up in the Egypt Cup without a win. It was a founder of the Egyptian Premier League and played there until 1992-93."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC"
+   ]
+  },
+  "larvik-turn-if": {
+   "hook": "A Larvik gymnastics and sports club, founded in 1865, whose football side played top-flight football in 1937-48 and 1952-62.",
+   "history": [
+    "Larvik Turn & IF was founded in 1865 as a gymnastics club and has played football since 1906 at Lovisenlund in Larvik. Its football team played at the top level in 1937-48 and 1952-62.",
+    "It reached the Norwegian Cup final in 1956 and lost 2-1 to Skeid. The page also gives the club three league titles, in 1953, 1955 and 1956, a claim the page does not source in detail."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Larvik_Turn_%26_IF"
+   ]
+  },
+  "altinordu-idman-yurdu": {
+   "hook": "An Istanbul club of 1909, born as Progres FC, champion of the Istanbul league in 1916-17 and 1917-18.",
+   "history": [
+    "The club was founded in 1909 as Progres FC and became Altınordu İdman Yurdu in 1914. It played in red and navy blue at Papazın Çayırı in Istanbul.",
+    "It won the Istanbul Football League in 1916-17 and 1917-18 and was dissolved in 1926."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_%C4%B0dman_Yurdu"
+   ]
   }
  },
  "person": {}
