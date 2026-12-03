@@ -66,6 +66,29 @@ public final class AiParams {
      */
     public com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles brains =
             com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles.loadDefault();
+    /**
+     * B-06H stage 2 (MATCH_AI_HYBRID 5): the behaviour trees of the fixed routines (restarts, the keeper holding the
+     * ball), from {@code gamedata/core/engine/trees/}. {@code BtLibrary.NONE}: the built-in routines everywhere.
+     */
+    public com.rndmodgames.futtoboru.match.ecs.ai.bt.BtLibrary trees =
+            com.rndmodgames.futtoboru.match.ecs.ai.bt.BtLibrary.loadDefault();
+    /**
+     * Stage 2 set pieces (B-13): a named position counts as reached within {@code spotReachedM}; a man there is free
+     * with no opponent within {@code mateFreeM}; opponents stand {@code retreatMarginM} beyond the season's restart
+     * distance from the ball. Placeholder (D30).
+     */
+    public double spotReachedM = 3, mateFreeM = 2.5, retreatMarginM = 0.5;
+    /**
+     * Stage 2 keeper (B-12): an opponent within {@code keeperChargeM} is closing on the keeper holding the ball; he has
+     * space with no opponent within {@code keeperSpaceM}; at a penalty kick (1891+) he stands this far off his line
+     * (the law allows six yards). Placeholder (D30).
+     */
+    public double keeperChargeM = 6, keeperSpaceM = 15, penaltyKeeperOutM = 1.0;
+    /**
+     * S2-08 (B-12): where the keeper may handle in his own half (until 1912) he comes for a long ball into his half
+     * from this far out (lerp by {@code rushingOut}), instead of {@link #keeperRushM}. Placeholder (D30).
+     */
+    public double keeperLongRushMinM = 22, keeperLongRushMaxM = 32, keeperLongBallMps = 6;
 
     // ---- shape -----------------------------------------------------------------------------------------------------
 
@@ -332,6 +355,9 @@ public final class AiParams {
                 && shieldValue >= 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
                 && tackleClearM >= 0, "between men");
         req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
+        req(trees != null && spotReachedM > 0 && mateFreeM >= 0 && retreatMarginM >= 0 && keeperChargeM >= 0
+                && keeperSpaceM >= 0 && penaltyKeeperOutM >= 0 && penaltyKeeperOutM <= 6 * 0.9144
+                && keeperLongRushMinM >= 0 && keeperLongRushMaxM >= keeperLongRushMinM && keeperLongBallMps >= 0, "stage 2 trees");
         req(perceptionNoiseGain >= 0 && concentrationNoiseGain >= 0 && concentrationFatigueLoss >= 0
                 && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
                 && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0

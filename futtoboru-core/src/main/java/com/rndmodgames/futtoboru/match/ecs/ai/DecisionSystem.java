@@ -195,7 +195,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             setPiece.pickTaker();
             setPiece.cancelNonTakers();
         }
-        keeper.keeperHolding(tick);
+        setPiece.keeperHolding(tick); // B-12: the keeper tree when loaded, else the built-in release
         c.gatherLying();
         // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
         AiParams p = c.p;
@@ -264,6 +264,12 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             brain.clear(); // a dead ball is an interrupt: after the restart he picks freely
             setPiece.deadBall(i, slot, tick);
             return;
+        }
+        if (brain.btTree >= 0 || brain.btRestart >= 0) {
+            brain.btEnd(); // B-06H stage 2: the ball is back in play, any restart tree is over
+        }
+        if (brain.btBounces != 0 && c.poss.lastTouchIndex != c.index[i]) {
+            brain.btBounces = 0; // B-12: his spell with the ball is over
         }
         boolean ourBall = c.poss.lastTouchTeam == c.side[i];
         if (!ourBall) {

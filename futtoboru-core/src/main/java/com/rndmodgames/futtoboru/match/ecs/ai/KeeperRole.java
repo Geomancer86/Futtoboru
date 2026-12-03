@@ -25,35 +25,60 @@ final class KeeperRole {
     private final AiReading r;
     private final AiParams p;
     private final ActionParams ap;
+    /**
+     * S2-08 (B-12): he comes further for long balls into his half (hands anywhere in his own half, and the stage 2
+     * keeper tree loaded; without trees the pre-stage-2 keeper).
+     */
+    private final boolean longRush;
 
     KeeperRole(AiContext c, AiReading r) {
         this.c = c;
         this.r = r;
         this.p = c.p;
+        this.longRush = c.world.params().rules.keeperHandsOwnHalf() && c.p.trees.keeper() >= 0;
         this.ap = c.ap;
     }
 
     /** A keeper holding the ball stands still and lets it go in time (the 1883 two-step law). Once per tick. */
     void keeperHolding(long tick) {
+        int h = holdingKeeper();
+        if (h >= 0 && releaseDue(h, tick)) {
+            release(h);
+        }
+    }
+
+    /**
+     * The keeper holding the ball, stopped, if he is free to decide this tick (no release armed, not diving); -1
+     * otherwise. Once per tick.
+     */
+    int holdingKeeper() {
         PossessionComponent poss = c.poss;
         if (!poss.held) {
-            return;
+            return -1;
         }
         int h = c.byIndex(poss.holderIndex);
         if (h < 0) {
-            return;
+            return -1;
         }
         c.move[h].stop();
         if (c.act[h].armed() && c.act[h].intent != ActionIntent.KEEPER_CATCH) {
-            return;
+            return -1;
         }
         if (c.body[h].isDiving()) {
-            return; // B-01: caught in a dive, he gets up before he lets it go
+            return -1; // B-01: caught in a dive, he gets up before he lets it go
         }
+        return h;
+    }
+
+    /** He has held the ball long enough, or his steps are nearly up. */
+    boolean releaseDue(int h, long tick) {
+        PossessionComponent poss = c.poss;
         double steps = poss.carrySteps(c.ap.stepLengthM);
-        if (tick - poss.lastTouchTick < c.keeperHoldTicks && steps < p.keeperReleaseSteps) {
-            return;
-        }
+        return tick - poss.lastTouchTick >= c.keeperHoldTicks || steps >= p.keeperReleaseSteps;
+    }
+
+    /** Lets the ball go now: a throw to a free back or half, else a punt. */
+    void release(int h) {
         BodyComponent b = c.body[h];
         PerceptionComponent pc = c.perception[h];
         int s = c.tactics[c.side[h]].attackSign;
@@ -116,9 +141,14 @@ final class KeeperRole {
                 return;
             }
         }
-        // come out for a loose ball near goal when he is there first
-        double tKeeper = loose && depth < p.keeperRushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
-        if (loose && depth < p.keeperRushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
+        // come out for a loose ball near goal when he is there first; S2-08 (B-12): where he may handle in his own
+        // half (until 1912), a long ball played into his half from the other side brings him further out
+        double rushM = p.keeperRushM;
+        if (longRush && !ourBall && toward > p.keeperLongBallMps && depth < hl) {
+            rushM = Math.max(rushM, AiGeometry.lerp(p.keeperLongRushMinM, p.keeperLongRushMaxM, c.skill[i].rushingOut));
+        }
+        double tKeeper = loose && depth < rushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
+        if (loose && depth < rushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
                 && tKeeper < c.tOppBest - AiGeometry.lerp(p.rushMarginWorstS, p.rushMarginBestS, c.skill[i].rushingOut)) {
             c.go(i, c.ix, c.iy, c.sprint(i));
             if (d < 3 && pc.ballZ < 2.5 && !ac.armed()) {

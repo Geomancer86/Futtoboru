@@ -83,6 +83,19 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return restartLaws.goalDirectFromGoalKick();
     }
 
+    /**
+     * B-13: how near the ball the other side may stand at a free kick or corner, yards: six until 1913, ten after
+     * (IFAB 1913; M).
+     */
+    public double restartDistanceYd() {
+        return seasonStartYear >= 1913 ? 10 : 6;
+    }
+
+    /** B-12: the keeper may handle anywhere in his own half (until 1912). */
+    public boolean keeperHandsOwnHalf() {
+        return keeperHandling == KeeperHandling.OWN_HALF;
+    }
+
     /** Whether a player can be offside from {@code type} (throw-in until 1920; never from a corner or goal kick). */
     public boolean offsideFrom(RestartType type) {
         return restartLaws.offsideFrom(type);
