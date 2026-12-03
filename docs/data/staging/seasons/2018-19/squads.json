@@ -166,5 +166,61 @@
     ],
     "ground": "emirates-stadium",
     "notes": "R-304: the XI, substitutes used and named unused substitutes of press-2019-0529-europa-league-final-chelsea-arsenal as printed on https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "keylor-navas-1986",
+      "dani-carvajal-1992",
+      "sergio-ramos-1986",
+      "raphael-varane-1993",
+      "marcelo-1988",
+      "casemiro-1992",
+      "toni-kroos-1990",
+      "isco-1992",
+      "gareth-bale-1989",
+      "karim-benzema-1987",
+      "marco-asensio-1996",
+      "luka-modric-1985",
+      "dani-ceballos-1996",
+      "lucas-vazquez-1991",
+      "borja-mayoral-1997",
+      "kiko-casilla-1986",
+      "andriy-lunin-1999",
+      "nacho-1990",
+      "sergio-reguilon-1996",
+      "javi-sanchez-1865",
+      "marcos-llorente-1995",
+      "federico-valverde-1865",
+      "vinicius-junior-2000"
+    ],
+    "notes": "R-305: the XI, substitutes used and named bench of UEFA Super Cup 2018 as printed on https://en.wikipedia.org/wiki/2018_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "jan-oblak-1993",
+      "juanfran-1985",
+      "stefan-savic-1991",
+      "diego-godin-1986",
+      "lucas-hernandez-1996",
+      "thomas-lemar-1995",
+      "rodri-1996",
+      "saul-1994",
+      "koke-1992",
+      "diego-costa-1988",
+      "antoine-griezmann-1991",
+      "angel-correa-1995",
+      "vitolo-1989",
+      "thomas-partey-1993",
+      "jose-gimenez-1865",
+      "antonio-adan-1987",
+      "alex-dos-santos-1865",
+      "filipe-luis-1985",
+      "santiago-arias-1992",
+      "gelson-martins-1995",
+      "nikola-kalinic-1988"
+    ],
+    "notes": "R-305: the XI, substitutes used and named bench of UEFA Super Cup 2018 as printed on https://en.wikipedia.org/wiki/2018_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
   }
 ]

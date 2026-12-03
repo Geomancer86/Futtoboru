@@ -20,3 +20,19 @@ Sonnet. Fetch tool only (no curl); no bot check or refusal met (en.wikipedia.org
 1. R-305b: league champions with tables 2018-19 to 2021-22 (11 leagues), the 2019-20 curtailments as printed.
 2. R-305c: Euro 2020 qualifying groups A-J and play-offs without British and Irish sides.
 3. A Wikidata retry for the 28 placeholders (Roma, Feyenoord, Sevilla men) with exact club labels.
+
+## Fold (R-305, 2026-12-03)
+- `incoming/R-305/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 95 new, 0 identical, 6 differing, 0 squads unioned
+- `seasons/2018-19/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2019-20/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2020-21/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2021-22/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `serge-gnabry-1995` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `reiss-nelson-1999` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dani-ceballos-1996` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andriy-lunin-1999` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `federico-valverde-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vinicius-junior-2000` differs from the top-level record (top-level kept, sources/notes merged)
