@@ -429,7 +429,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         PitchGeometry p = view.pitch();
         ViewCamera cam = view.viewCamera();
         float[] post = postRect(cam, p, k);
-        float x = post[0];
+        // VFX-01: the struck frame shudders for a moment (view only, with the particles module)
+        int shudder = view.quality().on(ParticlePass.MODULE) ? view.vfx().shudder(postX(p, k), view.viewSeconds()) : 0;
+        float x = post[0] + shudder;
         float bottom = post[1];
         float w = post[2];
         float top = post[3];
@@ -438,7 +440,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (k % 2 == 0) {
             // the near post carries the crossbar back to the far post's top
             float[] far = postRect(cam, p, k + 1);
-            line(batch, white, far[0], far[3] - 1, x, top - 1, w);
+            line(batch, white, far[0] + shudder, far[3] - 1, x, top - 1, w);
         }
     }
 

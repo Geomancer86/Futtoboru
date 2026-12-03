@@ -53,6 +53,8 @@ public final class SystemPriority {
     /** Lamp light map (later, E-21i optional; no lamps in the 1888 era). The daylight grade is {@link #DRAW_GRADE}. */
     public static final int DRAW_LIGHT = 1300;
     public static final int DRAW_PARTICLES = 1350;
+    /** VFX-01: mud, dust, frost, header puffs, breath and woodwork spray ({@code ParticlePass}), after the rain pass. */
+    public static final int DRAW_VFX = 1351;
     /** Crowd along the near touchline (in front of the players). */
     public static final int DRAW_CROWD_FRONT = 1400;
     /** Rain, snow, fog, cloud shadows. */
