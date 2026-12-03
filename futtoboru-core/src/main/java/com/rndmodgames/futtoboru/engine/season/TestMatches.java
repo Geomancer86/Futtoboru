@@ -229,7 +229,7 @@ public final class TestMatches {
                     taken.add(other2.getVenue());
                 }
             }
-            tie.setVenue(venue(grounds, taken, m.getId()));
+            tie.setVenue(venue(game, grounds, taken, tie, null, m.getId()));
             m.setVenue(tie.getVenue());
             schedule(game, m);
             tie.getMatchIds().add(m.getId());
@@ -276,7 +276,11 @@ public final class TestMatches {
             } else if (tie.replays() < MAX_REPLAYS) {
                 LocalDate day = replayDay(game, last, now.toLocalDate());
                 Match replay = match(game, last.getAwayClubId(), last.getHomeClubId(), day); // ends swapped, as a cup replay
-                replay.setVenue(last.getVenue()); // the neutral ground is kept
+                Set<String> taken = new HashSet<>();
+                String elsewhere = venue(game, grounds(game, fl, second, Set.of(tie.getFirstClubId(), tie.getSecondClubId())), taken, tie,
+                        last.getVenue(), replay.getId());
+                replay.setVenue(elsewhere != null ? elsewhere : last.getVenue()); // another neutral ground if one is near
+                tie.setVenue(replay.getVenue());
                 schedule(game, replay);
                 tie.getMatchIds().add(replay.getId());
                 Log.info(Log.ENGINE_AUTHORITY, "TestMatches", "Test match drawn " + home + "-" + away + ": replay on "
@@ -419,22 +423,86 @@ public final class TestMatches {
         return out;
     }
 
-    /** A ground from the pool not taken that day, drawn from {@code fork("testmatch:venue:" + matchId)}; null if none. */
-    private String venue(List<String> grounds, Set<String> taken, Long matchId) {
+    /**
+     * The neutral ground for a tie (D30 placeholder rule, era-true): of the League grounds that belong to neither club,
+     * the one nearest to both (smallest farther trip of the two, the sum a small tie-break, {@link GroundPlaces}), grounds already used that day
+     * left out while another is left; ties (to the km) go to the bigger ground, then to {@code fork("testmatch:venue:" +
+     * matchId)}. A replay ({@code notHere} = the ground of the drawn match) goes to the next-nearest ground when that
+     * is near (within half as far again, plus 40 km), else stays. Null if the League has no ground.
+     */
+    private String venue(SaveGame game, List<String> grounds, Set<String> taken, TestMatchTie tie, String notHere,
+            Long matchId) {
+        String a = ownGround(game, tie.getFirstClubId());
+        String b = ownGround(game, tie.getSecondClubId());
         List<String> pool = new ArrayList<>();
         for (String g : grounds) {
-            if (!taken.contains(g)) {
+            if (!taken.contains(g) && !g.equals(a) && !g.equals(b)) {
                 pool.add(g);
             }
         }
         if (pool.isEmpty()) {
-            pool.addAll(grounds);
+            for (String g : grounds) {
+                if (!g.equals(a) && !g.equals(b)) {
+                    pool.add(g);
+                }
+            }
         }
         if (pool.isEmpty()) {
             return null;
         }
         RandomSource rng = (app != null ? app.random() : RandomSource.seeded(0L)).fork("testmatch:venue:" + matchId);
-        return pool.get(rng.nextInt(pool.size()));
+        String best = nearest(game, pool, a, b, rng);
+        if (notHere == null) {
+            return best;
+        }
+        List<String> others = new ArrayList<>(pool);
+        others.remove(notHere);
+        if (others.isEmpty()) {
+            return notHere;
+        }
+        String next = nearest(game, others, a, b, rng);
+        double bestCost = cost(best, a, b);
+        return cost(next, a, b) <= bestCost * 1.5 + 40.0 ? next : notHere;
+    }
+
+    private static double cost(String ground, String a, String b) {
+        double da = GroundPlaces.km(ground, a);
+        double db = GroundPlaces.km(ground, b);
+        return Math.max(da, db) + 0.1 * (da + db); // fair to both: the farther club's trip first
+    }
+
+    /** The ground with the smallest cost (to the km), then the biggest capacity, then a seeded pick. */
+    private static String nearest(SaveGame game, List<String> pool, String a, String b, RandomSource rng) {
+        long bestKm = Long.MAX_VALUE;
+        int bestCap = -1;
+        List<String> tied = new ArrayList<>();
+        for (String g : pool) {
+            long km = Math.round(cost(g, a, b));
+            int cap = capacity(game, g);
+            if (km < bestKm || (km == bestKm && cap > bestCap)) {
+                bestKm = km;
+                bestCap = cap;
+                tied.clear();
+                tied.add(g);
+            } else if (km == bestKm && cap == bestCap) {
+                tied.add(g);
+            }
+        }
+        return tied.get(tied.size() == 1 ? 0 : rng.nextInt(tied.size()));
+    }
+
+    private static String ownGround(SaveGame game, Long clubId) {
+        Club c = clubId != null ? game.getClubById(clubId) : null;
+        return c != null && c.getStadium() != null ? c.getStadium().getDataId() : null;
+    }
+
+    private static int capacity(SaveGame game, String ground) {
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c.getStadium() != null && ground.equals(c.getStadium().getDataId())) {
+                return c.getStadium().getCapacity() != null ? c.getStadium().getCapacity() : 0;
+            }
+        }
+        return 0;
     }
 
     /** A test match (cup type, no cup edition) at kick-off on the day; not yet in the clubs' lists. */
@@ -563,6 +631,12 @@ public final class TestMatches {
         return s != null && s.getName() != null ? s.getName() : LanguageModLoader.getValue("test_match_ground_unnamed");
     }
 
+    /** The town of a club's ground (GroundPlaces), else the club's name. */
+    static String town(SaveGame game, Long clubId) {
+        GroundPlaces.Place p = GroundPlaces.of(ownGround(game, clubId));
+        return p != null ? p.town() : name(game, clubId);
+    }
+
     private static String day(Match m) {
         return GameFormat.weekdayDate(m.getMatchDateTime().toLocalDate());
     }
@@ -592,6 +666,8 @@ public final class TestMatches {
         String opponent = name(game, first ? tie.getSecondClubId() : tie.getFirstClubId());
         String text = LanguageModLoader.format("test_match_fixture_text", own.getName(), opponent,
                 groundName(game, tie), m != null ? day(m) : "")
+                + " " + LanguageModLoader.format("test_match_ground_why", groundName(game, tie),
+                        town(game, tie.getFirstClubId()), town(game, tie.getSecondClubId()))
                 + "\n\n" + LanguageModLoader.format(first ? "test_match_why_first" : "test_match_why_second",
                         own.getName(), first ? tie.getFirstPlace() : tie.getSecondPlace(),
                         (first ? fl : second).getName(), n, fl.getName(), second.getName())
@@ -607,6 +683,10 @@ public final class TestMatches {
         String text = LanguageModLoader.format("test_match_replay_text", name(game, drawn.getHomeClubId()),
                 drawn.getHomeGoals(), drawn.getAwayGoals(), name(game, drawn.getAwayClubId()), day(replay),
                 groundName(game, tie));
+        if (drawn.getVenue() != null && !drawn.getVenue().equals(replay.getVenue())) {
+            text += " " + LanguageModLoader.format("test_match_replay_elsewhere", town(game, tie.getFirstClubId()),
+                    town(game, tie.getSecondClubId()));
+        }
         boolean mine = own != null && tie.involves(own.getId());
         Message letter = message(MSG_REPLAY, mine ? MessagePriority.URGENT : MessagePriority.NORMAL,
                 LanguageModLoader.format("test_match_replay_title", name(game, replay.getHomeClubId()),
