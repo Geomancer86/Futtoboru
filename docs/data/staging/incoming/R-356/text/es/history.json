@@ -1,0 +1,394 @@
+{
+  "club": {
+    "top-oss": {
+      "hook": "Tot Ons Plezier, el club de Oss.",
+      "history": [
+        "El TOP Oss (Tot Ons Plezier Oss) se fundó el 9 de abril de 1928 en Oss, Brabante Septentrional. Se llamó FC Oss desde 2009 y recuperó el nombre TOP Oss en la temporada 2018-19.",
+        "Juega en el Frans Heesen Stadion (capacidad 4.561), su casa desde 1946, y acabó 16.º de 20 en la Eerste Divisie en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TOP_Oss"
+      ]
+    },
+    "helmond-sport": {
+      "hook": "Los Kattenmeppers de Helmond, campeones de la Eerste Divisie en 1982.",
+      "history": [
+        "El Helmond Sport se fundó en 1967 en Helmond, Brabante Septentrional, y heredó la licencia profesional del Helmondia '55. Se le apoda Kattenmeppers (los que golpean gatos).",
+        "El club ganó la Eerste Divisie en 1982 y llegó a la final de la Copa KNVB en 1985. Juega en el GS Staalwerken Stadion (capacidad 3.600) y fue 18.º de 20 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Helmond_Sport"
+      ]
+    },
+    "mvv-maastricht": {
+      "hook": "Los Sterrendragers de Maastricht, ganadores de la Intertoto en 1970.",
+      "history": [
+        "El MVV Maastricht se fundó el 2 de abril de 1902 como Maastrichtsche Voetbal Club y es MVV desde 1908. Los aficionados lo llaman Us MVV'ke y el equipo son los Sterrendragers (portadores de estrellas).",
+        "El MVV ganó la Eerste Divisie en 1984 y 1997 y la Copa Intertoto de la UEFA en 1970. Juega en De Geusselt (capacidad 10.234) y fue 19.º de 20 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MVV_Maastricht"
+      ]
+    },
+    "rfc-liege": {
+      "hook": "Cinco veces campeón de Bélgica, los Sang et Marine de Lieja.",
+      "history": [
+        "El RFC Liège se fundó el 14 de febrero de 1892 como Liège Football Club y es uno de los clubes más antiguos de Bélgica. Ganó cinco veces la Primera División belga: 1895-96, 1897-98, 1898-99, 1951-52 y 1952-53.",
+        "También ganó la Copa de Bélgica en 1989-90. Juega en el Stade de Rocourt (capacidad 3.500) y fue 4.º de 17 en la Challenger Pro League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+      ]
+    },
+    "kv-patro-eisden-maasmechelen": {
+      "hook": "El Pequeño Anderlecht de Maasmechelen.",
+      "history": [
+        "El Patro Eisden Maasmechelen se fundó en 1942 en Maasmechelen, Limburgo, como V.V. Patro Eisden, y lleva su nombre actual desde 2005-06. Se le apoda Klein Anderlecht (Pequeño Anderlecht).",
+        "El club ganó la Tercera División belga en 2022-23 y juega en el Gemeentelijk Sportparkstadion (capacidad 8.100). Fue 6.º de 17 en la Challenger Pro League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+      ]
+    },
+    "royal-francs-borains": {
+      "hook": "Los Verts de Boussu, en la segunda categoría de Bélgica.",
+      "history": [
+        "El Royal Francs Borains es un club de Boussu, Henao, fundado en 1949, que viste de verde y blanco. Sus aficionados lo llaman Les Verts.",
+        "Fue primero de la Segunda División Amateur belga en 2020 y ascendió. Juega en el Stade Robert Urbain (capacidad 6.000) y fue 12.º de 17 en la Challenger Pro League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Francs_Borains"
+      ]
+    },
+    "r-olympic-charleroi": {
+      "hook": "Los Dogues de Charleroi, un club distinto del Sporting.",
+      "history": [
+        "El Olympic Charleroi se fundó el 20 de septiembre de 1911 como Olympic Club Caroloregian Lodelinsart. Es un club distinto del Royal Charleroi SC y se le apoda Les Dogues (los mastines).",
+        "Juega en el Stade de la Neuville (capacidad 8.000) desde 1920 y ganó la División 1 belga en 2024-25. Fue último de 17 en la Challenger Pro League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+      ]
+    },
+    "esenler-erokspor": {
+      "hook": "Verde y amarillo de Esenler, campeón de la 2. Lig en 2023-24.",
+      "history": [
+        "El Esenler Erokspor se fundó el 16 de noviembre de 1959 en el distrito de Esenler, en Estambul, como Erokspor y adoptó su nombre actual en 2018. Sus colores son el verde y el amarillo.",
+        "Ganó el Grupo Blanco de la TFF 2. Lig en 2023-24 y jugó la TFF 1. Lig en 2025-26, en el Estadio Esenler (capacidad de unos 5.300)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Esenler_Erokspor"
+      ]
+    },
+    "bodrum-fk": {
+      "hook": "Verde y blanco de Bodrum, ascendido por play-off en 2024.",
+      "history": [
+        "El Bodrum FK procede del Bodrumspor, formado en 1931 en Bodrum, provincia de Muğla, y adoptó su nombre actual antes de 2023-24. Sus colores son el verde y el blanco.",
+        "Ganó el play-off de la 1. Lig en 2023-24 y juega en el Bodrum İlçe Stadyumu, construido entre mayo de 2012 y febrero de 2014. Fue 5.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bodrum_FK"
+      ]
+    },
+    "pendikspor": {
+      "hook": "Los rojiblancos de Pendik, Estambul.",
+      "history": [
+        "El Pendikspor se fundó en 1950 en el distrito de Pendik, en Estambul, y se le conoce como el equipo rojiblanco.",
+        "Ganó la TFF 2. Lig en 1997-98 y la TFF 3. Lig en 2003-04, juega en el Estadio Pendik (capacidad 4.105) y fue 6.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pendikspor"
+      ]
+    },
+    "ankara-kecioren-gucu": {
+      "hook": "El viejo Hacettepe de Ankara, antaño en la Süper Lig.",
+      "history": [
+        "El Ankara Keçiörengücü es un club del distrito de Keçiören, en Ankara. La página lo remonta al Hacettepe, fundado en 1945, que jugó en la Süper Lig en 1958-60 y 1962-68; adoptó el nombre Keçiörengücü en 1988.",
+        "Juega en el Estadio Aktepe de Ankara (capacidad 4.518) y fue 7.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC"
+      ]
+    },
+    "teksut-bandirmaspor": {
+      "hook": "Ban-Ban, el club de Bandırma.",
+      "history": [
+        "El Teksüt Bandırmaspor se fundó en 1965 en Bandırma, provincia de Balıkesir, y se le apoda Ban-Ban.",
+        "Ganó la TFF 2. Lig en 2019-20, juega en el Estadio 17 de Septiembre (capacidad 12.237) y fue 8.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Band%C4%B1rmaspor"
+      ]
+    },
+    "manisa-fk": {
+      "hook": "Blanquinegros de Manisa, campeones de la Segunda Liga en 2021.",
+      "history": [
+        "El Manisa FK nació en 1994 como Manisa Belediyespor en Manisa, y pasó a ser Manisa Futbol Kulübü en 2019. Sus colores son el negro y el blanco.",
+        "Ganó la Tercera Liga turca en 2017-18 y la Segunda en 2020-21, juega en el Estadio 19 de Mayo de Manisa (capacidad 16.597) y fue 9.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manisa_FK"
+      ]
+    },
+    "boluspor": {
+      "hook": "El Señor de Bolu, subcampeón de la Süper Lig.",
+      "history": [
+        "El Boluspor se fundó el 28 de diciembre de 1965 en Bolu y viste de rojo y blanco. Se le apoda Bolu Beyi.",
+        "El club llegó a la final de la Copa de Turquía en 1981, ganó la Segunda Liga turca en 2007 y juega en el Estadio Atatürk de Bolu (capacidad 2.454). Fue 15.º de 20 en la TFF 1. Lig en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boluspor"
+      ]
+    },
+    "umraniyespor": {
+      "hook": "Rojiblanco desde 1938, subcampeón de la Primera Liga en 2022.",
+      "history": [
+        "El Ümraniyespor se fundó en 1938 en Ümraniye, Estambul, y viste de rojo y blanco desde su formación.",
+        "Ganó la Segunda Liga turca en 2015-16 y fue segundo en la Primera Liga en 2021-22. Juega en el Estadio Municipal de Ümraniye (capacidad de unos 3.400) y fue 16.º de 20 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%9Cmraniyespor"
+      ]
+    },
+    "serikspor": {
+      "hook": "Los Luchadores de Serik, Antalya.",
+      "history": [
+        "El Serikspor se fundó en 1955 en el distrito de Serik, provincia de Antalya, y viste de verde y blanco. Se le apoda Pehlivanlar (los luchadores).",
+        "El club juega en el Estadio İsmail Oğan (capacidad 2.250) y fue 17.º de 20 en la TFF 1. Lig en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Serik_Belediyespor"
+      ]
+    },
+    "sakaryaspor": {
+      "hook": "La Fábrica de Fútbol de Adapazarı, campeón de la Copa de Turquía en 1988.",
+      "history": [
+        "El Sakaryaspor se fundó el 17 de junio de 1965 en Adapazarı, provincia de Sakarya, por la fusión de cuatro equipos locales. Viste a rayas verdes y negras y sus aficionados se llaman Tatangalar.",
+        "El club ganó la Copa de Turquía en 1988 y la Primera Liga en 1980-81, 1986-87 y 2005-06. Juega en el Nuevo Estadio de Sakarya (capacidad 28.113) y fue 18.º de 20 en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sakaryaspor"
+      ]
+    },
+    "kelty-hearts-fc": {
+      "hook": "La Máquina Granate de Kelty, campeón de la League Two en 2022.",
+      "history": [
+        "El Kelty Hearts se formó en 1975 como equipo amateur en Kelty, Fife, y viste de granate. Ganó la Liga del Este de Escocia en 2017-18, la Lowland League en 2019-20 y 2020-21 y la League Two escocesa en 2021-22.",
+        "Juega en el New Central Park (capacidad 2.181) y fue último de 10 en la League One en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelty_Hearts_F.C."
+      ]
+    },
+    "the-spartans-fc": {
+      "hook": "Los Spartans de Edimburgo, tres veces campeones de la Lowland League.",
+      "history": [
+        "Los Spartans se fundaron en 1951 en la zona de Pilton, en Edimburgo, y visten camiseta blanca y pantalón rojo. Han ganado tres veces la Lowland League (2013-14, 2017-18 y 2022-23).",
+        "El club se mudó a Ainslie Park en noviembre de 2008. Fue segundo de la League Two escocesa en 2025-26, pero perdió el play-off de ascenso ante el Clyde."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Spartans_F.C."
+      ]
+    },
+    "stranraer-fc": {
+      "hook": "Los Blues de Stair Park, ganadores de la Challenge Cup en 1996.",
+      "history": [
+        "El Stranraer se fundó en 1870 y juega en Stair Park, inaugurado en 1907. Se le apoda The Blues.",
+        "El club ganó la Segunda División escocesa en 1993-94 y 1997-98, la Tercera en 2003-04 y la Challenge Cup en 1996. Fue 5.º de 10 en la League Two en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stranraer_F.C."
+      ]
+    },
+    "edinburgh-city-fc": {
+      "hook": "Los Citizens, nacidos como Postal United en 1966.",
+      "history": [
+        "El Edinburgh City se fundó en 1966 como Postal United y adoptó su nombre actual en 1986. Se llamó FC Edinburgh de junio de 2022 a 2023 y se le apoda The Citizens.",
+        "Ganó la Lowland League en 2014-15 y 2015-16 y fue segundo en la League Two en 2019-20 y 2020-21. Juega en el Meadowbank Stadium (capacidad 1.280) y conservó su plaza en la SPFL en 2025-26 al ganar un play-off al Brora Rangers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+      ]
+    },
+    "floridsdorfer-ac": {
+      "hook": "Campeón de Austria en 1917-18, del distrito vienés de Floridsdorf.",
+      "history": [
+        "El Floridsdorfer AC se fundó en agosto de 1904 en Floridsdorf, el distrito 21 de Viena, y viste de azul y blanco. Ganó el campeonato de Austria en 1917-18.",
+        "El club juega en el FAC-Platz (capacidad 3.000) y fue 4.º de 16 en la 2. Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Floridsdorfer_AC"
+      ]
+    },
+    "sku-amstetten": {
+      "hook": "Nacido en 1997 de dos clubes de Amstetten, 'Wir fürs Mostviertel'.",
+      "history": [
+        "El SKU Amstetten se fundó el 30 de noviembre de 1997 en Amstetten, Baja Austria, por la fusión del ASK Amstetten (1932) y el SC Union Amstetten (1946). Su lema-apodo es Wir fürs Mostviertel.",
+        "El club juega en el Ertl-Glas-Stadion (capacidad 3.000) y fue 5.º de 16 en la 2. Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SKU_Amstetten"
+      ]
+    },
+    "sw-bregenz": {
+      "hook": "Los blanquinegros de Bregenz, refundados en 2005.",
+      "history": [
+        "El Schwarz-Weiß Bregenz se fundó en 1919 como FC Bregenz en Bregenz, Vorarlberg, y se refundó el 27 de junio de 2005. Viste de blanco y negro.",
+        "Fue sexto en la Bundesliga austriaca en 1966-67, ganó la Regionalliga Oeste en 2022-23 y juega en el ImmoAgentur Stadion, inaugurado en 1994. Fue 15.º de 16 en la 2. Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SW_Bregenz"
+      ]
+    },
+    "polonia-warszawa": {
+      "hook": "Las Camisas Negras de Varsovia, campeón de Polonia en 1946 y 2000.",
+      "history": [
+        "El Polonia Varsovia se fundó el 19 de noviembre de 1911. Jugó como Kolejarz en el periodo estalinista y volvió a llamarse Polonia Warszawa en 1956. Viste camiseta negra, pantalón blanco y medias rojas y se le conoce como Czarne koszule (camisas negras).",
+        "El club ganó el campeonato polaco en 1946 y 1999-2000 y la Copa de Polonia en 1952 y 2000-01. Juega en el estadio Sosnkowski (capacidad 7.150) y fue 6.º de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+      ]
+    },
+    "chrobry-glogow": {
+      "hook": "Los Naranja y Negro de Głogów.",
+      "history": [
+        "El Chrobry Głogów se fundó en 1946 en Głogów y se le apoda Pomarańczowo-Czarni (los naranja y negro).",
+        "El club juega en el Stadion GOS (capacidad 2.817) y fue 4.º de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chrobry_G%C5%82og%C3%B3w"
+      ]
+    },
+    "odra-opole": {
+      "hook": "Los Vikingos del Sur, terceros de la Ekstraklasa en 1964.",
+      "history": [
+        "El Odra Opole se fundó el 16 de junio de 1945 en Opole y se llamó Budowlani Opole de 1948 a 1958. Sus apodos son Niebiesko-Czerwoni (azulrojos) y Wikingowie Południa (vikingos del sur).",
+        "Fue tercero en la Ekstraklasa en 1963-64 y ganó la Copa de la Liga polaca en 1977. Se mudó al Itaka Arena (capacidad 11.600), inaugurado en 2025, y fue 12.º de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Odra_Opole"
+      ]
+    },
+    "znicz-pruszkow": {
+      "hook": "El club de Pruszków, fundado en 1923.",
+      "history": [
+        "El Znicz Pruszków se fundó en 1923 en Pruszków, Polonia.",
+        "El club juega en su propio estadio (capacidad 2.097) y fue 16.º de 18 en la I liga en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Znicz_Pruszk%C3%B3w"
+      ]
+    },
+    "gks-tychy": {
+      "hook": "Subcampeón de la Ekstraklasa en 1976, de la ciudad minera de Tychy.",
+      "history": [
+        "El GKS Tychy se fundó el 20 de abril de 1971 en Tychy. Entre 1996 y 2008 cambió de nombre varias veces (Sokół Tychy, TKS Tychy, GKS Tychy '71) hasta quedar como Górniczy Klub Sportowy Tychy en 2008.",
+        "El club fue segundo en la Ekstraklasa en 1975-76. Juega en el Stadion Miejski (capacidad 15.300) y fue último de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/GKS_Tychy"
+      ]
+    },
+    "mkp-pogon-siedlce": {
+      "hook": "Los Blanquiazules de Siedlce, campeones de la II liga en 2024.",
+      "history": [
+        "El Pogoń Siedlce se fundó el 10 de octubre de 1944 en Siedlce como Ognisko Siedlce. Sus apodos son Biało-niebiescy (blanquiazules) y Pogoniści.",
+        "El club ganó la II liga en 2023-24, juega en el Estadio ROSRRiT (capacidad 2.901) y fue 15.º de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pogo%C5%84_Siedlce"
+      ]
+    },
+    "gks-pogon-grodzisk-mazowiecki": {
+      "hook": "Club de Grodzisk Mazowiecki, campeón de tercera en 2021 y 2024.",
+      "history": [
+        "El Pogoń Grodzisk Mazowiecki se fundó en 1922 en Grodzisk Mazowiecki, voivodato de Mazovia.",
+        "El club ganó el grupo I de la III liga en 2020-21 y 2023-24 y fue 11.º de 18 en la I liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pogo%C5%84_Grodzisk_Mazowiecki"
+      ]
+    },
+    "hillerod-fodbold": {
+      "hook": "El equipo de la ciudad del castillo, en la 1. Division danesa.",
+      "history": [
+        "El Hillerød Fodbold se fundó en 1937 como Ullerød GF en Hillerød, pasó a ser Hillerød G&IF en 1968 y adoptó su nombre actual en 2009. Se le llama Slotsbyens hold, el equipo de la ciudad del castillo, y viste de naranja y negro.",
+        "El club juega en el Hillerød Stadium, antes Selskov Stadium de 1954, y fue 3.º de 12 en la 1. Division danesa en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hiller%C3%B8d_Fodbold"
+      ]
+    },
+    "kolding-if": {
+      "hook": "Los azul y blanco de Kolding, fundados en 1895.",
+      "history": [
+        "El Kolding IF se fundó en 1895 como Kolding Fodsports Klub en Kolding, Dinamarca Meridional. Se le apoda De blå-hvide, los azul y blanco.",
+        "El club ganó el campeonato de Jutlandia en 1930-31 y 1935-36 y la 2. Division danesa en 2022-23. Juega en el Autocentralen Park (capacidad 10.000) y fue 6.º de 12 en la 1. Division en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kolding_IF"
+      ]
+    },
+    "aarhus-fremad": {
+      "hook": "El otro club de fútbol de Aarhus, en la Superliga de 1997-98.",
+      "history": [
+        "El Aarhus Fremad nació del club deportivo Aarhus Fodsportsforening Fremad, fundado el 12 de junio de 1897; la sección de fútbol data del 13 de agosto de 1947. Se llamó FC Aarhus de 1999 a 2003.",
+        "El club ganó la tercera categoría en 1995-96, fue segundo en la segunda en 1996-97 y décimo en la Superliga en 1997-98. Juega en el Riisvangen Stadium y fue 8.º de 12 en la 1. Division en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aarhus_Fremad"
+      ]
+    },
+    "middelfart-boldklub": {
+      "hook": "El Middelfart de Fionia, fundado en 1900.",
+      "history": [
+        "El Middelfart Boldklub se fundó el 25 de mayo de 1900 en Middelfart como Middelfart G&IK y pasó a ser Middelfart G&BK en 1948.",
+        "El club ganó la 3. Division danesa en 2022-23, juega en el Middelfart Stadion (capacidad 4.100) y estuvo en la 2. Division danesa en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Middelfart_G%26BK"
+      ]
+    },
+    "ik-oddevold": {
+      "hook": "El club de Uddevalla, cuarto en la Superettan de 2025.",
+      "history": [
+        "El IK Oddevold se fundó el 3 de julio de 1932 en Uddevalla. Ganó la División 1 Sur en 1995 y 2023.",
+        "El club juega en el Rimnersvallen (capacidad 4.000) y fue 4.º en la Superettan en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IK_Oddevold"
+      ]
+    },
+    "ik-brage": {
+      "hook": "Verdiblanco de Borlänge, finalista de la Copa sueca en 1980.",
+      "history": [
+        "El IK Brage se fundó el 6 de febrero de 1925 en Borlänge, primero como IK Blixt, y viste de verde y blanco. Llegó a la final de la Copa de Suecia en 1979-80.",
+        "El club ganó la División 1 Norra en 2017 y juega en el Domnarvsvallen (capacidad 6.500). Fue 8.º de 16 en la Superettan en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IK_Brage"
+      ]
+    },
+    "sandvikens-if": {
+      "hook": "La Banda de Hierro de Sandviken, tercera en la Allsvenskan de 1936.",
+      "history": [
+        "El Sandvikens IF se fundó en 1899 en Sandviken y viste de rojo. Se le apoda Järngänget (la banda de hierro) y Stålmännen (los hombres de acero).",
+        "El club fue tercero en la Allsvenskan en 1935-36, juega en el Jernvallen (capacidad 7.000) y fue 10.º de 16 en la Superettan en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sandvikens_IF"
+      ]
+    },
+    "utsiktens-bk": {
+      "hook": "Kiken de Gotemburgo, descendido de la Superettan en 2025.",
+      "history": [
+        "El Utsiktens BK se fundó en 1935 en Västra Frölunda, Gotemburgo, y se le apoda Kiken. Ganó la División 1 Södra en 2014 y 2021.",
+        "El club juega en el Bravida Arena (capacidad 6.300) y fue 13.º en la Superettan en 2025, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Utsiktens_BK"
+      ]
+    }
+  }
+}

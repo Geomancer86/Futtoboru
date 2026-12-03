@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "top-oss",
+    "name": "TOP Oss",
+    "fullName": "Tot Ons Plezier Oss",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TOP_Oss"
+    ],
+    "founded": 1928,
+    "nicknames": [
+      {
+        "name": "TOP",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/TOP_Oss"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "FC Oss",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/TOP_Oss"
+        ]
+      },
+      {
+        "name": "TOP Oss",
+        "from": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/TOP_Oss"
+        ]
+      }
+    ],
+    "notes": "R-356: Oss; founded 9 April 1928; known as T.O.P. until 1994 (exact change not dated further), FC Oss from the summer of 2009, TOP Oss again from 2018-19. Frans Heesen Stadion, capacity 4,561, club based there since 1946 (opening year not printed). Topklasse Sunday champions 2010-11 per the page; Derde Klasse E 1939 and Tweede Klasse A 1949 titles; 16th of 20 in the Eerste Divisie 2025-26. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "helmond-sport",
+    "name": "Helmond Sport",
+    "fullName": "Helmond Sport",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Helmond_Sport"
+    ],
+    "founded": 1967,
+    "nicknames": [
+      {
+        "name": "Kattenmeppers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Helmond_Sport"
+        ]
+      },
+      {
+        "name": "Onze Club",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Helmond_Sport"
+        ]
+      }
+    ],
+    "notes": "R-356: Helmond, North Brabant; founded 27 July 1967 in the infobox (the history section gives 27 June 1967); acquired the professional licence of RKSV Helmondia '55, whose league entries 1956-57 to 1966-67 are shown as 'Helmondia '55'. GS Staalwerken Stadion, capacity 3,600, home matches there since 2025 (opening year not printed). Nicknames Kattenmeppers (Cat Beaters) and Onze Club. Eerste Divisie winners 1982, KNVB Cup runners-up 1985; 18th of 20 in the Eerste Divisie 2025-26. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mvv-maastricht",
+    "name": "MVV Maastricht",
+    "fullName": "Maatschappelijke Voetbal Vereniging Maastricht",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MVV_Maastricht"
+    ],
+    "founded": 1902,
+    "nicknames": [
+      {
+        "name": "Sterrendragers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MVV_Maastricht"
+        ]
+      },
+      {
+        "name": "Us MVV'ke",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MVV_Maastricht"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "MVV",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MVV_Maastricht"
+        ]
+      }
+    ],
+    "notes": "R-356: Maastricht; founded 2 April 1902 as Maastrichtsche Voetbal Club (MVC, year not printed), MVV from 1908; the page gives both 2010 and 2011 for the change to 'MVV Maastricht'. De Geusselt, capacity 10,234 (text says approximately 10,000), opened 1961 in one section and January 1962 in another. Nicknames Us MVV'ke and Sterrendragers. Eerste Divisie winners 1984 and 1997; UEFA Intertoto Cup 1970; 19th of 20 in the Eerste Divisie 2025-26. Colours not named in text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "rfc-liege",
+    "name": "RFC Liège",
+    "fullName": "Royal Football Club de Liège",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+    ],
+    "founded": 1892,
+    "nicknames": [
+      {
+        "name": "Les Sang et Marine",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Football Club Liégeois",
+        "from": 1895,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+        ]
+      },
+      {
+        "name": "Royal Football Club Liégeois",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+        ]
+      },
+      {
+        "name": "R. Tilleur F.C. de Liège",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+        ]
+      }
+    ],
+    "notes": "R-356: Liège; founded 14 February 1892 as Liège Football Club; Football Club Liégeois 1895; Royal Football Club Liégeois 1920; RFC Liège by 1952-53; R. Tilleur F.C. de Liège in 1995, 'Tilleur' dropped in 2000. Stade de Rocourt, capacity 3,500, club returned there in 2015 (opening year not printed). Nickname Les Sang et Marine; red and blue jerseys in the early history. Belgian First Division five titles (1895-96, 1897-98, 1898-99, 1951-52, 1952-53), Belgian Cup 1989-90, League Cup 1986; 4th of 17 in the Challenger Pro League 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kv-patro-eisden-maasmechelen",
+    "name": "Patro Eisden Maasmechelen",
+    "fullName": "Koninklijke Patro Eisden Maasmechelen",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+    ],
+    "founded": 1942,
+    "nicknames": [
+      {
+        "name": "Klein Anderlecht",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "K. Patro Eisden",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+        ]
+      },
+      {
+        "name": "K. Maasland Maasmechelen",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+        ]
+      },
+      {
+        "name": "K. Patro Maasmechelen",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+        ]
+      },
+      {
+        "name": "K. Patro Eisden Maasmechelen",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K._Patro_Eisden_Maasmechelen"
+        ]
+      }
+    ],
+    "notes": "R-356: Maasmechelen, Limburg; founded 1942 (exact date not printed); V.V. Patro Eisden until 1992, K. Patro Eisden from 1992, K. Maasland Maasmechelen 1998, K. Patro Maasmechelen 2001, K. Patro Eisden Maasmechelen from 2005-06. Gemeentelijk Sportparkstadion, capacity 8,100 (opening year not printed). Nickname Klein Anderlecht. Belgian Third Division 2022-23, Fourth Division 2010-11; 6th of 17 in the Challenger Pro League 2025-26. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "royal-francs-borains",
+    "name": "Francs Borains",
+    "fullName": "Royal Francs Borains",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francs_Borains"
+    ],
+    "founded": 1949,
+    "nicknames": [
+      {
+        "name": "Le RFB",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Francs_Borains"
+        ]
+      },
+      {
+        "name": "Les Verts",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Francs_Borains"
+        ]
+      }
+    ],
+    "notes": "R-356: Boussu, Hainaut; founded 1949 per the infobox; the page also names SC de Boussu-Bois (1922), R. Francs Borains after a merger in the 1980s and Boussu Dour Borinage (2008). Stade Robert Urbain, capacity 6,000 (opening year not printed). Nicknames Le RFB and Les Verts; colours green and white. Finished top of the Belgian Second Amateur Division in 2020 and was promoted; 12th of 17 in the Challenger Pro League 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "r-olympic-charleroi",
+    "name": "Olympic Charleroi",
+    "fullName": "Royal Olympic Club Charleroi",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+    ],
+    "founded": 1911,
+    "nicknames": [
+      {
+        "name": "Les Dogues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Olympic Club de Charleroi",
+        "from": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      },
+      {
+        "name": "Royal Olympic Club de Charleroi",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      },
+      {
+        "name": "Royal Olympic Club de Montignies-sur-Sambre",
+        "from": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      },
+      {
+        "name": "Royal Olympic Club de Charleroi-Marchienne",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      },
+      {
+        "name": "R. Olympic Charleroi Châtelet Farciennes",
+        "from": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_Charleroi"
+        ]
+      }
+    ],
+    "notes": "R-356: Charleroi, Hainaut; founded 20 September 1911 as Olympic Club Caroloregian Lodelinsart; Olympic Club de Charleroi 1914; Royal Olympic Club de Charleroi 1937; Royal Olympic Club de Montignies-sur-Sambre 1972-1982; Royal Olympic Club de Charleroi-Marchienne 2000-2019; R. Olympic Charleroi Chatelet Farciennes 2019. A separate club from Royal Charleroi SC (the page calls Sporting Charleroi its local rival). Stade de la Neuville, capacity 8,000, home since 1920. Nickname Les Dogues; colours white and black. Belgian Division 1 winners 2024-25; 17th of 17 in the Challenger Pro League 2025-26 (relegated). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "esenler-erokspor",
+    "name": "Esenler Erokspor",
+    "fullName": "Esenler Erokspor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esenler_Erokspor"
+    ],
+    "founded": 1959,
+    "nameHistory": [
+      {
+        "name": "Esenler Erokspor",
+        "from": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Esenler_Erokspor"
+        ]
+      }
+    ],
+    "notes": "R-356: Esenler, Istanbul; founded 16 November 1959 as Erokspor (year of the change not printed); current name adopted in 2018. Esenler Stadium, capacity 5,296 in the infobox and 5,291 in the text (opening year not printed). Colours green and yellow. TFF 2. Lig White Group champions 2023-24; TFF 1. Lig 2025-26 (third of 20 in the infobox, second in the text as of February 2026, promotion not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bodrum-fk",
+    "name": "Bodrum",
+    "fullName": "Bodrum Futbol Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bodrum_FK"
+    ],
+    "founded": 1931,
+    "nameHistory": [
+      {
+        "name": "Bodrum Futbol Kulübü",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bodrum_FK"
+        ]
+      }
+    ],
+    "notes": "R-356: Bodrum, Muğla Province; founded 1931 as Bodrumspor; Bodrum Belediyesi Bodrumspor in the early 2010s (year not printed); Bodrum Futbol Kulübü rebrand ahead of 2023-24; known as Sipay Bodrumspor by sponsorship. Bodrum İlçe Stadyumu (Grey Beton Bodrum Stadium), built May 2012 to February 2014, capacity 4,563 in the infobox (text gives about 3,900 to 4,200). Colours green and white. 1. Lig play-off winners 2023-24, 2. Lig play-off winners 2021-22, 3. Lig winners 2016-17; 5th of 20 in the TFF 1. Lig 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pendikspor",
+    "name": "Pendikspor",
+    "fullName": "Pendik Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pendikspor"
+    ],
+    "founded": 1950,
+    "notes": "R-356: Pendik, Istanbul; founded 1950; earlier names not printed. Pendik Stadium, capacity 4,105 (opening year not printed). Called the red and white team in the history section. TFF 2. Lig winners 1997-98, TFF 3. Lig winners 2003-04; 6th of 20 in the TFF 1. Lig 2025-26. Nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ankara-kecioren-gucu",
+    "name": "Keçiörengücü",
+    "fullName": "Ankara Keçiörengücü Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Hacettepe",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC"
+        ]
+      },
+      {
+        "name": "Hacettepe Yeni Camuzoğluspor",
+        "from": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC"
+        ]
+      },
+      {
+        "name": "Keçiörengücü",
+        "from": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC"
+        ]
+      }
+    ],
+    "notes": "R-356: Keçiören, Ankara; the infobox gives 1987 as founding but the history section says it began as Hacettepe in 1945, so no founded year is staged; Hacettepe Yeni Camuzoğluspor renamed 1985; Keçiörengücü 1988. Ankara Aktepe Stadium, capacity 4,518 (opening year not printed). Kit colours: black and white in the Hacettepe era (1945), dark red and white from 1988. Played in the Süper Lig 1958-60 and 1962-68 as Hacettepe; 7th of 20 in the TFF 1. Lig 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "teksut-bandirmaspor",
+    "name": "Bandırmaspor",
+    "fullName": "Teksüt Bandırma Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Band%C4%B1rmaspor"
+    ],
+    "founded": 1965,
+    "nicknames": [
+      {
+        "name": "Ban-Ban",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Band%C4%B1rmaspor"
+        ]
+      }
+    ],
+    "notes": "R-356: Bandırma, Balıkesir Province; founded 1965; predecessor sides İdmanyurdu Gençlik and Marmara Gençlik named without years. 17 September Stadium, capacity 12,237 (opening year not printed). Nickname Ban-Ban. TFF 2. Lig winners 2019-20, play-off winners 2015-16; 3. Lig winners 1974-75, 1988-89, 2009-10; 8th of 20 in the TFF 1. Lig 2025-26. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "manisa-fk",
+    "name": "Manisa",
+    "fullName": "Manisa Futbol Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manisa_FK"
+    ],
+    "founded": 1994,
+    "nameHistory": [
+      {
+        "name": "Manisa Futbol Kulübü",
+        "from": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manisa_FK"
+        ]
+      }
+    ],
+    "notes": "R-356: Manisa; founded 1994 as Manisa Belediyespor (the infobox says Manisa Büyükşehir Belediyespor; the history gives a name change after the 2013-14 season); Manisa Futbol Kulübü from 2019. Manisa 19 Mayıs Stadium, capacity 16,597 (opening year not printed). Colours black and white. TFF Second League champions 2020-21, Third League champions 2017-18; 9th of 20 in the TFF 1. Lig 2025-26. Nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "boluspor",
+    "name": "Boluspor",
+    "fullName": "Boluspor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boluspor"
+    ],
+    "founded": 1965,
+    "nicknames": [
+      {
+        "name": "Bolu Beyi",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boluspor"
+        ]
+      }
+    ],
+    "notes": "R-356: Bolu; founded 28 December 1965; earlier names not printed. Bolu Atatürk Stadium, capacity 2,454 (opening year not printed). Nickname Bolu Beyi; colours red and white. TFF Second League winners 2007; Turkish Cup runners-up 1981; Prime Minister's Cup 1970 and 1981; Süper Lig runners-up 1974 (the text also says third place) and 1983; 15th of 20 in the TFF 1. Lig 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "umraniyespor",
+    "name": "Ümraniyespor",
+    "fullName": "Ümraniyespor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%9Cmraniyespor"
+    ],
+    "founded": 1938,
+    "notes": "R-356: Ümraniye, Istanbul; founded 1938; earlier names not printed. Ümraniye Municipality City Stadium, capacity 3,425 in the infobox and 3,513 in the text (opening year not printed). Red-and-white kits since the formation in 1938. TFF Second League winners 2015-16, Third League 2013-14, Regional Amateur League 2010-11, TFF First League runners-up 2021-22; 16th of 20 in the TFF 1. Lig 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "serikspor",
+    "name": "Serikspor",
+    "fullName": "Serik Spor Futbol A.Ş.",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serik_Belediyespor"
+    ],
+    "founded": 1955,
+    "nicknames": [
+      {
+        "name": "Pehlivanlar",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Serik_Belediyespor"
+        ]
+      }
+    ],
+    "notes": "R-356: Serik district, Antalya Province; founded 1955; earlier names not printed. İsmail Oğan Stadium, capacity 2,250 (opening year not printed). Nickname Pehlivanlar (The Wrestlers); colours green and white. Honours not printed; 17th of 20 in the TFF 1. Lig 2025-26 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sakaryaspor",
+    "name": "Sakaryaspor",
+    "fullName": "Sakaryaspor Kulübü Derneği",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sakaryaspor"
+    ],
+    "founded": 1965,
+    "nicknames": [
+      {
+        "name": "Football Factory",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sakaryaspor"
+        ]
+      }
+    ],
+    "notes": "R-356: Adapazarı, Sakarya Province; founded 17 June 1965 by the merger of Adapazarı Gençlerbirliği, Adapazarı İdman Yurdu, Güneşspor and Ada Gençlik (no years printed). New Sakarya Stadium, capacity 28,113 (opening year not printed). Nickname Football Factory; fans called Tatangalar; colours green and black stripes. Turkish Cup 1988; TFF First League champions 1980-81, 1986-87, 2005-06; Second League 1998 and 2011; Third League 2017; 18th of 20 in the TFF 1. Lig 2025-26, relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kelty-hearts-fc",
+    "name": "Kelty Hearts",
+    "fullName": "Kelty Hearts Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelty_Hearts_F.C."
+    ],
+    "founded": 1975,
+    "nicknames": [
+      {
+        "name": "The Maroon Machine",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kelty_Hearts_F.C."
+        ]
+      },
+      {
+        "name": "The Jambos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kelty_Hearts_F.C."
+        ]
+      },
+      {
+        "name": "The Hearts",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kelty_Hearts_F.C."
+        ]
+      }
+    ],
+    "notes": "R-356: Kelty, Fife; formed 1975 as Kelty Hearts Amateur Football Club. New Central Park (Central Park until 2015), capacity 2,181 of which 354 seated (opening year not printed). Nicknames The Maroon Machine, The Jambos, The Hearts; home kit maroon shirts, white shorts. East of Scotland League 2017-18, Lowland League 2019-20 and 2020-21, League Two winners 2021-22; junior East Region Super League 2014-15 and 2016-17; 10th of 10 in Scottish League One 2025-26 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "the-spartans-fc",
+    "name": "The Spartans",
+    "fullName": "The Spartans Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Spartans_F.C."
+    ],
+    "founded": 1951,
+    "notes": "R-356: Edinburgh (Pilton area); founded 1951; earlier names none printed. Ainslie Park, capacity 3,612 in the infobox (534 seated; the text gives 504 seated), moved there in November 2008. Colours white shirts, red shorts. Lowland League 2013-14, 2017-18, 2022-23; East of Scotland League nine times; 2nd of 10 in Scottish League Two 2025-26, lost the promotion play-off to Clyde 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stranraer-fc",
+    "name": "Stranraer",
+    "fullName": "Stranraer Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stranraer_F.C."
+    ],
+    "founded": 1870,
+    "nicknames": [
+      {
+        "name": "The Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stranraer_F.C."
+        ]
+      }
+    ],
+    "notes": "R-356: Stranraer, Dumfries and Galloway; founded 1870; earlier names not printed. Stair Park, capacity 4,178 (1,830 seated), opened 1907. Nickname The Blues; colours not printed. Scottish Second Division winners 1993-94 and 1997-98, Third Division 2003-04, Challenge Cup 1996, Qualifying Cup 1937-38; 5th of 10 in Scottish League Two 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "edinburgh-city-fc",
+    "name": "Edinburgh City",
+    "fullName": "Edinburgh City Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+    ],
+    "founded": 1966,
+    "nicknames": [
+      {
+        "name": "The Citizens",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Edinburgh City F.C.",
+        "from": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+        ]
+      },
+      {
+        "name": "FC Edinburgh",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+        ]
+      },
+      {
+        "name": "Edinburgh City F.C.",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Edinburgh_City_F.C."
+        ]
+      }
+    ],
+    "notes": "R-356: Edinburgh; founded 1966 as Postal United F.C.; Edinburgh City F.C. 1986; FC Edinburgh June 2022, reverted to Edinburgh City in 2023. Meadowbank Stadium, capacity 1,280 (500 seated; opening year not printed). Nickname The Citizens; white shirts and black shorts. Lowland League 2014-15 and 2015-16; East of Scotland Premier Division 2005-06; League Two runners-up 2019-20 and 2020-21; 10th of 10 in League Two 2025-26, kept its place by beating Brora Rangers 3-1 on aggregate in a play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "floridsdorfer-ac",
+    "name": "FAC Wien",
+    "fullName": "Floridsdorfer Athletiksport-Club",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floridsdorfer_AC"
+    ],
+    "founded": 1904,
+    "notes": "R-356: Floridsdorf, the 21st district of Vienna; founded August 1904; earlier names not printed. FAC-Platz, capacity 3,000 (opening year not printed). Colours blue and white. Austrian champions 1917-18; 4th of 16 in the 2. Liga 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sku-amstetten",
+    "name": "SKU Amstetten",
+    "fullName": "Sportklub Union Amstetten",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SKU_Amstetten"
+    ],
+    "founded": 1997,
+    "nicknames": [
+      {
+        "name": "Wir fürs Mostviertel",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SKU_Amstetten"
+        ]
+      }
+    ],
+    "notes": "R-356: Amstetten, Lower Austria; founded 30 November 1997 by the merger of ASK Amstetten (founded 1932) and SC Union Amstetten (founded 1946). Ertl-Glas-Stadion (also Union-Platz in the text), capacity 3,000 (opening year not printed). Slogan-nickname Wir fürs Mostviertel; colours not printed; honours not printed; 5th of 16 in the 2. Liga 2025-26. The list name Ertl Glas Amstetten is the sponsor name of the same club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sw-bregenz",
+    "name": "Schwarz-Weiß Bregenz",
+    "fullName": "Sportclub Schwarz-Weiß Bregenz",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SW_Bregenz"
+    ],
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "Schwarz-Weiß Bregenz",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SW_Bregenz"
+        ]
+      },
+      {
+        "name": "SC Olymp Bregenz",
+        "from": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SW_Bregenz"
+        ]
+      },
+      {
+        "name": "FC Vorarlberg",
+        "from": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SW_Bregenz"
+        ]
+      },
+      {
+        "name": "SC Vorwerk Vorarlberg (Bregenz)",
+        "from": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SW_Bregenz"
+        ]
+      },
+      {
+        "name": "IG Bregenz/Dornbirn",
+        "from": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SW_Bregenz"
+        ]
+      }
+    ],
+    "notes": "R-356: Bregenz, Vorarlberg; founded 1919 (28 June 1919 in the body text), refounded 27 June 2005. Printed names: FC Bregenz (1919), Schwarz-Weiß Bregenz (1945), SC Olymp Bregenz (1970-71), FC Vorarlberg (1973-74), SC Vorwerk Vorarlberg (Bregenz) (1974-75), IG Bregenz/Dornbirn (1979-1987), Casino SW Bregenz after 1996 (year not printed). ImmoAgentur Stadion (formerly Casino Stadium), opened 1994; capacity 5,000 in the infobox, 12,000 with about 4,000 seated in the body text. Black and white. Vorarlberg champions 1928; Austrian Bundesliga sixth place 1966-67; Regionalliga West champions 2022-23; Intertoto Cup 2002 and 2004; 15th of 16 in the 2. Liga 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "polonia-warszawa",
+    "name": "Polonia Warsaw",
+    "fullName": "Polonia Warszawa S.A.",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+    ],
+    "founded": 1911,
+    "nicknames": [
+      {
+        "name": "Czarne koszule",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Polonia Warszawa",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+        ]
+      }
+    ],
+    "notes": "R-356: Warsaw; founded 19 November 1911; named Kolejarz in the Stalinist period (year not printed) and back to Polonia Warszawa in 1956. General Kazimierz Sosnkowski Municipal Stadium, capacity 7,150, construction described as 1925 to 1928 (opening year not printed). Nicknames Czarne koszule (Blackshirts). Black shirts, white shorts, red socks. Ekstraklasa 1946 and 1999-2000; Polish Cup 1952 and 2000-01; Super Cup 2000; League Cup 1999-2000; II liga 2022-23; 6th of 18 in the I liga 2025-26. Page read to character 100,000 of about 194,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chrobry-glogow",
+    "name": "Chrobry Głogów",
+    "fullName": "Chrobry Głogów S.A.",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chrobry_G%C5%82og%C3%B3w"
+    ],
+    "founded": 1946,
+    "nicknames": [
+      {
+        "name": "Pomarańczowo-Czarni",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chrobry_G%C5%82og%C3%B3w"
+        ]
+      }
+    ],
+    "notes": "R-356: Głogów; founded 1946; earlier names not printed. Stadion GOS, capacity 2,817 (opening year not printed). Nickname Pomarańczowo-Czarni (The Orange and Blacks); colours given as blue, orange, black and green. Honours not printed; 4th of 18 in the I liga 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "odra-opole",
+    "name": "Odra Opole",
+    "fullName": "OKS Odra Opole Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odra_Opole"
+    ],
+    "founded": 1945,
+    "nicknames": [
+      {
+        "name": "Niebiesko-Czerwoni",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Opole"
+        ]
+      },
+      {
+        "name": "Wikingowie Południa",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Opole"
+        ]
+      },
+      {
+        "name": "Oderka",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Opole"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Budowlani Opole",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Opole"
+        ]
+      }
+    ],
+    "notes": "R-356: Opole; founded 16 June 1945; Budowlani Opole 1948-1958; Oderka Opole (June 2009) is a separate new club. Itaka Arena, opened 2025, capacity 11,600. Nicknames Niebiesko-Czerwoni (The Blue and Reds), Wikingowie Południa (Vikings of the South), Oderka; colours not stated. Ekstraklasa third place 1963-64; Polish Cup third place 1961-62; Polish League Cup 1977; 12th of 18 in the I liga 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "znicz-pruszkow",
+    "name": "Znicz Pruszków",
+    "fullName": "Miejski Klub Sportowy Znicz Pruszków",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Znicz_Pruszk%C3%B3w"
+    ],
+    "founded": 1923,
+    "notes": "R-356: Pruszków; founded 1923; earlier names not printed. Stadion Znicza Pruszków, capacity 2,097 (opening year not printed). Colours and honours not printed; 16th of 18 in the I liga 2025-26 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gks-tychy",
+    "name": "GKS Tychy",
+    "fullName": "Górniczy Klub Sportowy Tychy",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GKS_Tychy"
+    ],
+    "founded": 1971,
+    "nameHistory": [
+      {
+        "name": "Sokół Tychy",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Tychy"
+        ]
+      },
+      {
+        "name": "Górniczy Klub Sportowy Tychy",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Tychy"
+        ]
+      },
+      {
+        "name": "TKS Tychy",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Tychy"
+        ]
+      },
+      {
+        "name": "Górnośląski Klub Sportowy Tychy '71",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Tychy"
+        ]
+      },
+      {
+        "name": "Górniczy Klub Sportowy Tychy",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Tychy"
+        ]
+      }
+    ],
+    "notes": "R-356: Tychy; founded 20 April 1971. Printed names: Sokół Tychy 1996, Górniczy Klub Sportowy Tychy 1997, TKS Tychy 1998, Górnośląski Klub Sportowy Tychy '71 2000, Górniczy Klub Sportowy Tychy 2008. Stadion Miejski, capacity 15,300 (opening year not printed). Ekstraklasa runners-up 1975-76; 18th of 18 in the I liga 2025-26 and relegated. Nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mkp-pogon-siedlce",
+    "name": "Pogoń Siedlce",
+    "fullName": "Miejski Klub Piłkarski Pogoń Siedlce",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pogo%C5%84_Siedlce"
+    ],
+    "founded": 1944,
+    "nicknames": [
+      {
+        "name": "Biało-niebiescy",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Siedlce"
+        ]
+      },
+      {
+        "name": "Pogoniści",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Siedlce"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Ognisko Siedlce",
+        "from": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Siedlce"
+        ]
+      }
+    ],
+    "notes": "R-356: Siedlce; founded 10 October 1944 as Ognisko Siedlce; later names Kolejarz Siedlce, Start-Pogoń Siedlce and MKS Pogoń Siedlce have no printed years. ROSRRiT Stadium, capacity 2,901 (opening year not printed). Nicknames Biało-niebiescy (The White and Blue) and Pogoniści; colours not printed. II liga title 2023-24; 15th of 18 in the I liga 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gks-pogon-grodzisk-mazowiecki",
+    "name": "Pogoń Grodzisk Mazowiecki",
+    "fullName": "Grodziski Klub Sportowy Pogoń Grodzisk Mazowiecki",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pogo%C5%84_Grodzisk_Mazowiecki"
+    ],
+    "founded": 1922,
+    "notes": "R-356: Grodzisk Mazowiecki, Masovian Voivodeship; founded 1922 (the page prints KS Świt next to the founding year, no years for the name). Miejski Stadion Sportowy (also listed as MZOS Stadium); two capacities are printed without labels, 1,000 and 1,977; opening year not printed. III liga Group I champions 2020-21 and 2023-24; IV liga Masovia champions 2011-12, 2016-17, 2018-19; 11th of 18 in the I liga 2025-26. Colours and nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hillerod-fodbold",
+    "name": "Hillerød",
+    "fullName": "Hillerød Fodbold",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hiller%C3%B8d_Fodbold"
+    ],
+    "founded": 1937,
+    "nicknames": [
+      {
+        "name": "Slotsbyens hold",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hiller%C3%B8d_Fodbold"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Hillerød G&IF",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hiller%C3%B8d_Fodbold"
+        ]
+      },
+      {
+        "name": "Hillerød Fodbold",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hiller%C3%B8d_Fodbold"
+        ]
+      }
+    ],
+    "notes": "R-356: Hillerød; founded 1937 as Ullerød GF; Hillerød G&IF 1968; Hillerød Fodbold 2009. Hillerød Stadium (earlier Selskov Stadium, built 1954; opening year of the present name not printed), pitch 1 capacity 5,000 without grandstands, pitch 2 capacity 1,500 (240 seated). Nickname Slotsbyens hold (The castle town's team); orange and black. Zealand Series 1991 and 2014-15, Series 1 1976, 1983, 2012-13; best cup run round of 16, 1990-91; 3rd of 12 in the Danish 1st Division 2025-26. Page read to character 100,000 of about 115,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kolding-if",
+    "name": "Kolding",
+    "fullName": "Kolding Idræts Forening",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kolding_IF"
+    ],
+    "founded": 1895,
+    "nicknames": [
+      {
+        "name": "De blå-hvide",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kolding_IF"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Kolding Fodsports Klub",
+        "from": 1895,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kolding_IF"
+        ]
+      }
+    ],
+    "notes": "R-356: Kolding, Southern Denmark; founded 1895 as Kolding Fodsports Klub. Autocentralen Park (formerly Kolding Stadion), capacity 10,000 (2,197 seated; opening year not printed). Nickname De blå-hvide (The blue-whites); home shirts white with blue trim. Danish 2nd Division 2022-23; Jutland Championship 1930-31 and 1935-36; 6th of 12 in the Danish 1st Division 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "aarhus-fremad",
+    "name": "Aarhus Fremad",
+    "fullName": "Aarhus Fremad Fodbold",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aarhus_Fremad"
+    ],
+    "founded": 1947,
+    "nameHistory": [
+      {
+        "name": "FC Aarhus",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aarhus_Fremad"
+        ]
+      }
+    ],
+    "notes": "R-356: Aarhus N; the sports club Aarhus Fodsportsforening Fremad was founded 12 June 1897 and its football department on 13 August 1947 (1947 staged as the football club's year); named FC Aarhus 1999-2003. Riisvangen Stadium, capacity 5,000 (100 seated; opening year not printed). White shirts with black shorts and socks in the late 1960s. Third-tier winners 1995-96; second-tier runners-up 1996-97; best Superliga finish 10th, 1997-98; 8th of 12 in the Danish 1st Division 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "middelfart-boldklub",
+    "name": "Middelfart",
+    "fullName": "Middelfart Boldklub",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middelfart_G%26BK"
+    ],
+    "founded": 1900,
+    "nameHistory": [
+      {
+        "name": "Middelfart G&BK",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Middelfart_G%26BK"
+        ]
+      }
+    ],
+    "notes": "R-356: Middelfart; founded 25 May 1900 as Middelfart G&IK; Middelfart G&BK 1948. Middelfart Stadion, capacity 4,100 (opening year not printed). Danish 3rd Division champions 2022-23; Danish 2nd Division in 2025-26. Nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ik-oddevold",
+    "name": "IK Oddevold",
+    "fullName": "Idrottsklubben Oddevold",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IK_Oddevold"
+    ],
+    "founded": 1932,
+    "notes": "R-356: Uddevalla; founded 3 July 1932; earlier names not printed. Rimnersvallen, capacity 4,000 (opening year not printed). Colours and nicknames not printed. Division 1 Södra winners 1995 and 2023 (runners-up 2013); Division 2 Västra Götaland 2008 and 2010; Division 3 Nordvästra Götaland 2003; listed among the 2026 Superettan teams (4th in 2025). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ik-brage",
+    "name": "IK Brage",
+    "fullName": "Idrottsklubben Brage",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IK_Brage"
+    ],
+    "founded": 1925,
+    "notes": "R-356: Borlänge; founded 6 February 1925 (the article says the early 1920s) as IK Blixt, year of the change to Brage not printed. Domnarvsvallen, capacity 6,500 (the sidebar reads 1925-present; no opening year staged). Colours green and white. Svenska Cupen runners-up 1979-80; Division 1 Norra winners 2017, Division 1 Östra 1992; Division 2 Norra six times from 1933-34; Superettan, 8th of 16 in 2025 and listed 15th for 2026 with relegation. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sandvikens-if",
+    "name": "Sandvikens IF",
+    "fullName": "Sandvikens Idrottsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandvikens_IF"
+    ],
+    "founded": 1899,
+    "nicknames": [
+      {
+        "name": "Järngänget",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandvikens_IF"
+        ]
+      },
+      {
+        "name": "Stålmännen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandvikens_IF"
+        ]
+      },
+      {
+        "name": "Rödvästarna",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandvikens_IF"
+        ]
+      }
+    ],
+    "notes": "R-356: Sandviken; founded 1899 (the page notes it was formerly believed to be 1918); earlier names not printed. Jernvallen, capacity 7,000 (the old football stadium there was built in 1939; the current opening year is not printed). Nicknames Järngänget (The Iron Gang), Stålmännen (The Steel Men), Rödvästarna (The Red Vests); home red shirts with white sleeves. Best Allsvenskan placement 3rd in 1935-36; 10th of 16 in the Superettan 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "utsiktens-bk",
+    "name": "Utsiktens BK",
+    "fullName": "Utsiktens Bollklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Utsiktens_BK"
+    ],
+    "founded": 1935,
+    "nicknames": [
+      {
+        "name": "Kiken",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Utsiktens_BK"
+        ]
+      }
+    ],
+    "notes": "R-356: Västra Frölunda, Gothenburg; founded 1935; earlier names not printed. Bravida Arena, capacity 6,300 (opening year not printed). Nickname Kiken; colours not printed. Division 1 Södra winners 2014 and 2021; 13th in the Superettan 2025 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]
