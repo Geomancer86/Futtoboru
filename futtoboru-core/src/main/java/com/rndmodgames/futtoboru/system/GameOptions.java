@@ -158,6 +158,37 @@ public final class GameOptions {
         autosaveMode = mode != null ? mode : DEFAULT_AUTOSAVE_MODE;
     }
     private static volatile MoneyFormat moneyFormat = DEFAULT_MONEY_FORMAT;
+
+    /**
+     * FIN-WORDS: how pounds, shillings and pence are written (ERA_ECONOMY_MONEY 1.2): the ledger "£3 4s 6d" or the
+     * short "£3/4/6" that saves room in tables. Both are period styles; display only.
+     */
+    public enum LsdStyle {
+        LEDGER, SHORT;
+
+        /** {@code settings_money_lsd_style_ledger}, {@code settings_money_lsd_style_short} */
+        public String labelKey() {
+            return "settings_money_lsd_style_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved style; the default when null or unknown */
+        public static LsdStyle parse(String saved) {
+            if (saved != null) {
+                for (LsdStyle style : values()) {
+                    if (style.name().equalsIgnoreCase(saved.trim())) {
+                        return style;
+                    }
+                }
+            }
+            return DEFAULT_LSD_STYLE;
+        }
+    }
+
+    public static final LsdStyle DEFAULT_LSD_STYLE = LsdStyle.LEDGER;
+    private static volatile LsdStyle lsdStyle = DEFAULT_LSD_STYLE;
+    /** FIN-WORDS: "Today's value" on hover over money, marked as an anachronism; off by default */
+    public static final boolean DEFAULT_TODAY_VALUE = false;
+    private static volatile boolean todayValue = DEFAULT_TODAY_VALUE;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
@@ -323,6 +354,24 @@ public final class GameOptions {
         moneyFormat = format == null ? DEFAULT_MONEY_FORMAT : format;
     }
 
+    public static LsdStyle lsdStyle() {
+        return lsdStyle;
+    }
+
+    /** FIN-WORDS: null keeps the default */
+    public static void setLsdStyle(LsdStyle style) {
+        lsdStyle = style == null ? DEFAULT_LSD_STYLE : style;
+    }
+
+    /** FIN-WORDS: true when money shows its present-day value on hover */
+    public static boolean todayValue() {
+        return todayValue;
+    }
+
+    public static void setTodayValue(boolean on) {
+        todayValue = on;
+    }
+
     public static FiguresMode figuresMode() {
         return figuresMode;
     }
@@ -428,6 +477,8 @@ public final class GameOptions {
         }
         figuresMode = preferences.getFiguresMode();
         moneyFormat = preferences.getMoneyFormat();
+        lsdStyle = preferences.getLsdStyle();
+        todayValue = preferences.getTodayValue();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
@@ -443,6 +494,8 @@ public final class GameOptions {
     public static void reset() {
         figuresMode = DEFAULT_FIGURES_MODE;
         moneyFormat = DEFAULT_MONEY_FORMAT;
+        lsdStyle = DEFAULT_LSD_STYLE;
+        todayValue = DEFAULT_TODAY_VALUE;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;

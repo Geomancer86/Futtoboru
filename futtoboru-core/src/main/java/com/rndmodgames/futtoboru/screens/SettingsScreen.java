@@ -106,6 +106,9 @@ public class SettingsScreen implements Screen {
     static final String SHOW_FIGURES = "show_figures";
     /** CRAM-MONEY: pounds, shillings and pence or decimal */
     static final String MONEY_FORMAT = "money_format";
+    /** FIN-WORDS: the £sd style (ledger or short) and the today's-value hover */
+    static final String LSD_STYLE = "money_lsd_style";
+    static final String TODAY_VALUE = "today_value";
     static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
@@ -258,6 +261,9 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
                 GameOptions.figuresMode().name());
         model.add(TAB_GAMEPLAY, MONEY_FORMAT, GameOptions.DEFAULT_MONEY_FORMAT.name(), GameOptions.moneyFormat().name());
+        model.add(TAB_GAMEPLAY, LSD_STYLE, GameOptions.DEFAULT_LSD_STYLE.name(), GameOptions.lsdStyle().name());
+        model.add(TAB_GAMEPLAY, TODAY_VALUE, Boolean.toString(GameOptions.DEFAULT_TODAY_VALUE),
+                Boolean.toString(GameOptions.todayValue()));
         model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
@@ -479,6 +485,16 @@ public class SettingsScreen implements Screen {
                 i -> change(MONEY_FORMAT, moneyFormats[i].name()));
         row(pane, MONEY_FORMAT, text("settings_money_format"), money, text("settings_money_format_help"));
 
+        // FIN-WORDS: under it, the £sd style ("£3 4s 6d" or "£3/4/6") and today's value on hover (an anachronism)
+        GameOptions.LsdStyle[] styles = GameOptions.LsdStyle.values();
+        String[] styleLabels = new String[styles.length];
+        for (int i = 0; i < styles.length; i++) {
+            styleLabels[i] = text(styles[i].labelKey());
+        }
+        ShellChoice style = skin.segmented(styleLabels, GameOptions.LsdStyle.parse(model.get(LSD_STYLE)).ordinal(),
+                i -> change(LSD_STYLE, styles[i].name()));
+        row(pane, LSD_STYLE, text("settings_money_lsd_style"), style, text("settings_money_lsd_style_help"));
+        row(pane, TODAY_VALUE, text("settings_today_value"), toggle(TODAY_VALUE), text("settings_today_value_help"));
         // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
         GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
         String[] autosaveLabels = new String[autosaveModes.length];
@@ -836,6 +852,12 @@ public class SettingsScreen implements Screen {
             break;
         case MONEY_FORMAT:
             game.preferences.updateMoneyFormat(GameOptions.MoneyFormat.parse(value));
+            break;
+        case LSD_STYLE:
+            game.preferences.updateLsdStyle(GameOptions.LsdStyle.parse(value));
+            break;
+        case TODAY_VALUE:
+            game.preferences.updateTodayValue(Boolean.parseBoolean(value));
             break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
