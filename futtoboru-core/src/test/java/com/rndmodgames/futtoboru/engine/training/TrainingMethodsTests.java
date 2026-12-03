@@ -334,6 +334,13 @@ class TrainingMethodsTests extends BaseTest {
 
         burnley.setClubBalance(BigDecimal.ONE);
         Map<String, String> poor = TrainingMethods.adviceFor(game, burnley, 1888);
+        // FIX-AIDEBT3: the purse is 1 % of the balance in pence at 240 to the pound (it was reckoned at 100)
+        for (int pounds : new int[] { 40, 150, 400, 900 }) {
+            burnley.setClubBalance(BigDecimal.valueOf(pounds));
+            assertEquals(TrainingMethods.advise(game, burnley, 1888, Math.round(pounds * 240 * TrainingMethods.AI_PURSE_SHARE)),
+                    TrainingMethods.adviceFor(game, burnley, 1888), "GBP " + pounds);
+        }
+        burnley.setClubBalance(BigDecimal.ONE);
         assertEquals("baths-none", poor.get(TrainingMethods.BATHS), "no money for baths");
         assertEquals("table-plain", poor.get(TrainingMethods.TABLE));
 
