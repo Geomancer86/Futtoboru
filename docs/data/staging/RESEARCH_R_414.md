@@ -36,3 +36,13 @@ Dates were added only where a Wikipedia club season page prints the match and it
 1. Dates for the First Division 1895-98 and Second Division 1893-95 / 1897-98 from the club season pages that exist (Aston Villa, Everton, Sunderland, Blackburn, Newcastle...).
 2. Squads for these five clubs: the Leicestershire archive Football News PDFs (1896-97, 1897-98) and Burton/Crewe local-history pages as free sources.
 3. A Burton Wanderers season source for the Arsenal 2-1 / 0-3 conflict.
+
+## Fold (R-414, 2026-12-03)
+- `incoming/R-414/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

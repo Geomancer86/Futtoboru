@@ -234,7 +234,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,royal-arsenal,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,royal-arsenal,loughborough,5,0,,SRC:https://leicestershirefootballarchive.com/wp-content/uploads/2023/10/1895-6-Football-League-Second-Division.pdf (home/away goal columns: Arsenal home GF 42 and Loughborough away GA 41; league page grid printed 6-0)
+,royal-arsenal,loughborough,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League (printed 6-0; PM held R-414's derived 5-0 — Leicestershire archive home/away columns imply one goal fewer but no page prints 5-0; producer to decide)
 ,royal-arsenal,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League

@@ -976,5 +976,23 @@
       "hugh-galbraith-1866"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "george-ekins-1871",
+      "jimmy-munro-1870"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "rotherham-town",
+    "players": [
+      "arthur-wharton-1865",
+      "percy-watson-1865",
+      "walter-hobson-rotherham-town-1865",
+      "charlie-leatherbarrow-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
   }
 ]

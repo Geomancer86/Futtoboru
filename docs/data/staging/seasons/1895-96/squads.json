@@ -954,5 +954,61 @@
       "roddy-mcleod-1865"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "peter-campbell-1865",
+      "arthur-chadwick-1865-2",
+      "richard-gray-1877",
+      "billy-may-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "burton-wanderers",
+    "players": [
+      "adrian-capes-1865-2",
+      "billy-draycott-1865",
+      "bob-brown-1869",
+      "tommy-arkesden-1878",
+      "will-devey-1866",
+      "arthur-archer-1865",
+      "frank-smallman-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "harry-stafford-1869",
+      "billy-bennett-1872",
+      "owen-jones-1871",
+      "fred-latham-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "loughborough",
+    "players": [
+      "william-mellor-loughborough-1865",
+      "george-swift-1865",
+      "hugh-monteith-1865",
+      "jock-hamilton-1872",
+      "james-logan-1865",
+      "charles-dickson-loughborough-1865",
+      "joseph-clark-loughborough-1865",
+      "walter-ward-loughborough-1865",
+      "arthur-ward-loughborough-1865",
+      "henry-middleton-loughborough-1865"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/."
+  },
+  {
+    "club": "rotherham-town",
+    "players": [
+      "arthur-mccabe-1865-2"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
   }
 ]
