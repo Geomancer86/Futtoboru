@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 
 /**
@@ -51,6 +52,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     private final int carryOffTicks;
     private PitchGeometry pitch;
     private ImmutableArray<Entity> entities;
+    /** ENG-PERF1 (A-08): grip x g per sole on a uniform pitch, filled once per tick (no per-body lookup). */
+    private final double[] uniformGrip = new double[Studs.values().length];
 
     public LocomotionSystem(MatchWorld world) {
         super(SystemPriority.LOCOMOTION);
@@ -84,14 +87,23 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     public void update(float ignoredFrameDelta) {
         PitchConditions pitch = world.pitch();
         double wetness = pitch.wetness();
+        // A-08: on a uniform pitch the surface (and grip per sole) is the same under every body: look it up once.
+        BodyParams.SurfaceBody uniform = null;
+        if (pitch instanceof UniformPitch u) {
+            uniform = p.surface(u.surface());
+            for (Studs s : Studs.values()) {
+                uniformGrip[s.ordinal()] = uniform.grip(s) * g;
+            }
+        }
         for (int i = 0; i < entities.size(); i++) {
             Entity e = entities.get(i);
-            step(bodies.get(e), athletes.get(e), kits.get(e), injuries.get(e), commands.get(e), pitch, wetness);
+            step(bodies.get(e), athletes.get(e), kits.get(e), injuries.get(e), commands.get(e), pitch, wetness,
+                    uniform);
         }
     }
 
     private void step(BodyComponent b, AthleteComponent a, KitComponent kit, InjuryComponent inj, MoveCommand cmd,
-            PitchConditions pitch, double wetness) {
+            PitchConditions pitch, double wetness, BodyParams.SurfaceBody uniform) {
         b.prevX = b.x;
         b.prevY = b.y;
         kit.soak(wetness, dt);
@@ -105,8 +117,15 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             }
             return;
         }
-        BodyParams.SurfaceBody ground = p.surface(pitch.surfaceAt(b.x, b.y));
-        double grip = ground.grip(kit.studs) * g;
+        BodyParams.SurfaceBody ground;
+        double grip;
+        if (uniform != null) {
+            ground = uniform;
+            grip = uniformGrip[kit.studs.ordinal()];
+        } else {
+            ground = p.surface(pitch.surfaceAt(b.x, b.y));
+            grip = ground.grip(kit.studs) * g;
+        }
         double excess = kit.pairExcessKg(p);
         double limit = inj.limitFactor(p);
         double v = Math.sqrt(b.vx * b.vx + b.vy * b.vy);

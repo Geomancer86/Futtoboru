@@ -69,6 +69,7 @@ public final class ViewFrame implements FrameContext {
     private final PoseCues cues = new PoseCues();
     private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
+    private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
     private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
@@ -357,6 +358,11 @@ public final class ViewFrame implements FrameContext {
     /** ANIM-02: the two trainers (view state; walk on to a man who is down and help him off). */
     public TrainerLife trainers() {
         return trainers;
+    }
+
+    /** C-14: the juice of a goal, woodwork and a save (hold, kick, flash); all view state. */
+    public ViewJuice juice() {
+        return juice;
     }
 
     /** The camera shake of goals and big charges. */
