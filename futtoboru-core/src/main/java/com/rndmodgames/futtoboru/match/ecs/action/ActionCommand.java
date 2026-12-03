@@ -37,6 +37,8 @@ public final class ActionCommand implements Component, HashedComponent {
     public int result = RESULT_NONE;
     /** Tick of the last result change. */
     public long resultTick;
+    /** B-16: this armed action has had its one instinctive-handball check (an outfielder; reset by {@link #set}). */
+    public boolean handChecked;
 
     /** Arms an action for {@code armTicks} ticks (use {@code ActionParams.armTicks} for the default). */
     public ActionCommand set(ActionIntent intent, double targetX, double targetY, double targetZ, double power,
@@ -52,6 +54,7 @@ public final class ActionCommand implements Component, HashedComponent {
         this.spin = 0;
         this.armTicksLeft = intent == ActionIntent.NONE ? 0 : armTicks;
         this.result = intent == ActionIntent.NONE ? RESULT_NONE : RESULT_PENDING;
+        this.handChecked = false;
         return this;
     }
 
@@ -81,5 +84,6 @@ public final class ActionCommand implements Component, HashedComponent {
         h.mix("act.arm", armTicksLeft);
         h.mix("act.result", result);
         h.mix("act.resultTick", resultTick);
+        h.mix("act.handChecked", handChecked ? 1 : 0);
     }
 }

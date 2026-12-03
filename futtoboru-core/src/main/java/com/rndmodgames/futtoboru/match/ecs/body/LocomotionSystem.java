@@ -47,6 +47,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     /** B-01: a dive's flight and getting up, in ticks. */
     private final int diveFlightTicks;
     private final int diveRecoverTicks;
+    /** B-04: a tackle's lunge, in ticks. */
+    private final int lungeTicks;
     private PitchGeometry pitch;
     /** A-09: the movers' shared roster slice (Contact and Laws read the same one); no mapper lookups per tick. */
     private MatchRoster.Slice entities;
@@ -62,6 +64,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         this.carryOffTicks = (int) Math.ceil(p.carryOffSeconds / dt);
         this.diveFlightTicks = Math.max(1, (int) Math.round(p.diveFlightS / dt));
         this.diveRecoverTicks = (int) Math.round(p.diveRecoverS / dt);
+        this.lungeTicks = world.params().ticks(world.params().action.tackleLungeTicks);
     }
 
     /** The pitch, so a man injured off can be helped off beyond the touchline; without it he lies where he fell. */
@@ -118,7 +121,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             b.vy = 0;
             b.diveTicks = 0;
             b.diveRecoverTicks = 0;
+            b.lungeTicks = 0;
             cmd.dive = false;
+            cmd.lunge = false;
             if (!inj.carriedOff && ++inj.offTicks >= carryOffTicks && pitch != null) {
                 carryOff(b, inj);
             }
@@ -146,6 +151,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
                 b.diveRecoverTicks--; // B-01: getting up after a dive
             }
             cmd.dive = false;
+            cmd.lunge = false;
+            b.lungeTicks = 0;
             double keep = Math.max(0, 1 - p.groundFrictionPerS * dt);
             b.vx *= keep;
             b.vy *= keep;
@@ -167,6 +174,33 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             }
             stamina(a, v, ground, excess);
             return;
+        }
+        if (b.lungeTicks > 0) {
+            // B-04: lunging, committed: he runs on at the launch velocity (ActionSystem ends it when he plays the ball)
+            cmd.lunge = false;
+            b.lungeTicks--;
+            b.x += b.vx * dt;
+            b.y += b.vy * dt;
+            stamina(a, v, ground, excess);
+            return;
+        }
+        if (cmd.lunge) {
+            cmd.lunge = false;
+            double wanted = Math.sqrt(cmd.targetVx * cmd.targetVx + cmd.targetVy * cmd.targetVy);
+            if (b.stumbleTicks == 0 && wanted > 1e-9) {
+                double dx = cmd.targetVx / wanted;
+                double dy = cmd.targetVy / wanted;
+                double launch = lerp(p.lungeSpeedMin, p.lungeSpeedMax, a.agility01(p)) * ground.speedFactor * limit;
+                double along = b.vx * dx + b.vy * dy;
+                double vl = Math.max(launch, along);
+                b.vx = dx * vl;
+                b.vy = dy * vl;
+                b.lungeTicks = lungeTicks;
+                b.x += b.vx * dt;
+                b.y += b.vy * dt;
+                stamina(a, vl, ground, excess);
+                return;
+            }
         }
         if (cmd.dive) {
             cmd.dive = false;

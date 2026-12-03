@@ -152,6 +152,36 @@ public final class AiParams {
     public double dribblePressurePenalty = 0.4;
     /** Longest ground pass a combination / dribbling side tries without penalty, m. */
     public double shortPassCombinationM = 22, shortPassDribblingM = 30;
+    /**
+     * B-03 pass safety as a race (FUT-03 "between men", D, placeholder D30): an opponent believed this fast, reaching
+     * this far beyond his centre, after {@link #startDelayS}, races the ball (rolling at {@link #rollDecelBelief}) to
+     * the point of its path nearest him; the pass's safety is {@code 0.5 + margin / passRaceSpanS} (margin: his time
+     * minus the ball's, the worst opponent), clamped 0..1.
+     */
+    public double passRaceOppSpeedMps = 6.5, passRaceReachM = 0.9, passRaceSpanS = 0.6;
+    /**
+     * B-03 pass weight (D, placeholder D30): a ground pass arrives at {@code ActionParams#passArrivalMps} plus this
+     * much per metre beyond {@code passArrivalFromM}, up to {@code passArrivalMaxMps}; when its race margin is below
+     * {@code passFirmBelowS} s he also tries it firm ({@code ActionParams#passArrivalFirmMps}) and keeps the safer.
+     */
+    public double passArrivalPerM = 0.12, passArrivalFromM = 10, passArrivalMaxMps = 7.0, passFirmBelowS = 0.15;
+    /**
+     * B-05 close control (D, placeholder D30): within {@code closeControlM} of an opponent his touches shorten, from
+     * power {@code touchPowerOpen} in space to {@code touchPowerTightWorst}..{@code touchPowerTightBest} (worst to
+     * best dribbling) with a man on him; each of the nine touch directions over the half circle toward goal (and one
+     * back) is scored by the space {@code dribbleLookM} along it (full at {@code dribbleSpaceM}) and its progress; a
+     * shield (the ball rolled away from the nearest man, the body between) scores {@code shieldValue} x closeness.
+     */
+    public double closeControlM = 3.0, touchPowerOpen = 0.7, touchPowerTightWorst = 0.3, touchPowerTightBest = 0.05;
+    public double dribbleLookM = 3.0, dribbleSpaceM = 6.0, shieldValue = 0.55;
+    /**
+     * B-04 the tackle (D, placeholder D30): a defender within {@code tackleRangeM} of a ball at the opposing carrier's
+     * feet lunges for it instead of charging when {@code tackling x (tackleBase + exposed)} beats
+     * {@code strength x tackleChargeBias} (exposed: how far the ball is from the carrier, m, up to 1).
+     */
+    public double tackleRangeM = 2.2, tackleBase = 0.6, tackleChargeBias = 0.9;
+    /** B-04: he lunges only when the carrier (as he believes him) is at least this far off his path to the ball, m. */
+    public double tackleClearM = 0.6;
     /** Random whim added to every option score (uniform 0..whim), so equal options do not lock step. */
     public double whim = 0.12;
 
@@ -235,6 +265,11 @@ public final class AiParams {
                 && wThrough >= 0, "forward runs");
         req(shotPostInsideM >= 0 && shotLowZ >= 0 && shotHighZ >= shotLowZ && shotPlacedPower >= 0
                 && shotPlacedPower <= 1 && shotKeeperReactS >= 0, "shot aims");
+        req(passRaceOppSpeedMps > 0 && passRaceReachM >= 0 && passRaceSpanS > 0 && passArrivalPerM >= 0
+                && passArrivalMaxMps > 0 && closeControlM > 0 && touchPowerOpen >= 0 && touchPowerOpen <= 1
+                && touchPowerTightWorst >= 0 && touchPowerTightBest >= 0 && dribbleLookM > 0 && dribbleSpaceM > 0
+                && shieldValue >= 0 && tackleRangeM >= 0 && tackleBase >= 0 && tackleChargeBias >= 0
+                && tackleClearM >= 0, "between men");
         req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
         return this;
     }

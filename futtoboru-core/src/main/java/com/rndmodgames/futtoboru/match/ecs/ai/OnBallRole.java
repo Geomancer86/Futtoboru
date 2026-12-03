@@ -23,6 +23,15 @@ import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
  * keeper against what an average keeper covers standing and diving in the time it takes (B-01), and the clearest lane
  * past the outfield bodies. The best is the shot's aim, and its value scales the shot's utility. The draw that used to
  * set a random height now tips close calls toward high or low: the same draws in the same order.
+ *
+ * <p><b>FUT-03 "between men" (ENG-MEN1).</b> B-03: a ground pass is safe by a race, not by how near opponents stand:
+ * each believed opponent races the ball to the point of its path nearest him ({@link AiReading#raceGathered}); its
+ * weight (power: the arrival speed) grows with its length and goes firm when that wins a tight race, and it leads the
+ * receiver by its own rolling time. B-05: the dribble touch is short with a man close (by dribbling), its direction
+ * the best of nine over the half circle toward goal and one back by space and progress, or a shield (the ball rolled
+ * away from the nearest man, the body between). B-04: a first defender or presser lunges into a tackle
+ * ({@link #tackle}) instead of the shoulder charge when his tackling and the loose ball favour it and the carrier is
+ * not in the way. No new draws.
  */
 final class OnBallRole {
 
@@ -38,6 +47,18 @@ final class OnBallRole {
     private double bestX, bestY, bestZ, bestPower;
     // B-02: the chosen shot aim (no allocation)
     private double shotY, shotZ, shotPower;
+    // B-03: the weight (power) of the last pass raced
+    private double passPower = 0.5;
+
+    /**
+     * B-05: the touch directions, as turns from the way to goal: the half circle in steps of 22.5 degrees and straight
+     * back (fixed constants, no trig at run time).
+     */
+    private static final int DRIBBLE_DIRS = 10;
+    private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
+            0.7071067811865476, 0.3826834323650898, 0.3826834323650898, 0, 0, -1};
+    private static final double[] DIR_SIN = {0, 0.3826834323650898, -0.3826834323650898, 0.7071067811865476,
+            -0.7071067811865476, 0.9238795325112867, -0.9238795325112867, 1, -1, 0};
 
     OnBallRole(AiContext c, AiReading r) {
         this.c = c;
@@ -65,14 +86,99 @@ final class OnBallRole {
                     c.armTicks);
         }
         c.go(i, c.ix, c.iy, c.sprint(i));
-        if (!ourBall) {
+        if (!ourBall && !tackle(i)) {
             chargeCarrier(i);
         }
     }
 
     void press(int i) {
         c.go(i, c.ix, c.iy, c.sprint(i));
-        chargeCarrier(i);
+        if (!tackle(i)) {
+            chargeCarrier(i);
+        }
+    }
+
+    /**
+     * B-04: lunge for the ball at the opposing carrier's feet when it is within {@link AiParams#tackleRangeM}, he is
+     * not behind the carrier, and his tackling against how far the carrier let the ball run beats his strength for a
+     * shoulder charge, and the carrier's body is not in the way of the ball ({@link AiParams#tackleClearM}). The lunge
+     * is committed (locomotion, {@code MoveCommand#lunge}); the tackle stays armed for it
+     * and pokes the ball away from the carrier, upfield. Beliefs only, no draws. True if he lunged.
+     */
+    private boolean tackle(int i) {
+        BodyComponent b = c.body[i];
+        PerceptionComponent pc = c.perception[i];
+        if (b.stumbleTicks > 0 || b.lungeTicks > 0 || pc.ballZ > ap.footMaxZ * 0.9) {
+            return false;
+        }
+        int carrier = carrierOf(i);
+        if (carrier < 0) {
+            return false;
+        }
+        double dBall = AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY);
+        if (dBall > p.tackleRangeM || behind(i, carrier)) {
+            return false;
+        }
+        double ax = pc.ballX - pc.x(carrier);
+        double ay = pc.ballY - pc.y(carrier);
+        double exposed = Math.sqrt(ax * ax + ay * ay);
+        double tackleScore = c.skill[i].tackling * (p.tackleBase + Math.min(1, exposed));
+        if (tackleScore <= c.athlete[i].strength01 * p.tackleChargeBias) {
+            return false;
+        }
+        double lead = 0.15;
+        double lx = pc.ballX + pc.ballVx * lead;
+        double ly = pc.ballY + pc.ballVy * lead;
+        if (AiGeometry.segmentDist(pc.x(carrier), pc.y(carrier), b.x, b.y, lx, ly) < p.tackleClearM) {
+            return false; // the man is in the way of the ball: a lunge would take his legs, so charge instead
+        }
+        c.move[i].toward(b.x, b.y, lx, ly, c.sprint(i));
+        c.move[i].charge = false;
+        c.move[i].lunge = true;
+        int s = c.tactics[c.side[i]].attackSign;
+        double an = exposed > 1e-6 ? exposed : 1;
+        double ux = exposed > 1e-6 ? ax / an : 0;
+        double uy = exposed > 1e-6 ? ay / an : 0;
+        double px = pc.ballX + 4 * (0.5 * ux + 0.5 * s);
+        double py = pc.ballY + 4 * (0.5 * uy);
+        c.act[i].set(ActionIntent.TACKLE, c.clampX(px), c.clampY(py), 0, 0.5,
+                c.world.params().ticks(ap.tackleLungeTicks) + 1);
+        return true;
+    }
+
+    /** The opponent nearest the believed ball, within 1.5 m of it, as {@code i} believes them; -1 none. */
+    private int carrierOf(int i) {
+        PerceptionComponent pc = c.perception[i];
+        int carrier = -1;
+        double best = 1.5;
+        for (int j = 0; j < c.cached; j++) {
+            if (c.side[j] == c.side[i] || !c.onField(j)) {
+                continue;
+            }
+            double d = AiGeometry.dist(pc.x(j), pc.y(j), pc.ballX, pc.ballY);
+            if (d < best) {
+                best = d;
+                carrier = j;
+            }
+        }
+        return carrier;
+    }
+
+    /** {@code i} stands behind {@code carrier} as he believes him (his run, or toward the ball when he stands). */
+    private boolean behind(int i, int carrier) {
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        double d = AiGeometry.dist(b.x, b.y, pc.x(carrier), pc.y(carrier));
+        double fx = pc.vx(carrier);
+        double fy = pc.vy(carrier);
+        double fv = Math.sqrt(fx * fx + fy * fy);
+        if (fv < 1) {
+            fx = pc.ballX - pc.x(carrier);
+            fy = pc.ballY - pc.y(carrier);
+            fv = Math.sqrt(fx * fx + fy * fy);
+        }
+        return fv > 1e-6 && d > 1e-6
+                && ((b.x - pc.x(carrier)) * fx + (b.y - pc.y(carrier)) * fy) / (fv * d) < p.chargeBehindCos;
     }
 
     /** Shoulder-charge the opponent on the ball when close (fair in 1888-89 from the front or side). */
@@ -204,12 +310,17 @@ final class OnBallRole {
             double open = AiGeometry.clamp01(r.nearestGathered(mx, my) / 8);
             double tech = 0.6 + 0.4 * sk.technique;
             double len = dp <= shortM ? 1 : shortM / dp;
-            double lane = AiGeometry.clamp01(r.laneGathered(bx, by, mx, my) / 3);
+            // B-03: a ground pass leads him by its own rolling time at its weight (not a fixed 0.6 s), then races
+            double tg = groundTime(dp);
+            double gmx = c.clampX(pc.x(j) + pc.vx(j) * tg);
+            double gmy = c.clampY(pc.y(j) + pc.vy(j) * tg);
+            double lane = passRace(bx, by, gmx, gmy, AiGeometry.dist(bx, by, gmx, gmy));
+            double gPower = passPower;
             boolean believedOnside = s * pc.x(j) <= c.onside + p.passOffsideToleranceM;
             double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
             double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
-            consider(u + wGround + stickJ, ActionIntent.PASS, j, mx, my, 0, 0.5);
+            consider(u + wGround + stickJ, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
             if (dp > 15) {
                 double ul = p.wLoft * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
                         * (believedOnside ? 1 : p.offsidePassFactor);
@@ -222,11 +333,12 @@ final class OnBallRole {
                 double dl = AiGeometry.dist(bx, by, lx, ly);
                 if (dl >= 8 && dl <= 45 && Math.abs(lx) < hl - 3 && Math.abs(ly) < hw - 1) {
                     double gainT = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - AiGeometry.dist(lx, ly, gx, 0) : s * (lx - bx);
+                    double laneT = passRace(bx, by, lx, ly, dl);
                     double ut = p.wThrough * t.uPass * style * AiGeometry.clamp(0.5 + gainT / 30, 0.1, 1.5)
                             * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8)
-                            * AiGeometry.clamp01(r.laneGathered(bx, by, lx, ly) / 3) * tech
+                            * laneT * tech
                             * (dl <= shortM ? 1 : shortM / dl);
-                    consider(ut + wGround + stickJ, ActionIntent.PASS, j, lx, ly, 0, 0.5);
+                    consider(ut + wGround + stickJ, ActionIntent.PASS, j, lx, ly, 0, passPower);
                 }
             }
         }
@@ -251,48 +363,68 @@ final class OnBallRole {
                     ActionIntent.CLEAR, -1, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
         }
 
-        // dribble
+        // dribble (B-05 close control): touch size from the pressure and his dribbling, direction scored over a half
+        // circle toward goal (and back), or a shield with a man on top of him
         double wDribble = rnd.nextDouble() * p.whim;
-        double dx = s;
-        double dy = 0;
+        double gdx = s;
+        double gdy = 0;
         if (fwd > hl - 30) {
             double ux = gx - bx;
             double uy = -by;
             double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-            dx = ux / n;
-            dy = uy / n;
+            gdx = ux / n;
+            gdy = uy / n;
         }
-        double space = 12;
-        double avoidY = 0;
-        for (int j = 0; j < c.cached; j++) {
-            if (c.side[j] == c.side[i] || !c.onField(j)) {
-                continue;
+        double close = AiGeometry.clamp01(1 - nearest / p.closeControlM);
+        double tight = AiGeometry.lerp(p.touchPowerTightWorst, p.touchPowerTightBest, sk.dribbling);
+        double ddx = gdx;
+        double ddy = gdy;
+        double bestV = -1;
+        double bestSpace = 0;
+        for (int k = 0; k < DRIBBLE_DIRS; k++) {
+            double cx = gdx * DIR_COS[k] - gdy * DIR_SIN[k];
+            double cy = gdx * DIR_SIN[k] + gdy * DIR_COS[k];
+            double px = b.x + cx * p.dribbleLookM;
+            double py = b.y + cy * p.dribbleLookM;
+            if (Math.abs(px) > hl - 1 || Math.abs(py) > hw - 1) {
+                continue; // over a line
             }
-            double ox = pc.x(j) - b.x;
-            double oy = pc.y(j) - b.y;
-            double ahead = ox * dx + oy * dy;
-            if (ahead <= 0) {
-                continue;
-            }
-            double od = Math.sqrt(ox * ox + oy * oy);
-            if (ahead > 0.3 * od && od < space) {
-                space = od;
-                double across = -ox * dy + oy * dx;
-                avoidY = across >= 0 ? -1 : 1;
+            double space = AiGeometry.clamp01(r.nearestGathered(px, py) / p.dribbleSpaceM);
+            double v = space * (0.35 + 0.65 * (0.5 + 0.5 * (cx * gdx + cy * gdy)));
+            if (v > bestV) {
+                bestV = v;
+                bestSpace = space;
+                ddx = cx;
+                ddy = cy;
             }
         }
-        double space01 = space / 12;
-        double ddx = dx - dy * avoidY * (1 - space01) * 0.8;
-        double ddy = dy + dx * avoidY * (1 - space01) * 0.8;
-        double dn = Math.sqrt(ddx * ddx + ddy * ddy);
-        ddx /= dn;
-        ddy /= dn;
+        if (bestV < 0) {
+            bestV = 0;
+        }
+        double dPower = AiGeometry.lerp(p.touchPowerOpen * (0.6 + 0.4 * bestSpace), tight, close);
+        double goX = bx + ddx * 0.6;
+        double goY = by + ddy * 0.6;
+        // shield: roll it away from the nearest man and keep the body between him and the ball
+        double shieldV = p.shieldValue * close * (0.5 + 0.5 * sk.dribbling);
+        if (shieldV > bestV && r.gatheredCount() > 0) {
+            int nk = nearestGatheredIndex(b.x, b.y);
+            double ax = bx - r.gatheredX(nk);
+            double ay = by - r.gatheredY(nk);
+            double an = Math.sqrt(ax * ax + ay * ay);
+            if (an > 1e-6) {
+                ddx = ax / an;
+                ddy = ay / an;
+                bestV = shieldV;
+                dPower = 0;
+                goX = bx - ddx * 0.45;
+                goY = by - ddy * 0.45;
+            }
+        }
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
-        double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * space01)
+        double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * bestV)
                 * (1 - p.dribblePressurePenalty * pressure);
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
-        double dPower = 0.2 + 0.5 * space01;
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;
         consider(u + wDribble + dStick, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
 
@@ -312,7 +444,7 @@ final class OnBallRole {
 
         ac.set(bestIntent, bestX, bestY, bestZ, bestPower, c.armTicks);
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
-            c.go(i, bx + ddx * 0.6, by + ddy * 0.6, c.sprint(i));
+            c.go(i, goX, goY, c.sprint(i));
         } else {
             c.go(i, bx, by, Math.max(c.cruise(i), 0.75 * c.athlete[i].topSpeed));
         }
@@ -380,6 +512,53 @@ final class OnBallRole {
             }
         }
         return AiGeometry.clamp01(best);
+    }
+
+    /**
+     * B-03: the safety 0..1 of a ground pass from (x0, y0) to (x1, y1), {@code d} metres, as a race
+     * ({@link AiReading#raceGathered}); its weight (power) goes to {@link #passPower}: firmer the longer it is, and
+     * firm when that makes a tight lane safer.
+     */
+    private double passRace(double x0, double y0, double x1, double y1, double d) {
+        double arrive = Math.min(p.passArrivalMaxMps,
+                ap.passArrivalMps + p.passArrivalPerM * Math.max(0, d - p.passArrivalFromM));
+        double margin = r.raceGathered(x0, y0, x1, y1, arrive);
+        if (margin < p.passFirmBelowS && arrive < ap.passArrivalFirmMps) {
+            double firm = r.raceGathered(x0, y0, x1, y1, ap.passArrivalFirmMps);
+            if (firm > margin) {
+                margin = firm;
+                arrive = ap.passArrivalFirmMps;
+            }
+        }
+        passPower = ap.groundPower(arrive);
+        return AiGeometry.clamp01(0.5 + margin / p.passRaceSpanS);
+    }
+
+    /**
+     * B-03: the believed rolling time of a ground pass over {@code d} metres at the weight {@link #passRace} starts
+     * from (rolling at {@link AiParams#rollDecelBelief}), s, at most 2.5.
+     */
+    private double groundTime(double d) {
+        double arrive = Math.min(p.passArrivalMaxMps,
+                ap.passArrivalMps + p.passArrivalPerM * Math.max(0, d - p.passArrivalFromM));
+        double a = p.rollDecelBelief;
+        return Math.min(2.5, (Math.sqrt(arrive * arrive + 2 * a * d) - arrive) / a);
+    }
+
+    /** B-05: the gathered opponent nearest (x, y). */
+    private int nearestGatheredIndex(double x, double y) {
+        int best = 0;
+        double bd = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < r.gatheredCount(); k++) {
+            double dx = x - r.gatheredX(k);
+            double dy = y - r.gatheredY(k);
+            double d2 = dx * dx + dy * dy;
+            if (d2 < bd) {
+                bd = d2;
+                best = k;
+            }
+        }
+        return best;
     }
 
     /** S1-06: the stick bonus when this option (not a dribble) is his current choice, else 0. */

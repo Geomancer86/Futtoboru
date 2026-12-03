@@ -31,6 +31,8 @@ public final class ContactRecord {
     public int aFall, bFall;
     /** {@link InjuryComponent} severity from this contact (0 = none). */
     public int aInjury, bInjury;
+    /** B-16: this side was tripped: the other met him in a tackle's lunge without winning the ball (B-04). */
+    public boolean aTripped, bTripped;
 
     /** A charge that the laws of the day would call a foul: from behind, or on a protected keeper. */
     public boolean foulSuspected() {
@@ -44,5 +46,6 @@ public final class ContactRecord {
         impulseNs = nx = ny = x = y = closingSpeed = 0;
         aCharged = bCharged = aHitFromBehind = bHitFromBehind = aKeeper = bKeeper = keeperProtected = false;
         aFall = bFall = aInjury = bInjury = 0;
+        aTripped = bTripped = false;
     }
 }

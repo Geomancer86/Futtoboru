@@ -492,7 +492,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new AthleteInputs(a.position(), toward(a.speed(), k), toward(a.acceleration(), k),
                 toward(a.dexterity(), k), toward(a.stamina(), k), toward(a.endurance(), k), toward(a.strength(), k),
                 a.age(), a.condition(), a.shinPads(), a.kicking(), a.technique(), a.heading(), a.handling(),
-                a.dribbling());
+                a.dribbling(), a.tackling(), a.concentration());
     }
 
     /** Every rating moved by {@code shift} (clamped to 3..23); age and condition kept. */
@@ -503,7 +503,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new AthleteInputs(a.position(), sh(a.speed(), shift), sh(a.acceleration(), shift),
                 sh(a.dexterity(), shift), sh(a.stamina(), shift), sh(a.endurance(), shift), sh(a.strength(), shift),
                 a.age(), a.condition(), a.shinPads(), sh(a.kicking(), shift), sh(a.technique(), shift),
-                sh(a.heading(), shift), sh(a.handling(), shift), sh(a.dribbling(), shift));
+                sh(a.heading(), shift), sh(a.handling(), shift), sh(a.dribbling(), shift), sh(a.tackling(), shift),
+                sh(a.concentration(), shift));
     }
 
     private static double sh(double r, double shift) {
@@ -516,7 +517,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     static AthleteInputs standIn(Position pos) {
         double r = STAND_IN_RATING;
-        return new AthleteInputs(pos, r, r, r, r, r, r, 25, 1.0, null, r, r, r, r, r);
+        return new AthleteInputs(pos, r, r, r, r, r, r, 25, 1.0, null, r, r, r, r, r, r, r);
     }
 
     /** The player's ratings for the body and ball simulation, playing at {@code slot}'s position. */
@@ -531,7 +532,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         double handling = (v(p.getShotStopping()) + v(p.getHandToHand())) / 2;
         return new AthleteInputs(slot, v(p.getSpeed()), v(p.getAcceleration()), v(p.getDexterity()),
                 v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, 1.0, null, v(p.getKicking()),
-                v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()));
+                v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()), v(p.getTackling()),
+                v(p.getConcentration()));
     }
 
     /** A rating on the 3..23 scale; average when the player has none. */

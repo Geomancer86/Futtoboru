@@ -87,6 +87,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private double bodyShare = 1;
     private final RandomSource noise;
     private final RandomSource lace;
+    /** B-16: the instinctive handball draws. */
+    private final RandomSource hands;
+    /** B-04: ticks a missed tackle leaves the tackler wrong-footed. */
+    private final int tackleMissTicks;
+    private long tackles;
+    private long tackleMisses;
+    private long handballs;
     private MatchEnds ends = new MatchEnds(Team.HOME);
     private boolean homeGround;
     private CrowdSystem crowd;
@@ -129,6 +136,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         this.reachSamples = pp.reachSamples();
         this.noise = world.random().fork("action:noise");
         this.lace = world.random().fork("action:lace");
+        this.hands = world.random().fork("action:hands");
+        this.tackleMissTicks = pp.ticks(a.tackleMissTicks);
         for (int i = 0; i < records.length; i++) {
             records[i] = new ActionRecord();
         }
@@ -270,6 +279,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             int i = cand[k];
             executed[i] = true;
             if (played) {
+                missed(i);
                 finish(command[i], ActionCommand.RESULT_CONTESTED, tick);
                 continue;
             }
@@ -278,8 +288,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             played = true;
         }
 
-        // 3b. nobody played it: a body of the other side in its path stops or deflects it
-        if (!played && !poss.held) {
+        // 3b. nobody played it: an outfielder it comes at may handle it (B-16), else a body of the other side in its
+        // path stops or deflects it
+        if (!played && !poss.held && !handball(ball, poss, tick)) {
             block(ball, poss, tick);
         }
 
@@ -301,9 +312,69 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         for (int i = 0; i < n; i++) {
             ActionCommand cmd = command[i];
             if (!executed[i] && cmd.armed() && --cmd.armTicksLeft <= 0) {
+                missed(i);
                 finish(cmd, ActionCommand.RESULT_EXPIRED, tick);
             }
         }
+    }
+
+    /**
+     * B-04: a tackle that did not win the ball (beaten to it, or the lunge spent) leaves him wrong-footed: the lunge
+     * is over and he stumbles. Only a lunge still going for the ball can meet the man (a trip, B-16).
+     */
+    private void missed(int i) {
+        if (command[i].intent == ActionIntent.TACKLE) {
+            tackleMisses++;
+            body[i].lungeTicks = 0;
+            body[i].stumbleTicks = Math.max(body[i].stumbleTicks, tackleMissTicks);
+        }
+    }
+
+    /**
+     * B-16: an outfielder on his feet going for the ball (a touch or a header armed) that it comes at between foot and
+     * head height, within his hand reach, where neither his foot nor his head can play it, has once per armed action
+     * a chance to handle it by instinct ({@link ActionParams#handballChanceMax} to {@code Min} by concentration; one
+     * draw on the {@code action:hands} fork per check, in player order). Handled, the ball drops at his feet and the
+     * laws hear the appeal. True if someone handled it.
+     */
+    private boolean handball(BallComponent ball, PossessionComponent poss, long tick) {
+        if (ball.z <= a.footMaxZ || ball.z >= a.headMinZ || ball.state != BallComponent.AIR) {
+            return false;
+        }
+        for (int i = 0; i < cached; i++) {
+            ActionCommand cmd = command[i];
+            if (executed[i] || cmd.handChecked
+                    || cmd.intent != ActionIntent.DRIBBLE_TOUCH && cmd.intent != ActionIntent.HEADER) {
+                continue;
+            }
+            BodyComponent b = body[i];
+            if (athlete[i].isKeeper() || b.isDown() || b.isDiving() || injury[i] != null && injury[i].isOff()) {
+                continue;
+            }
+            double dx = ball.x - b.x;
+            double dy = ball.y - b.y;
+            double reach = b.radius + a.handReachM;
+            if (dx * dx + dy * dy > reach * reach || dx * (ball.vx - b.vx) + dy * (ball.vy - b.vy) >= 0) {
+                continue; // out of his hands' reach, or going away from him
+            }
+            cmd.handChecked = true;
+            double chance = lerp(a.handballChanceMax, a.handballChanceMin, skill[i].concentration);
+            if (hands.nextDouble() >= chance) {
+                continue;
+            }
+            handballs++;
+            executed[i] = true;
+            beginRecord(i, cmd.intent, ball, tick);
+            ball.vx = b.vx;
+            ball.vy = b.vy;
+            ball.vz = 0;
+            ball.spin = 0;
+            endRecord(ActionRecord.HANDLED, ball, 0, 0, true, 0);
+            poss.touch(index[i], b.team.ordinal(), ActionIntent.NONE, tick);
+            finish(cmd, ActionCommand.RESULT_DONE, tick);
+            return true;
+        }
+        return false;
     }
 
     /**
@@ -325,6 +396,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             }
             if (d == NOT_IN_REACH) {
                 continue;
+            }
+            if (cmd.intent == ActionIntent.TACKLE) {
+                d -= lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling); // B-04: the lunging foot
             }
             int at = c++;
             while (at > 0 && candDist[at - 1] > d) {
@@ -442,6 +516,12 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
                 double top = a.headMaxZ + lerp(a.jumpMinM, a.jumpMaxM, skill[i].heading) * f;
                 return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
+            case TACKLE: // B-04: only while lunging, with the longer foot
+                if (poss.held || b.lungeTicks <= 0) {
+                    return NOT_IN_REACH;
+                }
+                double lunge = a.footReachM + lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling);
+                return d <= b.radius + lunge * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
             default: // feet: kicks and touches
                 if (mine) {
                     return 0;
@@ -503,7 +583,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double footMax = lerp(a.footSpeedMin, a.footSpeedMax, s.kicking);
             if (intent == ActionIntent.PASS && cmd.targetZ <= 0 && ball.z <= 0) {
                 double plannedRoll = pp.dry.rollDrag + a.groundReading * (surface.rollDrag - pp.dry.rollDrag);
-                solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.passArrivalMps, plannedRoll);
+                solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.groundArrival(cmd.power), plannedRoll); // B-03: the weight
             } else {
                 double t0;
                 double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
@@ -538,6 +618,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 touch(i, ball, cmd, sat, incoming);
                 endRecord(ActionRecord.TOUCHED, ball, 0, lastImpulse, false, 0);
             }
+        } else if (intent == ActionIntent.TACKLE) {
+            tackle(i, ball, cmd, sat);
+            endRecord(ActionRecord.TACKLED, ball, 0, lastImpulse, false, 0);
         } else if (intent == ActionIntent.HEADER) {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
             double drive = lerp(a.headDriveMin, a.headDriveMax, s.heading);
@@ -831,6 +914,43 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         solver.vz = ball.vz + (0 - ball.vz) * share;
         double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
         redirect(ball, control, factor, 0);
+    }
+
+    /**
+     * B-04: the lunging foot pokes the ball toward the target at the tackler's poke speed (worst to best tackling);
+     * the whole incoming pace is taken off it (a tackle meets the ball, it does not cushion it); input noise as a
+     * touch. His lunge is over: he won the ball, so it cannot become a trip.
+     */
+    private void tackle(int i, BallComponent ball, ActionCommand cmd, double sat) {
+        BodyComponent b = body[i];
+        SkillComponent s = skill[i];
+        double tx = cmd.targetX - ball.x;
+        double ty = cmd.targetY - ball.y;
+        double d = Math.sqrt(tx * tx + ty * ty);
+        double ux = d > 1e-9 ? tx / d : b.fx;
+        double uy = d > 1e-9 ? ty / d : b.fy;
+        double speed = lerp(a.tacklePokeMin, a.tacklePokeMax, s.tackling);
+        solver.vx = ux * speed;
+        solver.vy = uy * speed;
+        solver.vz = 0;
+        double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
+        redirect(ball, s.tackling, factor, 0);
+        b.lungeTicks = 0;
+        tackles++;
+    }
+
+    /** B-04: tackles that won the ball, and tackles missed (expired or beaten to the ball), so far this match. */
+    public long tackles() {
+        return tackles;
+    }
+
+    public long tackleMisses() {
+        return tackleMisses;
+    }
+
+    /** B-16: balls an outfielder handled by instinct so far this match. */
+    public long handballs() {
+        return handballs;
     }
 
     /** Scales the solved velocity down to {@code maxOut}. */

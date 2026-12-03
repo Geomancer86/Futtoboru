@@ -229,8 +229,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return;
         }
         PerceptionComponent pc = c.perception[i];
-        if (pc.seenTick < 0) {
-            return;
+        if (pc.seenTick < 0 || b.lungeTicks > 0) {
+            return; // B-04: committed to a tackle's lunge
         }
         mv.charge = false;
         c.onside = reading.onsideLine(i);

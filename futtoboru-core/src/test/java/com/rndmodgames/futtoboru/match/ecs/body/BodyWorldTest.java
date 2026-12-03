@@ -153,7 +153,7 @@ class BodyWorldTest {
      * Two minutes of the scripted scrimmage in rain. Same rule as BallPhysicsTest.GOLDEN: identical on every machine;
      * update only in a PR that changes body physics on purpose (and bump EcsMatchEngine.ENGINE_VERSION).
      */
-    static final long GOLDEN_SCRIMMAGE = 0x1f7f4bab4363e293L; // ENG-SHOT (ecs-0.25): A-11 contact relaxation passes, dive state hashed
+    static final long GOLDEN_SCRIMMAGE = 0x651f9291fd4aca13L; // ENG-MEN1 (ecs-0.27): pass race, close control, tackle, trips/pushes/handball
 
     @Test
     void scrimmageIsDeterministicAndPinnedByAGoldenHash() {

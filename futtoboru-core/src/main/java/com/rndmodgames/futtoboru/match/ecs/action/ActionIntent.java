@@ -20,7 +20,12 @@ public enum ActionIntent {
     /** Keeper: punch toward the target (own half in 1888-89). */
     KEEPER_PUNCH,
     /** Two-handed throw from above the head toward the target (throw-in; a holding keeper's throw). */
-    THROW_IN;
+    THROW_IN,
+    /**
+     * B-04: a lunging foot tackle: the ball poked toward the target with a longer reach while the lunge lasts; a miss
+     * leaves the tackler wrong-footed, a lunge that meets the man instead of the ball is a trip (B-16).
+     */
+    TACKLE;
 
     /** Kicks with the foot (the keeper may punt them from his hands). */
     public boolean isKick() {

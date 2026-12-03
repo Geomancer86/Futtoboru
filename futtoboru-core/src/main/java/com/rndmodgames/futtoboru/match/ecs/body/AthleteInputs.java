@@ -21,10 +21,12 @@ import com.rndmodgames.futtoboru.data.Position;
  * @param heading      header accuracy, drive and jump (E-14)
  * @param handling     keeper catching and punching (E-14)
  * @param dribbling    close control: dribble touches and first touch (E-01 people data, D19-7)
+ * @param tackling     B-04: reach and poke of a lunging tackle
+ * @param concentration B-16: how rarely he handles a ball that comes at him by instinct
  */
 public record AthleteInputs(Position position, double speed, double acceleration, double dexterity, double stamina,
         double endurance, double strength, double age, double condition, Boolean shinPads, double kicking,
-        double technique, double heading, double handling, double dribbling) {
+        double technique, double heading, double handling, double dribbling, double tackling, double concentration) {
 
     /** Middle of the 3..23 scale. */
     public static final double AVERAGE = 13;
@@ -36,6 +38,14 @@ public record AthleteInputs(Position position, double speed, double acceleration
         if (!(condition >= 0 && condition <= 1) || !(age > 0)) {
             throw new IllegalArgumentException("condition " + condition + ", age " + age);
         }
+    }
+
+    /** The ball skills of E-14 with tackling and concentration (B-04, B-16) {@link #AVERAGE}. */
+    public AthleteInputs(Position position, double speed, double acceleration, double dexterity, double stamina,
+            double endurance, double strength, double age, double condition, Boolean shinPads, double kicking,
+            double technique, double heading, double handling, double dribbling) {
+        this(position, speed, acceleration, dexterity, stamina, endurance, strength, age, condition, shinPads,
+                kicking, technique, heading, handling, dribbling, AVERAGE, AVERAGE);
     }
 
     /** Body ratings only; the ball skills (E-14) are {@link #AVERAGE}. */
@@ -52,18 +62,24 @@ public record AthleteInputs(Position position, double speed, double acceleration
 
     public AthleteInputs withSpeed(double rating) {
         return new AthleteInputs(position, rating, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration);
     }
 
     public AthleteInputs withShinPads(Boolean pads) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, pads, kicking, technique, heading, handling, dribbling);
+                condition, pads, kicking, technique, heading, handling, dribbling, tackling, concentration);
     }
 
     /** The same player with these ball skills (E-14), all on the 3..23 scale. */
     public AthleteInputs withSkills(double kicking, double technique, double heading, double handling,
             double dribbling) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
-                condition, shinPads, kicking, technique, heading, handling, dribbling);
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration);
+    }
+
+    /** B-04 / B-16: the same player with this tackling and concentration (3..23). */
+    public AthleteInputs withDefending(double tackling, double concentration) {
+        return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age,
+                condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration);
     }
 }

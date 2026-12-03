@@ -139,6 +139,14 @@ public final class BodyParams {
     public double diveSpeedMin = 3.5, diveSpeedMax = 5.5;
     public double diveFlightS = 0.5, diveRecoverS = 0.9;
     public double diveLandKeep = 0.3;
+    /**
+     * B-04 the tackle's lunge (FUT-03 "between men", D, placeholder D30): launch speed along it, worst / best agility
+     * ({@code dexterity}), m/s, times the surface's speed factor (never slower than he already runs that way). B-16: a
+     * lunge that meets an opponent instead of the ball takes his legs: down when the lunger closes at this speed or
+     * more, else a stumble.
+     */
+    public double lungeSpeedMin = 4.0, lungeSpeedMax = 6.0;
+    public double tripDownSpeedMps = 1.5;
     /** A-11 counters: bodies closer than this beyond touching count as one pile ({@code ContactSystem#largestPile}), m (D). */
     public double pileGapM = 0.05;
     /** Extra impulse of a deliberate shoulder charge, N·s, scaled by 0.5 + strength (D). */
@@ -216,6 +224,7 @@ public final class BodyParams {
         req(bodyRestitution >= 0 && bodyRestitution <= 1, "restitution");
         req(diveSpeedMax >= diveSpeedMin && diveSpeedMin > 0 && diveFlightS > 0 && diveRecoverS >= 0
                 && diveLandKeep >= 0 && diveLandKeep <= 1, "dive");
+        req(lungeSpeedMax >= lungeSpeedMin && lungeSpeedMin > 0 && tripDownSpeedMps >= 0, "lunge");
         req(contactIterations >= 0 && contactIterations <= 8 && pileGapM >= 0, "contact iterations");
         req(knockDownDeltaV > stumbleDeltaV && stumbleDeltaV > 0 && balanceSpread >= 0 && balanceSpread < 2, "falls");
         req(injuryThresholdNs > 0 && injuryRiskAtDouble >= 0 && injuryRiskMax <= 1, "injury risk");
