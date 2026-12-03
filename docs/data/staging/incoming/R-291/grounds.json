@@ -1,0 +1,62 @@
+[
+  {
+    "id": "estadio-victor-manuel-reyna-tuxtla-gutierrez",
+    "name": "Víctor Manuel Reyna",
+    "description": "Ground of Jaguares de Chiapas in Tuxtla Gutiérrez, capacity 30,000 as printed; opened in 1982.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+    ],
+    "notes": "R-291: the text says it was built with a capacity of 6,000 and the last renovation in 2014 raised it to 30,000; coordinates not read.",
+    "capacity": 30000
+  },
+  {
+    "id": "estadio-caliente-tijuana",
+    "name": "Estadio Caliente",
+    "description": "Ground of Club Tijuana in Tijuana, opened 11 November 2007; capacity 27,753 in the infobox.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+    ],
+    "notes": "R-291: the history section gives 22,333 after an expansion, a conflict the page does not explain; coordinates not read.",
+    "capacity": 27753
+  },
+  {
+    "id": "estadio-jose-antonio-anzoategui-puerto-la-cruz",
+    "name": "José Antonio Anzoátegui",
+    "description": "Ground of Deportivo Anzoátegui in Puerto La Cruz, capacity 40,000 as printed, opened 4 July 2007.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Anzo%C3%A1tegui_Sport_Club"
+    ],
+    "notes": "R-291: also called Estadio General José Antonio Anzoátegui and, in the text, Estadio Olímpico Luis Ramos; coordinates not read.",
+    "capacity": 40000
+  },
+  {
+    "id": "estadio-farid-richa-barquisimeto",
+    "name": "Farid Richa",
+    "description": "Ground of Deportivo Lara in Barquisimeto, capacity 14,000 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+    ],
+    "notes": "R-291: used by Deportivo Lara for the Apertura 2009 and Clausura 2010 and again from September 2018; opening date not printed; coordinates not read.",
+    "capacity": 14000
+  },
+  {
+    "id": "estadio-metropolitano-de-lara-cabudare",
+    "name": "Metropolitano de Lara",
+    "description": "Ground of Deportivo Lara in Cabudare; the infobox gives capacity 40,312 and opening 2009.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+    ],
+    "notes": "R-291: the text says it was built in 2006 for the Copa América 2007 and holds about 48,000 (maximum 49,000): conflict kept as printed; coordinates not read.",
+    "capacity": 40312
+  },
+  {
+    "id": "estadio-alfonso-lastras-ramirez-san-luis-potosi",
+    "name": "Alfonso Lastras Ramírez",
+    "description": "Ground in San Luis Potosí used by San Luis Fútbol Club, opened 25 May 1999, capacity 25,511 in the infobox of the club page.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+    ],
+    "notes": "R-291: the Atlético de San Luis page gives 25,000 and also calls it Estadio Libertad Financiera without explaining the difference; coordinates not read.",
+    "capacity": 25511
+  }
+]

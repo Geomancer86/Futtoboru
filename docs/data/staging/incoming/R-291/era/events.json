@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "press-20110619-velez-sarsfield-champions-torneo-clausura-2011-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-19",
+    "effective": "2011-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110619-velez-sarsfield-champions-torneo-clausura-2011-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2011_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Clausura 2011: champion Vélez Sarsfield, runner-up Lanús; the last match listed is Vélez Sarsfield 2-1 Racing Club at the José Amalfitani on 19 June 2011 (matchday 19). Top scorers (tied, 11 goals): Javier Cámpora (Huracán) and Teófilo Gutiérrez (Racing Club). Quilmes is marked \"Descendió\" in the matchday 19 results; the page does not mention promotion. Single round-robin of 20 clubs, 19 matchdays. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 12-3-4 36:17 39; 2. Lanús 19 10-5-4 29:16 35; 3. Godoy Cruz 19 10-4-5 33:28 34; 4. Olimpo 19 8-6-5 28:23 30; 5. Argentinos Juniors 19 7-9-3 16:11 30; 6. Independiente 19 7-8-4 30:20 29; 7. Boca Juniors 19 7-7-5 24:22 28; 8. Banfield 19 7-6-6 24:24 27; 9. River Plate 19 6-8-5 15:15 26; 10. Arsenal 19 6-7-6 25:22 25; 11. Tigre 19 6-7-6 25:26 25; 12. All Boys 19 7-4-8 14:19 25; 13. Estudiantes (LP) 19 6-6-7 18:19 24; 14. San Lorenzo 19 5-8-6 19:17 23; 15. Racing Club 19 7-2-10 25:26 23; 16. Colón 19 6-3-10 20:27 21; 17. Quilmes 19 5-5-9 24:27 20; 18. Gimnasia y Esgrima (LP) 19 3-9-7 19:25 18; 19. Newell's Old Boys 19 4-4-11 16:32 16; 20. Huracán 19 3-5-11 18:42 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 458]"
+  },
+  {
+    "id": "press-20111212-boca-juniors-champions-torneo-apertura-2011-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-12",
+    "effective": "2011-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111212-boca-juniors-champions-torneo-apertura-2011-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2011_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Apertura 2011: champion Boca Juniors (30th title, 24th of the professional era), unbeaten; runner-up Racing Club. The page says Boca clinched two matchdays early (\"con dos fechas de anticipación\") and that the tournament closed on 12 December 2011 (used as the date). Top scorer Rubén Ramírez (Godoy Cruz Antonio Tomba), 12 goals. The page does not mention relegation; the bottom finishers were San Lorenzo, Newell's Old Boys, Olimpo and Banfield. Boca qualified for the Copa Libertadores 2012 second phase. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 12-7-0 25:6 43; 2. Racing Club 19 7-10-2 16:8 31; 3. Vélez Sarsfield 19 9-4-6 22:17 31; 4. Belgrano 19 8-7-4 21:16 31; 5. Colón 19 8-7-4 19:15 31; 6. Lanús 19 7-8-4 20:14 29; 7. Tigre 19 7-6-6 22:19 27; 8. Independiente 19 7-6-6 18:17 27; 9. San Martín (SJ) 19 6-8-5 17:14 26; 10. Atlético de Rafaela 19 8-2-9 22:26 26; 11. Unión 19 6-7-6 14:18 25; 12. Godoy Cruz 19 6-6-7 28:24 24; 13. Arsenal 19 6-6-7 21:20 24; 14. Estudiantes (LP) 19 6-5-8 24:24 23; 15. Argentinos Juniors 19 5-7-7 18:24 22; 16. All Boys 19 4-9-6 15:23 21; 17. San Lorenzo 19 5-4-10 13:19 19; 18. Newell's Old Boys 19 1-13-5 13:18 16; 19. Olimpo 19 2-10-7 15:25 16; 20. Banfield 19 3-2-14 13:29 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 376]"
+  },
+  {
+    "id": "press-20120624-arsenal-champions-torneo-clausura-2012-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-24",
+    "effective": "2012-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120624-arsenal-champions-torneo-clausura-2012-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2012_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Clausura 2012: champion Arsenal de Sarandí (first title, coach Gustavo Alfaro), runner-up Tigre; qualified for the Supercopa Argentina 2012 and the Copa Libertadores 2013. The tournament closed on 24 June 2012 (Banfield v Colón, suspended at 83' with the score 0-3 and ended by the AFA on 26 June). Top scorer Carlos Luna (Tigre), 12 goals. Olimpo (19th) and Banfield (20th) are marked \"Descendió\". San Martín (SJ) v Vélez Sarsfield was suspended at 85' (1-3) and the Tribunal de Disciplina awarded Vélez a 3-0 win on 11 May. No deductions listed. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Arsenal 19 11-5-3 30:15 38; 2. Tigre 19 10-6-3 29:15 36; 3. Vélez Sarsfield 19 9-6-4 26:14 33; 4. Boca Juniors 19 9-6-4 30:20 33; 5. All Boys 19 9-6-4 21:13 33; 6. Newell's Old Boys 19 9-5-5 26:19 32; 7. Colón 19 7-8-4 24:18 29; 8. Argentinos Juniors 19 7-6-6 17:15 27; 9. Estudiantes (LP) 19 7-6-6 23:24 27; 10. Lanús 19 7-5-7 19:18 26; 11. Unión 19 5-10-4 21:20 25; 12. San Lorenzo 19 6-7-6 22:23 25; 13. Atlético de Rafaela 19 6-6-7 26:24 24; 14. Belgrano 19 6-6-7 17:20 24; 15. San Martín (SJ) 19 6-4-9 20:29 22; 16. Independiente 19 5-5-9 22:28 20; 17. Racing Club 19 5-4-10 19:27 19; 18. Godoy Cruz 19 2-8-9 11:25 14; 19. Olimpo 19 3-4-12 20:34 13; 20. Banfield 19 2-5-12 15:37 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 438]"
+  },
+  {
+    "id": "press-20121209-velez-sarsfield-champions-torneo-inicial-2012",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-09",
+    "effective": "2012-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121209-velez-sarsfield-champions-torneo-inicial-2012",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Inicial_2012"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Inicial 2012: champion Vélez Sarsfield (9th title, coach Ricardo Gareca), runner-up Newell's Old Boys; confirmed one matchday early after a 2-0 win over Unión on 2 December 2012 (matchday 18); the closing date is printed as 9 December 2012 (used as the date). Qualified for the Copa Libertadores 2013. Top scorers Facundo Ferreyra (Vélez Sarsfield) and Ignacio Scocco (Newell's Old Boys), 13 goals each. Quilmes v Tigre was postponed to 13 February 2013 because Tigre played the Copa Sudamericana 2012 final. The page does not discuss relegation; Unión finished last (7 points). No deductions in the table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 13-2-4 31:12 41; 2. Newell's Old Boys 19 9-9-1 23:11 36; 3. Belgrano 19 10-6-3 22:13 36; 4. Lanús 19 10-4-5 23:10 34; 5. Racing Club 19 9-6-4 26:12 33; 6. Boca Juniors 19 9-6-4 25:20 33; 7. Arsenal 19 9-4-6 19:22 31; 8. River Plate 19 7-8-4 28:16 29; 9. Estudiantes (LP) 19 8-4-7 19:16 28; 10. Colón 19 6-8-5 26:24 26; 11. San Lorenzo 19 6-8-5 20:20 26; 12. All Boys 19 5-6-8 19:27 21; 13. Atlético de Rafaela 19 5-5-9 20:28 20; 14. Godoy Cruz 19 5-5-9 13:24 20; 15. Quilmes 19 3-10-6 16:23 19; 16. Argentinos Juniors 19 4-7-8 19:29 19; 17. San Martín (SJ) 19 4-5-10 21:27 17; 18. Independiente 19 3-8-8 16:24 17; 19. Tigre 19 1-10-8 16:27 13; 20. Unión 19 0-7-12 16:33 7 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 418]"
+  },
+  {
+    "id": "press-20130623-newell-s-old-boys-champions-torneo-final-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-23",
+    "effective": "2013-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130623-newell-s-old-boys-champions-torneo-final-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Final_2013"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Final 2013: champion Newell's Old Boys (sixth title, clinched one matchday early), runner-up River Plate (35 points); the tournament ran from 8 February to 23 June 2013 (23 June used as the date; the day the title was decided is not printed). Newell's won the right to the championship final against the Torneo Inicial 2012 champion and a place in the Copa Libertadores 2014 (second phase). Top scorers Emmanuel Gigliotti (Colón) and Ignacio Scocco (Newell's Old Boys), 11 goals each. Independiente was relegated to the Primera B Nacional after 101 consecutive years in the top flight; the results section also marks San Martín (SJ) with the relegation icon. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Newell's Old Boys 19 12-2-5 40:21 38; 2. River Plate 19 10-5-4 28:22 35; 3. Lanús 19 8-9-2 26:14 33; 4. San Lorenzo 19 8-8-3 26:16 32; 5. Quilmes 19 8-7-4 28:22 31; 6. Racing Club 19 8-5-6 24:17 29; 7. Godoy Cruz 19 7-8-4 23:16 29; 8. Arsenal 19 8-5-6 25:22 29; 9. San Martín (SJ) 19 7-5-7 31:28 26; 10. Belgrano 19 4-11-4 14:13 23; 11. Atlético de Rafaela 19 5-8-6 21:23 23; 12. Independiente 19 5-7-7 16:17 22; 13. Tigre 19 6-3-10 22:30 21; 14. Vélez Sarsfield 19 4-8-7 18:20 20; 15. Estudiantes (LP) 19 4-8-7 15:19 20; 16. All Boys 19 5-5-9 15:24 20; 17. Colón 19 5-5-9 20:30 20; 18. Argentinos Juniors 19 4-6-9 13:21 18; 19. Boca Juniors 19 3-9-7 13:29 18; 20. Unión 19 3-8-8 17:32 17 [checked in code; flags (kept as printed): sum GF 435 differs from sum GA 436]"
+  },
+  {
+    "id": "press-20131215-san-lorenzo-champions-torneo-inicial-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-15",
+    "effective": "2013-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131215-san-lorenzo-champions-torneo-inicial-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Inicial_2013"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Inicial 2013: champion San Lorenzo (15th title, 12th of the professional era, coach Juan Antonio Pizzi), runner-up Lanús; the tournament closed on 15 December 2013 (the page does not say when the title was decided). Top scorer César Pereyra (Belgrano), 10 goals. The page does not mention relegation. Colón finished last with 6 points after a 6-point deduction imposed by FIFA; its match against Atlético de Rafaela was suspended after Colón did not show up and the tribunal later awarded Rafaela a 1-0 win (not reflected in the table as read). Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. San Lorenzo 19 9-6-4 29:17 33; 2. Lanús 19 8-7-4 32:18 31; 3. Vélez Sarsfield 19 8-7-4 24:16 31; 4. Newell's Old Boys 19 8-7-4 27:21 31; 5. Arsenal 19 7-9-3 22:19 30; 6. Belgrano 19 8-5-6 28:20 29; 7. Boca Juniors 19 8-5-6 25:24 29; 8. Atlético de Rafaela 19 8-5-6 25:25 29; 9. Estudiantes (LP) 19 6-9-4 16:14 27; 10. Rosario Central 19 7-5-7 22:24 26; 11. Gimnasia y Esgrima (LP) 19 6-8-5 21:24 26; 12. Tigre 19 7-4-8 20:21 25; 13. Argentinos Juniors 19 7-4-8 17:19 25; 14. Godoy Cruz 19 6-6-7 17:17 24; 15. Olimpo 19 6-5-8 19:25 23; 16. All Boys 19 5-7-7 19:19 22; 17. River Plate 19 5-6-8 12:14 21; 18. Quilmes 19 5-6-8 14:23 21; 19. Racing Club 19 4-4-11 12:24 16; 20. Colón 19 3-3-13 8:25 6 [checked in code; flags (kept as printed): Colón: 3W+D=12, printed points 6]"
+  },
+  {
+    "id": "press-20140519-river-plate-champions-torneo-final-2014",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-19",
+    "effective": "2014-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140519-river-plate-champions-torneo-final-2014",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Final_2014"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Final 2014: champion River Plate (36th title, coach Ramón Díaz, his seventh domestic title as a coach), runner-up Boca Juniors (32 points); the tournament closed on 19 May 2014 (the page does not say when River clinched the title). Qualified for the Copa Libertadores 2015 second stage. Top scorer Mauro Zárate (Vélez Sarsfield), 13 goals. All Boys and Argentinos Juniors are marked as relegated in the results section (matchdays 16 and 17); the page does not explain the mechanism. A Lanús v Tigre match was postponed at Lanús's request because of the Copa Libertadores 2014. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 11-4-4 28:15 37; 2. Boca Juniors 19 9-5-5 25:15 32; 3. Estudiantes (LP) 19 8-8-3 20:11 32; 4. Godoy Cruz 19 9-5-5 23:18 32; 5. Gimnasia y Esgrima (LP) 19 9-4-6 24:19 31; 6. Vélez Sarsfield 19 9-3-7 34:26 30; 7. Colón 19 8-6-5 14:13 30; 8. Rosario Central 19 7-7-5 21:21 28; 9. Lanús 19 8-4-7 21:23 28; 10. Olimpo 19 7-6-6 19:16 27; 11. San Lorenzo 19 7-6-6 19:20 27; 12. Newell's Old Boys 19 6-7-6 22:18 25; 13. Tigre 19 5-9-5 14:14 24; 14. Quilmes 19 7-3-9 16:22 24; 15. Belgrano 19 3-11-5 17:21 20; 16. Atlético de Rafaela 19 4-8-7 22:28 20; 17. Arsenal 19 5-3-11 19:28 18; 18. Racing Club 19 4-5-10 19:24 17; 19. Argentinos Juniors 19 3-6-10 9:21 15; 20. All Boys 19 3-6-10 14:27 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 400]"
+  },
+  {
+    "id": "press-20110515-santos-champions-campeonato-paulista-2011-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-15",
+    "effective": "2011-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110515-santos-champions-campeonato-paulista-2011-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2011_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2011 (Série A1): champion Santos (19th title), runner-up Corinthians; Campeão do Interior Oeste (beat Ponte Preta). Final: first leg 8 May 2011 at the Pacaembu Corinthians 0-0 Santos; second leg 15 May 2011 at the Vila Belmiro Santos 2-1 Corinthians (2-1 on aggregate). Top scorers Elano (Santos) and Liedson (Corinthians), 11 goals each. Relegated: São Bernardo, Grêmio Prudente, Noroeste, Santo André. No deductions listed. Footnotes: Americana is the former Guaratinguetá (move announced 15 October 2010); Palmeiras played at the Pacaembu while the Palestra Itália was under renovation. The page text was read to 100,000 of 150,639 characters. First phase, Serie A1 (printed columns PG, J, V, E, D, GP, GC, SG, CV, CA) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 19 13-2-4 39:19 41; 2. Palmeiras 19 12-5-2 28:8 41; 3. Corinthians 19 11-5-3 33:12 38; 4. Santos 19 11-5-3 40:20 38; 5. Ponte Preta 19 9-5-5 22:16 32; 6. Oeste 19 9-4-6 25:17 31; 7. Mirassol 19 9-3-7 26:26 30; 8. Portuguesa 19 8-4-7 24:23 28; 9. São Caetano 19 7-5-7 22:22 26; 10. Paulista 19 7-4-8 23:24 25; 11. Mogi Mirim 19 7-4-8 24:28 25; 12. Americana 19 7-2-10 20:19 23; 13. Botafogo-SP 19 5-7-7 22:27 22; 14. Linense 19 6-3-10 23:31 21; 15. Bragantino 19 5-4-10 21:30 19; 16. Ituano 19 5-3-11 21:33 18; 17. São Bernardo 19 5-3-11 21:36 18; 18. Grêmio Prudente 19 4-5-10 21:35 17; 19. Noroeste 19 3-8-8 21:35 17; 20. Santo André 19 2-9-8 14:29 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 490]"
+  },
+  {
+    "id": "press-20120513-santos-champions-campeonato-paulista-2012-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-13",
+    "effective": "2012-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120513-santos-champions-campeonato-paulista-2012-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2012_-_S%C3%A9rie_A1",
+      "https://en.wikipedia.org/wiki/2012_Campeonato_Paulista"
+    ],
+    "notes": "R-291: Campeonato Paulista 2012 (Série A1): champion Santos (20th state title), runner-up Guarani; third São Paulo, fourth Ponte Preta; Mogi Mirim Campeão do Interior. The competition ran from 21 January to 13 May 2012 (the date used; the pt page gives no dates for the finals, the en page cites 13 May 2012 for a Santos-Guarani match without saying it is the second leg). Final: first leg Guarani 0-3 Santos, second leg Santos 4-2 Guarani (7-2 on aggregate), Santos hosting the second leg as the better first-phase record. Top scorer Neymar (Santos), 20 goals. Biggest win Santos 6-1 Ponte Preta on 25 February at the Arena Barueri. Relegated: Portuguesa, Guaratinguetá, Catanduvense, Comercial. No deductions. The pt page prints no table; the table below is the en page's first-stage table, which it says was last updated after the matches of 15 April 2012 (all 19 rounds played by every club); en columns Pld, W, D, L, GF, GA, GD, Pts. First stage (en page) (columns: team, played, W-D-L, GF:GA, points): 1. Corinthians 19 14-4-1 28:11 46; 2. São Paulo 19 13-4-2 42:21 43; 3. Santos 19 12-3-4 46:18 39; 4. Guarani 19 11-3-5 26:18 36; 5. Palmeiras 19 10-6-3 37:24 36; 6. Mogi Mirim 19 10-5-4 32:22 35; 7. Bragantino 19 8-5-6 33:33 29; 8. Ponte Preta 19 8-4-7 34:31 28; 9. Mirassol 19 6-7-6 31:25 25; 10. Oeste 19 6-7-6 32:30 25; 11. Linense 19 6-5-8 31:40 23; 12. São Caetano 19 5-8-6 24:25 23; 13. Paulista 19 7-1-11 26:29 22; 14. Ituano 19 5-5-9 25:34 20; 15. Botafogo-SP 19 6-1-12 24:40 19; 16. XV de Piracicaba 19 5-3-11 23:29 18; 17. Portuguesa 19 4-6-9 22:29 18; 18. Guaratinguetá 19 4-3-12 22:43 15; 19. Catanduvense 19 2-7-10 19:36 13; 20. Comercial 19 3-3-13 18:37 12 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 575]"
+  },
+  {
+    "id": "press-20130519-corinthians-champions-campeonato-paulista-2013-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-19",
+    "effective": "2013-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130519-corinthians-champions-campeonato-paulista-2013-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2013_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2013 (Série A1): champion Corinthians (27th title), runner-up Santos. Final: first leg 12 May 2013 at the Pacaembu Corinthians 2-1 Santos; second leg 19 May 2013 at the Vila Belmiro Santos 1-1 Corinthians (3-2 on aggregate for Corinthians). Top scorer William (Ponte Preta), 13 goals. Relegated to Série A2: Mirassol, São Caetano, União Barbarense, Guarani (Guarani relegated in the 18th round without playing, after results elsewhere). No deductions mentioned; two footnotes about stadium availability. The page text was read to 100,000 of 170,095 characters. First phase, Serie A1 (printed columns Pts, J, V, E, D, GP, GC, SG, %) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 19 13-2-4 34:18 41; 2. Mogi Mirim 19 12-3-4 36:19 39; 3. Santos 19 11-6-2 35:21 39; 4. Ponte Preta 19 10-8-1 27:13 38; 5. Corinthians 19 9-8-2 31:16 35; 6. Palmeiras 19 9-7-3 34:24 34; 7. Botafogo-SP 19 9-4-6 26:23 31; 8. Penapolense 19 8-4-7 26:22 28; 9. Linense 19 7-6-6 26:22 27; 10. XV de Piracicaba 19 6-7-6 31:30 25; 11. Bragantino 19 6-7-6 25:28 25; 12. São Bernardo 19 5-5-9 24:30 20; 13. Paulista 19 5-5-9 19:25 20; 14. Ituano 19 5-5-9 20:29 20; 15. Atlético Sorocaba 19 5-4-10 26:30 19; 16. Oeste 19 5-4-10 21:32 19; 17. Mirassol 19 5-3-11 31:33 18; 18. União Barbarense 19 3-7-9 14:28 16; 19. São Caetano 19 2-7-10 19:35 13; 20. Guarani 19 2-4-13 20:41 10 [checked in code; flags (kept as printed): sum GF 525 differs from sum GA 519]"
+  },
+  {
+    "id": "press-20140413-ituano-champions-campeonato-paulista-2014-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-13",
+    "effective": "2014-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140413-ituano-champions-campeonato-paulista-2014-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2014_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2014 (Série A1): champion Ituano (second title, the first in 2002), runner-up Santos. Final: Ituano 1-0 Santos (attendance 27,144) and Santos 1-0 Ituano (34,964) at the Pacaembu, 1-1 on aggregate, Ituano won 7-6 on penalties; the page prints 13 April for both legs, which it flags as probably an error and gives no separate first-leg date (13 April used as printed). Top scorers (9 goals each) Alan Kardec (Palmeiras), Cícero (Santos), Léo Costa (Rio Claro), Luís Fabiano (São Paulo). Relegated: Atlético Sorocaba, Comercial, Oeste, Paulista. No deductions. Audax was sold in September 2013 to the group running Grêmio Osasco and played as Grêmio Osasco Audax; Palmeiras played at the Pacaembu while the Palestra Itália was closed for the Allianz Parque works. Format: four groups of five, each club played 15 matches against the clubs of the other groups, so group tables do not sum to equal GF and GA. The page text was read to 100,000 of 156,374 characters. Group A (printed columns Pts, J, V, E, D, GP, GC, SG) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 15 8-3-4 28:15 27; 2. Penapolense 15 6-1-8 14:17 19; 3. Linense 15 5-1-9 9:21 16; 4. Comercial 15 3-3-9 13:21 12; 5. Atlético Sorocaba 15 2-5-8 16:29 11 [checked in code; flags (kept as printed): sum GF 80 differs from sum GA 103] Group B (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo-SP 15 9-1-5 23:20 28; 2. Ituano 15 8-4-3 16:10 28; 3. Corinthians 15 7-3-5 24:19 24; 4. Audax 15 6-5-4 17:15 23; 5. XV de Piracicaba 15 5-4-6 18:18 19 [checked in code; flags (kept as printed): sum GF 98 differs from sum GA 82] Group C (columns: team, played, W-D-L, GF:GA, points): 1. Santos 15 11-3-1 39:16 36; 2. Ponte Preta 15 8-0-7 17:23 24; 3. São Bernardo 15 6-5-4 23:18 23; 4. Portuguesa 15 6-2-7 23:19 20; 5. Paulista 15 0-4-11 14:31 4 [checked in code; flags (kept as printed): sum GF 116 differs from sum GA 107] Group D (columns: team, played, W-D-L, GF:GA, points): 1. Palmeiras 15 11-2-2 27:13 35; 2. Bragantino 15 7-2-6 17:18 23; 3. Rio Claro 15 5-5-5 29:27 20; 4. Mogi Mirim 15 4-5-6 25:30 17; 5. Oeste 15 3-2-10 16:28 11 [checked in code; flags (kept as printed): sum GF 114 differs from sum GA 116]"
+  },
+  {
+    "id": "press-20110501-flamengo-champions-campeonato-carioca-2011",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-01",
+    "effective": "2011-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110501-flamengo-champions-campeonato-carioca-2011",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2011"
+    ],
+    "notes": "R-291: Campeonato Carioca 2011: champion Flamengo, who won both turns (no third-phase final), runner-up Fluminense. Taça Guanabara final 27 February at the Engenhão Boavista-RJ 0-1 Flamengo (Flamengo's 19th Taça Guanabara); Taça Rio final 1 May (date used) at the Engenhão Vasco da Gama 0 (1) - 0 (3) Flamengo as printed; the page calls it Flamengo's 9th Taça Rio although the score printed favours Vasco on penalties (kept as printed). Top scorers Fred (Fluminense) and Frontini (Boavista-RJ), 10 goals each. Relegated: Cabofriense and America. No deductions mentioned. The page also prints an overall classification (semi-final and final points excluded; champion and runner-up placed 1st and 2nd regardless of points), not staged here. Copa do Brasil 2012 places went to Botafogo and Boavista-RJ. Taça Guanabara, Group A (printed columns Pos, Pts, J, V, E, D, GP, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 7 7-0-0 14:4 21; 2. Boavista-RJ 7 4-1-2 15:11 13; 3. Resende 7 4-1-2 9:5 13; 4. Nova Iguaçu 7 3-2-2 12:11 11; 5. Vasco da Gama 7 2-1-4 16:9 7; 6. Volta Redonda 7 1-2-4 4:7 5; 7. Americano 7 1-2-4 7:14 5; 8. America 7 1-1-5 6:22 4 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 83] Taça Guanabara, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 7 6-0-1 20:9 18; 2. Botafogo 7 5-2-0 19:7 17; 3. Olaria 7 3-1-3 10:14 10; 4. Bangu 7 2-3-2 7:7 9; 5. Duque de Caxias 7 2-1-4 13:14 7; 6. Macaé 7 1-4-2 11:13 7; 7. Madureira 7 1-2-4 8:13 5; 8. Cabofriense 7 1-1-5 7:18 4 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 95] Taça Rio, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 8 5-2-1 19:10 17; 2. Flamengo 8 4-4-0 13:7 16; 3. Americano 8 4-2-2 10:14 14; 4. Boavista-RJ 8 4-1-3 13:8 13; 5. Volta Redonda 8 3-2-3 11:12 11; 6. Resende 8 2-2-4 12:12 8; 7. Nova Iguaçu 8 2-1-5 7:12 7; 8. America 8 1-1-6 7:15 4 [checked in code; flags (kept as printed): sum GF 92 differs from sum GA 90] Taça Rio, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 8 5-2-1 13:6 17; 2. Olaria 8 4-3-1 11:6 15; 3. Botafogo 8 4-2-2 13:8 14; 4. Madureira 8 3-2-3 16:15 11; 5. Duque de Caxias 8 3-2-3 10:14 11; 6. Macaé 8 2-2-4 11:14 8; 7. Bangu 8 2-1-5 9:15 7; 8. Cabofriense 8 1-1-6 7:14 4 [checked in code; flags (kept as printed): sum GF 90 differs from sum GA 92]"
+  },
+  {
+    "id": "press-20120513-fluminense-champions-campeonato-carioca-2012",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-13",
+    "effective": "2012-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120513-fluminense-champions-campeonato-carioca-2012",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2012"
+    ],
+    "notes": "R-291: Campeonato Carioca 2012 (115th edition, 21 January to 13 May 2012; 13 May used as the date): champion Fluminense (31st title), runner-up Botafogo. Fluminense won both final matches against Botafogo, but the page gives neither dates nor scores. Top scorers (12 goals) Alecsandro (Vasco da Gama) and Somália (Boavista). Relegated: Bonsucesso and Americano. No deductions mentioned. The page names Botafogo as winner of the second turn (Taça Rio) but does not name the Taça Guanabara winner and prints no tables, so no table is staged. 16 participants, 128 matches, 363 goals (2.84 per match), attendance 362,130; best attack of the first phase Botafogo (35 goals), best defence Flamengo (9 goals)."
+  },
+  {
+    "id": "press-20130505-botafogo-champions-campeonato-carioca-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-05",
+    "effective": "2013-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130505-botafogo-champions-campeonato-carioca-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2013"
+    ],
+    "notes": "R-291: Campeonato Carioca 2013: champion Botafogo (20th title), who won both Taças so no third-phase final was played; runner-up Flamengo. Taça Guanabara final 10 March at the Engenhão Vasco da Gama 0-1 Botafogo (semi-finals Vasco 3-2 Fluminense on 2 March, Botafogo 2-0 Flamengo on 3 March); Taça Rio final 5 May at the Raulino de Oliveira Botafogo 1-0 Fluminense (semi-finals Botafogo 5-0 Resende on 27 April, Fluminense 4-1 Volta Redonda on 28 April). Top scorer Hernane (Flamengo), 12 goals. Relegated: Olaria and Quissamã. No deductions mentioned; no overall table is printed. Taça Guanabara, Group A (printed columns Pos, Pts, J, V, E, D, GP, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 8 5-1-2 18:11 16; 2. Botafogo 8 4-3-1 17:7 15; 3. Madureira 8 3-3-2 11:10 12; 4. Friburguense 8 2-3-3 10:14 9; 5. Volta Redonda 8 1-3-4 7:12 6; 6. Quissamã 8 1-3-4 2:9 6; 7. Nova Iguaçu 8 1-2-5 7:10 5; 8. Olaria 8 0-3-5 5:14 3 [checked in code; flags (kept as printed): sum GF 77 differs from sum GA 87] Taça Guanabara, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 8 7-1-0 16:3 22; 2. Fluminense 8 4-4-0 17:8 16; 3. Bangu 8 4-2-2 9:5 14; 4. Boavista-RJ 8 4-2-2 8:8 14; 5. Audax Rio 8 3-3-2 7:10 12; 6. Macaé 8 2-2-4 11:15 8; 7. Resende 8 1-5-2 13:15 8; 8. Duque de Caxias 8 1-2-5 6:13 5 [checked in code; flags (kept as printed): sum GF 87 differs from sum GA 77] Taça Rio, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 7 7-0-0 20:3 21; 2. Volta Redonda 7 4-1-2 5:3 13; 3. Friburguense 7 3-1-3 15:10 10; 4. Olaria 7 2-3-2 3:9 9; 5. Madureira 7 2-2-3 5:6 8; 6. Nova Iguaçu 7 2-2-3 7:10 8; 7. Vasco da Gama 7 2-1-4 5:9 7; 8. Quissamã 7 0-2-5 6:16 2 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 66] Taça Rio, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 7 5-1-1 11:4 16; 2. Resende 7 5-0-2 13:10 15; 3. Flamengo 7 3-2-2 12:9 11; 4. Audax Rio 7 3-1-3 7:7 10; 5. Duque de Caxias 7 2-3-2 9:9 9; 6. Boavista-RJ 7 2-2-3 9:11 8; 7. Macaé 7 2-0-5 8:14 6; 8. Bangu 7 0-3-4 5:10 3 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 74]"
+  },
+  {
+    "id": "press-20140413-flamengo-champions-campeonato-carioca-2014",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-13",
+    "effective": "2014-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140413-flamengo-champions-campeonato-carioca-2014",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2014"
+    ],
+    "notes": "R-291: Campeonato Carioca 2014: champion Flamengo (33rd title), runner-up Vasco da Gama. Final, both legs drawn 1-1 at the Maracanã: 6 April Vasco da Gama 1-1 Flamengo, 13 April Flamengo 1-1 Vasco da Gama; Flamengo won the title on the better Taça Guanabara record. Flamengo won the Taça Guanabara (its 20th), Boavista-RJ the Taça Rio (its first). Top scorer Edmilson (Vasco da Gama), 11 goals. Relegated: Audax Rio and Duque de Caxias. No deductions listed. The page also prints an overall classification (champion and runner-up first regardless of points, the other two semi-finalists next; Fluminense and Cabofriense show 17 matches), not staged here. The page text was read to 100,000 of 141,232 characters. The page labels goals against GS. Taça Guanabara (single table, 16 clubs; printed columns Pos, Pts, J, V, E, D, GP, GS, SG) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 15 12-2-1 36:16 38; 2. Fluminense 15 9-4-2 31:16 31; 3. Vasco da Gama 15 8-5-2 31:11 29; 4. Cabofriense 15 7-4-4 21:20 25; 5. Boavista-RJ 15 7-4-4 20:21 25; 6. Friburguense 15 6-4-5 18:24 22; 7. Macaé 15 5-4-6 22:20 19; 8. Nova Iguaçu 15 4-7-4 20:19 19; 9. Botafogo 15 4-5-6 16:17 17; 10. Bangu 15 4-5-6 15:19 17; 11. Volta Redonda 15 4-5-6 15:19 17; 12. Madureira 15 4-3-8 19:24 15; 13. Bonsucesso 15 3-6-6 15:18 15; 14. Resende 15 3-6-6 20:24 15; 15. Audax Rio 15 2-5-8 13:27 11; 16. Duque de Caxias 15 2-3-10 14:31 9 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 326] Taça Rio (12 clubs) (columns: team, played, W-D-L, GF:GA, points): 1. Boavista-RJ 11 6-3-2 14:10 21; 2. Friburguense 11 5-4-2 16:11 19; 3. Cabofriense 11 5-3-3 13:12 18; 4. Nova Iguaçu 11 4-5-2 16:12 17; 5. Volta Redonda 11 4-4-3 12:12 16; 6. Macaé 11 4-3-4 15:13 15; 7. Bangu 11 4-3-4 13:13 15; 8. Resende 11 3-5-3 19:17 14; 9. Bonsucesso 11 3-4-4 13:12 13; 10. Madureira 11 3-3-5 14:15 12; 11. Audax Rio 11 2-4-5 10:17 10; 12. Duque de Caxias 11 2-1-8 9:21 7 [checked in code; flags (kept as printed): sum GF 164 differs from sum GA 165]"
+  },
+  {
+    "id": "press-20110612-nacional-champions-uruguayan-primera-division-2010-11",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-12",
+    "effective": "2011-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110612-nacional-champions-uruguayan-primera-division-2010-11",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-291: Uruguayan Primera División 2010-11: champion Nacional (43rd title), runner-up Defensor Sporting. Format: Apertura (Defensor Sporting first, 30 points) and Clausura (Nacional first, ended 5 June 2011), then an aggregate table; Nacional (Clausura winner and aggregate leader) needed only to beat the Apertura winner Defensor Sporting in the championship playoff and did so 1-0 on 12 June 2011 at the Estadio Centenario (Tabaré Viudez 19', attendance 50,000, referee Darío Ubriaco), so the final was not played; Defensor Sporting was runner-up as second in the aggregate. Top scorer Santiago García (Nacional), 23 goals. Relegated: Central Español, Tacuarembó, Miramar Misiones. A note on the relegation table says Nacional was docked three points in the last season; no other deductions. Bella Vista, El Tanque Sisley and Miramar Misiones had one season in the top flight, so their points are doubled in the relegation table. Apertura and Clausura tables (16 clubs, 15 matches each) were read but only the aggregate is staged here. Page text read to 100,000 of 118,126 characters. Aggregate table (printed columns Pos, Team, Pld, W, D, L, GF, GA, GD, Pts, Qualification) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 30 19-6-5 60:31 63; 2. Defensor Sporting 30 17-7-6 50:25 58; 3. Peñarol 30 15-7-8 52:37 52; 4. Fénix 30 11-12-7 44:35 45; 5. Bella Vista 30 12-8-10 40:36 44; 6. Cerro 30 10-12-8 34:39 42; 7. Montevideo Wanderers 30 10-11-9 44:33 41; 8. Danubio 30 11-8-11 41:40 41; 9. El Tanque Sisley 30 12-5-13 40:48 41; 10. Central Español 30 10-10-10 47:42 40; 11. Liverpool 30 10-10-10 40:39 40; 12. Racing 30 10-8-12 40:43 38; 13. River Plate 30 10-5-15 45:57 35; 14. Rampla Juniors 30 7-10-13 38:52 31; 15. Tacuarembó 30 7-3-20 27:58 24; 16. Miramar Misiones 30 4-8-18 26:53 20 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 668]"
+  },
+  {
+    "id": "press-20120616-nacional-champions-uruguayan-primera-division-2011-12",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-16",
+    "effective": "2012-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120616-nacional-champions-uruguayan-primera-division-2011-12",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-291: Uruguayan Primera División 2011-12: champion Nacional (44th title per the infobox); the page names no runner-up, Defensor Sporting (Clausura winner) lost the championship playoff and Peñarol was second in the aggregate table (the page notes Defensor Sporting appealed the decision that Peñarol was Uruguay 2 and the appeal was not accepted). Apertura winner Nacional (32 points), Clausura winner Defensor Sporting (38 points; the Clausura table is marked citation needed). The playoff semi-final on 16 June 2012 at the Estadio Centenario was Nacional 1-0 Defensor Sporting (Álvaro Recoba 41', attendance 60,000, referee Darío Ubriaco); the final was not played. The Clausura ran 18 February to 26 May 2012. Top scorer Richard Porta (Nacional), 17 goals. Relegated: Rampla Juniors, Cerrito, Rentistas. No deductions; Danubio was awarded the points of its match against Racing because Racing fielded an ineligible player (the Danubio and Racing aggregate rows carry that adjustment: 52 and 34 points printed). Cerro Largo, Cerrito and Rentistas had one season in the top flight, so their points are doubled in the relegation table (Rampla Juniors and Cerro show 59 and 61 matches there). Page text read to 100,000 of 163,654 characters. Aggregate table (printed columns Pos, Team, Pld, W, D, L, GF, GA, GD, Pts, Qualification) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 30 20-7-3 68:31 67; 2. Peñarol 30 19-5-6 71:30 62; 3. Defensor Sporting 30 19-5-6 54:27 62; 4. Cerro Largo 30 16-6-8 46:34 54; 5. Liverpool 30 17-2-11 48:39 53; 6. Danubio 30 13-11-6 37:26 52; 7. River Plate 30 14-8-8 50:40 50; 8. Montevideo Wanderers 30 12-5-13 49:50 41; 9. Cerro 30 10-6-14 35:37 36; 10. Racing 30 9-8-13 41:53 34; 11. El Tanque Sisley 30 9-4-17 29:48 31; 12. Rampla Juniors 30 9-4-17 34:55 31; 13. Bella Vista 30 9-3-18 28:46 30; 14. Fénix 30 5-10-15 33:47 25; 15. Cerrito 30 5-9-16 24:52 24; 16. Rentistas 30 4-7-19 19:51 19 [checked in code; flags (kept as printed): Danubio: 3W+D=50, printed points 52; Racing: 3W+D=35, printed points 34]"
+  },
+  {
+    "id": "press-20130604-penarol-champions-uruguayan-primera-division-2012-13",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-04",
+    "effective": "2013-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130604-penarol-champions-uruguayan-primera-division-2012-13",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-291: Uruguayan Primera División 2012-13: champion Peñarol, runner-up Defensor Sporting. Peñarol won the Apertura (36 points) and topped the aggregate, Defensor Sporting won the Clausura (31 points); Peñarol needed only a win in the playoff and beat Defensor Sporting 3-1 on 4 June 2013 at the Estadio Centenario (attendance 58,000). The page is inconsistent about the title number (47th in the infobox, 42nd in the playoff section). Top scorer Juan Manuel Olivera (Peñarol), 18 goals per the infobox (the Apertura top-scorer table, updated to 9 September 2012, shows 13). Relegated per the infobox: Bella Vista, Progreso, Central Español; the relegation table draws the line above Bella Vista and Central Español while the infobox also lists Progreso (14th), a conflict kept as printed. Danubio was awarded the points of its match against Racing (Racing fielded the ineligible Marcelo Sosa). Central Español, Juventud and Progreso had one season in the top flight, so their points are doubled in the relegation table. Aggregate table (printed columns Pos, Team, Pld, W, D, L, GF, GA, GD, Pts, Qualification) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 30 20-6-4 61:21 66; 2. Defensor Sporting 30 18-9-3 50:20 63; 3. Nacional 30 17-7-6 52:35 58; 4. River Plate 30 14-9-7 48:31 51; 5. El Tanque Sisley 30 12-12-6 39:34 48; 6. Montevideo Wanderers 30 11-7-12 41:38 40; 7. Fénix 30 11-7-12 42:42 40; 8. Juventud 30 11-7-12 40:49 40; 9. Racing 30 9-10-11 34:40 37; 10. Cerro 30 9-8-13 33:41 35; 11. Danubio 30 9-8-13 33:43 35; 12. Liverpool 30 7-10-13 40:51 31; 13. Bella Vista 30 8-6-16 29:44 30; 14. Central Español 30 7-7-16 24:44 28; 15. Progreso 30 8-4-18 32:56 28; 16. Cerro Largo 30 6-9-15 31:40 27 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 629]"
+  },
+  {
+    "id": "press-20140608-danubio-champions-uruguayan-primera-division-2013-14",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-08",
+    "effective": "2014-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140608-danubio-champions-uruguayan-primera-division-2013-14",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-291: Uruguayan Primera División 2013-14: champion Danubio (4th title), runner-up Montevideo Wanderers. Danubio won the Apertura (32 points), Montevideo Wanderers the Clausura (34 points) and topped the aggregate; Danubio beat Wanderers 3-0 in the semi-final on 25 May 2014, which forced a two-legged final: first leg 3 June 2014 0-0, second leg ended 8 June 2014 2-2 after extra time, and the page marks Danubio as winner on penalties. Relegated: Cerro Largo and Miramar Misiones (15th and 16th in the relegation table). The page names no top scorer and mentions no deductions; the Apertura table is marked citation needed. Aggregate table (printed columns Pos, Team, Pld, W, D, L, GF, GA, GD, Pts, Qualification) (columns: team, played, W-D-L, GF:GA, points): 1. Montevideo Wanderers 30 18-7-5 61:36 61; 2. Nacional 30 19-0-11 55:36 57; 3. River Plate 30 17-6-7 51:33 57; 4. Danubio 30 17-6-7 48:33 57; 5. Peñarol 30 15-7-8 55:33 52; 6. Rentistas 30 13-6-11 40:44 45; 7. Fénix 30 11-6-13 45:39 39; 8. Racing 30 11-6-13 37:41 39; 9. Liverpool 30 10-8-12 41:39 38; 10. Cerro 30 11-4-15 44:52 37; 11. Defensor Sporting 30 9-9-12 47:51 36; 12. Sud América 30 9-8-13 35:45 35; 13. El Tanque Sisley 30 8-9-13 38:42 33; 14. Juventud 30 8-8-14 41:54 32; 15. Cerro Largo 30 7-7-16 32:58 28; 16. Miramar Misiones 30 5-7-18 23:57 22 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 693]"
+  },
+  {
+    "id": "press-20110612-universidad-de-chile-champions-torneo-apertura-2011-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-12",
+    "effective": "2011-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110612-universidad-de-chile-champions-torneo-apertura-2011-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Primera_Divisi%C3%B3n_de_Chile_season"
+    ],
+    "notes": "R-291: Primera División de Chile, Apertura 2011: champion Universidad de Chile (14th title), runner-up Universidad Católica. Final at the Estadio Nacional: first leg 9 June 2011 Universidad de Chile 0-2 Universidad Católica (as printed), second leg 12 June 2011 Universidad Católica 1-4 Universidad de Chile; the page gives the aggregate as Universidad de Chile 4-3. Top scorer Matías Urbano (Unión San Felipe), 12 goals (as of 12 June 2011). Deductions: Colo-Colo lost 3 points for missing player paperwork in its match against Cobresal; Deportes Iquique lost 3 points for missing staff paperwork against Universidad Católica (Iquique qualified for the 2011 Copa Sudamericana second stage as 2010 Copa Chile Bicentenario winner). Relegated (both tournaments combined): Santiago Morning and Ñublense. The page text was read to 100,000 of 160,719 characters. The page's table shows Universidad Católica first on points before the playoffs (the page prints no goal-difference column here). Regular-season table (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 17 11-5-1 34:18 38; 2. Universidad de Chile 17 10-5-2 39:20 35; 3. Unión Española 17 9-5-3 33:18 32; 4. Palestino 17 9-3-5 26:20 30; 5. O'Higgins 17 8-3-6 29:26 27; 6. Unión La Calera 17 7-4-6 18:18 25; 7. Unión San Felipe 17 7-3-7 24:21 24; 8. Colo-Colo 17 7-3-7 28:26 24; 9. Huachipato 17 6-4-7 24:27 22; 10. Deportes La Serena 17 5-6-6 28:28 21; 11. Audax Italiano 17 6-3-8 24:28 21; 12. Deportes Iquique 17 5-6-6 18:22 21; 13. Universidad de Concepción 17 6-2-9 24:26 20; 14. Santiago Wanderers 17 5-4-8 23:31 19; 15. Cobreloa 17 4-6-7 16:22 18; 16. Santiago Morning 17 3-7-7 22:30 16; 17. Cobresal 17 5-1-11 26:41 16; 18. Ñublense 17 4-2-11 17:31 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 453]"
+  },
+  {
+    "id": "press-20111229-universidad-de-chile-champions-torneo-clausura-2011-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-29",
+    "effective": "2011-12-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111229-universidad-de-chile-champions-torneo-clausura-2011-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Primera_Divisi%C3%B3n_de_Chile_season"
+    ],
+    "notes": "R-291: Primera División de Chile, Clausura 2011: champion Universidad de Chile (also winner of the Apertura), runner-up Cobreloa. Final series: 26 December 2011 Cobreloa 0-0 Universidad de Chile at the Estadio Municipal de Calama; 29 December 2011 Universidad de Chile 3-0 Cobreloa at the Estadio Nacional (Canales 24', Vargas 28', Rodríguez 35'). Top scorer Sebastián Pinto (Universidad Católica), 13 goals. No deductions mentioned. Relegation table: Santiago Morning (17th, 35 points) relegated to Primera B; Ñublense (18th, 33 points) in the last row, the label placement is ambiguous; Unión San Felipe (16th, 37) and Santiago Wanderers went to the promotion/relegation playoffs (Santiago Wanderers v Naval 1-0 and 2-2; Unión San Felipe v Everton 0-1 and 2-0; dates not given) and both stayed up. The table below is the page's Clausura table updated to matches of 28 November 2011 (17 rounds each). Regular-season table (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 17 11-6-0 39:15 39; 2. Cobreloa 17 9-4-4 27:17 31; 3. Colo-Colo 17 9-3-5 27:28 30; 4. Audax Italiano 17 8-5-4 29:23 29; 5. Universidad Católica 17 8-4-5 29:18 28; 6. La Serena 17 8-4-5 26:23 28; 7. Unión La Calera 17 7-3-7 20:18 24; 8. Unión Española 17 6-5-6 31:23 23; 9. Cobresal 17 6-5-6 22:29 23; 10. Santiago Wanderers 17 5-5-7 19:22 20; 11. Iquique 17 5-5-7 30:41 20; 12. Santiago Morning 17 6-1-10 29:34 19; 13. Ñublense 17 6-1-10 22:32 19; 14. Universidad de Concepción 17 4-7-6 20:21 19; 15. Palestino 17 4-7-6 19:24 19; 16. O'Higgins 17 4-5-8 23:26 17; 17. Huachipato 17 4-5-8 25:30 17; 18. Unión San Felipe 17 2-7-8 16:29 13 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 453]"
+  },
+  {
+    "id": "press-20120702-universidad-de-chile-champions-torneo-apertura-2012-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-07-02",
+    "effective": "2012-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120702-universidad-de-chile-champions-torneo-apertura-2012-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_Primera_Divisi%C3%B3n_de_Chile_season"
+    ],
+    "notes": "R-291: Primera División de Chile, Apertura 2012: champion Universidad de Chile, runner-up O'Higgins. Final: first leg 28 June 2012 O'Higgins 2-1 Universidad de Chile at the El Teniente; second leg 2 July 2012 Universidad de Chile 2-1 O'Higgins at the Estadio Nacional; 3-3 on aggregate, Universidad de Chile won 2-0 on penalties. Top scorers (11 goals each) Emanuel Herrera (Unión Española), Sebastián Ubilla (Santiago Wanderers), Enzo Gutiérrez (O'Higgins). The page mentions no deductions. Relegated per the infobox (whole season): Universidad de Concepción, Unión San Felipe, Deportes La Serena; the playoff results were cut off in the text read. The table is the source's as of 20 May 2012; O'Higgins and Deportes Iquique qualified for the 2012 Copa Sudamericana. Ranking rules: points, wins, goal difference, goals scored, away goals, red cards, yellow cards, then draws. The page text was read to 100,000 of 135,251 characters. Regular-season table (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 17 13-1-3 44:14 40; 2. O'Higgins 17 11-2-4 31:15 35; 3. Deportes Iquique 17 10-5-2 30:14 35; 4. Universidad Católica 17 8-6-3 31:17 30; 5. Unión Española 17 8-3-6 38:28 27; 6. Colo-Colo 17 7-5-5 22:21 26; 7. Unión La Calera 17 6-6-5 21:18 24; 8. Cobreloa 17 7-2-8 23:25 23; 9. Huachipato 17 6-5-6 25:28 23; 10. Universidad de Concepción 17 5-6-6 23:27 21; 11. Santiago Wanderers 17 6-2-9 28:30 20; 12. Audax Italiano 17 5-5-7 24:32 20; 13. Deportes La Serena 17 5-4-8 24:33 19; 14. Rangers 17 5-3-9 17:25 18; 15. Palestino 17 5-3-9 14:26 18; 16. Deportes Antofagasta 17 4-5-8 10:20 17; 17. Cobresal 17 3-4-10 17:40 13; 18. Unión San Felipe 17 2-7-8 12:21 13 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 434]"
+  },
+  {
+    "id": "press-20121209-huachipato-champions-torneo-clausura-2012-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-09",
+    "effective": "2012-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121209-huachipato-champions-torneo-clausura-2012-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_Primera_Divisi%C3%B3n_de_Chile_season"
+    ],
+    "notes": "R-291: Primera División de Chile, Clausura 2012: champion Huachipato, runner-up Unión Española. Final: first leg 5 December 2012 Unión Española 3-1 Huachipato at the Santa Laura; second leg 9 December 2012 Huachipato 3-1 Unión Española at the CAP; 4-4 on aggregate, Huachipato won 3-2 on penalties. Top scorer Sebastián Sáez, 13 goals (club not printed in the read). The page mentions no deductions. Colo-Colo qualified for the 2013 Copa Sudamericana as best regular-season team not in the Libertadores second stage. The table is the regular season (17 rounds, Colo-Colo and Universidad de Chile level on 33 points, order as printed). Regular-season table (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 17 9-6-2 32:14 33; 2. Universidad de Chile 17 9-6-2 32:20 33; 3. Palestino 17 9-3-5 22:18 30; 4. Deportes Iquique 17 9-3-5 24:27 30; 5. Rangers 17 8-6-3 27:19 30; 6. Huachipato 17 7-4-6 23:21 25; 7. Unión Española 17 7-3-7 28:27 24; 8. Audax Italiano 17 6-5-6 29:26 23; 9. Universidad Católica 17 6-5-6 24:23 23; 10. Cobresal 17 5-7-5 22:24 22; 11. Unión San Felipe 17 6-3-8 19:21 21; 12. Cobreloa 17 6-2-9 23:24 20; 13. Deportes Antofagasta 17 6-2-9 26:29 20; 14. O'Higgins 17 5-5-7 22:27 20; 15. Santiago Wanderers 17 4-7-6 27:28 19; 16. Universidad de Concepción 17 3-6-8 17:28 15; 17. Unión La Calera 17 2-9-6 11:18 15; 18. Deportes La Serena 17 2-6-9 20:33 12 [checked in code; flags (kept as printed): sum GF 428 differs from sum GA 427]"
+  },
+  {
+    "id": "press-20130602-union-espanola-champions-torneo-transicion-2013-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-02",
+    "effective": "2013-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130602-union-espanola-champions-torneo-transicion-2013-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Transici%C3%B3n_2013_(Chile)"
+    ],
+    "notes": "R-291: Primera División de Chile, Torneo Transición 2013: champion Unión Española (level on 38 points with Universidad Católica, ahead on goal difference +20 v +17), runner-up Universidad Católica; third Cobreloa, fourth O'Higgins. The tournament ran 25 January to 2 June 2013 (2 June used as the date); the page gives no score for a final match. Top scorers Javier Elizondo (Antofagasta) and Sebastián Sáez (Audax Italiano), 14 goals each. Relegation conflict on the page: the infobox lists San Marcos de Arica as relegated, the relegation section says the 18th club of the Coeficiente de Rendimiento table goes down without naming it (Cobresal is 18th in the regular season), and the Ascensos y descensos table lists Universidad de Concepción, Unión San Felipe and Deportes La Serena (relegated after the 2012 Clausura). No deductions. The table is dated 25 May 2013 after 17 rounds and the page text is cut off, so it may not be the last state. Champion Unión Española qualified for the 2014 Copa Libertadores and the Supercopa de Chile 2013; Universidad de Chile took Chile 1 for the 2013 Copa Sudamericana as Copa Chile 2012-13 winner. Page text read to 100,000 of 352,433 characters. Regular-season table (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Unión Española 17 12-2-3 32:12 38; 2. Universidad Católica 17 12-2-3 36:19 38; 3. Cobreloa 17 9-7-1 33:18 34; 4. O'Higgins 17 9-4-4 28:19 31; 5. Universidad de Chile 17 9-3-5 37:29 30; 6. Everton 17 8-3-6 25:24 27; 7. Unión La Calera 17 8-2-7 25:26 26; 8. Rangers 17 6-6-5 25:22 24; 9. Santiago Wanderers 17 7-2-8 22:28 23; 10. Colo-Colo 17 6-3-8 26:27 21; 11. Palestino 17 5-5-7 20:23 20; 12. Ñublense 17 5-5-7 20:26 20; 13. Deportes Antofagasta 17 5-4-8 31:34 19; 14. Audax Italiano 17 5-4-8 24:29 19; 15. Huachipato 17 5-4-8 24:31 19; 16. Deportes Iquique 17 3-4-10 14:25 13; 17. San Marcos de Arica 17 2-6-9 19:34 12; 18. Cobresal 17 3-2-12 22:37 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 463]"
+  },
+  {
+    "id": "press-20131210-o-higgins-champions-torneo-apertura-2013-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-10",
+    "effective": "2013-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131210-o-higgins-champions-torneo-apertura-2013-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2013_(Chile)"
+    ],
+    "notes": "R-291: Primera División de Chile, Apertura 2013: champion O'Higgins (first title), runner-up Universidad Católica (level on points; decider played 10 December 2013 at the Estadio Nacional, O'Higgins 1-0 Universidad Católica, Pedro Pablo Hernández 34'; attendance 20,249 in the table section, about 40,000 in the introduction). Top scorer Luciano Vázquez (Ñublense), 11 goals. O'Higgins received 2 points by administrative award because Santiago Wanderers fielded six foreign players in matchday 5; the page says Universidad Católica would otherwise have been champion. No other deductions. The page names San Marcos de Arica as relegated but that was the previous season's descent; Huachipato finished last. The table is as of 10 December 2013; the page text was read to 100,000 of 232,100 characters. Regular-season table (printed Pos, Equipo, Pts, PJ, G, E, P, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 17 12-3-2 37:13 39; 2. O'Higgins 17 12-3-2 28:13 39; 3. Unión Española 17 9-1-7 21:15 28; 4. Universidad de Chile 17 7-6-4 31:16 27; 5. Palestino 17 8-3-6 26:26 27; 6. Deportes Iquique 17 7-5-5 22:21 26; 7. Ñublense 17 7-3-7 28:28 24; 8. Colo-Colo 17 7-3-7 22:23 24; 9. Cobresal 17 7-3-7 18:25 24; 10. Cobreloa 17 6-5-6 19:18 23; 11. Deportes Antofagasta 17 6-5-6 18:22 23; 12. Universidad de Concepción 17 5-7-5 21:19 22; 13. Santiago Wanderers 17 5-6-6 20:25 21; 14. Audax Italiano 17 4-5-8 23:25 17; 15. Everton 17 5-1-11 16:29 16; 16. Unión La Calera 17 3-6-8 15:24 15; 17. Rangers 17 4-3-10 20:32 15; 18. Huachipato 17 3-4-10 9:20 13 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 394]"
+  },
+  {
+    "id": "press-20140427-colo-colo-champions-torneo-clausura-2014-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-27",
+    "effective": "2014-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140427-colo-colo-champions-torneo-clausura-2014-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2014_(Chile)"
+    ],
+    "notes": "R-291: Primera División de Chile, Clausura 2014: champion Colo-Colo (30th title), runner-up Universidad Católica (second in the regular season). The tournament ran 3 January to 27 April 2014 (27 April used as the date; last round: Cobresal 2-0 Unión Española, Ñublense 3-5 Colo-Colo, Universidad de Chile 0-4 Cobreloa, the last undated on the page). Top scorer Esteban Paredes (Colo-Colo), 16 goals. Relegated: the page's text names Rangers and Everton as the two relegated clubs while the table has Ñublense 17th and Everton 16th (conflict kept as printed). No deductions. The table is current as of 27 April 2014; the Liguilla Pre-Sudamericana final was not in the text read. Page text read to 100,000 of 233,104 characters. Regular-season table (printed Pos, Equipo, Pts, PJ, G, E, P, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 17 13-3-1 45:20 42; 2. Universidad Católica 17 10-3-4 32:19 33; 3. O'Higgins 17 8-6-3 20:12 30; 4. Universidad de Concepción 17 7-6-4 20:17 27; 5. Palestino 17 7-5-5 25:20 26; 6. Huachipato 17 7-4-6 31:28 25; 7. Deportes Iquique 17 8-1-8 23:24 25; 8. Cobreloa 17 6-4-7 21:22 22; 9. Unión Española 17 6-4-7 25:34 22; 10. Cobresal 17 6-3-8 23:25 21; 11. Deportes Antofagasta 17 5-6-6 19:23 21; 12. Universidad de Chile 17 6-2-9 27:27 20; 13. Unión La Calera 17 6-2-9 21:28 20; 14. Audax Italiano 17 4-7-6 22:22 19; 15. Santiago Wanderers 17 5-4-8 22:24 19; 16. Everton 17 5-4-8 16:27 19; 17. Ñublense 17 5-2-10 21:30 17; 18. Rangers 17 4-4-9 15:26 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 428]"
+  },
+  {
+    "id": "press-20110618-atletico-nacional-champions-torneo-apertura-2011-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-18",
+    "effective": "2011-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110618-atletico-nacional-champions-torneo-apertura-2011-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Apertura 2011: champion Atlético Nacional (11th title), runner-up La Equidad. Final: first leg 12 June 2011 La Equidad 2-1 Atlético Nacional (Bogotá); second leg 18 June 2011 Atlético Nacional 2-1 La Equidad (Medellín); 3-3 on aggregate, Nacional won 3-2 on penalties. Top scorer Carlos Rentería (Atlético Nacional), 12 goals. Relegated over the season: Deportivo Pereira and América de Cali. No deductions listed. Regular-season leader Once Caldas (36 points) did not reach the final. All-play-all first stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 18 11-3-4 32:17 36; 2. Deportes Tolima 18 10-4-4 35:21 34; 3. Atlético Nacional 18 10-3-5 33:27 33; 4. Envigado 18 8-8-2 30:21 32; 5. La Equidad 18 8-5-5 23:14 29; 6. Millonarios 18 8-4-6 31:23 28; 7. Deportivo Cali 18 8-3-7 21:24 27; 8. Cúcuta Deportivo 18 6-8-4 22:19 26; 9. Boyacá Chicó 18 8-1-9 25:24 25; 10. Quindío 18 7-4-7 22:29 25; 11. Itagüí 18 6-6-6 24:23 24; 12. América 18 7-3-8 23:25 24; 13. Real Cartagena 18 6-5-7 24:25 23; 14. Santa Fe 18 5-6-7 18:22 21; 15. Junior 18 5-4-9 19:28 19; 16. Huila 18 4-5-9 25:36 17; 17. Independiente Medellín 18 4-3-11 19:30 15; 18. Deportivo Pereira 18 1-5-12 16:34 8 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 442]"
+  },
+  {
+    "id": "press-20111231-junior-champions-torneo-finalizacion-2011-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111231-junior-champions-torneo-finalizacion-2011-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Finalización 2011: champion Junior (7th title), runner-up Once Caldas. Final: 4-4 on aggregate, Junior won 4-2 on penalties; the text read shows the bracket with legs of 3-2 and 1-2 in Once Caldas' favour on the second leg and no match dates or venues, so the day is not staged (31 December year-certainty placeholder). Top scorer Carlos Bacca, 12 goals. A footnote says DIMAYOR awarded Itagüí a 3-0 away win over Independiente Medellín for an unauthorized player, replacing the original 1-0 for Independiente Medellín. No deductions in the standings. Page text read to 100,000 of 142,227 characters. All-play-all first stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Junior 18 8-7-3 28:22 31; 2. Itagüí 18 8-6-4 24:18 30; 3. Once Caldas 18 8-5-5 34:23 29; 4. Millonarios 18 8-4-6 21:17 28; 5. Santa Fe 18 8-4-6 22:19 28; 6. Envigado 18 8-4-6 20:18 28; 7. Boyacá Chicó 18 6-9-3 19:16 27; 8. América 18 7-4-7 22:24 25; 9. Quindío 18 7-4-7 23:26 25; 10. Deportivo Pereira 18 5-9-4 23:16 24; 11. Deportivo Cali 18 6-5-7 15:20 23; 12. Atlético Nacional 18 5-7-6 24:23 22; 13. Independiente Medellín 18 6-4-8 26:28 22; 14. Huila 18 6-4-8 20:22 22; 15. Deportes Tolima 18 6-4-8 21:25 22; 16. Real Cartagena 18 5-4-9 21:25 19; 17. La Equidad 18 3-7-8 12:22 16; 18. Cúcuta Deportivo 18 2-9-7 17:28 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 392]"
+  },
+  {
+    "id": "press-20120715-santa-fe-champions-torneo-apertura-2012-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-07-15",
+    "effective": "2012-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120715-santa-fe-champions-torneo-apertura-2012-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Apertura 2012: champion Santa Fe (7th title), runner-up Deportivo Pasto. Final: first leg 11 July 2012 Pasto 1-1 Santa Fe (Rendón 25' for Pasto, Quiñonez 44' for Santa Fe); second leg 15 July 2012 Santa Fe 1-0 Pasto (Copete 71'); 2-1 on aggregate. Top scorer Robin Ramírez (Deportes Tolima), 13 goals (Giovanni Hernández of Junior and Humberto Osorio of Millonarios 11). Relegated: Real Cartagena; Cúcuta Deportivo (17th) went to a relegation/promotion playoff. No deductions. The top eight of the first stage advanced to the semi-finals. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 10-6-2 28:16 36; 2. Santa Fe 18 7-8-3 29:19 29; 3. Itagüí 18 8-5-5 25:18 29; 4. Atlético Huila 18 8-5-5 23:17 29; 5. La Equidad 18 7-7-4 19:16 28; 6. Deportivo Pasto 18 6-9-3 24:18 27; 7. Boyacá Chicó 18 7-6-5 26:22 27; 8. Deportivo Cali 18 7-6-5 19:18 27; 9. Patriotas 18 7-6-5 13:17 27; 10. Junior 18 7-4-7 28:24 25; 11. Envigado 18 5-8-5 23:24 23; 12. Atlético Nacional 18 6-4-8 25:20 22; 13. Millonarios 18 4-8-6 22:23 20; 14. Real Cartagena 18 4-8-6 22:31 20; 15. Deportes Quindío 18 3-9-6 20:29 18; 16. Independiente Medellín 18 4-5-9 17:24 17; 17. Once Caldas 18 2-8-8 22:26 14; 18. Cúcuta Deportivo 18 3-2-13 12:35 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 397]"
+  },
+  {
+    "id": "press-20121216-millonarios-champions-torneo-finalizacion-2012-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-16",
+    "effective": "2012-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121216-millonarios-champions-torneo-finalizacion-2012-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Finalización 2012: champion Millonarios (14th title), runner-up Independiente Medellín. Final: first leg 12 December 2012 Medellín 0-0 Millonarios; second leg 16 December 2012 Millonarios 1-1 Medellín (Cosme 44' for Millonarios, Zapata 51' for Medellín); 1-1 on aggregate, Millonarios won 6-5 on penalties. Top scorers: the page says three players shared the top spot and does not name them. No deductions. The top eight advanced to the semi-finals; the page lists no tiebreak rules for this table. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Millonarios 18 11-4-3 25:9 37; 2. La Equidad 18 9-6-3 26:17 33; 3. Junior 18 8-8-2 27:15 32; 4. Itagüí 18 8-8-2 23:12 32; 5. Atlético Nacional 18 7-9-2 25:14 30; 6. Deportes Tolima 18 8-5-5 26:20 29; 7. Independiente Medellín 18 7-5-6 23:18 26; 8. Deportivo Pasto 18 7-4-7 22:20 25; 9. Cúcuta Deportivo 18 6-6-6 22:22 24; 10. Santa Fe 18 6-5-7 18:22 23; 11. Deportivo Cali 18 6-4-8 21:22 22; 12. Boyacá Chicó 18 5-7-6 19:22 22; 13. Deportes Quindío 18 6-4-8 20:25 22; 14. Envigado 18 5-6-7 15:18 21; 15. Once Caldas 18 6-1-11 19:27 19; 16. Patriotas 18 4-5-9 17:28 17; 17. Real Cartagena 18 3-3-12 15:33 12; 18. Atlético Huila 18 2-6-10 12:31 12 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 375]"
+  },
+  {
+    "id": "press-20131231-atletico-nacional-champions-torneo-apertura-2013-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-31",
+    "effective": "2013-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131231-atletico-nacional-champions-torneo-apertura-2013-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Apertura 2013: champion Atlético Nacional (12th title), runner-up Santa Fe; Nacional won 2-0 on aggregate with one win and one draw; the page gives neither the final dates nor the individual scores (31 December year-certainty placeholder). Top scorer Wilder Medina (Santa Fe), 12 goals (Edison Toloza of Junior 10). Relegated over the year: Cúcuta Deportivo and Deportes Quindío (Quindío directly; Cúcuta, 17th in the average table, to a playoff). No deductions. Source DIMAYOR; tiebreakers points, goal difference, goals scored, away goals scored, away goals conceded, draws. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, Pts; goal difference omitted by the lane) (columns: team, played, W-D-L, GF:GA, points): 1. Santa Fe 18 9-6-3 32:25 33; 2. Atlético Nacional 18 8-8-2 29:22 32; 3. Itagüí 18 8-7-3 27:17 31; 4. Deportivo Cali 18 7-9-2 31:21 30; 5. Deportes Tolima 18 8-5-5 31:23 29; 6. Millonarios 18 8-4-6 26:18 28; 7. Once Caldas 18 7-7-4 23:17 28; 8. Deportivo Pasto 18 6-8-4 21:25 26; 9. Cúcuta Deportivo 18 6-5-7 23:20 23; 10. Independiente Medellín 18 6-5-7 18:18 23; 11. La Equidad 18 5-7-6 16:15 22; 12. Junior 18 6-4-8 24:25 22; 13. Atlético Huila 18 4-8-6 19:23 20; 14. Alianza Petrolera 18 5-5-8 19:28 20; 15. Boyacá Chicó 18 4-7-7 27:31 19; 16. Envigado 18 4-5-9 15:25 17; 17. Deportes Quindío 18 2-7-9 8:24 13; 18. Patriotas 18 0-11-7 14:26 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 403]"
+  },
+  {
+    "id": "press-20131215-atletico-nacional-champions-torneo-finalizacion-2013-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-15",
+    "effective": "2013-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131215-atletico-nacional-champions-torneo-finalizacion-2013-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Finalización 2013: champion Atlético Nacional (13th title), runner-up Deportivo Cali. Final: first leg 11 December 2013 Cali 0-0 Nacional; second leg 15 December 2013 Nacional 2-0 Cali; 2-0 on aggregate. Top scorers Dayro Moreno (Millonarios) and Luis Carlos Ruiz (Junior), 16 goals each; Wilson Morelo (La Equidad) 11. No deductions. The page marks the Finalización standings as citation needed. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, Pts; goal difference omitted by the lane) (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 18 11-4-3 30:12 37; 2. Millonarios 18 8-7-3 28:18 31; 3. Junior 18 8-6-4 29:24 30; 4. Deportivo Cali 18 7-7-4 22:13 28; 5. Once Caldas 18 8-4-6 24:17 28; 6. Santa Fe 18 7-7-4 24:17 28; 7. Deportivo Pasto 18 6-9-3 21:20 27; 8. Itagüí 18 8-3-7 20:20 27; 9. Independiente Medellín 18 6-6-6 24:20 24; 10. La Equidad 18 5-8-5 24:21 23; 11. Patriotas 18 5-8-5 17:17 23; 12. Envigado 18 5-7-6 17:22 22; 13. Deportes Tolima 18 4-9-5 19:23 21; 14. Atlético Huila 18 5-5-8 24:30 20; 15. Alianza Petrolera 18 4-6-8 14:24 18; 16. Cúcuta Deportivo 18 4-4-10 19:27 16; 17. Boyacá Chicó 18 3-6-9 21:29 15; 18. Deportes Quindío 18 4-2-12 10:33 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 387]"
+  },
+  {
+    "id": "press-20140521-atletico-nacional-champions-torneo-apertura-2014-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-21",
+    "effective": "2014-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140521-atletico-nacional-champions-torneo-apertura-2014-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Apertura 2014: champion Atlético Nacional (14th title), runner-up Junior. Final: first leg 18 May 2014 at the Metropolitano, Barranquilla, Junior 1-0 Atlético Nacional (Toloza 55'); second leg 21 May 2014 at the Atanasio Girardot, Medellín, Atlético Nacional 2-1 Junior (Henríquez 2', Valoy 90+3'; Toloza 17'); 2-2 on aggregate, Nacional won the shoot-out 4-2 (the bracket shows 2 (4)). Top scorer Dayro Moreno (Millonarios), 13 goals. Relegated over the year: Fortaleza; Uniautónoma beat Quindío 2-0 on aggregate in the playoff (0-0 away, 0-2 home) and kept its place. No deductions. Itagüí was expelled from its home city in May 2014 and relocated to Pereira, competing as Águilas Doradas and later Águilas Pereira. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 18 10-4-4 35:22 34; 2. Millonarios 18 10-3-5 27:15 33; 3. Junior 18 10-3-5 20:17 33; 4. Santa Fe 18 8-6-4 24:16 30; 5. Once Caldas 18 7-8-3 27:17 29; 6. Envigado 18 9-1-8 27:24 28; 7. Itagüí 18 8-4-6 21:23 28; 8. La Equidad 18 7-6-5 17:17 27; 9. Alianza Petrolera 18 8-3-7 23:28 27; 10. Boyacá Chicó 18 7-4-7 19:16 25; 11. Independiente Medellín 18 5-6-7 26:30 21; 12. Deportivo Pasto 18 4-8-6 28:26 20; 13. Atlético Huila 18 5-4-9 23:26 19; 14. Deportivo Cali 18 5-4-9 16:22 19; 15. Patriotas 18 5-4-9 20:30 19; 16. Fortaleza 18 3-8-7 22:26 17; 17. Uniautónoma 18 4-5-9 20:30 17; 18. Deportes Tolima 18 4-5-9 18:28 17 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 413]"
+  },
+  {
+    "id": "press-20141221-santa-fe-champions-torneo-finalizacion-2014-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-12-21",
+    "effective": "2014-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141221-santa-fe-champions-torneo-finalizacion-2014-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-291: Categoría Primera A, Torneo Finalización 2014: champion Santa Fe (8th title), runner-up Independiente Medellín. Final: first leg 17 December 2014 at the Atanasio Girardot, Medellín, Independiente Medellín 1-2 Santa Fe (Cano 37'; Meza 65', Morelo 68'); second leg 21 December 2014 at El Campín, Bogotá, Santa Fe 1-1 Independiente Medellín (Arias 46'; Mosquera 89'); 3-2 on aggregate. Top scorer Germán Cano (Independiente Medellín), 16 goals. No deductions. Águilas Pereira is the former Itagüí, relocated to Pereira. First stage (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Santa Fe 18 9-4-5 24:13 31; 2. Independiente Medellín 18 9-3-6 29:21 30; 3. Atlético Nacional 18 8-5-5 26:12 29; 4. Águilas Pereira 18 9-2-7 23:21 29; 5. Once Caldas 18 7-7-4 24:17 28; 6. Deportivo Cali 18 8-4-6 25:25 28; 7. Deportes Tolima 18 7-7-4 23:25 28; 8. Atlético Huila 18 7-6-5 25:18 27; 9. Alianza Petrolera 18 7-6-5 17:16 27; 10. Patriotas 18 7-5-6 19:24 26; 11. Boyacá Chicó 18 5-7-6 23:22 22; 12. Junior 18 6-4-8 19:20 22; 13. Fortaleza 18 5-6-7 17:21 21; 14. Envigado 18 5-5-8 18:20 20; 15. Millonarios 18 5-5-8 22:28 20; 16. Uniautónoma 18 4-6-8 15:23 18; 17. Deportivo Pasto 18 3-9-6 15:23 18; 18. La Equidad 18 3-5-10 16:31 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 380]"
+  },
+  {
+    "id": "press-20111217-deportivo-quito-champions-campeonato-ecuatoriano-de-futbol-2011-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-17",
+    "effective": "2011-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111217-deportivo-quito-champions-campeonato-ecuatoriano-de-futbol-2011-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2011"
+    ],
+    "notes": "R-291: Ecuadorian Serie A 2011: champion Deportivo Quito (fifth national title), runner-up Emelec; third El Nacional, fourth Liga de Quito. Final (third stage, first-stage winner Emelec v second-stage winner Deportivo Quito): 11 December 2011 at the George Capwell, Guayaquil, Emelec 0-1 Deportivo Quito; 17 December 2011 at the Olímpico Atahualpa, Quito, Deportivo Quito 1-0 Emelec; 2-0 on aggregate. The infobox gives the season as 29 January to 19 December. Top scorer Narciso Mina (Independiente del Valle), 28 goals. Relegated to Serie B 2012: Imbabura and Espoli in the accumulated table (printed (D)); the first-read text also listed Universidad Católica (11th) and Macará (12th) as relegated in the first-stage table while its introduction says both had been relegated the previous season, an inconsistency of the page kept here. No deductions or bonus points listed. Page text read to 151,191 characters. First stage (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, DG) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 12-8-2 31:15 44; 2. Liga de Quito 22 11-7-4 29:13 40; 3. Deportivo Quito 22 11-6-5 39:25 39; 4. El Nacional 22 9-5-8 31:23 32; 5. Liga de Loja 22 9-5-8 27:27 32; 6. Deportivo Cuenca 22 8-7-7 27:30 31; 7. Olmedo 22 8-5-9 27:32 29; 8. Barcelona 22 6-9-7 22:23 27; 9. Manta 22 7-6-9 20:26 27; 10. Imbabura 22 6-5-11 25:33 23; 11. Independiente del Valle 22 4-7-11 29:44 19; 12. Espoli 22 3-6-13 22:38 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 329] Second stage (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 22 13-5-4 34:15 44; 2. Barcelona 22 12-4-6 29:21 40; 3. El Nacional 22 11-4-7 39:32 37; 4. Emelec 22 10-4-8 34:23 34; 5. Liga de Quito 22 10-4-8 32:23 34; 6. Deportivo Cuenca 22 8-8-6 29:23 32; 7. Independiente del Valle 22 9-4-9 32:30 31; 8. Olmedo 22 7-6-9 23:28 27; 9. Manta 22 7-4-11 18:30 25; 10. Imbabura 22 7-4-11 26:39 25; 11. Liga de Loja 22 7-3-12 31:42 24; 12. Espoli 22 4-4-14 16:35 16 [checked in code; flags (kept as printed): sum GF 343 differs from sum GA 341] Accumulated table (44 matches) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 44 24-11-9 73:40 83; 2. Emelec 44 22-12-10 65:38 78; 3. Liga de Quito 44 21-11-12 61:36 74; 4. El Nacional 44 20-9-15 71:56 69; 5. Barcelona 44 18-13-13 51:44 67; 6. Deportivo Cuenca 44 16-15-13 56:53 63; 7. Liga de Loja 44 16-8-20 58:69 56; 8. Olmedo 44 15-11-18 49:60 56; 9. Manta 44 14-10-20 38:56 52; 10. Independiente del Valle 44 13-11-20 61:74 50; 11. Imbabura 44 13-9-22 51:73 48; 12. Espoli 44 7-10-27 38:73 31 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 672]"
+  },
+  {
+    "id": "press-20121216-barcelona-champions-campeonato-ecuatoriano-de-futbol-2012-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-16",
+    "effective": "2012-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121216-barcelona-champions-campeonato-ecuatoriano-de-futbol-2012-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2012"
+    ],
+    "notes": "R-291: Ecuadorian Serie A 2012: champion Barcelona Sporting Club (14th national title), which won both the first and the second stage, so no final was played; runner-up Emelec (second in the accumulated table), third Liga de Quito. The tournament ran from 3 February to 16 December (2012; 16 December used as the date, not a printed title day). Top scorer Narciso Mina (Barcelona), 30 goals. Relegated: Técnico Universitario and Olmedo. No deductions or bonus points mentioned. The accumulated table was cut off in the text read (first 100,000 of 126,146 characters) and is not staged. First stage (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 22 10-8-4 33:15 38; 2. Liga de Loja 22 10-8-4 25:18 38; 3. Emelec 22 11-4-7 39:23 37; 4. Independiente 22 10-7-5 29:20 37; 5. Deportivo Cuenca 22 11-3-8 24:26 36; 6. Liga de Quito 22 8-10-4 35:17 34; 7. Deportivo Quito 22 8-7-7 34:23 31; 8. El Nacional 22 8-5-9 24:34 29; 9. Manta 22 7-6-9 22:23 27; 10. Macará 22 5-6-11 19:33 21; 11. Técnico Universitario 22 4-6-12 18:32 18; 12. Olmedo 22 4-2-16 14:44 14 [checked in code; flags (kept as printed): sum GF 316 differs from sum GA 308] Second stage (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 22 13-6-3 42:19 45; 2. Emelec 22 11-4-7 28:26 37; 3. Liga de Quito 22 9-8-5 26:20 35; 4. Independiente 22 9-4-9 22:25 31; 5. Técnico Universitario 22 8-7-7 27:34 31; 6. Manta 22 8-6-8 27:22 30; 7. Macará 22 9-2-11 27:29 29; 8. Liga de Loja 22 7-6-9 28:29 27; 9. Deportivo Cuenca 22 7-6-9 20:23 27; 10. Deportivo Quito 22 6-7-9 14:25 25; 11. El Nacional 22 5-8-9 24:28 23; 12. Olmedo 22 5-6-11 22:27 21 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 307]"
+  },
+  {
+    "id": "press-20131208-emelec-champions-campeonato-ecuatoriano-de-futbol-2013-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-08",
+    "effective": "2013-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131208-emelec-champions-campeonato-ecuatoriano-de-futbol-2013-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2013"
+    ],
+    "notes": "R-291: Ecuadorian Serie A 2013: champion Emelec (11th title), which won the first and second stages, so no third-stage final was needed (the page names Emelec as finalist and gives no dates or scores); runner-up Independiente del Valle, third Deportivo Quito. The tournament ran from 25 January to 8 December 2013 (8 December used as the date, not a printed title day). Top scorer Federico Nieto (Deportivo Quito), 29 goals. Relegated: Deportivo Quevedo and Macará. No deductions mentioned. Page text read to 100,000 and the second stage at offset 100,000 of 191,851 characters; the accumulated table was not read. First stage (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 14-3-5 28:17 45; 2. Liga de Quito 22 12-5-5 26:19 41; 3. Independiente 22 12-3-7 37:25 39; 4. Deportivo Quito 22 10-8-4 41:24 38; 5. Barcelona 22 11-5-6 33:19 38; 6. Universidad Católica 22 9-6-7 34:35 33; 7. El Nacional 22 8-2-12 29:33 26; 8. Deportivo Cuenca 22 6-7-9 29:36 25; 9. Deportivo Quevedo 22 6-5-11 26:34 23; 10. Manta 22 5-7-10 26:33 22; 11. Liga de Loja 22 3-8-11 21:33 17; 12. Macará 22 3-7-12 14:36 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 344] Second stage (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 12-7-3 39:13 43; 2. Universidad Católica 22 11-5-6 34:29 38; 3. Independiente 22 9-7-6 33:23 34; 4. El Nacional 22 9-7-6 19:14 34; 5. Deportivo Quito 22 9-6-7 21:26 33; 6. Barcelona 22 7-9-6 21:24 30; 7. Liga de Loja 22 7-8-7 28:22 29; 8. Manta 22 7-6-9 21:27 27; 9. Liga de Quito 22 5-10-7 22:22 25; 10. Deportivo Cuenca 22 4-10-8 30:33 22; 11. Deportivo Quevedo 22 6-4-12 18:34 22; 12. Macará 22 3-7-12 16:35 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 302]"
+  },
+  {
+    "id": "press-20141221-emelec-champions-campeonato-ecuatoriano-de-futbol-2014-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-12-21",
+    "effective": "2014-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141221-emelec-champions-campeonato-ecuatoriano-de-futbol-2014-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2014"
+    ],
+    "notes": "R-291: Ecuadorian Serie A 2014: champion Emelec (12th title, its third in a row), runner-up Barcelona, third Independiente del Valle. Emelec won the two-leg final 4-1 on aggregate; the leg dates and scores are not in the text read (first 100,000 and offsets 100,000-200,000 and 260,000-360,000 of 361,556 characters were fetched; the second-stage table and the final section were not found), so the tournament end date, 21 December 2014 (tournament dates 25 January to 21 December), is used and not a printed final day. Top scorer Armando Wila (Universidad Católica), 20 goals. Relegated per the infobox: Manta and Olmedo. No deductions or bonus points mentioned. First stage (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 13-5-4 35:14 44; 2. Independiente 22 11-7-4 36:18 40; 3. Liga de Loja 22 11-3-8 25:31 36; 4. Barcelona 22 10-5-7 26:18 35; 5. Liga de Quito 22 7-8-7 20:22 29; 6. Universidad Católica 22 8-4-10 26:28 28; 7. El Nacional 22 8-3-11 26:35 27; 8. Deportivo Quito 22 6-8-8 20:22 26; 9. Olmedo 22 6-8-8 21:24 26; 10. Mushuc Runa 22 7-5-10 19:24 26; 11. Manta 22 6-5-11 21:29 23; 12. Deportivo Cuenca 22 6-5-11 21:31 23 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 296]"
+  },
+  {
+    "id": "press-20111214-juan-aurich-champions-campeonato-descentralizado-2011-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-14",
+    "effective": "2011-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111214-juan-aurich-champions-campeonato-descentralizado-2011-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2011"
+    ],
+    "notes": "R-291: Peruvian Primera División (Descentralizado) 2011: champion Juan Aurich, runner-up Alianza Lima, third Sport Huancayo (Perú 3 in the Libertadores). Final Nacional (best of three, level on points, goal difference not counted): 8 December 2011 at the Elías Aguirre, Chiclayo, Juan Aurich 1-2 Alianza Lima; 11 December 2011 at the Alejandro Villanueva, Lima, Alianza Lima 0-1 Juan Aurich; 14 December 2011 at the Estadio Nacional, Lima, third match 0-0, Juan Aurich won 3-1 on penalties. Top scorer Luis Tejada, 17 goals (the goalscorers section was cut off in the text read). Relegated: CNI (15th; later chose the Copa Perú) and Alianza Atlético (16th; played no tournament). Adjustments printed on the page: bonus points Alianza Lima +2 (1st in the 2011 Torneo de Promoción y Reserva) and Juan Aurich +1 (2nd); Alianza Lima lost 3 points after the regular season for fielding a player whose payroll form was unsigned for July and August (the printed 57 does not clearly show the deduction; kept as printed). Several matches were awarded 3-0 for unpaid wages or unsigned payroll forms (Sporting Cristal over Universitario in matchday 10, CNI over Sport Boys in 9, Sporting Cristal over Sport Boys in 17, Alianza Atlético over Universitario in 24, CNI over Universitario in 17, Unión Comercio over Cobresol in 26, Sport Huancayo over Sport Boys, Melgar over Universitario, César Vallejo over Cobresol). Page text read to 100,000 of 135,952 characters. Regular-season table, both rounds, 30 matchdays (printed Pos, Team, Pts, PJ, PG, PE, PP, GF, GC, DG) (columns: team, played, W-D-L, GF:GA, points): 1. Juan Aurich 30 15-11-4 46:21 57; 2. Alianza Lima 30 16-7-7 44:25 57; 3. Sport Huancayo 30 15-5-10 49:33 50; 4. Universidad San Martín 30 13-8-9 43:24 47; 5. León de Huánuco 30 14-4-12 37:30 46; 6. Unión Comercio 30 13-6-11 48:42 45; 7. Inti Gas 30 12-8-10 42:41 44; 8. Cienciano 30 12-4-14 42:46 40; 9. Cobresol 30 9-12-9 31:40 39; 10. Sporting Cristal 30 10-8-12 30:34 38; 11. Sport Boys 30 10-6-14 36:49 36; 12. FBC Melgar 30 9-7-14 37:44 34; 13. Universidad César Vallejo 30 9-7-14 32:42 34; 14. Universitario 30 8-10-12 25:35 34; 15. CNI 30 9-6-15 35:45 33; 16. Alianza Atlético 30 10-3-17 24:41 33 [checked in code; flags (kept as printed): Juan Aurich: 3W+D=56, printed points 57; Alianza Lima: 3W+D=55, printed points 57; sum GF 601 differs from sum GA 592]"
+  },
+  {
+    "id": "press-20121202-sporting-cristal-champions-campeonato-descentralizado-2012-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-02",
+    "effective": "2012-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121202-sporting-cristal-champions-campeonato-descentralizado-2012-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2012"
+    ],
+    "notes": "R-291: Peruvian Primera División (Descentralizado) 2012: champion Sporting Cristal (16th title), runner-up Real Garcilaso. Title playoff: Real Garcilaso 0-1 Sporting Cristal on 2 December 2012 in Cusco (Junior Ross 33'); the page says Cristal also won the return leg 1-0 (Junior Ross) but the date and details of that match were cut off in the text read, so 2 December is the date printed for the first match, not necessarily the title day. Top scorer Andy Pando (Real Garcilaso), 27 goals. Relegated: Sport Boys and Cobresol. Deductions and bonuses printed: Alianza Lima -4 (January and February salaries unpaid), Universitario -1 (2007 debt to former assistant coach Carlos Trejos), Cobresol -4 (debts to the players' union ADFP), Sport Boys -2 in Liguilla B (May payroll records not submitted), Universidad San Martín +1 in Liguilla A (second in the Torneo de Promoción y Reserva), Juan Aurich +2 in Liguilla B (winner of the Torneo de Promoción y Reserva); Universidad San Martín received a 3-0 walkover over Melgar for not showing up in Arequipa. Liguilla points and matches are cumulative with the 30 first-stage matches (44 in all); the accumulated table was not in the text read (first 100,000 of 168,553 characters). First stage, 30 matchdays (printed Pos, Team, Pts, PJ, PG, PE, PP, GF, GC, Dif; adjusted rows: Universitario -1, Alianza Lima -4, Cobresol -4) (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 30 17-7-6 62:30 58; 2. Real Garcilaso 30 16-9-5 38:21 57; 3. Universidad César Vallejo 30 16-7-7 44:27 55; 4. Inti Gas 30 13-6-11 32:29 45; 5. Juan Aurich 30 13-6-11 37:39 45; 6. José Gálvez 30 12-9-9 30:34 45; 7. Universitario 30 11-10-9 40:37 42; 8. FBC Melgar 30 11-8-11 35:34 41; 9. León de Huánuco 30 10-10-10 42:32 40; 10. Sport Huancayo 30 11-7-12 34:37 40; 11. Universidad San Martín 30 10-8-12 33:38 38; 12. Unión Comercio 30 11-5-14 37:43 38; 13. Alianza Lima 30 9-11-10 31:36 34; 14. Cienciano 30 10-4-16 37:46 34; 15. Sport Boys 30 5-11-14 25:40 26; 16. Cobresol 30 3-6-21 22:56 11 [checked in code; flags (kept as printed): Universitario: 3W+D=43, printed points 42; Alianza Lima: 3W+D=38, printed points 34; Cobresol: 3W+D=15, printed points 11] Liguilla A (cumulative, 44 matches; Universidad San Martín +1, Universitario -1, Cobresol -4) (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 44 25-11-8 93:44 86; 2. Sport Huancayo 44 18-9-17 52:51 63; 3. Inti Gas 44 17-11-16 43:45 62; 4. Universidad San Martín 44 16-12-16 49:52 61; 5. José Gálvez 44 17-10-17 48:54 61; 6. Cienciano 44 16-9-19 58:59 57; 7. Universitario 44 15-13-16 52:58 57; 8. Cobresol 44 6-8-30 33:82 22 [checked in code; flags (kept as printed): Universidad San Martín: 3W+D=60, printed points 61; Universitario: 3W+D=58, printed points 57; Cobresol: 3W+D=26, printed points 22; sum GF 428 differs from sum GA 445] Liguilla B (cumulative, 44 matches; Juan Aurich +2, Alianza Lima -4, Sport Boys -2) (columns: team, played, W-D-L, GF:GA, points): 1. Real Garcilaso 44 24-10-10 63:35 82; 2. Universidad César Vallejo 44 21-11-12 57:44 74; 3. Juan Aurich 44 20-9-15 56:54 71; 4. FBC Melgar 44 18-12-14 56:44 66; 5. Unión Comercio 44 17-9-19 51:61 60; 6. León de Huánuco 44 13-15-16 54:47 54; 7. Alianza Lima 44 14-15-15 50:51 53; 8. Sport Boys 44 6-16-22 36:70 32 [checked in code; flags (kept as printed): Juan Aurich: 3W+D=69, printed points 71; Unión Comercio: W+D+L=45, printed played 44; Alianza Lima: 3W+D=57, printed points 53; Sport Boys: 3W+D=34, printed points 32; sum GF 423 differs from sum GA 406]"
+  },
+  {
+    "id": "press-20131231-universitario-champions-campeonato-descentralizado-2013-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-31",
+    "effective": "2013-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131231-universitario-champions-campeonato-descentralizado-2013-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2013"
+    ],
+    "notes": "R-291: Peruvian Primera División (Descentralizado) 2013: champion Universitario (26th title), which won Liguilla A and then beat the Liguilla B winner Real Garcilaso in the end-of-year decider; runner-up Real Garcilaso. The decider's dates and scores are not in the text read (the third-stage section was cut off; fetches at offsets 0, 100,000, 200,000 and 290,000 of 364,722 characters found only the first stage), so the date is a 31 December year-certainty placeholder. Top scorers Raúl Ruidíaz and Víctor Rossel, 21 goals each. Relegated: Pacífico FC and José Gálvez. Real Garcilaso lost the point earned in matchday 5 against León de Huánuco for fielding five foreigners in an 18-player squad and was awarded 3 goals against; Sporting Cristal was recorded as a 3-0 forfeit loss for not playing Real Garcilaso in Urcos. The table is the first stage updated to 25 August 2013 (matchday 30); the page prints it with Pts last, ranking by points, goal difference, goals scored, then head-to-head. First stage, 30 matchdays (printed Pos, Equipo, PJ, PG, PE, PP, GF, GC, Dif, Pts; here Pts first) (columns: team, played, W-D-L, GF:GA, points): 1. Real Garcilaso 30 17-7-6 41:20 57; 2. Universitario 30 15-8-7 41:24 53; 3. Sporting Cristal 30 14-7-9 51:33 49; 4. UTC 30 13-8-9 33:28 47; 5. Universidad César Vallejo 30 12-10-8 35:32 46; 6. León de Huánuco 30 11-12-7 38:27 45; 7. Alianza Lima 30 13-6-11 34:33 45; 8. Inti Gas 30 11-10-9 41:38 43; 9. Sport Huancayo 30 11-9-10 40:41 42; 10. Cienciano 30 10-9-11 30:39 39; 11. FBC Melgar 30 8-12-10 32:33 36; 12. Juan Aurich 30 8-9-13 37:37 33; 13. Pacífico FC 30 7-12-11 22:33 33; 14. Universidad San Martín 30 8-6-16 26:44 30; 15. Unión Comercio 30 6-8-16 24:40 26; 16. José Gálvez 30 6-7-17 38:64 25 [checked in code; flags (kept as printed): Real Garcilaso: 3W+D=58, printed points 57; sum GF 563 differs from sum GA 566]"
+  },
+  {
+    "id": "press-20141231-sporting-cristal-champions-campeonato-descentralizado-2014-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-12-31",
+    "effective": "2014-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141231-sporting-cristal-champions-campeonato-descentralizado-2014-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2014"
+    ],
+    "notes": "R-291: Peruvian Primera División (Descentralizado) 2014: champion Sporting Cristal (Perú 1 for the Copa Libertadores 2015), runner-up Juan Aurich (Perú 2), third FBC Melgar (the page's infobox gives Alianza Lima as Perú 3, an inconsistency kept as printed). Cristal won the Torneo Clausura and Juan Aurich the Apertura; the play-off dates and scores were not in the text read (fetches at offsets 0, 100,000 and 250,000 of 340,373 characters), so the date is a 31 December year-certainty placeholder. Top scorer Santiago Silva (Uruguay), 23 goals. Relegated: Los Caimanes and San Simón. Cienciano lost 3 points in the Apertura for being the worst team by accumulated score in the Torneo del Inca 2014 (printed with a (1) mark). The Tabla acumulada was not found. The Clausura level on 33 points: Sporting Cristal and Alianza Lima in that order as printed. Torneo Apertura, 15 matchdays (printed Pos, Equipo, PJ, PG, PE, PP, GF, GC, Dif, Pts; here Pts first) (columns: team, played, W-D-L, GF:GA, points): 1. Juan Aurich 15 9-3-3 34:18 30; 2. FBC Melgar 15 6-7-2 23:17 25; 3. César Vallejo 15 7-3-5 23:16 24; 4. Universitario 15 7-3-5 21:18 24; 5. Inti Gas 15 6-5-4 25:27 23; 6. León de Huánuco 15 6-4-5 18:19 22; 7. San Martín 15 5-6-4 25:17 21; 8. Unión Comercio 15 6-3-6 17:12 21; 9. Real Garcilaso 15 6-2-7 19:19 20; 10. Cienciano 15 6-4-5 20:18 19; 11. Alianza Lima 15 4-7-4 16:14 19; 12. UTC 15 4-6-5 15:21 18; 13. Sporting Cristal 15 4-5-6 26:19 17; 14. Sport Huancayo 15 4-3-8 22:34 15; 15. San Simón 15 4-2-9 13:30 14; 16. Los Caimanes 15 3-3-9 13:31 12 [checked in code; flags (kept as printed): Cienciano: 3W+D=22, printed points 19] Torneo Clausura, 15 matchdays (printed Pos, Team, Pts, PJ, PG, PE, PP, GF, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 15 10-3-2 35:19 33; 2. Alianza Lima 15 10-3-2 27:11 33; 3. Unión Comercio 15 9-1-5 24:15 28; 4. FBC Melgar 15 8-3-4 21:16 27; 5. León de Huánuco 15 7-2-6 21:21 23; 6. Real Garcilaso 15 5-6-4 20:17 21; 7. Universitario 15 6-3-6 17:17 21; 8. Inti Gas 15 5-5-5 21:19 20; 9. Los Caimanes 15 5-5-5 15:18 20; 10. César Vallejo 15 6-1-8 22:24 19; 11. Juan Aurich 15 5-4-6 13:19 19; 12. Sport Huancayo 15 5-2-8 16:20 17; 13. Cienciano 15 5-2-8 16:24 17; 14. UTC 15 4-3-8 14:22 15; 15. San Martín 15 4-2-9 21:23 14; 16. San Simón 15 2-3-10 13:31 9 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 316]"
+  },
+  {
+    "id": "press-20110605-nacional-champions-torneo-apertura-2011-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-05",
+    "effective": "2011-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110605-nacional-champions-torneo-apertura-2011-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2011_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Apertura 2011: champion Club Nacional (8th title), runner-up Olimpia. The tournament ran from 29 January to 5 June 2011 (5 June used as the date, the printed end of the tournament). Top scorer Pablo Zeballos (Olimpia), 13 goals. Relegated to the División Intermedia on the average table: Sport Colombia (second-worst average) and Sportivo Trinidense (worst average); promoted: General Caballero (Intermedia champion) and Independiente (second). No deductions. Source given: Asociación Paraguaya de Fútbol; the table has no footnotes. Final table (printed Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 22 14-5-3 34:18 47; 2. Olimpia 22 12-6-4 44:22 42; 3. Libertad 22 11-6-5 28:18 39; 4. Guaraní 22 9-7-6 23:19 34; 5. Rubio Ñu 22 8-7-7 35:34 31; 6. Tacuary 22 6-12-4 17:14 30; 7. Cerro Porteño 22 5-9-8 23:29 24; 8. 3 de Febrero 22 5-8-9 23:31 23; 9. Independiente 22 4-10-8 26:29 22; 10. Sol de América 22 5-6-11 21:33 21; 11. Sportivo Luqueño 22 4-8-10 24:36 20; 12. General Caballero 22 4-6-12 21:36 18 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 319]"
+  },
+  {
+    "id": "press-20111218-olimpia-champions-torneo-clausura-2011-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-18",
+    "effective": "2011-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111218-olimpia-champions-torneo-clausura-2011-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2011_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Clausura 2011: champion Olimpia (its 39th national title), runner-up Cerro Porteño; third Libertad, fourth Nacional. The tournament ran from 29 July to 18 December 2011 (18 December used as the date, the printed end of the tournament). Top scorer Freddy Bareiro (Cerro Porteño), 13 goals. Relegation conflict on the page: the infobox and the average-points section name General Caballero and 3 de Febrero, the annual-relegation table names Sport Colombia and Sportivo Trinidense, and Sportivo Luqueño finished last (kept as printed). No deductions. Final table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 22 14-4-4 38:22 46; 2. Cerro Porteño 22 12-7-3 41:22 43; 3. Libertad 22 11-7-4 36:19 40; 4. Nacional 22 11-3-8 34:27 36; 5. Tacuary 22 7-9-6 31:28 30; 6. Independiente 22 7-9-6 29:26 30; 7. Sol de América 22 7-7-8 27:30 28; 8. Rubio Ñu 22 7-6-9 25:29 27; 9. Guaraní 22 6-6-10 32:37 24; 10. General Caballero 22 7-2-13 29:49 23; 11. 3 de Febrero 22 4-6-12 29:41 18; 12. Sportivo Luqueño 22 3-6-13 18:39 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 369]"
+  },
+  {
+    "id": "press-20120708-cerro-porteno-champions-torneo-apertura-2012-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-07-08",
+    "effective": "2012-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120708-cerro-porteno-champions-torneo-apertura-2012-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2012_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Apertura 2012: champion Cerro Porteño (its 29th title), runner-up Olimpia. The tournament ran from 3 February to 8 July 2012 (8 July used as the date, the printed end of the tournament). Top scorer José Ortigoza (Sol de América), 13 goals. Relegated to the División Intermedia on the average table: General Caballero (second-worst) and 3 de Febrero (worst); promoted: Cerro Porteño (PF) and Sportivo Carapeguá. No deductions. Cerro Porteño (PF) is a different club from Cerro Porteño of Asunción. Final table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 22 16-1-5 40:23 49; 2. Olimpia 22 14-5-3 30:20 47; 3. Libertad 22 13-5-4 40:19 44; 4. Sol de América 22 11-2-9 38:27 35; 5. Nacional 22 10-3-9 40:32 33; 6. Guaraní 22 8-6-8 28:25 30; 7. Cerro Porteño (PF) 22 7-6-9 26:29 27; 8. Sportivo Luqueño 22 6-8-8 23:30 26; 9. Independiente 22 6-7-9 28:42 25; 10. Sportivo Carapeguá 22 4-8-10 23:29 20; 11. Rubio Ñu 22 5-3-14 24:40 18; 12. Tacuary 22 1-8-13 15:39 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 355]"
+  },
+  {
+    "id": "press-20121216-libertad-champions-torneo-clausura-2012-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-16",
+    "effective": "2012-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121216-libertad-champions-torneo-clausura-2012-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2012_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Clausura 2012: champion Libertad (16th title), runner-up Nacional (second with 44 points). The tournament ran from 28 July to 16 December 2012 (16 December used as the date, the printed end of the tournament). Top scorers (13 goals each) Diego Centurión (Guaraní) and José Ariel Núñez (Libertad). Relegated per the infobox and the average table: Tacuary and Independiente (Campo Grande); the annual-relegation section names General Caballero and 3 de Febrero, which contradicts the rest of the article (kept as printed). No deductions. Ties on points are decided by goal difference. Final table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 22 13-8-1 44:16 47; 2. Nacional 22 14-2-6 36:16 44; 3. Guaraní 22 13-4-5 28:19 43; 4. Cerro Porteño 22 10-7-5 39:21 37; 5. Sportivo Luqueño 22 9-6-7 23:24 33; 6. Olimpia 22 8-8-6 33:31 32; 7. Cerro Porteño (PF) 22 7-5-10 19:31 26; 8. Sol de América 22 5-10-7 24:26 25; 9. Sportivo Carapeguá 22 7-4-11 30:34 25; 10. Tacuary 22 6-4-12 31:39 22; 11. Rubio Ñu 22 4-6-12 18:38 18; 12. Independiente 22 1-6-15 14:44 9 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 339]"
+  },
+  {
+    "id": "press-20130630-nacional-champions-torneo-apertura-2013-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-30",
+    "effective": "2013-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130630-nacional-champions-torneo-apertura-2013-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2013_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Apertura 2013: champion Club Nacional (9th title), clinched with four rounds remaining; runner-up Guaraní. The tournament ran from 9 February to 30 June 2013 (30 June used as the date, the printed end of the tournament; the title day is not printed). Top scorer Julián Benítez (Nacional), 13 goals. Relegated on the average table: Tacuary (second-worst) and Independiente of Campo Grande (worst); promoted: General Díaz and Deportivo Capiatá. No deductions. The table has no footnotes. Final table (printed columns Pos, Team, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 22 15-1-6 40:25 46; 2. Guaraní 22 11-7-4 38:21 40; 3. Cerro Porteño 22 11-4-7 38:29 37; 4. Libertad 22 10-6-6 29:23 36; 5. Olimpia 22 8-7-7 31:31 31; 6. Sol de América 22 7-8-7 30:34 29; 7. General Díaz 22 7-7-8 25:27 28; 8. Deportivo Capiatá 22 7-6-9 25:30 27; 9. Rubio Ñu 22 6-7-9 27:29 25; 10. Sportivo Luqueño 22 6-7-9 19:25 25; 11. Cerro Porteño (PF) 22 4-7-11 27:38 19; 12. Sportivo Carapeguá 22 3-7-12 22:39 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 351]"
+  },
+  {
+    "id": "press-20131207-cerro-porteno-champions-torneo-clausura-2013-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-07",
+    "effective": "2013-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131207-cerro-porteno-champions-torneo-clausura-2013-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2013_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Clausura 2013: champion Cerro Porteño (30th title), unbeaten, clinched with two rounds to play; runner-up Libertad, third Deportivo Capiatá, fourth Guaraní. The tournament ran from 26 July to 7 December 2013 (7 December used as the date, the printed end of the tournament). Top scorer Hernán Rodrigo López (Sportivo Luqueño), 17 goals. Relegated on the average of the last three seasons: Cerro Porteño (Presidente Franco) and Sportivo Carapeguá. No deductions. The table has no footnotes. Final table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 22 14-8-0 37:16 50; 2. Libertad 22 12-3-7 25:19 39; 3. Deportivo Capiatá 22 12-2-8 36:32 38; 4. Guaraní 22 10-7-5 47:24 37; 5. General Díaz 22 8-9-5 30:24 33; 6. Nacional 22 9-6-7 30:26 33; 7. Sportivo Luqueño 22 8-5-9 30:29 29; 8. Rubio Ñu 22 6-7-9 25:32 25; 9. Olimpia 22 6-6-10 31:32 24; 10. Sportivo Carapeguá 22 5-7-10 24:38 22; 11. Sol de América 22 4-5-13 24:43 17; 12. Cerro Porteño (PF) 22 5-1-16 23:47 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 362]"
+  },
+  {
+    "id": "press-20140628-libertad-champions-torneo-apertura-2014-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-28",
+    "effective": "2014-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140628-libertad-champions-torneo-apertura-2014-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2014_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Apertura 2014 (the 110th official championship): champion Libertad (17th title), runner-up Guaraní; third Olimpia, fourth Cerro Porteño. The tournament ran from 14 February to 28 June 2014 (28 June used as the date, the printed end of the tournament). Top scorers (19 goals each) Hernán Rodrigo López (Libertad) and Christian Ovelar (Sol de América). Relegated on the annual average: Cerro Porteño (Presidente Franco) and Sportivo Carapeguá; promoted: 12 de Octubre and 3 de Febrero. No deductions; the table has no footnotes. Final table (printed columns Pos, Team, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 22 15-5-2 41:17 50; 2. Guaraní 22 14-4-4 56:31 46; 3. Olimpia 22 9-6-7 32:26 33; 4. Cerro Porteño 22 8-7-7 49:38 31; 5. Sol de América 22 7-10-5 36:31 31; 6. Rubio Ñu 22 8-6-8 38:37 30; 7. Nacional 22 8-6-8 26:27 30; 8. Sportivo Luqueño 22 6-10-6 23:25 28; 9. Deportivo Capiatá 22 6-8-8 22:37 26; 10. General Díaz 22 4-7-11 19:34 19; 11. 12 de Octubre 22 2-9-11 21:38 15; 12. 3 de Febrero 22 2-8-12 22:44 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 385]"
+  },
+  {
+    "id": "press-20141206-libertad-champions-torneo-clausura-2014-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-12-06",
+    "effective": "2014-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141206-libertad-champions-torneo-clausura-2014-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2014_(Paraguay)"
+    ],
+    "notes": "R-291: Paraguayan Primera División, Torneo Clausura 2014: champion Libertad (18th title, second in a row), runner-up Cerro Porteño; third Guaraní, fourth Sportivo Luqueño. The tournament ran from 25 July to 6 December 2014 (6 December used as the date, the printed end of the tournament). Top scorer Fernando Fernández (Guaraní), 17 goals. Relegated per the table of averages and the infobox: 3 de Febrero and 12 de Octubre; the annual-relegation section names Cerro Porteño (PF) and Sportivo Carapeguá, which contradicts that (kept as printed). Libertad qualified for the Copa Libertadores 2015 group stage as Paraguay 1; Sportivo Luqueño and Olimpia took the Copa Sudamericana 2015 places by draw, per the page. No deductions. Final table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 22 14-4-4 41:18 46; 2. Cerro Porteño 22 13-5-4 43:20 44; 3. Guaraní 22 12-5-5 49:29 41; 4. Sportivo Luqueño 22 9-8-5 24:23 35; 5. Nacional 22 9-5-8 18:19 32; 6. Olimpia 22 8-6-8 28:24 30; 7. General Díaz 22 8-5-9 26:33 29; 8. 3 de Febrero 22 7-4-11 22:35 25; 9. Sol de América 22 6-6-10 24:32 24; 10. Deportivo Capiatá 22 5-6-11 22:34 21; 11. Rubio Ñu 22 4-8-10 21:33 20; 12. 12 de Octubre 22 4-4-14 23:41 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 341]"
+  },
+  {
+    "id": "press-20110529-deportivo-tachira-champions-primera-division-de-venezuela-2010-11",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-29",
+    "effective": "2011-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110529-deportivo-tachira-champions-primera-division-de-venezuela-2010-11",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2010-11"
+    ],
+    "notes": "R-291: Venezuelan Primera División 2010-11: champion Deportivo Táchira (7 titles per the infobox), runner-up Zamora. Final, two legs, 1-0 on aggregate to Deportivo Táchira: first leg 22 May 2011 at the Agustín Tovar, Barinas, Zamora 0-1 Deportivo Táchira; second leg 29 May 2011 at the Polideportivo Pueblo Nuevo, San Cristóbal, Deportivo Táchira 0-0 Zamora. Top scorer Daniel Arismendi (Deportivo Anzoátegui), 20 goals. Relegated to the Segunda División: Atlético Venezuela (17th) and Caroní (18th). No deductions listed; Zulia and Caroní show 33 matches played instead of 34. The table is the aggregate (Tabla acumulada) as of 15 May 2011; the Apertura and Clausura tables were not in the text read (first 100,000 of 127,157 characters). Aggregate table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, DIF) (columns: team, played, W-D-L, GF:GA, points): 1. Caracas 34 23-4-7 56:27 73; 2. Real Esppor 34 19-7-8 46:23 64; 3. Deportivo Petare 34 16-12-6 46:31 60; 4. Deportivo Táchira 34 16-8-10 53:32 56; 5. Zamora 34 16-8-10 53:40 56; 6. Deportivo Anzoátegui 34 15-10-9 62:47 55; 7. Trujillanos 34 14-10-10 40:31 52; 8. Aragua 34 14-10-10 38:33 52; 9. Yaracuyanos 34 12-14-8 36:38 50; 10. Mineros de Guayana 34 13-10-11 47:37 49; 11. Monagas 34 11-11-12 47:37 44; 12. Carabobo 34 9-13-12 41:39 40; 13. Deportivo Lara 34 9-12-13 46:48 39; 14. Zulia 33 11-4-18 39:62 37; 15. Atlético El Vigía 34 9-10-15 41:47 37; 16. Estudiantes de Mérida 34 7-9-18 28:52 30; 17. Atlético Venezuela 34 6-5-23 30:83 23; 18. Caroní 33 4-6-23 19:67 18 [checked in code; flags (kept as printed): sum GF 768 differs from sum GA 774]"
+  },
+  {
+    "id": "press-20121231-deportivo-lara-champions-primera-division-de-venezuela-2011-12",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-31",
+    "effective": "2012-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121231-deportivo-lara-champions-primera-division-de-venezuela-2011-12",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2011-12"
+    ],
+    "notes": "R-291: Venezuelan Primera División 2011-12: champion Deportivo Lara (ACD Lara), marked (C) in the table and the infobox; the page names no runner-up in the text read (the infobox lists Caracas second and Caracas is 2nd in the aggregate table). The day the title was decided is not printed in the text read (31 December year-certainty placeholder); the aggregate table is dated 13 May 2012. Top scorer Rafael Castellín (Deportivo Lara), 21 goals. Relegated to the Segunda División A 2012-13: Carabobo and Tucanes de Amazonas (17th and 18th). Carabobo lost 1 point over security irregularities in its match against Aragua (the 29 shown already include it). Serie Pre-Sudamericana (20, 23, 27 and 30 May 2012) decided the Copa Sudamericana 2012 places: Monagas (won 5-4 on penalties against Zamora in the semi-final after 2-0 and 0-2) and Deportivo Táchira (as Venezuela 4; its tie against Yaracuyanos 0-0 and 1-1 was not resolved in the text read). Page text read to 100,000 of 105,604 characters. Aggregate table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Lara 34 25-8-1 71:24 83; 2. Caracas 34 19-7-8 50:33 64; 3. Deportivo Anzoátegui 34 18-8-8 37:21 62; 4. Mineros de Guayana 34 17-10-7 50:37 61; 5. Zulia 34 16-6-12 42:33 54; 6. Deportivo Petare 34 13-12-9 44:37 51; 7. Zamora 34 12-12-10 46:42 48; 8. Yaracuyanos 34 11-11-12 42:37 44; 9. Aragua 34 10-14-10 31:36 44; 10. Trujillanos 34 10-13-11 39:37 43; 11. Monagas 34 11-8-15 34:38 41; 12. Deportivo Táchira 34 10-10-14 32:40 40; 13. Llaneros de Guanare 34 9-12-13 35:42 39; 14. Real Esppor 34 9-11-14 27:37 38; 15. Atlético El Vigía 34 8-9-17 28:49 33; 16. Estudiantes de Mérida 34 5-15-14 32:57 30; 17. Carabobo 34 6-12-16 31:42 29; 18. Tucanes de Amazonas 34 5-6-23 36:66 21 [checked in code; flags (kept as printed): Carabobo: 3W+D=30, printed points 29; sum GF 707 differs from sum GA 708]"
+  },
+  {
+    "id": "press-20130526-zamora-champions-primera-division-de-venezuela-2012-13",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-26",
+    "effective": "2013-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130526-zamora-champions-primera-division-de-venezuela-2012-13",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2012-13"
+    ],
+    "notes": "R-291: Venezuelan Primera División 2012-13: champion Zamora FC (first title), runner-up Deportivo Anzoátegui. Final, two legs: 19 May 2013 at the Agustín Tovar, Barinas, Zamora 1-1 Deportivo Anzoátegui; 26 May 2013 at the General José Antonio Anzoátegui, Puerto La Cruz, Deportivo Anzoátegui 1-2 Zamora; 3-2 on aggregate for Zamora. Top scorer Gabriel Torres (Zamora), 20 goals. Relegation conflict on the page: the infobox and the Descensos section list Carabobo and Tucanes de Amazonas (the 2011-12 relegations) while the table marks Portuguesa FC and Monagas SC (D) and the page says the bottom two of the cumulative table go down. No deductions. The single table printed is dated 5 May 2013 (no separate Apertura or Clausura table); (C) Campeón absoluto, (D) Descendido. Page text read to 100,000 of 130,247 characters. Aggregate table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Anzoátegui 34 22-7-5 52:32 73; 2. Caracas 34 19-11-4 48:25 68; 3. Zamora 34 19-9-6 57:26 66; 4. Deportivo Lara 34 18-10-6 53:40 64; 5. Trujillanos 34 16-9-9 47:31 57; 6. Mineros de Guayana 34 16-8-10 48:40 56; 7. Llaneros de Guanare 34 12-12-10 42:40 48; 8. Atlético Venezuela 34 12-11-11 40:38 47; 9. Deportivo Táchira 34 11-10-13 45:42 43; 10. Aragua 34 10-10-14 38:43 40; 11. Real Esppor 34 11-6-17 36:47 39; 12. Atlético El Vigía 34 10-8-16 31:50 38; 13. Zulia 34 8-12-14 37:42 36; 14. Yaracuyanos 34 10-6-18 31:39 36; 15. Deportivo Petare 34 9-9-16 31:47 36; 16. Estudiantes de Mérida 34 6-13-15 32:44 31; 17. Portuguesa 34 8-7-19 33:52 31; 18. Monagas 34 7-6-21 32:55 27 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 733]"
+  },
+  {
+    "id": "press-20140525-zamora-champions-primera-division-de-venezuela-2013-14",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-25",
+    "effective": "2014-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140525-zamora-champions-primera-division-de-venezuela-2013-14",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2013-14"
+    ],
+    "notes": "R-291: Venezuelan Primera División 2013-14: champion Zamora FC (second title) after the Ronda de Campeones between the Apertura and Clausura winners; runner-up Mineros de Guayana (Apertura 2013 winner). Two legs, 4-3 on aggregate for Zamora: 18 May 2014 at the Agustín Tovar, Barinas, score printed 4-1, and 25 May 2014 at the CTE Cachamay, Ciudad Guayana, score printed 2-0 (the side order of the two scores is not printed in the text read). Top scorer Juan Falcón (Zamora), 19 goals. Relegated to the Segunda División 2014-15: Atlético El Vigía and Yaracuyanos FC (the infobox lists Portuguesa and Monagas, relegated the year before). Serie Pre-Sudamericana 18 and 21 May 2014: Trujillanos and Deportivo La Guaira were the finalists (final scores not in the text read). No deductions printed; Deportivo Anzoátegui's 56 points do not match its 17-9-8 record (flagged in code). The table is the aggregate of Apertura and Clausura, dated 11 May 2014; the separate tournament tables were not in the text read (100,000 of 184,570 characters). Aggregate table (printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif) (columns: team, played, W-D-L, GF:GA, points): 1. Mineros de Guayana 34 22-9-3 56:27 75; 2. Zamora 34 21-9-4 67:31 72; 3. Deportivo Táchira 34 19-9-6 63:38 66; 4. Caracas 34 16-14-4 55:33 62; 5. Deportivo Anzoátegui 34 17-9-8 52:38 56; 6. Trujillanos 34 13-15-6 53:34 54; 7. Tucanes de Amazonas 34 13-11-10 44:37 50; 8. Carabobo 34 14-7-13 47:42 49; 9. Atlético Venezuela 34 11-14-9 32:39 47; 10. Aragua 34 11-10-13 39:39 43; 11. Deportivo Lara 34 9-12-13 38:40 39; 12. Deportivo La Guaira 34 8-13-13 27:38 37; 13. Deportivo Petare 34 7-14-13 28:39 35; 14. Zulia 34 8-10-16 34:52 34; 15. Llaneros de Guanare 34 8-7-19 37:56 31; 16. Estudiantes de Mérida 34 6-13-15 37:60 31; 17. Atlético El Vigía 34 7-3-24 36:71 24; 18. Yaracuyanos 34 3-7-24 29:63 16 [checked in code; flags (kept as printed): Deportivo Anzoátegui: 3W+D=60, printed points 56; sum GF 774 differs from sum GA 777]"
+  },
+  {
+    "id": "press-20110622-bolivar-champions-liga-de-futbol-profesional-boliviano-2011-torneo-adecuacion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-22",
+    "effective": "2011-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110622-bolivar-champions-liga-de-futbol-profesional-boliviano-2011-torneo-adecuacion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional 2011 (single-stage Torneo Adecuación, 15 January to 22 June 2011; 22 June used as the date, the printed end of the season): champion Bolívar (17th title, 40 points), second Real Potosí (38; the page does not use the word runner-up). Bolívar and Real Potosí qualified for the 2012 Copa Libertadores, Oriente Petrolero for the Copa Sudamericana. Top scorers Juan Maraude (Real Mamoré; the infobox spells Juan Maurade), 19 goals; Mauricio Saucedo (Oriente Petrolero) 12; Zé Carlos (Bolívar) 10. No clubs relegated, no deductions listed. Ranking: points, goal difference, goals scored; sources LFPB archive and Soccerway. Final standings (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 22 11-7-4 32:24 40; 2. Real Potosí 22 11-5-6 32:22 38; 3. Oriente Petrolero 22 11-3-8 46:25 36; 4. The Strongest 22 10-5-7 33:26 35; 5. Blooming 22 11-2-9 34:28 35; 6. San José 22 10-4-8 29:27 34; 7. Aurora 22 9-6-7 31:25 33; 8. Universitario de Sucre 22 9-2-11 28:31 29; 9. Guabirá 22 9-2-11 29:43 29; 10. Nacional Potosí 22 8-4-10 28:30 28; 11. Real Mamoré 22 6-2-14 27:44 20; 12. La Paz 22 5-2-15 21:45 17 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 370]"
+  },
+  {
+    "id": "press-20111222-the-strongest-champions-torneo-apertura-2011-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-22",
+    "effective": "2011-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111222-the-strongest-champions-torneo-apertura-2011-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Apertura 2011 (season 2011-12): champion The Strongest (8th title), runner-up Universitario de Sucre. Final: first leg 18 December 2011 at the Hernando Siles, La Paz, The Strongest 2-0 Universitario de Sucre; second leg 22 December 2011 at the Olímpico Patria, Sucre, Universitario de Sucre 1-1 The Strongest; 3-1 on aggregate. Top scorers William Ferreira (Bolívar, Uruguay) 16, Pablo Escobar (The Strongest) 13, Gualberto Mojica (Oriente Petrolero) 12. Relegated over the season: Guabirá and Real Mamoré (Real Mamoré last in the relegation table with an average of 0.786; Guabirá 1.000 and La Paz 0.982 went to a playoff, Guabirá losing 3-6 on aggregate to Jorge Wilstermann, La Paz beating Destroyers 6-3). San José was penalised for fielding five foreign players in the first leg of its quarter-final against Aurora; Aurora took San José's place in the 2012 Copa Sudamericana. No points deductions in the tables. First phase: two series of six clubs, the top two of each advanced; ranking points, goal difference, goals scored. Page text read to 100,000 of 102,277 characters. First phase, Serie A (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 12 5-4-3 22:12 19; 2. Universitario de Sucre 12 5-4-3 17:14 19; 3. Guabirá 12 6-1-5 16:23 19; 4. San José 12 5-3-4 10:7 18; 5. Real Potosí 12 4-5-3 20:11 17; 6. Blooming 12 2-4-6 11:22 10 [checked in code; flags (kept as printed): sum GF 96 differs from sum GA 89] First phase, Serie B (columns: team, played, W-D-L, GF:GA, points): 1. Aurora 12 8-0-4 23:13 24; 2. Oriente Petrolero 12 7-2-3 26:18 23; 3. Nacional Potosí 12 4-4-4 23:15 16; 4. The Strongest 12 4-3-5 34:23 15; 5. La Paz 12 4-2-6 16:29 14; 6. Real Mamoré 12 2-0-10 10:41 6 [checked in code; flags (kept as printed): sum GF 132 differs from sum GA 139]"
+  },
+  {
+    "id": "press-20121231-the-strongest-champions-torneo-clausura-2012-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-31",
+    "effective": "2012-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121231-the-strongest-champions-torneo-clausura-2012-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Clausura 2012 (season 2011-12): champion The Strongest (9th title), decided by the league table with no final; the page names no runner-up, San José is second by table (38 points, goal difference +16, level with The Strongest and Oriente Petrolero on 38). The date of the last match is not printed in the text read (31 December year-certainty placeholder). Top scorers Carlos Saucedo (San José) 17, Gualberto Mojica (Oriente Petrolero) 13, Pablo Escobar (The Strongest) 11, Alcides Peña (Oriente Petrolero) 10. Ranking: points, goal difference, goals scored. San José qualified for the 2013 Copa Libertadores second stage as runner-up of both this Clausura and the 2012-13 Apertura; Oriente Petrolero and Bolívar contested a playoff for the third berth; Blooming took a 2012 Copa Sudamericana place because fourth-placed Universitario de Sucre had already qualified as Apertura runner-up. Standings (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 22 11-5-6 47:28 38; 2. San José 22 11-5-6 43:27 38; 3. Oriente Petrolero 22 11-5-6 38:30 38; 4. Universitario de Sucre 22 11-4-7 36:21 37; 5. Blooming 22 11-4-7 28:23 37; 6. Real Potosí 22 11-2-9 36:32 35; 7. Aurora 22 10-4-8 38:30 34; 8. Nacional Potosí 22 10-4-8 33:36 34; 9. Bolívar 22 6-10-6 34:27 28; 10. La Paz 22 7-3-12 29:39 24; 11. Real Mamoré 22 5-3-14 16:47 18; 12. Guabirá 22 1-5-16 19:57 8 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 397]"
+  },
+  {
+    "id": "press-20121201-the-strongest-champions-torneo-apertura-2012-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-01",
+    "effective": "2012-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121201-the-strongest-champions-torneo-apertura-2012-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Apertura 2012 (season 2012-13): champion The Strongest, decided by the league table with no final; the page names no runner-up, San José is second by table (41 points). The date used, 1 December 2012, is the date to which the page's table is updated, not a printed title day. The Strongest qualified for the 2013 Copa Libertadores second stage and the Copa Sudamericana first stage, San José for the Libertadores second stage; the third Libertadores berth went to a playoff on 19 December 2012 at the Félix Capriles: Bolívar 2-2 Oriente Petrolero, Bolívar won 4-2 on penalties. Top scorers (as of 6 May 2013, both tournaments): Eduardo Fierro (Universitario de Sucre) 15, William Ferreira (Bolívar) 13, Carlos Neumann (Real Potosí) 12. Relegated: La Paz (12th); relegation playoff Petrolero (11th) v Sport Boys, 2-2 and 1-1, the playoff match 0-2 for Sport Boys per the table. No deductions. The page lists Bolívar's Clausura title as its 18th. Apertura standings (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 22 13-6-3 53:31 45; 2. San José 22 12-5-5 51:35 41; 3. Bolívar 22 11-4-7 46:31 37; 4. Blooming 22 11-2-9 29:30 35; 5. Real Potosí 22 9-5-8 30:27 32; 6. Oriente Petrolero 22 7-10-5 28:32 31; 7. Jorge Wilstermann 22 7-7-8 34:35 28; 8. Universitario de Sucre 22 5-10-7 31:32 25; 9. Nacional Potosí 22 6-7-9 26:28 25; 10. Petrolero 22 6-6-10 21:30 24; 11. Aurora 22 6-4-12 31:47 22; 12. La Paz 22 4-4-14 28:50 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 408]"
+  },
+  {
+    "id": "press-20131231-bolivar-champions-torneo-clausura-2013-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-31",
+    "effective": "2013-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131231-bolivar-champions-torneo-clausura-2013-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Clausura 2013 (season 2012-13): champion Bolívar (18th title per the page), decided by the league table with no final; second Oriente Petrolero (47 points). The last match date is not printed in the text read; the page's table is updated to matches played in May 2013, so the date is a 31 December year-certainty placeholder. Bolívar and Oriente Petrolero also met in the playoff of 19 December 2012 for the third Libertadores berth (see the Apertura 2012 note). No deductions. Clausura standings (printed Pos, Team, Pld, W, D, L, GF, GA, GD, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 22 16-2-4 50:30 50; 2. Oriente Petrolero 22 14-5-3 43:25 47; 3. San José 22 12-5-5 37:21 41; 4. Universitario de Sucre 22 10-5-7 30:24 35; 5. The Strongest 22 9-7-6 40:35 34; 6. Jorge Wilstermann 22 9-6-7 43:30 33; 7. Real Potosí 22 8-7-7 31:30 31; 8. Blooming 22 6-5-11 31:40 23; 9. Nacional Potosí 22 5-7-10 31:35 22; 10. Aurora 22 6-4-12 28:43 22; 11. Petrolero 22 5-5-12 24:40 20; 12. La Paz 22 1-4-17 15:50 7 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 403]"
+  },
+  {
+    "id": "press-20131222-the-strongest-champions-torneo-apertura-2013-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-22",
+    "effective": "2013-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131222-the-strongest-champions-torneo-apertura-2013-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Apertura 2013 (season 2013-14): champion The Strongest (11th title), second Bolívar (43 points); the page does not list runners-up, top scorers, final dates or deductions. The date used, 22 December 2013, is the date to which the page's table is updated, not a printed title day. Relegation over the season: Guabirá directly (12th on the averages table); Aurora (11th) drew 1-1 on aggregate with Petrolero in the relegation playoff and lost the penalty shoot-out. Bolívar and San José had qualified for the 2014 Libertadores and Sudamericana through the 2013 Clausura. Apertura standings (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 22 14-3-5 47:27 45; 2. Bolívar 22 13-4-5 50:21 43; 3. San José 22 11-6-5 44:32 39; 4. Jorge Wilstermann 22 9-7-6 43:38 34; 5. Nacional Potosí 22 9-5-8 20:25 32; 6. Universitario de Sucre 22 8-5-9 36:34 29; 7. Real Potosí 22 8-4-10 33:33 28; 8. Oriente Petrolero 22 7-6-9 25:40 27; 9. Blooming 22 7-4-11 22:37 25; 10. Sport Boys 22 5-8-9 21:29 23; 11. Guabirá 22 6-5-11 27:37 23; 12. Aurora 22 3-7-12 32:47 16 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 400]"
+  },
+  {
+    "id": "press-20140511-universitario-de-sucre-champions-torneo-clausura-2014-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-11",
+    "effective": "2014-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140511-universitario-de-sucre-champions-torneo-clausura-2014-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-291: Bolivian Liga de Fútbol Profesional, Torneo Clausura 2014 (season 2013-14): champion Universitario de Sucre (2nd title, marked (C)), second San José (41 points). The date used, 11 May 2014, is the date to which the page's Clausura table is updated, not a printed title day; the page lists no runners-up, top scorers, final dates or deductions. Relegation over the season: see the Apertura 2013 note. Clausura standings (printed Pos, Team, Pld, W, D, L, GF, GA, Pts) (columns: team, played, W-D-L, GF:GA, points): 1. Universitario de Sucre 22 12-6-4 38:28 42; 2. San José 22 13-2-7 51:30 41; 3. The Strongest 22 12-4-6 40:32 40; 4. Real Potosí 22 11-6-5 38:24 39; 5. Bolívar 22 10-3-9 38:32 33; 6. Aurora 22 9-5-8 33:29 32; 7. Oriente Petrolero 22 9-4-9 30:32 31; 8. Jorge Wilstermann 22 7-6-9 25:32 27; 9. Sport Boys 22 7-6-9 25:32 27; 10. Guabirá 22 6-4-12 25:41 22; 11. Nacional Potosí 22 6-2-14 26:39 20; 12. Blooming 22 6-0-16 32:50 18 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 401]"
+  }
+]
