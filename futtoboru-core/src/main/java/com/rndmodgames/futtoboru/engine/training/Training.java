@@ -379,7 +379,9 @@ public final class Training {
         }
         TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
         double methods = TrainingRules.TECHNICAL.equals(group) ? fx.technicalDrift() : fx.physicalDrift();
-        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules) * methods
+        SessionLead.Day lead = SessionLead.on(game, club, day, rules); // TR-5a: the captain's session, a visitor's effort
+        double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, group, rules);
+        double share = Math.min(1, intensity.trainedShare() * scale * lead.effort() * methods
                 * (frost ? Fatigue.FROST_RUN_GAIN : 1.0));
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
@@ -428,7 +430,7 @@ public final class Training {
         }
     }
 
-    static LocalDateTime weekStartOf(LocalDateTime day) {
+    public static LocalDateTime weekStartOf(LocalDateTime day) {
         return day.toLocalDate().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).atStartOfDay();
     }
 
@@ -476,6 +478,9 @@ public final class Training {
         boolean physicalWork = activity != null && TrainingRules.PHYSICAL.equals(activity.group());
         boolean cancelled = ground == Fatigue.Ground.FROST && activity != null
                 && TrainingRules.TECHNICAL.equals(activity.group()); // TR-3a: no ball work on a frozen ground
+        // TR-5a: no captain or visitor on a day the frost cancelled
+        SessionLead.Day lead = week == null && !cancelled ? SessionLead.on(game, club, day, rules)
+                : SessionLead.Day.NONE_DAY;
         double strain = 0; // TR-3a: the day's fatigue strain per man (intensity x work x ground); 0 = a day off
         double drain = 0; // points a session costs a man (condition-session-drain x the intensity's strain)
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
@@ -497,8 +502,8 @@ public final class Training {
             TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
             boolean rest = TrainingRules.REST.equals(activity.group());
             boolean technical = TrainingRules.TECHNICAL.equals(activity.group());
-            gain = activity.condition() / 100.0 * (rest ? 1.0 : in.condition()
-                    * trainerScale(game, club, activity.group(), rules)
+            double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, activity.group(), rules);
+            gain = activity.condition() / 100.0 * (rest ? 1.0 : in.condition() * scale * lead.effort()
                     * (technical ? fx.technicalGain() : fx.physicalGain()));
             chance = rest ? 0 : activity.injury() * in.injury() * (technical ? fx.technicalInjury()
                     : fx.physicalInjury());
@@ -522,6 +527,13 @@ public final class Training {
             }
         }
 
+        if (lead.captainLed()) {
+            report.addCaptainSession(nameOf(lead.captain()), lead.respected());
+        }
+        if (lead.member() != null) {
+            report.addVisit(lead.member().getFullName(), lead.visit() == SessionLead.Visit.SOURED,
+                    lead.visit() == SessionLead.Visit.OVERRULED);
+        }
         RandomSource rng = chance > 0 ? root.fork("training-day:" + club.getId() + ":" + day) : null;
         List<String> hurt = new ArrayList<>();
         for (Player p : club.getPlayers()) {
@@ -538,6 +550,14 @@ public final class Training {
             }
             if (fit) {
                 c += fx.condition(); // TRN-03a: baths, the table and the drink rule work every day
+            }
+            if (fit && lead.spirits() != 0) {
+                Spirits.shift(p, lead.spirits()); // TR-5a: the captain's session, a meddler's visit
+            }
+            if (fit && lead.member() != null) {
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.watch(game,
+                        com.rndmodgames.futtoboru.engine.recruitment.Observers.committeeKey(club, lead.member()), p,
+                        SessionLead.VISIT_MINUTES); // R-04: he sees the men at their work
             }
             if (fit && week != null) {
                 TrainingMethods.applyAway(game, club, p, day, rules, AwayVenues.spiritsMul(away.getWeek())); // sharpness and spirits of the change of air
@@ -892,6 +912,23 @@ public final class Training {
         }
         if (report.getSpecial() != null) {
             out.append(' ').append(LanguageModLoader.getValue("trainer_note_away"));
+        }
+        if (report.getCaptainSessions() > 0) { // TR-5a
+            out.append(' ').append(LanguageModLoader.format("trainer_note_captain", report.getCaptainName(),
+                    report.getCaptainSessions(),
+                    LanguageModLoader.getValue(report.isCaptainRespected() ? "trainer_note_captain_respected"
+                            : "trainer_note_captain_resent")));
+        }
+        if (report.getVisits() > 0) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_visit", report.getVisitor(),
+                    report.getVisits()));
+            if (report.getOverruledDays() > 0) {
+                out.append(' ').append(LanguageModLoader.format("trainer_note_visit_overruled", report.getVisitor(),
+                        who));
+            }
+            if (report.getSouredDays() > 0) {
+                out.append(' ').append(LanguageModLoader.format("trainer_note_visit_soured", report.getVisitor()));
+            }
         }
         if (before != null && before.getCondition() != null && report.getCondition() != null) {
             float d = report.getCondition() - before.getCondition();
