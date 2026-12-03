@@ -341,11 +341,13 @@ public class MatchScheduler {
                 case SHARED: {
                     BigDecimal half = dayCash.divide(new BigDecimal(2), dayCash.scale(), java.math.RoundingMode.DOWN);
                     book(scheduled, club, randomTickets, half);
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, half, currentDate); // GRD-01b
                     book(scheduled, awayClub, 0, dayCash.subtract(half));
                     break;
                 }
                 default:
                     book(scheduled, club, randomTickets, dayCash);
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, dayCash, currentDate); // GRD-01b
                     break;
                 }
 

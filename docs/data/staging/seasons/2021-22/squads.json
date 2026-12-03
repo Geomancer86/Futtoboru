@@ -23,10 +23,13 @@
       "saul-1994",
       "timo-werner-1996",
       "kai-havertz-1999",
-      "callum-hudson-odoi-2000"
+      "callum-hudson-odoi-2000",
+      "andreas-christensen-1996",
+      "marcus-bettinelli-1992",
+      "kenedy-1996"
     ],
     "ground": "stamford-bridge",
-    "notes": "R-304: the XI, substitutes used and named unused substitutes of press-2022-0514-fa-cup-final-liverpool-chelsea, press-2022-0227-efl-cup-final-liverpool-chelsea as printed on https://en.wikipedia.org/wiki/2022_EFL_Cup_final, https://en.wikipedia.org/wiki/2022_FA_Cup_final. Players listed once even if in several matches; one entry per club per season."
+    "notes": "R-304: the XI, substitutes used and named unused substitutes of press-2022-0514-fa-cup-final-liverpool-chelsea, press-2022-0227-efl-cup-final-liverpool-chelsea as printed on https://en.wikipedia.org/wiki/2022_EFL_Cup_final, https://en.wikipedia.org/wiki/2022_FA_Cup_final. Players listed once even if in several matches; one entry per club per season. R-375: men named in the XI or printed substitutes (used or unused bench) of the staged finals of the AFC/CAF/CONCACAF Champions Leagues and FIFA Club World Cup 2010-2023 for this club in this season (era events R-265/R-288/R-293/R-295/R-302/R-306/R-311); only men not already in the row; not a full squad. Season by the club's existing rows (calendar year or split year), European clubs by match date."
   },
   {
     "club": "liverpool",

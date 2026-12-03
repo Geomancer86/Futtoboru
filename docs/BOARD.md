@@ -10,12 +10,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| GRD-01b ground works part 2: the patron's/committee loan for a work the purse can't meet (repaid from the gate), a real gate/comfort effect per work (stand → price/crowd, fencing, press seats), a ground-works line on the club/ground screen; AI too | BOOK3PRO | `b3/GRD-01b` | 2026-12-03 |
+| RES-01b second eleven, part 2: trialists and local sides — the second eleven fields men on trial and plays local clubs/works sides, a route to spot and sign local talent; AI clubs too | BOOK3PRO | `b3/RES-01b` | 2026-12-03 |
 | RS-SQ93b research: sourced men for 1892-93 clubs still under 11 (Walsall 2, Bootle 3, Northwich 3, Burton Swifts 3, Grimsby 5, Crewe 5, Accrington 8, Lincoln 8, Darwen 8, Bolton 8) via 11v11 line-ups, Wayback club histories, newspapers; staging only | BOOK3PRO | `b3/RS-SQ93b` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
+| CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
+| ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

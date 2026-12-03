@@ -348,6 +348,41 @@ on the wingers, centre half on the centre forward, backs on the inside forwards,
 defender jockeys goal-side unless his commit score (base, tackling, a covering mate) says go in; the cover man holds
 the ball-goal line. All new numbers are `AiParams` / `ActionParams` placeholders for the wave's CAL pass.
 
+**Fixed (ENG-FIX1, `ecs-0.37`): plans that come off, and the aerial duel.** CAL-C found one-twos planned ~7 a match
+and never returned, cut-back plans never made, and 0.06 aerial duels against ~9 headers; no data knob reached them.
+Causes and fixes (`PlanRole`, `OnBallRole`, `ActionSystem`):
+- The giver, still near the ball he had just given, went through his on-ball review with no step of his own to score
+  and dropped every one-two before the partner had the ball: an owner waiting on the partner's return is not reviewed.
+- The board slot expired `planBoardS` after the plan was made, mid-move: each step that comes off renews it (and the
+  partner's run).
+- The return was a pass to the giver's feet, but the give is short and the giver was level with or behind the
+  partner, so it scored no progress: the giver now runs `planRunPastM` beyond his partner (short of the offside line)
+  and the partner's return goes into the space he runs to, scored as a through ball with the plan bonus. The same
+  "plan ball" plays the cut-back to the spot the partner runs to.
+- The S1-06 dribble hold overrode a plan step's kick; the IQ-09 options cap could hide the man the plan is built
+  round: neither happens now.
+- Steps timed out at `planStepMaxS` regardless of distance: a receive also gets the ball's travel time (at least
+  `planBallMps`), a carry the distance still to go at `planCarryMps`, both measured now (a stalled carry still runs
+  out). Steps that came off are advanced before the timer is read.
+- `IN_CHANNEL` was "wide anywhere upfield", so the channel run's cross step was planned where the cross option does
+  not exist (the last 28 m, wider than 15 m): the channel is now where the cross is on, and the B-10 low ball across
+  (a pass with no mate) counts as the cross. A carry step's bonus also counts in the dribble's direction choice
+  (inside 30 m the best direction points at goal, so up the wing never got it).
+- `CUTBACK_MATE` asked for a mate behind the ball's line while the carrier was still up the channel, and read only
+  spot men (wide in the last third the spots are the posts and the rusher): the mate must be behind the point the
+  ball is cut back from (the byline zone), read where he is or at his spot. The cut-back cost the same as the cross
+  and is one step longer, so it was never chosen: the cross now costs `planCrowdCost` more per opponent in the
+  goalmouth beyond our men there, the cut-back `planCutbackCost` plus its technique share.
+- A duel counted only when two men were in strict reach on the same tick, and the nearer always won. Now the man of
+  the other side armed for a header within his reach plus `duelReachM` contests it: each scores a base, jumping,
+  heading x the season's heading readiness (era), strength, courage and jump reach less distance; one draw on the new
+  `action:duel` fork. The cover man and a marker whose man goes for the ball (`aerialContestM`) jump for a high ball
+  they can head in time. An unwilling header (1888 readiness) still does not contest.
+
+Drills: `GoapPlansTest` (high sense: one-twos returned, cut-backs planned and played), `TeamAndEraTest` (headers
+contested, none with the duel off). Numbers are placeholders under D30 for CAL-D; with these fixes `planBonus` now
+moves completed one-twos and cut-backs (it did not before).
+
 ## 7. Football sense in the engine
 
 `SkillComponent.sense` is the attribute on the unit scale (same `unit` mapping as the other skills, 3..23 -> 0..1).

@@ -143,6 +143,40 @@ class GoapPlansTest {
         assertTrue(maxPlanners <= 8, "only the men nearest the ball plan: " + counts);
     }
 
+    /**
+     * ENG-FIX1: at high Football sense the one-two comes off (the partner returns the ball into the giver's run) and
+     * the carry to the line ends in a cut-back. CAL-C found one-twos planned ~7 a match and never returned, and no
+     * cut-back plan ever made: the giver's own review dropped every one-two while he waited on the return, the board
+     * slot expired mid-move, the return was aimed at a giver still behind the partner, the dribble hold overrode it,
+     * and the cut-back mate had to be behind the ball's line while the carrier was still up the channel.
+     */
+    @Test
+    void atHighFootballSenseOneTwosAreReturnedAndCutBacksPlayed() {
+        long oneTwos = 0;
+        long cutBacksMade = 0;
+        long cutBacks = 0;
+        StringBuilder per = new StringBuilder();
+        for (long seed : new long[] { 1888, 1889, 1890 }) {
+            World m = new World(seed, 20, 20);
+            while (!m.play.fullTime()) {
+                m.w.tick();
+            }
+            oneTwos += m.done(FootballActions.PLAN_ONE_TWO);
+            cutBacksMade += m.boards[0].madeBy[FootballActions.PLAN_CARRY_CUTBACK]
+                    + m.boards[1].madeBy[FootballActions.PLAN_CARRY_CUTBACK];
+            cutBacks += m.done(FootballActions.PLAN_CARRY_CUTBACK);
+            per.append(" seed ").append(seed).append(": made ").append(m.madeBy()).append(" one-twos ")
+                    .append(m.done(FootballActions.PLAN_ONE_TWO)).append(" cut-backs ")
+                    .append(m.done(FootballActions.PLAN_CARRY_CUTBACK)).append(';');
+        }
+        String counts = "one-twos returned " + oneTwos + ", cut-back plans " + cutBacksMade + ", cut-backs played "
+                + cutBacks + " over 3 matches:" + per;
+        System.out.println("ENG-FIX1 " + counts);
+        assertTrue(oneTwos >= 6, "one-twos come off: " + counts);
+        assertTrue(cutBacksMade >= 20, "carries to the line are planned to end in a cut-back: " + counts);
+        assertTrue(cutBacks > 0, "a cut-back is played: " + counts);
+    }
+
     @Test
     void aSideOfLowFootballSenseNeverPlans() {
         World m = new World(1888, 4, 10);

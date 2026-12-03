@@ -119,9 +119,15 @@
       "kiko-casilla-1986",
       "theo-hernandez-1865",
       "mateo-kovacic-1994",
-      "lucas-vazquez-1991"
+      "lucas-vazquez-1991",
+      "moha-ramos-madrid-fc-1865",
+      "jesus-vallejo-1997",
+      "achraf-hakimi-1998",
+      "marcos-llorente-1995",
+      "dani-ceballos-1996",
+      "borja-mayoral-1997"
     ],
-    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2018-0526-champions-league-final-real-madrid-liverpool as printed on https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2018-0526-champions-league-final-real-madrid-liverpool as printed on https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them. R-375: men named in the XI or printed substitutes (used or unused bench) of the staged finals of the AFC/CAF/CONCACAF Champions Leagues and FIFA Club World Cup 2010-2023 for this club in this season (era events R-265/R-288/R-293/R-295/R-302/R-306/R-311); only men not already in the row; not a full squad. Season by the club's existing rows (calendar year or split year), European clubs by match date."
   },
   {
     "club": "liverpool",
