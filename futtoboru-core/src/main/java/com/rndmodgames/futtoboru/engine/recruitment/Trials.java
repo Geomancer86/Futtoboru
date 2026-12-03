@@ -191,8 +191,8 @@ public final class Trials {
         return markOn(man, "trial:" + match.getId() + ":" + man.getId(), root);
     }
 
-    /** RES-01b: a mark on any named stream (the second eleven's trial, a local man's showing) */
-    static int markOn(Player man, String stream, RandomSource root) {
+    /** RES-01b: a mark on any named stream (the second eleven's trial, a local man's showing; RES-02: every man) */
+    public static int markOn(Player man, String stream, RandomSource root) {
         RandomSource rng = root.fork(stream);
         double v = BASE + SPAN * ContractTerms.ability(man) + (rng.nextDouble() * 2 - 1) * NOISE;
         return (int) Math.max(10, Math.min(100, Math.round(v * 10)));

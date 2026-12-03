@@ -60,6 +60,26 @@ public class ReserveResult implements Serializable {
         return playerIds;
     }
 
+    /** RES-02: each man's mark in tenths, in the order of {@link #playerIds}; null in older saves */
+    private List<Integer> marks;
+
+    public List<Integer> getMarks() {
+        return marks;
+    }
+
+    public void setMarks(List<Integer> marks) {
+        this.marks = marks != null ? new ArrayList<>(marks) : null;
+    }
+
+    /** RES-02: the man's mark in tenths in this match, or null (he did not play, or no marks kept) */
+    public Integer markOf(Long playerId) {
+        if (marks == null || playerId == null) {
+            return null;
+        }
+        int i = playerIds.indexOf(playerId);
+        return i >= 0 && i < marks.size() ? marks.get(i) : null;
+    }
+
     public String getOpponentName() {
         return opponentName;
     }

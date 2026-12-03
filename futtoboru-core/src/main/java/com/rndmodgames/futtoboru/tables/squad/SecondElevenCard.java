@@ -22,6 +22,8 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.ReserveResult;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.recruitment.Trials;
+import com.rndmodgames.futtoboru.engine.team.MatchFitness;
 import com.rndmodgames.futtoboru.engine.team.SecondEleven;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
@@ -112,36 +114,63 @@ public class SecondElevenCard extends VisTable {
         add(who).left();
         row();
 
-        TeamSheet second = SecondEleven.preview(club, saturday);
+        TeamSheet second = SecondEleven.preview(game, club, saturday);
         Map<Long, Player> squad = TeamSheets.squadById(club);
+        // RES-02: the man on trial takes the first empty place of a committee sheet
+        Player trialist = game != null ? SecondEleven.trialistOn(game, club, saturday) : null;
+        int trialistSlot = -1;
+        if (trialist != null && !mine) {
+            for (int s = 0; s < TeamShape.SLOTS && trialistSlot < 0; s++) {
+                if (second.getPlayerId(s) == null) {
+                    trialistSlot = s;
+                }
+            }
+        }
         VisTable places = new VisTable(true);
+        places.setName("secondElevenPlaces");
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_place"))).left().width(UiTheme.size("col.long"));
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_man"))).left().width(UiTheme.size("col.wide"));
         places.add(UiTooltips.header("team_sheet_condition", "tip_team_sheet_condition")).left()
                 .width(UiTheme.size("col.number"));
+        places.add(UiTooltips.header("second_xi_match_fitness", "tip_second_xi_match_fitness")).left()
+                .width(UiTheme.size("col.number"));
         places.add(UiTooltips.header("second_xi_why", "tip_second_xi_why")).left().width(UiTheme.size("col.wide"));
+        places.add(UiTooltips.header("second_xi_last_mark", "tip_second_xi_last_mark")).left()
+                .width(UiTheme.size("col.number"));
         places.row();
+        TeamSheet chosen = club.getSecondSheet();
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player p = second.getPlayerId(s) != null ? squad.get(second.getPlayerId(s)) : null;
+            boolean onTrial = s == trialistSlot;
             places.add(new VisLabel(LanguageModLoader.getValue(second.position(s).labelKey()))).left();
             if (mine) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
-                VisLabel man = new VisLabel(p != null ? TeamSheets.nameOf(p) : "-");
-                if (p == null) {
+                VisLabel man = new VisLabel(p != null ? TeamSheets.nameOf(p)
+                        : onTrial ? TeamSheets.nameOf(trialist) : "-");
+                if (p == null && !onTrial) {
                     man.setColor(UiTheme.color("text.muted"));
                 }
                 places.add(man).left();
             }
             places.add(TeamSheetEditor.condition(p)).left();
-            SecondEleven.Minutes need = p != null ? SecondEleven.need(p, saturday) : null;
-            places.add(new VisLabel(need != null && need.reason() != SecondEleven.Need.NONE
-                    ? LanguageModLoader.getValue(need.reason().key()) : "")).left();
+            double sharp = p != null ? MatchFitness.of(p, saturday) : 0;
+            places.add(p != null ? ratingCell(LanguageModLoader.getValue(MatchFitness.wordKey(sharp)),
+                    MatchFitness.stars(sharp)) : new VisLabel("")).left();
+            String why = p != null ? SecondEleven.whyLine(p, saturday, chosen != null && chosen.isSelected(p.getId()))
+                    : onTrial ? SecondEleven.trialistWhy() : "";
+            VisLabel whyLabel = new VisLabel(why);
+            whyLabel.setWrap(true);
+            whyLabel.setName("secondElevenWhy" + s);
+            places.add(whyLabel).left().width(UiTheme.size("col.wide"));
+            Integer mark = p != null ? SecondEleven.lastMark(club, p.getId()) : null;
+            places.add(mark != null ? ratingCell(LanguageModLoader.getValue(Trials.wordsKey(mark)),
+                    Trials.markStars(mark)) : new VisLabel("-")).left();
             places.row();
         }
         add(places).left();
         row();
-        if (second.selectedCount() < SecondEleven.MIN_MEN) {
+        if (second.selectedCount() + (trialistSlot >= 0 ? 1 : 0) < SecondEleven.MIN_MEN) {
             VisLabel few = new VisLabel(LanguageModLoader.format("second_xi_too_few", SecondEleven.MIN_MEN));
             few.setColor(UiTheme.color("state.warning"));
             few.setWrap(true);
@@ -162,8 +191,9 @@ public class SecondElevenCard extends VisTable {
                 .thenComparing(m -> m.player().getId()));
         for (SecondEleven.Minutes m : list) {
             needs.add(new VisLabel(TeamSheets.nameOf(m.player()))).left().width(UiTheme.size("col.wide"));
-            needs.add(new VisLabel(LanguageModLoader.getValue(m.reason().key()))).left()
-                    .width(UiTheme.size("col.wide"));
+            VisLabel reason = new VisLabel(SecondEleven.whyLine(m.player(), saturday, false));
+            reason.setWrap(true);
+            needs.add(reason).left().width(UiTheme.size("col.wide"));
             VisTable cell = new VisTable();
             cell.add(new VisLabel(needWord(m.score()))).left().row();
             cell.add(PerceptionCard.stars(needStars(m.score()))).left();
@@ -187,6 +217,14 @@ public class SecondElevenCard extends VisTable {
                 opponentName(last)) : LanguageModLoader.getValue("second_xi_no_result"));
         lastLine.setColor(UiTheme.color("text.secondary"));
         add(lastLine).left().padTop(UiTheme.space("xs"));
+    }
+
+    /** D46: a word over its stars */
+    private static VisTable ratingCell(String word, PerceptionStars.Rating stars) {
+        VisTable cell = new VisTable();
+        cell.add(new VisLabel(word)).left().row();
+        cell.add(PerceptionCard.stars(stars)).left();
+        return cell;
     }
 
     /** RES-01b: the card also reads trials from this game */
