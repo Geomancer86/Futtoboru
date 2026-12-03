@@ -95,7 +95,10 @@
         "west-bromwich-albion",
         "northwich-victoria",
         "newcastle-united",
-        "middlesbrough"
+        "middlesbrough",
+        "marlow",
+        "shankhouse",
+        "loughborough"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup"
@@ -116,7 +119,7 @@
         ],
         "notes": "Qualifying rounds: 5 = a preliminary round (1 Oct 1892) and four qualifying rounds (15 Oct, 29 Oct, 19 Nov, 10 Dec 1892), from the Wikipedia page. Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3 (quarter-finals, 4 ties), SF, F."
       },
-      "notes": "Participants are the 29 clubs of round 1 proper that have a club record; not staged yet: marlow, shankhouse, loughborough. The full real entry stays in docs/data/facup_1892-93.csv (reference, D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1892-93.csv (reference, D17)."
     }
   ],
   "calendar": {
