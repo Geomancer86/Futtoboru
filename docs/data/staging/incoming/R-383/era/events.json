@@ -1,0 +1,563 @@
+[
+  {
+    "id": "press-20261130-norway-eliteserien-2026-unfinished-leaders-bodo-glimt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-30",
+    "effective": "2026-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261130-norway-eliteserien-2026-unfinished-leaders-bodo-glimt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Eliteserien"
+    ],
+    "notes": "R-383: Eliteserien 2026 (unfinished): season 14 March to 13 December 2026 (play-offs not included); every club has played 28 of 30 matches, table updated to matches played on 30 November 2026. No champion is declared on the page: Bodø/Glimt lead on 68 points (Viking 65). Defending champions Viking. Page marks Bodø/Glimt (Champions League play-off round) and Viking (second qualifying round) as qualified for the competition, Lillestrøm (Conference League second qualifying round); Aalesund (15th) and Start (16th) marked relegated to the First Division; Kristiansund (14th) in the relegation play-off against the First Division promotion play-off winner, two legs, no result or date printed. Top scorer Amin Chiakha (Rosenborg) 20 goals as of 29 November 2026 (the page also says statistics correct as of 7 September 2026, as printed). No deductions printed. Table after 28 rounds (club W-D-L GF-GA Pts, all P28): 1 Bodø/Glimt 22-2-4 73-25 68; 2 Viking 21-2-5 78-32 65; 3 Lillestrøm 16-3-9 43-35 51; 4 Rosenborg 15-5-8 57-35 50; 5 Molde 13-5-10 67-50 44; 6 Tromsø 12-8-8 48-44 44; 7 Brann 12-3-13 53-47 39; 8 Fredrikstad 9-7-12 35-49 34; 9 Vålerenga 9-5-14 46-56 32; 10 Sarpsborg 8 8-7-13 33-46 31; 11 HamKam 8-7-13 38-55 31; 12 KFUM 8-7-13 36-56 31; 13 Sandefjord 7-9-12 35-43 30; 14 Kristiansund 7-6-15 32-55 27; 15 Aalesund 5-10-13 50-66 25; 16 Start 7-4-17 31-61 25. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal). Remaining two rounds and the play-off are not on the page; the part of the page after character 100000 was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261129-sweden-allsvenskan-2026-champions-ik-sirius",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-29",
+    "effective": "2026-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261129-sweden-allsvenskan-2026-champions-ik-sirius",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Allsvenskan"
+    ],
+    "notes": "R-383: Allsvenskan 2026: champions IK Sirius (first Allsvenskan and first Swedish title), season 4 April to 29 November 2026 (relegation play-off not included). Sirius clinched it in the final round with a 1-0 win over IFK Göteborg, after Hammarby IF lost 0-1 to Västerås SK. Relegated to Superettan: Halmstads BK (15th) and Degerfors IF (16th). Europe 2027-28: Sirius Champions League second qualifying round; Hammarby IF and Djurgårdens IF Conference League second qualifying round. Allsvenskan play-off (unfinished on the page): Örgryte IS (14th) v Varbergs BoIS; Varbergs reached it by beating Östersunds FK in round 1, 6-1 on aggregate (first leg 0-2 away on 21 November, second leg 4-1 at home on 28 November 2026); round 2 scheduled for 3 and 6 December 2026, no result printed. Top scorer Paulos Abraham (Hammarby IF) 18. No deductions printed; tie-break order points, goal difference, goals scored, then head-to-head. Final table (club W-D-L GF-GA Pts, all P30): 1 IK Sirius 20-4-6 60-35 64; 2 Hammarby IF 19-4-7 63-25 61; 3 Djurgårdens IF 17-4-9 57-28 55; 4 BK Häcken 14-10-6 52-35 52; 5 Västerås SK 14-6-10 42-41 48; 6 IF Elfsborg 12-11-7 44-34 47; 7 GAIS 12-8-10 40-30 44; 8 Malmö FF 12-7-11 44-38 43; 9 AIK 11-9-10 46-54 42; 10 IFK Göteborg 10-9-11 37-50 39; 11 IF Brommapojkarna 9-9-12 40-48 36; 12 Mjällby AIF 6-11-13 32-46 29; 13 Kalmar FF 8-5-17 31-45 29; 14 Örgryte IS 6-8-16 38-62 26; 15 Halmstads BK 7-5-18 25-53 26; 16 Degerfors IF 5-6-19 23-50 21. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261101-finland-veikkausliiga-2026-champions-inter-turku",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-01",
+    "effective": "2026-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261101-finland-veikkausliiga-2026-champions-inter-turku",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Veikkausliiga"
+    ],
+    "notes": "R-383: Veikkausliiga 2026 (96th top-tier season): champions Inter Turku, season 4 April to 1 November 2026. 12 clubs: regular season of 22 rounds, then a championship round (top six) and a relegation round (bottom six). Relegated directly: IFK Mariehamn. Relegation play-off for the last 2027 place: PK-35 (Ykkösliiga runner-up) v FF Jaro (5th in the relegation round, marked O): first leg 21 October 2026 Helsinki PK-35 1-1 FF Jaro; second leg 25 October 2026 Jakobstad FF Jaro 1-0 PK-35; Jaro 2-1 on aggregate and stay up. Europe 2027-28: Inter Turku Champions League first qualifying round; HJK Conference League second qualifying round (the page says Inter also won the Finnish Cup so that spot passed to the second-placed club); KuPS Conference League first qualifying round. Top scorer: the infobox prints Rasmus Karjalainen (AC Oulu) 7 goals, the scorers table dated 31 August 2026 prints Adeleke Akinyemi (IF Gnistan) 13 (conflict left as printed; the page also says statistics correct as of 23 May 2026). Highest attendance 8,102, Inter Turku 2-1 TPS, 23 May 2026. No deductions printed. Regular season after 22 rounds (club W-D-L GF-GA Pts): 1 KuPS 12-7-3 38-23 43; 2 Inter Turku 11-9-2 29-16 42; 3 HJK 11-4-7 36-27 37; 4 IF Gnistan 10-6-6 36-29 36; 5 AC Oulu 10-4-8 25-25 34; 6 VPS 9-6-7 29-22 33; 7 FC Lahti 9-5-8 26-19 32; 8 TPS 8-7-7 28-23 31; 9 Ilves 7-4-11 34-37 25; 10 SJK 4-7-11 25-33 19; 11 FF Jaro 3-6-13 18-44 15; 12 IFK Mariehamn 3-5-14 17-43 14. Championship round final (P32 each, regular-season record carried): 1 Inter Turku 17-10-5 43-27 61; 2 HJK 17-8-7 66-39 59; 3 KuPS 14-11-7 46-33 53; 4 AC Oulu 14-6-12 41-40 48; 5 IF Gnistan 12-10-10 52-47 46; 6 VPS 11-7-14 32-43 40. Relegation round final (P27 each): 1 FC Lahti 11-6-10 35-26 39; 2 Ilves 11-5-11 45-39 38; 3 TPS 8-8-11 29-33 32; 4 SJK 6-9-12 29-37 27; 5 FF Jaro 4-9-14 22-49 21; 6 IFK Mariehamn 4-7-16 22-49 19. Checked in code: P = W+D+L, 3W+D = points, points in order for every round table (no deduction printed); GF/GA sums of the rounds checked against each other where both rounds were read (all rounds came out equal; the championship and relegation GF totals 280+182 = GA totals 229+233 = 462). The page's infobox date conflicts with its tables, tables used. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261024-iceland-besta-deild-karla-2026-champions-vikingur-reykjavik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-24",
+    "effective": "2026-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261024-iceland-besta-deild-karla-2026-champions-vikingur-reykjavik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Besta_deild_karla"
+    ],
+    "notes": "R-383: Besta deild karla 2026: champions Víkingur Reykjavík (9th title), season 10 April to 24 October 2026. 12 clubs: 22 regular-season rounds, then a championship round (top six) and a relegation round (bottom six), 27 games each. Relegated: KA and ÍBV; promoted to the league: Þór Akureyri and Keflavík (as printed). Europe: Víkingur Champions League first qualifying round; KR Conference League second qualifying round; Fram Conference League first qualifying round; Breiðablik Europa League first qualifying round (as 2026 Icelandic Cup winners, page footnote). No play-offs and no top scorer printed. No deductions printed; tie-break order points, goal difference, goals scored, head-to-head, play-off for the title only, draw. Regular season (P22; club W-D-L GF-GA Pts): 1 Víkingur Reykjavík 16-5-1 67-21 53; 2 Fram 13-6-3 56-42 45; 3 KR 13-5-4 74-49 44; 4 Breiðablik 8-6-8 43-41 30; 5 ÍA 8-6-8 39-41 30; 6 Keflavík 8-4-10 33-38 28; 7 Stjarnan 8-4-10 42-50 28; 8 Valur 8-3-11 39-45 27; 9 FH 4-9-9 27-39 21; 10 Þór Akureyri 6-3-13 22-50 21; 11 KA 5-5-12 35-48 20; 12 ÍBV 4-6-12 32-45 18. Championship round final (P27): 1 Víkingur Reykjavík 19-7-1 79-28 64; 2 KR 17-5-5 93-58 56; 3 Fram 13-8-6 64-55 47; 4 ÍA 10-8-9 54-55 38; 5 Breiðablik 10-6-11 54-57 36; 6 Keflavík 8-6-13 43-54 30. Relegation round final (P27): 1 Stjarnan 10-4-13 53-61 34; 2 Valur 10-4-13 51-59 34; 3 FH 7-9-11 42-49 30; 4 Þór Akureyri 9-3-15 29-59 30; 5 KA 8-5-14 47-56 29; 6 ÍBV 5-7-15 37-55 22. Checked in code: P = W+D+L, 3W+D = points, points in order for every round table (no deduction printed); GF/GA sums of the rounds checked against each other where both rounds were read (the rounds' GF sums 387+259 = GA sums 307+339 = 646). Page text after character 100000 was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261030-ireland-league-of-ireland-premier-division-2026-champions-shamrock-rovers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-30",
+    "effective": "2026-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261030-ireland-league-of-ireland-premier-division-2026-champions-shamrock-rovers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_League_of_Ireland_Premier_Division"
+    ],
+    "notes": "R-383: League of Ireland Premier Division 2026: champions Shamrock Rovers (23rd league title), season 6 February to 30 October 2026, 10 clubs, 36 rounds. They retained the title with a game to spare after a 4-0 win over Sligo Rovers on 23 October. Sligo Rovers relegated on 9 October after a 1-5 loss to Shelbourne at Tolka Park (end of a 21-year stay); Drogheda United (9th) lost the promotion/relegation play-off to UCD 2-1 and were relegated (see the separate play-off event). Europe: Shamrock Rovers Champions League first qualifying round; Derry City Europa League first qualifying round (as FAI Cup winners); Bohemians Conference League second qualifying round; St Patrick's Athletic Conference League first qualifying round. Top scorer Tommy Lonergan (Waterford) 16. No deductions printed; tie-break order points, goal difference, goals scored. Final table (club W-D-L GF-GA Pts, all P36): 1 Shamrock Rovers 20-8-8 59-38 68; 2 Bohemians 19-8-9 63-44 65; 3 St Patrick's Athletic 17-9-10 55-31 60; 4 Shelbourne 12-13-11 52-50 49; 5 Derry City 11-15-10 50-47 48; 6 Dundalk 11-12-13 55-59 45; 7 Waterford 10-13-13 54-61 43; 8 Galway United 10-12-14 46-53 42; 9 Drogheda United 10-10-16 44-57 40; 10 Sligo Rovers 5-10-21 28-66 25. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal). The page's infobox says statistics correct as of 16 May 2026 although the table is complete. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261016-ireland-league-of-ireland-first-division-2026-champions-cork-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-16",
+    "effective": "2026-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261016-ireland-league-of-ireland-first-division-2026-champions-cork-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_League_of_Ireland_First_Division"
+    ],
+    "notes": "R-383: League of Ireland First Division 2026: champions Cork City (4th title; promoted), confirmed on 4 September 2026 after a 1-1 draw with Bray Wanderers; season 13 February to 16 October 2026, 10 clubs, 36 rounds. Cork City promoted to the Premier Division; UCD (2nd) won the promotion play-offs (see the separate play-off event). Top scorer Sean Maguire (Cork City) 19. No deductions printed. Final table (club W-D-L GF-GA Pts, all P36): 1 Cork City 23-6-7 74-35 75; 2 UCD 16-8-12 67-51 56; 3 Bray Wanderers 15-9-12 67-53 54; 4 Kerry 14-10-12 45-41 52; 5 Longford Town 14-10-12 49-46 52; 6 Cobh Ramblers 14-7-15 46-54 49; 7 Athlone Town 13-9-14 42-43 48; 8 Wexford 11-9-16 44-58 42; 9 Treaty United 11-9-16 37-53 42; 10 Finn Harps 7-7-22 33-70 28. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal; Kerry and Longford Town both 52, in the printed order). Caveat: the page's infobox reports 115 matches and 294 goals, which do not reconcile with the table (180 matches, 504 goals); the page carries a maintenance notice that parts of the text may be LLM-generated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261106-ireland-league-of-ireland-play-offs-2026-ucd-promoted-drogheda-relegated",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-06",
+    "effective": "2026-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261106-ireland-league-of-ireland-play-offs-2026-ucd-promoted-drogheda-relegated",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_League_of_Ireland_First_Division",
+      "https://en.wikipedia.org/wiki/2026_League_of_Ireland_Premier_Division"
+    ],
+    "notes": "R-383: League of Ireland promotion/relegation play-offs 2026 (First Division 2nd to 5th, then the Premier Division's 9th). Semi-finals (two legs, winners on the page's totals): UCD (2nd) v Longford Town (5th): 24 October Longford Town 0-2 UCD (Longford), 27 October UCD 2-0 Longford Town (Dublin). Bray Wanderers (3rd) v Kerry (4th): 24 October Kerry 1-2 Bray Wanderers (Tralee), 27 October Bray Wanderers 3-0 Kerry (Bray). First Division play-off final 1 November 2026, Tolka Park: Bray Wanderers 1-3 UCD. Promotion/relegation play-off 6 November 2026, Tallaght: Drogheda United 1-2 UCD; UCD promoted to the 2027 Premier Division, Drogheda United (9th in the Premier Division) relegated. Date conflict as printed: the Premier Division page says the play-offs were played on 7 November 2026 and gives the Drogheda defeat as 2-1 to UCD on 7 November; the First Division page's introduction gives 7 October in Tallaght, its play-off section 6 November (match listing supports 6 November, used here). Scorers, line-ups and attendances not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261108-lithuania-a-lyga-2026-champions-kauno-zalgiris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-08",
+    "effective": "2026-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261108-lithuania-a-lyga-2026-champions-kauno-zalgiris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_A_Lyga"
+    ],
+    "notes": "R-383: A Lyga 2026: champions Kauno Žalgiris, season 21 February to 8 November 2026, 10 clubs listed, 32 rounds played by nine of them. FK Riteriai withdrew and are listed with an all-zero row (0 played, 0 points) as relegated (marked D, R); promoted from the I Lyga: TransINVEST, replacing Dainava. Europe: Kauno Žalgiris Champions League first qualifying round; Sūduva, Žalgiris and TransINVEST Conference League first qualifying round (the cup winners Kauno Žalgiris qualified through the league, so the cup spot passed to the fourth-placed club). Top scorer Nikola Petković (FK Žalgiris) 10 goals. No point deductions printed; Banga above Džiugas on level 42 points by head-to-head (printed). Final table (club W-D-L GF-GA Pts, all P32; Riteriai row of zeros not staged as a table row): 1 Kauno Žalgiris 16-10-6 62-25 58; 2 Sūduva 15-11-6 43-32 56; 3 Žalgiris 16-6-10 51-36 54; 4 TransINVEST 15-7-10 52-40 52; 5 Banga 11-9-12 35-34 42; 6 Džiugas 11-9-12 43-48 42; 7 Panevėžys 11-5-16 34-48 38; 8 Hegelmann 4-14-14 33-58 26; 9 Šiauliai 5-9-18 28-60 24. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table on the nine rows (all came out equal). Caveat: the page carries maintenance warnings (missing citations, possibly AI-generated text) and its end date (8 November) precedes the play-off dates. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261121-lithuania-toplyga-play-off-2026-siauliai-stay-up-minija",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-21",
+    "effective": "2026-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261121-lithuania-toplyga-play-off-2026-siauliai-stay-up-minija",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_A_Lyga"
+    ],
+    "notes": "R-383: A Lyga (Toplyga) play-off 2026 for the final 2027 place: FA Šiauliai (9th) v Minija (I Lyga): first leg 15 November 2026 Kretinga Minija 0-2 Šiauliai (goals Romanovskij 31', Bierontas 60', as printed, club of each scorer not printed); second leg 21 November 2026, Savivaldybė Stadium, Šiauliai 1-1 Minija (goals Garbaliauskas 31', Nwegbo 57', clubs not printed). Šiauliai won 3-1 on aggregate (as printed) and stay in the Toplyga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261108-latvia-virsliga-2026-champions-rfs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-08",
+    "effective": "2026-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261108-latvia-virsliga-2026-champions-rfs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Latvian_Higher_League"
+    ],
+    "notes": "R-383: Latvian Higher League (Virslīga) 2026: champions RFS, season 6 March to 8 November 2026, 10 clubs, four rounds scheduled. Ogre United (10th) relegated to the First League; Tukums 2000 (9th) won the relegation play-off (see the separate event). Europe 2027-28 (as printed): RFS Champions League first qualifying round; Riga Conference League first qualifying round; Auda Conference League second qualifying round (as 2026 Latvian Cup winners); Daugavpils Conference League first qualifying round. Top scorer Joseph Oloko Ede (Tukums 2000 / Liepāja) 28 goals (infobox). No deductions printed. Final table (club W-D-L GF-GA Pts; RFS and Riga show P35, the others P36 as printed): 1 RFS P35 28-5-2 87-24 89; 2 Riga P35 25-8-2 95-33 83; 3 Auda P36 22-7-7 63-39 73; 4 Daugavpils P36 14-10-12 43-38 52; 5 Liepāja P36 14-9-13 51-50 51; 6 Super Nova P36 11-7-18 36-54 40; 7 Jelgava P36 9-8-19 41-61 35; 8 Grobiņa P36 6-11-19 28-66 29; 9 Tukums 2000 P36 5-10-21 45-69 25; 10 Ogre United P36 4-7-25 34-89 19. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal on the printed rows, including RFS and Riga on 35). Caveat: statistics stated as of 26 October, top scorers as of 18 October 2026; maintenance notice about possibly AI-generated text; verify the 35-match rows against the LFF. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261114-latvia-virsliga-relegation-play-off-2026-tukums-2000-stay-up",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-14",
+    "effective": "2026-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261114-latvia-virsliga-relegation-play-off-2026-tukums-2000-stay-up",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Latvian_Higher_League"
+    ],
+    "notes": "R-383: Virslīga relegation play-off 2026: Tukums 2000 (9th) v Valmiera (First League): 11 November 2026 (Tukums) Tukums 2000 1-0 Valmiera; 14 November 2026 (Valmiera) Valmiera 0-1 Tukums 2000. Tukums 2000 won 2-0 on aggregate and stay in the top flight. Scorers not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261107-estonia-meistriliiga-2026-champions-fci-levadia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-07",
+    "effective": "2026-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261107-estonia-meistriliiga-2026-champions-fci-levadia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Meistriliiga"
+    ],
+    "notes": "R-383: Meistriliiga 2026: champions FCI Levadia (12th title), season 7 March to 7 November 2026, clinched with six games to spare; 10 clubs, 36 rounds. Narva Trans (10th) relegated to the Esiliiga; Kuressaare (9th) won the play-off (see the separate event). Europe 2027-28: Levadia Champions League first qualifying round; Paide Linnameeskond and Flora Conference League first qualifying round (footnote: the 2026-27 Estonian Cup winners also enter that round, or the fourth-placed club if the winners finish in the top three). Top scorer Wendell (FCI Levadia) 20. No deductions printed; tie-break order from the page: points, fewer matches awarded against, head-to-head points, head-to-head goal difference, wins, goal difference, goals scored, away goals, fair play, draw. Final table (club W-D-L GF-GA Pts, all P36): 1 FCI Levadia 28-7-1 97-29 91; 2 Paide Linnameeskond 19-7-10 56-43 64; 3 Flora 20-2-14 68-51 62; 4 Nõmme Kalju 18-7-11 61-36 61; 5 Tammeka 17-2-17 50-60 53; 6 Harju 15-2-19 51-55 47; 7 Vaprus 11-7-18 51-69 40; 8 Nõmme United 12-2-22 59-81 38; 9 Kuressaare 10-7-19 36-55 37; 10 Narva Trans 6-5-25 29-79 23. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261128-estonia-meistriliiga-play-off-2026-kuressaare-stay-up-viimsi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-28",
+    "effective": "2026-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261128-estonia-meistriliiga-play-off-2026-kuressaare-stay-up-viimsi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Meistriliiga"
+    ],
+    "notes": "R-383: Meistriliiga play-off 2026 for the last 2027 place: Kuressaare (9th) v Viimsi (Esiliiga runner-up): first leg 22 November 2026, Haabneeme, Viimsi 0-2 Kuressaare; second leg 28 November 2026, Kuressaare, Kuressaare 1-0 Viimsi. Kuressaare won 3-0 on aggregate and stay in the Meistriliiga. Scorers not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261129-belarus-premier-league-2026-champions-maxline-vitebsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-29",
+    "effective": "2026-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261129-belarus-premier-league-2026-champions-maxline-vitebsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Belarusian_Premier_League"
+    ],
+    "notes": "R-383: Belarusian Premier League 2026: champions Maxline Vitebsk (2nd title), season 20 March to 29 November 2026, 16 clubs, 30 rounds. Relegated: BATE Borisov and Naftan Novopolotsk; Arsenal Dzerzhinsk (14th) in the relegation play-off, no result, date or score printed; clubs promoted from the First League not printed. Europe: Maxline Vitebsk Champions League first qualifying round; Dinamo Minsk and Isloch Minsk Raion Conference League first qualifying round (Isloch per the infobox). Top scorer Timofey Simanenka (Gomel) 15. No deductions printed; tie-break order points, head-to-head points/goal difference/goals, goal difference, wins, goals. Final table (club W-D-L GF-GA Pts, all P30): 1 Maxline Vitebsk 20-8-2 65-20 68; 2 Dinamo Minsk 21-4-5 57-24 67; 3 Isloch Minsk Raion 19-8-3 59-27 65; 4 Dynamo Brest 17-6-7 55-30 57; 5 Neman Grodno 16-4-10 40-31 52; 6 Gomel 14-7-9 46-32 49; 7 Vitebsk 12-7-11 34-30 43; 8 Torpedo-BelAZ Zhodino 10-6-14 39-42 36; 9 Minsk 10-5-15 35-48 35; 10 Slavia Mozyr 9-7-14 37-41 34; 11 Baranovichi 9-7-14 32-47 34; 12 Dnepr Mogilev 6-11-13 31-43 29; 13 Belshina Bobruisk 7-6-17 31-55 27; 14 Arsenal Dzerzhinsk 6-9-15 28-53 27; 15 BATE Borisov 5-10-15 22-38 25; 16 Naftan Novopolotsk 4-5-21 26-76 17. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal). The infobox says statistics correct as of 24 May 2026 while the table says matches to 28 November 2026 (tables used; Soccerway source link dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261031-kazakhstan-premier-league-2026-champions-ordabasy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-31",
+    "effective": "2026-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kazakhstan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261031-kazakhstan-premier-league-2026-champions-ordabasy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League"
+    ],
+    "notes": "R-383: Kazakhstan Premier League 2026: champions Ordabasy, season 7 March to 31 October 2026, 16 clubs, 30 rounds (regular season, no split printed). Relegated to the First Division: Zhetysu and Kaisar. Europe 2027-28: Ordabasy Champions League first qualifying round; Kairat Conference League second qualifying round; Astana Conference League first qualifying round (the infobox lists Kairat, Astana and Okzhetpes for the Conference League, as printed). Top scorer Bjørn Johnsen 14. No play-off results printed; no deductions printed; tie-break order points, goal difference, wins, goals scored, away goals, head-to-head, draw. Final table (club W-D-L GF-GA Pts, all P30; the page spells Jenis, the cup page Zhenis): 1 Ordabasy 21-5-4 59-23 68; 2 Kairat 19-8-3 60-23 65; 3 Astana 15-9-6 48-31 54; 4 Okzhetpes 16-6-8 49-38 54; 5 Aktobe 14-7-9 47-39 49; 6 Elimai 12-9-9 43-44 45; 7 Tobol 12-5-13 42-42 41; 8 Jenis 9-9-12 32-40 36; 9 Ulytau 9-8-13 27-38 35; 10 Kyzylzhar 9-6-15 31-42 33; 11 Kaspiy 9-6-15 32-44 33; 12 Irtysh 8-8-14 31-44 32; 13 Atyrau 6-12-12 27-35 30; 14 Altai 6-10-14 31-42 28; 15 Zhetysu 6-9-15 31-49 27; 16 Kaisar 4-13-13 25-41 25. Checked in code: P = W+D+L, 3W+D less the printed deductions = points, points in order, GF sum = GA sum and wins = losses on the full league table (all came out equal; Astana above Okzhetpes on level 54 as printed). The table has no update date of its own (results grid to 14 October, positions to 31 October, page last edited 18 November 2026); maintenance notices on the page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20260509-norway-norwegian-cup-final-2025-26-bodo-glimt-brann",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-09",
+    "effective": "2026-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260509-norway-norwegian-cup-final-2025-26-bodo-glimt-brann",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Norwegian_Football_Cup_final",
+      "https://en.wikipedia.org/wiki/2026_Norwegian_Football_Cup"
+    ],
+    "notes": "R-383: Norwegian Football Cup 2025-26 final, single match: Bodø/Glimt 3-3 Brann after extra time, Bodø/Glimt won 4-2 on penalties (Bodø/Glimt third title). 9 May 2026, 16:00 CET, Ullevaal Stadion, Oslo, attendance 24,636, referee Marius Hansen Grøtta (assistants Erland Hareland, Jim Andre Alnes Dyb; fourth official Christian Moen; VAR Marius Lien, AVAR Mischa Huru Kellerhals). Goals: Bodø/Glimt: Pedersen (own goal) 7', Brynhildsen 86', Helmersen 110'; Brann: Myhre 39', Ingason 40', Soltvedt 118' (pen.). Shoot-out: Bodø/Glimt scored Helmersen, Evjen, Bjørtuft, Sjøvold; Brann scored Myhre, Wassberg, Soltvedt and Haaland missed. Cards: Berg (Bodø/Glimt) 95'; Sørensen (Brann) 31'; Wassberg (Brann) 120+3'; Brann head coach yellow 120+1'. Bodø/Glimt XI (head coach Kjetil Knutsen, captain Patrick Berg; shirt number, name as printed): 12 Nikita Haikin (GK); 20 Fredrik Sjøvold; 4 Odin Bjørtuft; 5 Haitam Aleesami; 15 Fredrik André Bjørkan; 8 Sondre Auklend; 7 Patrick Berg (c); 19 Sondre Brunstad Fet; 11 Ole Didrik Blomberg; 9 Kasper Høgh; 10 Jens Petter Hauge. Bodø/Glimt substitutes: 1 Julian Faye Lund, 6 Jostein Gundersen, 17 Ola Brynhildsen, 21 Andreas Helmersen, 22 Anders Klynge, 23 Magnus Riisnæs, 24 Daniel Bassi, 25 Isak Dybvik Määttä, 26 Håkon Evjen (entry minutes not printed in the reading). Brann XI (head coach Freyr Alexandersson, captain Fredrik Pallesen Knudsen): 12 Simen Vidtun Nilsen (GK); 21 Denzel De Roeve; 3 Fredrik Pallesen Knudsen (c); 23 Thore Pedersen; 17 Joachim Soltvedt; 10 Kristall Máni Ingason; 18 Jacob Lungi Sørensen; 8 Felix Horn Myhre; 14 Ulrik Mathisen; 16 Kristian Eriksen; 7 Jón Dagur Þorsteinsson. Brann substitutes: 36 Håkon Melås Hellesøy, 11 Bård Finne, 15 Jonas Torsvik, 20 Vetle Dragsnes, 25 Niklas Jensen Wassberg, 26 Rabbi Matondo, 29 Noah Holm, 32 Markus Haaland, 43 Rasmus Holten. Positions and substitution minutes not printed in the reading. The bench players Evjen, Helmersen, Wassberg and Haaland took penalties, so they came on (the minutes are not printed in the reading). The page's club headings were read in the order Bodø/Glimt then Brann. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20260905-finland-finnish-cup-final-2026-inter-turku-hjk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-05",
+    "effective": "2026-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260905-finland-finnish-cup-final-2026-inter-turku-hjk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Cup",
+      "https://en.wikipedia.org/wiki/2026_Finnish_Cup"
+    ],
+    "notes": "R-383: Finnish Cup (Suomen Cup) 2026 final, single match: Inter Turku 1-0 HJK, 5 September 2026, Tammelan Stadion, Tampere, attendance 4,791 (finals list of the Finnish Cup page). The 2026 season page lists FC Inter as champions and HJK as runners-up and the final date 5 September in its calendar; defending champions HJK (2025 final 20 September 2025, HJK 1-0 KuPS at Tammelan Stadion, 5,355). Scorer, referee, line-ups and semi-finals not printed in the text read (the 2026 season page text read stops in the early rounds; no dedicated final page exists). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-2026-iceland-icelandic-cup-2026-winners-breidablik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-12-31",
+    "effective": "2026-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-iceland-icelandic-cup-2026-winners-breidablik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Icelandic_Men's_Football_Cup",
+      "https://en.wikipedia.org/wiki/2026_Besta_deild_karla"
+    ],
+    "notes": "R-383: Icelandic Cup (Mjólkurbikar karla) 2026: winners Breiðablik (listed as the 2026 winner and counted as their second title in the performance table of the cup page). The page prints no date, score, runner-up or venue for 2026 (the 2026 season page is a red link) and no 2025 runner-up beyond Valur in the lost-finals table (2025 winners Vestri). The Besta deild karla 2026 page says Breiðablik take the Europa League first qualifying round place as 2026 cup winners. Event date is a year-level placeholder (the final date is not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261108-ireland-fai-cup-final-2026-derry-city-waterford",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-08",
+    "effective": "2026-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261108-ireland-fai-cup-final-2026-derry-city-waterford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FAI_Cup"
+    ],
+    "notes": "R-383: FAI Cup 2026 final, single match: Derry City 1-0 Waterford (Derry City's 7th title), 8 November 2026, 15:00, Aviva Stadium, Dublin, attendance 36,093, referee Kevin O'Sullivan; scorer Darragh Burns 69'; no extra time or penalties mentioned. Semi-finals: 9 October 2026, 19:45, Dalymount Park, Bohemians 0-2 Waterford (Noah Mawene 51', Tommy Lonergan 58', referee Rob Harvey); 10 October 2026, 15:00, Eamonn Deacy Park, Galway United 0-2 Derry City (Michael Duffy 27', 45+1', referee Paul Norton). Line-ups, managers, substitutions and cards not printed in the reading. Derry City qualify for the Europa League first qualifying round as winners. The page text after character 193,000 was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-2026-lithuania-lithuanian-cup-final-2026-kauno-zalgiris-minija",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-30",
+    "effective": "2026-11-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-lithuania-lithuanian-cup-final-2026-kauno-zalgiris-minija",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lithuanian_Football_Cup",
+      "https://en.wikipedia.org/wiki/2026_A_Lyga"
+    ],
+    "notes": "R-383: Lithuanian Football Cup (LFF taurė) 2026 final: Kauno Žalgiris 3-0 FK Minija Kretinga, Darius and Girėnas Stadium, Kaunas (finals list of the Lithuanian Football Cup page; 2025 final FK Panevėžys 1-0 FC Hegelmann at Jonava). The final date, scorers, referee, attendance and line-ups are not printed (the 2026 season page is a red link). The A Lyga 2026 page says Kauno Žalgiris won the cup and qualified for Europe through the league, so the cup's Conference League place passed to the fourth-placed club. Event date is a placeholder at the end of the cup season (not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261120-latvia-latvian-cup-final-2026-auda-riga-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-20",
+    "effective": "2026-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261120-latvia-latvian-cup-final-2026-auda-riga-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latvian_Football_Cup",
+      "https://en.wikipedia.org/wiki/2026_Latvian_Higher_League"
+    ],
+    "notes": "R-383: Latvian Football Cup 2026 final: Auda 2-0 Riga FC, 20 November 2026 (finals list of the Latvian Football Cup page: date, winner, runner-up, score; no venue or attendance column; 2025 final 29 October 2025 Auda 2-1 Riga FC). Scorers, line-ups and venue not printed (the 2026 season page is a red link). The Virslīga 2026 page gives Auda a Conference League second qualifying round place as 2026 cup winners. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20260523-estonia-estonian-cup-final-2025-26-paide-linnameeskond-flora",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-23",
+    "effective": "2026-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260523-estonia-estonian-cup-final-2025-26-paide-linnameeskond-flora",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Estonian_Cup",
+      "https://en.wikipedia.org/wiki/Estonian_Cup"
+    ],
+    "notes": "R-383: Estonian Cup 2025-26 final: Paide Linnameeskond 1-5 Flora (Flora's ninth Estonian Cup), 23 May 2026, 17:00, Pärnu Rannastaadion, Pärnu, referee Karl Koppel, attendance not printed. Scorers as printed with no club label: Sohna 82'; Zenjov 12', 63'; Alamaa 44'; Andrade 58' (own goal); Sappinen 73' (Sohna presumably Paide's, the rest Flora's by the 1-5 score; not stated). No extra time or penalties. Semi-finals: 5 May 2026 Flora 1-0 Narva Trans; 6 May 2026 Paide Linnameeskond 2-0 Vaprus. Line-ups, managers, substitutions and cards not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20260516-belarus-belarusian-cup-final-2025-26-bate-borisov-dinamo-minsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-16",
+    "effective": "2026-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260516-belarus-belarusian-cup-final-2025-26-bate-borisov-dinamo-minsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belarusian_Cup",
+      "https://en.wikipedia.org/wiki/Belarusian_Cup"
+    ],
+    "notes": "R-383: Belarusian Cup 2025-26 final: Dinamo Minsk 1-1 BATE Borisov after extra time, BATE Borisov won 8-7 on penalties (as printed; the cup page's finals list reads BATE Borisov 1-1 (8-7 pen.) Dinamo Minsk). 16 May 2026, 15:30 (UTC+3), National Football Stadium, Minsk, attendance 21,137, referee Sergey Stetsurin. Goals as printed with no club label: Sokolovskiy 28', Apanasevich 63' (the layout suggests Sokolovskiy for Dinamo Minsk and Apanasevich for BATE, not stated). Shoot-out kicks as printed in two unlabelled lists: Malashevich scored, Djimet scored, Gweth missed, Begunov scored, Toure scored, Kalinin scored, Zhechko scored, Karpovich scored, Selyava missed (7 scored); Dubovskiy scored, Apanasevich scored, Neskoromnyi missed, Grivenev scored, Rusakov scored, Kress scored, Rashchenya scored, Sakuta scored, Yarmolich scored (8 scored); which list is which club is not stated. Semi-finals (as printed, dates planned not confirmed): Maxline Vitebsk 0-3 Dinamo Minsk (0-2, 0-1); Slavia Mozyr 0-3 BATE Borisov (0-1, 0-2); first legs planned 15 April, second legs 29 April 2026. Line-ups, managers, substitutions and cards not printed. BATE Borisov were relegated from the 2026 league. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-20261107-kazakhstan-kazakhstan-cup-final-2026-ordabasy-kaisar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-07",
+    "effective": "2026-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kazakhstan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261107-kazakhstan-kazakhstan-cup-final-2026-ordabasy-kaisar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Kazakhstan_Cup",
+      "https://en.wikipedia.org/wiki/Kazakhstan_Cup"
+    ],
+    "notes": "R-383: Kazakhstan Cup 2026 final: Ordabasy 4-1 Kaisar (Ordabasy's 3rd cup), 7 November 2026, 16:00 (UTC+5), Turkistan Arena, Turkistan, attendance 7,000, referee Bulat Sariev; no extra time or penalties. Ordabasy: S. Astanov 7', Johnsen 41', Abagna 60', E. Astanov 71'; Kaisar: Agostinho 85'. Semi-finals (two legs): Ordabasy v Altai: 15 July 2026 Shymkent Ordabasy 3-1 Altai; 19 August 2026 Oskemen Altai 1-2 Ordabasy (Ordabasy 5-2 on aggregate); Kaisar v Zhenis: 29 July 2026 Kyzylorda Kaisar 3-1 Zhenis; 19 August 2026 Astana Zhenis 3-2 Kaisar (aggregate not printed; Kaisar went through). The 2025 final (finals list): Tobol 2-0 Ordabasy at Gani Muratbayev Stadium, Kyzylorda. Line-ups, managers, substitutions and cards not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  }
+]
