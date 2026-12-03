@@ -10,5 +10,41 @@
       "https://en.wikipedia.org/wiki/Lucas_Melano"
     ],
     "notes": "R-316 nationality pass: Wikidata Q3560220 gives one citizenship (P27): Paraguay; matched by exact English label (or alias) and birth date 1993-03-01 equal to the staged one (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows; the club list was not part of the query, the birth date carries the identity); the staged country was the club's country (nationality not read). Flag: Wikidata alone says Paraguay for Lucas Melano; check against a page before relying on it. PM: held — Wikidata alone gives Paraguay; staged sources place him with Argentina. Needs a page check before applying."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-05-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 S%C3%A3o Paulo FC season on en.wikipedia; Wikidata Q111936083 prints the birth date 2004-05-21 (day precision). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: Wikidata Q111936083: country for sport (P1532) Portugal; the staged country was the club's country (nationality not read). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page. PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
   }
 ]

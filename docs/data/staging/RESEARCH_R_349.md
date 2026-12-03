@@ -16,3 +16,9 @@ Flamengo, Palmeiras, Racing, Lanus, Porto, Bayern, PSV, Sao Paulo, Corinthians, 
 - Two Flamengo placeholders for Everton Soares carry the same birth; the PM's `placeholder_born_dupes.py` will pair them.
 - Source of all rows is the man's English Wikipedia article plus its Wikidata item; confidence `unverified`.
 - Not reached: Arsenal, PSG, Inter and the remaining Brazilian/Argentine and other clubs (Santos, Vasco, Cruzeiro, Boca, River ...). Next batch: the same method for those season pages.
+
+## Fold (R-349, 2026-12-03)
+- `incoming/R-349/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 426 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
