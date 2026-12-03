@@ -15,7 +15,10 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.data.matchday.OppositionWatchTrip;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.matchday.OppositionWatch;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.report.MatchWhy;
@@ -40,6 +43,8 @@ public final class OppositionData {
     public static final int FAVOURITE_TIER = 2;
     /** A run this long or longer is told as a run ("unbeaten in their last four"). */
     public static final int RUN = 3;
+    /** OPP-WATCH: prefix of a watcher's role word ({@code perceive_role_trainer}) */
+    public static final String ROLE_KEY = "perceive_role_";
 
     private OppositionData() {
     }
@@ -295,6 +300,83 @@ public final class OppositionData {
             out.add(Text.of("opp_out_none"));
         }
         return out;
+    }
+
+    /**
+     * OPP-WATCH (1.4, "our watcher's line"): what the card says of a man sent to watch them: the offer (their match
+     * before ours and its fare), nothing to watch, the man on his way, what he saw (the best and the weakest of them
+     * by his eye and how sure he is), or a wasted fare.
+     *
+     * @param plan     {@link OppositionWatch#plan} for our match
+     * @param opponent the other side
+     * @param clubName a club's name by id
+     */
+    public static Text watchLine(OppositionWatch.Plan plan, Club opponent, Function<Long, String> clubName) {
+        OppositionWatchTrip trip = plan != null ? plan.trip() : null;
+        if (trip == null) {
+            if (plan == null || plan.target() == null) {
+                return Text.of("opp_watch_nothing");
+            }
+            if (plan.watchers().isEmpty()) {
+                return Text.of("opp_watch_nobody");
+            }
+            return Text.of("opp_watch_offer", against(opponent, plan.target(), clubName), dateOf(plan.target()),
+                    GameFormat.money(Shortlists.pounds(plan.fare())));
+        }
+        Text role = Text.of(ROLE_KEY + trip.getRole());
+        String name = trip.getName() != null ? trip.getName() : "?";
+        Match watched = OppositionWatch.matchOf(opponent, trip.getWatchedMatch());
+        if (!trip.isDone()) {
+            return Text.of("opp_watch_pending", role, name, watched != null ? against(opponent, watched, clubName) : "",
+                    watched != null ? dateOf(watched) : "", GameFormat.money(Shortlists.pounds(trip.getFarePence())));
+        }
+        if (!trip.isSeen() || watched == null || watched.getHomeGoals() == null || watched.getAwayGoals() == null) {
+            return Text.of("opp_watch_lapsed", role, name);
+        }
+        Text result = result(opponent, watched, clubName);
+        Map<Long, Player> squad = TeamSheets.squadById(opponent);
+        if (trip.getBestId() == null) {
+            return Text.of("opp_watch_seen_silent", role, name, dateOf(watched), result);
+        }
+        String best = manName(squad, trip.getBestId());
+        Text conf = Text.of(trip.getConfidenceKey() != null ? trip.getConfidenceKey() : "perceive_conf_fair");
+        if (trip.getWeakId() == null) {
+            return Text.of("opp_watch_seen_one", role, name, dateOf(watched), result, best, conf);
+        }
+        return Text.of("opp_watch_seen", role, name, dateOf(watched), result, best, manName(squad, trip.getWeakId()),
+                conf);
+    }
+
+    /**
+     * OPP-WATCH: a later fixture a man can be sent ahead for: "Bolton Wanderers, Saturday 22 September: they play away
+     * at Everton on Saturday 15 September; fare 2s."
+     */
+    public static Text optionLine(OppositionWatch.Option o, Function<Long, String> clubName) {
+        return Text.of("opp_watch_option", o.opponent() != null ? o.opponent().getName() : "?", dateOf(o.ours()),
+                against(o.opponent(), o.target(), clubName), dateOf(o.target()),
+                GameFormat.money(Shortlists.pounds(o.fare())));
+    }
+
+    /** OPP-WATCH: the hub's pointer: "A man can watch Bolton Wanderers play away at Everton on ..., before we meet them." */
+    public static Text hint(OppositionWatch.Option o, Function<Long, String> clubName) {
+        return Text.of("opp_watch_hint", o.opponent() != null ? o.opponent().getName() : "?",
+                against(o.opponent(), o.target(), clubName), dateOf(o.target()));
+    }
+
+    /** "at home to Bolton Wanderers" / "away at Bolton Wanderers", from their side */
+    private static Text against(Club club, Match m, Function<Long, String> clubName) {
+        boolean home = club != null && club.getId() != null && club.getId().equals(m.getHomeClubId());
+        return Text.of(home ? "opp_watch_vs_home" : "opp_watch_vs_away",
+                nameOf(clubName, home ? m.getAwayClubId() : m.getHomeClubId()));
+    }
+
+    private static String dateOf(Match m) {
+        return m.getMatchDateTime() != null ? GameFormat.longDate(m.getMatchDateTime()) : "?";
+    }
+
+    private static String manName(Map<Long, Player> squad, Long id) {
+        Player p = squad.get(id);
+        return p != null ? TeamSheets.nameOf(p) : "?";
     }
 
     private static String nameOf(Function<Long, String> clubName, Long id) {

@@ -830,6 +830,9 @@ public class FuttoboruGameEngine {
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        // OPP-WATCH: men sent to watch the next opponent come back with what they saw; AI clubs may send one
+        step("matchday.watch", () -> com.rndmodgames.futtoboru.engine.matchday.OppositionWatch.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         // RF-02: training takes its context from the session (no static lookups inside engine/training)
         step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));

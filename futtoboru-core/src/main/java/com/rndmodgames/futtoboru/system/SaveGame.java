@@ -666,6 +666,17 @@ public class SaveGame implements Serializable {
         return watchTrips;
     }
 
+    /** OPP-WATCH: the men clubs sent to watch their next opponent. Optional in saves (no version bump). */
+    private List<com.rndmodgames.futtoboru.data.matchday.OppositionWatchTrip> oppositionWatches = new ArrayList<>();
+
+    /** @return the trips to watch an opponent (never null) */
+    public List<com.rndmodgames.futtoboru.data.matchday.OppositionWatchTrip> getOppositionWatches() {
+        if (oppositionWatches == null) {
+            oppositionWatches = new ArrayList<>();
+        }
+        return oppositionWatches;
+    }
+
     /** SCT-02: the trials clubs gave in practice matches. Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Trial> trials = new ArrayList<>();
 
