@@ -70,12 +70,15 @@ public final class SigningForm {
         t.add(new VisLabel(text("signing_form_kind"))).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh), "signing_kind_professional")).left();
-        String kindKey = draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_semi"), () -> Signings.setSemiProfessional(draft), refresh), "signing_kind_semi")).left();
+        String kindKey = draft.isSemiProfessional() ? "signing_kind_semi"
+                : draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
         VisLabel kind = new VisLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
         t.add(kind).left().row();
 
-        if (draft.isProfessional()) {
+
+        if (draft.isPaid()) {
             VisLabel wageLabel = new VisLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(wageLabel, "negotiation_help_wage");
             t.add(wageLabel).left();
@@ -86,6 +89,9 @@ public final class SigningForm {
             t.add(button(LanguageModLoader.format("negotiation_step_more", money(BIG_STEP * 12)),
                     () -> Signings.stepWage(draft, BIG_STEP), refresh)).left().row();
             int ask = SigningForecast.about(SigningForecast.estimatedAsk(save, club, man, today.toLocalDate()));
+            if (draft.isSemiProfessional()) {
+                ask = SigningForecast.about((int) Math.ceil(ask * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE));
+            }
             int suggested = NegotiationView.suggestedPence(ask, club);
             VisTextButton his = button(LanguageModLoader.format("negotiation_his_ask", money(suggested)),
                     () -> Signings.stepWage(draft, suggested / 12 - draft.getWeeklyPence() / 12), refresh);
@@ -301,7 +307,8 @@ public final class SigningForm {
 
     /** R-07f: "He asks about 35s a week. Above the band: a vote, likely refused. He would likely ask for more." */
     static String forecastText(SaveGame save, Club club, Player man, Offer draft, LocalDateTime today) {
-        SigningForecast.Forecast f = SigningForecast.of(save, club, man, draft.getWeeklyPence(), today.toLocalDate());
+        SigningForecast.Forecast f = SigningForecast.of(save, club, man, draft.getWeeklyPence(), today.toLocalDate(),
+                draft.isSemiProfessional());
         StringBuilder line = new StringBuilder(LanguageModLoader.format("signing_likely_asks",
                 money(f.aboutShillings() * 12)));
         line.append(' ').append(text(f.voteKey()));

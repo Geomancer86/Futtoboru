@@ -161,7 +161,7 @@ public final class RegistrationsData {
             if (man == null || man.getPerson() == null) {
                 continue;
             }
-            int pence = o.isProfessional() ? o.getWeeklyPence() : o.getExpensesPence();
+            int pence = o.isPaid() ? o.getWeeklyPence() : o.getExpensesPence();
             String key;
             switch (o.getStatus()) {
                 case Offer.SENT:

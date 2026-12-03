@@ -71,6 +71,13 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("terms_yes"), action);
     }
 
+    /** AMATEUR-PRO: "Offer X semi-professional terms: 12s a week? ..." then {@code action} on Yes. */
+    public static void turnProfessional(Stage stage, String man, String terms, String likely, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("turnpro_title"),
+                LanguageModLoader.format("turnpro_text", man, terms, likely),
+                LanguageModLoader.getValue("turnpro_yes"), action);
+    }
+
     /** SQD-03: "List X as open to offers?" (or take him off the list) then {@code action} on Yes. */
     public static void openToOffers(Stage stage, String man, boolean list, Runnable action) {
         ask(stage, LanguageModLoader.getValue("opento_title"),
