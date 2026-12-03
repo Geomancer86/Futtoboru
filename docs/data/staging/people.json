@@ -23377,19 +23377,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 30 Mar 1895 v Ireland (Celtic Park) for Celtic; 6 Apr 1895 v England (Goodison Park) for Celtic; 18 Mar 1899 v Wales (Racecourse Ground) for Celtic. Merged duplicate dan-mcarthur-1865. R-68: name as printed on the Wikipedia page (1899_Scottish_Cup_final) for celtic; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
   },
   {
-    "id": "jimmy-massey-1865",
-    "firstName": "Jimmy",
-    "lastName": "Massey",
-    "born": "1869-01-26",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189411121.html",
-      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "bob-petrie-1865",
     "firstName": "Bob",
     "lastName": "Petrie",
@@ -62744,15 +62731,18 @@
     "id": "manuel-yarza-1865",
     "firstName": "Manuel",
     "lastName": "Yarza",
-    "born": "1865",
+    "born": "1884",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Manuel_Yarza",
+      "https://www.wikidata.org/wiki/Q109312719",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -101514,11 +101504,14 @@
     "id": "jose-trino-arizcorreta-1865",
     "firstName": "José Trino",
     "lastName": "Arizcorreta",
-    "born": "1865",
+    "born": "1902-09-01",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928",
+      "https://en.wikipedia.org/wiki/Trino_Arizcorreta",
+      "https://www.wikidata.org/wiki/Q5691332",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-108: named in the es.wikipedia XI / league page for Real Sociedad 1928 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
@@ -161601,11 +161594,14 @@
     "id": "henrique-david-atletico-1865",
     "firstName": "Henrique",
     "lastName": "David",
-    "born": "1865",
+    "born": "1926-12-05",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Henrique_Ben_David",
+      "https://www.wikidata.org/wiki/Q5716671",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -162106,11 +162102,14 @@
     "id": "jose-ramos-maritimo-1865",
     "firstName": "José",
     "lastName": "Ramos",
-    "born": "1865",
+    "born": "1899-04-21",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_(Portuguese_footballer)",
+      "https://www.wikidata.org/wiki/Q6293793",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -162351,14 +162350,17 @@
     "id": "manuel-marques-sporting-1865",
     "firstName": "Manuel",
     "lastName": "Marques",
-    "born": "1865",
+    "born": "1917-08-08",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
       "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
       "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
-      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Manuel_Marques_(footballer)",
+      "https://www.wikidata.org/wiki/Q2805250",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -169575,12 +169577,16 @@
     "id": "carlos-gomes-1865",
     "firstName": "Carlos",
     "lastName": "Gomes",
-    "born": "1865",
+    "born": "1932-01-18",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1952_Ta%C3%A7a_de_Portugal_final",
-      "https://en.wikipedia.org/wiki/1954_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/1954_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Carlos_Gomes_(footballer,_born_1932)",
+      "https://pt.wikipedia.org/wiki/Carlos_Ant%C3%B3nio_Gomes",
+      "https://www.wikidata.org/wiki/Q2939353",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-160: in the XI printed for Sporting Taça de Portugal final 1952, Sporting Taça de Portugal final 1954 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent). No Wikidata footballer with this exact label whose club list holds the club of the final was found."
   },
@@ -169666,12 +169672,15 @@
     "id": "joao-martins-1865",
     "firstName": "João",
     "lastName": "Martins",
-    "born": "1865",
+    "born": "1927-09-03",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1952_Ta%C3%A7a_de_Portugal_final",
-      "https://en.wikipedia.org/wiki/1954_Ta%C3%A7a_de_Portugal_final"
+      "https://en.wikipedia.org/wiki/1954_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Martins_(footballer,_born_1927)",
+      "https://www.wikidata.org/wiki/Q3187281",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-160: in the XI printed for Sporting Taça de Portugal final 1952, Sporting Taça de Portugal final 1954 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent). No Wikidata footballer with this exact label whose club list holds the club of the final was found."
   },
@@ -227909,9 +227918,13 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1981_Copa_del_Rey_final",
+      "https://en.wikipedia.org/wiki/Francisco_Ur%C3%ADa",
+      "https://www.wikidata.org/wiki/Q1381567",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 3), club as printed 'Sporting Gijón'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 3), club as printed 'Sporting Gijón'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page. Merged duplicate francisco-uria-1865. R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Sporting Gijón 1980-81."
   },
   {
     "id": "juan-manuel-asensi-1949",
@@ -230223,9 +230236,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q3751032",
-      "https://en.wikipedia.org/wiki/1981_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1981_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final",
+      "https://en.wikipedia.org/wiki/Francisco_Pineda_(footballer,_born_1959)",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-204: birth 1959-01-31 from Wikidata Q3751032 (exact English label, footballer, a club of the match in his Wikidata club list: Real Madrid). Country is the nation of his club or national side (nationality not read). Seen at: Real Madrid 1980-81."
+    "notes": "R-204: birth 1959-01-31 from Wikidata Q3751032 (exact English label, footballer, a club of the match in his Wikidata club list: Real Madrid). Country is the nation of his club or national side (nationality not read). Seen at: Real Madrid 1980-81. Merged duplicate francisco-pineda-1865. R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: real-zaragoza 1985-86."
   },
   {
     "id": "francisco-garcia-hernandez-1954",
@@ -233109,13 +233125,17 @@
     "id": "nei-dias-1865",
     "firstName": "Nei",
     "lastName": "Dias",
-    "born": "1865",
+    "born": "1953-05-10",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1981_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1981_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Nei_Dias",
+      "https://pt.wikipedia.org/wiki/Nei_Severiano_Dias",
+      "https://www.wikidata.org/wiki/Q23893188",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-206: placeholder birth 1865 (no usable Wikidata match for the exact name with the club; the XI pages print no births). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1981 final, play-off, Intercontinental Cup 1981."
   },
@@ -235024,18 +235044,6 @@
       "https://en.wikipedia.org/wiki/1981_Copa_del_Rey_final"
     ],
     "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). First name not printed. Nationality assumed from his club. Seen at: Sporting Gijón 1980-81."
-  },
-  {
-    "id": "francisco-uria-1865",
-    "firstName": "Francisco",
-    "lastName": "Uría",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1981_Copa_del_Rey_final"
-    ],
-    "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Sporting Gijón 1980-81."
   },
   {
     "id": "ciriaco-cano-1865",
@@ -244434,11 +244442,14 @@
     "id": "jesus-solana-1865",
     "firstName": "Jesús",
     "lastName": "Solana",
-    "born": "1865",
+    "born": "1964-12-25",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_UEFA_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jes%C3%BAs_Solana",
+      "https://www.wikidata.org/wiki/Q2628934",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: madrid-fc 1985-86."
   },
@@ -245018,18 +245029,6 @@
       "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final"
     ],
     "notes": "R-214: birth 1966-04-25 from Wikidata Q463979 (exact English label \"Rubén Sosa\", footballer, club list holds a club the page places him at: real-zaragoza). Country is the nation of his club (nationality not read). Seen at: real-zaragoza 1985-86."
-  },
-  {
-    "id": "francisco-pineda-1865",
-    "firstName": "Francisco",
-    "lastName": "Pineda",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final"
-    ],
-    "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: real-zaragoza 1985-86."
   },
   {
     "id": "jose-antonio-casajus-1865",
@@ -294708,12 +294707,16 @@
     "id": "alan-bahia-1865",
     "firstName": "Alan",
     "lastName": "Bahia",
-    "born": "1865",
+    "born": "1983-01-14",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/Alan_Bahia",
+      "https://pt.wikipedia.org/wiki/Alan_Bahia",
+      "https://www.wikidata.org/wiki/Q1027361",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294773,12 +294776,16 @@
     "id": "tiago-cardoso-1865",
     "firstName": "Tiago",
     "lastName": "Cardoso",
-    "born": "1865",
+    "born": "1984-05-08",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://pt.wikipedia.org/wiki/Tiago_Cardoso",
+      "https://www.wikidata.org/wiki/Q2919690",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294812,12 +294819,16 @@
     "id": "andre-rocha-1865",
     "firstName": "André",
     "lastName": "Rocha",
-    "born": "1865",
+    "born": "1984-08-19",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Rocha_(footballer)",
+      "https://pt.wikipedia.org/wiki/Andr%C3%A9_Rocha",
+      "https://www.wikidata.org/wiki/Q2307210",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -325014,5 +325025,475 @@
       "https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer)"
     ],
     "notes": "RS-89: born Oswaldtwistle; inside left; Accrington 1889-92 (16 League apps, 6 goals in 1889-90). Not the Argentine j-pendergast-1865."
+  },
+  {
+    "id": "james-parkinson-1862",
+    "firstName": "James",
+    "lastName": "Parkinson",
+    "born": "1862-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Parkinson_(footballer)",
+      "https://www.wikidata.org/wiki/Q6140951",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Goalkeeper. Birth date from Wikidata Q6140951 (club list holds Bolton Wanderers). Years at club from the club players list."
+  },
+  {
+    "id": "davie-willocks-1865",
+    "firstName": "Davie",
+    "lastName": "Willocks",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "william-calder-1869",
+    "firstName": "William",
+    "lastName": "Calder",
+    "born": "1869",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Calder_(footballer)",
+      "https://www.wikidata.org/wiki/Q10536401",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Birth year from Wikidata Q10536401 (01-01 taken as year only; club list holds Sheffield United). Years at club from the club players list."
+  },
+  {
+    "id": "edward-cross-1865",
+    "firstName": "Edward",
+    "lastName": "Cross",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-lilley-1868",
+    "firstName": "Harry",
+    "lastName": "Lilley",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lilley",
+      "https://www.wikidata.org/wiki/Q5670629",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Birth year from Wikidata Q5670629 (01-01 taken as year only; club list holds Sheffield United). Years at club from the club players list."
+  },
+  {
+    "id": "ned-stringer-1865",
+    "firstName": "Ned",
+    "lastName": "Stringer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "johnny-mcmillan-1871",
+    "firstName": "Johnny",
+    "lastName": "McMillan",
+    "born": "1871-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan_(footballer)",
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+    ],
+    "notes": "Birth date from Wikidata Q6267262 (club list holds Derby County). Years at club from the club players list."
+  },
+  {
+    "id": "jack-mcbean-1865",
+    "firstName": "Jack",
+    "lastName": "McBean",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-offer-1869",
+    "firstName": "Harry",
+    "lastName": "Offer",
+    "born": "1869-07-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Offer",
+      "https://www.wikidata.org/wiki/Q5671361",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Wikidata Q5671361 holds two birth values, 1869-07-15 and 1871-01-01; the first is used (club list holds Arsenal). Years at club from the club players list."
+  },
+  {
+    "id": "james-meggs-1865",
+    "firstName": "James",
+    "lastName": "Meggs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-chippendale-1865",
+    "firstName": "Harry",
+    "lastName": "Chippendale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "tom-kisbey-1865",
+    "firstName": "Tom",
+    "lastName": "Kisbey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jimmy-massey-1869",
+    "firstName": "Jimmy",
+    "lastName": "Massey",
+    "born": "1869-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Massey",
+      "https://www.wikidata.org/wiki/Q6200724",
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)",
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
+    ],
+    "notes": "Listed as Jim Massey on the Doncaster Rovers players list; Wikidata Q6200724 Jimmy Massey, birth date 1869-01-26 (club list holds Doncaster Rovers). Years at club from the club players list. Merged duplicate jimmy-massey-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
+  },
+  {
+    "id": "jack-shields-1865",
+    "firstName": "Jack",
+    "lastName": "Shields",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-stafford-1869",
+    "firstName": "Harry",
+    "lastName": "Stafford",
+    "born": "1869-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2347898"
+    ],
+    "notes": "Birth date and club years from Wikidata Q2347898 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "billy-bennett-1872",
+    "firstName": "Billy",
+    "lastName": "Bennett",
+    "born": "1872-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912189"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4912189 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "david-alexander-1869",
+    "firstName": "David",
+    "lastName": "Alexander",
+    "born": "1869-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5230693"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5230693 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "john-b-kirkham-1869",
+    "firstName": "John",
+    "lastName": "B. Kirkham",
+    "born": "1869-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6220001"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6220001 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jonathan-wilkinson-1859",
+    "firstName": "Jonathan",
+    "lastName": "Wilkinson",
+    "born": "1859",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6274781"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6274781 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jonty-entwistle-1868",
+    "firstName": "Jonty",
+    "lastName": "Entwistle",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6275929"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6275929 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "tom-pendergast-1870",
+    "firstName": "Tom",
+    "lastName": "Pendergast",
+    "born": "1870-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817208"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7817208 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "james-haddow-1872",
+    "firstName": "James",
+    "lastName": "Haddow",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6135341"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6135341 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bethell-robinson-1861",
+    "firstName": "Bethell",
+    "lastName": "Robinson",
+    "born": "1861-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4897928"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4897928 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "joseph-walton-1868",
+    "firstName": "Joseph",
+    "lastName": "Walton",
+    "born": "1868-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6287761"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6287761 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "richard-thornber-1867",
+    "firstName": "Richard",
+    "lastName": "Thornber",
+    "born": "1867",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7329466"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "william-siddons-1864",
+    "firstName": "William",
+    "lastName": "Siddons",
+    "born": "1864",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16062243"
+    ],
+    "notes": "Birth date and club years from Wikidata Q16062243 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jack-l-jones-1869",
+    "firstName": "Jack",
+    "lastName": "L. Jones",
+    "born": "1869",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113547"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bob-mcfarlane-1850",
+    "firstName": "Bob",
+    "lastName": "McFarlane",
+    "born": "1850",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4933344"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4933344 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "john-ackroyd-1868",
+    "firstName": "John",
+    "lastName": "Ackroyd",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6218109"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6218109 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "billy-ingram-1866",
+    "firstName": "Billy",
+    "lastName": "Ingram",
+    "born": "1866-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22098266"
+    ],
+    "notes": "Birth date and club years from Wikidata Q22098266 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "joe-darroch-1872",
+    "firstName": "Joe",
+    "lastName": "Darroch",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6209377"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6209377 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "thomas-brandon-1869",
+    "firstName": "Thomas",
+    "lastName": "Brandon",
+    "born": "1869-02-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7787837"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7787837 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check. Country scotland per the Blackburn Rovers players list (Tom Brandon, Scotland)."
+  },
+  {
+    "id": "james-abrahams-1868",
+    "firstName": "James",
+    "lastName": "Abrahams",
+    "born": "1868-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6128345"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6128345 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "harry-walkerdine-1870",
+    "firstName": "Harry",
+    "lastName": "Walkerdine",
+    "born": "1870-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10552265"
+    ],
+    "notes": "Birth date and club years from Wikidata Q10552265 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bob-crone-1870",
+    "firstName": "Bob",
+    "lastName": "Crone",
+    "born": "1870-01-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4932171"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "henry-boyd-1868",
+    "firstName": "Henry",
+    "lastName": "Boyd",
+    "born": "1868-05-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5718474"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5718474 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "george-king-1870",
+    "firstName": "George",
+    "lastName": "King",
+    "born": "1870",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5541342"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5541342 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "james-mullineux-1872",
+    "firstName": "James",
+    "lastName": "Mullineux",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6140138"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6140138 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   }
 ]

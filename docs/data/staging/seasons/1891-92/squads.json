@@ -177,9 +177,17 @@
       "di-jones-1867",
       "jimmy-turner-1865",
       "bob-roberts-1864",
-      "kenny-davenport-1862"
+      "kenny-davenport-1862",
+      "alexander-barbour-1862",
+      "james-mcnee-1865",
+      "harry-gardiner-1865",
+      "jimmy-munro-1865",
+      "handel-bentley-1865",
+      "david-mcfetteridge-1865",
+      "john-somerville-1865",
+      "jim-cassidy-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -212,9 +220,10 @@
       "tom-mcinnes-1869",
       "jimmy-oswald-1868",
       "harry-daft-1866",
-      "billy-gunn-1858"
+      "billy-gunn-1858",
+      "james-abrahams-1868"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Abrahams (1891-1892). Items: https://www.wikidata.org/wiki/Q6128345"
   },
   {
     "club": "crewe-alexandra",
@@ -222,18 +231,20 @@
     "players": [
       "edwin-williams-1868",
       "billy-lewis-1864",
-      "john-pearson-1868"
+      "john-pearson-1868",
+      "harry-stafford-1869"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/681/1891/Crewe_Alexandra.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/681/1891/Crewe_Alexandra.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896). Items: https://www.wikidata.org/wiki/Q2347898"
   },
   {
     "club": "grimsby-town",
     "ground": "abbey-park",
     "players": [
       "allan-elleman-1866",
-      "jimmy-lundie-1861"
+      "jimmy-lundie-1861",
+      "john-ackroyd-1868"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/712/1891/Grimsby_Town.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/712/1891/Grimsby_Town.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109"
   },
   {
     "club": "preston-north-end",
@@ -244,9 +255,12 @@
       "bob-howarth-1865",
       "bob-roberts-1864",
       "frank-becton-1873",
-      "tinsley-lindley-1865"
+      "tinsley-lindley-1865",
+      "nick-ross-1863",
+      "jack-gordon-1861",
+      "moses-sanders-1873"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
   },
   {
     "club": "derby-county",
@@ -256,9 +270,12 @@
       "john-cox-1867",
       "archie-goodall-1865",
       "john-goodall-1863",
-      "steve-bloomer-1874"
+      "steve-bloomer-1874",
+      "walter-roulstone-1864",
+      "johnny-mcmillan-1871",
+      "jimmy-methven-1868"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
   },
   {
     "club": "accrington",
@@ -268,9 +285,15 @@
       "john-mcvicker-1868",
       "george-haworth-1863",
       "sam-thomson-1862",
-      "jimmy-whitehead-1870"
+      "jimmy-whitehead-1870",
+      "john-b-kirkham-1869",
+      "john-mclellan-1863",
+      "john-stevenson-1862",
+      "pat-gallocher-1865",
+      "james-tattersall-1864",
+      "tom-pendergast-1870"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208"
   },
   {
     "club": "nottingham-forest",
@@ -282,9 +305,10 @@
       "john-mcpherson-1863",
       "alex-higgins-1863",
       "tinsley-lindley-1865",
-      "frank-burton-1865"
+      "frank-burton-1865",
+      "david-russel-1863"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): David Russell (1890-1892). Items: https://www.wikidata.org/wiki/Q5239310"
   },
   {
     "club": "rangers",
@@ -707,9 +731,11 @@
     "club": "bootle",
     "players": [
       "smart-arridge-1865",
-      "william-hughes-1865"
+      "william-hughes-1865",
+      "andrew-watson-1856"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892). Items: https://www.wikidata.org/wiki/Q2846767",
+    "ground": "hawthorne-road"
   },
   {
     "club": "cliftonville",
@@ -739,9 +765,19 @@
     "club": "sheffield-united",
     "players": [
       "e-lilley-1868",
-      "michael-whitham-1867"
+      "michael-whitham-1867",
+      "fred-davies-1865",
+      "samuel-dobson-1865",
+      "harry-lilley-1868",
+      "will-lilley-1865",
+      "ned-stringer-1865",
+      "sandy-wallace-1865",
+      "bob-cain-1866",
+      "billy-hendry-1865",
+      "harry-hammond-1865",
+      "charlie-howlett-1865"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Hendry; Bob Cain; Charlie Howlett; Fred Davies; Harry Hammond; Harry Lilley; Ned Stringer; Samuel Dobson; Sandy Wallace; Will Lilley. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
     "ground": "bramall-lane"
   },
   {
@@ -766,9 +802,15 @@
     "club": "darwen",
     "ground": "barley-bank",
     "players": [
-      "billy-siddons-1864"
+      "billy-siddons-1864",
+      "james-haddow-1872",
+      "david-alexander-1869",
+      "jonty-entwistle-1868",
+      "joseph-walton-1868",
+      "richard-thornber-1867",
+      "william-siddons-1864"
     ],
-    "notes": "William Siddons, full back, from St George's: Darwen 1891-92, 16 league apps, 1 goal (Wikipedia). Sources: https://en.wikipedia.org/wiki/William_Siddons"
+    "notes": "William Siddons, full back, from St George's: Darwen 1891-92, 16 league apps, 1 goal (Wikipedia). Sources: https://en.wikipedia.org/wiki/William_Siddons R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Haddow (1891-1896); David Alexander (1891-1892); Jonty Entwistle (1890-1894); Joseph Walton (1891-1892); Richard Thornber (1891-1892); William Siddons (1891-1892). Items: https://www.wikidata.org/wiki/Q16062243 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6287761 https://www.wikidata.org/wiki/Q7329466"
   },
   {
     "club": "sheffield-wednesday",
@@ -951,5 +993,42 @@
       "james-mccabe-1865"
     ],
     "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1891-92 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189112191.html"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "john-nash-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): John Nash. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "jimmy-massey-1869",
+      "billy-bridgewater-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater; Jim Massey. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865",
+      "john-irving-1865",
+      "frank-smallman-1865",
+      "isaac-moore-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Isaac Moore (1890-1893). Items: https://www.wikidata.org/wiki/Q6076799",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "edmund-bee-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Edmund Bee; Jack McBean; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
   }
 ]

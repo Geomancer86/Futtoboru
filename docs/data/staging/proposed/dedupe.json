@@ -8464,5 +8464,38 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1982-08-28 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "jimmy-massey-1869",
+    "drop": "jimmy-massey-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-01-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "francisco-pineda-1959",
+    "drop": "francisco-pineda-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final",
+      "https://en.wikipedia.org/wiki/Francisco_Pineda_(footballer,_born_1959)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1959-01-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "francisco-javier-uria-1950",
+    "drop": "francisco-uria-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Copa_del_Rey_final",
+      "https://en.wikipedia.org/wiki/Francisco_Ur%C3%ADa"
+    ],
+    "notes": "R-284: same Wikidata man, same birth 1950-02-01 (Francisco Javier Uría).",
+    "applied": true
   }
 ]
