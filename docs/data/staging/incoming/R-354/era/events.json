@@ -1,0 +1,257 @@
+[
+ {
+  "id": "press-20251123-brazil-brasileirao-serie-b-2025-champions-coritiba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-23",
+  "effective": "2025-11-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251123-brazil-brasileirao-serie-b-2025-champions-coritiba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Campeonato_Brasileiro_Série_B"
+  ],
+  "notes": "R-354: Campeonato Brasileiro Série B 2025: champions Coritiba (third title; 20 clubs, 38 matches each), season 4 April to 23 November 2025. Promoted as printed: Coritiba, Athletico Paranaense, Chapecoense, Remo. Relegated to Série C: Ferroviária, Amazonas, Volta Redonda, Paysandu. No points deduction printed. Top scorer Pedro Rocha (Remo), 15 goals. Play-offs: none (top four promoted). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table: 1 Coritiba 19-11-8 39-23 68; 2 Athletico Paranaense 19-8-11 53-43 65; 3 Chapecoense 18-8-12 52-35 62; 4 Remo 16-14-8 51-39 62; 5 Criciúma 17-10-11 47-33 61; 6 Goiás 17-10-11 42-37 61; 7 Novorizontino 15-15-8 43-32 60; 8 CRB 16-8-14 45-40 56; 9 Avaí 14-14-10 50-40 56; 10 Cuiabá 14-12-12 43-44 54; 11 Atlético Goianiense 13-13-12 39-38 52; 12 Operário Ferroviário 12-12-14 40-44 48; 13 Vila Nova 11-14-13 40-44 47; 14 América Mineiro 12-10-16 41-44 46; 15 Athletic 12-8-18 43-53 44; 16 Botafogo-SP 10-12-16 32-52 42; 17 Ferroviária 8-16-14 43-52 40; 18 Amazonas 8-12-18 38-55 36; 19 Volta Redonda 8-12-18 26-43 36; 20 Paysandu 5-13-20 36-52 28. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251025-brazil-brasileirao-serie-c-2025-champions-ponte-preta",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-10-25",
+  "effective": "2025-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251025-brazil-brasileirao-serie-c-2025-champions-ponte-preta",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Campeonato_Brasileiro_Série_C"
+  ],
+  "notes": "R-354: Campeonato Brasileiro Série C 2025: champions Ponte Preta (first title), season 12 April to 25 October 2025. Promoted to Série B as printed: Londrina, Náutico, Ponte Preta, São Bernardo. Relegated to Série D: ABC, CSA, Retrô, Tombense. No points deduction printed (cards appear only as tiebreakers). Top scorer Iago Teles (Londrina), 8 goals. Final (two legs): 18 October 2025 Londrina 0-0 Ponte Preta (Estádio Vitorino Gonçalves Dias, Londrina, attendance 8,003); 25 October 2025 Ponte Preta 2-0 Londrina (Estádio Moisés Lucarelli, Campinas, attendance 14,623); aggregate Ponte Preta 2-0 Londrina. The body text does not state the champion in words; the aggregate row of Ponte Preta is bolded and a printed reference title reads 'Alvinegra é campeã da Série C de 2025'. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. First stage (Group A, 20 clubs, 19 matches): 1 Caxias 12-1-6 26-21 37; 2 Ponte Preta 11-3-5 20-16 36; 3 Náutico 10-6-3 25-7 36; 4 Londrina 8-6-5 27-19 30; 5 São Bernardo 8-6-5 19-15 30; 6 Brusque 8-4-7 20-17 28; 7 Guarani 7-6-6 20-20 27; 8 Floresta 7-6-6 15-15 27; 9 Confiança 7-5-7 21-22 26; 10 Ypiranga 7-4-8 17-21 25; 11 Maringá 5-10-4 26-24 25; 12 Ituano 6-6-7 19-24 24; 13 Botafogo-PB 6-5-8 22-21 23; 14 Figueirense 5-8-6 21-18 23; 15 Anápolis 5-8-6 16-19 23; 16 Itabaiana 6-4-9 16-20 22; 17 CSA 5-7-7 21-23 22; 18 ABC 2-12-5 20-25 18; 19 Retrô 3-5-11 7-22 14; 20 Tombense 2-8-9 14-23 14. Second stage Group B (4 clubs, round-robin home and away, top two promoted): 1 Londrina 2-4-0 6-4 10; 2 São Bernardo 1-4-1 4-4 7; 3 Floresta 1-4-1 2-2 7; 4 Caxias 0-4-2 2-4 4. Second stage Group C: 1 Ponte Preta 4-1-1 7-3 13; 2 Náutico 2-2-2 5-6 8; 3 Guarani 2-1-3 6-7 7; 4 Brusque 2-0-4 6-8 6. Group winners Londrina and Ponte Preta played the final. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251130-argentina-primera-nacional-2025-champions-gimnasia-y-esgrima-de-mendoza",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-30",
+  "effective": "2025-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251130-argentina-primera-nacional-2025-champions-gimnasia-y-esgrima-de-mendoza",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Primera_Nacional"
+  ],
+  "notes": "R-354: Primera Nacional 2025: champions Gimnasia y Esgrima (M) (first title), season 6 February to 30 November 2025. 36 clubs in two zones of 18 (34 matches each). Promoted: Gimnasia y Esgrima (M) (zone winners' final) and Estudiantes (RC) (Torneo Reducido). Relegated: Arsenal, Alvarado (Zone A), Talleres (RdE), Defensores Unidos (Zone B). No points deduction printed. Top scorer Alejandro Gagliardi, 18 goals. Championship final 11 October 2025, Estadio Ciudad de Vicente López, Florida: Deportivo Madryn 1-1 Gimnasia y Esgrima (M) a.e.t., Gimnasia y Esgrima (M) won 3-0 on penalties (goals printed Silba 76', Lencioni 90+3' pen.; the page does not clearly say which team each goal belongs to). Torneo Reducido first round (single leg): 11 Oct Atlanta 3-0 Chaco For Ever; 11 Oct Gimnasia y Tiro 2-0 Temperley; 12 Oct Gimnasia y Esgrima (J) 0-0 San Miguel; 12 Oct Estudiantes (BA) 1-0 Deportivo Maipú; 12 Oct Tristán Suárez 2-1 Agropecuario Argentino; 12 Oct Estudiantes (RC) 2-1 Patronato; 12 Oct Deportivo Morón 0-0 San Martín (T) (the page marks some sides 'bsr', not explained). Second round (two legs): Gimnasia y Esgrima (J) v Deportivo Madryn 0-4 (first leg 19 Oct awarded 3-0 to Madryn by the AFA on 27 Oct after suspension at half-time with Gimnasia (J) 1-0 ahead; second leg 2 Nov Madryn 1-0, Silba 36'); Gimnasia y Tiro v Estudiantes (RC) 0-2 (0-0 on 18 Oct; 31 Oct Estudiantes (RC) 2-0, Ferreira 31', L. González 67'); Deportivo Morón v Atlanta 1-0 (1-0 on 19 Oct, Constantino 90+1'; 1 Nov 0-0); Tristán Suárez v Estudiantes (BA) 0-1 (0-0 on 20 Oct; 2 Nov Estudiantes (BA) 1-0, Ramírez 90+2'). Semi-finals: 8 Nov Estudiantes (BA) 1-0 Estudiantes (RC) (Acosta 51'), 15 Nov Estudiantes (RC) 1-0 Estudiantes (BA) (L. González 45+1'), 1-1 on aggregate; 8 Nov Deportivo Morón 1-0 Deportivo Madryn (Vázquez 48'), 16 Nov Deportivo Madryn 1-0 Deportivo Morón (Postel 13'), 1-1 on aggregate (Estudiantes (RC) and Madryn advanced; the page marks them 'bsr' without explanation). Reducido final: 22 Nov Estudiantes (RC) 2-0 Deportivo Madryn (Estadio Antonio Candini, Río Cuarto; T. González 61', Antonini 85'); 30 Nov Deportivo Madryn 1-1 Estudiantes (RC) (Estadio Abel Sastre, Puerto Madryn; Silba 63', Morales 84'); Estudiantes (RC) won 3-1 on aggregate and were promoted. Copa Argentina: the best eighth-placed side was Chaco For Ever (53) ahead of Patronato (48). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold on both zones. Zone A (club W-D-L GF-GA Pts): 1 Deportivo Madryn 16-12-6 45-28 60; 2 Atlanta 14-13-7 31-28 55; 3 Tristán Suárez 12-16-6 33-23 52; 4 Gimnasia y Tiro 13-12-9 34-23 51; 5 San Miguel 12-14-8 32-28 50; 6 San Martín (T) 12-13-9 32-29 49; 7 Deportivo Maipú 12-12-10 34-30 48; 8 Patronato 12-12-10 31-28 48; 9 Colegiales 13-8-13 26-26 47; 10 All Boys 8-17-9 26-25 41; 11 Racing (C) 10-11-13 38-44 41; 12 Ferro Carril Oeste 10-11-13 24-33 41; 13 Güemes 8-16-10 28-32 40; 14 Los Andes 10-10-14 27-31 40; 15 Quilmes 8-14-12 30-32 38; 16 Almagro 7-14-13 24-31 35; 17 Arsenal 8-10-16 38-47 34; 18 Alvarado 6-15-13 18-33 33. Zone B: 1 Gimnasia y Esgrima (M) 17-12-5 35-18 63; 2 Estudiantes (RC) 16-12-6 35-22 60; 3 Estudiantes (BA) 17-8-9 41-22 59; 4 Deportivo Morón 15-13-6 36-19 58; 5 Gimnasia y Esgrima (J) 15-12-7 36-20 57; 6 Temperley 14-13-7 30-22 55; 7 Agropecuario Argentino 15-9-10 43-34 54; 8 Chaco For Ever 15-8-11 34-26 53; 9 Chacarita Juniors 12-13-9 37-29 49; 10 Defensores de Belgrano 12-12-10 30-26 48; 11 Nueva Chicago 10-11-13 27-33 41; 12 San Telmo 10-11-13 31-42 41; 13 Mitre (SdE) 10-10-14 28-31 40; 14 Almirante Brown 8-12-14 28-38 36; 15 Central Norte 10-6-18 27-41 36; 16 Colón 9-5-20 22-39 32; 17 Talleres (RdE) 6-5-23 17-40 23; 18 Defensores Unidos 3-12-19 17-52 21. In Zone A 'Racing (C)' is Racing de Córdoba as marked by the page's (C) disambiguator; staged as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251129-uruguay-segunda-division-2025-champions-albion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-29",
+  "effective": "2025-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251129-uruguay-segunda-division-2025-champions-albion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Uruguayan_Segunda_División_season"
+  ],
+  "notes": "R-354: Uruguayan Segunda División 2025: champions Albion (second title), confirmed on the final matchday 26 October 2025 (the page also says promoted after 12 October). 14 clubs. Promoted to the Primera División: Albion, Central Español, Deportivo Maldonado (promotion play-offs). Relegated to Primera División Amateur: Rampla Juniors and Artigas (their final match against each other was cancelled at both clubs' request, so each played 31). No points deduction printed. Promotion play-offs as printed: semi-finals 8 Nov Deportivo Maldonado 1-1 Colón and Tacuarembó 1-1 Atenas; 15 Nov Colón 0-1 Deportivo Maldonado (Noble 76' pen.; Maldonado 2-1 on aggregate) and Atenas 2-2 Tacuarembó (3-3 on aggregate, Atenas advanced on better season record); final 22 Nov Deportivo Maldonado 0-0 Atenas, 29 Nov Atenas 0-1 Deportivo Maldonado (Tolosa 90+4'); Maldonado won 1-0 on aggregate and were promoted. Top scorer not read. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold (Rampla Juniors and Artigas 31 matches as printed). Final table: 1 Albion 18-7-7 39-21 61; 2 Central Español 16-10-6 37-22 58; 3 Atenas 17-6-9 42-26 57; 4 Colón 15-9-8 43-23 54; 5 Deportivo Maldonado 14-9-9 40-26 51; 6 Tacuarembó 13-12-7 35-28 51; 7 Oriental 13-11-8 38-32 50; 8 Rentistas 12-8-12 36-35 44; 9 Fénix 12-7-13 35-36 43; 10 La Luz 5-16-11 33-46 31; 11 Rampla Juniors 7-7-17 22-39 28; 12 Artigas 5-11-15 36-53 26; 13 Cerrito 6-8-18 27-50 26; 14 Uruguay Montevideo 7-5-20 24-50 26. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251202-colombia-categoria-primera-b-2025-champions-jaguares",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-02",
+  "effective": "2025-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251202-colombia-categoria-primera-b-2025-champions-jaguares",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Categoría_Primera_B_season",
+   "https://en.wikipedia.org/wiki/Categoría_Primera_B"
+  ],
+  "notes": "R-354: Categoría Primera B 2025 (Torneo DIMAYOR; Torneo I 30 January to 22 June, Torneo II 13 July to 2 December 2025): Torneo I champions Jaguares (second title), Torneo II champions Cúcuta Deportivo (fourth title). Both finished top two of the aggregate table, so both were promoted to the Categoría Primera A and no promotion play-off was held. 16 clubs. Sanction: in Torneo I Cúcuta Deportivo fielded Cristián Álvarez, ineligible under a FIFA sanction; the match against Atlético (4-2 to Cúcuta) was awarded 0-3 to Atlético; other detail not printed (table points as printed, no separate deduction). Top scorers: Torneo I Andrés Rentería (Jaguares) 18; Torneo II Andrés Rentería 14. Finals Torneo I: 18 June 2025 Patriotas 0-0 Jaguares (Estadio La Independencia, Tunja); 22 June 2025 Jaguares 3-0 Patriotas (Estadio Jaraguay, Montería; Rentería 7' pen., Ceter 68', Herrera 86'). Torneo II: 27 Nov 2025 Real Cundinamarca 1-0 Cúcuta Deportivo (Estadio Metropolitano de Techo, Bogotá; Caicedo 26'); 2 Dec 2025 Cúcuta Deportivo 2-1 Real Cundinamarca (Estadio General Santander, Cúcuta; Ríos 13', Agudelo 53'; Rocha 45'), 2-2 on aggregate, Cúcuta won 3-2 on penalties. Semi-final groups (points as printed; match scores not staged): Torneo I Group A Jaguares 13, Real Cartagena 8, Inter Palmira 8, Tigres 4; Group B Patriotas 10, Atlético Huila 10, Cúcuta Deportivo 9, Real Cundinamarca 6; Torneo II Group A Cúcuta Deportivo 13, Atlético Huila 11, Jaguares 9, Inter Palmira 0; Group B Real Cundinamarca 13, Patriotas 7, Real Cartagena 7, Boca Juniors de Cali 5. Aggregate table, first eight rows (club P W-D-L GF-GA Pts as printed; rows 5-8 show 44, 44, 44 and 38 matches played; not checked): 1 Jaguares 46 29-10-7 75-37 97; 2 Cúcuta Deportivo 46 25-11-10 66-45 86; 3 Patriotas 46 26-8-12 57-39 86; 4 Real Cundinamarca 46 23-10-13 65-39 79; 5 Atlético Huila 44 21-11-12 56-42 74; 6 Inter Palmira 44 20-8-16 51-50 68; 7 Real Cartagena 44 17-16-11 71-50 67; 8 Tigres 38 10-12-16 33-43 42 (rows 9-16 not read). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold on both first-stage tables. Torneo I first stage: 1 Jaguares 10-4-2 26-14 34; 2 Patriotas 10-3-3 21-8 33; 3 Inter Palmira 10-2-4 24-15 32; 4 Cúcuta Deportivo 9-4-3 24-15 31; 5 Real Cundinamarca 8-5-3 25-16 29; 6 Atlético Huila 8-5-3 19-10 29; 7 Real Cartagena 8-4-4 30-21 28; 8 Tigres 6-6-4 16-14 24; 9 Itagüí Leones 5-3-8 22-24 18; 10 Real Santander 5-3-8 15-23 18; 11 Orsomarso 2-10-4 15-16 16; 12 Deportes Quindío 3-5-8 13-26 14; 13 Bogotá 3-4-9 17-32 13; 14 Atlético 3-3-10 15-24 12; 15 Barranquilla 2-5-9 12-27 11; 16 Boca Juniors de Cali 2-2-12 11-20 8. Torneo II first stage: 1 Jaguares 12-1-3 25-9 37; 2 Patriotas 11-2-3 25-15 35; 3 Cúcuta Deportivo 8-6-2 22-10 30; 4 Real Cundinamarca 8-4-4 23-12 28; 5 Inter Palmira 8-4-4 18-15 28; 6 Real Cartagena 6-6-4 25-14 24; 7 Atlético Huila 7-3-6 17-18 24; 8 Boca Juniors de Cali 6-5-5 19-15 23; 9 Deportes Quindío 6-5-5 25-22 23; 10 Real Santander 5-2-9 18-18 17; 11 Orsomarso 4-5-7 13-19 17; 12 Bogotá 4-4-8 13-28 16; 13 Atlético 4-3-9 17-29 15; 14 Tigres 3-5-8 14-21 14; 15 Barranquilla 2-5-9 18-27 11; 16 Itagüí Leones 2-4-10 8-28 10. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251207-chile-primera-b-liga-de-ascenso-2025-champions-universidad-de-concepcion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-07",
+  "effective": "2025-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251207-chile-primera-b-liga-de-ascenso-2025-champions-universidad-de-concepcion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Primera_B_de_Chile"
+  ],
+  "notes": "R-354: Primera B de Chile (Liga de Ascenso) 2025: champions Universidad de Concepción (second Primera B title), season 21 February to 7 December 2025 (the page gives 1 and 2 November as the end of the regular season). 16 clubs, 30 matches each. Promoted: Universidad de Concepción (champions) and Deportes Concepción (liguilla winners). Relegated: Santiago Morning to Segunda División Profesional. Deductions printed: Santiago Morning lost three points (October 2024 social security payments) and six more (November 2024): 38 less 9 = 29. A three-point deduction for Deportes Melipilla in the 2024 Segunda División Profesional standings was upheld, which confirmed Deportes Concepción's promotion to this league. Top scorer Tobías Figueroa (Deportes Antofagasta), 17 goals. Liguilla (places 2-8, second place with a bye to the semi-finals) as printed: quarter-finals 18 Nov Rangers 0-2 San Marcos de Arica, 23 Nov San Marcos de Arica 1-0 Rangers (3-0 on aggregate); 18 Nov Deportes Concepción 2-1 Deportes Antofagasta, 23 Nov Deportes Antofagasta 1-1 Deportes Concepción (3-2); 19 Nov Santiago Wanderers 2-2 Cobreloa, 23 Nov Cobreloa 2-2 Santiago Wanderers (4-4, Cobreloa won 4-3 on penalties). Semi-finals: 26 Nov Deportes Concepción 1-0 Deportes Copiapó, 30 Nov Deportes Copiapó 1-1 Deportes Concepción (2-1); 26 Nov San Marcos de Arica 2-1 Cobreloa, 30 Nov Cobreloa 3-1 San Marcos de Arica (Cobreloa 4-3). Final: 3 Dec Deportes Concepción 1-1 Cobreloa (Concepción), 7 Dec Cobreloa 2-3 Deportes Concepción (Calama); Deportes Concepción won 4-3 on aggregate and were promoted. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table: 1 Universidad de Concepción 17-4-9 41-26 55; 2 Deportes Copiapó 14-10-6 38-20 52; 3 Cobreloa 14-8-8 44-42 50; 4 San Marcos de Arica 14-6-10 39-35 48; 5 Deportes Antofagasta 11-10-9 43-33 43; 6 Deportes Concepción 12-7-11 42-38 43; 7 Rangers 10-13-7 35-35 43; 8 Santiago Wanderers 10-11-9 41-37 41; 9 San Luis 9-12-9 30-35 39; 10 Magallanes 9-8-13 28-33 35; 11 Deportes Recoleta 8-11-11 28-37 35; 12 Deportes Temuco 7-12-11 34-39 33; 13 Curicó Unido 7-10-13 32-39 31; 14 Deportes Santa Cruz 7-10-13 30-39 31; 15 Unión San Felipe 8-6-16 30-38 30; 16 Santiago Morning 10-8-12 27-36 29. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251005-paraguay-division-intermedia-2025-champions-rubio-nu",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-10-05",
+  "effective": "2025-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251005-paraguay-division-intermedia-2025-champions-rubio-nu",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Paraguayan_División_Intermedia"
+  ],
+  "notes": "R-354: División Intermedia 2025: champions Rubio Ñu (eighth second-tier title), clinched with a scoreless draw against Guaireña, season 28 March to 5 October 2025. 16 clubs, 30 matches each. Promoted to the Primera División: Rubio Ñu (first, with three matches left) and San Lorenzo (confirmed on the final matchday). Relegated: River Plate, Pastoreo and Guaraní (F) by the three-season average-points relegation table; the page's section headings for where Pastoreo and Guaraní (F) go are unclear (Primera División B or B Nacional by distance from Asunción), not resolved. No points deduction printed. Top scorer Willian Riquelme (Guaireña), 17 goals. No play-off or final printed. Tiebreak notes printed: Sol de América ahead of Tacuary and Encarnación ahead of Deportivo Santaní on head-to-head points (4 v 1). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold. Final table: 1 Rubio Ñu 17-9-4 46-21 60; 2 San Lorenzo 15-8-7 38-22 53; 3 Deportivo Capiatá 14-10-6 37-21 52; 4 12 de Junio 12-12-6 36-26 48; 5 Pastoreo 10-11-9 34-31 41; 6 Resistencia 9-13-8 46-50 40; 7 Guaireña 11-6-13 41-38 39; 8 Sol de América 9-11-10 34-35 38; 9 Tacuary 10-8-12 28-36 38; 10 River Plate 8-13-9 35-39 37; 11 Encarnación 8-11-11 33-42 35; 12 Deportivo Santaní 8-11-11 33-35 35; 13 Sportivo Carapeguá 7-13-10 39-46 34; 14 Independiente (CG) 9-7-14 32-40 34; 15 Fernando de la Mora 6-10-14 24-40 28; 16 Guaraní (F) 5-11-14 35-49 26. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251116-peru-liga-2-2025-champions-cajamarca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-16",
+  "effective": "2025-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251116-peru-liga-2-2025-champions-cajamarca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Liga_2_(Peru)"
+  ],
+  "notes": "R-354: Liga 2 (Peru) 2025: champions Cajamarca (first title), season 4 April to 16 November 2025. Promoted: Cajamarca and Deportivo Moquegua (runners-up). Relegated: Coopsol (Grupo Descenso table as printed 'updated to matches played on 20 September 2025'). Deduction printed: Carlos A. Mannucci docked 2 points for debts with the SAFAP (zone table 17 less 2 = 15). Format: Zona Norte (7 clubs) and Zona Sur (8 clubs), then Groups A and B (zone leaders received 2 bonus points, second place 1), knockout play-offs and a five-team Grupo Descenso. Top scorers (as of 18 November, source printed as an Instagram post): Victor Perlaza (Unión Comercio) and Maximiliano Zárate (Llacuabamba) 13 each. Play-offs as printed: quarter-finals 5 Oct Moquegua 2-1 ADA, 5 Oct Comerciantes 0-0 UCV (UCV 4-2 on penalties); semi-finals first legs 12 Oct Moquegua 2-1 Unión Comercio, UCV 0-0 Cajamarca; second legs 19 Oct Cajamarca 3-0 UCV, Unión Comercio 1-1 Moquegua; repechaje 26 Oct UCV 2-0 Unión Comercio, 2 Nov Unión Comercio 2-2 UCV; final 26 Oct Moquegua 2-1 Cajamarca, 2 Nov Cajamarca 2-0 Moquegua (the page prints no aggregate or tie-break text); second-place match 9 Nov UCV 0-1 Moquegua, 16 Nov Moquegua 3-2 UCV. No single overall final league table is printed, only the stage tables below. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold (Group A and B points equal 3W+D plus the printed 2/1 bonus points: Cajamarca and Comerciantes +2, Moquegua and San Marcos +1). Zona Norte: 1 Cajamarca 8-1-3 19-13 25; 2 San Marcos 5-3-4 9-5 18; 3 UCV 5-2-5 14-10 17; 4 ADA 4-4-4 12-13 16; 5 Carlos A. Mannucci 5-2-5 17-14 15; 6 Llacuabamba 4-3-5 12-17 15; 7 Pirata 3-1-8 5-16 10. Zona Sur: 1 Comerciantes 8-4-2 25-12 28; 2 Moquegua 7-4-3 20-13 25; 3 Unión Comercio 7-2-5 24-19 23; 4 Bentín Tacna Heroica 7-2-5 25-21 23; 5 Santos 6-3-5 21-21 21; 6 Universidad San Martín 6-2-6 17-20 20; 7 Coopsol 3-3-8 13-25 12; 8 Cantolao 0-4-10 7-21 4. Group A: 1 Cajamarca 3-3-2 10-8 14; 2 Moquegua 3-3-2 14-11 13; 3 UCV 3-2-3 10-10 11; 4 Bentín Tacna Heroica 2-4-2 11-12 10; 5 Carlos A. Mannucci 2-2-4 15-19 8. Group B: 1 Unión Comercio 7-0-1 18-4 21; 2 Comerciantes 2-3-3 12-7 11; 3 ADA 2-4-2 9-9 10; 4 Santos 3-1-4 10-11 10; 5 San Marcos 1-2-5 4-22 6. Grupo Descenso: 1 Pirata 4-1-3 12-10 13; 2 Cantolao 4-1-3 9-9 13; 3 Llacuabamba 4-0-4 14-13 12; 4 Universidad San Martín 3-1-4 11-11 10; 5 Coopsol 2-3-3 4-7 9. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251030-ecuador-serie-b-2025-champions-guayaquil-city",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-10-30",
+  "effective": "2025-10-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251030-ecuador-serie-b-2025-champions-guayaquil-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_Serie_B"
+  ],
+  "notes": "R-354: Ecuadorian Serie B 2025: champions Guayaquil City (promotion-round winners), season 18 March to 30 October 2025 (155 matches, 353 goals as printed). Promoted to the 2026 Serie A: Guayaquil City and Leones. Relegated to the Segunda Categoría: Imbabura and Chacaritas. Independiente Juniors and San Antonio were ineligible for promotion as reserve teams. No points deduction and no top scorer printed; no play-off or final match printed. Format: first stage of 22 matches, then a promotion round (top six) and a relegation round (bottom six); round tables show 32 matches played (the page does not say that first-stage points carry over; not checked). The page's relegation-round marker sits after the seventh-placed row although Atlético Vinotinto (7th) is in the relegation round. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). All checks hold (round tables: P, points and order only). First stage: 1 Leones 11-7-4 26-14 40; 2 Guayaquil City 10-7-5 31-16 37; 3 Gualaceo 9-8-5 28-27 35; 4 9 de Octubre 9-6-7 20-15 33; 5 Independiente Juniors 9-6-7 22-21 33; 6 San Antonio 9-5-8 20-19 32; 7 Atlético Vinotinto 9-4-9 37-26 31; 8 22 de Julio 7-7-8 20-31 28; 9 Vargas Torres 5-11-6 26-22 26; 10 Cumbayá 7-5-10 19-28 26; 11 Imbabura 4-6-12 23-30 18; 12 Chacaritas 3-8-11 21-44 17. Promotion round: 1 Guayaquil City 16-10-6 44-22 58; 2 Leones 14-12-6 36-23 54; 3 Independiente Juniors 13-8-11 39-34 47; 4 9 de Octubre 12-10-10 35-26 46; 5 Gualaceo 12-9-11 39-47 45; 6 San Antonio 10-10-12 34-40 40. Relegation round: 1 Atlético Vinotinto 12-9-11 50-31 45; 2 Vargas Torres 9-16-7 38-26 43; 3 Cumbayá 11-9-12 30-39 42; 4 22 de Julio 9-11-12 27-47 38; 5 Imbabura 7-10-15 36-44 31; 6 Chacaritas 4-12-16 31-60 24. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251207-bolivia-copa-simon-bolivar-2025-champions-real-potosi",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-07",
+  "effective": "2025-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251207-bolivia-copa-simon-bolivar-2025-champions-real-potosi",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Simón_Bolívar_2025_(Bolivia)",
+   "https://en.wikipedia.org/wiki/Copa_Simón_Bolívar_(Bolivia)"
+  ],
+  "notes": "R-354: Copa Simón Bolívar 2025 (Bolivia, the División Aficionados promotion tournament, 37th edition per the es page; the en page counts the 32nd): champions Real Potosí (second title), runners-up San Juan F.C.; season 23 August to 7 December 2025. 24 clubs in six groups (A-F), top two of each group and the four best third-placed clubs to the last-16 (two legs per round). Real Potosí 'asciende a la División Profesional'. Promotion play-off between the Copa runner-up and the penultimate club of the División Profesional accumulated table, as printed: first leg 21 Dec San Juan 3-1 ABB (Estadio Gilberto Parada, Montero; Rodríguez 25', Balcázar 58', Pontons 90+10'; Bejarano 64'); second leg 23 Dec ABB 2-0 San Juan (Estadio Municipal, El Alto; Loza 45+7', Cervantes 57'); 3-3 on aggregate, ABB won the shoot-out 5-3, so both clubs kept their category (the page does not state ABB's table position explicitly). Not printed: the final's date and score, dates of the other knockout rounds, a labelled list of qualifiers. Group tables are staged here as printed (club P W-D-L GF-GA Pts; points in order; GF sum = GA sum per group checked: see below). A: Ciudad Nueva S.C. 6 5-0-1 18-5 15; Río San Juan Humi 6 4-1-1 11-6 13; Fancesa 6 2-1-3 16-13 7; Chocorosi 6 0-0-6 3-24 0. B: 1 de Mayo 6 5-0-1 11-2 15; Guadalajara 6 3-0-3 7-8 9; Unión Tarija 6 2-0-4 8-9 6; Ingenieros 6 2-0-4 5-12 6. C: Real Potosí 6 3-2-1 10-5 11; Torre Fuerte 6 3-0-3 9-9 9; Nueva Cliza 6 2-3-1 7-7 9; Nacional Sucre 6 1-1-4 7-12 4. D: San Juan F.C. 6 3-2-1 12-5 11; Olympic 6 2-3-1 9-3 9; Ingenio 6 2-2-2 9-11 8; Chaco F.C. 6 0-3-3 7-18 3. E: Universitario (USFX) 6 6-0-0 25-5 18; Deportivo Shalon 6 2-0-4 19-12 6; Libertad F.C. 6 2-0-4 6-14 6; 3 de Febrero 6 2-0-4 6-25 6. F: Tiquipaya 6 5-1-0 18-5 16; Municipal Tarija 6 3-1-2 9-7 10; Pucarani 6 3-0-3 11-6 9; Universitario de Pando 6 0-0-6 6-31 0. All six group tables hold on P = W+D+L, 3W+D = points and order; GF/GA sums differ in: group F GF 44 GA 49. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ },
+ {
+  "id": "press-20251116-venezuela-segunda-division-2025-champions-trujillanos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-16",
+  "effective": "2025-11-16",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251116-venezuela-segunda-division-2025-champions-trujillanos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Segunda_División_de_Venezuela_2025"
+  ],
+  "notes": "R-354: Segunda División de Venezuela 2025 (Liga FUTVE 2): champions Trujillanos (second title), runners-up Titanes; the infobox prints '28 de marzo' to '16 de noviembre' with no year (event dated to that end by the page title's year, month certainty). Promoted to the Primera División as printed: Yaracuyanos (1st) and Anzoátegui (2nd); the year of that promotion table is not stated. Relegated from the Primera División: Angostura F.C. and Inter de Barinas (per the page's table of descended clubs). 16 clubs in two geographic groups of eight, top four of each to quarter-finals, semi-finals and a final; the page also says the two short-tournament winners meet in a two-legged 'Final Absoluta'. No points deduction printed. Knockouts as printed (ida, vuelta): quarter-finals Dynamo Puerto 1-0 Marítimo de La Guaira (10 Oct), Marítimo 1-1 Dynamo Puerto (18 Oct); Real Frontera 0-1 Trujillanos (11 Oct), Trujillanos 0-0 Real Frontera (19 Oct); Aragua 0-0 Deportivo Miranda (12 Oct), Deportivo Miranda 2-1 Aragua (19 Oct); Titanes 1-0 Barquisimeto (12 Oct), Barquisimeto 2-1 Titanes (18 Oct). Semi-finals: Dynamo Puerto 0-1 Trujillanos (25 Oct), Trujillanos 3-0 Dynamo Puerto (2 Nov; 4-0 on aggregate); Titanes 3-0 Deportivo Miranda (26 Oct), Deportivo Miranda 2-2 Titanes (2 Nov; 2-5). The final section of the page is empty: no date, venue or score of the final (or Final Absoluta) is printed; the champion is taken from the infobox/historical table. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables, not applied to round or group tables holding only part of a league). Two printed rows fail the checks and are left as printed: Angostura 5-7-16 gives 22 points, printed 27; Real Frontera 28 played but 11-5-2 (printed) gives 18 (the 38 points agree with 11 wins and 5 draws, so the printed 2 losses may be 12; not inferred). Other rows hold. Grupo Oriental (club W-D-L GF-GA Pts, 28 matches each): 1 Deportivo Miranda 14-12-2 43-23 54; 2 Marítimo 13-9-6 54-25 48; 3 Dynamo Puerto 13-8-7 33-21 47; 4 Aragua 8-11-9 23-19 35; 5 Bolívar 8-10-10 23-36 34; 6 Mineros de Guayana 7-11-10 25-32 32; 7 Monagas B 8-4-16 33-53 28; 8 Angostura 5-7-16 25-50 27. Grupo Occidental: 1 Trujillanos 16-8-4 33-15 56; 2 Barquisimeto 14-8-6 40-23 50; 3 Titanes 12-7-9 42-33 43; 4 Real Frontera 11-5-2 42-42 38; 5 Atlético El Vigía 11-4-13 35-32 37; 6 Héroes de Falcón 8-8-12 33-42 32; 7 Academia Puerto Cabello B 6-8-14 23-39 26; 8 Ureña 5-10-13 28-50 25. Page prints 'Monagas \"B\"' and 'Academia Puerto Cabello \"B\"' (reserve sides), staged without quotes. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+ }
+]
