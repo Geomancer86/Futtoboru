@@ -1,0 +1,48 @@
+[
+ {
+  "id": "press-20260523-bulgaria-second-professional-football-league-2025-26-champions-dunav-ruse",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-23",
+  "effective": "2026-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260523-bulgaria-second-professional-football-league-2025-26-champions-dunav-ruse",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Second_Professional_Football_League_(Bulgaria)"
+  ],
+  "notes": "R-353: Bulgarian Second Professional Football League 2025-26: champions Dunav Ruse (17 clubs played 32 matches each; Krumovgrad, marked R, D, officially withdrew before the start of the season and its row of zeros is not staged). Season July 2025 to June 2026 as printed; the table is dated to matches played on 23 May 2026 (the event date; the page lead still uses the future tense, so completeness is inferred from every club showing 32 matches, not printed). Promoted as printed: Dunav Ruse (C, P); Yantra Gabrovo (2nd, marked Q) qualified for a promotion play-off, no scores or dates printed (the page refers to the First League season page). Relegated to the Third League: Sevlievo, Minyor Pernik, Belasitsa (and Krumovgrad, disqualified). Positions 5 and 8 are marked ineligible for promotion in the section labels (CSKA Sofia II and Ludogorets Razgrad II, reserve sides). Top scorer Mark-Emilio Papazov (CSKA Sofia II), 18 goals; best goalkeeper Georgi Kitanov (Dunav Ruse), 20 clean sheets. No point deductions printed. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables). GF sum 684 v GA sum 684, wins 198 v losses 198: all checks hold. Final table (club W-D-L GF-GA Pts, 32 matches each): 1 Dunav Ruse 20-9-3 53-16 69; 2 Yantra Gabrovo 18-10-4 45-24 64; 3 Fratria Varna 18-9-5 61-29 63; 4 Vihren 17-7-8 59-34 58; 5 CSKA Sofia II 16-7-9 57-32 55; 6 Chernomorets Burgas 11-13-8 38-32 46; 7 Etar 11-11-10 39-43 44; 8 Ludogorets Razgrad II 11-8-13 41-43 41; 9 Marek 10-11-11 27-35 41; 10 Hebar 11-7-14 41-51 40; 11 Pirin Blagoevgrad 9-11-12 38-41 38; 12 Spartak Pleven 9-8-15 37-45 35; 13 Sportist Svoge 9-7-16 28-48 34; 14 Lokomotiv Gorna Oryahovitsa 8-9-15 33-52 33; 15 Sevlievo 9-5-18 29-52 32; 16 Minyor Pernik 7-9-16 32-45 30; 17 Belasitsa 4-7-21 26-62 19. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260523-slovenia-slovenian-second-league-2025-26-champions-brinje-grosuplje",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-23",
+  "effective": "2026-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260523-slovenia-slovenian-second-league-2025-26-champions-brinje-grosuplje",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Slovenian_Second_League"
+  ],
+  "notes": "R-353: Slovenian Second League 2025-26: champions Brinje Grosuplje (16 clubs, 30 matches). Season 8 August 2025 to 23 May 2026. Promoted as printed: Brinje Grosuplje (C, P) to the PrvaLiga and Nafta 1903 (marked P, the table label says qualification to a promotion play-off; no play-off scores or dates printed). Relegated: Gorica (R), failed to obtain a licence for the Second League and relegated to the fourth tier (Littoral League); Jesenice finished 16th with no R marker and the infobox lists only Gorica. Brinje Grosuplje and Nafta 1903 are level on 75 points (23-6-1) and ordered by goal difference (+44 v +42). Top scorer Murat Bajraj (Beltinci), 22 goals. No point deductions printed. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points, points in order; GF sum = GA sum and wins = losses on full-league tables). GF sum 677 v GA sum 677, wins 184 v losses 184: all checks hold. Final table (club W-D-L GF-GA Pts, 30 matches each): 1 Brinje Grosuplje 23-6-1 70-26 75; 2 Nafta 1903 23-6-1 65-23 75; 3 Triglav Kranj 20-4-6 72-28 64; 4 Beltinci 18-6-6 55-25 60; 5 Tabor Sezana 15-5-10 37-33 50; 6 Bistrica 13-6-11 50-36 45; 7 Dravinja 10-7-13 32-44 37; 8 Rudar Velenje 9-10-11 46-39 37; 9 Bilje 9-7-14 27-47 34; 10 Jadran Dekani 8-9-13 40-46 33; 11 Slovan 9-5-16 32-52 32; 12 Krka 6-11-13 32-51 29; 13 Ilirija 1911 6-9-15 38-52 27; 14 Krsko Posavje 7-5-18 24-62 26; 15 Gorica 4-10-16 31-45 22; 16 Jesenice 4-6-20 26-68 18. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ }
+]

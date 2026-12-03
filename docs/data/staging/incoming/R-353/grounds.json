@@ -31,6 +31,16 @@
   "capacity": 14221
  },
  {
+  "id": "home-deluxe-arena",
+  "name": "Home Deluxe Arena",
+  "description": "Home Deluxe Arena, Paderborn ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Paderborn_07"
+  ],
+  "notes": "R-353: Paderborn; capacity 15,000 (infobox); the history text links construction of a 15,000-seat stadium from 2005 as the Benteler-Arena; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 15000
+ },
+ {
   "id": "stade-marie-marvingt",
   "name": "Stade Marie-Marvingt",
   "description": "Stade Marie-Marvingt, Le Mans ground.",
@@ -49,6 +59,16 @@
   ],
   "notes": "R-353: Viseu; capacity 6,912; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
   "capacity": 6912
+ },
+ {
+  "id": "kooi-stadion",
+  "name": "Kooi Stadion",
+  "description": "Kooi Stadion, Cambuur ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Cambuur"
+  ],
+  "notes": "R-353: Leeuwarden; capacity 15,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 15000
  },
  {
   "id": "diyarbakir-stadium",
@@ -175,6 +195,16 @@
   "capacity": 5108
  },
  {
+  "id": "estadio-nuevo-mirandilla",
+  "name": "Nuevo Mirandilla",
+  "description": "Nuevo Mirandilla, Cádiz ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C%C3%A1diz_CF"
+  ],
+  "notes": "R-353: Cádiz; capacity 20,724 (infobox and lead) or 25,033 (stadium section); inaugurated 1955 as printed; infobox name JP Financial Estadio. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 20724
+ },
+ {
   "id": "estadio-municipal-de-anduva",
   "name": "Estadio Municipal de Anduva",
   "description": "Estadio Municipal de Anduva, Mirandés ground.",
@@ -183,5 +213,181 @@
   ],
   "notes": "R-353: Miranda de Ebro; capacity 5,759; inaugurated 22 January 1950. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
   "capacity": 5759
+ },
+ {
+  "id": "estadio-el-alcoraz",
+  "name": "Estadio El Alcoraz",
+  "description": "Estadio El Alcoraz, Huesca ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SD_Huesca"
+  ],
+  "notes": "R-353: Huesca; capacity 9,100; construction decided in the 1971-72 season, opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 9100
+ },
+ {
+  "id": "stadio-romeo-menti",
+  "name": "Stadio Romeo Menti",
+  "description": "Stadio Romeo Menti, Juve Stabia ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S._Juve_Stabia",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Castellammare di Stabia; capacity 7,642; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 7642
+ },
+ {
+  "id": "stadio-partenio-adriano-lombardi",
+  "name": "Stadio Partenio-Adriano Lombardi",
+  "description": "Stadio Partenio-Adriano Lombardi, Avellino ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Avellino_1912",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Avellino; capacity 26,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 26000
+ },
+ {
+  "id": "stadio-danilo-martelli",
+  "name": "Stadio Danilo Martelli",
+  "description": "Stadio Danilo Martelli (Pata Stadium), Mantova ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mantova_F.C."
+  ],
+  "notes": "R-353: Mantua; capacity 14,884; opening year not printed; also Pata Stadium by sponsorship. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 14884
+ },
+ {
+  "id": "stadio-dei-marmi",
+  "name": "Stadio dei Marmi",
+  "description": "Stadio dei Marmi - IV Olimpionici Azzurri, Carrara ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carrarese_Calcio"
+  ],
+  "notes": "R-353: Carrara; capacity 3,520; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 3520
+ },
+ {
+  "id": "stadio-enrico-sannazzari",
+  "name": "Stadio Enrico Sannazzari",
+  "description": "Stadio Enrico Sannazzari, Virtus Entella ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virtus_Entella"
+  ],
+  "notes": "R-353: Chiavari; capacity 5,535; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5535
+ },
+ {
+  "id": "stadio-druso",
+  "name": "Stadio Druso",
+  "description": "Stadio Druso, Südtirol ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._S%C3%BCdtirol"
+  ],
+  "notes": "R-353: Bolzano; capacity 5,500; built 1936, wholly renovated 2019-2021. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5500
+ },
+ {
+  "id": "stadio-citta-del-tricolore",
+  "name": "Stadio Città del Tricolore",
+  "description": "Stadio Città del Tricolore (Mapei Stadium), Reggio Emilia ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Reggiana_1919",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Reggio Emilia; capacity 21,584; the club moved there in 1994, site previously known as Stadio Giglio; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 21584
+ },
+ {
+  "id": "arena-livyi-bereh",
+  "name": "Arena Livyi Bereh",
+  "description": "Arena Livyi Bereh, Livyi Bereh Kyiv ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Livyi_Bereh_Kyiv",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_First_League"
+  ],
+  "notes": "R-353: Hnidyn, outside Kyiv; capacity 4,700; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 4700
+ },
+ {
+  "id": "stade-paul-lignon",
+  "name": "Stade Paul-Lignon",
+  "description": "Stade Paul-Lignon, Rodez ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodez_AF",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_2"
+  ],
+  "notes": "R-353: Rodez; capacity 5,955; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5955
+ },
+ {
+  "id": "parc-des-sports-annecy",
+  "name": "Parc des Sports",
+  "description": "Parc des Sports, Annecy ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Annecy_FC"
+  ],
+  "notes": "R-353: Annecy; capacity 15,714; opening year not printed, the club and its predecessor have been based there since 1964. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 15714
+ },
+ {
+  "id": "nouste-camp",
+  "name": "Nouste Camp",
+  "description": "Nouste Camp, Pau ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pau_FC"
+  ],
+  "notes": "R-353: Pau; capacity 4,031 (infobox) or 3,791 after the 2021 renovations; in use since 14 September 2018, opening celebrated in 2019 per the lead. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 4031
+ },
+ {
+  "id": "stade-marcel-tribut",
+  "name": "Stade Marcel-Tribut",
+  "description": "Stade Marcel-Tribut, Dunkerque ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/USL_Dunkerque"
+  ],
+  "notes": "R-353: Dunkirk; capacity 4,933; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 4933
+ },
+ {
+  "id": "stade-de-la-liberation-boulogne",
+  "name": "Stade de la Libération",
+  "description": "Stade de la Libération, Boulogne ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/US_Boulogne"
+  ],
+  "notes": "R-353: Boulogne-sur-Mer; capacity 9,534 (infobox) or 15,004 (lead, as printed); opening year not printed; renovated in 2007. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 9534
+ },
+ {
+  "id": "stade-francis-le-basser",
+  "name": "Stade Francis Le Basser",
+  "description": "Stade Francis Le Basser, Laval ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_Lavallois",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_2"
+  ],
+  "notes": "R-353: Laval; capacity 11,107; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 11107
+ },
+ {
+  "id": "estadio-dr-magalhaes-pessoa",
+  "name": "Estádio Dr. Magalhães Pessoa",
+  "description": "Estádio Dr. Magalhães Pessoa, União de Leiria ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.D._Leiria"
+  ],
+  "notes": "R-353: Leiria; capacity 23,888; built in 2003 for UEFA Euro 2004 per the page. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 23888
+ },
+ {
+  "id": "estadio-do-mar",
+  "name": "Estádio do Mar",
+  "description": "Estádio do Mar, Leixões ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leix%C3%B5es_S.C."
+  ],
+  "notes": "R-353: Matosinhos; capacity 6,000; inaugurated 1 January 1964. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 6000
  }
 ]

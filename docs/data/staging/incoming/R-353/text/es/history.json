@@ -31,6 +31,16 @@
     "https://en.wikipedia.org/wiki/SV_Elversberg"
    ]
   },
+  "sc-paderborn-07": {
+   "hook": "Un club de Westfalia de 1907 que ha estado tres veces en la Bundesliga.",
+   "history": [
+    "El Paderborn se remonta a 1907. En 1985 el TuS Schloss Neuhaus y el FC Paderborn se fusionaron como TuS Paderborn/Neuhaus, y el club pasó a llamarse SC Paderborn 07 en 1997. Juega en un estadio de 15.000 plazas, construido a partir de 2005.",
+    "El club ganó la Oberliga Westfalen en 1993-94 y subió desde la 3. Liga en 2008-09 y 2017-18. Jugó en la Bundesliga en 2014-15 y 2019-20, y volvió para 2026-27 tras un play-off de ascenso en 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SC_Paderborn_07"
+   ]
+  },
   "le-mans-fc": {
    "hook": "Los Sang et Or de Le Mans, de vuelta en la Ligue 1 en 2026-27 tras ser liquidados en 2013.",
    "history": [
@@ -49,6 +59,16 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Acad%C3%A9mico_de_Viseu_F.C."
+   ]
+  },
+  "sc-cambuur": {
+   "hook": "Los Amarillo-Azules de Leeuwarden, nueve temporadas en la Eredivisie y de vuelta en 2026.",
+   "history": [
+    "El Cambuur es el club de fútbol de Leeuwarden, en Frisia, fundado el 19 de junio de 1964; las temporadas anteriores desde 1956-57 se atribuyen al VV Leeuwarden. Viste camiseta amarilla y pantalón azul, colores tomados del escudo de la familia Cammingha, y se le llama los Amarillo-Azules.",
+    "El club ha jugado nueve temporadas en la Eredivisie, las últimas en 2021-22 y 2022-23, y ganó la Eerste Divisie en 1991-92, 2012-13 y 2020-21. Terminó segundo en 2025-26 y ascendió para 2026-27."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SC_Cambuur"
    ]
   },
   "amed-sfk": {
@@ -197,6 +217,16 @@
     "https://en.wikipedia.org/wiki/FC_Andorra"
    ]
   },
+  "cadiz-cf": {
+   "hook": "El Submarino Amarillo de Cádiz, dieciséis temporadas en La Liga.",
+   "history": [
+    "El Cádiz Club de Fútbol se fundó el 10 de septiembre de 1910 como Cádiz Foot-ball Club. Juega en el Nuevo Mirandilla, inaugurado en 1955 y con capacidad para unas 20.700 personas, y se le apoda los Limoneros y el Submarino Amarillo.",
+    "El club ganó la Segunda División en 2004-05 y ha jugado dieciséis temporadas en La Liga, entre ellas de 1985-86 a 1992-93 y de 2020-21 a 2023-24."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/C%C3%A1diz_CF"
+   ]
+  },
   "cd-mirandes": {
    "hook": "Los Rojillos de Miranda de Ebro, un club de pueblo que llegó a Segunda División en 2012.",
    "history": [
@@ -205,6 +235,182 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/CD_Mirand%C3%A9s"
+   ]
+  },
+  "sd-huesca": {
+   "hook": "Los Azulgranas de Huesca, un club de 1960 con dos temporadas en La Liga.",
+   "history": [
+    "La Sociedad Deportiva Huesca se fundó el 29 de marzo de 1960 después de que otros clubes de la ciudad, el primero de 1903, hubieran aparecido y desaparecido, el último en 1956. Los fundadores eran seguidores del Barcelona y eligieron el azul y el rojo. Juega en el Estadio El Alcoraz, con capacidad para 9.100 personas.",
+    "El club ganó la Segunda División en 2019-20 y jugó en La Liga en 2018-19 y 2020-21, y descendió las dos veces. Terminó vigésimo de 22 en 2025-26 y descendió."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SD_Huesca"
+   ]
+  },
+  "ss-juve-stabia": {
+   "hook": "Las Avispas de Castellammare di Stabia, de nuevo en la Serie B desde 2024.",
+   "history": [
+    "El Juve Stabia se remonta al Stabia Sporting Club de 1907. El club quebró en 1933, se refundó como AC Stabia y adoptó el nombre Juventus Stabia en 1935; es la Società Sportiva Juve Stabia desde 2003-04. Juega de amarillo y azul en el Stadio Romeo Menti, con capacidad para 7.642 personas.",
+    "Las Avispas ascendieron a la Serie B el 17 de junio de 1951, en 2011, en 2018-19 y de nuevo en 2023-24. Fueron quintos en la Serie B en 2024-25 y séptimos en 2025-26, y llegaron a los play-offs de ascenso."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.S._Juve_Stabia",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+   ]
+  },
+  "us-avellino-1912": {
+   "hook": "Los Lobos de Avellino, diez temporadas en la Serie A entre 1978 y 1988.",
+   "history": [
+    "El primer club de Avellino se fundó el 12 de diciembre de 1912. Tras la quiebra se llamó Avellino Calcio.12 en 2009, AS Avellino 1912 en 2010 y Unione Sportiva Avellino 1912 de nuevo desde 2015. Sus colores son el verde y el blanco, y juega en el Stadio Partenio-Adriano Lombardi, con capacidad para 26.000 personas.",
+    "Los Lupi jugaron diez temporadas en la Serie A, de 1978-79 a 1987-88, y fueron octavos en 1987 y segundos en la Serie B en 1977-78. Ganaron la Serie D en 2018-19 y disputaron los play-offs de ascenso de la Serie B 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Avellino_1912",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+   ]
+  },
+  "mantova-1911": {
+   "hook": "Los Virgilianos de Mantua, siete temporadas en la Serie A en los años sesenta y principios de los setenta.",
+   "history": [
+    "El Mantova se fundó en 1911 como Associazione Mantovana del Calcio. El club fue cancelado por insolvencia en 1994 y quebró de nuevo al comenzar 2010-11, cuando una nueva entidad empezó en la Serie D; se llama Mantova 1911 desde 2017. Juega en el Stadio Danilo Martelli, con capacidad para 14.884 personas.",
+    "Ganó la Serie B en 1970-71 y jugó siete temporadas en la Serie A, la última en 1971-72. Llegó a la Serie B 2025-26 y se le llama los Virgiliani."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mantova_F.C."
+   ]
+  },
+  "carrarese-calcio-1908": {
+   "hook": "Los Marmíferos de Carrara, ascendidos a la Serie B en 2024.",
+   "history": [
+    "El Carrarese se fundó en 1908 en Carrara, la ciudad del mármol de la Toscana. La sociedad anterior quebró en 2016 y el Carrarese Calcio 1908 asumió el título deportivo. Sus colores son el celeste y el amarillo, y su campo es el Stadio dei Marmi, con capacidad para 3.520 personas.",
+    "El club ganó la Copa Italia de Serie C en 1982-83 y ascendió a la Serie B el 9 de junio de 2024. Jugó en la Serie B 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrarese_Calcio"
+   ]
+  },
+  "virtus-entella": {
+   "hook": "Un club de Chiavari de 1914, refundado en 2002 y en la Serie B desde 2025.",
+   "history": [
+    "El Virtus Entella nació como Foot-Ball Club Entella en 1914 en Chiavari, quebró en 2001 y se refundó en 2002 como Unione Sportiva Valle Sturla Entella. Usa el nombre Virtus Entella desde el verano de 2010 y juega en el Stadio Enrico Sannazzari, con capacidad para 5.535 personas.",
+    "El club ganó su grupo de la tercera categoría en 2013-14, 2018-19 y 2024-25 y jugó su primera temporada de Serie B en 2014-15. Fue decimocuarto en la Serie B en 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Virtus_Entella"
+   ]
+  },
+  "fc-sudtirol": {
+   "hook": "Un club de Bolzano de 1974 que subió de Promozione a la Serie B en 2022.",
+   "history": [
+    "El club nació en 1974 como SV Milland, fue adquirido por un grupo empresarial surtirolés y se convirtió en FC Südtirol-Alto Adige en 1995, y en Fußballclub Südtirol S.r.l. en 2000. Juega de blanco y rojo en el Stadio Druso de Bolzano, construido en 1936 y renovado en 2019-2021, con capacidad para 5.500 personas.",
+    "El Südtirol empezó en Promozione en 1995 y subió enseguida a Eccellenza, ganó la Serie C2 en 2009-10 y la Serie C en 2021-22. Su primera temporada en la Serie B fue 2022-23."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/F.C._S%C3%BCdtirol"
+   ]
+  },
+  "ac-reggiana-1919": {
+   "hook": "Los Granata de Reggio Emilia, tres temporadas en la Serie A en los años noventa, descendidos de la Serie B en 2026.",
+   "history": [
+    "La Reggiana se fundó el 25 de septiembre de 1919 y viste de granate, de ahí su apodo, Los Granata. Su título deportivo pasó en 2005 a una nueva sociedad, el Reggio Emilia FC, que recuperó el nombre AC Reggiana 1919, y el club fue el Reggio Audace de 2018 a 2020. Juega en el Stadio Città del Tricolore, con capacidad para 21.584 personas, desde 1994.",
+    "El club jugó en la Serie A en 1993-94, 1994-95 y 1996-97, y en la Serie B en 2020-21 y desde 2023-24. Terminó decimoctavo en la Serie B en 2025-26 y descendió."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/A.C._Reggiana_1919",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+   ]
+  },
+  "fc-livyi-bereh-kyiv": {
+   "hook": "Las Cigüeñas de la orilla izquierda de Kiev, un club de 2017 de vuelta en la Liga Premier ucraniana en 2026-27.",
+   "history": [
+    "El Livyi Bereh se fundó en septiembre de 2017 y tiene su sede en el barrio de Osokorky, en la orilla izquierda del Dniéper, en Kiev, con partidos en casa en el Arena Livyi Bereh, en Hnidyn, con capacidad para 4.700 personas. Se le apoda las Cigüeñas.",
+    "Sustituyó al FC imeni Lva Yashina en la liga amateur en 2020-21, fue segundo en la Segunda Liga en 2021-22 y ganó la Copa de Invierno de la PFL en 2023. Jugó la Liga Premier 2024-25 y fue decimocuarto; después volvió a subir desde la Primera Liga por los play-offs de 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Livyi_Bereh_Kyiv",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_First_League"
+   ]
+  },
+  "rodez-af": {
+   "hook": "Los Sangs et Or de Rodez, un club de 1929 en la Ligue 2 desde 2019.",
+   "history": [
+    "El Rodez Aveyron Football se fundó en 1929 y juega en el Stade Paul-Lignon, con capacidad para 5.955 personas, y se le apoda Les Sangs et Or. Jugó en la Ligue 2 de 1988 a 1993 y después pasó 26 años en las divisiones inferiores.",
+    "Ganó el Championnat National en 2018-19 y volvió a la Ligue 2 el 11 de abril de 2019. En 2025-26 fue quinto y llegó a las semifinales del play-off de ascenso."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rodez_AF",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_2"
+   ]
+  },
+  "annecy-fc": {
+   "hook": "Un club de la Alta Saboya de 1927, disuelto en 1993 y en la Ligue 2 desde 2022.",
+   "history": [
+    "El Football Club d'Annecy se fundó en mayo de 1927, jugó en la segunda categoría desde 1988-89 y descendió en 1992-93. Fue disuelto el 16 de octubre de 1993 y ese mismo día se formó el Annecy Football Club cinco categorías más abajo, que pasó a llamarse FC Annecy en 2013.",
+    "El nuevo club fue campeón de las divisiones de Ródano-Alpes en 1994-95, 1996-97 y 2014-15, subió al National 2 en 2016 y al Championnat National en 2020. Subió a la Ligue 2 en 2022 y fue séptimo en 2025-26. Su campo es el Parc des Sports, con capacidad para 15.714 personas."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Annecy_FC"
+   ]
+  },
+  "pau-fc": {
+   "hook": "Los Maynats de Pau, un club de 1959 en la Ligue 2 desde 2020.",
+   "history": [
+    "El Pau FC se fundó el 19 de mayo de 1959 tras separarse de los Bleuets de Notre-Dame, y se restableció como Pau Football Club el 14 de junio de 1995. Viste de amarillo y azul, el amarillo por el escudo del Bearne, y juega en el Nouste Camp, con capacidad para unas 4.000 personas, en uso desde septiembre de 2018.",
+    "El club ganó el National 2 en 1998 y 2016 y el Championnat National en 2019-20, terminado antes de tiempo, y ascendió a la Ligue 2 en 2020. Fue noveno en 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pau_FC"
+   ]
+  },
+  "usl-dunkerque": {
+   "hook": "Les Maritimes de Dunkerque, un club que se remonta a 1909 y volvió a la Ligue 2 en 2023.",
+   "history": [
+    "El club de Dunkerque se remonta al Stade Dunkerquois de 1909, y sus nombres posteriores incluyen Dunkerque-Malo, Olympique Dunkerquois y Union Sportive de Dunkerque. Es la Union Sportive du Littoral de Dunkerque desde 1987 y juega de azul y blanco en el Stade Marcel-Tribut, con capacidad para 4.933 personas.",
+    "Jugó en la segunda categoría de 1966 a 1996, ganó el Championnat National 2 en 2012-13 y ascendió a la Ligue 2 en 2020. Tras un descenso en 2021-22 volvió a la Ligue 2 después de 2022-23 y sigue en ella."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/USL_Dunkerque"
+   ]
+  },
+  "us-boulogne-cote-d-opale": {
+   "hook": "Un club de Boulogne-sur-Mer de 1898 con una temporada en la Ligue 1, de vuelta en la Ligue 2 en 2025-26.",
+   "history": [
+    "El club de Boulogne se fundó en diciembre de 1898 y es la Union Sportive Boulogne Côte d'Opale desde julio de 1994. Juega en el Stade de la Libération, renovado en 2007, y entró en las ligas profesionales en 1935.",
+    "Con Philippe Montanier subió de la cuarta categoría a la Ligue 1 entre 2004 y 2009 y jugó una temporada en ella, 2009-10. Ganó el Championnat National 2 en 2023-24 y subió a la Ligue 2 para 2025-26 cuando el AC Ajaccio descendió por motivos económicos."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/US_Boulogne"
+   ]
+  },
+  "stade-lavallois": {
+   "hook": "Los Tango de Laval, en Primera de 1976 a 1989 y dos veces campeones de la Copa de la Liga.",
+   "history": [
+    "El Stade Lavallois se fundó el 17 de julio de 1902 y vistió primero de rojo y negro, después de verde y blanco en 1903 y de naranja vivo desde 1923, de ahí el apodo Les Tango. Jugó en el Stade Jean Yvinec desde 1930 y ahora juega en el Stade Francis Le Basser, con capacidad para 11.107 personas.",
+    "El club llegó a Primera División en 1976 y descendió en 1989. Ganó la Copa de la Liga en 1982 y 1984 y el Championnat National en 2021-22. En 2025-26 terminó decimosexto de 18 en la Ligue 2."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Lavallois",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_2"
+   ]
+  },
+  "ud-leiria": {
+   "hook": "Os Lis de Leiria, finalistas de la Copa de Portugal en 2003, reconstruidos tras la quiebra de 2013.",
+   "history": [
+    "La União Desportiva de Leiria se fundó el 6 de junio de 1966. Su sociedad deportiva, creada en 1999, fue declarada en quiebra el 28 de junio de 2013, y se creó una nueva en 2015. Juega en el Estádio Dr. Magalhães Pessoa, con capacidad para 23.888 personas, construido en 2003 para la Eurocopa de 2004.",
+    "El club jugó por primera vez en Primera División en 1979-80, fue subcampeón de la Copa de Portugal en 2002-03 y compartió la Copa Intertoto en 2007. Ganó la Liga 3 en 2022-23 y fue sexto en la Liga Portugal 2 en 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/U.D._Leiria"
+   ]
+  },
+  "leixoes-sc": {
+   "hook": "Os Bebés de Matosinhos, ganadores de la Copa de Portugal en 1961.",
+   "history": [
+    "El Leixões Sport Club se fundó el 28 de noviembre de 1907 en Matosinhos y juega en el Estádio do Mar, con capacidad para 6.000 personas, desde el 1 de enero de 1964. Se le apoda Os Bebés y Héroes del Mar.",
+    "El club ganó la Copa de Portugal en 1960-61 y la Segunda Liga en 2006-07. Llegó a Primera División en 1959-60, descendió por diferencia de goles en 1976-77 y jugó su último partido en Primera el 2 de mayo de 2010."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leix%C3%B5es_S.C."
    ]
   }
  }
