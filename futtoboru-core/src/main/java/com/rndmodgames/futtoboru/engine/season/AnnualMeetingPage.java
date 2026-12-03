@@ -46,6 +46,9 @@ public final class AnnualMeetingPage {
     public final String ticketWhy;
     /** GATE-02: how many would buy at that price, as things stand (the sale is made at the 1 May rollover). */
     public final int ticketHolders;
+    /** GRD-03c: the limited-company motion of this meeting (carried or lost) and the support; null when none. */
+    public final String companyMotion;
+    public final Integer companySupport;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
     public final Integer nextTarget;
     /** The committee offers new terms. */
@@ -87,6 +90,8 @@ public final class AnnualMeetingPage {
                         com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game, club,
                                 game.getGameDate().toLocalDate()), ticketPence)
                 : 0;
+        this.companyMotion = r.getCompanyMotion();
+        this.companySupport = r.getCompanySupport();
         this.nextTarget = club != null ? CommitteeManager.nextTargetPosition(game, club, r.getPlace()) : null;
         this.termsOffered = r.isReengaged();
         this.settled = r.isDecided();
@@ -158,6 +163,15 @@ public final class AnnualMeetingPage {
                         : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.WHY_USUAL),
                 ticketHolders, com.rndmodgames.futtoboru.engine.finances.Money.format(
                         com.rndmodgames.futtoboru.engine.finances.SeasonTickets.money(ticketHolders, ticketPence)));
+    }
+
+    /** GRD-03c: the minutes' line on the company motion, or null when there was none. */
+    public String companyLine() {
+        if (companyMotion == null) {
+            return null;
+        }
+        return com.rndmodgames.localization.LanguageModLoader.format(AnnualMeetingRecord.MOTION_CARRIED.equals(companyMotion)
+                ? "agm_company_carried" : "agm_company_lost", companySupport != null ? companySupport : 0);
     }
 
     public String leaveKey() {

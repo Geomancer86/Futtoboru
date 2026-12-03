@@ -624,6 +624,12 @@ public class ReElectionManager {
         return pendingSeason(league) != null;
     }
 
+    /** GRD-03c: the day the league's next annual meeting is held, or null while no season waits for one */
+    public static LocalDateTime pendingMeetingDate(League league) {
+        CompetitionEdition e = pendingSeason(league);
+        return e != null && e.getReElection().getMeeting() != null ? e.getReElection().getMeeting() : null;
+    }
+
     private static CompetitionEdition pendingSeason(League league) {
         if (league == null || league.getEditions() == null) {
             return null;

@@ -56,6 +56,11 @@ public class AnnualMeetingRecord implements Serializable {
     /** GATE-02: next season's season-ticket price in pence set at the meeting, and why (a bundle key); null in older saves. */
     private Integer seasonTicketPence;
     private String seasonTicketWhy;
+    /** GRD-03c: the limited-company motion voted at this meeting (CARRIED or LOST) and the members' support (0..100); null when none. */
+    public static final String MOTION_CARRIED = "carried";
+    public static final String MOTION_LOST = "lost";
+    private String companyMotion;
+    private Integer companySupport;
 
     private Long secretaryId;
     /**
@@ -404,6 +409,19 @@ public class AnnualMeetingRecord implements Serializable {
 
     public void setVote(String vote) {
         this.vote = vote;
+    }
+
+    public String getCompanyMotion() {
+        return companyMotion;
+    }
+
+    public Integer getCompanySupport() {
+        return companySupport;
+    }
+
+    public void setCompanyMotion(String companyMotion, Integer companySupport) {
+        this.companyMotion = companyMotion;
+        this.companySupport = companySupport;
     }
 
     public Integer getSeasonTicketPence() {

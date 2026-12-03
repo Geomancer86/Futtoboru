@@ -291,12 +291,11 @@ class GroundCompanyMoveTests extends BaseTest {
     }
 
     @Test
-    void theDayStepRunsTheAiMeetingOnTheTwelfthOfJune() {
+    void theDayStepNoLongerDecidesTheAiMotionItWaitsForTheMeeting() { // GRD-03c: CompanyMotionTests holds the meeting
         Club poor = ai();
-        LimitedCompanies.daily(game, LocalDateTime.of(1889, 6, 11, 4, 0), null);
-        assertFalse(LimitedCompanies.isCompany(poor));
         LimitedCompanies.daily(game, LocalDateTime.of(1889, 6, 12, 4, 0), null);
-        assertTrue(LimitedCompanies.isCompany(poor));
+        assertFalse(LimitedCompanies.isCompany(poor));
+        assertFalse(LimitedCompanies.standing(poor));
         assertFalse(LimitedCompanies.isCompany(club), "the player's club decides for itself");
     }
 
