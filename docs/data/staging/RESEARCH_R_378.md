@@ -32,3 +32,9 @@ Aarón Galindo; Abdallah El Said; Abdallah El-Said; Abdelghani Demmou; Abdelhaki
 1. ESPN line-ups for the 22 friendlies with results only (search `espn <teams> <date>`, fetch the match page).
 2. People records for the XI men above (Wikidata births), then squad entries for the club-seasons.
 3. CAF CL 2016 final line-ups from another source (CAF match report) if one is not bot-checked.
+
+## Fold (R-378, 2026-12-03)
+- `incoming/R-378/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
