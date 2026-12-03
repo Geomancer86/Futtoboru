@@ -1605,16 +1605,17 @@
     "notes": "R-295: in the XI or bench printed for press-20181209-copa-libertadores-2018-final-second-leg-river-plate-v-boca-juniors. Country = club country, not nationality. Birth date 1990-05-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "augusto-batalla-1865",
+    "id": "augusto-batalla-1996",
     "firstName": "Augusto",
     "lastName": "Batalla",
-    "born": "1865-01-01",
+    "born": "1996-04-30",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20151220-fifa-club-world-cup-2015-final-river-plate-v-barcelona. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20151220-fifa-club-world-cup-2015-final-river-plate-v-barcelona. Country = club country, not nationality. Birth date 1996-04-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "leandro-vega-1865",
@@ -1629,28 +1630,30 @@
     "notes": "R-295: in the XI or bench printed for press-20151220-fifa-club-world-cup-2015-final-river-plate-v-barcelona. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "emanuel-mammana-1865",
+    "id": "emanuel-mammana-1996",
     "firstName": "Emanuel",
     "lastName": "Mammana",
-    "born": "1865-01-01",
+    "born": "1996-02-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20151220-fifa-club-world-cup-2015-final-river-plate-v-barcelona. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20151220-fifa-club-world-cup-2015-final-river-plate-v-barcelona. Country = club country, not nationality. Birth date 1996-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "bruno-grassi-1865",
+    "id": "bruno-grassi-1987",
     "firstName": "Bruno",
     "lastName": "Grassi",
-    "born": "1865-01-01",
+    "born": "1987-03-05",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2017_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2017_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20171216-fifa-club-world-cup-2017-final-real-madrid-v-gremio. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20171216-fifa-club-world-cup-2017-final-real-madrid-v-gremio. Country = club country, not nationality. Birth date 1987-03-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "leonardo-gomes-1865",
@@ -1689,16 +1692,17 @@
     "notes": "R-295: in the XI or bench printed for press-20171216-fifa-club-world-cup-2017-final-real-madrid-v-gremio. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "robinson-zapata-1865",
+    "id": "robinson-zapata-1978",
     "firstName": "Róbinson",
     "lastName": "Zapata",
-    "born": "1865-01-01",
+    "born": "1978-09-30",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1978-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "carlos-arboleda-1865",
@@ -1773,16 +1777,17 @@
     "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "juan-daniel-roa-1865",
+    "id": "juan-daniel-roa-1991",
     "firstName": "Juan",
     "lastName": "Daniel Roa",
-    "born": "1865-01-01",
+    "born": "1991-08-20",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1991-08-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "jonathan-gomez-1865",
@@ -1833,28 +1838,30 @@
     "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "yulian-anchico-1865",
+    "id": "yulian-anchico-1984",
     "firstName": "Yulián",
     "lastName": "Anchico",
-    "born": "1865-01-01",
+    "born": "1984-05-28",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1984-05-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "baldomero-perlaza-1865",
+    "id": "baldomero-perlaza-1992",
     "firstName": "Baldomero",
     "lastName": "Perlaza",
-    "born": "1865-01-01",
+    "born": "1992-06-05",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1992-06-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "kevin-salazar-1865",
@@ -1869,16 +1876,17 @@
     "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "juan-falcon-1865",
+    "id": "juan-falcon-1989",
     "firstName": "Juan",
     "lastName": "Falcón",
-    "born": "1865-01-01",
+    "born": "1989-02-24",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1989-02-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "joao-rodriguez-1865",
@@ -1917,16 +1925,17 @@
     "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "jorge-moreira-1865",
+    "id": "jorge-moreira-1990",
     "firstName": "Jorge",
     "lastName": "Moreira",
-    "born": "1865-01-01",
+    "born": "1990-02-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1990-02-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "enrique-bologna-1865",
@@ -1941,40 +1950,43 @@
     "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "tomas-andrade-1865",
+    "id": "tomas-andrade-1996",
     "firstName": "Tomás",
     "lastName": "Andrade",
-    "born": "1865-01-01",
+    "born": "1996-11-16",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1996-11-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "ivan-alonso-1865",
+    "id": "ivan-alonso-1979",
     "firstName": "Iván",
     "lastName": "Alonso",
-    "born": "1865-01-01",
+    "born": "1979-04-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1979-04-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "marcelo-larrondo-1865",
+    "id": "marcelo-larrondo-1988",
     "firstName": "Marcelo",
     "lastName": "Larrondo",
-    "born": "1865-01-01",
+    "born": "1988-08-16",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2016",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20160818-recopa-sudamericana-2016-first-leg-santa-fe-v-river-plate. Country = club country, not nationality. Birth date 1988-08-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "luis-apodi-1865",
@@ -1989,16 +2001,17 @@
     "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "douglas-grolli-1865",
+    "id": "douglas-grolli-1989",
     "firstName": "Douglas",
     "lastName": "Grolli",
-    "born": "1865-01-01",
+    "born": "1989-10-05",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Country = club country, not nationality. Birth date 1989-10-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "nathan-cardoso-1865",
@@ -2049,16 +2062,17 @@
     "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "andrei-girotto-1865",
+    "id": "andrei-girotto-1992",
     "firstName": "Andrei",
     "lastName": "Girotto",
-    "born": "1865-01-01",
+    "born": "1992-02-17",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Country = club country, not nationality. Birth date 1992-02-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "rossi-1865",
@@ -2073,40 +2087,43 @@
     "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "tulio-de-melo-1865",
+    "id": "tulio-de-melo-1985",
     "firstName": "Túlio",
     "lastName": "de Melo",
-    "born": "1865-01-01",
+    "born": "1985-01-31",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Country = club country, not nationality. Birth date 1985-01-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "alejandro-bernal-1865",
+    "id": "alejandro-bernal-1988",
     "firstName": "Alejandro",
     "lastName": "Bernal",
-    "born": "1865-01-01",
+    "born": "1988-06-03",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Country = club country, not nationality. Birth date 1988-06-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "luis-carlos-ruiz-1865",
+    "id": "luis-carlos-ruiz-1987",
     "firstName": "Luis",
     "lastName": "Carlos Ruiz",
-    "born": "1865-01-01",
+    "born": "1987-01-08",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170404-recopa-sudamericana-2017-first-leg-chapecoense-v-atletico-nacional. Country = club country, not nationality. Birth date 1987-01-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "aldo-leao-ramirez-1865",
@@ -2121,28 +2138,30 @@
     "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
   },
   {
-    "id": "arley-rodriguez-1865",
+    "id": "arley-rodriguez-1993",
     "firstName": "Arley",
     "lastName": "Rodríguez",
-    "born": "1865-01-01",
+    "born": "1993-02-13",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Country = club country, not nationality. Birth date 1993-02-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
-    "id": "moises-ribeiro-1865",
+    "id": "moises-ribeiro-1991",
     "firstName": "Moisés",
     "lastName": "Ribeiro",
-    "born": "1865-01-01",
+    "born": "1991-03-03",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+    "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Country = club country, not nationality. Birth date 1991-03-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   },
   {
     "id": "osman-junior-1865",
@@ -2155,5 +2174,44 @@
       "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2017"
     ],
     "notes": "R-295: in the XI or bench printed for press-20170510-recopa-sudamericana-2017-second-leg-atletico-nacional-v-chapecoense. Birth date a placeholder (1865-01-01): no sourced birth read. Country = club country, not nationality."
+  },
+  {
+    "id": "edson-puch-1986",
+    "firstName": "Edson",
+    "lastName": "Puch",
+    "born": "1986-04-09",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-295: in the XI or bench printed for press-20160626-copa-america-centenario-2016-final-xis-argentina-v-chile. Country = club country, not nationality. Birth date 1986-04-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
+  },
+  {
+    "id": "nicolas-castillo-1993",
+    "firstName": "Nicolás",
+    "lastName": "Castillo",
+    "born": "1993-02-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-295: in the XI or bench printed for press-20160626-copa-america-centenario-2016-final-xis-argentina-v-chile. Country = club country, not nationality. Birth date 1993-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
+  },
+  {
+    "id": "erik-lamela-1992",
+    "firstName": "Erik",
+    "lastName": "Lamela",
+    "born": "1992-03-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-295: in the XI or bench printed for press-20160626-copa-america-centenario-2016-final-xis-argentina-v-chile. Country = club country, not nationality. Birth date 1992-03-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with a club the page places him at in his full club statements p:P54/ps:P54)."
   }
 ]

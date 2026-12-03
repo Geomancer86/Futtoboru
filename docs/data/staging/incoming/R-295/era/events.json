@@ -1216,5 +1216,1612 @@
       "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2018"
     ],
     "notes": "R-295: Grêmio won the 2018 Recopa Sudamericana over Independiente (1-1 in Avellaneda, 0-0 in Porto Alegre, 5-4 on penalties), their second title."
+  },
+  {
+    "id": "press-20150611-copa-america-2015-group-a-chile-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-11",
+    "effective": "2015-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150611-copa-america-2015-group-a-chile-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 2-0 Ecuador, Group A of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 11 Jun 2015. Scorers: Vidal 66' pen, Vargas 83'. Attendance 46,000; referee Néstor Pitana (Argentina)."
+  },
+  {
+    "id": "press-20150612-copa-america-2015-group-a-mexico-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-12",
+    "effective": "2015-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150612-copa-america-2015-group-a-mexico-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Mexico 0-0 Bolivia, Group A of the 2015 Copa América (Chile), at Estadio Sausalito, Viña del Mar, 12 Jun 2015. Scorers: none. Attendance 14,987; referee Enrique Cáceres (Paraguay)."
+  },
+  {
+    "id": "press-20150615-copa-america-2015-group-a-ecuador-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-15",
+    "effective": "2015-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150615-copa-america-2015-group-a-ecuador-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Ecuador 2-3 Bolivia, Group A of the 2015 Copa América (Chile), at Estadio Elías Figueroa, Valparaíso, 15 Jun 2015. Scorers: Valencia 47', Bolaños 80' (Ecuador); Raldes 4', Dalence 17', Moreno 42' pen (Bolivia). Attendance 5,982; referee Joel Aguilar (El Salvador)."
+  },
+  {
+    "id": "press-20150615-copa-america-2015-group-a-chile-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-15",
+    "effective": "2015-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150615-copa-america-2015-group-a-chile-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 3-3 Mexico, Group A of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 15 Jun 2015. Scorers: Vidal 21', 54' pen, Vargas 41' (Chile); Vuoso 20', 65', Jiménez 28' (Mexico). Attendance 45,583; referee Víctor Hugo Carrillo (Peru)."
+  },
+  {
+    "id": "press-20150619-copa-america-2015-group-a-mexico-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-19",
+    "effective": "2015-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150619-copa-america-2015-group-a-mexico-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Mexico 1-2 Ecuador, Group A of the 2015 Copa América (Chile), at Estadio El Teniente, Rancagua, 19 Jun 2015. Scorers: Jiménez 63' pen (Mexico); Bolaños 25', Valencia 57' (Ecuador). Attendance 11,051; referee José Argote (Venezuela)."
+  },
+  {
+    "id": "press-20150619-copa-america-2015-group-a-chile-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-19",
+    "effective": "2015-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150619-copa-america-2015-group-a-chile-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 5-0 Bolivia, Group A of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 19 Jun 2015. Scorers: Aránguiz 2', 65', Sánchez 36', Medel 78', Raldes 85' own goal. Attendance 45,601; referee Andrés Cunha (Uruguay)."
+  },
+  {
+    "id": "press-20150613-copa-america-2015-group-b-uruguay-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-13",
+    "effective": "2015-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150613-copa-america-2015-group-b-uruguay-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Uruguay 1-0 Jamaica, Group B of the 2015 Copa América (Chile), at Estadio Regional de Antofagasta, Antofagasta, 13 Jun 2015. Scorers: C. Rodríguez 51'. Attendance 8,653; referee José Argote (Venezuela)."
+  },
+  {
+    "id": "press-20150613-copa-america-2015-group-b-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-13",
+    "effective": "2015-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150613-copa-america-2015-group-b-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Argentina 2-2 Paraguay, Group B of the 2015 Copa América (Chile), at Estadio La Portada, La Serena, 13 Jun 2015. Scorers: Agüero 28', Messi 35' pen (Argentina); N. Valdez 59', Barrios 89' (Paraguay). Attendance 16,281; referee Wilmar Roldán (Colombia)."
+  },
+  {
+    "id": "press-20150616-copa-america-2015-group-b-paraguay-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-16",
+    "effective": "2015-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150616-copa-america-2015-group-b-paraguay-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Paraguay 1-0 Jamaica, Group B of the 2015 Copa América (Chile), at Estadio Regional de Antofagasta, Antofagasta, 16 Jun 2015. Scorers: Benítez 35'. Attendance 6,099; referee Carlos Vera (Ecuador)."
+  },
+  {
+    "id": "press-20150616-copa-america-2015-group-b-argentina-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-16",
+    "effective": "2015-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150616-copa-america-2015-group-b-argentina-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Argentina 1-0 Uruguay, Group B of the 2015 Copa América (Chile), at Estadio La Portada, La Serena, 16 Jun 2015. Scorers: Agüero 55'. Attendance 17,014; referee Sandro Ricci (Brazil)."
+  },
+  {
+    "id": "press-20150620-copa-america-2015-group-b-uruguay-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-20",
+    "effective": "2015-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150620-copa-america-2015-group-b-uruguay-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Uruguay 1-1 Paraguay, Group B of the 2015 Copa América (Chile), at Estadio La Portada, La Serena, 20 Jun 2015. Scorers: Giménez 28' (Uruguay); Barrios 44' (Paraguay). Attendance 16,021; referee Roberto García (Mexico)."
+  },
+  {
+    "id": "press-20150620-copa-america-2015-group-b-argentina-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-20",
+    "effective": "2015-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150620-copa-america-2015-group-b-argentina-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Argentina 1-0 Jamaica, Group B of the 2015 Copa América (Chile), at Estadio Sausalito, Viña del Mar, 20 Jun 2015. Scorers: Higuaín 10'. Attendance 21,083; referee Julio Bascuñán (Chile)."
+  },
+  {
+    "id": "press-20150614-copa-america-2015-group-c-colombia-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-14",
+    "effective": "2015-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150614-copa-america-2015-group-c-colombia-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Colombia 0-1 Venezuela, Group C of the 2015 Copa América (Chile), at Estadio El Teniente, Rancagua, 14 Jun 2015. Scorers: Rondón 59' (Venezuela). Attendance 12,387; referee Andrés Cunha (Uruguay)."
+  },
+  {
+    "id": "press-20150614-copa-america-2015-group-c-brazil-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-14",
+    "effective": "2015-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150614-copa-america-2015-group-c-brazil-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Brazil 2-1 Peru, Group C of the 2015 Copa América (Chile), at Estadio Germán Becker, Temuco, 14 Jun 2015. Scorers: Neymar 4', Douglas Costa 90+1' (Brazil); Cueva 2' (Peru). Attendance 16,342; referee Roberto García (Mexico)."
+  },
+  {
+    "id": "press-20150617-copa-america-2015-group-c-brazil-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-17",
+    "effective": "2015-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150617-copa-america-2015-group-c-brazil-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Brazil 0-1 Colombia, Group C of the 2015 Copa América (Chile), at Estadio Monumental David Arellano, Santiago, 17 Jun 2015. Scorers: Murillo 36' (Colombia). Attendance 44,008; referee Enrique Osses (Chile)."
+  },
+  {
+    "id": "press-20150618-copa-america-2015-group-c-peru-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-18",
+    "effective": "2015-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150618-copa-america-2015-group-c-peru-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Peru 1-0 Venezuela, Group C of the 2015 Copa América (Chile), at Estadio Elías Figueroa, Valparaíso, 18 Jun 2015. Scorers: Pizarro 71'. Attendance 15,542; referee Raúl Orosco (Bolivia)."
+  },
+  {
+    "id": "press-20150621-copa-america-2015-group-c-colombia-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-21",
+    "effective": "2015-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150621-copa-america-2015-group-c-colombia-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Colombia 0-0 Peru, Group C of the 2015 Copa América (Chile), at Estadio Germán Becker, Temuco, 21 Jun 2015. Scorers: none. Attendance 17,231; referee Néstor Pitana (Argentina)."
+  },
+  {
+    "id": "press-20150621-copa-america-2015-group-c-brazil-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-21",
+    "effective": "2015-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150621-copa-america-2015-group-c-brazil-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Brazil 2-1 Venezuela, Group C of the 2015 Copa América (Chile), at Estadio Monumental David Arellano, Santiago, 21 Jun 2015. Scorers: Thiago Silva 8', Firmino 51' (Brazil); Miku 84' (Venezuela). Attendance 33,284; referee Enrique Cáceres (Paraguay)."
+  },
+  {
+    "id": "press-20150624-copa-america-2015-quarter-final-chile-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-24",
+    "effective": "2015-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150624-copa-america-2015-quarter-final-chile-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 1-0 Uruguay, quarter-final of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 24 Jun 2015. Scorers: Isla 80'. Attendance 45,304; referee Sandro Ricci (Brazil)."
+  },
+  {
+    "id": "press-20150625-copa-america-2015-quarter-final-bolivia-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-25",
+    "effective": "2015-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150625-copa-america-2015-quarter-final-bolivia-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Bolivia 1-3 Peru, quarter-final of the 2015 Copa América (Chile), at Estadio Municipal Germán Becker, Temuco, 25 Jun 2015. Scorers: Moreno 83' pen (Bolivia); Guerrero 19', 22', 73' (Peru). Attendance 16,872; referee Wilmar Roldán (Colombia)."
+  },
+  {
+    "id": "press-20150626-copa-america-2015-quarter-final-argentina-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-26",
+    "effective": "2015-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150626-copa-america-2015-quarter-final-argentina-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Argentina 0-0 Colombia, quarter-final of the 2015 Copa América (Chile), at Estadio Sausalito, Viña del Mar, 26 Jun 2015. Scorers: none; Argentina won 5-4 on penalties. Attendance 21,508; referee Roberto García (Mexico)."
+  },
+  {
+    "id": "press-20150627-copa-america-2015-quarter-final-brazil-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-27",
+    "effective": "2015-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150627-copa-america-2015-quarter-final-brazil-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Brazil 1-1 Paraguay, quarter-final of the 2015 Copa América (Chile), at Estadio Municipal de Concepción, Concepción, 27 Jun 2015. Scorers: Robinho 14' (Brazil); Derlis González 71' pen (Paraguay); Paraguay won 4-3 on penalties. Attendance 29,276; referee Andrés Cunha (Uruguay)."
+  },
+  {
+    "id": "press-20150629-copa-america-2015-semi-final-chile-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-29",
+    "effective": "2015-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150629-copa-america-2015-semi-final-chile-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 2-1 Peru, semi-final of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 29 Jun 2015. Scorers: Vargas 41', 63' (Chile); Medel 60' own goal (Peru). Attendance 45,651; referee José Argote (Venezuela)."
+  },
+  {
+    "id": "press-20150630-copa-america-2015-semi-final-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-30",
+    "effective": "2015-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150630-copa-america-2015-semi-final-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Argentina 6-1 Paraguay, semi-final of the 2015 Copa América (Chile), at Estadio Municipal de Concepción, Concepción, 30 Jun 2015. Scorers: Rojo 14', Pastore 26', Di María 46', 52', Agüero 79', Higuaín 82' (Argentina); Barrios 42' (Paraguay). Attendance 29,205; referee Sandro Ricci (Brazil)."
+  },
+  {
+    "id": "press-20150703-copa-america-2015-third-place-match-peru-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-07-03",
+    "effective": "2015-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150703-copa-america-2015-third-place-match-peru-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Peru 2-0 Paraguay, third-place match of the 2015 Copa América (Chile), at Estadio Municipal de Concepción, Concepción, 3 Jul 2015. Scorers: Carrillo 47', Guerrero 88'. Attendance 29,143; referee Raúl Orosco (Bolivia)."
+  },
+  {
+    "id": "press-20150704-copa-america-2015-final-chile-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-07-04",
+    "effective": "2015-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150704-copa-america-2015-final-chile-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile 0-0 Argentina, final of the 2015 Copa América (Chile), at Estadio Nacional, Santiago, 4 Jul 2015. Scorers: none after extra time; Chile won 4-1 on penalties. Attendance 45,693; referee Wilmar Roldán (Colombia)."
+  },
+  {
+    "id": "press-20150704-chile-champions-copa-america-2015",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-07-04",
+    "effective": "2015-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "jamaica",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150704-chile-champions-copa-america-2015",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-295: Chile won the 2015 Copa América on home soil, beating Argentina 4-1 on penalties after a 0-0 draw (their first title as the page counts it for 2015). Group tables recomputed in code from the 18 group matches: Group A 2015: Chile 2-0 Ecuador (11 Jun, Santiago); Mexico 0-0 Bolivia (12 Jun, Viña del Mar); Ecuador 2-3 Bolivia (15 Jun, Valparaíso); Chile 3-3 Mexico (15 Jun, Santiago); Mexico 1-2 Ecuador (19 Jun, Rancagua); Chile 5-0 Bolivia (19 Jun, Santiago). Table recomputed in code: Chile 7 pts (3 P 2-1-0, 10-3); Bolivia 4 pts (3 P 1-1-1, 3-7); Ecuador 3 pts (3 P 1-0-2, 4-6); Mexico 2 pts (3 P 0-2-1, 4-5). Printed table (Pts, GF, GA) equals the recomputed table. Group B 2015: Uruguay 1-0 Jamaica (13 Jun, Antofagasta); Argentina 2-2 Paraguay (13 Jun, La Serena); Paraguay 1-0 Jamaica (16 Jun, Antofagasta); Argentina 1-0 Uruguay (16 Jun, La Serena); Uruguay 1-1 Paraguay (20 Jun, La Serena); Argentina 1-0 Jamaica (20 Jun, Viña del Mar). Table recomputed in code: Argentina 7 pts (3 P 2-1-0, 4-2); Paraguay 5 pts (3 P 1-2-0, 4-3); Uruguay 4 pts (3 P 1-1-1, 2-2); Jamaica 0 pts (3 P 0-0-3, 0-3). Printed table (Pts, GF, GA) equals the recomputed table. Group C 2015: Colombia 0-1 Venezuela (14 Jun, Rancagua); Brazil 2-1 Peru (14 Jun, Temuco); Brazil 0-1 Colombia (17 Jun, Santiago); Peru 1-0 Venezuela (18 Jun, Valparaíso); Colombia 0-0 Peru (21 Jun, Temuco); Brazil 2-1 Venezuela (21 Jun, Santiago). Table recomputed in code: Brazil 6 pts (3 P 2-0-1, 4-3); Peru 4 pts (3 P 1-1-1, 2-2); Colombia 4 pts (3 P 1-1-1, 1-1); Venezuela 3 pts (3 P 1-0-2, 2-3). Printed table (Pts, GF, GA) equals the recomputed table. Third place Peru, fourth Paraguay. Top scorers Eduardo Vargas (Chile) and Paolo Guerrero (Peru), 4 goals each; best player Lionel Messi, best young player Jeison Murillo, best goalkeeper Claudio Bravo, fair play Peru. 26 matches, 59 goals, total attendance 655,902 as printed."
+  },
+  {
+    "id": "press-20150704-copa-america-2015-final-xis-chile-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-07-04",
+    "effective": "2015-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150704-copa-america-2015-final-xis-chile-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+      "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_final"
+    ],
+    "notes": "R-295: Final of the 2015 Copa América: Chile 0-0 Argentina after extra time, Chile won 4-1 on penalties, at Estadio Nacional Julio Martínez Prádanos, Santiago, 4 July 2015 (17:00 CLT). Attendance 45,693; referee Wilmar Roldán (Colombia), assistants Alexander Guzmán and Cristian De La Cruz, fourth official José Argote (Venezuela), fifth official Christian Lescano; man of the match Arturo Vidal. Shoot-out in order: Matías Fernández (Chile) scored; Lionel Messi scored; Arturo Vidal scored; Gonzalo Higuaín missed; Charles Aránguiz scored; Éver Banega missed (saved by Bravo); Alexis Sánchez scored (the winning kick, Panenka-style). Yellow cards: Chile: Silva 24', Díaz 34', Medel 44', Aránguiz 87'; Argentina: Rojo 55', Mascherano 56', Banega 91'. Chile XI (coach Jorge Sampaoli): Claudio Bravo (captain); Francisco Silva; Marcelo Díaz; Gary Medel; Mauricio Isla; Charles Aránguiz; Arturo Vidal; Jean Beausejour; Jorge Valdivia (off 75' for Matías Fernández); Eduardo Vargas (off 95' for Ángelo Henríquez); Alexis Sánchez; bench named: Matías Fernández; Ángelo Henríquez. Argentina XI (coach Gerardo Martino): Sergio Romero; Pablo Zabaleta; Martín Demichelis; Nicolás Otamendi; Marcos Rojo; Lucas Biglia; Javier Mascherano; Lionel Messi (captain); Javier Pastore (off 81' for Éver Banega); Ángel Di María (off 29' for Ezequiel Lavezzi); Sergio Agüero (off 74' for Gonzalo Higuaín); bench named: Ezequiel Lavezzi; Gonzalo Higuaín; Éver Banega."
+  },
+  {
+    "id": "press-20160603-copa-america-centenario-2016-group-a-united-states-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-03",
+    "effective": "2016-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160603-copa-america-centenario-2016-group-a-united-states-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 0-2 Colombia, Group A of the Copa América Centenario (United States), at Levi's Stadium, Santa Clara, 3 Jun 2016. Scorers: C. Zapata 8', James Rodríguez 42' pen (Colombia). Attendance 67,439; referee Roberto García (Mexico)."
+  },
+  {
+    "id": "press-20160604-copa-america-centenario-2016-group-a-costa-rica-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-04",
+    "effective": "2016-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160604-copa-america-centenario-2016-group-a-costa-rica-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Costa Rica 0-0 Paraguay, Group A of the Copa América Centenario (United States), at Camping World Stadium, Orlando, 4 Jun 2016. Scorers: none. Attendance 14,334; referee Patricio Loustau (Argentina)."
+  },
+  {
+    "id": "press-20160607-copa-america-centenario-2016-group-a-united-states-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-07",
+    "effective": "2016-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160607-copa-america-centenario-2016-group-a-united-states-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 4-0 Costa Rica, Group A of the Copa América Centenario (United States), at Soldier Field, Chicago, 7 Jun 2016. Scorers: Dempsey 9' pen, Jones 37', Wood 42', Zusi 87'. Attendance 39,642; referee Roddy Zambrano (Ecuador)."
+  },
+  {
+    "id": "press-20160607-copa-america-centenario-2016-group-a-colombia-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-07",
+    "effective": "2016-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160607-copa-america-centenario-2016-group-a-colombia-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Colombia 2-1 Paraguay, Group A of the Copa América Centenario (United States), at Rose Bowl, Pasadena, 7 Jun 2016. Scorers: Bacca 12', James Rodríguez 30' (Colombia); Ayala 71' (Paraguay). Attendance 42,766; referee Héber Lopes (Brazil)."
+  },
+  {
+    "id": "press-20160611-copa-america-centenario-2016-group-a-united-states-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-11",
+    "effective": "2016-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160611-copa-america-centenario-2016-group-a-united-states-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 1-0 Paraguay, Group A of the Copa América Centenario (United States), at Lincoln Financial Field, Philadelphia, 11 Jun 2016. Scorers: Dempsey 27'. Attendance 51,041; referee Julio Bascuñán (Chile)."
+  },
+  {
+    "id": "press-20160611-copa-america-centenario-2016-group-a-colombia-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-11",
+    "effective": "2016-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160611-copa-america-centenario-2016-group-a-colombia-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Colombia 2-3 Costa Rica, Group A of the Copa América Centenario (United States), at NRG Stadium, Houston, 11 Jun 2016. Scorers: Fabra 6', Moreno 73' (Colombia); Venegas 2', Fabra 34' own goal, Borges 58' (Costa Rica). Attendance 45,808; referee José Argote (Venezuela)."
+  },
+  {
+    "id": "press-20160604-copa-america-centenario-2016-group-b-haiti-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-04",
+    "effective": "2016-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160604-copa-america-centenario-2016-group-b-haiti-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Haiti 0-1 Peru, Group B of the Copa América Centenario (United States), at CenturyLink Field, Seattle, 4 Jun 2016. Scorers: Guerrero 61'. Attendance 20,190; referee John Pitti (Panama)."
+  },
+  {
+    "id": "press-20160604-copa-america-centenario-2016-group-b-brazil-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-04",
+    "effective": "2016-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160604-copa-america-centenario-2016-group-b-brazil-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Brazil 0-0 Ecuador, Group B of the Copa América Centenario (United States), at Rose Bowl, Pasadena, 4 Jun 2016. Scorers: none. Attendance 53,158; referee Julio Bascuñán (Chile)."
+  },
+  {
+    "id": "press-20160608-copa-america-centenario-2016-group-b-brazil-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-08",
+    "effective": "2016-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160608-copa-america-centenario-2016-group-b-brazil-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Brazil 7-1 Haiti, Group B of the Copa América Centenario (United States), at Camping World Stadium, Orlando, 8 Jun 2016. Scorers: Coutinho 14', 29', 90+2', Renato Augusto 35', 86', Gabriel Barbosa 59', Lucas Lima 67' (Brazil); Marcelin 70' (Haiti). Attendance 28,241; referee Mark Geiger (United States)."
+  },
+  {
+    "id": "press-20160608-copa-america-centenario-2016-group-b-ecuador-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-08",
+    "effective": "2016-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160608-copa-america-centenario-2016-group-b-ecuador-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Ecuador 2-2 Peru, Group B of the Copa América Centenario (United States), at University of Phoenix Stadium, Glendale, 8 Jun 2016. Scorers: E. Valencia 39', Bolaños 49' (Ecuador); Cueva 5', Flores 13' (Peru). Attendance 11,937; referee Wilmar Roldán (Colombia)."
+  },
+  {
+    "id": "press-20160612-copa-america-centenario-2016-group-b-ecuador-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-12",
+    "effective": "2016-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160612-copa-america-centenario-2016-group-b-ecuador-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Ecuador 4-0 Haiti, Group B of the Copa América Centenario (United States), at MetLife Stadium, East Rutherford, 12 Jun 2016. Scorers: E. Valencia 11', J. Ayoví 20', Noboa 57', A. Valencia 78'. Attendance 50,976; referee Gery Vargas (Bolivia)."
+  },
+  {
+    "id": "press-20160612-copa-america-centenario-2016-group-b-brazil-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-12",
+    "effective": "2016-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160612-copa-america-centenario-2016-group-b-brazil-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Brazil 0-1 Peru, Group B of the Copa América Centenario (United States), at Gillette Stadium, Foxborough, 12 Jun 2016. Scorers: Ruidíaz 75'. Attendance 36,187; referee Andrés Cunha (Uruguay)."
+  },
+  {
+    "id": "press-20160605-copa-america-centenario-2016-group-c-jamaica-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-05",
+    "effective": "2016-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160605-copa-america-centenario-2016-group-c-jamaica-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Jamaica 0-1 Venezuela, Group C of the Copa América Centenario (United States), at Soldier Field, Chicago, 5 Jun 2016. Scorers: Martínez 15'. Attendance 25,560; referee Víctor Carrillo (Peru)."
+  },
+  {
+    "id": "press-20160605-copa-america-centenario-2016-group-c-mexico-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-05",
+    "effective": "2016-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160605-copa-america-centenario-2016-group-c-mexico-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Mexico 3-1 Uruguay, Group C of the Copa América Centenario (United States), at University of Phoenix Stadium, Glendale, 5 Jun 2016. Scorers: Á. Pereira 4' own goal, Márquez 85', Herrera 90+2' (Mexico); Godín 74' (Uruguay). Attendance 60,025; referee Enrique Cáceres (Paraguay)."
+  },
+  {
+    "id": "press-20160609-copa-america-centenario-2016-group-c-uruguay-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-09",
+    "effective": "2016-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160609-copa-america-centenario-2016-group-c-uruguay-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Uruguay 0-1 Venezuela, Group C of the Copa América Centenario (United States), at Lincoln Financial Field, Philadelphia, 9 Jun 2016. Scorers: Rondón 36'. Attendance 23,002; referee Patricio Loustau (Argentina)."
+  },
+  {
+    "id": "press-20160609-copa-america-centenario-2016-group-c-mexico-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-09",
+    "effective": "2016-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160609-copa-america-centenario-2016-group-c-mexico-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Mexico 2-0 Jamaica, Group C of the Copa América Centenario (United States), at Rose Bowl, Pasadena, 9 Jun 2016. Scorers: Hernández 18', Peralta 81'. Attendance 83,263; referee Wilton Sampaio (Brazil)."
+  },
+  {
+    "id": "press-20160613-copa-america-centenario-2016-group-c-mexico-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-13",
+    "effective": "2016-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160613-copa-america-centenario-2016-group-c-mexico-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Mexico 1-1 Venezuela, Group C of the Copa América Centenario (United States), at NRG Stadium, Houston, 13 Jun 2016. Scorers: J. Corona 80' (Mexico); Velázquez 10' (Venezuela). Attendance 67,319; referee Yadel Martínez (Cuba)."
+  },
+  {
+    "id": "press-20160613-copa-america-centenario-2016-group-c-uruguay-v-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-13",
+    "effective": "2016-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160613-copa-america-centenario-2016-group-c-uruguay-v-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Uruguay 3-0 Jamaica, Group C of the Copa América Centenario (United States), at Levi's Stadium, Santa Clara, 13 Jun 2016. Scorers: Hernández 21', Corujo 88', Watson 66' own goal. Attendance 40,166; referee Wilson Lamouroux (Colombia)."
+  },
+  {
+    "id": "press-20160606-copa-america-centenario-2016-group-d-panama-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-06",
+    "effective": "2016-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160606-copa-america-centenario-2016-group-d-panama-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Panama 2-1 Bolivia, Group D of the Copa América Centenario (United States), at Camping World Stadium, Orlando, 6 Jun 2016. Scorers: Pérez 11', 87' (Panama); Arce 54' (Bolivia). Attendance 13,466; referee Ricardo Montero (Costa Rica)."
+  },
+  {
+    "id": "press-20160606-copa-america-centenario-2016-group-d-argentina-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-06",
+    "effective": "2016-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160606-copa-america-centenario-2016-group-d-argentina-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Argentina 2-1 Chile, Group D of the Copa América Centenario (United States), at Levi's Stadium, Santa Clara, 6 Jun 2016. Scorers: Di María 51', Banega 59' (Argentina); Fuenzalida 90+3' (Chile). Attendance 69,451; referee Daniel Fedorczuk (Uruguay)."
+  },
+  {
+    "id": "press-20160610-copa-america-centenario-2016-group-d-chile-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-10",
+    "effective": "2016-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160610-copa-america-centenario-2016-group-d-chile-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Chile 2-1 Bolivia, Group D of the Copa América Centenario (United States), at Gillette Stadium, Foxborough, 10 Jun 2016. Scorers: Vidal 46', 90+10' pen (Chile); Campos 61' (Bolivia). Attendance 19,392; referee Jair Marrufo (United States)."
+  },
+  {
+    "id": "press-20160610-copa-america-centenario-2016-group-d-argentina-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-10",
+    "effective": "2016-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160610-copa-america-centenario-2016-group-d-argentina-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Argentina 5-0 Panama, Group D of the Copa América Centenario (United States), at Soldier Field, Chicago, 10 Jun 2016. Scorers: Otamendi 7', Messi 68', 78', 87', Agüero 90'. Attendance 53,885; referee Joel Aguilar (El Salvador)."
+  },
+  {
+    "id": "press-20160614-copa-america-centenario-2016-group-d-chile-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-14",
+    "effective": "2016-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160614-copa-america-centenario-2016-group-d-chile-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Chile 4-2 Panama, Group D of the Copa América Centenario (United States), at Lincoln Financial Field, Philadelphia, 14 Jun 2016. Scorers: Vargas 15', 43', Sánchez 50', 89' (Chile); Camargo 5', Arroyo 75' (Panama). Attendance 27,260; referee Roddy Zambrano (Ecuador)."
+  },
+  {
+    "id": "press-20160614-copa-america-centenario-2016-group-d-argentina-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-14",
+    "effective": "2016-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160614-copa-america-centenario-2016-group-d-argentina-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Argentina 3-0 Bolivia, Group D of the Copa América Centenario (United States), at CenturyLink Field, Seattle, 14 Jun 2016. Scorers: Lamela 13', Lavezzi 15', Cuesta 32'. Attendance 45,753; referee Víctor Carrillo (Peru)."
+  },
+  {
+    "id": "press-20160616-copa-america-centenario-2016-quarter-final-united-states-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-16",
+    "effective": "2016-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160616-copa-america-centenario-2016-quarter-final-united-states-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 2-1 Ecuador, quarter-final of the Copa América Centenario (United States), at CenturyLink Field, Seattle, 16 Jun 2016. Scorers: Dempsey 22', Zardes 65' (United States); Arroyo 74' (Ecuador). Attendance 47,322; referee Wilmar Roldán (Colombia)."
+  },
+  {
+    "id": "press-20160617-copa-america-centenario-2016-quarter-final-peru-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-17",
+    "effective": "2016-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160617-copa-america-centenario-2016-quarter-final-peru-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Peru 0-0 Colombia, quarter-final of the Copa América Centenario (United States), at MetLife Stadium, East Rutherford, 17 Jun 2016. Scorers: none; Colombia won 4-2 on penalties (Peru scored Ruidíaz, Tapia; Trauco and Cueva missed; Colombia scored Rodríguez, Cuadrado, D. Moreno, Pérez). Attendance 79,194; referee Patricio Loustau (Argentina)."
+  },
+  {
+    "id": "press-20160618-copa-america-centenario-2016-quarter-final-argentina-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-18",
+    "effective": "2016-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160618-copa-america-centenario-2016-quarter-final-argentina-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Argentina 4-1 Venezuela, quarter-final of the Copa América Centenario (United States), at Gillette Stadium, Foxborough, 18 Jun 2016. Scorers: Higuaín 8', 28', Messi 60', Lamela 71' (Argentina); Rondón 70' (Venezuela). Attendance 59,183; referee Roberto García (Mexico)."
+  },
+  {
+    "id": "press-20160618-copa-america-centenario-2016-quarter-final-mexico-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-18",
+    "effective": "2016-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160618-copa-america-centenario-2016-quarter-final-mexico-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Mexico 0-7 Chile, quarter-final of the Copa América Centenario (United States), at Levi's Stadium, Santa Clara, 18 Jun 2016. Scorers: Puch 15', 87', Vargas 43', 51', 57', 73', Sánchez 48'. Attendance 70,547; referee Héber Lopes (Brazil)."
+  },
+  {
+    "id": "press-20160621-copa-america-centenario-2016-semi-final-united-states-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-21",
+    "effective": "2016-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160621-copa-america-centenario-2016-semi-final-united-states-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 0-4 Argentina, semi-final of the Copa América Centenario (United States), at NRG Stadium, Houston, 21 Jun 2016. Scorers: Lavezzi 3', Messi 32', Higuaín 50', 86'. Attendance 70,858; referee Enrique Cáceres (Paraguay)."
+  },
+  {
+    "id": "press-20160622-copa-america-centenario-2016-semi-final-colombia-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-22",
+    "effective": "2016-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160622-copa-america-centenario-2016-semi-final-colombia-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Colombia 0-2 Chile, semi-final of the Copa América Centenario (United States), at Soldier Field, Chicago, 22 Jun 2016. Scorers: Aránguiz 6', Fuenzalida 10'. Attendance 55,423; referee Joel Aguilar (El Salvador)."
+  },
+  {
+    "id": "press-20160625-copa-america-centenario-2016-third-place-match-united-states-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-25",
+    "effective": "2016-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160625-copa-america-centenario-2016-third-place-match-united-states-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: United States 0-1 Colombia, third-place match of the Copa América Centenario (United States), at University of Phoenix Stadium, Glendale, 25 Jun 2016. Scorers: Bacca 31'. Attendance 29,041; referee Daniel Fedorczuk (Uruguay)."
+  },
+  {
+    "id": "press-20160626-copa-america-centenario-2016-final-argentina-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-26",
+    "effective": "2016-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160626-copa-america-centenario-2016-final-argentina-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Argentina 0-0 Chile, final of the Copa América Centenario (United States), at MetLife Stadium, East Rutherford, 26 Jun 2016. Scorers: none after extra time; Chile won 4-2 on penalties. Attendance 82,026; referee Héber Lopes (Brazil)."
+  },
+  {
+    "id": "press-20160626-chile-champions-copa-america-centenario-2016",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-26",
+    "effective": "2016-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "costa-rica",
+        "ecuador",
+        "haiti",
+        "jamaica",
+        "mexico",
+        "panama",
+        "paraguay",
+        "peru",
+        "united-states",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160626-chile-champions-copa-america-centenario-2016",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+    ],
+    "notes": "R-295: Chile won the Copa América Centenario in the United States, beating Argentina 4-2 on penalties after 0-0 (their second title, back to back). Runners-up Argentina, third Colombia, fourth United States. Group tables recomputed in code from the 24 group matches: Group A 2016: United States 0-2 Colombia (3 Jun, Santa Clara); Costa Rica 0-0 Paraguay (4 Jun, Orlando); United States 4-0 Costa Rica (7 Jun, Chicago); Colombia 2-1 Paraguay (7 Jun, Pasadena); United States 1-0 Paraguay (11 Jun, Philadelphia); Colombia 2-3 Costa Rica (11 Jun, Houston). Table recomputed in code: United States 6 pts (3 P 2-0-1, 5-2); Colombia 6 pts (3 P 2-0-1, 6-4); Costa Rica 4 pts (3 P 1-1-1, 3-6); Paraguay 1 pts (3 P 0-1-2, 1-3). Printed table (Pts, GF, GA) equals the recomputed table. Group B 2016: Haiti 0-1 Peru (4 Jun, Seattle); Brazil 0-0 Ecuador (4 Jun, Pasadena); Brazil 7-1 Haiti (8 Jun, Orlando); Ecuador 2-2 Peru (8 Jun, Glendale); Ecuador 4-0 Haiti (12 Jun, East Rutherford); Brazil 0-1 Peru (12 Jun, Foxborough). Table recomputed in code: Peru 7 pts (3 P 2-1-0, 4-2); Ecuador 5 pts (3 P 1-2-0, 6-2); Brazil 4 pts (3 P 1-1-1, 7-2); Haiti 0 pts (3 P 0-0-3, 1-12). Printed table (Pts, GF, GA) equals the recomputed table. Group C 2016: Jamaica 0-1 Venezuela (5 Jun, Chicago); Mexico 3-1 Uruguay (5 Jun, Glendale); Uruguay 0-1 Venezuela (9 Jun, Philadelphia); Mexico 2-0 Jamaica (9 Jun, Pasadena); Mexico 1-1 Venezuela (13 Jun, Houston); Uruguay 3-0 Jamaica (13 Jun, Santa Clara). Table recomputed in code: Mexico 7 pts (3 P 2-1-0, 6-2); Venezuela 7 pts (3 P 2-1-0, 3-1); Uruguay 3 pts (3 P 1-0-2, 4-4); Jamaica 0 pts (3 P 0-0-3, 0-6). Printed table (Pts, GF, GA) equals the recomputed table. Group D 2016: Panama 2-1 Bolivia (6 Jun, Orlando); Argentina 2-1 Chile (6 Jun, Santa Clara); Chile 2-1 Bolivia (10 Jun, Foxborough); Argentina 5-0 Panama (10 Jun, Chicago); Chile 4-2 Panama (14 Jun, Philadelphia); Argentina 3-0 Bolivia (14 Jun, Seattle). Table recomputed in code: Argentina 9 pts (3 P 3-0-0, 10-1); Chile 6 pts (3 P 2-0-1, 7-5); Panama 3 pts (3 P 1-0-2, 4-10); Bolivia 0 pts (3 P 0-0-3, 2-7). Printed table (Pts, GF, GA) equals the recomputed table. Top scorer Eduardo Vargas (6 goals); best player Alexis Sánchez; best goalkeeper Claudio Bravo; fair play Argentina."
+  },
+  {
+    "id": "press-20160626-copa-america-centenario-2016-final-xis-argentina-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-26",
+    "effective": "2016-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160626-copa-america-centenario-2016-final-xis-argentina-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario",
+      "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario_final"
+    ],
+    "notes": "R-295: Final of the Copa América Centenario: Argentina 0-0 Chile after extra time, Chile won 4-2 on penalties, at MetLife Stadium, East Rutherford, New Jersey, 26 June 2016 (20:00 EDT). Attendance 82,026; referee Héber Lopes (Brazil), assistants Kléber Lúcio Gil and Bruno Boschilia, fourth official Roberto García (Mexico), fifth official José Luis Camargo; man of the match Claudio Bravo. Shoot-out (the page does not print the interleaved order): Argentina: Messi missed, Mascherano scored, Agüero scored, Biglia missed; Chile: Vidal missed, Castillo, Aránguiz, Beausejour and Silva scored. Argentina's Marcos Rojo was sent off 43'; Chile's Marcelo Díaz was booked 16' and sent off 28' (second yellow). Yellow cards as printed: Mascherano 37', Messi 40', Kranevitter 94'; Beausejour 52', Vidal 37', Aránguiz 69' (the page's totals do not match its card entries). Argentina XI (coach Gerardo Martino): Sergio Romero; Gabriel Mercado; Nicolás Otamendi; Ramiro Funes Mori; Marcos Rojo; Lucas Biglia; Javier Mascherano; Éver Banega (off 111'); Lionel Messi (captain); Ángel Di María (off 57'); Gonzalo Higuaín (off 70'); substitutes used: Matías Kranevitter (on 57'); Sergio Agüero (on 70'); Erik Lamela (on 111'). Chile XI (coach Juan Antonio Pizzi): Claudio Bravo (captain); Mauricio Isla; Gonzalo Jara; Gary Medel; Jean Beausejour; Marcelo Díaz; Arturo Vidal; Charles Aránguiz; José Pedro Fuenzalida (off 80'); Alexis Sánchez (off 104'); Eduardo Vargas (off 109'); substitutes used: Edson Puch (on 80'); Francisco Silva (on 104'); Nicolás Castillo (on 109')."
+  },
+  {
+    "id": "press-20151206-corinthians-champions-campeonato-brasileiro-2015",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-06",
+    "effective": "2015-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151206-corinthians-champions-campeonato-brasileiro-2015",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2015_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-295: Corinthians won the 2015 Campeonato Brasileiro Série A, their sixth national title as the page counts, clinching it three rounds before the end with a 1-1 draw with Vasco da Gama in Rio de Janeiro (that match's date is not printed). The season ran from 9 May to 6 December; the event date is the end of the season, not the title day. Top scorer Ricardo Oliveira (Santos) 20 goals. Relegated: Avaí, Vasco da Gama, Goiás, Joinville. Final table (checked in code: W+D+L = P, points = 3W+D less printed deductions, sum GF v sum GA all consistent): 1 Corinthians 81 pts (38 P 24-9-5, 71-31); 2 Atlético Mineiro 69 pts (38 P 21-6-11, 65-47); 3 Grêmio 68 pts (38 P 20-8-10, 52-32); 4 São Paulo 62 pts (38 P 18-8-12, 53-47); 5 Internacional 60 pts (38 P 17-9-12, 39-38); 6 Sport 59 pts (38 P 15-14-9, 53-38); 7 Santos 58 pts (38 P 16-10-12, 59-41); 8 Cruzeiro 55 pts (38 P 15-10-13, 44-35); 9 Palmeiras 53 pts (38 P 15-8-15, 60-51); 10 Atlético Paranaense 51 pts (38 P 14-9-15, 43-48); 11 Ponte Preta 51 pts (38 P 13-12-13, 41-40); 12 Flamengo 49 pts (38 P 15-4-19, 45-53); 13 Fluminense 47 pts (38 P 14-5-19, 40-49); 14 Chapecoense 47 pts (38 P 12-11-15, 34-44); 15 Coritiba 44 pts (38 P 11-11-16, 31-42); 16 Figueirense 43 pts (38 P 11-10-17, 36-50); 17 Avaí 42 pts (38 P 11-9-18, 38-60); 18 Vasco da Gama 41 pts (38 P 10-11-17, 28-54); 19 Goiás 38 pts (38 P 10-8-20, 39-49); 20 Joinville 31 pts (38 P 7-10-21, 26-48)."
+  },
+  {
+    "id": "press-20161211-palmeiras-champions-campeonato-brasileiro-2016",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-11",
+    "effective": "2016-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161211-palmeiras-champions-campeonato-brasileiro-2016",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-295: Palmeiras won the 2016 Campeonato Brasileiro Série A, their ninth national title as the page counts, decided one round early with a 1-0 win over Chapecoense at Allianz Parque (date not printed). The season ran from 14 May to 11 December, the 38th round was played on 11 December (the event date, the end of the season, not the title day). Santa Cruz's 28 points reflect a 3-point deduction for salary delays; a footnote on Atlético Mineiro's points mentions the cancelled 38th-round match against Chapecoense (the match was cancelled after the air disaster, as the footnote is summarised). Top scorers (14 goals): Diego Souza (Sport), Fred (Atlético Mineiro), William Pottker (Ponte Preta). Relegated: Internacional, Figueirense, Santa Cruz, América Mineiro. Final table (checked in code: W+D+L = P, points = 3W+D less printed deductions, sum GF v sum GA flags: sum GF 912 != sum GA 918): 1 Palmeiras 80 pts (38 P 24-8-6, 62-32); 2 Santos 71 pts (38 P 22-5-11, 59-35); 3 Flamengo 71 pts (38 P 20-11-7, 52-35); 4 Atlético Mineiro 62 pts (38 P 17-11-10, 61-53); 5 Botafogo 59 pts (38 P 17-8-13, 43-39); 6 Atlético Paranaense 57 pts (38 P 17-6-15, 38-32); 7 Corinthians 55 pts (38 P 15-10-13, 48-42); 8 Ponte Preta 53 pts (38 P 15-8-15, 48-52); 9 Grêmio 53 pts (38 P 14-11-13, 41-44); 10 São Paulo 52 pts (38 P 14-10-14, 44-36); 11 Chapecoense 52 pts (38 P 13-13-12, 49-56); 12 Cruzeiro 51 pts (38 P 14-9-15, 48-49); 13 Fluminense 50 pts (38 P 13-11-14, 45-45); 14 Sport 47 pts (38 P 13-8-17, 49-55); 15 Coritiba 46 pts (38 P 11-13-14, 41-42); 16 Vitória 45 pts (38 P 12-9-17, 51-53); 17 Internacional 43 pts (38 P 11-10-17, 35-41); 18 Figueirense 37 pts (38 P 8-13-17, 30-50); 19 Santa Cruz 28 pts (38 P 8-7-23, 45-69); 20 América Mineiro 28 pts (38 P 7-7-24, 23-58)."
+  },
+  {
+    "id": "press-20171203-corinthians-champions-campeonato-brasileiro-2017",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-03",
+    "effective": "2017-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171203-corinthians-champions-campeonato-brasileiro-2017",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-295: Corinthians won the 2017 Campeonato Brasileiro Série A, their seventh title as the page counts, clinching it three rounds before the end with a 3-1 win over Fluminense at Arena Corinthians (date not printed). The competition ran from 13 May to 3 December (the event date, the end of the season, not the title day). Top scorers (18 goals): Henrique Dourado (Fluminense) and Jô (Corinthians). Relegated: Atlético Goianiense (first, two rounds early), Ponte Preta, Avaí, Coritiba. Final table (checked in code: W+D+L = P, points = 3W+D less printed deductions, sum GF v sum GA all consistent): 1 Corinthians 72 pts (38 P 21-9-8, 50-30); 2 Palmeiras 63 pts (38 P 19-6-13, 61-45); 3 Santos 63 pts (38 P 17-12-9, 42-32); 4 Grêmio 62 pts (38 P 18-8-12, 55-36); 5 Cruzeiro 57 pts (38 P 15-12-11, 47-39); 6 Flamengo 56 pts (38 P 15-11-12, 49-38); 7 Vasco da Gama 56 pts (38 P 15-11-12, 40-47); 8 Chapecoense 54 pts (38 P 15-9-14, 47-49); 9 Atlético Mineiro 54 pts (38 P 14-12-12, 52-49); 10 Botafogo 53 pts (38 P 14-11-13, 45-42); 11 Atlético Paranaense 51 pts (38 P 14-9-15, 45-43); 12 Bahia 50 pts (38 P 13-11-14, 50-48); 13 São Paulo 50 pts (38 P 13-11-14, 48-49); 14 Fluminense 47 pts (38 P 11-14-13, 50-53); 15 Sport 45 pts (38 P 12-9-17, 46-58); 16 Vitória 43 pts (38 P 11-10-17, 50-58); 17 Coritiba 43 pts (38 P 11-10-17, 42-51); 18 Avaí 43 pts (38 P 10-13-15, 29-48); 19 Ponte Preta 39 pts (38 P 10-9-19, 37-52); 20 Atlético Goianiense 36 pts (38 P 9-9-20, 38-56)."
+  },
+  {
+    "id": "press-20181202-palmeiras-champions-campeonato-brasileiro-2018",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-02",
+    "effective": "2018-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181202-palmeiras-champions-campeonato-brasileiro-2018",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-295: Palmeiras won the 2018 Campeonato Brasileiro Série A, their tenth national title as the page counts, decided in the penultimate round with a 1-0 win over Vasco da Gama at São Januário (date not printed). The championship ended on 2 December (the event date, the end of the season, not the title day). Top scorer Gabriel (Santos) 18 goals. Relegated: Sport, América Mineiro, Vitória, Paraná. Final table (checked in code: W+D+L = P, points = 3W+D less printed deductions, sum GF v sum GA flags: Sport: printed 39 pts v computed 42): 1 Palmeiras 80 pts (38 P 23-11-4, 64-26); 2 Flamengo 72 pts (38 P 21-9-8, 59-29); 3 Internacional 69 pts (38 P 19-12-7, 51-29); 4 Grêmio 66 pts (38 P 18-12-8, 48-27); 5 São Paulo 63 pts (38 P 16-15-7, 46-34); 6 Atlético Mineiro 59 pts (38 P 17-8-13, 56-43); 7 Atlético Paranaense 57 pts (38 P 16-9-13, 54-37); 8 Cruzeiro 53 pts (38 P 14-11-13, 34-34); 9 Botafogo 51 pts (38 P 13-12-13, 38-46); 10 Santos 50 pts (38 P 13-11-14, 46-40); 11 Bahia 48 pts (38 P 12-12-14, 39-41); 12 Fluminense 45 pts (38 P 12-9-17, 32-46); 13 Corinthians 44 pts (38 P 11-11-16, 34-35); 14 Chapecoense 44 pts (38 P 11-11-16, 34-50); 15 Ceará 44 pts (38 P 10-14-14, 32-38); 16 Vasco da Gama 43 pts (38 P 10-13-15, 41-48); 17 América Mineiro 40 pts (38 P 10-10-18, 30-47); 18 Sport 39 pts (38 P 11-9-18, 35-57); 19 Vitória 37 pts (38 P 9-10-19, 36-63); 20 Paraná 23 pts (38 P 4-11-23, 18-57)."
   }
 ]
