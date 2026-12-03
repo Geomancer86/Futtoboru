@@ -17,7 +17,10 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Knowledge;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
@@ -27,15 +30,18 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.main.FindData.Entry;
+import com.rndmodgames.futtoboru.tables.main.FindData.Figure;
 import com.rndmodgames.futtoboru.tables.main.FindData.Kind;
 import com.rndmodgames.futtoboru.tables.main.FindData.Man;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * QOL-11: one Find box in the top bar for men, clubs, letters and the secretary's notes. Type a word: a list drops
+ * QOL-11 / LINK-05: one Find box in the top bar for men, people (staff, the secretary), clubs, competitions
+ * (leagues and cups), letters and the secretary's notes. Type a word: a list drops
  * under the box (at most {@link FindData#MAX_HITS}); click a line, or press Enter for the first, to open it. The key
  * {@code /} puts the cursor in the box, Esc empties it. The data work is {@link FindData}.
  */
@@ -155,7 +161,9 @@ public class FindBox extends VisTable {
     private static String kindKey(Kind kind) {
         return switch (kind) {
             case MAN -> "find_kind_man";
+            case PERSON -> "find_kind_person";
             case CLUB -> "find_kind_club";
+            case COMPETITION -> "find_kind_competition";
             case LETTER -> "find_kind_letter";
             case NOTE -> "find_kind_note";
         };
@@ -163,7 +171,10 @@ public class FindBox extends VisTable {
 
     // ------------------------------------------------------------------------------------------- the words
 
-    /** Everything findable now: men the club knows of (and noted ones), every club, the inbox's letters. */
+    /**
+     * Everything findable now: men the club knows of (and noted ones), the staff persons it knows (LINK-05), every
+     * club, every competition (leagues and cups), the inbox's letters. Never an unknown man.
+     */
     private List<Entry<Runnable>> gather() {
         SaveGame save = game.getSession().getGame();
         List<Entry<Runnable>> out = new ArrayList<>();
@@ -190,6 +201,7 @@ public class FindBox extends VisTable {
                     }));
         }
         out.addAll(FindData.men(men));
+        out.addAll(FindData.persons(knownPersons(save)));
         for (Club c : save.getAllClubs()) {
             if (c != null && c.getName() != null) {
                 out.add(new Entry<>(Kind.CLUB, c.getName(), "", c.getName(), () -> {
@@ -199,6 +211,31 @@ public class FindBox extends VisTable {
                         m.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
                     }
                 }));
+            }
+        }
+        // LINK-05: the competitions (leagues and cups), public knowledge, open through the menu routing
+        if (save.getMainAuthority() != null && save.getMainAuthority().getLeagues() != null) {
+            for (League league : save.getMainAuthority().getLeagues()) {
+                if (league != null && league.getName() != null) {
+                    out.add(new Entry<>(Kind.COMPETITION, league.getName(), "", league.getName(), () -> {
+                        MainMenuManager m = menu.get();
+                        if (m != null) {
+                            EntityLink.openLeague(m, league);
+                        }
+                    }));
+                }
+            }
+        }
+        if (save.getAllCups() != null) {
+            for (Competition cup : save.getAllCups()) {
+                if (cup != null && cup.getName() != null) {
+                    out.add(new Entry<>(Kind.COMPETITION, cup.getName(), "", cup.getName(), () -> {
+                        MainMenuManager m = menu.get();
+                        if (m != null) {
+                            EntityLink.openCup(m, cup);
+                        }
+                    }));
+                }
             }
         }
         MainMenuManager m0 = menu.get();
@@ -239,5 +276,58 @@ public class FindBox extends VisTable {
             }
         }
         return known;
+    }
+
+    /**
+     * LINK-05: the real {@code Person} objects the player has come across and may look up: the owner (his own
+     * secretary persona) and the staff of his own club (the trainer, and any other staff posts). These are the men the
+     * Committee and Training screens already show him; a person he has never met (another club's staff, an undiscovered
+     * man) is never listed, so Find leaks nothing. Players and candidates are men, handled by {@link #knownMen}.
+     */
+    private List<Figure<Runnable>> knownPersons(SaveGame save) {
+        List<Figure<Runnable>> out = new ArrayList<>();
+        Set<Long> seen = new HashSet<>();
+        Person owner = save.getOwner();
+        if (owner != null && owner.getId() != null && seen.add(owner.getId())) {
+            out.add(figure(save, owner));
+        }
+        Club mine = save.getCurrentClub();
+        if (mine != null && mine.getStaff() != null) {
+            for (Long personId : mine.getStaff().values()) {
+                if (personId == null || !seen.add(personId)) {
+                    continue;
+                }
+                Person staff = personById(save, personId);
+                if (staff != null) {
+                    out.add(figure(save, staff));
+                }
+            }
+        }
+        return out;
+    }
+
+    /** A {@link Figure} for a known person: his name, his club as the second line, opening his generic person page. */
+    private Figure<Runnable> figure(SaveGame save, Person person) {
+        String name = ((person.getName() == null ? "" : person.getName()) + " "
+                + (person.getLastname() == null ? "" : person.getLastname())).trim();
+        Club club = person.getCurrentClubId() == null ? null : save.getClubById(person.getCurrentClubId());
+        return new Figure<>(name, club == null ? "" : club.getName(), true, () -> {
+            MainMenuManager m = menu.get();
+            if (m != null) {
+                EntityLink.openPerson(m, person);
+            }
+        });
+    }
+
+    private static Person personById(SaveGame save, Long id) {
+        if (id == null || save.getAllPersons() == null) {
+            return null;
+        }
+        for (Person p : save.getAllPersons()) {
+            if (p != null && id.equals(p.getId())) {
+                return p;
+            }
+        }
+        return null;
     }
 }

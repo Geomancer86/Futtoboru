@@ -19,8 +19,8 @@ public final class FindData {
     private FindData() {
     }
 
-    /** What a hit is; the order is the order of the list. */
-    public enum Kind { MAN, CLUB, LETTER, NOTE }
+    /** What a hit is; the order is the order of the list (men, people, clubs, competitions, letters, notes). */
+    public enum Kind { MAN, PERSON, CLUB, COMPETITION, LETTER, NOTE }
 
     /**
      * One thing to find.
@@ -36,6 +36,26 @@ public final class FindData {
 
     /** A man for {@link #men}: only a man the club knows of is findable. */
     public record Man<T>(String name, String club, boolean known, String note, T ref) {
+    }
+
+    /**
+     * LINK-05: a person for {@link #persons} (a real {@code Person}, not a player): the secretary, the trainer and
+     * other staff, a candidate, an official. Only a person the player has come across ({@code known}) is findable, so
+     * Find never leaks a man the club has not heard of.
+     */
+    public record Figure<T>(String name, String role, boolean known, T ref) {
+    }
+
+    /** The person entries: a person the player has not come across is left out (never leak an unknown man). */
+    public static <T> List<Entry<T>> persons(List<Figure<T>> people) {
+        List<Entry<T>> out = new ArrayList<>();
+        for (Figure<T> p : people) {
+            if (!p.known()) {
+                continue;
+            }
+            out.add(new Entry<>(Kind.PERSON, p.name(), p.role() == null ? "" : p.role(), p.name(), p.ref()));
+        }
+        return out;
     }
 
     /** The man entries, and a note entry for each noted man; a man the club has not heard of is left out. */
