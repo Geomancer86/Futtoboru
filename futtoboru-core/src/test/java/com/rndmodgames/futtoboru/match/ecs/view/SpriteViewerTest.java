@@ -96,20 +96,16 @@ class SpriteViewerTest {
     }
 
     @Test
-    void missingKitsFallBackToAnotherClubNeverTheOtherSides() {
+    void missingKitsWearThePlainKitNeverAnotherClubs() {
         SpriteIndex index = SpriteIndex.load();
-        assertEquals("accrington", index.resolveKit("1888-89", "accrington", null));
-        String home = index.resolveKit("1888-89", "no-such-club", null);
-        assertNotNull(home);
-        String away = index.resolveKit("1888-89", "another-missing-club", home);
-        assertNotNull(away);
-        assertTrue(!home.equals(away), home + " vs " + away);
+        assertEquals("1888-89", index.kitSeason("1888-89", "accrington"));
+        assertNull(index.kitSeason("1888-89", "no-such-club"));
         IndexActorSprites sprites = new IndexActorSprites(index, "1888-89", "no-such-club", "another-missing-club");
-        assertEquals(home, sprites.homeClub());
-        assertEquals(away, sprites.awayClub());
-        assertNull(index.resolveKit("1700-01", "accrington", null), "no kits that season");
-        assertThrows(IllegalArgumentException.class,
-                () -> new IndexActorSprites(index, "1700-01", "accrington", "everton"));
+        assertTrue(sprites.kits().homePlain() && sprites.kits().awayPlain());
+        assertEquals(KitColours.NO_KIT_WHITE, sprites.shirtColour(0));
+        assertTrue(sprites.shirtColour(0) != sprites.shirtColour(1), "two plain kits still told apart");
+        assertEquals("1888-89", index.kitSeason("1700-01", "accrington"), "before every kit: the 1888-89 one");
+        assertNotNull(new IndexActorSprites(index, "1700-01", "accrington", "everton").kits());
         assertThrows(IllegalArgumentException.class, () -> SpriteIndex.parse("{\"format\":2}"));
     }
 

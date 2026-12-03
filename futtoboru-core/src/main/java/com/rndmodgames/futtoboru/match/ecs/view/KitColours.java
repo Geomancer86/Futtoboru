@@ -32,6 +32,14 @@ public final class KitColours {
     /** The neutral change shirts: cream, and charcoal for when the home side wears light. placeholder (D30) */
     public static final int NEUTRAL_LIGHT = 0xE8E4D6;
     public static final int NEUTRAL_DARK = 0x34343C;
+    /**
+     * ERA-KIT: the plain shirts of a club with no kit sheet in any season, in order of preference: white, then grey,
+     * then charcoal for visitors whose white or grey would clash with the home shirt. Worn with the template sheet's
+     * dark knickers ({@link SpriteIndex#neutralTemplate}). placeholder (D30)
+     */
+    public static final int NO_KIT_WHITE = 0xF0F0EC;
+    public static final int NO_KIT_GREY = 0x9A9A9E;
+    static final int[] NO_KIT_SHIRTS = { NO_KIT_WHITE, NO_KIT_GREY, NEUTRAL_DARK };
     /** A pixel within this many levels per channel of a shirt tone counts as that tone (rounding in the baker). */
     static final int TONE_TOLERANCE = 3;
     /** The baker's outline ink (match_grids.py {@code OUT}), never recoloured. */
@@ -49,10 +57,28 @@ public final class KitColours {
 
     /**
      * The resolved kits of one match: the clubs whose sheets are drawn, the away change, and the main shirt colour of
-     * each side as drawn on the pitch (what the scoreboard chips show); -1 when unknown.
+     * each side as drawn on the pitch (what the scoreboard chips show); -1 when unknown. ERA-KIT: {@code homeSeason} and
+     * {@code awaySeason} are the seasons whose sheets each side wears (the match's season or the nearest earlier one);
+     * a side whose club has no kit at all wears the plain neutral kit ({@code homePlain} / {@code awayPlain}: the
+     * template sheet with its shirt recoloured to {@code homeShirt} / {@code neutral}), never another club's colours.
      */
     public record Resolution(String homeClub, String awayClub, Change awayChange, int homeShirt, int awayShirt,
-            int neutral) {
+            int neutral, String homeSeason, String awaySeason, boolean homePlain, boolean awayPlain) {
+
+        /** The recolour of the home sheet's shirt at load, -1 to keep it (only the plain neutral kit). */
+        public int homeRecolour() {
+            return homePlain ? homeShirt : -1;
+        }
+
+        /** One line for logs and debug: "preston-north-end 1888-89 / plain kit 1888-89 (neutral)". */
+        public String describe() {
+            return side(homeClub, homeSeason, homePlain) + " / " + side(awayClub, awaySeason, awayPlain)
+                    + (awayChange == Change.NONE ? "" : " (" + awayChange.name().toLowerCase(java.util.Locale.ROOT) + ")");
+        }
+
+        private static String side(String club, String season, boolean plain) {
+            return (plain ? "plain kit" : club) + " " + season;
+        }
     }
 
     private KitColours() {
@@ -165,47 +191,95 @@ public final class KitColours {
 
     /**
      * The clash rule over a sprite index: the home side keeps its kit; the visitors keep theirs unless it clashes, then
-     * wear their change sheet if the index has one that does not clash, else the neutral shirt.
+     * wear their change sheet if the index has one that does not clash, else the neutral shirt. ERA-KIT: each side
+     * wears its kit of the match's season or the nearest earlier one ({@link SpriteIndex#kitSeason}); a club with no kit
+     * at all wears the plain neutral kit (white, or for visitors grey or charcoal when white clashes with the home
+     * shirt), never another club's. Null clubs in the result when the index has no kit to draw from at all.
      */
     public static Resolution resolve(SpriteIndex index, String season, String homeClub, String awayClub) {
-        String home = index.resolveKit(season, homeClub, null);
-        String away = index.resolveKit(season, awayClub, home);
-        if (home == null || away == null) {
-            return new Resolution(home, away, Change.NONE, -1, -1, -1);
+        SpriteIndex.Sheet template = index.neutralTemplate();
+        String homeSeason = index.kitSeason(season, homeClub);
+        boolean homePlain = homeSeason == null;
+        SpriteIndex.Sheet homeKit = homePlain ? template : index.kit(homeSeason, homeClub, 1);
+        if (homeKit == null) {
+            return new Resolution(null, null, Change.NONE, -1, -1, -1, null, null, false, false);
         }
-        SpriteIndex.Sheet homeKit = index.kit(season, home, 1);
-        SpriteIndex.Sheet awayKit = index.kit(season, away, 1);
-        int homeTone = tone(homeKit);
-        int homeMain = main(shirt(homeKit));
+        int homeMain = homePlain ? NO_KIT_WHITE : main(shirt(homeKit));
+        int homeTone = homePlain ? NO_KIT_WHITE : tone(homeKit);
+        String home = homeKit.club();
+        homeSeason = homeKit.season();
+
+        String awaySeason = index.kitSeason(season, awayClub);
+        if (awaySeason == null) {
+            if (template == null) {
+                return new Resolution(home, null, Change.NONE, homeMain, -1, -1, homeSeason, null, homePlain, false);
+            }
+            int plain = plainShirt(homeTone);
+            return new Resolution(home, template.club(), Change.NEUTRAL, homeMain, plain, plain, homeSeason,
+                    template.season(), homePlain, true);
+        }
+        SpriteIndex.Sheet awayKit = index.kit(awaySeason, awayClub, 1);
         if (!clash(homeTone, tone(awayKit))) {
-            return new Resolution(home, away, Change.NONE, homeMain, main(shirt(awayKit)), -1);
+            return new Resolution(home, awayClub, Change.NONE, homeMain, main(shirt(awayKit)), -1, homeSeason,
+                    awaySeason, homePlain, false);
         }
-        SpriteIndex.Sheet change = index.changeKit(season, away, 1);
+        SpriteIndex.Sheet change = index.changeKit(awaySeason, awayClub, 1);
         if (change != null && !clash(homeTone, tone(change))) {
-            return new Resolution(home, away, Change.CHANGE_KIT, homeMain, main(shirt(change)), -1);
+            return new Resolution(home, awayClub, Change.CHANGE_KIT, homeMain, main(shirt(change)), -1, homeSeason,
+                    awaySeason, homePlain, false);
         }
         int neutral = neutral(homeTone);
-        return new Resolution(home, away, Change.NEUTRAL, homeMain, neutral, neutral);
+        return new Resolution(home, awayClub, Change.NEUTRAL, homeMain, neutral, neutral, homeSeason, awaySeason,
+                homePlain, false);
+    }
+
+    /** ERA-KIT: the first {@link #NO_KIT_SHIRTS} shirt that does not clash with the home tone. */
+    static int plainShirt(int homeTone) {
+        for (int shirt : NO_KIT_SHIRTS) {
+            if (!clash(homeTone, shirt)) {
+                return shirt;
+            }
+        }
+        return neutral(homeTone);
     }
 
     /**
      * The season whose kits a match of {@code season} is drawn in: itself when the index has kits for it, else the
-     * viewer's default season (the pitch draws those too). Null season = the default.
+     * nearest earlier season with kits, else the viewer's default season. Null season = the default. (Per club,
+     * {@link SpriteIndex#kitSeason} is what the pitch uses.)
      */
     public static String drawnSeason(SpriteIndex index, String season) {
-        if (season != null) {
-            for (SpriteIndex.Sheet s : index.sheets()) {
-                if ("kit".equals(s.kind()) && season.equals(s.season())) {
+        if (season == null) {
+            return IndexActorSprites.DEFAULT_SEASON;
+        }
+        int wanted = SpriteIndex.startYear(season);
+        String best = null;
+        int bestYear = Integer.MIN_VALUE;
+        for (SpriteIndex.Sheet s : index.sheets()) {
+            if ("kit".equals(s.kind()) && s.season() != null) {
+                if (season.equals(s.season())) {
                     return season;
+                }
+                int year = SpriteIndex.startYear(s.season());
+                if (year != Integer.MIN_VALUE && year <= wanted && year > bestYear) {
+                    best = s.season();
+                    bestYear = year;
                 }
             }
         }
-        return IndexActorSprites.DEFAULT_SEASON;
+        return best != null ? best : IndexActorSprites.DEFAULT_SEASON;
     }
 
-    /** A club's own main shirt colour (0xRRGGBB) in a season (no clash rule), -1 when the club has no kit sheet. */
+    /**
+     * A club's own main shirt colour (0xRRGGBB) in a season (no clash rule): its kit of that season or the nearest
+     * earlier one; the plain neutral white when the club has no kit at all (as the pitch draws it); -1 for no club.
+     */
     public static int shirtColour(SpriteIndex index, String season, String club) {
-        return main(shirt(index.kit(season, club, 1)));
+        if (club == null) {
+            return -1;
+        }
+        String kitSeason = index.kitSeason(season, club);
+        return kitSeason == null ? NO_KIT_WHITE : main(shirt(index.kit(kitSeason, club, 1)));
     }
 
     /** Both sides' shirt colours for a match, after the clash rule: {home, away}, as the pitch draws them. */
