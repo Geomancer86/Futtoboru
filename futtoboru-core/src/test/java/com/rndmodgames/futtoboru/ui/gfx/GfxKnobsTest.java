@@ -29,7 +29,7 @@ class GfxKnobsTest {
     void theShippedFileLoadsWithEveryPlannedModule() {
         GraphicsQuality q = GraphicsQuality.load();
         assertEquals(GraphicsQuality.HIGH, q.quality());
-        assertEquals(List.of("particles", "crowd", "touchline", "weather", "fog", "light", "shadows", "marks", "clouds", "skyline", "smoke", "ball_aids", "carrier_ring", "camera_fx"),
+        assertEquals(List.of("particles", "crowd", "touchline", "weather", "fog", "light", "post", "plate", "shadows", "marks", "clouds", "skyline", "smoke", "ball_aids", "carrier_ring", "camera_fx"),
                 q.modules());
         for (String module : q.modules()) {
             assertTrue(q.knobs(module).contains(GraphicsQuality.ON), module + " has no on knob");
@@ -37,7 +37,9 @@ class GfxKnobsTest {
                 q.select(level);
                 // VFX-01: the particles are off at low quality, VIEW-SURFACE the cloud shadows too; every other
                 // module draws at every level
-                boolean off = (module.equals("particles") || module.equals("clouds") || module.equals("ball_aids") || module.equals("carrier_ring")) && level.equals(GraphicsQuality.LOW);
+                boolean off = (module.equals("particles") || module.equals("ball_aids") || module.equals("carrier_ring")) && level.equals(GraphicsQuality.LOW)
+                        || module.equals("clouds") && (level.equals(GraphicsQuality.LOW) || level.equals(GraphicsQuality.MEDIUM))
+                        || module.equals("post") && level.equals(GraphicsQuality.LOW); // C-13: the grade starts at medium // C-12: high and up
                 assertEquals(!off, q.on(module), module + (off ? " on" : " off") + " at " + level);
                 if (q.knobs(module).contains(GraphicsQuality.TICKS)) {
                     assertTrue(q.ticks(module) >= 1);

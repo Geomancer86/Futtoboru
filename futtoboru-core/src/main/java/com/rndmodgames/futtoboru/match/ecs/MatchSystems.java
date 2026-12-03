@@ -40,6 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PitchPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PoseSource;
 import com.rndmodgames.futtoboru.match.ecs.view.ShadowPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LightPass;
+import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
@@ -160,10 +161,12 @@ public final class MatchSystems {
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));
         ParticlePass particles = world.addDrawPass(new ParticlePass(frame));
-        world.addDrawPass(new FogPass(frame));
+        world.addDrawPass(new FogPass(frame, interpolation));
+        world.addDrawPass(new PostPass.Grade(frame));
         world.addDrawPass(new LightPass(frame, particles));
         world.addDrawPass(new FlashPass(frame));
         world.addDrawPass(new ParticlePass.Emissive(frame, particles));
+        world.addDrawPass(new PostPass.Plate(frame));
     }
 
     /**

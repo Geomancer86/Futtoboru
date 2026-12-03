@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
+import java.util.List;
+
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
@@ -66,6 +68,9 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     private ActorSprites.Sprite[][] props;
     private ActorSprites.Sprite rope;
     private int pieces;
+    private double releaseAt = Double.NEGATIVE_INFINITY;
+    private boolean wasHalfTime;
+    private boolean wasFullTime;
 
     /** The strip in front of the bank. */
     public TouchlinePass(ViewFrame view) {
@@ -119,6 +124,9 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         } else {
             double tableX = 0.22 * hl;
             double poleX = 0.12 * hl;
+            trackRelease(t);
+            List<TouchlineLife.Figure> life = TouchlineLife.figures(plan(), view.vfxSeed(), hl, hw, fill(), t);
+            life(batch, art.white(), life, true, t);
             // bank side of the rope first (further away), then the rope, then the people at it
             double boyX = boyX(t, tableX + 1.5, poleX);
             boolean boyRuns = boyRunning(t, tableX + 1.5, poleX);
@@ -134,6 +142,8 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             prop(batch, PRESS_TABLE, tableX, hw + PEOPLE_M + 0.2, t);
             person(batch, sprites, art.white(), COMMITTEE, -0.42 * hl + 2, hw + PEOPLE_M + 0.1, false, -1, t);
             person(batch, sprites, art.white(), COMMITTEE_B, -0.42 * hl + 3.3, hw + PEOPLE_M, false, -1, t);
+            life(batch, art.white(), life, false, t);
+            bird(batch, art.white(), hl, hw, t);
             // ANIM-02: the trainers (home at the bucket, away opposite) are drawn by ActorPass, they walk on to a downed man
             prop(batch, BUCKET, -6.2, hw + PEOPLE_M - 0.1, t);
         }
@@ -245,16 +255,25 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
      */
     private void person(Batch batch, ActorSprites sprites, TextureRegion white, int who, double x, double y,
             boolean moving, int dir, double t) {
+        person(batch, white, who, x, y, 0, moving, dir, t, -1);
+    }
+
+    /** As above, at height {@code z} (standing on the wall) and tinted {@code tint} (-1 = untinted). */
+    private void person(Batch batch, TextureRegion white, int who, double x, double y, double z, boolean moving,
+            int dir, double t, int tint) {
         ViewCamera cam = view.viewCamera();
         int mag = cam.magnification();
         int choice = SpriteScale.choose(cam.scale(y), mag, 2, cam.pixelsPerMetre());
         double sx = cam.screenX(x, y);
-        double sy = cam.screenY(y, 0);
+        double sy = cam.screenY(y, z);
+        if (tint >= 0) {
+            ViewColors.set(batch, tint, 1f);
+        }
         int d = dir >= 0 ? dir : IndexActorSprites.direction(Math.atan2(-y, cam.x() - x));
         ActorSprites.Sprite[] frames = people == null ? null : people[who][moving ? 1 : 0][SpriteScale.sheet(choice)][d];
         if (frames == null || frames.length == 0) {
             float k = SpriteScale.texel(choice) * SpriteScale.sheet(choice) / (float) mag;
-            ViewColors.set(batch, who == CONSTABLE ? ArtMath.NAVY : ArtMath.SOOT, 1f);
+            ViewColors.set(batch, tint >= 0 ? tint : who == CONSTABLE ? ArtMath.NAVY : ArtMath.SOOT, 1f);
             batch.draw(white, SpriteScale.snap(sx, mag) - 2 * k, SpriteScale.snap(sy, mag), 4 * k, 8 * k);
             ViewColors.white(batch);
             pieces++;
@@ -263,6 +282,64 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         double fps = moving ? (who == BOY ? 12 : 8) : 4;
         int f = Math.floorMod((int) Math.floor(t * fps + who * 0.7), frames.length);
         SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choice), mag);
+        ViewColors.white(batch);
+        pieces++;
+    }
+
+    // ---- E-09: the season's touchline life (TouchlineLife) ---------------------------------------------------------
+
+    /** What the era table and the quality knobs allow for this match (default deny: no context, nothing). */
+    TouchlineLife.Plan plan() {
+        if (view.atmosphere() == null) {
+            return TouchlineLife.Plan.NONE;
+        }
+        var q = view.quality();
+        int cap = Math.round(q.knob(MODULE, "figures"));
+        return new TouchlineLife.Plan(AtmosphereEmitters.allowed(view, "umpires-with-flags"),
+                AtmosphereEmitters.allowed(view, "referee-linesmen"),
+                AtmosphereEmitters.allowed(view, "reporter-pigeon"),
+                AtmosphereEmitters.allowed(view, "wall-watchers"), AtmosphereEmitters.allowed(view, "band"), cap,
+                Math.round(q.knob(MODULE, "watchers")), Math.round(q.knob(MODULE, "band")));
+    }
+
+    private double fill() {
+        int cap = view.crowdCapacity();
+        return cap <= 0 ? 0.5 : Math.min(1.0, view.crowdSize() / (double) cap);
+    }
+
+    /** The bird goes up when half-time begins and at the final whistle. */
+    private void trackRelease(double t) {
+        boolean half = view.halfTime() != null && view.halfTime().active();
+        if ((half && !wasHalfTime) || (view.fullTime() && !wasFullTime)) {
+            releaseAt = t;
+        }
+        wasHalfTime = half;
+        wasFullTime = view.fullTime();
+    }
+
+    private void life(Batch batch, TextureRegion white, List<TouchlineLife.Figure> figures, boolean wallSide,
+            double t) {
+        for (TouchlineLife.Figure f : figures) {
+            boolean back = f.kind() == TouchlineLife.Kind.WATCHER || f.kind() == TouchlineLife.Kind.FIELD_WATCHER;
+            if (back != wallSide) {
+                continue;
+            }
+            person(batch, white, f.kind().person, f.x(), f.y(), f.z(), f.moving(), f.dir(), t, f.kind().tint);
+        }
+    }
+
+    private void bird(Batch batch, TextureRegion white, double hl, double hw, double t) {
+        TouchlineLife.Bird b = TouchlineLife.bird(view.vfxSeed(), 0.22 * hl + 2.6, hw + 1.2, t - releaseAt);
+        if (b == null) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        int mag = cam.magnification();
+        float k = SpriteScale.texel(SpriteScale.choose(cam.scale(b.y()), mag, 1, cam.pixelsPerMetre())) / (float) mag;
+        ViewColors.set(batch, ArtMath.CREAM, 1f);
+        batch.draw(white, SpriteScale.snap(cam.screenX(b.x(), b.y()), mag),
+                SpriteScale.snap(cam.screenY(b.y(), b.z()), mag), 3 * k, (b.flap() == 0 ? 2 : 1) * k);
+        ViewColors.white(batch);
         pieces++;
     }
 
