@@ -55,6 +55,14 @@ public final class ViewFrame implements FrameContext {
     private boolean crowdNeutral;
     private double crowdMood;
     private CrowdSystem crowd;
+    private long crowdSeed = DEFAULT_COSMETIC_SEED;
+    private double matchProgress;
+    private int period = 1;
+    private int homeGoals;
+    private int awayGoals;
+    private boolean fullTime;
+    private double whistleAt = Double.NaN;
+    private boolean cupClimax;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
@@ -227,6 +235,70 @@ public final class ViewFrame implements FrameContext {
 
     public void setCrowdMood(double mood) {
         this.crowdMood = mood < -1 ? -1 : (mood > 1 ? 1 : mood);
+    }
+
+    /**
+     * CROWD-MOMENTS: seed of the crowd's places and moments, fixed per match (the watch screen sets it from the match
+     * key) so the same match always draws the same crowd; separate from {@link #cosmetic()}, whose draws other passes
+     * share.
+     */
+    public long crowdSeed() {
+        return crowdSeed;
+    }
+
+    public void setCrowdSeed(long seed) {
+        this.crowdSeed = seed;
+    }
+
+    /**
+     * CROWD-MOMENTS: the match clock and score as the screen shows them (the crowd slumps and thins when its side is
+     * behind late on). {@code progress} is the share of the match played 0..1, {@code period} 1 or 2.
+     */
+    public void setMatchState(double progress, int period, int homeGoals, int awayGoals, boolean fullTime) {
+        this.matchProgress = Math.max(0, Math.min(1, progress));
+        this.period = period;
+        this.homeGoals = homeGoals;
+        this.awayGoals = awayGoals;
+        if (fullTime && !this.fullTime) {
+            whistleAt = viewSeconds;
+        } else if (!fullTime) {
+            whistleAt = Double.NaN;
+        }
+        this.fullTime = fullTime;
+    }
+
+    public double matchProgress() {
+        return matchProgress;
+    }
+
+    public int period() {
+        return period;
+    }
+
+    public int homeGoals() {
+        return homeGoals;
+    }
+
+    public int awayGoals() {
+        return awayGoals;
+    }
+
+    public boolean fullTime() {
+        return fullTime;
+    }
+
+    /** View seconds since the final whistle; NaN before it. */
+    public double sinceWhistle() {
+        return Double.isNaN(whistleAt) ? Double.NaN : viewSeconds - whistleAt;
+    }
+
+    /** CROWD-MOMENTS: a cup final or semi-final (the winners' crowd runs on at the final whistle). */
+    public boolean cupClimax() {
+        return cupClimax;
+    }
+
+    public void setCupClimax(boolean cupClimax) {
+        this.cupClimax = cupClimax;
     }
 
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */

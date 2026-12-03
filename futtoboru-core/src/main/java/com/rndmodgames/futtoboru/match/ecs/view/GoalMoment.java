@@ -61,6 +61,11 @@ public final class GoalMoment {
         return now - startSeconds;
     }
 
+    /** View seconds since the last goal; NaN before the first. */
+    public double secondsSince(double now) {
+        return side == null ? Double.NaN : age(now);
+    }
+
     /**
      * Whether a man plays the celebrate animation: the scorer, and every outfield team-mate (the keeper stays home)
      * of the side the goal counts for, for {@link #CELEBRATE_S} seconds.

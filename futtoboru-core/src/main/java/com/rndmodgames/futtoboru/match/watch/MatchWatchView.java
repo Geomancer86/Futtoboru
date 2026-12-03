@@ -244,6 +244,11 @@ public final class MatchWatchView {
         Log.info(Log.UI_MATCH, "MatchWatchView", "picture quality " + MatchGraphics.apply(gfx, saved, glRenderer()));
         shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
+        // CROWD-MOMENTS: the same match always draws the same crowd; a cup final or semi-final ends in a pitch invasion
+        frame.setCrowdSeed(fixture.matchKey().hashCode());
+        frame.setCupClimax(com.rndmodgames.futtoboru.match.ecs.view.CrowdMoments.bigCupTie(match.getRound(),
+                lastRoundOf(game.getCurrentGame(), match),
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
@@ -1111,7 +1116,38 @@ public final class MatchWatchView {
         updatePointer(vw, bh);
         mood += ((recentGoal() ? 0.9 : 0.0) - mood) * Math.min(1, dt * 1.5);
         frame.setCrowdMood(mood);
+        feedMatchState();
         viewer.frame(dt);
+    }
+
+    /** CROWD-MOMENTS: the clock, period and score the screen shows, for the crowd (slump, thinning, pitch invasion). */
+    private void feedMatchState() {
+        boolean leadIn = playback.phase() == ClipPlayback.Phase.LEAD_IN;
+        int home = leadIn ? heldHome : live.homeGoals();
+        int away = leadIn ? heldAway : live.awayGoals();
+        long tick = !leadIn ? live.world().tickCount() : leadInPlaying ? viewer.shownTick() : playback.resumeTick();
+        boolean secondHalf = leadIn ? tick > live.totalTicks() / 2 : live.inSecondHalf();
+        frame.setMatchState(tick / (double) Math.max(1, live.totalTicks()), secondHalf ? 2 : 1, home, away, over());
+    }
+
+    /** The last round of a cup match's edition (0 for a league match or when unknown). */
+    static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {
+        if (game == null || match == null || match.getRound() == null || match.getCompetitionEditionId() == null
+                || game.getAllClubs() == null) {
+            return 0;
+        }
+        int last = 0;
+        for (Club club : game.getAllClubs()) {
+            if (club == null || club.getScheduledMatches() == null) {
+                continue;
+            }
+            for (Match m : club.getScheduledMatches()) {
+                if (m != null && m.getRound() != null && match.getCompetitionEditionId().equals(m.getCompetitionEditionId())) {
+                    last = Math.max(last, m.getRound());
+                }
+            }
+        }
+        return last;
     }
 
     /** The mouse over the viewer, in art pixels (the hover label); cleared over the ticker column. */
