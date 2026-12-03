@@ -665,9 +665,22 @@
       "tommy-davidson-1873",
       "george-ross-1865",
       "thomas-wyllie-1872",
-      "alexander-barbour-1862"
+      "alexander-barbour-1862",
+      "reuben-crowther-1865",
+      "sam-davies-1865",
+      "jack-edwards-bury-1865",
+      "john-gillespie-bury-1865",
+      "james-henderson-bury-1865",
+      "joe-kirkland-1865",
+      "barney-lee-bury-1865",
+      "george-mcnaughton-1865",
+      "jack-ostler-bury-1865",
+      "walter-park-1865",
+      "jonathan-white-bury-1865",
+      "john-lowe-1865",
+      "archie-montgomery-1865"
     ],
-    "notes": "R-46: list rows starting 1894 (Division Two champions 1894-95); player pages checked. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-46: list rows starting 1894 (Division Two champions 1894-95); player pages checked. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: the squad table of the Wikipedia 1894-95 Bury season page (20 men with full names, positions, nationalities and apps; Billy Barbour, Joe Clegg, Tommy Davidson, George Ross, Tom Wyllie, Harry Millar, Jack Plant already staged; John Lowe and Archie Montgomery reused: the same page places them at Bury). Sources: https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
   },
   {
     "club": "ardwick",
@@ -944,9 +957,11 @@
       "hugh-gallacher-1865",
       "david-skea-1871",
       "harry-bailey-1865",
-      "james-thraves-1869"
+      "james-thraves-1869",
+      "jimmy-brown-1869",
+      "jack-lord-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1894-95 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia List of Leicester City players (Jimmy Brown 1893-1899, Jack Lord 1891-1898) and the Jimmy Brown article. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
   },
   {
     "club": "lincoln-city",
@@ -1029,9 +1044,10 @@
       "bob-brown-1869",
       "arthur-capes-1865-2",
       "ben-garfield-1871",
-      "isaac-moore-1865"
+      "isaac-moore-1865",
+      "charlie-watts-1865"
     ],
-    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article. R-441: Wikipedia Charlie Watts (footballer): Burton Wanderers 1894-96, 51 league apps (reuses the staged id: born 1870 Stockton-on-Tees). Source: https://en.wikipedia.org/wiki/Charlie_Watts_(footballer)"
   },
   {
     "club": "crewe-alexandra",

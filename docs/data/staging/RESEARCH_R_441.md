@@ -36,3 +36,17 @@ Leicester Fosse (6), Burton Wanderers (7), Walsall (7), Luton Town (7), Gainsbor
 ## Next
 1. Walsall, Luton, Gainsborough, Leicester, Burton Wanderers first seasons need a club-history source (Football Club History Database has no names; try Wikipedia category pages player by player or newspapers).
 2. Wikipedia "Category:Walsall F.C. players" (3 pages) and Luton Town category, checked player by player for 1896-98 spans.
+
+## Fold (R-441, 2026-12-03)
+- `incoming/R-441/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1895-96/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1894-95/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `burton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `loughborough` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `gainsborough-trinity` differs from the top-level record (top-level kept, sources/notes merged)

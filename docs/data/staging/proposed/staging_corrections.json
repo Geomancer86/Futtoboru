@@ -183038,5 +183038,197 @@
       "https://en.wikipedia.org/wiki/Chesterfield_F.C."
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-douglas-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Bill Douglas GK 34 apps as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-parr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Harry Parr DF 33 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-scarr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (John Scarr MF 3 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-stuart-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Alex Stuart MF 22 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-thompson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Fred Thompson MF 6 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-clarke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (John Clarke FW 13 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nicholas-gillett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Nicholas Gillett FW 3 as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-martin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Jimmy Martin as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-mount-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Charlie Mount as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-o-connor-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (Peter O'Connor as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-winstanley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-441: the Wikipedia 1896-97 Blackpool season page prints the full name at Blackpool in 1896-97 (George Winstanley as printed); no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-ward-loughborough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4522"
+    ],
+    "notes": "R-441: lfchistory.net game 4522 prints the name in the Loughborough XI of 21 Sep 1895; no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-ward-loughborough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4522"
+    ],
+    "notes": "R-441: lfchistory.net game 4522 prints the name in the Loughborough XI of 21 Sep 1895; no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-clark-loughborough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4522"
+    ],
+    "notes": "R-441: lfchistory.net game 4522 prints the name in the Loughborough XI of 21 Sep 1895; no birth printed, year stays the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-middleton-loughborough-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4522"
+    ],
+    "notes": "R-441: lfchistory.net game 4522 prints \"Harry Middleton\" at half back in the Loughborough XI of 21 Sep 1895; the staged record (Leicestershire Football Archive text) gives Henry: same man by the page placement, first name kept as staged.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-lowe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-441: Wikipedia 1894-95 Bury season table prints John Lowe (England, goalkeeper, 27 apps) at Bury; no birth printed, year stays the 1865 placeholder.",
+    "applied": true
   }
 ]
