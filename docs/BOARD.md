@@ -12,7 +12,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | E-19b-35: ECS cost on one core: perception refresh limited to the attention radius + batched noise (E-19b-3) and half-rate locomotion for far steady bodies / cheaper atan2 (E-19b-5), per ECS_PROFILE_2026-12-02; re-pin + keep E-20 bands | WORKSTATION | `ws/E-19b-35` | 2026-12-03 |
 | DEL-RIV: rival-club desks (INBOX_DELEGATION §10 item 9): who runs a rival's recruitment + his eye as a scouting surface on the club page; AI desks from the same records | WORKSTATION | `ws/DEL-RIV` | 2026-12-03 |
 | SAVE-02 (crossing: system/save unowned, from B3's GAP queue, noted): 4-season save load test over test/resources/saves, size probe, prune old read letters + ECS logs | WORKSTATION | `ws/SAVE-02` | 2026-12-03 |
-| AIP-01 (crossing from B3's GAP queue, docs only): AI parity audit analysis/AI_PARITY_2026-12-03.md, every player-club system vs AI clubs, each gap a fix card | WORKSTATION | `ws/AIP-01` | 2026-12-03 |
+| AIP-02 (D31 bug, crossing into B3 recruitment, logged): AI clubs sign men at a believable rate (DIV-00: 0.33/club/season), find the cause, fix, measure | WORKSTATION | `ws/AIP-02` | 2026-12-03 |
+| AIP-04 (engine/morale, unowned): AI secretaries warn men as the player can | WORKSTATION | `ws/AIP-04` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
