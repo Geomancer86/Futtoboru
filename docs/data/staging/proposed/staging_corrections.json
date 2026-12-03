@@ -167306,5 +167306,2566 @@
     ],
     "notes": "R-368: the club that played the 2026-27 UEFA qualifying rounds as Dinamo City is the staged sk-dinamo-tirana (founded 3 March 1950); the FC Dinamo City page prints that it was renamed KS Olimpik Tirana in 1995 and reverted two years later, and rebranded as Dinamo City (announced 25 August 2023). Nicknames printed: Dinamovitët, Blutë, Nëndetësja Blu. No new club record staged.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mamady-cisse-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2007-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mamady_Ciss%C3%A9",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2007-01-01 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mamady-cisse-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mamady_Ciss%C3%A9",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-03-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-05 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kaua-pascini-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-03-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kau%C3%A3_Pascini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2008-03-05 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kaua-pascini-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kau%C3%A3_Pascini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "leo-duarte-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-07-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A9o_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1996-07-17 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "leo-duarte-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A9o_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tomas-perez-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-08-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_P%C3%A9rez_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-08-26 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tomas-perez-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_P%C3%A9rez_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mateo-cassierra-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-04-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateo_Cassierra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-04-13 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mateo-cassierra-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateo_Cassierra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thiago-borbas-atletico-mineiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thiago_Borbas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-04-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thiago-borbas-atletico-mineiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thiago_Borbas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-chaves-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-01-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Chaves",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-01-29 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-chaves-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Chaves",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nahuel-ferraresi-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-11-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nahuel_Ferraresi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1998-11-19 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nahuel-ferraresi-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nahuel_Ferraresi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cristian-medina-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-06-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristian_Medina",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-06-01 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cristian-medina-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristian_Medina",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "junior-santos-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-10-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%BAnior_Santos_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-10-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "junior-santos-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%BAnior_Santos_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tiquinho-soares-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1991-01-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiquinho_Soares",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1991-01-17 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tiquinho-soares-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiquinho_Soares",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "warleson-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-08-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warleson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1996-08-31 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "warleson-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warleson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hakim-ziyech-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-03-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakim_Ziyech",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-19 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hakim-ziyech-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakim_Ziyech",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paulinho-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-01-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-01-03 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paulinho-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-monzon-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-09-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Monz%C3%B3n_(Uruguayan_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-09-29 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-monzon-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Monz%C3%B3n_(Uruguayan_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kadir-barria-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2007-06-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kadir_Barr%C3%ADa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2007-06-18 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kadir-barria-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kadir_Barr%C3%ADa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kadu-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-08-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kadu_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-08-16 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kadu-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kadu_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kauan-toledo-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-04-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kauan_Toledo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2006-04-15 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kauan-toledo-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kauan_Toledo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-villalba-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-05-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Villalba_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-05-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-villalba-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Villalba_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edenilson-botafogo-football-club-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1989-12-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edenilson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1989-12-18 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edenilson-botafogo-football-club-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edenilson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-acosta-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Acosta_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-12 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-acosta-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Acosta_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "vitao-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vit%C3%A3o_(footballer,_born_February_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-02-02 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "vitao-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vit%C3%A3o_(footballer,_born_February_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ze-lucas-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-03-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Lucas_(footballer,_born_2008)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2008-03-23 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ze-lucas-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Lucas_(footballer,_born_2008)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gerson-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-05-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerson_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-05-20 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gerson-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerson_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-rodrigues-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-03-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-rodrigues-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wesley-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-03-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-03-05 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wesley-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-rojas-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-06-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-06-22 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-rojas-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-pec-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Pec",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-02-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-pec-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Pec",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luciano-rodriguez-cruzeiro-esporte-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-07-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luciano_Rodr%C3%ADguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2003-07-16 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luciano-rodriguez-cruzeiro-esporte-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luciano_Rodr%C3%ADguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-08-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_August_1996)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1996-08-22 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_August_1996)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mateo-sanabria-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateo_Sanabria",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2004-03-31 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mateo-sanabria-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateo_Sanabria",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roman-gomez-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-07-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rom%C3%A1n_G%C3%B3mez_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2004-07-14 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roman-gomez-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rom%C3%A1n_G%C3%B3mez_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-paulo-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-06-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-06-29 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-paulo-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luiz-gustavo-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_April_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2006-04-12 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luiz-gustavo-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_April_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ruan-pablo-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-07-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruan_Pablo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2008-07-23 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ruan-pablo-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruan_Pablo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dell-esporte-clube-bahia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-06-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dell_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2008-06-09 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dell-esporte-clube-bahia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dell_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "emanuel-britez-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emanuel_Br%C3%ADtez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1992-03-26 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "emanuel-britez-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emanuel_Br%C3%ADtez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "camutanga-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-09-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camutanga_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1993-09-27 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "camutanga-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camutanga_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "emmanuel-martinez-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-06-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmanuel_Mart%C3%ADnez_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-06-04 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "emmanuel-martinez-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmanuel_Mart%C3%ADnez_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marinho-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marinho_(footballer,_born_1990)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1990-05-29 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marinho-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marinho_(footballer,_born_1990)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tomas-pochettino-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-02-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pochettino",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-01 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tomas-pochettino-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pochettino",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-bruno-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-01-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bruno_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-01-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-bruno-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bruno_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matheuzinho-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-10-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matheuzinho_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-10-18 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matheuzinho-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matheuzinho_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "diego-tarzia-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-04-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Tarzia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2003-04-26 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "diego-tarzia-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Tarzia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ramon-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-03-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-03-13 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ramon-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walace-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-04-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walace_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-04-04 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walace-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walace_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ruben-ismael-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-03-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R%C3%BAben_Ismael",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-03-25 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ruben-ismael-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R%C3%BAben_Ismael",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dudu-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-06-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudu_(footballer,_born_June_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-06-05 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dudu-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudu_(footballer,_born_June_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "caca-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-04-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cac%C3%A1_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-04-25 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "caca-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cac%C3%A1_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luan-candido-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luan_C%C3%A2ndido",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-02-02 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luan-candido-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luan_C%C3%A2ndido",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wendell-santos-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-08-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wendell_Santos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-08-31 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wendell-santos-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wendell_Santos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nathan-mendes-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Mendes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-08-19 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nathan-mendes-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Mendes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fabiano-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabiano_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-14 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fabiano-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabiano_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "yuri-sena-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-01-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Sena",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-01-03 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "yuri-sena-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Sena",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ze-vitor-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Vitor_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-05-02 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ze-vitor-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Vitor_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rene-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-10-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ren%C3%AA_(footballer,_born_2003)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2003-10-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rene-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ren%C3%AA_(footballer,_born_2003)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-laquintana-esporte-clube-vitoria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-02-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Laquintana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-02-01 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-laquintana-esporte-clube-vitoria-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Laquintana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "larson-palestra-italia-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-07-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larson_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-07-10 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "larson-palestra-italia-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larson_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-bertinato-palestra-italia-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-05-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Bertinato",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1998-05-31 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-bertinato-palestra-italia-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Bertinato",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-ananias-santos-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2007-02-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Ananias_(footballer,_born_2007)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2007-02-12 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-ananias-santos-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Ananias_(footballer,_born_2007)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-ramon-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Ramon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-03-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lucas-ramon-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Ramon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "aurelio-buta-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aur%C3%A9lio_Buta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-02-10 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "aurelio-buta-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aur%C3%A9lio_Buta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "domingos-duarte-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-03-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Domingos_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-10 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "domingos-duarte-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Domingos_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "victor-sa-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-03-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_S%C3%A1",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-03-27 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "victor-sa-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_S%C3%A1",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "newton-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-12 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "newton-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pedro-lima-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-07-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Lima_(footballer,_born_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2006-07-01 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pedro-lima-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Lima_(footballer,_born_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cauly-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-09-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cauly",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1995-09-15 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cauly-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cauly",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "danielzinho-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-11-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danielzinho_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-11-04 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "danielzinho-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danielzinho_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pedro-milans-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-03-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Milans",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-03-24 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pedro-milans-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Milans",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pedro-milans-sport-club-corinthians-paulista-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "uruguay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Milans",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kaio-cesar-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-02-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaio_C%C3%A9sar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2004-02-15 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kaio-cesar-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaio_C%C3%A9sar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-03-03 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-labyad-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-03-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Labyad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-09 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-labyad-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Labyad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luiz-gustavo-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-01-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_January_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2006-01-02 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luiz-gustavo-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_January_2006)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "iago-machado-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2009-02-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iago_Machado",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2009-02-17 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "iago-machado-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iago_Machado",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jesse-lingard-sport-club-corinthians-paulista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-12-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesse_Lingard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1992-12-15 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jesse-lingard-sport-club-corinthians-paulista-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesse_Lingard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "guillermo-maripan-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Marip%C3%A1n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1994-05-06 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "guillermo-maripan-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Marip%C3%A1n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rodrigo-villagra-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodrigo_Villagra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-02-14 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rodrigo-villagra-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodrigo_Villagra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matheus-bahia-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-08-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matheus_Bahia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-08-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matheus-bahia-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matheus_Bahia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alerrandro-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-01-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alerrandro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-01-12 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alerrandro-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alerrandro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kayky-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kayky",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2003-06-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kayky-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kayky",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paulinho-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-01-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-01-08 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paulinho-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "calebe-sport-club-internacional-porto-alegre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-04-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calebe",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-04-30 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "calebe-sport-club-internacional-porto-alegre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calebe",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-saldivia-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-04-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Saldivia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-04-06 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-saldivia-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Saldivia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-pereira-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-05-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Pereira_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-05-07 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-pereira-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Pereira_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cuiabano-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cuiabano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2003-02-16 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cuiabano-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cuiabano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "santiago-sosa-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-05-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Sosa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1999-05-03 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "santiago-sosa-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Sosa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ramon-rique-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2007-10-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon_Rique",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2007-10-02 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ramon-rique-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon_Rique",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johan-rojas-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-09-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Rojas_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-09-20 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johan-rojas-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Rojas_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-lescano-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-11-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Lescano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2001-11-11 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-lescano-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Lescano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marino-hinestroza-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-07-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marino_Hinestroza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2002-07-08 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marino-hinestroza-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marino_Hinestroza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-duarte-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-03-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1996-03-24 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bruno-duarte-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Duarte",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "brenner-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brenner_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-01-16 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "brenner-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brenner_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "claudio-spinelli-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-06-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudio_Spinelli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 1997-06-21 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "claudio-spinelli-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudio_Spinelli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "facundo-colidio-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Colidio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2000-01-04 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "facundo-colidio-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Colidio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-vitor-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Vitor_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-05-29 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joao-vitor-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Vitor_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "riquelme-avellar-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-03-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riquelme_Avellar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2006-03-08 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "riquelme-avellar-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riquelme_Avellar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "guilherme-estrella-vasco-da-gama-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-01-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guilherme_Estrella",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: the article is linked from the squad table of the club's 2026 season page on en.wikipedia; its Wikidata item prints the birth date 2005-01-06 (day precision, single value).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "guilherme-estrella-vasco-da-gama-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guilherme_Estrella",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
+    "applied": true
   }
 ]

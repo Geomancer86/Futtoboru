@@ -46,3 +46,9 @@ None: no `-1865` id of this batch appears in a squad row of a season before 1950
 ## Next
 1. The men held for a longer link target (e.g. Darlan, Kauan Coutinho, Edenilson at Vitoria): a rule change to accept a link whose target contains the placeholder name as first/last word would unlock ~25 more.
 2. Squad tables for the clubs R-370 could not stage.
+
+## Fold (R-373, 2026-12-03)
+- `incoming/R-373/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 197 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
