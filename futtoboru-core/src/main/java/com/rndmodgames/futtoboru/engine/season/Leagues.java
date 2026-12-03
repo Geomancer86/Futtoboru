@@ -1,0 +1,307 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * ALL-01a: the game's leagues by their stable data id, and the one-league rule. The world may hold more than one
+ * league (the Football Alliance from 1889); every check that means "in the Football League" asks here by id
+ * ({@link #FOOTBALL_LEAGUE}), never "in any league", and a club joins a league only through {@link #join}, which
+ * takes it out of any other league first: a club is in at most one league at a time.
+ * <p>
+ * A league without a data id (a save made before ALL-01a, a test world) is matched to its competition by name; when no
+ * league of the game declares the Football League, the main authority's first league is it (old saves, D15 rules).
+ */
+public final class Leagues {
+
+    /** The data id of the Football League's competition record. */
+    public static final String FOOTBALL_LEAGUE = "football-league";
+
+    private Leagues() {
+    }
+
+    /** @return the main authority's leagues (never null; nulls dropped) */
+    public static List<League> all(SaveGame game) {
+        List<League> out = new ArrayList<>();
+        if (game != null && game.getMainAuthority() != null && game.getMainAuthority().getLeagues() != null) {
+            for (League l : game.getMainAuthority().getLeagues()) {
+                if (l != null) {
+                    out.add(l);
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * @return the league's data id: its own, else (a league made before ALL-01a) the data id of the competition of the
+     *         same name in the game, then in the database; null when none matches
+     */
+    public static String dataIdOf(SaveGame game, League league) {
+        String declared = declaredIdOf(game, league);
+        if (declared != null || league == null || league.getName() == null) {
+            return declared;
+        }
+        String name = league.getName();
+        List<Competition> data = DatabaseLoader.getInstance().getCompetitions();
+        if (data != null) {
+            for (Competition c : data) {
+                if (c != null && c.getDataId() != null && name.equals(c.getName())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * @return the data id the game itself gives the league: its own, else (a league made before ALL-01a) the game's
+     *         competition of the same name; null when neither does (never reads the database)
+     */
+    public static String declaredIdOf(SaveGame game, League league) {
+        if (league == null) {
+            return null;
+        }
+        if (league.getDataId() != null) {
+            return league.getDataId();
+        }
+        String name = league.getName();
+        if (name != null && game != null && game.getAllLeagues() != null) {
+            for (Competition c : game.getAllLeagues()) {
+                if (c != null && c.getDataId() != null && name.equals(c.getName())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
+    }
+
+    /** @return the league the game declares with this data id ({@link #declaredIdOf}), or null */
+    public static League byDataId(SaveGame game, String dataId) {
+        if (dataId == null) {
+            return null;
+        }
+        for (League l : all(game)) {
+            if (dataId.equals(declaredIdOf(game, l))) {
+                return l;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * @return the Football League: the league with its id, else the first league when that one declares no other id
+     *         (an old save or a test world); null before it is founded
+     */
+    public static League footballLeague(SaveGame game) {
+        League byId = byDataId(game, FOOTBALL_LEAGUE);
+        if (byId != null) {
+            return byId;
+        }
+        List<League> leagues = all(game);
+        return !leagues.isEmpty() && declaredIdOf(game, leagues.get(0)) == null ? leagues.get(0) : null;
+    }
+
+    /** @return true when the league is the Football League ({@link #footballLeague}) */
+    public static boolean isFootballLeague(SaveGame game, League league) {
+        return league != null && league == footballLeague(game);
+    }
+
+    /** @return true when the league lists the club (by id) */
+    public static boolean lists(League league, Club club) {
+        if (league == null || league.getLeagueClubs() == null || club == null || club.getId() == null) {
+            return false;
+        }
+        for (Club member : league.getLeagueClubs()) {
+            if (member != null && club.getId().equals(member.getId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * @return the league the club plays in: its {@code currentLeague} when that lists it (not set for the start
+     *         season's clubs), else the main authority's league that lists it; null for a club in no league
+     */
+    public static League of(SaveGame game, Club club) {
+        if (club == null || club.getId() == null) {
+            return null;
+        }
+        League current = club.getCurrentLeague();
+        if (current != null && lists(current, club)) {
+            return current;
+        }
+        for (League l : all(game)) {
+            if (lists(l, club)) {
+                return l;
+            }
+        }
+        return null;
+    }
+
+    /** @return true when the club is a member of the Football League (by id, not "any league") */
+    public static boolean inFootballLeague(SaveGame game, Club club) {
+        return lists(footballLeague(game), club);
+    }
+
+    /** @return true when the Football League has its clubs (it is formed) */
+    public static boolean footballLeagueFormed(SaveGame game) {
+        League fl = footballLeague(game);
+        return fl != null && fl.getLeagueClubs() != null && !fl.getLeagueClubs().isEmpty();
+    }
+
+    // ------------------------------------------------------------------------------------------ the one-league rule
+
+    /**
+     * The one-league rule: the club leaves every other league of the game (its current league pointer with it), then
+     * is listed in {@code league} once and plays in it.
+     */
+    public static void join(SaveGame game, League league, Club club) {
+        if (league == null || club == null || club.getId() == null) {
+            return;
+        }
+        leaveOthers(game, league, club);
+        if (league.getLeagueClubs() == null) {
+            league.setLeagueClubs(new ArrayList<>());
+        }
+        if (!lists(league, club)) {
+            league.getLeagueClubs().add(club);
+        }
+        club.setCurrentLeague(league);
+    }
+
+    /**
+     * The part of {@link #join} a league being founded uses before it is in the game (its clubs are listed by the
+     * founding): the club leaves every league of the game other than {@code league}.
+     */
+    public static void leaveOthers(SaveGame game, League league, Club club) {
+        if (club == null || club.getId() == null) {
+            return;
+        }
+        for (League other : all(game)) {
+            if (other != league) {
+                leave(other, club);
+            }
+        }
+    }
+
+    /** The club leaves the league (and stops playing in it). @return true when it was listed */
+    public static boolean leave(League league, Club club) {
+        if (league == null || club == null || club.getId() == null || league.getLeagueClubs() == null) {
+            return false;
+        }
+        Long id = club.getId();
+        boolean removed = league.getLeagueClubs().removeIf(c -> c != null && id.equals(c.getId()));
+        if (club.getCurrentLeague() == league) {
+            club.setCurrentLeague(null);
+        }
+        return removed;
+    }
+
+    /** @return the clubs listed by more than one league of the game (empty when the one-league rule holds) */
+    public static List<Club> inTwoLeagues(SaveGame game) {
+        List<Club> out = new ArrayList<>();
+        List<Long> seen = new ArrayList<>();
+        for (League l : all(game)) {
+            if (l.getLeagueClubs() == null) {
+                continue;
+            }
+            List<Long> here = new ArrayList<>();
+            for (Club c : l.getLeagueClubs()) {
+                if (c == null || c.getId() == null || here.contains(c.getId())) {
+                    continue;
+                }
+                here.add(c.getId());
+                if (seen.contains(c.getId())) {
+                    out.add(c);
+                } else {
+                    seen.add(c.getId());
+                }
+            }
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------ competitions
+
+    /** @return the game's competition record of the league (by data id, else by name), or null */
+    public static Competition competitionOf(SaveGame game, League league) {
+        if (game == null || league == null || game.getAllLeagues() == null) {
+            return null;
+        }
+        String dataId = league.getDataId();
+        for (Competition c : game.getAllLeagues()) {
+            if (c != null && dataId != null && dataId.equals(c.getDataId())) {
+                return c;
+            }
+        }
+        for (Competition c : game.getAllLeagues()) {
+            if (c != null && league.getName() != null && league.getName().equals(c.getName())) {
+                return c;
+            }
+        }
+        return null;
+    }
+
+    /** @return the id league matches of this league carry ({@code Match.competitionId}), or null without a record */
+    public static Long competitionIdOf(SaveGame game, League league) {
+        Competition c = competitionOf(game, league);
+        return c != null ? c.getId() : null;
+    }
+
+    /**
+     * @return the league whose matches carry this competition id; null for none. A league match saved before
+     *         ALL-01a has no competition id: it is the Football League's ({@link #footballLeague}).
+     */
+    public static League ofMatchCompetition(SaveGame game, Long competitionId) {
+        if (competitionId == null) {
+            return footballLeague(game);
+        }
+        for (League l : all(game)) {
+            if (competitionId.equals(competitionIdOf(game, l)) || competitionId.equals(l.getId())) {
+                return l;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Whose letters a league's season sends to the player: the league the player's club plays in; a club in no
+     * league follows the Football League (as before a second league existed).
+     */
+    public static boolean isPlayersLeague(SaveGame game, League league) {
+        if (league == null) {
+            return false;
+        }
+        Club own = game != null ? game.getCurrentClub() : null;
+        League ownLeague = of(game, own);
+        return ownLeague != null ? ownLeague == league : isFootballLeague(game, league);
+    }
+
+    // ------------------------------------------------------------------------------------------ prizes
+
+    /** A league's season prizes: the champion's and the runner-up's money. */
+    public record Prizes(BigDecimal champion, BigDecimal runnerUp) {
+    }
+
+    /**
+     * The league's prizes from its competition record ({@code championPrize}, {@code runnerUpPrize}, optional), else
+     * the given fallbacks (the Football League's historical estimate).
+     */
+    public static Prizes prizesOf(GameData data, String dataId, BigDecimal champion, BigDecimal runnerUp) {
+        DataRecord record = data != null && dataId != null ? data.get(GameData.COMPETITION, dataId) : null;
+        BigDecimal c = record != null && record.has("championPrize") ? record.decimal("championPrize") : null;
+        BigDecimal r = record != null && record.has("runnerUpPrize") ? record.decimal("runnerUpPrize") : null;
+        return new Prizes(c != null ? c : champion, r != null ? r : runnerUp);
+    }
+}

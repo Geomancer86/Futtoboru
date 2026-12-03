@@ -15,6 +15,12 @@ public class League implements Serializable {
     private static final long serialVersionUID = -7242166000324792981L;
 
     private Long id;
+    /**
+     * ALL-01a: the stable data id of the league's competition ({@code football-league}; the Alliance gets its own).
+     * Additive save field: null in a save made before it ({@code Leagues} then matches it by name, and the first
+     * league counts as the Football League).
+     */
+    private String dataId;
     private String name;
     private Integer level;
     private String sourceLink;
@@ -47,6 +53,14 @@ public class League implements Serializable {
 
     public void setId(Long id) {
         this.id = id;
+    }
+
+    public String getDataId() {
+        return dataId;
+    }
+
+    public void setDataId(String dataId) {
+        this.dataId = dataId;
     }
 
     public String getName() {
