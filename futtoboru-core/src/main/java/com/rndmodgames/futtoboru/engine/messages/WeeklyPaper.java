@@ -175,7 +175,7 @@ public final class WeeklyPaper {
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
-                "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
+                "paper_else_signing", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
@@ -661,7 +661,7 @@ public final class WeeklyPaper {
         // NP-04: a paper with more appetite for gossip prints more of the same stored lines (never an invented one)
         List<String> lines = new ArrayList<>();
         for (String line : new String[] { lampLine(from), signingLine(own, from), meetingLine(own, from),
-                otherResult(own, week, facts) }) {
+                secretaryMoveLine(from), otherResult(own, week, facts) }) {
             if (line != null && lines.size() < paper.gossipLines()) {
                 lines.add(line);
             }
@@ -797,6 +797,33 @@ public final class WeeklyPaper {
             }
         }
         return null;
+    }
+
+    /**
+     * JOB-02: the first AI secretary's move of the week between two clubs (earliest, then lowest man id), from the
+     * stored move: "Mr Smith leaves Bolton for Everton; Bolton's committee seeks a secretary."
+     */
+    private String secretaryMoveLine(LocalDate from) {
+        com.rndmodgames.futtoboru.data.jobs.SecretaryMove pick = null;
+        for (com.rndmodgames.futtoboru.data.jobs.SecretaryMove m : game.getSecretaryMoves()) {
+            if (m != null && m.getPerson() != null && inWeek(m.getDate(), from) && game.getClubById(m.getFromClub()) != null
+                    && game.getClubById(m.getToClub()) != null
+                    && (pick == null || m.getDate().isBefore(pick.getDate())
+                            || m.getDate().equals(pick.getDate()) && m.getPerson() < pick.getPerson())) {
+                pick = m;
+            }
+        }
+        if (pick == null) {
+            return null;
+        }
+        String surname = null;
+        for (Person p : game.getAllPersons()) {
+            if (p != null && pick.getPerson().equals(p.getId())) {
+                surname = p.getLastname() != null ? p.getLastname() : p.getName();
+            }
+        }
+        return surname == null ? null
+                : t("secretary_move_line", surname, clubName(pick.getFromClub()), clubName(pick.getToClub()));
     }
 
     /** The meeting outcome of the week at another club (lowest club id on a tie). */

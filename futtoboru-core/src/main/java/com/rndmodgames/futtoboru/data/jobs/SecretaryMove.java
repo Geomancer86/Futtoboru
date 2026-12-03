@@ -1,0 +1,66 @@
+package com.rndmodgames.futtoboru.data.jobs;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+
+/**
+ * JOB-02: an AI club's secretary who left his club for another club's vacant post, as it happened. The paper prints
+ * the week's moves and the weekly chain limit counts them ({@code engine/jobs/SecretaryMoves}). Saved in
+ * {@code SaveGame.secretaryMoves} (optional; older saves have none).
+ */
+public class SecretaryMove implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private LocalDateTime date;
+    private Long person;
+    private Long fromClub;
+    private Long toClub;
+
+    public SecretaryMove() {
+    }
+
+    public SecretaryMove(LocalDateTime date, Long person, Long fromClub, Long toClub) {
+        this.date = date;
+        this.person = person;
+        this.fromClub = fromClub;
+        this.toClub = toClub;
+    }
+
+    public LocalDateTime getDate() {
+        return date;
+    }
+
+    public void setDate(LocalDateTime date) {
+        this.date = date;
+    }
+
+    public Long getPerson() {
+        return person;
+    }
+
+    public void setPerson(Long person) {
+        this.person = person;
+    }
+
+    public Long getFromClub() {
+        return fromClub;
+    }
+
+    public void setFromClub(Long fromClub) {
+        this.fromClub = fromClub;
+    }
+
+    public Long getToClub() {
+        return toClub;
+    }
+
+    public void setToClub(Long toClub) {
+        this.toClub = toClub;
+    }
+
+    @Override
+    public String toString() {
+        return "SecretaryMove[" + person + " " + fromClub + "->" + toClub + " " + date + "]";
+    }
+}
