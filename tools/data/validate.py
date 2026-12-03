@@ -399,7 +399,7 @@ SPECS = {
                     "kind": ("enum:source_kind", True), "playsFor": ("str", True), "position": ("enum:position", False),
                     "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "pack": {"id": ("str", True), "name": ("str", True), "version": ("int", True), "dataVersion": ("int", True),
-             "seasons": ("strs", True), "files": ("strs", True)},
+             "seasons": ("strs", True), "startSeasons": ("strs", False), "files": ("strs", True)},
 }
 # pack-level file -> (record spec, id kind or None)
 PACK_FILES = {
@@ -1605,6 +1605,11 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
         for sid in manifest.get("seasons", []):
             if not (pdir / "seasons" / sid / "season.json").exists():
                 rep.error(f"{pack}/pack.json", f"season `{sid}` has no seasons/{sid}/season.json")
+        # LOAD-02 (SEASON_PACKS.md D-2): a start season (offered on New Game, its squads and editions are the start
+        # state) must be one of the pack's seasons
+        for sid in manifest.get("startSeasons", []) or []:
+            if sid not in manifest.get("seasons", []):
+                rep.error(f"{pack}/pack.json", f"start season `{sid}` is not in `seasons`")
 
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)

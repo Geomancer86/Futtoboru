@@ -1,0 +1,174 @@
+package com.rndmodgames.futtoboru.system;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.temporal.CalendarRules;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.SeasonPackFixture;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+
+/**
+ * LOAD-02 (docs/design/SEASON_PACKS.md §1.5, §4): loading is per start season. With a later season pack in core (a
+ * test fixture, {@link SeasonPackFixture}) the 1888-89 database and new career are the same as with the shipped
+ * data, the later season gives rules only (its calendar) and none of its start state (squads, editions, League
+ * members) reaches play (D17).
+ */
+class SeasonPackLoadTests extends BaseTest {
+
+    private static final long SEED = 1888L;
+
+    @AfterAll
+    static void finish() {
+        DatabaseLoader.resetDatabaseLoaderInstance(); // the next class loads the shipped data again
+    }
+
+    @Test
+    void theFixturePackReadsCleanAndOnlyItsStartSeasonIsOffered() {
+        GameData data = SeasonPackFixture.load();
+        assertEquals(List.of(), data.getReport().getErrors(), "the fixture pack is valid data");
+        assertNotNull(data.get(GameData.SEASON, SeasonPackFixture.SEASON));
+        assertEquals(List.of("1888-89"), data.getStartSeasons());
+        assertEquals("1888-89", data.startSeason());
+        assertEquals("1888-89", data.squadOf("preston-north-end").season(), "a club's squad is its start-season one");
+        GameData shipped = GameData.loadDefault();
+        assertEquals(List.of("1888-89"), shipped.getStartSeasons(), "core/pack.json startSeasons (D-2 A)");
+    }
+
+    @Test
+    void theDatabaseIsTheSameWithALaterSeasonPack() {
+        String shipped = fingerprint(GameData.loadDefault());
+        String withPack = fingerprint(SeasonPackFixture.load());
+        assertTrue(shipped.length() > 10_000, "the fingerprint covers the squads");
+        assertEquals(shipped, withPack, "an 1888-89 database is unchanged by a later season in core");
+    }
+
+    @Test
+    void aLaterSeasonGivesRulesOnly() {
+        DatabaseLoader.load(SeasonPackFixture.load(), RandomSource.seeded(SEED));
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        assertEquals(1, db.getSeasons().size());
+        assertNull(db.getSeasonByDataId(SeasonPackFixture.SEASON), "no start state of 1889-90");
+        for (Competition c : db.getCompetitions()) {
+            for (CompetitionEdition e : c.getEditions()) {
+                assertTrue(e.getDataId().endsWith("1888-89"), "only start-season editions: " + e.getDataId());
+                assertTrue(db.isPlayEdition(e));
+            }
+        }
+        CompetitionEdition later = new CompetitionEdition();
+        later.setDataId(SeasonPackFixture.LEAGUE_EDITION);
+        assertFalse(db.isPlayEdition(later), "a later season's data edition is reference");
+        assertTrue(db.isPlayEdition(new CompetitionEdition()), "a generated edition is played");
+        // standing before the League forms: the start season's real members, never a later season's
+        assertTrue(db.getSeasonLeagueClubs(1889).contains("stoke"));
+        assertFalse(db.getSeasonLeagueClubs(1889).contains("sunderland-albion"));
+        // the rules of 1889-90 apply: its own calendar
+        assertTrue(CalendarRules.declares(1889));
+        assertEquals(LocalDate.of(1889, 9, 7), SeasonCalendar.forSeason(1889).leagueOpening());
+        assertEquals(LocalDate.of(1888, 9, 8), SeasonCalendar.forSeason(1888).leagueOpening());
+    }
+
+    @Test
+    void aNewCareerIsTheSameWithALaterSeasonPack() {
+        String shipped = newCareer(GameData.loadDefault());
+        String withPack = newCareer(SeasonPackFixture.load());
+        assertTrue(shipped.contains("preston-north-end") && shipped.contains("stoke"));
+        assertFalse(withPack.contains(SeasonPackFixture.LEAGUE_EDITION));
+        assertEquals(shipped, withPack, "same clubs, squads, competitions and editions in the new 1888-89 game");
+    }
+
+    /** A new 1888-89 career managing Preston on {@code data}: its clubs, squads and competitions. */
+    private static String newCareer(GameData data) {
+        DatabaseLoader.load(data, RandomSource.seeded(SEED));
+        Futtoboru app = new Futtoboru(SEED);
+        app.prepareNewGame();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Country england = db.getCountryByDataId("england");
+        Person owner = new Person();
+        owner.setName("Test");
+        owner.setLastname("Secretary");
+        owner.setBirthDate(LocalDateTime.of(1850, 7, 14, 0, 0));
+        owner.setCountry(england);
+        List<Country> selected = new ArrayList<>();
+        selected.add(england);
+        Season season = db.getSeasonByDataId("1888-89");
+        SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
+                .countries(selected).startingCountry(england).profession(db.getProfessionByDataId(Profession.MANAGER))
+                .club(db.getClubByDataId("preston-north-end")));
+        StringBuilder sb = new StringBuilder(String.valueOf(game.getGameDate())).append('\n');
+        for (Club club : game.getAllClubs()) {
+            club(sb, club);
+        }
+        for (List<? extends Competition> list : List.of(game.getAllLeagues(), game.getAllCups())) {
+            for (Competition c : list) {
+                sb.append(c.getDataId()).append(':');
+                for (CompetitionEdition e : c.getEditions()) {
+                    sb.append(e.getDataId()).append(e.getParticipantClubsIds()).append(';');
+                }
+                sb.append('\n');
+            }
+        }
+        return sb.toString();
+    }
+
+    /** Seasons, clubs, squads (attributes, contracts), editions and start-state League clubs of a database. */
+    private static String fingerprint(GameData data) {
+        DatabaseLoader.load(data, RandomSource.seeded(SEED));
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        StringBuilder sb = new StringBuilder();
+        for (Season s : db.getSeasons()) {
+            sb.append(s.getDataId()).append(' ').append(s.getId()).append(' ').append(s.getStartDate()).append('\n');
+        }
+        for (Club club : db.getClubs()) {
+            club(sb, club);
+        }
+        for (Competition c : db.getCompetitions()) {
+            for (CompetitionEdition e : c.getEditions()) {
+                sb.append(e.getDataId()).append(e.getId()).append(e.getParticipantClubsIds()).append('\n');
+            }
+        }
+        sb.append(db.getSeasonLeagueClubs(1888)).append(db.getPersonCopies()).append('\n');
+        sb.append(db.getContractBands(1889).size()).append(db.getEconomies(1889).size()).append('\n');
+        return sb.toString();
+    }
+
+    private static void club(StringBuilder sb, Club club) {
+        sb.append(club.getDataId()).append('#').append(club.getId()).append(' ').append(club.getClubBalance())
+                .append(' ').append(club.getStadium() != null ? club.getStadium().getId() : null).append(':');
+        for (Player p : club.getPlayers()) {
+            sb.append(p.getId()).append('/').append(p.getPosition()).append('/').append(p.getAcceleration())
+                    .append(',').append(p.getPassing()).append(',').append(p.getShotStopping()).append(',')
+                    .append(p.getCourage()).append(';');
+        }
+        for (PlayerContract c : club.getPlayerContracts()) {
+            sb.append(c.getId()).append('/').append(c.getPlayerId()).append('/').append(c.getContractType())
+                    .append('/').append(c.getWeeklyWage()).append(';');
+        }
+        sb.append('\n');
+    }
+}

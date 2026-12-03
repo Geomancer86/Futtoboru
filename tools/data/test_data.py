@@ -81,6 +81,14 @@ def test_unlisted_file_is_an_error(pack):
     assert "`extra.json` exists but is not listed" in errors(pack)
 
 
+def test_start_season_must_be_a_pack_season(pack):
+    # LOAD-02: the shipped core offers 1888-89 only (D-2 A); a start season outside `seasons` is an error
+    manifest = json.loads((ROOT / "core" / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1888-89"]
+    edit(pack / "core" / "pack.json", lambda d: d.update({"startSeasons": ["1888-89", "1889-90"]}))
+    assert "start season `1889-90` is not in `seasons`" in errors(pack)
+
+
 def test_alias_resolves_renamed_id(pack):
     edit(pack / "core" / "clubs.json", lambda d: d[0].update({"id": "preston-north-end-fc"}))
     assert "unknown club `preston-north-end`" in errors(pack)

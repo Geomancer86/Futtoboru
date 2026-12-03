@@ -165,6 +165,11 @@ public final class CalendarRules {
         bySeason = new TreeMap<>(rules);
     }
 
+    /** LOAD-02: true when the game data gives the season starting in {@code startYear} a calendar of its own */
+    public static boolean declares(int startYear) {
+        return bySeason.containsKey(startYear);
+    }
+
     /** The rules installed now (tests restore them after installing their own) */
     static Map<Integer, CalendarRules> installed() {
         return new TreeMap<>(bySeason);

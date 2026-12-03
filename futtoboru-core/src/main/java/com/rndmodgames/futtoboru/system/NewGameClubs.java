@@ -22,7 +22,8 @@ public final class NewGameClubs {
     }
 
     /**
-     * Adds the competitions to the game's cup and league lists, then the participants of all their editions, then the
+     * Adds the competitions to the game's cup and league lists, then the participants of their start-season editions
+     * (LOAD-02), then the
      * clubs of the selected countries, each club once by id, in that order (stable: the data's order).
      *
      * @return the number of clubs the game lists afterwards
@@ -46,7 +47,10 @@ public final class NewGameClubs {
                     continue;
                 }
                 for (CompetitionEdition edition : comp.getEditions()) {
-                    if (edition == null || edition.getParticipantClubsIds() == null) {
+                    // LOAD-02: only the start season's editions bring clubs; a later season's real participants
+                    // never enter the world (D17)
+                    if (edition == null || edition.getParticipantClubsIds() == null
+                            || !DatabaseLoader.getInstance().isPlayEdition(edition)) {
                         continue;
                     }
                     for (Long clubId : edition.getParticipantClubsIds()) {

@@ -795,9 +795,17 @@ class FullSeasonTests extends BaseTest {
         /** P2-14: the day the 1888-89 FA Cup opened, and the day each of its rounds was drawn */
         LocalDate cupOpenedOn;
         Map<Integer, LocalDate> roundDrawnOn = new HashMap<>();
+        /** LOAD-02: the game data the run's database is built from */
+        java.util.function.Supplier<GameData> data = GameData::loadDefault;
 
         static SeasonRun play(long seed) {
+            return play(seed, GameData::loadDefault);
+        }
+
+        /** LOAD-02: the same run on other game data (a test season pack, SeasonPackRolloverTests) */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data) {
             SeasonRun run = new SeasonRun();
+            run.data = data;
             // Every error in main code goes through Log (LoggingStyleGuardTest keeps it that way).
             Log.ErrorListener recorder = (category, tag, message, error) ->
                     run.errors.add(category + (tag != null ? "/" + tag : "") + ": " + message
@@ -819,7 +827,7 @@ class FullSeasonTests extends BaseTest {
 
         /** What NewGameOverviewScreen's start button does, for a manager of Preston North End. */
         void newGame(long seed) {
-            DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
+            DatabaseLoader.load(data.get(), RandomSource.seeded(seed));
             game = new Futtoboru(seed);
             save = new SaveGame();
             game.setCurrentGame(save);

@@ -6,6 +6,9 @@
   "seasons": [
     "1888-89"
   ],
+  "startSeasons": [
+    "1888-89"
+  ],
   "files": [
     "aliases.json",
     "areas.json",
