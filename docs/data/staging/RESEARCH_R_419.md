@@ -43,3 +43,9 @@ Floors for CAL-E, Everton matches only, counting the R-386/R-412/R-416 staged it
 ## Next
 1. 1892-93 Sep-Apr second pass for the Football Field/Evening Post figures printed only in later chunks (R-416 read them all; low yield).
 2. Another club-neutral source for League matches Everton did not play (Football League AGM minutes via the Lancashire/Sunderland papers).
+
+## Fold (R-419, 2026-12-03)
+- `incoming/R-419/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 102 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
