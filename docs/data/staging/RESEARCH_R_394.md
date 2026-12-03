@@ -29,3 +29,13 @@ Not done: Čelik (9 events, serbia), Croatia Zagreb (alias), Mt Wellington, Wait
 1. Ranks 20-100 of the R-392 list, links from the season pages first; Rio Branco-ES, Mount Wellington, Waitakere City, Feriköy need the link-title fetch from a page that links one target only.
 2. Coordinates and opening years for the 14 new grounds.
 3. Re-read the 100,000-character cut-offs where honours matter (Fernández Vial, JCT, Border Security Force, São José, Lota Schwager).
+
+## Fold (R-394, 2026-12-03)
+- `incoming/R-394/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
