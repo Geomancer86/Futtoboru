@@ -1450,5 +1450,144 @@
       "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant"
     ],
     "notes": "R-286: In 1998 United Spirits (a subsidiary of United Breweries) bought a 50% stake in Mohun Bagan's football division; the joint venture was United Mohun Bagan Private Limited and the football side was renamed McDowell's Mohun Bagan FC, the club moving from society status to a corporate structure. The page also says the 1996 National Football League began with Mohun Bagan finishing bottom of its group and a relegation later revoked, and a 1997 Federation Cup semi-final lost 4-1 to East Bengal before a reported 131,000. Year placeholder."
+  },
+  {
+    "id": "press-19520818-r286-zamalek-name-announced",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1952-08-18",
+    "effective": "1952-08-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19520818-r286-zamalek-name-announced",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zamalek_SC"
+    ],
+    "notes": "R-286: Zamalek SC: the club page says the name Zamalek became official in 1952, the change announced on 18 August 1952 and applied retroactively from 23 July. Earlier names printed: Kasr el-nil club (1911), Cairo International Sports Club (C.I.S.C., 1912 reports), C.I.S.C.-Zamalek (from 1924), Farouk El Awal Club (from 1941, King Farouk's patronage)."
+  },
+  {
+    "id": "press-1943-r286-al-ahly-palestine-tour",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-31",
+    "effective": "1943-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-r286-al-ahly-palestine-tour",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ahly_SC"
+    ],
+    "notes": "R-286: Al Ahly toured Mandatory Palestine in 1943 to play Arab teams, made, the club page says, despite the refusal of the Egyptian Football Association's president. Year placeholder. Same page: in 1967, after the Six-Day War, the club hosted military training for volunteers and many players retired to volunteer; in 1973 Nandor Hidegkuti was hired as head coach; in 1981 it withdrew from the African Cup of Champions Clubs semi-final after President Sadat's assassination."
+  },
+  {
+    "id": "press-1922-r286-accra-football-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-r286-accra-football-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accra_Hearts_of_Oak_S.C."
+    ],
+    "notes": "R-286: Accra Hearts of Oak's page: in 1922 the club won its first major match and Sir Gordon Guggisberg, Governor of the Gold Coast, founded the Accra Football League (the Guggisberg Shield); Hearts won six of its twelve editions. The Gold Coast Club Competition 1953-54 was won by Hearts, the colonial precursor to the Ghana league; the club joined the Ghanaian league in 1956. Year placeholder."
+  },
+  {
+    "id": "press-20010509-r286-accra-sports-stadium-disaster",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2001-05-09",
+    "effective": "2001-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20010509-r286-accra-sports-stadium-disaster",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accra_Hearts_of_Oak_S.C.",
+      "https://en.wikipedia.org/wiki/Asante_Kotoko_S.C."
+    ],
+    "notes": "R-286: Accra Sports Stadium disaster, 9 May 2001, Hearts of Oak v Asante Kotoko. The Kotoko page (which calls the ground Ohene Djan Stadium, Accra) says panic and a stampede followed and reports 117 deaths from compressive asphyxia and 10 from trauma; the Hearts page says 127 people died, police fired tear gas, gates were reportedly locked and a commission indicted six officers, none convicted. The totals agree (127); the Hearts page names no cause beyond that. Hearts' 2000 (FA Cup, league, first CAF Champions League) is called the best year in its history."
+  },
+  {
+    "id": "press-1974-r286-js-kabylie-renamed-jamiat-sari-kawkabi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-31",
+    "effective": "1974-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-r286-js-kabylie-renamed-jamiat-sari-kawkabi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JS_Kabylie"
+    ],
+    "notes": "R-286: JS Kabylie was renamed Jamiat Sari' Kawkabi (1974-77) by order, the page says, of President Houari Boumediene; then Jeunesse Electronique de Tizi-Ouzou (JET, 1977-87) and Jeunesse Sportive de Tizi-Ouzou (JST, 1987-89). The club was promoted to the top flight for 1969-70 and not relegated since; it moved from the Oukil Ramdane Stadium to the 1 November 1954 Stadium in 1978. Year placeholder."
+  },
+  {
+    "id": "press-1975-r286-enugu-rangers-hafia-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-r286-enugu-rangers-hafia-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rangers_International_F.C."
+    ],
+    "notes": "R-286: Enugu Rangers lost the 1975 African Cup of Champions Clubs final to Hafia FC; the page says the left-back Silvanus Okpala got the nickname 'Hafia' for his poor play in it, and founding player Ernest Ufele retired after it. Rangers won the league and cup double in 1974 (cup final 2-0 v Mighty Jets) and the 1977 African Cup Winners' Cup (5-2 on aggregate v Canon Yaounde). Year placeholder."
   }
 ]

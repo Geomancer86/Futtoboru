@@ -10,5 +10,48 @@
       "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant"
     ],
     "notes": "R-286: Capacity as printed today, uncited by year."
+  },
+  {
+    "id": "baba-yara-stadium-kumasi",
+    "name": "Baba Yara Stadium",
+    "capacity": 40528,
+    "ownedByClub": false,
+    "description": "Home of Asante Kotoko in Kumasi; built in 1957, capacity 40,528 as printed, the largest stadium in Ghana; named after a Kotoko player of 1955-61. Opening date and grounds before 1957 not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asante_Kotoko_S.C."
+    ],
+    "notes": "R-286: Capacity as printed today."
+  },
+  {
+    "id": "nnamdi-azikiwe-stadium-enugu",
+    "name": "Nnamdi Azikiwe Stadium",
+    "capacity": 22000,
+    "ownedByClub": false,
+    "description": "Home of Enugu Rangers (Rangers International), Enugu; capacity 22,000 is the current figure; opening date and earlier capacity not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rangers_International_F.C."
+    ],
+    "notes": "R-286: Capacity as printed today."
+  },
+  {
+    "id": "stade-petit-sory-conakry",
+    "name": "Stade Petit Sory",
+    "capacity": 5400,
+    "ownedByClub": false,
+    "description": "Ground of Hafia FC in Conakry, capacity 5,400 as printed; the page names no ground used before 2002 and no opening date. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hafia_FC"
+    ],
+    "notes": "R-286: Capacity as printed today; the page gives it as the current ground."
+  },
+  {
+    "id": "stade-1-novembre-1954-tizi-ouzou",
+    "name": "1 November 1954 Stadium",
+    "ownedByClub": false,
+    "description": "Ground of JS Kabylie in Tizi Ouzou from 1978; capacity and opening date not printed in the part of the page read (earlier grounds: Arsene Weinmann Municipal Stadium for the 1946 start and the Oukil Ramdane Stadium 1946-78). Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JS_Kabylie"
+    ],
+    "notes": "R-286: No capacity printed."
   }
 ]
