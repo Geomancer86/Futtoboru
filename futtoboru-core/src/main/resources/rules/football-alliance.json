@@ -8,6 +8,13 @@
   "replyDays": { "value": 7, "confidence": "placeholder", "note": "days the invited clubs have to answer before the founding meeting (D30)" },
   "chairs": 12,
   "minimumClubs": { "value": 6, "confidence": "placeholder", "note": "below this the founding lapses and is tried again the next close season (D30)" },
+  "reElectionPlaces": { "value": 4, "confidence": "sourced", "note": "ALL-01c: the bottom four seek re-election at the Alliance's meeting and may not vote [A]" },
+  "reElectionFrom": { "value": 1889, "confidence": "sourced", "note": "from its first season [A]" },
+  "annualMeetingAfterDays": { "value": 7, "confidence": "placeholder", "note": "days after its season ends; never before the day after the League's meeting (D30)" },
+  "afterCompetition": { "value": "football-league", "confidence": "unverified", "note": "the Alliance met after the League's annual meeting, whose losers applied to it (design ALLIANCE.md §4)" },
+  "championPrize": { "value": 0, "confidence": "sourced", "note": "no money: the champions received a blue silk flag, 'Alliance Champions' [A]" },
+  "runnerUpPrize": { "value": 0, "confidence": "sourced", "note": "no money [A]" },
+  "honour": { "value": "flag", "confidence": "sourced", "note": "a blue silk flag [A]" },
   "foundingInvitations": {
     "ids": [
       "sheffield-wednesday",

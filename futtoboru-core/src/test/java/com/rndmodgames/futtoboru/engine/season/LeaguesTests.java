@@ -159,8 +159,12 @@ class LeaguesTests {
 
     @Test
     void prizesFallBackToTheLeaguesEstimate() {
-        Leagues.Prizes p = Leagues.prizesOf(null, "football-alliance", new BigDecimal("500"), new BigDecimal("250"));
+        Leagues.Prizes p = Leagues.prizesOf(null, "a-league-without-a-record", new BigDecimal("500"),
+                new BigDecimal("250"));
         assertEquals(new BigDecimal("500"), p.champion());
         assertEquals(new BigDecimal("250"), p.runnerUp());
+        // ALL-01c: the Alliance's rule file gives no money (a flag)
+        Leagues.Prizes a = Leagues.prizesOf(null, "football-alliance", new BigDecimal("500"), new BigDecimal("250"));
+        assertEquals(0, a.champion().signum());
     }
 }

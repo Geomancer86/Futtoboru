@@ -278,13 +278,19 @@ public final class AnnualMeeting {
                 clubs.putIfAbsent(c.getId(), c);
             }
         }
+        for (LeagueStandingRow row : table) { // ALL-01c: a club of this season that has since gone to another league
+            Club c = row != null && row.getClubId() != null ? game.getClubById(row.getClubId()) : null;
+            if (c != null) {
+                clubs.putIfAbsent(c.getId(), c);
+            }
+        }
         Club own = game.getCurrentClub();
         if (own != null && own.getId() != null) {
             clubs.putIfAbsent(own.getId(), own);
         }
         for (Club club : clubs.values()) {
             ClubCommittee committee = club.getCommittee();
-            if (committee == null || find(game, club.getId(), year) != null) {
+            if (committee == null || find(game, club.getId(), year) != null || meetsLater(game, league, club, now)) {
                 continue;
             }
             Integer place = null;
@@ -296,6 +302,7 @@ public final class AnnualMeeting {
             AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
             boolean ours = club == own;
             r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
+            r.setLeagueName(league.getName()); // ALL-01c: whose meeting it was
             if (!ours) {
                 r.setDecided(true);
                 if (!r.isReengaged() && committee.getSecretaryId() != null) {
@@ -311,6 +318,27 @@ public final class AnnualMeeting {
         }
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", league.getName() + " " + year + ": " + made.size() + " clubs held their meeting");
         return made;
+    }
+
+    /**
+     * ALL-01c: a club of another league that has not yet held its own meeting (the Alliance, still playing or waiting
+     * for its vote) has its annual meeting there, with its own table, not at this league's.
+     */
+    static boolean meetsLater(SaveGame game, League league, Club club, LocalDateTime now) {
+        League own = Leagues.of(game, club);
+        if (own == null || own == league) {
+            return false;
+        }
+        if (ReElectionManager.hasPendingMeeting(own)) {
+            return true;
+        }
+        for (CompetitionEdition e : own.getEditions()) {
+            if (e != null && e.getFinalStandings().isEmpty() && e.getStartDate() != null
+                    && !e.getStartDate().isAfter(now)) {
+                return true; // its season is still being played
+            }
+        }
+        return false;
     }
 
     // --------------------------------------------------------------------------------------- the player's scene
