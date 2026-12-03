@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.simulation.MatchToss;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
@@ -140,9 +141,18 @@ public final class MatchVoices {
      * @param capacity   the ground's capacity, 0 when unknown
      * @param bench      MD-01h: the secretary's side's captain and trainer, null for none (no such lines)
      * @param injuries   MD-01i: the men hurt on both sides (the reporter tells each at its minute), null for none
+     * @param toss       MATCH-04: the toss and the wind ({@link MatchToss}), null when not recorded (no such lines)
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
-            double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries) {
+            double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
+            MatchToss toss) {
+
+        /** without a toss */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, injuries,
+                    null);
+        }
 
         /** the reporter, the crowd and the bench, no injury lines */
         public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
@@ -159,13 +169,19 @@ public final class MatchVoices {
         /** the same match with this bench */
         public Input withBench(Bench b) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
-                    injuries);
+                    injuries, toss);
         }
 
         /** MD-01i: the same match with these injuries */
         public Input withInjuries(List<Injury> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    list);
+                    list, toss);
+        }
+
+        /** MATCH-04: the same match with this toss */
+        public Input withToss(MatchToss t) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    injuries, t);
         }
     }
 
@@ -257,12 +273,17 @@ public final class MatchVoices {
         VARIANTS.put("crowd_live_roar", 3);
         VARIANTS.put("crowd_live_angry", 3);
         VARIANTS.put("crowd_live_ropes", 2);
+        // MATCH-04: the wind, the toss, the change of ends with the wind and whether it told
+        for (String t : new String[] { "wind_breeze", "wind_strong", "wind_gale", "wind_across", "toss_wind_first",
+                "toss_wind_later", "toss_sun", "toss_slope", "ends_wind", "wind_told", "wind_little" }) {
+            VARIANTS.put(t, 2);
+        }
     }
 
     /** order of the lines inside one minute */
-    private static final int O_WEATHER = 0, O_GATE = 1, O_DERBY = 2, O_GOAL = 3, O_CHEER = 4, O_INJURY = 5,
-            O_SPELL = 6, O_ENDS = 7, O_HALF = 8, O_CAPTAIN = 9, O_TRAINER = 10, O_FULL = 11, O_CAPTAIN_FULL = 12,
-            O_TRAINER_FULL = 13;
+    private static final int O_WEATHER = 0, O_WIND = 1, O_TOSS = 2, O_GATE = 3, O_DERBY = 4, O_GOAL = 5,
+            O_CHEER = 6, O_INJURY = 7, O_SPELL = 8, O_ENDS = 9, O_HALF = 10, O_CAPTAIN = 11, O_TRAINER = 12,
+            O_FULL = 13, O_WIND_FULL = 14, O_CAPTAIN_FULL = 15, O_TRAINER_FULL = 16;
 
     private MatchVoices() {
     }
@@ -340,7 +361,8 @@ public final class MatchVoices {
             injuries.add(new Injury(false, h));
         }
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
-                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries);
+                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries,
+                MatchToss.decode(match.getToss()));
     }
 
     /**
@@ -522,6 +544,7 @@ public final class MatchVoices {
             if (gate != null) {
                 add(0, O_GATE, Voice.CROWD, Side.NONE, pick(gate, 0));
             }
+            toss();
             if (in.derby()) {
                 add(0, O_DERBY, Voice.CROWD, Side.NONE, pick("crowd_derby", 0));
             }
@@ -550,8 +573,14 @@ public final class MatchVoices {
             }
             addKey(HALF, O_ENDS, Voice.INTERVAL, Side.NONE,
                     pick("ends", HALF, in.home(), in.away(), halfHome, halfAway));
+            if (in.toss() != null && in.toss().windWith(2) != 0) {
+                boolean homeWith = in.toss().windWith(2) > 0;
+                add(HALF, O_ENDS, Voice.REPORTER, homeWith ? Side.HOME : Side.AWAY,
+                        pick("ends_wind", HALF, homeWith ? in.home() : in.away()));
+            }
             addKey(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
             full(home, away);
+            windTold(goals);
             if (in.bench() != null) {
                 bench(in.bench(), halfHome, halfAway, home, away);
             }
@@ -566,6 +595,43 @@ public final class MatchVoices {
                 out.add(lines.get(i));
             }
             return Collections.unmodifiableList(out);
+        }
+
+        /** MATCH-04: the wind of the day and who won the toss, with the end he chose and why */
+        private void toss() {
+            MatchToss t = in.toss();
+            if (t == null) {
+                return;
+            }
+            if (t.wind() != MatchWeather.Wind.CALM) {
+                String token = t.across() ? "wind_across"
+                        : "wind_" + t.wind().name().toLowerCase(java.util.Locale.ROOT);
+                add(0, O_WIND, Voice.REPORTER, Side.NONE, pick(token, 0, in.home()));
+            }
+            String winner = t.homeWon() ? in.home() : in.away();
+            String loser = t.homeWon() ? in.away() : in.home();
+            addKey(0, O_TOSS, Voice.REPORTER, t.homeWon() ? Side.HOME : Side.AWAY,
+                    pick("toss_" + t.choice().name().toLowerCase(java.util.Locale.ROOT), 0, winner, loser));
+        }
+
+        /** MATCH-04: at the whistle, whether the wind told: goals scored with it at a man's back and against it */
+        private void windTold(List<Goal> goals) {
+            MatchToss t = in.toss();
+            if (t == null || !t.windMatters()) {
+                return;
+            }
+            int with = 0;
+            int against = 0;
+            for (Goal g : goals) {
+                int side = t.windWith(g.minute() <= HALF ? 1 : 2);
+                if ((side > 0) == g.home()) {
+                    with++;
+                } else {
+                    against++;
+                }
+            }
+            String token = with > against ? "wind_told" : "wind_little";
+            add(in.length(), O_WIND_FULL, Voice.REPORTER, Side.NONE, pick(token, in.length(), with, against));
         }
 
         private void goal(Goal g, int home, int away) {
