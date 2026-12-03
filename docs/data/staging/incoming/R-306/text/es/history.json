@@ -1,0 +1,56 @@
+{
+ "club": {
+  "queretaro-fc": {
+   "hook": "Los Gallos Blancos de Querétaro, subcampeones de la Liga MX en el Clausura 2015.",
+   "history": [
+    "El Querétaro se fundó el 8 de julio de 1950 como Club Querétaro A.C., a partir del ganador de un torneo organizado por Alfonso Niembro y Raúl Ayala, y juega en el Estadio Corregidora desde su apertura en 1985.",
+    "Ganó tres veces la Primera División A, ascendió en 2006 y 2008 y llegó a su primera final de la Liga MX en el Clausura 2015, que perdió ante el Santos Laguna."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quer%C3%A9taro_F.C."
+   ]
+  },
+  "shanghai-port": {
+   "hook": "El Shanghai SIPG, campeón de China en 2018, rebautizado Shanghai Port en 2021.",
+   "history": [
+    "El club se fundó el 25 de diciembre de 2005 por el exinternacional Xu Genbao como Shanghai East Asia, adoptó el nombre Port en 2012-13 y fue el Shanghai SIPG de 2013 a 2020.",
+    "Ganó la Liga Uno en 2012 y la Superliga china en 2018, y fue subcampeón en 2015, 2017 y 2021."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_Port_F.C."
+   ]
+  },
+  "jiangsu-fc": {
+   "hook": "El Jiangsu Suning, subcampeón de la Superliga china en 2016 y campeón en 2020, disuelto en 2021.",
+   "history": [
+    "El club de Nankín nació del equipo provincial de Jiangsu de 1958 y se hizo profesional el 28 de marzo de 1994, y jugó como Jiangsu Sainty y, desde 2016, como Jiangsu Suning.",
+    "Ganó la Copa de China en 2015, fue subcampeón de la Superliga en 2016 y campeón en 2020, y se disolvió el 28 de febrero de 2021."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jiangsu_F.C."
+   ]
+  },
+  "hapoel-ironi-kiryat-shmona": {
+   "hook": "El club de Kiryat Shmona que ganó el campeonato israelí en 2011-12.",
+   "history": [
+    "El Ironi Kiryat Shmona se formó en 2000 con la fusión del Hapoel y el Maccabi de Kiryat Shmona, por iniciativa del empresario Izzy Sheratzky, y ocupó la plaza del Hapoel en la Liga Alef.",
+    "Ganó la Premier League israelí en 2011-12, la Copa del Estado en 2013-14 y la Supercopa en 2015, y descendió en 2023."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ironi_Kiryat_Shmona_F.C."
+   ]
+  },
+  "montreal-impact-apsl": {
+   "hook": "Club de Montreal fundado en 1992, campeón de la APSL en 1994 y finalista de la Liga de Campeones de la CONCACAF de 2015.",
+   "history": [
+    "El Montreal Impact jugó en la APSL desde 1993 (séptimo ese año). En 1994 terminó tercero y ganó el campeonato al vencer 1-0 al Colorado Foxes en la final, en el estadio Claude-Robillard el 15 de octubre (gol de Jean Harbor en el minuto 21; 8.169 espectadores).",
+    "El club se fundó el 10 de diciembre de 1992, cuando la familia Saputo compró una franquicia de la APSL, entró en la MLS en 2012, juega en el Saputo Stadium desde 2008 y perdió la final de la Liga de Campeones de la CONCACAF de 2015 ante el Club América; desde 2021 se llama CF Montréal."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
+    "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season",
+    "https://en.wikipedia.org/wiki/CF_Montr%C3%A9al"
+   ]
+  }
+ }
+}
