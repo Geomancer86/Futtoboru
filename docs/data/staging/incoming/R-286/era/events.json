@@ -1589,5 +1589,238 @@
       "https://en.wikipedia.org/wiki/Rangers_International_F.C."
     ],
     "notes": "R-286: Enugu Rangers lost the 1975 African Cup of Champions Clubs final to Hafia FC; the page says the left-back Silvanus Okpala got the nickname 'Hafia' for his poor play in it, and founding player Ernest Ufele retired after it. Rangers won the league and cup double in 1974 (cup final 2-0 v Mighty Jets) and the 1977 African Cup Winners' Cup (5-2 on aggregate v Canon Yaounde). Year placeholder."
+  },
+  {
+    "id": "press-1988-r286-iran-no-national-championships-1979-1988",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-31",
+    "effective": "1988-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-r286-iran-no-national-championships-1979-1988",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Iranian_football_champions",
+      "https://en.wikipedia.org/wiki/Football_in_Iran"
+    ],
+    "notes": "R-286: The Wikipedia page of Iranian football champions prints, in its notes, that no national championships were held in 1972-73 and between 1979 and 1988 (the Iranian Revolution and the Iran-Iraq War); the champions table jumps from the 1978-79 Takht Jamshid Cup row, 'Not completed due to the Islamic Revolution in Iran', to the 1989-90 Qods League. No 1979-88 Tehran or provincial champions are printed on that page or on the Football in Iran page. Year placeholder."
+  },
+  {
+    "id": "press-19581203-r286-al-hilal-named",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-12-03",
+    "effective": "1958-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19581203-r286-al-hilal-named",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Hilal_FC"
+    ],
+    "notes": "R-286: Al-Hilal (Riyadh): the club page says it was established in 1957 (the infobox 16 October, the text 15 October 1957) when a leadership split at the Youth Club led Abdul Rahman bin Saeed to resign as its president and many members, prominent players among them, left with him; the first name lasted only a year before King Saud changed it to Al-Hilal on 3 December 1958 (original name not printed). Abdulrahman Saeed was president 1957-65."
+  },
+  {
+    "id": "press-1987-r286-asian-club-final-al-hilal-not-played",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-12-31",
+    "effective": "1987-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-r286-asian-club-final-al-hilal-not-played",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Hilal_FC"
+    ],
+    "notes": "R-286: Al-Hilal's page: the 1986 Asian Club Championship final round ended with Al-Hilal second in a round-robin; the 1987 final was not played as scheduled because Al-Hilal could not field a team (nine starters called up to a national-team camp) and Yomiuri were crowned champions. Year placeholder."
+  },
+  {
+    "id": "press-2002-r286-saudi-league-final-al-ittihad-al-hilal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-r286-saudi-league-final-al-ittihad-al-hilal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)"
+    ],
+    "notes": "R-286: Al-Ittihad's page: the 2002 league final was lost 1-2 to Al-Hilal, with a disallowed goal and a referee's later apology; the result was widely called a 'robbery'. The same page: 1982 first league title; 1997 treble of league, Crown Prince Cup and Federation Cup; 2000 Hamzah Idris scored 33 league goals; 1999 Asian Cup Winners' Cup won 3-2 v Jeonnam Dragons by golden goal (Ahmed Bahja) and the Asian Super Cup lost 2-3 on aggregate to Jubilo Iwata. Year placeholder."
+  },
+  {
+    "id": "press-19691021-r286-al-sadd-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-21",
+    "effective": "1969-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19691021-r286-al-sadd-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Sadd_SC"
+    ],
+    "notes": "R-286: Al-Sadd founded in Doha: the page says the family of Ali bin Hamad Al Attiyah decided to found the club on 21 October 1969 in the Al Sadd district (after which it is named), consulting Jassim bin Hamad Al Thani, then minister of youth and sports; first coach Hamad bin Mubarak Al Attiyah; first ground the Tariq bin Zayed Stadium (1969-75), then the Jassim Bin Hamad Stadium (1975 on, 'originally built in 1974'). Home colours white; first crest designed in Lebanon."
+  },
+  {
+    "id": "press-1974-r286-al-sadd-transfers-from-al-esteqlal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-31",
+    "effective": "1974-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-r286-al-sadd-transfers-from-al-esteqlal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Sadd_SC"
+    ],
+    "notes": "R-286: Al-Sadd's page: in 1974 the club 'dubiously' took 14 players and head coach Hassan Othman from Al Esteqlal, 'a major factor' in its 1975 Emir Cup win (4-3 over Al Ahli in the final). Titles listed to 2002: league 1971-72 (before official recognition), 1973-74, 1978-79, 1979-80, 1980-81, 1986-87, 1987-88, 1988-89, 1999-2000; Emir Cup 1974-75, 1977-78, 1981-82, 1984-85, 1985-86, 1987-88, 1990-91, 1993-94, 1999-2000, 2000-01. Year placeholder."
+  },
+  {
+    "id": "press-19790606-r286-al-gharafa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-06",
+    "effective": "1979-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19790606-r286-al-gharafa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Gharafa_SC"
+    ],
+    "notes": "R-286: Al-Gharafa founded as Al-Ittihad: the page says 6 June 1979 (formally created 23 September 1979), in the Al Gharrafa district of Al Rayyan, by Sheikh Mohammed bin Jassim, Sheikh Hamad bin Jassim, Sheikh Hamad bin Faisal, Sheikh Ali bin Abdullah Al Thani and Saad Mohammed Al-Rumaihi (idea first suggested by the Al Raya journalist Al-Rumaihi); first president Khalifa bin Fahad Al Thani; colours yellow and blue (affection for Brazil). Renamed in 2004."
+  },
+  {
+    "id": "press-19740313-r286-abu-dhabi-clubs-merged",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-13",
+    "effective": "1974-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19740313-r286-abu-dhabi-clubs-merged",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Wahda_FC_(UAE)",
+      "https://en.wikipedia.org/wiki/Al-Wasl_FC",
+      "https://en.wikipedia.org/wiki/Sharjah_FC"
+    ],
+    "notes": "R-286: Abu Dhabi football mergers (Al-Wahda page): on 13 March 1974 Al-Ittihad (founded 1968) and Al-Wahda (1969) merged to form Abu Dhabi SC, and on 3 June 1974 Al-Ahli (1966) and Al-Falah (1969) merged to form Al-Emirates SC, by decision of the minister of youth and sport; in 1984 Abu Dhabi SC and Al-Emirates SC merged to create Al-Wahda FC. The same year Dubai's Al Shoula and Al Orouba merged into Al-Zamalek to form Al-Wasl, and Sharjah's Al Oruba and Al Khaleej merged to form Al Sharjah SCC."
+  },
+  {
+    "id": "press-1993-r286-al-wasl-10-0-wohaib",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-12-31",
+    "effective": "1993-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-r286-al-wasl-10-0-wohaib",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Wasl_FC"
+    ],
+    "notes": "R-286: Al-Wasl beat Wohaib FC 10-0 in the 1992-93 Asian Club Championship, which the page calls the highest winning margin in the competition's history; Al-Wasl finished third that season. The 1990-91 UAE season was cancelled because of the Gulf War (page). Year placeholder."
+  },
+  {
+    "id": "press-1988-r286-ansar-first-title-run",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-31",
+    "effective": "1988-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lebanon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-r286-ansar-first-title-run",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ansar_FC"
+    ],
+    "notes": "R-286: Al Ansar (Beirut): the page lists Lebanese Premier League titles 1987-88, 1989-90, 1990-91, 1991-92, 1992-93, 1993-94, 1994-95, 1995-96, 1996-97, 1997-98 and 1998-99 and says the club 'went on to set a world record by winning the league 11 seasons in a row'; the seasons between 1987-88 and 1989-90 are not explained (the page prints no winner for the seasons it lists before 1988). Lebanese FA Cup 1987-88, 1989-90 to 1991-92, 1993-94 to 1995-96, 1998-99 and 2001-02. Year placeholder."
   }
 ]

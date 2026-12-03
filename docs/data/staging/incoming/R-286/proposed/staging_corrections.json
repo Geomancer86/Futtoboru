@@ -109,5 +109,71 @@
       "https://en.wikipedia.org/wiki/Hafia_FC"
     ],
     "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "al-hilal-saudi-arabia",
+    "field": "notes",
+    "old": "R-228: Saudi club (city not printed on the page read); Asian Club Championship winners 1991-92.",
+    "new": "R-228: Saudi club (city not printed on the page read); Asian Club Championship winners 1991-92. R-286: Deepened (R-286): founding dates 15/16 October 1957, renamed 3 December 1958, presidents 1957-2000, titles named to 2002 (page counts inconsistent), Asian titles 1991, 1999-2000, 1997, 2002, 1987 final not played. No grounds printed before 2002.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Hilal_FC"
+    ],
+    "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "al-nassr-fc",
+    "field": "notes",
+    "old": "R-240: Founded 24 October 1955 by the Al-Ja'ba brothers; Riyadh. Saudi Premier League titles 1993-94 and 1994-95 (and nine others); 1990 King's Cup; GCC Club Championship 1996 and 1997; 1997-98 Federation Cup and Asian Cup Winners' Cup (beat Suwon Samsung Bluewings in 1998); 1998 Asian Super Cup. Al-Awwal Park (King Saud University Stadium; capacity 25,000).",
+    "new": "R-240: Founded 24 October 1955 by the Al-Ja'ba brothers; Riyadh. Saudi Premier League titles 1993-94 and 1994-95 (and nine others); 1990 King's Cup; GCC Club Championship 1996 and 1997; 1997-98 Federation Cup and Asian Cup Winners' Cup (beat Suwon Samsung Bluewings in 1998); 1998 Asian Super Cup. Al-Awwal Park (King Saud University Stadium; capacity 25,000). R-286: Deepened (R-286): Al-Ja'ba brothers 1955, promoted 1963, grounds from 1972/1987, league titles 1963-64 to 1994-95 (table vs prose conflict kept), cups, Asian titles 1997-98, 1998, GCC 1996/97, Golden Trio, Majed Abdullah's 1998 retirement, 2000 Club World Cup. No capacities printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+    ],
+    "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "al-ittihad-jeddah",
+    "field": "notes",
+    "old": "R-240: Founded 26 December 1927 in Jeddah; Saudi Premier League titles 1958-59, 1959-60, 1960-61, 1963-64, 1981-82, 1996-97, 1998-99 and later; 7th in 1993-94 (29 points) and 7th in 1994-95; Asian Cup Winners' Cup 1999; Asian Champions League 2004 and 2005. King Abdullah Sports City Stadium (66,345; Prince Abdullah Al-Faisal Sports City 27,000).",
+    "new": "R-240: Founded 26 December 1927 in Jeddah; Saudi Premier League titles 1958-59, 1959-60, 1960-61, 1963-64, 1981-82, 1996-97, 1998-99 and later; 7th in 1993-94 (29 points) and 7th in 1994-95; Asian Cup Winners' Cup 1999; Asian Champions League 2004 and 2005. King Abdullah Sports City Stadium (66,345; Prince Abdullah Al-Faisal Sports City 27,000). R-286: Deepened (R-286): fifteen attendees of the 26 December 1927 meeting, first president Ali Sultan, first tournament, nine league titles 1958-59 to 2000-01, cups, 1999 Asian Cup Winners' Cup, 1960 7-0, 2002 final lost to Al-Hilal. Grounds before 2014 not printed; colours not written.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)"
+    ],
+    "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "al-sadd-sc",
+    "field": "notes",
+    "old": "R-223: Doha club (Jassim bin Hamad Stadium). 1988-89 Asian Club Championship winners (first Asian title) on away goals over Al-Rasheed (Iraq): lost 2-3 in Baghdad on 31 March 1989 and won 1-0 in Doha on 8 April (Salman 82'); first of semi-final Group B with 10 points.",
+    "new": "R-223: Doha club (Jassim bin Hamad Stadium). 1988-89 Asian Club Championship winners (first Asian title) on away goals over Al-Rasheed (Iraq): lost 2-3 in Baghdad on 31 March 1989 and won 1-0 in Doha on 8 April (Salman 82'); first of semi-final Group B with 10 points. R-286: Deepened (R-286): founding 21 October 1969 by the Al Attiyah family, first coach, white home kit and crests, grounds Tariq bin Zayed (1969-75) and Jassim Bin Hamad (1975 on), nine league titles and ten Emir Cups listed, 1988-89 Asian title, 2001 Arab Champions League, 1974 Esteqlal transfers, 1991 Iran match. Capacities printed are current and not staged.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Sadd_SC"
+    ],
+    "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "sharjah-fc",
+    "field": "notes",
+    "old": "R-233: Founded 1966 as Al Oruba Club (no founding place printed); merged with Al Khaleej in 1974 to form Al Sharjah SCC. Nickname The King.",
+    "new": "R-233: Founded 1966 as Al Oruba Club (no founding place printed); merged with Al Khaleej in 1974 to form Al Sharjah SCC. Nickname The King. R-286: Deepened (R-286): 1966 Al Oruba, 1974 merger, first official UAE champions 1973-74, five league titles to 1995-96, Division One 1992-93, President's Cup 1978-79 to 2002-03, GCC 1991, 1990 World Cup squad. No founders, historical grounds or colours printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sharjah_FC"
+    ],
+    "notes": "R-286: deepened from the club page"
+  },
+  {
+    "kind": "club",
+    "id": "al-wasl-fc",
+    "field": "notes",
+    "old": "R-233: Founded 1960 as Al-Zamalek at a house in Zabeel, Dubai; merged in 1974 with Al Shoula and Al Orouba and renamed Al-Wasl, colour yellow. Nicknames The Emperor, Cheetahs.",
+    "new": "R-233: Founded 1960 as Al-Zamalek at a house in Zabeel, Dubai; merged in 1974 with Al Shoula and Al Orouba and renamed Al-Wasl, colour yellow. Nicknames The Emperor, Cheetahs. R-286: Deepened (R-286): 1958 idea and 1960 founding at Bakheet Salem's house, 1962 move, 1972 headquarters, Zabeel Stadium 1980 (about 9,000), 1974 merger and yellow, six league titles to 1996-97 (text vs honours conflict kept), cups, 1992-93 third in Asia and 10-0, 1999-2000 Club of the Century.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Wasl_FC"
+    ],
+    "notes": "R-286: deepened from the club page"
   }
 ]

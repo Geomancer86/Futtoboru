@@ -53,5 +53,59 @@
       "https://en.wikipedia.org/wiki/JS_Kabylie"
     ],
     "notes": "R-286: No capacity printed."
+  },
+  {
+    "id": "jassim-bin-hamad-stadium-doha",
+    "name": "Jassim Bin Hamad Stadium",
+    "ownedByClub": false,
+    "description": "Home of Al-Sadd from 1975 (the Tariq bin Zayed Stadium 1969-75); the page says it was 'originally built in 1974'. The capacities on the page (15,000 and 18,000) are current ones and are not staged; opening date not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Sadd_SC"
+    ],
+    "notes": "R-286: No capacity of the period printed."
+  },
+  {
+    "id": "grand-hamad-stadium-doha",
+    "name": "Grand Hamad Stadium",
+    "capacity": 13000,
+    "ownedByClub": false,
+    "description": "Initial home stadium of Al-Arabi (Qatar), capacity 13,000 as printed; opening date not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)"
+    ],
+    "notes": "R-286: Capacity as printed."
+  },
+  {
+    "id": "al-nahyan-stadium-abu-dhabi",
+    "name": "Al Nahyan Stadium",
+    "capacity": 15895,
+    "ownedByClub": false,
+    "description": "Home of Al-Wahda (Abu Dhabi), built in 1995; capacity 15,895 in the text, 15,894 in the infobox. Opening date and earlier grounds not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Wahda_FC_(UAE)"
+    ],
+    "notes": "R-286: Capacity as printed today."
+  },
+  {
+    "id": "bahrain-national-stadium-riffa",
+    "name": "Bahrain National Stadium",
+    "capacity": 15000,
+    "ownedByClub": false,
+    "description": "Home ground of Riffa SC (listed at Riffa); capacity 15,000 in the infobox, 'nearly 24,000' in the stadium section; opening date not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riffa_SC"
+    ],
+    "notes": "R-286: Capacities conflict on the page; the infobox figure is staged."
+  },
+  {
+    "id": "beirut-municipal-stadium",
+    "name": "Beirut Municipal Stadium",
+    "capacity": 18000,
+    "ownedByClub": false,
+    "description": "Home of Al Ansar, capacity 18,000 in the infobox (period not stated); opening date and the Ghobeiry ground used before the 1965 move to Beirut not printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ansar_FC"
+    ],
+    "notes": "R-286: Capacity as printed today."
   }
 ]
