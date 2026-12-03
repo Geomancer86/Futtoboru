@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "cork-hibernians",
+    "name": "Cork Hibernians",
+    "fullName": "Cork Hibernians Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cork_Hibernians_F.C."
+    ],
+    "notes": "R-392: Cork; formed by members of the Ancient Order of Hibernians, played as AOH in the Cork Athletic Union League and took the name Cork Hibernians on joining the League of Ireland in 1957 (founding date not printed), replacing Cork Athletic. Green shirts, white shorts, green socks. Grounds: the Mardyke 1957-62, then Flower Lodge 1962-76 (infobox capacity 26,000, not tied to a ground; openings not printed). League of Ireland 1970-71; FAI Cup 1971-72 and 1972-73; League of Ireland Shield 1969-70 and 1972-73; Dublin City Cup 1965-66, 1970-71, 1972-73; Munster Senior Cup eight wins 1960-61 to 1974-75. Folded just before 1976-77 in financial trouble (dissolved 1977 on the page); Albert Rovers took the place for 1976-77; a 1985 revival of the name ended with removal from the League before a game was played. Local rival Cork Celtic. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cork-celtic",
+    "name": "Cork Celtic",
+    "fullName": "Cork Celtic Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cork_Celtic_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Cork Celtic",
+        "from": 1959,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cork_Celtic_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Cork; the page says the foundation date is unknown; first named Evergreen United (FAI Cup 1936-37), renamed Cork Celtic in 1959. Ground Turners Cross (capacity and opening not printed); Flower Lodge in 1978-79. League of Ireland 1973-74; League of Ireland Shield 1960-61; Dublin City Cup 1961-62; Top Four Cup four wins 1956-57 to 1973-74; Munster Senior League 1936-37 and 1955-56; Munster Senior Cup six wins 1951-52 to 1973-74. Expelled from the League of Ireland in summer 1979 after worsening relations with the League and the FAI; the Munster FA refused its entry to the Munster Senior League; the trustees gave up the Turners Cross lease in 1980, which ended the club (dissolved 1980 on the infobox; exact date not printed). Colours not printed. Local rival Cork Hibernians. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "omagh-town",
+    "name": "Omagh Town",
+    "fullName": "Omagh Town Football Club",
+    "country": "ireland",
+    "founded": 1962,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omagh_Town_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Omagh Celtic",
+        "from": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Omagh_Town_F.C."
+        ]
+      },
+      {
+        "name": "Omagh Town Football and Athletic Club",
+        "from": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Omagh_Town_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Omagh, County Tyrone, Northern Ireland (staged under ireland like the other Irish League clubs); founded August 1962 as Omagh Celtic, Omagh Town Football and Athletic Club from 1969. Maroon shirts and blue shorts at first, white shirts and black shorts from 1974. Grounds: Quarry Field Mullaghmena, Military Holm (three years after 1969), the Showgrounds, then St Julian's Road from 1990 (capacity 5,000). Irish League First Division 1999-2000; Floodlit Cup 1991-92; North West Senior Cup six wins 1990-91 to 2000-01. Dissolved 7 June 2005 on financial problems after relegation in 2004-05. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "deportivo-galicia",
+    "name": "Deportivo Galicia",
+    "fullName": "Deportivo Galicia Fútbol Club",
+    "country": "venezuela",
+    "founded": 1960,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Galicia"
+    ],
+    "nameHistory": [
+      {
+        "name": "Galicia de Aragua",
+        "from": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Deportivo_Galicia"
+        ]
+      }
+    ],
+    "notes": "R-392: Caracas, Venezuela; the infobox gives 19 September 1960 (a category lists 1985, which conflicts). Traditionally blue and white, later the yellow and red of Aragua state. Estadio Brígido Iriarte (estadio-brigido-iriarte-caracas, capacity 15,000), later grounds in Maracay (Giuseppe Antonelli, Olímpico Hermanos Ghersi Páez; capacities not printed). Primera División 1964, 1969, 1970, 1974; Copa de Venezuela 1966, 1967, 1969, 1979, 1981; Segunda División 1988, 1992, 2001; Copa Simón Bolívar 1971. Moved to Maracay in 2002 as Galicia de Aragua and became Aragua F.C. in January 2002 (relegated to the Segunda División at the end of 2001-02); the page gives the infobox end as 2002 (became Aragua F.C.). Aragua F.C. has no record here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bfc-dynamo",
+    "name": "BFC Dynamo",
+    "fullName": "Berliner Fußball Club Dynamo",
+    "country": "germany",
+    "founded": 1966,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Dynamo"
+    ],
+    "nameHistory": [
+      {
+        "name": "Berliner FC Dynamo",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Dynamo"
+        ]
+      },
+      {
+        "name": "FC Berlin",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Dynamo"
+        ]
+      },
+      {
+        "name": "Berliner FC Dynamo",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Dynamo"
+        ]
+      }
+    ],
+    "notes": "R-392: Alt-Hohenschönhausen, Lichtenberg, Berlin; founded 15 January 1966 when the football department of SC Dynamo Berlin (founded 1954) became its own club. Renamed FC Berlin on 19 February 1990, took back the old name on 8 May 1999. Nickname Die Weinroten. Stadion im Sportforum (capacity 4,500; opening not printed), more home games at the Friedrich-Ludwig-Jahn-Sportpark from 1971 (capacity not printed). DDR-Oberliga ten titles in a row 1979-1988; FDGB-Pokal 1988 and 1989 (double 1988); DFV-Supercup 1989; NOFV-Oberliga Nord 2013-14; Regionalliga title 2022; Berlin Cup 1999, 2011, 2013, 2015 (the page's six since 2013 is not reconciled). Insolvency proceedings opened 1 November 2001, concluded 8 June 2004; relegated to the Verbandsliga Berlin. Colours not printed. FC Vorwärts Berlin moved to Frankfurt an der Oder in 1971. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-erzgebirge-aue",
+    "name": "Erzgebirge Aue",
+    "fullName": "Fußballclub Erzgebirge Aue",
+    "country": "germany",
+    "founded": 1946,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+    ],
+    "nameHistory": [
+      {
+        "name": "SG Aue",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Pneumatik Aue",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Zentra Wismut Aue",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Wismut Aue",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "FC Erzgebirge Aue",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      }
+    ],
+    "notes": "R-392: Aue-Bad Schlema, Saxony; the infobox gives 4 March 1946, the history text says SG Aue in 1945. Names: SG Aue 1945, BSG Pneumatik Aue 1 November 1948, BSG Zentra Wismut Aue 1949, BSG Wismut Aue 1951, FC Wismut Aue after reunification (year not printed), FC Erzgebirge Aue 1993; its football department was SC Wismut Karl-Marx-Stadt in 1954 (not separately named). Nickname Veilchen. eins Erzgebirgsstadion, capacity 15,500 (opening not printed); earlier Otto-Grotewohl-Stadion. DDR-Oberliga 1956, 1957, 1959 (as SC Wismut Karl-Marx-Stadt); FDGB-Pokal 1954-55; Regionalliga Nord 2003; 3. Liga runners-up 2010 and 2016; Saxony Cup 2000, 2001, 2002, 2016, 2025-26. Colours not printed. Rivals Chemnitzer FC and FSV Zwickau. The 1966-69 East German tables name the side BSG Wismut Aue. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "1-fc-lokomotive-leipzig",
+    "name": "1. FC Lokomotive Leipzig",
+    "fullName": "1. Fußball-Club Lokomotive Leipzig",
+    "country": "germany",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+    ],
+    "nameHistory": [
+      {
+        "name": "VfB Leipzig",
+        "from": 1896,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "VfB 1893 Sportbrüder Leipzig",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "VfB Leipzig",
+        "from": 1900,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "SG Probstheida",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "BSG Erich Zeigner Probstheida",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "BSG Einheit Ost",
+        "from": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "SC Rotation Leipzig",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "SC Leipzig",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "1. FC Lokomotive Leipzig",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "VfB Leipzig",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      },
+      {
+        "name": "1. FC Lokomotive Leipzig",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+        ]
+      }
+    ],
+    "notes": "R-392: Probstheida, Leipzig; the page gives 11 November 1893 as SC Sportbrüder Leipzig and VfB Leipzig formed 13 May 1896. Names: VfB 1893 Sportbrüder Leipzig 15 June 1898, VfB Leipzig 2 November 1900, SG Probstheida 1946, BSG Erich Zeigner Probstheida 31 July 1950, BSG Einheit Ost 1953, SC Rotation Leipzig November 1954, SC Leipzig July 1963, 1. FC Lokomotive Leipzig 20 January 1966, VfB Leipzig 1 July 1991, 1. FC Lokomotive Leipzig again 10 December 2003 (refounded after the bankruptcy of VfB Leipzig, dissolved 2004 per the page; a 2018 merger with the dormant VfB Leipzig was announced to claim its titles). Unsure pair: the staged vfb-leipzig (its staged note calls 1. FC Lokomotive Leipzig the successor line) is the same lineage by name; kept as two ids as the page treats 2003 as a refounding. Bruno-Plache-Stadion, capacity 12,321 (opening not printed). German championship 1903, 1906, 1913 (as VfB); DDR-Oberliga runners-up 1966-67, 1985-86, 1987-88; FDGB-Pokal 1975-76, 1980-81, 1985-86, 1986-87; Cup Winners' Cup runners-up 1986-87; Regionalliga Nordost 2019-20, 2024-25, 2025-26. Colours not printed. Rival BSG Chemie Leipzig. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hallescher-fc",
+    "name": "Hallescher FC",
+    "fullName": "Hallescher Fußball-Club e.V.",
+    "country": "germany",
+    "founded": 1966,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hallescher_FC"
+    ],
+    "nameHistory": [
+      {
+        "name": "SG Halle-Glaucha",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "SG Freiimfelde Halle",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "ZSG Union Halle",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "SC Chemie Halle-Leuna",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "SC Chemie Halle",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "Hallescher FC Chemie",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      },
+      {
+        "name": "Hallescher FC",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hallescher_FC"
+        ]
+      }
+    ],
+    "notes": "R-392: Halle an der Saale, Saxony-Anhalt; founded 26 January 1966 as Hallescher FC Chemie, after the sports club SC Chemie Halle; predecessor Hallescher Fussball-Club Wacker 1900 (Wacker Halle, twelve Saale district titles 1910-1933). Names: SG Halle-Glaucha 1946, SG Freiimfelde Halle 1948, ZSG Union Halle 1949, SC Chemie Halle-Leuna 18 September 1954, SC Chemie Halle 30 June 1958, Hallescher FC Chemie 1966, Hallescher FC 1990. Nickname Chemie. Leuna-Chemie-Stadion, capacity 15,057 (opening not printed; navbox lists it from 2011); earlier Kurt-Wabbel-Stadion until 2010. DDR-Oberliga 1949 and 1952; East German Cup 1956 and 1962; NOFV-Oberliga Süd 2008; Regionalliga Nord 2012; Saxony-Anhalt Cup many wins 1994-2026. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fsv-zwickau",
+    "name": "FSV Zwickau",
+    "fullName": "Fußball-Sportverein Zwickau",
+    "country": "germany",
+    "founded": 1912,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FSV_Zwickau"
+    ],
+    "nameHistory": [
+      {
+        "name": "Planitzer Sportclub",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "Sportvereinigung Planitz",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "Sportgruppe Planitz",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "ZSG Horch Zwickau",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "BSG Horch Zwickau",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "BSG Aktivist Karl-Marx Zwickau",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "BSG Sachsenring Zwickau",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      },
+      {
+        "name": "FSV Zwickau",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FSV_Zwickau"
+        ]
+      }
+    ],
+    "notes": "R-392: Zwickau, Saxony; Fußball-Club Planitz was established 27 April 1912. Names: Planitzer Sportclub 1912, Sportvereinigung Planitz 1918, Sportgruppe Planitz 1945, ZSG Horch Zwickau 1949, BSG Horch Zwickau 1950, BSG Aktivist Karl-Marx Zwickau 1951, BSG Sachsenring Zwickau 1968, FSV Zwickau 1990. GGZ-Arena (Stadion Zwickau, Eckersbach), used since 2016: infobox capacity 10,134 (the page flags it as contradictory), text 10,000 expandable to 15,000; earlier grounds not printed. Ostzone championship 1948; DDR-Oberliga 1949-50; FDGB-Pokal 1962-63, 1966-67, 1974-75; Gauliga Sachsen 1942; Regionalliga Nordost 2015-16; NOFV-Oberliga Süd 1991-92, 1993-94, 2011-12. Colours not printed. Rivals Erzgebirge Aue. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-rot-weiss-erfurt",
+    "name": "Rot-Weiß Erfurt",
+    "fullName": "Fußballclub Rot-Weiß Erfurt e.V.",
+    "country": "germany",
+    "founded": 1966,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+    ],
+    "nameHistory": [
+      {
+        "name": "SC Erfurt 1895",
+        "from": 1895,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      },
+      {
+        "name": "SG Erfurt West",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      },
+      {
+        "name": "SG Fortuna Erfurt",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      },
+      {
+        "name": "KWU Erfurt",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      },
+      {
+        "name": "BSG Turbine Erfurt",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      },
+      {
+        "name": "FC Rot-Weiß Erfurt",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+        ]
+      }
+    ],
+    "notes": "R-392: Erfurt, Thuringia; founded 26 January 1966, with roots in a cricket club of 1895 (SC Erfurt 1895). Names: SG Erfurt West 1946, SG Fortuna Erfurt 1949, KWU Erfurt 1950, BSG Turbine Erfurt 1951, FC Rot-Weiß Erfurt 1966 (SC Turbine Erfurt and BSG Optima Erfurt merged in 1966). Red and white. Steigerwaldstadion, capacity 18,611 (opening not printed). DDR-Oberliga 1953-54 and 1954-55 (runners-up 1950-51); FDGB-Pokal runners-up 1949-50 and 1979-80; Thuringia Cup ten wins 1993-94 to 2016-17. Ceased operations on 4 February 2020 in financial difficulties and withdrew from the Regionalliga Nordost, results annulled; a new organisation played in the Oberliga from 2020-21 (its name not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chemnitzer-fc",
+    "name": "Chemnitzer FC",
+    "fullName": "Chemnitzer Fußballclub e.V.",
+    "country": "germany",
+    "founded": 1966,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Chemnitzer SC Britannia",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "Chemnitzer BC 1899",
+        "from": 1900,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "Chemnitzer BC 1933",
+        "from": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "SG Chemnitz Nord",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "BSG Fewa Chemnitz",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "BSG Chemie Chemnitz",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "SC Motor Karl-Marx-Stadt",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "SC Karl-Marx-Stadt",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "FC Karl-Marx-Stadt",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      },
+      {
+        "name": "Chemnitzer FC",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+        ]
+      }
+    ],
+    "notes": "R-392: Chemnitz, Saxony; infobox 15 January 1966 as FC Karl-Marx-Stadt, with the lineage of Chemnitzer SC Britannia (2 December 1899). Names: Chemnitzer BC 1899 in April 1900, Chemnitzer BC 1933 in 1933 (re-formed after the old club's bankruptcy), SG Chemnitz Nord 1945, BSG Fewa Chemnitz 1948, BSG Chemie Chemnitz 1951, SC Motor Karl-Marx-Stadt 1956, SC Karl-Marx-Stadt 1963, FC Karl-Marx-Stadt 1966, Chemnitzer FC 1991. Nickname Die Himmelblauen. eins-Stadion an der Gellertstraße, capacity 15,200 on the infobox and 16,061 in the text (the page flags it as contradictory), opening not printed; Chemnitzer Sportforum (over 19,000) in 2. Bundesliga seasons. DDR-Oberliga 1967 (runners-up 1990); FDGB-Pokal runners-up 1969, 1983, 1989; Regionalliga Nord 2011; Regionalliga Nordost 1999 and 2019; DFB-Pokal semi-finalist 1993; Saxony Cup twelve wins 1997-2022. Colours not printed. Not the same club as SC Wismut Karl-Marx-Stadt (Erzgebirge Aue). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ethnikos-piraeus",
+    "name": "Ethnikos Piraeus",
+    "fullName": "Ethnikos Piraeus 1923",
+    "country": "greece",
+    "founded": 1923,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Keravnos Piraeus",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+        ]
+      },
+      {
+        "name": "Young Boys Titan",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+        ]
+      },
+      {
+        "name": "Ethnikos",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+        ]
+      },
+      {
+        "name": "Ethnikos Piraeus - A.O. Mani",
+        "from": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+        ]
+      },
+      {
+        "name": "Ethnikos Piraeus",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Piraeus, Greece; founded 21 November 1923 as Keravnos Piraeus, Young Boys Titan in 1924, renamed Ethnikos on 23 December 1924 (the Background section gives February 1925 for Ethnikos O.F.P.F.); Ethnikos Piraeus - A.O. Mani in 2004, Ethnikos Piraeus again in 2007. Blue (cyan) and white; nicknames Kyanolefkoi and Pinezes. Current ground Spyros Gialampidis Stadium, Tavros (capacity 4,000, opening not printed); Elliniko 2007-2014 (capacity 9,000, first match 20 October 2007); many other grounds, mostly with no capacity printed. Greek Cup 1933; Panhellenic Championship runners-up 1928 and 1956; Beta Ethniki 1991; Piraeus FCA Championship 1928, 1929, 1935, 1939, 2013, 2014. Traditional rival Olympiacos. The page was read to character 100,000 of 243,381. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "panachaiki",
+    "name": "Panachaiki",
+    "fullName": "Panachaiki Gymnastiki Enosi",
+    "country": "greece",
+    "founded": 1891,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panachaiki_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Morphy",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Panachaiki_F.C."
+        ]
+      },
+      {
+        "name": "Panachaiki Gymnastiki Enosi",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Panachaiki_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Patras, Greece; founded 14 June 1891 as Panachaikos Gymnastikos Syllogos; Morphy in 1902 (football team and gymnastics company), merged as Panachaiki Gymnastiki Enosi in 1923 (date not printed); absorbed by Patraikos in 2004, with Panahaiki 2005 created afterwards (the year and form of the name are as the page prints them; dissolution not printed). Red and black. Grounds: Kostas Davourlis Stadium (capacity 11,321) and Pampeloponnisiako Stadium (23,588); openings not printed. Second-tier titles 1963-64, 1968-69, 1970-71, 1981-82, 1983-84, 1986-87; Gamma Ethniki 2010-11, 2016-17, 2021-22; Greek Cup semi-finals 1979 and 1997. The page was read to character 100,000 of 151,432. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "spartak-pleven",
+    "name": "Spartak Pleven",
+    "fullName": "Municipal Football Club Spartak 1919 Pleven",
+    "country": "bulgaria",
+    "founded": 1919,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+    ],
+    "nameHistory": [
+      {
+        "name": "Skobelov",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+        ]
+      },
+      {
+        "name": "Belite Orli",
+        "from": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+        ]
+      },
+      {
+        "name": "Republikanec",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+        ]
+      }
+    ],
+    "notes": "R-392: Pleven, Bulgaria; founded 10 September 1919 as Skobelov, Belite Orli in 1931, Republikanec by a 1946 decision that fans opposed, then Spartak Pleven (year not explicit); Septemvri in 1949 for a merged team. Stadion Pleven, capacity 25,000 (3,000 seats), opening not printed; first ground from the municipality in 1941. First League third place 1958; Bulgarian Cup runners-up 1957; Second League 1960-61, 1966-67, 1977-78, 1983-84, 2000-01; Third League 2011-12, 2014-15, 2018-19, 2021-22. Last top-flight season 2001-02; declared bankruptcy in 2009 and was reformed; relegated to the third tier in 2019-20. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "csm-jiul-petrosani",
+    "name": "Jiul Petroșani",
+    "fullName": "Clubul Sportiv Municipal Jiul Petroșani",
+    "country": "romania",
+    "founded": 1919,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+    ],
+    "nameHistory": [
+      {
+        "name": "CAM Petroșani",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "UCAS Petroșani",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Jiul Lupeni",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Jiul Petroșani",
+        "from": 1929,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Partizanul Petroșani",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Flacăra Petroșani",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Minerul Petroșani",
+        "from": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Jiul Petroșani",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Jiul Petrila",
+        "from": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      },
+      {
+        "name": "Jiul Petroșani",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+        ]
+      }
+    ],
+    "notes": "R-392: Petroșani, Hunedoara County, Romania; founded 3 August 1919 as CAM Petroșani. Names: UCAS Petroșani 1924, Jiul Lupeni 1926, Jiul Petroșani 1929, Partizanul Petroșani 1950, Flacăra Petroșani 1951, Minerul Petroșani 1953, Jiul Petroșani 1958, Jiul Petrila 1962, Jiul Petroșani again 1966. Nickname Alb-Negrii. Stadionul Petre Libardi, capacity 15,500 (once about 30,000, reduced in a 2005 renovation; opened 1982 in one section and 1981 in another); the original Stadionul Jiul, built 1922, burned down on 25 May 1975. Liga I runners-up 1924-25 and 1927-28; Liga II 1934-35, 1940-41, 1960-61, 1965-66, 1985-86, 1988-89, 1995-96, 2004-05; Cupa României 1973-74 (runners-up 1971-72); Balkans Cup runners-up 1977-78. Excluded from Liga II in 2009-10 for financial problems and withdrew from Liga III in the 2012-13 winter break. Colours not printed. The page was read to character 100,000 of 150,496. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cwmbran-town",
+    "name": "Cwmbran Town",
+    "fullName": "Cwmbrân Town Football Club",
+    "country": "wales",
+    "founded": 1951,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cwmbran_Town_F.C."
+    ],
+    "notes": "R-392: Cwmbran, South Wales; formed in 1951 when Whiteheads AFC disbanded (day not printed); first at Cwmbrân Park, then Cwmbran Stadium from 1975 (capacity 10,500, 2,200 seated; opening not printed). Nickname The Crows. Inaugural League of Wales winners 1992-93; Welsh Cup runners-up 1997, 2000, 2003; Welsh Football League Division Two 1967-68; Welsh League Cup 1990-91; Gwent Senior Cup 1994-95, 1995-96, 2005-06, 2018-19; Gwent County League Premier Division 2024-25. Colours not printed; former names not printed. Near-neighbours Inter Cardiff. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "caersws",
+    "name": "Caersws",
+    "fullName": "Caersws Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caersws_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Caersws",
+        "from": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Caersws_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Caersws, Powys, Wales; founded in the late 19th century (not exactly dated; a category tag gives 1887), first as Caersws Amateurs, called Caersws Football Club from 1974 when amateur status was dropped. Nickname Bluebirds; blue shirts, white shorts. Recreation Ground, capacity 4,000 (500 seated), opening not printed. Cymru Alliance 1991-92; Mid Wales League nine titles 1959-60 to 1996-97; Welsh Amateur Cup 1960-61; Montgomeryshire Cup 31 wins 1952-53 to 2024-25; Ardal NE 2022-23; in Cymru North in 2025-26. Biggest League of Wales defeat 7-0 v Total Network Solutions in 1995; 2002 Intertoto Cup tie lost to Marek Dupnitsa. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "porthmadog",
+    "name": "Porthmadog",
+    "fullName": "Porthmadog Football Club",
+    "country": "wales",
+    "founded": 1872,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Porthmadog_F.C."
+    ],
+    "notes": "R-392: Porthmadog, Wales; founded October 1872 (the page notes an earlier belief of 1884, later corrected); earlier club names not printed. Ground Y Traeth, capacity 3,000 (800 seated), opening not printed; colours not printed. League of Wales member from 1992; Welsh Alliance 1989-90; Cymru Alliance 2002-03; Huws Gray Cup 1998-99 and 2002-03; Welsh Amateur Cup 1955-56 and 1956-57; Welsh League North 1966-67, 1967-68, 1968-69; Ardal North Cup 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "workington",
+    "name": "Workington",
+    "fullName": "Workington Association Football Club",
+    "country": "england",
+    "founded": 1921,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Workington_A.F.C."
+    ],
+    "notes": "R-392: Workington, Cumbria, England; the infobox gives 1921 (an earlier Workington A.F.C. was a founder member of the Cumberland Association League in 1888 and folded after one North Eastern League season after 1910, year not printed; a separate Workington F.C. of 1883 had been joined by the steelworkers in 1888). The Reds; red home colours. Borough Park from 1937 (capacity 3,101, 500 seated; opening not printed); Lonsdale Park from 1909-10. Left the Football League in summer 1977 after finishing bottom with four wins, replaced by Wimbledon; replaced New Brighton in 1951; FA Cup fourth round 1933-34. North West Counties Division One 1998-99; Northern Premier League play-off winners 2004-05 and runners-up 2014-15; Cumberland County Cup 28 wins from 1887. The last 2,714 characters of the page were not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "scarborough",
+    "name": "Scarborough",
+    "fullName": "Scarborough Football Club Ltd",
+    "country": "england",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scarborough_F.C."
+    ],
+    "notes": "R-392: Scarborough, North Yorkshire, England; founded 1879; nicknames Seadogs and Boro; white home, red away. Athletic Ground on Seamer Road (capacity 6,408, in use from 1898, renamed The McCain Stadium in 1988); also the Recreation Ground and the North Marine Road cricket ground (openings not printed). Midland League 1929-30; North Eastern League 1962-63; FA Trophy 1972-73, 1975-76, 1976-77 (runners-up 1974-75); Anglo-Italian Cup runners-up 1976; Football Conference champions 1986-87; North Riding Senior Cup 19 wins since 1909. Wound up in the High Court on 20 June 2007 with debts of 2.5 million pounds; Scarborough Athletic was established on 25 June 2007 as a supporter-owned club (no record here). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-la-chaux-de-fonds",
+    "name": "La Chaux-de-Fonds",
+    "fullName": "Football Club La Chaux-de-Fonds",
+    "country": "switzerland",
+    "founded": 1894,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_La_Chaux-de-Fonds"
+    ],
+    "notes": "R-392: La Chaux-de-Fonds, Switzerland; founded 4 July 1894; nickname FCC. Centre Sportif de la Charrière (Stade de la Charrière), capacity 12,700, opening not printed; colours not printed. Swiss champions 1953-54, 1954-55, 1963-64 (runners-up 1904-05, 1916-17, 1955-56); Swiss Cup 1947-48, 1950-51, 1953-54, 1954-55, 1956-57, 1960-61 (runners-up 1963-64); 2. Liga Interregional Group 2 2014-15; in the 1. Liga Classic. Played the 1961-62 Cup Winners' Cup and 1964-65 European Cup. The page was read to character 100,000 of the longer text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kokkolan-palloveikot",
+    "name": "KPV",
+    "fullName": "Kokkolan Palloveikot",
+    "country": "finland",
+    "founded": 1930,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kokkolan_Palloveikot"
+    ],
+    "notes": "R-392: Kokkola, Finland; founded 1930; the English gloss Kokkola Ball Friends; a 1990s debt restructuring officially added the letter j to the name (year and spelling not printed). Kokkola Areena, capacity 3,000, opening not printed; colours not printed. Finnish top flight champions 1969; second division 1966 and 1989; third division 1946-47, 1953, 1959, 1997, 2004, 2015; Finnish Cup runners-up 1982 and 2006; European Cup 1970-71 (Celtic) and UEFA Cup 1974-75 (1. FC Köln). Rival GBK Kokkola. Listed in the 2026 Ykkönen (11th, relegated). The reading's wording on the 2026 season is as the page prints it. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "athletic-club-bilbao",
+    "name": "Athletic Club",
+    "fullName": "Athletic Club",
+    "country": "spain",
+    "founded": 1898,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    ],
+    "nameHistory": [
+      {
+        "name": "Athletic Club",
+        "from": 1901,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+        ]
+      },
+      {
+        "name": "Atlético Bilbao",
+        "from": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+        ]
+      }
+    ],
+    "notes": "R-392: Bilbao, Spain; the infobox gives 18 July 1898 as the foundation date; the name Athletic Club dates from 1901, a combined side was called Club Bizcaya in 1902 (Club Vizcaya revived in 1907); it absorbed Bilbao FC on 24 March 1903; Atlético Bilbao in 1941 after a Franco decree, Athletic restored late in the 1970s (year not printed). Red and white stripes with black shorts. San Mamés: the 2013 stadium has capacity 53,289 (see san-mames-stadium; opening of the 2013 stadium not explicitly printed), the earlier San Mamés opened 1913. La Liga eight titles (1930-31, 1935-36, 1942-43, 1955-56, 1982-83, 1983-84 printed); Copa del Rey 24 titles (printed years include 1903, 1904, 1910, 1914-16, 1921, 1923, 1930-33, 1944, 1945, 1950, 1955, 1958, 1969, 1973, 1984, 2024); Supercopa de España 2015 and 2021; lost the 1977 UEFA Cup final and 2012 Europa League final. Athletic Club Madrid is an affiliate that became Atlético Madrid. The page was read to character 100,000 of 261,692. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "defensor-lima",
+    "name": "Defensor Lima",
+    "fullName": "Club Atlético Defensor Lima",
+    "country": "peru",
+    "founded": 1931,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Defensor_Lima"
+    ],
+    "notes": "R-392: Breña, Lima, Peru; founded 31 July 1931; named for Club Atlético Defensor of Uruguay; the page lists Club Atlético Defensor Chacra Colorada, Club Deportivo Defensor Breña and Club Atlético Defensor Lima without years. Nicknames Los Carasucias and Los Tigres de Breña; maroon. Grounds: Gran Unidad Escolar Mariano Melgar in Breña (usual home), the Estadio Nacional, and La Cocina in Chacra Colorada; no capacities or openings printed. Primera División 1973; Segunda División 1960 and 1988; Copa Simón Bolívar 1974 (infobox) or 1975 (CONMEBOL section). Defensor Arica is not linked on the page (separate staged question). The page was read to character 100,000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-villa-clara",
+    "name": "Villa Clara",
+    "fullName": "Fútbol Club Villa Clara",
+    "country": "cuba",
+    "founded": 1978,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Villa_Clara"
+    ],
+    "notes": "R-392: Santa Clara, Villa Clara Province, Cuba (legally based in Zulueta); founded 1978; nickname El Expreso del Centro. Estadio Camilo Cienfuegos, Zulueta, capacity 5,000 (infobox); mostly plays at Estadio Augusto César Sandino, Santa Clara (capacity and openings not printed); colours not printed. Campeonato Nacional de Fútbol de Cuba fourteen titles: 1980, 1981, 1982, 1983, 1986, 1992, 1996, 1997, 2002-03, 2004-05, 2010-11, 2011-12, 2013, 2016; Copa de Las Antillas U23 2003. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-pinar-del-rio",
+    "name": "Pinar del Río",
+    "fullName": "FC Pinar del Río",
+    "country": "cuba",
+    "founded": 1978,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pinar_del_Río"
+    ],
+    "notes": "R-392: Pinar del Río, Cuba (the infobox lists a ground in San Cristóbal); founded 1978; nicknames Los verdes and Los pinareños. Estadio La Bombonera, capacity 5,000, opening not printed; colours not printed. Campeonato Nacional Clausura 1987, 1989, 1990, 1992, 1995, 2000, 2006 and Apertura 2019-20; CONCACAF Champions' Cup runners-up 1989 and 1990; relegated from the Campeonato Nacional in 2014. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ciudad-de-la-habana",
+    "name": "Ciudad de La Habana",
+    "fullName": "FC Ciudad de La Habana",
+    "country": "cuba",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ciudad_de_La_Habana"
+    ],
+    "notes": "R-392: Havana, Cuba; the page lists Ciudad La Habana and Industriales under former teams without years; founding date, colours and honours not printed. Estadio Pedro Marrero, Havana, capacity 20,000, opening not printed. The staged league events call it a provincial side (a Ciudad de La Habana champion in 1984). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "america-de-quito",
+    "name": "América de Quito",
+    "fullName": "Club Deportivo América",
+    "country": "ecuador",
+    "founded": 1939,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Am%C3%A9rica"
+    ],
+    "notes": "R-392: Quito, Ecuador; founded 25 November 1939 by Elí Gilberto Chagra Puebla Bermúdez; also called América; nicknames El Equipo Cebollita, Verdolaga, El Escuadrón Verde, Los Americanistas; green and white; former names not printed. Estadio Olímpico Atahualpa (estadio-olimpico-atahualpa; opened 25 November 1951, capacity 38,500 on the infobox v 35,258 in the text); also Complejo Deportivo de Yaruquí and Estadio Olímpico Guillermo Albornoz in Cayambe (no capacities). Serie A runners-up 1969 and 1971; Copa Ganadores de Copa 1971 (CONMEBOL does not formally recognise it); Serie B 1978-II; Segunda Categoría 2016; relegations including 2019 and 26 October 2023. The page was read to character 100,000 of 155,131. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "deportes-naval",
+    "name": "Naval",
+    "fullName": "Deportes Naval de Talcahuano",
+    "country": "chile",
+    "founded": 1944,
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Naval_de_Talcahuano"
+    ],
+    "notes": "R-392: Talcahuano, Chile; founded 21 May 1944 as Asociación Naval de Foot-Ball (other names printed without years); also Club Deportivo y Social Naval. Estadio El Morro (Ramón Unzaga Asla), capacity 7,000, built 1949; the page says the side wore red in 1952 and 1957. Campeonato Regional de Concepción eight titles 1949-1967; Segunda División 1971 (runners-up 1978); Copa de la República runners-up 1983. Dissolved on 15 February 1991, when the Chilean Navy disaffiliated it from professional football over budget problems. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "miami-fusion",
+    "name": "Miami Fusion",
+    "fullName": "Miami Fusion Football Club",
+    "country": "united-states",
+    "founded": 1997,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miami_Fusion"
+    ],
+    "notes": "R-392: Miami area, United States (played at Lockhart Stadium, Fort Lauderdale); founded 9 April 1997, name announced 1997, played in Major League Soccer 1998-2001; colours not printed. Lockhart Stadium capacity 20,000 after renovation, constructed 1959, first used by the Fusion in 1998. Supporters' Shield 2001 and MLS Eastern Conference regular season 2001. Dissolved on 8 January 2002. A separate NPSL Miami Fusion FC joined in 2015 and folded in 2018 (no record). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "boldklubben-frem",
+    "name": "BK Frem",
+    "fullName": "Boldklubben Frem af 1886",
+    "country": "denmark",
+    "founded": 1886,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boldklubben_Frem"
+    ],
+    "nameHistory": [
+      {
+        "name": "Fremskridtsklubbens Cricketklub",
+        "from": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boldklubben_Frem"
+        ]
+      },
+      {
+        "name": "Boldklubben Frem",
+        "from": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boldklubben_Frem"
+        ]
+      }
+    ],
+    "notes": "R-392: Copenhagen, Denmark (Valby-Sydhavnen); founded 17 July 1886 as Fremskridtsklubbens Cricketklub, Boldklubben Frem in 1887 when football was introduced; also called Frem and BK Frem Copenhagen (no years). Valby Idrætspark from 1942 (main stand 1965), capacity 12,000 (4,400 seats); own field at Enghavevej from 1905; hooped shirts (c. 1940). Danish champions 1922-23, 1930-31, 1932-33, 1935-36, 1940-41, 1943-44; Danish Cup 1955-56 and 1977-78; UEFA Intertoto Cup 1969 and 1977; unofficial Danish champions 1901-02; bankruptcies in 1993 (demoted to Danmarksserien) and 2010 (Copenhagen Series). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mikkelin-palloilijat",
+    "name": "MP",
+    "fullName": "Mikkelin Palloilijat",
+    "country": "finland",
+    "founded": 1929,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mikkelin_Palloilijat"
+    ],
+    "notes": "R-392: Mikkeli, Finland; founded 1929; also called MP; nickname Siniset (the Blues). Mikkelin Urheilupuisto, capacity 7,000, opening not printed; colours not printed; honours section not printed (the season table shows first places). In 1998 MP merged with Mikkelin Kissat to form FC Mikkeli; the merger was dissolved in 2001 and the two clubs became independent again; the ice hockey departments of MP and MiPK merged in 1970 into Jukurit; the bandy department was disbanded in 1977. MiPK Mikkeli (also in the 1967-68 tables) is a different club, not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bsg-stahl-riesa",
+    "name": "Stahl Riesa",
+    "fullName": "BSG Stahl Riesa",
+    "country": "germany",
+    "founded": 1903,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+    ],
+    "nameHistory": [
+      {
+        "name": "SC Riesa",
+        "from": 1903,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+        ]
+      },
+      {
+        "name": "SG Riesa",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+        ]
+      },
+      {
+        "name": "FC Stahl Riesa",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+        ]
+      },
+      {
+        "name": "TSV Stahl Riesa",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+        ]
+      },
+      {
+        "name": "BSG Stahl Riesa",
+        "from": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+        ]
+      }
+    ],
+    "notes": "R-392: Riesa, Saxony; the history section says SC Riesa in 1903 (the infobox gives 2003 for the successor TSV Stahl Riesa). Names: SC Riesa 1903, SG Riesa late 1945, the football team split from the sports club 1952-1957, FC Stahl Riesa 1990, TSV Stahl Riesa 2003, BSG Stahl Riesa restored in March 2012 (BSG Stahl Riesa and Riesaer SV years not printed). Nudelarena, capacity 4,000, opening not printed; colours not printed. Sachsenliga 2000. Bankruptcy filing 2002; officially dissolved on 30 June 2003 for insolvency (the successor TSV Stahl Riesa took over); absorbed Riesaer SV Blau-Weiß in 1996 and SC Riesa-Röderau in 1998; fused with FC Wettin in 1917. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-sachsen-leipzig",
+    "name": "FC Sachsen Leipzig",
+    "fullName": "FC Sachsen Leipzig 1990 e.V.",
+    "country": "germany",
+    "founded": 1990,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Sachsen_Leipzig"
+    ],
+    "nameHistory": [
+      {
+        "name": "Britannia Leipzig",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sachsen_Leipzig"
+        ]
+      },
+      {
+        "name": "BSG Chemie Leipzig",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sachsen_Leipzig"
+        ]
+      },
+      {
+        "name": "FC Sachsen Leipzig",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sachsen_Leipzig"
+        ]
+      }
+    ],
+    "notes": "R-392: Leutzsch, Leipzig; founded 1 August 1990 as FC Sachsen Leipzig 1990 e.V., from the lineage of Britannia Leipzig (1899) and BSG Chemie Leipzig (1950), renamed FC Grün-Weiß Leipzig in May 1990; the East German tables call the side BSG Chemie Leipzig. Alfred-Kunze-Sportpark, capacity 10,889, opening not printed; colours not printed. Regionalliga Nordost runners-up 1994-95; NOFV-Oberliga 1992-93 and 2002-03; Saxony Cup 1992-93, 1993-94, 1994-95, 2004-05. Second bankruptcy in March 2009; folded on 30 June 2011. BSG Chemie Leipzig (1997) is the only surviving successor side (no record); SG Sachsen Leipzig (2013) filed for insolvency on 5 May 2014 and was dissolved. Unsure pair: a record for the 1997 BSG Chemie Leipzig would be a separate id. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sfk-pierikos",
+    "name": "Pierikos",
+    "fullName": "S.F.K. Pierikos",
+    "country": "greece",
+    "founded": 1961,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.F.K._Pierikos_(football)"
+    ],
+    "nameHistory": [
+      {
+        "name": "Megas Alexandros Katerini",
+        "from": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/S.F.K._Pierikos_(football)"
+        ]
+      },
+      {
+        "name": "S.F.K. Pierikos",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/S.F.K._Pierikos_(football)"
+        ]
+      }
+    ],
+    "notes": "R-392: Katerini, Greece; founded 11 April 1961 as S.F.K. Pierikos by the merger of Megas Alexandros Katerini (1928, listed as the predecessor) and Olympos Katerinis. Municipal Stadium of Katerini, capacity 4,995 on the infobox (text 4,956), groundbreaking 1961, opened 1964; colours not printed. Second Division 1961-62 and 1974-75 (runners-up 1973-74, 1980-81, 1983-84); Third Division 1979-80 and 2006-07; Fourth Division 2002-03, 2004-05, 2019-20; Greek Cup runners-up 1962-63. Dissolution not printed. The last 1,543 characters of the page were not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "proodeftiki",
+    "name": "Proodeftiki",
+    "fullName": "Proodeftiki Football Club",
+    "country": "greece",
+    "founded": 1927,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Proodeftiki_F.C."
+    ],
+    "notes": "R-392: Nikaia and Korydallos, Piraeus, Greece; official founding year 1927 (the text also says it exists since 1925); nicknames Vyssini and Vasilissa tou Peiraia; crimson and white; names Proodeftiki Piraeus and A.O. Proodeftiki Neolea (no years). Nikaia Municipal Gymnasium, capacity 5,500 (infobox 5,000), completed 1937 and refurbished in 2000; Karaiskakis Stadium and the Nice Municipal Stadium (built 1939) with no capacities. Second Division 1963-64; Third Division 2021-22; Fourth Division 2010-11. Demoted to Delta Ethniki in 2007, when the page describes the dissolution of the FC and an amateur A.O. Proodeftiki Youth carried on; a merger with Hermes Korydallos was discussed 2004-07 but never happened. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-kuusysi",
+    "name": "Kuusysi",
+    "fullName": "Lahden Pallo-Miehet",
+    "country": "finland",
+    "founded": 1934,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kuusysi"
+    ],
+    "nameHistory": [
+      {
+        "name": "Lahden Pallo-Miehet",
+        "from": 1934,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kuusysi"
+        ]
+      },
+      {
+        "name": "Upon Pallo",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kuusysi"
+        ]
+      },
+      {
+        "name": "Lahti-69",
+        "from": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kuusysi"
+        ]
+      },
+      {
+        "name": "Kuusysi",
+        "from": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kuusysi"
+        ]
+      }
+    ],
+    "notes": "R-392: Lahti, Finland; founded spring 1934 as Lahden Pallo-Miehet; Upon Pallo 1963; Lahti-69 1969 (a short merger with Reipas, officially dissolved after the 1969 season; the year of the merger is not printed); Kuusysi as the official name from 1974; FC Lahti/69 announced in 2024. The men's team merged into FC Lahti (fc-lahti), officially founded in November 1996; a merger agreement with Reipas Lahti and FC Lahti was made on 9 September 2024. Lahden kisapuisto (lahden-kisapuisto, capacity 4,400 on the infobox v 3,500 in the text) and Radiomäki from 1934. Colours: orange with black stripe in the first years, blue and white as Upon Pallo, yellow and blue in the 1990s. Finnish champions 1982, 1984, 1986, 1989, 1991 (runners-up 1987, 1988, 1990, 1992); Finnish Cup 1983 and 1987. The page was read to character 100,000 of 139,113. Unsure pair: fc-lahti (R-staged) may hold the post-1996 side only. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "naestved-if",
+    "name": "Næstved IF",
+    "fullName": "Næstved Boldklub A/S",
+    "country": "denmark",
+    "founded": 1939,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Næstved_IF"
+    ],
+    "nameHistory": [
+      {
+        "name": "Næstved Idræts Forening",
+        "from": 1939,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Næstved_IF"
+        ]
+      },
+      {
+        "name": "Næstved Boldklub",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Næstved_IF"
+        ]
+      }
+    ],
+    "notes": "R-392: Næstved, Denmark; founded 5 March 1939 as Næstved Idræts Forening (NIF), by a merger with Næstved Idræts Klub (day of the merger not printed); Næstved Boldklub from 1996 as the professional superstructure of NIF; nickname De Grønne; green and white. TintShop Park, capacity 10,000 (2,181 covered seats), and Næstved Stadion (record attendance 20,315 in 1980); openings not printed. Danish championship runners-up 1980 and 1988; Danish Cup runners-up 1993-94; bronze medals 1972, 1975, 1981, 1986; Danish indoor champions 2003; European futsal indoor champions 1987. Dissolution not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-celik-zenica",
+    "name": "Čelik Zenica",
+    "fullName": "Nogometni klub Čelik Zenica",
+    "country": "bosnia-and-herzegovina",
+    "founded": 1945,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Čelik_Zenica"
+    ],
+    "notes": "R-392: Zenica, Bosnia and Herzegovina; founded 16 June 1945; nickname Crno-crveni (the Black-Reds); supporters' group Robijaši from 1988. Bilino Polje, capacity 13,694, opened 4 October 1972; Blatuša Stadium 1959-1972 (capacity not printed); colours not printed. Yugoslav Second League 1965-66, 1978-79, 1982-83, 1984-85; First League of BiH 1994-95, 1995-96, 1996-97; BiH Cup 1994-95 and 1995-96; Mitropa Cup 1970-71 and 1971-72; Intertoto Cup 1975; First League of FBiH 2025-26. The page notes exclusion from the Prva Liga FBiH on 13 July 2020 (not a dissolution). The last 8,516 characters of the page were not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ska-rostov-on-don",
+    "name": "SKA Rostov-on-Don",
+    "fullName": "Football Club Sports Club of the Army Rostov-on-Don",
+    "country": "russia",
+    "founded": 1937,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+    ],
+    "nameHistory": [
+      {
+        "name": "RODKA Rostov-on-Don",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+        ]
+      },
+      {
+        "name": "ODO Rostov-on-Don",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+        ]
+      },
+      {
+        "name": "SKVO Rostov-on-Don",
+        "from": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+        ]
+      },
+      {
+        "name": "SKVO Rostov-on-Don",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+        ]
+      },
+      {
+        "name": "SKA Rostov-on-Don",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+        ]
+      }
+    ],
+    "notes": "R-392: Rostov-on-Don, Russia; founded 27 August 1937; RODKA 1937-1953, ODO 1954-1956, SKVO 1957-1959 and again 2013-2015, SKA restored in March 2015 (names between 1960 and 2012 not printed). SKA SKVO Stadium, capacity 27,300, opening not printed; colours not printed. Soviet Top League runners-up 1966; Soviet Cup 1981 (runners-up 1969, 1971); Soviet First League 1958 (runners-up 1974, 1978, 1983). Dissolution not printed. Not FC Rostov (fc-rostov): the page only says it is not to be confused with it. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]
