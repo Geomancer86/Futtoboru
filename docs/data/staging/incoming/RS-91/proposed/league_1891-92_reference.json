@@ -1,0 +1,80 @@
+{
+  "status": "RS-91 reference data (D17): the 1891-92 Football League (14 clubs). Never read by play; for History screens, the paper's 'in the record' lines, the AGM vote and calibration. Not a staging file kind. Facts, gaps and conflicts: docs/data/history/SEASON_1891-92.md.",
+  "season": "1891-92",
+  "meetings": {
+    "1891": {
+      "note": "summer 1891 ballot; counts in incoming/RS-90/proposed/league_1889-91_reference.json (Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby 6, WBA 6, Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0). Meeting day and venue not sourced.",
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    },
+    "1892": {
+      "note": "summer 1892 ballot at the end of this season: incoming/ALL-1892/proposed/league_1892_reference.json",
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    }
+  },
+  "members": [
+    {
+      "club": "preston-north-end",
+      "how": "founder 1888; champions 1888-89 and 1889-90; 2nd in 1891-92"
+    },
+    {
+      "club": "everton",
+      "how": "founder 1888; champions 1890-91"
+    },
+    {
+      "club": "blackburn-rovers",
+      "how": "founder 1888"
+    },
+    {
+      "club": "wolverhampton-wanderers",
+      "how": "founder 1888"
+    },
+    {
+      "club": "west-bromwich-albion",
+      "how": "founder 1888; bottom four of 1891-92 but spared re-election as FA Cup holders (1892 final)"
+    },
+    {
+      "club": "accrington",
+      "how": "founder 1888; re-elected 1891 (8 votes) and 1892 (7 votes)"
+    },
+    {
+      "club": "derby-county",
+      "how": "founder 1888; re-elected 1889 and 1891 (6 votes)"
+    },
+    {
+      "club": "aston-villa",
+      "how": "founder 1888; re-elected 1891 (8 votes)"
+    },
+    {
+      "club": "bolton-wanderers",
+      "how": "founder 1888"
+    },
+    {
+      "club": "notts-county",
+      "how": "founder 1888; re-elected 1889 and 1890"
+    },
+    {
+      "club": "burnley",
+      "how": "founder 1888; re-elected 1889 and 1890"
+    },
+    {
+      "club": "stoke",
+      "how": "founder 1888; not re-elected 1890 (went to the Alliance, champions 1890-91); elected back 1891 (7 votes); re-elected 1892 (6 votes)"
+    },
+    {
+      "club": "sunderland",
+      "how": "elected 1890 in Stoke's place; champions 1891-92"
+    },
+    {
+      "club": "darwen",
+      "how": "elected 1891 from the Football Alliance (7 votes); bottom in 1891-92 and not re-elected 1892 (4 votes); first club sent down"
+    }
+  ],
+  "tables": "docs/data/league_table_1891-92.csv",
+  "results": [
+    "docs/data/results_1891-92.csv"
+  ],
+  "faCup": [
+    "docs/data/facup_1891-92.csv"
+  ],
+  "notes": "182 matches, 777 goals (Wikipedia infobox; the CSV sums to 777), every club P/W/D/L/GF/GA reproduces the Wikipedia table. Top scorer John Campbell (Sunderland) 32. Biggest win WBA 12-0 Darwen 4 Apr 1892; highest scoring Aston Villa 12-2 Accrington 12 Mar 1892; biggest away win Darwen 1-7 Sunderland 23 Apr 1892. Mean attendance 6,193 (infobox). Sunderland won with no draws."
+}
