@@ -2252,6 +2252,19 @@
     "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Ireland (7-0, Glasgow). Debut for Scotland on 9 Mar 1889. Merged duplicate thomas-mcinnes-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate thomas-mcinness-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
+    "id": "tom-mcinnes-1873",
+    "firstName": "Tom",
+    "lastName": "McInnes",
+    "born": "1873-07-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)",
+      "http://www.scottishsporthistory.com/1/post/2013/12/double-trouble-unravelling-the-careers-of-two-footballers-called-thomas-mcinnes.html"
+    ],
+    "notes": "PREP-DEDUPE3: Nottingham Forest 1892-99 (Wikipedia infobox); a different man from Notts County's tom-mcinnes-1869 (the Scotland cap of 1889). Only the 1892-93 Forest squad is re-pointed so far; later Forest seasons (1893-98) still hold tom-mcinnes-1869 and need the same split."
+  },
+  {
     "id": "andrew-whitelaw-1865",
     "firstName": "Andrew",
     "lastName": "Whitelaw",

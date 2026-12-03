@@ -210,8 +210,12 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
     # open conflicts: a man in two squads without a sourced move; pending dedupe pairs on this season's men
     sqs = [s for s in squads if isinstance(s, dict)]
     dual = {c.get("id") for c in _json(staging / "clubs.json", []) + _json(core / "clubs.json", []) if isinstance(c, dict) and c.get("amateurDual")}
-    dup = {p: c for p, c in season_rules.double_squad_men(sqs, dual).items() if p.lower() not in season_rules.covered_moves(sqs)}
+    cov = season_rules.covered_moves(sqs)
+    dup_all = {p: c for p, c in season_rules.double_squad_men(sqs, dual).items() if p.lower() not in cov}
+    promoted = season_rules.promoted_clubs(sj) or None  # PREP-DEDUPE3: the squads the pack plays
+    dup = {p: c for p, c in season_rules.double_squad_men(sqs, dual, promoted).items() if p.lower() not in cov}
     rep["double_squad"] = len(dup)
+    rep["double_squad_all"] = len(dup_all)
     men_all = {m for s in sqs for m in s.get("players") or []}
     pend = [d for d in _json(staging / "proposed" / "dedupe.json", [])
             if isinstance(d, dict) and not d.get("applied") and d.get("confidence") != "rejected"
@@ -220,8 +224,11 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             if isinstance(h, dict) and h.get("id") in men_all]
     rep["open_dedupe"], rep["held"] = len(pend), len(held)
     if dup:
-        notes.append(f"{len(dup)} men in 2+ squads of the season with no sourced `moves` entry "
+        notes.append(f"{len(dup)} men in 2+ squads of the pack's clubs with no sourced `moves` entry "
                      "(a warning today, an error from PACK-89)")
+    if len(dup_all) > len(dup):
+        notes.append(f"{len(dup_all) - len(dup)} more in a cap-source club outside the pack's editions (listed, not blocking): "
+                     + ", ".join(sorted(set(dup_all) - set(dup))))
     if pend:
         notes.append(f"{len(pend)} unapplied dedupe pairs touch this season's men")
     if held:
