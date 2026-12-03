@@ -1034,3 +1034,4 @@
 - 2026-12-03 · MERGE (research) · R-432 @ 225d1b47 · home international XIs 1889-93 (889 rows); Ewood Park date → 4 Apr 1891 (PM accepted, 3 sources); branch deleted (D49). CLAIM R-436 international ids dedupe.
 - 2026-12-03 · MERGE (research) · R-435 @ 5fd94fd3 (699 FA Cup qualifying rows 1893-97), R-436 @ fa08dcfe (8 dedupes, Athersmith), R-434 @ 345fffa3 (56 moves); FIX staging fold now unions squad `moves` (D31, test added); validate.py 0 errors, pytest tools/data 230 passed; branches deleted (D49).
 - 2026-12-03 · CLAIM R-437 moves continued, R-438 1889-93 placeholder lifts, R-439 Pack A FA Cup clubs.
+- 2026-12-03 · MERGE (research) · R-438 @ e5943c5c (League placeholder lifts 1889-93), R-439 @ 72f43d52 (83 FA Cup clubs 1893-97 + 9 links); validate.py 0 errors, facup/results pytest 15 passed; branches deleted (D49). CLAIM R-440 Alliance squads, R-441 Pack A newcomer squads.

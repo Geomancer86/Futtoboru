@@ -13,3 +13,9 @@ royal-ordnance vs royal-ordnance-factories (Woolwich; names differ, no page says
 ## Next
 1. Second sources (FCHD, local histories) for the 69 placeholders, starting with the multi-tie clubs (Weymouth, Coalville Town, Royal Ordnance, Wath, Hebburn, Kimberley, Newstead Byron, Sheepbridge, Redditch).
 2. West Herts: CSV rows keep `west-herts`; a later promotion pass can rename them to `watford-rovers`.
+
+## Fold (R-439, 2026-12-03)
+- `incoming/R-439/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 83 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
