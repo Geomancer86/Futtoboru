@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS next (start after FIX-RED7/8 merge): EV-POST woodwork + near misses as events (feed, report, crowd roar); CROWD-MOMENTS goal hats/surge, full-time drift, cup-climax invasion (view-only); LIGHT-01 winter dusk (view-only); OPP-WATCH our watcher's line on the opposition card (new engine/matchday) | WORKSTATION | `ws/EV-POST`, `ws/CROWD-MOMENTS`, `ws/LIGHT-01`, `ws/OPP-WATCH` | 2026-12-03 |
-| WS docs: DOC-STALE design docs that still list built work as open (MATCH_DAY, MATCH_CROWD_POLISH, MATCH_VIEWER_PLAN, UI_AUDIT, MATCH_ENGINE_ECS) | WORKSTATION | `ws/DOC-STALE` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
