@@ -115,6 +115,113 @@ class MarksPassTest {
         }
     }
 
+    private int prints() {
+        int n = 0;
+        for (int k = 0; k < marks.decals(); k++) {
+            n += marks.decalKind(k) == MarksPass.PRINT ? 1 : 0;
+        }
+        return n;
+    }
+
+    private void walk(int ticks) {
+        double x = -10;
+        for (int i = 0; i < ticks; i++) {
+            step(x, 5);
+            x += 4.0 / 30;
+        }
+    }
+
+    @Test
+    void printsAppearOnlyOnSnowAndFadeSlowly() {
+        frame.setSurface(Surface.DRY);
+        frame.setWetness(0);
+        walk(120);
+        assertEquals(0, prints(), "no prints off snow");
+
+        MarksPassTest snow = new MarksPassTest();
+        snow.frame.setSurface(Surface.FROZEN);
+        snow.frame.setWetness(0);
+        snow.walk(120);
+        assertTrue(snow.prints() >= 3, "a walker leaves prints in snow");
+        assertTrue(snow.marks.decalFade(0) > 0.9f, "fresh print is clear");
+        assertTrue(MarksPass.PRINT_LIFE > MarksPass.DECAL_LIFE, "prints outlast stud marks");
+    }
+
+    @Test
+    void puddlesOnlyWhenWetAndGrowWithWetness() {
+        frame.setSurface(Surface.DRY);
+        frame.setWetness(0);
+        for (int i = 0; i < 600; i++) {
+            step(frame.pitch().halfLength() - 1.5, 0.5);
+        }
+        assertEquals(0, marks.puddleTotal(), "dry pitch: no puddles");
+
+        MarksPassTest damp = new MarksPassTest();
+        damp.frame.setWetness(PitchConditions.RAIN);
+        MarksPassTest soaked = new MarksPassTest();
+        soaked.frame.setWetness(0.9);
+        double hl = frame.pitch().halfLength();
+        for (int i = 0; i < 600; i++) {
+            damp.step(hl - 1.5, 0.5);
+            soaked.step(hl - 1.5, 0.5);
+        }
+        assertTrue(damp.marks.puddleTotal() > 0, "wet pitch: puddles form");
+        assertTrue(soaked.marks.puddleTotal() > damp.marks.puddleTotal(), "wetter pitch, more water");
+
+        MarksPassTest snow = new MarksPassTest();
+        snow.frame.setSurface(Surface.FROZEN);
+        snow.frame.setWetness(0.9);
+        for (int i = 0; i < 600; i++) {
+            snow.step(hl - 1.5, 0.5);
+        }
+        assertEquals(0, snow.marks.puddleTotal(), "frozen ground holds no water");
+    }
+
+    @Test
+    void aManCrossingAPuddleRipplesIt() {
+        frame.setWetness(0.9);
+        double hl = frame.pitch().halfLength();
+        for (int i = 0; i < 600; i++) {
+            step(hl - 1.5, 0.5);
+        }
+        double px = Double.NaN;
+        double py = 0;
+        for (double y = -8; y <= 8 && Double.isNaN(px); y += 1) {
+            for (double x = hl - 8; x <= hl; x += 1) {
+                if (marks.puddleAt(x + 0.5, y + 0.5) >= MarksPass.PUDDLE_MIN) {
+                    px = x + 0.5;
+                    py = y + 0.5;
+                    break;
+                }
+            }
+        }
+        assertTrue(!Double.isNaN(px), "a puddle formed near the goalmouth");
+        assertEquals(0, marks.rippleAt(px, py), "still water");
+        step(px, py);
+        marks.update(1.0 / 30);
+        assertTrue(marks.rippleAt(px, py) > 0, "a man crossing makes a ripple");
+        for (int i = 0; i < 60; i++) {
+            step(-30, -20);
+        }
+        assertEquals(0, marks.rippleAt(px, py), "the ripple dies out");
+    }
+
+    @Test
+    void updateDoesNotAllocate() {
+        frame.setSurface(Surface.FROZEN);
+        frame.setWetness(0.9);
+        walk(60);
+        marks.update(1.0 / 30);
+        com.sun.management.ThreadMXBean mx = (com.sun.management.ThreadMXBean) java.lang.management.ManagementFactory
+                .getThreadMXBean();
+        long id = Thread.currentThread().getId();
+        long before = mx.getThreadAllocatedBytes(id);
+        for (int i = 0; i < 200; i++) {
+            marks.update(1.0 / 30);
+        }
+        assertTrue(mx.getThreadAllocatedBytes(id) - before < 4096, "marks update allocates nothing per frame");
+    }
+
     @Test
     void moduleOffDrawsNothing() {
         frame.setWetness(PitchConditions.RAIN);
@@ -122,5 +229,7 @@ class MarksPassTest {
         step(0, 0);
         marks.draw(frame);
         assertEquals(0, marks.cellsDrawn());
+        assertEquals(0, marks.puddleCellsDrawn());
+        assertEquals(0, marks.decals(), "quality off records no prints");
     }
 }
