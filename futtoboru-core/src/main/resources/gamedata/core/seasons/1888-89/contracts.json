@@ -39,7 +39,11 @@
     "clubs": [
       "old-carthusians",
       "old-westminsters",
-      "old-brightonians"
+      "old-brightonians",
+      "swifts",
+      "chatham-town",
+      "heeley",
+      "derby-junction"
     ],
     "professionalShare": 0,
     "seasonWageMin": 0,
@@ -54,8 +58,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+      "https://en.wikipedia.org/wiki/Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Heeley_F.C.",
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
     ],
-    "notes": "Public-school old boys' clubs: amateurs only, no professional forms. Expenses and squad sizes are placeholders."
+    "notes": "Public-school old boys' clubs and the amateur clubs of the club histories (Swifts, Chatham, Heeley, Derby Junction: docs/data/history/clubs/): amateurs only, no professional forms; they do not apply to the professional League (FIX-APPLICANTS). Expenses and squad sizes are placeholders."
   }
 ]

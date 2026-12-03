@@ -108,6 +108,9 @@ class League1892CareerBotTest extends BaseTest {
         GameplayRun run = career(1888L, STOP, probe);
         long first = System.currentTimeMillis() - t0;
         SaveGame g = run.bot.game();
+        if (Leagues.footballLeague(g) != null) {
+            write(elections(g, Leagues.footballLeague(g))); // FIX-APPLICANTS: the meetings, even when a check fails
+        }
         assertEquals(STOP, run.bot.today());
         GameInvariants.reElectionFillsPlaces("end", g);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues: " + Leagues.inTwoLeagues(g));
@@ -193,6 +196,7 @@ class League1892CareerBotTest extends BaseTest {
                 .append(names(g, v92.getCupHolderExcusedId() == null ? List.of() : List.of(v92.getCupHolderExcusedId())))
                 .append("; ballot two elected ").append(names(g, v92.getSecondElectedIds())).append('\n');
         report.append("Alliance: ").append(allianceFate).append('\n');
+        report.append(elections(g, fl));
         report.append(ties(g, series)).append('\n');
         for (CompetitionEdition e : List.of(fl92, sd92)) {
             ReElection v = e.getReElection();
@@ -234,6 +238,32 @@ class League1892CareerBotTest extends BaseTest {
             }
         }
         return n;
+    }
+
+    /** FIX-APPLICANTS: every League meeting of the career: applicants, ballot one's elected, ballot two's elected. */
+    static String elections(SaveGame g, League fl) {
+        StringBuilder sb = new StringBuilder();
+        for (CompetitionEdition e : fl.getEditions()) {
+            ReElection v = e == null ? null : e.getReElection();
+            if (v == null || !v.isHeld() || e.getStartDate() == null) {
+                continue;
+            }
+            List<Long> cands = v.candidates();
+            List<String> polled = new ArrayList<>();
+            for (int i = 0; i < cands.size(); i++) {
+                Club c = g.getClubById(cands.get(i));
+                polled.add((c != null ? c.getName() : String.valueOf(cands.get(i)))
+                        + (i < v.getVotes().size() ? " " + v.getVotes().get(i) : ""));
+            }
+            sb.append(e.getStartDate().getYear() + 1).append(" meeting: retiring ").append(names(g, v.getRetiringIds()))
+                    .append(" | applicants ").append(names(g, v.getApplicantIds())).append(" | votes ")
+                    .append(String.join(", ", polled)).append(" | elected ").append(names(g, v.getElectedIds()));
+            if (v.hasSecondBallot()) {
+                sb.append(" | second ").append(names(g, v.getSecondElectedIds()));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
     }
 
     /** Each league's members (in list order) and the test-match winners: the save's 1893 outcome. */

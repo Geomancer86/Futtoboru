@@ -195,7 +195,7 @@ public final class Poaching {
     }
 
     /** @return true when his club can spare him: eleven men stay and a 2-3-5 can still be fielded */
-    private static boolean canLose(Club own, Player p) {
+    static boolean canLose(Club own, Player p) {
         if (own.getPlayers().size() <= MidSeasonRelease.MIN_MEN) {
             return false;
         }
