@@ -341,6 +341,10 @@ public final class GameInvariants {
 
     /** Engagements: one running engagement per squad man, none for a man who left, no negative pay. */
     static void contracts(String where, SaveGame game, int runningSeason) {
+        // LG-1892h: after 30 April the rollover may wait for an annual meeting (test-match replays push it into May);
+        // a man signed then is engaged for the coming season (CandidatePools.poolSeason), which covers him
+        boolean waiting = game.getGameDate() != null && game.getGameDate().toLocalDate()
+                .isAfter(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(runningSeason).toLocalDate());
         for (Club c : game.getAllClubs()) {
             String w = where + " " + c.getName();
             Set<Long> squad = new HashSet<>();
@@ -360,6 +364,8 @@ public final class GameInvariants {
                         + ", who is not in the squad");
                 if (k.getSeason() != null && k.getSeason() == runningSeason) {
                     check(engaged.add(k.getPlayerId()), w, "two running engagements for " + k.getPlayerId());
+                } else if (waiting && k.getSeason() != null && k.getSeason() == runningSeason + 1) {
+                    engaged.add(k.getPlayerId());
                 }
             }
             for (Long id : squad) {
