@@ -26,3 +26,26 @@ Model: Sonnet 5.5. Every page read through the fetch tool (en.wikipedia.org and 
 1. Wikipedia-label / Spanish-label retry for the 170 placeholders; the unused substitutes of the same finals; the 2024 CONCACAF final XIs (CONCACAF report not read).
 2. Club records for Western United, Macarthur FC and the other A-League Men 2023-25 finalists without id; Leagues Cup 2023-25 finals.
 3. A birth-correction pass for staged 1865 placeholders that now have a dated twin from this batch (`placeholder_born_dupes.py` after the fold).
+
+## Fold (R-324, 2026-12-03)
+- `incoming/R-324/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 384 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2019/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2020/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2021/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2022-23/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2022/squads.json`: 1 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/2023-24/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2023/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024-25/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2022/squads.json: `los-angeles-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2022/squads.json: `pumas-unam` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2022/squads.json: `seattle-sounders-fc` differs from the top-level record (top-level kept, sources/notes merged)

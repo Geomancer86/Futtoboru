@@ -14149,5 +14149,56 @@
     "capacity": 44325,
     "opened": 2019,
     "ownedByClub": false
+  },
+  {
+    "id": "subaru-park",
+    "name": "Subaru Park",
+    "description": "Home ground of Philadelphia Union in Chester, Pennsylvania (called PPL Park and then Talen Energy Stadium before); capacity 18,500 as printed; the Union's first match there was on 27 June 2010.",
+    "capacity": 18500,
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philadelphia_Union"
+    ],
+    "notes": "R-324: opening year and coordinates not printed on the club page; ownership not read."
+  },
+  {
+    "id": "chase-stadium",
+    "name": "Chase Stadium",
+    "description": "Interim home ground of Inter Miami CF in Fort Lauderdale, Florida (formerly DRV PNK Stadium); the club has played at Nu Stadium in Miami since April 2026.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+    ],
+    "notes": "R-324: capacity, opening year and coordinates not printed on the club page; the MLS Cup 2025 final was played at Chase Stadium (event note of that final)."
+  },
+  {
+    "id": "30-june-stadium",
+    "name": "30 June Stadium",
+    "description": "Home ground of Pyramids FC, capacity 30,000 as printed; the 2025 CAF Champions League final second leg was played here in Cairo on 1 June 2025.",
+    "capacity": 30000,
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pyramids_FC"
+    ],
+    "notes": "R-324: opening year and coordinates not printed on the club page."
+  },
+  {
+    "id": "go-media-stadium",
+    "name": "Go Media Stadium",
+    "description": "Home ground of Auckland FC in Penrose, Auckland (formerly Mount Smart Stadium), about 10 km south of the city centre; the club page prints 25,000 in the infobox and a '17,500-seat capacity venue' in the stadium section.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Auckland_FC"
+    ],
+    "notes": "R-324: coordinates 36 50 25 S, 174 45 54 E (infobox); opening year not printed; capacity not set because the page prints two figures."
+  },
+  {
+    "id": "wuhan-sports-center-stadium",
+    "name": "Wuhan Sports Center Stadium",
+    "description": "Home ground of Wuhan Three Towns in Caidian District, Wuhan, capacity 54,000 as printed; the club played at Hankou Cultural Sports Centre in 2019-2022 and at Tazi Lake Sports Centre in 2018.",
+    "capacity": 54000,
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wuhan_Three_Towns_F.C."
+    ],
+    "notes": "R-324: opening year and coordinates not printed on the club page."
   }
 ]

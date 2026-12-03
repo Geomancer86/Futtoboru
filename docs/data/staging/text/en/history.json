@@ -15941,6 +15941,56 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Universidad_Central_de_Venezuela_F%C3%BAtbol_Club"
       ]
+    },
+    "philadelphia-union": {
+      "hook": "A Chester club in navy and gold that won the Supporters' Shield in 2020 and played the 2022 MLS Cup final.",
+      "history": [
+        "Philadelphia Union were founded on 28 February 2008, when Major League Soccer added Philadelphia as its sixteenth club. The name, crest and colours (navy blue and gold) were shown at Philadelphia City Hall on 11 May 2009, and the club began play in 2010 under Piotr Nowak, losing its first match 2-0 at Seattle Sounders on 25 March 2010.",
+        "The Union play at Subaru Park in Chester, Pennsylvania, capacity 18,500; their first match there was on 27 June 2010. They won the Supporters' Shield in 2020 and again in 2025, lost the U.S. Open Cup final in 2014, 2015 and 2018, and reached their first MLS Cup final in 2022, where they lost to Los Angeles FC on penalties."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philadelphia_Union"
+      ]
+    },
+    "inter-miami-cf": {
+      "hook": "David Beckham's Miami expansion club, home of Lionel Messi from 2023 and MLS Cup winners in 2025.",
+      "history": [
+        "Inter Miami CF was approved as an MLS expansion club on 29 January 2018 and played its first season in 2020, losing its first match 1-0 away to Los Angeles FC on 1 March 2020. David Beckham, Jorge Mas and Jose Mas are named as owners and Diego Alonso was the first head coach. The club plays in pink and black and is nicknamed the Herons.",
+        "Lionel Messi signed his Designated Player contract on 15 July 2023. Inter Miami won the Leagues Cup in 2023, the Supporters' Shield in 2024 and the MLS Cup in 2025, beating Vancouver Whitecaps 3-1 in the final at Chase Stadium, Fort Lauderdale, its interim home before the move to Nu Stadium in Miami in April 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+      ]
+    },
+    "pyramids-fc": {
+      "hook": "A Cairo club that began as Al Assiouty Sport and won the CAF Champions League in 2025.",
+      "history": [
+        "The club was founded in 2008 as Al Assiouty Sport and first reached the Egyptian Premier League in 2014. In summer 2018 Turki Al-Sheikh bought it, renamed it Pyramids FC and moved it from Beni Suef to Cairo; Salem Al Shamsi acquired it in July 2019. Pyramids lost the 2018-19 Egypt Cup final 3-0 to Zamalek and the 2019-20 CAF Confederation Cup final 1-0 to RS Berkane.",
+        "They won the Egyptian Premier League in 2021-22, 2022-23, 2023-24 and 2024-25. On 1 June 2025 they beat Mamelodi Sundowns 3-2 on aggregate in the CAF Champions League final (1-1 in Pretoria, 2-1 at the 30 June Stadium in Cairo), their first continental title, and added the CAF Super Cup later that year."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pyramids_FC"
+      ]
+    },
+    "auckland-fc": {
+      "hook": "New Zealand's second A-League side, the Black Knights, premiers in their first season.",
+      "history": [
+        "Auckland FC announced its name, logo and kit on 14 March 2024, the day Steve Corica was appointed head coach. The club is owned by the Black Knight Sports and Entertainment group and plays in blue and black at Go Media Stadium in Penrose, Auckland.",
+        "The club's first match was a 2-0 win over Brisbane Roar on 19 October 2024 and it went unbeaten in its first seven league matches. It won the A-League Men Premiership in 2024-25, its first season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Auckland_FC"
+      ]
+    },
+    "wuhan-three-towns": {
+      "hook": "A Wuhan club that rose from League Two to the Chinese Super League title in three seasons (2020-22).",
+      "history": [
+        "The club was founded in 2013 as Wuhan Shangwen and took the name Wuhan Three Towns in January 2019, when it was admitted to China League Two to fill a vacancy. It won League Two in 2020 and League One in 2021, and the Chinese Super League in 2022; the title was confirmed on 31 December 2022 after fixtures were cancelled in a COVID-19 outbreak.",
+        "On 28 August 2023 its investors announced they would stop funding the club and sell it for free. Wuhan Three Towns played in the AFC Champions League for the first time on 20 September 2023, drawing 2-2 with Urawa Red Diamonds, and finished 11th in 2024 and 13th in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wuhan_Three_Towns_F.C."
+      ]
     }
   },
   "person": {
