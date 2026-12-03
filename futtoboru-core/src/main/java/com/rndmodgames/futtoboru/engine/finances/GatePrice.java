@@ -128,7 +128,8 @@ public final class GatePrice {
         double pence = pence(home, economy, match.getMatchType());
         double pull = pull(game, home, match.getAwayClubId(), match.getMatchType());
         double derby = com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, match) ? DERBY_CROWD : 1.0;
-        return derby * crowd(economy, match.getMatchType(), pull, pence);
+        return derby * com.rndmodgames.futtoboru.engine.grounds.GroundWorks.crowdFactor(home) // GRD-01b: the works built
+                * crowd(economy, match.getMatchType(), pull, pence);
     }
 
     /** The choosable steps in pence, ascending. */
