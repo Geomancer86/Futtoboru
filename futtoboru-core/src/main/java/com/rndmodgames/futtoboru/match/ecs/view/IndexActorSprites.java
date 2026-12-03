@@ -113,6 +113,9 @@ public final class IndexActorSprites implements ActorSprites {
     private boolean paused;
     private double wetness;
     private double[] phase = new double[64];
+    private double[] turnRef = new double[64];
+    private double[] turnRefAt = negativeInfinity(64);
+    private double[] plantUntil = negativeInfinity(64);
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
     private int[] lastDir = filled(64, -1);
@@ -380,7 +383,7 @@ public final class IndexActorSprites implements ActorSprites {
         switch (m) {
             case RUN, CHARGE, WALK, DRIBBLE -> {
                 double ref = m == Motion.WALK ? WALK_REFERENCE_MPS : RUN_REFERENCE_MPS;
-                phase[p.key] += frameSeconds * anim.info.fps() * rate(speed, ref);
+                phase[p.key] += stride(speed, frameSeconds, anim.info.fps(), ref);
                 f = (int) Math.floor(phase[p.key]) % frames;
             }
             case FALL -> f = (int) Math.min(frames - 1, Math.floor((viewSeconds - downSince[p.key]) * anim.info.fps()));
@@ -390,6 +393,7 @@ public final class IndexActorSprites implements ActorSprites {
         int dir = direction(p, lastDir[p.key], facingMove[p.key]);
         lastDir[p.key] = dir;
         facingMove[p.key] = speed > (facingMove[p.key] ? IDLE_SPEED_MPS : FACE_MOVE_MPS);
+        boolean plant = !official && !down && p.cue == PoseCues.Cue.NONE && turnPlant(p.key, p, speed);
         if (official && p.cue != PoseCues.Cue.NONE) {
             // ANIM-02: an umpire's flag, the referee's signal (a missing frame set, e.g. a flag for the referee, is ignored)
             String overName = OFFICIALS[Math.floorMod(p.index, OFFICIALS.length)] + "/" + p.cue.anim;
@@ -424,6 +428,15 @@ public final class IndexActorSprites implements ActorSprites {
             } else if (p.windup) {
                 overName = who + "kick";
                 over = sheet.animations.get(overName);
+            } else if (anticipate(p.anticipation, keeper) != null) {
+                String[] a = anticipate(p.anticipation, keeper);
+                overName = who + a[0];
+                over = sheet.animations.get(overName);
+                of = over == null ? 0 : Math.min(Integer.parseInt(a[1]), over.info.frames() - 1);
+            } else if (plant && !keeper) {
+                overName = who + "trap"; // placeholder plant frame: the trap's braced first frame
+                over = sheet.animations.get(overName);
+                of = 0;
             } else if (p.stumble) {
                 overName = who + "fall";
                 over = sheet.animations.get(overName);
@@ -576,6 +589,53 @@ public final class IndexActorSprites implements ActorSprites {
         };
     }
 
+    /** D-09: run-cycle frames advanced by {@code seconds} at {@code speed}: by distance travelled, so the feet hold the ground. */
+    public static double stride(double speed, double seconds, double fps, double referenceMps) {
+        return speed * seconds * fps / referenceMps;
+    }
+
+    /** D-02: baked animation and frame of an anticipation (placeholders from existing poses); null for none. */
+    static String[] anticipate(PoseCues.Anticipation a, boolean keeper) {
+        return switch (a) {
+            case PLANT -> keeper ? null : new String[] { "pass", "0" };
+            case CROUCH -> keeper ? null : new String[] { "header", "0" };
+            case KEEPER_SET -> keeper ? new String[] { "catch", "0" } : null;
+            default -> null;
+        };
+    }
+
+    /** D-09: a heading change of at least this many rad inside {@link #TURN_WINDOW_S} while running plants a foot. */
+    public static final double SHARP_TURN_RAD = Math.toRadians(100);
+    public static final double TURN_WINDOW_S = 0.3;
+    public static final double PLANT_S = 0.18;
+    public static final double PLANT_MIN_MPS = 2.5;
+
+    /** D-09: updates the turn tracker of {@code key}; true while a sharp turn's plant frame shows. */
+    private boolean turnPlant(int key, Pose p, double speed) {
+        if (paused || inReplay) {
+            return viewSeconds < plantUntil[key];
+        }
+        if (speed >= PLANT_MIN_MPS) {
+            double h = Math.atan2(p.vy, p.vx);
+            if (viewSeconds - turnRefAt[key] > TURN_WINDOW_S || turnRefAt[key] > viewSeconds) {
+                turnRef[key] = h;
+                turnRefAt[key] = viewSeconds;
+            } else if (sharpTurn(turnRef[key], h)) {
+                plantUntil[key] = viewSeconds + PLANT_S;
+                turnRef[key] = h;
+                turnRefAt[key] = viewSeconds;
+            }
+        } else {
+            turnRefAt[key] = Double.NEGATIVE_INFINITY;
+        }
+        return viewSeconds < plantUntil[key];
+    }
+
+    /** D-09: whether the heading change from {@code before} to {@code after} (rad) is a sharp turn. */
+    public static boolean sharpTurn(double before, double after) {
+        return Math.abs(Math.IEEEremainder(after - before, 2 * Math.PI)) >= SHARP_TURN_RAD;
+    }
+
     /** Frame of an action cue {@code age} seconds in: frames at the baked rate, the last held. */
     public static int cueFrame(PoseCues.Cue cue, double age, double fps, int frames) {
         if (cue == PoseCues.Cue.THROW_READY) {
@@ -699,6 +759,11 @@ public final class IndexActorSprites implements ActorSprites {
             int old = upSince.length;
             upSince = Arrays.copyOf(upSince, n);
             Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);
+            turnRef = Arrays.copyOf(turnRef, n);
+            turnRefAt = Arrays.copyOf(turnRefAt, n);
+            Arrays.fill(turnRefAt, old, n, Double.NEGATIVE_INFINITY);
+            plantUntil = Arrays.copyOf(plantUntil, n);
+            Arrays.fill(plantUntil, old, n, Double.NEGATIVE_INFINITY);
         }
     }
 

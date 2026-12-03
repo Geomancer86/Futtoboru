@@ -122,6 +122,8 @@ public interface ActorSprites {
         public double cueHeading = Double.NaN;
         /** A kick is armed with the ball at his feet (wind-up), and he is stumbling (not yet down). */
         public boolean windup, stumble;
+        /** D-02: anticipation frame from an armed intent or the ball's flight (view-side). */
+        public PoseCues.Anticipation anticipation = PoseCues.Anticipation.NONE;
         /** ANIM-01: his side just conceded (view moment); the keeper is holding the ball in his hands. */
         public boolean dejected, holding;
         /** The ball's position is known ({@link #ballX} ...): a pose without it never has the ball at his feet. */
@@ -147,6 +149,7 @@ public interface ActorSprites {
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
             hasFacing = facingLocked = down = charge = celebrate = windup = stumble = dejected = holding = ballKnown = false;
             cue = PoseCues.Cue.NONE;
+            anticipation = PoseCues.Anticipation.NONE;
             cueAge = 0;
             cueHeading = Double.NaN;
             injury = 0;
