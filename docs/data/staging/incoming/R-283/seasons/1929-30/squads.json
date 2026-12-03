@@ -1,0 +1,95 @@
+[
+  {
+    "club": "feyenoord",
+    "players": [
+      "a-van-male-feyenoord-1929-1865",
+      "j-bul-feyenoord-1929-1865",
+      "k-van-dijke-feyenoord-1929-1865",
+      "j-paauwe-feyenoord-1929-1865",
+      "b-paauwe-feyenoord-1929-1865",
+      "j-van-oyen-feyenoord-1929-1865",
+      "a-hendriks-feyenoord-1929-1865",
+      "j-barendregt-feyenoord-1929-1865",
+      "g-groenendijk-feyenoord-1929-1865",
+      "p-van-heel-feyenoord-1929-1865",
+      "p-burg-feyenoord-1929-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 15 June 1930, Sparta Stadion, Rotterdam, Feijenoord 1-0 Excelsior (Barendregt 35); the page prints initials and surnames. XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1929/30"
+  },
+  {
+    "club": "excelsior-rotterdam",
+    "players": [
+      "bund-excelsior-rotterdam-1929-1865",
+      "pols-excelsior-rotterdam-1929-1865",
+      "hoogesteeger-excelsior-rotterdam-1929-1865",
+      "smaal-excelsior-rotterdam-1929-1865",
+      "grobbe-excelsior-rotterdam-1929-1865",
+      "formenoy-excelsior-rotterdam-1929-1865",
+      "manssen-excelsior-rotterdam-1929-1865",
+      "van-der-ende-excelsior-rotterdam-1929-1865",
+      "stolk-excelsior-rotterdam-1929-1865",
+      "mont-excelsior-rotterdam-1929-1865",
+      "taffijn-excelsior-rotterdam-1929-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 15 June 1930, Sparta Stadion, Rotterdam, lost 1-0 to Feijenoord: the XI by surname only (the page puts \"(Van den Bergen)\" after Van der Ende, unexplained, not staged). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1929/30"
+  },
+  {
+    "club": "young-boys-bern",
+    "players": [
+      "premoselli-young-boys-bern-1929-1865",
+      "erich-grunder-1865",
+      "alex-baldi-1865",
+      "mario-fasson-1902",
+      "adrian-baumgartner-1865",
+      "paul-fassler-1901",
+      "wysard-young-boys-bern-1929-1865",
+      "rudolf-dasen-1865",
+      "markus-jung-1865",
+      "volery-young-boys-bern-1929-1865",
+      "viktor-schicker-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 23 March 1930, Wankdorf Bern, BSC Young Boys 1-0 FC Aarau (Jung 15): the XI as printed (captain Fässler); coach Ernst Meyer. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1929/30"
+  },
+  {
+    "club": "fc-aarau",
+    "players": [
+      "relchhardt-fc-aarau-1929-1865",
+      "stocker-fc-aarau-1929-1865",
+      "wernli-fc-aarau-1929-1865",
+      "o-lutliy-fc-aarau-1929-1865",
+      "imhof-fc-aarau-1929-1865",
+      "steiner-fc-aarau-1929-1865",
+      "w-luthy-fc-aarau-1929-1865",
+      "k-luthy-fc-aarau-1929-1865",
+      "taddei-fc-aarau-1929-1865",
+      "yaccani-fc-aarau-1929-1865",
+      "gysi-fc-aarau-1929-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 23 March 1930 lost 1-0 to BSC Young Boys: the XI by surname/initial as the page reads (captain Wernli); the spellings Relchhardt, Lutliy and Yaccani look like typos on the page and are staged as read. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1929/30"
+  },
+  {
+    "club": "slavia-prague",
+    "players": [
+      "frantisek-planicka-1904",
+      "josef-sloup-staplik-1897",
+      "vaclav-bara-1908",
+      "frantisek-cernicky-1865",
+      "karel-cipera-1899",
+      "adolf-fiala-1909",
+      "bohumil-joska-1907",
+      "frantisek-junek-1907",
+      "josef-kratochvil-1905",
+      "antonin-novak-1907",
+      "josef-pleticha-1902",
+      "antonin-puc-1907",
+      "josef-suchy-1905",
+      "frantisek-svoboda-1906",
+      "adolf-simpersky-1909",
+      "jindrich-soltys-1902",
+      "ladislav-subrt-1865",
+      "antonin-vodicka-1907",
+      "ladislav-zenisek-1904"
+    ],
+    "notes": "R-283: The champions of the 1929/30 1. asociační liga as the cs.wikipedia page lists them (\"Soupisky mužstev\"); coach John William Madden. Source: https://cs.wikipedia.org/wiki/1._asocia%C4%8Dn%C3%AD_liga_1929/1930"
+  }
+]

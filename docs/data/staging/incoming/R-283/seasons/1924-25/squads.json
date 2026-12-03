@@ -1,0 +1,36 @@
+[
+  {
+    "club": "xerxes-rotterdam",
+    "players": [
+      "voskuijl-xerxes-rotterdam-1924-1865",
+      "kalkman-xerxes-rotterdam-1924-1865",
+      "den-winter-xerxes-rotterdam-1924-1865",
+      "van-den-meer-xerxes-rotterdam-1924-1865",
+      "van-den-broek-sr-xerxes-rotterdam-1924-1865",
+      "blok-xerxes-rotterdam-1924-1865",
+      "verbeek-xerxes-rotterdam-1924-1865",
+      "van-den-broek-jr-xerxes-rotterdam-1924-1865",
+      "van-zeijl-xerxes-rotterdam-1924-1865",
+      "mulder-xerxes-rotterdam-1924-1865",
+      "burgraffer-xerxes-rotterdam-1924-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 1 June 1925, UVV Utrecht, lost 5-1 to ZFC (ht 1-3 as the page prints it): the XI by surname only. XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1925"
+  },
+  {
+    "club": "zfc",
+    "players": [
+      "ton-de-vries-1865",
+      "g-m-van-rooij-zfc-1924-1865",
+      "jan-van-t-kaar-1865",
+      "jan-den-boer-1902",
+      "phlip-haverlag-1865",
+      "cas-bakker-1865",
+      "gerrit-lust-1865",
+      "piet-hoogmoed-1865",
+      "adriaan-schoen-1865",
+      "gerrit-potse-1865",
+      "a-j-collette-zfc-1924-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 1 June 1925, UVV Utrecht, ZFC 5-1 Xerxes: the XI as printed (captain Phlip Haverlag). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1925"
+  }
+]

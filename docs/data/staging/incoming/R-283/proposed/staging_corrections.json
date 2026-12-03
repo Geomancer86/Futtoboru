@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "person",
+    "id": "ferdinand-hajny-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-02-03",
+    "sources": [
+      "https://cs.wikipedia.org/wiki/St%C5%99edo%C4%8Desk%C3%A1_1._liga_1925/1926",
+      "https://www.wikidata.org/wiki/Q12001942",
+      "https://query.wikidata.org/sparql"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "ferdinand-hajny-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cs.wikipedia.org/wiki/St%C5%99edo%C4%8Desk%C3%A1_1._liga_1925/1926",
+      "https://www.wikidata.org/wiki/Q12001942",
+      "https://query.wikidata.org/sparql"
+    ]
+  }
+]
