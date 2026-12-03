@@ -964,5 +964,303 @@
    "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cypriot_First_Division"
   ],
   "notes": "R-323: Cypriot First Division 2024-25: champions Pafos (first title). Season 23 August 2024 to 18 May 2025. Relegated: Omonia 29M, Nea Salamis Famagusta, Karmiotissa. Top scorer: Youssef El-Arabi 13. 14 clubs, 26-match regular season, then championship round (top 6, 36 matches) and relegation round (bottom 8, 33 matches); the page does not say whether points were halved or carried over (round totals equal 3W+D, checked for the points rule only). No points deduction printed. No separate play-off. Regular season (26 matches) (W-D-L GF-GA Pts; checked in code (W+D+L = P, 3W+D less printed deductions = points, GF sum = GA sum, wins = losses, points in order); all equal): 1 Pafos 20-2-4 50-12 62; 2 Aris Limassol 18-7-1 53-15 61; 3 AEK Larnaca 16-6-4 45-21 54; 4 Omonia 16-4-6 53-26 52; 5 APOEL 12-7-7 52-25 43; 6 Apollon Limassol 11-7-8 28-23 40; 7 Anorthosis Famagusta 10-7-9 34-33 37; 8 Ethnikos Achna 6-11-9 33-42 29; 9 Karmiotissa 7-6-13 26-51 27; 10 Omonia Aradippou 7-5-14 23-49 26; 11 AEL Limassol 6-6-14 26-46 24; 12 Enosis Neon Paralimni 5-4-17 18-41 19; 13 Nea Salamis Famagusta 4-5-17 22-52 17; 14 Omonia 29M 3-5-18 19-46 14. Championship round (cumulative) (W-D-L GF-GA Pts; points rule and W+D+L = P checked in code (sums not applied: goals carried over from matches against clubs outside the table); all equal): 1 Pafos 26-4-6 67-21 82; 2 Aris Limassol 22-9-5 66-31 75; 3 Omonia 20-8-8 69-40 68; 4 AEK Larnaca 19-11-6 58-30 68; 5 APOEL 14-11-11 59-36 53; 6 Apollon Limassol 12-10-14 37-39 46. Relegation round (cumulative) (W-D-L GF-GA Pts; points rule and W+D+L = P checked in code (sums not applied: goals carried over from matches against clubs outside the table); all equal): 1 Anorthosis Famagusta 15-7-11 50-42 52; 2 Ethnikos Achna 9-12-12 44-53 39; 3 AEL Limassol 11-6-16 38-53 39; 4 Enosis Neon Paralimni 10-5-18 31-48 35; 5 Omonia Aradippou 10-5-18 32-58 35; 6 Karmiotissa 9-7-17 30-57 34; 7 Nea Salamis Famagusta 6-8-19 31-62 26; 8 Omonia 29M 3-5-25 23-65 14. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20231119-euro-2024-qualifying-group-a-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-19",
+  "effective": "2023-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "georgia",
+    "norway",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231119-euro-2024-qualifying-group-a-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_A"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group A: 12 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 25 March 2023: Spain 3-0 Norway (Málaga); 28 March 2023: Georgia 1-1 Norway (Batumi); 17 June 2023: Cyprus 1-2 Georgia (Larnaca); 20 June 2023: Norway 3-1 Cyprus (Oslo); 8 September 2023: Georgia 1-7 Spain (Tbilisi); 12 September 2023: Norway 2-1 Georgia (Oslo); 12 September 2023: Spain 6-0 Cyprus (Granada); 12 October 2023: Cyprus 0-4 Norway (Larnaca); 15 October 2023: Georgia 4-0 Cyprus (Tbilisi); 15 October 2023: Norway 0-1 Spain (Oslo); 16 November 2023: Cyprus 1-3 Spain (Limassol); 19 November 2023: Spain 3-1 Georgia (Valladolid). Scotland (Group A runners-up) matches omitted; the printed table of the group includes Scotland and is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231121-euro-2024-qualifying-group-b-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-21",
+  "effective": "2023-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "greece",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231121-euro-2024-qualifying-group-b-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_B"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group B: 12 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 24 March 2023: France 4-0 Netherlands (Saint-Denis); 24 March 2023: Gibraltar 0-3 Greece (Faro/Loulé); 27 March 2023: Netherlands 3-0 Gibraltar (Rotterdam); 16 June 2023: Gibraltar 0-3 France (Faro/Loulé); 19 June 2023: France 1-0 Greece (Saint-Denis); 7 September 2023: Netherlands 3-0 Greece (Eindhoven); 10 September 2023: Greece 5-0 Gibraltar (Athens); 13 October 2023: Netherlands 1-2 France (Amsterdam); 16 October 2023: Greece 0-1 Netherlands (Athens); 18 November 2023: France 14-0 Gibraltar (Nice); 21 November 2023: Gibraltar 0-6 Netherlands (Faro/Loulé); 21 November 2023: Greece 2-2 France (Athens). Republic of Ireland matches omitted; the printed table includes the Republic of Ireland and is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231120-euro-2024-qualifying-group-c-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-20",
+  "effective": "2023-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "malta",
+    "north-macedonia",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231120-euro-2024-qualifying-group-c-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_C"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group C: 12 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 23 March 2023: North Macedonia 2-1 Malta (Skopje); 26 March 2023: Malta 0-2 Italy (Ta' Qali); 16 June 2023: North Macedonia 2-3 Ukraine (Skopje); 19 June 2023: Ukraine 1-0 Malta (Trnava (Slovakia)); 9 September 2023: North Macedonia 1-1 Italy (Skopje); 12 September 2023: Italy 2-1 Ukraine (Milan); 12 September 2023: Malta 0-2 North Macedonia (Ta' Qali); 14 October 2023: Ukraine 2-0 North Macedonia (Prague (Czech Republic)); 14 October 2023: Italy 4-0 Malta (Bari); 17 October 2023: Malta 1-3 Ukraine (Ta' Qali); 17 November 2023: Italy 5-2 North Macedonia (Rome); 20 November 2023: Ukraine 0-0 Italy (Leverkusen (Germany)). England matches omitted; the printed table includes England and is not staged. Printed note: Italy and Ukraine level on 14 points, head-to-head points Italy 4, Ukraine 1. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231121-euro-2024-qualifying-group-d-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-21",
+  "effective": "2023-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "armenia",
+    "croatia",
+    "latvia",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231121-euro-2024-qualifying-group-d-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_D"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group D: 12 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 25 March 2023: Armenia 1-2 Turkey (Yerevan); 28 March 2023: Turkey 0-2 Croatia (Bursa); 16 June 2023: Latvia 2-3 Turkey (Riga); 19 June 2023: Armenia 2-1 Latvia (Yerevan); 8 September 2023: Croatia 5-0 Latvia (Rijeka); 8 September 2023: Turkey 1-1 Armenia (Eskişehir); 11 September 2023: Armenia 0-1 Croatia (Yerevan); 12 October 2023: Latvia 2-0 Armenia (Riga); 12 October 2023: Croatia 0-1 Turkey (Osijek); 15 October 2023: Turkey 4-0 Latvia (Konya); 18 November 2023: Latvia 0-2 Croatia (Riga); 21 November 2023: Croatia 1-0 Armenia (Zagreb). Wales matches omitted; the printed table includes Wales and is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231120-euro-2024-qualifying-group-e-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-20",
+  "effective": "2023-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "albania",
+    "czech-republic",
+    "moldova",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231120-euro-2024-qualifying-group-e-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_E"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group E: 20 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 24 March 2023: Czech Republic 3-1 Poland (Prague); 24 March 2023: Moldova 1-1 Faroe Islands (Chișinău); 27 March 2023: Moldova 0-0 Czech Republic (Chișinău); 27 March 2023: Poland 1-0 Albania (Warsaw); 17 June 2023: Albania 2-0 Moldova (Tirana); 17 June 2023: Faroe Islands 0-3 Czech Republic (Tórshavn); 20 June 2023: Faroe Islands 1-3 Albania (Tórshavn); 20 June 2023: Moldova 3-2 Poland (Chișinău); 7 September 2023: Czech Republic 1-1 Albania (Prague); 7 September 2023: Poland 2-0 Faroe Islands (Warsaw); 10 September 2023: Faroe Islands 0-1 Moldova (Tórshavn); 10 September 2023: Albania 2-0 Poland (Tirana); 12 October 2023: Albania 3-0 Czech Republic (Tirana); 12 October 2023: Faroe Islands 0-2 Poland (Tórshavn); 15 October 2023: Czech Republic 1-0 Faroe Islands (Plzeň); 15 October 2023: Poland 1-1 Moldova (Warsaw); 17 November 2023: Moldova 1-1 Albania (Chișinău); 17 November 2023: Poland 1-1 Czech Republic (Warsaw); 20 November 2023: Albania 0-0 Faroe Islands (Tirana); 20 November 2023: Czech Republic 3-0 Moldova (Olomouc). Final table as printed (P W-D-L GF-GA Pts), recomputed in code from the 20-30 match scores above plus the omitted-free group (all matches of this group have no British side): all rows equal: Albania 8p 4-3-1 12-4 15; Czech Republic 8p 4-3-1 12-6 15; Poland 8p 3-2-3 10-10 11; Moldova 8p 2-4-2 7-10 10; Faroe Islands 8p 0-2-6 2-13 2. Albania and Czech Republic finish level on 15 points, Albania ahead as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231119-euro-2024-qualifying-group-f-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-19",
+  "effective": "2023-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "azerbaijan",
+    "belgium",
+    "estonia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231119-euro-2024-qualifying-group-f-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_F"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group F: 20 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 24 March 2023: Austria 4-1 Azerbaijan (Linz); 24 March 2023: Sweden 0-3 Belgium (Solna); 27 March 2023: Austria 2-1 Estonia (Linz); 27 March 2023: Sweden 5-0 Azerbaijan (Solna); 17 June 2023: Azerbaijan 1-1 Estonia (Baku); 17 June 2023: Belgium 1-1 Austria (Brussels); 20 June 2023: Austria 2-0 Sweden (Vienna); 20 June 2023: Estonia 0-3 Belgium (Tallinn); 9 September 2023: Azerbaijan 0-1 Belgium (Baku); 9 September 2023: Estonia 0-5 Sweden (Tallinn); 12 September 2023: Belgium 5-0 Estonia (Brussels); 12 September 2023: Sweden 1-3 Austria (Solna); 13 October 2023: Estonia 0-2 Azerbaijan (Tallinn); 13 October 2023: Austria 2-3 Belgium (Vienna); 16 October 2023: Azerbaijan 0-1 Austria (Baku); 16 October 2023: Belgium 1-1 Sweden (Brussels); 16 November 2023: Azerbaijan 3-0 Sweden (Baku); 16 November 2023: Estonia 0-2 Austria (Tallinn); 19 November 2023: Belgium 5-0 Azerbaijan (Brussels); 19 November 2023: Sweden 2-0 Estonia (Solna). Final table as printed (P W-D-L GF-GA Pts), recomputed in code from the 20-30 match scores above plus the omitted-free group (all matches of this group have no British side): all rows equal: Belgium 8p 6-2-0 22-4 20; Austria 8p 6-1-1 17-7 19; Sweden 8p 3-1-4 14-12 10; Azerbaijan 8p 2-1-5 7-17 7; Estonia 8p 0-1-7 2-22 1. The Belgium v Sweden match of 16 October 2023 (1-1) was abandoned at half-time after a shooting in Brussels before the match; the page says the 1-1 score was confirmed as final. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231119-euro-2024-qualifying-group-g-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-19",
+  "effective": "2023-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "hungary",
+    "lithuania",
+    "montenegro",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231119-euro-2024-qualifying-group-g-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_G"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group G: 20 of 20 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 24 March 2023: Bulgaria 0-1 Montenegro (Razgrad); 24 March 2023: Serbia 2-0 Lithuania (Belgrade); 27 March 2023: Hungary 3-0 Bulgaria (Budapest); 27 March 2023: Montenegro 0-2 Serbia (Podgorica); 17 June 2023: Lithuania 1-1 Bulgaria (Kaunas); 17 June 2023: Montenegro 0-0 Hungary (Podgorica); 20 June 2023: Bulgaria 1-1 Serbia (Razgrad); 20 June 2023: Hungary 2-0 Lithuania (Budapest); 7 September 2023: Lithuania 2-2 Montenegro (Kaunas); 7 September 2023: Serbia 1-2 Hungary (Belgrade); 10 September 2023: Montenegro 2-1 Bulgaria (Podgorica); 10 September 2023: Lithuania 1-3 Serbia (Kaunas); 14 October 2023: Bulgaria 0-2 Lithuania (Sofia); 14 October 2023: Hungary 2-1 Serbia (Budapest); 17 October 2023: Lithuania 2-2 Hungary (Kaunas); 17 October 2023: Serbia 3-1 Montenegro (Belgrade); 16 November 2023: Bulgaria 2-2 Hungary (Sofia); 16 November 2023: Montenegro 2-0 Lithuania (Podgorica); 19 November 2023: Hungary 3-1 Montenegro (Budapest); 19 November 2023: Serbia 2-2 Bulgaria (Leskovac). Final table as printed (P W-D-L GF-GA Pts), recomputed in code from the 20-30 match scores above plus the omitted-free group (all matches of this group have no British side): all rows equal: Hungary 8p 5-3-0 16-7 18; Serbia 8p 4-2-2 15-9 14; Montenegro 8p 3-2-3 9-11 11; Lithuania 8p 1-3-4 8-14 6; Bulgaria 8p 0-4-4 7-14 4. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231120-euro-2024-qualifying-group-h-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-20",
+  "effective": "2023-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "finland",
+    "kazakhstan",
+    "san-marino",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231120-euro-2024-qualifying-group-h-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_H"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group H: 20 of 30 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 23 March 2023: Kazakhstan 1-2 Slovenia (Astana); 23 March 2023: Denmark 3-1 Finland (Copenhagen); 26 March 2023: Kazakhstan 3-2 Denmark (Astana); 26 March 2023: Slovenia 2-0 San Marino (Ljubljana); 16 June 2023: Finland 2-0 Slovenia (Helsinki); 16 June 2023: San Marino 0-3 Kazakhstan (Parma (Italy)); 19 June 2023: Finland 6-0 San Marino (Helsinki); 19 June 2023: Slovenia 1-1 Denmark (Ljubljana); 7 September 2023: Kazakhstan 0-1 Finland (Astana); 7 September 2023: Denmark 4-0 San Marino (Copenhagen); 10 September 2023: Finland 0-1 Denmark (Helsinki); 10 September 2023: San Marino 0-4 Slovenia (Serravalle); 14 October 2023: Slovenia 3-0 Finland (Ljubljana); 14 October 2023: Denmark 3-1 Kazakhstan (Copenhagen); 17 October 2023: Finland 1-2 Kazakhstan (Helsinki); 17 October 2023: San Marino 1-2 Denmark (Serravalle); 17 November 2023: Kazakhstan 3-1 San Marino (Astana); 17 November 2023: Denmark 2-1 Slovenia (Copenhagen); 20 November 2023: San Marino 1-2 Finland (Serravalle); 20 November 2023: Slovenia 2-1 Kazakhstan (Ljubljana). Northern Ireland matches omitted; the printed table includes Northern Ireland and is not staged. The page prints footnotes on the level points of Denmark/Slovenia (22) and Finland/Kazakhstan (18), not reproduced. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231121-euro-2024-qualifying-group-i-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-21",
+  "effective": "2023-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "andorra",
+    "belarus",
+    "israel",
+    "kosovo",
+    "romania",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231121-euro-2024-qualifying-group-i-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_I"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group I: 30 of 30 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 25 March 2023: Belarus 0-5 Switzerland (Novi Sad (Serbia)); 25 March 2023: Israel 1-1 Kosovo (Tel Aviv); 25 March 2023: Andorra 0-2 Romania (Andorra la Vella); 28 March 2023: Kosovo 1-1 Andorra (Pristina); 28 March 2023: Romania 2-1 Belarus (Bucharest); 28 March 2023: Switzerland 3-0 Israel (Geneva); 16 June 2023: Andorra 1-2 Switzerland (Andorra la Vella); 16 June 2023: Belarus 1-2 Israel (Budapest (Hungary)); 16 June 2023: Kosovo 0-0 Romania (Pristina); 19 June 2023: Belarus 2-1 Kosovo (Budapest (Hungary)); 19 June 2023: Israel 2-1 Andorra (Jerusalem); 19 June 2023: Switzerland 2-2 Romania (Lucerne); 9 September 2023: Andorra 0-0 Belarus (Andorra la Vella); 9 September 2023: Kosovo 2-2 Switzerland (Pristina); 9 September 2023: Romania 1-1 Israel (Bucharest); 12 September 2023: Israel 1-0 Belarus (Tel Aviv); 12 September 2023: Romania 2-0 Kosovo (Bucharest); 12 September 2023: Switzerland 3-0 Andorra (Sion); 12 October 2023: Andorra 0-3 Kosovo (Andorra la Vella); 12 October 2023: Belarus 0-0 Romania (Budapest (Hungary)); 15 October 2023: Switzerland 3-3 Belarus (St. Gallen); 15 October 2023: Romania 4-0 Andorra (Bucharest); 12 November 2023: Kosovo 1-0 Israel (Pristina); 15 November 2023: Israel 1-1 Switzerland (Felcsút (Hungary)); 18 November 2023: Belarus 1-0 Andorra (Budapest (Hungary)); 18 November 2023: Israel 1-2 Romania (Felcsút (Hungary)); 18 November 2023: Switzerland 1-1 Kosovo (Basel); 21 November 2023: Andorra 0-2 Israel (Andorra la Vella); 21 November 2023: Kosovo 0-1 Belarus (Pristina); 21 November 2023: Romania 1-0 Switzerland (Bucharest). Final table as printed (P W-D-L GF-GA Pts), recomputed in code from the 20-30 match scores above plus the omitted-free group (all matches of this group have no British side): all rows equal: Romania 10p 6-4-0 16-5 22; Switzerland 10p 4-5-1 22-11 17; Israel 10p 4-3-3 11-11 15; Belarus 10p 3-3-4 9-14 12; Kosovo 10p 2-5-3 10-10 11; Andorra 10p 0-2-8 3-20 2. Matches of Belarus, Israel and Kosovo were played in neutral venues as printed in the venue column. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20231119-euro-2024-qualifying-group-j-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2023-11-19",
+  "effective": "2023-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bosnia-and-herzegovina",
+    "iceland",
+    "liechtenstein",
+    "luxembourg",
+    "portugal",
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20231119-euro-2024-qualifying-group-j-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_Group_J"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying, Group J: 30 of 30 matches staged (those involving England, Scotland, Wales, Northern Ireland or the Republic of Ireland are omitted). 23 March 2023: Bosnia and Herzegovina 3-0 Iceland (Zenica); 23 March 2023: Portugal 4-0 Liechtenstein (Lisbon); 23 March 2023: Slovakia 0-0 Luxembourg (Trnava); 26 March 2023: Liechtenstein 0-7 Iceland (Vaduz); 26 March 2023: Luxembourg 0-6 Portugal (Luxembourg City); 26 March 2023: Slovakia 2-0 Bosnia and Herzegovina (Bratislava); 17 June 2023: Luxembourg 2-0 Liechtenstein (Luxembourg City); 17 June 2023: Iceland 1-2 Slovakia (Reykjavík); 17 June 2023: Portugal 3-0 Bosnia and Herzegovina (Lisbon); 20 June 2023: Bosnia and Herzegovina 0-2 Luxembourg (Zenica); 20 June 2023: Iceland 0-1 Portugal (Reykjavík); 20 June 2023: Liechtenstein 0-1 Slovakia (Vaduz); 8 September 2023: Bosnia and Herzegovina 2-1 Liechtenstein (Zenica); 8 September 2023: Luxembourg 3-1 Iceland (Luxembourg City); 8 September 2023: Slovakia 0-1 Portugal (Bratislava); 11 September 2023: Iceland 1-0 Bosnia and Herzegovina (Reykjavík); 11 September 2023: Portugal 9-0 Luxembourg (Faro/Loulé); 11 September 2023: Slovakia 3-0 Liechtenstein (Bratislava); 13 October 2023: Iceland 1-1 Luxembourg (Reykjavík); 13 October 2023: Liechtenstein 0-2 Bosnia and Herzegovina (Vaduz); 13 October 2023: Portugal 3-2 Slovakia (Porto); 16 October 2023: Bosnia and Herzegovina 0-5 Portugal (Zenica); 16 October 2023: Iceland 4-0 Liechtenstein (Reykjavík); 16 October 2023: Luxembourg 0-1 Slovakia (Luxembourg City); 16 November 2023: Liechtenstein 0-2 Portugal (Vaduz); 16 November 2023: Luxembourg 4-1 Bosnia and Herzegovina (Luxembourg City); 16 November 2023: Slovakia 4-2 Iceland (Bratislava); 19 November 2023: Bosnia and Herzegovina 1-2 Slovakia (Zenica); 19 November 2023: Liechtenstein 0-1 Luxembourg (Vaduz); 19 November 2023: Portugal 2-0 Iceland (Lisbon). Final table as printed (P W-D-L GF-GA Pts), recomputed in code from the 20-30 match scores above plus the omitted-free group (all matches of this group have no British side): all rows equal: Portugal 10p 10-0-0 36-2 30; Slovakia 10p 7-1-2 17-8 22; Luxembourg 10p 5-2-3 13-19 17; Iceland 10p 3-1-6 17-16 10; Bosnia and Herzegovina 10p 3-0-7 9-20 9; Liechtenstein 10p 0-0-10 1-28 0. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
+ },
+ {
+  "id": "press-20240326-euro-2024-qualifying-play-offs-scores",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-03-26",
+  "effective": "2024-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bosnia-and-herzegovina",
+    "estonia",
+    "georgia",
+    "greece",
+    "iceland",
+    "israel",
+    "kazakhstan",
+    "luxembourg",
+    "poland",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240326-euro-2024-qualifying-play-offs-scores",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying_play-offs"
+  ],
+  "notes": "R-323: UEFA Euro 2024 qualifying play-offs (March 2024), non-British ties only: 21 March 2024: Path A semi-final: Poland 5-1 Estonia; 21 March 2024: Path B semi-final: Israel 1-4 Iceland; 21 March 2024: Path B semi-final: Bosnia and Herzegovina 1-2 Ukraine; 26 March 2024: Path B final: Ukraine 2-1 Iceland; 21 March 2024: Path C semi-final: Georgia 2-0 Luxembourg; 21 March 2024: Path C semi-final: Greece 5-0 Kazakhstan; 26 March 2024: Path C final: Georgia 0 (a.e.t.)-0 (Georgia won 4-2 on penalties) Greece. Omitted: Path A semi-final Wales v Finland (21 March) and the Path A final Wales v Poland (26 March). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every score is unverified."
  }
 ]
