@@ -610762,5 +610762,673 @@
       "https://bluecorrespondent.co.uk/1892-93/april1893.html"
     ],
     "notes": "League, Everton v Derby County, 1893-04-15: attendance as printed: '10,000' (Cricket and Football Field); '10,000' (Liverpool Mercury); '12,000' (Yorkshire Herald); '12,000' (Liverpool Daily Post); 'not quite 12,000' (Athletic News); 'Not more than 12,000' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1894-scottish-league-tables-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-01",
+    "effective": "1894-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-scottish-league-tables-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "Scottish League 1893-94, both tables as printed by the season page (checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments said below; sum of wins = sum of losses and goals for = goals against in each division: Division One wins 76 losses 76 draws 28 GF 421 GA 421; Division Two wins 81 losses 81 draws 18 GF 513 GA 513). Division One (champions Celtic): 1 Celtic P18 W14 D1 L3 53-32 29 pts; 2 Heart of Midlothian P18 W11 D4 L3 46-32 26 pts; 3 St Bernard's P18 W11 D1 L6 53-39 23 pts; 4 Rangers P18 W8 D4 L6 44-30 20 pts; 5 Dumbarton P18 W7 D5 L6 32-35 19 pts; 6 St Mirren P18 W7 D3 L8 49-47 17 pts; 7 Third Lanark P18 W7 D3 L8 38-44 17 pts; 8 Dundee P18 W6 D3 L9 47-59 15 pts; 9 Leith Athletic P18 W4 D2 L12 36-46 10 pts; 10 Renton P18 W1 D2 L15 23-57 4 pts. Division Two (champions Hibernian): 1 Hibernian P18 W13 D3 L2 83-29 29 pts; 2 Cowlairs P18 W13 D1 L4 72-32 27 pts; 3 Clyde P18 W11 D2 L5 51-36 24 pts; 4 Motherwell P18 W11 D1 L6 61-46 23 pts; 5 Partick Thistle P18 W10 D0 L8 56-58 20 pts; 6 Port Glasgow Athletic P18 W9 D2 L7 52-52 13 pts; 7 Abercorn P18 W5 D2 L11 42-60 12 pts; 8 Morton P18 W4 D1 L13 36-62 9 pts; 8 Northern P18 W3 D3 L12 29-66 9 pts; 10 Thistle P18 W2 D3 L13 31-72 7 pts. Port Glasgow Athletic were docked seven points for fielding an ineligible player (printed 13 pts; 9 wins and 2 draws are 20). Division Two: Morton and Northern level 8th; Morton re-elected, Northern not re-elected, Thistle did not apply for re-election; Dundee Wanderers and Airdrieonians elected in their place. Division One: Renton relegated, Dundee and Leith Athletic re-elected; Clyde (3rd in Division Two) elected to Division One, Hibernian and Cowlairs stayed in Division Two (promotion by ballot). Shared positions as printed."
+  },
+  {
+    "id": "press-1895-scottish-league-tables-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-scottish-league-tables-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Football_League"
+    ],
+    "notes": "Scottish League 1894-95, both tables as printed by the season page (checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments said below; sum of wins = sum of losses and goals for = goals against in each division: Division One wins 83 losses 83 draws 14 GF 388 GA 388; Division Two wins 78 losses 78 draws 22 GF 565 GA 565). Division One (champions Heart of Midlothian): 1 Heart of Midlothian P18 W15 D1 L2 50-18 31 pts; 2 Celtic P18 W11 D4 L3 50-29 26 pts; 3 Rangers P18 W10 D2 L6 41-26 22 pts; 4 Third Lanark P18 W10 D1 L7 51-39 21 pts; 5 St Mirren P18 W9 D1 L8 34-34 19 pts; 6 St Bernard's P18 W8 D1 L9 37-40 17 pts; 7 Clyde P18 W8 D0 L10 38-47 16 pts; 8 Dundee P18 W6 D2 L10 28-33 14 pts; 9 Dumbarton P18 W3 D1 L14 27-58 7 pts; 10 Leith Athletic P18 W3 D1 L14 32-64 7 pts. Division Two (champions Hibernian): 1 Hibernian P18 W14 D2 L2 92-28 30 pts; 2 Motherwell P18 W10 D2 L6 56-39 22 pts; 3 Port Glasgow Athletic P18 W8 D4 L6 62-56 20 pts; 3 Renton P17 W10 D0 L7 46-44 20 pts; 5 Morton P18 W9 D1 L8 59-63 19 pts; 6 Abercorn P18 W7 D4 L7 51-65 18 pts; 6 Airdrieonians P18 W8 D2 L8 68-45 18 pts; 8 Partick Thistle P18 W7 D3 L8 50-62 17 pts; 9 Dundee Wanderers P17 W3 D1 L13 44-86 9 pts; 10 Cowlairs P18 W2 D3 L13 37-77 7 pts. Division One: Leith Athletic relegated to the 1895-96 Division Two (level on 7 points with Dumbarton, as printed). Division Two: Hibernian promoted; Renton failed to turn up at Dundee Wanderers, so only 17 games for both clubs and Dundee Wanderers were awarded the two points (printed 9 pts; 3 wins and 1 draw are 7); Dundee Wanderers and Cowlairs resigned from the league at the end of the season. Shared positions as printed."
+  },
+  {
+    "id": "press-1896-scottish-league-tables-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-scottish-league-tables-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Scottish_Football_League"
+    ],
+    "notes": "Scottish League 1895-96, both tables as printed by the season page (checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments said below; sum of wins = sum of losses and goals for = goals against in each division: Division One wins 82 losses 82 draws 16 GF 469 GA 469; Division Two wins 77 losses 77 draws 26 GF 424 GA 424). Division One (champions Celtic): 1 Celtic P18 W15 D0 L3 64-25 30 pts; 2 Rangers P18 W11 D4 L3 57-39 26 pts; 3 Hibernian P18 W11 D2 L5 58-39 24 pts; 4 Heart of Midlothian P18 W11 D0 L7 68-36 22 pts; 5 Dundee P18 W7 D2 L9 33-42 16 pts; 6 St Bernard's P18 W7 D1 L10 36-53 15 pts; 6 Third Lanark P18 W7 D1 L10 47-51 15 pts; 8 St Mirren P18 W5 D3 L10 31-51 13 pts; 9 Clyde P18 W4 D3 L11 39-59 11 pts; 10 Dumbarton P18 W4 D0 L14 36-74 8 pts. Division Two (champions Abercorn): 1 Abercorn P18 W12 D3 L3 55-31 27 pts; 2 Leith Athletic P18 W11 D1 L6 55-37 23 pts; 3 Kilmarnock P18 W10 D1 L7 51-46 21 pts; 3 Renton P18 W9 D3 L6 40-28 21 pts; 5 Airdrieonians P18 W7 D4 L7 48-44 18 pts; 5 Partick Thistle P18 W8 D2 L8 46-54 18 pts; 7 Port Glasgow Athletic P18 W6 D4 L8 40-41 16 pts; 8 Motherwell P18 W5 D3 L10 31-52 13 pts; 9 Morton P18 W4 D4 L10 32-42 12 pts; 10 Linthouse P18 W5 D1 L12 26-49 11 pts. Division One: Dumbarton relegated to the 1896-97 Division Two. Division Two: Abercorn promoted to the 1896-97 Division One. No deductions or withdrawals printed. Shared positions as printed."
+  },
+  {
+    "id": "press-1897-scottish-league-tables-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-01",
+    "effective": "1897-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-scottish-league-tables-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Scottish_Football_League"
+    ],
+    "notes": "Scottish League 1896-97, both tables as printed by the season page (checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments said below; sum of wins = sum of losses and goals for = goals against in each division: Division One wins 82 losses 82 draws 16 GF 388 GA 388; Division Two wins 80 losses 80 draws 20 GF 430 GA 430). Division One (champions Heart of Midlothian): 1 Heart of Midlothian P18 W13 D2 L3 47-22 28 pts; 2 Hibernian P18 W12 D2 L4 50-20 26 pts; 3 Rangers P18 W11 D3 L4 64-30 25 pts; 4 Celtic P18 W10 D4 L4 42-18 24 pts; 5 Dundee P18 W10 D2 L6 38-30 22 pts; 6 St Mirren P18 W9 D1 L8 38-29 19 pts; 7 St Bernard's P18 W7 D0 L11 32-40 14 pts; 8 Third Lanark P18 W5 D1 L12 29-46 11 pts; 9 Clyde P18 W4 D0 L14 27-65 8 pts; 10 Abercorn P18 W1 D1 L16 21-88 3 pts. Division Two (champions Partick Thistle): 1 Partick Thistle P18 W14 D3 L1 61-28 31 pts; 2 Leith Athletic P18 W13 D1 L4 55-27 27 pts; 3 Airdrieonians P18 W10 D1 L7 49-39 21 pts; 3 Kilmarnock P18 W10 D1 L7 44-33 21 pts; 5 Morton P18 W7 D2 L9 38-40 16 pts; 6 Linthouse P18 W8 D2 L8 44-53 14 pts; 6 Renton P18 W6 D2 L10 34-41 14 pts; 8 Motherwell P18 W6 D1 L11 40-55 13 pts; 8 Port Glasgow Athletic P18 W4 D5 L9 38-50 13 pts; 10 Dumbarton P18 W2 D2 L14 27-64 6 pts. Division One: Abercorn (3 pts) relegated to the 1897-98 Division Two. Division Two: Partick Thistle promoted; Linthouse had four points docked (printed 14 pts; 8 wins and 2 draws are 18); the overview says Linthouse and Port Glasgow Athletic both had four points deducted, but the Port Glasgow row (13 pts = 4 wins and 5 draws) shows no deduction and the page does not explain it; Dumbarton resigned from the league at the end of the season. Shared positions as printed."
+  },
+  {
+    "id": "press-1898-scottish-league-tables-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-scottish-league-tables-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League"
+    ],
+    "notes": "Scottish League 1897-98, both tables as printed by the season page (checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments said below; sum of wins = sum of losses and goals for = goals against in each division: Division One wins 78 losses 78 draws 24 GF 414 GA 414; Division Two wins 77 losses 77 draws 26 GF 428 GA 428). Division One (champions Celtic): 1 Celtic P18 W15 D3 L0 56-13 33 pts; 2 Rangers P18 W13 D3 L2 71-15 29 pts; 3 Hibernian P18 W10 D2 L6 47-29 22 pts; 4 Heart of Midlothian P18 W8 D4 L6 54-33 20 pts; 5 St Mirren P18 W8 D2 L8 30-36 18 pts; 5 Third Lanark P18 W8 D2 L8 37-38 18 pts; 7 Dundee P18 W5 D3 L10 29-36 13 pts; 8 Partick Thistle P18 W6 D1 L11 34-64 13 pts; 9 St Bernard's P18 W4 D1 L13 35-67 9 pts; 10 Clyde P18 W1 D3 L14 21-83 5 pts. Division Two (champions Kilmarnock): 1 Kilmarnock P18 W14 D1 L3 64-29 29 pts; 2 Port Glasgow Athletic P18 W12 D1 L5 66-36 25 pts; 3 Morton P18 W9 D4 L5 47-38 22 pts; 4 Leith Athletic P18 W9 D2 L7 40-39 20 pts; 5 Abercorn P18 W6 D4 L8 33-41 16 pts; 5 Ayr P18 W7 D2 L9 36-43 16 pts; 5 Linthouse P18 W6 D4 L8 38-39 16 pts; 8 Airdrieonians P18 W6 D2 L10 45-56 14 pts; 9 Hamilton Academical P14 W5 D2 L7 26-32 12 pts; 10 Motherwell P18 W3 D4 L11 31-56 10 pts; 11 Renton P4 W0 D0 L4 2-19 0 pts. Division One: Dundee and Partick Thistle finished level on 13 points and Dundee won a play-off to decide the order (7th and 8th). Division Two: Kilmarnock champions but not promoted; Renton resigned after playing four games (0 pts, 2-19, still printed in the table) and Hamilton Academical took Renton's place and its remaining fixtures (14 games). Shared positions as printed."
+  },
+  {
+    "id": "press-1894-irish-league-table-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-05-04",
+    "effective": "1894-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-irish-league-table-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_League"
+    ],
+    "notes": "Irish League 1893-94, table as printed by the season page (checked in code: every row P = W+D+L and Pts = 2W+D; wins 27 losses 27 draws 6 GF 145 GA 145). Champions Glentoran: 1 Glentoran P10 W8 D0 L2 31-10 16 pts; 2 Linfield P10 W6 D2 L2 36-15 14 pts; 3 Cliftonville P10 W4 D2 L4 22-25 10 pts; 4 Distillery P10 W4 D1 L5 23-24 9 pts; 5 Ulster P10 W4 D0 L6 23-33 8 pts; 6 Ligoniel P10 W1 D1 L8 10-38 3 pts. Ulster withdrew (printed). Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1894-irish-league-table-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-10-06",
+    "effective": "1894-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-irish-league-table-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League"
+    ],
+    "notes": "Irish League 1894-95, table as printed by the season page (checked in code: every row P = W+D+L and Pts = 2W+D; wins 9 losses 9 draws 6 GF 50 GA 50). Champions Linfield: 1 Linfield P6 W4 D2 L0 18-6 10 pts; 2 Distillery P6 W3 D1 L2 13-13 7 pts; 3 Glentoran P6 W1 D2 L3 9-14 4 pts; 4 Cliftonville P6 W1 D1 L4 10-17 3 pts. Ligoniel and Ulster did not take part and no new club was elected, leaving four clubs (printed). Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1896-irish-league-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-11",
+    "effective": "1896-01-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-irish-league-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_League"
+    ],
+    "notes": "Irish League 1895-96, table as printed by the season page (checked in code: every row P = W+D+L and Pts = 2W+D; wins 9 losses 9 draws 6 GF 54 GA 54). Champions Distillery: 1 Distillery P6 W3 D2 L1 17-12 8 pts; 2 Cliftonville P6 W3 D2 L1 14-9 8 pts; 3 Linfield P6 W2 D1 L3 10-14 5 pts; 4 Glentoran P6 W1 D1 L4 13-19 3 pts. Distillery and Cliftonville level on 8 points; championship play-off 11 January 1896 at Solitude, Belfast, Distillery 2-1 Cliftonville (Olphie Stanfield scored both Distillery goals, Edwards for Cliftonville). No withdrawals printed. Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1896-irish-league-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-12-26",
+    "effective": "1896-12-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-irish-league-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_League"
+    ],
+    "notes": "Irish League 1896-97, table as printed by the season page (checked in code: every row P = W+D+L and Pts = 2W+D; wins 22 losses 22 draws 16 GF 125 GA 125). Champions Glentoran: 1 Glentoran P10 W8 D1 L1 24-10 17 pts; 2 Cliftonville P10 W4 D3 L3 22-20 11 pts; 3 Linfield P10 W4 D3 L3 34-24 11 pts; 4 Distillery P10 W3 D3 L4 17-23 9 pts; 5 North Staffordshire Regiment P10 W2 D4 L4 17-23 8 pts; 6 Celtic P10 W1 D2 L7 11-25 4 pts. 2nd/3rd-place play-off Cliftonville 3-2 Linfield (Solitude, Belfast; both level on 11). No withdrawals printed. Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1898-irish-league-table-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-05-21",
+    "effective": "1898-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-irish-league-table-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_League"
+    ],
+    "notes": "Irish League 1897-98, table as printed by the season page (checked in code: every row P = W+D+L and Pts = 2W+D; wins 27 losses 27 draws 6 GF 117 GA 117). Champions Linfield: 1 Linfield P10 W8 D1 L1 22-10 17 pts; 2 Cliftonville P10 W6 D1 L3 23-17 13 pts; 3 Glentoran P10 W6 D1 L3 31-12 13 pts; 4 Celtic P10 W3 D1 L6 15-19 7 pts; 5 Distillery P10 W2 D1 L7 13-28 5 pts; 6 North Staffordshire Regiment P10 W2 D1 L7 13-31 5 pts. 2nd/3rd-place play-off Cliftonville 2-0 Glentoran (both level on 13). No withdrawals printed. Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1893-tour-harwich-parkeston-netherlands-belgium-1893",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-03-13",
+    "effective": "1893-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-tour-harwich-parkeston-netherlands-belgium-1893",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Harwich & Parkeston FC, two tours in 1893 (Netherlands in March, Belgium in December). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 13-3-1893 Rotterdam: Sparta Rotterdam - Harwich & Parkeston 0-8 (Friendly) | 23-12-1893 Antwerpen: Antwerp FC - Harwich & Parkeston 0-9 (Friendly).  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1893-tour-clapton-antwerp-1893",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-02",
+    "effective": "1893-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-tour-clapton-antwerp-1893",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Clapton FC at Antwerp, April 1893. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 2-4-1893 Antwerpen: Antwerp FC - Clapton FC 0-7 (Friendly). The Clapton club is the one the press later called the first British club to play on the continent (Antwerp, 1890); that earlier trip is not on the page section read for 1893-98. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1893-tour-cambridge-university-belgium-1893-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-08",
+    "effective": "1893-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-tour-cambridge-university-belgium-1893-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Cambridge University AFC in Belgium 1893, 1894 and 1898. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 8-4-1893 Bruxelles: Brussels FA - Cambridge University 0-3 | 31-3-1894 Bruxelles: Brussels FA - Cambridge University 0-4 | 2-4-1898 Brugge: AA St.Francois Xavier - Cambridge University 1-4 | 3-4-1898 Brugge: Bruxelles FA - Cambridge University 3-4 (printed with venue Brugge).  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1893-tour-marylebone-paris-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-01",
+    "effective": "1893-04-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-tour-marylebone-paris-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Marylebone FC tours of Paris, April 1893 and April 1894 (the 1894 party also called Belsice FC). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 1-4-1893 Paris: Select Paris - Marylebone FC 0-3 | 2-4-1893 Paris: White Rovers Paris - Marylebone FC 1-4 | 4-4-1893 Paris: Standard Ath. Club Paris - Marylebone FC 0-7 | 1-4-1894 Paris: Standard Ath. Club Paris - Marylebone FC 0-3 (the Belsice FC listing prints this as White Rovers Paris 1-4 Belsice FC on 1-4-1894 and Standard Ath. Club Paris 1-8 Belsice FC on 2-4-1894) | 2-4-1894 Paris: White Rovers Paris - Marylebone FC 0-0 | 4-4-1894 Paris: Select Paris - Marylebone/Belsice FC 1-2. The page prints the 1894 Marylebone tour and a separate \"Belsice FC\" tour of the same days with different opponents and scores for 1-2 April 1894 (Belsice: White Rovers Paris 1-4, Standard AC Paris 1-8; Marylebone: Standard AC 0-3, White Rovers 0-0); only the Select Paris 1-2 match of 4 April 1894 is the same in both. Not reconciled. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1894-tour-felixstowe-netherlands-1894",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-02-06",
+    "effective": "1894-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-tour-felixstowe-netherlands-1894",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(unofficial_matches)"
+    ],
+    "notes": "Unofficial matches, Felixstowe FC in the Netherlands, 1894 (two matches, February and December). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 6-2-1894 Rotterdam (Exercitieterrein, Sparta site), attendance 500: Netherlands 0-1 Felixstowe FC (scorer A. J. Howard) | 3-12-1894 Rotterdam (Exercitieterrein, Sparta site), 14:00, attendance 500: Netherlands 3-3 Felixstowe FC (J. Bakker, van Holten, L. Weinthal; Felixstowe scorer not named). Wikipedia lists these as unofficial Netherlands matches; RSSSF has no Felixstowe section in the parts read. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'; Wikipedia unofficial-matches list where cited. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1894-tour-maidstone-netherlands-belgium-1894-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-09",
+    "effective": "1894-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-tour-maidstone-netherlands-belgium-1894-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(unofficial_matches)"
+    ],
+    "notes": "Unofficial matches, Maidstone FC tours: Netherlands 1894, Netherlands and Belgium 1895, Belgium 1898. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 9-4-1894 Heemstede: RAP Amsterdam - Maidstone FC 5-1 | 10-4-1894 Heemstede: Holland XI - Maidstone FC 4-3 (Wikipedia: Netherlands 4-3 Maidstone, scorers Mulier, W. Schorer, Puck Meijer; Barber and one unknown for Maidstone; \"The English came with only eight players and had to be reinforced with three Dutch players\") | 30-3-1895 Arnhem: East Netherlands XI - Maidstone FC 0-4 | 31-3-1895 Heemstede: Holland XI - Maidstone FC 1-2 (Wikipedia: referee L.J. Wijnands; J. Stok for the Netherlands, Wethered and Smith for Maidstone) | 1-4-1895 Heemstede: North Holland XI - Maidstone FC 1-6 | 2-4-1895 Utrecht: Dutch Student XI - Maidstone FC 0-1 | 3-4-1895 Rotterdam: Sparta Rotterdam - Maidstone FC 0-5 | 5-4-1895 Bruxelles: Brussels FA - Maidstone FC 0-2 | 9-4-1898 Bruxelles: Athletic & RC Bruxelles - Maidstone FC 3-4 | 10-4-1898 Brugge: FC Brugeois - Maidstone FC 4-1.  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'; Wikipedia unofficial-matches list where cited. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1894-tour-regent-street-polytechnic-belgium-1894-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-03-23",
+    "effective": "1894-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-tour-regent-street-polytechnic-belgium-1894-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Regent Street Polytechnic FC tours of Belgium 1894, 1895, 1896 and 1897. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 23-3-1894 Bruxelles: Brussels FA - RS Polytechnic Club 0-2 | 30-3-1894 Bruxelles: Brussels FA - RS Polytechnic Club 0-2 | 31-3-1894 Liege: FC Liegeois - RS Polytechnic Club 0-5 | 12-4-1895 Bruxelles: Brussels FC - RS Polytechnic Club 2-5 | 13-4-1895 Liege: FC Liegeois - RS Polytechnic Club 2-5 | 15-4-1895 Bruxelles: J.O.Bennett's XI - RS Polytechnic Club 1-3 | 3-4-1896 Bruxelles: Select Bruxelles - RS Polytechnic Club 4-6 | 4-4-1896 Bruxelles: Leopold Club - RS Polytechnic Club 1-3 | 5-4-1896 Brugge: FC Brugeois - RS Polytechnic Club 0-1 | 16-4-1897 Bruxelles: Racing Club Bruxelles - RS Polytechnic Club 4-0 | 17-4-1897 Bruxelles: Leopold Club - RS Polytechnic Club 3-0 | 19-4-1897 Bruxelles: Select Bruxelles - RS Polytechnic Club 2-3.  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1894-tour-old-westminsters-belgium-1894",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-07",
+    "effective": "1894-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-tour-old-westminsters-belgium-1894",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Old Westminsters FC tour of Belgium, April 1894. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 7-4-1894 Gent: Brussels FA - Old Westminsters 0-4 | 9-4-1894 Bruxelles: Brussels FA - Old Westminsters 1-5 | 11-4-1894 Brugge: Brugge XI - Old Westminsters 0-6 | 13-4-1894 Liege: FC Liegeois - Old Westminsters 1-4.  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1895-tour-saxmundham-netherlands-1895",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-11-17",
+    "effective": "1895-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-tour-saxmundham-netherlands-1895",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(unofficial_matches)"
+    ],
+    "notes": "Unofficial matches, Saxmundham FC in Rotterdam, November 1895. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 17-11-1895 Rotterdam: Sparta Rotterdam - Saxmundham FC 5-0 | 18-11-1895 Rotterdam: Holland XI - Saxmundham FC 9-2 (Wikipedia: Netherlands 9-2 Saxmundham, referee H.A. Tromp; Dutch scorers van Holten, Boomsma, J. H. Meijer, Ch. van Braam Houckgeest; one Saxmundham goal by an unknown scorer; \"Sparta invited Saxmundham\").  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'; Wikipedia unofficial-matches list where cited. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1896-tour-english-wanderers-netherlands-1896-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-11",
+    "effective": "1896-04-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-tour-english-wanderers-netherlands-1896-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(unofficial_matches)"
+    ],
+    "notes": "Unofficial matches, English Wanderers tours of the Netherlands, April 1896, March-April 1897 and April 1898. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 11-4-1896 Arnhem: East Netherlands XI - English Wanderers 1-5 | 12-4-1896 Amsterdam: Holland XI - English Wanderers 2-3 (Wikipedia: Netherlands 2-3, RAP site, referee H.A. Tromp; Broese van Groenou, Van Braam Houckgeest; C.B. Ward for the Wanderers) | 13-4-1896 Amsterdam: RAP Amsterdam - English Wanderers 2-7 | 14-4-1896 Heemstede: Dutch Student XI - English Wanderers 3-2 | 15-4-1896 Heemstede: Haagsche VV - English Wanderers 1-3 | 16-4-1896 Heemstede: Haarlem XI - English Wanderers 0-3 | 17-4-1896 Rotterdam: Rotterdam XI - English Wanderers 2-6 | 27-3-1897 Arnhem: East Netherlands XI - English Wanderers 1-2 | 28-3-1897 Heemstede: Holland XI - English Wanderers 2-6 (Wikipedia: referee L.J. Wijnands; F.W. Bult, Bernicke; van Hasselt and one unknown for the Wanderers) | 29-3-1897 Amsterdam: RAP Amsterdam - English Wanderers 3-2 | 30-3-1897 Rotterdam: Dutch University XI - English Wanderers 2-5 | 31-3-1897 Den Haag: Haagsche VV - English Wanderers 2-4 | 1-4-1897 Rotterdam: Sparta Rotterdam - English Wanderers 1-3 | 2-4-1897 Leiden: Dutch University XI - English Wanderers 1-5 | 9-4-1898 Arnhem: Vitesse Arnhem - English Wanderers 7-0 | 10-4-1898 Rotterdam: Holland XI - English Wanderers 7-0 (Wikipedia: Sparta site, referee H.A. Tromp; Harry Roque, Van den Berg, Heuckelum, J. Fuhri) | 11-4-1898 Amsterdam: RAP Amsterdam - English Wanderers 3-1 | 12-4-1898 Haarlem: Western Second Class XI - English Wanderers 3-1 | 13-4-1898 Den Haag: HBS Den Haag - English Wanderers 4-0 | 14-4-1898 Leiden: Dutch University XI - English Wanderers 2-0 | 15-4-1898 Rotterdam: Sparta Rotterdam - English Wanderers 5-0. RSSSF prints the 1896 Heemstede lines on 14-16 April; Wikipedia gives 14 April Dutch Student XI 3-2 at Heemstede as well. The RSSSF result column is from the visitors' view (W or L). Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'; Wikipedia unofficial-matches list where cited. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1896-tour-english-ramblers-paris-1896-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-12-25",
+    "effective": "1896-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-tour-english-ramblers-paris-1896-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, English Ramblers AFC at Paris, December 1896, December 1897 and March 1898; Horsmonden School January 1897; London Caledonians April 1898. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 25-12-1896 Paris: Club Francais Paris - English Ramblers 0-8 | 26-12-1896 Paris: Standard AC Paris - English Ramblers 1-4 | 27-12-1896 Paris: White Rovers Paris - English Ramblers 1-5 | 28-12-1896 Paris: Select Paris - English Ramblers 1-2 | 29-12-1896 Paris: Parisian English XI - English Ramblers 1-4 | 26-12-1897 Paris: Club Francais Paris - English Ramblers 1-3 | 5-3-1898 Paris: Standard AC Paris - English Ramblers 5-13 | 5-3-1898 Paris: Club Francais Paris - English Ramblers 4-3 (both printed on 5-3-1898) | 1-1-1897 Paris: Standard Athletic Club - Horsmonden School 1-2 | 2-1-1897 Paris: Paris XI - Horsmonden School 0-6 | 3-1-1897 Paris: Club Francais Paris - Horsmonden School 0-6 | 11-4-1898 Paris: Club Francais Paris - London Caledonians 1-4. The 5-3-1898 Standard AC 5-13 line is printed as such (13 goals for the visitors) and is not checked against another page. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1896-tour-tunbridge-wells-belgium-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-10",
+    "effective": "1896-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-tour-tunbridge-wells-belgium-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Tunbridge Wells FC tours of Belgium, April 1896 and April 1897. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 10-4-1896 Bruxelles: Leopold Club - Tunbridge Wells 1-4 | 11-4-1896 Bruxelles: Select Bruxelles - Tunbridge Wells 1-7 | 12-4-1896 Brugge: FC Brugeois - Tunbridge Wells 0-6 | 13-4-1896 Bruxelles: Sporting CB - Tunbridge Wells 0-8 | 22-4-1897 to 29-4-1897: seven matches (Athletic & Running Club, Leopold Club, Antwerp FC, Racing Club Bruxelles, Bruxelles XI, FC Liegeois, FC Brugeois) with no scores printed. The 1897 scores are \"?\" on the page and are not staged. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1897-tour-belgium-english-visitors-1897",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-02-28",
+    "effective": "1897-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-tour-belgium-english-visitors-1897",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, English visiting sides in Belgium 1897: Olympian FC (28 February), Cambridge Reading Party (4 April), Plumstead FC (April) and Enfield FC (September). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 28-2-1897 Bruxelles: Racing Club Bruxelles - Olympian FC 0-6 | 4-4-1897 Bruxelles: Racing CB/Leopold Club - Cambridge Reading Party 2-0 (printed result \"L\" for the visitors) | 20-4-1897 Bruxelles: Racing Club Bruxelles - Plumstead FC 2-4 | 22-4-1897 Bruxelles: Leopold Club - Plumstead FC 0-2 | 23-4-1897 Bruxelles: English XI Bruxelles - Plumstead FC 1-1 | 24-4-1897 Bruxelles: Select Bruxelles - Plumstead FC 1-3 | 12-9-1897 Bruxelles: Select Bruxelles - Enfield FC 0-5 | 14-9-1897 Bruxelles: Racing Club Bruxelles - Enfield FC 5-0.  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1898-tour-belgium-english-visitors-1898",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-02",
+    "effective": "1898-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-tour-belgium-english-visitors-1898",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, English visiting sides in Belgium, Easter 1898: Old Nortonians, Bury Saint Edmund's, Ealing AFC, Alexandra Park (December). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 8-4-1898 Brugge: FC Brugeois - Old Nortonians 0-3 | 9-4-1898 Bruxelles: Racing Club Bruxelles - Old Nortonians 1-4 | 11-4-1898 Antwerpen: Antwerp FC - Old Nortonians 2-3 | 11-4-1898 Bruxelles: Racing Club Bruxelles - Bury Saint Edmund's 1-1 | 12-4-1898 Antwerpen: Antwerp FC - Bury Saint Edmund's 2-3 | 8-4-1898 Antwerpen: Antwerp FC - Ealing AFC (no score printed) | 9-4-1898 Liege: FC Liegeois - Ealing AFC 0-0 | 11-4-1898 Bruxelles: Racing Club Bruxelles - Ealing AFC 2-1 | 26-12-1898 Bruxelles: Racing Club Bruxelles - Alexandra Park FC 4-0 | 27-12-1898 Bruxelles: Belgium XI - Alexandra Park FC 0-2.  Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1898-tour-queens-park-denmark-1898",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-05-30",
+    "effective": "1898-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-tour-queens-park-denmark-1898",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Queen's Park FC of Glasgow in Copenhagen, 30 May and 1 June 1898. Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 30-5-1898 Kobenhavn: Dansk Boldspil Union - Queen's Park FC 0-7 (Friendly) | 1-6-1898 Kobenhavn: Dansk Boldspil Union - Queen's Park FC 0-3 (Friendly). The press search found a Scottish-history page that calls this the first trip to continental Europe by a Scottish club (not fetched; the dates and scores are RSSSF's). Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1898-tour-germany-xi-paris-1898",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-12-12",
+    "effective": "1898-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-tour-germany-xi-paris-1898",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(unofficial_matches)"
+    ],
+    "notes": "Unofficial matches, A Germany XI in Paris, 12 and 13 December 1898 (some German names are pseudonyms). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 12-12-1898 Paris: The White Rovers (Paris) 0-7 Germany XI | 13-12-1898 Paris: Select Paris 1-2 Germany XI (a Paris goal by \"Meggs\"; German scorers not named). The page states \"Some of the German names are pseudonyms.\" No attendance or other detail printed. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'; Wikipedia unofficial-matches list where cited. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1897-tour-corinthians-south-africa-1897-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-07-17",
+    "effective": "1897-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-africa",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-tour-corinthians-south-africa-1897-matches",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Corinthians FC match list of the 1897 South Africa tour as printed by RSSSF (dates printed, some out of order). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 17-7-1897 Cape Town: Cape Town Civilians - Corinthians 0-4 | 20-7-1897 Cape Town: Military - Corinthians 0-4 | 21-7-1897 Cape Town: Western Province - Corinthians 0-5 | \"7-1897\" K.William's Town: King William's Town - Corinthians 1-6 (day missing) | 28-7-1897 Queenstown: Queenstown - Corinthians 1-8 | 31-7-1897 East London: East London - Corinthians 0-4 | 4-8-1897 Johannesburg: Johannesburg - Corinthians 1-3 | 7-8-1897 Johannesburg: Transvaal - Corinthians 1-3 | 9-8-1897 Johannesburg: Old Natalians - Corinthians 1-1 | 11-8-1897 Pretoria: Pretoria - Corinthians 0-9 | 14-7-1897 Pretoria: South Africa - Corinthians 0-3 (date as printed, before the preceding lines) | 16-7-1897 Pietermaritzburg: Pietermaritzburg - Corinthians 0-1 (date as printed) | 18-8-1897 Durban: Durban - Corinthians 0-3 | 19-8-1897 Durban: South Africa - Corinthians 1-4 | 21-8-1897 Durban: Natal - Corinthians 2-2 | 25-8-1897 Bloemfontein: Orange Free State - Corinthians 2-6 | 28-8-1897 Kimberley: Griqualand - Corinthians 1-10 | 1-9-1897 Cape Town: Cape Colony - Corinthians 0-6 | 4-9-1897 K.William's Town: King William's Town - Corinthians 0-9 | 6-9-1897 Grahamstown: Grahamstown - Corinthians 0-8 | 8-9-1897 Port Elizabeth: Eastern Province - Corinthians 0-3 | 11-9-1897 Cape Town: Cape Colony - Corinthians 3-9 | 13-9-1897 Cape Town: South Africa - Corinthians 1-2. Twenty-three matches on the page (20 in the second block, 3 in the first); results all Corinthians wins except two draws (Old Natalians 1-1, Natal 2-2). The two lines dated 14-7 and 16-7 stand among August lines and are printed with those dates; staged as printed, not corrected. Three matches are against sides printed as South Africa (14 July as printed, 19 August, 13 September). Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
+  },
+  {
+    "id": "press-1893-tour-warship-matches-river-plate-1893-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-05-20",
+    "effective": "1893-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-tour-warship-matches-river-plate-1893-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesb/brit-ier-tours-prewwii.html"
+    ],
+    "notes": "Unofficial matches, Football matches between River Plate clubs and Royal Navy ships 1893-1897 (HMS Beagle, Sirius, Basilisk, Retribution, Acorn, Barracouta). Matches as printed (RSSSF lists the home side first; its W/D/L letter is the visitors' result): 20-5-1893 Buenos Aires: Buenos Aires Temperance AC 4-1 H.M.S. Beagle (Sloop) | 1-6-1893 Montevideo: Albion FC Montevideo 3-0 H.M.S. Sirius (Cruiser) | 20-5-1894 Buenos Aires: Retiro Athletic Club 0-1 H.M.S. Sirius | 1894 (day and month not printed) Montevideo: Albion FC 1894 v H.M.S. Sirius, no score printed | 1896 (dates not printed) Montevideo: Albion FC 0-1 H.M.S. Basilisk and Albion FC 6-0 H.M.S. Basilisk | 1-5-1896 Montevideo: Albion FC 5-4 H.M.S. Retribution | 20-6-1896 Montevideo: CURCC 3-1 H.M.S. Acorn | 11-7-1896 Montevideo: CURCC 1-0 H.M.S. Barracouta | 19-7-1896 Buenos Aires: Belgrano Athletic Club 3-0 H.M.S. Barracouta | 25-7-1896 Montevideo: CURCC 1-1 H.M.S. Retribution | 1897 (date not printed) Montevideo: Albion FC v Select Royal Navy, no score | 11-4-1897 Montevideo: Albion FC 5-1 H.M.S. Basilisk | 15-4-1897 Montevideo: Albion FC 1-1 H.M.S. Retribution | 18-4-1897 Montevideo: Albion FC 1-4 H.M.S. Retribution/Basilisk | 25-4-1897 Montevideo: Albion FC v H.M.S. Beagle, no score | 5-6-1897 Montevideo: CURCC 0-1 H.M.S. Retribution | 10-6-1897 Montevideo: CURCC 1-0 H.M.S. Retribution | 22-6-1897 Rosario: Rosario Athletic Club 6-0 H.M.S. Basilisk | 24-6-1897 Rosario: Rosario Athletic Club 6-0 H.M.S. Basilisk. RSSSF section \"International Matches with British warships and merchant ships\". The earlier staged event press-1896-retiro-v-albion is a different match. Albion FC Montevideo, CURCC, Belgrano Athletic, Retiro AC and Rosario Athletic are staged clubs. Press and records: RSSSF 'British and Irish Clubs - Overseas Tours 1890-1939'. Staged as printed; no score or date inferred."
   }
 ]

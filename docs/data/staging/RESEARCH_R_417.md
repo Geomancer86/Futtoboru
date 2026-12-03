@@ -26,3 +26,8 @@ Not reached: RSSSF text after offset 500000 (tail of page, 1899+); Scottish club
 1. Club season pages still missing for dates: Sunderland, Wolves, Bolton, Blackburn, Burnley, Preston, WBA, Sheffield clubs 1895-98 (404 on Wikipedia; need another free source).
 2. Reconcile Marylebone vs Belsice 1894 lines and the Corinthians tour lines dated 14 and 16 July 1897.
 3. Scottish Referee / Glasgow Herald reports for the 1898 Queen's Park Denmark tour.
+
+## Fold (R-417, 2026-12-03)
+- `incoming/R-417/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
