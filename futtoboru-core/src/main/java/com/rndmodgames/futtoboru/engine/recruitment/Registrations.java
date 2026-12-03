@@ -256,6 +256,14 @@ public final class Registrations {
                 ok = rng.nextDouble() >= COUNCIL_REFUSES;
             }
             Club from = r.getFromClub() != null ? game.getClubById(r.getFromClub()) : null;
+            if (ok && from != null && from.getPlayers().contains(p) && !club.getPlayers().contains(p)
+                    && !Poaching.canLose(from, p)) {
+                // FIX-APPLICANTS (D31): close-season approaches allowed at eleven-plus men, then each consented move
+                // went through at the approval and left the old club with ten on 1 September (Linfield 1889, the
+                // player's club). The same for every club: one that can no longer spare him objects, the Council
+                // refuses the second registration and he stays
+                ok = false;
+            }
             if (ok) {
                 r.setStatus(Registration.APPROVED);
                 p.setRegistrationDue(null);
