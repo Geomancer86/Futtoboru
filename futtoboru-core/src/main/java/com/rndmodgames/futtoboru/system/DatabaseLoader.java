@@ -120,6 +120,7 @@ public class DatabaseLoader {
     private GameData gameData;
     private LanguageData languageData;
     private RecruitmentData recruitmentData;
+    private com.rndmodgames.futtoboru.engine.messages.Press press;
 
     /**
      * The random source this database is generated from (P2-0). {@code Futtoboru.create()} injects
@@ -349,6 +350,7 @@ public class DatabaseLoader {
         gameData = data;
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
+        press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
 
         DataReport report = data.getReport();
         for (String error : report.getErrors()) {
@@ -972,6 +974,11 @@ public class DatabaseLoader {
     /** R-11a: the languages, rate areas and rates of the data (null before the first load) */
     public LanguageData getLanguageData() {
         return languageData;
+    }
+
+    /** NP-04: the regional papers of the data (never null: an empty press reads the fallback paper) */
+    public com.rndmodgames.futtoboru.engine.messages.Press getPress() {
+        return press != null ? press : com.rndmodgames.futtoboru.engine.messages.Press.none();
     }
 
     /** R-02: the registration rules, wages, origins and origin clubs of the data (null before the first load) */
