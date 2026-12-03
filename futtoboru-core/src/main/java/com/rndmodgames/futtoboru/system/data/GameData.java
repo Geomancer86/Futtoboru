@@ -78,6 +78,8 @@ public class GameData {
     // R-05 candidate sources
     public static final String NEWSPAPER = "newspaper";
     public static final String AGENT = "agent";
+    // NP-04 regional papers
+    public static final String PRESS_PAPER = "press-paper";
     // G-09 training
     public static final String TRAINING_ACTIVITY = "training-activity";
     public static final String TRAINING_INTENSITY = "training-intensity";
@@ -101,7 +103,7 @@ public class GameData {
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
-            INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
+            INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
             ADVICE_RULE, INSTITUTION, CLUB_LINK);
 
@@ -170,6 +172,13 @@ public class GameData {
                 "meeting-place", "section-of", "works-team-of")));
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
+        // NP-04: the voice and look of a regional paper (same lists as tools/data/validate.py)
+        ENUMS.put("paper_tone", new TreeSet<>(Arrays.asList("sober", "partisan", "sensational")));
+        ENUMS.put("paper_palette", new TreeSet<>(Arrays.asList("newsprint", "buff", "rose", "slate")));
+        ENUMS.put("paper_rule", new TreeSet<>(Arrays.asList("heavy", "double", "thin")));
+        ENUMS.put("paper_masthead_scale", new TreeSet<>(Arrays.asList("heading", "title", "display")));
+        ENUMS.put("paper_align", new TreeSet<>(Arrays.asList("center", "left")));
+        ENUMS.put("paper_headings", new TreeSet<>(Arrays.asList("plain", "caps")));
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
         ENUMS.put("rule_kind", new TreeSet<>(Arrays.asList("registration", "residence", "second-registration-consent",
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
@@ -346,6 +355,14 @@ public class GameData {
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // NP-04: a regional paper (its voice and its look); no region = the fallback paper
+        spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs:pool-region!", "tone",
+                "enum:paper_tone!", "palette", "enum:paper_palette!", "rule", "enum:paper_rule!", "mastheadScale",
+                "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
+                "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
+                "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
+                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
@@ -426,6 +443,7 @@ public class GameData {
         PACK_FILES.put("recruitment/pools.json", new String[] { "pool_region", POOL_REGION });
         PACK_FILES.put("recruitment/newspapers.json", new String[] { "newspaper", NEWSPAPER });
         PACK_FILES.put("recruitment/agents.json", new String[] { "agent", AGENT });
+        PACK_FILES.put("press/papers.json", new String[] { "press_paper", PRESS_PAPER });
         PACK_FILES.put("training/activities.json", new String[] { "training_activity", TRAINING_ACTIVITY });
         PACK_FILES.put("training/intensities.json", new String[] { "training_intensity", TRAINING_INTENSITY });
         PACK_FILES.put("training/plans.json", new String[] { "training_plan", TRAINING_PLAN });
@@ -1553,6 +1571,7 @@ public class GameData {
         case "language_rate":
         case "newspaper":
         case "agent":
+        case "press_paper":
         case "training_activity":
         case "training_intensity":
         case "training_plan":

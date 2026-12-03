@@ -224,7 +224,7 @@ class WeeklyPaperTests {
         assertTrue(body.contains("umpires"), body);
         assertTrue(body.contains("Friel of Burnley was ordered off"), body);
         assertTrue(body.contains("470 grammes"), body);
-        assertTrue(body.contains("Ross of Preston North End") && body.contains("8.5"), body);
+        assertTrue(body.contains("Ross of Preston North End") && body.contains("Great"), body); // D46: a word, not 8.5
         // 2 to 4 talking points
         String points = body.substring(body.indexOf(WeeklyPaper.HEADING + "Talking Points"));
         points = points.substring(points.indexOf('\n') + 1);
@@ -273,7 +273,7 @@ class WeeklyPaperTests {
             assertFalse(all.contains("{") || all.contains("paper_") || all.contains("msg_month"), name + ": " + all);
         }
         Message es = WeeklyPaper.build(game, MONDAY, text("BaseBundle_sp_sp"));
-        assertEquals("La Gaceta del Fútbol del Norte — lunes 8 de octubre de 1888", es.getTitle());
+        assertEquals("The Northern Football Gazette — lunes 8 de octubre de 1888", es.getTitle()); // a masthead is a name, in data
         assertTrue(es.getPlainTextMessage().contains("Los Resultados de la Semana"), es.getPlainTextMessage());
     }
 
@@ -330,5 +330,180 @@ class WeeklyPaperTests {
         assertTrue(body.contains("In another ground of the League: Bolton Wanderers 3, Derby County 0."), body);
         // no committee, no gates: those sections are left out
         assertFalse(body.contains("The Committee Room") || body.contains("The Gates"), body);
+    }
+
+    // ------------------------------------------------------------------------------------- NP-04 regional papers
+
+    private static Press.Paper paper(String id, String tone, List<String> favours, List<String> needles, int appetite) {
+        return new Press.Paper(id, "The " + id + " Review", "A tagline", List.of(), tone, "newsprint", "heavy",
+                "heading", "center", 1, "plain", favours, needles, appetite,
+                List.of("{0} won {1}-{3} against {2}."), List.of("{0} drew {1}-{3} with {2}."),
+                List.of("{0} lost {1}-{3} to {2}."), List.of("{0} took it {1}-{3} from {2}."),
+                List.of("{0} lost it {1}-{3} to {2}."));
+    }
+
+    private Press threePapers() {
+        preston.setDataId("preston-north-end");
+        burnley.setDataId("burnley");
+        return Press.of(List.of(paper("sober-one", "sober", List.of(), List.of(), 0),
+                paper("loud-two", "partisan", List.of("preston-north-end"), List.of("burnley"), 1),
+                paper("shout-three", "sensational", List.of("burnley"), List.of(), 2)));
+    }
+
+    private List<Message> issues(Press press) {
+        return WeeklyPaper.buildAll(game, MONDAY, text("BaseBundle_en_uk"), press, press.all().get(0));
+    }
+
+    private static String section(String body, String heading) {
+        int at = body.indexOf(WeeklyPaper.HEADING + heading);
+        if (at < 0) {
+            return "";
+        }
+        int end = body.indexOf("\n\n", at);
+        return body.substring(at, end < 0 ? body.length() : end);
+    }
+
+    /** the numbers of a text, line by line: the facts that must not change from paper to paper */
+    private static String numerals(String s) {
+        return s.replaceAll("[^0-9\n]", "");
+    }
+
+    @Test
+    void aSeededWeekGivesTheSamePaperEachTime() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Press press = threePapers();
+        List<Message> a = issues(press);
+        List<Message> b = issues(press);
+        assertEquals(3, a.size());
+        for (int i = 0; i < a.size(); i++) {
+            assertEquals(a.get(i).getTitle(), b.get(i).getTitle());
+            assertEquals(a.get(i).getPlainTextMessage(), b.get(i).getPlainTextMessage());
+        }
+    }
+
+    @Test
+    void twoPapersTellTheSameStoredFactsInDifferentWords() {
+        play(LocalDate.of(1888, 10, 6), week());
+        List<Message> all = issues(threePapers());
+        String sober = all.get(0).getPlainTextMessage();
+        String partisan = all.get(1).getPlainTextMessage();
+        String sensational = all.get(2).getPlainTextMessage();
+
+        // different words: the headings and the result lines are in each paper's tone
+        assertTrue(sober.contains("The Week's Results"), sober);
+        assertTrue(partisan.contains("The Week's Results, As We Saw Them"), partisan);
+        assertTrue(sensational.contains("The Week's Great Battles!"), sensational);
+        assertTrue(partisan.contains("Preston North End (1) against Burnley (1)."), partisan);
+        assertTrue(sensational.contains("Preston North End 1, Burnley 1!"), sensational);
+
+        // the same facts: the same clubs, goals, scorers and minutes in each paper's result section, the same table
+        String soberResults = section(sober, "The Week's Results");
+        for (String[] paperAndHeading : new String[][] { { partisan, "The Week's Results, As We Saw Them" },
+                { sensational, "The Week's Great Battles!" } }) {
+            String body = paperAndHeading[0];
+            String results = section(body, paperAndHeading[1]);
+            assertTrue(results.contains("Goals by Gordon (12'), Yates"), results);
+            assertEquals(numerals(soberResults), numerals(results));
+            assertEquals(section(sober, "The Football League Table"), section(body, "The Football League Table"));
+            assertEquals(section(sober, "Leading Goal-Getters"), section(body, "Leading Goal-Getters"));
+        }
+        // the best man's mark is the one stored mark, in a word (D46), never the figure
+        for (String body : List.of(sober, partisan, sensational)) {
+            assertTrue(body.contains("Ross of Preston North End"), body);
+            assertFalse(body.contains("8.5"), body);
+        }
+    }
+
+    @Test
+    void noPaperPrintsAHouseFactThatIsNotStored() {
+        play(LocalDate.of(1888, 10, 6), week());
+        List<Message> all = issues(threePapers());
+        // a paper that favours or needles no club prints no house section
+        assertFalse(all.get(0).getPlainTextMessage().contains("Of the Clubs We Follow"));
+        // loud-two favours Preston and needles Burnley: each house line is the stored 1-1 draw, seen from its club
+        String house = section(all.get(1).getPlainTextMessage(), "Our Own Clubs");
+        assertTrue(house.contains("Preston North End drew 1-1 with Burnley."), house);
+        // shout-three favours Burnley only
+        String shout = section(all.get(2).getPlainTextMessage(), "THE CLUBS THAT MATTER!");
+        assertTrue(shout.contains("Burnley drew 1-1 with Preston North End."), shout);
+        for (Message m : all) {
+            assertFalse(m.getPlainTextMessage().contains("{"), m.getPlainTextMessage());
+        }
+    }
+
+    @Test
+    void theAppetiteForGossipPrintsMoreOfTheStoredLinesAndNeverAnInventedOne() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club bolton = club("Bolton Wanderers", "Roberts");
+        Club derby = club("Derby County", "Spilsbury");
+        game.getMainAuthority().getLeagues().get(0).getLeagueClubs().addAll(List.of(bolton, derby));
+        Match other = new Match();
+        other.setId(game.getIdAllocator().nextId());
+        other.setMatchType(Match.LEAGUE_MATCH);
+        other.setHomeClubId(bolton.getId());
+        other.setAwayClubId(derby.getId());
+        other.setMatchDateTime(LocalDate.of(1888, 10, 6).atTime(15, 30));
+        other.setIsPlayed(true);
+        other.setHomeGoals(3);
+        other.setAwayGoals(0);
+        bolton.getPlayedMatches().add(other);
+        derby.getPlayedMatches().add(other);
+        game.getRegistrations().add(new Registration(preston.getPlayers().get(3).getId(), preston.getId(), 1888,
+                LocalDateTime.of(1888, 10, 4, 11, 0)));
+
+        List<Message> all = issues(threePapers());
+        List<String> quiet = List.of(section(all.get(0).getPlainTextMessage(), "Elsewhere").split("\n"));
+        List<String> chatty = List.of(section(all.get(2).getPlainTextMessage(), "Elsewhere").split("\n"));
+        assertEquals(2, quiet.size(), quiet.toString()); // the heading and one line
+        assertEquals(3, chatty.size(), chatty.toString()); // the heading and two lines
+        assertTrue(chatty.containsAll(quiet), "the quiet paper's line is one of the chatty paper's: " + chatty);
+        assertTrue(chatty.contains("Preston North End are said to have signed Robertson this week."), chatty.toString());
+    }
+
+    @Test
+    void theOtherPapersNumbersAreKeptAsBackNumbers() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Press press = threePapers();
+        List<Message> all = issues(press);
+        assertEquals("sober-one", all.get(0).getActionData());
+        assertEquals("loud-two", all.get(1).getActionData());
+        assertEquals("shout-three", all.get(2).getActionData());
+        all.get(0).setId(game.getIdAllocator().nextId());
+        game.getAllMessages().add(all.get(0)); // the player's own, as the inbox delivers it
+        for (Message m : all.subList(1, all.size())) {
+            BackNumbers.archive(game, m, () -> game.getIdAllocator().nextId());
+            assertTrue(Boolean.TRUE.equals(m.getIsDeleted()), "out of the tray");
+        }
+        for (Press.Paper p : press.all()) {
+            List<BackNumbers.Issue> back = BackNumbers.issues(game, press, p.id());
+            assertEquals(1, back.size(), p.id());
+            assertEquals(MONDAY, back.get(0).date());
+        }
+        // a year later the other papers' numbers go, the player's own stays
+        Message late = issues(press).get(1);
+        late.setMessageTime(MONDAY.plusDays(BackNumbers.KEEP_DAYS + 7).atStartOfDay());
+        BackNumbers.archive(game, late, () -> game.getIdAllocator().nextId());
+        assertEquals(1, BackNumbers.issues(game, press, "loud-two").size());
+        assertEquals(1, BackNumbers.issues(game, press, "sober-one").size());
+        // an issue from before NP-04 (no paper id) belongs to the fallback paper
+        all.get(0).setActionData(null);
+        assertEquals("sober-one", BackNumbers.paperIdOf(all.get(0), press));
+    }
+
+    @Test
+    void aPaperIsDataAndTheShippedOnesLoad() {
+        Press press = Press.from(com.rndmodgames.futtoboru.system.data.GameData.loadDefault());
+        assertTrue(press.all().size() >= 5, "five regional papers ship");
+        Press.Paper lancashire = press.forRegion("lancashire");
+        assertEquals("partisan", lancashire.tone());
+        assertTrue(lancashire.favours().contains("preston-north-end"));
+        assertEquals("sensational", press.forRegion("liverpool").tone());
+        // a place no paper covers reads the fallback paper; the fallback has no region
+        assertTrue(press.forRegion("scotland-west").regions().isEmpty());
+        assertTrue(press.forRegion(null).regions().isEmpty());
+        for (Press.Paper p : press.all()) {
+            assertTrue(List.of("sober", "partisan", "sensational").contains(p.tone()), p.id());
+            assertFalse(p.phrasesWin().isEmpty(), p.id());
+        }
     }
 }

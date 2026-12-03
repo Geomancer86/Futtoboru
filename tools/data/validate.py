@@ -80,6 +80,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "pool-region",
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
          "newspaper", "agent",
+         # NP-04 regional papers (DATA_MODEL.md "Press")
+         "press-paper",
          # G-09 training (DATA_MODEL.md "Training")
          "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template",
          # DATA-INST founding institutions and patrons of clubs (DATA_MODEL.md "Institutions and club links")
@@ -126,6 +128,13 @@ INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery",
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
+# NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
+PAPER_TONES = {"sober", "partisan", "sensational"}
+PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
+PAPER_RULES = {"heavy", "double", "thin"}
+PAPER_SCALES = {"heading", "title", "display"}
+PAPER_ALIGNS = {"center", "left"}
+PAPER_HEADINGS = {"plain", "caps"}
 LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  # a year or a full date
 ERA_GROUPS = ("rules", "ball", "kit", "league")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
@@ -144,7 +153,9 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
-         "link_end_reason": LINK_END_REASONS}
+         "link_end_reason": LINK_END_REASONS,
+         "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
+         "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -329,6 +340,18 @@ SPECS = {
                   "region": ("ref:pool-region", True), "founded": ("int", True), "costPence": ("int", True),
                   "replies": ("num", True), "replyMinDays": ("int", True), "replyMaxDays": ("int", True),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # NP-04: a regional paper: the pool regions it covers (none = the fallback), its voice (tone, house phrases, the
+    # clubs it favours and needles, how much gossip it prints) and its look (palette, rule, masthead, columns)
+    "press_paper": {"id": ("str", True), "name": ("str", True), "tagline": ("str", True),
+                    "regions": ("refs:pool-region", True), "tone": ("enum:paper_tone", True),
+                    "palette": ("enum:paper_palette", True), "rule": ("enum:paper_rule", True),
+                    "mastheadScale": ("enum:paper_masthead_scale", True), "mastheadAlign": ("enum:paper_align", True),
+                    "columns": ("int", True), "headings": ("enum:paper_headings", True),
+                    "favours": ("refs:club", True), "needles": ("refs:club", True), "rumourAppetite": ("int", True),
+                    "phrasesWin": ("strs", True), "phrasesDraw": ("strs", True), "phrasesLoss": ("strs", True),
+                    "phrasesNeedleWin": ("strs", True), "phrasesNeedleLoss": ("strs", True),
+                    "founded": ("int", False), "closed": ("int", False),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),
               "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
@@ -397,6 +420,7 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
+    "press/papers.json": ("press_paper", "press-paper"),
     "training/activities.json": ("training_activity", "training-activity"),
     "training/intensities.json": ("training_intensity", "training-intensity"),
     "training/plans.json": ("training_plan", "training-plan"),
@@ -970,6 +994,34 @@ def check_newspapers(data, where: str, rep: Report):
             rep.error(w, f"`replyMaxDays` {hi} is before `replyMinDays` {lo}")
 
 
+def check_press_papers(data, where: str, rep: Report):
+    """NP-04 papers: one or two columns, gossip 0..3, one fallback paper with no region, a region in one paper only,
+    every phrase set non-empty and every phrase a template of {0}..{3} only; sourced unless a placeholder."""
+    seen, fallbacks = {}, 0
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("columns")) and r["columns"] not in (1, 2):
+            rep.error(f"{w}.columns", "must be 1 or 2")
+        if is_int(r.get("rumourAppetite")) and not 0 <= r["rumourAppetite"] <= 3:
+            rep.error(f"{w}.rumourAppetite", "must be 0..3")
+        if isinstance(r.get("regions"), list):
+            fallbacks += 0 if r["regions"] else 1
+            for x in r["regions"]:
+                if x in seen:
+                    rep.error(f"{w}.regions", f"`{x}` is already covered by `{seen[x]}`")
+                seen[x] = r.get("id")
+        for k in ("phrasesWin", "phrasesDraw", "phrasesLoss", "phrasesNeedleWin", "phrasesNeedleLoss"):
+            v = r.get(k)
+            if isinstance(v, list):
+                if not v:
+                    rep.error(f"{w}.{k}", "needs at least one phrase")
+                for p in v:
+                    if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
+                        rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
+    if isinstance(data, list) and data and fallbacks != 1:
+        rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
+
+
 def check_agents(data, where: str, rep: Report):
     """R-05 agents: a fee and men offered of at least 1, a small inflation 0..NUDGE_MAX."""
     for r, w in recs(data, where):
@@ -1061,6 +1113,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "injuries.json": check_injuries, "fans.json": check_fans,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
+               "press/papers.json": check_press_papers,
                "training/activities.json": check_training_activities,
                "training/intensities.json": check_training_intensities,
                "training/plans.json": check_training_plans, "training/weeks.json": check_training_weeks,

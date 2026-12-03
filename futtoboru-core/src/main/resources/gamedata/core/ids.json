@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1163,
+  "next": 1168,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1188,6 +1188,13 @@
       "agent-dumbarton-gillies": 1020,
       "agent-edinburgh-forbes": 1021
     },
+    "press-paper": {
+      "northern-football-gazette": 1163,
+      "mill-towns-pioneer": 1164,
+      "mersey-sporting-herald": 1165,
+      "midland-football-argus": 1166,
+      "metropolitan-football-review": 1167
+    },
     "training-activity": {
       "walking": 1036,
       "sprints": 1037,
@@ -1230,7 +1237,9 @@
       "cup-week": 1074,
       "recovery": 1075,
       "pre-season": 1076
-    }
+    },
+    "institution": {},
+    "club-link": {}
   },
   "retired": {
     "person": [

@@ -1,5 +1,9 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
@@ -7,12 +11,17 @@ import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.engine.messages.BackNumbers;
+import com.rndmodgames.futtoboru.engine.messages.Press;
 import com.rndmodgames.futtoboru.engine.messages.WeeklyPaper;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /**
- * F-09: the Monday newspaper in the inbox, set in the ticker's newsprint style (H2): the masthead over a heavy and a
- * thin rule, then each section's heading over a thin rule and its lines in ink, all from the UiTheme tokens.
+ * F-09 / NP-04: a paper in the inbox, set in newsprint. Each paper is drawn from its own design tokens (its palette's
+ * colours, the rule style under the masthead, the masthead's size and alignment, one or two columns, capital or plain
+ * headings), all from the UiTheme tokens: the masthead over its rules and its tagline and date, then each section's
+ * heading over a thin rule and its lines in ink. A paper the data does not know is drawn in the fallback look.
  */
 final class NewspaperView {
 
@@ -23,47 +32,142 @@ final class NewspaperView {
         return message != null && WeeklyPaper.MSG_TYPE.equals(message.getMessageType());
     }
 
+    /** the papers of the loaded data (the fallback look only, before a game is loaded) */
+    private static Press press() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return db == null ? Press.none() : db.getPress();
+    }
+
     static VisTable of(Message message) {
-        VisTable paper = new VisTable();
-        paper.setBackground(tinted("ticker.paper"));
-        paper.pad(UiTheme.space("sm"));
+        return of(message, press());
+    }
 
-        VisLabel masthead = new VisLabel(message.getTitle() != null ? message.getTitle() : "");
-        masthead.setFontScale(UiTheme.fontScale("heading"));
-        masthead.setColor(UiTheme.color("ticker.ink"));
-        masthead.setAlignment(Align.center);
-        masthead.setWrap(true);
-        paper.add(masthead).growX().padBottom(UiTheme.space("xs")).row();
-        paper.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
-        paper.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xxs"))
-                .padBottom(UiTheme.space("xs")).row();
+    static VisTable of(Message message, Press press) {
+        Press.Paper paper = press.byId(BackNumbers.paperIdOf(message, press));
+        if (paper == null) {
+            paper = press.forRegion(null);
+        }
+        String palette = "press." + paper.palette();
+        VisTable page = new VisTable();
+        page.setName("paper-" + paper.id());
+        page.setBackground(tinted(palette + ".paper"));
+        page.pad(UiTheme.space("sm"));
 
+        masthead(page, message, paper, palette);
+
+        // the sections: a heading line opens one; its lines follow
+        List<VisTable> sections = new ArrayList<>();
+        VisTable current = null;
         String body = message.getPlainTextMessage() != null ? message.getPlainTextMessage() : "";
         for (String line : body.split("\n")) {
             if (line.isBlank()) {
                 continue;
             }
             if (line.startsWith(WeeklyPaper.HEADING)) {
-                VisLabel heading = new VisLabel(line.substring(WeeklyPaper.HEADING.length()));
-                heading.setFontScale(UiTheme.fontScale("subheading"));
-                heading.setColor(UiTheme.color("ticker.ink"));
-                paper.add(heading).left().padTop(UiTheme.space("sm")).row();
-                paper.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+                current = new VisTable();
+                current.top().left();
+                String heading = line.substring(WeeklyPaper.HEADING.length());
+                VisLabel label = new VisLabel(paper.capitalHeadings() ? heading.toUpperCase(Locale.ROOT) : heading);
+                label.setFontScale(UiTheme.fontScale("subheading"));
+                label.setColor(UiTheme.color(palette + ".accent"));
+                label.setWrap(true);
+                current.add(label).growX().minWidth(none()).prefWidth(none()).row();
+                current.add(rule(palette)).growX().height(UiTheme.size("ticker.rule"))
+                        .padBottom(UiTheme.space("xs")).row();
+                sections.add(current);
             } else {
+                if (current == null) {
+                    current = new VisTable();
+                    current.top().left();
+                    sections.add(current);
+                }
                 VisLabel text = new VisLabel(line);
-                text.setColor(UiTheme.color("ticker.ink"));
+                text.setColor(UiTheme.color(palette + ".ink"));
                 text.setWrap(true);
-                paper.add(text).growX().padBottom(UiTheme.space("xxs")).row();
+                current.add(text).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xxs")).row();
             }
         }
-        return paper;
+        place(page, sections, paper.columns());
+        return page;
+    }
+
+    /** the masthead: the paper's name at its scale and side, its tagline, the date line, then its rules */
+    private static void masthead(VisTable page, Message message, Press.Paper paper, String palette) {
+        String title = message.getTitle() != null ? message.getTitle() : "";
+        String name = title;
+        String date = "";
+        if (!paper.name().isEmpty() && title.startsWith(paper.name())) {
+            name = paper.name();
+            date = title.substring(name.length()).replaceFirst("^[\\s—–-]+", "");
+        }
+        int align = "left".equals(paper.mastheadAlign()) ? Align.left : Align.center;
+        VisLabel masthead = new VisLabel(name);
+        masthead.setName("paper-masthead");
+        masthead.setFontScale(UiTheme.fontScale(paper.mastheadScale()));
+        masthead.setColor(UiTheme.color(palette + ".ink"));
+        masthead.setAlignment(align);
+        masthead.setWrap(true);
+        page.add(masthead).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xxs")).row();
+        String sub = paper.tagline().isEmpty() ? date : date.isEmpty() ? paper.tagline() : paper.tagline() + "  ·  " + date;
+        if (!sub.isEmpty()) {
+            VisLabel line = new VisLabel(sub);
+            line.setFontScale(UiTheme.fontScale("small"));
+            line.setColor(UiTheme.color(palette + ".soft"));
+            line.setAlignment(align);
+            line.setWrap(true);
+            page.add(line).growX().minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xs")).row();
+        }
+        switch (paper.rule()) {
+        case "double":
+            page.add(rule(palette)).growX().height(UiTheme.size("ticker.rule")).row();
+            page.add(rule(palette)).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xxs"))
+                    .padBottom(UiTheme.space("xs")).row();
+            break;
+        case "thin":
+            page.add(rule(palette)).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+            break;
+        default: // heavy over thin
+            page.add(rule(palette)).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+            page.add(rule(palette)).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xxs"))
+                    .padBottom(UiTheme.space("xs")).row();
+            break;
+        }
+    }
+
+    /** one column, or two: the first section (the results) across, the rest in two even columns */
+    private static void place(VisTable page, List<VisTable> sections, int columns) {
+        if (columns < 2 || sections.size() < 3) {
+            for (VisTable s : sections) {
+                page.add(s).growX().minWidth(none()).prefWidth(none()).padTop(UiTheme.space("sm")).row();
+            }
+            return;
+        }
+        page.add(sections.get(0)).growX().minWidth(none()).prefWidth(none()).row();
+        VisTable left = new VisTable();
+        VisTable right = new VisTable();
+        left.top().left();
+        right.top().left();
+        for (int i = 1; i < sections.size(); i++) {
+            VisTable side = i % 2 == 1 ? left : right;
+            side.add(sections.get(i)).growX().minWidth(none()).prefWidth(none()).padTop(UiTheme.space("sm")).row();
+        }
+        VisTable cols = new VisTable();
+        cols.top();
+        cols.add(left).top().growX().uniformX().minWidth(none()).prefWidth(none()).padRight(UiTheme.space("sm"));
+        cols.add(right).top().growX().uniformX().minWidth(none()).prefWidth(none());
+        page.add(cols).growX().minWidth(none()).prefWidth(none()).row();
     }
 
     private static Drawable tinted(String colorToken) {
         return VisUI.getSkin().newDrawable("white", UiTheme.color(colorToken));
     }
 
-    private static Image rule() {
-        return new Image(tinted("ticker.ink"));
+    private static Image rule(String palette) {
+        return new Image(tinted(palette + ".ink"));
+    }
+
+    /** a zero from the theme (the lint wants tokens): cells that may shrink below their text */
+    private static float none() {
+        return UiTheme.space("none");
     }
 }
