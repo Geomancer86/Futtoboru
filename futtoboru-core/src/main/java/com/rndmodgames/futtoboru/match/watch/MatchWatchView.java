@@ -22,6 +22,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices;
@@ -176,6 +177,8 @@ public final class MatchWatchView {
     private final java.util.ArrayDeque<Printed> printed = new java.util.ArrayDeque<>();
     /** MD-02g: the captain, the trainer and the crowd on the shown events */
     private final LiveVoices voices;
+    /** ECS-REF-NAMES: the fixture's referee and umpires */
+    private final MatchOfficials.Crew crew;
     /** MD-02g: the world's crowd, read (never written) for its mood; null without one */
     private final CrowdSystem crowd;
     /** MD-02g: orders of the match already passed to the captain */
@@ -241,6 +244,11 @@ public final class MatchWatchView {
         this.voices = new LiveVoices(fixture.matchKey(), managerSide,
                 MatchVoices.captainOf(match, mine, managerSide == Team.HOME), homeClub.getName(), surnameOf,
                 live.events()::minuteOf, LanguageModLoader::getValue);
+        // ECS-REF-NAMES: the fixture's officials (REF-01, a pure function of the fixture) named in the feed and over
+        // the men on the pitch
+        this.crew = MatchOfficials.of(match, homeClub, awayClub);
+        this.text.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
+        this.voices.officials(crew, awayClub.getName());
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
@@ -351,6 +359,17 @@ public final class MatchWatchView {
                 var p = MatchEvents.player(game.getCurrentGame(), match, ref);
                 positions[i] = p == null || p.getPosition() == null ? null
                         : LanguageModLoader.getValue(p.getPosition().labelKey());
+            }
+
+            @Override
+            public String official(int official) { // ECS-REF-NAMES
+                return OfficialLabels.name(crew, official, LanguageModLoader::getValue);
+            }
+
+            @Override
+            public String officialRole(int official) {
+                return OfficialLabels.role(crew, official, homeClub.getName(), awayClub.getName(),
+                        LanguageModLoader::getValue);
             }
         });
         if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given

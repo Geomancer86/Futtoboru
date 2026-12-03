@@ -18,6 +18,19 @@ public final class ActorLabels {
 
         /** The position's name, or null when unknown. */
         String position(int team, int slot);
+
+        /**
+         * ECS-REF-NAMES: the short name of an official ("Mr Hartley"), by the viewer's official order (0 referee, 1
+         * home umpire, 2 away umpire); null (the default) writes no label over him.
+         */
+        default String official(int official) {
+            return null;
+        }
+
+        /** ECS-REF-NAMES: what he is, for the man under the pointer ("Referee", "Umpire, Preston"); null for none. */
+        default String officialRole(int official) {
+            return null;
+        }
     }
 
     private ActorLabels() {
@@ -81,5 +94,29 @@ public final class ActorLabels {
         }
         String position = names.position(team, slot);
         return position == null || position.isBlank() ? surname : surname + ", " + position;
+    }
+
+    /**
+     * ECS-REF-NAMES: the label of an official (0 referee, 1 home umpire, 2 away umpire): his name, and for the hovered
+     * one "Name, Role"; null for no words.
+     */
+    public static String officialText(Names names, int official, boolean hovered) {
+        if (names == null || official < 0) {
+            return null;
+        }
+        String name = names.official(official);
+        if (name == null || name.isBlank()) {
+            return null;
+        }
+        if (!hovered) {
+            return name;
+        }
+        String role = names.officialRole(official);
+        return role == null || role.isBlank() ? name : name + ", " + role;
+    }
+
+    /** ECS-REF-NAMES: the viewer's official order of an official: 0 the referee, 1 the home umpire, 2 the away one. */
+    public static int officialIndex(boolean referee, int clubTeam) {
+        return referee ? 0 : (clubTeam == 1 ? 2 : 1);
     }
 }
