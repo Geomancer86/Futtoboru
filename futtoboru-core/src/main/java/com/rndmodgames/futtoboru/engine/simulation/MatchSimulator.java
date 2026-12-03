@@ -8,6 +8,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.Semaphore;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.function.Supplier;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
@@ -349,24 +350,49 @@ public class MatchSimulator {
      * match or processor, stays on the calling thread. Same results either way (E-19a).
      */
     public List<MatchOutcome> computeAll(List<Prepared> prepared) {
-        int n = prepared.size();
+        return computeAll(null, null, prepared);
+    }
+
+    /**
+     * PERF-2: as {@link #computeAll(List)} with the player's match ({@code head}, readied by {@code headSimulator})
+     * as the day's first task, so it runs beside the others instead of alone before them; its outcome is the list's
+     * first, the day's follow in order. Each match reads only its fixture and its own stream
+     * ({@code root.fork("match:" + key)}), so the outcomes are those of computing them one by one, in any order.
+     * {@code head} null: the day's matches only.
+     */
+    public List<MatchOutcome> computeAll(MatchSimulator headSimulator, Prepared head, List<Prepared> prepared) {
+        List<Supplier<MatchOutcome>> tasks = new ArrayList<>(prepared.size() + 1);
+        if (head != null) {
+            MatchSimulator sim = headSimulator != null ? headSimulator : this;
+            tasks.add(() -> sim.compute(head));
+        }
+        for (Prepared p : prepared) {
+            tasks.add(() -> compute(p));
+        }
+        return run(tasks);
+    }
+
+    /** The tasks' outcomes in order: on the pool (ECS engine, two or more tasks and threads), else on this thread. */
+    private List<MatchOutcome> run(List<Supplier<MatchOutcome>> tasks) {
+        int n = tasks.size();
         int threads = Math.min(n, Runtime.getRuntime().availableProcessors() - 1);
         if (!MatchEngine.ECS.equals(engine.id()) || threads < 2) {
             List<MatchOutcome> out = new ArrayList<>(n);
-            for (Prepared p : prepared) {
-                out.add(compute(p));
+            for (Supplier<MatchOutcome> task : tasks) {
+                out.add(task.get());
             }
             return out;
         }
         ExecutorService pool = pool();
         List<Future<MatchOutcome>> futures = new ArrayList<>(n);
-        // never more tasks in flight than threads: the shared pool may be larger than this day needs
-        Semaphore gate = new Semaphore(threads);
-        for (Prepared p : prepared) {
+        // never more tasks in flight than threads: the shared pool may be larger than this day needs; fair, so the
+        // tasks start in the order submitted (PERF-2: the player's match, the longest alone, first)
+        Semaphore gate = new Semaphore(threads, true);
+        for (Supplier<MatchOutcome> task : tasks) {
             futures.add(pool.submit(() -> {
                 gate.acquire();
                 try {
-                    return compute(p);
+                    return task.get();
                 } finally {
                     gate.release();
                 }
