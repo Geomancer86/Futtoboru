@@ -139,6 +139,89 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         return dx * dx + dy * dy;
     }
 
+    // ---- E-19b-6 noise and view-cone helpers, shared with PerceptionComponent's lazy beliefs (A-06) -----------
+
+    private static final double SQRT3 = Math.sqrt(3);
+    /** {@link #SQRT3} times 2^-52, exact (a power-of-two scale). */
+    private static final double SQRT3_ULP = SQRT3 * 0x1.0p-52;
+
+    /**
+     * The noise of the 53 random bits {@code k}: {@code (2 * d - 1) * SQRT3} with {@code d = k * 2^-53}. E-19b-6:
+     * {@code 2 * d - 1} is {@code (k - 2^52) * 2^-52} exactly and a power-of-two scale commutes with the rounding of
+     * the product, so one subtraction and one product give the same double ({@link #unitBefore}).
+     */
+    static double unit(long k) {
+        return (double) (k - (1L << 52)) * SQRT3_ULP;
+    }
+
+    /** The noise as it was before E-19b-6 (the reference {@link #unit} must match). */
+    static double unitBefore(long k) {
+        double d = k * 0x1.0p-53;
+        return (2 * d - 1) * SQRT3;
+    }
+
+    /** From the square distance {@link #NEAR_HI} up, the root is surely not under {@link #NEAR_M}. */
+    private static final double NEAR_M = 1e-6;
+    private static final double NEAR_HI = 1.01e-12;
+    /** Relative margin of the squared view test: far above its rounding error (a few 2^-53), so it never lies. */
+    private static final double SQ_MARGIN = 0x1p-40;
+
+    /**
+     * 1 when the target lies outside the view cone, else 0 (an index into {@link #kSide}): {@code dot / d < lim}, with
+     * {@code dot} the target vector on the facing, {@code d2} its square length and {@code d} the root of {@code d2};
+     * never behind closer than {@link #NEAR_M}. E-19b-6: for a negative limit (the field's) it is decided on squares
+     * and signs, with no division, no wait on the root and no branch on the answer (a mispredicted branch here was a
+     * quarter of the system's time); when the squares are within {@link #SQ_MARGIN} of the limit, or for other limits,
+     * by {@link #behind}. The answer is the old quotient's, bit for bit ({@link #behindExact}).
+     */
+    static int side(double dot, double d2, double d, double lim, double lim2) {
+        if (d2 >= NEAR_HI && lim < 0 && lim > -1e100 && lim2 > 1e-200) {
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double t = b - a;
+            // settled unless the squares are within the margin (rare, so this branch is predicted) and dot < 0;
+            // then behind iff dot < 0 and a > b: both sign bits set (a dot of -0 gives a = 0 and t = b > 0, and t is
+            // never -0 here). Java compiles a comparison's value to a branch, hence the sign bits.
+            if (Math.abs(t) > b * SQ_MARGIN || dot >= 0) {
+                return (int) ((Double.doubleToRawLongBits(t) & Double.doubleToRawLongBits(dot)) >>> 63);
+            }
+        }
+        return behind(dot, d2, d, lim, lim2) ? 1 : 0;
+    }
+
+    /**
+     * True when the target lies outside the view cone ({@link #side}); squares settle it away from the limit, else the
+     * exact quotient.
+     */
+    static boolean behind(double dot, double d2, double d, double lim, double lim2) {
+        if (d2 >= NEAR_HI && lim < 0 && lim > -1e100 && lim2 > 1e-200) {
+            // a quotient of +-0 or more is not below a negative limit, else the squares settle it
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double m = b * SQ_MARGIN;
+            boolean yes = dot < 0 & a > b + m;
+            if (yes | dot >= 0 | a < b - m) {
+                return yes;
+            }
+        } else if (d2 >= NEAR_HI && lim > 0 && lim < 1e100 && lim2 > 1e-200) {
+            // a quotient of +-0 or less is below a positive limit, else the squares settle it
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double m = b * SQ_MARGIN;
+            boolean yes = dot <= 0 | a < b - m;
+            if (yes | a > b + m) {
+                return yes;
+            }
+        }
+        return behindExact(dot, d, lim);
+    }
+
+    /** The view test as it was before E-19b-6 (the reference {@link #behind} must match). */
+    static boolean behindExact(double dot, double d, double lim) {
+        return d >= NEAR_M && dot / d < lim;
+    }
+
+
     private void cache() {
         int n = players.refresh();
         body = players.body;

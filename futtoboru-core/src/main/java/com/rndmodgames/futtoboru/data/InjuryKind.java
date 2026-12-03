@@ -10,7 +10,9 @@ public enum InjuryKind {
 
     KNOCK("knock"),
     PASSENGER("passenger"),
-    CARRIED_OFF("carried-off");
+    CARRIED_OFF("carried-off"),
+    /** FLU-01: not a match injury; the influenza waves of 1889-92 lay a man abed for some days (engine.injuries.Influenza). */
+    INFLUENZA("influenza");
 
     private final String dataId;
 
@@ -21,6 +23,11 @@ public enum InjuryKind {
     /** The {@code kind} in {@code injuries.json}. */
     public String dataId() {
         return dataId;
+    }
+
+    /** FLU-01: true for an illness (no match roll, no in-match effect, no {@code injuries.json} record). */
+    public boolean isIllness() {
+        return this == INFLUENZA;
     }
 
     /** Bundle key of the kind's name ({@code injury_kind_knock} ...). */

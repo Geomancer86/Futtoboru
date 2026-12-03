@@ -304,6 +304,11 @@ rates for the era were found). Both validators: each kind once, 0 <= minDays <= 
 out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since, until, daysOut, matchId) and
 `Match.home/awayInjuries` (person, kind, minute, returned minute, days out) are optional fields (no saveVersion bump).
 
+`health/influenza.json` (FLU-01, spec `influenza_wave`, no runtime ids): one record per influenza wave, `arrivals`
+(`region` = a pool region id of `recruitment/pools.json`, `date` = the day it reaches it), `weeks` it stays, `share`
+of a squad laid low over it (0..1), `minDays`..`maxDays` abed. All `placeholder` (D30) with sources for the waves'
+existence and spread. A man struck gets `Player.injury` of kind `influenza` (no match roll, not in `injuries.json`).
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,

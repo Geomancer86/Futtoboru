@@ -65,7 +65,8 @@ class SaveSizeProbeTests extends BaseTest {
             String text = pruning ? encode.get() : SavePruning.withoutPruning(encode);
             sizes.add(bytes(text));
             System.out.println("SAVE-SIZE " + (pruning ? "pruned" : "unpruned") + " season " + season + " rollover "
-                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; biggest " + biggest(text));
+                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; biggest " + biggest(text)
+                    + "; in clubs " + clubParts(text));
         }
         return sizes;
     }
@@ -99,6 +100,21 @@ class SaveSizeProbeTests extends BaseTest {
             }
             sb.append(e.getValue()).append(' ').append(mb(e.getKey() / 1000)).append(" MB, ");
         }
+        return sb.toString();
+    }
+
+    /** SAVE-03: the three biggest fields of the clubs table, summed over the clubs, compact JSON bytes. */
+    static String clubParts(String text) {
+        JsonValue clubs = new JsonReader().parse(text).get("clubs");
+        Map<String, Long> fields = new java.util.HashMap<>();
+        for (JsonValue c = clubs != null ? clubs.child : null; c != null; c = c.next) {
+            for (JsonValue f = c.child; f != null; f = f.next) {
+                fields.merge(f.name, size(f), Long::sum);
+            }
+        }
+        StringBuilder sb = new StringBuilder();
+        fields.entrySet().stream().sorted(Map.Entry.<String, Long>comparingByValue().reversed()).limit(3)
+                .forEach(e -> sb.append(e.getKey()).append(' ').append(mb(e.getValue())).append(" MB, "));
         return sb.toString();
     }
 

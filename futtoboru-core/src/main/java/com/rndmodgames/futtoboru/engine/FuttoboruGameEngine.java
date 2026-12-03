@@ -791,6 +791,9 @@ public class FuttoboruGameEngine {
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // FLU-01: an influenza wave in a club's region lays men abed, every club; the player's club gets the letters
+        step("injuries.influenza", () -> com.rndmodgames.futtoboru.engine.injuries.Influenza.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);

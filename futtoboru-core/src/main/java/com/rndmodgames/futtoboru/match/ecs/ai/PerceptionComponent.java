@@ -20,7 +20,6 @@ import com.rndmodgames.futtoboru.match.ecs.StateHash;
  */
 public final class PerceptionComponent implements Component, HashedComponent {
 
-    private static final double SQRT3 = Math.sqrt(3);
     /** Counter slots per target: x, y, vx, vy; the ball uses the slots of target {@code n}. */
     private static final int SLOTS = 4;
 
@@ -39,6 +38,11 @@ public final class PerceptionComponent implements Component, HashedComponent {
     private double meX, meY, meFx, meFy;
     private long key;
     private AiParams p;
+    /** The view-cone limit and its square, and the noise factor in front / behind (index of PerceptionSystem.side). */
+    private double lim, lim2;
+    private final double[] kSide = {1, 1};
+    /** Scratch: the distance of the last {@link #look}. */
+    private double lookD;
 
     public PerceptionComponent(int players) {
         n = players;
@@ -109,8 +113,11 @@ public final class PerceptionComponent implements Component, HashedComponent {
         truth[SLOTS * i + 3] = meVy;
         gen++;
 
-        double d = dist(sb[0], sb[1]);
-        double k = behind(sb[0], sb[1], d);
+        kSide[1] = p.behindFactor;
+        lim = p.viewCosLimit;
+        lim2 = lim * lim;
+        double k = look(sb[0], sb[1]);
+        double d = lookD;
         double sp = (p.ballSigmaBaseM + p.ballSigmaPerM * d) * k;
         double sv = (p.velSigmaBase + p.velSigmaPerM * d) * k;
         int b = SLOTS * n;
@@ -132,8 +139,8 @@ public final class PerceptionComponent implements Component, HashedComponent {
             by[j] = oy;
             return;
         }
-        double dj = dist(ox, oy);
-        double s = (p.playerSigmaBaseM + p.playerSigmaPerM * dj) * behind(ox, oy, dj);
+        double kj = look(ox, oy);
+        double s = (p.playerSigmaBaseM + p.playerSigmaPerM * lookD) * kj;
         bx[j] = ox + u(SLOTS * j) * s;
         by[j] = oy + u(SLOTS * j + 1) * s;
     }
@@ -147,30 +154,32 @@ public final class PerceptionComponent implements Component, HashedComponent {
             bvy[j] = truth[SLOTS * j + 3];
             return;
         }
-        double dj = dist(ox, oy);
-        double v = (p.velSigmaBase + p.velSigmaPerM * dj) * behind(ox, oy, dj);
+        double kj = look(ox, oy);
+        double v = (p.velSigmaBase + p.velSigmaPerM * lookD) * kj;
         bvx[j] = truth[SLOTS * j + 2] + u(SLOTS * j + 2) * v;
         bvy[j] = truth[SLOTS * j + 3] + u(SLOTS * j + 3) * v;
     }
 
-    /** Uniform noise with unit standard deviation at counter c of this refresh (SplitMix64 at a fixed position). */
+    /**
+     * Uniform noise with unit standard deviation at counter c of this refresh: SplitMix64 at a fixed position, scaled
+     * by E-19b-6's exact {@link PerceptionSystem#unit}.
+     */
     private double u(int c) {
-        long z = SplittableRandomSource.mix64(key + (c + 1L) * SplittableRandomSource.GOLDEN_GAMMA);
-        return (2 * ((z >>> 11) * 0x1.0p-53) - 1) * SQRT3;
+        return PerceptionSystem.unit(
+                SplittableRandomSource.mix64(key + (c + 1L) * SplittableRandomSource.GOLDEN_GAMMA) >>> 11);
     }
 
-    private double behind(double x, double y, double d) {
-        if (d < 1e-6) {
-            return 1;
-        }
-        double c = ((x - meX) * meFx + (y - meY) * meFy) / d;
-        return c < p.viewCosLimit ? p.behindFactor : 1;
-    }
-
-    private double dist(double x, double y) {
+    /**
+     * The noise factor for a target at (x, y) as the observer stood at the refresh (1 in front, behindFactor behind,
+     * by E-19b-6's branch-free {@link PerceptionSystem#side}); its distance goes to {@link #lookD}.
+     */
+    private double look(double x, double y) {
         double dx = x - meX;
         double dy = y - meY;
-        return Math.sqrt(dx * dx + dy * dy);
+        double dd = dx * dx + dy * dy;
+        double d = Math.sqrt(dd);
+        lookD = d;
+        return kSide[PerceptionSystem.side(dx * meFx + dy * meFy, dd, d, lim, lim2)];
     }
 
     /** The beliefs are a pure function of what a refresh stored: hash those inputs (no belief is forced). */
