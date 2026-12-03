@@ -1,0 +1,132 @@
+[
+  {
+    "id": "metlife-stadium",
+    "name": "MetLife Stadium",
+    "description": "MetLife Stadium, East Rutherford, New Jersey, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 80,663 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MetLife_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 10 April 2010 (infobox); owner New Jersey Sports and Exposition Authority; operator New Meadowlands Stadium Company, LLC; architects 360 Architecture, EwingCole, Rockwell Group, Bruce Mau Design; tenants New York Giants and New York Jets (NFL). Coordinates as printed {{coord|40|48|49|N|74|4|28|W}}, decimal 40.8136, -74.0744 (converted). Venue name for the tournament: New York New Jersey Stadium; 8 matches (5 group, 2 knockout and the final) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 82500,
+    "opened": 2010,
+    "ownedByClub": false
+  },
+  {
+    "id": "att-stadium-arlington",
+    "name": "AT&T Stadium",
+    "description": "AT&T Stadium, Arlington, Texas, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 70,649 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AT%26T_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 27 May 2009 (infobox); owner City of Arlington; operator Dallas Cowboys; architect HKS, Inc.; tenant Dallas Cowboys (NFL). Coordinates as printed {{Coord|32|44|52|N|97|5|34|W}}, decimal 32.7478, -97.0928 (converted). Capacity printed 80,000, expandable to over 100,000. Venue name for the tournament: Dallas Stadium; 9 matches (5 group, 4 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 80000,
+    "opened": 2009,
+    "ownedByClub": false
+  },
+  {
+    "id": "sofi-stadium",
+    "name": "SoFi Stadium",
+    "description": "SoFi Stadium, Inglewood, California, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 70,492 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SoFi_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 8 September 2020 (infobox); owners StadCo LA and Hollywood Park Land Company; operator StadCo LA; architect HKS; tenants Los Angeles Rams and Los Angeles Chargers (NFL). Coordinates as printed 33.953 N, 118.339 W. Capacity printed 70,240, expandable to over 100,000 (70,492 is the figure printed on the main page for the World Cup). Venue name for the tournament: Los Angeles Stadium; 8 matches (5 group, 3 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 70240,
+    "opened": 2020,
+    "ownedByClub": false
+  },
+  {
+    "id": "levis-stadium",
+    "name": "Levi's Stadium",
+    "description": "Levi's Stadium, Santa Clara, California, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 68,827 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Levi%27s_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 14 July 2014 (infobox); owner Santa Clara Stadium Authority; operator Forty Niners Football Company LLC; architect HNTB; tenant San Francisco 49ers (NFL). Coordinates as printed 37.403 N, 121.970 W. Capacity printed 68,500; 68,827 (2026 FIFA World Cup). Venue name for the tournament: San Francisco Bay Area Stadium; 6 matches (5 group, 1 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 68500,
+    "opened": 2014,
+    "ownedByClub": false
+  },
+  {
+    "id": "nrg-stadium-houston",
+    "name": "NRG Stadium",
+    "description": "NRG Stadium, Houston, Texas, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 68,777 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reliant_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: The English Wikipedia page is titled Reliant Stadium (previously NRG Stadium); the match pages call it NRG Stadium. Opened 24 August 2002 (infobox); owner Harris County Sports & Convention Corporation; operator ASM Global; architect HOK Sport with Houston Stadium Consultants; tenant Houston Texans (NFL). Coordinates as printed {{Coord|29|41|5|N|95|24|39|W}}, decimal 29.6847, -95.4108 (converted). Capacity printed 72,220 (2018 onward), expandable to 80,000; 68,777 for the 2026 FIFA World Cup. Venue name for the tournament: Houston Stadium; 7 matches (5 group, 2 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 72220,
+    "opened": 2002,
+    "ownedByClub": false
+  },
+  {
+    "id": "lincoln-financial-field",
+    "name": "Lincoln Financial Field",
+    "description": "Lincoln Financial Field, Philadelphia, Pennsylvania, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 68,324 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_Financial_Field",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 3 August 2003 (infobox); owner City of Philadelphia; operator Philadelphia Eagles; architects NBBJ and Agoos Lovera Architects; tenants Philadelphia Eagles (NFL), Temple Owls football. Coordinates as printed {{Coord|39|54|3|N|75|10|3|W}}, decimal 39.9008, -75.1675 (converted). Capacity printed 67,594; 68,324 (2026 FIFA World Cup). Venue name for the tournament: Philadelphia Stadium; 6 matches (5 group, 1 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 67594,
+    "opened": 2003,
+    "ownedByClub": false
+  },
+  {
+    "id": "mercedes-benz-stadium-atlanta",
+    "name": "Mercedes-Benz Stadium",
+    "description": "Mercedes-Benz Stadium, Atlanta, Georgia, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 68,239 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 26 August 2017 (infobox); owner Georgia World Congress Center Authority; operator AMB Sports and Entertainment Group; architects 360 Architecture (HOK), tvsdesign, Goode Van Slyke, Stanley Beaman & Sears; tenants Atlanta Falcons (NFL), Atlanta United FC (MLS). Coordinates as printed {{Coord|33|45|20|N|84|24|00|W}}, decimal 33.7556, -84.4 (converted). Capacity printed 71,000 for American football (expandable to 75,000), 42,500 for soccer (expandable to 71,000); 68,239 is the figure printed on the World Cup main page. Venue name for the tournament: Atlanta Stadium; 8 matches (5 group, 3 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 71000,
+    "opened": 2017,
+    "ownedByClub": false
+  },
+  {
+    "id": "hard-rock-stadium",
+    "name": "Hard Rock Stadium",
+    "description": "Hard Rock Stadium, Miami Gardens, Florida, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 64,478 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hard_Rock_Stadium",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 16 August 1987 (infobox); owner Stephen M. Ross; architect HOK Sport (now Populous); tenant Miami Dolphins (NFL) and Miami Hurricanes. Coordinates as printed {{Coord|25|57|29|N|80|14|20|W}}, decimal 25.9581, -80.2389 (converted). Capacity printed 64,767 for American football (original 75,000); 64,478 for the 2026 FIFA World Cup. Venue name for the tournament: Miami Stadium; 7 matches (4 group, 2 knockout and the third-place match) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 64767,
+    "opened": 1987,
+    "ownedByClub": false
+  },
+  {
+    "id": "estadio-bbva-guadalupe",
+    "name": "Estadio BBVA",
+    "description": "Estadio BBVA, Guadalupe, Nuevo León, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 51,243 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_BBVA",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 2 August 2015 (infobox); owner and operator FEMSA; architects Populous, VFO, Federico Velasco; tenant C.F. Monterrey. Coordinates as printed {{coord|25|40|9|N|100|14|40|W}}, decimal 25.6692, -100.2444 (converted). Capacity printed 53,529; 51,243 (2026 FIFA World Cup). Venue name for the tournament: Estadio Monterrey; 4 matches (3 group, 1 knockout) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 53529,
+    "opened": 2015,
+    "ownedByClub": false
+  },
+  {
+    "id": "estadio-akron-zapopan",
+    "name": "Estadio Akron",
+    "description": "Estadio Akron, Zapopan, Jalisco, venue of the 2026 FIFA World Cup (June-July 2026); capacity for the tournament 45,664 as printed on the World Cup main page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Akron",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: Opened 30 July 2010 (infobox); owner Amaury Vergara; architects Jean Marie Massaud and Daniel Pouzet (concept), Populous, VFO architects; tenant C.D. Guadalajara. Coordinates as printed {{Coord|20|40|54|N|103|27|46|W}}, decimal 20.6817, -103.4628 (converted). Capacity printed 49,813; 45,664 (2026 FIFA World Cup, main-page table; match attendances at the ground were printed as 44,985, 45,522, 45,358 and 45,065). Venue name for the tournament: Estadio Guadalajara; 4 matches (all group) as printed. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed).",
+    "capacity": 49813,
+    "opened": 2010,
+    "ownedByClub": false
+  }
+]
