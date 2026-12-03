@@ -37,3 +37,8 @@ Parser noise or full match detail, not summary-only: R-194 CSKA-Panathinaikos (a
 ## Next
 1. If the PM wants second pages for the 224 aggregate-consistent legs, take R-227 and R-236 (UEFA Cup / Coppa Italia) through the clubs' European record tables.
 2. Ties with equal leg 2 are not covered (cannot be reversed), nor leg 1 labels where the staged header lists the club first while the table lists the opponent first (Coleraine case): a pass over R-382/R-389 events with unequal leg 1 against the clubs' Home/Away tables would settle that.
+
+## Fold (R-397, 2026-12-03)
+- `incoming/R-397/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
