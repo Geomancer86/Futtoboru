@@ -287,6 +287,57 @@ public final class RuleBook {
         return true;
     }
 
+    // ------------------------------------------------------------------------------------------------ the AI secretary
+
+    /** offences in {@link #SETTLE_DAYS} days at which an AI secretary tables a stricter book (placeholder) */
+    static final int SPREAD_AT = 3;
+    /** mean spirits below this under a strict book make an AI secretary table a softer one (placeholder) */
+    static final double SUNK_BELOW = 40.0;
+
+    /**
+     * D31/DIS-03b: the motion an AI secretary tables on his own rule book, or null. Stricter when offences have spread
+     * (three or more in the last {@link #SETTLE_DAYS} days, or a third-offence hearing in them) and the book is not
+     * yet strict; softer when the book is strict and the squad's mean spirits have sunk below {@link #SUNK_BELOW}.
+     * Never within a month of the last change. Draws nothing; the vote is {@code Motions.put}'s, by name.
+     */
+    public static String aiProposal(SaveGame game, Club club, LocalDateTime now) {
+        if (game == null || club == null || club.getCommittee() == null || club.getPlayers() == null || now == null
+                || unsettled(club, now)) {
+            return null;
+        }
+        LocalDateTime since = now.minusDays(SETTLE_DAYS);
+        int recent = 0;
+        boolean heard = false;
+        for (DisciplineCase c : game.getDisciplineCases()) {
+            if (c.getOffenceDate() == null || c.getOffenceDate().isBefore(since) || c.getOffenceDate().isAfter(now)
+                    || !isOfClub(club, c)) {
+                continue;
+            }
+            recent++;
+            heard |= c.getDecision() != null;
+        }
+        String scale = scaleOf(club);
+        if ((recent >= SPREAD_AT || heard) && !STRICT.equals(scale)) {
+            return CommitteeMotion.RULES_STRICTER;
+        }
+        if (STRICT.equals(scale) && Spirits.mean(club.getPlayers()) < SUNK_BELOW) {
+            return CommitteeMotion.RULES_SOFTER;
+        }
+        return null;
+    }
+
+    private static boolean isOfClub(Club club, DisciplineCase c) {
+        if (c.getClubId() != null) {
+            return c.getClubId().equals(club.getId());
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getId() != null && p.getId().equals(c.getPlayerId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** @return true when the kind is a rule-book motion */
     public static boolean isRuleKind(String kind) {
         return CommitteeMotion.RULES_STRICTER.equals(kind) || CommitteeMotion.RULES_SOFTER.equals(kind);

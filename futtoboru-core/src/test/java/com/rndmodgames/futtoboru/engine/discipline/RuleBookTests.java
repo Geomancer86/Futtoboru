@@ -243,4 +243,84 @@ class RuleBookTests extends BaseTest {
         assertEquals(DisciplineCases.INSOLENCE, bc.getKind());
         NewGameFixture.bind(application, game);
     }
+
+    // ------------------------------------------------------------------------------------------------ DIS-03b
+
+    private void aiClub() {
+        preston.setClubBalance(new BigDecimal("5000"));
+        preston.getCommittee().getMotions().clear();
+    }
+
+    private void offences(LocalDateTime day, int n) {
+        for (int i = 0; i < n; i++) {
+            DisciplineCase c = new DisciplineCase();
+            c.setClubId(preston.getId());
+            c.setPlayerId(preston.getPlayers().get(i).getId());
+            c.setKind(DisciplineCases.DRINK);
+            c.setOffenceDate(day);
+            game.getDisciplineCases().add(c);
+        }
+    }
+
+    @Test
+    void anAiSecretaryTablesStricterWhenOffencesSpreadAndTheCommitteeVotesByName() {
+        aiClub();
+        preston.getCommittee().setRuleScale(RuleBook.FAIR);
+        assertNull(RuleBook.aiProposal(game, preston, wednesday));
+        offences(wednesday.minusDays(5), 3);
+        assertEquals(CommitteeMotion.RULES_STRICTER, RuleBook.aiProposal(game, preston, wednesday));
+        // close-fisted men carry it, open-handed ones throw it out: the vote decides
+        preston.getCommittee().setConfidence(60);
+        members(preston, 0.0);
+        CommitteeMotion yes = Motions.put(game, preston, RuleBook.aiProposal(game, preston, wednesday), wednesday,
+                application.random());
+        assertTrue(yes.isPassed());
+        assertFalse(yes.getVotes().isEmpty());
+        assertEquals(RuleBook.STRICT, RuleBook.scaleOf(preston));
+    }
+
+    @Test
+    void aStricterMotionFallsWhenTheMenAreOpenHanded() {
+        aiClub();
+        preston.getCommittee().setRuleScale(RuleBook.FAIR);
+        offences(wednesday.minusDays(2), 3);
+        preston.getCommittee().setConfidence(40);
+        members(preston, 1.0);
+        CommitteeMotion m = Motions.put(game, preston, RuleBook.aiProposal(game, preston, wednesday), wednesday,
+                application.random());
+        assertFalse(m.isPassed());
+        assertEquals(RuleBook.FAIR, RuleBook.scaleOf(preston));
+    }
+
+    @Test
+    void anAiSecretaryTablesSofterWhenSpiritsSinkUnderAStrictBook() {
+        aiClub();
+        preston.getCommittee().setRuleScale(RuleBook.STRICT);
+        assertNull(RuleBook.aiProposal(game, preston, wednesday));
+        for (Player p : preston.getPlayers()) {
+            p.setSpirits(20.0);
+        }
+        assertEquals(CommitteeMotion.RULES_SOFTER, RuleBook.aiProposal(game, preston, wednesday));
+        preston.getCommittee().setRuleScale(RuleBook.FAIR);
+        assertNull(RuleBook.aiProposal(game, preston, wednesday), "only a strict book is softened");
+    }
+
+    @Test
+    void noSecondRuleMotionWithinTheChangeWindow() {
+        aiClub();
+        preston.getCommittee().setRuleScale(RuleBook.FAIR);
+        offences(wednesday.minusDays(1), 4);
+        preston.getCommittee().setRuleChangedOn(wednesday.minusDays(10));
+        assertNull(RuleBook.aiProposal(game, preston, wednesday));
+        assertEquals(CommitteeMotion.RULES_STRICTER, RuleBook.aiProposal(game, preston, wednesday.plusDays(20)));
+    }
+
+    @Test
+    void aThirdOffenceHearingAlsoMovesAnAiSecretary() {
+        aiClub();
+        preston.getCommittee().setRuleScale(RuleBook.SOFT);
+        offences(wednesday.minusDays(3), 1);
+        game.getDisciplineCases().get(game.getDisciplineCases().size() - 1).setDecision(RuleBook.SUSPEND);
+        assertEquals(CommitteeMotion.RULES_STRICTER, RuleBook.aiProposal(game, preston, wednesday));
+    }
 }
