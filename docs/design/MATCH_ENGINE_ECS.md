@@ -384,6 +384,16 @@ watched clock did not change.
 
 The single-seed contract is noisy (draw σ ≈ 3.3 pp; any bit change reshuffles it): judge a knob on several seeds.
 
+**Per-season bands (CAL-E, ecs-0.40).** `MatchEngineSeasonCalibrationContractTest` (slow) plays each season's real
+League pairings on their own dates (the era of the day sets the Laws), 4 seeds, against that season's goals, H/D/A and
+0-0 share and the 1888-93 share of wins by 5+. The 1888-89 pairings moved a season at a time showed the 1891 rise was
+the penalty kick: every foul in the zone became a kick (1.24 a match, +0.7 goals). Era `rules.penaltyAwardShare` 0.2
+(the 1891 law punished intentional trips, holds and handling only, on appeal; placeholder) gives ~0.23 kicks a match.
+The real fall in goals (4.63 → 3.90 by 1892-93, no law behind it) is `AiParams.coverTightenPerSeasonM` 0.27 m a season
+from 1890-91, floor 4 m (placeholder; ~0.7 goals a game per metre of cover). 1888-89 and 1889-90 are bit for bit as
+before. Goals 1889-90 / 1890-91 / 1891-92 / 1892-93: before 4.45 / 4.51 / 4.59 / 4.48, after 4.45 / 4.40 / 4.09 / 3.78,
+real 4.63 / 4.20 / 4.27 / 3.90. Open: wins by 5+ low (6-10 % v 11.5 %), penalties convert ~35 %, no sendings-off.
+
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =
    e²; soak curve hits `1 − e^{-1}` at τ; rolling distance `v²/(2μg)`; swept goal-line tests at high speed.

@@ -189,6 +189,11 @@
         "param": "rules.penaltyKick",
         "op": "set",
         "value": true
+      },
+      {
+        "param": "rules.penaltyAwardShare",
+        "op": "set",
+        "value": 0.2
       }
     ],
     "message": {
@@ -200,7 +205,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+    ],
+    "notes": "CAL-E: the 1891 law gave the kick only for intentional tripping, holding or handling within 12 yards, on appeal; rules.penaltyAwardShare (the share of zone fouls the referee punishes with a kick) is a D30 placeholder value tuned to the instant result's rate (about 0.24 kicks a match) until research gives a band."
   },
   {
     "id": "ifab-1891-referee-linesmen",

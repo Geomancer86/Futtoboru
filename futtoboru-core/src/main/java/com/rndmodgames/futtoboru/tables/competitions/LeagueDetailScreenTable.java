@@ -9,7 +9,6 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
-import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
@@ -24,7 +23,6 @@ import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -248,6 +246,9 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.add().height(UiTheme.space("lg")).row();
     }
 
+    /** DESK-ART: the actor name of a standings row's crest (layout tests) */
+    public static final String CREST_ROW_NAME = "league-row-crest";
+
     /** the standings: a header row and one row table per club (the walker bands them), the player's club washed */
     private void addStandings(List<LeagueTableData.Row> table, float pad) {
         VisTable standings = new VisTable();
@@ -256,7 +257,8 @@ public class LeagueDetailScreenTable extends VisTable {
         header.add(UiTooltips.header(UiTooltips.LEAGUE_COLUMNS.get(0)[0], UiTooltips.LEAGUE_COLUMNS.get(0)[1]))
             .width(UiTheme.size("table.league.pos")).padRight(UiTheme.space("xs"));
         header.add().width(UiTheme.size("table.league.move"));
-        header.add().size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
+        int crestScale = (int) UiTheme.size("crest.row.scale");
+        header.add().width(com.rndmodgames.futtoboru.ui.gfx.ClubCrest.W * crestScale).padRight(UiTheme.space("xs"));
         VisLabel clubHeader = UiTooltips.header("table_club", null);
         clubHeader.setAlignment(Align.left);
         header.add(clubHeader).width(UiTheme.size("table.league.club")).left();
@@ -289,8 +291,11 @@ public class LeagueDetailScreenTable extends VisTable {
             }
             row.add(place).width(UiTheme.size("table.league.pos")).right().padRight(UiTheme.space("xs"));
             row.add(movementLabel(r.movement())).width(UiTheme.size("table.league.move"));
-            row.add(new Image(VisUI.getSkin().newDrawable("white", MatchPreviewScreenTable.kitColour(club, seasonDate))))
-                .size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
+            // DESK-ART: the club's crest (its kit pattern and a charge) in place of the plain shirt swatch
+            com.rndmodgames.futtoboru.ui.gfx.PixelPicture crest = com.rndmodgames.futtoboru.ui.gfx.ClubCrest.picture(club,
+                    seasonDate, crestScale);
+            crest.setName(CREST_ROW_NAME);
+            row.add(crest).padRight(UiTheme.space("xs"));
             VisLabel name = new VisLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"));
             name.setEllipsis(true);
             if (r.own()) {

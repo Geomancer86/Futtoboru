@@ -1151,7 +1151,9 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
         String clubDataId = club == null ? null : club.getDataId();
         int scale = (int) UiTheme.size("portrait.detail.scale");
-        header.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(person.getId(), person.getDataId(), clubDataId, scale))
+        java.time.LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+        // DESK-ART: the same look as his sprite on the pitch (one look source)
+        header.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(currentPlayer, clubDataId, today, scale))
                 .size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * scale,
                         com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * scale).top().padRight(UiTheme.space("md"));
 

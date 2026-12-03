@@ -89,12 +89,39 @@ public final class LawsParams {
     /** Impulse above which a foul given counts as violent, N·s, and the chance it sends the offender off. */
     public double violentImpulseNs = 280, sendOffChance = 0.03;
 
+    // ---- penalty kicks (from 1891) ----------------------------------------------------------------------------------
+
+    /**
+     * CAL-E: of the fouls and handballs given in the defenders' penalty zone, the share the referee punishes with a
+     * penalty kick; the rest are free kicks where they happened. The 1891 law gave the kick only for a man who
+     * <em>intentionally</em> tripped, held or handled within twelve yards, and (until 1896) only on appeal (H: IFAB
+     * 1891, W-Pen); the share is placeholder D30 until research gives a penalties-a-match band. 1 = every zone foul a
+     * penalty (the engine as built); the era sets the season's value ({@code rules.penaltyAwardShare}). Drawn on its
+     * own fork, so it changes nothing before the laws have the kick.
+     */
+    public double penaltyAwardShare = 1.0;
+
     // ---- restarts ---------------------------------------------------------------------------------------------------
 
     /** Ticks of dead ball before a restart may be taken, s: throw-ins, corners, goal and free kicks (D). */
     public double restartDelaySeconds = 3.0;
     /** Before a kick-off after a goal or at half-time, s (D). */
     public double kickOffDelaySeconds = 10.0;
+
+    /** CAL-E: a copy with every field of this one. */
+    public LawsParams copy() {
+        LawsParams to = new LawsParams();
+        try {
+            for (java.lang.reflect.Field f : LawsParams.class.getFields()) {
+                if (!java.lang.reflect.Modifier.isStatic(f.getModifiers())) {
+                    f.set(to, f.get(this));
+                }
+            }
+        } catch (IllegalAccessException e) {
+            throw new IllegalStateException(e);
+        }
+        return to;
+    }
 
     /** Throws on values the engine cannot run with. Returns this. */
     public LawsParams validate() {
@@ -113,6 +140,7 @@ public final class LawsParams {
                 && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
                 && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0, "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
+        req(p(penaltyAwardShare), "penalty award share");
         return this;
     }
 

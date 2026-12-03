@@ -27,12 +27,20 @@ final class ClubFacts {
         return LanguageModLoader.getValue(key);
     }
 
-    /** the header card; {@code picture} (the ground) may be null */
-    static VisTable header(Club club, Actor picture) {
+    /** the header card; {@code picture} (the ground) may be null; {@code today} picks the season's kit for the crest */
+    static VisTable header(Club club, Actor picture, java.time.LocalDate today) {
         VisTable card = Cards.card();
-        Table badge = Cards.badge(club.getName(), UiTheme.size("menu.badge"));
-        if (badge != null) {
-            card.add(badge).size(UiTheme.size("menu.badge")).top().left().padRight(UiTheme.space("md"));
+        // DESK-ART: the club's code-drawn crest (its kit pattern and a charge) in place of the initials badge
+        com.rndmodgames.futtoboru.ui.gfx.PixelPicture crest = com.rndmodgames.futtoboru.ui.gfx.ClubCrest.picture(club,
+                today, (int) UiTheme.size("crest.header.scale"));
+        if (crest != null) {
+            crest.setName(com.rndmodgames.futtoboru.ui.gfx.ClubCrest.CREST_NAME);
+            card.add(crest).top().left().padRight(UiTheme.space("md"));
+        } else {
+            Table badge = Cards.badge(club.getName(), UiTheme.size("menu.badge"));
+            if (badge != null) {
+                card.add(badge).size(UiTheme.size("menu.badge")).top().left().padRight(UiTheme.space("md"));
+            }
         }
         VisTable names = new VisTable(true);
         names.add(Cards.heading(club.getName(), "title")).left().row();
@@ -86,6 +94,13 @@ final class ClubFacts {
         }
         VisTable card = Cards.card();
         Cards.section(card, t("club_stadium_information"), 2);
+        // DESK-ART: a small code-drawn picture of the ground (its stands, pavilion, banks and crowd from the ground data)
+        com.rndmodgames.futtoboru.ui.gfx.PixelPicture vignette = com.rndmodgames.futtoboru.ui.gfx.GroundVignette.picture(s,
+                (int) UiTheme.size("vignette.scale"));
+        if (vignette != null) {
+            vignette.setName(com.rndmodgames.futtoboru.ui.gfx.GroundVignette.VIGNETTE_NAME);
+            card.add(vignette).colspan(2).left().padBottom(UiTheme.space("xs")).row();
+        }
         Cards.fact(card, t("club_stadium"), s.getName());
         // STARS-04 (D46): capacity, pitch and accommodation as a word and stars (a figure only with "Show figures")
         if (s.getCapacity() != null) {

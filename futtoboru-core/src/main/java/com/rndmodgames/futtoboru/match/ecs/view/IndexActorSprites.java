@@ -88,8 +88,8 @@ public final class IndexActorSprites implements ActorSprites {
     static final String[] LOOK_PARTS = { "hair", "tache", "beard", "cap" };
     private static final int LOOK_SLOTS = 32;
     private static final int NO_LOOK = -1;
-    /** The keeper's dark cap (SPR-01). */
-    static final int KEEPER_CAP_RGB = 0x28282E;
+    /** The keeper's dark cap (SPR-01); public so the desk portrait (DESK-ART) wears the same one. */
+    public static final int KEEPER_CAP_RGB = 0x28282E;
     private static final int FALLBACK_CAP_RGB = 0x303030;
 
     private final SpriteIndex index;

@@ -42,9 +42,17 @@ final class MatchEngineCalibration {
     static final Band DRAW = new Band("draw %", 17, 4);
     static final Band AWAY = new Band("away win %", 24, 5);
 
-    /** The outcome of a run. */
+    /** CAL-E: a win by this many goals or more counts as a blowout. */
+    static final int BLOWOUT_MARGIN = 5;
+
+    /** The outcome of a run ({@code blowoutPct}: wins by {@link #BLOWOUT_MARGIN} or more, %). */
     record Report(int matches, double goals, double homePct, double drawPct, double awayPct, double[] totalGoalsPct,
-            int[] biggestWin, double strongerWinPct) {
+            int[] biggestWin, double strongerWinPct, double blowoutPct) {
+
+        /** CAL-E: share of 0-0 draws, %. */
+        double zeroZeroPct() {
+            return totalGoalsPct[0];
+        }
 
         /** Names of the bands the run is outside of, empty when it lands inside all four. */
         List<String> misses() {
@@ -68,8 +76,9 @@ final class MatchEngineCalibration {
         public String toString() {
             StringBuilder b = new StringBuilder(String.format(Locale.ROOT,
                     "N=%d goals/game %.2f (4.45)  H/D/A %.1f/%.1f/%.1f (59/17/24)  stronger side wins %.1f%%  "
-                            + "biggest win %d-%d%ntotal goals 0..9,10+ %%:",
-                    matches, goals, homePct, drawPct, awayPct, strongerWinPct, biggestWin[0], biggestWin[1]));
+                            + "biggest win %d-%d  0-0 %.1f%%  won by 5+ %.1f%%%ntotal goals 0..9,10+ %%:",
+                    matches, goals, homePct, drawPct, awayPct, strongerWinPct, biggestWin[0], biggestWin[1],
+                    zeroZeroPct(), blowoutPct));
             for (double v : totalGoalsPct) {
                 b.append(String.format(Locale.ROOT, " %.1f", v));
             }
@@ -125,13 +134,23 @@ final class MatchEngineCalibration {
      * noise cannot flip a ±4 band. Each seed reloads the database (its own generated squads and weather).
      */
     static Pooled runSeeds(MatchEngine engine, long[] seeds, int repeats) throws Exception {
+        return runSeeds(engine, seeds, repeats, EcsCalibrationHarness.readPairings());
+    }
+
+    /**
+     * CAL-E: as {@link #runSeeds(MatchEngine, long[], int)} on {@code pairings} (another season's real pairings, played
+     * on their own dates so the era of that day sets the Laws and ball). A pairing with a club the core data does not
+     * hold yet is left out.
+     */
+    static Pooled runSeeds(MatchEngine engine, long[] seeds, int repeats, List<EcsCalibrationHarness.Pairing> pairings)
+            throws Exception {
         List<int[]> all = new ArrayList<>();
         int stronger = 0;
         int decided = 0;
         List<Report> per = new ArrayList<>();
         for (long seed : seeds) {
             Played p = play(engine, seed, repeats, clubs -> {
-            });
+            }, pairings);
             all.addAll(p.scores());
             stronger += p.strongerWins();
             decided += p.decided();
@@ -142,8 +161,17 @@ final class MatchEngineCalibration {
 
     private static Played play(MatchEngine engine, long seed, int repeats,
             java.util.function.Consumer<java.util.Collection<Club>> prepare) throws Exception {
-        List<EcsCalibrationHarness.Pairing> pairings = EcsCalibrationHarness.readPairings();
+        return play(engine, seed, repeats, prepare, EcsCalibrationHarness.readPairings());
+    }
+
+    private static Played play(MatchEngine engine, long seed, int repeats,
+            java.util.function.Consumer<java.util.Collection<Club>> prepare,
+            List<EcsCalibrationHarness.Pairing> allPairings) throws Exception {
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
+        List<EcsCalibrationHarness.Pairing> pairings = allPairings.stream()
+                .filter(p -> DatabaseLoader.getInstance().getClubByDataId(p.home()) != null
+                        && DatabaseLoader.getInstance().getClubByDataId(p.away()) != null)
+                .toList();
         RandomSource root = RandomSource.seeded(seed);
         Map<String, Club> clubs = new HashMap<>();
         PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
@@ -239,17 +267,19 @@ final class MatchEngineCalibration {
         double a = 0;
         double[] hist = new double[11];
         int[] biggest = { 0, 0 };
+        double blowouts = 0;
         for (int[] s : scores) {
             goals += s[0] + s[1];
             h += s[0] > s[1] ? 1 : 0;
             d += s[0] == s[1] ? 1 : 0;
             a += s[0] < s[1] ? 1 : 0;
             hist[Math.min(10, s[0] + s[1])] += 100 / n;
+            blowouts += Math.abs(s[0] - s[1]) >= BLOWOUT_MARGIN ? 1 : 0;
             if (Math.abs(s[0] - s[1]) > Math.abs(biggest[0] - biggest[1])) {
                 biggest = s;
             }
         }
         return new Report(scores.size(), goals / n, 100 * h / n, 100 * d / n, 100 * a / n, hist, biggest,
-                strongerWinPct);
+                strongerWinPct, 100 * blowouts / n);
     }
 }

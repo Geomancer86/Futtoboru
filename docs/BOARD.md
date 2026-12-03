@@ -9,8 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
-| DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | FIX-AIDEBT2 (D31, develop red): AiSigningRateTest AI debt guard fails in season 2 (summed AI debt £2,380 v £2,000) on develop without GRD-03a — find which merge moved it (GATE-02/GRD-02 gatemen/FAN-02/RES-02/TRN-02/MED-01/FLU-01...), fix the cause by rule, AI and player alike | BOOK3PRO | `b3/FIX-AIDEBT2` | 2026-12-03 |
 | TRN-03a (parity, 1.0 list): the trainer's methods — walks, baths, diet, the week away (special training at a resort before a cup tie); what a better trainer changes; choices with cost and why; AI committees the same (TR-6 profiles); placeholders D30 | BOOK3PRO | `b3/TRN-03a` | 2026-12-03 |

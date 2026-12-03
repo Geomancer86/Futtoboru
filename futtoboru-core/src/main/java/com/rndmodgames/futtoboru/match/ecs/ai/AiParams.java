@@ -177,6 +177,23 @@ public final class AiParams {
     /** The cover man (second defender) stands on the line from the ball to his goal, this far goal-side of it, m. */
     public double coverBehindM = 6;
     /**
+     * CAL-E (team and era, placeholder D30): the cover man holds this much nearer the ball each season after 1889-90,
+     * down to {@code coverBehindMinM}: the backs' covering game tightened as the passing game spread, and League goals
+     * fell from 4.6 a game (1889-90) to 3.9 (1892-93) with no law to explain it. 1888-89 and 1889-90 play
+     * {@code coverBehindM} as before. Tuned on the CAL-E season bands (about 0.7 goals a game per metre); research may
+     * replace the curve with sourced tactics.
+     */
+    public double coverTightenPerSeasonM = 0.27, coverBehindMinM = 4.0;
+
+    /** CAL-E: {@link #coverBehindM} in the season starting {@code seasonStartYear}. */
+    public double coverBehindM(int seasonStartYear) {
+        int seasons = seasonStartYear - 1889;
+        if (seasons <= 0) {
+            return coverBehindM;
+        }
+        return Math.max(Math.min(coverBehindM, coverBehindMinM), coverBehindM - coverTightenPerSeasonM * seasons);
+    }
+    /**
      * A marker follows his duty man while that man is within {@code dutyRadiusM} of the marker's anchor; the mark's
      * weight against the anchor is {@code dutyWeight x (1 + markingWeightGain x (marking - 0.5))}.
      */
@@ -486,6 +503,7 @@ public final class AiParams {
     /** Throws on values the AI cannot run with. Returns this. */
     public AiParams validate() {
         req(reactionTicks >= 0 && reactionTicks <= 30, "reaction ticks");
+        req(coverTightenPerSeasonM >= 0 && coverBehindMinM >= 0, "cover tightening"); // CAL-E
         req(bandEvery.length == 0 || bandEvery.length == bandWithinM.length + 1, "bands: one more rate than ranges");
         for (int k = 0; k < bandEvery.length; k++) {
             req(bandEvery[k] >= 1 && bandEvery[k] <= 10, "band rate");
