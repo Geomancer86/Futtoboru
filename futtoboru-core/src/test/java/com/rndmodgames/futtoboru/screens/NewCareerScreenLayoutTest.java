@@ -165,6 +165,47 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** ALL-01f2 (D46): the club step tags the clubs the Alliance will ask, with a why line, and the cards still fit */
+    @Test
+    void combinationClubsCarryATagAndAWhyLine() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            com.rndmodgames.futtoboru.engine.season.FoundingRule rule = com.rndmodgames.futtoboru.engine.season.FoundingRule
+                    .alliance(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData());
+            assertNotNull(rule);
+            for (int[] size : SIZES) {
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " club step";
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Group grid = screen.stage().getRoot().findActor("card-grid");
+                LocalDate start = screen.choices().season().getStartDate().toLocalDate();
+                int tagged = 0;
+                for (Actor card : grid.getChildren()) {
+                    String id = card.getName() != null && card.getName().startsWith("club:")
+                            ? card.getName().substring(5) : null;
+                    if (id == null) {
+                        continue;
+                    }
+                    boolean expected = start.isBefore(rule.from()) && rule.invitations().contains(id);
+                    Actor tag = ((Group) card).findActor("combination-tag");
+                    assertEquals(expected, tag != null, where + ": tag of " + id);
+                    assertEquals(expected, ((Group) card).findActor("combination-why") != null,
+                            where + ": why of " + id);
+                    if (tag != null) {
+                        tagged++;
+                        assertTrue(card.getWidth() > 0f && card.getHeight() > 0f, where + ": " + id);
+                    }
+                }
+                if (start.isBefore(rule.from())) {
+                    assertTrue(tagged > 0, where + ": no Combination club in the 1888 world");
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
     @Test
     void gridColumnsComeFromTheWidth() {
         assertEquals(1, FlowGrid.columns(0f, 190f, 8f)); // at least one

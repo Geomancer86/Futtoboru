@@ -26,6 +26,8 @@ import com.rndmodgames.components.CountryAndCitySelectBox;
 import com.rndmodgames.components.DateOfBirthSelectBox;
 import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.season.FoundingRule;
+import com.rndmodgames.futtoboru.system.newgame.CombinationClubs;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
@@ -757,6 +759,9 @@ public class NewCareerScreen implements Screen {
         unattachedBox = alone;
         content.add(alone).left().padBottom(UiTheme.space("sm")).row();
 
+        FoundingRule rule = FoundingRule.alliance(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData());
+        java.time.LocalDate startDay = choices.season() != null && choices.season().getStartDate() != null
+                ? choices.season().getStartDate().toLocalDate() : null;
         FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.club.w"), UiTheme.space("none"), UiTheme.space("xs"));
         grid.setName("card-grid");
         float badgeSize = UiTheme.size("newcareer.badge");
@@ -776,6 +781,20 @@ public class NewCareerScreen implements Screen {
             Label name = new Label(club.getName(), skin.smallTextStyle);
             name.setWrap(true);
             card.add(name).growX().left().minWidth(UiTheme.space("none"));
+            if (CombinationClubs.isCombinationClub(club.getDataId(), startDay,
+                    rule)) {
+                // ALL-01f2: a club the Alliance will ask in 1889: tag and why line
+                card.row();
+                Table why = new Table();
+                Label tag = new Label(text(CombinationClubs.TAG_KEY), skin.smallAccentStyle);
+                tag.setName("combination-tag");
+                why.add(tag).left().row();
+                Label whyLine = new Label(text(CombinationClubs.WHY_KEY), skin.smallDimStyle);
+                whyLine.setName("combination-why");
+                whyLine.setWrap(true);
+                why.add(whyLine).growX().left().minWidth(UiTheme.space("none"));
+                card.add(why).colspan(2).growX().left().padTop(UiTheme.space("xs"));
+            }
             grid.addActor(card);
         }
         content.add(grid).growX().left().row();
