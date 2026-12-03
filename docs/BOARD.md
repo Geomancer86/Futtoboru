@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| FIN-OD [resumed 3 Dec from WIP 6277c759]: overdraft with Bank Rate (club in debt pays interest following Bank Rate, Baring crisis 1890; letters + why line; AI clubs same), ERA_ECONOMY_MONEY §7 (a) | WORKSTATION | `ws/FIN-OD` | 2026-12-03 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
 | DAY-PERF: profile + cut the non-match day-loop cost (E19-SOAK: 3.8 s CPU/match incl. day processing vs 1000 ms budget); no ECS internals | WORKSTATION | `ws/DAY-PERF` | 2026-12-03 |
 | ECS-INJ (D31): on ECS matches the engine's contact injuries become the stored injury list (days out, trainer lines, hurt list) so stats and list agree; instant matches unchanged | WORKSTATION | `ws/ECS-INJ` | 2026-12-03 |
