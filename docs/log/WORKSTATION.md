@@ -885,3 +885,5 @@
 - 2026-12-03 · NOTE · Jenkins DEV #331/#332 red: MatchWorldTest golden + RetainedAdviceTests are FUT-03's (their PM confirmed: CAL-C re-pins ECS goldens, PIN-FIX checks IQ-ATTR-2 → RetainedAdvice); StatPanelsLayoutTest is BOOK3PRO's STAT-WIDGETS → B3 please take it (D31).
 - 2026-12-03 · CLAIM · PIN-FIX · D31: RetainedAdviceTests.theSplitChangesNoOutcome hash red on develop (suspect IQ-ATTR-2 ContractTerms.ability)
 - 2026-12-03 · MERGE · PIN-FIX @ a66d7a0bc · D31: RetainedAdviceTests hash re-pinned (-1263598042 -> 2109742121); bisected to the IQ-ATTR-2 merge: ContractTerms.ability/ClubJudges count footballIq for halves/forwards (intended). Test-only. Branch deleted (D49).
+
+2026-12-03 11:02 · HANDOVER · WORKSTATION PM · weekly Claude limit at 99%; state in docs/handover/WORKSTATION_2026-12-03.md. Unmerged + pushed: ws/FIN-OD (WIP), ws/PIN-FIX. 18 claims merged (release). Resume after reset.
