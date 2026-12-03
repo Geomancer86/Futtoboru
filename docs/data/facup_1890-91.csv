@@ -3,13 +3,13 @@ R1,1891-01-17,chester,lincoln-city,1,0,,,WP-FAC91
 R1,1891-01-17,clapton,nottingham-forest,0,14,,,WP-FAC91
 R1,1891-01-17,darwen,kidderminster,3,1,,,WP-FAC91;match void (replayed)
 R1,1891-01-17,burnley,crewe-alexandra,4,2,,,WP-FAC91
-R1,1891-01-17,stoke,preston-north-end,3,0,,,WP-FAC91
+R1,1891-01-17,stoke,preston-north-end,3,0,8000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season
 R1,1891-01-17,aston-villa,casuals,13,1,,,WP-FAC91
 R1,1891-01-17,sheffield-wednesday,halliwell,12,0,,,WP-FAC91
 R1,1891-01-17,accrington,bolton-wanderers,2,2,,,WP-FAC91
 R1,1891-01-17,long-eaton-rangers,wolverhampton-wanderers,1,2,,,WP-FAC91
 R1,1891-01-17,west-bromwich-albion,old-westminsters,,,,,WP-FAC91;walkover to West Bromwich Albion
-R1,1891-01-17,sunderland,everton,1,0,,,WP-FAC91
+R1,1891-01-17,sunderland,everton,1,0,21000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 R1,1891-01-17,crusaders,birmingham-st-georges,0,2,,,WP-FAC91
 R1,1891-01-17,sunderland-albion,93rd-highland-regiment,2,0,,,WP-FAC91
 R1,1891-01-17,sheffield-united,notts-county,1,9,,,WP-FAC91
@@ -18,21 +18,21 @@ R1,1891-01-17,middlesbrough-ironopolis,blackburn-rovers,1,2,,,WP-FAC91;match voi
 R1R,1891-01-24,darwen,kidderminster,13,0,,,WP-FAC91
 R1R,1891-01-24,accrington,bolton-wanderers,5,1,,,WP-FAC91
 R1R,1891-01-24,middlesbrough-ironopolis,blackburn-rovers,0,3,,,WP-FAC91
-R2,1891-01-31,darwen,sunderland,0,2,,,WP-FAC91
-R2,1891-01-31,stoke,aston-villa,3,0,,,WP-FAC91
-R2,1891-01-31,notts-county,burnley,2,1,,,WP-FAC91
+R2,1891-01-31,darwen,sunderland,0,2,5000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
+R2,1891-01-31,stoke,aston-villa,3,0,7000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season
+R2,1891-01-31,notts-county,burnley,2,1,9500,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 R2,1891-01-31,blackburn-rovers,chester,7,0,,,WP-FAC91
 R2,1891-01-31,accrington,wolverhampton-wanderers,2,3,,,WP-FAC91
 R2,1891-01-31,derby-county,sheffield-wednesday,2,3,,,WP-FAC91
 R2,1891-01-31,sunderland-albion,nottingham-forest,1,1,,,WP-FAC91
-R2,1891-01-31,birmingham-st-georges,west-bromwich-albion,0,3,,,WP-FAC91
+R2,1891-01-31,birmingham-st-georges,west-bromwich-albion,0,3,7000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 R2R,1891-02-07,nottingham-forest,sunderland-albion,3,3,,,WP-FAC91
 R2R,1891-02-11,nottingham-forest,sunderland-albion,5,0,,,WP-FAC91
-R3,1891-02-14,notts-county,stoke,1,0,,,WP-FAC91
+R3,1891-02-14,notts-county,stoke,1,0,16000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season
 R3,1891-02-14,blackburn-rovers,wolverhampton-wanderers,2,0,,,WP-FAC91
-R3,1891-02-14,sheffield-wednesday,west-bromwich-albion,0,2,,,WP-FAC91
-R3,1891-02-14,sunderland,nottingham-forest,4,0,,,WP-FAC91
+R3,1891-02-14,sheffield-wednesday,west-bromwich-albion,0,2,16871,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
+R3,1891-02-14,sunderland,nottingham-forest,4,0,17500,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 SF,1891-02-28,notts-county,sunderland,3,3,,,WP-FAC91
-SF,1891-02-28,blackburn-rovers,west-bromwich-albion,3,2,,Victoria Ground,WP-FAC91
-SFR,1891-03-11,sunderland,notts-county,0,2,,,WP-FAC91
-F,1891-03-21,blackburn-rovers,notts-county,3,1,,,WP-FAC91
+SF,1891-02-28,blackburn-rovers,west-bromwich-albion,3,2,21774,Victoria Ground,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
+SFR,1891-03-11,sunderland,notts-county,0,2,16000,,WP-FAC91 att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
+F,1891-03-21,blackburn-rovers,notts-county,3,1,23000,,WP-FAC91 att:https://en.wikipedia.org/wiki/List_of_FA_Cup_finals
