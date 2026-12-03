@@ -283,6 +283,14 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(new VisLabel(line)).left();
             info.row();
         }
+        if (venue != null) { // WEAR-01 (D46): the pitch as a word and stars, as worn by the season so far
+            VisTable pitch = new VisTable();
+            pitch.setName(PITCH_LINE_NAME);
+            pitch.add(new VisLabel(LanguageModLoader.getValue("ground_pitch") + ":")).left().padRight(UiTheme.space("xs"));
+            pitch.add(com.rndmodgames.futtoboru.tables.club.GroundRating.pitch(venue, save.getCurrentClub())).left();
+            info.add(pitch).left();
+            info.row();
+        }
         // the same weather the match will be played in (MatchSimulator draws it from the same stream)
         String groundKey = NeutralVenues.isNeutral(match) && match.getVenue() != null ? match.getVenue()
                 : MatchWeather.groundOf(homeClub);
@@ -395,6 +403,8 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /** Name of step 3's card and its widgets, for the headless flow test. */
     public static final String ORDERS_CARD_NAME = "hub-orders-card";
+    /** WEAR-01: the pitch line of the header (label and word with stars) */
+    public static final String PITCH_LINE_NAME = "preview-pitch-line";
     public static final String ORDERS_SHAPE_NAME = "hub-orders-shape";
     public static final String ORDERS_STYLE_NAME = "hub-orders-style";
     public static final String ORDERS_CAPTAIN_NAME = "hub-orders-captain";

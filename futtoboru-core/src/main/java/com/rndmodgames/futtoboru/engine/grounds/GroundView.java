@@ -10,8 +10,9 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * STARS-04 (D46): a ground as the secretary knows it, in words and stars, from what the game stores and nothing else:
  * <ul>
  * <li>crowd capacity, from the ground's stored capacity ({@link #CAPACITY_CUTS}, words {@code ground_size_1..5});</li>
- * <li>pitch and accommodation: the game stores no value for either, so {@link Facts} holds none and they read "not
- * known" (no stars, no number); a ground record that carries one later is read by {@link #quality}.</li>
+ * <li>pitch: the turf's condition ({@link Turf#quality}, WEAR-01), worn by play and mended over the summer;</li>
+ * <li>accommodation: the game stores no value, so {@link Facts} holds none and it reads "not known" (no stars, no
+ * number); a ground record that carries one later is read by {@link #quality}.</li>
  * </ul>
  * The capacity in the paper is a rough figure: each visit to the ground (a match his club played there) narrows the
  * spread; his own ground he knows exactly. {@link #capacity} is pure; {@link #factsOf} reads the stadium and the played
@@ -42,7 +43,7 @@ public final class GroundView {
      * What he knows of a ground; a null field is not known.
      *
      * @param capacity      its stored capacity (people)
-     * @param pitch         its pitch, 0-100: not stored today, null
+     * @param pitch         its pitch, 0-100: the turf's condition (WEAR-01)
      * @param accommodation its stands and shelter, 0-100: not stored today, null
      * @param visits        matches his club has played there
      */
@@ -87,7 +88,7 @@ public final class GroundView {
         if (ground == null) {
             return null;
         }
-        return new Facts(ground.getCapacity(), null, null, visits(observer, ground));
+        return new Facts(ground.getCapacity(), Turf.quality(ground), null, visits(observer, ground)); // WEAR-01: the turf
     }
 
     /** matches of the observer's club played at the ground: his own ground he knows fully */

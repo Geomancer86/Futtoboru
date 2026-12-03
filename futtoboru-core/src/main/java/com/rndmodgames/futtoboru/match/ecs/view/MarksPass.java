@@ -10,6 +10,7 @@ import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.PatchPitch;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
@@ -396,7 +397,53 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             wear = new float[cols * rows];
             puddle = new float[cols * rows];
             ripple = new float[cols * rows];
+            seedFromTurf(hl, hw);
         }
+    }
+
+    /** Highest wear the ground's turf state gives a cell at kick-off (bare turf is not yet all mud). placeholder (D30) */
+    static final float TURF_START_MAX = 0.85f;
+
+    /**
+     * WEAR-01: the match starts on the ground's worn turf ({@link ViewFrame#turf()}): the wear grid begins from the
+     * coarse turf cells, blended smoothly and shaped by where the play wears (goalmouths, centre). Fresh turf (null)
+     * leaves the grid empty as before. View only.
+     */
+    private void seedFromTurf(double hl, double hw) {
+        float[] turf = view.turf();
+        if (turf == null || turf.length != PatchPitch.COLS * PatchPitch.ROWS) {
+            return;
+        }
+        for (int r = 0; r < rows; r++) {
+            for (int c = 0; c < cols; c++) {
+                double x = minX + c + 0.5;
+                double y = minY + r + 0.5;
+                if (Math.abs(x) > hl || Math.abs(y) > hw) {
+                    continue;
+                }
+                double shape = 0.45 + 0.55 * Math.min(1, 1.6 * ViewWeather.playWeight(x, y, hl));
+                wear[r * cols + c] = (float) Math.min(TURF_START_MAX, sampleTurf(turf, x, y, hl, hw) * shape);
+            }
+        }
+    }
+
+    /** The turf cells blended smoothly at a ground point (as {@link PatchTint#level}). */
+    static double sampleTurf(float[] cells, double wx, double wy, double hl, double hw) {
+        double gx = (wx + hl) / (2 * hl) * PatchPitch.COLS - 0.5;
+        double gy = (wy + hw) / (2 * hw) * PatchPitch.ROWS - 0.5;
+        int c0 = (int) Math.floor(gx);
+        int r0 = (int) Math.floor(gy);
+        double fx = gx - c0;
+        double fy = gy - r0;
+        fx = fx * fx * (3 - 2 * fx);
+        fy = fy * fy * (3 - 2 * fy);
+        int c1 = Math.max(0, Math.min(PatchPitch.COLS - 1, c0 + 1));
+        int r1 = Math.max(0, Math.min(PatchPitch.ROWS - 1, r0 + 1));
+        c0 = Math.max(0, Math.min(PatchPitch.COLS - 1, c0));
+        r0 = Math.max(0, Math.min(PatchPitch.ROWS - 1, r0));
+        double top = cells[r0 * PatchPitch.COLS + c0] * (1 - fx) + cells[r0 * PatchPitch.COLS + c1] * fx;
+        double bottom = cells[r1 * PatchPitch.COLS + c0] * (1 - fx) + cells[r1 * PatchPitch.COLS + c1] * fx;
+        return top * (1 - fy) + bottom * fy;
     }
 
     private void render() {

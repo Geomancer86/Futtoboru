@@ -358,6 +358,11 @@ public final class MatchWatchView {
                 groundPlace != null ? groundPlace.lat() : GroundPlaces.latitude(homeClub.getDataId()),
                 groundPlace != null ? groundPlace.lon() : GroundPlaces.longitude(homeClub.getDataId()));
         frame.setPlace(homeClub.getDataId()); // C-11 / E-07: the town's smoke level (view only)
+        // WEAR-01: the pitch's wear at kick-off, from the ground's turf state (view only: the sim's patches are unchanged)
+        if (!com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match) && homeClub.getStadium() != null
+                && homeClub.getStadium().getTurf() != null) {
+            frame.setTurf(com.rndmodgames.futtoboru.engine.grounds.Turf.cells(homeClub.getStadium()));
+        }
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);

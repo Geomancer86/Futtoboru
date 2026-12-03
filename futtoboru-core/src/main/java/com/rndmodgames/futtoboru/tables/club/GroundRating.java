@@ -54,8 +54,10 @@ public final class GroundRating {
         if (!r.seen()) {
             return unknown();
         }
-        return PerceptionCard.verdict(LanguageModLoader.getValue(GroundView.qualityWordKey(prefix, r)),
+        VisTable cell = PerceptionCard.verdict(LanguageModLoader.getValue(GroundView.qualityWordKey(prefix, r)),
                 PerceptionStars.onScale(r, GroundView.QUALITY_CUTS), null, false);
+        // WEAR-01: the pitch is the turf: worn by the matches, mended by the groundsmen and the summer
+        return pitch ? UiTooltips.tipText(cell, LanguageModLoader.getValue("ground_pitch_why")) : cell;
     }
 
     /** "not known" in the muted colour, no stars */

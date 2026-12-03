@@ -140,6 +140,33 @@ class GroundStarsLayoutTest extends BaseTest {
         }
     }
 
+    /** WEAR-01 (D46): the pitch line is the turf's condition: a fresh ground reads Fine, a worn one a poorer word. */
+    @Test
+    void theGroundCardPitchLineFollowsTheTurfAtBothSizes() throws Exception {
+        Club mine = club(10000);
+        Club other = club(20000);
+        other.getStadium().setDataId("wellington");
+        for (float[] size : new float[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            graphics.set((int) size[0], (int) size[1]);
+            GameOptions.setFiguresMode(FiguresMode.WORDS_STARS);
+            other.getStadium().setTurf(null);
+            Set<String> words = new HashSet<>();
+            int[] stars = new int[1];
+            texts(card(other, mine), words, stars);
+            assertTrue(words.contains("Pitch") && words.contains("Fine"), "a fresh pitch is fine: " + words);
+            for (int i = 0; i < 12; i++) {
+                com.rndmodgames.futtoboru.engine.grounds.Turf.afterMatch(other.getStadium(),
+                        com.rndmodgames.futtoboru.match.ecs.Surface.MUDDY, 1.0);
+            }
+            words.clear();
+            Table t = card(other, mine);
+            texts(t, words, stars);
+            assertFalse(words.contains("Fine"), "a worn pitch is not fine: " + words);
+            assertTrue(words.contains("Rough") || words.contains("Poor"), "a worn word: " + words);
+            assertTrue(t.getPrefWidth() < size[0], "the card fits the window");
+        }
+    }
+
     @Test
     void textLinesFollowTheDialAndAGroundWithoutCapacityIsNotKnown() {
         Stadium s = club(10000).getStadium();
