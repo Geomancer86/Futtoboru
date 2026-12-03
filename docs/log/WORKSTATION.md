@@ -1026,3 +1026,4 @@
 - 2026-12-03 · MERGE (research) · R-422 @ 490a0fc1 · playupliverpool 429 again → dead source; branch deleted (D49). CLAIM R-423 match officials 1888-93.
 - 2026-12-03 · MERGE (research) · R-419 @ bd86ab03 (Blue Correspondent rest, Geary date settled, duplicate event merged), R-420 @ 1433112b (1893-94 start squads, +39 men, 37 lifts); branches deleted (D49). CLAIM R-424 (Northwich/Crewe + lfchistory 1893-94), R-425 (other leagues 1888-93).
 - 2026-12-03 · MERGE (research) · R-423 @ e90e418a · 136 real match officials 1888-93 (Everton games + finals); branch deleted (D49). CLAIM R-426 club officials 1888-93.
+- 2026-12-03 · MERGE (research) · R-425 @ 11e3f09e (other leagues' tables 1889-93), R-426 @ e0ee5a24 (club officials 1888-93), R-424 @ 55ee5845 (1893-94 all clubs ≥ 11 sourced; Chatt/McReddie duplicate ids merged); branches deleted (D49). CLAIM R-427 clubs, R-428 FA Cup qualifying, R-429 1893-94 squad tables.

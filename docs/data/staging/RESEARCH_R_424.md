@@ -34,3 +34,18 @@ Everton v Forest (4 Sep 1893 and 19 Jan 1894) and Everton v Darwen (21 Oct 1893 
 1. Wikipedia 1893-94 season pages (Ardwick-style squad tables) for Lincoln City, Small Heath, Port Vale, Notts, Arsenal if they exist and are not yet cited by those squads; Newcastle done in R-420.
 2. Grimsby duplicate pairs (McCairns, Jones) as a dedupe batch; Hughes/McCairns Ironopolis once a Bolton or Grimsby season page is found.
 3. The 1893-94 Division One clubs still on Wikipedia-less names: Darwen, Forest from the other Blue Correspondent months (Nov, Mar, Apr pages unread).
+
+## Fold (R-424, 2026-12-03)
+- `incoming/R-424/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 7 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)

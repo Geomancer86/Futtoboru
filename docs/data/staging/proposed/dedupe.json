@@ -11064,5 +11064,61 @@
     ],
     "notes": "PM (R-388/R-386): one man — Robert Macbeth of Accrington, Northwich and Burton Swifts; the core record gives born 1866, Wikidata 1862 (conflict kept for a page check); staged copy merged into the core id.",
     "applied": true
+  },
+  {
+    "keep": "robert-chatt-1865",
+    "drop": "robert-chatt-1865",
+    "mode": "remove-squad-entries-only",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Chatt",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Aston_Villa_F.C._season"
+    ],
+    "squads": [
+      {
+        "season": "1893-94",
+        "club": "middlesbrough-ironopolis"
+      }
+    ],
+    "notes": "R-424: R-420 listed this contradiction. Decided by a season page: Wikipedia \"Bob Chatt\": Middlesbrough Ironopolis 1889-93, joined Aston Villa Aug 1893; the Wikipedia \"1893-94 Aston Villa F.C. season\" matches table prints him scoring for Villa on 3 Mar, 24 Mar and 14 Apr 1894. Remove from middlesbrough-ironopolis 1893-94 only (the id stays; he is placed at the other club in squads).",
+    "applied": true
+  },
+  {
+    "keep": "wallace-mcreddie-1865",
+    "drop": "wallace-mcreddie-1865",
+    "mode": "remove-squad-entries-only",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_McReddie",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season"
+    ],
+    "squads": [
+      {
+        "season": "1893-94",
+        "club": "middlesbrough-ironopolis"
+      }
+    ],
+    "notes": "R-424: R-420 listed this contradiction. Decided by a season page: Wikipedia \"Wallace McReddie\": Ironopolis 1891-93, Stoke 1893-94; the \"1893-94 Stoke F.C. season\" squad table prints Wally McReddie with 30 league apps and 10 goals. Remove from middlesbrough-ironopolis 1893-94 only (the id stays; he is placed at the other club in squads).",
+    "applied": true
+  },
+  {
+    "keep": "bob-chatt-1869",
+    "drop": "robert-chatt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Chatt"
+    ],
+    "notes": "PM (R-424 fold): same man, same birth 1869-10-18; both in Aston Villa 1893-94.",
+    "applied": true
+  },
+  {
+    "keep": "wally-mcreddie-1871",
+    "drop": "wallace-mcreddie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_McReddie"
+    ],
+    "notes": "PM (R-424 fold): same man; the -1865 id carries only the era placeholder year; both in Stoke 1893-94.",
+    "applied": true
   }
 ]

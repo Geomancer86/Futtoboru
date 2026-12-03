@@ -181937,5 +181937,203 @@
     ],
     "notes": "R-420: Forest 1893-94 (Wikidata span + Wikipedia article) lifted as a club span. ",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-almond-tottenham-hotspur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Almond",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-424: same man as Wikipedia \"Willie Almond\" (William Almond, Blackburn, Tottenham Hotspur 1895-97, Northwich Victoria 1893-94): span confirmed by a page, confidence lifted.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-almond-tottenham-hotspur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-04-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Almond"
+    ],
+    "notes": "R-424: Wikipedia \"Willie Almond\": born 5 April 1868 in Blackburn (the 1865 value was the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-storrs-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
+      "https://www.lfchistory.net/games/4465"
+    ],
+    "notes": "R-424: his name is printed in full in the royal-arsenal (Woolwich Arsenal) XI of Liverpool 1893-94 Second Division match(es) 4465 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-buist-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
+      "https://www.lfchistory.net/games/4465",
+      "https://www.lfchistory.net/games/4472"
+    ],
+    "notes": "R-424: his name is printed in full in the royal-arsenal (Woolwich Arsenal) XI of Liverpool 1893-94 Second Division match(es) 4465, 4472 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year). The pages print \"Bobby Buist\"; Bobby read as Robert as on the Wikipedia season page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-shaw-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
+      "https://www.lfchistory.net/games/4465"
+    ],
+    "notes": "R-424: his name is printed in full in the royal-arsenal (Woolwich Arsenal) XI of Liverpool 1893-94 Second Division match(es) 4465 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-kirk-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
+      "https://www.lfchistory.net/games/4472"
+    ],
+    "notes": "R-424: his name is printed in full in the royal-arsenal (Woolwich Arsenal) XI of Liverpool 1893-94 Second Division match(es) 4472 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mabbott-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://www.lfchistory.net/games/4468"
+    ],
+    "notes": "R-424: his name is printed in full in the notts-county XI of Liverpool 1893-94 Second Division match(es) 4468 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-kerr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://www.lfchistory.net/games/4468",
+      "https://www.lfchistory.net/games/4475"
+    ],
+    "notes": "R-424: his name is printed in full in the notts-county XI of Liverpool 1893-94 Second Division match(es) 4468, 4475 (lfchistory.net), alongside the Wikipedia season page that staged him; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-douglas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460, 4476 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-steele-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-middleton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460, 4476 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "danny-whittle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460, 4476 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adam-carson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-robinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94 and the Liverpool XIs of 4460 (lfchistory.net) agree; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-hopkins-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: staged from an Ardwick 1891-93 page; the Wikipedia \"1893-94 Ardwick A.F.C. season\" squad table prints the same full name at the same club in 1893-94; confidence lifted, birth still unknown (1865 stays the placeholder year).",
+    "applied": true
   }
 ]
