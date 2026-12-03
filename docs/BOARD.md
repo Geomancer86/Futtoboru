@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | GFX-FALLBACK (FUT-03 handed): headless checks that fog/light/patch viewer knobs fall back cleanly under GfxBudget (low budget, missing GL features), fix any crash found | WORKSTATION | `ws/GFX-FALLBACK` | 2026-12-03 |
 | VIEW-PERF (FUT-03 handed): headless viewer perf budget test (frame build cost per tick for the watch screen + scene view at each GfxBudget tier), advisory budget, fix hot spots in viewer code | WORKSTATION | `ws/VIEW-PERF` | 2026-12-03 |
 | CMP-02 (PARITY mid, WS): reporter's period lines in the instant-result ticker from stored goals, injuries and why codes | WORKSTATION | `ws/CMP-02` | 2026-12-03 |
