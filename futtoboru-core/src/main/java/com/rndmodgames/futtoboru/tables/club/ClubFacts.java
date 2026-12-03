@@ -92,6 +92,10 @@ final class ClubFacts {
             Cards.fact(card, t("club_capacity"), GroundRating.capacity(s, observer));
         }
         Cards.fact(card, t("ground_pitch"), GroundRating.pitch(s, observer));
+        String shape = PitchText.line(s); // PITCH-01a: the size and slope the match viewer draws
+        if (shape != null) {
+            Cards.fact(card, t("ground_pitch_shape"), shape);
+        }
         Cards.fact(card, t("ground_accommodation"), GroundRating.accommodation(s, observer));
         String works = com.rndmodgames.futtoboru.engine.grounds.GroundWorks.builtLine(club); // GRD-01b
         if (works != null) {

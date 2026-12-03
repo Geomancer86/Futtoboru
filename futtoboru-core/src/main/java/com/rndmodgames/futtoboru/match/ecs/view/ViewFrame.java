@@ -32,6 +32,8 @@ public final class ViewFrame implements FrameContext {
     private Camera camera;
     private Batch batch;
     private PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+    private PitchGeometry simPitch;
+    private PitchMap pitchMap = PitchMap.IDENTITY;
     private PitchArt.Style pitchStyle = PitchArt.Style.of1888();
     private long groundSeed = DEFAULT_COSMETIC_SEED;
     private com.rndmodgames.futtoboru.match.ecs.PatchPitch patches;
@@ -654,11 +656,26 @@ public final class ViewFrame implements FrameContext {
         int w = viewCamera.viewWidth();
         int h = viewCamera.viewHeight();
         this.pitch = pitch;
+        this.pitchMap = PitchMap.of(simPitch, pitch);
         this.pitchStyle = style;
         this.groundSeed = groundSeed;
         this.viewCamera = new ViewCamera(pitch);
         viewCamera.resizeView(w, h);
         disposeArt();
+    }
+
+    /**
+     * PITCH-01a: the pitch the engine plays on, when it differs from the drawn one; the men are scaled from it into
+     * the drawn pitch ({@link #pitchMap()}). Null (the default): the engine's pitch is the drawn one.
+     */
+    public void setSimPitch(PitchGeometry simulated) {
+        this.simPitch = simulated;
+        this.pitchMap = PitchMap.of(simulated, pitch);
+    }
+
+    /** PITCH-01a: the map from simulated to drawn positions ({@link PitchMap#IDENTITY} unless a sim pitch was set). */
+    public PitchMap pitchMap() {
+        return pitchMap;
     }
 
     /**
