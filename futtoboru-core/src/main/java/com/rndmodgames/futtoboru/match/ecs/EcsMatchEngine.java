@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.23"; // ENG-PERF3 (FUT-03 A-06): counter-based perception noise, beliefs computed when read
+    public static final String ENGINE_VERSION = "ecs-0.24"; // ENG-30HZ (FUT-03 A-12 C): one 30 Hz clock (AI bands on it) for watched and unwatched
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;

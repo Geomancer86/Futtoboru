@@ -1621,8 +1621,9 @@ TICK_USES = {"watched", "unwatched"}
 
 
 def check_engine_ticks(data, where: str, rep: Report, refs: list):
-    """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, one default `unwatched` (no
-    competition), at most one `unwatched` per competition; whole positive rates; a confidence (placeholder ok)."""
+    """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, at most one default `unwatched` (no
+    competition; ENG-30HZ: none means every match runs the watched clock), at most one `unwatched` per competition;
+    whole positive rates; a confidence (placeholder ok)."""
     if not isinstance(data, list):
         rep.error(where, "expected a list of tick profiles")
         return
@@ -1684,7 +1685,7 @@ def check_engine_ticks(data, where: str, rep: Report, refs: list):
             if k not in ("use", "competition", "tickHz", "ballSubsteps", "thinkEveryTicks", "thinksPerCycle", "confidence",
                          "sources", "notes", "tuning", "aiBands"):
                 rep.error(w, f"unknown field `{k}`")
-    for need in (("watched", None), ("unwatched", None)):
+    for need in (("watched", None),):
         if need not in seen:
             rep.error(where, f"no `{need[0]}` profile without a competition")
 

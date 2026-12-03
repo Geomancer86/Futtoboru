@@ -66,6 +66,13 @@ public class WatchedMatchTests extends BaseTest {
                 "the test world's league has no data id: the default unwatched clock");
     }
 
+    /** ENG-30HZ (FUT-03 A-12 C): on the data's one clock a fixture is the same match watched or not, saved alike. */
+    @Test
+    void onTheDataClockWatchedAndUnwatchedAreTheSameMatch() {
+        EcsMatchEngineAdapter data = new EcsMatchEngineAdapter();
+        assertEquals(played(false, data), played(true, data));
+    }
+
     @Test
     void theInstantEngineHasNothingToWatch() {
         EngineTestWorld world = new EngineTestWorld(application, 4);

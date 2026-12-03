@@ -37,6 +37,9 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * values), sticky utility and the dribble hold, profile and choice hashed; dry m1 now 3-1, wet m2 4-5, gale 6-4.
  * Re-pinned by ENG-PERF3 (FUT-03 A-06, ecs-0.23): counter-based perception noise, beliefs computed when read (the
  * PerceptionComponent hashes the refresh inputs); dry m1 now 4-1, gale 4-5, unwatched dry 1-0.
+ * Re-pinned by ENG-30HZ (FUT-03 A-12 C, ecs-0.24): the unwatched clock is the watched one (30 Hz, AI 7.5 Hz, wShot
+ * 1.34, the AI bands); play-dry/rain/gale run the engine's own clock and do not move; unwatched dry and rain
+ * re-pinned (their trails equal the watched clock's).
  * Before: FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
  * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
  * Before: CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
@@ -47,9 +50,9 @@ class EcsPlayGoldenTest {
 
     static final long GOLDEN_PLAY_DRY = 0xafe4bbffe0405133L;
     static final long GOLDEN_PLAY_RAIN = 0x5985db01ef3113e6L;
-    /** A-02: the same two matches on the unwatched clock (ticks.json "unwatched" default, 15 Hz), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x59c9969eb0295876L;
-    static final long GOLDEN_UNWATCHED_RAIN = 0xaf7ff8933038aba9L;
+    /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
+    static final long GOLDEN_UNWATCHED_DRY = 0xeea1ab0950caa9b4L;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x3c545beae10a71a0L;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
@@ -117,5 +120,10 @@ class EcsPlayGoldenTest {
         StateTrails.assertGolden("unwatched-dry", GOLDEN_UNWATCHED_DRY, a);
         StateTrails.assertGolden("unwatched-rain", GOLDEN_UNWATCHED_RAIN, b);
         assertEquals(a.result(), engine.play(dry, game.fork("match:m1")), "play() is the same match");
+        // ENG-30HZ (A-12 C): the same seed on the watched clock is the same match, minute by minute
+        EcsMatchEngine watchedEngine = new EcsMatchEngine(data.apply(new PhysicsParams(), data.watched()));
+        StateTrails.Run w = StateTrails.play(watchedEngine, dry, game.fork("match:m1"));
+        assertEquals(-1, StateTrails.firstBadMinute(a, w), "watched and unwatched part at a minute");
+        assertEquals(a.result(), w.result(), "watched or not, the same result");
     }
 }
