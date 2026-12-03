@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.temporal.LeagueFixtureGenerator;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -854,12 +855,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     private CompetitionEdition findUpcomingEdition(Competition cup, LocalDateTime currentDate) {
         if (cup.getEditions() == null) return null;
         
+        // LOAD-02: the not yet opened edition of the season the date belongs to (was a match on the name "1888-89");
+        // a later season's data edition is reference (D17) and never opens
+        String season = com.rndmodgames.futtoboru.data.Season.label(SeasonCalendar.startYearOf(currentDate.toLocalDate()));
         for (CompetitionEdition edition : cup.getEditions()) {
-            if (edition.getStartDate() == null) {
-                // If it's the 1888-89 edition and we are in 1888, this is the one
-                if (edition.getName() != null && edition.getName().contains("1888-89")) {
-                    return edition;
-                }
+            if (edition.getStartDate() == null && DatabaseLoader.getInstance().isPlayEdition(edition)
+                    && edition.getName() != null && edition.getName().contains(season)) {
+                return edition;
             }
         }
         return null;
@@ -2095,12 +2097,29 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         return last != null && last.getFinalStandings().isEmpty();
     }
 
+    /**
+     * LOAD-02: the day a generated League season starts: the opening day of the season's own data calendar
+     * ({@code season.json} {@code calendar}, a later season pack) when the data has one, else 1 September (the rule
+     * before season packs; a season without its own calendar plays on the latest earlier one's dates).
+     */
+    static LocalDateTime nextSeasonStart(int startYear) {
+        if (com.rndmodgames.futtoboru.engine.temporal.CalendarRules.declares(startYear)) {
+            return SeasonCalendar.forSeason(startYear).leagueOpening().atStartOfDay();
+        }
+        return LocalDateTime.of(startYear, 9, 1, 0, 0);
+    }
+
     private boolean needsNextSeasonGeneration(League league, LocalDateTime currentDate) {
         // Find if an edition for the upcoming year already exists
         int nextYear = currentDate.getYear();
         String nextSeasonNameFragment = com.rndmodgames.futtoboru.data.Season.label(nextYear); // "1899-00", not "1899-0"
-        
+
         for (CompetitionEdition edition : league.getEditions()) {
+            // LOAD-02: a data edition of a season other than the start season is reference (D17), never the
+            // season of play: the next season is generated from the game's own vote
+            if (!DatabaseLoader.getInstance().isPlayEdition(edition)) {
+                continue;
+            }
             if (edition.getName() != null && edition.getName().contains(nextSeasonNameFragment)) {
                 return false; // Already exists
             }
@@ -2116,8 +2135,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         int startYear = currentDate.getYear();
         nextEdition.setName(league.getName() + " " + com.rndmodgames.futtoboru.data.Season.label(startYear));
         
-        // Start around September 1st
-        nextEdition.setStartDate(LocalDateTime.of(startYear, 9, 1, 0, 0));
+        nextEdition.setStartDate(nextSeasonStart(startYear));
         nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
         
         // The League's clubs now (G-08: after the re-election vote, if there was one), not a copy of the last season
@@ -2169,6 +2187,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         String nextSeasonNameFragment = com.rndmodgames.futtoboru.data.Season.label(nextYear); // "1899-00", not "1899-0"
         
         for (CompetitionEdition edition : cup.getEditions()) {
+            if (!DatabaseLoader.getInstance().isPlayEdition(edition)) {
+                continue; // LOAD-02: a later season's data edition is reference (D17)
+            }
             if (edition.getName() != null && edition.getName().contains(nextSeasonNameFragment)) {
                 return false; // Already exists
             }

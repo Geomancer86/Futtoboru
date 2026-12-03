@@ -73,6 +73,8 @@ stays where the save has him; a man first recorded that season is a candidate in
 | Next season | `AuthorityManager.generateNextSeason` | members from the save; **start hard-coded 1 Sep**, end from calendar | start = calendar `league.opens` (SEA-01) |
 | Next cup | `generateNextCupStaging` | **copies last edition's participants** | CUP-02: entry by `format` from the save's world |
 
+**LOAD-02 done (2026-12-02):** the loader builds start state from `pack.json` `startSeasons` (1888-89) only; later seasons give rules (calendar, bands, economy); `isPlayEdition` keeps a later season's data editions out of play; `findUpcomingEdition` matches the current season label; a generated League season opens on its own data calendar's `league.opens`, else 1 Sep; `ReferenceDataGuardTest` also guards `participants`, edition records and `history.json`. Proof: `SeasonPackLoadTests`, `SeasonPackRolloverTests` (test fixture pack 1889-90). The finding below is the state before it.
+
 **Finding (verified in code):** adding a second `season.json` to core today would break D17 and the 1888-89 start.
 `loadSquads` keys clubs globally and skips a club's later squad ("has a second squad this season"); `NewGameClubs`
 adds every season's edition participants to an 1888-89 world; and `needsNextSeasonGeneration` sees the data edition

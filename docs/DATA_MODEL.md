@@ -9,7 +9,11 @@ DarkBlade's book data (`assets/books`, `BookValidator`, `EntityIds`, `SaveMigrat
 futtoboru-core/src/main/resources/gamedata/
   index.txt                  packs in load order (a folder inside a jar cannot be listed)
   core/                      the base pack; a mod is another folder with its own pack.json
-    pack.json                id, name, version, dataVersion, seasons, files (every file, explicitly)
+    pack.json                id, name, version, dataVersion, seasons, files (every file, explicitly); optional
+                             startSeasons (LOAD-02: seasons a career may start in, a subset of seasons; core: 1888-89).
+                             The start season (first listed, else the first season read) gives the start state
+                             (squads, editions, League members); every other season gives rules only (calendar,
+                             contracts.json, economy.json) and reference, never read by play (D17)
     continents.json countries.json professions.json occupations.json names.json
     competitions.json        football-league, fa-cup (type LEAGUE / CUP); optional re-election rule (G-08): reElectionPlaces,
                              reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence
