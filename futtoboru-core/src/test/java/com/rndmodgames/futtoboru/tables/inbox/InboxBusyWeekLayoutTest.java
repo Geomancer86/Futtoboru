@@ -216,6 +216,51 @@ class InboxBusyWeekLayoutTest extends BaseTest {
         }
     }
 
+    @Test
+    void theLetterActionButtonIsAClickNotARawTouch() {
+        Message linking = new Message();
+        linking.setId(world.game.getIdAllocator().nextId());
+        linking.setTitle("The fixtures are out");
+        linking.setPlainTextMessage("The League secretary sends the fixtures.");
+        linking.setCategory(MessageCategory.SYSTEM);
+        linking.setIsRead(false);
+        linking.setIsDeleted(false);
+        linking.setMessageTime(LocalDateTime.of(1888, 10, 17, 11, 0));
+        linking.setActionScreen(com.rndmodgames.futtoboru.menu.GameScreenId.SCHEDULE);
+        world.game.getAllMessages().add(linking);
+        Stage stage = stage();
+        try {
+            InboxScreenTable screen = screen(stage, SIZES[0]);
+            List<Message> opened = new ArrayList<>();
+            screen.setActionHandler(opened::add);
+            screen.openLetter(linking);
+            settle(stage);
+            Button action = screen.findActor("inbox-action");
+            assertNotNull(action, "a linking letter has its action button");
+            boolean change = false;
+            for (EventListener l : action.getListeners()) {
+                change |= l instanceof ChangeListener;
+            }
+            assertTrue(change, "the action button listens for a click (ChangeListener)");
+            press(action);
+            assertEquals(List.of(linking), opened, "the click opens the linked screen");
+
+            // a disabled button does nothing when touched (a raw touch listener would still fire)
+            action.setDisabled(true);
+            Vector2 c = action.localToStageCoordinates(new Vector2(action.getWidth() / 2, action.getHeight() / 2));
+            Vector2 sc = stage.stageToScreenCoordinates(c);
+            stage.touchDown((int) sc.x, (int) sc.y, 0, 0);
+            stage.touchUp((int) sc.x, (int) sc.y, 0, 0);
+            assertEquals(1, opened.size(), "disabled: no action");
+            action.setDisabled(false);
+            stage.touchDown((int) sc.x, (int) sc.y, 0, 0);
+            stage.touchUp((int) sc.x, (int) sc.y, 0, 0);
+            assertEquals(2, opened.size(), "a real touch on the enabled button goes through the click");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     /** what a click does: the button's change event (rows ignore programmatic toggles) */
     private static void press(Actor button) {
         button.fire(new ChangeListener.ChangeEvent());

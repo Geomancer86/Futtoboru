@@ -213,7 +213,7 @@ public class LoadGameDialog extends VisDialog {
         name.setEllipsis(true);
         title.add(name).left().growX().minWidth(UiTheme.space("none"));
         for (SaveList.Badge badge : SaveList.badges(save)) {
-            title.add(skin.tag(t(badgeKey(badge)), badge != SaveList.Badge.AUTO)).padLeft(UiTheme.space("xs"));
+            title.add(skin.tag(t(badgeKey(badge)), badge.problem())).padLeft(UiTheme.space("xs"));
         }
         row.add(title).growX().minWidth(UiTheme.space("none")).row();
 
@@ -317,7 +317,7 @@ public class LoadGameDialog extends VisDialog {
             fact(facts, "load_position", SaveSlotRow.positionOf(save)); // F-22
             facts.row();
             fact(facts, "load_version", version(save));
-            facts.add().uniformX();
+            fact(facts, "load_seed", SaveSlotRow.seed(save)); // POLISH-01
             facts.row();
         }
         details.add(facts).growX().padTop(UiTheme.space("lg")).row();
@@ -526,6 +526,8 @@ public class LoadGameDialog extends VisDialog {
             return "load_badge_older";
         case NEWER:
             return "load_badge_newer";
+        case CHOSEN_SEED:
+            return "load_badge_seed";
         default:
             return "load_badge_damaged";
         }
