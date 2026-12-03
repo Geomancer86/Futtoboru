@@ -297,10 +297,12 @@ public class GameData {
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
                 "notes", "str", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
-                "ratings", "map:squad_rating");
+                "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
         spec("squad_rating", "tier", "int!", "roles", "enums:rating_role!", "source", "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
+        // FUT-03 IQ-03: a sourced football sense value (most are placeholders per D30 until research gives evidence)
+        spec("squad_footballIq", "value", "int!", "source", "str!", "confidence", "enum:confidence!", "notes", "str");
         spec("nationality_modifier", "country", "ref:country!", "modifiers", "attrs!", "notes", "str",
                 "footballingStrength", "num");
         spec("region", "id", "str!", "name", "str!", "country", "ref:country!", "modifiers", "attrs!",
@@ -625,6 +627,22 @@ public class GameData {
     public Map<String, Integer> squadDribbling(DataRecord squad) {
         Map<String, Integer> out = new LinkedHashMap<>();
         for (Map.Entry<String, JsonValue> e : squadTable(squad, "dribbling").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            JsonValue v = e.getValue().get("value");
+            if (person != null && v != null && v.isLong()) {
+                out.put(person, v.asInt());
+            }
+        }
+        return out;
+    }
+
+    /**
+     * FUT-03 IQ-03: a squad's sourced football sense values by canonical person id (most players have none:
+     * derived by {@code PlayerAttributeGenerator.deriveFootballIq}).
+     */
+    public Map<String, Integer> squadFootballIq(DataRecord squad) {
+        Map<String, Integer> out = new LinkedHashMap<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "footballIq").entrySet()) {
             String person = resolve(PERSON, e.getKey());
             JsonValue v = e.getValue().get("value");
             if (person != null && v != null && v.isLong()) {
@@ -1483,7 +1501,7 @@ public class GameData {
                 players.add(x.asString());
             }
         }
-        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings" }) {
+        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings", "footballIq" }) {
             JsonValue table = sq.get(field);
             if (table == null || !table.isObject()) {
                 continue;
@@ -1502,15 +1520,15 @@ public class GameData {
                         report.error(where + ".ratings." + x.name, "empty source (a rating needs its source)");
                     }
                 }
-                if ("dribbling".equals(field) && x.isObject()) {
+                if (("dribbling".equals(field) || "footballIq".equals(field)) && x.isObject()) {
                     JsonValue val = x.get("value");
                     JsonValue src = x.get("source");
                     if (val != null && val.isLong() && (val.asLong() < ATTR_MIN || val.asLong() > ATTR_MAX)) {
-                        report.error(where + ".dribbling." + x.name,
+                        report.error(where + "." + field + "." + x.name,
                                 "value " + val.asLong() + " is outside " + ATTR_MIN + "-" + ATTR_MAX);
                     }
                     if (src != null && src.isString() && src.asString().trim().isEmpty()) {
-                        report.error(where + ".dribbling." + x.name, "empty source (a sourced value needs its source)");
+                        report.error(where + "." + field + "." + x.name, "empty source (a sourced value needs its source)");
                     }
                 }
             }

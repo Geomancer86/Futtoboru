@@ -35,6 +35,13 @@ public class Player implements Serializable {
     private Float dribbling;
 
     /**
+     * FUT-03 Football sense (MATCH_AI_HYBRID.md section 10): mental group, 3-23 scale; the sourced squad value where
+     * there is one, else derived from perception, positioning, teamwork and concentration by
+     * {@code PlayerAttributeGenerator.deriveFootballIq} (no dice). Not trainable.
+     */
+    private Float footballIq;
+
+    /**
      * Base Physical Attributes (before profession bonuses)
      * These are the player's natural attributes
      */
@@ -251,6 +258,14 @@ public class Player implements Serializable {
 
     public void setDribbling(Float dribbling) {
         this.dribbling = dribbling;
+    }
+
+    public Float getFootballIq() {
+        return footballIq;
+    }
+
+    public void setFootballIq(Float footballIq) {
+        this.footballIq = footballIq;
     }
 
     public Float getAcceleration() {

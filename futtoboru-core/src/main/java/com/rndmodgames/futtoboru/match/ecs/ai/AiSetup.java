@@ -7,6 +7,8 @@ import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
@@ -17,7 +19,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 /**
  * Wires the player AI (E-15) into a world whose players, ball and officials are spawned and whose ball carries the
  * laws' {@link PlayStateComponent} (E-16): a {@link SpawnRole#TEAM} entity per side with its
- * {@link TeamTacticsComponent}, a {@link PerceptionComponent} per player, and the ball's {@link PossessionComponent}.
+ * {@link TeamTacticsComponent} and {@link TeamPhaseComponent}, a {@link PerceptionComponent} and a
+ * {@link BrainComponent} per player, and the ball's {@link PossessionComponent}.
  * The laws run the clock, restarts and half-time; the AI reads them.
  */
 public final class AiSetup {
@@ -50,9 +53,12 @@ public final class AiSetup {
         int n = players.size();
         for (int i = 0; i < n; i++) {
             players.get(i).add(new PerceptionComponent(n));
+            players.get(i).add(new BrainComponent()); // B-06H: his role and its hold
         }
-        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends));
-        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends));
+        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends))
+                .add(new TeamPhaseComponent(Team.HOME.ordinal()));
+        world.spawn(SpawnRole.TEAM).add(new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends))
+                .add(new TeamPhaseComponent(Team.AWAY.ordinal()));
         Entity ball = balls.get(0);
         if (ball.getComponent(PossessionComponent.class) == null) {
             ball.add(new PossessionComponent());
