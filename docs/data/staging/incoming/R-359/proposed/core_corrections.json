@@ -1,0 +1,44 @@
+[
+  {
+    "record": "core clubs small-heath",
+    "field": "nameHistory",
+    "current": null,
+    "proposed": [
+      {
+        "name": "Small Heath Alliance",
+        "from": 1875,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Small Heath",
+        "from": 1888,
+        "to": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham",
+        "from": 1905,
+        "to": 1943,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham City",
+        "from": 1943,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      }
+    ],
+    "detail": "R-359: names and years as printed on the Birmingham City page (renamed Small Heath in 1888; Small Heath to Birmingham in 1905; Birmingham City adopted in 1943).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    ]
+  }
+]
