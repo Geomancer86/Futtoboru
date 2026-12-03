@@ -180,6 +180,9 @@ public class Match implements Serializable {
     /** E-05: the kick-off hour when it is not the default 15:00 (an exhibition's 19:30 is 19 and 30 min in the date); null: default. */
     private Integer kickOffHour;
 
+    /** E-05 (S10): the minute the referee abandoned the match (a total lamp failure); null: played out. */
+    private Integer abandonedAtMinute;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -684,5 +687,14 @@ public class Match implements Serializable {
 
     public void setKickOffHour(Integer kickOffHour) {
         this.kickOffHour = kickOffHour;
+    }
+
+    /** E-05 (S10): the minute the match was abandoned, null when it was played out. */
+    public Integer getAbandonedAtMinute() {
+        return abandonedAtMinute;
+    }
+
+    public void setAbandonedAtMinute(Integer abandonedAtMinute) {
+        this.abandonedAtMinute = abandonedAtMinute;
     }
 }

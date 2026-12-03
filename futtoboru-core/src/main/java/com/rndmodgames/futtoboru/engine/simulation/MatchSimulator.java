@@ -143,7 +143,8 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
-                InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match));
+                InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
+                abandonMinuteOf(match));
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -214,6 +215,14 @@ public class MatchSimulator {
         return null;
     }
 
+    /**
+     * E-05 (S10): the minute the referee abandons {@code match} (a total lamp failure fixed on its exhibition plan when
+     * the offer was accepted), 0 for every other match, so no seeded result moves unless an exhibition is involved.
+     */
+    static int abandonMinuteOf(Match match) {
+        return match.getExhibition() != null ? match.getExhibition().abandonAtMinute() : 0;
+    }
+
     static String matchKeyOf(Match match) {
         return match.getId() != null ? String.valueOf(match.getId())
                 : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
@@ -279,7 +288,7 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
-                null, competitionDataId(currentGame, match));
+                null, competitionDataId(currentGame, match), abandonMinuteOf(match));
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 
@@ -375,6 +384,36 @@ public class MatchSimulator {
         return sharedPool;
     }
 
+    /** E-05 (S10): strikes the goals drawn at {@code abandon} or later off an instant result, keeping scorers in order. */
+    static void abandonInstant(Match match, int abandon) {
+        int[] keep = new int[2];
+        for (int side = 0; side < 2; side++) {
+            List<Integer> minutes = side == 0 ? match.getHomeGoalMinutes() : match.getAwayGoalMinutes();
+            List<Long> scorers = side == 0 ? match.getHomeScorerIds() : match.getAwayScorerIds();
+            int goals = side == 0 ? match.getHomeGoals() : match.getAwayGoals();
+            int kept = 0;
+            for (int i = 0; i < goals && minutes != null && i < minutes.size(); i++) {
+                if (minutes.get(i) != null && minutes.get(i) < abandon) {
+                    kept++;
+                }
+            }
+            keep[side] = kept;
+            if (minutes != null && minutes.size() > kept) {
+                List<Integer> cut = new ArrayList<>(minutes.subList(0, kept));
+                if (side == 0) {
+                    match.setHomeGoalMinutes(cut);
+                } else {
+                    match.setAwayGoalMinutes(cut);
+                }
+            }
+            if (scorers.size() > kept) {
+                scorers.subList(kept, scorers.size()).clear();
+            }
+        }
+        match.setHomeGoals(keep[0]);
+        match.setAwayGoals(keep[1]);
+    }
+
     /** Step 3 (single thread, in the day's order): writes the outcome and the gate on the match. */
     public void apply(Prepared p, MatchOutcome outcome) {
         Match match = p.match;
@@ -401,6 +440,20 @@ public class MatchSimulator {
             // MATCH-01: a result played in two halves puts each goal in its half
             GoalMinutes.assign(match, outcome.halfTime(), root.fork("minutes:" + matchKey));
         }
+        // E-05 (S10): an abandoned match (a total lamp failure) is recorded as played to the minute the referee stopped
+        // it. The ECS engine stopped at that minute itself; the instant result drew its minutes above, so the goals
+        // from that minute on are struck off (the score then, the scorers in goal order, the kicks)
+        int abandon = p.fixture.abandonAtMinute();
+        List<PenaltyKicks.Kick> kicks = outcome.penalties();
+        if (abandon > 0) {
+            if (outcome.eventLog() == null) {
+                abandonInstant(match, abandon);
+                kicks = kicks == null ? null : kicks.stream().filter(k -> k.minute() < abandon).toList();
+            }
+            match.setAbandonedAtMinute(abandon);
+        } else {
+            match.setAbandonedAtMinute(null);
+        }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
         // MATCH-03: the injuries as the second half left them (the interval's call, a worsening), else as kicked off
@@ -413,7 +466,7 @@ public class MatchSimulator {
         // MATCH-04: the toss and the ends chosen (the instant result; null from the ECS engine)
         match.setToss(outcome.toss() != null ? outcome.toss().encode() : null);
         // MATCH-05: the penalty kicks (from the 1891 laws), a scored one at its goal's minute; null when none
-        match.setPenalties(PenaltyKicks.encode(PenaltyKicks.withGoalMinutes(outcome.penalties(),
+        match.setPenalties(PenaltyKicks.encode(PenaltyKicks.withGoalMinutes(kicks,
                 match.getHomeGoalMinutes(), match.getAwayGoalMinutes())));
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
