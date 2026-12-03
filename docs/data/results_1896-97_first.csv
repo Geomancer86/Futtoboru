@@ -1,241 +1,241 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,aston-villa,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,bolton-wanderers,6,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,burnley,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,aston-villa,wolverhampton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,blackburn-rovers,aston-villa,1,5,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+1896-09-01,sheffield-wednesday,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-02,aston-villa,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-09-05,blackburn-rovers,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-05,everton,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-09-05,stoke,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-09-05,west-bromwich-albion,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-09-07,liverpool,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-12,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-09-12,liverpool,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-12,nottingham-forest,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-09-19,bury,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-19,everton,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-09-19,stoke,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-09-26,aston-villa,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-09-26,liverpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-09-26,sheffield-wednesday,stoke,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-10-03,everton,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-10-03,sheffield-united,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-10-10,aston-villa,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-10-10,burnley,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-10-10,liverpool,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-10-10,wolverhampton-wanderers,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-10-17,derby-county,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-10-17,everton,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-10-17,stoke,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-10-17,sunderland,liverpool,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-10-19,sheffield-united,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-10-24,aston-villa,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-10-24,bolton-wanderers,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-10-24,liverpool,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-10-24,sheffield-wednesday,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-10-31,everton,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-10-31,stoke,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-10-31,west-bromwich-albion,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-11-07,aston-villa,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-11-07,derby-county,stoke,5,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-11-07,liverpool,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-11-09,stoke,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-11-14,bury,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-11-14,everton,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-11-14,preston-north-end,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-11-14,sheffield-wednesday,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-11-21,aston-villa,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-11-21,liverpool,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-11-21,stoke,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-11-28,blackburn-rovers,aston-villa,1,5,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-11-28,everton,burnley,6,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-11-28,nottingham-forest,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-11-28,preston-north-end,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-12-05,stoke,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-12-07,bolton-wanderers,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-12-12,liverpool,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-12-12,sunderland,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-12-12,west-bromwich-albion,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-12-19,aston-villa,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-12-19,derby-county,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-12-19,everton,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1896-12-25,liverpool,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1896-12-26,burnley,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1896-12-26,everton,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1896-12-26,wolverhampton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-01-01,bolton-wanderers,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-01-02,aston-villa,burnley,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-01-02,liverpool,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-01-02,stoke,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-01-09,burnley,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-01-09,everton,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-01-09,sunderland,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-01-09,wolverhampton-wanderers,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-01-16,aston-villa,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-01-16,liverpool,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-01-16,west-bromwich-albion,everton,1,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-01-23,stoke,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-02-06,bury,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-02-06,stoke,liverpool,6,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-02-08,burnley,aston-villa,3,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-02-20,sunderland,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-02-22,aston-villa,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-02-27,stoke,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-03-02,bury,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-03-04,liverpool,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-03-06,blackburn-rovers,everton,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-03-06,nottingham-forest,aston-villa,2,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-03-10,nottingham-forest,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-03-13,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-03-13,everton,blackburn-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-03-20,blackburn-rovers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-03-22,aston-villa,bolton-wanderers,6,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-03-27,bolton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-03-27,liverpool,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-03-27,sheffield-united,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-04-03,liverpool,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-04-03,preston-north-end,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-04-03,stoke,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-04-10,liverpool,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season
+1897-04-10,stoke,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-04-12,stoke,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-04-15,stoke,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season
+1897-04-16,everton,derby-county,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-04-17,aston-villa,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-04-17,everton,west-bromwich-albion,6,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-04-19,aston-villa,wolverhampton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
+1897-04-20,derby-county,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-04-24,everton,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season
+1897-04-26,preston-north-end,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League ; date https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season
 ,blackburn-rovers,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,derby-county,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,blackburn-rovers,everton,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,blackburn-rovers,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,preston-north-end,0,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,blackburn-rovers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackburn-rovers,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bolton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bolton-wanderers,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bolton-wanderers,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bolton-wanderers,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bolton-wanderers,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,burnley,aston-villa,3,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,burnley,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,burnley,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,burnley,stoke,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burnley,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bury,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bury,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bury,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,bury,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,bury,wolverhampton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,derby-county,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,blackburn-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,bury,7,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,derby-county,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,derby-county,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,derby-county,stoke,5,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,west-bromwich-albion,8,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,derby-county,wolverhampton-wanderers,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,blackburn-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,burnley,6,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,derby-county,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,everton,preston-north-end,3,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,sunderland,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,west-bromwich-albion,6,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,everton,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,liverpool,wolverhampton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,nottingham-forest,aston-villa,2,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,burnley,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,nottingham-forest,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,nottingham-forest,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,nottingham-forest,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,nottingham-forest,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,preston-north-end,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,burnley,5,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,preston-north-end,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,preston-north-end,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,preston-north-end,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,sunderland,5,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,preston-north-end,wolverhampton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-united,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,blackburn-rovers,7,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-united,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-united,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-united,wolverhampton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,liverpool,6,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,stoke,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sunderland,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,derby-county,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sunderland,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sunderland,liverpool,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sunderland,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sunderland,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-wednesday,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,blackburn-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-wednesday,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-wednesday,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,sheffield-wednesday,stoke,4,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,sheffield-wednesday,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,west-bromwich-albion,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,bury,0,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,derby-county,1,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,west-bromwich-albion,everton,1,4,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,west-bromwich-albion,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,west-bromwich-albion,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,west-bromwich-albion,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,wolverhampton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,wolverhampton-wanderers,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,wolverhampton-wanderers,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,wolverhampton-wanderers,west-bromwich-albion,6,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
