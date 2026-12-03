@@ -72,6 +72,8 @@ public class PreferencesManager {
 	/** MD-01i: the minute ticker's mode (key events / all voices) and speed */
 	public static final String GAME_TICKER_MODE_PREF = "game.ticker_mode";
 	public static final String GAME_TICKER_SPEED_PREF = "game.ticker_speed";
+	/** STAT-WIDGETS: the watch screen's stat panels, which show and where (StatPanelLayout.encode) */
+	public static final String GAME_STAT_PANELS_PREF = "game.stat_panels";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -418,6 +420,18 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setTickerMode(mode);
 		updateUserPreference(GAME_TICKER_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.tickerMode().name());
+	}
+
+	/** STAT-WIDGETS: the saved stat-panel layout (the defaults when none or damaged) */
+	public com.rndmodgames.futtoboru.match.watch.StatPanelLayout getStatPanels() {
+
+		return com.rndmodgames.futtoboru.match.watch.StatPanelLayout.decode(prefs.getString(GAME_STAT_PANELS_PREF, null));
+	}
+
+	/** STAT-WIDGETS: saves the stat-panel layout */
+	public void updateStatPanels(com.rndmodgames.futtoboru.match.watch.StatPanelLayout layout) {
+
+		updateUserPreference(GAME_STAT_PANELS_PREF, layout.encode());
 	}
 
 	/** MD-01i: the saved minute-ticker speed; normal when none or unknown */
