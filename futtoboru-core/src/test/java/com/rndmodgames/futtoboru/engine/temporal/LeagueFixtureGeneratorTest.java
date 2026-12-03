@@ -174,6 +174,45 @@ public class LeagueFixtureGeneratorTest {
         }
     }
     
+    /** LG-14: the 1891-92 League of fourteen: 26 match days, every pair home and away, each club once a day. */
+    @Test
+    void fourteenClubsPlayADoubleRoundRobinOverTwentySixDays() {
+        League league = new League();
+        league.setName("Test League");
+        league.setLeagueClubs(new ArrayList<>());
+        for (int i = 0; i < 14; i++) {
+            league.getLeagueClubs().add(createTestClub("Club " + i, (long) i));
+        }
+        List<Match> fixtures = fixtureGenerator.generateLeagueFixtures(league, LocalDateTime.of(1891, 9, 1, 0, 0),
+                LocalDateTime.of(1892, 4, 30, 0, 0));
+        assertEquals(14 * 13, fixtures.size(), "182 matches");
+        java.util.Map<LocalDateTime, List<Match>> byDay = new java.util.TreeMap<>();
+        for (Match m : fixtures) {
+            byDay.computeIfAbsent(m.getMatchDateTime(), d -> new ArrayList<>()).add(m);
+        }
+        assertEquals(26, byDay.size(), "26 rounds on 26 days");
+        for (java.util.Map.Entry<LocalDateTime, List<Match>> day : byDay.entrySet()) {
+            assertEquals(7, day.getValue().size(), "7 matches on " + day.getKey());
+            Set<Long> playing = new HashSet<>();
+            for (Match m : day.getValue()) {
+                assertTrue(playing.add(m.getHomeClubId()) && playing.add(m.getAwayClubId()), "once a day: " + day.getKey());
+            }
+            assertTrue(day.getKey().getYear() == 1891 || day.getKey().getYear() == 1892, "in the season: " + day.getKey());
+        }
+        for (int i = 0; i < 14; i++) {
+            assertEquals(26, league.getLeagueClubs().get(i).getScheduledMatches().size());
+            for (int j = 0; j < 14; j++) {
+                if (i == j) {
+                    continue;
+                }
+                long a = league.getLeagueClubs().get(i).getId();
+                long b = league.getLeagueClubs().get(j).getId();
+                assertEquals(1, fixtures.stream().filter(m -> m.getHomeClubId() == a && m.getAwayClubId() == b).count(),
+                        i + " at home to " + j + " once");
+            }
+        }
+    }
+
     @Test
     void testGenerateFixturesForOddNumberOfClubs() {
         // Create 11 clubs (odd number)
@@ -191,31 +230,22 @@ public class LeagueFixtureGeneratorTest {
         
         List<Match> fixtures = fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
         
-        // With 11 clubs (odd number), one team has a bye each round
-        // First half: 10 rounds * 5 matches = 50 matches
-        // Second half: 50 matches
-        // Total: 100 matches (not 110, because of byes)
-        assertEquals(100, fixtures.size(), "11 clubs should generate 100 matches (with byes)");
-        
-        // Verify each club plays exactly 20 matches (10 opponents * 2 = 20)
-        // But due to byes, some clubs may have slightly different counts
-        // Let's check the total match references instead
-        int totalMatchReferences = 0;
+        // LG-14: with 11 clubs one club rests each round (a bye seat in the circle): 11 rounds of 5 matches each way,
+        // every pair meets twice (before LG-14 the circle had 10 rounds and 10 pairs never met: 100 matches)
+        assertEquals(110, fixtures.size(), "11 clubs should generate 110 matches (each pair home and away)");
         for (Club club : league.getLeagueClubs()) {
             int matchCount = club.getScheduledMatches() != null ? club.getScheduledMatches().size() : 0;
-            totalMatchReferences += matchCount;
-            System.out.println("TEST: Club " + club.getName() + " has " + matchCount + " matches");
+            assertEquals(20, matchCount, "Club " + club.getName() + " plays the other 10 home and away");
         }
-        
-        // Each match should be referenced twice (once per club)
-        assertEquals(200, totalMatchReferences, "Total match references should be 200 (100 matches * 2)");
-        
-        // Each club should play 20 matches (10 home + 10 away, accounting for byes)
-        // But with byes, the distribution may vary slightly
-        for (Club club : league.getLeagueClubs()) {
-            int matchCount = club.getScheduledMatches() != null ? club.getScheduledMatches().size() : 0;
-            assertTrue(matchCount >= 18 && matchCount <= 20, 
-                "Club " + club.getName() + " should have 18-20 matches (with byes), but has " + matchCount);
+        for (int i = 0; i < 11; i++) {
+            for (int j = i + 1; j < 11; j++) {
+                long a = league.getLeagueClubs().get(i).getId();
+                long b = league.getLeagueClubs().get(j).getId();
+                long home = fixtures.stream().filter(m -> m.getHomeClubId() == a && m.getAwayClubId() == b).count();
+                long away = fixtures.stream().filter(m -> m.getHomeClubId() == b && m.getAwayClubId() == a).count();
+                assertEquals(1, home, "pair " + i + "-" + j + " at home");
+                assertEquals(1, away, "pair " + i + "-" + j + " away");
+            }
         }
     }
     

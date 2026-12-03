@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.season;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -8,6 +9,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.BiFunction;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -22,6 +24,8 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.engine.AuthorityManager;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -29,6 +33,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -45,6 +50,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  *       then the lower id. Losers leave the League (no other competition or level exists in the data yet, so they
  *       play friendlies and the cup); the elected clubs join for the next season.</li>
  * </ol>
+ * LG-14: when the era says the League is larger next season ({@code league.topDivisionClubs} on the next season's
+ * opening day, e.g. 14 from 1891-92), the same vote also fills the new places: places = the new size minus the
+ * members who sit on (members minus the retiring clubs). The game's own vote decides who takes them (D17).
  * Real outcomes (1889: all four re-elected) are reference data only (D17): nothing here reads them. All draws are
  * forks of the game's seeded source, so the same seed holds the same vote. AI clubs and the player's club go through
  * the same path; the player's club also gets letters (notice + application, canvass report, result).
@@ -67,6 +75,8 @@ public class ReElectionManager {
 
     private final Futtoboru game;
     private Function<League, ReElectionRule> rules = this::ruleFromData;
+    /** LG-14: the League's size on a day (the next season's opening), or null when no era rule speaks for it. */
+    private BiFunction<League, LocalDate, Integer> sizes = this::sizeFromEra;
 
     public ReElectionManager(Futtoboru game) {
         this.game = game;
@@ -75,6 +85,25 @@ public class ReElectionManager {
     /** Tests: the rule of a league (default: its competition record in the game data). */
     public void setRules(Function<League, ReElectionRule> rules) {
         this.rules = rules;
+    }
+
+    /** Tests: the League's size for the season that opens on a day (default: the era's topDivisionClubs). */
+    public void setSizes(BiFunction<League, LocalDate, Integer> sizes) {
+        this.sizes = sizes;
+    }
+
+    /**
+     * LG-14: the places put to the vote: the retiring clubs' places plus the new ones when the League grows to
+     * {@code size} (null: no rule, the size stays). Never fewer than the retiring places (a smaller League is not
+     * modelled: none was before 1915).
+     */
+    public static int placesToFill(int members, int retiring, Integer size) {
+        return retiring + extraPlaces(members, size);
+    }
+
+    /** LG-14: the new places when the League grows from {@code members} to {@code size} (0 when it does not). */
+    public static int extraPlaces(int members, Integer size) {
+        return size == null ? 0 : Math.max(0, size - members);
     }
 
     private SaveGame save() {
@@ -95,17 +124,24 @@ public class ReElectionManager {
         }
         ReElectionRule rule = rules.apply(league);
         int startYear = season.getStartDate() != null ? season.getStartDate().getYear() : now.getYear() - 1;
-        if (rule == null || !rule.appliesTo(startYear)) {
-            return false;
-        }
-        int places = Math.min(rule.getPlaces(), standings.size() - 1);
+        boolean covered = rule != null && rule.appliesTo(startYear);
+        int retiring = covered ? Math.min(rule.getPlaces(), standings.size() - 1) : 0;
+        // LG-14: the League's size for next season, read on its opening day (the era rule, not the real lists, D17)
+        Integer size = sizes.apply(league, AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate());
+        int extra = extraPlaces(standings.size(), size);
+        int places = Math.max(0, retiring) + extra;
         if (places <= 0) {
             return false;
         }
+        int afterDays = rule != null ? rule.getMeetingAfterDays() : 7;
         ReElection vote = new ReElection();
         vote.setPlaces(places);
-        vote.setMeeting(now.toLocalDate().plusDays(rule.getMeetingAfterDays()).atStartOfDay());
-        for (int i = standings.size() - places; i < standings.size(); i++) {
+        if (extra > 0) {
+            vote.setExtraPlaces(extra);
+            vote.setGrowsTo(size);
+        }
+        vote.setMeeting(now.toLocalDate().plusDays(afterDays).atStartOfDay());
+        for (int i = standings.size() - retiring; i < standings.size(); i++) {
             vote.getRetiringIds().add(standings.get(i).getId());
         }
         for (Club club : eligibleApplicants(league)) {
@@ -116,8 +152,9 @@ public class ReElectionManager {
             }
         }
         season.setReElection(vote);
-        Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": " + places + " clubs seek re-election, "
-                + vote.getApplicantIds().size() + " applicants, meeting " + vote.getMeeting().toLocalDate());
+        Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": " + retiring + " clubs seek re-election, "
+                + extra + " new places, " + vote.getApplicantIds().size() + " applicants, meeting "
+                + vote.getMeeting().toLocalDate());
 
         MessageManager messages = game.getGameEngine().getMessageManager();
         messages.deliverMessage(callMessage(league, season, vote));
@@ -128,7 +165,7 @@ public class ReElectionManager {
             Message canvass = canvassMessage(league, season, vote, own, now);
             LocalDateTime replyBy = vote.getMeeting().minusDays(1);
             ReplyMarks.mark(canvass, replyBy.isBefore(now) ? now.toLocalDate() : replyBy.toLocalDate()); // RE-01
-            LocalDateTime canvassDay = now.plusDays(Math.max(1, rule.getMeetingAfterDays() / 2));
+            LocalDateTime canvassDay = now.plusDays(Math.max(1, afterDays / 2));
             if (canvassDay.isBefore(vote.getMeeting())) {
                 canvass.setScheduledDate(canvassDay);
                 messages.scheduleMessage(canvass);
@@ -431,24 +468,37 @@ public class ReElectionManager {
 
     /** The rule from the data: the League's competition record (by the game's competition of the same name). */
     private ReElectionRule ruleFromData(League league) {
-        String dataId = null;
+        return ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataIdOf(league));
+    }
+
+    /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */
+    private Integer sizeFromEra(League league, LocalDate day) {
+        String dataId = dataIdOf(league);
+        if (dataId == null || day == null) {
+            return null;
+        }
+        EraProfile.Resolved era = EraRules.at(day, dataId);
+        return era.has(TOP_DIVISION_CLUBS) ? era.getInt(TOP_DIVISION_CLUBS) : null;
+    }
+
+    /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */
+    public static final String TOP_DIVISION_CLUBS = "league.topDivisionClubs";
+
+    /** The data id of the League's competition (the game's competition of the same name), or null. */
+    private String dataIdOf(League league) {
         if (save() != null && save().getAllLeagues() != null) {
             for (Competition c : save().getAllLeagues()) {
                 if (c != null && c.getDataId() != null && c.getName() != null && c.getName().equals(league.getName())) {
-                    dataId = c.getDataId();
-                    break;
+                    return c.getDataId();
                 }
             }
         }
-        if (dataId == null) {
-            for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
-                if (c != null && c.getDataId() != null && c.getName() != null && c.getName().equals(league.getName())) {
-                    dataId = c.getDataId();
-                    break;
-                }
+        for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
+            if (c != null && c.getDataId() != null && c.getName() != null && c.getName().equals(league.getName())) {
+                return c.getDataId();
             }
         }
-        return ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataId);
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------------ messages
@@ -489,11 +539,21 @@ public class ReElectionManager {
     }
 
     private Message callMessage(League league, CompetitionEdition season, ReElection vote) {
-        String text = LanguageModLoader.format("msg_reelection_call_text", league.getName(), vote.getPlaces(),
-                names(vote.getRetiringIds()), day(vote.getMeeting())) + "\n\n"
+        String text = (vote.getRetiringIds().isEmpty() ? ""
+                : LanguageModLoader.format("msg_reelection_call_text", league.getName(), vote.getRetiringIds().size(),
+                        names(vote.getRetiringIds()), day(vote.getMeeting())) + "\n\n")
+                + growthLine(vote, day(vote.getMeeting()))
                 + LanguageModLoader.format("msg_reelection_applicants", names(vote.getApplicantIds()));
         return message(MessageCategory.AUTHORITY, MSG_CALL, MessagePriority.NORMAL,
                 LanguageModLoader.format("msg_reelection_call_title", seasonName(league, season)), text);
+    }
+
+    /** LG-14: the line that names the new places ("" when the League keeps its size). */
+    private static String growthLine(ReElection vote, String meetingDay) {
+        return vote.getExtraPlaces() > 0 && vote.getGrowsTo() != null
+                ? LanguageModLoader.format("msg_reelection_extra_places", vote.getGrowsTo(), vote.getExtraPlaces(),
+                        meetingDay) + "\n\n"
+                : "";
     }
 
     private Message noticeMessage(League league, CompetitionEdition season, ReElection vote, Club own,
@@ -535,6 +595,10 @@ public class ReElectionManager {
         List<Long> candidates = vote.candidates();
         StringBuilder text = new StringBuilder(LanguageModLoader.format("msg_reelection_meeting_text",
                 league.getName(), names(vote.getElectedIds()))).append("\n\n");
+        if (vote.getExtraPlaces() > 0 && vote.getGrowsTo() != null) {
+            text.append(LanguageModLoader.format("msg_reelection_meeting_grows", vote.getGrowsTo(),
+                    vote.getExtraPlaces())).append("\n\n");
+        }
         for (int i : order) {
             Club c = clubs.get(candidates.get(i));
             text.append(LanguageModLoader.format("msg_reelection_votes_row", c != null ? c.getName() : candidates.get(i),
