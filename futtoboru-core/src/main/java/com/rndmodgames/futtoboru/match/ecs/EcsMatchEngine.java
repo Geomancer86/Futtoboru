@@ -130,6 +130,11 @@ public final class EcsMatchEngine {
     }
 
     /** One match in progress: {@link #tick()} until {@link #finished()}, then {@link #result()}. */
+    /** Ordinals of a side's shape, style and instruction in force, and those waiting for a dead ball (-1 none). */
+    public record OrderState(int shape, int style, int instruction, int pendingShape, int pendingStyle,
+            int pendingInstruction) {
+    }
+
     public final class Live {
         private final Setup s;
         private final EcsMatchInput input;
@@ -260,6 +265,34 @@ public final class EcsMatchEngine {
         /** Every order given so far, in the order given: what the recorded result keeps. */
         public List<MatchCommand> commands() {
             return java.util.Collections.unmodifiableList(commands);
+        }
+
+        /**
+         * Read only (no sim change): what a side's orders stand at: in force now, and still waiting for a dead ball
+         * (held by the side's tactics, or logged for the next tick and not yet given). A pending entry is -1 when none.
+         */
+        public OrderState orderState(Team side) {
+            for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
+                TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+                if (tc.team != side) {
+                    continue;
+                }
+                int ps = tc.pendingShape() == null ? -1 : tc.pendingShape().ordinal();
+                int py = tc.pendingStyle() == null ? -1 : tc.pendingStyle().ordinal();
+                int pi = tc.pendingInstruction() == null ? -1 : tc.pendingInstruction().ordinal();
+                for (MatchCommand c : queued) {
+                    if (c.side() == side) {
+                        switch (c.kind()) {
+                            case SHAPE -> ps = c.arg();
+                            case STYLE -> py = c.arg();
+                            case INSTRUCTION -> pi = c.arg();
+                            default -> { }
+                        }
+                    }
+                }
+                return new OrderState(tc.shape.ordinal(), tc.style.ordinal(), tc.instruction.ordinal(), ps, py, pi);
+            }
+            return new OrderState(-1, -1, -1, -1, -1, -1);
         }
 
         private void give(MatchCommand c) {

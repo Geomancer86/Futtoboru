@@ -58,6 +58,21 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
     }
 
+    /** Read only (view): the shape held for the next dead ball, null when none. */
+    public Shape pendingShape() {
+        return pendingShape;
+    }
+
+    /** Read only (view): the style held for the next dead ball, null when none. */
+    public TeamStyle pendingStyle() {
+        return pendingStyle;
+    }
+
+    /** Read only (view): the instruction held for the next dead ball, null when none. */
+    public TeamInstruction pendingInstruction() {
+        return pendingInstruction;
+    }
+
     /** A manager's order (F-01), held until the next dead ball. */
     public void order(MatchCommand c) {
         switch (c.kind()) {

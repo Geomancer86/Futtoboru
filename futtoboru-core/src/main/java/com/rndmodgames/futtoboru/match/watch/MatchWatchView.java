@@ -122,6 +122,9 @@ public final class MatchWatchView {
     private com.rndmodgames.futtoboru.ui.shell.ShellSkin shellSkin;
     private boolean shellSkinTried;
     private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
+    private final java.util.List<MatchCommand.Kind> orderKinds = new java.util.ArrayList<>();
+    private final java.util.List<Integer> orderArgs = new java.util.ArrayList<>();
+    private final java.util.List<String> orderLabels = new java.util.ArrayList<>();
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
     private final VisTable banner = new VisTable();
@@ -386,6 +389,7 @@ public final class MatchWatchView {
                 b.setDisabled(true);
             }
         }
+        refreshOrders();
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
@@ -537,6 +541,9 @@ public final class MatchWatchView {
             sampleCrowd();
             if (!wasSecond && live.inSecondHalf()) {
                 startHalfTimeIfDue();
+            }
+            if (live.world().tickCount() % live.events().tickHz() == 0) {
+                refreshOrders();
             }
         }
     }
@@ -697,28 +704,32 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
+            t.add(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal())).growX();
         }
         t.row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal()))).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal())).colspan(2).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal())).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal())).growX().row();
         orderNote.setWrap(true);
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
         t.add(orderNote).colspan(3).growX();
         return t;
     }
 
+    private VisTextButton orderButton(String label, MatchCommand.Kind kind, int arg) {
+        VisTextButton b = orderButton(label, () -> order(kind, arg));
+        orderKinds.add(kind);
+        orderArgs.add(arg);
+        return b;
+    }
+
     private VisTextButton orderButton(String label, Runnable action) {
-        VisTextButton b = new VisTextButton(label);
+        VisTextButton b = new VisTextButton(label, UiTheme.style("button.toggle"));
+        b.setProgrammaticChangeEvents(false);
         ordersButtons.add(b);
+        orderLabels.add(label);
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -734,7 +745,20 @@ public final class MatchWatchView {
             return;
         }
         live.order(managerSide, kind, arg);
-        orderNote.setText(LanguageModLoader.getValue("watch_order_noted"));
+        refreshOrders();
+    }
+
+    /** D-12: the order buttons show what is in force and what waits for the next restart, read from the engine. */
+    void refreshOrders() {
+        EcsMatchEngine.OrderState st = live.orderState(managerSide);
+        for (int i = 0; i < ordersButtons.size() && i < orderKinds.size(); i++) {
+            OrdersMarks.Mark m = OrdersMarks.mark(st, orderKinds.get(i), orderArgs.get(i));
+            VisTextButton b = ordersButtons.get(i);
+            b.setChecked(m != OrdersMarks.Mark.OFF);
+            b.setText(m == OrdersMarks.Mark.WAITING ? orderLabels.get(i) + " ..." : orderLabels.get(i));
+        }
+        orderNote.setText(OrdersMarks.anyWaiting(st) ? LanguageModLoader.getValue("watch_order_noted")
+                : LanguageModLoader.getValue("watch_order_in_force"));
     }
 
     private VisTable controls() {
