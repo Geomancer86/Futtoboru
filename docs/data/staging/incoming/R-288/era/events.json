@@ -1,0 +1,2079 @@
+[
+ {
+  "id": "press-20110615-copa-libertadores-2011-final-first-leg-penarol-v-santos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-06-15",
+  "effective": "2011-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110615-copa-libertadores-2011-final-first-leg-penarol-v-santos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Peñarol 0-0 Santos at Estadio Centenario, Montevideo, 15 June 2011 (21:50 UTC-3). Goals: no goals. Referee Carlos Amarilla (Paraguay), assistants Nicolás Yegros and Rodney Aquino, fourth official Antonio Arias (Paraguay); attendance 63,371 in the infobox and 65,000 in the match section (the page is inconsistent); man of the match Durval (Santos). Cards: Peñarol: Alejandro Martinuccio 30', Matías Corujo 66', Alejandro González 76' (yellow); Santos: Neymar 19', Arouca 60' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Peñarol XI (coach Diego Aguirre): Sebastián Sosa; Darío Rodríguez (captain); Guillermo Rodríguez; Carlos Valdez; Alejandro González; Luis Aguiar; Nicolás Freitas; Matías Mier (off 56'); Matías Corujo (off 67'); Juan Manuel Olivera (off 82'); Alejandro Martinuccio; substitutes: Fabián Carini; Gerardo Alcoba; Antonio Pacheco (on 67'); Emiliano Albín; Nicolás Domingo; Diego Alonso (on 82'); Fabián Estoyanoff (on 56'). Santos XI (coach Muricy Ramalho): Rafael; Pará; Bruno Rodrigo; Durval; Alex Sandro; Arouca; Adriano; Danilo; Elano (captain, off 79'); Zé Eduardo (off 89'); Neymar; substitutes: Aranha; Bruno Aguiar (on 89'); Charles; Felipe Anderson; Alan Patrick (on 79'); Keirrison; Diogo."
+ },
+ {
+  "id": "press-20110622-copa-libertadores-2011-final-second-leg-santos-v-penarol",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-06-22",
+  "effective": "2011-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110622-copa-libertadores-2011-final-second-leg-santos-v-penarol",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Santos 2-1 Peñarol at Estádio do Pacaembu, São Paulo, 22 June 2011 (21:50 UTC-3). Goals: Neymar 47', Danilo 69' (Santos); Durval 80' own goal (Peñarol); Santos win 2-1 on aggregate. Referee Sergio Pezzotta (Argentina), assistants Ricardo Casas and Hernán Maidana, fourth official Juan Pompei (Argentina); attendance 40,200 (the es page: 40,157); man of the match Arouca (Santos). Cards: Santos: Neymar 35', Zé Eduardo 58' (yellow); Peñarol: Alejandro González 31', Nicolás Freitas 74', Matías Corujo 52' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Santos XI (coach Muricy Ramalho): Rafael; Danilo; Edu Dracena (captain); Durval; Léo (off 68'); Arouca; Adriano; Ganso (off 86'); Elano; Zé Eduardo; Neymar; substitutes: Vladimir; Bruno Rodrigo; Alex Sandro (on 68'); Pará (on 86'); Maikon Leite; Alan Patrick; Keirrison. Peñarol XI (coach Diego Aguirre): Sebastián Sosa; Alejandro González (off 38'); Carlos Valdez; Guillermo Rodríguez; Darío Rodríguez (captain); Luis Aguiar; Nicolás Freitas; Matías Corujo; Matías Mier (off 63'); Alejandro Martinuccio; Juan Manuel Olivera; substitutes: Fabián Carini; Antonio Pacheco; Jonathan Urretaviscaya (on 63'); Emiliano Albín (on 38', off 79'); Nicolás Domingo; Diego Alonso; Fabián Estoyanoff (on 79')."
+ },
+ {
+  "id": "press-20110622-santos-champions-copa-libertadores-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-06-22",
+  "effective": "2011-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110622-santos-champions-copa-libertadores-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Santos won the 2011 Copa Libertadores over Peñarol, 2-1 on aggregate (0-0 in Montevideo, 2-1 in São Paulo). Neymar best player; top scorers Roberto Nanni (Cerro Porteño) and Wallyson (Cruzeiro), 7 goals each. 8 groups of 4 and a first phase of 6 two-legged ties. First phase (two-legged ties; second legs shown with the home team first; the scores as printed from the first-named club's side): Corinthians v Deportes Tolima (26 Jan/2 Feb; venues not read): first leg Corinthians 0-0 Deportes Tolima; second leg Deportes Tolima 2-0 Corinthians; aggregate Corinthians 0-2 Deportes Tolima; advanced Deportes Tolima; Alianza Lima v Chiapas (26 Jan/1 Feb; venues not read): first leg Alianza Lima 0-2 Chiapas; second leg Chiapas 2-0 Alianza Lima; aggregate Alianza Lima 0-4 Chiapas; advanced Chiapas; Cerro Porteño v Deportivo Petare (27 Jan/3 Feb; venues not read): first leg Cerro Porteño 1-0 Deportivo Petare; second leg Deportivo Petare 1-1 Cerro Porteño; aggregate Cerro Porteño 2-1 Deportivo Petare; advanced Cerro Porteño; Bolívar v Unión Española (27 Jan/3 Feb; venues not read): first leg Bolívar 0-1 Unión Española; second leg Unión Española 0-0 Bolívar; aggregate Bolívar 0-1 Unión Española; advanced Unión Española; Independiente v Deportivo Quito (25 Jan/1 Feb; venues not read): first leg Independiente 2-0 Deportivo Quito; second leg Deportivo Quito 1-0 Independiente; aggregate Independiente 2-1 Deportivo Quito; advanced Independiente; Liverpool v Grêmio (26 Jan/2 Feb; venues not read): first leg Liverpool 2-2 Grêmio; second leg Grêmio 3-1 Liverpool; aggregate Liverpool 3-5 Grêmio; advanced Grêmio. Group 1: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Libertad 6 4-2-0 13:5 14; 2. Once Caldas 6 1-4-1 7:8 7; 3. Universidad San Martín 6 2-0-4 7:11 6; 4. San Luis 6 1-2-3 6:9 5. Matches (home first; venue town in brackets): 15 Feb (San Luis Potosí) San Luis 1:2 Libertad; 16 Feb (Manizales) Once Caldas 0:3 Universidad San Martín; 22 Feb (Callao) Universidad San Martín 2:0 San Luis; 22 Feb (Manizales) Once Caldas 1:1 Libertad; 2 Mar (San Luis Potosí) San Luis 1:1 Once Caldas; 8 Mar (Asunción) Libertad 5:1 Universidad San Martín; 15 Mar (Callao) Universidad San Martín 0:1 Libertad; 15 Mar (Manizales) Once Caldas 1:1 San Luis; 22 Mar (Asunción) Libertad 2:2 Once Caldas; 22 Mar (San Luis Potosí) San Luis 3:1 Universidad San Martín; 19 Apr (Asunción) Libertad 2:0 San Luis; 19 Apr (Callao) Universidad San Martín 0:2 Once Caldas. Group 2: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Junior 6 4-1-1 9:7 13; 2. Grêmio 6 3-1-2 9:6 10; 3. Oriente Petrolero 6 2-0-4 7:8 6; 4. León de Huánuco 6 1-2-3 4:8 5. Matches (home first; venue town in brackets): 17 Feb (Huánuco) León de Huánuco 1:2 Junior; 17 Feb (Porto Alegre) Grêmio 3:0 Oriente Petrolero; 23 Feb (Huánuco) León de Huánuco 1:0 Oriente Petrolero; 24 Feb (Barranquilla) Junior 2:1 Grêmio; 3 Mar (Porto Alegre) Grêmio 2:0 León de Huánuco; 9 Mar (Santa Cruz) Oriente Petrolero 1:2 Junior; 17 Mar (Huánuco) León de Huánuco 1:1 Grêmio; 17 Mar (Barranquilla) Junior 2:1 Oriente Petrolero; 24 Mar (Santa Cruz) Oriente Petrolero 2:0 León de Huánuco; 7 Apr (Porto Alegre) Grêmio 2:0 Junior; 14 Apr (Santa Cruz) Oriente Petrolero 3:0 Grêmio; 14 Apr (Barranquilla) Junior 1:1 León de Huánuco. Group 3: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. América 6 3-1-2 8:7 10; 2. Fluminense 6 2-2-2 9:9 8; 3. Nacional 6 2-2-2 3:3 8; 4. Argentinos Juniors 6 2-1-3 9:10 7. Matches (home first; venue town in brackets): 9 Feb (Río de Janeiro) Fluminense 2:2 Argentinos Juniors; 15 Feb (Ciudad de México) América 2:0 Nacional; 23 Feb (Río de Janeiro) Fluminense 0:0 Nacional; 24 Feb (Buenos Aires) Argentinos Juniors 3:1 América; 2 Mar (Montevideo) Nacional 0:1 Argentinos Juniors; 2 Mar (Ciudad de México) América 1:0 Fluminense; 15 Mar (Buenos Aires) Argentinos Juniors 0:1 Nacional; 23 Mar (Río de Janeiro) Fluminense 3:2 América; 6 Apr (Montevideo) Nacional 2:0 Fluminense; 6 Apr (Ciudad de México) América 2:1 Argentinos Juniors; 20 Apr (Montevideo) Nacional 0:0 América; 20 Apr (Buenos Aires) Argentinos Juniors 2:4 Fluminense. Group 4: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Universidad Católica 6 3-2-1 11:9 11; 2. Vélez Sarsfield 6 3-1-2 12:7 10; 3. Caracas 6 3-0-3 7:10 9; 4. Unión Española 6 1-1-4 7:11 4. Matches (home first; venue town in brackets): 15 Feb (Buenos Aires) Vélez Sarsfield 3:0 Caracas; 16 Feb (Santiago) Unión Española 2:2 Universidad Católica; 3 Mar (Caracas) Caracas 2:0 Unión Española; 3 Mar (Buenos Aires) Vélez Sarsfield 3:4 Universidad Católica; 9 Mar (Santiago) Universidad Católica 1:3 Caracas; 10 Mar (Santiago) Unión Española 2:1 Vélez Sarsfield; 22 Mar (Caracas) Caracas 0:2 Universidad Católica; 24 Mar (Buenos Aires) Vélez Sarsfield 2:1 Unión Española; 6 Apr (Santiago) Unión Española 1:2 Caracas; 7 Apr (Santiago) Universidad Católica 0:0 Vélez Sarsfield; 14 Apr (Santiago) Universidad Católica 2:1 Unión Española; 14 Apr (Caracas) Caracas 0:3 Vélez Sarsfield. Group 5: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Cerro Porteño 6 3-2-1 13:8 11; 2. Santos 6 3-2-1 11:8 11; 3. Colo-Colo 6 3-0-3 15:16 9; 4. Deportivo Táchira 6 0-2-4 5:12 2. Matches (home first; venue town in brackets): 15 Feb (San Cristóbal) Deportivo Táchira 0:0 Santos; 17 Feb (Asunción) Cerro Porteño 5:2 Colo-Colo; 1 Mar (San Cristóbal) Deportivo Táchira 2:4 Colo-Colo; 2 Mar (Santos) Santos 1:1 Cerro Porteño; 10 Mar (Asunción) Cerro Porteño 1:1 Deportivo Táchira; 16 Mar (Santiago) Colo-Colo 3:2 Santos; 6 Apr (San Cristóbal) Deportivo Táchira 0:2 Cerro Porteño; 6 Apr (Santos) Santos 3:2 Colo-Colo; 12 Apr (Santiago) Colo-Colo 2:1 Deportivo Táchira; 14 Apr (Asunción) Cerro Porteño 1:2 Santos; 20 Apr (Santiago) Colo-Colo 2:3 Cerro Porteño; 20 Apr (Santos) Santos 3:1 Deportivo Táchira. Group 6: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Internacional 6 4-1-1 14:3 13; 2. Chiapas 6 3-0-3 6:8 9; 3. Emelec 6 2-2-2 4:5 8; 4. Jorge Wilstermann 6 1-1-4 3:11 4. Matches (home first; venue town in brackets): 16 Feb (Guayaquil) Emelec 1:1 Internacional; 16 Feb (Tuxtla Gutiérrez) Chiapas 2:0 Jorge Wilstermann; 22 Feb (Guayaquil) Emelec 1:0 Jorge Wilstermann; 23 Feb (Porto Alegre) Internacional 4:0 Chiapas; 8 Mar (Tuxtla Gutiérrez) Chiapas 2:1 Emelec; 16 Mar (Cochabamba) Jorge Wilstermann 1:4 Internacional; 16 Mar (Guayaquil) Emelec 1:0 Chiapas; 30 Mar (Porto Alegre) Internacional 3:0 Jorge Wilstermann; 6 Apr (Tuxtla Gutiérrez) Chiapas 1:0 Internacional; 7 Apr (Cochabamba) Jorge Wilstermann 0:0 Emelec; 19 Apr (Cochabamba) Jorge Wilstermann 2:1 Chiapas; 19 Apr (Porto Alegre) Internacional 2:0 Emelec. Group 7: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Cruzeiro 6 5-1-0 20:1 16; 2. Estudiantes de La Plata 6 3-1-2 9:11 10; 3. Deportes Tolima 6 2-2-2 5:8 8; 4. Guaraní 6 0-0-6 2:16 0. Matches (home first; venue town in brackets): 15 Feb (Ibagué) Deportes Tolima 1:0 Guaraní; 16 Feb (Sete Lagoas) Cruzeiro 5:0 Estudiantes de La Plata; 22 Feb (Sete Lagoas) Cruzeiro 4:0 Guaraní; 23 Feb (La Plata) Estudiantes de La Plata 1:0 Deportes Tolima; 2 Mar (Ibagué) Deportes Tolima 0:0 Cruzeiro; 9 Mar (Asunción) Guaraní 1:2 Estudiantes de La Plata; 16 Mar (Sete Lagoas) Cruzeiro 6:1 Deportes Tolima; 17 Mar (La Plata) Estudiantes de La Plata 5:1 Guaraní; 30 Mar (Ibagué) Deportes Tolima 1:1 Estudiantes de La Plata; 30 Mar (Asunción) Guaraní 0:2 Cruzeiro; 13 Apr (Asunción) Guaraní 0:2 Deportes Tolima; 13 Apr (La Plata) Estudiantes de La Plata 0:3 Cruzeiro. Group 8: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Liga de Quito 6 3-1-2 12:4 10; 2. Peñarol 6 3-0-3 6:11 9; 3. Independiente 6 2-2-2 7:8 8; 4. Godoy Cruz 6 2-1-3 8:10 7. Matches (home first; venue town in brackets): 17 Feb (Mendoza) Godoy Cruz 2:1 Liga de Quito; 24 Feb (Avellaneda) Independiente 3:0 Peñarol; 1 Mar (Mendoza) Godoy Cruz 1:3 Peñarol; 3 Mar (Quito) Liga de Quito 3:0 Independiente; 9 Mar (Montevideo) Peñarol 1:0 Liga de Quito; 10 Mar (Avellaneda) Independiente 1:3 Godoy Cruz; 17 Mar (Quito) Liga de Quito 5:0 Peñarol; 23 Mar (Mendoza) Godoy Cruz 1:1 Independiente; 31 Mar (Montevideo) Peñarol 2:1 Godoy Cruz; 5 Apr (Avellaneda) Independiente 1:1 Liga de Quito; 12 Apr (Montevideo) Peñarol 0:1 Independiente; 12 Apr (Quito) Liga de Quito 2:0 Godoy Cruz. Round of 16: Once Caldas v Cruzeiro: first leg 27 Apr (Manizales) Once Caldas 1-2 Cruzeiro; second leg 4 May (Sete Lagoas) Cruzeiro 0-2 Once Caldas; aggregate Once Caldas 3-2 Cruzeiro | Santos v América: first leg 27 Apr (Santos) Santos 1-0 América; second leg 3 May (Querétaro) América 0-0 Santos; aggregate Santos 1-0 América | Chiapas v Junior: first leg 27 Apr (Tuxtla Gutiérrez) Chiapas 1-1 Junior; second leg 5 May (Barranquilla) Junior 3-3 Chiapas; aggregate Chiapas 4-4 Junior; advanced Chiapas (level on goals; the rule is not stated in the text read, the club is the one listed in the next round) | Estudiantes de La Plata v Cerro Porteño: first leg 27 Apr (La Plata) Estudiantes de La Plata 0-0 Cerro Porteño; second leg 5 May (Asunción) Cerro Porteño 0-0 Estudiantes de La Plata; aggregate Estudiantes de La Plata 0-0 Cerro Porteño; penalties (second-leg home team first as printed) 5-3; advanced Cerro Porteño | Fluminense v Libertad: first leg 28 Apr (Río de Janeiro) Fluminense 3-1 Libertad; second leg 4 May (Asunción) Libertad 3-0 Fluminense; aggregate Fluminense 3-4 Libertad | Vélez Sarsfield v Liga de Quito: first leg 26 Apr (Buenos Aires) Vélez Sarsfield 3-0 Liga de Quito; second leg 5 May (Quito) Liga de Quito 0-2 Vélez Sarsfield; aggregate Vélez Sarsfield 5-0 Liga de Quito | Peñarol v Internacional: first leg 28 Apr (Montevideo) Peñarol 1-1 Internacional; second leg 4 May (Porto Alegre) Internacional 1-2 Peñarol; aggregate Peñarol 3-2 Internacional | Grêmio v Universidad Católica: first leg 26 Apr (Porto Alegre) Grêmio 1-2 Universidad Católica; second leg 4 May (Santiago) Universidad Católica 1-0 Grêmio; aggregate Grêmio 1-3 Universidad Católica. Quarter-finals: Once Caldas v Santos: first leg 11 May (Manizales) Once Caldas 0-1 Santos; second leg 18 May (São Paulo) Santos 1-1 Once Caldas; aggregate Once Caldas 1-2 Santos | Chiapas v Cerro Porteño: first leg 12 May (Tuxtla Gutiérrez) Chiapas 1-1 Cerro Porteño; second leg 19 May (Asunción) Cerro Porteño 1-0 Chiapas; aggregate Chiapas 1-2 Cerro Porteño | Vélez Sarsfield v Libertad: first leg 12 May (Buenos Aires) Vélez Sarsfield 3-0 Libertad; second leg 18 May (Asunción) Libertad 2-4 Vélez Sarsfield; aggregate Vélez Sarsfield 7-2 Libertad | Peñarol v Universidad Católica: first leg 11 May (Montevideo) Peñarol 2-0 Universidad Católica; second leg 19 May (Santiago) Universidad Católica 2-1 Peñarol; aggregate Peñarol 3-2 Universidad Católica. Semi-finals: Santos v Cerro Porteño: first leg 25 May (São Paulo) Santos 1-0 Cerro Porteño; second leg 1 Jun (Asunción) Cerro Porteño 3-3 Santos; aggregate Santos 4-3 Cerro Porteño | Peñarol v Vélez Sarsfield: first leg 26 May (Montevideo) Peñarol 1-0 Vélez Sarsfield; second leg 2 Jun (Buenos Aires) Vélez Sarsfield 2-1 Peñarol; aggregate Peñarol 2-2 Vélez Sarsfield; advanced Peñarol (level on goals; the rule is not stated in the text read, the club is the one listed in the next round). Final: see the two leg events; 15 Jun Peñarol 0-0 Santos (Montevideo); 22 Jun Santos 2-1 Peñarol (São Paulo)"
+ },
+ {
+  "id": "press-20110701-copa-america-2011-group-a-argentina-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-01",
+  "effective": "2011-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110701-copa-america-2011-group-a-argentina-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Argentina 1-1 Bolivia at Estadio Ciudad de La Plata, La Plata, 2011-07-01 (21:45 UTC-3). Scorers: Agüero 75' (Argentina); Rojas 47' (Bolivia); half-time 0-0. Attendance no attendance data. Referee Roberto Silvera (Uruguay)."
+ },
+ {
+  "id": "press-20110702-copa-america-2011-group-a-colombia-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-02",
+  "effective": "2011-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110702-copa-america-2011-group-a-colombia-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Colombia 1-0 Costa Rica at Estadio 23 de Agosto, San Salvador de Jujuy, 2011-07-02 (15:30 UTC-3). Scorers: Ramos 44' (Colombia); half-time 1-0. Attendance no attendance data. Referee Enrique Osses (Chile)."
+ },
+ {
+  "id": "press-20110703-copa-america-2011-group-b-brazil-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-03",
+  "effective": "2011-07-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110703-copa-america-2011-group-b-brazil-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Brazil 0-0 Venezuela at Estadio Ciudad de La Plata, La Plata, 2011-07-03 (16:00 UTC-3). Scorers: none. Attendance 35,000. Referee Raúl Orosco (Bolivia)."
+ },
+ {
+  "id": "press-20110703-copa-america-2011-group-b-paraguay-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-03",
+  "effective": "2011-07-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110703-copa-america-2011-group-b-paraguay-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Paraguay 0-0 Ecuador at Estadio Brigadier General Estanislao López, Santa Fe, 2011-07-03 (18:30 UTC-3). Scorers: none. Attendance 20,000. Referee Sergio Pezzotta (Argentina)."
+ },
+ {
+  "id": "press-20110704-copa-america-2011-group-c-chile-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-04",
+  "effective": "2011-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110704-copa-america-2011-group-c-chile-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Chile 2-1 Mexico at Estadio del Bicentenario, San Juan, 2011-07-04 (21:45 UTC-3). Scorers: Paredes 67', Vidal 72' (Chile); Araujo 41' (Mexico); half-time 0-1. Attendance 25,000. Referee Juan Soto (Venezuela)."
+ },
+ {
+  "id": "press-20110704-copa-america-2011-group-c-uruguay-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-04",
+  "effective": "2011-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110704-copa-america-2011-group-c-uruguay-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Uruguay 1-1 Peru at Estadio del Bicentenario, San Juan, 2011-07-04 (19:15 UTC-3). Scorers: Suárez 45' (Uruguay); Guerrero 23' (Peru); half-time 1-1. Attendance 25,000. Referee Wilmar Roldán (Colombia)."
+ },
+ {
+  "id": "press-20110706-copa-america-2011-group-a-argentina-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-06",
+  "effective": "2011-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110706-copa-america-2011-group-a-argentina-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Argentina 0-0 Colombia at Estadio Brigadier General Estanislao López, Santa Fe, 2011-07-06 (21:45 UTC-3). Scorers: none. Attendance no attendance data. Referee Sálvio Fagundes (Brazil)."
+ },
+ {
+  "id": "press-20110707-copa-america-2011-group-a-bolivia-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-07",
+  "effective": "2011-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110707-copa-america-2011-group-a-bolivia-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Bolivia 0-2 Costa Rica at Estadio 23 de Agosto, San Salvador de Jujuy, 2011-07-07 (19:15 UTC-3). Scorers: Martínez 59', Campbell 78' (Costa Rica); half-time 0-0. Attendance no attendance data. Referee Sálvio Fagundes (Brazil)."
+ },
+ {
+  "id": "press-20110708-copa-america-2011-group-c-peru-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-08",
+  "effective": "2011-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110708-copa-america-2011-group-c-peru-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Peru 1-0 Mexico at Estadio Malvinas Argentinas, Mendoza, 2011-07-08 (21:45 UTC-3). Scorers: Guerrero 82' (Peru); half-time 0-0. Attendance 10,000. Referee Sergio Pezzotta (Argentina). Note: the es page prints the match as Mexico 0-1 Peru; the en page as Peru v Mexico."
+ },
+ {
+  "id": "press-20110708-copa-america-2011-group-c-uruguay-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-08",
+  "effective": "2011-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110708-copa-america-2011-group-c-uruguay-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Uruguay 1-1 Chile at Estadio Malvinas Argentinas, Mendoza, 2011-07-08 (19:15 UTC-3). Scorers: Á. Pereira 53' (Uruguay); Sánchez 64' (Chile); half-time 0-0. Attendance 45,000. Referee Carlos Amarilla (Paraguay)."
+ },
+ {
+  "id": "press-20110709-copa-america-2011-group-b-brazil-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-09",
+  "effective": "2011-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110709-copa-america-2011-group-b-brazil-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Brazil 2-2 Paraguay at Estadio Mario Alberto Kempes, Córdoba, 2011-07-09 (16:00 UTC-3). Scorers: Jadson 38', Fred 89' (Brazil); Santa Cruz 54', Valdez 66' (Paraguay); half-time 1-0. Attendance 57,000. Referee Wilmar Roldán (Colombia)."
+ },
+ {
+  "id": "press-20110709-copa-america-2011-group-b-venezuela-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-09",
+  "effective": "2011-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110709-copa-america-2011-group-b-venezuela-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Venezuela 1-0 Ecuador at Estadio Padre Ernesto Martearena, Salta, 2011-07-09 (18:30 UTC-3). Scorers: González 61' (Venezuela); half-time 0-0. Attendance 12,000. Referee Wálter Quesada (Costa Rica)."
+ },
+ {
+  "id": "press-20110710-copa-america-2011-group-a-colombia-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-10",
+  "effective": "2011-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110710-copa-america-2011-group-a-colombia-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Colombia 2-0 Bolivia at Estadio Brigadier General Estanislao López, Santa Fe, 2011-07-10 (16:00 UTC-3). Scorers: Falcao 14', 28' penalty (Colombia); half-time 2-0. Attendance no attendance data. Referee Francisco Chacón (Mexico)."
+ },
+ {
+  "id": "press-20110711-copa-america-2011-group-a-argentina-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-11",
+  "effective": "2011-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110711-copa-america-2011-group-a-argentina-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group A: Argentina 3-0 Costa Rica at Estadio Mario Alberto Kempes, Córdoba, 2011-07-11 (21:45 UTC-3). Scorers: Agüero 45+1', 52', Di María 63' (Argentina); half-time 1-0. Attendance no attendance data. Referee Víctor Hugo Rivera (Peru)."
+ },
+ {
+  "id": "press-20110712-copa-america-2011-group-c-chile-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-12",
+  "effective": "2011-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110712-copa-america-2011-group-c-chile-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Chile 1-0 Peru at Estadio Malvinas Argentinas, Mendoza, 2011-07-12 (19:15 UTC-3). Scorers: André Carrillo 90+2' own goal (Peru's); half-time 0-0. Attendance 45,000. Referee Sálvio Fagundes (Brazil)."
+ },
+ {
+  "id": "press-20110712-copa-america-2011-group-c-uruguay-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-12",
+  "effective": "2011-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110712-copa-america-2011-group-c-uruguay-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group C: Uruguay 1-0 Mexico at Estadio Ciudad de La Plata, La Plata, 2011-07-12 (21:45 UTC-3). Scorers: Á. Pereira 14' (Uruguay); half-time 1-0. Attendance 30,000. Referee Raúl Orosco (Bolivia)."
+ },
+ {
+  "id": "press-20110713-copa-america-2011-group-b-brazil-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-13",
+  "effective": "2011-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110713-copa-america-2011-group-b-brazil-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Brazil 4-2 Ecuador at Estadio Mario Alberto Kempes, Córdoba, 2011-07-13 (21:45 UTC-3). Scorers: Pato 28', 61', Neymar 48', 71' (Brazil); Caicedo 36', 58' (Ecuador); half-time 1-1. Attendance 39,000. Referee Roberto Silvera (Uruguay)."
+ },
+ {
+  "id": "press-20110713-copa-america-2011-group-b-paraguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-13",
+  "effective": "2011-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110713-copa-america-2011-group-b-paraguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 group B: Paraguay 3-3 Venezuela at Estadio Padre Ernesto Martearena, Salta, 2011-07-13 (19:15 UTC-3). Scorers: Alcaraz 32', Barrios 62', Riveros 85' (Paraguay); Rondón 4', Fedor 89', Perozo 90+2' (Venezuela); half-time 1-1. Attendance 18,000. Referee Enrique Osses (Chile)."
+ },
+ {
+  "id": "press-20110716-copa-america-2011-quarter-final-argentina-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-16",
+  "effective": "2011-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110716-copa-america-2011-quarter-final-argentina-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 quarter-final: Argentina 1-1 Uruguay at Estadio Brigadier General Estanislao López, Santa Fe, 2011-07-16 (19:15 UTC-3). Scorers: Higuaín 17' (Argentina); Pérez 5' (Uruguay); after extra time; Uruguay won 5-4 on penalties (takers not staged). Attendance 47,000. Referee Carlos Amarilla (Paraguay). Note: the bracket graphic on the es page shows Uruguay 2, Argentina 1 (4): not used."
+ },
+ {
+  "id": "press-20110716-copa-america-2011-quarter-final-colombia-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-16",
+  "effective": "2011-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110716-copa-america-2011-quarter-final-colombia-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 quarter-final: Colombia 0-2 Peru at Estadio Mario Alberto Kempes, Córdoba, 2011-07-16 (16:00 UTC-3). Scorers: Lobatón 101', Vargas 111' (the en page: 112') (Peru); after extra time, 0-0 after 90 minutes. Attendance 40,000 (es), 30,000 (en). Referee Francisco Chacón (Mexico)."
+ },
+ {
+  "id": "press-20110717-copa-america-2011-quarter-final-brazil-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-17",
+  "effective": "2011-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110717-copa-america-2011-quarter-final-brazil-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 quarter-final: Brazil 0-0 Paraguay at Estadio Ciudad de La Plata, La Plata, 2011-07-17 (16:00 UTC-3). Scorers: none; after extra time; Paraguay won 2-0 on penalties (takers not staged). Attendance 50,000 (es), 36,000 (en). Referee Sergio Pezzotta (Argentina)."
+ },
+ {
+  "id": "press-20110717-copa-america-2011-quarter-final-chile-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-17",
+  "effective": "2011-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110717-copa-america-2011-quarter-final-chile-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 quarter-final: Chile 1-2 Venezuela at Estadio del Bicentenario, San Juan, 2011-07-17 (19:15 UTC-3). Scorers: Suazo 69' (Chile); Vizcarrondo 34', Cichero 80' (Venezuela); half-time 0-1. Attendance 20,000 (es), 23,000 (en). Referee Carlos Vera (Ecuador)."
+ },
+ {
+  "id": "press-20110719-copa-america-2011-semi-final-peru-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-19",
+  "effective": "2011-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110719-copa-america-2011-semi-final-peru-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 semi-final: Peru 0-2 Uruguay at Estadio Ciudad de La Plata, La Plata, 2011-07-19 (21:45 UTC-3). Scorers: Suárez 52', 57' (Uruguay); half-time 0-0. Attendance 52,000 (es), 25,000 (en). Referee Raúl Orosco (Bolivia)."
+ },
+ {
+  "id": "press-20110720-copa-america-2011-semi-final-paraguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-20",
+  "effective": "2011-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110720-copa-america-2011-semi-final-paraguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 semi-final: Paraguay 0-0 Venezuela at Estadio Malvinas Argentinas, Mendoza, 2011-07-20 (21:45 UTC-3). Scorers: none; after extra time; Paraguay won 5-3 on penalties (takers not staged). Attendance 15,000 (es), 8,000 (en). Referee Francisco Chacón (Mexico)."
+ },
+ {
+  "id": "press-20110723-copa-america-2011-match-for-third-place-peru-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-23",
+  "effective": "2011-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110723-copa-america-2011-match-for-third-place-peru-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Copa América 2011 match for third place: Peru 4-1 Venezuela at Estadio Ciudad de La Plata, La Plata, 2011-07-23 (16:00 UTC-3). Scorers: Chiroque 41', Guerrero 63', 89', 90+2' (Peru); Arango 77' (Venezuela); half-time 1-0. Attendance 20,000. Referee Wilmar Roldán (Colombia)."
+ },
+ {
+  "id": "press-20110724-copa-america-2011-final-uruguay-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-24",
+  "effective": "2011-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110724-copa-america-2011-final-uruguay-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica_final"
+  ],
+  "notes": "R-288: Copa América 2011 final: Uruguay 3-0 Paraguay at Estadio Monumental Antonio Vespucio Liberti, Buenos Aires, 2011-07-24 (16:00 UTC-3). Scorers: Suárez 11', Forlán 41', 89' (Uruguay); half-time 2-0. Attendance 65,921 (en final page and es; the en tournament page prints 57,921). Referee Sálvio Fagundes (Brazil). Assistant referees Marcio Santiago (Brazil) and Francisco Mondria (Chile), fourth official Enrique Osses (Chile); man of the match Luis Suárez; the en final page names the referee Sálvio Spínola (the infobox Sálvio Fagundes). Cards: Uruguay: Maxi Pereira 29', Diego Pérez 24', Martín Cáceres 17', Sebastián Coates 85' (yellow); Paraguay: Enrique Vera 57', Víctor Cáceres 26' (yellow). The en page prints the headings over the wrong line-ups (the 'Paraguay' label above Uruguay's XI); each is assigned by coach and scorers. The page text read also printed Néstor Ortigoza among Paraguay's starters with an 'on 64'' marker, so the 11th starter is unclear. Uruguay XI (coach Óscar Tabárez): Fernando Muslera; Maxi Pereira; Diego Lugano (captain); Sebastián Coates; Martín Cáceres (off 88'); Álvaro González; Diego Pérez (off 69'); Egidio Arévalo Ríos; Álvaro Pereira (off 63'); Diego Forlán; Luis Suárez; substitutes: Edinson Cavani (on 63'); Sebastián Eguren (on 69'); Diego Godín (on 88'). Paraguay XI (coach Gerardo Martino): Justo Villar (captain); Iván Piris; Paulo da Silva; Darío Verón; Elvis Marecos; Enrique Vera (off 64'); Víctor Cáceres (off 64'); Cristian Riveros; Nelson Valdez; Pablo Zeballos (off 76'); Néstor Ortigoza (printed as on at 64', in the starters' table of the page read); substitutes: Marcelo Estigarribia (on 64'); Hernán Pérez (on 64'); Lucas Barrios (on 76')."
+ },
+ {
+  "id": "press-20110724-uruguay-champions-copa-america-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-07-24",
+  "effective": "2011-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "costa-rica",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110724-uruguay-champions-copa-america-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-288: Uruguay won the 2011 Copa América in Argentina, 3-0 over Paraguay in the final at the Monumental in Buenos Aires (a 15th title). 12 teams in 3 groups of 4; the two best third-placed teams went through (Peru 4 points, Paraguay 3 points; Costa Rica 3 points eliminated). Group A: table recomputed from the match list (team, played, W-D-L, GF:GA, points): Colombia 3 2-1-0 3:0 7; Argentina 3 1-2-0 4:1 5; Costa Rica 3 1-0-2 2:4 3; Bolivia 3 0-1-2 1:5 1; equal to the printed table | Group B: table recomputed from the match list (team, played, W-D-L, GF:GA, points): Brazil 3 1-2-0 6:4 5; Venezuela 3 1-2-0 4:3 5; Paraguay 3 0-3-0 5:5 3; Ecuador 3 0-1-2 2:5 1; equal to the printed table | Group C: table recomputed from the match list (team, played, W-D-L, GF:GA, points): Chile 3 2-1-0 4:2 7; Uruguay 3 1-2-0 3:2 5; Peru 3 1-1-1 2:2 4; Mexico 3 0-0-3 1:4 0; equal to the printed table. Knockout: quarter-finals Colombia 0-2 Peru (a.e.t.), Argentina 1-1 Uruguay (a.e.t., Uruguay 5-4 on penalties), Brazil 0-0 Paraguay (a.e.t., Paraguay 2-0 on penalties), Chile 1-2 Venezuela; semi-finals Peru 0-2 Uruguay, Paraguay 0-0 Venezuela (a.e.t., Paraguay 5-3 on penalties); third place Peru 4-1 Venezuela; final Uruguay 3-0 Paraguay. Every match has its own event with scorers, venue and referee. Attendances, referee and minute details differ between the en and es pages in places (both are in the match notes); the es page was used for group-stage scorers, attendances and referees, which the en page does not print."
+ },
+ {
+  "id": "press-20110810-recopa-sudamericana-2011-first-leg-independiente-v-internacional",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-08-10",
+  "effective": "2011-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110810-recopa-sudamericana-2011-first-leg-independiente-v-internacional",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Independiente 2-1 Internacional at Estadio Libertadores de América, Avellaneda, 10 August 2011 (21:50 UTC-3) (half-time 1-1). Goals: Leandro Damião 36' (Internacional); Maximiliano Velázquez 41', Marco Pérez 72' (Independiente). Attendance 40,000; referee Wilmar Roldán (Colombia), assistants Abraham González and Humberto Clavijo, fourth official Albert Duarte. Independiente XI (coach Antonio Mohamed): Hilario Navarro; Eduardo Tuzzio; Julián Velázquez; Gabriel Milito (captain); Maximiliano Velázquez; Hernán Fredes; Cristian Pellerano; Iván Pérez (off 62'); Matías Defederico (off 62'); Marco Pérez; Leonel Núñez (off 73'); substitutes: Nicolás Cabrera (on 62'); Brian Nieva (on 62'); Osmar Ferreyra (on 73'). Internacional XI (coach Osmar Loss): Muriel; Nei; Fabian Guedes (captain); Índio; Kléber (off 21'); Wilson Mathías; Elton; Tinga; Jô (off 82'); Andrés D'Alessandro (off 75'); Leandro Damião; substitutes: Fabrício (on 21'); Andrézinho (on 75'); Marquinhos Vilela (on 82')."
+ },
+ {
+  "id": "press-20110824-internacional-champions-recopa-sudamericana-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-08-24",
+  "effective": "2011-08-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110824-internacional-champions-recopa-sudamericana-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Internacional won the 2011 Recopa Sudamericana over Independiente, 4-3 on aggregate (1-2 in Avellaneda, 3-1 in Porto Alegre)."
+ },
+ {
+  "id": "press-20110824-recopa-sudamericana-2011-second-leg-internacional-v-independiente",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-08-24",
+  "effective": "2011-08-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20110824-recopa-sudamericana-2011-second-leg-internacional-v-independiente",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Internacional 3-1 Independiente at Estádio Beira-Rio, Porto Alegre, 24 August 2011 (21:50 UTC-3) (half-time 2-0). Goals: Leandro Damião 19', 25', Kléber 83' penalty (Internacional); Maximiliano Velázquez 48' (Independiente); Internacional win 4-3 on aggregate. Attendance 39,000; referee Jorge Larrionda (Uruguay), assistants Pablo Fandiño and Mauricio Espinosa, fourth official Líber Prudente. Internacional XI (coach Dorival Júnior): Muriel; Nei; Bolívar (the es page prints the name with the link to Fabian Guedes); Índio; Kléber; Elton; Pablo Guiñazú (captain); Oscar; Andrés D'Alessandro (off 68'); Dellatorre (off 71'); Leandro Damião; substitutes: Andrézinho (on 68'); Jô (on 71'). Independiente XI (coach Antonio Mohamed): Hilario Navarro; Eduardo Tuzzio; Julián Velázquez; Gabriel Milito (captain); Maximiliano Velázquez; Hernán Fredes (off 86'); Cristian Pellerano; Iván Pérez (off 45'); Osmar Ferreyra (off 86'); Marco Pérez; Facundo Parra; substitutes: Iván Vélez (on 45'); Matías Defederico (on 86'); Leonel Núñez (on 86')."
+ },
+ {
+  "id": "press-20111204-corinthians-champions-campeonato-brasileiro-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-04",
+  "effective": "2011-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111204-corinthians-champions-campeonato-brasileiro-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2011_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Corinthians won the 2011 Campeonato Brasileiro Série A. Corinthians won the title on 4 December 2011 in round 38 with a 0-0 draw against Palmeiras at the Pacaembu, their fifth national title. Top scorer Borges (Santos), 23 goals. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Corinthians 38 21-8-9 53:36 71; 2. Vasco da Gama 38 19-12-7 57:40 69; 3. Fluminense 38 20-3-15 60:51 63; 4. Flamengo 38 15-16-7 59:47 61; 5. Internacional 38 16-12-10 57:43 60; 6. São Paulo 38 16-11-11 57:46 59; 7. Figueirense 38 15-13-10 46:45 58; 8. Coritiba 38 16-9-13 57:41 57; 9. Botafogo 38 16-8-14 52:49 56; 10. Santos 38 15-8-15 55:55 53; 11. Palmeiras 38 11-17-10 43:39 50; 12. Grêmio 38 13-9-16 49:57 48; 13. Atlético Goianiense 38 12-12-14 50:45 48; 14. Bahia 38 11-13-14 43:49 46; 15. Atlético Mineiro 38 13-6-19 50:60 45; 16. Cruzeiro 38 11-10-17 48:51 43; 17. Atlético Paranaense 38 10-11-17 38:55 41; 18. Ceará 38 10-9-19 47:64 39; 19. América Mineiro 38 8-13-17 51:69 37; 20. Avaí 38 7-10-21 45:75 31."
+ },
+ {
+  "id": "press-20111208-copa-sudamericana-2011-final-first-leg-liga-de-quito-v-universidad-de-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-08",
+  "effective": "2011-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111208-copa-sudamericana-2011-final-first-leg-liga-de-quito-v-universidad-de-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Copa Sudamericana 2011 final, first leg: Liga de Quito 0-1 Universidad de Chile at Estadio Casa Blanca, Quito, 8 December 2011 (19:15 UTC-5). Goals: Eduardo Vargas 44' (Universidad de Chile); half-time 0-1. Attendance 42,100; referee Diego Abal (Argentina). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20111214-copa-sudamericana-2011-final-second-leg-universidad-de-chile-v-liga-de-quito",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-14",
+  "effective": "2011-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111214-copa-sudamericana-2011-final-second-leg-universidad-de-chile-v-liga-de-quito",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Copa Sudamericana 2011 final, second leg: Universidad de Chile 3-0 Liga de Quito at Estadio Nacional, Santiago, 14 December 2011 (21:15 UTC-3). Goals: Eduardo Vargas 3', 87', Gustavo Lorenzetti 79' (Universidad de Chile); half-time 1-0. Attendance 47,000 (the infobox: 48,665); referee Wilson Seneme (Brazil). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20111214-fifa-club-world-cup-2011-semi-final-kashiwa-reysol-v-santos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-14",
+  "effective": "2011-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111214-fifa-club-world-cup-2011-semi-final-kashiwa-reysol-v-santos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Semi-final: Kashiwa Reysol 1-3 Santos at Toyota Stadium, 14 December 2011, 19:30 JST. Scorers: Sakai 54' (Kashiwa Reysol); Neymar 19', Borges 24', Danilo 63' (Santos). Attendance 29,173; referee Nicola Rizzoli (Italy). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20111214-universidad-de-chile-champions-copa-sudamericana-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-14",
+  "effective": "2011-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111214-universidad-de-chile-champions-copa-sudamericana-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2011"
+  ],
+  "notes": "R-288: Universidad de Chile won the 2011 Copa Sudamericana over Liga de Quito, 4-0 on aggregate (1-0 in Quito, 3-0 in Santiago). Semi-finals: Vasco da Gama v Universidad de Chile: 23 November 2011 São Januário, Río de Janeiro, Vasco da Gama 1-1 Universidad de Chile (Bernardo 32'; González 78'); 30 November 2011 Estadio Santa Laura, Santiago, Universidad de Chile 2-0 Vasco da Gama (Canales 30', Vargas 72'). Vélez Sarsfield v Liga de Quito: 24 November 2011 Casa Blanca, Quito, Liga de Quito 2-0 Vélez Sarsfield (Barcos 49', 83'); 29 November 2011 José Amalfitani, Buenos Aires, Vélez Sarsfield 0-1 Liga de Quito (the scorer line prints Barcos 49'). Eduardo Vargas top scorer with 11 goals; the page notes Universidad de Chile went unbeaten and conceded two goals in twelve matches."
+ },
+ {
+  "id": "press-20111218-barcelona-champions-fifa-club-world-cup-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-18",
+  "effective": "2011-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "japan",
+    "mexico",
+    "new-zealand",
+    "qatar",
+    "spain",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111218-barcelona-champions-fifa-club-world-cup-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Barcelona won the 2011 FIFA Club World Cup. Matches of the tournament as printed on the en page (8 matches): Play-off for QF: 8 December 2011, 19:45 JST, Toyota Stadium: Kashiwa Reysol 2-0 Auckland City; scorers Tanaka 37', Kudo 40' (Kashiwa Reysol); attendance 18,754; referee Nicola Rizzoli (Italy) | Quarter-final: 11 December 2011, 16:00 JST, Toyota Stadium: Espérance de Tunis 1-2 Al-Sadd; scorers Darragi 60' (Espérance); Khalfan 33', Koni 49' (Al-Sadd); attendance 21,251; referee Enrique Osses (Chile) | Quarter-final: 11 December 2011, 19:30 JST, Toyota Stadium: Kashiwa Reysol 1-1 Monterrey (after extra time; Kashiwa Reysol won 4-3 on penalties); scorers Domingues 53', Suazo 58' (the page does not label the sides); attendance 27,525; referee Peter O'Leary (New Zealand) | Fifth place: 14 December 2011, 16:30 JST, Toyota Stadium: Monterrey 3-2 Espérance de Tunis; scorers Mier 39', De Nigris 44', Zavala 47' (Monterrey); N'Djeng 31', Mouelhi 76' pen. (Espérance); attendance 13,639; referee Ravshan Irmatov (Uzbekistan) | Semi-final: 14 December 2011, 19:30 JST, Toyota Stadium: Kashiwa Reysol 1-3 Santos; scorers Sakai 54' (Kashiwa Reysol); Neymar 19', Borges 24', Danilo 63' (Santos); attendance 29,173; referee Nicola Rizzoli (Italy) | Semi-final: 15 December 2011, 19:30 JST, International Stadium Yokohama: Al-Sadd 0-4 Barcelona; scorers Adriano 25', 43', Keita 64', Maxwell 81' (Barcelona); attendance 66,298; referee Joel Aguilar (El Salvador) | Third place: 18 December 2011, 16:30 JST, International Stadium Yokohama: Kashiwa Reysol 0-0 Al-Sadd (Al-Sadd won 5-3 on penalties); scorers none; attendance 60,527; referee Noumandiez Doué (Ivory Coast) | Final: 18 December 2011, 19:30 JST, International Stadium Yokohama: Santos 0-4 Barcelona; scorers Messi 17', 82'; Xavi 24'; Fàbregas 45' (Barcelona); attendance 68,166; referee Ravshan Irmatov (Uzbekistan). The bracket graphic also shows a cell Santos 0-1 Espérance de Tunis (11 December) with no matching match section on the page: not staged."
+ },
+ {
+  "id": "press-20111218-fifa-club-world-cup-2011-final-santos-v-barcelona",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-18",
+  "effective": "2011-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111218-fifa-club-world-cup-2011-final-santos-v-barcelona",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Santos 0-4 Barcelona at International Stadium Yokohama, 18 December 2011, 19:30 JST. Goals: Messi 17', 82'; Xavi 24'; Fàbregas 45' (Barcelona). Referee Ravshan Irmatov (Uzbekistan), assistants Abdukhamidullo Rasulov (Uzbekistan) and Bakhadyr Kochkarov (Kyrgyzstan), fourth official Yuichi Nishimura (Japan), fifth official Toru Sagara (Japan); attendance 68,166; man of the match Lionel Messi. Cards: Santos: Edu Dracena 74', Ganso 73' (yellow); Barcelona: Gerard Piqué 39', Javier Mascherano 71' (yellow). The en page prints the headings over the wrong line-ups (Santos above Barcelona's XI, Barcelona above Santos'); each is assigned by coach and scorers. Only the substitutes who came on are printed. The bracket graphic also shows a cell Santos 0-1 Espérance de Tunis (11 December) with no matching match section: not staged. Santos XI (coach Muricy Ramalho): Rafael Cabral; Danilo (off 31'); Bruno Rodrigo; Edu Dracena (captain); Durval; Léo; Henrique; Arouca; Ganso (off 83'); Neymar; Borges (off 79'); substitutes: Elano (on 31'); Alan Kardec (on 79'); Ibson (on 83'). Barcelona XI (coach Pep Guardiola): Víctor Valdés; Dani Alves; Carles Puyol (captain, off 85'); Gerard Piqué (off 56'); Eric Abidal; Sergio Busquets; Xavi; Thiago (off 79'); Cesc Fàbregas; Andrés Iniesta; Lionel Messi; substitutes: Javier Mascherano (on 56'); Pedro (on 79'); Andreu Fontàs (on 85')."
+ },
+ {
+  "id": "press-20120627-copa-libertadores-2012-final-first-leg-boca-juniors-v-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-06-27",
+  "effective": "2012-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120627-copa-libertadores-2012-final-first-leg-boca-juniors-v-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Boca Juniors 1-1 Corinthians at Estadio Alberto J. Armando (La Bombonera), Buenos Aires, 27 June 2012 (21:50 UTC-3). Goals: Facundo Roncaglia 72' (Boca Juniors; the prose says 73'); Romarinho 84' (Corinthians; the prose says 85'). Referee Enrique Osses (Chile), assistants Francisco Mondria and Carlos Astroza, fourth official Patricio Polic (Chile); attendance 51,901 on the en page (the es page: 41,901); man of the match Matías Caruzzo (Boca Juniors). Cards: Boca Juniors: Facundo Roncaglia 19', Juan Román Riquelme 42', Walter Erviti 88' (yellow); Corinthians: Chicão 74', Fábio Santos 87' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Boca Juniors XI (coach Julio César Falcioni): Agustín Orión; Facundo Roncaglia; Rolando Schiavi; Matías Caruzzo; Clemente Rodríguez; Leandro Somoza; Pablo Ledesma (off 82'); Walter Erviti; Juan Román Riquelme (captain); Santiago Silva (off 85'); Pablo Mouche (off 87'); substitutes: Sebastián Sosa; Juan Sánchez Miño; Gastón Sauro; Diego Rivero (on 82'); Cristian Chávez; Darío Cvitanich (on 87'); Lucas Viatri (on 85'). Corinthians XI (coach Tite): Cássio; Alessandro; Chicão; Leandro Castán; Fábio Santos; Paulinho; Ralf; Jorge Henrique (off 39'); Alex (off 90+2'); Emerson Sheik; Danilo (captain, off 83'); substitutes: Júlio César; Marquinhos; Weldinho; Wallace (on 90+2'); Douglas; Liédson (on 39'); Romarinho (on 83')."
+ },
+ {
+  "id": "press-20120704-copa-libertadores-2012-final-second-leg-corinthians-v-boca-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-07-04",
+  "effective": "2012-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120704-copa-libertadores-2012-final-second-leg-corinthians-v-boca-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Corinthians 2-0 Boca Juniors at Estádio do Pacaembu, São Paulo, 4 July 2012 (21:50 UTC-3). Goals: Emerson Sheik 53', 72' (Corinthians); Corinthians win 3-1 on aggregate. Referee Wilmar Roldán (Colombia), assistants Abraham González and Humberto Clavijo, fourth official José Buitrago (Colombia); attendance 40,186 on the en page (the es page: 37,959); man of the match Emerson Sheik (Corinthians). Cards: Corinthians: Chicão 4', Leandro Castán 70' (yellow); Boca Juniors: Rolando Schiavi 51', Matías Caruzzo 54', Santiago Silva 44', Pablo Mouche 4' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Corinthians XI (coach Tite): Cássio; Alessandro (captain); Chicão; Leandro Castán; Fábio Santos; Paulinho; Ralf; Jorge Henrique; Alex (off 88'); Emerson Sheik (off 90+1'); Danilo; substitutes: Júlio César; Marquinhos; Ramon; Wallace (on 90+1'); Douglas (on 88'); Liédson; Romarinho. Boca Juniors XI (coach Julio César Falcioni): Agustín Orión (off 32'); Franco Sosa; Rolando Schiavi; Matías Caruzzo; Clemente Rodríguez; Leandro Somoza; Pablo Ledesma (off 65'); Walter Erviti; Juan Román Riquelme (captain); Santiago Silva; Pablo Mouche (off 81'); substitutes: Sebastián Sosa (on 32'); Juan Sánchez Miño; Gastón Sauro; Diego Rivero; Cristian Chávez; Darío Cvitanich (on 65'); Lucas Viatri (on 81')."
+ },
+ {
+  "id": "press-20120704-corinthians-champions-copa-libertadores-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-07-04",
+  "effective": "2012-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120704-corinthians-champions-copa-libertadores-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Corinthians won the 2012 Copa Libertadores over Boca Juniors, 3-1 on aggregate (1-1 in Buenos Aires, 2-0 in São Paulo), their first title, unbeaten. top scorers Alustiza and Neymar, 8 goals each. 8 groups of 4 and a first phase of 6 two-legged ties. First phase (two-legged ties; second legs shown with the home team first; the scores as printed from the first-named club's side): Arsenal v Sport Huancayo (24/31 Jan; venues not read): first leg Arsenal 3-0 Sport Huancayo; second leg Sport Huancayo 1-1 Arsenal; aggregate Arsenal 4-1 Sport Huancayo; advanced (not stated); Real Potosí v Flamengo (25 Jan/1 Feb; venues not read): first leg Real Potosí 2-1 Flamengo; second leg Flamengo 2-0 Real Potosí; aggregate Real Potosí 2-3 Flamengo; advanced Flamengo; Peñarol v Caracas (26 Jan/2 Feb; venues not read): first leg Peñarol 4-0 Caracas; second leg Caracas 1-1 Peñarol; aggregate Peñarol 5-1 Caracas; advanced Peñarol; El Nacional v Libertad (24/31 Jan; venues not read): first leg El Nacional 1-0 Libertad; second leg Libertad 4-1 El Nacional; aggregate El Nacional 2-4 Libertad; advanced Libertad; Internacional v Once Caldas (25 Jan/1 Feb; venues not read): first leg Internacional 1-0 Once Caldas; second leg Once Caldas 2-2 Internacional; aggregate Internacional 3-2 Once Caldas; advanced Internacional; Unión Española v Tigres UANL (25 Jan/2 Feb; venues not read): first leg Unión Española 1-0 Tigres UANL; second leg Tigres UANL 2-2 Unión Española; aggregate Unión Española 3-2 Tigres UANL; advanced Unión Española. Group 1: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Santos 6 4-1-1 12:5 13; 2. Internacional 6 2-2-2 10:6 8; 3. The Strongest 6 2-1-3 5:11 7; 4. Juan Aurich 6 2-0-4 4:9 6. Matches (home first; venue town in brackets): 9 Feb (Porto Alegre) Internacional 2:0 Juan Aurich; 15 Feb (La Paz) The Strongest 2:1 Santos; 23 Feb (La Paz) The Strongest 2:1 Juan Aurich; 7 Mar (Santos) Santos 3:1 Internacional; 13 Mar (Porto Alegre) Internacional 5:0 The Strongest; 15 Mar (Chiclayo) Juan Aurich 1:3 Santos; 21 Mar (La Paz) The Strongest 1:1 Internacional; 22 Mar (Santos) Santos 2:0 Juan Aurich; 4 Apr (Porto Alegre) Internacional 1:1 Santos; 5 Apr (Chiclayo) Juan Aurich 1:0 The Strongest; 19 Apr (Chiclayo) Juan Aurich 1:0 Internacional; 19 Apr (Santos) Santos 2:0 The Strongest. Group 2: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Lanús 6 3-1-2 11:6 10; 2. Emelec 6 3-0-3 7:8 9; 3. Flamengo 6 2-2-2 12:10 8; 4. Olimpia 6 2-1-3 10:16 7. Matches (home first; venue town in brackets): 9 Feb (Guayaquil) Emelec 1:0 Olimpia; 15 Feb (Lanús) Lanús 1:1 Flamengo; 23 Feb (Asunción) Olimpia 2:1 Lanús; 8 Mar (Río de Janeiro) Flamengo 1:0 Emelec; 13 Mar (Lanús) Lanús 1:0 Emelec; 15 Mar (Río de Janeiro) Flamengo 3:3 Olimpia; 20 Mar (Guayaquil) Emelec 0:2 Lanús; 28 Mar (Asunción) Olimpia 3:2 Flamengo; 3 Apr (Lanús) Lanús 6:0 Olimpia; 4 Apr (Guayaquil) Emelec 3:2 Flamengo; 12 Apr (Río de Janeiro) Flamengo 3:0 Lanús; 12 Apr (Asunción) Olimpia 2:3 Emelec. Group 3: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Unión Española 6 3-1-2 10:7 10; 2. Bolívar 6 3-1-2 9:7 10; 3. Junior 6 2-1-3 8:8 7; 4. Universidad Católica 6 1-3-2 6:11 6. Matches (home first; venue town in brackets): 8 Feb (Santiago) Unión Española 2:0 Junior; 9 Feb (Santiago) Universidad Católica 1:1 Bolívar; 21 Feb (La Paz) Bolívar 1:3 Unión Española; 23 Feb (Santiago) Universidad Católica 2:2 Junior; 6 Mar (Santiago) Unión Española 1:1 Universidad Católica; 8 Mar (Barranquilla) Junior 0:1 Bolívar; 20 Mar (La Paz) Bolívar 2:1 Junior; 28 Mar (Santiago) Universidad Católica 2:1 Unión Española; 4 Apr (Barranquilla) Junior 3:0 Universidad Católica; 10 Apr (Santiago) Unión Española 2:1 Bolívar; 17 Apr (Barranquilla) Junior 2:1 Unión Española; 17 Apr (La Paz) Bolívar 3:0 Universidad Católica. Group 4: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Fluminense 6 5-0-1 7:4 15; 2. Boca Juniors 6 4-1-1 9:3 13; 3. Arsenal de Sarandí 6 2-0-4 6:7 6; 4. Zamora 6 0-1-5 0:8 1. Matches (home first; venue town in brackets): 7 Feb (Río de Janeiro) Fluminense 1:0 Arsenal de Sarandí; 14 Feb (Barinas) Zamora 0:0 Boca Juniors; 21 Feb (Sarandí) Arsenal de Sarandí 3:0 Zamora; 7 Mar (Buenos Aires) Boca Juniors 1:2 Fluminense; 14 Mar (Sarandí) Arsenal de Sarandí 1:2 Boca Juniors; 14 Mar (Río de Janeiro) Fluminense 1:0 Zamora; 29 Mar (Buenos Aires) Boca Juniors 2:0 Arsenal de Sarandí; 29 Mar (Barinas) Zamora 0:1 Fluminense; 10 Apr (Barinas) Zamora 0:1 Arsenal de Sarandí; 11 Apr (Río de Janeiro) Fluminense 0:2 Boca Juniors; 18 Apr (Buenos Aires) Boca Juniors 2:0 Zamora; 18 Apr (Sarandí) Arsenal de Sarandí 1:2 Fluminense. Group 5: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Libertad 6 4-1-1 11:7 13; 2. Vasco da Gama 6 4-1-1 10:6 13; 3. Nacional 6 2-0-4 5:7 6; 4. Alianza Lima 6 1-0-5 6:12 3. Matches (home first; venue town in brackets): 8 Feb (Río de Janeiro) Vasco da Gama 1:2 Nacional; 9 Feb (Asunción) Libertad 4:1 Alianza Lima; 16 Feb (Montevideo) Nacional 1:2 Libertad; 6 Mar (Río de Janeiro) Vasco da Gama 3:2 Alianza Lima; 13 Mar (Lima) Alianza Lima 1:0 Nacional; 14 Mar (Asunción) Libertad 1:1 Vasco da Gama; 21 Mar (Río de Janeiro) Vasco da Gama 2:0 Libertad; 27 Mar (Montevideo) Nacional 1:0 Alianza Lima; 3 Apr (Lima) Alianza Lima 1:2 Vasco da Gama; 5 Apr (Asunción) Libertad 2:1 Nacional; 12 Apr (Lima) Alianza Lima 1:2 Libertad; 12 Apr (Montevideo) Nacional 0:1 Vasco da Gama. Group 6: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Corinthians 6 4-2-0 13:2 14; 2. Cruz Azul 6 3-2-1 11:4 11; 3. Nacional (Paraguay) 6 1-1-4 6:13 4; 4. Deportivo Táchira 6 0-3-3 4:15 3. Matches (home first; venue town in brackets): 8 Feb (Asunción) Nacional (Paraguay) 1:2 Cruz Azul; 15 Feb (San Cristóbal) Deportivo Táchira 1:1 Corinthians; 21 Feb (Ciudad de México) Cruz Azul 4:0 Deportivo Táchira; 7 Mar (São Paulo) Corinthians 2:0 Nacional (Paraguay); 13 Mar (Asunción) Nacional (Paraguay) 3:2 Deportivo Táchira; 14 Mar (Ciudad de México) Cruz Azul 0:0 Corinthians; 21 Mar (São Paulo) Corinthians 1:0 Cruz Azul; 27 Mar (San Cristóbal) Deportivo Táchira 0:0 Nacional (Paraguay); 3 Apr (San Cristóbal) Deportivo Táchira 1:1 Cruz Azul; 11 Apr (Ciudad del Este) Nacional (Paraguay) 1:3 Corinthians; 18 Apr (Ciudad de México) Cruz Azul 4:1 Nacional (Paraguay); 18 Apr (São Paulo) Corinthians 6:0 Deportivo Táchira. Group 7: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Vélez Sarsfield 6 4-0-2 10:6 12; 2. Deportivo Quito 6 3-1-2 11:4 10; 3. Defensor Sporting 6 3-0-3 6:7 9; 4. Guadalajara 6 1-1-4 2:12 4. Matches (home first; venue town in brackets): 7 Feb (Montevideo) Defensor Sporting 0:3 Vélez Sarsfield; 7 Feb (Guadalajara) Guadalajara 1:1 Deportivo Quito; 14 Feb (Montevideo) Defensor Sporting 2:0 Deportivo Quito; 22 Feb (Buenos Aires) Vélez Sarsfield 3:0 Guadalajara; 7 Mar (Quito) Deportivo Quito 3:0 Vélez Sarsfield; 13 Mar (Guadalajara) Guadalajara 1:0 Defensor Sporting; 22 Mar (Buenos Aires) Vélez Sarsfield 1:0 Deportivo Quito; 28 Mar (Montevideo) Defensor Sporting 1:0 Guadalajara; 10 Apr (Quito) Deportivo Quito 2:0 Defensor Sporting; 11 Apr (Guadalajara) Guadalajara 0:2 Vélez Sarsfield; 17 Apr (Quito) Deportivo Quito 5:0 Guadalajara; 17 Apr (Buenos Aires) Vélez Sarsfield 1:3 Defensor Sporting. Group 8: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Universidad de Chile 6 4-1-1 11:6 13; 2. Atlético Nacional 6 3-2-1 16:8 11; 3. Godoy Cruz 6 1-2-3 10:16 5; 4. Peñarol 6 1-1-4 6:13 4. Matches (home first; venue town in brackets): 14 Feb (Medellín) Atlético Nacional 2:0 Universidad de Chile; 16 Feb (Mendoza) Godoy Cruz 1:0 Peñarol; 21 Feb (Montevideo) Peñarol 0:4 Atlético Nacional; 22 Feb (Santiago) Universidad de Chile 5:1 Godoy Cruz; 6 Mar (Montevideo) Peñarol 1:1 Universidad de Chile; 8 Mar (Mendoza) Godoy Cruz 4:4 Atlético Nacional; 22 Mar (Medellín) Atlético Nacional 2:2 Godoy Cruz; 27 Mar (Santiago) Universidad de Chile 2:1 Peñarol; 4 Apr (Mendoza) Godoy Cruz 0:1 Universidad de Chile; 10 Apr (Medellín) Atlético Nacional 3:0 Peñarol; 19 Apr (Montevideo) Peñarol 4:2 Godoy Cruz; 19 Apr (Santiago) Universidad de Chile 2:1 Atlético Nacional. Round of 16: Internacional v Fluminense: first leg 25 Apr (Porto Alegre) Internacional 0-0 Fluminense; second leg 10 May (Río de Janeiro) Fluminense 2-1 Internacional; aggregate Internacional 1-2 Fluminense | Boca Juniors v Unión Española: first leg 2 May (Buenos Aires) Boca Juniors 2-1 Unión Española; second leg 9 May (Santiago) Unión Española 2-3 Boca Juniors; aggregate Boca Juniors 5-3 Unión Española | Deportivo Quito v Universidad de Chile: first leg 3 May (Quito) Deportivo Quito 4-1 Universidad de Chile; second leg 10 May (Santiago) Universidad de Chile 6-0 Deportivo Quito; aggregate Deportivo Quito 4-7 Universidad de Chile | Cruz Azul v Libertad: first leg 1 May (Ciudad de México) Cruz Azul 1-1 Libertad; second leg 8 May (Asunción) Libertad 2-0 Cruz Azul; aggregate Cruz Azul 1-3 Libertad | Emelec v Corinthians: first leg 2 May (Guayaquil) Emelec 0-0 Corinthians; second leg 9 May (São Paulo) Corinthians 3-0 Emelec; aggregate Emelec 0-3 Corinthians | Vasco da Gama v Lanús: first leg 2 May (Río de Janeiro) Vasco da Gama 2-1 Lanús; second leg 9 May (Lanús) Lanús 2-1 Vasco da Gama; aggregate Vasco da Gama 3-3 Lanús; penalties (second-leg home team first as printed) 4-5; advanced Vasco da Gama | Bolívar v Santos: first leg 25 Apr (La Paz) Bolívar 2-1 Santos; second leg 10 May (Santos) Santos 8-0 Bolívar; aggregate Bolívar 2-9 Santos | Atlético Nacional v Vélez Sarsfield: first leg 1 May (Medellín) Atlético Nacional 0-1 Vélez Sarsfield; second leg 8 May (Buenos Aires) Vélez Sarsfield 1-1 Atlético Nacional; aggregate Atlético Nacional 1-2 Vélez Sarsfield. Quarter-finals: Boca Juniors v Fluminense: first leg 17 May (Buenos Aires) Boca Juniors 1-0 Fluminense; second leg 23 May (Río de Janeiro) Fluminense 1-1 Boca Juniors; aggregate Boca Juniors 2-1 Fluminense | Libertad v Universidad de Chile: first leg 16 May (Asunción) Libertad 1-1 Universidad de Chile; second leg 24 May (Santiago) Universidad de Chile 1-1 Libertad; aggregate Libertad 2-2 Universidad de Chile; penalties (second-leg home team first as printed) 5-3; advanced Universidad de Chile | Vasco da Gama v Corinthians: first leg 16 May (Río de Janeiro) Vasco da Gama 0-0 Corinthians; second leg 23 May (São Paulo) Corinthians 1-0 Vasco da Gama; aggregate Vasco da Gama 0-1 Corinthians | Vélez Sarsfield v Santos: first leg 17 May (Buenos Aires) Vélez Sarsfield 1-0 Santos; second leg 24 May (Santos) Santos 1-0 Vélez Sarsfield; aggregate Vélez Sarsfield 1-1 Santos; penalties (second-leg home team first as printed) 4-2; advanced Santos. Semi-finals: Santos v Corinthians: first leg 13 Jun (Santos) Santos 0-1 Corinthians; second leg 20 Jun (São Paulo) Corinthians 1-1 Santos; aggregate Santos 1-2 Corinthians | Boca Juniors v Universidad de Chile: first leg 14 Jun (Buenos Aires) Boca Juniors 2-0 Universidad de Chile; second leg 21 Jun (Santiago) Universidad de Chile 0-0 Boca Juniors; aggregate Boca Juniors 2-0 Universidad de Chile. Final: see the two leg events; 27 Jun Boca Juniors 1-1 Corinthians (Buenos Aires); 4 Jul Corinthians 2-0 Boca Juniors (São Paulo)"
+ },
+ {
+  "id": "press-20120822-recopa-sudamericana-2012-first-leg-universidad-de-chile-v-santos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-08-22",
+  "effective": "2012-08-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120822-recopa-sudamericana-2012-first-leg-universidad-de-chile-v-santos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: Universidad de Chile 0-0 Santos at Estadio Nacional, Santiago, 22 August 2012 (21:00 UTC-4). Goals: no goals. Attendance 30,000; referee Néstor Pitana (Argentina), assistants Ricardo Casas and Hernán Maidana, fourth official Germán Delfino. Universidad de Chile XI (coach Jorge Sampaoli): Johnny Herrera; Albert Acevedo; Sebastián Martínez; José Rojas (captain); Eugenio Mena; Matías Rodríguez (off 78'); Charles Aránguiz; Guillermo Marino (off 80'); Gustavo Lorenzetti; Enzo Gutiérrez; Roberto Cereceda; substitutes: Ezequiel Miralles (on 64'); Christian Bravo (on 78'); Ezequiel Videla (on 80'). Santos XI (coach Muricy Ramalho): Rafael; Bruno Peres; Bruno Rodrigo; Durval (captain); Juan; Adriano; Arouca; Ganso; Patricio Rodríguez (off 87'); André Felipe (off 64'); Neymar; substitutes: Felipe Anderson (on 87'). The es page lists the substitutes of the second leg in one block; the club of each is assigned by the player, so the substitution minutes are unsure."
+ },
+ {
+  "id": "press-20120926-recopa-sudamericana-2012-second-leg-santos-v-universidad-de-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-09-26",
+  "effective": "2012-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120926-recopa-sudamericana-2012-second-leg-santos-v-universidad-de-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: Santos 2-0 Universidad de Chile at Estádio do Pacaembu, São Paulo, 26 September 2012 (19:00 UTC-3) (half-time 1-0). Goals: Neymar 27', Bruno Peres 60' (Santos). Attendance 22,400; referee Martín Vázquez (Uruguay), assistants Mauricio Espinosa and Miguel Ángel Nievas, fourth official Daniel Fedorczuk. Santos XI (coach Muricy Ramalho): Rafael; Bruno Peres (off 70'); Bruno Rodrigo; Durval; Léo (off 53'); Arouca; Adriano; Felipe Anderson; Patricio Rodríguez (off 84'); André Felipe; Neymar (captain); substitutes: Gérson Magrão (on 53'); Ewerton Páscoa (on 73'). Universidad de Chile XI (coach Jorge Sampaoli): Johnny Herrera; Albert Acevedo (off 72'); Osvaldo González; José Rojas (captain); Sebastián Martínez; Eugenio Mena; Matías Rodríguez (off 46'); Charles Aránguiz (off 46'); Gustavo Lorenzetti; Enzo Gutiérrez; Sebastián Ubilla; substitutes: Guillermo Marino (on 46'); Francisco Castro (on 46'); Paulo Magalhaes (on 72'); Ezequiel Miralles (on 84'). The es page lists the substitutes of the second leg in one block; the club of each is assigned by the player, so the substitution minutes are unsure."
+ },
+ {
+  "id": "press-20120926-santos-champions-recopa-sudamericana-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-09-26",
+  "effective": "2012-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20120926-santos-champions-recopa-sudamericana-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: Santos won the 2012 Recopa Sudamericana over Universidad de Chile, 2-0 on aggregate (0-0 in Santiago, 2-0 in São Paulo)."
+ },
+ {
+  "id": "press-20121205-copa-sudamericana-2012-final-first-leg-tigre-v-sao-paulo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-05",
+  "effective": "2012-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121205-copa-sudamericana-2012-final-first-leg-tigre-v-sao-paulo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2012"
+  ],
+  "notes": "R-288: Copa Sudamericana 2012 final, first leg: Tigre 0-0 São Paulo at Estadio La Bombonera, Buenos Aires, 5 December 2012 (20:50 UTC-3). Goals: no goals. Attendance 48,000; referee Antonio Arias (Paraguay). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20121212-copa-sudamericana-2012-final-second-leg-sao-paulo-v-tigre",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-12",
+  "effective": "2012-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121212-copa-sudamericana-2012-final-second-leg-sao-paulo-v-tigre",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2012"
+  ],
+  "notes": "R-288: Copa Sudamericana 2012 final, second leg: São Paulo 2-0 Tigre at Estádio do Morumbi, São Paulo, 12 December 2012 (21:50 UTC-2). Goals: Lucas Moura 22', Osvaldo 27' (São Paulo); half-time 2-0. The Tigre players said they were assaulted by Military Police in the dressing-room area and did not return for the second half; referee Osses ended the match, and the es page says the match and the title were awarded to São Paulo. Attendance 67,042; referee Enrique Osses (Chile). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20121212-fifa-club-world-cup-2012-semi-final-al-ahly-v-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-12",
+  "effective": "2012-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121212-fifa-club-world-cup-2012-semi-final-al-ahly-v-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Semi-final: Al Ahly 0-1 Corinthians at Toyota Stadium, 12 December 2012, 19:30 JST. Scorers: Guerrero 30' (Corinthians). Attendance 31,417; referee Marco Rodríguez (Mexico). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20121212-sao-paulo-champions-copa-sudamericana-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-12",
+  "effective": "2012-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121212-sao-paulo-champions-copa-sudamericana-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2012"
+  ],
+  "notes": "R-288: São Paulo won the 2012 Copa Sudamericana over Tigre (0-0 in Buenos Aires; 2-0 in São Paulo, where the Tigre players left the pitch at half-time and the referee ended the match), their first title. Semi-finals: Tigre v Millonarios: 22 November 2012 José Dellagiovanna, Victoria, Tigre 0-0 Millonarios (referee Enrique Cáceres); 29 November 2012 El Campín, Bogotá, Millonarios 1-1 Tigre (Perlaza 90'; Echeverría 65'; referee Darío Ubríaco). Universidad Católica v São Paulo: 22 November 2012 San Carlos de Apoquindo, Santiago, Universidad Católica 1-1 São Paulo (Castillo 69'; Tolói 21'; referee Omar Ponce); 28 November 2012 Morumbi, São Paulo, São Paulo 0-0 Universidad Católica (referee Juan Soto)."
+ },
+ {
+  "id": "press-20121216-corinthians-champions-fifa-club-world-cup-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-16",
+  "effective": "2012-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "egypt",
+    "england",
+    "japan",
+    "mexico",
+    "new-zealand",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121216-corinthians-champions-fifa-club-world-cup-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Corinthians won the 2012 FIFA Club World Cup. Matches of the tournament as printed on the en page (8 matches): Play-off for QF: 6 December 2012, 19:45 JST, International Stadium Yokohama: Sanfrecce Hiroshima 1-0 Auckland City; scorers Aoyama 66'; attendance 25,174; referee Djamel Haimoudi (Algeria) | Quarter-final: 9 December 2012, 16:00 JST, Toyota Stadium: Ulsan Hyundai 1-3 Monterrey; scorers Lee Keun-ho 88' (Ulsan); Corona 9', Delgado 77', 84' (Monterrey); attendance 20,353; referee Cüneyt Çakır (Turkey) | Quarter-final: 9 December 2012, 19:30 JST, Toyota Stadium: Sanfrecce Hiroshima 1-2 Al Ahly; scorers Satō 32' (Sanfrecce); Hamdy 15', Aboutrika 56' (Al Ahly); attendance 27,314; referee Carlos Vera (Ecuador) | Fifth place: 12 December 2012, 16:30 JST, Toyota Stadium: Ulsan Hyundai 2-3 Sanfrecce Hiroshima; scorers Mizumoto 17' own goal and Lee Yong 90+5' (Ulsan); Yamagishi 35', Satō 56', 72' (Sanfrecce); attendance 17,581; referee Nawaf Shukralla (Bahrain) | Semi-final: 12 December 2012, 19:30 JST, Toyota Stadium: Al Ahly 0-1 Corinthians; scorers Guerrero 30' (Corinthians); attendance 31,417; referee Marco Rodríguez (Mexico) | Semi-final: 13 December 2012, 19:30 JST, International Stadium Yokohama: Monterrey 1-3 Chelsea; scorers De Nigris 90+1' (Monterrey); Mata 17', Torres 46', Chávez 48' own goal (Chelsea); attendance 36,648; referee Carlos Vera (Ecuador) | Third place: 16 December 2012, 16:30 JST, International Stadium Yokohama: Al Ahly 0-2 Monterrey; scorers Corona 3', Delgado 66' (Monterrey); attendance 56,301; referee Peter O'Leary (New Zealand) | Final: 16 December 2012, 19:30 JST, International Stadium Yokohama: Corinthians 1-0 Chelsea; scorers Paolo Guerrero 69'; attendance 68,275; referee Cüneyt Çakır (Turkey)."
+ },
+ {
+  "id": "press-20121216-fifa-club-world-cup-2012-final-corinthians-v-chelsea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-16",
+  "effective": "2012-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121216-fifa-club-world-cup-2012-final-corinthians-v-chelsea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Corinthians 1-0 Chelsea at International Stadium Yokohama, 16 December 2012, 19:30 JST. Goals: Paolo Guerrero 69'. Referee Cüneyt Çakır (Turkey), assistants Bahattin Duran and Tarık Ongun (Turkey), fourth official Alireza Faghani (Iran), fifth official Hassan Kamranifar (Iran); attendance 68,275; man of the match not stated. Cards: Corinthians: Jorge Henrique 56' (yellow); Chelsea: David Luiz 72' (yellow), Gary Cahill 90' (sent off). The en page prints the headings over the wrong line-ups (Corinthians above Chelsea's XI); each is assigned by coach and scorer. Only the substitutes who came on are printed. Corinthians XI (coach Tite): Cássio; Alessandro (captain); Chicão; Paulo André; Fábio Santos; Ralf; Paulinho; Jorge Henrique; Danilo; Emerson; Paolo Guerrero (off 87'); substitutes: Juan Manuel Martínez (on 87'); Wallace (on 90+1'). Chelsea XI (coach Rafael Benítez): Petr Čech; Branislav Ivanović (off 83'); Gary Cahill (sent off 90'); David Luiz; Ashley Cole; Ramires; Frank Lampard (captain); Victor Moses (off 73'); Juan Mata; Eden Hazard (off 87'); Fernando Torres; substitutes: Oscar (on 73'); César Azpilicueta (on 83'); Marko Marin (on 87')."
+ },
+ {
+  "id": "press-20121231-fluminense-champions-campeonato-brasileiro-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-31",
+  "effective": "2012-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121231-fluminense-champions-campeonato-brasileiro-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2012_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Fluminense won the 2012 Campeonato Brasileiro Série A. Fluminense won the title three rounds before the end (the page prints no calendar date; 31 December is the year-certainty placeholder), their fourth national title. Top scorer Fred (Fluminense), 20 goals. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Fluminense 38 22-11-5 61:33 77; 2. Atlético Mineiro 38 20-12-6 64:37 72; 3. Grêmio 38 20-11-7 56:33 71; 4. São Paulo 38 20-6-12 59:37 66; 5. Vasco da Gama 38 16-10-12 45:44 58; 6. Corinthians 38 15-12-11 51:39 57; 7. Botafogo 38 15-10-13 60:50 55; 8. Santos 38 13-14-11 50:44 53; 9. Cruzeiro 38 15-7-16 47:51 52; 10. Internacional 38 13-13-12 44:40 52; 11. Flamengo 38 12-14-12 39:46 50; 12. Náutico 38 14-7-17 44:51 49; 13. Coritiba 38 14-6-18 53:60 48; 14. Ponte Preta 38 12-12-14 37:44 48; 15. Bahia 38 11-14-13 37:41 47; 16. Portuguesa 38 10-15-13 39:41 45; 17. Sport 38 10-11-17 39:56 41; 18. Palmeiras 38 9-7-22 39:54 34; 19. Atlético Goianiense 38 7-9-22 37:67 30; 20. Figueirense 38 7-9-22 39:72 30."
+ },
+ {
+  "id": "press-20130703-recopa-sudamericana-2013-first-leg-sao-paulo-v-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-03",
+  "effective": "2013-07-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130703-recopa-sudamericana-2013-first-leg-sao-paulo-v-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: São Paulo 1-2 Corinthians at Estádio do Morumbi, São Paulo, 3 July 2013 (21:50 UTC-3) (half-time 0-1). Goals: Paolo Guerrero 28', Renato Augusto 75' (Corinthians); Aloísio 46' (São Paulo). Attendance 31,691; referee Ricardo Marques Ribeiro (Brazil), assistants Marcelo Van Gasse and Kleber Lucio Gil, fourth official Pericles Cortez. São Paulo XI (coach Ney Franco): Rogério Ceni (captain); Douglas Pereira; Lúcio; Rafael Tolói; Juan; Rodrigo Caio; Denílson; Ganso; Jadson; Luís Fabiano; Osvaldo; substitutes: substitutes not read. Corinthians XI (coach Tite): Cássio Ramos; Edenílson; Gil; Paulo André; Fábio Santos; Ralf; Guilherme; Danilo (captain); Romarinho; Emerson Sheik; Paolo Guerrero; substitutes: substitutes not read. The es page prints the substitutes in blocks that do not map to a club in the text read: not staged. The second-leg São Paulo line-up read has ten names (Jadson, printed in the first leg, is not in it)."
+ },
+ {
+  "id": "press-20130717-copa-libertadores-2013-final-first-leg-olimpia-v-atletico-mineiro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-17",
+  "effective": "2013-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130717-copa-libertadores-2013-final-first-leg-olimpia-v-atletico-mineiro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Olimpia 2-0 Atlético Mineiro at Estadio Defensores del Chaco, Asunción, 17 July 2013 (20:50 UTC-4). Goals: Alejandro Silva 23', Wilson Pittoni 90+4' (Olimpia; the es page: 90+3'). Referee Néstor Pitana (Argentina), assistants Hernán Maidana and Juan Pablo Belatti, fourth official Germán Delfino (Argentina); attendance 40,000 in the match section, 35,000 in the infobox (en), 32,000 (es); man of the match not stated. Cards: Olimpia: Herminio Miranda 19', Alejandro Silva 24', Matías Giménez 9', Wilson Pittoni 90+6' (yellow); Atlético Mineiro: Josué 43', Marcos Rocha 81', Richarlyson 45+1' and 90' (sent off). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. The en page prints 12 names in the Atlético Mineiro line-up (Bernard among them); the page text does not make clear whether he started, and Bernard is left out of the staged XI. Olimpia XI (coach Ever Hugo Almeida): Martín Silva; Salustiano Candia (captain); Julio Manzur; Herminio Miranda; Nelson Benítez; Wilson Pittoni; Alejandro Silva; Eduardo Aranda; Matías Giménez (off 46'); Fredy Bareiro (off 90'); Juan Manuel Salgueiro (off 89'); substitutes: Blas Hermosilla; Ricardo Mazacotte; Enrique Gabriel Meza; Carlos Humberto Paredes (on 89'); Jorge Báez; Enzo Prono (on 90'); Juan Carlos Ferreyra (on 46'). Atlético Mineiro XI (coach Cuca): Victor; Marcos Rocha; Réver (captain); Leonardo Silva; Richarlyson (sent off 90'); Pierre; Josué; Ronaldinho (off 65'); Diego Tardelli; Jô (off 80'); Luan (off 64'); substitutes: Giovanni; Gilberto Silva; Júnior César; Michel; Rosinei (on 64'); Guilherme (on 65'); Alecsandro (on 80')."
+ },
+ {
+  "id": "press-20130717-corinthians-champions-recopa-sudamericana-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-17",
+  "effective": "2013-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130717-corinthians-champions-recopa-sudamericana-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: Corinthians won the 2013 Recopa Sudamericana over São Paulo, 4-1 on aggregate (1-2 and 2-0)."
+ },
+ {
+  "id": "press-20130717-recopa-sudamericana-2013-second-leg-corinthians-v-sao-paulo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-17",
+  "effective": "2013-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130717-recopa-sudamericana-2013-second-leg-corinthians-v-sao-paulo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: Corinthians 2-0 São Paulo at Estádio do Pacaembu, São Paulo, 17 July 2013 (21:50 UTC-3) (half-time 1-0). Goals: Romarinho 35', Danilo 68' (Corinthians). Attendance 36,294; referee Paulo Cesar de Oliveira (Brazil), assistants Marcio Santiago and Fabricio Vilarinho, fourth official Wilton Sampaio. Corinthians XI (coach Tite): Cássio Ramos; Edenílson; Gil; Paulo André; Fábio Santos; Ralf; Guilherme; Danilo (captain); Romarinho; Emerson Sheik; Paolo Guerrero; substitutes: substitutes not read. São Paulo XI (coach Paulo Autuori): Rogério Ceni (captain); Douglas Pereira; Lúcio; Rafael Tolói; Juan; Denílson; Ganso; Rodrigo Caio; Luís Fabiano; Osvaldo; substitutes: substitutes not read. The es page prints the substitutes in blocks that do not map to a club in the text read: not staged. The second-leg São Paulo line-up read has ten names (Jadson, printed in the first leg, is not in it)."
+ },
+ {
+  "id": "press-20130724-atletico-mineiro-champions-copa-libertadores-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-24",
+  "effective": "2013-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130724-atletico-mineiro-champions-copa-libertadores-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Atlético Mineiro won the 2013 Copa Libertadores over Olimpia, 2-2 on aggregate and 4-3 on penalties (0-2 in Asunción, 2-0 in Belo Horizonte), their first title. Jô top scorer, 7 goals in 14 matches. 8 groups of 4 and a first phase of 6 two-legged ties. First phase (two-legged ties; second legs shown with the home team first; the scores as printed from the first-named club's side): Tigre v Deportivo Anzoátegui (22/29 Jan; venues not read): first leg Tigre 2-1 Deportivo Anzoátegui; second leg Deportivo Anzoátegui 0-3 Tigre; aggregate Tigre 5-1 Deportivo Anzoátegui; advanced Tigre; Liga de Quito v Grêmio (23/30 Jan; venues not read): first leg Liga de Quito 1-0 Grêmio; second leg Grêmio 1-0 Liga de Quito; aggregate Liga de Quito 1-1 Grêmio; pens 4-5; advanced Grêmio; Deportes Tolima v Universidad César Vallejo (24/31 Jan; venues not read): first leg Deportes Tolima 1-0 Universidad César Vallejo; second leg Universidad César Vallejo 1-1 Deportes Tolima; aggregate Deportes Tolima 2-1 Universidad César Vallejo; advanced (not stated); Defensor Sporting v Olimpia (24/31 Jan; venues not read): first leg Defensor Sporting 0-0 Olimpia; second leg Olimpia 2-0 Defensor Sporting; aggregate Defensor Sporting 0-2 Olimpia; advanced Olimpia; São Paulo v Bolívar (23/30 Jan; venues not read): first leg São Paulo 5-0 Bolívar; second leg Bolívar 4-3 São Paulo; aggregate São Paulo 8-4 Bolívar; advanced São Paulo; León v Deportes Iquique (22/29 Jan; venues not read): first leg León 1-1 Deportes Iquique; second leg Deportes Iquique 1-1 León; aggregate León 2-2 Deportes Iquique; pens 2-4; advanced Deportes Iquique. Group 1: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Nacional 6 3-1-2 10:6 10; 2. Boca Juniors 6 3-0-3 7:7 9; 3. Toluca 6 2-2-2 8:11 8; 4. Barcelona 6 1-3-2 5:6 6. Matches (home first; venue town in brackets): 12 Feb (Montevideo) Nacional 2:2 Barcelona; 13 Feb (Buenos Aires) Boca Juniors 1:2 Toluca; 19 Feb (Toluca de Lerdo) Toluca 2:3 Nacional; 27 Feb (Guayaquil) Barcelona 1:2 Boca Juniors; 6 Mar (Toluca de Lerdo) Toluca 1:1 Barcelona; 7 Mar (Buenos Aires) Boca Juniors 0:1 Nacional; 13 Mar (Guayaquil) Barcelona 0:0 Toluca; 14 Mar (Montevideo) Nacional 0:1 Boca Juniors; 3 Apr (Buenos Aires) Boca Juniors 1:0 Barcelona; 4 Apr (Montevideo) Nacional 4:0 Toluca; 17 Apr (Guayaquil) Barcelona 1:0 Nacional; 17 Apr (Toluca de Lerdo) Toluca 3:2 Boca Juniors. Group 2: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Palmeiras 6 3-0-3 5:5 9; 2. Tigre 6 3-0-3 9:10 9; 3. Libertad 6 2-2-2 10:9 8; 4. Sporting Cristal 6 2-2-2 8:8 8. Matches (home first; venue town in brackets): 14 Feb (São Paulo) Palmeiras 2:1 Sporting Cristal; 21 Feb (Victoria) Tigre 0:2 Libertad; 28 Feb (Lima) Sporting Cristal 2:0 Tigre; 28 Feb (Asunción) Libertad 2:0 Palmeiras; 6 Mar (Asunción) Libertad 2:2 Sporting Cristal; 6 Mar (Victoria) Tigre 1:0 Palmeiras; 12 Mar (Lima) Sporting Cristal 1:1 Libertad; 2 Apr (São Paulo) Palmeiras 2:0 Tigre; 9 Apr (Victoria) Tigre 3:1 Sporting Cristal; 11 Apr (São Paulo) Palmeiras 1:0 Libertad; 18 Apr (Callao) Sporting Cristal 1:0 Palmeiras; 18 Apr (Asunción) Libertad 3:5 Tigre. Group 3: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Atlético Mineiro 6 5-0-1 16:9 15; 2. São Paulo 6 2-1-3 8:8 7; 3. Arsenal de Sarandí 6 2-1-3 10:15 7; 4. The Strongest 6 2-0-4 8:10 6. Matches (home first; venue town in brackets): 13 Feb (Belo Horizonte) Atlético Mineiro 2:1 São Paulo; 14 Feb (La Paz) The Strongest 2:1 Arsenal de Sarandí; 26 Feb (Sarandí) Arsenal de Sarandí 2:5 Atlético Mineiro; 28 Feb (São Paulo) São Paulo 2:1 The Strongest; 7 Mar (São Paulo) São Paulo 1:1 Arsenal de Sarandí; 7 Mar (Belo Horizonte) Atlético Mineiro 2:1 The Strongest; 13 Mar (La Paz) The Strongest 1:2 Atlético Mineiro; 14 Mar (Sarandí) Arsenal de Sarandí 2:1 São Paulo; 3 Apr (Belo Horizonte) Atlético Mineiro 5:2 Arsenal de Sarandí; 4 Apr (La Paz) The Strongest 2:1 São Paulo; 17 Apr (Sarandí) Arsenal de Sarandí 2:1 The Strongest; 17 Apr (São Paulo) São Paulo 2:0 Atlético Mineiro. Group 4: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Vélez Sarsfield 6 4-1-1 10:3 13; 2. Emelec 6 3-1-2 5:4 10; 3. Peñarol 6 3-0-3 7:7 9; 4. Deportes Iquique 6 1-0-5 5:13 3. Matches (home first; venue town in brackets): 12 Feb (Guayaquil) Emelec 1:0 Vélez Sarsfield; 13 Feb (Iquique) Deportes Iquique 1:2 Peñarol; 19 Feb (Montevideo) Peñarol 1:0 Emelec; 20 Feb (Buenos Aires) Vélez Sarsfield 3:0 Deportes Iquique; 26 Feb (Montevideo) Peñarol 0:1 Vélez Sarsfield; 27 Feb (Iquique) Deportes Iquique 2:0 Emelec; 5 Mar (Guayaquil) Emelec 2:1 Deportes Iquique; 12 Mar (Buenos Aires) Vélez Sarsfield 3:1 Peñarol; 2 Apr (Iquique) Deportes Iquique 1:3 Vélez Sarsfield; 2 Apr (Guayaquil) Emelec 2:0 Peñarol; 9 Apr (Buenos Aires) Vélez Sarsfield 0:0 Emelec; 9 Apr (Montevideo) Peñarol 3:0 Deportes Iquique. Group 5: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Corinthians 6 4-1-1 10:2 13; 2. Tijuana 6 4-1-1 8:4 13; 3. San José 6 1-2-3 5:11 5; 4. Millonarios 6 1-0-5 2:8 3. Matches (home first; venue town in brackets): 19 Feb (Bogotá) Millonarios 0:1 Tijuana; 20 Feb (Oruro) San José 1:1 Corinthians; 26 Feb (Tijuana) Tijuana 4:0 San José; 27 Feb (São Paulo) Corinthians 2:0 Millonarios; 5 Mar (Bogotá) Millonarios 2:1 San José; 6 Mar (Tijuana) Tijuana 1:0 Corinthians; 13 Mar (São Paulo) Corinthians 3:0 Tijuana; 14 Mar (Oruro) San José 2:0 Millonarios; 3 Apr (Bogotá) Millonarios 0:1 Corinthians; 3 Apr (Oruro) San José 1:1 Tijuana; 10 Apr (Tijuana) Tijuana 1:0 Millonarios; 10 Apr (São Paulo) Corinthians 3:0 San José. Group 6: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list; no printed table was read for this group (computed only); the first two qualified): 1. Santa Fe 6 4-2-0 9:4 14; 2. Real Garcilaso 6 3-1-2 8:7 10; 3. Tolima 6 2-2-2 7:5 8; 4. Cerro Porteño 6 0-1-5 3:11 1. Matches (home first; venue town in brackets): 13 Feb (Cuzco) Real Garcilaso 1:1 Santa Fe; 14 Feb (Ibagué) Tolima 2:1 Cerro Porteño; 21 Feb (Asunción) Cerro Porteño 0:1 Real Garcilaso; 21 Feb (Bogotá) Santa Fe 1:1 Tolima; 26 Feb (Ibagué) Tolima 0:1 Real Garcilaso; 7 Mar (Asunción) Cerro Porteño 1:2 Santa Fe; 2 Apr (Cuzco) Real Garcilaso 0:3 Tolima; 2 Apr (Bogotá) Santa Fe 1:0 Cerro Porteño; 9 Apr (Ibagué) Tolima 1:2 Santa Fe; 10 Apr (Cuzco) Real Garcilaso 5:1 Cerro Porteño; 16 Apr (Bogotá) Santa Fe 2:0 Real Garcilaso; 16 Apr (Asunción) Cerro Porteño 0:0 Tolima. Group 7: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list; no printed table was read for this group (computed only); the first two qualified): 1. Universidad de Chile 6 3-0-3 7:9 9; 2. Olimpia 6 4-1-1 16:7 13; 3. Newell's Old Boys 6 3-0-3 11:10 9; 4. Deportivo Lara 6 1-1-4 8:16 4. Matches (home first; venue town in brackets): 12 Feb (Santiago) Universidad de Chile 2:0 Deportivo Lara; 14 Feb (Rosario) Newell's Old Boys 3:1 Olimpia; 19 Feb (Asunción) Olimpia 3:0 Universidad de Chile; 21 Feb (Cabudare) Deportivo Lara 2:1 Newell's Old Boys; 5 Mar (Asunción) Olimpia 2:2 Deportivo Lara; 5 Mar (Rosario) Newell's Old Boys 1:2 Universidad de Chile; 12 Mar (Santiago) Universidad de Chile 0:2 Newell's Old Boys; 13 Mar (Cabudare) Deportivo Lara 1:5 Olimpia; 4 Apr (Rosario) Newell's Old Boys 3:1 Deportivo Lara; 4 Apr (Santiago) Universidad de Chile 0:1 Olimpia; 11 Apr (Cabudare) Deportivo Lara 2:3 Universidad de Chile; 11 Apr (Asunción) Olimpia 4:1 Newell's Old Boys. Group 8: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list; no printed table was read for this group (computed only); the first two qualified): 1. Fluminense 6 3-2-1 5:5 11; 2. Grêmio 6 2-2-2 10:6 8; 3. Huachipato 6 2-2-2 10:8 8; 4. Caracas 6 2-0-4 6:12 6. Matches (home first; venue town in brackets): 13 Feb (Caracas) Caracas 0:1 Fluminense; 14 Feb (Porto Alegre) Grêmio 1:2 Huachipato; 20 Feb (Río de Janeiro) Fluminense 0:3 Grêmio; 20 Feb (Talcahuano) Huachipato 1:3 Caracas; 27 Feb (Talcahuano) Huachipato 1:2 Fluminense; 5 Mar (Porto Alegre) Grêmio 4:1 Caracas; 6 Mar (Río de Janeiro) Fluminense 1:1 Huachipato; 12 Mar (Caracas) Caracas 2:1 Grêmio; 3 Apr (Caracas) Caracas 0:4 Huachipato; 10 Apr (Porto Alegre) Grêmio 0:0 Fluminense; 18 Apr (Río de Janeiro) Fluminense 1:0 Caracas; 18 Apr (Talcahuano) Huachipato 1:1 Grêmio. Round of 16: São Paulo v Atlético Mineiro: first leg 2 May (São Paulo) São Paulo 1-2 Atlético Mineiro; second leg 8 May (Belo Horizonte) Atlético Mineiro 4-1 São Paulo; aggregate São Paulo 2-6 Atlético Mineiro | Tijuana v Palmeiras: first leg 30 Apr (Tijuana) Tijuana 0-0 Palmeiras; second leg 14 May (São Paulo) Palmeiras 1-2 Tijuana; aggregate Tijuana 2-1 Palmeiras | Boca Juniors v Corinthians: first leg 1 May (Buenos Aires) Boca Juniors 1-0 Corinthians; second leg 15 May (São Paulo) Corinthians 1-1 Boca Juniors; aggregate Boca Juniors 2-1 Corinthians | Newell's Old Boys v Vélez Sarsfield: first leg 24 Apr (Rosario) Newell's Old Boys 0-1 Vélez Sarsfield; second leg 15 May (Buenos Aires) Vélez Sarsfield 1-2 Newell's Old Boys; aggregate Newell's Old Boys 2-2 Vélez Sarsfield; advanced Newell's Old Boys (level on goals; the rule is not stated in the text read, the club is the one listed in the next round) | Grêmio v Santa Fe: first leg 1 May (Porto Alegre) Grêmio 2-1 Santa Fe; second leg 16 May (Bogotá) Santa Fe 1-0 Grêmio; aggregate Grêmio 2-2 Santa Fe; advanced Santa Fe (level on goals; the rule is not stated in the text read, the club is the one listed in the next round) | Real Garcilaso v Nacional: first leg 25 Apr (Cuzco) Real Garcilaso 1-0 Nacional; second leg 9 May (Montevideo) Nacional 1-0 Real Garcilaso; aggregate Real Garcilaso 1-1 Nacional; penalties (second-leg home team first as printed) 1-4; advanced Real Garcilaso | Tigre v Olimpia: first leg 30 Apr (Victoria) Tigre 2-1 Olimpia; second leg 16 May (Asunción) Olimpia 2-0 Tigre; aggregate Tigre 2-3 Olimpia | Emelec v Fluminense: first leg 2 May (Guayaquil) Emelec 2-1 Fluminense; second leg 8 May (Río de Janeiro) Fluminense 2-0 Emelec; aggregate Emelec 2-3 Fluminense. Quarter-finals: Real Garcilaso v Santa Fe: first leg 22 May (Cuzco) Real Garcilaso 1-3 Santa Fe; second leg 28 May (Bogotá) Santa Fe 2-0 Real Garcilaso; aggregate Real Garcilaso 1-5 Santa Fe | Tijuana v Atlético Mineiro: first leg 23 May (Tijuana) Tijuana 2-2 Atlético Mineiro; second leg 30 May (Belo Horizonte) Atlético Mineiro 1-1 Tijuana; aggregate Tijuana 3-3 Atlético Mineiro; advanced Atlético Mineiro (level on goals; the rule is not stated in the text read, the club is the one listed in the next round) | Boca Juniors v Newell's Old Boys: first leg 23 May (Buenos Aires) Boca Juniors 0-0 Newell's Old Boys; second leg 29 May (Rosario) Newell's Old Boys 0-0 Boca Juniors; aggregate Boca Juniors 0-0 Newell's Old Boys; penalties (second-leg home team first as printed) 10-9; advanced Newell's Old Boys | Fluminense v Olimpia: first leg 22 May (Río de Janeiro) Fluminense 0-0 Olimpia; second leg 29 May (Asunción) Olimpia 2-1 Fluminense; aggregate Fluminense 1-2 Olimpia. Semi-finals: Newell's Old Boys v Atlético Mineiro: first leg 3 Jul (Rosario) Newell's Old Boys 2-0 Atlético Mineiro; second leg 10 Jul (Belo Horizonte) Atlético Mineiro 2-0 Newell's Old Boys; aggregate Newell's Old Boys 2-2 Atlético Mineiro; penalties (second-leg home team first as printed) 3-2; advanced Atlético Mineiro | Olimpia v Santa Fe: first leg 2 Jul (Asunción) Olimpia 2-0 Santa Fe; second leg 9 Jul (Bogotá) Santa Fe 1-0 Olimpia; aggregate Olimpia 2-1 Santa Fe. Final: see the two leg events; 17 Jul Olimpia 2-0 Atlético Mineiro (Asunción); 24 Jul Atlético Mineiro 2-0 Olimpia (Belo Horizonte)"
+ },
+ {
+  "id": "press-20130724-copa-libertadores-2013-final-second-leg-atletico-mineiro-v-olimpia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-07-24",
+  "effective": "2013-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20130724-copa-libertadores-2013-final-second-leg-atletico-mineiro-v-olimpia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Atlético Mineiro 2-0 Olimpia at Estádio Mineirão, Belo Horizonte, 24 July 2013 (21:50 UTC-3). Goals: Jô 47', Leonardo Silva 87' (Atlético Mineiro; the prose gives 46' and 85'); 2-2 on aggregate, Atlético Mineiro win 4-3 on penalties (Atlético Mineiro: Alecsandro, Guilherme, Jô, Leonardo Silva scored; Olimpia: Herminio Miranda missed, Juan Carlos Ferreyra, Salustiano Candia, Eduardo Aranda scored, Matías Giménez missed). The es page says the match went to extra time with no goals in it. Referee Wilmar Roldán (Colombia), assistants Humberto Clavijo and Eduardo Ruiz, fourth official Imer Machado (Colombia); attendance 56,557; man of the match not stated. Cards: Atlético Mineiro: Bernard 22', Luan 109' (yellow); Olimpia: Martín Silva 84', Julio Manzur 58' and 85' (sent off), Nelson Benítez 22', Juan Manuel Salgueiro 72', Matías Giménez 105', Juan Carlos Ferreyra 89' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Atlético Mineiro XI (coach Cuca): Victor; Michel (off 72'); Leonardo Silva; Réver (captain); Júnior César; Josué; Pierre (off 46'); Ronaldinho; Bernard; Diego Tardelli (off 80'); Jô; substitutes: Giovanni; Gilberto Silva; Rosinei (on 46'); Leandro Donizete; Alecsandro (on 72'); Guilherme (on 80'); Luan. Olimpia XI (coach Ever Hugo Almeida): Martín Silva; Ricardo Mazacotte; Herminio Miranda; Julio Manzur (sent off 85'); Salustiano Candia (captain); Nelson Benítez; Wilson Pittoni; Eduardo Aranda; Alejandro Silva (off 71'); Juan Manuel Salgueiro (off 83'); Fredy Bareiro (off 46'); substitutes: Blas Hermosilla; Enrique Gabriel Meza; Carlos Humberto Paredes; Matías Giménez (on 71'); Jorge Báez (on 83'); Juan Carlos Ferreyra (on 46'); Arnaldo Castorino."
+ },
+ {
+  "id": "press-20131204-copa-sudamericana-2013-final-first-leg-ponte-preta-v-lanus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-04",
+  "effective": "2013-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131204-copa-sudamericana-2013-final-first-leg-ponte-preta-v-lanus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2013"
+  ],
+  "notes": "R-288: Copa Sudamericana 2013 final, first leg: Ponte Preta 1-1 Lanús at Estádio do Pacaembu, São Paulo, 4 December 2013 (20:50 UTC-2). Goals: Bastos 78' (Ponte Preta); Pablo Goltz 57' (Lanús); half-time 0-0. Attendance 28,477; referee Roberto Silvera (Uruguay). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20131211-copa-sudamericana-2013-final-second-leg-lanus-v-ponte-preta",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-11",
+  "effective": "2013-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131211-copa-sudamericana-2013-final-second-leg-lanus-v-ponte-preta",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2013"
+  ],
+  "notes": "R-288: Copa Sudamericana 2013 final, second leg: Lanús 2-0 Ponte Preta at Estadio Ciudad de Lanús (Néstor Díaz Pérez), Lanús, 11 December 2013 (20:50 UTC-3). Goals: Ayala 24', Blanco 45+1' (Lanús); half-time 2-0. Attendance 40,000; referee Enrique Osses (Chile). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20131211-lanus-champions-copa-sudamericana-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-11",
+  "effective": "2013-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131211-lanus-champions-copa-sudamericana-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2013"
+  ],
+  "notes": "R-288: Lanús won the 2013 Copa Sudamericana over Ponte Preta, 3-1 on aggregate (1-1 in São Paulo, 2-0 in Lanús), their first title. Semi-finals: São Paulo v Ponte Preta: 20 November 2013 Morumbi, São Paulo, São Paulo 1-3 Ponte Preta (Ganso 20'; Antônio Carlos 44' own goal, Leonardo 53', Uendel 70'; attendance 53,302; referee Diego Abal); 27 November 2013 Estádio Romildo Vitor Gomes Ferreira, Mogi Mirim, Ponte Preta 1-1 São Paulo (Leonardo 42'; Luís Fabiano 83'; attendance 12,161; referee Carlos Vera). Libertad v Lanús: 21 November 2013 Dr. Nicolás Leoz, Asunción, Libertad 1-2 Lanús (G. Gómez 80'; Silva 54', Goltz 62' penalty; attendance 15,564; referee Darío Ubríaco); 28 November 2013 Ciudad de Lanús, Lanús 2-1 Libertad (D. González 12', Goltz 57' penalty; J. González 53'; attendance 33,500; referee Víctor Carrillo)."
+ },
+ {
+  "id": "press-20131218-fifa-club-world-cup-2013-semi-final-raja-casablanca-v-atletico-mineiro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-18",
+  "effective": "2013-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131218-fifa-club-world-cup-2013-semi-final-raja-casablanca-v-atletico-mineiro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013_FIFA_Club_World_Cup"
+  ],
+  "notes": "R-288: Semi-final: Raja Casablanca 3-1 Atlético Mineiro at Stade de Marrakech, Marrakesh, 18 December 2013, 19:30 WET. Scorers: Iajour 51', Moutouali 84' pen., Mabidé 90+4' (Raja); Ronaldinho 63' (Atlético Mineiro). Attendance 35,219; referee Carlos Velasco Carballo (Spain). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20131221-bayern-munich-champions-fifa-club-world-cup-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-21",
+  "effective": "2013-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "china",
+    "egypt",
+    "germany",
+    "mexico",
+    "morocco",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131221-bayern-munich-champions-fifa-club-world-cup-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013_FIFA_Club_World_Cup"
+  ],
+  "notes": "R-288: Bayern Munich won the 2013 FIFA Club World Cup. Matches of the tournament as printed on the en page (8 matches): Play-off for QF: 11 December 2013, 19:30 WET, Stade Adrar, Agadir: Raja Casablanca 2-1 Auckland City; scorers Iajour 39', Hafidi 90+2' (Raja); Krishna 63' (Auckland City); attendance 34,875; referee Bakary Gassama (Gambia) | Quarter-final: 14 December 2013, 16:00 WET, Stade Adrar, Agadir: Guangzhou Evergrande 2-0 Al Ahly; scorers Elkeson 49', Conca 67'; attendance 34,579; referee Sandro Ricci (Brazil) | Quarter-final: 14 December 2013, 19:30 WET, Stade Adrar, Agadir: Raja Casablanca 2-1 Monterrey (after extra time); scorers Chtibi 24', Guehi 95' (Raja); Basanta 53' (Monterrey); attendance 34,579; referee Alireza Faghani (Iran) | Semi-final: 17 December 2013, 19:30 WET, Stade Adrar, Agadir: Guangzhou Evergrande 0-3 Bayern Munich; scorers Ribéry 40', Mandžukić 44', Götze 47'; attendance 27,311; referee Bakary Gassama (Gambia) | Semi-final: 18 December 2013, 19:30 WET, Stade de Marrakech, Marrakesh: Raja Casablanca 3-1 Atlético Mineiro; scorers Iajour 51', Moutouali 84' pen., Mabidé 90+4' (Raja); Ronaldinho 63' (Atlético Mineiro); attendance 35,219; referee Carlos Velasco Carballo (Spain) | Fifth place: 18 December 2013, 16:30 WET, Stade de Marrakech, Marrakesh: Al Ahly 1-5 Monterrey; scorers Emad Moteab 8' (Al Ahly); Cardozo 3', Delgado 22', 65', López 27', Suazo 45' pen. (Monterrey); attendance 35,219; referee Mark Geiger (USA) | Third place: 21 December 2013, 16:30 WET, Stade de Marrakech, Marrakesh: Guangzhou Evergrande 2-3 Atlético Mineiro; scorers Muriqui 9', Conca 15' pen. (Guangzhou); Diego Tardelli 2', Ronaldinho 45+1', Luan 90+1' (Atlético Mineiro); attendance 37,774; referee Alireza Faghani (Iran) | Final: 21 December 2013, 19:30 WET, Stade de Marrakech, Marrakesh: Bayern Munich 2-0 Raja Casablanca; scorers Dante 7', Thiago 22'; attendance 37,774; referee Sandro Ricci (Brazil). Atlético Mineiro lost the semi-final to Raja Casablanca and won the third-place match; the page prints no line-ups, and the final (Bayern Munich v Raja Casablanca) has no South American club."
+ },
+ {
+  "id": "press-20131221-fifa-club-world-cup-2013-match-for-third-place-guangzhou-evergrande-v-atletico-mineiro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-21",
+  "effective": "2013-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131221-fifa-club-world-cup-2013-match-for-third-place-guangzhou-evergrande-v-atletico-mineiro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2013_FIFA_Club_World_Cup"
+  ],
+  "notes": "R-288: Third place: Guangzhou Evergrande 2-3 Atlético Mineiro at Stade de Marrakech, Marrakesh, 21 December 2013, 16:30 WET. Scorers: Muriqui 9', Conca 15' pen. (Guangzhou); Diego Tardelli 2', Ronaldinho 45+1', Luan 90+1' (Atlético Mineiro). Attendance 37,774; referee Alireza Faghani (Iran). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20131231-cruzeiro-champions-campeonato-brasileiro-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-31",
+  "effective": "2013-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131231-cruzeiro-champions-campeonato-brasileiro-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2013_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Cruzeiro won the 2013 Campeonato Brasileiro Série A. Cruzeiro won the title in round 34 with a 3-1 win over Vitória in Salvador (the page prints no calendar date; 31 December is the year-certainty placeholder). Top scorer Éderson (Atlético Paranaense), 21 goals. The page footnotes: Flamengo lost 4 points and Portuguesa lost 4 points before the STJD for fielding an ineligible player; the table printed here already shows 45 and 44 points. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Cruzeiro 38 23-7-8 77:37 76; 2. Grêmio 38 18-11-9 42:35 65; 3. Atlético Paranaense 38 18-10-10 65:49 64; 4. Botafogo 38 17-10-11 55:41 61; 5. Vitória 38 16-11-11 59:53 59; 6. Goiás 38 16-11-11 48:44 59; 7. Santos 38 15-12-11 51:38 57; 8. Atlético Mineiro 38 15-12-11 49:38 57; 9. São Paulo 38 14-8-16 39:40 50; 10. Corinthians 38 11-17-10 27:22 50; 11. Coritiba 38 12-12-14 42:45 48; 12. Bahia 38 12-12-14 37:45 48; 13. Internacional 38 11-15-12 51:52 48; 14. Criciúma 38 13-7-18 49:63 46; 15. Fluminense 38 12-10-16 43:47 46; 16. Flamengo 38 12-13-13 43:46 45; 17. Portuguesa 38 12-12-14 50:46 44; 18. Vasco da Gama 38 11-11-16 50:61 44; 19. Ponte Preta 38 9-10-19 37:55 37; 20. Náutico 38 5-5-28 22:79 20. FLAG (as printed, not corrected): Flamengo: 3W+D=49 printed 45; Portuguesa: 3W+D=48 printed 44."
+ },
+ {
+  "id": "press-20140716-recopa-sudamericana-2014-first-leg-lanus-v-atletico-mineiro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-07-16",
+  "effective": "2014-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140716-recopa-sudamericana-2014-first-leg-lanus-v-atletico-mineiro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: Lanús 0-1 Atlético Mineiro at Estadio Néstor Díaz Pérez, Lanús, 16 July 2014 (22:00 UTC-3) (half-time 0-0). Goals: Diego Tardelli 66' (Atlético Mineiro). Attendance 35,000; referee Antonio Arias (Paraguay), assistants Carlos Cáceres and Darío Gaona, fourth official Julio Quintana. Lanús XI (coach Guillermo Barros Schelotto): Agustín Marchesín; Carlos Araujo; Gustavo Gómez; Diego Braghieri; Maximiliano Velázquez (captain); Diego González; Leandro Somoza; Víctor Ayala (off 64'); Lucas Melano (off 56'); Santiago Silva; Oscar Benítez (off 76'); substitutes: Lautaro Acosta (on 56'); Jorge Ortiz (on 64'); Alejandro Silva (on 76'). Atlético Mineiro XI (coach Levir Culpi): Victor; Marcos Rocha; Leonardo Silva (captain); Jemerson; Emerson; Lucas Pierre; Leandro Donizete; Ronaldinho (off 45'); Maicosuel; Diego Tardelli; André Felipe (off 45'); substitutes: Guilherme (on 45'); Jô (on 45')."
+ },
+ {
+  "id": "press-20140723-atletico-mineiro-champions-recopa-sudamericana-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-07-23",
+  "effective": "2014-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140723-atletico-mineiro-champions-recopa-sudamericana-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: Atlético Mineiro won the 2014 Recopa Sudamericana over Lanús, 5-3 on aggregate (1-0 in Lanús, 4-3 after extra time in Belo Horizonte; 3-3 after 90 minutes of the second leg)."
+ },
+ {
+  "id": "press-20140723-recopa-sudamericana-2014-second-leg-atletico-mineiro-v-lanus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-07-23",
+  "effective": "2014-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140723-recopa-sudamericana-2014-second-leg-atletico-mineiro-v-lanus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: Atlético Mineiro 4-3 Lanús at Estádio Mineirão, Belo Horizonte, 23 July 2014 (22:00 UTC-3) (half-time 2-3 after 90 minutes). Goals: Diego Tardelli 6' penalty, Maicosuel 37', Gustavo Gómez 102' own goal, Víctor Ayala 111' own goal (Atlético Mineiro); Víctor Ayala 8', Santiago Silva 25', Lautaro Acosta 90+3' (Lanús); after extra time. Attendance 54,786; referee Roberto Silvera (Uruguay), assistants Miguel Ángel Nievas and Nicolás Tarán, fourth official Christian Ferreyra. Atlético Mineiro XI (coach Levir Culpi): Victor; Marcos Rocha; Réver; Leonardo Silva (captain); Emerson; Lucas Pierre; Leandro Donizete; Maicosuel (off 76'); Ronaldinho (off 64'); Diego Tardelli (off 88'); Jô; substitutes: Luan (on 64'); Guilherme (on 76'). Lanús XI (coach Guillermo Barros Schelotto): Agustín Marchesín; Carlos Araujo (off 74'); Gustavo Gómez (off 105'); Diego Braghieri; Maximiliano Velázquez (captain); Diego González; Leandro Somoza; Jorge Ortiz (off 105'); Víctor Ayala; Santiago Silva; Lautaro Acosta; substitutes: Lucas Melano (on 74'); Jesús Dátolo (on 88'); Nicolás Pasquini (on 105'); Oscar Benítez (on 105')."
+ },
+ {
+  "id": "press-20140806-copa-libertadores-2014-final-first-leg-nacional-paraguay-v-san-lorenzo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-08-06",
+  "effective": "2014-08-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140806-copa-libertadores-2014-final-first-leg-nacional-paraguay-v-san-lorenzo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: Nacional (Paraguay) 1-1 San Lorenzo at Estadio Defensores del Chaco, Asunción, 6 August 2014 (20:15 UTC-4). Goals: Mauro Matos 64' (San Lorenzo); Julio Santa Cruz 90+2' (Nacional). Referee Wilmar Roldán (Colombia), assistants Wilmar Navarro and Wilson Berrio, fourth official Wilson Lamouroux (Colombia); attendance 36,000; man of the match not listed. Cards: none listed. The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. Nacional (Paraguay) XI (coach Gustavo Morínigo): Ignacio Don; Ramón Coronel (off 70'); Raúl Piris (captain); José Cáceres; David Mendoza; Juan Argüello; Silvio Torales; Derlis Orué (off 70'); Marcos Melgarejo; Julián Benítez (off 62'); Fredy Bareiro; substitutes: Oscar Agüero; Fabián Balbuena; Marcos Miers; Hugo Lusardi (on 70'); Marco Prieto; Cecilio Domínguez (on 62'); Julio Santa Cruz (on 70'). San Lorenzo XI (coach Edgardo Bauza): Sebastián Torrico; Julio Buffarini; Fabricio Fontanini; Santiago Gentiletti; Emmanuel Más; Héctor Villalba (off 70'); Juan Mercier; Néstor Ortigoza (off 85'); Ignacio Piatti; Leandro Romagnoli (captain, off 76'); Mauro Matos; substitutes: Cristian Álvarez; Walter Kannemann; Gonzalo Prósperi; Enzo Kalinski (on 85'); Pablo Barrientos (on 76'); Gonzalo Verón (on 70'); Martín Cauteruccio."
+ },
+ {
+  "id": "press-20140813-copa-libertadores-2014-final-second-leg-san-lorenzo-v-nacional-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-08-13",
+  "effective": "2014-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140813-copa-libertadores-2014-final-second-leg-san-lorenzo-v-nacional-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: San Lorenzo 1-0 Nacional (Paraguay) at Estadio Pedro Bidegain (Nuevo Gasómetro), Buenos Aires, 13 August 2014 (21:15 UTC-3). Goals: Néstor Ortigoza 35' penalty (San Lorenzo); San Lorenzo win 2-1 on aggregate. Referee Sandro Ricci (Brazil), assistants Emerson de Carvalho and Marcelo Van Gasse, fourth official Péricles Cortez (Brazil); attendance 44,000 on the en page (the es page: 43,900); man of the match not listed. Cards: San Lorenzo: Juan Mercier 30' (yellow); Nacional: Ramón Coronel 35', David Mendoza 90+2', Julián Benítez 69' (yellow). The en page prints the line-ups under the wrong club headings in several finals; each is assigned by coach and scorers. San Lorenzo XI (coach Edgardo Bauza): Sebastián Torrico; Julio Buffarini; Mauro Cetto; Santiago Gentiletti; Emmanuel Más; Héctor Villalba (off 81'); Néstor Ortigoza; Juan Mercier; Leandro Romagnoli (captain, off 87'); Martín Cauteruccio (off 65'); Mauro Matos; substitutes: Cristian Álvarez; Fabricio Fontanini; Walter Kannemann (on 87'); Pablo Barrientos; Enzo Kalinski (on 81'); Gonzalo Verón (on 65'); Nicolás Blandi. Nacional (Paraguay) XI (coach Gustavo Morínigo): Ignacio Don; Ramón Coronel; Raúl Piris (captain); José Cáceres; David Mendoza; Marcos Melgarejo (off 86'); Silvio Torales; Marcos Riveros; Derlis Orué (off 56'); Julián Benítez (off 84'); Fredy Bareiro; substitutes: Oscar Agüero; Fabián Balbuena; Hugo Lusardi (on 86'); Juan Argüello; Brian Montenegro (on 56'); Cecilio Domínguez; Julio Santa Cruz (on 84')."
+ },
+ {
+  "id": "press-20140813-san-lorenzo-champions-copa-libertadores-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-08-13",
+  "effective": "2014-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20140813-san-lorenzo-champions-copa-libertadores-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: San Lorenzo won the 2014 Copa Libertadores over Nacional of Paraguay, 2-1 on aggregate (1-1 in Asunción, 1-0 in Buenos Aires), their first title. Julio dos Santos (Cerro Porteño) and Nicolás Olivera (Defensor Sporting) tied on 5 goals. 8 groups of 4 and a first phase of 6 two-legged ties. First phase (two-legged ties; second legs shown with the home team first; the scores as printed from the first-named club's side): Sporting Cristal v Atlético Paranaense (29 Jan/5 Feb; venues not read): first leg Sporting Cristal 2-1 Atlético Paranaense; second leg Atlético Paranaense 2-1 Sporting Cristal; aggregate Sporting Cristal 3-3 Atlético Paranaense; pens 4-5; advanced Atlético Paranaense; Deportivo Quito v Botafogo (29 Jan/5 Feb; venues not read): first leg Deportivo Quito 1-0 Botafogo; second leg Botafogo 4-0 Deportivo Quito; aggregate Deportivo Quito 1-4 Botafogo; advanced Botafogo; Universidad de Chile v Guaraní (30 Jan/6 Feb; venues not read): first leg Universidad de Chile 1-0 Guaraní; second leg Guaraní 2-3 Universidad de Chile; aggregate Universidad de Chile 4-2 Guaraní; advanced Universidad de Chile; Caracas v Lanús (30 Jan/6 Feb; venues not read): first leg Caracas 0-2 Lanús; second leg Lanús 1-0 Caracas; aggregate Caracas 0-3 Lanús; advanced Lanús; Monarcas Morelia v Santa Fe (28 Jan/4 Feb; venues not read): first leg Monarcas Morelia 2-1 Santa Fe; second leg Santa Fe 1-0 Monarcas Morelia; aggregate Monarcas Morelia 2-2 Santa Fe; away goals; advanced Santa Fe; Oriente Petrolero v Nacional (28 Jan/4 Feb; venues not read): first leg Oriente Petrolero 1-0 Nacional; second leg Nacional 2-0 Oriente Petrolero; aggregate Oriente Petrolero 1-2 Nacional; advanced (not stated). Group 1: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Vélez Sarsfield 6 5-0-1 9:3 15; 2. The Strongest 6 3-1-2 8:7 10; 3. Atlético Paranaense 6 3-0-3 7:7 9; 4. Universitario 6 0-1-5 3:10 1. Matches (home first; venue town in brackets): 11 Feb (Lima) Universitario 0:1 Vélez Sarsfield; 13 Feb (Curitiba) Atlético Paranaense 1:0 The Strongest; 20 Feb (La Paz) The Strongest 1:0 Universitario; 25 Feb (Buenos Aires) Vélez Sarsfield 2:0 Atlético Paranaense; 11 Mar (La Paz) The Strongest 2:0 Vélez Sarsfield; 13 Mar (Lima) Universitario 0:1 Atlético Paranaense; 18 Mar (Buenos Aires) Vélez Sarsfield 2:0 The Strongest; 20 Mar (Curitiba) Atlético Paranaense 3:0 Universitario; 26 Mar (Curitiba) Atlético Paranaense 1:3 Vélez Sarsfield; 27 Mar (Lima) Universitario 3:3 The Strongest; 8 Apr (Buenos Aires) Vélez Sarsfield 1:0 Universitario; 8 Apr (La Paz) The Strongest 2:1 Atlético Paranaense. Group 2: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Unión Española 6 2-3-1 10:9 9; 2. San Lorenzo 6 2-2-2 6:5 8; 3. Independiente del Valle 6 2-2-2 10:10 8; 4. Botafogo 6 2-1-3 5:7 7. Matches (home first; venue town in brackets): 11 Feb (Río de Janeiro) Botafogo 2:0 San Lorenzo; 18 Feb (Sangolquí) Independiente del Valle 2:2 Unión Española; 26 Feb (Santiago) Unión Española 1:1 Botafogo; 27 Feb (Buenos Aires) San Lorenzo 1:0 Independiente del Valle; 12 Mar (Buenos Aires) San Lorenzo 1:1 Unión Española; 12 Mar (Sangolquí) Independiente del Valle 2:1 Botafogo; 18 Mar (Río de Janeiro) Botafogo 1:0 Independiente del Valle; 20 Mar (Santiago) Unión Española 1:0 San Lorenzo; 27 Mar (Quito) Independiente del Valle 1:1 San Lorenzo; 2 Apr (Río de Janeiro) Botafogo 0:1 Unión Española; 9 Apr (Buenos Aires) San Lorenzo 3:0 Botafogo; 9 Apr (Santiago) Unión Española 4:5 Independiente del Valle. Group 3: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Cerro Porteño 6 3-1-2 10:9 10; 2. Lanús 6 2-2-2 6:5 8; 3. O'Higgins 6 1-4-1 5:5 7; 4. Deportivo Cali 6 2-1-3 6:8 7. Matches (home first; venue town in brackets): 12 Feb (Cali) Deportivo Cali 1:0 Cerro Porteño; 13 Feb (Lanús) Lanús 0:0 O'Higgins; 19 Feb (Santiago) O'Higgins 1:0 Deportivo Cali; 26 Feb (Asunción) Cerro Porteño 3:1 Lanús; 13 Mar (Cali) Deportivo Cali 2:1 Lanús; 13 Mar (Santiago) O'Higgins 2:2 Cerro Porteño; 20 Mar (Asunción) Cerro Porteño 2:1 O'Higgins; 20 Mar (Lanús) Lanús 2:0 Deportivo Cali; 26 Mar (Cali) Deportivo Cali 1:1 O'Higgins; 27 Mar (Lanús) Lanús 2:0 Cerro Porteño; 8 Apr (Asunción) Cerro Porteño 3:2 Deportivo Cali; 8 Apr (Rancagua) O'Higgins 0:0 Lanús. Group 4: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Atlético Mineiro 6 3-3-0 8:5 12; 2. Nacional (Uruguay) 6 2-2-2 8:10 8; 3. Zamora 6 2-1-3 6:6 7; 4. Santa Fe 6 1-2-3 10:11 5. Matches (home first; venue town in brackets): 11 Feb (Barinas) Zamora 0:1 Atlético Mineiro; 11 Feb (Bogotá) Santa Fe 3:1 Nacional (Uruguay); 20 Feb (Asunción) Nacional (Uruguay) 1:0 Zamora; 26 Feb (Belo Horizonte) Atlético Mineiro 2:1 Santa Fe; 12 Mar (Ciudad del Este) Nacional (Uruguay) 2:2 Atlético Mineiro; 12 Mar (Barinas) Zamora 2:1 Santa Fe; 18 Mar (Bogotá) Santa Fe 2:2 Zamora; 19 Mar (Belo Horizonte) Atlético Mineiro 1:1 Nacional (Uruguay); 25 Mar (Barinas) Zamora 2:0 Nacional (Uruguay); 3 Apr (Bogotá) Santa Fe 1:1 Atlético Mineiro; 10 Apr (Asunción) Nacional (Uruguay) 3:2 Santa Fe; 10 Apr (Belo Horizonte) Atlético Mineiro 1:0 Zamora. Group 5: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Defensor Sporting 6 3-2-1 11:5 11; 2. Cruzeiro 6 3-1-2 13:7 10; 3. Universidad de Chile 6 3-1-2 6:9 10; 4. Real Garcilaso 6 1-0-5 4:13 3. Matches (home first; venue town in brackets): 12 Feb (Huancayo) Real Garcilaso 2:1 Cruzeiro; 13 Feb (Santiago) Universidad de Chile 1:0 Defensor Sporting; 19 Feb (Montevideo) Defensor Sporting 4:1 Real Garcilaso; 25 Feb (Belo Horizonte) Cruzeiro 5:1 Universidad de Chile; 11 Mar (Montevideo) Defensor Sporting 2:0 Cruzeiro; 11 Mar (Huancayo) Real Garcilaso 1:2 Universidad de Chile; 18 Mar (?) Universidad de Chile 1:0 Real Garcilaso; 20 Mar (Belo Horizonte) Cruzeiro 2:2 Defensor Sporting; 1 Apr (Huancayo) Real Garcilaso 0:2 Defensor Sporting; 3 Apr (Santiago) Universidad de Chile 0:2 Cruzeiro; 9 Apr (Belo Horizonte) Cruzeiro 3:0 Real Garcilaso; 9 Apr (Montevideo) Defensor Sporting 1:1 Universidad de Chile. Group 6: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Grêmio 6 4-2-0 8:1 14; 2. Atlético Nacional 6 3-1-2 7:8 10; 3. Newell's Old Boys 6 2-2-2 10:7 8; 4. Nacional (Uruguay) 6 0-1-5 4:13 1. Matches (home first; venue town in brackets): 13 Feb (Montevideo) Nacional (Uruguay) 0:1 Grêmio; 13 Feb (Medellín) Atlético Nacional 1:0 Newell's Old Boys; 25 Feb (Porto Alegre) Grêmio 3:0 Atlético Nacional; 27 Feb (Rosario) Newell's Old Boys 4:0 Nacional (Uruguay); 11 Mar (Medellín) Atlético Nacional 2:2 Nacional (Uruguay); 13 Mar (Porto Alegre) Grêmio 0:0 Newell's Old Boys; 18 Mar (Montevideo) Nacional (Uruguay) 0:1 Atlético Nacional; 19 Mar (Rosario) Newell's Old Boys 1:1 Grêmio; 26 Mar (Montevideo) Nacional (Uruguay) 2:4 Newell's Old Boys; 2 Apr (Medellín) Atlético Nacional 0:2 Grêmio; 10 Apr (Porto Alegre) Grêmio 1:0 Nacional (Uruguay); 10 Apr (Rosario) Newell's Old Boys 1:3 Atlético Nacional. Group 7: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Bolívar 6 3-2-1 8:6 11; 2. León 6 3-1-2 10:7 10; 3. Flamengo 6 2-1-3 10:10 7; 4. Emelec 6 2-0-4 7:12 6. Matches (home first; venue town in brackets): 12 Feb (León) León 2:1 Flamengo; 13 Feb (Guayaquil) Emelec 2:1 Bolívar; 19 Feb (La Paz) Bolívar 1:1 León; 26 Feb (Río de Janeiro) Flamengo 3:1 Emelec; 11 Mar (Guayaquil) Emelec 2:1 León; 12 Mar (Río de Janeiro) Flamengo 2:2 Bolívar; 19 Mar (La Paz) Bolívar 1:0 Flamengo; 19 Mar (León) León 3:0 Emelec; 26 Mar (León) León 0:1 Bolívar; 2 Apr (Guayaquil) Emelec 1:2 Flamengo; 9 Apr (La Paz) Bolívar 2:1 Emelec; 9 Apr (Río de Janeiro) Flamengo 2:3 León. Group 8: table (columns: team, played, W-D-L, GF:GA, points; table recomputed from the match list and compared with the printed table (equal); the first two qualified): 1. Santos Laguna 6 4-1-1 11:5 13; 2. Arsenal de Sarandí 6 4-0-2 11:4 12; 3. Peñarol 6 1-2-3 5:10 5; 4. Deportivo Anzoátegui 6 0-3-3 4:12 3. Matches (home first; venue town in brackets): 11 Feb (Torreón) Santos Laguna 1:0 Arsenal de Sarandí; 12 Feb (Puerto La Cruz) Deportivo Anzoátegui 1:1 Peñarol; 18 Feb (Montevideo) Peñarol 0:2 Santos Laguna; 25 Feb (Sarandí) Arsenal de Sarandí 3:0 Deportivo Anzoátegui; 11 Mar (Puerto La Cruz) Deportivo Anzoátegui 1:1 Santos Laguna; 13 Mar (Sarandí) Arsenal de Sarandí 1:0 Peñarol; 18 Mar (Torreón) Santos Laguna 3:0 Deportivo Anzoátegui; 19 Mar (Montevideo) Peñarol 2:1 Arsenal de Sarandí; 25 Mar (Torreón) Santos Laguna 4:1 Peñarol; 26 Mar (Puerto La Cruz) Deportivo Anzoátegui 1:3 Arsenal de Sarandí; 10 Apr (Sarandí) Arsenal de Sarandí 3:0 Santos Laguna; 10 Apr (Montevideo) Peñarol 1:1 Deportivo Anzoátegui. Round of 16: Nacional (Paraguay) v Vélez Sarsfield: first leg 23 Apr (Asunción) Nacional (Paraguay) 1-0 Vélez Sarsfield; second leg 29 Apr (Buenos Aires) Vélez Sarsfield 2-2 Nacional (Paraguay); aggregate Nacional (Paraguay) 3-2 Vélez Sarsfield | Arsenal de Sarandí v Unión Española: first leg 24 Apr (Sarandí) Arsenal de Sarandí 0-0 Unión Española; second leg 30 Apr (Santiago) Unión Española 0-1 Arsenal de Sarandí; aggregate Arsenal de Sarandí 1-0 Unión Española | Atlético Nacional v Atlético Mineiro: first leg 23 Apr (Medellín) Atlético Nacional 1-0 Atlético Mineiro; second leg 1 May (Belo Horizonte) Atlético Mineiro 1-1 Atlético Nacional; aggregate Atlético Nacional 2-1 Atlético Mineiro | The Strongest v Defensor Sporting: first leg 17 Apr (La Paz) The Strongest 2-0 Defensor Sporting; second leg 29 Apr (Montevideo) Defensor Sporting 2-0 The Strongest; aggregate The Strongest 2-2 Defensor Sporting; penalties (second-leg home team first as printed) 4-2; advanced Defensor Sporting | San Lorenzo v Grêmio: first leg 23 Apr (Buenos Aires) San Lorenzo 1-0 Grêmio; second leg 30 Apr (Porto Alegre) Grêmio 1-0 San Lorenzo; aggregate San Lorenzo 1-1 Grêmio; penalties (second-leg home team first as printed) 2-4; advanced San Lorenzo | Cruzeiro v Cerro Porteño: first leg 16 Apr (Belo Horizonte) Cruzeiro 1-1 Cerro Porteño; second leg 30 Apr (Asunción) Cerro Porteño 0-2 Cruzeiro; aggregate Cruzeiro 3-1 Cerro Porteño | Lanús v Santos Laguna: first leg 16 Apr (Lanús) Lanús 2-1 Santos Laguna; second leg 23 Apr (Torreón) Santos Laguna 0-2 Lanús; aggregate Lanús 4-1 Santos Laguna | León v Bolívar: first leg 16 Apr (León) León 2-2 Bolívar; second leg 22 Apr (La Paz) Bolívar 1-1 León; aggregate León 3-3 Bolívar; advanced Bolívar (level on goals; the rule is not stated in the text read, the club is the one listed in the next round). Quarter-finals: Nacional (Paraguay) v Arsenal de Sarandí: first leg 7 May (Asunción) Nacional (Paraguay) 1-0 Arsenal de Sarandí; second leg 14 May (Sarandí) Arsenal de Sarandí 0-0 Nacional (Paraguay); aggregate Nacional (Paraguay) 1-0 Arsenal de Sarandí | Atlético Nacional v Defensor Sporting: first leg 8 May (Medellín) Atlético Nacional 0-2 Defensor Sporting; second leg 15 May (Montevideo) Defensor Sporting 1-0 Atlético Nacional; aggregate Atlético Nacional 0-3 Defensor Sporting | San Lorenzo v Cruzeiro: first leg 7 May (Buenos Aires) San Lorenzo 1-0 Cruzeiro; second leg 14 May (Belo Horizonte) Cruzeiro 1-1 San Lorenzo; aggregate San Lorenzo 2-1 Cruzeiro | Lanús v Bolívar: first leg 8 May (Lanús) Lanús 1-1 Bolívar; second leg 15 May (La Paz) Bolívar 1-0 Lanús; aggregate Lanús 1-2 Bolívar. Semi-finals: Nacional (Paraguay) v Defensor Sporting: first leg 22 Jul (Asunción) Nacional (Paraguay) 2-0 Defensor Sporting; second leg 29 Jul (Montevideo) Defensor Sporting 1-0 Nacional (Paraguay); aggregate Nacional (Paraguay) 2-1 Defensor Sporting | San Lorenzo v Bolívar: first leg 23 Jul (Buenos Aires) San Lorenzo 5-0 Bolívar; second leg 30 Jul (La Paz) Bolívar 1-0 San Lorenzo; aggregate San Lorenzo 5-1 Bolívar. Final: see the two leg events; 6 Aug Nacional (Paraguay) 1-1 San Lorenzo (Asunción); 13 Aug San Lorenzo 1-0 Nacional (Paraguay) (Buenos Aires)"
+ },
+ {
+  "id": "press-20141203-copa-sudamericana-2014-final-first-leg-atletico-nacional-v-river-plate",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-03",
+  "effective": "2014-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141203-copa-sudamericana-2014-final-first-leg-atletico-nacional-v-river-plate",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2014"
+  ],
+  "notes": "R-288: Copa Sudamericana 2014 final, first leg: Atlético Nacional 1-1 River Plate at Estadio Atanasio Girardot, Medellín, 3 December 2014 (19:15 UTC-5). Goals: Berrío 34' (Atlético Nacional); Pisculichi 65' (River Plate). Attendance 49,000; referee Ricardo Marques Ribeiro (Brazil). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20141210-copa-sudamericana-2014-final-second-leg-river-plate-v-atletico-nacional",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-10",
+  "effective": "2014-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141210-copa-sudamericana-2014-final-second-leg-river-plate-v-atletico-nacional",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2014"
+  ],
+  "notes": "R-288: Copa Sudamericana 2014 final, second leg: River Plate 2-0 Atlético Nacional at Estadio Monumental, Buenos Aires, 10 December 2014 (21:15 UTC-3). Goals: Mercado 54', Pezzella 58' (River Plate). Attendance 75,000; referee Darío Ubríaco (Uruguay). The es page prints no line-ups for the final."
+ },
+ {
+  "id": "press-20141210-river-plate-champions-copa-sudamericana-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-10",
+  "effective": "2014-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141210-river-plate-champions-copa-sudamericana-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Sudamericana_2014"
+  ],
+  "notes": "R-288: River Plate won the 2014 Copa Sudamericana over Atlético Nacional, 3-1 on aggregate (1-1 in Medellín, 2-0 in Buenos Aires), their first title. Semi-finals: Atlético Nacional v São Paulo: 19 November 2014 Atanasio Girardot, Medellín, Atlético Nacional 1-0 São Paulo (Ruiz 34'; attendance 47,977; referee Daniel Fedorczuk); 26 November 2014 Morumbi, São Paulo, São Paulo 1-0 Atlético Nacional (Ganso 53'; São Paulo lost 4-1 on penalties; attendance 63,548; referee Roddy Zambrano). Boca Juniors v River Plate: 20 November 2014 La Bombonera, Boca Juniors 0-0 River Plate (attendance 48,000; referee Silvio Trucco); 27 November 2014 Monumental, River Plate 1-0 Boca Juniors (Pisculichi 16'; attendance 65,950; referee Germán Delfino). Best player Marcelo Barovero (River Plate)."
+ },
+ {
+  "id": "press-20141217-fifa-club-world-cup-2014-semi-final-san-lorenzo-v-auckland-city",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-17",
+  "effective": "2014-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141217-fifa-club-world-cup-2014-semi-final-san-lorenzo-v-auckland-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Semi-final: San Lorenzo 2-1 Auckland City at Stade de Marrakech, Marrakesh, 17 December 2014, 19:30 WET (after extra time). Scorers: Barrientos 45+2', Matos 93' (San Lorenzo); Berlanga 67' (Auckland City). Attendance 18,458; referee Benjamin Williams (Australia). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20141220-fifa-club-world-cup-2014-final-real-madrid-v-san-lorenzo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-20",
+  "effective": "2014-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141220-fifa-club-world-cup-2014-final-real-madrid-v-san-lorenzo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Real Madrid 2-0 San Lorenzo at Stade de Marrakech, Marrakesh, 20 December 2014, 19:30 WET. Goals: Ramos 37', Bale 51'. Referee Walter López (Guatemala), assistants Leonel Leal (Costa Rica) and Gerson López (Guatemala), fourth official Noumandiez Doué (Ivory Coast), fifth official Songuifolo Yéo (Ivory Coast); attendance 38,345; man of the match Sergio Ramos. Cards: Real Madrid: Dani Carvajal 30', Sergio Ramos 22' (yellow); San Lorenzo: Julio Buffarini 55', Walter Kannemann 85', Néstor Ortigoza 12', Pablo Barrientos 16' (yellow). The 2014 final page lists the attendance 38,345 also for the third-place match, and the same attendance figures appear for more than one match on the tournament page (reported as printed). Real Madrid XI (coach Carlo Ancelotti): Iker Casillas (captain); Dani Carvajal (off 73'); Sergio Ramos (off 89'); Pepe; Marcelo (off 44'); Isco; Toni Kroos; Gareth Bale; James Rodríguez; Cristiano Ronaldo; Karim Benzema; substitutes: Keylor Navas; Fernando Pacheco; Raphaël Varane (on 89'); Fábio Coentrão (on 44'); Sami Khedira; Javier Hernández; Álvaro Arbeloa (on 73'); Nacho; Jesé; Asier Illarramendi; Álvaro Medrán. San Lorenzo XI (coach Edgardo Bauza): Sebastián Torrico; Julio Buffarini; Walter Kannemann; Mario Yepes (off 61'); Emmanuel Más; Néstor Ortigoza; Juan Mercier (captain); Enzo Kalinski; Gonzalo Verón (off 57'); Pablo Barrientos; Martín Cauteruccio (off 68'); substitutes: Leo Franco; José Devecchi; Mauro Cetto (on 61'); Leandro Romagnoli (on 57'); Ramiro Arias; Héctor Villalba; Nicolás Blandi; Juan Cavallaro; Mauro Matos (on 68'); Matías Catalán; Fabricio Fontanini; Facundo Quignon."
+ },
+ {
+  "id": "press-20141220-real-madrid-champions-fifa-club-world-cup-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-20",
+  "effective": "2014-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "argentina",
+    "australia",
+    "mexico",
+    "morocco",
+    "new-zealand",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141220-real-madrid-champions-fifa-club-world-cup-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: Real Madrid won the 2014 FIFA Club World Cup. Matches of the tournament as printed on the en page (8 matches): Play-off for QF: 10 December 2014, 19:30 WET, Prince Moulay Abdellah Stadium, Rabat: Moghreb Tétouan 0-0 Auckland City (after extra time; Auckland City won 4-3 on penalties); scorers none; attendance 35,247; referee Walter López (Guatemala) | Quarter-final: 13 December 2014, 16:00 WET, Prince Moulay Abdellah Stadium, Rabat: ES Sétif 0-1 Auckland City; scorers Irving 52'; attendance 22,153; referee Pedro Proença (Portugal) | Quarter-final: 13 December 2014, 19:30 WET, Prince Moulay Abdellah Stadium, Rabat: Cruz Azul 3-1 Western Sydney Wanderers (after extra time); scorers Torrado 89' pen., 118' pen., Pavone 108' (Cruz Azul); La Rocca 65' (Western Sydney); attendance 22,153; referee Noumandiez Doué (Ivory Coast) | Semi-final: 16 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: Cruz Azul 0-4 Real Madrid; scorers Ramos 15', Benzema 36', Bale 50', Isco 72'; attendance 34,862; referee Enrique Osses (Chile) | Semi-final: 17 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: San Lorenzo 2-1 Auckland City (after extra time); scorers Barrientos 45+2', Matos 93' (San Lorenzo); Berlanga 67' (Auckland City); attendance 18,458; referee Benjamin Williams (Australia) | Fifth place: 17 December 2014, 16:30 WET, Stade de Marrakech, Marrakesh: ES Sétif 2-2 Western Sydney Wanderers (ES Sétif won 5-4 on penalties); scorers Mullen 50' own goal, Ziaya 57' (Sétif); Castelen 5', Saba 89' (Western Sydney); attendance 18,458; referee Norbert Hauata (Tahiti) | Third place: 20 December 2014, 16:30 WET, Stade de Marrakech, Marrakesh: Cruz Azul 1-1 Auckland City (Auckland City won 4-2 on penalties); scorers Rojas 57' (Cruz Azul); De Vries 45+2' (Auckland City); attendance 38,345; referee Pedro Proença (Portugal) | Final: 20 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: Real Madrid 2-0 San Lorenzo; scorers Ramos 37', Bale 51'; attendance 38,345; referee Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20141231-cruzeiro-champions-campeonato-brasileiro-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-31",
+  "effective": "2014-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141231-cruzeiro-champions-campeonato-brasileiro-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2014_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Cruzeiro won the 2014 Campeonato Brasileiro Série A. Cruzeiro won the title two rounds before the end after a 2-1 win over Goiás in Belo Horizonte (the page prints no calendar date; 31 December is the year-certainty placeholder). Top scorer Fred (Fluminense), 18 goals. Vitória, Bahia, Botafogo and Criciúma were relegated. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Cruzeiro 38 24-8-6 67:38 80; 2. São Paulo 38 20-10-8 59:40 70; 3. Internacional 38 21-6-11 53:41 69; 4. Corinthians 38 19-12-7 49:31 69; 5. Atlético Mineiro 38 17-11-10 51:38 62; 6. Fluminense 38 17-10-11 61:42 61; 7. Grêmio 38 17-10-11 36:24 61; 8. Atlético Paranaense 38 15-9-14 43:42 54; 9. Santos 38 15-8-15 42:35 53; 10. Flamengo 38 14-10-14 46:47 52; 11. Sport 38 14-10-14 36:46 52; 12. Goiás 38 13-8-17 38:40 47; 13. Figueirense 38 13-8-17 37:47 47; 14. Coritiba 38 12-11-15 42:45 47; 15. Chapecoense 38 11-10-17 39:44 43; 16. Palmeiras 38 11-7-20 34:59 40; 17. Vitória 38 10-8-20 37:54 38; 18. Bahia 38 9-10-19 31:43 37; 19. Botafogo 38 9-7-22 31:48 34; 20. Criciúma 38 7-11-20 28:56 32."
+ }
+]
