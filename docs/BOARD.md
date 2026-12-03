@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
-| DAY-PERF: profile + cut the non-match day-loop cost (E19-SOAK: 3.8 s CPU/match incl. day processing vs 1000 ms budget); no ECS internals | WORKSTATION | `ws/DAY-PERF` | 2026-12-03 |
 | ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | ECS-INJ2 (FUT-03 OK): on ECS skip InjuryRules' per-match pre-match roll in the adapter; injuries only from play; carried-in injuries keep availability rules; rewrite hurtMenStartTheEcsMatchWeakened (FUT-03 approved) | WORKSTATION | `ws/ECS-INJ2` | 2026-12-03 |
 | REF-01 (FUT-03 handed): named officials (referee + one umpire per side) per match so the report's umpire-partiality line names them; report side only | WORKSTATION | `ws/REF-01` | 2026-12-03 |
