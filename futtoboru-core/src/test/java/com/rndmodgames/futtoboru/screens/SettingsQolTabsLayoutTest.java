@@ -70,7 +70,7 @@ class SettingsQolTabsLayoutTest extends BaseTest {
     @Test
     void theDisplayTabShowsVSyncAndTheFrameLimit() {
         checkTab(SettingsScreen.TAB_DISPLAY, "settings_vsync", "settings_frame_limit", "settings_frame_limit_unlimited",
-                "ui_scale");
+                "ui_scale", "window_mode_borderless", "window_mode_windowed");
     }
 
     @Test

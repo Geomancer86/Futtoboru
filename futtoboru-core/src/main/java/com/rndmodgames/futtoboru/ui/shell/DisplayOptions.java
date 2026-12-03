@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.ui.shell;
 import java.util.List;
 
 import com.badlogic.gdx.Graphics;
+import com.rndmodgames.futtoboru.ui.UiScale;
 
 /**
  * SET-QOL (MP-02): VSync and the frame limit of the Display tab. The desktop launcher reads the saved values before
@@ -44,6 +45,67 @@ public final class DisplayOptions {
             return limit;
         }
         return vsync && refreshRate > 0 ? refreshRate : 0;
+    }
+
+    // ------------------------------------------------------------------ FULLSCREEN-2X: borderless on large displays
+
+    /** the smallest display that gives the interface an exact 2x (twice the 1280x720 design size, D18) */
+    public static final int EXACT_DOUBLE_WIDTH = 2 * UiScale.MIN_LOGICAL_WIDTH;
+    public static final int EXACT_DOUBLE_HEIGHT = 2 * UiScale.MIN_LOGICAL_HEIGHT;
+
+    /**
+     * @return true when a borderless window at the display's size keeps the 1280x720 design pixels at 2x
+     *         (2560x1440, 3840x2160); a maximized window there loses the taskbar's height and falls back to 1x
+     */
+    public static boolean fitsExactDouble(int displayWidth, int displayHeight) {
+        return displayWidth >= EXACT_DOUBLE_WIDTH && displayHeight >= EXACT_DOUBLE_HEIGHT;
+    }
+
+    /**
+     * The window mode to open with. A saved "enabled" (the player's, or an earlier run's own pick) is borderless; a
+     * mode the player applied in Settings ({@code chosen}) is never overridden; otherwise a display large enough for
+     * an exact 2x starts borderless and a smaller one keeps the window.
+     *
+     * @param savedFullscreen the saved fullscreen preference ("enabled" / "disabled" / null)
+     * @param chosen          the saved "the player chose the window mode" marker ("enabled" or null)
+     */
+    public static boolean startBorderless(String savedFullscreen, String chosen, int displayWidth, int displayHeight) {
+        if ("enabled".equals(savedFullscreen)) {
+            return true;
+        }
+        if ("enabled".equals(chosen)) {
+            return false;
+        }
+        return fitsExactDouble(displayWidth, displayHeight);
+    }
+
+    /** @return true when the first-run pick must be saved (borderless picked, not yet saved) */
+    public static boolean saveAutoPick(String savedFullscreen, boolean borderless) {
+        return borderless && !"enabled".equals(savedFullscreen);
+    }
+
+    /**
+     * Borderless fullscreen in use now: an undecorated window at the display's size (the window is centred, so it
+     * lands on the monitor's corner). No-op without graphics or a display mode (headless).
+     */
+    public static void applyBorderless(Graphics graphics) {
+        if (graphics == null) {
+            return;
+        }
+        Graphics.DisplayMode mode;
+        try {
+            mode = graphics.getDisplayMode();
+        } catch (RuntimeException e) {
+            mode = null;
+        }
+        if (mode == null || mode.width <= 0 || mode.height <= 0) {
+            return;
+        }
+        boolean wasFullscreen = graphics.isFullscreen();
+        graphics.setUndecorated(true);
+        if (wasFullscreen || graphics.getWidth() != mode.width || graphics.getHeight() != mode.height) {
+            graphics.setWindowedMode(mode.width, mode.height);
+        }
     }
 
     /** puts VSync and the frame limit in use at once (no-op without graphics) */
