@@ -109,6 +109,146 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
    ]
+  },
+  "sv-hindenburg-allenstein": {
+   "hook": "Un club de Prusia Oriental, de Allenstein, que llevaba el nombre de Hindenburg, campeón del Báltico en 1932 y cuatro veces campeón de la Gauliga de Prusia Oriental.",
+   "history": [
+    "El club se fundó en 1921 en Allenstein como Sportvereinigung Hindenburg Allenstein, en honor de Paul von Hindenburg, y jugaba en el Reiterkaserne. Ganó el campeonato del Báltico en 1932 y cayó 6-0 ante el Eintracht Frankfurt en los octavos de final nacionales.",
+    "En la Gauliga de Prusia Oriental ganó el título en 1935, 1936, 1937 y 1939 y disputó la Tschammerpokal de 1936 a 1938. Hacia 1935 se convirtió en un equipo militar. Desapareció en 1945, cuando Allenstein pasó a Polonia."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SV_Hindenburg_Allenstein"
+   ]
+  },
+  "sv-prussia-samland-koenigsberg": {
+   "hook": "Un club de Königsberg formado en 1908 con el Prussia y el Samland, cinco veces campeón del Báltico y dos veces cuartofinalista nacional antes de la guerra.",
+   "history": [
+    "El Prussia-Samland nació en 1908, cuando el Fußball-Club Prussia Königsberg, fundado en 1904, se fusionó con el Sportzirkel Samland Königsberg; jugaba en un campo de la Steffeckstraße con capacidad para 6000 personas. Ganó el primer título del Báltico en 1910 y de nuevo en 1913, 1914, 1931 y 1933.",
+    "En 1913 y 1914 llegó a los cuartos de final nacionales y perdió 6-1 ante el Viktoria 89 Berlín y 4-1 ante el VfB Leipzig. Entró en la Gauliga de Prusia Oriental en 1933 y desapareció en 1945, cuando Königsberg pasó a la Unión Soviética."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+   ]
+  },
+  "beuthener-susv-09": {
+   "hook": "Un club de la Alta Silesia, de Beuthen, cuatro veces campeón del Sudeste de Alemania de 1930 a 1933.",
+   "history": [
+    "El club se fundó el 15 de junio de 1909 como Sport-Verein Britannia Beuthen y en 1911 pasó a llamarse Beuthener Spiel- und Sport-Verein. Ganó cuatro años seguidos el campeonato del Sudeste de Alemania desde 1930 y alcanzó cada vez los octavos de final nacionales.",
+    "En 1933 venció 7-1 al Prussia-Samland Königsberg antes de caer en cuartos ante el 1860 de Múnich. Ganó la Gauliga de Silesia en 1934 y 1937, descendió en 1938 y desapareció en 1945, cuando Beuthen pasó a Polonia."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beuthener_SuSV_09"
+   ]
+  },
+  "vorwaerts-rasensport-gleiwitz": {
+   "hook": "Un club de la Alta Silesia, de Gleiwitz, formado en 1926 y cuarto del campeonato alemán de 1936.",
+   "history": [
+    "La sección de fútbol del Turnverein Vorwärts Gleiwitz se independizó en 1923 y en 1926 se fusionó con el Rasensportverein 1909 Gleiwitz para formar el Vorwärts-Rasensport Gleiwitz, que jugaba en el Jahn-Platz, con capacidad para 15 000 personas.",
+    "Ganó la Gauliga de Silesia en 1935, 1936, 1938 y 1939 y la de Alta Silesia en 1940. En 1936 llegó a las semifinales del campeonato alemán, que perdió 3-1 ante el Fortuna Düsseldorf, y luego cayó 8-1 en el partido por el tercer puesto ante el Schalke 04. El club desapareció al terminar la guerra."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz"
+   ]
+  },
+  "viktoria-stolp": {
+   "hook": "Un club de Pomerania, de Stolp, subcampeón del Báltico en 1932 y cuatro veces campeón de la Gauliga de Pomerania.",
+   "history": [
+    "El Viktoria Stolp se fundó el 5 de septiembre de 1909 y se fusionó con el Britannia Stolp en 1910. Tras dos décadas discretas ganó en 1932 la división de Pomerania de la federación del Báltico y cayó 3-0 ante el Tennis Borussia Berlín en los octavos de final nacionales.",
+    "Ganó la Gauliga de Pomerania en 1934, 1936, 1937 y 1939 y disputó la Tschammerpokal en 1936, 1939 y 1941. El club desapareció en 1945, cuando Stolp pasó a Polonia."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viktoria_Stolp"
+   ]
+  },
+  "vfb-fichte-bielefeld": {
+   "hook": "Un club de Bielefeld, subcampeón del Oeste de Alemania en 1931, que se unió al Fichte en 1999.",
+   "history": [
+    "El VfB Bielefeld 03 era el más exitoso de dos clubes de Bielefeld que se fusionaron el 1 de julio de 1999 con el SpVgg Fichte Bielefeld para formar el VfB Fichte Bielefeld. Fue subcampeón del Oeste de Alemania en 1931 y perdió 5-2 con el Hertha en los octavos de final nacionales.",
+    "Ascendió a la Gauliga de Westfalia en 1941 y descendió enseguida, y desde 1943 jugó junto al Arminia Bielefeld en un equipo de guerra. El club resultante juega en el Stadion Rußheide, con capacidad para unas 12 000 personas."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld"
+   ]
+  },
+  "bfc-alemannia-90": {
+   "hook": "Uno de los clubes más antiguos de Berlín, fundado en 1890 como SV Jugendlust, cofundador de la federación alemana en 1900 y campeón de Brandeburgo en 1924.",
+   "history": [
+    "El club se fundó en 1890 como SV Jugendlust 1890 Berlin y cambió su nombre a Allemannia en febrero de ese mismo año. Fue uno de los clubes fundadores de la federación alemana de fútbol en 1900 y ganó títulos del Märkischer en 1905 y 1907. Juega en el Wackerplatz, con capacidad para 5000 personas.",
+    "Ganó el campeonato de Brandeburgo en 1924 y llegó a las fases nacionales en 1924 y 1925. Tras la Segunda Guerra Mundial volvió a llamarse Alemannia 90 Berlin, adoptó el nombre Alemannia 90 Wacker en 1994 y recuperó su propio nombre en 2013."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+   ]
+  },
+  "viktoria-forst": {
+   "hook": "Un club de la Lusacia, de Forst, campeón del Sudeste de Alemania en 1925, que cayó ante el Schwarz-Weiß Essen en los octavos de final nacionales.",
+   "history": [
+    "El Viktoria Forst se fundó en 1901 y jugaba en el Viktoriaplatz de la Kronenstraße. Perdió las finales del Sudeste de Alemania de 1920 y 1921 ante los Sportfreunde de Breslau y ganó el título en 1925 (la página cita también 1922).",
+    "En 1925 perdió 2-1 con el Schwarz-Weiß Essen en los octavos de final nacionales y en 1926 cayó 5-0 ante el SpVgg Fürth. El club desapareció tras la Segunda Guerra Mundial."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viktoria_Forst"
+   ]
+  },
+  "sc-wacker-leipzig": {
+   "hook": "Un club de Leipzig formado en 1895 con dos equipos escolares, campeón de Alemania Central en 1902 y 1908.",
+   "history": [
+    "El Wacker Leipzig se fundó el 24 de febrero de 1895 con la fusión de los clubes escolares Concordia Leipzig y Saxonia Leipzig, y adoptó el nombre SC Wacker Leipzig en 1918. Desde 1923 jugó en el Debrahof.",
+    "Ganó el campeonato de Alemania Central en 1902 y 1908 y la Copa de Alemania Central en 1929, y permaneció en la máxima categoría hasta 1937. Tras 1945 se reconstituyó como Motor Gohlis-Nord y más tarde Motor Nord Leipzig."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+   ]
+  },
+  "club-atletico-liberal-argentino": {
+   "hook": "Un club del barrio de Villa Crespo, en Buenos Aires, que jugó en Primera División de 1924 a 1928 y de nuevo en 1933-34.",
+   "history": [
+    "El Liberal Argentino se fundó el 15 de septiembre de 1906 en Villa Crespo y ganó en 1923 la segunda división de la Asociación Amateurs de Football, lo que le dio el ascenso a Primera División en 1924. Ese año terminó 20.º de 24 y descendió en 1928.",
+    "Ganó la Primera B en 1931, volvió a la primera división en 1933 y se cree que se disolvió hacia 1935."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Liberal_Argentino"
+   ]
+  },
+  "sociedad-sportiva-argentina": {
+   "hook": "Un club social de Buenos Aires cuyo estadio de Palermo albergó finales de la Tie Cup y la primera Copa Lipton, último en las Primeras de 1912 y 1913.",
+   "history": [
+    "El club nació el 23 de septiembre de 1899 como Sociedad Hípica Argentina y en 1902 adoptó el nombre de Sociedad Sportiva Argentina. Su estadio de Palermo, junto al Hipódromo Argentino, acogió las finales de la Tie Cup de 1902, 1903 y 1905, y en 1909 tenía lugar para 10 000 personas.",
+    "Jugó la Primera División de la federación disidente en 1912 y 1913 y terminó último las dos veces. El Ejército se hizo cargo del estadio en 1914 y el club se disolvió."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+   ]
+  },
+  "sport-club-brasil-rio": {
+   "hook": "Un club del barrio de Urca, en Río de Janeiro, la Faixa Rubra, presente en los campeonatos cariocas de los años veinte hasta 1934.",
+   "history": [
+    "El Sport Club Brasil se fundó en Urca el 18 de noviembre de 1912 y vestía de blanco con una banda roja, de ahí el apodo Clube da Faixa Rubra. Jugaba en el Estádio da Praia Vermelha.",
+    "Participó en los campeonatos de Río de los años veinte y en el de 1934, ganó el título carioca de baloncesto en 1928, cerró su departamento de fútbol en 1935 y estaba extinto en 1937."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Sport_Club_Brasil"
+   ]
+  },
+  "club-deportivo-patria-aragon": {
+   "hook": "Un club de Zaragoza formado en 1926 con el Patria y la Unión Sportiva Aragón, cuatro veces subcampeón del campeonato de Aragón.",
+   "history": [
+    "El club nació en 1926 de la fusión del Club Deportivo Patria, fundado en 1923 como Tradición, y la Unión Sportiva Aragón. Vestía de blanco con puños y cuello celestes y jugaba en el Campo del Arrabal, con capacidad para 8000 espectadores.",
+    "Fue subcampeón del campeonato regional de Aragón en 1928, 1929, 1930 y 1931, y desapareció en 1931."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Patria_Arag%C3%B3n"
+   ]
+  },
+  "real-vigo-sporting-club": {
+   "hook": "Un club de Vigo de 1913, cinco veces campeón de Galicia, que en 1923 se fusionó con el Real Fortuna para crear el Celta.",
+   "history": [
+    "El Vigo Sporting Club se fundó el 7 de diciembre de 1913 con la unión del Vigo Foot-ball Club y el Sporting Club, y pasó a ser Real Vigo Sporting Club cuando Alfonso XIII le concedió el título el 6 de mayo de 1914. Jugaba en el Campo de Coya.",
+    "Ganó el campeonato de Galicia en 1913-14, 1916-17, 1918-19, 1919-20 y 1922-23 y llegó tres veces a las semifinales de la Copa del Rey. El 10 de agosto de 1923 se fusionó con el Real Fortuna para formar el Real Club Celta de Vigo."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+   ]
   }
  },
  "person": {}

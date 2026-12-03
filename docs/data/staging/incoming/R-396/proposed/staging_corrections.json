@@ -114,5 +114,32 @@
    "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nationalliga_A"
   ],
   "notes": "R-396: Cantonal Neuchâtel (1949-50 Nationalliga B table, 1950 Switzerland XI) is the staged club: the 1949-50 Nationalliga A/B page links FC Cantonal Neuchâtel to the Neuchâtel Xamax FCS article, which prints FC Cantonal founded 1906, merged with FC Xamax in 1970 (page does not print the name FC Cantonal Neuchâtel; it lists the 1915-16 Swiss title under the club)."
+ },
+ {
+  "kind": "club",
+  "id": "msv-duisburg",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "Meidericher Spielverein",
+    "from": 1902,
+    "sources": [
+     "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ]
+   },
+   {
+    "name": "MSV Duisburg",
+    "from": 1967,
+    "sources": [
+     "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MSV_Duisburg",
+   "https://en.wikipedia.org/wiki/1931_German_football_championship"
+  ],
+  "notes": "R-396: Meidericher SpV (1928-29 and 1930-31 national round of 16, the 1931 page links the label to the Meidericher SpV redirect) is the staged club: the MSV Duisburg page is the target of the redirect and prints Meidericher Spielverein founded 1902, merged with Sportclub Viktoria Meiderich in 1905, Meidericher SV until 1966 (no start year printed, no row) and MSV Duisburg from 1967."
  }
 ]

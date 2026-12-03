@@ -299,6 +299,344 @@
     ]
    }
   ],
-  "notes": "R-396: Vigo, Galicia; founded 11 September 1905 as Fortuna Foot-Ball Club; Real Fortuna Foot-ball Club from 1908. Colours not printed. Ground the old Bouzas ground in Vigo, opened 1908 (capacity not printed). The page speaks of three official Galician championships and five more in the unofficial championship of the Vigo Football Club, and lists 1908 (Galicia and Asturias) and the regional titles of 1909, 1910, 1911 and 1912 (the count does not match); its 1917-18 title was annulled by the Galician federation in 1919. The Galician Regional Championship page links Real Fortuna F. C. to this article (champion 1914-15, runner-up 1918-19). It disappeared on 10 August 1923 in the merger with Real Vigo Sporting Club that formed Real Club Celta de Vigo (staged as `rc-celta-de-vigo`); Real Vigo SC has no record here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  "notes": "R-396: Vigo, Galicia; founded 11 September 1905 as Fortuna Foot-Ball Club; Real Fortuna Foot-ball Club from 1908. Colours not printed. Ground the old Bouzas ground in Vigo, opened 1908 (capacity not printed). The page speaks of three official Galician championships and five more in the unofficial championship of the Vigo Football Club, and lists 1908 (Galicia and Asturias) and the regional titles of 1909, 1910, 1911 and 1912 (the count does not match); its 1917-18 title was annulled by the Galician federation in 1919. The Galician Regional Championship page links Real Fortuna F. C. to this article (champion 1914-15, runner-up 1918-19). It disappeared on 10 August 1923 in the merger with Real Vigo Sporting Club that formed Real Club Celta de Vigo (staged as `rc-celta-de-vigo`); Real Vigo SC is `real-vigo-sporting-club`. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sv-hindenburg-allenstein",
+  "name": "SV Hindenburg Allenstein",
+  "fullName": "Sportvereinigung Hindenburg Allenstein",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SV_Hindenburg_Allenstein",
+   "https://en.wikipedia.org/wiki/1932_German_football_championship"
+  ],
+  "founded": 1921,
+  "notes": "R-396: Allenstein, East Prussia (now Olsztyn, Poland); founded 1921 as Sportvereinigung Hindenburg Allenstein, named after Paul von Hindenburg; about 1935 it became a military side, Standort-Sportvereinigung Hindenburg Allenstein (no exact year, so no row). Colours not named in text (kit file names mention black stripes); nickname not printed. Ground Reiterkaserne (capacity not printed). Baltic champions 1932 (lost 0-6 to Eintracht Frankfurt in the national round of 16); Gauliga Ostpreußen from 1933, lost the 1933 division final 2-3 to Preußen Danzig; champions 1935 (in the text, not in the honours list), 1936, 1937 and 1939; Tschammerpokal 1936-38; last national appearance 1939 before military sides were barred; disappeared 1945. The 1932 German championship page links this club to the SV Hindenburg Allenstein article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sv-prussia-samland-koenigsberg",
+  "name": "SV Prussia-Samland Königsberg",
+  "fullName": "Sportvereinigung Prussia-Samland Königsberg",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg",
+   "https://en.wikipedia.org/wiki/1933_German_football_championship"
+  ],
+  "founded": 1904,
+  "nameHistory": [
+   {
+    "name": "Fußball-Club Prussia Königsberg",
+    "from": 1904,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+    ]
+   },
+   {
+    "name": "Sportvereinigung Prussia-Samland Königsberg",
+    "from": 1908,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+    ]
+   }
+  ],
+  "notes": "R-396: Königsberg, East Prussia (now Kaliningrad, Russia); founded early 1904 as Fußball-Club Prussia Königsberg; 1908 merged with Sportzirkel Samland Königsberg 1904 as Sportvereinigung Prussia-Samland Königsberg. Colours and nickname not printed. Ground Sportplatz Prussia-Samland on Steffeckstraße, Amalienau, capacity 6,000. Baltic champions 1910 (beat BuEV Danzig 2-1), 1913, 1914, 1931 and 1933; national quarter-finals 1913 (lost 1-6 to Viktoria 89 Berlin) and 1914 (lost 1-4 to VfB Leipzig); 1933 lost 1-7 to Beuthen in the national round of 16; Gauliga Ostpreußen from 1933, lost the 1935 division final to Yorck Boyen Insterburg; Tschammerpokal 1941; disappeared 1945. The 1933 German championship page lists the club as SV Prussia-Samland Königsberg (the match line has it unlinked, the target is taken from the qualifying table). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "beuthener-susv-09",
+  "name": "Beuthener SuSV 09",
+  "fullName": "Beuthener Spiel- und Sport-Verein 1909 e.V.",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beuthener_SuSV_09",
+   "https://en.wikipedia.org/wiki/1930_German_football_championship"
+  ],
+  "founded": 1909,
+  "nameHistory": [
+   {
+    "name": "Sport-Verein Britannia Beuthen",
+    "from": 1909,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Beuthener_SuSV_09"
+    ]
+   },
+   {
+    "name": "Beuthener Spiel- und Sport-Verein",
+    "from": 1911,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Beuthener_SuSV_09"
+    ]
+   }
+  ],
+  "notes": "R-396: Beuthen, Upper Silesia (now Bytom, Poland); founded 15 June 1909 as Sport-Verein Britannia Beuthen, renamed Beuthener Spiel- und Sport-Verein in 1911 (shown as Beuthen 09 in the events). Colours and nickname not printed. Grounds: Hohenzollerngrube until 1918, An der Heinitzgrube 1918-39, in the war Beuthener Stadion, BBC Platz or Giesche-Kampfbahn (capacities not printed). South-East German champions 1930, 1931, 1932 and 1933; national round of 16: 1930 lost 2-3 to Hertha Berlin, 1931 lost 0-2 to Hamburger SV, 1932 lost 1-5 to PSV Chemnitz, 1933 beat Prussia-Samland Königsberg 7-1 and lost the quarter-final 0-3 to 1860 Munich; Gauliga Schlesien champions 1934 and 1937; relegated 1938 and played in the Gauliga Oberschlesien to 1945; Tschammerpokal 1936-38; Richard Malik capped twice 1932-33; disappeared 1945. The 1930 German championship page links Beuthen 09 to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "vorwaerts-rasensport-gleiwitz",
+  "name": "Vorwärts-Rasensport Gleiwitz",
+  "fullName": "Sportvereinigung Vorwärts-Rasensport Gleiwitz",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz",
+   "https://en.wikipedia.org/wiki/1933_German_football_championship"
+  ],
+  "founded": 1923,
+  "nameHistory": [
+   {
+    "name": "Sport-Club Vorwärts Gleiwitz",
+    "from": 1923,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz"
+    ]
+   },
+   {
+    "name": "Sportvereinigung Vorwärts-Rasensport Gleiwitz",
+    "from": 1926,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz"
+    ]
+   }
+  ],
+  "notes": "R-396: Gleiwitz, Upper Silesia (now Gliwice, Poland); origin the gymnastics club Turnverein Vorwärts Gleiwitz of 1878 (football department 1910); independent in 1923 as Sport-Club Vorwärts Gleiwitz (the page's founding year); 1926 merger with Rasensportverein 1909 Gleiwitz as Sportvereinigung Vorwärts-Rasensport Gleiwitz. Colours and nickname not printed. Ground Jahn-Platz, capacity 15,000 (about 1941). Oberschlesien champions (II) 1924 and 1927; Gauliga Schlesien from 1933, champions 1935, 1936, 1938 and 1939; Gauliga Oberschlesien champions 1940; reached the 1936 national semi-final (lost 1-3 to Fortuna Düsseldorf) and finished fourth after losing the third-place match 1-8 to Schalke 04; Tschammerpokal 1935-41 except 1937; disappeared 1945. The 1933 German championship page links the club (Fortuna 9-0 Vorwärts RaSpo Gleiwitz in the round of 16) to the Vorwärts-Rasensport Gleiwitz article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "viktoria-stolp",
+  "name": "Viktoria Stolp",
+  "fullName": "Sportverein Viktoria von 1909 e.V. Stolp",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viktoria_Stolp",
+   "https://en.wikipedia.org/wiki/1932_German_football_championship"
+  ],
+  "founded": 1909,
+  "notes": "R-396: Stolp, Pomerania (now Słupsk, Poland); founded 5 September 1909 as Sportverein Viktoria Stolp; 1910 merged with Fußball-Club Britannia Stolp. Colours and nickname not printed. Grounds: Auker-Sportplatz 1909-23 (2,500), Viktoria-Sportplatz Elysium 1923-37 (3,000), Hindenburg-Kampfbahn (15,000 in the text, 1,600 seats; the infobox figure of 600,000,000 is an obvious error). Baltenverband Pommern champions 1932 (finished second overall, lost 0-3 to Tennis Borussia Berlin in the national round of 16); Gauliga Pommern champions 1934, 1936, 1937 and 1939; Tschammerpokal 1936, 1939, 1941; 1942 lost the Pommern-Ost division final 1-6 to LSV Pütnitz; disappeared 1945. The 1932 German championship page links Viktoria Stolp to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "vfb-fichte-bielefeld",
+  "name": "VfB Fichte Bielefeld",
+  "fullName": "VfB Fichte Bielefeld",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld",
+   "https://en.wikipedia.org/wiki/1931_German_football_championship"
+  ],
+  "founded": 1903,
+  "nameHistory": [
+   {
+    "name": "VfB Fichte Bielefeld",
+    "from": 1999,
+    "sources": [
+     "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld"
+    ]
+   }
+  ],
+  "notes": "R-396: Bielefeld, North Rhine-Westphalia; the article (founded 1903) covers VfB Bielefeld 03 (the events' VfB Bielefeld) and SpVgg Fichte Bielefeld 06/07, which merged on 1 July 1999 as VfB Fichte Bielefeld. Colours and nickname not printed. Ground Stadion Rußheide, capacity about 12,000. VfB Bielefeld was Western German runners-up in 1931 (lost 2-5 to Hertha in the 1931 national round of 16), promoted to the Gauliga Westfalen in 1941 and relegated at once, joined Arminia Bielefeld in the wartime side KSG VfB/DSC Arminia from 1943, in the 2. Oberliga West from 1950, later an amateur championship semi-finalist; Verbandsliga Westfalen champions 1973 and 2001; Oberliga Westfalen 2001-06; Landesliga from 2016. The 1931 German championship page links VfB Bielefeld to the VfB Fichte Bielefeld article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "bfc-alemannia-90",
+  "name": "BFC Alemannia 90",
+  "fullName": "Berliner Fußball-Club Alemannia 1890",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BFC_Alemannia_90",
+   "https://en.wikipedia.org/wiki/1924_German_football_championship"
+  ],
+  "founded": 1890,
+  "nameHistory": [
+   {
+    "name": "SV Jugendlust 1890 Berlin",
+    "from": 1890,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   },
+   {
+    "name": "Alemannia",
+    "from": 1933,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   },
+   {
+    "name": "Sportgemeinde Prenzlauer Berg West",
+    "from": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   },
+   {
+    "name": "Alemannia 90 Berlin",
+    "from": 1947,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   },
+   {
+    "name": "BFC Alemannia 90 Wacker",
+    "from": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   },
+   {
+    "name": "BFC Alemannia 90",
+    "from": 2013,
+    "sources": [
+     "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+    ]
+   }
+  ],
+  "notes": "R-396: Northern Berlin; founded 1890 as SV Jugendlust 1890 Berlin, renamed in February the same year (lead: Berliner Thor- und Fussball Club Allemannia 1890); BFC Alemannia 90 Berlin in the 1890s (year not printed, no row); Alemannia 1933; Sportgemeinde Prenzlauer Berg West 1945; Alemannia 90 Berlin 1947-48; BFC Alemannia 90 Wacker 1994 after absorbing members of SC Wacker 04 Berlin; original name again in 2013. Colours and nickname not printed. Ground Wackerplatz, capacity 5,000. A founding club of the DFB in 1900; Märkischer Fußball-Bund titles 1905 and 1907; Brandenburg champions 1924 (runners-up 1925) and in the German championship rounds both years (the 1924 events show it losing 1-6 to Nürnberg in the quarter-final; the page prints neither); relegated 1929 and 1956; Amateur-Oberliga Berlin champions 1957 and 1970; Berlin Landespokal runners-up 1949 and 2005; Kreisliga A in 2015-16. The 1924 German championship page links BFC Alemannia 90 to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "viktoria-forst",
+  "name": "Viktoria Forst",
+  "fullName": "Fußballclub Viktoria 1901 Forst",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viktoria_Forst",
+   "https://en.wikipedia.org/wiki/1925_German_football_championship"
+  ],
+  "founded": 1901,
+  "notes": "R-396: Forst (Lausitz), Brandenburg (then Germany); founded 1901; no other names printed. Colours and nickname not printed. Ground Viktoriaplatz Kronenstraße (capacity not printed). South-East German champions 1922 and 1925 (the page text speaks of one title only); lost the 1920 and 1920-21 finals to Breslau; 1925 national round of 16 lost 1-2 to Schwarz-Weiß Essen; 1926 lost 0-5 to SpVgg Fürth; disappeared after the war (infobox dissolved 1945). The 1925 German championship page links Viktoria Forst to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sc-wacker-leipzig",
+  "name": "SC Wacker Leipzig",
+  "fullName": "Sport-Club Wacker Leipzig",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wacker_Leipzig",
+   "https://en.wikipedia.org/wiki/1929_German_football_championship"
+  ],
+  "founded": 1895,
+  "nameHistory": [
+   {
+    "name": "SC Wacker Leipzig",
+    "from": 1918,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+    ]
+   },
+   {
+    "name": "SG Motor Gohlis-Nord Leipzig",
+    "from": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+    ]
+   },
+   {
+    "name": "Motor Nord Leipzig",
+    "from": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+    ]
+   }
+  ],
+  "notes": "R-396: Leipzig, Saxony; founded 24 February 1895 by the merger of the school clubs Concordia Leipzig and Saxonia Leipzig (as an FC); SC Wacker Leipzig from 1918; Friesen Leipzig joined in 1921; re-constituted 1946 as SG Motor Gohlis-Nord Leipzig, Motor Nord Leipzig from 1958 (infobox: folded 1945). Colours and nickname not printed. Grounds: Gohliser Exerzierplatz 1902-23, Wacker-Platz Debrahof 1923-45, later Stadion des Friedens (capacities not printed). Central German champions 1902 and 1908; Mitteldeutscher Pokal winners 1929 (the page does not mention a national round); top flight to 1937 (Gauliga Sachsen after 1933, relegated 1937, single Gauliga seasons 1940 and 1944); 2. DDR-Liga from 1958, relegated 1963. The 1929 German championship page links Wacker Leipzig (1-5 against Schalke in the round of 16) to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "club-atletico-liberal-argentino",
+  "name": "Liberal Argentino",
+  "fullName": "Club Atlético Liberal Argentino",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Liberal_Argentino",
+   "https://en.wikipedia.org/wiki/1924_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "founded": 1906,
+  "notes": "R-396: Villa Crespo, Buenos Aires; founded 15 September 1906; no name changes printed. Colours not named in words (kit images show red stripes); nickname not printed. Ground Warnes 181, Villa Crespo (capacity not printed); chairman Miguel Ortiz de Zárate in the infobox. Debuted in the Primera División in 1924 (20th of 24) after winning the 1923 División Intermedia in the Asociación Amateurs de Football; relegated 1928 (events: relegated with Porteño); back in the AFA first division in 1933; the page gives two results for 1934 (8th in the narrative, 20th of 23 in the section and infobox). Honours: Primera B 1931, Copa Bullrich 1916. Believed dissolved around 1935 after leaving the Argentine association. The 1924 Primera page links Liberal Argentino to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sociedad-sportiva-argentina",
+  "name": "Sociedad Sportiva Argentina",
+  "fullName": "Sociedad Sportiva Argentina",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina",
+   "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "founded": 1899,
+  "nameHistory": [
+   {
+    "name": "Sociedad Hípica Argentina",
+    "from": 1899,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+    ]
+   },
+   {
+    "name": "Sociedad Sportiva Argentina",
+    "from": 1902,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+    ]
+   }
+  ],
+  "notes": "R-396: Buenos Aires; founded 23 September 1899 as Sociedad Hípica Argentina, renamed Sociedad Sportiva Argentina in June 1902 under president Baron de Marchi. Nicknames La Sportiva and Hípica; colours not stated. Headquarters Florida 183; the stadium stood in Palermo beside the Hipódromo Argentino (Av. Vértiz and Av. Dorrego), grandstands inaugurated 1900, capacity 10,000 with extra stands for 1909 matches. It hosted the Tie Cup finals of 1902, 1903 and 1905 (the 1905 final in the events) and the first Copa Lipton in 1905. Played the Primera División in 1912 and 1913 with the dissident Federación Argentina de Football and finished last both times (its only official seasons). The Army took the stadium over in 1914 and the club was dissolved. The 1912 Primera page links the label to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sport-club-brasil-rio",
+  "name": "Sport Club Brasil",
+  "fullName": "Sport Club Brasil",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Sport_Club_Brasil",
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+  ],
+  "founded": 1912,
+  "notes": "R-396: Urca, Rio de Janeiro; founded 18 November 1912; only the name Sport Club Brasil is printed. Colours white and red (a horizontal red band; the Clube da Faixa Rubra). Ground Estádio da Praia Vermelha (capacity not printed). Football in the Campeonato Carioca in 1923 and 1934 as listed (the AMEA championships of 1924, 1925 and 1934 are not mentioned on the page); Carioca juvenile champions 1932; basketball Carioca champions 1928. Football department closed in 1935; extinct 1937 (infobox); no merger printed. Not the staged `clube-de-regatas-brasil`. The 1925 Carioca page links SC Brasil to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "club-deportivo-patria-aragon",
+  "name": "Patria Aragón",
+  "fullName": "Club Deportivo Patria Aragón",
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Patria_Arag%C3%B3n",
+   "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+  ],
+  "founded": 1926,
+  "notes": "R-396: Zaragoza; the page's text gives 1926 for the club (a page category says 1925), formed by the merger of Club Deportivo Patria (founded 1923 as Club Deportivo Tradición) and Unión Sportiva Aragón (1924). Colours: white shirt with light-blue cuffs and collar, black shorts, white socks. Ground Campo del Arrabal, opened 12 March 1922, capacity 8,000. Campeonato Regional de Aragón runners-up in 1928, 1929, 1930 and 1931 (the 1927-28 and 1928-29 events show Iberia SC as champion). Disappeared in 1931. The Aragón regional championship page links CD Patria Aragón to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "real-vigo-sporting-club",
+  "name": "Real Vigo Sporting Club",
+  "fullName": "Real Vigo Sporting Club",
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club",
+   "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+  ],
+  "founded": 1913,
+  "nameHistory": [
+   {
+    "name": "Vigo Sporting Club",
+    "from": 1913,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+    ]
+   },
+   {
+    "name": "Real Vigo Sporting Club",
+    "from": 1914,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+    ]
+   }
+  ],
+  "notes": "R-396: Vigo, Galicia; founded 7 December 1913 as Vigo Sporting Club after the merger of Vigo Foot-ball Club (founded 1905, merged with New Club in 1906) with Sporting Club (1911); the royal title was granted on 6 May 1914 by Alfonso XIII. Colours not named; ground Campo de Coya, Vigo (capacity not printed). Five Galician championships (1913-14, 1916-17, 1918-19, 1919-20, 1922-23); runner-up in 1908 in a competition the page does not name (the events show the 1908 Copa del Rey tie of Madrid FC against Real Vigo Sporting, which the page does not print); three Copa del Rey semi-finals. Merged with Real Fortuna on 10 August 1923 to form Real Club Celta de Vigo (`rc-celta-de-vigo`; see `real-fortuna-vigo`). The Galician Regional Championship page links Real Vigo S. C. to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
  }
 ]
