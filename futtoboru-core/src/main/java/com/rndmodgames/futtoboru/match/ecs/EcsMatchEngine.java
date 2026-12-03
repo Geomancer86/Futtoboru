@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.35"; // ENG-VOICES (FUT-03 B-19): shouts heard in the crowd's noise, captain relay, appeals heard + crowd pressure on umpires, era bench orders
+    public static final String ENGINE_VERSION = "ecs-0.36"; // CAL-C (FUT-03 CAL pass, team and era): voices, era simplicity, heading, home/wet noise in engine/ticks.json; voice.orderGapTicks
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;

@@ -841,6 +841,12 @@ public class InboxScreenTable extends VisTable {
         if (discipline != null) {
             messageDetailTable.add(discipline).left().pad(UiTheme.space("xs")).row();
         }
+        // MED-01: the injury letter's treatments (sponge and rest / bone-setter / play him through it)
+        VisTable treatment = com.rndmodgames.futtoboru.tables.injuries.TreatmentLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (treatment != null) {
+            messageDetailTable.add(treatment).left().pad(UiTheme.space("xs")).row();
+        }
         // MOR-02: an unhappy man's request (Release him / Better terms / Promise a place / List him / Refuse)
         VisTable unrest = com.rndmodgames.futtoboru.tables.morale.UnrestLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));

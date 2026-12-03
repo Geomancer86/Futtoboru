@@ -78,6 +78,8 @@ public final class ViewFrame implements FrameContext {
     private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
+    private final KnockBack knock = new KnockBack();
+    private final SetPieceRunUp runUp = new SetPieceRunUp();
     private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
@@ -475,9 +477,19 @@ public final class ViewFrame implements FrameContext {
         return moment;
     }
 
+    /** ANIM-06: the goal-kick / throw-in taker's drawn step back and run-up (view only). */
+    public SetPieceRunUp runUp() {
+        return runUp;
+    }
+
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
+    }
+
+    /** ANIM-07: the view-only knock-back of men shouldered in a charge. */
+    public KnockBack knock() {
+        return knock;
     }
 
     /** VFX-01: the view events waiting for the particle pass, and the last woodwork strike (the frame's shudder). */

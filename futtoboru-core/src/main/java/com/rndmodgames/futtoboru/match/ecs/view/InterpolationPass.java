@@ -50,6 +50,9 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private HalfTimeScene halfTime;
     private GoalCelebration celebration;
     private TrainerLife trainers;
+    private SetPieceRunUp runUp;
+    private KnockBack knock;
+    private double lastAlpha;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -144,12 +147,53 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         if (celebration != null) {
             celebration.apply(this, frame.viewSeconds(), world.tickSeconds());
         }
+        lastAlpha = a;
         placeHelped();
+        placeRunUp();
+        placeKnock(frame.viewSeconds());
+    }
+
+    /** ANIM-07: the knock-back of men shouldered in a charge (set by {@link ActorPass}). */
+    void setKnock(KnockBack knock) {
+        this.knock = knock;
+    }
+
+    /** ANIM-07: adds each running knock-back to the drawn position (once per frame; the sim spot is untouched). */
+    void placeKnock(double now) {
+        if (knock == null || replay != null) {
+            return;
+        }
+        int n = Math.min(knock.size(), slots.length);
+        for (int key = 0; key < n; key++) {
+            ViewTransform t = slots[key];
+            if (t != null && knock.active(key, now)) {
+                t.x += (float) knock.offsetX(key, now);
+                t.y += (float) knock.offsetY(key, now);
+            }
+        }
     }
 
     /** ANIM-03: the trainers' view state (set by {@link ActorPass}); the man being helped off is drawn where it says. */
     void setTrainers(TrainerLife trainers) {
         this.trainers = trainers;
+    }
+
+    /** ANIM-06: the set-piece taker's run-up (set by {@link ActorPass}). */
+    void setRunUp(SetPieceRunUp runUp) {
+        this.runUp = runUp;
+    }
+
+    /** Shifts the run-up man from his simulated spot by the view's offset (drawn position only). */
+    void placeRunUp() {
+        if (runUp == null || replay != null || runUp.man() < 0) {
+            return;
+        }
+        int key = runUp.man();
+        ViewTransform t = key >= slots.length ? null : slots[key];
+        if (t != null) {
+            t.x = (float) (t.prevX + (t.currX - t.prevX) * lastAlpha + runUp.offsetX());
+            t.y = (float) (t.prevY + (t.currY - t.prevY) * lastAlpha + runUp.offsetY());
+        }
     }
 
     /** Puts the man a trainer is helping off at his drawn spot (the simulation has already laid him beyond the line). */

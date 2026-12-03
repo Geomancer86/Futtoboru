@@ -75,6 +75,7 @@ public final class VoiceSystem extends EntitySystem implements SimSystem, Adjudi
     private final int reaction;
     private final int confusedDelay;
     private final int cooldown;
+    private final int orderGap;
     private final int hold;
     private final MatchVoiceLog log;
 
@@ -112,6 +113,7 @@ public final class VoiceSystem extends EntitySystem implements SimSystem, Adjudi
         this.reaction = params.ticks(ai.reactionTicks);
         this.confusedDelay = params.ticks(p.confusedDelayTicks);
         this.cooldown = params.ticks(p.cooldownTicks);
+        this.orderGap = params.ticks(p.orderGapTicks);
         this.hold = params.ticks(p.holdTicks);
         this.log = new MatchVoiceLog(p.maxLiveShouts);
     }
@@ -487,6 +489,9 @@ public final class VoiceSystem extends EntitySystem implements SimSystem, Adjudi
             }
             voice.orderedPhase[t] = cur;
             int captain = TeamPhase.of(cur).deadBall() ? -1 : captain(t);
+            if (captain >= 0 && tick - voice.lastCall[t * Shout.KINDS + Shout.CAPTAIN_ORDER] < orderGap) {
+                captain = -1; // CAL-C: he called a moment ago; the men read this change for themselves
+            }
             if (captain < 0) {
                 for (int i = 0; i < cached; i++) {
                     if (side[i] == t) {

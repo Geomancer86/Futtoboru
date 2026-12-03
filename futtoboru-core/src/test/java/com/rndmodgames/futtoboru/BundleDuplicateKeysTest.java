@@ -41,4 +41,29 @@ class BundleDuplicateKeysTest {
         }
         assertTrue(duplicates.isEmpty(), "duplicate bundle keys: " + duplicates);
     }
+
+    /** Every bundle is UTF-8 (a Latin-1 line shows garbled in game) and carries no leftover merge-conflict marker. */
+    @Test
+    void everyBundleIsCleanUtf8WithoutConflictMarkers() throws IOException {
+        List<String> problems = new ArrayList<>();
+        try (DirectoryStream<Path> files = Files.newDirectoryStream(BUNDLES, "BaseBundle_*.properties")) {
+            for (Path file : files) {
+                byte[] raw = Files.readAllBytes(file);
+                try {
+                    StandardCharsets.UTF_8.newDecoder().decode(java.nio.ByteBuffer.wrap(raw));
+                } catch (java.nio.charset.CharacterCodingException e) {
+                    problems.add(file.getFileName() + ": not UTF-8");
+                    continue;
+                }
+                int n = 0;
+                for (String line : new String(raw, StandardCharsets.UTF_8).split("\\r?\\n")) {
+                    n++;
+                    if (line.startsWith("<<<<<<< ") || line.equals("=======") || line.startsWith(">>>>>>> ")) {
+                        problems.add(file.getFileName() + ":" + n + ": conflict marker");
+                    }
+                }
+            }
+        }
+        assertTrue(problems.isEmpty(), "bundle problems: " + problems);
+    }
 }

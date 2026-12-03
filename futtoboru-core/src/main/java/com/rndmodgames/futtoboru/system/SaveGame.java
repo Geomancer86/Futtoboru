@@ -247,6 +247,9 @@ public class SaveGame implements Serializable {
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
+    /** MED-01: the treatment of every man hurt in a match, every club (engine/injuries/Treatments). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.Treatment> treatments = new ArrayList<>();
+
     /** MOR-04: the minute book of promises of a place (engine/morale/Words). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.WordPromise> promises = new ArrayList<>();
 
@@ -592,6 +595,14 @@ public class SaveGame implements Serializable {
         this.retainedSettlement = retainedSettlement;
     }
 
+    /** MED-01: @return the treatments of hurt men (never null) */
+    public List<com.rndmodgames.futtoboru.data.Treatment> getTreatments() {
+        if (treatments == null) {
+            treatments = new ArrayList<>();
+        }
+        return treatments;
+    }
+
     /** @return the unhappy men's requests (never null) */
     public List<com.rndmodgames.futtoboru.data.UnrestRequest> getUnrestRequests() {
         if (unrestRequests == null) {
@@ -718,6 +729,17 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
     private java.util.Map<String, Integer> trainerWages = new java.util.TreeMap<>();
+
+    /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
+    private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
+
+    /** @return the recent secretaries' moves between clubs (never null) */
+    public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
+        if (secretaryMoves == null) {
+            secretaryMoves = new ArrayList<>();
+        }
+        return secretaryMoves;
+    }
 
     /** @return the trainer searches, open and past (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> getTrainerSearches() {

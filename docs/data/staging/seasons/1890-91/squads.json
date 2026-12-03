@@ -228,9 +228,11 @@
       "bob-howarth-1865",
       "fred-dewhurst-1863",
       "nick-ross-1863",
-      "jack-gordon-1861"
+      "jack-gordon-1861",
+      "george-drummond-1865",
+      "jimmy-ross-1866"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known."
   },
   {
     "club": "derby-county",
@@ -241,9 +243,10 @@
       "john-cox-1867",
       "john-goodall-1863",
       "walter-roulstone-1864",
-      "johnny-mcmillan-1871"
+      "johnny-mcmillan-1871",
+      "archibald-ferguson-1863"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1890/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1890/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified: Wikipedia 'Archibald Ferguson' gives Derby County 1888-91, then Ardwick 1892-94."
   },
   {
     "club": "accrington",
@@ -389,9 +392,13 @@
     "ground": "blue-house-field",
     "players": [
       "jimmy-hannah-1868",
-      "bob-mcfarlane-1866"
+      "bob-mcfarlane-1866",
+      "john-rae-1862",
+      "peter-mccracken-1865",
+      "james-gillespie-1865",
+      "bob-roberts-1859"
     ],
-    "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling."
+    "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling. ALL-00: John Rae (https://en.wikipedia.org/wiki/John_Rae_(footballer,_born_1862)), Peter McCracken (https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)), James Gillespie (https://en.wikipedia.org/wiki/James_Gillespie_(footballer)), Albion 1890-92 each per Wikipedia infoboxes; Bob Roberts, West Bromwich goalkeeper on Albion books 1890-91 (https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)). Only men a source places there."
   },
   {
     "club": "bootle",
@@ -716,9 +723,10 @@
     "players": [
       "joe-marsden-1868",
       "bethell-robinson-1861",
-      "jonty-entwistle-1868"
+      "jonty-entwistle-1868",
+      "billy-mcowen-1871"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q4897928 https://www.wikidata.org/wiki/Q6275929",
+    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q4897928 https://www.wikidata.org/wiki/Q6275929 ALL-00: Billy McOwen, Darwen 1889-92 (https://en.wikipedia.org/wiki/Billy_McOwen).",
     "ground": "barley-bank"
   },
   {
@@ -782,9 +790,11 @@
       "ted-hadley-1865",
       "john-castle-1865",
       "harry-stansbie-1865",
-      "harry-davies-1865"
+      "harry-davies-1865",
+      "wilbert-harrison-1865",
+      "jimmy-whitehouse-1865-2"
     ],
-    "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. Kinsey moved to Wolves in Jan 1891 (club page; his own infobox says 1891-93, conflict). Devey left for Villa in 1891. Hadley and Castle left before 1891-92, so placed here. Stansbie and Davies: season not stated, placed here unverified. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C., https://en.wikipedia.org/wiki/George_Kinsey, https://en.wikipedia.org/wiki/William_Siddons"
+    "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. Kinsey moved to Wolves in Jan 1891 (club page; his own infobox says 1891-93, conflict). Devey left for Villa in 1891. Hadley and Castle left before 1891-92, so placed here. Stansbie and Davies: season not stated, placed here unverified. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C., https://en.wikipedia.org/wiki/George_Kinsey, https://en.wikipedia.org/wiki/William_Siddons ALL-00: Wilbert Harrison (1886-91) and Jimmy Whitehouse (1890-92) per Wikidata Q8000103 / Q6201561 (infobox years). Whitehouse identity with the Hull-printed namesake record is the earlier lane's match (unverified)."
   },
   {
     "club": "long-eaton-rangers",

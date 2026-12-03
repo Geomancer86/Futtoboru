@@ -127,7 +127,11 @@ public final class AiParams {
     public int senseMaxExtraTicks = 5;
     /** Ball-watching: role targets pulled toward the ball by {@code (1 - adherence) * senseBallPull}. */
     public double senseBallPull = 0.3;
-    /** Era simplicity: utility added to the dribble, the clear and the long lofted kick by {@code (1 - sense) * this * eraSimplicity}. */
+    /**
+     * Era simplicity: utility added to the dribble, the clear and the long lofted kick by {@code (1 - sense) * this * eraSimplicity}.
+     * CAL-C (placeholder D30): the data's clock (engine/ticks.json) plays 0.13 (at 0.25 passes fell to ~90 and goals to
+     * ~3.8 a match).
+     */
     public double senseSimplicity = 0.25;
     /** The season's era factor on simplicity (1.0 in 1888; the E-02 era table lowers it later). */
     public double eraSimplicity = 1.0;
@@ -202,7 +206,8 @@ public final class AiParams {
      * {@code aerialStepS}) for the first point he can reach in time where he can play it: with the head if he is
      * willing (the season's heading readiness x {@code headingReadinessScale} x heading x courage, less with a wet
      * ball by {@code wetHeadingLoss}, plus {@code headBoxBonus} in either box, at least {@code headWillAt}), else on the
-     * chest as it drops, else at his feet.
+     * chest as it drops, else at his feet. CAL-C (placeholder D30): the data's clock (engine/ticks.json) plays
+     * {@code headingReadinessScale} 1.3, so an average man of 1888 heads (1.5 headers a match at 1.0, ~9 at 1.3).
      */
     public boolean aerial = true;
     public double aerialLookS = 2.4, aerialStepS = 0.1, headingReadinessScale = 1.0, wetHeadingLoss = 0.4,

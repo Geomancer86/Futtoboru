@@ -1,0 +1,252 @@
+"""VAL-03: `validate_staging.py --pack-ready <season|all>`: a short report of what a season pack still lacks before
+PACK-89..92 can promote it (SEASON_PACKS §7). Reads staging, core and the reference CSVs of `docs/data/`; writes nothing.
+The report always exits 0; the BLOCKERS lines are what stops promotion, the NOTES lines are thin data the game's
+generator fills (Q-6 A: a pack promotes sourced men only).
+"""
+from __future__ import annotations
+
+import csv
+import json
+from pathlib import Path
+
+import season_rules
+
+SEASONS = ["1889-90", "1890-91", "1891-92", "1892-93"]
+# 1892-93 has two Leagues (the Second Division is a competition of its own); the others one
+DIVISIONS = {"1892-93": [("football-league", "_first"), ("football-league-second", "_second")]}
+FA_CUP = "fa-cup"
+
+
+def _json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def _csv(path: Path) -> list[dict]:
+    try:
+        with path.open(encoding="utf-8", newline="") as f:
+            return list(csv.DictReader(f))
+    except OSError:
+        return []
+
+
+def _int(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def table_from_results(rows: list[dict]) -> dict[str, list[int]]:
+    """club -> [played, won, drawn, lost, gf, ga, points] from result rows (2 points a win, 1 a draw)."""
+    t: dict[str, list[int]] = {}
+    for r in rows:
+        hg, ag = _int(r.get("home_goals")), _int(r.get("away_goals"))
+        if hg is None or ag is None:
+            continue
+        for club, f, a in ((r["home_id"], hg, ag), (r["away_id"], ag, hg)):
+            x = t.setdefault(club, [0] * 7)
+            x[0] += 1
+            x[4] += f
+            x[5] += a
+            if f > a:
+                x[1] += 1
+                x[6] += 2
+            elif f == a:
+                x[2] += 1
+                x[6] += 1
+            else:
+                x[3] += 1
+    return t
+
+
+def division_report(data: Path, season: str, suffix: str, label: str) -> dict:
+    """Reference CSVs of one division: results present, count, table present, table reproduced."""
+    res_name = f"results_{season}{suffix}.csv"
+    results = _csv(data / res_name)
+    table_rows = []
+    for f in sorted(data.glob("league_table_*.csv")):
+        if suffix and not f.stem.endswith(suffix):
+            continue
+        if not suffix and any(f.stem.endswith(s) for s in ("_first", "_second")):
+            continue
+        table_rows += [r for r in _csv(f) if r.get("season") == season]
+    members = [r["club_id"] for r in sorted(table_rows, key=lambda r: _int(r.get("pos")) or 0)]
+    out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
+           "table_rows": len(table_rows), "mismatches": []}
+    if results and table_rows:
+        calc = table_from_results(results)
+        for r in table_rows:
+            want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
+            got = calc.get(r["club_id"], [0] * 7)
+            if want != got:
+                out["mismatches"].append(f"{r['club_id']} table {want} vs results {got}")
+    return out
+
+
+def season_report(season: str, staging: Path, core_root: Path) -> dict:
+    data = staging.parent
+    core = core_root / "core"
+    rep: dict = {"season": season, "blockers": [], "notes": []}
+    blockers, notes = rep["blockers"], rep["notes"]
+
+    # the League(s): members from the reference tables
+    divs = DIVISIONS.get(season, [("football-league", "")])
+    rep["divisions"] = [division_report(data, season, suf, comp) for comp, suf in divs]
+    members: list[str] = []
+    for d in rep["divisions"]:
+        members += d["members"]
+        if not d["table_rows"]:
+            blockers.append(f"{d['label']}: no league_table row for {season} in docs/data/league_table_*.csv")
+        if not d["results"]:
+            blockers.append(f"{d['label']}: {d['results_file']} missing or empty")
+        else:
+            n = len(d["members"])
+            if n and d["results"] != n * (n - 1):
+                blockers.append(f"{d['label']}: {d['results']} results, {n} clubs play {n * (n - 1)}")
+        if d["mismatches"]:
+            blockers.append(f"{d['label']}: results do not reproduce the table ({len(d['mismatches'])} clubs, "
+                            f"e.g. {d['mismatches'][0]})")
+    rep["members"] = members
+
+    # clubs: core, staging
+    core_clubs = {c.get("id") for c in _json(core / "clubs.json", []) if isinstance(c, dict)}
+    stg_clubs = {c.get("id") for c in _json(staging / "clubs.json", []) if isinstance(c, dict)}
+    rep["missing_in_core"] = sorted(c for c in members if c not in core_clubs)
+    unknown = [c for c in rep["missing_in_core"] if c not in stg_clubs]
+    if rep["missing_in_core"]:
+        blockers.append("clubs not in core: " + ", ".join(
+            c + (" (staged)" if c in stg_clubs else " (NOT EVEN STAGED)") for c in rep["missing_in_core"]))
+    if unknown:
+        blockers.append("clubs unknown to staging too: " + ", ".join(unknown))
+
+    # season.json: calendar, cup format, history
+    sj_path = next((p for p in (staging / "seasons" / season / "season.json", core / "seasons" / season / "season.json")
+                    if p.exists()), None)
+    sj = _json(sj_path, None) if sj_path else None
+    rep["season_json"] = sj_path is not None
+    if sj is None:
+        blockers.append("no season.json (staging or core)")
+    else:
+        if not isinstance(sj.get("calendar"), dict):
+            blockers.append("season.json has no `calendar`")
+        else:
+            lg = sj["calendar"].get("league") or {}
+            if not lg:
+                blockers.append("calendar has no `league` opens/closes")
+        cup = next((e for e in sj.get("editions") or [] if e.get("competition") == FA_CUP), None)
+        if cup is None:
+            blockers.append("no fa-cup edition")
+        elif not isinstance(cup.get("format"), dict):
+            blockers.append("fa-cup edition has no `format` (qualifying rounds, proper clubs, exemption)")
+        eds = {e.get("competition"): e for e in sj.get("editions") or [] if isinstance(e, dict)}
+        for comp, _s in divs:
+            e = eds.get(comp)
+            if e is None:
+                blockers.append(f"season.json has no `{comp}` edition")
+            elif sorted(e.get("participants") or []) != sorted(next((d["members"] for d in rep["divisions"]
+                                                                      if d["label"] == comp), [])):
+                blockers.append(f"`{comp}` edition participants differ from the reference table's clubs")
+    hist = any((b / "seasons" / season / "history.json").exists() for b in (staging, core))
+    rep["history_json"] = hist
+    if not hist:
+        notes.append("no history.json (AGM outcomes: reference only)")
+    cup_csv = (data / f"facup_{season}.csv").exists()
+    rep["facup_csv"] = cup_csv
+    if not cup_csv:
+        notes.append(f"docs/data/facup_{season}.csv missing (cup entry reference)")
+
+    # squads and men
+    squads = _json(staging / "seasons" / season / "squads.json", None)
+    if squads is None:
+        squads = _json(core / "seasons" / season / "squads.json", [])
+    by_club = {s.get("club"): s for s in squads if isinstance(s, dict)}
+    people = {p.get("id"): p for p in _json(core / "people.json", []) + _json(staging / "people.json", [])
+              if isinstance(p, dict)}
+
+    def sourced(pid) -> bool:
+        p = people.get(pid)
+        return bool(p) and p.get("confidence") != "placeholder" and bool(p.get("sources"))
+
+    rows, total, good, none_at_all = [], 0, 0, []
+    for club in members:
+        sq = by_club.get(club)
+        men = list((sq or {}).get("players") or [])
+        s = sum(1 for m in men if sourced(m))
+        total += len(men)
+        good += s
+        rows.append((club, len(men), s))
+        if sq is None:
+            none_at_all.append(club)
+    rep["squads"] = rows
+    rep["sourced_pct"] = round(100 * good / total) if total else 0
+    rep["placeholders"] = total - good
+    rep["below11"] = [c for c, n, s in rows if s < 11]
+    rep["below14"] = [c for c, n, s in rows if s < 14]
+    if none_at_all:
+        blockers.append("no squad record for: " + ", ".join(none_at_all))
+    if rep["below11"]:
+        notes.append(f"{len(rep['below11'])}/{len(members)} clubs under 11 sourced men (generator fills, Q-6 A): "
+                     + ", ".join(f"{c} {s}" for c, n, s in rows if s < 11))
+    if rep["placeholders"]:
+        notes.append(f"{rep['placeholders']} squad men are placeholders or unsourced (promotion takes sourced men only)")
+
+    # open conflicts: a man in two squads without a sourced move; pending dedupe pairs on this season's men
+    sqs = [s for s in squads if isinstance(s, dict)]
+    dup = {p: c for p, c in season_rules.double_squad_men(sqs).items() if p.lower() not in season_rules.covered_moves(sqs)}
+    rep["double_squad"] = len(dup)
+    men_all = {m for s in sqs for m in s.get("players") or []}
+    pend = [d for d in _json(staging / "proposed" / "dedupe.json", [])
+            if isinstance(d, dict) and not d.get("applied") and d.get("confidence") != "rejected"
+            and (d.get("keep") in men_all or d.get("drop") in men_all)]
+    held = [h for h in _json(staging / "proposed" / "held_corrections.json", [])
+            if isinstance(h, dict) and h.get("id") in men_all]
+    rep["open_dedupe"], rep["held"] = len(pend), len(held)
+    if dup:
+        notes.append(f"{len(dup)} men in 2+ squads of the season with no sourced `moves` entry "
+                     "(a warning today, an error from PACK-89)")
+    if pend:
+        notes.append(f"{len(pend)} unapplied dedupe pairs touch this season's men")
+    if held:
+        notes.append(f"{len(held)} held corrections touch this season's men")
+    return rep
+
+
+def render(rep: dict) -> list[str]:
+    s = rep["season"]
+    out = [f"== {s}: {'READY' if not rep['blockers'] else str(len(rep['blockers'])) + ' blocker(s)'} =="]
+    for d in rep["divisions"]:
+        out.append(f"  {d['label']}: {len(d['members'])} members known, {d['results']} results "
+                   f"({d['results_file']}), table {'reproduced' if d['table_rows'] and not d['mismatches'] else 'NOT reproduced'}")
+    out.append(f"  season.json {'yes' if rep['season_json'] else 'NO'}, history.json {'yes' if rep['history_json'] else 'no'}, "
+               f"facup csv {'yes' if rep['facup_csv'] else 'no'}")
+    if rep["squads"]:
+        sizes = ", ".join(f"{c} {s}/{n}" for c, n, s in rep["squads"])
+        out.append(f"  squads (sourced/listed): {len(rep['squads']) - len(rep['below11'])} of {len(rep['squads'])} clubs "
+                   f"have 11+ sourced, {len(rep['squads']) - len(rep['below14'])} have 14+; {rep['sourced_pct']}% of "
+                   f"listed men sourced, {rep['placeholders']} placeholder/unsourced")
+        out.append(f"    {sizes}")
+    out.append(f"  clubs missing in core: {', '.join(rep['missing_in_core']) or 'none'}")
+    out.append(f"  open conflicts: {rep['double_squad']} double-squad men, {rep['open_dedupe']} dedupe pairs, "
+               f"{rep['held']} held corrections")
+    for b in rep["blockers"]:
+        out.append(f"  BLOCKER {b}")
+    for n in rep["notes"]:
+        out.append(f"  note    {n}")
+    return out
+
+
+def run(arg: str, staging: Path, core_root: Path) -> int:
+    seasons = SEASONS if arg == "all" else [arg]
+    unknown = [s for s in seasons if s not in SEASONS]
+    if unknown:
+        print(f"--pack-ready: `{unknown[0]}` is not one of {', '.join(SEASONS)} or `all`")
+        return 0
+    reports = [season_report(s, staging, core_root) for s in seasons]
+    for r in reports:
+        print("\n".join(render(r)))
+    print("pack-ready summary: " + "; ".join(
+        f"{r['season']} {len(r['blockers'])} blockers" for r in reports))
+    return 0
