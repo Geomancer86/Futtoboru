@@ -1,0 +1,145 @@
+package com.rndmodgames.futtoboru.ui;
+
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.io.IOException;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.Properties;
+import java.util.TreeMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Stream;
+
+import org.junit.jupiter.api.Test;
+
+/**
+ * WORD-PASS (FUT-04 M7, D57): the English text a player reads in an 1888-1900 career uses the words of the time. Inside
+ * a career the player's role is the club secretary, the crowd are supporters, and there is no transfer window, agent's
+ * fee, striker, midfielder, coach, stadium, clean sheet, assist, team talk or substitution.
+ * <p>
+ * Scans every value of the en_uk and en_us base bundles and their fragments. Not scanned: era messages dated after
+ * 1900 ({@code era.<body>-<year>-...}), and the keys of {@link #EXCEPTIONS}, each with the reason it may keep the word.
+ */
+class PeriodWordsGuardTest {
+
+    private static final Path BUNDLES = Paths.get("src/main/resources/mods/language");
+    private static final String[] LANGUAGES = { "en_uk", "en_us" };
+
+    /** The last year of the careers this guard speaks for (the 1.0 seasons and the decade after). */
+    private static final int LAST_YEAR = 1900;
+
+    /** The banned words, as case-insensitive whole-word patterns. */
+    private static final List<Pattern> BANNED = List.of(
+            word("managers?"),
+            word("fans?"),
+            word("transfer windows?"),
+            word("agent'?s? fees?"),
+            word("strikers?"),
+            word("midfielders?"),
+            word("coach(es|ing)?"),
+            word("stadium?s?|stadia"),
+            word("clean sheets?"),
+            word("assists?"),
+            word("team talks?"),
+            word("tactics board"),
+            word("substitut(e|es|ed|ion|ions)"));
+
+    /** A key prefix any key of which may keep a banned word, and why. */
+    private static final Map<String, String> EXCEPTION_PREFIXES = Map.of(
+            "newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)");
+
+    /** A key that may keep a banned word, and why. */
+    private static final Map<String, String> EXCEPTIONS = Map.ofEntries(
+            Map.entry("finances_msg_limit_near_body", "the bank manager: a period word, not the player's role"),
+            Map.entry("msg_injury_no_substitutes", "says there are no substitutes (true in 1888)"),
+            Map.entry("interval_hurt_line", "says there are no substitutes (true in 1888)"),
+            Map.entry("voices_press_down_2", "says there are no substitutes (true in 1888)"));
+
+    private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
+
+    private static Pattern word(String regex) {
+        return Pattern.compile("\\b(" + regex + ")\\b", Pattern.CASE_INSENSITIVE);
+    }
+
+    /** Whether a key is not shown in an 1888-1900 career, or keeps its word for a documented reason. */
+    static boolean exempt(String key) {
+        if (EXCEPTIONS.containsKey(key)) {
+            return true;
+        }
+        for (String prefix : EXCEPTION_PREFIXES.keySet()) {
+            if (key.startsWith(prefix)) {
+                return true;
+            }
+        }
+        Matcher era = ERA_YEAR.matcher(key);
+        return era.find() && Integer.parseInt(era.group(1)) > LAST_YEAR;
+    }
+
+    /** The banned word a value carries, or null. */
+    static String bannedWordIn(String value) {
+        for (Pattern p : BANNED) {
+            Matcher m = p.matcher(value);
+            if (m.find()) {
+                return m.group(1);
+            }
+        }
+        return null;
+    }
+
+    private static List<Path> files(String language) throws IOException {
+        List<Path> out = new ArrayList<>();
+        out.add(BUNDLES.resolve("BaseBundle_" + language + ".properties"));
+        Path fragments = BUNDLES.resolve("fragments").resolve(language);
+        if (Files.isDirectory(fragments)) {
+            try (Stream<Path> files = Files.list(fragments)) {
+                files.filter(f -> f.toString().endsWith(".properties")).sorted().forEach(out::add);
+            }
+        }
+        return out;
+    }
+
+    @Test
+    void noModernWordsInTheEnglishText() throws IOException {
+        List<String> found = new ArrayList<>();
+        for (String language : LANGUAGES) {
+            for (Path file : files(language)) {
+                Properties values = new Properties();
+                try (Reader in = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
+                    values.load(in);
+                }
+                Map<String, String> sorted = new TreeMap<>();
+                values.forEach((k, v) -> sorted.put((String) k, (String) v));
+                sorted.forEach((key, value) -> {
+                    String banned = exempt(key) ? null : bannedWordIn(value);
+                    if (banned != null) {
+                        found.add(BUNDLES.relativize(file) + ": " + key + " (\"" + banned + "\")");
+                    }
+                });
+            }
+        }
+        assertTrue(found.isEmpty(), "modern words in 1888-career text (use the period word, or add a documented"
+                + " exception): " + found);
+    }
+
+    @Test
+    void theGuardCatchesAndExemptsWhatItShould() {
+        assertTrue(bannedWordIn("Create a new manager") != null);
+        assertTrue(bannedWordIn("The Fans cheer") != null);
+        assertTrue(bannedWordIn("the transfer window opens") != null);
+        assertTrue(bannedWordIn("Half-time team talk") != null);
+        assertTrue(bannedWordIn("Supporters") == null);
+        assertTrue(bannedWordIn("The club secretary") == null);
+        assertTrue(bannedWordIn("a fanfare") == null);
+        assertTrue(exempt("era.league-1908-transfer-fee-cap.title"));
+        assertTrue(!exempt("era.league-1890-something.title"));
+        assertTrue(exempt("newcareer_bg_agent"));
+        assertTrue(!exempt("squad_col_fan"));
+    }
+}
