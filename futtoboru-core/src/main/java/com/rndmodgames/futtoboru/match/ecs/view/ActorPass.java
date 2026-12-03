@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
+import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
@@ -80,6 +81,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<OfficialComponent> officials = ComponentMapper.getFor(OfficialComponent.class);
     private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
+    private final ComponentMapper<AthleteComponent> athletes = ComponentMapper.getFor(AthleteComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
     private final AerialDuel duel = new AerialDuel();
@@ -129,8 +131,34 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 default -> flag(batch, art.white(), refs[e], frame.viewSeconds());
             }
         }
+        lostCaps(batch, art);
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /** ANIM-09: caps blown off by a gust, tumbling and then lying where they stopped (live play; a replay shows the bare heads). */
+    private void lostCaps(Batch batch, ViewArt art) {
+        CapWind caps = view.capWind();
+        if (caps.lostCount() == 0 || interpolation.replay() != null) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        double now = view.viewSeconds();
+        TextureRegion white = art.white();
+        for (int i = 0; i < caps.indices(); i++) {
+            if (!caps.isLost(i)) {
+                continue;
+            }
+            double cx = caps.tumbleX(i, now);
+            double cy = caps.tumbleY(i, now);
+            double scale = cam.scale(cy);
+            float w = Math.max(2, Math.round((float) (0.3 * scale)));
+            float h = Math.max(1, Math.round((float) (0.14 * scale)));
+            float sx = (float) cam.screenX(cx, cy);
+            float sy = (float) cam.screenY(cy, caps.tumbleZ(i, now));
+            ViewColors.set(batch, caps.tumbleRgb(i), 1f);
+            batch.draw(white, sx - w / 2, sy, w / 2, h / 2, w, h, 1, 1, caps.tumbleDegrees(i, now));
+        }
     }
 
     /**
@@ -151,6 +179,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         ViewArt art = view.art();
         art.sprites().begin(view);
         ViewCamera cam = view.viewCamera();
+        if (interpolation.replay() == null) { // ANIM-09: a strong gust may take a cap (live play only)
+            view.capWind().update(view.viewSeconds(), view.windX(), view.windY(), view.crowdSeed());
+        }
         for (int e = 0; e < count; e++) {
             hasFrame[e] = false;
             if (kinds[e] != ACTOR) {
@@ -159,6 +190,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             ViewTransform t = interpolation.get(refs[e]);
             ActorSprites.Pose p = pose(t, ids.get(t.entity), kits[e], cam.scale(t.y));
             ActorSprites.Frame chosen = art.sprites().actor(p);
+            if (chosen != null && chosen.capped && interpolation.replay() == null && p.role != SpawnRole.OFFICIAL) {
+                view.capWind().note(p.role == SpawnRole.HOME_PLAYER ? 0 : 1, p.index, p.x, p.y, p.vx, p.vy, chosen.capRgb);
+            }
             if (chosen != null) {
                 if (frames[e] == null) {
                     frames[e] = new ActorSprites.Frame();
@@ -590,6 +624,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.ballZ = ballView.z;
             p.ballKnown = true;
         }
+        p.windX = view.windX(); // ANIM-09: hair and caps follow the air (NaN: unknown, no sway)
+        p.windY = view.windY();
         BodyComponent body = bodies.get(t.entity);
         if (body != null) {
             p.keeper = keeper(body) ? 1 : 0; // VIEW-NOKEEPER
@@ -659,6 +695,11 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             p.arms = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
             p.dejected = view.moment().dejected(body.team, body.slot, p.keeper == 1, view.viewSeconds());
+            AthleteComponent athlete = athletes.get(t.entity); // ANIM-09: read only
+            p.tired = athlete != null && IndexActorSprites.tired(athlete.reserve);
+            PlayStateComponent play = ballView == null ? null : playStates.get(ballView.entity);
+            p.stopped = play != null && play.stopped();
+            p.bare = view.capWind().bare(body.team.ordinal(), body.slot);
             PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
             p.holding = poss != null && poss.held && poss.holderIndex == id.index;
             SetPieceRunUp runUp = view.runUp();
@@ -719,9 +760,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             ViewColors.white(batch);
         }
         // SPR-01: this man's own hair, moustache or beard and cap, grey masks tinted over the bare head
+        double k = f.texel / Math.max(1, magnification); // ANIM-09: wind sway, art pixels to screen
         if (f.hair != null) {
             ViewColors.set(batch, f.hairRgb, 1f);
-            SpriteScale.draw(batch, f.hair, sx, sy, f.texel, f.widthScale, magnification);
+            SpriteScale.draw(batch, f.hair, sx + f.hairDx * k, sy, f.texel, f.widthScale, magnification);
         }
         if (f.facial != null) {
             ViewColors.set(batch, f.hairRgb, 1f);
@@ -729,7 +771,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         }
         if (f.cap != null) {
             ViewColors.set(batch, f.capRgb, 1f);
-            SpriteScale.draw(batch, f.cap, sx, sy, f.texel, f.widthScale, magnification);
+            SpriteScale.draw(batch, f.cap, sx + f.capDx * k, sy, f.texel, f.widthScale, magnification);
         }
         if (f.hair != null || f.facial != null || f.cap != null) {
             ViewColors.white(batch);
