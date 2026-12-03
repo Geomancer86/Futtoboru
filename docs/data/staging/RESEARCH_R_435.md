@@ -41,3 +41,7 @@ Files: `docs/data/facup_1893-94.csv` .. `facup_1896-97.csv` (Q rows added at the
 1. 1897-98 qualifying rounds from another free page (club histories, a Wikipedia club-season page, FCHD if it allows the fetch tool) and dates for 1893-96.
 2. Club records for the slug clubs that played several ties (Royal Ordnance, Wellington AFC, Hebburn Argyle, Sheepbridge Works, Wath-upon-Dearne, Royal Engineers Training Battalion, Vampires, Swanscombe).
 3. Fix `fairfield` in the 1894-95 R1 row; decide `chesterfield-fc` vs `chesterfield-town`, `west-herts` vs `watford-rovers`.
+
+## Fold (R-435, 2026-12-03)
+- `incoming/R-435/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
