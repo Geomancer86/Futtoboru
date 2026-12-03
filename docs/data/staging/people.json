@@ -436343,5 +436343,348 @@
       "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
     ],
     "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7349871). No birth found, 1865 is a placeholder (Burnley precedent). Not robert-smith-1865 (a Scot named in a Hearts line-up). Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "robert-w-marshall-1865",
+    "firstName": "Robert W",
+    "lastName": "Marshall",
+    "born": "1864-10-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://londonhearts.com/scores/games/189608221.html",
+      "https://londonhearts.com/scores/games/189610311.html",
+      "https://en.wikipedia.org/wiki/Robert_Marshall_(footballer)"
+    ],
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: robert-marshall-1865, robert-marshall-1865-2."
+  },
+  {
+    "id": "mario-rodrigues-joao-1865",
+    "firstName": "Mário Rodrigues",
+    "lastName": "João",
+    "born": "1935-06-06",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961",
+      "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
+      "https://www.wikidata.org/wiki/Q3869207",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-170: in the XI printed for the 1961 Intercontinental Cup (the three matches) (ic61-ben); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
+  },
+  {
+    "id": "jose-armando-ufarte-athletic-club-de-madrid-1865",
+    "firstName": "José Armando",
+    "lastName": "Ufarte",
+    "born": "1941-05-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_del_General%C3%ADsimo_final",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Ufarte",
+      "https://www.wikidata.org/wiki/Q2638092",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-176: José Armando Ufarte in an XI printed on a source page (athletic-club-de-madrid); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
+  },
+  {
+    "id": "roque-avallay-club-atletico-independiente-1865",
+    "firstName": "Roque",
+    "lastName": "Avallay",
+    "born": "1945-12-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Roque_Avallay",
+      "https://www.wikidata.org/wiki/Q6112052",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-176: Roque Avallay in an XI printed on a source page (club-atletico-independiente); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
+  },
+  {
+    "id": "alberto-mario-gonzalez-1865",
+    "firstName": "Alberto Mario",
+    "lastName": "González",
+    "born": "1941-08-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+      "https://www.wikidata.org/wiki/Q980161",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "juan-c-guzman-1865",
+    "firstName": "Juan C.",
+    "lastName": "Guzmán",
+    "born": "1941-07-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://it.wikipedia.org/wiki/Juan_Carlos_Guzm%C3%A1n",
+      "https://www.wikidata.org/wiki/Q3810796",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "falcao-1865",
+    "firstName": "",
+    "lastName": "Falcão",
+    "born": "1953-10-16",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-206: placeholder birth 1865 (no usable Wikidata match for the exact name with the club; the XI pages print no births). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1980 final, first leg, Copa Libertadores 1980 final, second leg.",
+    "knownAs": "Falcão"
+  },
+  {
+    "id": "roque-junior-palmeiras-1865",
+    "firstName": "Roque",
+    "lastName": "Júnior",
+    "born": "1976-08-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roque_J%C3%BAnior"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "robinho-santos-1865",
+    "firstName": "",
+    "lastName": "Robinho",
+    "born": "1984-01-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robinho",
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club). R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club). R-261: 2006 FIFA World Cup squad of Brazil (shirt 23, FW; club Real Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page)."
+  },
+  {
+    "id": "luizao-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Luizão",
+    "born": "1975-11-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz%C3%A3o_(footballer,_born_1975)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cafu-milan-1865",
+    "firstName": "",
+    "lastName": "Cafu",
+    "born": "1970-06-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cafu"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "kaka-milan-1865",
+    "firstName": "",
+    "lastName": "Kaká",
+    "born": "1982-04-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kak%C3%A1"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "costinha-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Costinha",
+    "born": "1974-12-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Costinha"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "maniche-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Maniche",
+    "born": "1977-11-11",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Maniche"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "derlei-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Derlei",
+    "born": "1975-07-14",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Derlei"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "deco-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Deco",
+    "born": "1977-08-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Deco"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ronaldinho-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Ronaldinho",
+    "born": "1980-03-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronaldinho"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mauro-boselli-estudiantes-lp-1865",
+    "firstName": "Mauro",
+    "lastName": "Boselli",
+    "born": "1985-05-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Boselli"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1985-05-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "miguel-angel-ponce-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Ponce",
+    "born": "1989-04-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_Ángel_Ponce",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1989-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried). R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1989-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried). R-289: 2014 FIFA World Cup squad of Mexico (shirt 16, DF; club Toluca (MEX) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (same name and birth date). Country in this record is as first staged. Same name as placeholder-birth id(s) miguel-angel-ponce-1865 (not merged here: birth year unknown there)."
+  },
+  {
+    "id": "rodri-1865",
+    "firstName": "",
+    "lastName": "Rodri",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2020-0301-efl-cup-final-manchester-city-aston-villa and 2 other staged line-up(s); no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "sam-johnstone-1865",
+    "firstName": "Sam",
+    "lastName": "Johnstone",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1014"
+    ],
+    "notes": "R-304: named in press-2021-0606-england-v-romania; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "gustavo-gomez-palmeiras-1865",
+    "firstName": "Gustavo",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2020",
+      "https://en.wikipedia.org/wiki/2020_Copa_Libertadores_final",
+      "https://www.wikidata.org/wiki/Q1033783"
+    ],
+    "notes": "R-307: Palmeiras (final XI/bench printed on the finals page, 2021-01-30). No birth date confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = the club's or the national team's country (nationality not printed on the page read)."
+  },
+  {
+    "id": "leo-pereira-1865",
+    "firstName": "Léo",
+    "lastName": "Pereira",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2022",
+      "https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final"
+    ],
+    "notes": "R-307: Flamengo (final XI/bench printed on the finals page, 2022-10-29). No birth date confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = the club's or the national team's country (nationality not printed on the page read)."
   }
 ]
