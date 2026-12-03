@@ -57,6 +57,8 @@ public class JobManager {
 
     /** Daily chance an AI staff member leaves his post (tests set it). */
     private double staffDeparturePerDay = JobConstants.AI_STAFF_DEPARTURE_PER_DAY;
+    /** JOB-02: most AI secretaries' moves between clubs a week (tests set it). */
+    private int secretaryMovesPerWeek = SecretaryMoves.MOVES_PER_WEEK;
 
     public JobManager(Futtoboru gameInstance, ClubStaffManager clubStaffManager) {
         this.gameInstance = gameInstance;
@@ -84,6 +86,18 @@ public class JobManager {
     /** The daily chance an AI club's staff member leaves his post (default {@link JobConstants#AI_STAFF_DEPARTURE_PER_DAY}). */
     public void setStaffDeparturePerDay(double chance) {
         this.staffDeparturePerDay = chance;
+    }
+
+    /** JOB-02: the weekly limit of AI secretaries' moves between clubs (default {@link SecretaryMoves#MOVES_PER_WEEK}). */
+    public void setSecretaryMovesPerWeek(int limit) {
+        this.secretaryMovesPerWeek = limit;
+    }
+
+    /** JOB-02: other clubs' secretaries applying for a vacant post, with this game's streams and weekly limit */
+    SecretaryMoves secretaryMoves() {
+        SecretaryMoves moves = new SecretaryMoves(currentGame, clubStaffManager, this, random());
+        moves.setMovesPerWeek(secretaryMovesPerWeek);
+        return moves;
     }
 
     // ========== Job Openings ==========
@@ -306,6 +320,7 @@ public class JobManager {
         Map<Long, Club> clubs = clubsById();
         closeFilledOpenings(clubs);
         int appointed = appointAtDeadline(today, clubs);
+        appointed += fillFreshVacancies(today, clubs);
         int left = staffDepartures(today, clubs);
         int advertised = advertiseVacancies(clubs);
         if (appointed + left + advertised > 0) {
@@ -397,14 +412,41 @@ public class JobManager {
             if (club == null || !ClubStaffManager.isBoardPost(profession) || !club.isPositionVacant(profession.getId())) {
                 continue;
             }
-            Person candidate = clubStaffManager.appointCandidate(club, profession,
+            // JOB-02: the club's pick, unless another club's secretary who weighs more applies
+            Person pick = clubStaffManager.pickCandidate(club, profession,
                     random().fork("staff-appointment:" + job.getId()));
+            Person mover = pick != null ? secretaryMoves().fill(club, profession,
+                    SecretaryMoves.pickWeight(currentGame, club, pick), "opening:" + job.getId()) : null;
+            Person candidate = mover != null ? mover : pick;
             if (candidate != null) {
                 fillOpening(job, club, profession, candidate);
                 appointed++;
             }
         }
         return appointed;
+    }
+
+    /**
+     * JOB-02: a post fallen vacant today and not advertised (a secretary dismissed: else StaffRoles appoints a new man
+     * the same day) is offered to other clubs' secretaries first. Not while the player seeks work: then the post is
+     * held open for him and filled at its deadline ({@link #appointAtDeadline}). @return how many moved
+     */
+    private int fillFreshVacancies(LocalDateTime today, Map<Long, Club> clubs) {
+        boolean playerSeeksWork = currentGame.getOwner() != null && currentGame.getCurrentClub() == null;
+        if (playerSeeksWork) {
+            return 0;
+        }
+        int moved = 0;
+        for (Club club : clubs.values()) {
+            for (Profession profession : clubStaffManager.getVacantPositions(club)) {
+                if (getOpenOpening(club, profession) == null && secretaryMoves().fill(club, profession,
+                        SecretaryMoves.pickWeight(currentGame, club, null),
+                        "vacancy:" + club.getId() + ":" + today.toLocalDate()) != null) {
+                    moved++;
+                }
+            }
+        }
+        return moved;
     }
 
     /** AI staff leave their posts now and then (never the player). @return how many left */

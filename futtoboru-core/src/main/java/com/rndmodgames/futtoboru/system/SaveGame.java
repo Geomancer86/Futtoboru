@@ -719,6 +719,17 @@ public class SaveGame implements Serializable {
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
     private java.util.Map<String, Integer> trainerWages = new java.util.TreeMap<>();
 
+    /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
+    private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
+
+    /** @return the recent secretaries' moves between clubs (never null) */
+    public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
+        if (secretaryMoves == null) {
+            secretaryMoves = new ArrayList<>();
+        }
+        return secretaryMoves;
+    }
+
     /** @return the trainer searches, open and past (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> getTrainerSearches() {
         if (trainerSearches == null) {

@@ -225,6 +225,21 @@ public class ClubStaffManager {
      * @return the person appointed
      */
     public Person appointCandidate(Club club, Profession profession, RandomSource rng) {
+        Person candidate = pickCandidate(club, profession, rng);
+        if (candidate != null) {
+            hireStaff(club, profession, candidate);
+        }
+        return candidate;
+    }
+
+    /**
+     * JOB-02: the man {@link #appointCandidate} would appoint, not yet hired (a generated man is already among the
+     * game's persons, out of work), so the club can weigh him against other clubs' secretaries who apply
+     * ({@link SecretaryMoves}).
+     *
+     * @return the pick, or null
+     */
+    public Person pickCandidate(Club club, Profession profession, RandomSource rng) {
         if (club == null || profession == null || rng == null || currentGame == null) {
             return null;
         }
@@ -245,7 +260,6 @@ public class ClubStaffManager {
         if (JobManager.lacksStanding(candidate, min)) {
             candidate.setReputation(min); // a man found for a leading club has its standing
         }
-        hireStaff(club, profession, candidate);
         return candidate;
     }
 
