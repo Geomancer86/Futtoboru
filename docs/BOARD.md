@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
-| CROWD-ROW (D57 Q-Gr3): one thinned near spectator row, never over play | WORKSTATION | `ws/CROWD-ROW` | 2026-12-03 |
 | LP-02 (FUT-04 Gameplay M2): bot pulls new levers; LoopProbe decisions/stops/reply letters per week per desk preset | WORKSTATION | `ws/LP-02` | 2026-12-03 |
 | DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
