@@ -150,6 +150,11 @@ public class MatchResultRecorder {
 
         moveToPlayed(match, homeClub);
         moveToPlayed(match, awayClub);
+        // AN-02: both clubs' record books, and the secretary's cups
+        com.rndmodgames.futtoboru.engine.records.RecordBook.afterMatch(game, match, messageManager);
+        if (cupEdition != null && championBefore == null && cupEdition.getChampionsId() != null) {
+            com.rndmodgames.futtoboru.engine.records.Career.cupWon(game, game.getClubById(cupEdition.getChampionsId()));
+        }
         // A-01: a later cup round is listed by every entrant until its clubs are known (AuthorityManager
         // generateCupDraw); once played it leaves every list, not only its two clubs'
         for (Club other : game.getAllClubs()) {

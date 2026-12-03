@@ -378,6 +378,8 @@ public class ClubDetailScreenTable extends VisTable {
             historyCard.add(historyPanel).left().growX();
             page.add(historyCard).colspan(2).top().left().growX().pad(gap).row();
         }
+        // AN-02: the club's record book
+        page.add(ClubRecordsPanel.records(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
         com.kotcrab.vis.ui.widget.VisScrollPane scroll = UiScroll.vertical(page);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);

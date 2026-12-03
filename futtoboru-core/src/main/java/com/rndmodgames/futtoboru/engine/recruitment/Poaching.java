@@ -475,6 +475,7 @@ public final class Poaching {
         c.setIsActive(true);
         to.getPlayers().add(p);
         to.addPlayerContract(c);
+        com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, to);
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(to.getId());
             p.getPerson().setPreviousClubId(from.getId());
