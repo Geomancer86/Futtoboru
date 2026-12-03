@@ -221,9 +221,14 @@
       "albert-fletcher-1867",
       "arthur-lowder-1863",
       "harry-wood-1868",
-      "john-brodie-1862"
+      "john-brodie-1862",
+      "david-wykes-1867",
+      "charles-booth-1865",
+      "arthur-worrall-1865-2",
+      "joe-cooper-1865",
+      "walter-perry-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): david-wykes-1867; charles-booth-1865; arthur-worrall-1865-2; joe-cooper-1865; walter-perry-1865. Sources: https://en.wikipedia.org/wiki/David_Wykes ; https://www.wikidata.org/wiki/Q5241326 ; https://en.wikipedia.org/wiki/Charles_Booth_(footballer) ; https://www.wikidata.org/wiki/Q5075679 ; https://en.wikipedia.org/wiki/Arthur_Worrall ; https://www.wikidata.org/wiki/Q4800751 ; https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865) ; https://www.wikidata.org/wiki/Q6209233 ; https://en.wikipedia.org/wiki/Walter_Perry_(footballer) ; https://www.wikidata.org/wiki/Q7965824"
   },
   {
     "club": "blackburn-rovers",
@@ -443,9 +448,11 @@
       "sam-gillam-1865",
       "abel-hayes-1865",
       "oswald-davies-1865",
-      "william-turner-1866"
+      "william-turner-1866",
+      "bob-roberts-1859-2",
+      "robert-davies-1861"
     ],
-    "notes": "Partial: Wrexham men named in the three Wales line-ups of 1890 (Welsh Soccer Archive ids 34-36). Runners-up in the 1889-90 Welsh Cup (lost 1-0 to Chirk, 19 April 1890). William H. Turner taken as william-turner-1866; Gillam and Turner are also Wrexham in the 1889 line-ups. Not a full squad."
+    "notes": "Partial: Wrexham men named in the three Wales line-ups of 1890 (Welsh Soccer Archive ids 34-36). Runners-up in the 1889-90 Welsh Cup (lost 1-0 to Chirk, 19 April 1890). William H. Turner taken as william-turner-1866; Gillam and Turner are also Wrexham in the 1889 line-ups. Not a full squad. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-roberts-1859-2; robert-davies-1861. Sources: https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1863) ; https://www.wikidata.org/wiki/Q4933800 ; https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861) ; https://www.wikidata.org/wiki/Q7343424"
   },
   {
     "club": "chirk",
@@ -550,9 +557,13 @@
     "players": [
       "jack-bell-1868",
       "john-mcleod-1866",
-      "hugh-mair-1865"
+      "hugh-mair-1865",
+      "ralph-aitken-1863",
+      "duncan-stewart-1860",
+      "dickie-boyle-1869",
+      "jack-taylor-1872"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909211.html",
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909211.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): ralph-aitken-1863; duncan-stewart-1860; dickie-boyle-1869; jack-taylor-1872. Sources: https://en.wikipedia.org/wiki/Ralph_Aitken ; https://www.wikidata.org/wiki/Q1611999 ; https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860) ; https://www.wikidata.org/wiki/Q20713208 ; https://en.wikipedia.org/wiki/Dickie_Boyle ; https://www.wikidata.org/wiki/Q10555064 ; https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872) ; https://www.wikidata.org/wiki/Q6115444",
     "ground": "boghead-park"
   },
   {
@@ -644,18 +655,20 @@
   {
     "club": "oswestry",
     "players": [
-      "dick-wilcock-1865"
+      "dick-wilcock-1865",
+      "jack-hallam-1865"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): jack-hallam-1865. Sources: https://en.wikipedia.org/wiki/Jack_Hallam_(footballer) ; https://www.wikidata.org/wiki/Q6112886"
   },
   {
     "club": "rangers",
     "players": [
       "david-mitchell-1866",
       "george-gillespie-1858",
-      "thomas-wyllie-1865"
+      "thomas-wyllie-1865",
+      "andrew-mccreadie-1863"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): andrew-mccreadie-1863. Sources: https://en.wikipedia.org/wiki/Andrew_McCreadie ; https://www.wikidata.org/wiki/Q4757929"
   },
   {
     "club": "renton",
@@ -823,9 +836,10 @@
     "club": "partick-thistle",
     "players": [
       "william-paul-1866",
-      "roddy-mcleod-1865"
+      "roddy-mcleod-1865",
+      "john-drummond-1865"
     ],
-    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped)."
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): john-drummond-1865. Sources: https://en.wikipedia.org/wiki/John_Drummond_(footballer) ; https://www.wikidata.org/wiki/Q6230188"
   },
   {
     "club": "east-stirlingshire",
@@ -985,9 +999,11 @@
       "harry-offer-1869",
       "james-meggs-1865",
       "humphrey-barbour-1865",
-      "bill-julian-1865"
+      "bill-julian-1865",
+      "fred-beardsley-1856",
+      "morris-bates-1864"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): fred-beardsley-1856; morris-bates-1864. Sources: https://en.wikipedia.org/wiki/Fred_Beardsley ; https://www.wikidata.org/wiki/Q1452230 ; https://en.wikipedia.org/wiki/Morris_Bates ; https://www.wikidata.org/wiki/Q585157",
     "ground": "manor-ground-plumstead"
   },
   {
@@ -995,9 +1011,12 @@
     "players": [
       "william-calder-1869",
       "ned-stringer-1865",
-      "charlie-howlett-1865"
+      "charlie-howlett-1865",
+      "billy-mosforth-1858",
+      "george-groves-1868",
+      "jack-hudson-1860"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): billy-mosforth-1858; george-groves-1868; jack-hudson-1860. Sources: https://en.wikipedia.org/wiki/Billy_Mosforth ; https://www.wikidata.org/wiki/Q4913072 ; https://en.wikipedia.org/wiki/George_Groves_(footballer) ; https://www.wikidata.org/wiki/Q5539949 ; https://en.wikipedia.org/wiki/Jack_Hudson_(English_footballer) ; https://www.wikidata.org/wiki/Q6240244",
     "ground": "bramall-lane"
   }
 ]

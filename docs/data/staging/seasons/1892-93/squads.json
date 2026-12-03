@@ -588,9 +588,10 @@
       "james-mcgeachan-1865",
       "john-kennedy-1865",
       "william-smith-1865-3",
-      "tom-goldie-1865"
+      "tom-goldie-1865",
+      "peter-meehan-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189305181.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189305181.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): peter-meehan-1865. Sources: https://en.wikipedia.org/wiki/Peter_Meehan_(footballer) ; https://www.wikidata.org/wiki/Q7175836"
   },
   {
     "club": "leicester-fosse",
@@ -837,9 +838,13 @@
       "henry-chippendale-1870",
       "jack-southworth-1866",
       "harry-campbell-1867",
-      "harry-chippendale-1865"
+      "harry-chippendale-1865",
+      "bill-sawers-1871",
+      "coombe-hall-1871",
+      "william-townley-1866",
+      "jimmy-whitehead-1870"
     ],
-    "notes": "R-37. Blackburn XIs v Everton (17 Sep 1892, 1 and 3 Apr 1893) on the Blue Correspondent site, with the Wikipedia Blackburn list spans (Walton 1884-93, Forrest 1883-95, Forbes 1888-94, Dewar 1889-97, Anderson 1892-97, Chippendale 1891-97, Southworth 1887-93, H. Campbell 1889-94). Forrest's page: Anderson replaced Barton in 1892-93 and the half-line stayed together. John Murray (list 1892-96) not added: two staged John Murrays, none matched. Left out: Arthur, Almond, Sawers, Hall, Bowdler, Taylor. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer) https://en.wikipedia.org/wiki/Geordie_Anderson R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Chippendale. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+    "notes": "R-37. Blackburn XIs v Everton (17 Sep 1892, 1 and 3 Apr 1893) on the Blue Correspondent site, with the Wikipedia Blackburn list spans (Walton 1884-93, Forrest 1883-95, Forbes 1888-94, Dewar 1889-97, Anderson 1892-97, Chippendale 1891-97, Southworth 1887-93, H. Campbell 1889-94). Forrest's page: Anderson replaced Barton in 1892-93 and the half-line stayed together. John Murray (list 1892-96) not added: two staged John Murrays, none matched. Left out: Arthur, Almond, Sawers, Hall, Bowdler, Taylor. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer) https://en.wikipedia.org/wiki/Geordie_Anderson R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Chippendale. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-sawers-1871; coombe-hall-1871; william-townley-1866; jimmy-whitehead-1870. Sources: https://en.wikipedia.org/wiki/Bill_Sawers ; https://www.wikidata.org/wiki/Q4910764 ; https://en.wikipedia.org/wiki/Coombe_Hall ; https://www.wikidata.org/wiki/Q16029325 ; https://en.wikipedia.org/wiki/William_Townley ; https://www.wikidata.org/wiki/Q1364003 ; https://en.wikipedia.org/wiki/Jimmy_Whitehead ; https://www.wikidata.org/wiki/Q6201564",
     "ground": "leamington-road"
   },
   {

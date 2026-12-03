@@ -60,8 +60,10 @@
   {
     "club": "renton",
     "ground": "tontine-park",
-    "players": [],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809272.html"
+    "players": [
+      "andrew-hannah-1864"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809272.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): andrew-hannah-1864. Sources: https://en.wikipedia.org/wiki/Andrew_Hannah ; https://www.wikidata.org/wiki/Q1788713"
   },
   {
     "club": "st-mirren",
@@ -76,9 +78,11 @@
       "james-morton-1865",
       "thomas-johnstone-1865",
       "andrew-campbell-brown-1865",
-      "robert-brandon-1865"
+      "robert-brandon-1865",
+      "thomas-brandon-1869",
+      "james-dunlop-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809291.html, https://londonhearts.com/scores/games/188811101.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809291.html, https://londonhearts.com/scores/games/188811101.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): thomas-brandon-1869; james-dunlop-1865. Sources: https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867) ; https://www.wikidata.org/wiki/Q7787837 ; https://en.wikipedia.org/wiki/James_Dunlop_(footballer) ; https://www.wikidata.org/wiki/Q16062285"
   },
   {
     "club": "hibernian",
