@@ -739,3 +739,4 @@
 - 2026-12-03 · CLAIM · AI-S1B · FUT-03 B-06H stage 1 remainder S1-03, S1-06..08 (result-changing, serial engine lane)
 - 2026-12-03 · MERGE · R-294 @ 151ef196 and R-293 @ b30f383a (partial), folded · England 2014-18 (age review closed) + rest of the world 2010-14; validate 0 errors; branches deleted (D49). CLAIM R-296 continental Europe 2014-18, R-297 2018 World Cup.
 - 2026-12-03 · CLAIM · VIEW-LIGHTMAP · FUT-03 C-04 light-map FBO (first shader, fallback to today's look + Graphics note) reading C-06 emitter light
+- 2026-12-03 · MERGE · VIEW-POSES2 @ b7e93403 · FUT-03 D-08: baked limp/sprint/arms/handshake + keeper injured/header (placeholders, 8 dirs); limp at injury 1-2, sprint >=7.0 m/s (hyst 6.4); celebration = scorer arms up, 2 nearest shake hands, rest drift 1 m toward own half; replay flags F_ARMS/F_HANDSHAKE appended, no Cue added. View-only. Branch deleted (D49).
