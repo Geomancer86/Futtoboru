@@ -633,6 +633,543 @@
     "notes": "R-389: Shamrock Rovers 2021-22 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League third qualifying round (Champions Path), Shamrock Rovers v Teuta: leg 1, 5 August 2021: Shamrock Rovers 1-0 Teuta (venue Tallaght Stadium, Tallaght; attendance 1500). Scorers: Emakhu 90+1' (Shamrock Rovers); leg 2, 12 August 2021: Teuta 0-2 Shamrock Rovers (venue Elbasan Arena; attendance 300). Scorers: Gaffney 20', 62' (Shamrock Rovers). Aggregate checked in code: Shamrock Rovers 3-0 Teuta, advancing Shamrock Rovers (equals the printed aggregate). UEFA Europa Conference League play-off round (Champions Path), Shamrock Rovers v Flora: leg 1, date not printed: Flora 4-2 Shamrock Rovers (venue not printed). Scorers not printed; leg 2, date not printed: Shamrock Rovers 1-0 Flora (venue not printed). Scorers not printed. Aggregate checked in code: Shamrock Rovers 3-4 Flora, advancing Flora; MISMATCH printed 2-5. The Champions League first qualifying round v Slovan Bratislava is staged by R-309. The page read prints a bye for Shamrock Rovers in the Conference League second qualifying round (no match). The Flora leg scores read (4-2 to Flora in the first line, 1-0 to Shamrock Rovers) do not agree with the printed aggregate 5-2 to Flora; the home order and dates of that tie are not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   },
   {
+    "id": "press-20210708-coleraine-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-07-08",
+    "effective": "2021-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210708-coleraine-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Coleraine 2021-22 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Coleraine v Velež Mostar: leg 1, 8 July 2021: Velež Mostar 2-1 Coleraine (venue Stadion Grbavica, Sarajevo; attendance 5000). Scorers: Brandao 37' pen., 66' pen. (Velež Mostar); Doherty 9' (Coleraine); leg 2, 15 July 2021: Coleraine 1-2 Velež Mostar (venue Mourneview Park, Lurgan; attendance 500). Scorers: Shevlin 33' (Coleraine); Brandao 54', Anđušić 71' (Velež Mostar). Aggregate checked in code: Coleraine 2-4 Velež Mostar, advancing Velež Mostar (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-sligo-rovers-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-sligo-rovers-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(third_and_play-off_round_matches)"
+    ],
+    "notes": "R-389: Sligo Rovers 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Sligo Rovers v Bala Town: leg 1, 7 July 2022: Bala Town 1-2 Sligo Rovers (venue Park Hall, Oswestry; attendance 1034). Scorers: Mendes 6' (Bala Town); Keena 28', Mata 49' (Sligo Rovers); leg 2, 14 July 2022: Sligo Rovers 0-1 Bala Town (a.e.t.) (venue The Showgrounds, Sligo; attendance 3850). Scorers: Edwards 35' (Bala Town); after extra time. Aggregate checked in code: Sligo Rovers 2-2 Bala Town, penalties Sligo Rovers 4-3 Bala Town, advancing Sligo Rovers (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Sligo Rovers v Motherwell: leg 1, date not printed: Motherwell 0-1 Sligo Rovers (venue not printed). Scorers not printed; leg 2, date not printed: Sligo Rovers 0-2 Motherwell (venue not printed). Scorers not printed. Aggregate checked in code: Sligo Rovers 1-2 Motherwell, advancing Motherwell. Summary table only: dates, venues and scorers not printed; the home order is as printed in the bracket. UEFA Europa Conference League third qualifying round (Main Path), Sligo Rovers v Viking: leg 1, 4 August 2022: Viking 5-1 Sligo Rovers (venue Viking Stadion, Stavanger; attendance 11645). Scorers: Tripić 4', Friðjónsson 8', Traoré 53', Sandberg 60', Austbø 86' (Viking); Cawley 89' pen. (Sligo Rovers); leg 2, 11 August 2022: Sligo Rovers 1-0 Viking (venue The Showgrounds, Sligo; attendance 3879). Scorers: Fitzgerald 44' (Sligo Rovers). Aggregate checked in code: Sligo Rovers 2-5 Viking, advancing Viking (equals the printed aggregate). Match-level details of the second qualifying round v Motherwell are not staged here (R-382 lists Motherwell 2022-23 totals); the page read prints the legs as Motherwell 0-1 Sligo Rovers and Sligo Rovers 0-2 Motherwell with no dates, venues or scorers, and the aggregate was derived from the legs (Motherwell 2-1). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-bala-town-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-bala-town-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Bala Town 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Bala Town v Sligo Rovers: leg 1, 7 July 2022: Bala Town 1-2 Sligo Rovers (venue Park Hall, Oswestry; attendance 1034). Scorers: Mendes 6' (Bala Town); Keena 28', Mata 49' (Sligo Rovers); leg 2, 14 July 2022: Sligo Rovers 0-1 Bala Town (a.e.t.) (venue The Showgrounds, Sligo; attendance 3850). Scorers: Edwards 35' (Bala Town); after extra time. Aggregate checked in code: Bala Town 2-2 Sligo Rovers, penalties Bala Town 3-4 Sligo Rovers, advancing Sligo Rovers (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-newtown-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-newtown-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Newtown 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Newtown v HB: leg 1, 7 July 2022: HB 1-0 Newtown (venue Gundadalur, Tórshavn; attendance 500). Scorers: Wardum 66' (HB); leg 2, 14 July 2022: Newtown 2-1 HB (a.e.t.) (venue Park Hall, Oswestry; attendance 794). Scorers: Cowans 35', Mwandwe 45+1' (Newtown); Petersen 48' (HB); after extra time. Aggregate checked in code: Newtown 2-2 HB, penalties Newtown 4-2 HB, advancing Newtown (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Newtown v Spartak Trnava: leg 1, date not printed: Spartak Trnava 4-1 Newtown (venue not printed). Scorers not printed; leg 2, date not printed: Newtown 2-1 Spartak Trnava (venue not printed). Scorers not printed. Aggregate checked in code: Newtown 3-5 Spartak Trnava, advancing Spartak Trnava; MISMATCH printed 2-6. Dates, venues and scorers not printed; the home order is as the summary prints it (a first leg printed 4-1 and a second leg 2-1 to Newtown). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-derry-city-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-derry-city-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Derry City 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Derry City v Riga FC: leg 1, 7 July 2022: Derry City 0-2 Riga FC (venue Brandywell, Derry; attendance 2999). Scorers: Ramos 41', Filippov 68' (Riga FC); leg 2, 14 July 2022: Riga FC 2-0 Derry City (venue Skonto Stadium, Riga; attendance 3450). Scorers: Ramos 33', 76' (Riga FC). Aggregate checked in code: Derry City 0-4 Riga FC, advancing Riga FC (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-crusaders-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-crusaders-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Crusaders 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Crusaders v FCB Magpies: leg 1, 7 July 2022: FCB Magpies 2-1 Crusaders (venue Victoria Stadium, Gibraltar; attendance 554). Scorers: Bent 44', Pibe 48' (FCB Magpies); Forsythe 63' (Crusaders); leg 2, 14 July 2022: Crusaders 3-1 FCB Magpies (venue Seaview, Belfast; attendance 1745). Scorers: Heatley 33', Winchester 80', Burns 90+3' (Crusaders); Casciaro 37' (FCB Magpies). Aggregate checked in code: Crusaders 4-3 FCB Magpies, advancing Crusaders (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Crusaders v Basel: leg 1, date not printed: Basel 2-0 Crusaders (venue not printed). Scorers not printed; leg 2, date not printed: Crusaders 1-1 Basel (venue not printed). Scorers not printed. Aggregate checked in code: Crusaders 1-3 Basel, advancing Basel (equals the printed aggregate). Dates, venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220707-cliftonville-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-07",
+    "effective": "2022-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220707-cliftonville-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Cliftonville 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Cliftonville v DAC Dunajská Streda: leg 1, 7 July 2022: DAC Dunajská Streda 2-1 Cliftonville (venue MOL Aréna, Dunajská Streda; attendance 5030). Scorers: Szánthó 25', Krstović 65' (DAC); Hale 28' (Cliftonville); leg 2, 14 July 2022: Cliftonville 0-3 DAC Dunajská Streda (venue Solitude, Belfast; attendance 2000). Scorers: Veselovský 12', Krstović 65', 90' pen. (DAC). Aggregate checked in code: Cliftonville 1-5 DAC Dunajská Streda, advancing DAC Dunajská Streda (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220705-larne-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-05",
+    "effective": "2022-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220705-larne-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Larne 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Larne v St Joseph's: leg 1, 5 July 2022: St Joseph's 0-0 Larne (venue Victoria Stadium, Gibraltar; attendance 677). Scorers not printed; leg 2, 14 July 2022: Larne 0-1 St Joseph's (venue Inver Park, Larne; attendance 1823). Scorers: Valarino 79' (St Joseph's). Aggregate checked in code: Larne 0-1 St Joseph's, advancing St Joseph's (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220804-st-patricks-athletic-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-08-04",
+    "effective": "2022-08-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220804-st-patricks-athletic-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(third_and_play-off_round_matches)"
+    ],
+    "notes": "R-389: St Patrick's Athletic 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League second qualifying round (summary only), St Patrick's Athletic v Mura: leg 1, date not printed: St Patrick's Athletic 1-1 Mura (venue not printed). Scorers not printed; leg 2, date not printed: Mura 0-0 St Patrick's Athletic (a.e.t.) (venue not printed). Scorers not printed. Aggregate checked in code: St Patrick's Athletic 1-1 Mura, penalties St Patrick's Athletic 6-5 Mura, advancing St Patrick's Athletic (equals the printed aggregate). Dates, venues and scorers not printed. UEFA Europa Conference League third qualifying round (Champions Path), St Patrick's Athletic v CSKA Sofia: leg 1, 4 August 2022: CSKA Sofia 0-1 St Patrick's Athletic (venue Vasil Levski National Stadium, Sofia; attendance 7048). Scorers: Atakayi 87' (St Patrick's Athletic); leg 2, 11 August 2022: St Patrick's Athletic 0-2 CSKA Sofia (venue Tallaght Stadium, Tallaght; attendance 6760). Scorers: Garcez 12', Turitsov 81' pen. (CSKA Sofia). Aggregate checked in code: St Patrick's Athletic 1-2 CSKA Sofia, advancing CSKA Sofia (equals the printed aggregate). The Conference League club page lists the Mura tie as 1-1 and 0-0 after extra time, St Patrick's Athletic winning 6-5 on penalties (summary table of the first-and-second round page); the home order of the Mura legs was not printed with dates. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220705-the-new-saints-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-05",
+    "effective": "2022-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220705-the-new-saints-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: The New Saints 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, The New Saints v Linfield: leg 1, 5 July 2022: The New Saints 1-0 Linfield (venue Park Hall, Oswestry; attendance 1034). Scorers: Brobbel 57' (The New Saints); leg 2, 13 July 2022: Linfield 2-0 The New Saints (a.e.t.) (venue Windsor Park, Belfast; attendance 2971). Scorers: Mulgrew 90+4', Devine 95' (Linfield); after extra time. Aggregate checked in code: The New Saints 1-2 Linfield, advancing Linfield (equals the printed aggregate). UEFA Europa Conference League second qualifying round (Champions Path), The New Saints v Víkingur Reykjavík: leg 1, 21 July 2022: Víkingur Reykjavík 2-0 The New Saints (venue Víkingsvöllur, Reykjavík; attendance 812). Scorers: K. Ingason 29' pen., 57' pen. (Víkingur Reykjavík); leg 2, 26 July 2022: The New Saints 0-0 Víkingur Reykjavík (venue Park Hall, Oswestry; attendance 537). Scorers not printed. Aggregate checked in code: The New Saints 0-2 Víkingur Reykjavík, advancing Víkingur Reykjavík (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220705-linfield-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-05",
+    "effective": "2022-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220705-linfield-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_qualifying",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_League_qualifying",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_qualifying_(third_and_play-off_round_matches)"
+    ],
+    "notes": "R-389: Linfield 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Linfield v The New Saints: leg 1, 5 July 2022: The New Saints 1-0 Linfield (venue Park Hall, Oswestry; attendance 1034). Scorers: Brobbel 57' (The New Saints); leg 2, 13 July 2022: Linfield 2-0 The New Saints (venue Windsor Park, Belfast; attendance 2971). Scorers: Mulgrew 90+4', Devine 95' (Linfield); after extra time. Aggregate checked in code: Linfield 2-1 The New Saints, advancing Linfield (equals the printed aggregate). UEFA Champions League second qualifying round, Linfield v Bodø/Glimt: leg 1, 19 July 2022: Linfield 1-0 Bodø/Glimt (venue Windsor Park, Belfast; attendance 3168). Scorers: Millar 83' (Linfield); leg 2, 27 July 2022: Bodø/Glimt 8-0 Linfield (venue Aspmyra Stadion, Bodø; attendance 5110). Scorers: Vetlesen 7', Boniface 21' pen., Pellegrino 25', 54' pen., Saltnes 29', Espejord 52', 88', Sampsted 73' (Bodø/Glimt). Aggregate checked in code: Linfield 1-8 Bodø/Glimt, advancing Bodø/Glimt (equals the printed aggregate). UEFA Europa League third qualifying round (Champions Path), Linfield v Zürich: leg 1, 4 August 2022: Linfield 0-2 Zürich (venue Windsor Park, Belfast; attendance 3044). Scorers: Aiyegun 8', Gnonto 64' (Zürich; listed without team labels); leg 2, 11 August 2022: Zürich 3-0 Linfield (venue Letzigrund, Zurich; attendance 7904). Scorers: Avdijaj 11', 26', Santini 84' (Zürich). Aggregate checked in code: Linfield 0-5 Zürich, advancing Zürich (equals the printed aggregate). UEFA Europa Conference League play-off round (Champions Path), Linfield v RFS: leg 1, 18 August 2022: RFS 2-2 Linfield (venue Daugava Stadium, Riga; attendance 4710). Scorers: Friesenbichler 88', Lipušček 90+5' (RFS); Fallon 38', Cooper 71' (Linfield); leg 2, 25 August 2022: Linfield 1-1 RFS (a.e.t.) (venue not printed). Scorers: McClean 104' (Linfield); Callacher 120+1' o.g. (as printed); after extra time. Aggregate checked in code: Linfield 3-3 RFS, penalties Linfield 2-4 RFS, advancing RFS (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220705-shamrock-rovers-europe-2022-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-07-05",
+    "effective": "2022-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220705-shamrock-rovers-europe-2022-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Champions_League_qualifying",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_League_qualifying",
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_UEFA_Europa_Conference_League_group_stage"
+    ],
+    "notes": "R-389: Shamrock Rovers 2022-23 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Shamrock Rovers v Hibernians: leg 1, 5 July 2022: Shamrock Rovers 3-0 Hibernians (venue Tallaght Stadium, Tallaght; attendance 7019). Scorers: Finn 25', Watts 40', Gaffney 78' (Shamrock Rovers); leg 2, 12 July 2022: Hibernians 0-0 Shamrock Rovers (venue Centenary Stadium, Ta' Qali; attendance 979). Scorers not printed. Aggregate checked in code: Shamrock Rovers 3-0 Hibernians, advancing Shamrock Rovers (equals the printed aggregate). UEFA Champions League second qualifying round, Shamrock Rovers v Ludogorets Razgrad: leg 1, 19 July 2022: Ludogorets Razgrad 3-0 Shamrock Rovers (venue Ludogorets Arena, Razgrad; attendance 4983). Scorers: Sotiriou 26', 35', Igor Thiago 90+4' (Ludogorets Razgrad); leg 2, 26 July 2022: Shamrock Rovers 2-1 Ludogorets Razgrad (venue Tallaght Stadium, Tallaght; attendance 6322). Scorers: Greene 21', Emakhu 88' (Shamrock Rovers); Cauly 90+1' (Ludogorets Razgrad). Aggregate checked in code: Shamrock Rovers 2-4 Ludogorets Razgrad, advancing Ludogorets Razgrad (equals the printed aggregate). UEFA Europa League third qualifying round (Champions Path), Shamrock Rovers v Shkupi: leg 1, 4 August 2022: Shamrock Rovers 3-1 Shkupi (venue Tallaght Stadium, Tallaght; attendance 6455). Scorers: Burke 13' pen., Watts 29', O'Neill 90+7' (Shamrock Rovers); Queven 77' (Shkupi); leg 2, 9 August 2022: Shkupi 1-2 Shamrock Rovers (venue Toše Proeski Arena, Skopje; attendance 4870). Scorers: Adetunji 90+4' (Shkupi); Gaffney 65', Emakhu 85' (Shamrock Rovers). Aggregate checked in code: Shamrock Rovers 5-2 Shkupi, advancing Shamrock Rovers (equals the printed aggregate). UEFA Europa League play-off round, Shamrock Rovers v Ferencváros: leg 1, 18 August 2022: Ferencváros 4-0 Shamrock Rovers (venue Ferencváros Stadion, Budapest; attendance 15239). Scorers: Auzqui 13', Traoré 35', 48', Ćivić 90+3' (Ferencváros); leg 2, 25 August 2022: Shamrock Rovers 1-0 Ferencváros (venue Tallaght Stadium, Tallaght; attendance 7163). Scorers: Lyons 89' (Shamrock Rovers). Aggregate checked in code: Shamrock Rovers 1-4 Ferencváros, advancing Ferencváros (equals the printed aggregate). A first summary of this page printed the second leg as 0-1 to Ferencváros; the match detail (Lyons 89') and the aggregate 4-1 agree with Shamrock Rovers 1-0. UEFA Europa Conference League group F matchday 1, Shamrock Rovers v Djurgårdens IF: single leg, 8 September 2022: Shamrock Rovers 0-0 Djurgårdens IF (venue Tallaght Stadium, Tallaght; attendance 6330). Scorers not printed. Result: Shamrock Rovers 0-0 Djurgårdens IF, level with no decider printed. UEFA Europa Conference League group F matchday 2, Shamrock Rovers v Gent: single leg, 15 September 2022: Gent 3-0 Shamrock Rovers (venue Ghelamco Arena, Ghent; attendance 7813). Scorers: Cuypers 9', Odjidja-Ofoe 18', 65' (Gent). Result: Shamrock Rovers 0-3 Gent, advancing Gent. UEFA Europa Conference League group F matchday 3, Shamrock Rovers v Molde: single leg, 6 October 2022: Molde 3-0 Shamrock Rovers (venue Aker Stadion, Molde; attendance 3669). Scorers: Brynhildsen 10', 49', Hussain 58' (Molde). Result: Shamrock Rovers 0-3 Molde, advancing Molde. UEFA Europa Conference League group F matchday 4, Shamrock Rovers v Molde: single leg, 13 October 2022: Shamrock Rovers 0-2 Molde (venue Tallaght Stadium, Tallaght; attendance 5860). Scorers: Fofana 33', Eriksen 69' (Molde). Result: Shamrock Rovers 0-2 Molde, advancing Molde. UEFA Europa Conference League group F matchday 5, Shamrock Rovers v Gent: single leg, 27 October 2022: Shamrock Rovers 1-1 Gent (venue Tallaght Stadium, Tallaght; attendance 6203). Scorers: Gaffney 3' (Shamrock Rovers); Hong 74' (Gent). Result: Shamrock Rovers 1-1 Gent, level with no decider printed. UEFA Europa Conference League group F matchday 6, Shamrock Rovers v Djurgårdens IF: single leg, 3 November 2022: Djurgårdens IF 1-0 Shamrock Rovers (venue Tele2 Arena, Stockholm; attendance 16726). Scorers: Eriksson 19' (Djurgårdens IF). Result: Shamrock Rovers 0-1 Djurgårdens IF, advancing Djurgårdens IF. Group F as printed for Shamrock Rovers: played 6, won 0, drawn 2, lost 4, goals 1-10, goal difference -9, 2 points, 4th (the six scores above sum to 1-10). They entered the group stage as a losing play-off side of the Europa League. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230711-shamrock-rovers-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-11",
+    "effective": "2023-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230711-shamrock-rovers-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Shamrock_Rovers_F.C._season",
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Shamrock Rovers 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Shamrock Rovers v Breiðablik: leg 1, 11 July 2023: Shamrock Rovers 0-1 Breiðablik (venue Tallaght Stadium; attendance 7216). Scorers not printed; leg 2, 18 July 2023: Breiðablik 2-1 Shamrock Rovers (venue Kópavogsvöllur; attendance 1320). Scorers: Graham Burke pen. (Shamrock Rovers); Breiðablik scorers not listed; minutes not printed. Aggregate checked in code: Shamrock Rovers 1-3 Breiðablik, advancing Breiðablik (equals the printed aggregate). UEFA Europa Conference League second qualifying round, Shamrock Rovers v Ferencváros: leg 1, 27 July 2023: Ferencváros 4-0 Shamrock Rovers (venue Ferencváros Stadion, Budapest; attendance 10735). Scorers: Sigér 16', Ramírez 32', Traoré 47', B. Varga 74' (Ferencváros); leg 2, 3 August 2023: Shamrock Rovers 0-2 Ferencváros (venue Tallaght Stadium, Tallaght; attendance 3737). Scorers: Zachariassen 31', Mmaee 90' (Ferencváros). Aggregate checked in code: Shamrock Rovers 0-6 Ferencváros, advancing Ferencváros (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-linfield-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-linfield-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Linfield 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Linfield v Vllaznia: leg 1, 13 July 2023: Linfield 3-1 Vllaznia (venue Windsor Park, Belfast; attendance 4646). Scorers: McKee 57', 68', Scott 76' (Linfield); Jurić 89' (Vllaznia); leg 2, 20 July 2023: Vllaznia 1-0 Linfield (venue Loro Boriçi Stadium, Shkodër; attendance 6000). Scorers: Balaj 54' (Vllaznia). Aggregate checked in code: Linfield 3-2 Vllaznia, advancing Linfield (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Linfield v Pogoń Szczecin: leg 1, date not printed: Linfield 2-5 Pogoń Szczecin (venue not printed). Scorers not printed; leg 2, date not printed: Pogoń Szczecin 2-3 Linfield (venue not printed). Scorers not printed. Aggregate checked in code: Linfield 5-7 Pogoń Szczecin, advancing Pogoń Szczecin; MISMATCH printed 4-8. Summary table only: dates (second qualifying round windows 25-27 July and 1-3 August 2023), venues and scorers not printed. The home order of these legs is not settled by the two readings of the page; the printed aggregate 4-8 does not equal the leg scores read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-connahs-quay-nomads-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-connahs-quay-nomads-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Connah's Quay Nomads 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Connah's Quay Nomads v KA: leg 1, 13 July 2023: KA 2-0 Connah's Quay Nomads (venue Framvöllur, Reykjavík; attendance 930). Scorers: Steingrímsson 60', Hafsteinsson 83' (KA); leg 2, 20 July 2023: Connah's Quay Nomads 0-2 KA (venue Park Hall, Oswestry; attendance 522). Scorers: Hafsteinsson 16', E. Aðalsteinsson 77' (KA). Aggregate checked in code: Connah's Quay Nomads 0-4 KA, advancing KA (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-haverfordwest-county-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-haverfordwest-county-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Haverfordwest County 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Haverfordwest County v Shkëndija: leg 1, 13 July 2023: Shkëndija 1-0 Haverfordwest County (venue Toše Proeski Arena, Skopje; attendance 2500). Scorers: Shala 47' (Shkëndija); leg 2, 20 July 2023: Haverfordwest County 1-0 Shkëndija (a.e.t.) (venue Cardiff City Stadium, Cardiff; attendance 1716). Scorers: Jenkins 89' (Haverfordwest County); after extra time. Aggregate checked in code: Haverfordwest County 1-1 Shkëndija, penalties Haverfordwest County 3-2 Shkëndija, advancing Haverfordwest County (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Haverfordwest County v B36: leg 1, date not printed: B36 2-1 Haverfordwest County (venue not printed). Scorers not printed; leg 2, date not printed: Haverfordwest County 1-1 B36 (venue not printed). Scorers not printed. Aggregate checked in code: Haverfordwest County 2-3 B36, advancing B36 (equals the printed aggregate). Summary table only: dates (second qualifying round windows 25-27 July and 1-3 August 2023), venues and scorers not printed. Second leg after extra time as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-penybont-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-penybont-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Penybont 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Penybont v FC Santa Coloma: leg 1, 13 July 2023: Penybont 1-1 FC Santa Coloma (venue Brewery Field, Bridgend; attendance 1410). Scorers: Venables 66' (Penybont); Mourelo 36' (FC Santa Coloma); leg 2, 20 July 2023: FC Santa Coloma 2-0 Penybont (venue Estadi Comunal, Andorra la Vella; attendance 363). Scorers: Garrido 105+1', Novoa 119' (FC Santa Coloma); after extra time. Aggregate checked in code: Penybont 1-3 FC Santa Coloma, advancing FC Santa Coloma (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-crusaders-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-crusaders-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Crusaders 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Crusaders v Haka: leg 1, 13 July 2023: Haka 2-2 Crusaders (venue Tehtaan kenttä, Valkeakoski; attendance 2146). Scorers: Rogerson 33' pen., Fofana 36' (Haka); Forsythe 22', Clarke 68' (Crusaders); leg 2, 20 July 2023: Crusaders 1-0 Haka (venue Seaview, Belfast; attendance 2189). Scorers: Heatley 73' (Crusaders). Aggregate checked in code: Crusaders 3-2 Haka, advancing Crusaders (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Crusaders v Rosenborg: leg 1, date not printed: Crusaders 2-2 Rosenborg (venue not printed). Scorers not printed; leg 2, date not printed: Rosenborg 3-2 Crusaders (venue not printed). Scorers not printed. Aggregate checked in code: Crusaders 4-5 Rosenborg, advancing Rosenborg (equals the printed aggregate). Summary table only: dates (second qualifying round windows 25-27 July and 1-3 August 2023), venues and scorers not printed. Second leg after extra time as printed. A first reading of the summary printed that leg in the other order (Rosenborg 2-3 Crusaders), which would not give the printed aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-derry-city-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-derry-city-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)",
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(third_and_play-off_round_matches)"
+    ],
+    "notes": "R-389: Derry City 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Derry City v HB: leg 1, 13 July 2023: HB 0-0 Derry City (venue Tórsvøllur, Tórshavn; attendance 600). Scorers not printed; leg 2, 20 July 2023: Derry City 1-0 HB (venue Brandywell, Derry; attendance 3700). Scorers: Diallo 23' (Derry City). Aggregate checked in code: Derry City 1-0 HB, advancing Derry City (equals the printed aggregate). UEFA Europa Conference League second qualifying round (summary only), Derry City v KuPS: leg 1, date not printed: Derry City 2-1 KuPS (venue not printed). Scorers not printed; leg 2, date not printed: KuPS 3-3 Derry City (venue not printed). Scorers not printed. Aggregate checked in code: Derry City 5-4 KuPS, advancing Derry City (equals the printed aggregate). Summary table only: dates (second qualifying round windows 25-27 July and 1-3 August 2023), venues and scorers not printed. UEFA Europa Conference League third qualifying round (Main Path), Derry City v Tobol: leg 1, 10 August 2023: Tobol 1-0 Derry City (venue Central Stadium, Kostanay; attendance 8420). Scorers: Asrankulov 65' (Tobol); leg 2, 17 August 2023: Derry City 1-0 Tobol (a.e.t.) (venue Tallaght Stadium, Tallaght; attendance 3128). Scorers: Patching 15' pen. (Derry City); after extra time. Aggregate checked in code: Derry City 1-1 Tobol, penalties Derry City 5-6 Tobol, advancing Tobol (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230713-glentoran-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-13",
+    "effective": "2023-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230713-glentoran-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Glentoran 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Glentoran v Gżira United: leg 1, 13 July 2023: Gżira United 2-2 Glentoran (venue Centenary Stadium, Ta' Qali; attendance 458). Scorers: Wilkson 29', B. Borg 40' (Gżira United); Ogedi-Uzokwe 9', Marshall 48' (Glentoran); leg 2, 20 July 2023: Glentoran 1-1 Gżira United (a.e.t.) (venue The Oval, Belfast; attendance 3200). Scorers: Burns 90+13' (Glentoran); Lucas Macula 67' (Gżira United, as the summary attributed it); after extra time. Aggregate checked in code: Glentoran 3-3 Gżira United, penalties Glentoran 13-14 Gżira United, advancing Gżira United (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230712-st-patricks-athletic-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-12",
+    "effective": "2023-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230712-st-patricks-athletic-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: St Patrick's Athletic 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, St Patrick's Athletic v F91 Dudelange: leg 1, 12 July 2023: F91 Dudelange 2-1 St Patrick's Athletic (venue Stade Jos Nosbaum, Dudelange; attendance 1469). Scorers: Van Lingen 24', Roemer 61' (F91 Dudelange); Doyle 90+3' (St Patrick's Athletic); leg 2, 20 July 2023: St Patrick's Athletic 2-3 F91 Dudelange (venue Richmond Park, Dublin; attendance 2434). Scorers: Desprez o.g. 22', Murphy 60' (St Patrick's Athletic); Van Lingen 9', 67', 90+5' (F91 Dudelange). Aggregate checked in code: St Patrick's Athletic 3-5 F91 Dudelange, advancing F91 Dudelange (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230725-the-new-saints-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-25",
+    "effective": "2023-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230725-the-new-saints-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: The New Saints 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League second qualifying round, The New Saints v Swift Hesperange: leg 1, 25 July 2023: The New Saints 1-1 Swift Hesperange (venue Park Hall, Oswestry; attendance 789). Scorers: Holden 74' (The New Saints); Martins 14' (Swift Hesperange); leg 2, 1 August 2023: Swift Hesperange 3-2 The New Saints (venue Stade de Luxembourg, Luxembourg City; attendance 1541). Scorers: Stolz 2', Alioui 62', Martins 66' (Swift Hesperange); McManus 22' pen., 71' pen. (The New Saints). Aggregate checked in code: The New Saints 3-4 Swift Hesperange, advancing Swift Hesperange (equals the printed aggregate). The Champions League qualifying rounds of this season were not read for The New Saints. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20230725-larne-europe-2023-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-25",
+    "effective": "2023-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230725-larne-europe-2023-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Larne 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League second qualifying round, Larne v Ballkani: leg 1, 25 July 2023: Ballkani 3-0 Larne (venue Fadil Vokrri Stadium, Pristina; attendance 2500). Scorers: Rrahmani 26' pen., Kryeziu 33', Gripshi 67' (Ballkani); leg 2, 3 August 2023: Larne 1-4 Ballkani (venue Solitude, Belfast; attendance 1301). Scorers: Bonis 60' pen. (Larne); Gripshi 27', 36', Rrahmani 46', Kryeziu 66' (Ballkani). Aggregate checked in code: Larne 1-7 Ballkani, advancing Ballkani (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
     "id": "press-20190724-dundalk-europe-2019-20",
     "kind": "authority",
     "authority": "press",
