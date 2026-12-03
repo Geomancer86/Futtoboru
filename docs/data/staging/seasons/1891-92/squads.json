@@ -16,9 +16,10 @@
       "john-scott-1865",
       "james-logan-1865",
       "david-hannah-1867",
-      "john-oliver-1865"
+      "john-oliver-1865",
+      "john-murray-1865"
     ],
-    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists). Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234). Year span only, unverified."
+    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists). Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)."
   },
   {
     "club": "everton",
@@ -289,9 +290,10 @@
       "arthur-latham-1863",
       "jimmy-mclachlan-1865",
       "arthur-hardy-1865",
-      "george-ekins-1871"
+      "george-ekins-1871",
+      "samuel-mills-1871"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92; Ernest Hickinbottom 1888-93; Arthur Latham 1888-92; Jimmy McLachlan 1890-93; Arthur Hardy 1891-93 (Q4798973); George Ekins 1891-93 (Q5538929). Year spans only, unverified; Wikipedia gives Hardy and Ekins Derby 1891-1893."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92; Ernest Hickinbottom 1888-93; Arthur Latham 1888-92; Jimmy McLachlan 1890-93; Arthur Hardy 1891-93 (Q4798973); George Ekins 1891-93 (Q5538929). Year spans only, unverified; Wikipedia gives Hardy and Ekins Derby 1891-1893. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Samuel Mills (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Samuel_Mills_(footballer)."
   },
   {
     "club": "accrington",
@@ -307,9 +309,10 @@
       "john-stevenson-1862",
       "pat-gallocher-1865",
       "james-tattersall-1864",
-      "tom-pendergast-1870"
+      "tom-pendergast-1870",
+      "arthur-elliott-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Arthur Elliott (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer)."
   },
   {
     "club": "nottingham-forest",
@@ -845,9 +848,12 @@
     "club": "sheffield-wednesday",
     "ground": "olive-grove",
     "players": [
-      "harry-davies-1865"
+      "harry-davies-1865",
+      "fred-spiksley-1870",
+      "billy-betts-1864",
+      "albert-mumford-1865"
     ],
-    "notes": "Harry Davies, bought from Birmingham St George's for GBP 40 (year not stated; placed here unverified). Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    "notes": "Harry Davies, bought from Birmingham St George's for GBP 40 (year not stated; placed here unverified). Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Fred Spiksley (1891-1903); Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Fred_Spiksley https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford."
   },
   {
     "club": "rotherham-town",

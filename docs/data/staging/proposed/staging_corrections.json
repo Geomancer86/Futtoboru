@@ -170167,5 +170167,16 @@
     ],
     "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-ramsay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)"
+    ],
+    "applied": true
   }
 ]
