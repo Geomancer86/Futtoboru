@@ -530,13 +530,14 @@ public class SettingsScreen implements Screen {
         if (current == null) {
             Label none = new Label(text("settings_world_none"), skin.smallDimStyle);
             none.setWrap(true);
-            pane.add(none).width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
+            pane.add(none).colspan(3).left().width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
             pane.row();
             return;
         }
         Label intro = new Label(text("settings_world_intro"), skin.smallDimStyle);
         intro.setWrap(true);
-        pane.add(intro).width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+        // UX-SWEEP: across the three columns (in the dot column alone it pushed the rows past the window)
+        pane.add(intro).colspan(3).left().width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
         pane.row();
 
         String began = current.getGameStartDate() != null ? GameFormat.longDate(current.getGameStartDate()) : "-";

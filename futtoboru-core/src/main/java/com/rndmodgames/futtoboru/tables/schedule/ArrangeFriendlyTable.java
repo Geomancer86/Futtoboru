@@ -64,12 +64,13 @@ public class ArrangeFriendlyTable extends VisTable {
         this.add(title).colspan(2).left().padBottom(UiTheme.space("xs"));
 
         this.row();
-        this.add(fieldLabel("friendly_date")).left().width(UiTheme.size("col.number"));
+        // UX-SWEEP: the label column is at least col.number wide and grows to its longest label (never clipped)
+        this.add(fieldLabel("friendly_date")).left().minWidth(UiTheme.size("col.number"));
         selectedDateLabel.setWrap(true);
         this.add(selectedDateLabel).left().growX().minWidth(UiTheme.space("none"));
 
         this.row();
-        this.add(fieldLabel("friendly_open_label")).left().width(UiTheme.size("col.number"));
+        this.add(fieldLabel("friendly_open_label")).left().minWidth(UiTheme.size("col.number"));
         this.add(openSelectBox).growX().minWidth(UiTheme.space("none"));
         openSelectBox.addListener(new ChangeListener() {
             @Override
@@ -86,7 +87,7 @@ public class ArrangeFriendlyTable extends VisTable {
         filterSelectBox.setItems(text("friendly_filter_all"), text("friendly_filter_league"),
                 text("friendly_filter_region"));
         this.row();
-        this.add(fieldLabel("friendly_filter_label")).left().width(UiTheme.size("col.number"));
+        this.add(fieldLabel("friendly_filter_label")).left().minWidth(UiTheme.size("col.number"));
         this.add(filterSelectBox).growX().minWidth(UiTheme.space("none"));
         filterSelectBox.addListener(new ChangeListener() {
             @Override
@@ -99,11 +100,11 @@ public class ArrangeFriendlyTable extends VisTable {
 
         groundSelectBox.setItems(text("friendly_ground_home"), text("friendly_ground_away"));
         this.row();
-        this.add(fieldLabel("friendly_ground")).left().width(UiTheme.size("col.number"));
+        this.add(fieldLabel("friendly_ground")).left().minWidth(UiTheme.size("col.number"));
         this.add(groundSelectBox).growX().minWidth(UiTheme.space("none"));
 
         this.row();
-        this.add(fieldLabel("friendly_opponent")).left().width(UiTheme.size("col.number"));
+        this.add(fieldLabel("friendly_opponent")).left().minWidth(UiTheme.size("col.number"));
         this.add(opponentSelectBox).growX().minWidth(UiTheme.space("none"));
 
         ChangeListener validate = new ChangeListener() {
