@@ -14,7 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CMP-02 (PARITY mid, WS): reporter's period lines in the instant-result ticker from stored goals, injuries and why codes | WORKSTATION | `ws/CMP-02` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | FAN-02 supporters' mood reaches the gate (LeagueGate) and the committee's judgement, with a why line, every club (AI too); placeholder weights (GAP-1.0b card 14) | BOOK3PRO | `b3/FAN-02` | 2026-12-03 |
-| RS-SQ93 research: sourced men for the thin 1892-93 squads (16 of 28 League clubs under 11 sourced men; Second Division first) into staging seasons/1892-93/squads.json + people.json; staging only | BOOK3PRO | `b3/RS-SQ93` | 2026-12-03 |
+| RS-SQ93b research: sourced men for 1892-93 clubs still under 11 (Walsall 2, Bootle 3, Northwich 3, Burton Swifts 3, Grimsby 5, Crewe 5, Accrington 8, Lincoln 8, Darwen 8, Bolton 8) via 11v11 line-ups, Wayback club histories, newspapers; staging only | BOOK3PRO | `b3/RS-SQ93b` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
