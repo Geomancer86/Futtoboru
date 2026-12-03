@@ -204,6 +204,7 @@ public class EcsParityTests extends BaseTest {
     @Test
     void theTickerTellsEachEventOfTheMatchOnce() {
         MatchVoices.Input in = MatchVoices.inputOf(world.game, match, null);
+        assertNull(in.press(), "CMP-02: an ECS match tells its own play, not the instant reporter's sentences");
         List<MatchVoices.Line> play = in.play();
         List<String> got = new ArrayList<>();
         for (MatchVoices.Line l : play) {
@@ -249,7 +250,8 @@ public class EcsParityTests extends BaseTest {
         MatchVoices.Input plain = new MatchVoices.Input(in.matchKey(), in.home(), in.away(), in.goals(), in.length(),
                 in.surface(), in.wetness(), in.attendance(), in.capacity(), in.derby(), in.bench(), in.injuries(),
                 in.toss(), in.penalties());
-        assertEquals(MatchVoices.lines(plain), MatchVoices.lines(in));
+        assertNotNull(in.press(), "CMP-02: an instant match gets the reporter's period sentences");
+        assertEquals(MatchVoices.lines(plain.withPress(in.press())), MatchVoices.lines(in));
         assertTrue(MatchStats.of(match).goalsOnly());
         assertNull(MatchFacts.of(world.game, match).play());
         assertTrue(MatchVoices.playLines(null, "k", "A", "B", r -> null, null, k -> k).isEmpty());
