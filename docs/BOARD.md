@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | START-AUG (D57 Q-G6): labelled 'Start in August' New Career option; committee does the close season | WORKSTATION | `ws/START-AUG` | 2026-12-03 |
 | CROWD-ROW (D57 Q-Gr3): one thinned near spectator row, never over play | WORKSTATION | `ws/CROWD-ROW` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| SAVE-TRIM (from SAVE-93, 1.0 rule <= 30 MB): write saves as compact JSON (pretty-printing adds ~35-40 %), load both forms; ECS May 1893 projected 27-30 MB; trim old matches' ECS eventLog/engineSnapshot only if the game never reads them back | BOOK3PRO | `b3/SAVE-TRIM` | 2026-12-03 |
+| GRD-03a (parity plan, grounds): the landlord and the patron — who owns the ground, the rent and lease (renewal, rent rises), a patron's loan with strings; choices: pay, negotiate, buy, move; why lines; AI clubs the same (D31); era placeholders (D30); also SAVE-93's 30 MB assertion → info line (producer: no save-size gate) | BOOK3PRO | `b3/GRD-03a` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
