@@ -9,8 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| FIN-WORDS: Finances head line in words + stars (health, wage bill; figures behind Show figures) + £sd Ledger/Short style + labelled "today's value" hover, per ERA_ECONOMY_MONEY §3.5/§6/§7 | WORKSTATION | `ws/FIN-WORDS` | 2026-12-03 |
-| STANDS-01: grandstand/pavilion structures per ground from a view-side gfx ground descriptor (no core edit) seating their share of the crowd, per MATCH_CROWD_POLISH §1 | WORKSTATION | `ws/STANDS-01` | 2026-12-03 |
 | MATCH-04: the toss + wind/frost/mud in the instant result (placeholder numbers, re-pin seeded expectations), per PARITY_GAPS_PLAN Long | WORKSTATION | `ws/MATCH-04` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
