@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
@@ -33,7 +34,8 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * <p>The vote draws nothing, like {@link Committee#approveWage}: each man's seeded generosity, the confidence in the
  * secretary, the purse and his office decide it, so the player can read it beforehand ({@link #forecast}). The only
  * draws are the AI secretaries' ({@link #aiMonthly}, the stream {@code committee-motion:<club>:<year-month>}), who
- * put motions through the same {@link #put} (D31). A ground work waits for GRD-01.
+ * put motions through the same {@link #put} (D31). GRD-01a: a close-season ground work ({@link GroundWorks}) is a motion
+ * too, one of {@link GroundWorks#KINDS}; a carried one is paid at once and built by its date.
  */
 public final class Motions {
 
@@ -52,8 +54,10 @@ public final class Motions {
     static final double HARD_BAND = 0.1;
     static final double HARD_ADVERT = 0.0;
     static final double HARD_WEEK = 0.05;
+    /** a ground work binds the club for good (placeholder) */
+    static final double HARD_GROUND = 0.1;
     /** AI secretaries put a motion on this day of the month, with this chance. */
-    static final int AI_DAY = 8;
+    public static final int AI_DAY = 8;
     static final double AI_CHANCE = 0.35;
 
     private Motions() {
@@ -61,12 +65,18 @@ public final class Motions {
 
     /** @return the bundle key naming a kind of motion */
     public static String kindKey(String kind) {
+        if (GroundWorks.isKind(kind)) {
+            return GroundWorks.nameKey(kind);
+        }
         return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
     }
 
     /** @return the money in pence the motion asks the club to pay once (0 for the band) */
     public static int costOf(SaveGame game, Club club, String kind, LocalDateTime now) {
+        if (GroundWorks.isKind(kind)) {
+            return GroundWorks.of(kind).costPence();
+        }
         if (CommitteeMotion.ADVERT.equals(kind)) {
             Newspaper paper = cheapestPaper(game, club, now);
             return paper != null ? paper.costPence() : 0;
@@ -89,6 +99,9 @@ public final class Motions {
                     && m.getPutOn().getMonthValue() == now.getMonthValue()) {
                 return "motion_this_month";
             }
+        }
+        if (GroundWorks.isKind(kind)) {
+            return GroundWorks.whyNot(club, kind, now);
         }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int carried = 0;
@@ -173,6 +186,7 @@ public final class Motions {
             money = balance.compareTo(cost.multiply(BigDecimal.valueOf(FULL_PURSE_TIMES))) >= 0 ? 0.1 : -0.05;
         }
         double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
+                : GroundWorks.isKind(kind) ? HARD_GROUND
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK : HARD_ADVERT;
         for (CommitteeMember m : c.getMembers()) {
             double gen = m.getGenerosity() - 0.5;
@@ -246,6 +260,9 @@ public final class Motions {
     private static boolean carryOut(SaveGame game, Club club, ClubCommittee c, CommitteeMotion motion,
             LocalDateTime now, RandomSource root) {
         String kind = motion.getKind();
+        if (GroundWorks.isKind(kind)) {
+            return GroundWorks.start(club, kind, now);
+        }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int band = c.getWageBandPence() != null ? c.getWageBandPence() : Committee.DEFAULT_BAND_PENCE;
             c.setWageBandPence(band + Math.max(1, (int) Math.round(band * BAND_WIDEN)));
@@ -290,6 +307,7 @@ public final class Motions {
                 put++;
             }
         }
+        GroundWorks.aiMonthly(game, now, root); // GRD-01a: its own stream, so the motions above draw as before
         return put;
     }
 }
