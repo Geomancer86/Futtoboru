@@ -437,6 +437,12 @@ SPECS = {
                         "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
+    "influenza_wave": {"id": ("str", True), "name": ("str", True), "arrivals": ("list:influenza_arrival", True),
+                       "weeks": ("int", True), "share": ("num", True), "minDays": ("int", True),
+                       "maxDays": ("int", True), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
+    "influenza_arrival": {"region": ("str", True), "date": ("date", True)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -464,6 +470,7 @@ PACK_FILES = {
     "inbox/delegation.json": ("delegation_rule", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
+    "health/influenza.json": ("influenza_wave", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -938,6 +945,32 @@ def check_rates(data, where: str, rep: Report):
         rep.error(where, "no default row (no area, no countries) with `signsMen`: a man born abroad has no rate")
 
 
+def check_influenza(data, where: str, rep: Report):
+    """FLU-01: ids once; weeks >= 1; share in 0..1; 1 <= minDays <= maxDays; a region once per wave; a source or
+    `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"wave `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if is_num(r.get("weeks")) and r["weeks"] < 1:
+            rep.error(f"{w}.weeks", "must be at least 1")
+        if is_num(r.get("share")) and not 0 <= r["share"] <= 1:
+            rep.error(f"{w}.share", "must be from 0 to 1")
+        lo, hi = r.get("minDays"), r.get("maxDays")
+        if is_num(lo) and lo < 1:
+            rep.error(f"{w}.minDays", "must be at least 1")
+        if is_num(lo) and is_num(hi) and lo > hi:
+            rep.error(w, f"minDays {lo} is above maxDays {hi}")
+        regions = set()
+        for a in r.get("arrivals") or []:
+            if isinstance(a, dict) and a.get("region") in regions:
+                rep.error(f"{w}.arrivals", f"region `{a.get('region')}` arrives twice")
+            if isinstance(a, dict):
+                regions.add(a.get("region"))
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -1157,6 +1190,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
+               "health/influenza.json": check_influenza,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
