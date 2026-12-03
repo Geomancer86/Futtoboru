@@ -31,3 +31,15 @@ Sources through the fetch tool only (a small model summarised each page, so ever
 1. English clubs in Europe 2022-25: league-phase and group-stage tables and results, qualifying ties, UEFA Super Cup 2023 and 2025, Club World Cup.
 2. The 39 placeholder men of this batch, resolved through Wikipedia player pages; FA Cup and EFL Cup semi-finals 2023-25 with line-ups.
 3. England 2025-26 (World Cup qualifiers and friendlies after the brief's cut) and the FA Community Shield finals 2022-25.
+
+## Fold (R-314, 2026-12-03)
+- `incoming/R-314/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 100 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 155 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/2022-23/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2023-24/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024-25/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `dodo-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-mcconnell-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `will-hughes-1865` differs from the top-level record (top-level kept, sources/notes merged)

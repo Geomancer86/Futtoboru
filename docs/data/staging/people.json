@@ -1016,9 +1016,11 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
     ],
-    "notes": "Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
   },
   {
     "id": "alexander-mclardie-1865",
@@ -309484,9 +309486,10 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
       "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
     ],
-    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865). R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
   },
   {
     "id": "fabinho-fluminense-1865",
@@ -357795,9 +357798,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
     ],
-    "notes": "R-304: named in press-2019-0518-fa-cup-final-manchester-city-watford; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+    "notes": "R-304: named in press-2019-0518-fa-cup-final-manchester-city-watford; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
   },
   {
     "id": "yeremy-pino-2002",
@@ -367010,5 +367014,2086 @@
       "https://en.wikipedia.org/wiki/Football_at_the_2020_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-311: Tokyo 2020 Olympic men's football squad of Spain (club Celta Vigo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "aaron-cresswell-1989",
+    "firstName": "Aaron",
+    "lastName": "Cresswell",
+    "born": "1989-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1989-12-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "abdukodir-khusanov-2004",
+    "firstName": "Abdukodir",
+    "lastName": "Khusanov",
+    "born": "2004-02-29",
+    "country": "uzbekistan",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2004-02-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Uzbekistan. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "adam-wharton-2004",
+    "firstName": "Adam",
+    "lastName": "Wharton",
+    "born": "2004-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=1054"
+    ],
+    "notes": "R-314: birth 2004-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city, press-2024-0603-england-v-bosnia-and-herzegovina."
+  },
+  {
+    "id": "adrian-1987",
+    "firstName": "",
+    "lastName": "Adrián",
+    "born": "1987-01-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1987-01-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "aitor-ruibal-1996",
+    "firstName": "Aitor",
+    "lastName": "Ruibal",
+    "born": "1996-03-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1996-03-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "alejandro-garnacho-2004",
+    "firstName": "Alejandro",
+    "lastName": "Garnacho",
+    "born": "2004-07-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2004-07-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country from his national team in the club list (Wikidata citizenship has several values: Spain, Argentina). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2023-0603-fa-cup-final-manchester-city-manchester-united, press-2024-0525-fa-cup-final-manchester-city-manchester-united and 1 other staged line-up(s)."
+  },
+  {
+    "id": "aleksa-terzic-1865",
+    "firstName": "Aleksa",
+    "lastName": "Terzić",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "alessandro-bianco-1865",
+    "firstName": "Alessandro",
+    "lastName": "Bianco",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "alex-cordaz-1983",
+    "firstName": "Alex",
+    "lastName": "Cordaz",
+    "born": "1983-01-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1983-01-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "alexander-isak-1999",
+    "firstName": "Alexander",
+    "lastName": "Isak",
+    "born": "1999-09-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1999-09-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Sweden. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "alfie-gilchrist-1865",
+    "firstName": "Alfie",
+    "lastName": "Gilchrist",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "alfie-whiteman-1865",
+    "firstName": "Alfie",
+    "lastName": "Whiteman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "alfred-duncan-1993",
+    "firstName": "Alfred",
+    "lastName": "Duncan",
+    "born": "1993-03-10",
+    "country": "ghana",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1993-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country from his national team in the club list (Wikidata citizenship has several values: Italy, Ghana). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "allan-saint-maximin-1997",
+    "firstName": "Allan",
+    "lastName": "Saint-Maximin",
+    "born": "1997-03-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1997-03-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "altay-bayindir-1998",
+    "firstName": "Altay",
+    "lastName": "Bayındır",
+    "born": "1998-04-14",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 1998-04-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Turkey. Named in press-2024-0525-fa-cup-final-manchester-city-manchester-united, press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "angel-gomes-2000",
+    "firstName": "Angel",
+    "lastName": "Gomes",
+    "born": "2000-08-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1063",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1066",
+      "https://www.englandstats.com/matches.php?mid=1068"
+    ],
+    "notes": "R-314: birth 2000-08-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0907-ireland-v-england, press-2024-0910-england-v-finland, press-2024-1013-finland-v-england and 1 other staged line-up(s)."
+  },
+  {
+    "id": "angel-ortiz-1865",
+    "firstName": "Ángel",
+    "lastName": "Ortiz",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "anthony-elanga-2002",
+    "firstName": "Anthony",
+    "lastName": "Elanga",
+    "born": "2002-04-27",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2002-04-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Sweden. Named in press-2023-0603-fa-cup-final-manchester-city-manchester-united."
+  },
+  {
+    "id": "anthony-gordon-2001",
+    "firstName": "Anthony",
+    "lastName": "Gordon",
+    "born": "2001-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1052",
+      "https://www.englandstats.com/matches.php?mid=1053",
+      "https://www.englandstats.com/matches.php?mid=1055",
+      "https://www.englandstats.com/matches.php?mid=1058",
+      "https://www.englandstats.com/matches.php?mid=1063",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1065",
+      "https://www.englandstats.com/matches.php?mid=1067",
+      "https://www.englandstats.com/matches.php?mid=1068",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2001-02-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0323-england-v-brazil, press-2024-0326-england-v-belgium, press-2024-0607-england-v-iceland and 7 other staged line-up(s)."
+  },
+  {
+    "id": "antonin-barak-1994",
+    "firstName": "Antonín",
+    "lastName": "Barák",
+    "born": "1994-12-03",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1994-12-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Czech Republic. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "archie-gray-2006",
+    "firstName": "Archie",
+    "lastName": "Gray",
+    "born": "2006-03-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2006-03-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "arthur-cabral-1865",
+    "firstName": "Arthur",
+    "lastName": "Cabral",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "ayden-heaven-2006",
+    "firstName": "Ayden",
+    "lastName": "Heaven",
+    "born": "2006-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2006-09-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "ben-johnson-2000",
+    "firstName": "Ben",
+    "lastName": "Johnson",
+    "born": "2000-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2000-01-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "benoit-badiashile-2001",
+    "firstName": "Benoît",
+    "lastName": "Badiashile",
+    "born": "2001-03-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2001-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "billy-gee-1865",
+    "firstName": "Billy",
+    "lastName": "Gee",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "bobby-clark-2005",
+    "firstName": "Bobby",
+    "lastName": "Clark",
+    "born": "2005-02-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2005-02-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "brandon-austin-1865",
+    "firstName": "Brandon",
+    "lastName": "Austin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "cedric-bakambu-1991",
+    "firstName": "Cédric",
+    "lastName": "Bakambu",
+    "born": "1991-04-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1991-04-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is France, Democratic Republic of the Congo (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "christian-kouame-1865",
+    "firstName": "Christian",
+    "lastName": "Kouamé",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "christopher-nkunku-1997",
+    "firstName": "Christopher",
+    "lastName": "Nkunku",
+    "born": "1997-11-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1997-11-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "claudio-echeverri-2006",
+    "firstName": "Claudio",
+    "lastName": "Echeverri",
+    "born": "2006-01-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2006-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Argentina. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "cole-palmer-2002",
+    "firstName": "Cole",
+    "lastName": "Palmer",
+    "born": "2002-05-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final",
+      "https://www.englandstats.com/matches.php?mid=1050",
+      "https://www.englandstats.com/matches.php?mid=1051",
+      "https://www.englandstats.com/matches.php?mid=1054",
+      "https://www.englandstats.com/matches.php?mid=1055",
+      "https://www.englandstats.com/matches.php?mid=1058",
+      "https://www.englandstats.com/matches.php?mid=1059",
+      "https://www.englandstats.com/matches.php?mid=1060",
+      "https://www.englandstats.com/matches.php?mid=1061",
+      "https://www.englandstats.com/matches.php?mid=1062",
+      "https://www.englandstats.com/matches.php?mid=1065",
+      "https://www.englandstats.com/matches.php?mid=1066"
+    ],
+    "notes": "R-314: birth 2002-05-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0603-fa-cup-final-manchester-city-manchester-united, press-2023-0610-champions-league-final-manchester-city-inter-milan, press-2024-0225-efl-cup-final-chelsea-liverpool and 12 other staged line-up(s)."
+  },
+  {
+    "id": "conor-bradley-2003",
+    "firstName": "Conor",
+    "lastName": "Bradley",
+    "born": "2003-07-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2003-07-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "damola-ajayi-1865",
+    "firstName": "Damola",
+    "lastName": "Ajayi",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "dan-burn-1992",
+    "firstName": "Dan",
+    "lastName": "Burn",
+    "born": "1992-05-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1992-05-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "dane-scarlett-2004",
+    "firstName": "Dane",
+    "lastName": "Scarlett",
+    "born": "2004-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2004-03-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "daniel-munoz-1996",
+    "firstName": "Daniel",
+    "lastName": "Muñoz",
+    "born": "1996-05-26",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 1996-05-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Colombia. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "destiny-udogie-2002",
+    "firstName": "Destiny",
+    "lastName": "Udogie",
+    "born": "2002-11-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2002-11-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Italy, Nigeria (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "divin-mubama-2004",
+    "firstName": "Divin",
+    "lastName": "Mubama",
+    "born": "2004-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2004-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "djed-spence-2000",
+    "firstName": "Djed",
+    "lastName": "Spence",
+    "born": "2000-08-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2000-08-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "dominik-szoboszlai-2000",
+    "firstName": "Dominik",
+    "lastName": "Szoboszlai",
+    "born": "2000-10-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2000-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Hungary. Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "dorde-petrovic-1865",
+    "firstName": "Đorđe",
+    "lastName": "Petrović",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "eberechi-eze-1998",
+    "firstName": "Eberechi",
+    "lastName": "Eze",
+    "born": "1998-06-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=1044",
+      "https://www.englandstats.com/matches.php?mid=1047",
+      "https://www.englandstats.com/matches.php?mid=1054",
+      "https://www.englandstats.com/matches.php?mid=1055",
+      "https://www.englandstats.com/matches.php?mid=1057",
+      "https://www.englandstats.com/matches.php?mid=1059",
+      "https://www.englandstats.com/matches.php?mid=1060",
+      "https://www.englandstats.com/matches.php?mid=1063",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 1998-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city, press-2023-0616-malta-v-england, press-2023-0912-scotland-v-england and 8 other staged line-up(s)."
+  },
+  {
+    "id": "elliot-anderson-2002",
+    "firstName": "Elliot",
+    "lastName": "Anderson",
+    "born": "2002-11-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2002-11-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "erling-haaland-2000",
+    "firstName": "Erling",
+    "lastName": "Haaland",
+    "born": "2000-07-21",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2000-07-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Norway. Named in press-2023-0603-fa-cup-final-manchester-city-manchester-united, press-2023-0610-champions-league-final-manchester-city-inter-milan, press-2024-0525-fa-cup-final-manchester-city-manchester-united and 1 other staged line-up(s)."
+  },
+  {
+    "id": "federico-chiesa-1997",
+    "firstName": "Federico",
+    "lastName": "Chiesa",
+    "born": "1997-10-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1997-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "federico-dimarco-1997",
+    "firstName": "Federico",
+    "lastName": "Dimarco",
+    "born": "1997-11-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1997-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "filip-jorgensen-2002",
+    "firstName": "Filip",
+    "lastName": "Jörgensen",
+    "born": "2002-04-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2002-04-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Sweden, Kingdom of Denmark (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "flynn-downes-1865",
+    "firstName": "Flynn",
+    "lastName": "Downes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "fran-vieites-1999",
+    "firstName": "Fran",
+    "lastName": "Vieites",
+    "born": "1999-05-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1999-05-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "francesco-acerbi-1988",
+    "firstName": "Francesco",
+    "lastName": "Acerbi",
+    "born": "1988-02-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1988-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "freddie-potts-1865",
+    "firstName": "Freddie",
+    "lastName": "Potts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "giacomo-bonaventura-1989",
+    "firstName": "Giacomo",
+    "lastName": "Bonaventura",
+    "born": "1989-08-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1989-08-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "guglielmo-vicario-1996",
+    "firstName": "Guglielmo",
+    "lastName": "Vicario",
+    "born": "1996-10-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 1996-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "hakan-calhanoglu-1994",
+    "firstName": "Hakan",
+    "lastName": "Çalhanoğlu",
+    "born": "1994-02-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1994-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Turkey, Germany (no single constituent country). Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "harry-amass-1865",
+    "firstName": "Harry",
+    "lastName": "Amass",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "igor-1865",
+    "firstName": "",
+    "lastName": "Igor",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "ivan-toney-1996",
+    "firstName": "Ivan",
+    "lastName": "Toney",
+    "born": "1996-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1043",
+      "https://www.englandstats.com/matches.php?mid=1053",
+      "https://www.englandstats.com/matches.php?mid=1055",
+      "https://www.englandstats.com/matches.php?mid=1059",
+      "https://www.englandstats.com/matches.php?mid=1060",
+      "https://www.englandstats.com/matches.php?mid=1062",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 1996-03-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0326-england-v-ukraine, press-2024-0326-england-v-belgium, press-2024-0607-england-v-iceland and 4 other staged line-up(s)."
+  },
+  {
+    "id": "jacob-murphy-1995",
+    "firstName": "Jacob",
+    "lastName": "Murphy",
+    "born": "1995-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1995-02-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "jamaal-lascelles-1993",
+    "firstName": "Jamaal",
+    "lastName": "Lascelles",
+    "born": "1993-11-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1993-11-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "jarell-quansah-2003",
+    "firstName": "Jarell",
+    "lastName": "Quansah",
+    "born": "2003-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2003-01-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "jarrad-branthwaite-2002",
+    "firstName": "Jarrad",
+    "lastName": "Branthwaite",
+    "born": "2002-06-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1054"
+    ],
+    "notes": "R-314: birth 2002-06-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0603-england-v-bosnia-and-herzegovina."
+  },
+  {
+    "id": "javier-manquillo-1994",
+    "firstName": "Javier",
+    "lastName": "Manquillo",
+    "born": "1994-05-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1994-05-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "jayden-danns-2006",
+    "firstName": "Jayden",
+    "lastName": "Danns",
+    "born": "2006-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2006-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "jean-philippe-mateta-1997",
+    "firstName": "Jean-Philippe",
+    "lastName": "Mateta",
+    "born": "1997-06-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 1997-06-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "jesus-rodriguez-1865",
+    "firstName": "Jesús",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "jimi-tauriainen-1865",
+    "firstName": "Jimi",
+    "lastName": "Tauriainen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "joaquin-correa-1994",
+    "firstName": "Joaquín",
+    "lastName": "Correa",
+    "born": "1994-08-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1994-08-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Argentina. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "joelinton-1996",
+    "firstName": "",
+    "lastName": "Joelinton",
+    "born": "1996-08-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1996-08-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Brazil. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "johnny-cardoso-2001",
+    "firstName": "Johnny",
+    "lastName": "Cardoso",
+    "born": "2001-09-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2001-09-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United States, Italy, Brazil (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "jonathan-ikone-1998",
+    "firstName": "Jonathan",
+    "lastName": "Ikoné",
+    "born": "1998-05-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1998-05-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is France, Democratic Republic of the Congo (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "josh-acheampong-2006",
+    "firstName": "Josh",
+    "lastName": "Acheampong",
+    "born": "2006-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2006-05-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Ireland, United Kingdom (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "josip-brekalo-1998",
+    "firstName": "Josip",
+    "lastName": "Brekalo",
+    "born": "1998-06-23",
+    "country": "croatia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1998-06-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Croatia. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "justin-devenny-1865",
+    "firstName": "Justin",
+    "lastName": "Devenny",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "kevin-danso-1998",
+    "firstName": "Kevin",
+    "lastName": "Danso",
+    "born": "1998-09-19",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 1998-09-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Austria. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "kiernan-dewsbury-hall-1998",
+    "firstName": "Kiernan",
+    "lastName": "Dewsbury-Hall",
+    "born": "1998-09-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1998-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "kobbie-mainoo-2005",
+    "firstName": "Kobbie",
+    "lastName": "Mainoo",
+    "born": "2005-04-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final",
+      "https://www.englandstats.com/matches.php?mid=1052",
+      "https://www.englandstats.com/matches.php?mid=1053",
+      "https://www.englandstats.com/matches.php?mid=1055",
+      "https://www.englandstats.com/matches.php?mid=1056",
+      "https://www.englandstats.com/matches.php?mid=1058",
+      "https://www.englandstats.com/matches.php?mid=1059",
+      "https://www.englandstats.com/matches.php?mid=1060",
+      "https://www.englandstats.com/matches.php?mid=1061",
+      "https://www.englandstats.com/matches.php?mid=1062",
+      "https://www.englandstats.com/matches.php?mid=1063"
+    ],
+    "notes": "R-314: birth 2005-04-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0525-fa-cup-final-manchester-city-manchester-united, press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united, press-2024-0323-england-v-brazil and 9 other staged line-up(s)."
+  },
+  {
+    "id": "kristjan-asllani-2002",
+    "firstName": "Kristjan",
+    "lastName": "Asllani",
+    "born": "2002-03-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 2002-03-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Italy, Albania (no single constituent country). Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "leny-yoro-2005",
+    "firstName": "Leny",
+    "lastName": "Yoro",
+    "born": "2005-11-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2005-11-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "levi-colwill-2003",
+    "firstName": "Levi",
+    "lastName": "Colwill",
+    "born": "2003-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final",
+      "https://www.englandstats.com/matches.php?mid=1048",
+      "https://www.englandstats.com/matches.php?mid=1063",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1065",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2003-02-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0528-conference-league-final-real-betis-chelsea, press-2023-1013-england-v-australia and 4 other staged line-up(s)."
+  },
+  {
+    "id": "lewis-hall-2004",
+    "firstName": "Lewis",
+    "lastName": "Hall",
+    "born": "2004-09-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1067",
+      "https://www.englandstats.com/matches.php?mid=1068"
+    ],
+    "notes": "R-314: birth 2004-09-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-1114-greece-v-england, press-2024-1117-england-v-ireland."
+  },
+  {
+    "id": "lewis-koumas-1865",
+    "firstName": "Lewis",
+    "lastName": "Koumas",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "lewis-miley-2006",
+    "firstName": "Lewis",
+    "lastName": "Miley",
+    "born": "2006-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2006-05-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "lorenzo-venuti-1995",
+    "firstName": "Lorenzo",
+    "lastName": "Venuti",
+    "born": "1995-04-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1995-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "luca-ranieri-1999",
+    "firstName": "Luca",
+    "lastName": "Ranieri",
+    "born": "1999-04-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1999-04-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "lucas-bergstrom-2002",
+    "firstName": "Lucas",
+    "lastName": "Bergström",
+    "born": "2002-09-05",
+    "country": "finland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2002-09-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Finland. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "malo-gusto-2003",
+    "firstName": "Malo",
+    "lastName": "Gusto",
+    "born": "2003-05-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2003-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "manu-gonzalez-1865",
+    "firstName": "Manu",
+    "lastName": "González",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "manuel-lanzini-1993",
+    "firstName": "Manuel",
+    "lastName": "Lanzini",
+    "born": "1993-02-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1993-02-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Argentina. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "marc-guiu-1865",
+    "firstName": "Marc",
+    "lastName": "Guiu",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "marcel-sabitzer-1994",
+    "firstName": "Marcel",
+    "lastName": "Sabitzer",
+    "born": "1994-03-17",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1994-03-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Austria. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "marcus-bettinelli-1992",
+    "firstName": "Marcus",
+    "lastName": "Bettinelli",
+    "born": "1992-05-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1992-05-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "mark-gillespie-1992",
+    "firstName": "Mark",
+    "lastName": "Gillespie",
+    "born": "1992-03-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1992-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "martin-dubravka-1989",
+    "firstName": "Martin",
+    "lastName": "Dúbravka",
+    "born": "1989-01-15",
+    "country": "slovakia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1989-01-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Slovakia. Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "mateo-flores-1865",
+    "firstName": "Mateo",
+    "lastName": "Flores",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "mathis-amougou-1865",
+    "firstName": "Mathis",
+    "lastName": "Amougou",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "mathys-tel-2005",
+    "firstName": "Mathys",
+    "lastName": "Tel",
+    "born": "2005-04-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2005-04-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "maxence-lacroix-2000",
+    "firstName": "Maxence",
+    "lastName": "Lacroix",
+    "born": "2000-04-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2000-04-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "maximo-perrone-1865",
+    "firstName": "Máximo",
+    "lastName": "Perrone",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "maxwel-cornet-1996",
+    "firstName": "Maxwel",
+    "lastName": "Cornet",
+    "born": "1996-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1996-09-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is France, Ivory Coast (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "michail-antonio-1990",
+    "firstName": "Michail",
+    "lastName": "Antonio",
+    "born": "1990-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1990-03-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "michele-cerofolini-1999",
+    "firstName": "Michele",
+    "lastName": "Cerofolini",
+    "born": "1999-01-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1999-01-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "micky-van-de-ven-2001",
+    "firstName": "Micky",
+    "lastName": "van de Ven",
+    "born": "2001-04-19",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2001-04-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Netherlands. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "miguel-almiron-1994",
+    "firstName": "Miguel",
+    "lastName": "Almirón",
+    "born": "1994-02-10",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1994-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Paraguay. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "mikey-moore-1865",
+    "firstName": "Mikey",
+    "lastName": "Moore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "morgan-gibbs-white-2000",
+    "firstName": "Morgan",
+    "lastName": "Gibbs-White",
+    "born": "2000-01-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1063",
+      "https://www.englandstats.com/matches.php?mid=1067",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2000-01-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0907-ireland-v-england, press-2024-1114-greece-v-england, press-2025-0610-england-v-senegal."
+  },
+  {
+    "id": "morgan-rogers-2002",
+    "firstName": "Morgan",
+    "lastName": "Rogers",
+    "born": "2002-07-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1067",
+      "https://www.englandstats.com/matches.php?mid=1068",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2002-07-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-1114-greece-v-england, press-2024-1117-england-v-ireland, press-2025-0610-england-v-senegal."
+  },
+  {
+    "id": "mykhailo-mudryk-2001",
+    "firstName": "Mykhailo",
+    "lastName": "Mudryk",
+    "born": "2001-01-05",
+    "country": "ukraine",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2001-01-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Ukraine. Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "myles-lewis-skelly-2006",
+    "firstName": "Myles",
+    "lastName": "Lewis-Skelly",
+    "born": "2006-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2006-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2025-0610-england-v-senegal."
+  },
+  {
+    "id": "natan-1865",
+    "firstName": "",
+    "lastName": "Natan",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "nico-gonzalez-1865",
+    "firstName": "Nico",
+    "lastName": "González",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "nico-oreilly-2005",
+    "firstName": "Nico",
+    "lastName": "O'Reilly",
+    "born": "2005-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2005-03-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "nobel-mendy-2004",
+    "firstName": "Nobel",
+    "lastName": "Mendy",
+    "born": "2004-09-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2004-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "noni-madueke-2002",
+    "firstName": "Noni",
+    "lastName": "Madueke",
+    "born": "2002-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1065",
+      "https://www.englandstats.com/matches.php?mid=1066",
+      "https://www.englandstats.com/matches.php?mid=1067",
+      "https://www.englandstats.com/matches.php?mid=1068",
+      "https://www.englandstats.com/matches.php?mid=1072"
+    ],
+    "notes": "R-314: birth 2002-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0528-conference-league-final-real-betis-chelsea, press-2024-0910-england-v-finland and 5 other staged line-up(s)."
+  },
+  {
+    "id": "omar-marmoush-1999",
+    "firstName": "Omar",
+    "lastName": "Marmoush",
+    "born": "1999-02-07",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 1999-02-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Egypt. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "oscar-bobb-1865",
+    "firstName": "Oscar",
+    "lastName": "Bobb",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2024-0525-fa-cup-final-manchester-city-manchester-united."
+  },
+  {
+    "id": "pablo-fornals-1996",
+    "firstName": "Pablo",
+    "lastName": "Fornals",
+    "born": "1996-02-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1996-02-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united, press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "pablo-garcia-2006",
+    "firstName": "Pablo",
+    "lastName": "García",
+    "born": "2006-06-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2006-06-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "patrick-dorgu-2004",
+    "firstName": "Patrick",
+    "lastName": "Dorgu",
+    "born": "2004-10-26",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2004-10-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Denmark. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "pedro-neto-2000",
+    "firstName": "Pedro",
+    "lastName": "Neto",
+    "born": "2000-03-09",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2000-03-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Portugal. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "pedro-porro-1999",
+    "firstName": "Pedro",
+    "lastName": "Porro",
+    "born": "1999-09-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 1999-09-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "pietro-terracciano-1865",
+    "firstName": "Pietro",
+    "lastName": "Terracciano",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "raoul-bellanova-2000",
+    "firstName": "Raoul",
+    "lastName": "Bellanova",
+    "born": "2000-05-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 2000-05-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "rasmus-hojlund-2003",
+    "firstName": "Rasmus",
+    "lastName": "Højlund",
+    "born": "2003-02-04",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2003-02-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Denmark. Named in press-2024-0525-fa-cup-final-manchester-city-manchester-united, press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "riccardo-saponara-1991",
+    "firstName": "Riccardo",
+    "lastName": "Saponara",
+    "born": "1991-12-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1991-12-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "rico-lewis-2004",
+    "firstName": "Rico",
+    "lastName": "Lewis",
+    "born": "2004-11-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=1051",
+      "https://www.englandstats.com/matches.php?mid=1064",
+      "https://www.englandstats.com/matches.php?mid=1065",
+      "https://www.englandstats.com/matches.php?mid=1066",
+      "https://www.englandstats.com/matches.php?mid=1067"
+    ],
+    "notes": "R-314: birth 2004-11-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-0603-fa-cup-final-manchester-city-manchester-united, press-2023-0610-champions-league-final-manchester-city-inter-milan, press-2024-0525-fa-cup-final-manchester-city-manchester-united and 5 other staged line-up(s)."
+  },
+  {
+    "id": "robin-gosens-1994",
+    "firstName": "Robin",
+    "lastName": "Gosens",
+    "born": "1994-07-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 1994-07-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Germany. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "rolando-mandragora-1865",
+    "firstName": "Rolando",
+    "lastName": "Mandragora",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "romain-esse-1865",
+    "firstName": "Romain",
+    "lastName": "Esse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "romain-perraud-1865",
+    "firstName": "Romain",
+    "lastName": "Perraud",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "ryan-gravenberch-2002",
+    "firstName": "Ryan",
+    "lastName": "Gravenberch",
+    "born": "2002-05-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2002-05-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Netherlands. Named in press-2024-0225-efl-cup-final-chelsea-liverpool, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "said-benrahma-1995",
+    "firstName": "Saïd",
+    "lastName": "Benrahma",
+    "born": "1995-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1995-08-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is France, Algeria (no single constituent country). Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "sam-johnstone-1993",
+    "firstName": "Sam",
+    "lastName": "Johnstone",
+    "born": "1993-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1048"
+    ],
+    "notes": "R-314: birth 1993-03-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2023-1013-england-v-australia."
+  },
+  {
+    "id": "sandro-tonali-2000",
+    "firstName": "Sandro",
+    "lastName": "Tonali",
+    "born": "2000-05-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2000-05-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Italy. Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "savinho-2004",
+    "firstName": "",
+    "lastName": "Savinho",
+    "born": "2004-04-10",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2004-04-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Brazil. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "sean-longstaff-1997",
+    "firstName": "Sean",
+    "lastName": "Longstaff",
+    "born": "1997-10-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 1997-10-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united, press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "sean-neave-2007",
+    "firstName": "Sean",
+    "lastName": "Neave",
+    "born": "2007-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2007-05-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "sergi-altimira-2001",
+    "firstName": "Sergi",
+    "lastName": "Altimira",
+    "born": "2001-08-25",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 2001-08-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "sergio-gomez-2000",
+    "firstName": "Sergio",
+    "lastName": "Gómez",
+    "born": "2000-09-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final"
+    ],
+    "notes": "R-314: birth 2000-09-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Spain. Named in press-2023-0610-champions-league-final-manchester-city-inter-milan."
+  },
+  {
+    "id": "stefan-ortega-1992",
+    "firstName": "Stefan",
+    "lastName": "Ortega",
+    "born": "1992-11-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 1992-11-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Germany. Named in press-2023-0603-fa-cup-final-manchester-city-manchester-united, press-2023-0610-champions-league-final-manchester-city-inter-milan, press-2024-0525-fa-cup-final-manchester-city-manchester-united and 1 other staged line-up(s)."
+  },
+  {
+    "id": "sven-botman-1865",
+    "firstName": "Sven",
+    "lastName": "Botman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_EFL_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2023-0226-efl-cup-final-manchester-united-newcastle-united."
+  },
+  {
+    "id": "taylor-harwood-bellis-2002",
+    "firstName": "Taylor",
+    "lastName": "Harwood-Bellis",
+    "born": "2002-01-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1068"
+    ],
+    "notes": "R-314: birth 2002-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: United Kingdom). Named in press-2024-1117-england-v-ireland."
+  },
+  {
+    "id": "tino-livramento-2002",
+    "firstName": "Tino",
+    "lastName": "Livramento",
+    "born": "2002-11-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=1068"
+    ],
+    "notes": "R-314: birth 2002-11-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = england: his club list holds the England men's national team (Wikidata citizenship: Portugal, United Kingdom). Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united, press-2024-1117-england-v-ireland."
+  },
+  {
+    "id": "toby-collyer-1865",
+    "firstName": "Toby",
+    "lastName": "Collyer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "tomas-soucek-1995",
+    "firstName": "Tomáš",
+    "lastName": "Souček",
+    "born": "1995-02-27",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1995-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Czech Republic. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "tosin-adarabioyo-1997",
+    "firstName": "Tosin",
+    "lastName": "Adarabioyo",
+    "born": "1997-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1997-09-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "trey-nyoni-2007",
+    "firstName": "Trey",
+    "lastName": "Nyoni",
+    "born": "2007-06-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2007-06-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is United Kingdom (no single constituent country). Named in press-2024-0225-efl-cup-final-chelsea-liverpool."
+  },
+  {
+    "id": "tyrique-george-1865",
+    "firstName": "Tyrique",
+    "lastName": "George",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Conference_League_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0528-conference-league-final-real-betis-chelsea."
+  },
+  {
+    "id": "vitor-reis-1865",
+    "firstName": "Vitor",
+    "lastName": "Reis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_FA_Cup_final"
+    ],
+    "notes": "R-314: no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent). Country = the nation of the club a page places him at. Named in press-2025-0517-fa-cup-final-crystal-palace-manchester-city."
+  },
+  {
+    "id": "vladimir-coufal-1992",
+    "firstName": "Vladimír",
+    "lastName": "Coufal",
+    "born": "1992-08-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-314: birth 1992-08-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Czech Republic. Named in press-2023-0607-conference-league-final-fiorentina-west-ham-united."
+  },
+  {
+    "id": "william-osula-2003",
+    "firstName": "William",
+    "lastName": "Osula",
+    "born": "2003-08-04",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_EFL_Cup_final"
+    ],
+    "notes": "R-314: birth 2003-08-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): Denmark. Named in press-2025-0316-efl-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "id": "willy-kambwala-2004",
+    "firstName": "Willy",
+    "lastName": "Kambwala",
+    "born": "2004-08-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2024_FA_Cup_final"
+    ],
+    "notes": "R-314: birth 2004-08-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is France, Democratic Republic of the Congo (no single constituent country). Named in press-2024-0525-fa-cup-final-manchester-city-manchester-united."
+  },
+  {
+    "id": "wilson-odobert-2004",
+    "firstName": "Wilson",
+    "lastName": "Odobert",
+    "born": "2004-11-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 2004-11-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = his single Wikidata citizenship (P27): France. Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "yves-bissouma-1996",
+    "firstName": "Yves",
+    "lastName": "Bissouma",
+    "born": "1996-08-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
+    ],
+    "notes": "R-314: birth 1996-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Ivory Coast, Mali (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
   }
 ]

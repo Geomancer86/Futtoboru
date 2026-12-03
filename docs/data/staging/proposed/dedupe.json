@@ -8634,5 +8634,12 @@
     "sources": [],
     "notes": "PM (R-304 flag): same man (distinctive name, same club/national side); the two records disagree on day/month (1988-08-06 v 1988-03-06) — kept record keeps its date, flagged for a page check.",
     "applied": true
+  },
+  {
+    "keep": "sam-johnstone-1993",
+    "drop": "sam-johnstone-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-314 flag: probably the same goalkeeper (placeholder has no birth) — probable only."
   }
 ]
