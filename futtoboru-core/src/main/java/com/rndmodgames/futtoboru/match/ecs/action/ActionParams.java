@@ -66,6 +66,11 @@ public final class ActionParams {
     public double lobLoft = 0.35, crossLoft = 0.55, clearLoft = 0.85;
     /** Shot launch speed at power 0 / 1, share of the kicker's full launch speed (D). */
     public double shotPowerMin = 0.55, shotPowerMax = 1.0;
+    /**
+     * B-02 (D, placeholder D30): a placed shot is truer than a struck one: a shot's input noise x lerp(this, 1, power),
+     * so a full-power shot keeps the old noise and a side-foot at power 0.6 about 0.82 of it.
+     */
+    public double shotNoiseAtSoft = 0.55;
     /** Iterations of the launch solver (shooting method on the real ball model) and its tolerance, m. */
     public int solverIterations = 8;
     public double solverToleranceM = 0.02;
@@ -132,6 +137,12 @@ public final class ActionParams {
     public double parryTangentKeep = 0.5;
     /** Fist drive of worst / best handling, m/s, plus this share of the incoming relative speed (D). */
     public double punchDriveMin = 7.0, punchDriveMax = 13.0, punchRestitution = 0.3;
+    /**
+     * B-01 keeper dive (D, placeholder D30): extra hand reach in the air, worst / best handling, m; a ball met in a
+     * dive is held up to this share of the standing catchable speed (more go off the hands: parries).
+     */
+    public double diveReachMinM = 0.25, diveReachMaxM = 0.55;
+    public double diveCatchFactor = 0.75;
     /** Height of the ball in the keeper's hands, m (D). */
     public double holdZ = 1.0;
     /** Steps the keeper may carry the ball (1883 law, V2 §1; M) and the length of a step, m (D). */
@@ -189,6 +200,8 @@ public final class ActionParams {
         req(catchSpeedMax >= catchSpeedMin && catchSpeedMin > 0 && parryRestitution >= 0 && parryRestitution <= 1
                 && parryTangentKeep >= 0 && parryTangentKeep <= 1,
                 "catch");
+        req(diveReachMaxM >= diveReachMinM && diveReachMinM >= 0 && diveCatchFactor > 0 && diveCatchFactor <= 1
+                && shotNoiseAtSoft > 0, "dive/placed shot");
         req(punchDriveMax >= punchDriveMin && punchDriveMin >= 0 && punchRestitution >= 0, "punch");
         req(holdZ > 0 && maxCarrySteps >= 0 && stepLengthM > 0 && bounceSpeedMps > 0, "carry");
         req(throwReleaseZ > 0 && throwSpeedMax >= throwSpeedMin && throwSpeedMin > 0, "throw");

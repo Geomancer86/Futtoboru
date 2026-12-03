@@ -212,7 +212,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             BodyComponent hb = body[holder];
             double mx = hb.x - poss.holderLastX;
             double my = hb.y - poss.holderLastY;
-            poss.carriedM += Math.sqrt(mx * mx + my * my);
+            if (!hb.isDiving()) { // B-01: flying and sliding with a dive's catch are no steps
+                poss.carriedM += Math.sqrt(mx * mx + my * my);
+            }
             poss.holderLastX = hb.x;
             poss.holderLastY = hb.y;
             pin(ball, hb);
@@ -400,6 +402,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             return NOT_IN_REACH;
         }
         boolean mine = poss.held && poss.holderIndex == index[i];
+        if (b.diveRecoverTicks > 0 && !mine) {
+            return NOT_IN_REACH; // B-01: down after a dive
+        }
         double f = b.stumbleTicks > 0 ? a.stumbleReachFactor : 1;
         double bx = bodyShare >= 1 ? b.x : b.prevX + (b.x - b.prevX) * bodyShare;
         double by = bodyShare >= 1 ? b.y : b.prevY + (b.y - b.prevY) * bodyShare;
@@ -418,7 +423,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
-                return d <= b.radius + a.handReachM * f
+                double hands = a.handReachM
+                        + (b.diveTicks > 0 ? lerp(a.diveReachMinM, a.diveReachMaxM, skill[i].handling) : 0);
+                return d <= b.radius + hands * f
                         && ball.z <= a.handMaxZ + lerp(a.keeperJumpMinM, a.keeperJumpMaxM, skill[i].handling) * f
                                 ? d : NOT_IN_REACH;
             case THROW_IN:
@@ -487,6 +494,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             }
             double sk = intent == ActionIntent.PASS || intent == ActionIntent.CROSS ? s.technique : s.kicking;
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
+            if (intent == ActionIntent.SHOT) {
+                factor *= lerp(a.shotNoiseAtSoft, 1, cmd.power); // B-02: placed is truer than struck
+            }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             double kRef = pp.footEffectiveMassKg * (1 + pp.footKickRestitution) / (pp.footEffectiveMassKg + planMass);
@@ -544,7 +554,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 endRecord(ActionRecord.CAUGHT, ball, 0, 0, true, steps); // already holding
             } else {
                 double factor = noiseFactor(i, ball, ball.x - rvx, ball.y - rvy, sat);
-                double catchable = lerp(a.catchSpeedMin, a.catchSpeedMax, s.handling) * (1 - a.wetCatchPenalty * sat);
+                double catchable = lerp(a.catchSpeedMin, a.catchSpeedMax, s.handling) * (1 - a.wetCatchPenalty * sat)
+                        * (b.diveTicks > 0 ? a.diveCatchFactor : 1);
                 // the hands meet the ball well or badly: noise on the cushioning, not a dice roll on the catch
                 double hands = 1 + noise.nextGaussian() * a.noiseScale * factor
                         * lerp(a.speedSigmaWorst, a.speedSigmaBest, s.handling);

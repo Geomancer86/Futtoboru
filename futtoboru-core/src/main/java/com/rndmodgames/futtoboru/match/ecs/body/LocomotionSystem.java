@@ -44,6 +44,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     private final double g;
     private final double dt;
     private final int carryOffTicks;
+    /** B-01: a dive's flight and getting up, in ticks. */
+    private final int diveFlightTicks;
+    private final int diveRecoverTicks;
     private PitchGeometry pitch;
     /** A-09: the movers' shared roster slice (Contact and Laws read the same one); no mapper lookups per tick. */
     private MatchRoster.Slice entities;
@@ -57,6 +60,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         this.g = world.params().gravity;
         this.dt = world.tickSeconds();
         this.carryOffTicks = (int) Math.ceil(p.carryOffSeconds / dt);
+        this.diveFlightTicks = Math.max(1, (int) Math.round(p.diveFlightS / dt));
+        this.diveRecoverTicks = (int) Math.round(p.diveRecoverS / dt);
     }
 
     /** The pitch, so a man injured off can be helped off beyond the touchline; without it he lies where he fell. */
@@ -111,6 +116,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         if (inj.isOff()) {
             b.vx = 0;
             b.vy = 0;
+            b.diveTicks = 0;
+            b.diveRecoverTicks = 0;
+            cmd.dive = false;
             if (!inj.carriedOff && ++inj.offTicks >= carryOffTicks && pitch != null) {
                 carryOff(b, inj);
             }
@@ -129,8 +137,15 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         double limit = inj.limitFactor(p);
         double v = Math.sqrt(b.vx * b.vx + b.vy * b.vy);
 
-        if (b.downTicks > 0) {
-            b.downTicks--;
+        if (b.downTicks > 0 || b.diveRecoverTicks > 0) {
+            if (b.downTicks > 0) {
+                b.downTicks--;
+                b.diveTicks = 0; // knocked down in the air: the dive is over
+                b.diveRecoverTicks = 0;
+            } else {
+                b.diveRecoverTicks--; // B-01: getting up after a dive
+            }
+            cmd.dive = false;
             double keep = Math.max(0, 1 - p.groundFrictionPerS * dt);
             b.vx *= keep;
             b.vy *= keep;
@@ -138,6 +153,38 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             b.y += b.vy * dt;
             stamina(a, v * keep, ground, excess);
             return;
+        }
+
+        if (b.diveTicks > 0) {
+            // B-01: in the air, committed: he flies on, then lands and slides
+            cmd.dive = false;
+            b.x += b.vx * dt;
+            b.y += b.vy * dt;
+            if (--b.diveTicks == 0) {
+                b.vx *= p.diveLandKeep;
+                b.vy *= p.diveLandKeep;
+                b.diveRecoverTicks = diveRecoverTicks;
+            }
+            stamina(a, v, ground, excess);
+            return;
+        }
+        if (cmd.dive) {
+            cmd.dive = false;
+            double wanted = Math.sqrt(cmd.targetVx * cmd.targetVx + cmd.targetVy * cmd.targetVy);
+            if (a.isKeeper() && b.stumbleTicks == 0 && wanted > 1e-9) {
+                double dx = cmd.targetVx / wanted;
+                double dy = cmd.targetVy / wanted;
+                double launch = lerp(p.diveSpeedMin, p.diveSpeedMax, a.agility01(p)) * ground.speedFactor * limit;
+                double along = b.vx * dx + b.vy * dy;
+                double vd = Math.max(launch, along);
+                b.vx = dx * vd;
+                b.vy = dy * vd;
+                b.diveTicks = diveFlightTicks;
+                b.x += b.vx * dt;
+                b.y += b.vy * dt;
+                stamina(a, vd, ground, excess);
+                return;
+            }
         }
 
         double vMax = a.topSpeed * ground.speedFactor * (1 - p.topSpeedPerBootKg * excess)

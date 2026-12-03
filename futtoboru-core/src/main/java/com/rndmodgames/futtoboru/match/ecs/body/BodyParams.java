@@ -125,6 +125,22 @@ public final class BodyParams {
 
     /** Restitution of a body-body contact (D: bodies barely bounce). */
     public double bodyRestitution = 0.10;
+    /**
+     * A-11 (FUT-03, producer option B): position-only relaxation passes after the one impulse pass, so a pile behind
+     * the dribbler does not stay overlapped (no impulses, no falls, no records: only the overlap is taken out, split
+     * by inverse mass). 0 = the pre-A-11 single pass (D).
+     */
+    public int contactIterations = 2;
+    /**
+     * B-01 keeper dive (FUT-03, D, placeholder D30): launch speed along the dive, worst / best agility ({@code
+     * dexterity}), m/s, times the surface's speed factor; flight time (committed, no control); time on the ground
+     * after it; share of the flight speed kept on landing (then he slides to a stop like a man knocked down).
+     */
+    public double diveSpeedMin = 3.5, diveSpeedMax = 5.5;
+    public double diveFlightS = 0.5, diveRecoverS = 0.9;
+    public double diveLandKeep = 0.3;
+    /** A-11 counters: bodies closer than this beyond touching count as one pile ({@code ContactSystem#largestPile}), m (D). */
+    public double pileGapM = 0.05;
     /** Extra impulse of a deliberate shoulder charge, N·s, scaled by 0.5 + strength (D). */
     public double chargeDriveNs = 40;
     /** Speed change (m/s) that makes an average-balance player stumble / go down (D). */
@@ -198,6 +214,9 @@ public final class BodyParams {
         req(carryOffSeconds >= 0 && carryOffBeyondTouchlineM >= 0 && avoidLyingLookaheadM >= 0
                 && avoidLyingMarginM >= 0, "lying men");
         req(bodyRestitution >= 0 && bodyRestitution <= 1, "restitution");
+        req(diveSpeedMax >= diveSpeedMin && diveSpeedMin > 0 && diveFlightS > 0 && diveRecoverS >= 0
+                && diveLandKeep >= 0 && diveLandKeep <= 1, "dive");
+        req(contactIterations >= 0 && contactIterations <= 8 && pileGapM >= 0, "contact iterations");
         req(knockDownDeltaV > stumbleDeltaV && stumbleDeltaV > 0 && balanceSpread >= 0 && balanceSpread < 2, "falls");
         req(injuryThresholdNs > 0 && injuryRiskAtDouble >= 0 && injuryRiskMax <= 1, "injury risk");
         req(knockShare >= 0 && passengerShare >= 0 && knockShare + passengerShare <= 1
