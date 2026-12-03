@@ -30,3 +30,21 @@ Sources through the fetch tool only (a small model summarised each page, so ever
 1. English clubs in Europe 2014-18 group stages and the missing legs (Wikipedia group-stage pages, UEFA).
 2. Placeholder men of this batch (Maguire, Bakayoko, Escudero, Mariano, Onana, Sanchez, Theo Hernandez, Cedric, Fernando) and the surname-only men, resolved through their Wikipedia pages.
 3. 2018-19 to 2020-21 England (Southgate's World Cup 2018 squad and run, Nations League, Euro 2020) in the same shape.
+
+## Fold (R-294, 2026-12-03)
+- `incoming/R-294/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 80 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 128 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/ground_notes_R-294.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2010-11/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2012-13/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2013-14/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2014-15/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2015-16/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2016-17/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2017-18/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2010-11/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2012-13/squads.json: `swansea-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2013-14/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)

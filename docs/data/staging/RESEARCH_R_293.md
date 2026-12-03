@@ -27,3 +27,10 @@ Every page read through the fetch tool (en.wikipedia.org only; a small model sum
 1. Israeli Premier League 2010-11 to 2013-14 tables and champions; Wikidata births for the Champions League finals' and MLS Cup men.
 2. Club pages en + es: Monterrey, Santos Laguna, Tigres UANL, Guangzhou Evergrande, Jeonbuk, Pohang, Western Sydney Wanderers, Brisbane Roar, Central Coast Mariners.
 3. Liguilla and MLS playoff brackets from the individual playoff pages; CAF/AFC CL group stages.
+
+## Fold (R-293, 2026-12-03)
+- `incoming/R-293/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 262 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 22 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `danilo-1991` differs from the top-level record (top-level kept, sources/notes merged)
