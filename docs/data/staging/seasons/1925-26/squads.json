@@ -309,5 +309,88 @@
       "marcello-tarabusi-1865"
     ],
     "notes": "R-279: Divisione Nazionale; Rosa of the club season page (coach Hermann Felsner); Bologna finished behind Juventus (not the title) Source https://it.wikipedia.org/wiki/Bologna_Football_Club_1925-1926"
+  },
+  {
+    "club": "longa",
+    "players": [
+      "melis-longa-1925-1865",
+      "brekelmans-longa-1925-1865",
+      "van-de-boer-longa-1925-1865",
+      "leijnen-longa-1925-1865",
+      "van-es-longa-1925-1865",
+      "de-jongh-longa-1925-1865",
+      "teurlings-longa-1925-1865",
+      "pallandt-longa-1925-1865",
+      "spijkers-longa-1925-1865",
+      "ghering-longa-1925-1865",
+      "thijsselink-longa-1925-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 13 June 1926, terrein Hercules, Utrecht, LONGA 5-2 (ht 3-0) De Spartaan: the XI by surname only (the page prints no names for De Spartaan). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1925/26"
+  },
+  {
+    "club": "grasshopper-club-zurich",
+    "players": [
+      "buhler-grasshopper-club-zurich-1925-1865",
+      "ceribello-grasshopper-club-zurich-1925-1865",
+      "edmond-de-weck-1901",
+      "paul-de-lavallaz-1901",
+      "max-neuenschwander-1902",
+      "amiet-grasshopper-club-zurich-1925-1865",
+      "gaston-tschirren-1906",
+      "max-weiler-1900",
+      "heinrich-honegger-1865",
+      "max-abegglen-1902",
+      "erich-frankenfeldt-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 11 April 1926 (infobox 19 May), Letzigrund Zurich, GC 2-1 FC Bern (ht 1-0): the XI as printed (coach Izidor Kürschner). XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1925/26"
+  },
+  {
+    "club": "fc-bern",
+    "players": [
+      "robbi-fc-bern-1925-1865",
+      "jakob-schneebeli-1865",
+      "rudolf-ramseyer-1897",
+      "albert-osterwalder-1865",
+      "schenk-fc-bern-1925-1865",
+      "kirschner-fc-bern-1925-1865",
+      "kilchmann-fc-bern-1925-1865",
+      "brand-fc-bern-1925-1865",
+      "kung-fc-bern-1925-1865",
+      "amrein-fc-bern-1925-1865",
+      "stampfli-fc-bern-1925-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 11 April 1926 lost 2-1 to Grasshopper Club Zürich: the XI as printed. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1925/26"
+  },
+  {
+    "club": "sparta-prague",
+    "players": [
+      "frantisek-hochmann-1904",
+      "antonin-kaliba-1898",
+      "antonin-carvan-1901",
+      "jaroslav-cerveny-i-1895",
+      "jan-dvoracek-1898",
+      "otto-fleischmann-1906",
+      "ferdinand-hajny-1865",
+      "antonin-hojer-1894",
+      "josef-horejs-1898",
+      "frantisek-hruby-1865",
+      "frantisek-kolenaty-1900",
+      "josef-maloun-1905",
+      "josef-miclik-1865",
+      "josef-mika-1865",
+      "antonin-moudry-1905",
+      "antonin-perner-1899",
+      "karel-pesek-1895",
+      "jaroslav-polacek-1905",
+      "josef-sedlacek-i-1893",
+      "alfred-schaffer-1893",
+      "vaclav-stanek-1893",
+      "karel-steiner-1895",
+      "josef-sima-1905",
+      "jan-sima-sana-1900",
+      "otto-simonek-1865",
+      "josef-tichy-1865"
+    ],
+    "notes": "R-283: The champions of the 1925/26 Středočeská 1. liga as the cs.wikipedia page lists them (\"Soupiska\"; appearance figures not stored); coach Václav Špindler. Source: https://cs.wikipedia.org/wiki/St%C5%99edo%C4%8Desk%C3%A1_1._liga_1925/1926"
   }
 ]

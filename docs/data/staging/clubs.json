@@ -27058,5 +27058,126 @@
       "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1926-1927"
     ],
     "notes": "R-279: Rouen-area club, runner-up of the 1926-27 Coupe de France (lost 3-0 to Olympique de Marseille, Colombes, 8 May 1927). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "xerxes-rotterdam",
+    "name": "Xerxes",
+    "fullName": "Xerxes",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1925"
+    ],
+    "notes": "R-283: Runner-up of the 1925 KNVB Beker final (lost 5-1 to ZFC, UVV Utrecht, 1 June 1925). Minimal record: the page prints only \"Xerxes\"; the town in the id is the Rotterdam club of that name (not stated on the page); no founding date or ground read."
+  },
+  {
+    "id": "zfc",
+    "name": "ZFC",
+    "fullName": "ZFC",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1925"
+    ],
+    "notes": "R-283: Winner of the 1925 KNVB Beker (5-1 v Xerxes, 1 June 1925). Minimal record: the page prints only \"ZFC\"; no town, founding date or ground read."
+  },
+  {
+    "id": "longa",
+    "name": "LONGA",
+    "fullName": "LONGA",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1925/26"
+    ],
+    "notes": "R-283: Winner of the 1926 KNVB Beker (5-2 v De Spartaan, 13 June 1926, Utrecht). Minimal record: no town, founding date or ground read."
+  },
+  {
+    "id": "vuc",
+    "name": "VUC",
+    "fullName": "VUC",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1926/27"
+    ],
+    "notes": "R-283: Winner of the 1927 KNVB Beker (3-1 v Vitesse, Arnhem, 19 June 1927); the 1920 final page prints it as \"VUC (Den Haag)\". Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "pec",
+    "name": "PEC",
+    "fullName": "PEC",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1927/28"
+    ],
+    "notes": "R-283: Runner-up of the 1928 KNVB Beker (lost 2-0 to RCH, Hilversum, 17 June 1928). Minimal record: the page prints only \"PEC\"; no town, founding date or ground read."
+  },
+  {
+    "id": "excelsior-rotterdam",
+    "name": "Excelsior",
+    "fullName": "Excelsior",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1929/30"
+    ],
+    "notes": "R-283: Runner-up of the 1930 KNVB Beker (lost 1-0 to Feijenoord, Sparta Stadion, 15 June 1930). Minimal record: the page prints only \"Excelsior\"; the town in the id is the Rotterdam club of that name (not stated on the page); no founding date or ground read."
+  },
+  {
+    "id": "rc-de-gand",
+    "name": "RC de Gand",
+    "fullName": "RC de Gand",
+    "origin": "other",
+    "country": "belgium",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1911-1912"
+    ],
+    "notes": "R-283: Runner-up of the 1911-12 Coupe de Belgique (lost 1-0 to Racing CB, Jette). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "tubantia-fac",
+    "name": "Tubantia",
+    "fullName": "Tubantia",
+    "origin": "other",
+    "country": "belgium",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1926-1927"
+    ],
+    "notes": "R-283: Runner-up of the 1926-27 Coupe de Belgique (lost 2-1 to R. CS Brugeois, Parc Duden, Forest, 22 May 1927); the page prints \"Tubantia F&AC\". Minimal record: no town, founding date or ground read."
+  },
+  {
+    "id": "fc-bern",
+    "name": "FC Bern",
+    "fullName": "FC Bern",
+    "origin": "other",
+    "country": "switzerland",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1925/26"
+    ],
+    "notes": "R-283: Runner-up of the 1925-26 Swiss Cup (lost 2-1 to Grasshopper Club Zürich, 11 April 1926). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "young-fellows-zurich",
+    "name": "Young Fellows Zürich",
+    "fullName": "Young Fellows Zürich",
+    "origin": "other",
+    "country": "switzerland",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1926/27"
+    ],
+    "notes": "R-283: Runner-up of the 1926-27 Swiss Cup (lost 3-1 to Grasshopper Club Zürich, 3 April 1927). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "urania-geneve-sport",
+    "name": "Urania Genève Sport",
+    "fullName": "Urania Genève Sport",
+    "origin": "other",
+    "country": "switzerland",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1928/29"
+    ],
+    "notes": "R-283: Winner of the 1928-29 Swiss Cup (1-0 v BSC Young Boys, Stade de Frontenex, Geneva, 20 May 1929). Minimal record: no founding date or ground read."
   }
 ]
