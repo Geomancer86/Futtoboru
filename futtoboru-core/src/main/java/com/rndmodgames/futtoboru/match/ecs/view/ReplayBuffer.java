@@ -5,6 +5,7 @@ import java.util.Arrays;
 import com.badlogic.ashley.core.ComponentMapper;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
+import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
@@ -34,6 +35,7 @@ public final class ReplayBuffer {
     private final ComponentMapper<InjuryComponent> injuries = ComponentMapper.getFor(InjuryComponent.class);
     private final ComponentMapper<MoveCommand> commands = ComponentMapper.getFor(MoveCommand.class);
     private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
+    private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
     private static final PoseCues.Cue[] CUES = PoseCues.Cue.values();
     private int entities;
@@ -44,7 +46,7 @@ public final class ReplayBuffer {
     public static final int VX = 0, VY = 1, VZ = 2, FACING = 3, SPIN = 4, SATURATION = 5, FLAGS = 6, INJURY = 7,
             CUE = 8, CUE_AGE = 9, CUE_HEADING = 10;
     public static final int F_BODY = 1, F_DOWN = 2, F_CHARGE = 4, F_STUMBLE = 8, F_WINDUP = 16, F_CELEBRATE = 32,
-            F_BALL = 64;
+            F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256;
 
     public ReplayBuffer(int capacity) {
         if (capacity < 2) {
@@ -87,9 +89,11 @@ public final class ReplayBuffer {
         int base = slot * entities * VIEW;
         double ballX = 0;
         double ballY = 0;
+        PossessionComponent possession = null;
         for (int i = 0; i < n; i++) {
             ViewTransform b = interpolation.get(i);
             if (balls.get(b.entity) != null) {
+                possession = possessions.get(b.entity);
                 ballX = b.currX();
                 ballY = b.currY();
                 break;
@@ -138,6 +142,12 @@ public final class ReplayBuffer {
                     if (frame.moment().celebrating(body.team, body.slot, now)) {
                         flags |= F_CELEBRATE;
                     }
+                    if (frame.moment().dejected(body.team, body.slot, now)) {
+                        flags |= F_DEJECTED;
+                    }
+                    if (possession != null && possession.held && possession.holderIndex == ids.get(t.entity).index) {
+                        flags |= F_HOLD;
+                    }
                 }
                 view[o + FLAGS] = flags;
             } else if (ball != null) {
@@ -177,6 +187,8 @@ public final class ReplayBuffer {
             p.stumble = (flags & F_STUMBLE) != 0;
             p.windup = (flags & F_WINDUP) != 0;
             p.celebrate = (flags & F_CELEBRATE) != 0;
+            p.dejected = (flags & F_DEJECTED) != 0;
+            p.holding = (flags & F_HOLD) != 0;
             p.cue = CUES[(int) view[o + CUE]];
             p.cueAge = view[o + CUE_AGE] + (k - k0) * tickSeconds;
             p.cueHeading = view[o + CUE_HEADING];

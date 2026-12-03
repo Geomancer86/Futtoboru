@@ -32,12 +32,15 @@ PPM = 5                      # S1: pixels per metre at 1x
 SCALES = (1, 2)
 FORMAT = 1
 
-PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin")
-KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "throwin", "celebrate")
+PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin",
+                 "walk", "dribble", "tackle", "trap", "appeal", "dejected")
+KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "throwin", "celebrate", "walk", "bounce")
 ANIM = {  # fps, loop
     "idle": (4, True), "run": (12, True), "walk": (8, True), "kick": (10, False), "header": (8, False),
     "charge": (12, True), "fall": (6, False), "injured": (3, True), "celebrate": (6, True),
-    "throwin": (4, False), "catch": (8, False), "punch": (10, False), "dive": (7, False), "flag": (2, False), "signal": (2, False),
+    "throwin": (4, False), "catch": (8, False), "punch": (10, False), "dive": (7, False), "dribble": (12, True),
+    "tackle": (10, False), "trap": (8, False), "appeal": (4, False), "dejected": (3, True), "bounce": (6, True),
+    "flag": (2, False), "signal": (2, False),
 }
 PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impressions, not sourced records
     "committee": {"role": "committee", "hat": "topper", "jacket": (30, 30, 34), "trousers": (40, 40, 44),

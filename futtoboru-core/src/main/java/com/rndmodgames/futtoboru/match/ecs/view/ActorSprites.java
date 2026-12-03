@@ -122,10 +122,14 @@ public interface ActorSprites {
         public double cueHeading = Double.NaN;
         /** A kick is armed with the ball at his feet (wind-up), and he is stumbling (not yet down). */
         public boolean windup, stumble;
+        /** ANIM-01: his side just conceded (view moment); the keeper is holding the ball in his hands. */
+        public boolean dejected, holding;
+        /** The ball's position is known ({@link #ballX} ...): a pose without it never has the ball at his feet. */
+        public boolean ballKnown;
         /** Ball: spin about the vertical, rad/s; water share 0..1. */
         public double spin, saturation;
         /** Where the ball is (idle actors face it). */
-        public double ballX, ballY;
+        public double ballX, ballY, ballZ;
         /** Perspective scale at the actor's depth, art px/m, and the screen magnification. */
         public double pixelsPerMetre;
         public int magnification = 1;
@@ -140,8 +144,8 @@ public interface ActorSprites {
             key = 0;
             role = null;
             index = 0;
-            x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = 0;
-            hasFacing = facingLocked = down = charge = celebrate = windup = stumble = false;
+            x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
+            hasFacing = facingLocked = down = charge = celebrate = windup = stumble = dejected = holding = ballKnown = false;
             cue = PoseCues.Cue.NONE;
             cueAge = 0;
             cueHeading = Double.NaN;
