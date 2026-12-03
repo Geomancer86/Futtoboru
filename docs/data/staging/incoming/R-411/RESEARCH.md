@@ -42,3 +42,11 @@ and footballleague180000butl are borrow-only: the fetch returns only the page fr
 ## Next
 1. Inglis centenary history extracts on a free page (League AGM 1889/1890 minutes quoted by club histories, e.g. Preston, Burnley, Everton sites).
 2. FA council minutes quoted by club histories for cup-tie gate division 1888-93.
+
+## Late additions
+- historyandpolicy.org (Johnes and Taylor): "From its beginnings in the 1880s, the Football League insisted on a minimum
+  admission charge ... so as to prevent price competition between its clubs." This says "from its beginnings" but gives no
+  sum and no year: it conflicts with the Northumbria "first time at its 1890 Annual Meeting" (the 6d row keeps 1890; before
+  it, a minimum of an unstated amount may have existed). Unresolved, flagged.
+- Wikipedia 1891-92 St. Mary's season: Reading's secretary "asked for, and received, an advance of GBP 3 on the share of the
+  gate money" after an FA Cup tie (1891): a cup-tie gate was shared between the clubs, no rule or percentage printed.
