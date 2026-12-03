@@ -19,7 +19,6 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Cup Playoffs Table v1.0
@@ -99,7 +98,6 @@ public class CupPlayoffsTable extends VisTable {
         int maxRound = 0;
 
         List<Match> allMatches = getEditionMatches();
-        Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable: Found " + allMatches.size() + " matches for edition ID: " + currentEdition.getId());
 
         for (Match m : allMatches) {
             if (m.getRound() == null) continue;
@@ -110,7 +108,6 @@ public class CupPlayoffsTable extends VisTable {
 
         if (maxRound == 0) {
             bracketContainer.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_not_drawn"))).left().pad(pad).row();
-            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable: No matches found - edition ID: " + currentEdition.getId() + ", currentGame: " + (currentGame != null ? "not null" : "null"));
             return;
         }
 
@@ -247,88 +244,52 @@ public class CupPlayoffsTable extends VisTable {
     private List<Match> getEditionMatches() {
         List<Match> matches = new ArrayList<>();
         if (currentEdition == null) {
-            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: currentEdition is null");
             return matches;
         }
-        
+
         if (currentGame == null) {
-            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: currentGame is null");
             return matches;
         }
-        
+
         if (currentGame.getAllClubs() == null) {
-            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: getAllClubs() is null");
             return matches;
         }
-        
-        Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: Looking for matches with edition ID: " + currentEdition.getId());
-        Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: Checking " + currentGame.getAllClubs().size() + " clubs");
-        
+
         // Use Set to track added match IDs (more reliable than contains())
         java.util.Set<Long> matchIdsAdded = new java.util.HashSet<>();
-        
-        int totalMatchesChecked = 0;
-        int matchesWithEditionId = 0;
-        int matchesMatchingEdition = 0;
-        int fromScheduled = 0;
-        int fromPlayed = 0;
-        
+
         // CRITICAL: Search BOTH scheduled AND played matches
         // Matches are moved from scheduledMatches to playedMatches after simulation
         for (Club club : currentGame.getAllClubs()) {
             if (club == null) continue;
-            
+
             // Search scheduled matches
             if (club.getScheduledMatches() != null) {
                 for (Match match : club.getScheduledMatches()) {
-                    totalMatchesChecked++;
-                    
                     if (match != null && match.getCompetitionEditionId() != null) {
-                        matchesWithEditionId++;
-                        
                         if (match.getCompetitionEditionId().equals(currentEdition.getId()) &&
                             match.getId() != null && !matchIdsAdded.contains(match.getId())) {
-                            matchesMatchingEdition++;
                             matches.add(match);
                             matchIdsAdded.add(match.getId());
-                            fromScheduled++;
-                            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable: Found match in scheduled - ID: " + match.getId() + 
-                                " - Round: " + match.getRound() + 
-                                ", Home: " + match.getHomeClubId() + ", Away: " + match.getAwayClubId() +
-                                ", Played: " + (match.getIsPlayed() != null && match.getIsPlayed()));
                         }
                     }
                 }
             }
-            
+
             // Search played matches (where completed matches are stored)
             if (club.getPlayedMatches() != null) {
                 for (Match match : club.getPlayedMatches()) {
-                    totalMatchesChecked++;
-                    
                     if (match != null && match.getCompetitionEditionId() != null) {
-                        matchesWithEditionId++;
-                        
                         if (match.getCompetitionEditionId().equals(currentEdition.getId()) &&
                             match.getId() != null && !matchIdsAdded.contains(match.getId())) {
-                            matchesMatchingEdition++;
                             matches.add(match);
                             matchIdsAdded.add(match.getId());
-                            fromPlayed++;
-                            Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable: Found match in played - ID: " + match.getId() + 
-                                " - Round: " + match.getRound() + 
-                                ", Home: " + match.getHomeClubId() + ", Away: " + match.getAwayClubId() +
-                                ", Played: " + (match.getIsPlayed() != null && match.getIsPlayed()));
                         }
                     }
                 }
             }
         }
-        
-        Log.info(Log.UI_COMPETITIONS, "CupPlayoffsTable.getEditionMatches: Total matches checked: " + totalMatchesChecked + 
-            ", with edition ID: " + matchesWithEditionId + ", matching this edition: " + matchesMatchingEdition +
-            " (from scheduled: " + fromScheduled + ", from played: " + fromPlayed + ")");
-        
+
         return matches;
     }
 }

@@ -8,7 +8,6 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -74,7 +73,6 @@ public class CalendarScreenTable extends VisTable {
                 .padLeft(UiTheme.space("md"));
         VisScrollPane scroll = UiScroll.vertical(page);
         add(scroll).grow();
-        Log.debug(Log.UI_SCHEDULE, "CalendarScreenTable", "Calendar " + month + ", " + cells.size() + " days");
     }
 
     /** QOL-05: a click on a free day opens Arrange a friendly on that date (the Schedule's form) */
@@ -84,7 +82,6 @@ public class CalendarScreenTable extends VisTable {
         }
         for (CalendarData.Cell cell : cells) {
             if (cell.date().equals(day) && CalendarData.isFreeDay(cell, today)) {
-                Log.info(Log.UI_SCHEDULE, "CalendarScreenTable", "Arrange a friendly from the calendar on " + day);
                 menuManager.arrangeFriendlyOn(day);
                 return;
             }
@@ -98,7 +95,6 @@ public class CalendarScreenTable extends VisTable {
         if (Boolean.TRUE.equals(match.getIsPlayed())) {
             menuManager.showMatchResult(match);
         } else {
-            Log.info(Log.UI_SCHEDULE, "CalendarScreenTable", "Open preview from calendar, match " + match.getId());
             menuManager.showMatchPreview(match); // BUG-03: this match's preview, not the next playable one
         }
     }

@@ -20,7 +20,6 @@ import com.rndmodgames.futtoboru.engine.season.SeasonPage;
 import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -56,7 +55,6 @@ public class HistoryScreenTable extends VisTable {
         if (selected == null || !entries.contains(selected)) {
             selected = firstWithDetail();
         }
-        Log.info(Log.UI_COMPETITIONS, "HistoryScreenTable", entries.size() + " history entries");
         render();
     }
 

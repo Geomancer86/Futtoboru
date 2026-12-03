@@ -23,7 +23,6 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -125,7 +124,6 @@ public class JobOfferScreenTable extends VisTable {
             VisTable buttonsTable = new VisTable(true);
             buttonsTable.add(button("jobs_reject", null, () -> {
                 jobManager.rejectOffer(offer);
-                Log.info(Log.UI_JOBS, "JobOfferScreenTable", "Declined offer: " + offer.getId());
                 updateDynamicComponents();
             }));
             if (offer.canNegotiate(gameDate)) {
@@ -146,7 +144,6 @@ public class JobOfferScreenTable extends VisTable {
     /** Takes the post: the club menu replaces the job-seeker menu and Home opens (J-01). */
     private void accept(JobOffer offer, Club club, Profession profession) {
         if (jobManager.acceptOffer(offer)) {
-            Log.info(Log.UI_JOBS, "JobOfferScreenTable", "Accepted offer: " + offer.getId());
             // the message first: this table leaves the stage when Home opens
             showMessage(LanguageModLoader.getValue("jobs_accepted_title"),
                     LanguageModLoader.format("jobs_accepted_text", profession.getName(), club.getName()));
@@ -155,7 +152,6 @@ public class JobOfferScreenTable extends VisTable {
                 menuManager.openMenuEntry(GameScreenId.HOME);
             }
         } else {
-            Log.info(Log.UI_JOBS, "JobOfferScreenTable", "Offer could not be accepted: " + offer.getId());
             showMessage(LanguageModLoader.getValue("jobs_accept_failed_title"),
                     LanguageModLoader.getValue("jobs_accept_failed_text"));
             updateDynamicComponents();

@@ -19,7 +19,6 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.LeagueDetailScreenTable;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
@@ -142,7 +141,6 @@ public final class ClubFrontPage {
             cell.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
-                    Log.info(Log.UI_CLUB, "ClubFrontPage", "Open player " + p.getId());
                     if (menu != null) {
                         menu.setSelectedPlayer(p);
                         menu.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);

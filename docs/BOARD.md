@@ -19,7 +19,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| POLISH-01 (D54 UX-D8): strip ~21 `tables/**` classes of `Log.info(Log.UI_*)` debug spam (worst: ClubDetailScreenTable); LoggingStyleGuardTest-guarded, UI-only | WORKSTATION | `ws/POLISH-01` | 2026-12-03 |
+| CMP-UI-02 (D54 UX-D7, pre-1.0): squad-depth / by-the-line positional view (2-3-5 era lines: GK / backs / half-backs / forwards), player names as EntityLinks, words+stars; UI-only, headless test | WORKSTATION | `ws/CMP-UI-02` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

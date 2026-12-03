@@ -33,68 +33,47 @@ import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Club Detail Screen Table v1
- * 
+ *
  * Displays detailed information about a specific club.
  * Can be used to view any club, not just the player's current club.
- * 
+ *
  * @author Geomancer86
  */
 public class ClubDetailScreenTable extends VisTable {
-    
+
     Futtoboru game;
     SaveGame currentGame;
     JobManager jobManager;
     ClubStaffManager clubStaffManager;
     MainMenuManager menuManager;
-    
+
     private Club displayedClub;
-    
-    
+
+
     public ClubDetailScreenTable(Game parent) {
         super(true);
-        
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== CONSTRUCTOR START ===");
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] ===== CONSTRUCTOR CALLED =====");
-        
+
         this.game = ((Futtoboru) parent);
         this.currentGame = game.getSession().getGame();
         this.jobManager = game.getJobManager();
         this.clubStaffManager = game.getClubStaffManager();
-        
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Game: " + (game != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "CurrentGame: " + (currentGame != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "JobManager: " + (jobManager != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "ClubStaffManager: " + (clubStaffManager != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Game: " + (game != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] CurrentGame: " + (currentGame != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] JobManager: " + (jobManager != null ? "OK" : "NULL"));
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] ClubStaffManager: " + (clubStaffManager != null ? "OK" : "NULL"));
-        
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== CONSTRUCTOR COMPLETE ===");
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] ===== CONSTRUCTOR COMPLETE =====");
     }
-    
+
     /**
      * Update to display a specific club
-     * 
+     *
      * @param club The club to display (can be null)
      */
     public void updateDynamicComponents(Club club) {
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== updateDynamicComponents START ===");
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] updateDynamicComponents called for club: " + (club != null ? club.getName() : "NULL"));
-        
         this.clear();
-        
+
         if (club == null) {
-            Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Club is null, showing message");
             this.add(new VisLabel(LanguageModLoader.getValue("club_none_selected")));
             return;
         }
-        
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Updating display for club: " + club.getName());
-        
+
         this.displayedClub = club;
-        
+
         // U-20 lane D: the club's facts and the ground's facts as aligned rows in two cards, the ground's history as
         // prose, the staff posts (with status chips and Apply) on a card; below the front page (F-18)
         VisTable clubCard = Cards.card();
@@ -114,34 +93,34 @@ public class ClubDetailScreenTable extends VisTable {
         if (clubStaffManager != null) {
             List<Profession> vacantPositions = clubStaffManager.getVacantPositions(club);
             List<Profession> allStaffPositions = clubStaffManager.getStaffPositions(); // J-01: manager, director, scout
-            
+
             for (Profession profession : allStaffPositions) {
                 // Skip Player and Retired Player (not staff positions)
                 if (profession.is(Profession.PLAYER) || profession.is(Profession.RETIRED_PLAYER)) {
                     continue;
                 }
-                
+
                 boolean isVacant = vacantPositions.contains(profession);
                 String status = isVacant ? LanguageModLoader.getValue("club_vacant") : LanguageModLoader.getValue("club_filled");
-                
+
                 details.row();
                 details.add(new VisLabel(profession.getName())).left().minWidth(UiTheme.size("col.label"));
                 details.add(new StatusChip(status, isVacant ? "status.vacant" : "status.filled")).left()
                         .minWidth(UiTheme.size("col.number")).padRight(UiTheme.space("sm"));
-                
+
                 // Apply button for vacant positions
                 if (isVacant && jobManager != null && currentGame.getOwner() != null) {
                     // Check if player is unemployed
                     if (currentGame.getOwner().getCurrentClubId() == null) {
                         final Profession finalProfession = profession; // Make final for inner class
                         final Club finalClub = club; // Make final for inner class
-                        
+
                         // Check if player has already applied for this position
                         Person owner = currentGame.getOwner();
                         boolean alreadyApplied = false;
                         ApplicationStatus applicationStatus = null;
                         com.rndmodgames.futtoboru.data.jobs.JobOpening existingOpening = jobManager.getOpenOpening(club, profession);
-                        
+
                         if (existingOpening != null) {
                             // J-01: one application per post, also after a refusal or a declined or lapsed offer
                             com.rndmodgames.futtoboru.data.jobs.JobApplication app = jobManager.getApplicationFor(owner, existingOpening);
@@ -150,9 +129,7 @@ public class ClubDetailScreenTable extends VisTable {
                                 applicationStatus = app.getStatus();
                             }
                         }
-                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Already applied: " + alreadyApplied + ", Status: " + applicationStatus);
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Already applied: " + alreadyApplied + ", Status: " + applicationStatus);
-                        
+
                         VisTextButton applyButton;
                         if (alreadyApplied) {
                             // Show status instead of Apply button
@@ -172,73 +149,48 @@ public class ClubDetailScreenTable extends VisTable {
                         } else {
                             applyButton = new VisTextButton(LanguageModLoader.getValue("club_apply"));
                         }
-                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", ">>> Creating Apply button for: " + finalProfession.getName() + " at " + finalClub.getName());
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] >>> Creating Apply button");
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable]     Profession: " + finalProfession.getName());
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable]     Club: " + finalClub.getName());
-                        
-                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Button created successfully, adding listener...");
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Button created, adding listener...");
-                        
+
                         // Only add listener if not already applied
                         if (!alreadyApplied) {
                                 applyButton.addCaptureListener(new InputListener() {
                                     @Override
                                     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                                Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "*** TOUCH DOWN on Apply button! ***");
-                                Log.info(Log.UI_CLUB, "========================================");
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] *** TOUCH DOWN EVENT ***");
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Club: " + (finalClub != null ? finalClub.getName() : "NULL"));
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Profession: " + (finalProfession != null ? finalProfession.getName() : "NULL"));
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Coordinates: x=" + x + ", y=" + y);
-                                Log.info(Log.UI_CLUB, "========================================");
                                 return true; // Return true to indicate we want to receive the touchUp event
                             }
-                            
+
                                     @Override
                                     public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
                                 if (!applyButton.isPressed()) {
                                     return; // Button was released outside, ignore
                                 }
-                                Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "*** CLICKED EVENT FIRED ***");
-                                Log.info(Log.UI_CLUB, "========================================");
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] *** CLICKED EVENT ***");
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Club: " + (finalClub != null ? finalClub.getName() : "NULL"));
-                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Profession: " + (finalProfession != null ? finalProfession.getName() : "NULL"));
-                                Log.info(Log.UI_CLUB, "========================================");
                                 try {
-                                    Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== Apply button clicked ===");
-                                    Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Apply button clicked for: " + finalProfession.getName() + " at " + finalClub.getName());
-                                    
                                     if (jobManager == null) {
                                         Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "jobManager is NULL!");
                                         Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR: jobManager is NULL!");
                                         return;
                                     }
-                                    
+
                                     if (currentGame == null) {
                                         Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "currentGame is NULL!");
                                         Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR: currentGame is NULL!");
                                         return;
                                     }
-                                    
+
                                     Person owner = currentGame.getOwner();
                                     if (owner == null) {
                                         Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "currentGame.getOwner() is NULL!");
                                         Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR: currentGame.getOwner() is NULL!");
                                         return;
                                     }
-                                    
-                                    Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Step 1: Finding or creating job opening...");
-                                    Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Step 1: Finding or creating job opening...");
+
                                     // Find or create job opening for this position
                                     com.rndmodgames.futtoboru.data.jobs.JobOpening jobOpening = null;
-                                    
+
                                     try {
                                         List<com.rndmodgames.futtoboru.data.jobs.JobOpening> availableJobs = jobManager.getAvailableJobs(finalClub);
                                         if (availableJobs != null) {
                                             jobOpening = availableJobs.stream()
-                                                .filter(job -> job != null && job.getProfessionId() != null && 
+                                                .filter(job -> job != null && job.getProfessionId() != null &&
                                                               job.getProfessionId().equals(finalProfession.getId()))
                                                 .findFirst()
                                                 .orElse(null);
@@ -248,10 +200,9 @@ public class ClubDetailScreenTable extends VisTable {
                                         Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR getting available jobs:");
                                         Log.error(Log.UI_CLUB, e);
                                     }
-                                    
+
                                     // BUG-07b: a screen never creates an opening; JobManager.updateJobOpenings does, daily
                                     if (jobOpening == null) {
-                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "No open job opening for this post");
                                         Gdx.app.postRunnable(new Runnable() {
                                             @Override
                                             public void run() {
@@ -261,43 +212,30 @@ public class ClubDetailScreenTable extends VisTable {
                                         });
                                         return;
                                     }
-                                    
+
                                     if (jobOpening != null) {
-                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Step 2: Applying for job...");
                                         // Apply for the job
                                         try {
-                                            com.rndmodgames.futtoboru.data.jobs.JobApplication result = 
+                                            com.rndmodgames.futtoboru.data.jobs.JobApplication result =
                                                 jobManager.applyForJob(owner, jobOpening);
-                                            
+
                                             if (result != null) {
-                                                Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Application successful: " + result.getId());
-                                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Applied for " + finalProfession.getName() + " at " + finalClub.getName() + " - SUCCESS");
-                                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Application ID: " + result.getId() + ", Status: " + result.getStatus());
-                                                
                                                 // Show success message
                                                 final ClubDetailScreenTable self = ClubDetailScreenTable.this;
                                                 Gdx.app.postRunnable(new Runnable() {
                                                     @Override
                                                     public void run() {
-                                                        self.showMessage(LanguageModLoader.getValue("club_application_submitted"), 
+                                                        self.showMessage(LanguageModLoader.getValue("club_application_submitted"),
                                                                       LanguageModLoader.format("club_application_submitted_text", finalClub.getName(), finalProfession.getName()));
                                                     }
                                                 });
-                                                
-                                                // Force immediate refresh to show updated status
-                                                Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Forcing immediate screen refresh...");
-                                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Forcing immediate screen refresh...");
-                                                
+
                                                 // Post to main thread to ensure UI update happens
                                                 Gdx.app.postRunnable(new Runnable() {
                                                     @Override
                                                     public void run() {
-                                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Refreshing screen in postRunnable...");
-                                                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Refreshing screen in postRunnable...");
                                                         try {
                                                             updateDynamicComponents(finalClub);
-                                                            Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Display refreshed successfully in postRunnable");
-                                                            Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Display refreshed successfully");
                                                         } catch (Exception e) {
                                                             Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "ERROR refreshing display in postRunnable!", e);
                                                             Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR refreshing display:");
@@ -306,15 +244,12 @@ public class ClubDetailScreenTable extends VisTable {
                                                     }
                                                 });
                                             } else {
-                                                Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Application returned null (may be rejected or already exists)");
-                                                Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Application returned null");
-                                                
                                                 // Show error message
                                                 final ClubDetailScreenTable self = ClubDetailScreenTable.this;
                                                 Gdx.app.postRunnable(new Runnable() {
                                                     @Override
                                                     public void run() {
-                                                        self.showMessage(LanguageModLoader.getValue("club_application_failed"), 
+                                                        self.showMessage(LanguageModLoader.getValue("club_application_failed"),
                                                                       LanguageModLoader.getValue("club_application_failed_text"));
                                                     }
                                                 });
@@ -326,9 +261,7 @@ public class ClubDetailScreenTable extends VisTable {
                                             return;
                                         }
                                     }
-                                    
-                                    Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== Apply button click completed ===");
-                                    
+
                                 } catch (Exception e) {
                                     Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "CRITICAL ERROR in Apply button click!", e);
                                     Log.error(Log.UI_CLUB, "========================================");
@@ -342,17 +275,13 @@ public class ClubDetailScreenTable extends VisTable {
                                 }
                             });
                             } // End if (!alreadyApplied)
-                        
-                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Listener added to button, now adding button to table...");
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Adding button to table...");
+
                         details.add(applyButton).width(UiTheme.size("col.number"));
-                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Button added to table successfully");
-                        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] Button added to table for: " + finalProfession.getName() + " at " + finalClub.getName());
                     }
                 }
             }
         }
-        
+
 
         // F-18: the club's front page on top (a card); below it the facts side by side, the staff posts, the ground's
         // history and the G-10 History panel, each a card
@@ -387,19 +316,17 @@ public class ClubDetailScreenTable extends VisTable {
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
         this.add(scroll).grow();
-        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== updateDynamicComponents COMPLETE ===");
-        Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] ===== updateDynamicComponents COMPLETE =====");
-        
+
     }
-    
+
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
-    
+
     public Club getDisplayedClub() {
         return displayedClub;
     }
-    
+
     /**
      * Show a message dialog to the user
      */
@@ -407,11 +334,6 @@ public class ClubDetailScreenTable extends VisTable {
         Stage stage = this.getStage();
         if (stage != null) {
             UiDialogs.info(stage, title, message);
-        } else {
-            // Fallback to console if stage not available
-            Log.info(Log.UI_CLUB, "ClubDetailScreenTable", title + ": " + message);
-            Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] " + title + ": " + message);
         }
     }
 }
-
