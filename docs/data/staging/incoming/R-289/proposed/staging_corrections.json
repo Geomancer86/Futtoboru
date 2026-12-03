@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "ground",
+    "id": "maracana",
+    "field": "notes",
+    "old": "R-138: the pt page gives 16 June 1950 as the opening (es infobox too) while the es text calls 24 June 1950 (Brazil 4-0 Mexico) the official inauguration; the es page also says construction began in early 1949 against 2 August 1948 on the infobox. The first Carioca held there was 1950 (decider 28 January 1951, 121,765). Record 199,854 present (173,850 paying) on 16 July 1950 is outside this batch. Present capacity 78,838.",
+    "new": "R-138: the pt page gives 16 June 1950 as the opening (es infobox too) while the es text calls 24 June 1950 (Brazil 4-0 Mexico) the official inauguration; the es page also says construction began in early 1949 against 2 August 1948 on the infobox. The first Carioca held there was 1950 (decider 28 January 1951, 121,765). Record 199,854 present (173,850 paying) on 16 July 1950 is outside this batch. Present capacity 78,838. R-289: venue of the 2014 FIFA World Cup, tournament capacity 74,738 and coordinates -22.548118, -43.1348 as the tournament page's venue table prints them; also the venue of the 2014 final. Venue of 7 matches of the 2014 FIFA World Cup: 2014-06-15 Argentina 2-1 Bosnia and Herzegovina (Group F, 74,738); 2014-06-18 Spain 0-2 Chile (Group B, 74,101); 2014-06-22 Belgium 1-0 Russia (Group H, 73,819); 2014-06-25 Ecuador 0-0 France (Group E, 73,749); 2014-06-28 Colombia 2-0 Uruguay (Round of 16, 73,804); 2014-07-04 France 0-1 Germany (Quarter-final, 74,240); 2014-07-13 Germany 1-0 Argentina (after extra time) (Final, 74,738). Source: the tournament page and the group and knockout pages (fetch tool, small-model summary, so unverified).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "estadio-mineirao",
+    "field": "notes",
+    "old": "R-199: capacity is today's figure (the page gives none for 1976-77); the stadium page was read to character 100,000 of 123,815.",
+    "new": "R-199: capacity is today's figure (the page gives none for 1976-77); the stadium page was read to character 100,000 of 123,815. R-289: venue of the 2014 FIFA World Cup, tournament capacity 58,259 and coordinates -19.5157, -43.5815 as the tournament page's venue table prints them. Venue of 6 matches of the 2014 FIFA World Cup: 2014-06-14 Colombia 3-0 Greece (Group C, 57,174); 2014-06-17 Belgium 2-1 Algeria (Group H, 56,800); 2014-06-21 Argentina 1-0 Iran (Group F, 57,698); 2014-06-24 Costa Rica 0-0 England (Group D, 57,823); 2014-06-28 Brazil 1-1 Chile (after extra time; Brazil 3-2 on penalties) (Round of 16, 57,714); 2014-07-08 Brazil 1-7 Germany (Semi-final, 58,141). Source: the tournament page and the group and knockout pages (fetch tool, small-model summary, so unverified).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "estadio-beira-rio-porto-alegre",
+    "field": "notes",
+    "old": "R-206: capacity 50,848 (infobox) or 50,128 with 7,500 VIP seats (text), record attendance 106,554 on 17 June 1972; the page gives no 1980 figure. Matches in this batch: Copa Libertadores 1980 final first leg (Internacional 0-0 Nacional, 30 July 1980, 70,000), Brasileiro 1979 matches (Internacional 1-1 Palmeiras 16 December 1979, 69,575; Internacional 2-1 Vasco da Gama 23 December, 54,659).",
+    "new": "R-206: capacity 50,848 (infobox) or 50,128 with 7,500 VIP seats (text), record attendance 106,554 on 17 June 1972; the page gives no 1980 figure. Matches in this batch: Copa Libertadores 1980 final first leg (Internacional 0-0 Nacional, 30 July 1980, 70,000), Brasileiro 1979 matches (Internacional 1-1 Palmeiras 16 December 1979, 69,575; Internacional 2-1 Vasco da Gama 23 December, 54,659). R-289: venue of the 2014 FIFA World Cup, tournament capacity 43,394 and coordinates -30.060420, -51.213338 as the tournament page's venue table prints them. Venue of 5 matches of the 2014 FIFA World Cup: 2014-06-15 France 3-0 Honduras (Group E, 43,012); 2014-06-18 Australia 2-3 Netherlands (Group B, 42,877); 2014-06-22 South Korea 2-4 Algeria (Group H, 42,732); 2014-06-25 Nigeria 2-3 Argentina (Group F, 43,285); 2014-06-30 Germany 2-1 Algeria (after extra time) (Round of 16, 43,063). Source: the tournament page and the group and knockout pages (fetch tool, small-model summary, so unverified).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "arena-da-baixada",
+    "field": "notes",
+    "old": "R-238: Capacity as printed; the original opening date is not printed (1999 and 2014 are reinaugurations); coordinates not read.",
+    "new": "R-238: Capacity as printed; the original opening date is not printed (1999 and 2014 are reinaugurations); coordinates not read. R-289: venue of the 2014 FIFA World Cup, tournament capacity 39,631 and coordinates -25.25, -49.15 as the tournament page's venue table prints them. Venue of 4 matches of the 2014 FIFA World Cup: 2014-06-16 Iran 0-0 Nigeria (Group F, 39,081); 2014-06-20 Honduras 1-2 Ecuador (Group E, 39,224); 2014-06-23 Australia 0-3 Spain (Group B, 39,375); 2014-06-26 Algeria 1-1 Russia (Group H, 39,311). Source: the tournament page and the group and knockout pages (fetch tool, small-model summary, so unverified).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ]
+  }
+]

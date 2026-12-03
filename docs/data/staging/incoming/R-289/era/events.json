@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "press-2014-0612-world-cup-brazil-v-croatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-12",
+    "effective": "2014-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0612-world-cup-brazil-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-12: Brazil 3-1 Croatia at Arena de São Paulo, São Paulo; attendance 62,103; kick-off 17:00 BRT (UTC-3). Referee Yuichi Nishimura (Japan); assistants Toru Sagara (Japan), Toshiyuki Nagi (Japan); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: Brazil: Neymar 29', 71' (pen.), Oscar 90+1'. Croatia: Marcelo 12' (o.g.). Cards: Brazil: Neymar 27' (yellow), Luiz Gustavo 88' (yellow). Croatia: Vedran Ćorluka 65' (yellow), Dejan Lovren 69' (yellow). Substitutions: Brazil: 63' Hernanes for Paulinho; 68' Bernard for Hulk; 88' Ramires for Neymar. Croatia: 61' Marcelo Brozović for Mateo Kovačić; 78' Ante Rebić for Nikica Jelavić. Brazil XI: 12 Júlio César (GK); 2 Dani Alves; 3 Thiago Silva (c); 4 David Luiz; 6 Marcelo; 8 Paulinho; 17 Luiz Gustavo; 7 Hulk; 11 Oscar; 10 Neymar; 9 Fred. Croatia XI: 1 Stipe Pletikosa (GK); 11 Darijo Srna (c); 5 Vedran Ćorluka; 6 Dejan Lovren; 2 Šime Vrsaljko; 10 Luka Modrić; 7 Ivan Rakitić; 4 Ivan Perišić; 20 Mateo Kovačić; 18 Ivica Olić; 9 Nikica Jelavić. Managers: Luiz Felipe Scolari (Brazil); Niko Kovač (Croatia). Man of the match Neymar (Brazil). Opening match of the tournament. The Croatian goal is printed as a Marcelo own goal. Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0613-world-cup-mexico-v-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-13",
+    "effective": "2014-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0613-world-cup-mexico-v-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-13: Mexico 1-0 Cameroon at Arena das Dunas, Natal; attendance 39,216; kick-off 13:00 BRT (UTC-3). Referee Wilmar Roldán (Colombia); assistants Humberto Clavijo (Colombia), Eduardo Díaz (Colombia); fourth official Norbert Hauata (Tahiti); fifth official Aden Marwa (Kenya). Goals: Mexico: Oribe Peralta 61'. Cameroon: none. Cards: Mexico: Héctor Moreno 57' (yellow). Cameroon: Dany Nounkeu 77' (yellow). Substitutions: Mexico: 69' Marco Fabián for Andrés Guardado; 74' Javier Hernández for Oribe Peralta; 90+1' Carlos Salcido for Héctor Herrera. Cameroon: 46' Dany Nounkeu for Cédric Djeugoué; 79' Pierre Webó for Alex Song. Mexico XI: 13 Guillermo Ochoa (GK); 2 Francisco Rodríguez; 4 Rafael Márquez (c); 15 Héctor Moreno; 22 Paul Aguilar; 7 Miguel Layún; 23 José Juan Vázquez; 6 Héctor Herrera; 18 Andrés Guardado; 10 Giovani dos Santos; 19 Oribe Peralta. Cameroon XI: 16 Charles Itandje (GK); 4 Cédric Djeugoué; 3 Nicolas N'Koulou (c); 14 Aurélien Chedjou; 2 Benoît Assou-Ekotto; 6 Alex Song; 17 Stéphane Mbia; 18 Eyong Enoh; 8 Benjamin Moukandjo; 13 Eric Maxim Choupo-Moting; 9 Samuel Eto'o. Managers: Miguel Herrera (Mexico); Volker Finke (Cameroon). Man of the match Giovani dos Santos (Mexico). Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0617-world-cup-brazil-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-17",
+    "effective": "2014-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0617-world-cup-brazil-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-17: Brazil 0-0 Mexico at Estádio Castelão, Fortaleza; attendance 60,342; kick-off 16:00 BRT (UTC-3). Referee Cüneyt Çakır (Turkey); assistants Bahattin Duran (Turkey), Tarık Ongun (Turkey); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: none. Cards: Brazil: Ramires 45' (yellow), Thiago Silva 79' (yellow). Mexico: Paul Aguilar 59' (yellow), José Juan Vázquez 62' (yellow). Substitutions: Brazil: 46' Bernard for Ramires; 68' Jô for Fred; 84' Willian for Oscar. Mexico: 74' Hernández for Peralta; 76' Fabián for Herrera; 84' Raúl Jiménez for dos Santos. Brazil XI: 12 Júlio César (GK); 2 Dani Alves; 3 Thiago Silva (c); 4 David Luiz; 6 Marcelo; 8 Paulinho; 17 Luiz Gustavo; 11 Oscar; 16 Ramires; 10 Neymar; 9 Fred. Mexico XI: 13 Guillermo Ochoa (GK); 2 Francisco Rodríguez; 4 Rafael Márquez (c); 15 Héctor Moreno; 22 Paul Aguilar; 7 Miguel Layún; 23 José Juan Vázquez; 6 Héctor Herrera; 18 Andrés Guardado; 10 Giovani dos Santos; 19 Oribe Peralta. Managers: Luiz Felipe Scolari (Brazil); Miguel Herrera (Mexico). Man of the match Guillermo Ochoa (Mexico). Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0618-world-cup-cameroon-v-croatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-18",
+    "effective": "2014-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0618-world-cup-cameroon-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-18: Cameroon 0-4 Croatia at Arena da Amazônia, Manaus; attendance 39,982; kick-off 18:00 AMT (UTC-4). Referee Pedro Proença (Portugal); assistants Bertino Cunha (Portugal), Tiago Trigo (Portugal); fourth official Walter López (Guatemala); fifth official Leonel Leal (Costa Rica). Goals: Cameroon: none. Croatia: Ivica Olić 11', Ivan Perišić 48', Mario Mandžukić 61', 73'. Cards: Cameroon: Alex Song 40' (red). Croatia: Eduardo 89' (yellow). Substitutions: Cameroon: 46' Dany Nounkeu for Aurélien Chedjou; 70' Pierre Webó for Vincent Aboubakar; 75' Edgar Salli for Eric Maxim Choupo-Moting. Croatia: 69' Eduardo for Ivica Olić; 72' Mateo Kovačić for Sammir; 78' Ante Rebić for Ivan Perišić. Cameroon XI: 16 Charles Itandje (GK); 17 Stéphane Mbia; 14 Aurélien Chedjou; 3 Nicolas N'Koulou (c); 2 Benoît Assou-Ekotto; 21 Joël Matip; 6 Alex Song; 18 Eyong Enoh; 13 Eric Maxim Choupo-Moting; 8 Benjamin Moukandjo; 10 Vincent Aboubakar. Croatia XI: 1 Stipe Pletikosa (GK); 11 Darijo Srna (c); 5 Vedran Ćorluka; 6 Dejan Lovren; 3 Danijel Pranjić; 10 Luka Modrić; 7 Ivan Rakitić; 4 Ivan Perišić; 19 Sammir; 18 Ivica Olić; 17 Mario Mandžukić. Managers: Volker Finke (Cameroon); Niko Kovač (Croatia). Man of the match Mario Mandžukić (Croatia). Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0623-world-cup-cameroon-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-23",
+    "effective": "2014-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "cameroon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0623-world-cup-cameroon-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-23: Cameroon 1-4 Brazil at Estádio Nacional Mané Garrincha, Brasília; attendance 69,112; kick-off 17:00 BRT (UTC-3). Referee Jonas Eriksson (Sweden); assistants Mathias Klasenius (Sweden), Daniel Wärnmark (Sweden); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Cameroon: Joël Matip 26'. Brazil: Neymar 17', 35'; Fred 49'; Fernandinho 84'. Cards: Cameroon: Eyong Enoh 11' (yellow), Edgar Salli 76' (yellow), Stéphane Mbia 80' (yellow). Brazil: none printed. Substitutions: Cameroon: 58' Edgar Salli for Benjamin Moukandjo; 72' Pierre Webó for Vincent Aboubakar; 81' Jean Makoun for Eric Maxim Choupo-Moting. Brazil: 46' Fernandinho for Paulinho; 63' Ramires for Hulk; 71' Willian for Neymar. Cameroon XI: 16 Charles Itandje (GK); 22 Allan Nyom; 3 Nicolas N'Koulou (c); 21 Joël Matip; 12 Henri Bedimo; 7 Landry N'Guémo; 17 Stéphane Mbia; 18 Eyong Enoh; 13 Eric Maxim Choupo-Moting; 8 Benjamin Moukandjo; 10 Vincent Aboubakar. Brazil XI: 12 Júlio César (GK); 2 Dani Alves; 3 Thiago Silva (c); 4 David Luiz; 6 Marcelo; 17 Luiz Gustavo; 8 Paulinho; 11 Oscar; 7 Hulk; 10 Neymar; 9 Fred. Managers: Volker Finke (Cameroon); Luiz Felipe Scolari (Brazil). Man of the match Neymar (Brazil). Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0623-world-cup-croatia-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-23",
+    "effective": "2014-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0623-world-cup-croatia-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group A, 2014-06-23: Croatia 1-3 Mexico at Itaipava Arena Pernambuco, Recife; attendance 41,212; kick-off 17:00 BRT (UTC-3). Referee Ravshan Irmatov (Uzbekistan); assistants Abdukhamidullo Rasulov (Uzbekistan), Bakhadyr Kochkarov (Kyrgyzstan); fourth official Néant Alioum (Cameroon); fifth official Djibril Camara (Senegal). Goals: Croatia: Perišić 87'. Mexico: Márquez 72', Guardado 75', Hernández 82'. Cards: Croatia: Rakitić 9' (yellow), Rebić 89' (red). Mexico: Márquez 39' (yellow), Vázquez 66' (yellow). Substitutions: Croatia: 58' Kovačić for Vrsaljko; 69' Rebić for Olić; 74' Jelavić for Pranjić. Mexico: 62' Hernández for dos Santos; 79' Peña for Peralta; 84' Fabián for Guardado. Croatia XI: 1 Stipe Pletikosa (GK); 11 Darijo Srna (c); 5 Vedran Ćorluka; 6 Dejan Lovren; 2 Šime Vrsaljko; 7 Ivan Rakitić; 3 Danijel Pranjić; 4 Ivan Perišić; 10 Luka Modrić; 18 Ivica Olić; 17 Mario Mandžukić. Mexico XI: 13 Guillermo Ochoa (GK); 2 Francisco Rodríguez; 4 Rafael Márquez (c); 15 Héctor Moreno; 22 Paul Aguilar; 7 Miguel Layún; 23 José Juan Vázquez; 6 Héctor Herrera; 18 Andrés Guardado; 10 Giovani dos Santos; 19 Oribe Peralta. Managers: Niko Kovač (Croatia); Miguel Herrera (Mexico). Man of the match Rafael Márquez (Mexico). Final Group A table (Pld W D L GF GA Pts): Brazil 3 2 1 0 7 2 7; Mexico 3 2 1 0 4 1 7; Croatia 3 1 0 2 6 6 3; Cameroon 3 0 0 3 1 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0613-world-cup-spain-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-13",
+    "effective": "2014-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0613-world-cup-spain-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-13: Spain 1-5 Netherlands at Itaipava Arena Fonte Nova, Salvador; attendance 48,173; kick-off 16:00 BRT (UTC-3). Referee Nicola Rizzoli (Italy); assistants Renato Faverani (Italy), Andrea Stefani (Italy); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Spain: Alonso 27' (pen.). Netherlands: Van Persie 44', 72'; Robben 53', 80'; De Vrij 64'. Cards: Spain: Casillas 65' (yellow). Netherlands: De Guzmán 25' (yellow); De Vrij 41' (yellow); Van Persie 66' (yellow). Substitutions: Spain: on Torres 62', Pedro 62', Fàbregas 78'; off Alonso 62', Costa 62', Silva 78'. Netherlands: on Wijnaldum 62', Veltman 77', Lens 79'; off De Guzmán 62', De Vrij 77', Van Persie 79'. Spain XI: 1 Iker Casillas (c) (GK); 22 César Azpilicueta; 3 Gerard Piqué; 15 Sergio Ramos; 18 Jordi Alba; 8 Xavi; 16 Sergio Busquets; 14 Xabi Alonso; 21 David Silva; 6 Andrés Iniesta; 19 Diego Costa. Netherlands XI: 1 Jasper Cillessen (GK); 2 Ron Vlaar; 3 Stefan de Vrij; 4 Bruno Martins Indi; 7 Daryl Janmaat; 5 Daley Blind; 8 Jonathan de Guzmán; 6 Nigel de Jong; 10 Wesley Sneijder; 9 Robin van Persie (c); 11 Arjen Robben. Managers: Vicente del Bosque (Spain); Louis van Gaal (Netherlands). Man of the match Robin van Persie (Netherlands). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0613-world-cup-chile-v-australia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-13",
+    "effective": "2014-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0613-world-cup-chile-v-australia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-13: Chile 3-1 Australia at Arena Pantanal, Cuiabá; attendance 40,275; kick-off 18:00 AMT (UTC-4). Referee Noumandiez Doué (Ivory Coast); assistants Songuifolo Yeo (Ivory Coast), Jean-Claude Birumushahu (Burundi); fourth official Roberto Moreno (Panama); fifth official Eric Boria (United States). Goals: Chile: Sánchez 12'; Valdivia 14'; Beausejour 90+2'. Australia: Cahill 35'. Cards: Chile: Aránguiz 86' (yellow). Australia: Cahill 44' (yellow); Jedinak 58' (yellow); Milligan 67' (yellow). Substitutions: Chile: on Gutiérrez 60', Beausejour 68', Pinilla 88'; off Vidal 60', Valdivia 68', Vargas 88'. Australia: on McGowan 49', Halloran 68', Troisi 78'; off Franjic 49', Oar 68', Bresciano 78'. Chile XI: 1 Claudio Bravo (c) (GK); 4 Mauricio Isla; 17 Gary Medel; 18 Gonzalo Jara; 2 Eugenio Mena; 20 Charles Aránguiz; 21 Marcelo Díaz; 8 Arturo Vidal; 7 Alexis Sánchez; 10 Jorge Valdivia; 11 Eduardo Vargas. Australia XI: 1 Mathew Ryan (GK); 2 Ivan Franjic; 22 Alex Wilkinson; 6 Matthew Špiranović; 3 Jason Davidson; 15 Mile Jedinak (c); 5 Mark Milligan; 7 Mathew Leckie; 23 Mark Bresciano; 11 Tommy Oar; 4 Tim Cahill. Managers: Jorge Sampaoli (Chile); Ange Postecoglou (Australia). Man of the match Alexis Sánchez (Chile). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0618-world-cup-australia-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-18",
+    "effective": "2014-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0618-world-cup-australia-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-18: Australia 2-3 Netherlands at Estádio Beira-Rio, Porto Alegre; attendance 42,877; kick-off 13:00 BRT (UTC-3). Referee Djamel Haimoudi (Algeria); assistants Rédouane Achik (Morocco), Abdelhak Etchiali (Algeria); fourth official Bakary Gassama (Gambia); fifth official Evarist Menkouande (Cameroon). Goals: Australia: Cahill 21'; Jedinak 54' (pen.). Netherlands: Robben 20'; Van Persie 58'; Depay 68'. Cards: Australia: Cahill 43' (yellow). Netherlands: Van Persie 47' (yellow). Substitutions: Australia: on Bozanić 51', Halloran 69', Taggart 77'; off Bresciano 51', Oar 77', Cahill 69' (pairing as printed). Netherlands: on Depay 45+3', Wijnaldum 78', Lens 87'; off Martins Indi 45+3', De Guzmán 78', Van Persie 87'. Australia XI: 1 Mathew Ryan (GK); 19 Ryan McGowan; 22 Alex Wilkinson; 6 Matthew Špiranović; 3 Jason Davidson; 17 Matt McKay; 15 Mile Jedinak (c); 7 Mathew Leckie; 23 Mark Bresciano; 11 Tommy Oar; 4 Tim Cahill. Netherlands XI: 1 Jasper Cillessen (GK); 2 Ron Vlaar; 3 Stefan de Vrij; 4 Bruno Martins Indi; 7 Daryl Janmaat; 5 Daley Blind; 8 Jonathan de Guzmán; 6 Nigel de Jong; 10 Wesley Sneijder; 9 Robin van Persie (c); 11 Arjen Robben. Managers: Ange Postecoglou (Australia); Louis van Gaal (Netherlands). Man of the match Arjen Robben (Netherlands). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0618-world-cup-spain-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-18",
+    "effective": "2014-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0618-world-cup-spain-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-18: Spain 0-2 Chile at Estádio do Maracanã, Rio de Janeiro; attendance 74,101; kick-off 16:00 BRT (UTC-3). Referee Mark Geiger (United States); assistants Sean Hurd (United States), Joe Fletcher (Canada); fourth official Nawaf Shukralla (Bahrain); fifth official Yaser Tulefat (Bahrain). Goals: Spain: none. Chile: Vargas 20'; Aránguiz 43'. Cards: Spain: Alonso 41' (yellow). Chile: Vidal 26' (yellow); Mena 61' (yellow). Substitutions: Spain: on Koke 46', Torres 64', Cazorla 76'; off Alonso 46', Costa 64', Pedro 76'. Chile: on Gutiérrez 64', Valdivia 85', Carmona 88'; off Aránguiz 64', Vargas 85', Vidal 88'. Spain XI: 1 Iker Casillas (c) (GK); 22 César Azpilicueta; 4 Javi Martínez; 15 Sergio Ramos; 18 Jordi Alba; 16 Sergio Busquets; 14 Xabi Alonso; 21 David Silva; 6 Andrés Iniesta; 11 Pedro; 19 Diego Costa. Chile XI: 1 Claudio Bravo (c) (GK); 17 Gary Medel; 5 Francisco Silva; 18 Gonzalo Jara; 4 Mauricio Isla; 20 Charles Aránguiz; 21 Marcelo Díaz; 2 Eugenio Mena; 8 Arturo Vidal; 11 Eduardo Vargas; 7 Alexis Sánchez. Managers: Vicente del Bosque (Spain); Jorge Sampaoli (Chile). Man of the match Eduardo Vargas (Chile). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0623-world-cup-australia-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-23",
+    "effective": "2014-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0623-world-cup-australia-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-23: Australia 0-3 Spain at Arena da Baixada, Curitiba; attendance 39,375; kick-off 13:00 BRT (UTC-3). Referee Nawaf Shukralla (Bahrain); assistants Yaser Tulefat (Bahrain), Ebrahim Saleh (Bahrain); fourth official Norbert Hauata (Tahiti); fifth official Aden Marwa (Kenya). Goals: Australia: none. Spain: Villa 36'; Torres 69'; Mata 82'. Cards: Australia: Špiranović 88' (yellow); Jedinak 90+2' (yellow). Spain: Ramos 62' (yellow). Substitutions: Australia: on Halloran 46', Troisi 61', Bresciano 72'; off Taggart 46', Oar 61', Bozanić 72'. Spain: on Mata 56', Fàbregas 68', Silva 83'; off Villa 56', Cazorla 68', Alonso 83'. Australia XI: 1 Mathew Ryan (GK); 19 Ryan McGowan; 6 Matthew Špiranović; 22 Alex Wilkinson; 3 Jason Davidson; 17 Matt McKay; 15 Mile Jedinak (c); 13 Oliver Bozanić; 7 Mathew Leckie; 11 Tommy Oar; 9 Adam Taggart. Spain XI: 23 Pepe Reina (GK); 5 Juanfran; 2 Raúl Albiol; 15 Sergio Ramos (c); 18 Jordi Alba; 14 Xabi Alonso; 17 Koke; 6 Andrés Iniesta; 20 Santi Cazorla; 7 David Villa; 9 Fernando Torres. Managers: Ange Postecoglou (Australia); Vicente del Bosque (Spain). Man of the match David Villa (Spain). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0623-world-cup-netherlands-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-23",
+    "effective": "2014-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0623-world-cup-netherlands-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group B, 2014-06-23: Netherlands 2-0 Chile at Arena de São Paulo, São Paulo; attendance 62,996; kick-off 13:00 BRT (UTC-3). Referee not printed in the reading; assistants Evarist Menkouande (Cameroon), Felicien Kabanda (Rwanda) (as read; the first page window named Bakary Gassama (Gambia) as referee); fourth official Joel Aguilar (El Salvador); fifth official William Torres (El Salvador). Goals: Netherlands: Fer 77'; Depay 90+2'. Chile: none. Cards: Netherlands: Blind 64' (yellow). Chile: Francisco Silva 25' (yellow). Substitutions: Netherlands: 69' Depay for Lens; 75' Fer for Sneijder; 89' Kongolo for Kuyt. Chile: 46' Beausejour for Gutiérrez; 70' Valdivia for Francisco Silva; 81' Pinilla for Vargas. Netherlands XI: 1 Jasper Cillessen (GK); 7 Daryl Janmaat; 2 Ron Vlaar; 3 Stefan de Vrij; 5 Daley Blind; 20 Georginio Wijnaldum; 6 Nigel de Jong; 15 Dirk Kuyt; 10 Wesley Sneijder; 11 Arjen Robben (c); 17 Jeremain Lens. Chile XI: 1 Claudio Bravo (c) (GK); 17 Gary Medel; 5 Francisco Silva; 18 Gonzalo Jara; 4 Mauricio Isla; 2 Eugenio Mena; 20 Charles Aránguiz; 21 Marcelo Díaz; 16 Felipe Gutiérrez; 7 Alexis Sánchez; 11 Eduardo Vargas. Managers: Louis van Gaal (Netherlands); Jorge Sampaoli (Chile). Man of the match Arjen Robben (Netherlands). Final Group B table (Pld W D L GF GA Pts): Netherlands 3 3 0 0 10 3 9; Chile 3 2 0 1 5 3 6; Spain 3 1 0 2 4 7 3; Australia 3 0 0 3 3 9 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0614-world-cup-colombia-v-greece",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-14",
+    "effective": "2014-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0614-world-cup-colombia-v-greece",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-14: Colombia 3-0 Greece at Estádio Mineirão, Belo Horizonte; attendance 57,174; kick-off 13:00 BRT (UTC-3). Referee Mark Geiger (United States); assistants Mark Hurd (United States), Joe Fletcher (Canada); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: Colombia: Armero 5', Gutiérrez 58', Rodríguez 90+3'. Greece: none. Cards: Colombia: Carlos Sánchez 26' (yellow). Greece: Sokratis Papastathopoulos 52' (yellow), Dimitris Salpingidis 55' (yellow). Substitutions: Colombia: 69' Alexander Mejía for Abel Aguilar; 74' Santiago Arias for Pablo Armero; 76' Jackson Martínez for Teófilo Gutiérrez. Greece: 57' Giannis Fetfatzidis for Dimitris Salpingidis; 64' Konstantinos Mitroglou for Theofanis Gekas; 78' Giorgos Karagounis for Panagiotis Kone. Colombia XI: 1 David Ospina (GK); 18 Juan Camilo Zúñiga; 2 Cristián Zapata; 3 Mario Yepes (c); 7 Pablo Armero; 6 Carlos Sánchez; 8 Abel Aguilar; 11 Juan Cuadrado; 10 James Rodríguez; 14 Víctor Ibarbo; 9 Teófilo Gutiérrez. Greece XI: 1 Orestis Karnezis (GK); 15 Vasilis Torosidis; 4 Kostas Manolas; 19 Sokratis Papastathopoulos; 20 José Holebas; 14 Dimitris Salpingidis; 2 Giannis Maniatis; 21 Kostas Katsouranis (c); 8 Panagiotis Kone; 7 Georgios Samaras; 17 Theofanis Gekas. Managers: José Pékerman (Colombia); Fernando Santos (Greece). Man of the match James Rodríguez (Colombia). Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0614-world-cup-ivory-coast-v-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-14",
+    "effective": "2014-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0614-world-cup-ivory-coast-v-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-14: Ivory Coast 2-1 Japan at Itaipava Arena Pernambuco, Recife; attendance 40,267; kick-off 22:00 BRT (UTC-3). Referee Enrique Osses (Chile); assistants Carlos Astroza (Chile), Sergio Román (Chile); fourth official Néant Alioum (Cameroon); fifth official Djibril Camara (Senegal). Goals: Ivory Coast: Bony 64', Gervinho 66'. Japan: Honda 16'. Cards: Ivory Coast: Sol Bamba 54' (yellow), Didier Zokora 58' (yellow). Japan: Maya Yoshida 23' (yellow), Masato Morishige 64' (yellow). Substitutions: Ivory Coast: 62' Didier Drogba for Serey Die; 75' Constant Djakpa for Arthur Boka; 78' Didier Ya Konan for Wilfried Bony. Japan: 54' Yasuhito Endō for Makoto Hasebe; 67' Yoshito Ōkubo for Yuya Osako; 86' Yoichiro Kakitani for Shinji Kagawa. Ivory Coast XI: 1 Boubacar Barry (GK); 17 Serge Aurier; 5 Didier Zokora; 22 Sol Bamba; 3 Arthur Boka; 9 Cheick Tioté; 20 Serey Die; 19 Yaya Touré (c); 8 Salomon Kalou; 12 Wilfried Bony; 10 Gervinho. Japan XI: 1 Eiji Kawashima (GK); 2 Atsuto Uchida; 22 Maya Yoshida; 6 Masato Morishige; 5 Yuto Nagatomo; 16 Hotaru Yamaguchi; 17 Makoto Hasebe (c); 9 Shinji Okazaki; 4 Keisuke Honda; 10 Shinji Kagawa; 18 Yuya Osako. Managers: Sabri Lamouchi (Ivory Coast); Alberto Zaccheroni (Japan). Man of the match Yaya Touré (Ivory Coast). Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0619-world-cup-colombia-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-19",
+    "effective": "2014-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0619-world-cup-colombia-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-19: Colombia 2-1 Ivory Coast at Estádio Nacional Mané Garrincha, Brasília; attendance 68,748; kick-off 13:00 BRT (UTC-3). Referee Howard Webb (England); assistants Michael Mullarkey (England), Darren Cann (England); fourth official Víctor Hugo Carrillo (Peru); fifth official Rodney Aquino (Paraguay). Goals: Colombia: Rodríguez 64', Quintero 70'. Ivory Coast: Gervinho 73'. Cards: Colombia: none printed. Ivory Coast: Didier Zokora 55' (yellow), Cheick Tioté 90' (yellow). Substitutions: Colombia: 53' Juan Quintero for Víctor Ibarbo; 72' Santiago Arias for Pablo Armero; 79' Alexander Mejía for Abel Aguilar. Ivory Coast: 60' Didier Drogba for Wilfried Bony; 67' Salomon Kalou for Max Gradel; 73' Mathis Bolly for Serey Die. Colombia XI: 1 David Ospina (GK); 18 Juan Camilo Zúñiga; 2 Cristián Zapata; 3 Mario Yepes (c); 7 Pablo Armero; 6 Carlos Sánchez; 8 Abel Aguilar; 11 Juan Cuadrado; 10 James Rodríguez; 14 Víctor Ibarbo; 9 Teófilo Gutiérrez. Ivory Coast XI: 1 Boubacar Barry (GK); 17 Serge Aurier; 5 Didier Zokora; 22 Sol Bamba; 3 Arthur Boka; 20 Serey Die; 9 Cheick Tioté; 10 Gervinho; 19 Yaya Touré (c); 15 Max Gradel; 12 Wilfried Bony. Managers: José Pékerman (Colombia); Sabri Lamouchi (Ivory Coast). Man of the match James Rodríguez (Colombia). Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0619-world-cup-japan-v-greece",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-19",
+    "effective": "2014-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0619-world-cup-japan-v-greece",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-19: Japan 0-0 Greece at Arena das Dunas, Natal; attendance 39,485; kick-off 19:00 BRT (UTC-3). Referee Joel Aguilar (El Salvador); assistants William Torres (El Salvador), Juan Zumba (El Salvador); fourth official Norbert Hauata (Tahiti); fifth official Aden Marwa (Kenya). Goals: none. Cards: Japan: Makoto Hasebe 12' (yellow). Greece: Kostas Katsouranis 27' (yellow) and 38' (second yellow, sent off as printed), Georgios Samaras 55' (yellow), Vasilis Torosidis 89' (yellow). Substitutions: Japan: 46' Yasuhito Endō for Makoto Hasebe; 57' Shinji Kagawa for Yuya Osako. Greece: 35' Theofanis Gekas for Kostas Mitroglou; 41' Giorgos Karagounis for Giannis Fetfatzidis; 81' Dimitris Salpingidis for Panagiotis Kone. Japan XI: 1 Eiji Kawashima (GK); 2 Atsuto Uchida; 22 Maya Yoshida; 15 Yasuyuki Konno; 5 Yuto Nagatomo; 16 Hotaru Yamaguchi; 17 Makoto Hasebe (c); 9 Shinji Okazaki; 4 Keisuke Honda; 13 Yoshito Ōkubo; 18 Yuya Osako. Greece XI: 1 Orestis Karnezis (GK); 15 Vasilis Torosidis; 4 Kostas Manolas; 19 Sokratis Papastathopoulos; 20 José Holebas; 21 Kostas Katsouranis (c); 2 Giannis Maniatis; 8 Panagiotis Kone; 18 Giannis Fetfatzidis; 7 Georgios Samaras; 9 Kostas Mitroglou. Managers: Alberto Zaccheroni (Japan); Fernando Santos (Greece). Man of the match Keisuke Honda (Japan). Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0624-world-cup-japan-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-24",
+    "effective": "2014-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0624-world-cup-japan-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-24: Japan 1-4 Colombia at Arena Pantanal, Cuiabá; attendance 40,340; kick-off 16:00 AMT (UTC-4). Referee Pedro Proença (Portugal); assistants Bertino Cunha (Portugal), Tiago Trigo (Portugal); fourth official Roberto Moreno (Panama); fifth official Eric Boria (United States). Goals: Japan: Okazaki 45+1'. Colombia: Cuadrado 17' (pen.), Martínez 55', Martínez 82', Rodríguez 90'. Cards: Japan: Yasuyuki Konno 16' (yellow). Colombia: Fredy Guarín 63' (yellow). Substitutions: Japan: 62' Hotaru Yamaguchi for Toshihiro Aoyama; 69' Yoichiro Kakitani for Shinji Okazaki; 85' Hiroshi Kiyotake for Shinji Kagawa. Colombia: 46' Carlos Carbonero for Juan Cuadrado; 46' James Rodríguez for Juan Quintero; 85' Faryd Mondragón for David Ospina. Japan XI: 1 Eiji Kawashima (GK); 2 Atsuto Uchida; 22 Maya Yoshida; 15 Yasuyuki Konno; 5 Yuto Nagatomo; 14 Toshihiro Aoyama; 17 Makoto Hasebe (c); 9 Shinji Okazaki; 4 Keisuke Honda; 10 Shinji Kagawa; 13 Yoshito Ōkubo. Colombia XI: 1 David Ospina (c) (GK); 4 Santiago Arias; 23 Carlos Valdés; 16 Éder Balanta; 7 Pablo Armero; 11 Juan Cuadrado; 15 Alexander Mejía; 13 Fredy Guarín; 20 Juan Quintero; 19 Adrián Ramos; 21 Jackson Martínez. Managers: Alberto Zaccheroni (Japan); José Pékerman (Colombia). Man of the match Jackson Martínez (Colombia). Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0624-world-cup-greece-v-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-24",
+    "effective": "2014-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0624-world-cup-greece-v-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group C, 2014-06-24: Greece 2-1 Ivory Coast at Estádio Castelão, Fortaleza; attendance 59,095; kick-off 17:00 BRT (UTC-3). Referee Carlos Vera (Ecuador); assistants Christian Lescano (Ecuador), Byron Romero (Ecuador); fourth official Sandro Ricci (Brazil); fifth official Emerson de Carvalho (Brazil). Goals: Greece: Samaris 42', Samaras 90+3' (pen.). Ivory Coast: Bony 74'. Cards: Ivory Coast: Didier Drogba 37' (yellow), Salomon Kalou 62' (yellow), Serey Die 70' (yellow). Greece: none printed. Substitutions: Greece: 12' Andreas Samaris for Panagiotis Kone; 24' Panagiotis Glykos for Orestis Karnezis; 78' Theofanis Gekas for Giorgos Karagounis. Ivory Coast: 61' Wilfried Bony for Cheick Tioté; 78' Ismaël Diomandé for Didier Drogba; 83' Giovanni Sio for Gervinho. Greece XI: 1 Orestis Karnezis (GK); 15 Vasilis Torosidis; 4 Kostas Manolas; 19 Sokratis Papastathopoulos; 20 José Holebas; 10 Giorgos Karagounis (c); 2 Giannis Maniatis; 16 Lazaros Christodoulopoulos; 8 Panagiotis Kone; 7 Georgios Samaras; 14 Dimitris Salpingidis. Ivory Coast XI: 1 Boubacar Barry (GK); 17 Serge Aurier; 4 Kolo Touré; 22 Sol Bamba; 3 Arthur Boka; 9 Cheick Tioté; 20 Serey Die; 8 Salomon Kalou; 19 Yaya Touré; 10 Gervinho; 11 Didier Drogba (c). Managers: Fernando Santos (Greece); Sabri Lamouchi (Ivory Coast). Man of the match Georgios Samaras (Greece). The first window read printed the referee and score, the second the rest. Final Group C table (Pld W D L GF GA Pts): Colombia 3 3 0 0 9 2 9; Greece 3 1 1 1 2 4 4; Ivory Coast 3 1 0 2 4 5 3; Japan 3 0 1 2 2 6 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0614-world-cup-uruguay-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-14",
+    "effective": "2014-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0614-world-cup-uruguay-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-14: Uruguay 1-3 Costa Rica at Estádio Castelão, Fortaleza; attendance 58,679; kick-off 16:00 BRT (UTC-3). Referee Felix Brych (Germany); assistants Mark Borsch (Germany), Stefan Lupp (Germany); fourth official Víctor Hugo Carrillo (Peru); fifth official Rodney Aquino (Paraguay). Goals: Uruguay: Cavani 24' (pen.). Costa Rica: Campbell 54', Duarte 57', Ureña 84'. Cards: Uruguay: Lugano 50' (yellow), Gargano 56' (yellow), Cáceres 81' (yellow), Pereira 90+4' (red). Costa Rica: not printed. Substitutions: Uruguay: on Lodeiro 60', Á. González 60', A. Hernández 76'; off Gargano 60', Forlán 60', C. Rodríguez 76' (pairing not printed). Costa Rica: on Cubero 75', Ureña 83', Barrantes 89'; off Tejeda 75', Ruiz 83', Bolaños 89' (pairing not printed). Uruguay XI: 1 Fernando Muslera (GK); 16 Maxi Pereira; 2 Diego Lugano (c); 3 Diego Godín; 22 Martín Cáceres; 11 Christian Stuani; 17 Egidio Arévalo; 5 Walter Gargano; 7 Cristian Rodríguez; 10 Diego Forlán; 21 Edinson Cavani. Costa Rica XI: 1 Keylor Navas (GK); 6 Óscar Duarte; 3 Giancarlo González; 4 Michael Umaña; 16 Cristian Gamboa; 15 Júnior Díaz; 5 Celso Borges; 17 Yeltsin Tejeda; 10 Bryan Ruiz (c); 7 Christian Bolaños; 9 Joel Campbell. Managers: Óscar Tabárez (Uruguay); Jorge Luis Pinto (Costa Rica). Man of the match Joel Campbell (Costa Rica). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0614-world-cup-england-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-14",
+    "effective": "2014-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0614-world-cup-england-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-14: England 1-2 Italy at Arena da Amazônia, Manaus; attendance 39,800; kick-off 18:00 AMT (UTC-4). Referee Björn Kuipers (Netherlands); assistants Sander van Roekel (Netherlands), Erwin Zeinstra (Netherlands); fourth official Walter López (Guatemala); fifth official Leonel Leal (Costa Rica). Goals: England: Sturridge 37'. Italy: Marchisio 35', Balotelli 50'. Cards: England: Sterling 90+2' (yellow). Italy: not printed. Substitutions: England: on Barkley 61', Wilshere 73', Lallana 80'; off Welbeck 61', Henderson 73', Sturridge 80' (pairing not printed). Italy: on Motta 57', Immobile 73', Parolo 79'; off Verratti 57', Balotelli 73', Candreva 79' (pairing not printed). England XI: 1 Joe Hart (GK); 2 Glen Johnson; 5 Gary Cahill; 6 Phil Jagielka; 3 Leighton Baines; 4 Steven Gerrard (c); 14 Jordan Henderson; 11 Danny Welbeck; 19 Raheem Sterling; 10 Wayne Rooney; 9 Daniel Sturridge. Italy XI: 12 Salvatore Sirigu (GK); 4 Matteo Darmian; 15 Andrea Barzagli; 20 Gabriel Paletta; 3 Giorgio Chiellini; 8 Claudio Marchisio; 16 Daniele De Rossi; 23 Marco Verratti; 21 Andrea Pirlo (c); 6 Antonio Candreva; 9 Mario Balotelli. Managers: Roy Hodgson (England); Cesare Prandelli (Italy). Man of the match Mario Balotelli (Italy). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0619-world-cup-uruguay-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-19",
+    "effective": "2014-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0619-world-cup-uruguay-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-19: Uruguay 2-1 England at Arena de São Paulo, São Paulo; attendance 62,575; kick-off 16:00 BRT (UTC-3). Referee Carlos Velasco Carballo (Spain); assistants Roberto Alonso (Spain), Juan Carlos Yuste (Spain); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: Uruguay: Suárez 39', 85'. England: Rooney 75'. Cards: Uruguay: Godín 9' (yellow). England: Gerrard 68' (yellow). Substitutions: Uruguay: on Stuani 67', Fucile 79', Coates 88'; off Lodeiro 67', González 79', Suárez 88' (pairing not printed). England: on Barkley 64', Lallana 71', Lambert 87'; off Sterling 64', Welbeck 71', Henderson 87' (pairing not printed). Uruguay XI: 1 Fernando Muslera (GK); 22 Martín Cáceres; 13 José Giménez; 3 Diego Godín (c); 6 Álvaro Pereira; 20 Álvaro González; 17 Egidio Arévalo; 7 Cristian Rodríguez; 14 Nicolás Lodeiro; 9 Luis Suárez; 21 Edinson Cavani. England XI: 1 Joe Hart (GK); 2 Glen Johnson; 5 Gary Cahill; 6 Phil Jagielka; 3 Leighton Baines; 4 Steven Gerrard (c); 14 Jordan Henderson; 19 Raheem Sterling; 10 Wayne Rooney; 11 Danny Welbeck; 9 Daniel Sturridge. Managers: Óscar Tabárez (Uruguay); Roy Hodgson (England). Man of the match Luis Suárez (Uruguay). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0620-world-cup-italy-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-20",
+    "effective": "2014-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0620-world-cup-italy-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-20: Italy 0-1 Costa Rica at Itaipava Arena Pernambuco, Recife; attendance 40,285; kick-off 13:00 BRT (UTC-3). Referee Enrique Osses (Chile); assistants Carlos Astroza (Chile), Sergio Román (Chile); fourth official Néant Alioum (Cameroon); fifth official Djibril Camara (Senegal). Goals: Italy: none. Costa Rica: Ruiz 44'. Cards: Italy: Balotelli 69' (yellow). Costa Rica: Cubero 71' (yellow). Substitutions: Italy: on Cassano 46', Insigne 57', Cerci 69'; off Motta 46', Candreva 57', Marchisio 69' (pairing not printed). Costa Rica: on Cubero 68', Ureña 74', Brenes 81'; off Tejeda 68', Campbell 74', Ruiz 81' (pairing not printed). Italy XI: 1 Gianluigi Buffon (c) (GK); 4 Matteo Darmian; 15 Andrea Barzagli; 3 Giorgio Chiellini; 7 Ignazio Abate; 16 Daniele De Rossi; 21 Andrea Pirlo; 5 Thiago Motta; 6 Antonio Candreva; 8 Claudio Marchisio; 9 Mario Balotelli. Costa Rica XI: 1 Keylor Navas (GK); 3 Giancarlo González; 16 Cristian Gamboa; 6 Óscar Duarte; 4 Michael Umaña; 15 Júnior Díaz; 5 Celso Borges; 17 Yeltsin Tejeda; 10 Bryan Ruiz (c); 7 Christian Bolaños; 9 Joel Campbell. Managers: Cesare Prandelli (Italy); Jorge Luis Pinto (Costa Rica). Man of the match Bryan Ruiz (Costa Rica). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0624-world-cup-italy-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-24",
+    "effective": "2014-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0624-world-cup-italy-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-24: Italy 0-1 Uruguay at Arena das Dunas, Natal; attendance 39,706; kick-off 13:00 BRT (UTC-3). Referee Marco Antonio Rodríguez (Mexico); assistants Marvin Torrentera (Mexico), Marcos Quintero (Mexico); fourth official Mark Geiger (United States); fifth official Mark Hurd (United States). Goals: Italy: none. Uruguay: Godín 81'. Cards: Italy: Balotelli 22' (yellow), Marchisio 59' (red), De Sciglio 77' (yellow). Uruguay: Arévalo 46' (yellow), Muslera 90+1' (yellow). Substitutions: Italy: Parolo for Balotelli 46'; Cassano for Immobile 71'; Motta for Verratti 75'. Uruguay: Maxi Pereira for Lodeiro 46'; Stuani for Á. Pereira 63'; Ramírez for C. Rodríguez 78'. Italy XI: 1 Buffon (c) (GK); 15 Barzagli; 19 Bonucci; 3 Chiellini; 4 Darmian; 2 De Sciglio; 8 Marchisio; 21 Pirlo; 23 Verratti; 9 Balotelli; 17 Immobile (surnames as the wikitext prints them). Uruguay XI: 1 Muslera (GK); 22 Cáceres; 13 Giménez; 3 Godín (c); 6 Á. Pereira; 20 Á. González; 17 Arévalo; 7 C. Rodríguez; 14 Lodeiro; 9 Suárez; 21 Cavani (surnames as the wikitext prints them). Managers: Cesare Prandelli (Italy); Óscar Tabárez (Uruguay). Man of the match Gianluigi Buffon (Italy). Controversy as the wikitext prints it: around the 79th minute Uruguay forward Luis Suárez bit the left shoulder of Italian defender Giorgio Chiellini; Chiellini showed the bite marks to the referee, who missed the incident; afterwards Suárez said he had contact with Chiellini's shoulder and that \"these things happen\". A page reference title reports a nine-game ban by FIFA (a record for a World Cup match). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0624-world-cup-costa-rica-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-24",
+    "effective": "2014-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0624-world-cup-costa-rica-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group D, 2014-06-24: Costa Rica 0-0 England at Estádio Mineirão, Belo Horizonte; attendance 57,823; kick-off 13:00 BRT (UTC-3). Referee Djamel Haimoudi (Algeria); assistants Rédouane Achik (Morocco), Abdelhak Etchiali (Algeria); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: none. Cards: Costa Rica: Giancarlo González 60' (yellow). England: Ross Barkley 53' (yellow), Adam Lallana 57' (yellow). Substitutions: Costa Rica: 59' Bolaños for Brenes; 65' Ureña for Campbell; 78' Barrantes for Borges. England: 62' Sterling for Lallana; 73' Gerrard for Wilshere; 76' Rooney for Milner. Costa Rica XI: 1 Keylor Navas (GK); 3 Giancarlo González; 6 Óscar Duarte; 19 Roy Miller; 16 Cristian Gamboa; 15 Júnior Díaz; 5 Celso Borges; 10 Bryan Ruiz (c); 17 Yeltsin Tejeda; 14 Randall Brenes; 9 Joel Campbell. England XI: 13 Ben Foster (GK); 16 Phil Jones; 5 Gary Cahill; 12 Chris Smalling; 23 Luke Shaw; 8 Frank Lampard (c); 7 Jack Wilshere; 17 James Milner; 21 Ross Barkley; 20 Adam Lallana; 9 Daniel Sturridge. Managers: Jorge Luis Pinto (Costa Rica); Roy Hodgson (England). Man of the match Keylor Navas (Costa Rica). Final Group D table (Pld W D L GF GA Pts): Costa Rica 3 2 1 0 4 1 7; Uruguay 3 2 0 1 4 4 6; Italy 3 1 0 2 2 3 3; England 3 0 1 2 2 4 1 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0615-world-cup-switzerland-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-15",
+    "effective": "2014-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0615-world-cup-switzerland-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-15: Switzerland 2-1 Ecuador at Estádio Nacional Mané Garrincha, Brasília; attendance 68,351; kick-off 13:00 BRT (UTC-3). Referee Ravshan Irmatov (Uzbekistan); assistants Abdukhamidullo Rasulov (Uzbekistan), Bakhadyr Kochkarov (Kyrgyzstan); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Switzerland: Mehmedi 48', Seferovic 90+3'. Ecuador: E. Valencia 22'. Cards: Switzerland: Djourou 84' (yellow). Ecuador: Paredes 53' (yellow). Substitutions: Switzerland: 46' Mehmedi for Stocker; 75' Seferovic for Drmić. Ecuador: 70' Arroyo for Caicedo; 77' Rojas for Montero. Switzerland XI: 1 Diego Benaglio (GK); 2 Stephan Lichtsteiner; 20 Johan Djourou; 5 Steve von Bergen; 13 Ricardo Rodriguez; 11 Valon Behrami; 8 Gökhan Inler (c); 23 Xherdan Shaqiri; 10 Granit Xhaka; 14 Valentin Stocker; 19 Josip Drmić. Ecuador XI: 22 Alexander Domínguez (GK); 4 Juan Carlos Paredes; 2 Jorge Guagua; 3 Frickson Erazo; 10 Walter Ayoví; 16 Antonio Valencia (c); 23 Carlos Gruezo; 6 Christian Noboa; 7 Jefferson Montero; 13 Enner Valencia; 11 Felipe Caicedo. Managers: Ottmar Hitzfeld (Switzerland); Reinaldo Rueda (Ecuador). Man of the match Xherdan Shaqiri (Switzerland). Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0615-world-cup-france-v-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-15",
+    "effective": "2014-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0615-world-cup-france-v-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-15: France 3-0 Honduras at Estádio Beira-Rio, Porto Alegre; attendance 43,012; kick-off 16:00 BRT (UTC-3). Referee Sandro Ricci (Brazil); assistants Emerson de Carvalho (Brazil), Marcelo Van Gasse (Brazil); fourth official Peter O'Leary (New Zealand); fifth official Jan-Hendrik Hintz (New Zealand). Goals: France: Benzema 45' (pen.), 72'; Valladares 48' (o.g.). Honduras: none. Cards: France: Evra 7' (yellow), Pogba 28' (yellow), Cabaye 45+2' (yellow). Honduras: Palacios 28' (yellow) and 43' (second yellow, sent off as printed); Óscar García 53' (yellow); Garrido 83' (yellow). Substitutions: France: 57' Sissoko for Pogba; 65' Mavuba for Cabaye; 78' Giroud for Valbuena. Honduras: 46' García for Izaguirre; 46' Chávez for Bernárdez; 58' Claros for Najar. France XI: 1 Hugo Lloris (c) (GK); 2 Mathieu Debuchy; 4 Raphaël Varane; 5 Mamadou Sakho; 3 Patrice Evra; 6 Yohan Cabaye; 14 Blaise Matuidi; 19 Paul Pogba; 8 Mathieu Valbuena; 10 Karim Benzema; 11 Antoine Griezmann. Honduras XI: 18 Noel Valladares (c) (GK); 3 Maynor Figueroa; 21 Brayan Beckeles; 5 Víctor Bernárdez; 7 Emilio Izaguirre; 17 Andy Najar; 19 Luis Garrido; 8 Wilson Palacios; 15 Roger Espinoza; 13 Carlo Costly; 11 Jerry Bengtson. Managers: Didier Deschamps (France); Luis Fernando Suárez (Honduras). Man of the match Karim Benzema (France). Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0620-world-cup-switzerland-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-20",
+    "effective": "2014-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0620-world-cup-switzerland-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-20: Switzerland 2-5 France at Itaipava Arena Fonte Nova, Salvador; attendance 51,003; kick-off 16:00 BRT (UTC-3). Referee Björn Kuipers (Netherlands); assistants Sander van Roekel (Netherlands), Erwin Zeinstra (Netherlands); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Switzerland: Džemaili 81', Xhaka 87'. France: Giroud 17', Matuidi 18', Valbuena 40', Benzema 67', Sissoko 73'. Cards: France: Cabaye 88' (yellow). Switzerland: not printed. Substitutions: Switzerland: 9' Senderos for von Bergen; 46' Džemaili for Behrami; 69' Drmić for Seferovic. France: 66' Koscielny for Sakho; 63' Pogba for Giroud; 82' Griezmann for Valbuena (as printed). Switzerland XI: 1 Diego Benaglio (GK); 2 Stephan Lichtsteiner; 20 Johan Djourou; 5 Steve von Bergen; 13 Ricardo Rodriguez; 11 Valon Behrami; 8 Gökhan Inler (c); 10 Granit Xhaka; 23 Xherdan Shaqiri; 18 Admir Mehmedi; 9 Haris Seferovic. France XI: 1 Hugo Lloris (c) (GK); 2 Mathieu Debuchy; 4 Raphaël Varane; 5 Mamadou Sakho; 3 Patrice Evra; 6 Yohan Cabaye; 18 Moussa Sissoko; 14 Blaise Matuidi; 8 Mathieu Valbuena; 10 Karim Benzema; 9 Olivier Giroud. Managers: Ottmar Hitzfeld (Switzerland); Didier Deschamps (France). Man of the match Karim Benzema (France). The reading noted a mention of a Benzema goal at the final whistle that neither the score nor the scorer list includes; not staged. Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0620-world-cup-honduras-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-20",
+    "effective": "2014-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0620-world-cup-honduras-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-20: Honduras 1-2 Ecuador at Arena da Baixada, Curitiba; attendance 39,224; kick-off 19:00 BRT (UTC-3). Referee Ben Williams (Australia); assistants Matthew Cream (Australia), Hakan Anaz (Australia); fourth official Yuichi Nishimura (Japan); fifth official Toru Sagara (Japan). Goals: Honduras: Costly 31'. Ecuador: E. Valencia 34', 65'. Cards: Honduras: Bernárdez 7' (yellow), Bengtson 45+3' (yellow). Ecuador: A. Valencia 57' (yellow), E. Valencia 73' (yellow), Montero 80' (yellow). Substitutions: Honduras: 46' J. C. García for Izaguirre; 71' Martínez for Garrido; 83' Chávez for Óscar García. Ecuador: 82' Méndez for Caicedo; 83' Gruezo for Minda; 90+2' Achilier for Montero (as printed). Honduras XI: 18 Noel Valladares (c) (GK); 21 Brayan Beckeles; 5 Víctor Bernárdez; 3 Maynor Figueroa; 7 Emilio Izaguirre; 14 Óscar García; 19 Luis Garrido; 20 Jorge Claros; 15 Roger Espinoza; 13 Carlo Costly; 11 Jerry Bengtson. Ecuador XI: 22 Alexander Domínguez (GK); 4 Juan Carlos Paredes; 2 Jorge Guagua; 3 Frickson Erazo; 10 Walter Ayoví; 16 Antonio Valencia (c); 14 Oswaldo Minda; 6 Christian Noboa; 7 Jefferson Montero; 13 Enner Valencia; 11 Felipe Caicedo. Managers: Luis Fernando Suárez (Honduras); Reinaldo Rueda (Ecuador). Man of the match Enner Valencia (Ecuador). Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0625-world-cup-honduras-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-25",
+    "effective": "2014-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0625-world-cup-honduras-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-25: Honduras 0-3 Switzerland at Arena da Amazônia, Manaus; attendance 40,322; kick-off 16:00 AMT (UTC-4). Referee Néstor Pitana (Argentina); assistants Hernán Maidana (Argentina), Juan Pablo Belatti (Argentina); fourth official Milorad Mažić (Serbia); fifth official Milovan Ristić (Serbia). Goals: Honduras: none. Switzerland: Shaqiri 6', 31', 71'. Cards: Honduras: Jerry Palacios 66' (yellow). Switzerland: not printed. Substitutions: Honduras: 40' Jerry Palacios for Costly; 46' Chávez for Espinoza; 77' Najar for Óscar García. Switzerland: 74' Seferovic for Drmić; 77' Lang for Xhaka; 87' Džemaili for Shaqiri (as printed). Honduras XI: 1 Diego Benaglio (GK); 2 Stephan Lichtsteiner; 20 Johan Djourou; 22 Fabian Schär; 13 Ricardo Rodriguez; 11 Valon Behrami; 8 Gökhan Inler (c); 10 Granit Xhaka; 23 Xherdan Shaqiri; 18 Admir Mehmedi; 19 Josip Drmić. Switzerland XI: 18 Noel Valladares (c) (GK); 21 Brayan Beckeles; 5 Víctor Bernárdez; 3 Maynor Figueroa; 6 Juan Carlos García; 20 Jorge Claros; 8 Wilson Palacios; 14 Óscar García; 15 Roger Espinoza; 13 Carlo Costly; 11 Jerry Bengtson. Managers: Luis Fernando Suárez (Honduras); Ottmar Hitzfeld (Switzerland). Man of the match Xherdan Shaqiri (Switzerland). Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0625-world-cup-ecuador-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-25",
+    "effective": "2014-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0625-world-cup-ecuador-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group E, 2014-06-25: Ecuador 0-0 France at Estádio do Maracanã, Rio de Janeiro; attendance 73,749; kick-off 17:00 BRT (UTC-3). Referee Noumandiez Doué (Ivory Coast); assistants Songuifolo Yeo (Ivory Coast), Jean-Claude Birumushahu (Burundi); fourth official Björn Kuipers (Netherlands); fifth official Sander van Roekel (Netherlands). Goals: none. Cards: Ecuador: Antonio Valencia 50' (red), Frickson Erazo 83' (yellow). France: none printed. Substitutions: Ecuador: 63' Renato Ibarra for Jefferson Montero; 82' Gabriel Achilier for Michael Arroyo; 89' Felipe Caicedo for Christian Noboa. France: 61' Raphaël Varane for Mamadou Sakho; 67' Olivier Giroud for Blaise Matuidi; 79' Loïc Rémy for Antoine Griezmann (as printed). Ecuador XI: 22 Alexander Domínguez (GK); 4 Juan Carlos Paredes; 2 Jorge Guagua; 3 Frickson Erazo; 10 Walter Ayoví; 16 Antonio Valencia (c); 14 Oswaldo Minda; 6 Christian Noboa; 7 Jefferson Montero; 15 Michael Arroyo; 13 Enner Valencia. France XI: 1 Hugo Lloris (c) (GK); 15 Bacary Sagna; 21 Laurent Koscielny; 5 Mamadou Sakho; 17 Lucas Digne; 22 Morgan Schneiderlin; 19 Paul Pogba; 14 Blaise Matuidi; 11 Antoine Griezmann; 18 Moussa Sissoko; 10 Karim Benzema. Managers: Reinaldo Rueda (Ecuador); Didier Deschamps (France). Man of the match Alexander Domínguez (Ecuador). Final Group E table (Pld W D L GF GA Pts): France 3 2 1 0 8 2 7; Switzerland 3 2 0 1 7 6 6; Ecuador 3 1 1 1 3 3 4; Honduras 3 0 0 3 1 8 0 (Pld W D L GF GA Pts as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0615-world-cup-argentina-v-bosnia-and-herzegovina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-15",
+    "effective": "2014-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bosnia-and-herzegovina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0615-world-cup-argentina-v-bosnia-and-herzegovina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-15: Argentina 2-1 Bosnia and Herzegovina at Estádio do Maracanã, Rio de Janeiro; attendance 74,738; kick-off 19:00 BRT (UTC-3). Referee Joel Aguilar (El Salvador); assistants William Torres (El Salvador), Juan Zumba (El Salvador); fourth official Djamel Haimoudi (Algeria); fifth official Abdelhak Etchiali (Algeria). Goals: Argentina: Kolašinac 3' (o.g.), Messi 65'. Bosnia and Herzegovina: Ibišević 85'. Cards: Argentina: Rojo 25' (yellow). Bosnia and Herzegovina: Spahić 63' (yellow). Substitutions: Argentina: 46' on Higuaín, Gago; off Campagnaro, Rodríguez; 87' on Biglia, off Agüero (pairing as printed). Bosnia and Herzegovina: 69' Ibišević for Mujdža; 71' Višća for Hajrović; 74' Medunjanin for Misimović. Argentina XI: 1 Sergio Romero (GK); 3 Hugo Campagnaro; 17 Federico Fernández; 2 Ezequiel Garay; 4 Pablo Zabaleta; 16 Marcos Rojo; 11 Maxi Rodríguez; 14 Javier Mascherano; 7 Ángel Di María; 10 Lionel Messi (c); 20 Sergio Agüero. Bosnia and Herzegovina XI: 1 Asmir Begović (GK); 13 Mensur Mujdža; 3 Ermin Bičakčić; 4 Emir Spahić (c); 5 Sead Kolašinac; 7 Muhamed Bešić; 20 Izet Hajrović; 8 Miralem Pjanić; 10 Zvjezdan Misimović; 16 Senad Lulić; 11 Edin Džeko. Managers: Alejandro Sabella (Argentina); Safet Sušić (Bosnia and Herzegovina). Man of the match Lionel Messi (Argentina). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0616-world-cup-iran-v-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-16",
+    "effective": "2014-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0616-world-cup-iran-v-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-16: Iran 0-0 Nigeria at Arena da Baixada, Curitiba; attendance 39,081; kick-off 16:00 BRT (UTC-3). Referee Carlos Vera (Ecuador); assistants Christian Lescano (Ecuador), Byron Romero (Ecuador); fourth official Wilmar Roldán (Colombia); fifth official Humberto Clavijo (Colombia). Goals: none. Cards: Iran: Teymourian 75' (yellow). Nigeria: not printed. Substitutions: Iran: 73' Jahanbakhsh for Dejagah; 89' Shojaei for Heydari. Nigeria: 29' Yobo for Oboabona; 52' Ameobi for Moses; 69' Odemwingie for Azeez. Iran XI: 12 Alireza Haghighi (GK); 4 Jalal Hosseini; 5 Amir Hossein Sadeghi; 15 Pejman Montazeri; 23 Mehrdad Pooladi; 2 Khosro Heydari; 14 Andranik Teymourian; 6 Javad Nekounam (c); 21 Ashkan Dejagah; 16 Reza Ghoochannejhad; 3 Ehsan Hajsafi. Nigeria XI: 1 Vincent Enyeama (c) (GK); 5 Efe Ambrose; 13 Juwon Oshaniwa; 14 Godfrey Oboabona; 22 Kenneth Omeruo; 17 Ogenyi Onazi; 15 Ramon Azeez; 10 John Obi Mikel; 11 Victor Moses; 7 Ahmed Musa; 9 Emmanuel Emenike. Managers: Carlos Queiroz (Iran); Stephen Keshi (Nigeria). Man of the match John Obi Mikel (Nigeria). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0621-world-cup-argentina-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-21",
+    "effective": "2014-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0621-world-cup-argentina-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-21: Argentina 1-0 Iran at Estádio Mineirão, Belo Horizonte; attendance 57,698; kick-off 13:00 BRT (UTC-3). Referee Milorad Mažić (Serbia); assistants Milovan Ristić (Serbia), Dalibor Đurđević (Serbia); fourth official Norbert Hauata (Tahiti); fifth official Aden Range (Kenya) (as printed). Goals: Argentina: Messi 90+1'. Iran: none. Cards: Argentina: not printed. Iran: Nekounam 53' (yellow), Shojaei 73' (yellow). Substitutions: Argentina: 76' on Palacio, Lavezzi; off Higuaín, Agüero; 90+4' Biglia for Di María (pairing as printed). Iran: 76' Heydari for Shojaei; 85' Jahanbakhsh for Dejagah; 88' Reza Haghighi for Hajsafi. Argentina XI: 1 Sergio Romero (GK); 4 Pablo Zabaleta; 17 Federico Fernández; 2 Ezequiel Garay; 16 Marcos Rojo; 5 Fernando Gago; 14 Javier Mascherano; 7 Ángel Di María; 10 Lionel Messi (c); 9 Gonzalo Higuaín; 20 Sergio Agüero. Iran XI: 12 Alireza Haghighi (GK); 4 Jalal Hosseini; 5 Amir Hossein Sadeghi; 15 Pejman Montazeri; 23 Mehrdad Pooladi; 14 Andranik Teymourian; 6 Javad Nekounam (c); 21 Ashkan Dejagah; 7 Masoud Shojaei; 3 Ehsan Hajsafi; 16 Reza Ghoochannejhad. Managers: Alejandro Sabella (Argentina); Carlos Queiroz (Iran). Man of the match Lionel Messi (Argentina). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0621-world-cup-nigeria-v-bosnia-and-herzegovina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-21",
+    "effective": "2014-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0621-world-cup-nigeria-v-bosnia-and-herzegovina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-21: Nigeria 1-0 Bosnia and Herzegovina at Arena Pantanal, Cuiabá; attendance 40,499; kick-off 18:00 AMT (UTC-4). Referee Peter O'Leary (New Zealand); assistants Jan-Hendrik Hintz (New Zealand), Mark Rule (New Zealand); fourth official Roberto Moreno (Panama); fifth official Eric Boria (United States). Goals: Nigeria: Odemwingie 29'. Bosnia and Herzegovina: none. Cards: Nigeria: Mikel 81' (yellow). Bosnia and Herzegovina: Medunjanin 6' (yellow). Substitutions: Nigeria: 65' Ameobi for Musa; 75' Uzoenyi for Babatunde. Bosnia and Herzegovina: 57' Ibišević for Hajrović; 58' Salihović for Lulić; 64' Tino-Sven Sušić for Medunjanin. Nigeria XI: 1 Vincent Enyeama (GK); 5 Efe Ambrose; 2 Joseph Yobo (c); 13 Juwon Oshaniwa; 22 Kenneth Omeruo; 17 Ogenyi Onazi; 10 John Obi Mikel; 7 Ahmed Musa; 8 Peter Odemwingie; 18 Michel Babatunde; 9 Emmanuel Emenike. Bosnia and Herzegovina XI: 1 Asmir Begović (GK); 13 Mensur Mujdža; 15 Toni Šunjić; 4 Emir Spahić (c); 18 Haris Medunjanin; 8 Miralem Pjanić; 7 Muhamed Bešić; 20 Izet Hajrović; 10 Zvjezdan Misimović; 16 Senad Lulić; 11 Edin Džeko. Managers: Stephen Keshi (Nigeria); Safet Sušić (Bosnia and Herzegovina). Man of the match Peter Odemwingie (Nigeria). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0625-world-cup-nigeria-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-25",
+    "effective": "2014-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0625-world-cup-nigeria-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-25: Nigeria 2-3 Argentina at Estádio Beira-Rio, Porto Alegre; attendance 43,285; kick-off 13:00 BRT (UTC-3). Referee Nicola Rizzoli (Italy); assistants Renato Faverani (Italy), Andrea Stefani (Italy); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Nigeria: Musa 4', 47'. Argentina: Messi 3', 45+1', Rojo 50'. Cards: Nigeria: Omeruo 49' (yellow), Oshaniwa 51' (yellow). Argentina: not printed. Substitutions: Nigeria: 66' Uchebo for Babatunde; 80' Nwofor for Odemwingie. Argentina: 38' Lavezzi for Agüero; 63' Álvarez for Messi; 90' Biglia for Higuaín (as printed). Nigeria XI: 1 Vincent Enyeama (GK); 5 Efe Ambrose; 2 Joseph Yobo (c); 13 Juwon Oshaniwa; 22 Kenneth Omeruo; 17 Ogenyi Onazi; 10 John Obi Mikel; 7 Ahmed Musa; 18 Michel Babatunde; 8 Peter Odemwingie; 9 Emmanuel Emenike. Argentina XI: 1 Sergio Romero (GK); 4 Pablo Zabaleta; 17 Federico Fernández; 2 Ezequiel Garay; 16 Marcos Rojo; 14 Javier Mascherano; 5 Fernando Gago; 7 Ángel Di María; 10 Lionel Messi (c); 9 Gonzalo Higuaín; 20 Sergio Agüero. Managers: Stephen Keshi (Nigeria); Alejandro Sabella (Argentina). Man of the match Lionel Messi (Argentina). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0625-world-cup-bosnia-and-herzegovina-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-25",
+    "effective": "2014-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0625-world-cup-bosnia-and-herzegovina-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group F, 2014-06-25: Bosnia and Herzegovina 3-1 Iran at Itaipava Arena Fonte Nova, Salvador; attendance 48,011; kick-off 13:00 BRT (UTC-3). Referee Carlos Velasco Carballo (Spain); assistants Roberto Alonso (Spain), Juan Carlos Yuste (Spain); fourth official Enrique Osses (Chile); fifth official Carlos Astroza (Chile). Goals: Bosnia and Herzegovina: Džeko 23', Pjanić 59', Vršajević 83'. Iran: Ghoochannejhad 82'. Cards: Bosnia and Herzegovina: Bešić 78' (yellow). Iran: Ansarifard 88' (yellow). Substitutions: Bosnia and Herzegovina: 61' Vranješ for Hadžić; 79' Salihović for Tino-Sven Sušić; 85' Višća for Džeko. Iran: 46' Heydari for Shojaei; 63' Jahanbakhsh for Hajsafi; 68' Ansarifard for Dejagah. Bosnia and Herzegovina XI: 1 Asmir Begović (GK); 2 Avdija Vršajević; 15 Toni Šunjić; 4 Emir Spahić (c); 5 Sead Kolašinac; 8 Miralem Pjanić; 7 Muhamed Bešić; 21 Anel Hadžić; 14 Tino-Sven Sušić; 11 Edin Džeko; 9 Vedad Ibišević. Iran XI: 12 Alireza Haghighi (GK); 4 Jalal Hosseini; 5 Amir Hossein Sadeghi; 15 Pejman Montazeri; 23 Mehrdad Pooladi; 14 Andranik Teymourian; 6 Javad Nekounam (c); 21 Ashkan Dejagah; 7 Masoud Shojaei; 3 Ehsan Hajsafi; 16 Reza Ghoochannejhad. Managers: Safet Sušić (Bosnia and Herzegovina); Carlos Queiroz (Iran). Man of the match Edin Džeko (Bosnia and Herzegovina). Final Group F table (Pld W D L GF GA Pts): Argentina 3 3 0 0 6 3 9; Nigeria 3 1 1 1 3 3 4; Bosnia and Herzegovina 3 1 0 2 4 4 3; Iran 3 0 1 2 1 4 1 (Pld W D L GF GA; Pts computed 3/1/0, not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0616-world-cup-germany-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-16",
+    "effective": "2014-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0616-world-cup-germany-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-16: Germany 4-0 Portugal at Itaipava Arena Fonte Nova, Salvador; attendance 51,081; kick-off 13:00 BRT (UTC-3). Referee Milorad Mažić (Serbia); assistants Milovan Ristić (Serbia), Dalibor Đurđević (Serbia); fourth official Néant Alioum (Cameroon); fifth official Djibril Camara (Senegal). Goals: Germany: Müller 12' (pen.), 45+1', 78'; Hummels 32'. Portugal: none. Cards: Portugal: João Pereira 11' (yellow); Pepe 37' (red). Germany: not printed. Substitutions: Germany: 63' Schürrle for Özil; 73' Mustafi for Hummels; 82' Podolski for Müller. Portugal: 28' Eder for Hugo Almeida; 46' Ricardo Costa for Veloso; 65' André Almeida for Coentrão. Germany XI: 1 Manuel Neuer (GK); 20 Jérôme Boateng; 17 Per Mertesacker; 5 Mats Hummels; 4 Benedikt Höwedes; 16 Philipp Lahm (c); 6 Sami Khedira; 18 Toni Kroos; 13 Thomas Müller; 19 Mario Götze; 8 Mesut Özil. Portugal XI: 12 Rui Patrício (GK); 21 João Pereira; 2 Bruno Alves; 3 Pepe; 5 Fábio Coentrão; 4 Miguel Veloso; 8 João Moutinho; 16 Raul Meireles; 17 Nani; 7 Cristiano Ronaldo (c); 9 Hugo Almeida. Managers: Joachim Löw (Germany); Paulo Bento (Portugal). Man of the match Thomas Müller (Germany). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0616-world-cup-ghana-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-16",
+    "effective": "2014-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0616-world-cup-ghana-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-16: Ghana 1-2 United States at Arena das Dunas, Natal; attendance 39,760; kick-off 19:00 BRT (UTC-3). Referee Jonas Eriksson (Sweden); assistants Mathias Klasenius (Sweden), Daniel Wärnmark (Sweden); fourth official Norbert Hauata (Tahiti); fifth official Aden Marwa (Kenya). Goals: Ghana: A. Ayew 82'. United States: Dempsey 1'; Brooks 86'. Cards: Ghana: Rabiu 30' (yellow); Muntari 90+2' (yellow). United States: not printed. Substitutions: Ghana: 59' Kevin-Prince Boateng for Jordan Ayew; 71' Essien for Rabiu; 78' Adomah for Atsu. United States: 23' Jóhannsson for Altidore; 46' Brooks for Besler; 77' Zusi for Bedoya. Ghana XI: 12 Adam Kwarasey (GK); 4 Daniel Opare; 19 Jonathan Mensah; 21 John Boye; 20 Kwadwo Asamoah; 17 Mohammed Rabiu; 11 Sulley Muntari; 10 André Ayew; 13 Jordan Ayew; 3 Asamoah Gyan (c); 7 Christian Atsu. United States XI: 1 Tim Howard (GK); 23 Fabian Johnson; 20 Geoff Cameron; 5 Matt Besler; 7 DaMarcus Beasley; 15 Kyle Beckerman; 11 Alejandro Bedoya; 13 Jermaine Jones; 4 Michael Bradley; 17 Jozy Altidore; 8 Clint Dempsey (c). Managers: James Kwesi Appiah (Ghana); Jürgen Klinsmann (United States). Man of the match Clint Dempsey (United States). The substitution line pairs Kevin-Prince Boateng for Jordan Ayew at 59' as the wikitext reading printed it (the XI lists Jordan Ayew and no Boateng). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0621-world-cup-germany-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-21",
+    "effective": "2014-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0621-world-cup-germany-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-21: Germany 2-2 Ghana at Estádio Castelão, Fortaleza; attendance 59,621; kick-off 16:00 BRT (UTC-3). Referee Sandro Ricci (Brazil); assistants Emerson de Carvalho (Brazil), Marcelo Van Gasse (Brazil); fourth official Víctor Hugo Carrillo (Peru); fifth official Rodney Aquino (Paraguay). Goals: Germany: Götze 51'; Klose 71'. Ghana: A. Ayew 54'; Gyan 63'. Cards: Ghana: Muntari 90+4' (yellow). Germany: not printed. Substitutions: Germany: 46' Mustafi for Jérôme Boateng; 69' Klose for Götze; 70' Schweinsteiger for Khedira. Ghana: 52' Jordan Ayew for Kevin-Prince Boateng; 72' Wakaso for Atsu; 78' Agyemang-Badu for Rabiu. Germany XI: 1 Manuel Neuer (GK); 20 Jérôme Boateng; 17 Per Mertesacker; 5 Mats Hummels; 4 Benedikt Höwedes; 16 Philipp Lahm (c); 6 Sami Khedira; 18 Toni Kroos; 8 Mesut Özil; 19 Mario Götze; 13 Thomas Müller. Ghana XI: 16 Fatau Dauda (GK); 23 Harrison Afful; 21 John Boye; 19 Jonathan Mensah; 20 Kwadwo Asamoah; 11 Sulley Muntari; 17 Mohammed Rabiu; 7 Christian Atsu; 9 Kevin-Prince Boateng; 10 André Ayew; 3 Asamoah Gyan (c). Managers: Joachim Löw (Germany); James Kwesi Appiah (Ghana). Man of the match Mario Götze (Germany). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0622-world-cup-united-states-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-22",
+    "effective": "2014-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0622-world-cup-united-states-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-22: United States 2-2 Portugal at Arena da Amazônia, Manaus; attendance 40,123; kick-off 18:00 AMT (UTC-4). Referee Néstor Pitana (Argentina); assistants Hernán Maidana (Argentina), Juan Pablo Belatti (Argentina); fourth official Walter López (Guatemala); fifth official Leonel Leal (Costa Rica). Goals: United States: Jones 64'; Dempsey 81'. Portugal: Nani 5'; Varela 90+5'. Cards: United States: Jermaine Jones 75' (yellow). Portugal: not printed. Substitutions: United States: 72' Yedlin for Bedoya; 87' Wondolowski for Dempsey; 90+1' Omar Gonzalez for Zusi. Portugal: 16' Eder for Postiga; 46' William Carvalho for André Almeida; 69' Varela for Meireles. United States XI: 1 Tim Howard (GK); 23 Fabian Johnson; 20 Geoff Cameron; 5 Matt Besler; 7 DaMarcus Beasley; 15 Kyle Beckerman; 13 Jermaine Jones; 11 Alejandro Bedoya; 4 Michael Bradley; 19 Graham Zusi; 8 Clint Dempsey (c). Portugal XI: 22 Beto (GK); 21 João Pereira; 13 Ricardo Costa; 2 Bruno Alves; 19 André Almeida; 4 Miguel Veloso; 8 João Moutinho; 16 Raul Meireles; 17 Nani; 7 Cristiano Ronaldo (c); 23 Hélder Postiga. Managers: Jürgen Klinsmann (United States); Paulo Bento (Portugal). Man of the match Tim Howard (United States). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0626-world-cup-united-states-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-26",
+    "effective": "2014-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0626-world-cup-united-states-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-26: United States 0-1 Germany at Itaipava Arena Pernambuco, Recife; attendance 41,876; kick-off 13:00 BRT (UTC-3). Referee Ravshan Irmatov (Uzbekistan); assistants Abdukhamidullo Rasulov (Uzbekistan), Bakhadyr Kochkarov (Kyrgyzstan); fourth official Néant Alioum (Cameroon); fifth official Djibril Camara (Senegal). Goals: Germany: Müller 55'. United States: none. Cards: United States: Omar Gonzalez 37' (yellow); Kyle Beckerman 62' (yellow). Germany: Höwedes 11' (yellow). Substitutions: United States: 59' Bedoya for Brad Davis; 84' Yedlin for Zusi. Germany: 46' Klose for Podolski; 76' Götze for Schweinsteiger; 89' Schürrle for Özil. United States XI: 1 Tim Howard (GK); 23 Fabian Johnson; 3 Omar Gonzalez; 5 Matt Besler; 7 DaMarcus Beasley; 15 Kyle Beckerman; 13 Jermaine Jones; 19 Graham Zusi; 4 Michael Bradley; 14 Brad Davis; 8 Clint Dempsey (c). Germany XI: 1 Manuel Neuer (GK); 20 Jérôme Boateng; 17 Per Mertesacker; 5 Mats Hummels; 4 Benedikt Höwedes; 16 Philipp Lahm (c); 7 Bastian Schweinsteiger; 18 Toni Kroos; 8 Mesut Özil; 10 Lukas Podolski; 13 Thomas Müller. Managers: Jürgen Klinsmann (United States); Joachim Löw (Germany). Man of the match Thomas Müller (Germany). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0626-world-cup-portugal-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-26",
+    "effective": "2014-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0626-world-cup-portugal-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group G, 2014-06-26: Portugal 2-1 Ghana at Estádio Nacional Mané Garrincha, Brasília; attendance 67,540; kick-off 13:00 BRT (UTC-3). Referee Nawaf Shukralla (Bahrain); assistants Yaser Tulefat (Bahrain), Ebrahim Saleh (Bahrain); fourth official Wilmar Roldán (Colombia); fifth official Eduardo Díaz (Colombia). Goals: Portugal: Boye 31' (o.g.); Ronaldo 80'. Ghana: Gyan 57'. Cards: Portugal: João Moutinho 90+4' (yellow). Ghana: Afful 39' (yellow); Waris 55' (yellow); Jordan Ayew 78' (yellow) (the reading's Ghana card line was partly garbled). Substitutions: Portugal: 61' Varela for João Pereira; 69' Vieirinha for Eder; 89' Eduardo for Beto. Ghana: 71' Jordan Ayew for Waris; 76' Acquah for Rabiu; 81' Wakaso for André Ayew. Portugal XI: 22 Beto (GK); 21 João Pereira; 3 Pepe; 2 Bruno Alves; 4 Miguel Veloso; 6 William Carvalho; 8 João Moutinho; 20 Ruben Amorim; 17 Nani; 7 Cristiano Ronaldo (c); 11 Eder. Ghana XI: 16 Fatau Dauda (GK); 23 Harrison Afful; 21 John Boye; 19 Jonathan Mensah; 20 Kwadwo Asamoah; 8 Emmanuel Agyemang-Badu; 17 Mohammed Rabiu; 7 Christian Atsu; 10 André Ayew; 18 Abdul Majeed Waris; 3 Asamoah Gyan (c). Managers: Paulo Bento (Portugal); James Kwesi Appiah (Ghana). Man of the match Cristiano Ronaldo (Portugal). Final Group G table (Pld W D L GF GA Pts): Germany W2 D1 L0 GF7 GA2; United States W1 D1 L1 GF4 GA4; Portugal W1 D1 L1 GF4 GA7; Ghana W0 D1 L2 GF4 GA6 (standings as printed; points not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0617-world-cup-belgium-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-17",
+    "effective": "2014-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0617-world-cup-belgium-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-17: Belgium 2-1 Algeria at Estádio Mineirão, Belo Horizonte; attendance 56,800; kick-off 13:00 BRT (UTC-3). Referee Marco Antonio Rodríguez (Mexico); assistants Marvin Torrentera (Mexico), Marcos Quintero (Mexico); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: Belgium: Fellaini 70', Mertens 80'. Algeria: Feghouli 25' (pen.). Cards: Belgium: Vertonghen 24' (yellow). Algeria: Bentaleb 34' (yellow). Substitutions: Belgium: 46' Mertens for Chadli; 58' Origi for Lukaku; 65' Fellaini for Dembélé (as printed). Algeria: 66' Slimani for Soudani; 71' Lacen for Mahrez; 84' Ghilas for Medjani. Belgium XI: 1 Thibaut Courtois (GK); 2 Toby Alderweireld; 15 Daniel Van Buyten; 4 Vincent Kompany (c); 5 Jan Vertonghen; 6 Axel Witsel; 19 Moussa Dembélé; 22 Nacer Chadli; 7 Kevin De Bruyne; 10 Eden Hazard; 9 Romelu Lukaku. Algeria XI: 23 Raïs M'Bolhi (GK); 22 Mehdi Mostefa; 2 Madjid Bougherra (c); 5 Rafik Halliche; 3 Faouzi Ghoulam; 19 Saphir Taïder; 12 Carl Medjani; 14 Nabil Bentaleb; 10 Sofiane Feghouli; 21 Riyad Mahrez; 15 Hillal Soudani. Managers: Marc Wilmots (Belgium); Vahid Halilhodžić (Algeria). Man of the match Kevin De Bruyne (Belgium). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0617-world-cup-russia-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-17",
+    "effective": "2014-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0617-world-cup-russia-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-17: Russia 1-1 South Korea at Arena Pantanal, Cuiabá; attendance 37,603; kick-off 18:00 AMT (UTC-4). Referee Néstor Pitana (Argentina); assistants Hernán Maidana (Argentina), Juan Pablo Belatti (Argentina); fourth official Roberto Moreno (Panama); fifth official Eric Boria (United States). Goals: Russia: Kerzhakov 74'. South Korea: Lee Keun-ho 68'. Cards: Russia: Shatov 49' (yellow). South Korea: Son Heung-min 13' (yellow), Ki Sung-yueng 30' (yellow), Koo Ja-cheol 90' (yellow). Substitutions: Russia: 59' Dzagoev for Shatov; 71' Kerzhakov for Zhirkov; 72' Denisov for Glushakov. South Korea: 56' Lee Keun-ho for Park Chu-young; 73' Hwang Seok-ho for Hong Jeong-ho; 84' Kim Bo-kyung for Son Heung-min. Russia XI: 1 Igor Akinfeev (GK); 22 Andrey Yeshchenko; 4 Sergei Ignashevich; 14 Vasili Berezutski (c); 23 Dmitri Kombarov; 8 Denis Glushakov; 20 Viktor Fayzulin; 18 Yuri Zhirkov; 19 Aleksandr Samedov; 17 Oleg Shatov; 9 Aleksandr Kokorin. South Korea XI: 1 Jung Sung-ryong (GK); 12 Lee Yong; 5 Kim Young-gwon; 20 Hong Jeong-ho; 3 Yun Suk-young; 16 Ki Sung-yueng; 14 Han Kook-young; 17 Lee Chung-yong; 13 Koo Ja-cheol (c); 9 Son Heung-min; 10 Park Chu-young. Managers: Fabio Capello (Russia); Hong Myung-bo (South Korea). Man of the match Son Heung-min (South Korea). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0622-world-cup-belgium-v-russia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-22",
+    "effective": "2014-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0622-world-cup-belgium-v-russia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-22: Belgium 1-0 Russia at Estádio do Maracanã, Rio de Janeiro; attendance 73,819; kick-off 13:00 BRT (UTC-3). Referee Felix Brych (Germany); assistants Mark Borsch (Germany), Stefan Lupp (Germany); fourth official Carlos Vera (Ecuador); fifth official Byron Romero (Ecuador). Goals: Belgium: Origi 88'. Russia: none. Cards: Belgium: Witsel 54' (yellow), Alderweireld 73' (yellow). Russia: Glushakov 38' (yellow). Substitutions: Belgium: 31' Vertonghen for Vermaelen; 57' Origi for Lukaku; 75' Mirallas for Mertens (as printed). Russia: 62' Yeshchenko for Kozlov; 83' Dzagoev for Shatov; 90' Kerzhakov for Samedov. Belgium XI: 1 Thibaut Courtois (GK); 2 Toby Alderweireld; 15 Daniel Van Buyten; 4 Vincent Kompany (c); 3 Thomas Vermaelen; 6 Axel Witsel; 8 Marouane Fellaini; 14 Dries Mertens; 7 Kevin De Bruyne; 10 Eden Hazard; 9 Romelu Lukaku. Russia XI: 1 Igor Akinfeev (GK); 2 Aleksei Kozlov; 14 Vasili Berezutski (c); 4 Sergei Ignashevich; 23 Dmitri Kombarov; 8 Denis Glushakov; 20 Viktor Fayzulin; 19 Aleksandr Samedov; 6 Maksim Kanunnikov; 17 Oleg Shatov; 9 Aleksandr Kokorin. Managers: Marc Wilmots (Belgium); Fabio Capello (Russia). Man of the match Eden Hazard (Belgium). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0622-world-cup-south-korea-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-22",
+    "effective": "2014-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0622-world-cup-south-korea-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-22: South Korea 2-4 Algeria at Estádio Beira-Rio, Porto Alegre; attendance 42,732; kick-off 16:00 BRT (UTC-3). Referee Wilmar Roldán (Colombia); assistants Eduardo Díaz (Colombia), Christian Lescano (Ecuador); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: South Korea: Son Heung-min 50', Koo Ja-cheol 72'. Algeria: Slimani 26', Halliche 28', Djabou 38', Brahimi 62'. Cards: South Korea: Lee Yong 54' (yellow), Han Kook-young 69' (yellow). Algeria: Bougherra 67' (yellow). Substitutions: South Korea: 57' Kim Shin-wook for Park Chu-young; 64' Lee Keun-ho for Lee Chung-yong; 78' Ji Dong-won for Han Kook-young. Algeria: 73' Ghilas for Djabou; 77' Lacen for Brahimi; 89' Belkalem for Bougherra. South Korea XI: 1 Jung Sung-ryong (GK); 12 Lee Yong; 5 Kim Young-gwon; 20 Hong Jeong-ho; 3 Yun Suk-young; 14 Han Kook-young; 16 Ki Sung-yueng; 17 Lee Chung-yong; 13 Koo Ja-cheol (c); 9 Son Heung-min; 10 Park Chu-young. Algeria XI: 23 Raïs M'Bolhi (GK); 12 Carl Medjani; 2 Madjid Bougherra (c); 5 Rafik Halliche; 20 Aïssa Mandi; 6 Djamel Mesbah; 11 Yacine Brahimi; 18 Abdelmoumene Djabou; 10 Sofiane Feghouli; 14 Nabil Bentaleb; 13 Islam Slimani. Managers: Hong Myung-bo (South Korea); Vahid Halilhodžić (Algeria). Man of the match Islam Slimani (Algeria). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0626-world-cup-south-korea-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-26",
+    "effective": "2014-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0626-world-cup-south-korea-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-26: South Korea 0-1 Belgium at Arena de São Paulo, São Paulo; attendance 61,397; kick-off 17:00 BRT (UTC-3). Referee Ben Williams (Australia); assistants Matthew Cream (Australia), Hakan Anaz (Australia); fourth official Víctor Hugo Carrillo (Peru); fifth official Rodney Aquino (Paraguay). Goals: South Korea: none. Belgium: Vertonghen 78'. Cards: South Korea: Hong Jeong-ho 35' (yellow). Belgium: Defour 45' (red), Dembélé 50' (yellow). Substitutions: South Korea: 46' Lee Keun-ho for Han Kook-young; 66' Kim Bo-kyung for Kim Shin-wook; 73' Ji Dong-won for Son Heung-min. Belgium: 60' Chadli for Mertens; 60' Origi for Januzaj; 88' Hazard for Mirallas (as printed). South Korea XI: 21 Kim Seung-gyu (GK); 12 Lee Yong; 5 Kim Young-gwon; 20 Hong Jeong-ho; 3 Yun Suk-young; 14 Han Kook-young; 16 Ki Sung-yueng; 17 Lee Chung-yong; 13 Koo Ja-cheol (c); 9 Son Heung-min; 18 Kim Shin-wook. Belgium XI: 1 Thibaut Courtois (GK); 21 Anthony Vanden Borre; 15 Daniel Van Buyten; 18 Nicolas Lombaerts; 5 Jan Vertonghen (c); 16 Steven Defour; 19 Moussa Dembélé; 14 Dries Mertens; 8 Marouane Fellaini; 20 Adnan Januzaj; 11 Kevin Mirallas. Managers: Hong Myung-bo (South Korea); Marc Wilmots (Belgium). Man of the match Jan Vertonghen (Belgium). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0626-world-cup-algeria-v-russia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-26",
+    "effective": "2014-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0626-world-cup-algeria-v-russia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Group H, 2014-06-26: Algeria 1-1 Russia at Arena da Baixada, Curitiba; attendance 39,311; kick-off 17:00 BRT (UTC-3). Referee Cüneyt Çakır (Turkey); assistants Bahattin Duran (Turkey), Tarık Ongun (Turkey); fourth official Joel Aguilar (El Salvador); fifth official Juan Zumba (El Salvador). Goals: Algeria: Slimani 60'. Russia: Kokorin 6'. Cards: Algeria: Mesbah 39' (yellow), Ghilas 87' (yellow), Cadamuro 90+2' (yellow) (Cadamuro is not in the printed XI or substitutions). Russia: Kombarov 57' (yellow), Kozlov 59' (yellow). Substitutions: Algeria: 71' Yebda for Brahimi; 77' Ghilas for Djabou; 90+2' Soudani for Slimani. Russia: 46' Denisov for Glushakov; 67' Dzagoev for Shatov; 81' Kanunnikov for Kerzhakov (as printed). Algeria XI: 23 Raïs M'Bolhi (GK); 20 Aïssa Mandi; 4 Essaïd Belkalem; 5 Rafik Halliche (c); 6 Djamel Mesbah; 12 Carl Medjani; 14 Nabil Bentaleb; 10 Sofiane Feghouli; 11 Yacine Brahimi; 18 Abdelmoumene Djabou; 13 Islam Slimani. Russia XI: 1 Igor Akinfeev (GK); 2 Aleksei Kozlov; 14 Vasili Berezutski (c); 4 Sergei Ignashevich; 23 Dmitri Kombarov; 8 Denis Glushakov; 20 Viktor Fayzulin; 19 Aleksandr Samedov; 9 Aleksandr Kokorin; 17 Oleg Shatov; 11 Aleksandr Kerzhakov. Managers: Vahid Halilhodžić (Algeria); Fabio Capello (Russia). Man of the match Islam Slimani (Algeria). Final Group H table (Pld W D L GF GA Pts): Belgium 3 3 0 0 4 1 9; Algeria 3 1 1 1 6 5 4; Russia 3 0 2 1 2 3 2; South Korea 3 0 1 2 3 6 1 (Pld W D L GF GA Pts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0704-world-cup-france-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-04",
+    "effective": "2014-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0704-world-cup-france-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Quarter-final, 2014-07-04: France 0-1 Germany at Estádio do Maracanã, Rio de Janeiro; attendance 74,240; kick-off 13:00 BRT (UTC-3). Referee Néstor Pitana (Argentina); assistants Hernán Maidana (Argentina), Juan Pablo Belatti (Argentina); fourth official Jonas Eriksson (Sweden); fifth official Mathias Klasenius (Sweden). Goals: France: none. Germany: Hummels 13'. Cards: Germany: Khedira 54' (yellow), Schweinsteiger 80' (yellow). France: none printed. Substitutions: France: 72' Koscielny for Sakho; 74' Rémy for Cabaye; 84' Giroud for Valbuena (an earlier reading printed Valbuena off 84' with the replacement not printed). Germany: 68' Schürrle for Klose; 83' Götze for Özil; 90+3' Kramer for Kroos. France XI: 1 Lloris (c) (GK); 2 Debuchy; 4 Varane; 5 Sakho; 3 Evra; 19 Pogba; 6 Cabaye; 14 Matuidi; 8 Valbuena; 11 Griezmann; 10 Benzema (surnames as printed). Germany XI: 1 Neuer (GK); 16 Lahm (c); 20 Boateng; 5 Hummels; 4 Höwedes; 7 Schweinsteiger; 6 Khedira; 13 Müller; 18 Kroos; 8 Özil; 11 Klose (surnames as printed). Managers: Didier Deschamps (France); Joachim Löw (Germany). Man of the match Mats Hummels (Germany). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0704-world-cup-brazil-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-04",
+    "effective": "2014-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0704-world-cup-brazil-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Quarter-final, 2014-07-04: Brazil 2-1 Colombia at Estádio Castelão, Fortaleza; attendance 60,342; kick-off 17:00 BRT (UTC-3). Referee Carlos Velasco Carballo (Spain); assistants Roberto Alonso (Spain), Juan Carlos Yuste (Spain); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Brazil: Thiago Silva 7', David Luiz 69'. Colombia: Rodríguez 80' (pen.). Cards: Brazil: Thiago Silva 64' (yellow), Júlio César 78' (yellow). Colombia: Rodríguez 67' (yellow), Yepes 71' (yellow). Substitutions: Brazil: 82' Ramires for Hulk; 86' Hernanes for Paulinho; 88' Henrique for Neymar. Colombia: 46' Ramos for Ibarbo; 70' Bacca for Gutiérrez; 80' Quintero for Cuadrado. Brazil XI: 12 Júlio César (GK); 23 Maicon; 3 Thiago Silva (c); 4 David Luiz; 6 Marcelo; 5 Fernandinho; 8 Paulinho; 7 Hulk; 11 Oscar; 10 Neymar; 9 Fred. Colombia XI: 1 Ospina (GK); 18 Zúñiga; 2 Zapata; 3 Yepes (c); 7 Armero; 11 Cuadrado; 13 Guarín; 6 Sánchez; 14 Ibarbo; 9 Gutiérrez; 10 James Rodríguez (surnames as printed). Managers: Luiz Felipe Scolari (Brazil); José Pékerman (Colombia). Man of the match David Luiz (Brazil). Neymar's injury, as the pages print it: he was sidelined after suffering a fractured vertebra in this quarter-final and was out for the rest of the tournament; the pages do not link any named opponent to the injury in this reading. Thiago Silva's booking here is printed as the one that led to his suspension for the semi-final. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0705-world-cup-argentina-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-05",
+    "effective": "2014-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0705-world-cup-argentina-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Quarter-final, 2014-07-05: Argentina 1-0 Belgium at Estádio Nacional Mané Garrincha, Brasília; attendance 68,551; kick-off 13:00 BRT (UTC-3). Referee Nicola Rizzoli (Italy); assistants Renato Faverani (Italy), Andrea Stefani (Italy); fourth official Ben Williams (Australia); fifth official Matthew Cream (Australia). Goals: Argentina: Higuaín 8'. Belgium: none. Cards: Argentina: Biglia 75' (yellow). Belgium: Hazard 53' (yellow), Alderweireld 69' (yellow). Substitutions: Argentina: 33' Enzo Pérez for Di María; 71' Palacio for Lavezzi; 81' Gago for Higuaín. Belgium: 59' Lukaku for Origi; 60' Mertens for Mirallas; 75' Chadli for Hazard. Argentina XI: 1 Romero (GK); 4 Zabaleta; 15 Demichelis; 2 Garay; 23 Basanta; 6 Biglia; 14 Mascherano; 22 Lavezzi; 7 Di María; 10 Messi (c); 9 Higuaín (surnames as printed). Belgium XI: 1 Thibaut Courtois (GK); 2 Toby Alderweireld; 15 Daniel Van Buyten; 4 Vincent Kompany (c); 5 Jan Vertonghen; 6 Axel Witsel; 8 Marouane Fellaini; 11 Kevin Mirallas; 7 Kevin De Bruyne; 10 Eden Hazard; 17 Divock Origi. Managers: Alejandro Sabella (Argentina); Marc Wilmots (Belgium). Man of the match Gonzalo Higuaín (Argentina). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0705-world-cup-netherlands-v-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-05",
+    "effective": "2014-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0705-world-cup-netherlands-v-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Quarter-final, 2014-07-05: Netherlands 0-0 Costa Rica (after extra time; Netherlands 4-3 on penalties) at Itaipava Arena Fonte Nova, Salvador; attendance 51,179; kick-off 17:00 BRT (UTC-3). Referee Ravshan Irmatov (Uzbekistan); assistants Abdukhamidullo Rasulov (Uzbekistan), Bakhadyr Kochkarov (Kyrgyzstan); fourth official Noumandiez Doué (Ivory Coast); fifth official Songuifolo Yeo (Ivory Coast). Goals: none. Shoot-out: Netherlands: Van Persie scored, Robben scored, Sneijder scored, Kuyt scored. Costa Rica: Borges scored, Ruiz missed, González scored, Bolaños scored, Umaña missed (listed by team, not interleaved). Netherlands goalkeeper Krul (on for Cillessen at 120+1') is printed as saving the Ruiz and Umaña kicks.. Cards: Netherlands: Bruno Martins Indi 64' (yellow), Klaas-Jan Huntelaar 111' (yellow). Costa Rica: Júnior Díaz 37' (yellow), Michael Umaña 52' (yellow), Giancarlo González 81' (yellow), Jhonny Acosta 107' (yellow). Substitutions: Netherlands: 76' Lens for Depay; 106' Huntelaar for Martins Indi; 120+1' Krul for Cillessen. Costa Rica: 66' Ureña for Campbell; 79' Myrie for Gamboa; 97' Cubero for Tejeda. Netherlands XI: 1 Jasper Cillessen (GK); 3 Stefan de Vrij; 2 Ron Vlaar; 4 Bruno Martins Indi; 15 Dirk Kuyt; 5 Daley Blind; 20 Georginio Wijnaldum; 10 Wesley Sneijder; 11 Arjen Robben; 21 Memphis Depay; 9 Robin van Persie (c). Costa Rica XI: 1 Keylor Navas (GK); 2 Jhonny Acosta; 3 Giancarlo González; 4 Michael Umaña; 16 Cristian Gamboa; 15 Júnior Díaz; 17 Yeltsin Tejeda; 5 Celso Borges; 10 Bryan Ruiz (c); 7 Christian Bolaños; 9 Joel Campbell. Managers: Louis van Gaal (Netherlands); Jorge Luis Pinto (Costa Rica). Man of the match Keylor Navas (Costa Rica). The Netherlands goalkeeper change before the shoot-out is as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0708-world-cup-brazil-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-08",
+    "effective": "2014-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0708-world-cup-brazil-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Semi-final, 2014-07-08: Brazil 1-7 Germany at Estádio Mineirão, Belo Horizonte; attendance 58,141; kick-off 17:00 BRT (UTC-3). Referee Marco Antonio Rodríguez (Mexico); assistants Marvin Torrentera (Mexico), Marcos Quintero (Mexico); fourth official Mark Geiger (United States); fifth official Mark Hurd (United States). Goals: Brazil: Oscar 89' (the prose gives 90'). Germany: Müller 11', Klose 23', Kroos 24' and 26', Khedira 29', Schürrle 69' and 79'. Cards: Brazil: Dante 68' (yellow). Germany: none. Substitutions: Brazil: 46' Paulinho for Fernandinho; 46' Ramires for Hulk; 70' Willian for Fred. Germany: 46' Mertesacker for Hummels; 58' Schürrle for Klose; 76' Draxler for Khedira. Brazil XI: 12 Júlio César (GK); 23 Maicon; 4 David Luiz (c); 13 Dante; 6 Marcelo; 17 Luiz Gustavo; 5 Fernandinho; 7 Hulk; 11 Oscar; 20 Bernard; 9 Fred. Germany XI: 1 Manuel Neuer (GK); 16 Philipp Lahm (c); 20 Jérôme Boateng; 5 Mats Hummels; 4 Benedikt Höwedes; 6 Sami Khedira; 7 Bastian Schweinsteiger; 13 Thomas Müller; 18 Toni Kroos; 8 Mesut Özil; 11 Miroslav Klose. Managers: Luiz Felipe Scolari (Brazil); Joachim Löw (Germany). Man of the match Toni Kroos (Germany). As the match page prints: Neymar was ruled out of the rest of the tournament with a fractured vertebra suffered in the quarter-final against Colombia; Thiago Silva was suspended for accumulating yellow cards (Brazil's appeal was rejected). Records printed: largest winning margin in a World Cup semi-final or final; worst loss by a host nation in World Cup history; Klose's 16th goal made him the all-time World Cup top scorer; Germany scored four goals in six minutes; Kroos's two goals within 69 seconds were the fastest brace by one player in World Cup history; Brazil's 62-match home unbeaten run in competitive matches ended; the 7-1 equalled Brazil's biggest defeat margin (6-0 to Uruguay, 1920); Germany became the first team to reach eight finals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0709-world-cup-netherlands-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-09",
+    "effective": "2014-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0709-world-cup-netherlands-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Semi-final, 2014-07-09: Netherlands 0-0 Argentina (after extra time; Argentina 4-2 on penalties) at Arena Corinthians, São Paulo; attendance 63,267; kick-off 17:00 BRT (UTC-3). Referee Cüneyt Çakır (Turkey); assistants Bahattin Duran (Turkey), Tarık Ongun (Turkey); fourth official Jonas Eriksson (Sweden); fifth official Mathias Klasenius (Sweden). Goals: none. Shoot-out: Netherlands: Vlaar missed, Robben scored, Sneijder missed, Kuyt scored. Argentina: Messi scored, Garay scored, Agüero scored, Rodríguez scored (listed by team, not interleaved). Romero is printed as saving the Vlaar and Sneijder kicks.. Cards: Netherlands: Bruno Martins Indi 45' (yellow), Huntelaar 105' (yellow). Argentina: Demichelis 49' (yellow). Substitutions: Netherlands: 46' Janmaat for Martins Indi; 62' Clasie for de Jong; 96' Huntelaar for Van Persie. Argentina: 81' Palacio for Pérez; 82' Agüero for Higuaín; 101' Maxi Rodríguez for Lavezzi. Netherlands XI: 1 Jasper Cillessen (GK); 3 Stefan de Vrij; 2 Ron Vlaar; 4 Bruno Martins Indi; 15 Dirk Kuyt; 5 Daley Blind; 6 Nigel de Jong; 20 Georginio Wijnaldum; 10 Wesley Sneijder; 11 Arjen Robben; 9 Robin van Persie (c). Argentina XI: 1 Sergio Romero (GK); 4 Pablo Zabaleta; 15 Martín Demichelis; 2 Ezequiel Garay; 16 Marcos Rojo; 6 Lucas Biglia; 14 Javier Mascherano; 8 Enzo Pérez; 10 Lionel Messi (c); 9 Gonzalo Higuaín; 22 Ezequiel Lavezzi. Managers: Louis van Gaal (Netherlands); Alejandro Sabella (Argentina). Man of the match Sergio Romero (Argentina). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0712-world-cup-brazil-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-12",
+    "effective": "2014-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0712-world-cup-brazil-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Match for third place, 2014-07-12: Brazil 0-3 Netherlands at Estádio Nacional Mané Garrincha, Brasília; attendance 68,034; kick-off 17:00 BRT (UTC-3). Referee Djamel Haimoudi (Algeria); assistants Rédouane Achik (Morocco), Abdelhak Etchiali (Algeria); fourth official Yuichi Nishimura (Japan); fifth official Toru Sagara (Japan). Goals: Brazil: none. Netherlands: Van Persie 3' (pen.), Blind 17', Wijnaldum 90+1'. Cards: Brazil: Thiago Silva 2' (yellow), Fernandinho 54' (yellow), Oscar 68' (yellow). Netherlands: Robben 9' (yellow), de Guzmán 36' (yellow). Substitutions: Brazil: 46' Fernandinho for Luiz Gustavo; 57' Hernanes for Paulinho; 73' Hulk for Ramires. Netherlands: 70' Janmaat for Blind; 90' Veltman for Clasie; 90+3' Vorm for Cillessen. Brazil XI: 12 Júlio César (GK); 23 Maicon; 3 Thiago Silva (c); 4 David Luiz; 14 Maxwell; 8 Paulinho; 17 Luiz Gustavo; 16 Ramires; 11 Oscar; 19 Willian; 21 Jô. Netherlands XI: 1 Jasper Cillessen (GK); 3 Stefan de Vrij; 2 Ron Vlaar; 4 Bruno Martins Indi; 15 Dirk Kuyt; 5 Daley Blind; 20 Georginio Wijnaldum; 16 Jordy Clasie; 8 Jonathan de Guzmán; 9 Robin van Persie (c); 11 Arjen Robben. Managers: Luiz Felipe Scolari (Brazil); Louis van Gaal (Netherlands). Man of the match Arjen Robben (Netherlands). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0713-world-cup-germany-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-13",
+    "effective": "2014-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0713-world-cup-germany-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Final, 2014-07-13: Germany 1-0 Argentina (after extra time) at Estádio do Maracanã, Rio de Janeiro; attendance 74,738; kick-off 16:00 BRT (UTC-3). Referee Nicola Rizzoli (Italy); assistants Renato Faverani (Italy), Andrea Stefani (Italy); fourth official Carlos Vera (Ecuador); fifth official Christian Lescano (Ecuador). Goals: Germany: Mario Götze 113' (extra time). Argentina: none. Cards: Germany: Schweinsteiger 29' (yellow), Höwedes 34' (yellow; the text says 33'). Argentina: Mascherano 64' (yellow), Agüero 65' (yellow). Substitutions: Germany: 32' Schürrle for Kramer; 88' Götze for Klose; 120' Mertesacker for Özil. Argentina: 46' Agüero for Lavezzi; 78' Palacio for Higuaín; 86' Gago for Pérez. Germany XI: 1 Manuel Neuer (GK); 16 Philipp Lahm (c); 20 Jérôme Boateng; 5 Mats Hummels; 4 Benedikt Höwedes; 23 Christoph Kramer; 7 Bastian Schweinsteiger; 18 Toni Kroos; 13 Thomas Müller; 11 Miroslav Klose; 8 Mesut Özil. Argentina XI: 1 Sergio Romero (GK); 4 Pablo Zabaleta; 15 Martín Demichelis; 2 Ezequiel Garay; 16 Marcos Rojo; 14 Javier Mascherano; 6 Lucas Biglia; 8 Enzo Pérez; 10 Lionel Messi (c); 22 Ezequiel Lavezzi; 9 Gonzalo Higuaín. Managers: Joachim Löw (Germany); Alejandro Sabella (Argentina). Man of the match Mario Götze (Germany). Germany won the 2014 World Cup. As the page prints: Sami Khedira was ruled out by a calf injury in the warm-up so Kramer started; Kramer left with a head injury sustained about 14 minutes earlier and Schürrle replaced him; Higuaín had a one-on-one chance with Neuer in the first half and shot wide, a goal he scored around the 30th minute was disallowed for offside, and he missed a chance from inside the box in the second half; Messi was awarded the Golden Ball. The page gives a global TV audience estimate of 1.013 billion and the stadium's post-rebuild capacity as 78,838. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0628-world-cup-brazil-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-28",
+    "effective": "2014-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0628-world-cup-brazil-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-28: Brazil 1-1 Chile (after extra time; Brazil 3-2 on penalties) at Estádio Mineirão, Belo Horizonte; attendance 57,714; kick-off 13:00 BRT (UTC-3). Referee Howard Webb (England); assistants Michael Mullarkey (England), Darren Cann (England); fourth official Felix Brych (Germany); fifth official Mark Borsch (Germany). Goals: Brazil: David Luiz 18'. Chile: Alexis Sánchez 32'. Shoot-out: Brazil: David Luiz scored, Willian missed, Marcelo scored, Hulk missed, Neymar scored. Chile: Pinilla missed, Sánchez missed, Aránguiz scored, Díaz scored, Jara missed (listed by team, not interleaved). Cards: Brazil: Hulk 55' (yellow), Luiz Gustavo 60' (yellow), Jô 93' (yellow), Dani Alves 105+1' (yellow). Chile: Eugenio Mena 17' (yellow), Francisco Silva 40' (yellow), Mauricio Pinilla 102' (yellow). Substitutions: Brazil: 64' Jô for Fred; 72' Ramires for Fernandinho; 106' Willian for Oscar. Chile: 57' Felipe Gutiérrez for Eduardo Vargas; 87' Mauricio Pinilla for Arturo Vidal; 108' José Rojas for Gary Medel. Brazil XI: 12 Júlio César (GK); 2 Dani Alves; 3 Thiago Silva (c); 4 David Luiz; 6 Marcelo; 5 Fernandinho; 17 Luiz Gustavo; 7 Hulk; 11 Oscar; 10 Neymar; 9 Fred. Chile XI: 1 Claudio Bravo (c) (GK); 5 Francisco Silva; 17 Gary Medel; 18 Gonzalo Jara; 4 Mauricio Isla; 2 Eugenio Mena; 20 Charles Aránguiz; 21 Marcelo Díaz; 8 Arturo Vidal; 7 Alexis Sánchez; 11 Eduardo Vargas. Managers: Luiz Felipe Scolari (Brazil); Jorge Sampaoli (Chile). Man of the match Júlio César (Brazil). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0628-world-cup-colombia-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-28",
+    "effective": "2014-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0628-world-cup-colombia-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-28: Colombia 2-0 Uruguay at Estádio do Maracanã, Rio de Janeiro; attendance 73,804; kick-off 17:00 BRT (UTC-3). Referee Björn Kuipers (Netherlands); assistants Sander van Roekel (Netherlands), Erwin Zeinstra (Netherlands); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Colombia: James Rodríguez 28', 50'. Uruguay: none. Cards: Colombia: Pablo Armero 78' (yellow). Uruguay: José Giménez 55' (yellow), Diego Lugano 77' (yellow) (Lugano is not in the printed XI or substitutions). Substitutions: Colombia: 68' Alexander Mejía for Teófilo Gutiérrez; 81' Fredy Guarín for Juan Cuadrado; 85' Adrián Ramos for James Rodríguez. Uruguay: 53' Cristhian Stuani for Álvaro Pereira; 53' Gastón Ramírez for Diego Forlán; 67' Abel Hernández for Álvaro González. Colombia XI: 1 David Ospina (GK); 18 Juan Camilo Zúñiga; 2 Cristián Zapata; 3 Mario Yepes (c); 7 Pablo Armero; 11 Juan Cuadrado; 8 Abel Aguilar; 6 Carlos Sánchez; 10 James Rodríguez; 9 Teófilo Gutiérrez; 21 Jackson Martínez. Uruguay XI: 1 Fernando Muslera (GK); 22 Martín Cáceres; 13 José Giménez; 3 Diego Godín (c); 6 Álvaro Pereira; 16 Maxi Pereira; 20 Álvaro González; 17 Egidio Arévalo; 7 Cristian Rodríguez; 21 Edinson Cavani; 10 Diego Forlán. Managers: José Pékerman (Colombia); Óscar Tabárez (Uruguay). Man of the match James Rodríguez (Colombia). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0629-world-cup-netherlands-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-29",
+    "effective": "2014-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0629-world-cup-netherlands-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-29: Netherlands 2-1 Mexico at Estádio Castelão, Fortaleza; attendance 58,817; kick-off 13:00 BRT (UTC-3). Referee Pedro Proença (Portugal); assistants Bertino Cunha (Portugal), Tiago Trigo (Portugal); fourth official Carlos Vera (Ecuador); fifth official Byron Romero (Ecuador). Goals: Netherlands: Wesley Sneijder 88'; Klaas-Jan Huntelaar 90+4' (pen.). Mexico: Giovani dos Santos 48'. Cards: Mexico: Paul Aguilar 69' (yellow), Rafael Márquez 90+2' (yellow), Andrés Guardado 90+3' (yellow). Netherlands: none printed. Substitutions: Netherlands: 9' Bruno Martins Indi for Nigel de Jong; 56' Memphis Depay for Paul Verhaegh; 76' Klaas-Jan Huntelaar for Robin van Persie. Mexico: 46' Diego Reyes for Héctor Moreno; 61' Javier Aquino for Giovani dos Santos; 75' Javier Hernández for Oribe Peralta. Netherlands XI: 1 Jasper Cillessen (GK); 12 Paul Verhaegh; 2 Ron Vlaar; 3 Stefan de Vrij; 5 Daley Blind; 6 Nigel de Jong; 15 Dirk Kuyt; 20 Georginio Wijnaldum; 10 Wesley Sneijder; 11 Arjen Robben; 9 Robin van Persie (c). Mexico XI: 13 Guillermo Ochoa (GK); 2 Francisco Javier Rodríguez; 4 Rafael Márquez (c); 15 Héctor Moreno; 22 Paul Aguilar; 7 Miguel Layún; 6 Héctor Herrera; 3 Carlos Salcido; 18 Andrés Guardado; 10 Giovani dos Santos; 19 Oribe Peralta. Managers: Louis van Gaal (Netherlands); Miguel Herrera (Mexico). Man of the match Guillermo Ochoa (Mexico). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0629-world-cup-costa-rica-v-greece",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-29",
+    "effective": "2014-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0629-world-cup-costa-rica-v-greece",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-29: Costa Rica 1-1 Greece (after extra time; Costa Rica 5-3 on penalties) at Itaipava Arena Pernambuco, Recife; attendance 41,242; kick-off 17:00 BRT (UTC-3). Referee Ben Williams (Australia); assistants Matthew Cream (Australia), Hakan Anaz (Australia); fourth official Nawaf Shukralla (Bahrain); fifth official Yaser Tulefat (Bahrain). Goals: Costa Rica: Bryan Ruiz 52'. Greece: Sokratis Papastathopoulos 90+1'. Shoot-out: Costa Rica: Celso Borges scored, Bryan Ruiz scored, Giancarlo González scored, Joel Campbell scored, Michael Umaña scored. Greece: Kostas Mitroglou scored, Lazaros Christodoulopoulos scored, José Holebas scored, Theofanis Gekas missed (listed by team, not interleaved). Cards: Costa Rica: Óscar Duarte 42' (yellow) and 66' (second yellow, sent off as printed), Yeltsin Tejeda 48' (yellow), Óscar Granados 57' (yellow), Bryan Ruiz 70' (yellow), Keylor Navas 90' (yellow). Greece: Andreas Samaris 36' (yellow), Kostas Manolas 72' (yellow). (The card list is as read; Granados is not in the printed XI or substitutions.). Substitutions: Costa Rica: 66' José Miguel Cubero for Yeltsin Tejeda; 77' Jhonny Acosta for Cristian Gamboa; 83' Randall Brenes for Christian Bolaños. Greece: 58' Kostas Mitroglou for Andreas Samaris; 69' Theofanis Gekas for Dimitris Salpingidis; 78' Kostas Katsouranis for Giannis Maniatis. Costa Rica XI: 1 Keylor Navas (GK); 6 Óscar Duarte; 3 Giancarlo González; 4 Michael Umaña; 16 Cristian Gamboa; 15 Júnior Díaz; 5 Celso Borges; 17 Yeltsin Tejeda; 10 Bryan Ruiz (c); 7 Christian Bolaños; 9 Joel Campbell. Greece XI: 1 Orestis Karnezis (GK); 15 Vasilis Torosidis; 4 Kostas Manolas; 19 Sokratis Papastathopoulos; 20 José Holebas; 10 Giorgos Karagounis (c); 2 Giannis Maniatis; 22 Andreas Samaris; 14 Dimitris Salpingidis; 16 Lazaros Christodoulopoulos; 7 Georgios Samaras. Managers: Jorge Luis Pinto (Costa Rica); Fernando Santos (Greece; printed as expelled 120+1'). Man of the match Keylor Navas (Costa Rica). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0630-world-cup-france-v-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-30",
+    "effective": "2014-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0630-world-cup-france-v-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-30: France 2-0 Nigeria at Estádio Nacional Mané Garrincha, Brasília; attendance 67,882; kick-off 13:00 BRT (UTC-3). Referee Mark Geiger (United States); assistants Mark Hurd (United States), Joe Fletcher (Canada); fourth official Alireza Faghani (Iran); fifth official Hassan Kamranifar (Iran). Goals: France: Paul Pogba 79'; Joseph Yobo 90+2' (o.g.). Nigeria: none. Cards: France: Blaise Matuidi 54' (yellow). Nigeria: none printed. Substitutions: France: 62' Antoine Griezmann for Olivier Giroud; 90+4' Moussa Sissoko for Mathieu Valbuena. Nigeria: 59' Reuben Gabriel for Ogenyi Onazi; 89' Uche Nwofor for Victor Moses. France XI: 1 Hugo Lloris (c) (GK); 2 Mathieu Debuchy; 4 Raphaël Varane; 21 Laurent Koscielny; 3 Patrice Evra; 6 Yohan Cabaye; 19 Paul Pogba; 14 Blaise Matuidi; 8 Mathieu Valbuena; 10 Karim Benzema; 9 Olivier Giroud. Nigeria XI: 1 Vincent Enyeama (GK); 5 Efe Ambrose; 2 Joseph Yobo (c); 13 Juwon Oshaniwa; 22 Kenneth Omeruo; 7 Ahmed Musa; 17 Ogenyi Onazi; 10 John Obi Mikel; 11 Victor Moses; 8 Peter Odemwingie; 9 Emmanuel Emenike. Managers: Didier Deschamps (France); Stephen Keshi (Nigeria). Man of the match Paul Pogba (France). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0630-world-cup-germany-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-06-30",
+    "effective": "2014-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0630-world-cup-germany-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-06-30: Germany 2-1 Algeria (after extra time) at Estádio Beira-Rio, Porto Alegre; attendance 43,063; kick-off 17:00 BRT (UTC-3). Referee Sandro Ricci (Brazil); assistants Emerson de Carvalho (Brazil), Marcelo Van Gasse (Brazil); fourth official Walter López (Guatemala); fifth official Leonel Leal (Costa Rica). Goals: Germany: André Schürrle 92', Mesut Özil 119'. Algeria: Abdelmoumene Djabou 120+1'. Cards: Germany: Philipp Lahm 107' (yellow). Algeria: Rafik Halliche 42' (yellow). Substitutions: Germany: 46' André Schürrle for Mario Götze; 70' Sami Khedira for Shkodran Mustafi; 109' Christoph Kramer for Bastian Schweinsteiger. Algeria: 78' Yacine Brahimi for Saphir Taïder; 97' Madjid Bougherra for Rafik Halliche; 100' Abdelmoumene Djabou for Hillal Soudani. Germany XI: 1 Manuel Neuer (GK); 21 Shkodran Mustafi; 17 Per Mertesacker; 20 Jérôme Boateng; 4 Benedikt Höwedes; 16 Philipp Lahm (c); 7 Bastian Schweinsteiger; 18 Toni Kroos; 8 Mesut Özil; 19 Mario Götze; 13 Thomas Müller. Algeria XI: 23 Raïs M'Bolhi (GK); 22 Mehdi Mostefa; 4 Essaïd Belkalem; 5 Rafik Halliche (c); 20 Aïssa Mandi; 3 Faouzi Ghoulam; 8 Mehdi Lacen; 19 Saphir Taïder; 10 Sofiane Feghouli; 13 Islam Slimani; 15 Hillal Soudani. Managers: Joachim Löw (Germany); Vahid Halilhodžić (Algeria). Man of the match Raïs M'Bolhi (Algeria). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0701-world-cup-argentina-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-01",
+    "effective": "2014-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0701-world-cup-argentina-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-07-01: Argentina 1-0 Switzerland (after extra time) at Arena Corinthians, São Paulo; attendance 63,255; kick-off 13:00 BRT (UTC-3). Referee Jonas Eriksson (Sweden); assistants Mathias Klasenius (Sweden), Daniel Wärnmark (Sweden); fourth official Svein Oddvar Moen (Norway); fifth official Kim Haglund (Norway). Goals: Argentina: Ángel Di María 118'. Switzerland: none. Cards: Argentina: Marcos Rojo 90' (yellow), Ángel Di María 120' (yellow), Ezequiel Garay 120+4' (yellow). Switzerland: Granit Xhaka 36' (yellow), Gelson Fernandes 73' (yellow). Substitutions: Argentina: 74' Rodrigo Palacio for Ezequiel Lavezzi; 105+1' José María Basanta for Marcos Rojo; 106' Lucas Biglia for Fernando Gago. Switzerland: 66' Gelson Fernandes for Granit Xhaka; 82' Haris Seferovic for Josip Drmić; 113' Blerim Džemaili for Admir Mehmedi. Argentina XI: 1 Sergio Romero (GK); 4 Pablo Zabaleta; 17 Federico Fernández; 2 Ezequiel Garay; 16 Marcos Rojo; 5 Fernando Gago; 14 Javier Mascherano; 7 Ángel Di María; 10 Lionel Messi (c); 9 Gonzalo Higuaín; 22 Ezequiel Lavezzi. Switzerland XI: 1 Diego Benaglio (GK); 2 Stephan Lichtsteiner; 20 Johan Djourou; 22 Fabian Schär; 13 Ricardo Rodriguez; 11 Valon Behrami; 8 Gökhan Inler (c); 23 Xherdan Shaqiri; 10 Granit Xhaka; 18 Admir Mehmedi; 19 Josip Drmić. Managers: Alejandro Sabella (Argentina); Ottmar Hitzfeld (Switzerland). Man of the match Lionel Messi (Argentina). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0701-world-cup-belgium-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-01",
+    "effective": "2014-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0701-world-cup-belgium-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), Round of 16, 2014-07-01: Belgium 2-1 United States (after extra time) at Itaipava Arena Fonte Nova, Salvador; attendance 51,227; kick-off 17:00 BRT (UTC-3). Referee Djamel Haimoudi (Algeria); assistants Rédouane Achik (Morocco), Abdelhak Etchiali (Algeria); fourth official Norbert Hauata (Tahiti); fifth official Aden Range (Kenya). Goals: Belgium: Kevin De Bruyne 93', Romelu Lukaku 105'. United States: Julian Green 107'. Cards: Belgium: Vincent Kompany 42' (yellow). United States: Geoff Cameron 18' (yellow). Substitutions: Belgium: 60' Kevin Mirallas for Dries Mertens; 91' Romelu Lukaku for Divock Origi; 111' Nacer Chadli for Eden Hazard. United States: 32' DeAndre Yedlin for Fabian Johnson; 72' Chris Wondolowski for Graham Zusi; 105+2' Julian Green for Alejandro Bedoya. Belgium XI: 1 Thibaut Courtois (GK); 2 Toby Alderweireld; 15 Daniel Van Buyten; 4 Vincent Kompany (c); 5 Jan Vertonghen; 6 Axel Witsel; 8 Marouane Fellaini; 14 Dries Mertens; 7 Kevin De Bruyne; 10 Eden Hazard; 17 Divock Origi. United States XI: 1 Tim Howard (GK); 20 Geoff Cameron; 3 Omar Gonzalez; 5 Matt Besler; 7 DaMarcus Beasley; 13 Jermaine Jones; 19 Graham Zusi; 4 Michael Bradley; 23 Fabian Johnson; 11 Alejandro Bedoya; 8 Clint Dempsey (c). Managers: Marc Wilmots (Belgium); Jürgen Klinsmann (United States). Man of the match Tim Howard (United States). Tim Howard is printed as man of the match in a lost match. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so line-ups, minutes, cards, substitutions and attendances are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2014-0713-world-cup-germany-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-07-13",
+    "effective": "2014-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "colombia",
+        "germany",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0713-world-cup-germany-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup (Brazil), summary as the tournament page prints it: Germany champions (1-0 Argentina after extra time, Götze 113', Maracanã, 13 July 2014), Argentina runners-up, Netherlands third (3-0 Brazil), Brazil fourth. 171 goals in 64 matches (attendance total not printed). Top scorers: James Rodríguez (Colombia) 6 goals; Thomas Müller (Germany) 5; Lionel Messi (Argentina), Neymar (Brazil) and Robin van Persie (Netherlands) 4 each. Golden Ball: Lionel Messi (1st), Thomas Müller (2nd), Arjen Robben (3rd). Golden Boot: James Rodríguez (6 goals, 2 assists), Thomas Müller (5 goals, 3 assists), Neymar (4 goals, 1 assist). Golden Glove: Manuel Neuer. Young Player Award: Paul Pogba. FIFA Fair Play Trophy: Colombia. Silver and Bronze Boot lines not in the text read. Qualified teams (32): AFC Australia, Iran, Japan, South Korea; CAF Algeria, Cameroon, Ghana, Ivory Coast, Nigeria; CONCACAF Costa Rica, Honduras, Mexico, United States; CONMEBOL Argentina, Brazil, Chile, Colombia, Ecuador, Uruguay; UEFA Belgium, Bosnia and Herzegovina, Croatia, England, France, Germany, Greece, Italy, Netherlands, Portugal, Russia, Spain, Switzerland (OFC none). Brazil was elected host unopposed on 30 October 2007 after Colombia withdrew; FIFA had announced in March 2003 that the tournament would be held in South America. Final draw 6 December 2013 at the Costa do Sauípe resort in Bahia. Group tables (Pld W D L GF GA Pts as printed on each group page) are in the group match entries. Source: the tournament page, read through the fetch tool (a small model summarised it), so figures are unverified."
+  }
+]
