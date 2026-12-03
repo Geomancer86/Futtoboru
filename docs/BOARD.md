@@ -9,9 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| DEL-01a: inbox delegation scorers for discipline + supporters' unrest letters (InboxDelegate, word+stars), per INBOX_DELEGATION §10 item 6 / GAP_1.0 §5 | WORKSTATION | `ws/DEL-01a` | 2026-12-03 |
 | MATCH-05: 1891 laws in the instant result (penalty kick by the side's taker, nets end disputed goals, fewer umpire appeals; placeholder rate until RS-91) + penalty taker on the team sheet (AI same rule), per GAP_1.0 §3 / PARITY MATCH-05 — WS takes it from B3's ≥16 Dec queue (instant result is WS's, D45) | WORKSTATION | `ws/MATCH-05` | 2026-12-03 |
-| PRESS-FIN: each paper's reliability in words + stars on NewspaperView/back numbers, rumours marked (STARS last row) + a price line in the season's-end letter under the inflation setting (ERA_ECONOMY_MONEY §7.2) | WORKSTATION | `ws/PRESS-FIN` | 2026-12-03 |
 | ECS-WIND: (1) make MatchEngineCalibrationContractTest robust (several seeds, ~400+ matches) (2) MATCH-04's toss + wind in the ECS engine (ends from MatchToss, wind force on the ball), re-pin goldens, stay in E-20 bands | WORKSTATION | `ws/ECS-WIND` | 2026-12-03 |
 | REF-01: referee + umpires per fixture in words + stars (deterministic from the fixture, placeholder names/traits), named on the preview, feed, report and result; ECS Officials use the same men (STARS last row, GAP_1.0 §5) | WORKSTATION | `ws/REF-01` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
