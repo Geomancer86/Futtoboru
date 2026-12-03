@@ -128,8 +128,10 @@ class RetainedAdviceTests extends BaseTest {
     void theSplitChangesNoOutcome() {
         marksAndARichClub();
         String digest = decide(ai) + "|" + decide(mine) + "|" + decide(world.club(2));
-        // pinned on the pre-split committeeDecides (develop f57b56b8): same retains, offers and summer pay
-        assertEquals(-1263598042, digest.hashCode(), digest);
+        // pinned on the pre-split committeeDecides (develop f57b56b8): same retains, offers and summer pay.
+        // Re-pinned after FUT-03 IQ-ATTR-2 (merge 612daa703): ContractTerms.ability / ClubJudges.idsFor now count
+        // footballIq for halves and forwards, an intended change in offers (passes at 2ca256411, the merge's parent).
+        assertEquals(2109742121, digest.hashCode(), digest);
     }
 
     @Test
