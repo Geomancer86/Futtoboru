@@ -11,6 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | RES-03a (parity RES-03, research; D42 staging only): reserve and second-eleven competitions 1888-93 (e.g. Lancashire Combination and its reserve sides, Midland leagues, county cups for reserves): which clubs' second elevens played where, formats, sources → docs/data/staging; RES-03b loads them in game later | BOOK3PRO | `b3/RES-03a` | 2026-12-03 |
+| DIS-03 (parity, 1.0 list): the club's rule book: a posted scale of fines (drink, lateness, missing training, insolence), repeat offenders, the committee's vote on the rules and on hard cases; AI clubs keep their own policy | BOOK3PRO | 3/DIS-03 | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
