@@ -97,6 +97,22 @@ class OfficialsFeedTest {
         }
     }
 
+    /** REF-01: when the home umpire's lean decided an appeal, the feed names him instead of "the home umpire" */
+    @Test
+    void theLeanNamesTheHomeUmpire() {
+        MatchOfficials.Crew crew = crew();
+        String home = crew.homeUmpire().surname();
+        for (int minute = 30; minute < 36; minute++) { // every variant: each names him
+            MatchEvent lean = ev(minute, MatchEventType.OFFSIDE_APPEAL, Team.AWAY, 1, -1,
+                    MatchEvent.appeal(0, 1, false, -1, false, 0) | MatchEvent.LEAN_DECIDED);
+            String line = commentary(crew).line(lean);
+            assertTrue(line.contains("Mr " + home), line);
+            assertFalse(line.contains("{"), line);
+            String plain = commentary(null).line(lean);
+            assertFalse(plain.contains(home), plain);
+        }
+    }
+
     @Test
     void theSameFixtureReadsTheSameAndNoOfficialsKeepsTheOldLines() {
         MatchOfficials.Crew a = crew();

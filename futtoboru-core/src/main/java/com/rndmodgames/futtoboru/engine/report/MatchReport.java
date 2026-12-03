@@ -9,6 +9,7 @@ import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.engine.simulation.MatchToss;
@@ -85,6 +86,7 @@ public final class MatchReport {
         VARIANTS.put("report_heavy_ball", 2);
         VARIANTS.put("report_woodwork_bar", 2); // EV-POST
         VARIANTS.put("report_voice_lean", 2); // B-19: the home umpire's lean decided an appeal
+        VARIANTS.put("report_voice_lean_named", 2); // REF-01: the same, the home umpire named ({2})
         VARIANTS.put("report_voice_crowd", 2); // B-19: the crowd's roar did
         VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
@@ -174,7 +176,7 @@ public final class MatchReport {
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
         return write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match),
-                text);
+                MatchOfficials.of(game, match), text);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {
@@ -189,7 +191,13 @@ public final class MatchReport {
     /** MATCH-05: with the match's penalty kicks (empty: none, no penalty sentence). */
     public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
             Function<String, String> text) {
-        return new Writer(facts, toss, penalties, text).write();
+        return write(facts, toss, penalties, null, text);
+    }
+
+    /** REF-01: with the match's officials, so the umpires' lean names the man (null: "the home umpire"). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
+            MatchOfficials.Crew crew, Function<String, String> text) {
+        return new Writer(facts, toss, penalties, crew, text).write();
     }
 
     /** Every language key a report can use (for the bundle tests). */
@@ -274,9 +282,13 @@ public final class MatchReport {
         /** MATCH-05: the penalty kicks and their sentence's own stream */
         private final List<MatchFacts.Penalty> penalties;
         private final RandomSource penaltyRandom;
+        /** REF-01: the officials (null: unnamed) */
+        private final MatchOfficials.Crew crew;
 
-        Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, Function<String, String> text) {
+        Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, MatchOfficials.Crew crew,
+                Function<String, String> text) {
             this.f = facts;
+            this.crew = crew;
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
             this.toss = toss;
@@ -646,8 +658,12 @@ public final class MatchReport {
                             : "report_woodwork_post"), man(i), when);
                 case OFFSIDE_APPEAL:
                 case FOUL: // B-19 (MATCH_VOICES 5.1): only when the lean changed the outcome
-                    return format(variant(i.detail() == 2 ? "report_voice_crowd" : "report_voice_lean"), f.home(),
-                            when);
+                    if (i.detail() == 2) {
+                        return format(variant("report_voice_crowd"), f.home(), when);
+                    }
+                    // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
+                    return crew == null ? format(variant("report_voice_lean"), f.home(), when)
+                            : format(variant("report_voice_lean_named"), f.home(), when, crew.homeUmpire().surname());
                 default:
                     return format(variant("report_heavy_ball"), f.home(), f.away());
             }

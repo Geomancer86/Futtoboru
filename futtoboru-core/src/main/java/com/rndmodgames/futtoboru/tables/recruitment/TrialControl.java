@@ -33,6 +33,24 @@ public final class TrialControl {
 
     /** @return the control for this man; {@code refresh} redraws the screen after an offer */
     public static VisTable build(SaveGame save, Club club, Player man, LocalDateTime today, Runnable refresh) {
+        return build(null, save, club, man, today, refresh);
+    }
+
+    /**
+     * R-06: the trial control and, below it, the trial day (the drills on our ground, R-06b) with its "watch" in the
+     * scene viewer (R-06c); without the application ({@code game} null) only the trial in a friendly.
+     */
+    public static VisTable build(com.rndmodgames.futtoboru.game.Futtoboru game, SaveGame save, Club club, Player man,
+            LocalDateTime today, Runnable refresh) {
+        VisTable both = new VisTable(true);
+        both.add(trialCell(save, club, man, today, refresh)).left().row();
+        if (game != null && !isOwnMan(save, man)) {
+            both.add(TrialDayControl.build(game, save, club, man, today, refresh)).left();
+        }
+        return both;
+    }
+
+    private static VisTable trialCell(SaveGame save, Club club, Player man, LocalDateTime today, Runnable refresh) {
         VisTable cell = new VisTable(true);
         Trial open = Trials.open(save, club.getId(), man.getId());
         if (open != null) {

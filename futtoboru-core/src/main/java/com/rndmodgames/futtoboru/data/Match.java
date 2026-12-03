@@ -91,6 +91,12 @@ public class Match implements Serializable {
     private String toss;
     /** MATCH-05: the penalty kicks ({@code PenaltyKicks.encode}); null: none (before 1891, ECS, or older). */
     private String penalties;
+    /**
+     * REF-01: the officials' names as the match was played ({@code MatchOfficials.encode}: referee, his town, the home
+     * and the away umpire), so a later committee change never renames them; null: an unplayed match or an older save
+     * (the names are then worked out from the fixture).
+     */
+    private String officials;
 
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
@@ -385,6 +391,15 @@ public class Match implements Serializable {
 
     public void setPenalties(String penalties) {
         this.penalties = penalties;
+    }
+
+    /** REF-01: the officials' names as recorded at the whistle ({@code MatchOfficials.decode}); null when not recorded. */
+    public String getOfficials() {
+        return officials;
+    }
+
+    public void setOfficials(String officials) {
+        this.officials = officials;
     }
 
     public String getAwayIntervalWord() {
