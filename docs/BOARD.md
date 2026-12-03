@@ -29,6 +29,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FUT-03 batch 1 docs (council FUT-03 match-engine review, producer picks 2026-12-02): FUT03-DOCS (public summary, ROADMAP D50, drop "paper"), DSN-AI-HYBRID (B-06H + Football IQ attribute), DSN-VOICES (B-19), DSN-ERA-ATMO (E-02 era table + exhibition night) — docs only | WORKSTATION | `ws/FUT03-DOCS`, `ws/DSN-AI-HYBRID`, `ws/DSN-VOICES`, `ws/DSN-ERA-ATMO` | 2026-12-03 |
 | FUT-03 batch 1 engine, seed-neutral: ENG-SPLIT (B-06 DecisionSystem into role classes, bit-identical), ENG-TRAIL (A-02 per-minute hash trail + first-bad-minute reporter), ENG-BANDS (B-18 per-action stat bands + micro-drills, A-14A dead-ball count), ENG-PERF1 (A-05 inline perception noise, A-08 hoist locomotion constants) | WORKSTATION | `ws/ENG-SPLIT`, `ws/ENG-TRAIL`, `ws/ENG-BANDS`, `ws/ENG-PERF1` | 2026-12-03 |
 | FUT-03 batch 1 viewer, view-only: VIEW-ESC-JUICE (D-11 ESC pause, C-14 juice + labels-under-dusk fix), VIEW-POSES (D-16 poses as data, D-01 pass pose), VIEW-BALL (D-06 followable ball, D-04/D-05 carrier marker + colour-blind) | WORKSTATION | `ws/VIEW-ESC-JUICE`, `ws/VIEW-POSES`, `ws/VIEW-BALL` | 2026-12-03 |
+| ERA-ATMO-1: FUT-03 E-02 era gate table + AtmosphereEra resolver (MATCH_ERA_ATMOSPHERE.md first slices) | WORKSTATION | `ws/ERA-ATMO-1` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
