@@ -730,6 +730,17 @@ public class SaveGame implements Serializable {
         return oppositionWatches;
     }
 
+    /** RES-03b: the played matches of the reserve competitions. Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> reserveFixtures = new ArrayList<>();
+
+    /** @return the played reserve-competition matches (never null) */
+    public List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> getReserveFixtures() {
+        if (reserveFixtures == null) {
+            reserveFixtures = new ArrayList<>();
+        }
+        return reserveFixtures;
+    }
+
     /** SCT-02: the trials clubs gave in practice matches. Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Trial> trials = new ArrayList<>();
 

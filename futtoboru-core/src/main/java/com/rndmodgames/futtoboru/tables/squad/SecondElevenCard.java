@@ -210,6 +210,20 @@ public class SecondElevenCard extends VisTable {
 
         addTrialists();
 
+        // RES-03b: the reserve competition the club's second eleven plays, and its place
+        com.rndmodgames.futtoboru.engine.team.ReserveCompetitions.Standing standing = game != null && saturday != null
+                ? com.rndmodgames.futtoboru.engine.team.ReserveCompetitions.standing(game, club, saturday) : null;
+        if (standing != null) {
+            VisLabel comp = new VisLabel(LanguageModLoader.format("second_xi_competition",
+                    com.rndmodgames.futtoboru.engine.team.ReserveCompetitions.competitionName(standing.edition()),
+                    standing.position(), standing.of(), standing.points(), standing.played()));
+            comp.setName("secondElevenCompetition");
+            comp.setColor(UiTheme.color("text.secondary"));
+            comp.setWrap(true);
+            add(comp).left().width(UiTheme.size("col.xwide")).padTop(UiTheme.space("xs"));
+            row();
+        }
+
         ReserveResult last = SecondEleven.last(club);
         VisLabel lastLine = new VisLabel(last != null ? LanguageModLoader.format(
                 last.isHome() ? "second_xi_last_home" : "second_xi_last_away",
