@@ -1,0 +1,877 @@
+[
+  {
+    "id": "press-20151101-boca-juniors-champions-campeonato-de-primera-division-2015-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-11-01",
+    "effective": "2015-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151101-boca-juniors-champions-campeonato-de-primera-division-2015-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2015_(Argentina)",
+      "https://en.wikipedia.org/wiki/2015_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-298: Campeonato de Primera División 2015 (Argentina): champion Boca Juniors, runner-up San Lorenzo. Argentine Primera División 2015, a single round-robin of 30 clubs, 30 matchdays. Boca Juniors were marked \"Campeón matemático\" after Boca Juniors 1-0 Tigre at La Bombonera (matchday 29; the es page prints the date only as the block header \"1 de noviembre\", not on the row; the year is the season's, so the day is taken from that header). Last fixture listed: Crucero del Norte 0-2 Aldosivi (date not printed on the row). Relegated as printed: Nueva Chicago and Crucero del Norte. Top scorer Marco Ruben 21. The standings table prints no deduction; the es position notes mention a transitory 3-point deduction for Arsenal and a transitory 3-point addition for Newell's Old Boys between matchdays 9 and 18 (not in the final table). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Boca Juniors 20-4-6 49-26 64; 2 San Lorenzo 18-7-5 44-20 61; 3 Rosario Central 16-11-3 47-26 59; 4 Racing Club 16-9-5 40-23 57; 5 Independiente 14-12-4 44-22 54; 6 Belgrano 14-9-7 33-23 51; 7 Estudiantes (LP) 14-9-7 34-28 51; 8 Banfield 14-8-8 38-32 50; 9 River Plate 13-10-7 46-33 49; 10 Tigre 12-10-8 32-25 46; 11 Quilmes 13-6-11 38-37 45; 12 Gimnasia y Esgrima (LP) 12-8-10 41-38 44; 13 Lanús 10-12-8 33-29 42; 14 Unión 9-14-7 38-37 41; 15 Aldosivi 11-7-12 37-40 40; 16 Newell's Old Boys 10-10-10 27-30 40; 17 San Martín (SJ) 8-13-9 32-34 37; 18 Olimpo 8-12-10 23-26 36; 19 Colón (SF) 7-13-10 26-31 34; 20 Argentinos Juniors 8-9-13 30-38 33; 21 Defensa y Justicia 8-8-14 27-31 32; 22 Godoy Cruz 8-8-14 32-40 32; 23 Huracán 6-12-12 29-37 30; 24 Sarmiento 7-9-14 24-34 30; 25 Temperley 6-12-12 19-29 30; 26 Nueva Chicago 7-8-15 29-38 29; 27 Vélez Sarsfield 7-8-15 27-37 29; 28 Arsenal 7-6-17 25-44 27; 29 Atlético de Rafaela 4-11-15 29-51 23; 30 Crucero del Norte 3-5-22 21-55 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160529-lanus-champions-campeonato-de-primera-division-2016-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-29",
+    "effective": "2016-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160529-lanus-champions-campeonato-de-primera-division-2016-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-298: Campeonato de Primera División 2016 (Argentina): champion Lanús, runner-up San Lorenzo. Argentine Primera División 2016 (30 clubs, two zones of 15, 16 matches each, then knock-outs): Lanús won the final 4-0 against San Lorenzo on 29 May 2016 at the Estadio Monumental Antonio Vespucio Liberti, Buenos Aires (attendance 52,260; Lanús second title). Relegated as printed: Argentinos Juniors. Top scorer José Sand 15. No deductions printed. The two zone tables (cross-zone classics are played inside the zones, so the sums need not balance): Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Zone 1: 1 San Lorenzo 10-4-2 23-16 34; 2 Godoy Cruz 10-3-3 27-14 33; 3 Independiente 7-6-3 22-12 27; 4 Arsenal 8-3-5 21-15 27; 5 Gimnasia y Esgrima (LP) 7-4-5 19-19 25; 6 Vélez Sarsfield 7-3-6 20-19 24; 7 Rosario Central 5-5-6 19-16 20; 8 Patronato 5-5-6 19-23 20; 9 River Plate 4-6-6 21-22 18; 10 Sarmiento 4-5-7 10-18 17; 11 Colón 5-2-9 21-31 17; 12 Belgrano 4-4-8 21-24 16; 13 Banfield 2-9-5 15-20 15; 14 Quilmes 3-6-7 21-32 15; 15 Olimpo 3-4-9 11-20 13 | Zone 2: 1 Lanús 12-2-2 28-10 38; 2 Estudiantes (LP) 9-5-2 25-11 32; 3 Atlético Tucumán 9-3-4 26-19 30; 4 Defensa y Justicia 7-4-5 25-16 25; 5 Huracán 7-4-5 21-15 25; 6 Racing 6-6-4 29-26 24; 7 San Martín (SJ) 6-5-5 23-20 23; 8 Unión 5-7-4 24-22 22; 9 Tigre 5-5-6 21-17 20; 10 Boca Juniors 5-5-6 15-13 20; 11 Aldosivi 4-5-7 19-28 17; 12 Newell's Old Boys 3-7-6 16-21 16; 13 Temperley 4-4-8 14-21 16; 14 Argentinos Juniors 2-6-8 11-29 12; 15 Atlético de Rafaela 2-3-11 14-32 9 [flags as printed, not corrected: Zone 1: sum GF 290 v GA 301, sum W 84 v L 87 / Zone 2: sum GF 311 v GA 300, sum W 86 v L 83] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20170620-boca-juniors-champions-campeonato-de-primera-division-2016-17-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-20",
+    "effective": "2017-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170620-boca-juniors-champions-campeonato-de-primera-division-2016-17-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-298: Campeonato de Primera División 2016-17 (Argentina): champion Boca Juniors. Argentine Primera División 2016-17, a single round-robin of 30 clubs, 30 matchdays (32nd Boca title). The page says the title followed Banfield's defeat by San Lorenzo on 20 June 2017 (score and Boca's own fixture not printed; the runner-up is not labelled: River Plate and Estudiantes (LP) both on 56). Relegated as printed: Aldosivi, Atlético de Rafaela, Quilmes, Sarmiento. Top scorer Darío Benedetto 21. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Boca Juniors (C) 18-9-3 62-25 63; 2 River Plate 16-8-6 51-28 56; 3 Estudiantes (LP) 16-8-6 46-26 56; 4 Racing 17-4-9 51-40 55; 5 Banfield 17-3-10 42-35 54; 6 Independiente 14-11-5 39-23 53; 7 San Lorenzo 16-5-9 46-35 53; 8 Lanús 14-8-8 36-25 50; 9 Newell's Old Boys 14-7-9 40-30 49; 10 Defensa y Justicia 14-7-9 31-23 49; 11 Colón 14-7-9 32-25 49; 12 Rosario Central 11-11-8 40-31 44; 13 Gimnasia y Esgrima (LP) 12-7-11 26-24 43; 14 Godoy Cruz 13-4-13 34-34 43; 15 Talleres (C) 11-9-10 35-30 42; 16 Olimpo 9-11-10 37-32 38; 17 Atlético Rafaela 10-7-13 31-30 37; 18 Temperley 10-7-13 30-38 37; 19 Vélez Sarsfield 10-7-13 31-40 37; 20 Patronato 8-10-12 30-40 34; 21 Atlético Tucumán 8-9-13 34-40 33; 22 San Martín (SJ) 7-12-11 27-40 33; 23 Unión 8-8-14 25-39 32; 24 Tigre 8-7-15 33-43 31; 25 Huracán 6-11-13 23-30 29; 26 Sarmiento 7-7-16 31-51 28; 27 Arsenal 7-6-17 27-50 27; 28 Belgrano 5-11-14 21-34 26; 29 Quilmes 6-7-17 18-43 25; 30 Aldosivi 5-10-15 15-40 25 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20180509-boca-juniors-champions-superliga-argentina-2017-18-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-09",
+    "effective": "2018-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180509-boca-juniors-champions-superliga-argentina-2017-18-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-298: Superliga Argentina 2017-18 (Argentina): champion Boca Juniors. First Superliga season: 28 clubs, a single round-robin of 27 matches. Boca Juniors won their 33rd title \"with one match to spare\"; the page prints Boca Juniors 2-2 Gimnasia y Esgrima (LP) on 9 May 2018 (home side not printed); runner-up not labelled (Godoy Cruz second in the table). Relegated as printed: Temperley, Olimpo, Arsenal, Chacarita Juniors. Top scorer Santiago García 17. Printed deduction: Newell's Old Boys one point for debts owed to former players (table note 3), already in the printed points. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Boca Juniors (C) 18-4-5 50-22 58; 2 Godoy Cruz 17-5-5 45-24 56; 3 San Lorenzo 14-8-5 31-20 50; 4 Huracán 13-9-5 35-24 48; 5 Talleres (C) 13-7-7 33-20 46; 6 Independiente 13-7-7 29-19 46; 7 Racing 13-6-8 46-32 45; 8 River Plate 13-6-8 39-26 45; 9 Defensa y Justicia 13-5-9 41-34 44; 10 Unión 11-10-6 33-23 43; 11 Colón 11-8-8 32-22 41; 12 Argentinos Juniors 12-5-10 36-30 41; 13 Belgrano 10-10-7 29-28 40; 14 Vélez Sarsfield 10-8-9 31-32 38; 15 Atlético Tucumán 8-12-7 29-26 36; 16 Estudiantes (LP) 10-6-11 25-26 36; 17 Banfield 9-8-10 27-24 35; 18 San Martín (SJ) 9-6-12 30-36 33; 19 Patronato 8-9-10 26-32 33; 20 Rosario Central 8-8-11 30-41 32; 21 Newell's Old Boys 8-6-13 23-28 29; 22 Lanús 6-11-10 20-37 29; 23 Gimnasia y Esgrima (LP) 7-6-14 28-43 27; 24 Tigre 4-12-11 26-33 24; 25 Temperley 5-8-14 22-46 23; 26 Chacarita Juniors 4-6-17 23-40 18; 27 Arsenal 3-8-16 19-36 17; 28 Olimpo 3-6-18 16-50 15 [flags as printed, not corrected: table: Newell's Old Boys printed 29 v 3W+D 30] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150503-vasco-da-gama-champions-campeonato-carioca-de-futebol-de-2015",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-03",
+    "effective": "2015-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150503-vasco-da-gama-champions-campeonato-carioca-de-futebol-de-2015",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2015"
+    ],
+    "notes": "R-298: Campeonato Carioca de Futebol de 2015: champion Vasco da Gama, runner-up Botafogo. Campeonato Carioca 2015: Taça Guanabara (16 clubs, 15 matches) and Taça Rio (12 clubs, 11 matches) tables; the overall classification is cut off on the page read. Final in two legs: 26 April 2015 Vasco da Gama 1-0 Botafogo and 3 May 2015 Botafogo 1-2 Vasco da Gama (aggregate 3-1). Relegated: Barra Mansa and Nova Iguaçu. Top scorer Fred (Fluminense) 11. Negative points for Barra Mansa as printed. The page's first window only (first 100,000 characters) was read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Taça Guanabara: 1 Botafogo 11-3-1 31-9 36; 2 Flamengo 11-3-1 31-9 36; 3 Vasco da Gama 10-3-2 31-13 33; 4 Fluminense 10-1-4 29-15 31; 5 Madureira 9-3-3 26-12 30; 6 Macaé 7-5-3 17-14 26; 7 Volta Redonda 6-5-4 20-21 23; 8 Bangu 6-4-5 22-21 22; 9 Resende 4-4-7 18-23 16; 10 Friburguense 3-5-7 16-24 14; 11 Cabofriense 3-3-9 13-27 12; 12 Bonsucesso 2-5-8 8-18 11; 13 Tigres do Brasil 1-8-6 10-22 11; 14 Boavista-RJ 1-5-9 12-27 8; 15 Nova Iguaçu 1-5-9 10-26 8; 16 Barra Mansa 1-6-8 14-27 -6 | Taça Rio: 1 Madureira 9-2-0 23-3 29; 2 Bangu 6-4-1 20-12 22; 3 Macaé 6-4-1 15-9 22; 4 Volta Redonda 5-4-2 14-12 19; 5 Resende 4-4-3 17-16 16; 6 Cabofriense 3-3-5 12-16 12; 7 Friburguense 2-5-4 10-13 11; 8 Bonsucesso 2-5-4 8-8 11; 9 Tigres do Brasil 1-6-4 7-14 9; 10 Boavista-RJ 1-5-5 11-19 8; 11 Nova Iguaçu 1-4-6 7-15 7; 12 Barra Mansa 1-4-6 10-17 -2 [flags as printed, not corrected: Taça Guanabara: Barra Mansa printed -6 v 3W+D 9 / Taça Rio: Barra Mansa printed -2 v 3W+D 7] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160508-vasco-da-gama-champions-campeonato-carioca-de-futebol-de-2016",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-08",
+    "effective": "2016-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160508-vasco-da-gama-champions-campeonato-carioca-de-futebol-de-2016",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2016"
+    ],
+    "notes": "R-298: Campeonato Carioca de Futebol de 2016: champion Vasco da Gama, runner-up Botafogo. Campeonato Carioca 2016: only the Taça Guanabara Grupo C table was readable (groups A and B and the Taça Rio table are not printed in the part of the page read, first 100,000 characters plus the tail). Final in two legs: 1 May 2016 Botafogo 0-1 Vasco da Gama and 8 May 2016 Vasco da Gama 1-1 Botafogo (both Maracanã). Taça Rio champion Volta Redonda (Volta Redonda 3-0 Resende; date not printed). The page prints Vasco da Gama's Taça Guanabara win as \"Campeão (12.º título)\". Relegated: America and Friburguense. Top scorer Tiago Amaral (Volta Redonda) 10. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Taça Guanabara Grupo C: 1 Vasco da Gama 5-2-0 8-2 17; 2 Fluminense 4-2-1 10-3 14; 3 Botafogo 4-2-1 8-4 14; 4 Flamengo 3-3-1 10-4 12; 5 Volta Redonda 2-2-3 6-8 8; 6 Boavista-RJ 2-0-5 3-10 6; 7 Bangu 1-1-5 5-13 4; 8 Madureira 0-2-5 4-10 2 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20170507-flamengo-champions-campeonato-carioca-de-futebol-de-2017",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-07",
+    "effective": "2017-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170507-flamengo-champions-campeonato-carioca-de-futebol-de-2017",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2017"
+    ],
+    "notes": "R-298: Campeonato Carioca de Futebol de 2017: champion Flamengo, runner-up Fluminense. Campeonato Carioca 2017 (Flamengo 34th title, \"é campeão invicto\" in a reference title). The page has no final section in the part read: first leg Fluminense 0-1 Flamengo on 1 May 2017 and the second leg dated 7 May 2017 come from reference titles; the second-leg score is not printed. Taça Guanabara: Fluminense 3-3 Flamengo (Fluminense 4-2 on penalties), 5 March 2017; Taça Rio: Vasco da Gama 2-0 Botafogo, 16 April 2017. Relegated: Campos and Tigres do Brasil. Top scorer Paolo Guerrero (Flamengo) 10. Overall classification as printed (rows 13-16 played 6 matches only and rank below the 12 clubs that played 11). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Overall: 1 Flamengo 8-3-0 30-7 27; 2 Fluminense 8-2-1 26-8 26; 3 Vasco da Gama 6-3-2 14-10 21; 4 Botafogo 6-2-3 19-14 20; 5 Nova Iguaçu 4-4-3 12-13 16; 6 Madureira 4-3-4 13-15 15; 7 Volta Redonda 3-5-3 15-17 14; 8 Boavista-RJ 3-3-5 9-13 12; 9 Portuguesa-RJ 2-4-5 12-22 10; 10 Bangu 2-3-6 9-20 9; 11 Resende 2-2-7 10-14 8; 12 Macaé 0-2-9 9-25 2; 13 Cabofriense 5-1-0 15-4 16; 14 Bonsucesso 2-2-2 5-4 8; 15 Campos 1-3-2 8-10 6; 16 Tigres do Brasil 0-2-4 4-14 2 [flags as printed, not corrected: Overall: Madureira GD printed -1 v -2] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20180408-botafogo-champions-campeonato-carioca-de-futebol-de-2018",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-04-08",
+    "effective": "2018-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180408-botafogo-champions-campeonato-carioca-de-futebol-de-2018",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2018"
+    ],
+    "notes": "R-298: Campeonato Carioca de Futebol de 2018: champion Botafogo, runner-up Vasco da Gama. Campeonato Carioca 2018 (first window of the page, 100,000 characters). Final in two legs: 1 April 2018 Botafogo 2-3 Vasco da Gama (Nilton Santos) and 8 April 2018 Vasco da Gama 0-1 Botafogo (Maracanã); Botafogo champion as printed (the aggregate and decider are not stated in the text read). Taça Guanabara: Flamengo 2-0 Boavista-RJ, 18 February 2018, Kleber Andrade (runner-up inferred by the page reader from the attendance table, so not staged as a printed fact); Taça Rio: Fluminense 3-0 Botafogo, 25 March 2018, Maracanã. Relegated: America and Bonsucesso. Top scorer Pedro (Fluminense) 7. The group tables below are the Taça Guanabara and Taça Rio groups B and C (group A not read). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Taça Guanabara Grupo B: 1 Flamengo 4-1-0 5-0 13; 2 Bangu 2-2-1 6-3 8; 3 Vasco da Gama 2-1-2 8-7 7; 4 Nova Iguaçu 1-2-2 5-6 5; 5 Cabofriense 1-1-3 5-8 4; 6 Volta Redonda 1-1-3 6-11 4 | Taça Guanabara Grupo C: 1 Boavista-RJ 3-0-2 5-3 9; 2 Botafogo 2-3-0 5-3 9; 3 Fluminense 2-2-1 4-4 8; 4 Portuguesa-RJ 1-3-1 4-4 6; 5 Macaé 1-1-3 5-7 4; 6 Madureira 0-3-2 3-5 3 | Taça Rio Grupo B: 1 Vasco da Gama 4-1-1 12-8 13; 2 Flamengo 4-0-2 12-5 12; 3 Cabofriense 3-1-2 8-6 10; 4 Bangu 1-2-3 5-11 5; 5 Volta Redonda 0-3-3 5-9 3; 6 Nova Iguaçu 0-1-5 5-11 1 | Taça Rio Grupo C: 1 Fluminense 4-2-0 13-3 14; 2 Botafogo 3-1-2 7-6 10; 3 Portuguesa-RJ 3-1-2 7-8 10; 4 Boavista-RJ 3-0-3 11-14 9; 5 Macaé 2-2-2 7-6 8; 6 Madureira 1-2-3 5-10 5 [flags as printed, not corrected: Taça Rio Grupo B: sum GF 47 v GA 50, sum W 12 v L 16 / Taça Rio Grupo C: sum GF 50 v GA 47, sum W 16 v L 12] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150520-cobresal-champions-torneo-clausura-2015-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-20",
+    "effective": "2015-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150520-cobresal-champions-torneo-clausura-2015-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2015_(Chile)"
+    ],
+    "notes": "R-298: Torneo Clausura 2015 (Chile): champion Cobresal, runner-up Colo-Colo. Chilean Primera División, Torneo Clausura 2015 (18 clubs, 17 matchdays; Cobresal's first title). The date is the end of the tournament in the infobox (2 January to 20 May 2015), not a printed title-deciding match. The es table is the \"Clasificación\" updated to matches played on 3 May 2015, so it may not be the final table (Universidad de Concepción shows 18 played, the rest 17). Relegated: Barnechea, Ñublense, Cobreloa. Top scorers Esteban Paredes (Colo-Colo) and Jean Paul Pineda (Unión La Calera), 11 each. No points deduction printed (O'Higgins and Deportes Iquique had to play their first two home matches without public). First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Cobresal 10-4-3 29-20 34; 2 Colo-Colo 10-2-5 32-21 32; 3 Huachipato 9-4-4 29-28 31; 4 Universidad Católica 8-5-4 40-31 29; 5 Unión La Calera 8-3-6 33-26 27; 6 Universidad de Concepción 8-3-7 27-26 27; 7 Universidad de Chile 8-2-7 36-27 26; 8 San Marcos de Arica 6-6-5 26-19 24; 9 O'Higgins 6-6-5 21-23 24; 10 Unión Española 6-5-6 20-23 23; 11 Audax Italiano 5-6-6 23-24 21; 12 Deportes Iquique 6-3-8 27-30 21; 13 Deportes Antofagasta 6-2-9 25-27 20; 14 Cobreloa 6-4-7 22-23 19; 15 Ñublense 5-4-8 19-21 19; 16 Palestino 5-4-8 26-34 19; 17 Santiago Wanderers 4-5-8 21-26 17; 18 Barnechea 2-2-13 13-40 8 [flags as printed, not corrected: table: Universidad de Concepción played 18 v 17, Cobreloa printed 19 v 3W+D 22, sum W 118 v L 119] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160111-colo-colo-champions-torneo-apertura-2015-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-01-11",
+    "effective": "2016-01-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160111-colo-colo-champions-torneo-apertura-2015-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2015_(Chile)"
+    ],
+    "notes": "R-298: Torneo Apertura 2015 (Chile): champion Colo-Colo, runner-up Universidad Católica. Chilean Primera División, Torneo Apertura 2015 (16 clubs, 15 matchdays; Colo-Colo 31st title). Decisive match: Santiago Wanderers 2-1 Colo-Colo, 11 January 2016, 18:00, Estadio Elías Figueroa Brander, Valparaíso (Ramos 26' and 41'; Paredes 18'), originally set for 6 December 2015 and played without spectators; the page lists Colo-Colo as champion with 33 points. The \"Relevos\" section lists Ñublense, Cobreloa and Barnechea as descending to Primera B (San Luis ascending), not tied to this table. Top scorer not printed. \"[CC]\" next to Universidad de Chile is unexplained in the text read. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Colo-Colo 11-0-4 24-14 33; 2 Universidad Católica 10-2-3 33-15 32; 3 Universidad de Concepción 9-1-5 29-19 28; 4 Palestino 8-4-3 23-17 28; 5 Audax Italiano 7-5-3 22-19 26; 6 Unión Española 7-3-5 30-20 24; 7 O'Higgins 7-2-6 23-23 23; 8 Santiago Wanderers 5-5-5 20-19 20; 9 Cobresal 6-0-9 23-28 18; 10 San Marcos de Arica 5-2-8 18-20 17; 11 Universidad de Chile 4-5-6 24-30 17; 12 Huachipato 4-4-7 16-21 16; 13 Deportes Iquique 4-4-7 20-28 16; 14 Unión La Calera 4-3-8 13-27 15; 15 San Luis de Quillota 4-1-10 18-24 13; 16 Deportes Antofagasta 2-5-8 11-23 11 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160430-universidad-catolica-champions-torneo-clausura-2016-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-04-30",
+    "effective": "2016-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160430-universidad-catolica-champions-torneo-clausura-2016-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2016_(Chile)"
+    ],
+    "notes": "R-298: Torneo Clausura 2016 (Chile): champion Universidad Católica, runner-up Colo-Colo. Chilean Primera División, Torneo Clausura 2016 (16 clubs, 15 matchdays; Universidad Católica 11th title). The date is the table's \"updated to matches played on 30 April 2016\" note, not a printed title match; no decisive match is named (the last-round fixture listed for Universidad Católica is 2-1 against Audax Italiano, no date printed). Relegated: San Marcos de Arica and Unión La Calera (marked (D) in the accumulated 2015-16 table). Top scorer Nicolás Castillo (Universidad Católica) 11. No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Universidad Católica 9-2-4 33-25 29; 2 Colo-Colo 8-4-3 19-11 28; 3 O'Higgins 8-4-3 28-24 28; 4 Palestino 6-7-2 24-18 25; 5 Universidad de Concepción 8-1-6 22-24 25; 6 Santiago Wanderers 6-5-4 31-26 23; 7 Deportes Antofagasta 6-3-6 23-18 21; 8 Deportes Iquique 4-7-4 23-22 19; 9 Huachipato 4-7-4 26-27 19; 10 Universidad de Chile 3-7-5 29-25 16; 11 San Luis de Quillota 3-7-5 22-25 16; 12 Audax Italiano 3-7-5 16-19 16; 13 Unión Española 2-9-4 20-24 15; 14 Cobresal 3-5-7 14-21 14; 15 San Marcos de Arica 2-6-7 10-17 12; 16 Unión La Calera 2-5-8 16-30 11 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161231-universidad-catolica-champions-torneo-apertura-2016-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-31",
+    "effective": "2016-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161231-universidad-catolica-champions-torneo-apertura-2016-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2016_(Chile)"
+    ],
+    "notes": "R-298: Torneo Apertura 2016 (Chile): champion Universidad Católica, runner-up Deportes Iquique. Chilean Primera División, Torneo Apertura 2016 (16 clubs, 15 matchdays; Universidad Católica 12th title). The page names no title match; the title was decided by the points table and no date is printed (31 December is a year placeholder). Relegation box (Descenso a Primera B 2016-17): San Marcos de Arica (15th) and Unión La Calera (16th), clubs that do not appear in this table (the page does not explain). Top scorer Nicolás Castillo (Universidad Católica) 13. No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Universidad Católica 9-4-2 37-18 31; 2 Deportes Iquique 8-4-3 28-22 28; 3 Unión Española 8-3-4 27-20 27; 4 O'Higgins 7-5-3 23-15 26; 5 Colo-Colo 6-5-4 26-20 23; 6 Palestino 6-3-6 25-19 21; 7 Universidad de Chile 5-6-4 23-22 21; 8 San Luis de Quillota 6-3-6 21-22 21; 9 Deportes Antofagasta 5-4-6 17-22 19; 10 Huachipato 4-6-5 24-24 18; 11 Santiago Wanderers 5-3-7 13-20 18; 12 Deportes Temuco 5-1-9 15-21 16; 13 Cobresal 4-4-7 14-21 16; 14 Everton 3-6-6 22-28 15; 15 Audax Italiano 4-3-8 17-28 15; 16 Universidad de Concepción 4-2-9 15-25 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171231-colo-colo-champions-torneo-transicion-2017-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-31",
+    "effective": "2017-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171231-colo-colo-champions-torneo-transicion-2017-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Transici%C3%B3n_2017_(Chile)"
+    ],
+    "notes": "R-298: Torneo Transición 2017 (Chile): champion Colo-Colo, runner-up Unión Española. Chilean Primera División, Torneo Transición 2017 (16 clubs, 15 matchdays; Colo-Colo 32nd title). No title match or date printed (31 December is a year placeholder). The infobox lists Santiago Wanderers under \"Descenso(s)\" tagged \"(Promoción)\"; the page states no other relegation outcome. Top scorer Bryan Carrasco (Audax Italiano) 10. No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Colo-Colo 10-3-2 33-13 33; 2 Unión Española 9-4-2 18-12 31; 3 Universidad de Chile 9-3-3 21-18 30; 4 Everton 7-5-3 24-19 26; 5 Audax Italiano 7-4-4 24-19 25; 6 Deportes Temuco 5-7-3 15-12 22; 7 Deportes Antofagasta 5-6-4 14-13 21; 8 Curicó Unido 5-3-7 11-14 18; 9 San Luis de Quillota 5-3-7 15-20 18; 10 Universidad de Concepción 3-8-4 16-15 17; 11 Universidad Católica 4-4-7 17-19 16; 12 Huachipato 5-1-9 11-17 16; 13 Santiago Wanderers 2-9-4 16-17 15; 14 O'Higgins 4-3-8 15-24 15; 15 Palestino 3-4-8 18-24 13; 16 Deportes Iquique 2-3-10 8-20 9 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150607-deportivo-cali-champions-torneo-apertura-2015-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-07",
+    "effective": "2015-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150607-deportivo-cali-champions-torneo-apertura-2015-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Apertura 2015 (Colombia, Categoría Primera A): champion Deportivo Cali, runner-up Independiente Medellín. Categoría Primera A 2015, Torneo Apertura (20 clubs, 20 first-stage rounds; Deportivo Cali 9th title). Finals: 3 June 2015 Deportivo Cali 1-0 Independiente Medellín (Estadio Deportivo Cali, Palmira; Preciado 17') and 7 June 2015 Independiente Medellín 1-1 Deportivo Cali (Estadio Atanasio Girardot; Monsalvo 70', Roa 40'; attendance 44,078). Quarter-finals: Deportes Tolima 5-3 Atlético Huila, Millonarios 6-3 Envigado, Atlético Nacional 3-4 Deportivo Cali, Junior 0-4 Independiente Medellín (0-3 first leg awarded for Junior's breach of foreign-player rules, original 2-2); semi-finals: Deportes Tolima 1-3 Independiente Medellín, Millonarios 3-3 Deportivo Cali (3-4 on penalties). Top scorer Fernando Uribe (Millonarios) 15. Awarded results printed: Independiente Medellín 3-0 at Cúcuta Deportivo (pitch invasion, original 1-2), Jaguares 3-0 at Deportivo Cali (unauthorised player, original 0-1). No point deduction printed. Relegated (2015, by average): Uniautónoma and Cúcuta Deportivo. The table below is the first stage only. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Huila 12-5-3 33-22 41; 2 Envigado 10-6-4 21-13 36; 3 Deportivo Cali 10-5-5 36-24 35; 4 Independiente Medellín 10-5-5 31-22 35; 5 Millonarios 9-7-4 36-23 34; 6 Atlético Nacional 10-4-6 33-24 34; 7 Deportes Tolima 9-6-5 29-16 33; 8 Junior 9-6-5 27-16 33; 9 Santa Fe 8-7-5 29-19 31; 10 Águilas Doradas 8-6-6 23-16 30; 11 Patriotas 7-6-7 17-18 27; 12 La Equidad 6-8-6 21-21 26; 13 Once Caldas 5-8-7 29-32 23; 14 Cortuluá 5-6-9 22-25 21; 15 Jaguares 5-6-9 21-32 21; 16 Alianza Petrolera 3-11-6 17-22 20; 17 Boyacá Chicó 3-8-9 16-29 17; 18 Cúcuta Deportivo 2-9-9 16-33 15; 19 Uniautónoma 3-6-11 13-30 15; 20 Deportivo Pasto 2-3-15 11-44 9 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151220-atletico-nacional-champions-torneo-finalizacion-2015-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-20",
+    "effective": "2015-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151220-atletico-nacional-champions-torneo-finalizacion-2015-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Finalización 2015 (Colombia, Categoría Primera A): champion Atlético Nacional, runner-up Junior. Categoría Primera A 2015, Torneo Finalización (20 clubs; Atlético Nacional 15th title). Finals: 16 December 2015 Junior 2-1 Atlético Nacional (Estadio Metropolitano Roberto Meléndez, Barranquilla; Ovelar 16', Toloza 22'; Chará 68') and 20 December 2015 Atlético Nacional 1-0 Junior (Estadio Atanasio Girardot; Moreno 1'); Atlético Nacional won the penalty shoot-out 3-2. Quarter-finals: Deportivo Cali 1-3 Atlético Nacional, Santa Fe 3-4 Junior, Once Caldas 2-3 Deportes Tolima, Alianza Petrolera 0-6 Independiente Medellín; semi-finals: Independiente Medellín 1-2 Atlético Nacional, Deportes Tolima 0-2 Junior. Top scorer Jefferson Duque (Atlético Nacional) 15. First stage only below; the aggregate table of both tournaments (Atlético Nacional 90, Independiente Medellín 90) is not repeated. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Nacional 14-3-3 33-7 45; 2 Junior 11-3-6 31-23 36; 3 Deportes Tolima 10-5-5 23-14 35; 4 Independiente Medellín 10-5-5 23-18 35; 5 Once Caldas 9-7-4 25-14 34; 6 Alianza Petrolera 9-6-5 18-12 33; 7 Deportivo Cali 9-5-6 30-28 32; 8 Santa Fe 8-7-5 26-15 31; 9 Patriotas 9-4-7 24-19 31; 10 Deportivo Pasto 9-3-8 25-26 30; 11 Millonarios 7-7-6 20-16 28; 12 La Equidad 8-4-8 22-27 28; 13 Envigado 6-7-7 18-18 25; 14 Águilas Doradas 5-9-6 17-16 24; 15 Cortuluá 6-6-8 20-20 24; 16 Uniautónoma 6-4-10 18-26 22; 17 Boyacá Chicó 4-5-11 10-29 17; 18 Atlético Huila 3-7-10 12-28 16; 19 Cúcuta Deportivo 3-3-14 15-37 12; 20 Jaguares 2-4-14 18-35 10 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160619-independiente-medellin-champions-torneo-apertura-2016-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-19",
+    "effective": "2016-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160619-independiente-medellin-champions-torneo-apertura-2016-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Apertura 2016 (Colombia, Categoría Primera A): champion Independiente Medellín, runner-up Junior. Categoría Primera A 2016, Torneo Apertura (20 clubs; Independiente Medellín 6th title). Finals: 15 June 2016 Junior 1-1 Independiente Medellín (Estadio Metropolitano Roberto Meléndez, Barranquilla) and 19 June 2016 Independiente Medellín 2-0 Junior (Estadio Atanasio Girardot). Semi-finals: Cortuluá v Independiente Medellín 3-3 (7-8 on penalties; legs 1-2, 2-1), Junior v Atlético Nacional 1-1 (4-2 on penalties; legs 1-1, 0-0). Top scorer Miguel Borja (Cortuluá) 19. The page prints an awarded 3-0 away win for Atlético Bucaramanga after a pitch invasion by Millonarios fans (original 0-1). Relegated (2016 by average): Boyacá Chicó and Fortaleza. First stage only below. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Independiente Medellín 11-7-2 33-17 40; 2 Atlético Nacional 12-3-5 42-20 39; 3 Millonarios 11-4-5 30-17 37; 4 Santa Fe 11-4-5 28-18 37; 5 Junior 10-7-3 28-20 37; 6 Rionegro Águilas 10-4-6 30-23 34; 7 Deportivo Cali 9-5-6 35-28 32; 8 Cortuluá 8-7-5 29-23 31; 9 Patriotas 8-5-7 22-23 29; 10 Once Caldas 7-5-8 26-22 26; 11 Deportivo Pasto 5-9-6 19-23 24; 12 Deportes Tolima 7-3-10 25-32 24; 13 Atlético Bucaramanga 3-14-3 21-27 23; 14 Jaguares 6-5-9 16-29 23; 15 Envigado 4-7-9 21-22 19; 16 Atlético Huila 5-4-11 18-26 19; 17 La Equidad 4-7-9 20-30 19; 18 Boyacá Chicó 3-8-9 17-28 17; 19 Alianza Petrolera 4-5-11 24-38 17; 20 Fortaleza 4-3-13 16-34 15 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161218-santa-fe-champions-torneo-finalizacion-2016-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-18",
+    "effective": "2016-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161218-santa-fe-champions-torneo-finalizacion-2016-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Finalización 2016 (Colombia, Categoría Primera A): champion Santa Fe, runner-up Deportes Tolima. Categoría Primera A 2016, Torneo Finalización (20 clubs; Santa Fe 9th title). Finals: 14 December 2016 Deportes Tolima 0-0 Santa Fe (Estadio Manuel Murillo Toro, Ibagué) and 18 December 2016 Santa Fe 1-0 Deportes Tolima (Estadio El Campín, Bogotá). Semi-finals: Santa Fe v Atlético Nacional 5-1 (legs 1-1, 4-0), Atlético Bucaramanga v Deportes Tolima 2-2 (Tolima 4-2 on penalties; legs 1-0, 1-2). Top scorer Ayron del Valle (Millonarios) 12. First stage only below; the aggregate table printed Santa Fe 85, Atlético Nacional 84, Independiente Medellín 83 and is not repeated. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Nacional 9-10-1 32-19 37; 2 Deportivo Cali 10-4-6 25-17 34; 3 Deportes Tolima 8-9-3 25-16 33; 4 Santa Fe 9-6-5 22-15 33; 5 Independiente Medellín 9-6-5 31-26 33; 6 Millonarios 10-3-7 28-23 33; 7 Atlético Bucaramanga 9-5-6 26-19 32; 8 Patriotas 9-5-6 23-19 32; 9 Envigado 9-5-6 23-20 32; 10 Alianza Petrolera 8-6-6 22-17 30; 11 Junior 7-7-6 25-27 28; 12 Rionegro Águilas 7-5-8 23-28 26; 13 Once Caldas 7-4-9 25-24 25; 14 La Equidad 5-8-7 24-27 23; 15 Jaguares 6-5-9 16-20 23; 16 Atlético Huila 6-5-9 18-27 23; 17 Fortaleza 5-5-10 20-28 20; 18 Deportivo Pasto 5-5-10 19-28 20; 19 Cortuluá 3-5-12 22-34 14; 20 Boyacá Chicó 4-2-14 18-33 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151231-emelec-champions-campeonato-ecuatoriano-de-futbol-2015-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-31",
+    "effective": "2015-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151231-emelec-champions-campeonato-ecuatoriano-de-futbol-2015-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2015"
+    ],
+    "notes": "R-298: Campeonato Ecuatoriano de Fútbol 2015 (Serie A): champion Emelec, runner-up Liga de Quito. Ecuadorian Serie A 2015 (12 clubs, two stages of 22 matches, then a final; Emelec 13th title and first \"tri-campeonato\"). Emelec won the second stage and so reached the final against Liga de Quito (first-stage winner); the final legs, dates and scores are not printed in the text read, so the date is a year placeholder (31 December). Relegated: Liga de Loja and Deportivo Quito. Top scorer Miler Bolaños (Emelec) 25. Printed deductions: Barcelona 1 point (payroll records not submitted on time to the FEF) in the first stage; Liga de Loja 3 points (fielded Ángel Gracia in matchday 22 at Barcelona after his contract ended on 30 June); second-stage notes deduct Liga de Loja 1, Barcelona 1 (plus 6 by FIFA order), El Nacional 1, Deportivo Quito 6 (FIFA) plus 2. Only the first 200,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Primera etapa: 1 Liga de Quito 13-8-1 28-10 47; 2 Emelec 13-6-3 41-18 45; 3 Independiente del Valle 12-6-4 35-24 42; 4 Barcelona 10-3-9 33-24 32; 5 Deportivo Quito 7-8-7 33-37 29; 6 El Nacional 8-4-10 28-24 28; 7 River Ecuador 7-5-10 27-32 26; 8 Mushuc Runa 7-5-10 25-38 26; 9 Deportivo Cuenca 5-8-9 25-37 23; 10 Aucas 5-7-10 32-34 22; 11 Universidad Católica 5-6-11 22-31 21; 12 Liga de Loja 5-4-13 17-37 16 | Segunda etapa: 1 Emelec 12-7-3 42-20 43; 2 Liga de Quito 13-3-6 42-26 42; 3 Universidad Católica 12-4-6 35-27 40; 4 Independiente del Valle 11-4-7 45-30 37; 5 Aucas 8-8-6 27-25 32; 6 River Ecuador 7-7-8 26-30 28; 7 Liga de Loja 8-3-11 28-33 26; 8 Deportivo Cuenca 6-7-9 21-27 25; 9 Barcelona 8-7-7 23-21 24; 10 Mushuc Runa 5-9-8 26-33 24; 11 El Nacional 6-3-13 17-34 20; 12 Deportivo Quito 3-4-15 15-41 5 [flags as printed, not corrected: Primera etapa: Barcelona printed 32 v 3W+D 33, Liga de Loja printed 16 v 3W+D 19 / Segunda etapa: Liga de Loja printed 26 v 3W+D 27, Barcelona printed 24 v 3W+D 31, El Nacional printed 20 v 3W+D 21, Deportivo Quito printed 5 v 3W+D 13] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161231-barcelona-champions-campeonato-ecuatoriano-de-futbol-2016-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-31",
+    "effective": "2016-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161231-barcelona-champions-campeonato-ecuatoriano-de-futbol-2016-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2016"
+    ],
+    "notes": "R-298: Campeonato Ecuatoriano de Fútbol 2016 (Serie A): champion Barcelona, runner-up Emelec. Ecuadorian Serie A 2016 (12 clubs; Barcelona Sporting Club 15th title). Barcelona won the first and second stages outright, so no final was played (the page's third stage is cut off in the part read); no title day is printed, so the date is a year placeholder (31 December). Runner-up Emelec (infobox \"Segundo\"). Relegated: Aucas and Mushuc Runa. Top scorer Maxi Barreiro (Delfín) 26. A table note says Deportivo Cuenca had 1 point deducted for not submitting its June payroll records (in the second stage). Only the first 200,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Primera etapa: 1 Barcelona 15-2-5 51-19 47; 2 Emelec 13-4-5 37-24 43; 3 El Nacional 10-6-6 32-28 36; 4 Deportivo Cuenca 9-7-6 29-25 34; 5 Independiente del Valle 10-4-8 28-28 34; 6 Liga de Quito 8-7-7 20-23 31; 7 Universidad Católica 6-10-6 27-27 28; 8 River Ecuador 8-3-11 29-35 27; 9 Fuerza Amarilla 6-6-10 22-28 24; 10 Delfín 5-8-9 23-30 23; 11 Aucas 4-7-11 21-34 19; 12 Mushuc Runa 3-6-13 19-38 15 | Segunda etapa: 1 Barcelona 16-4-2 42-16 52; 2 Emelec 14-3-5 46-25 45; 3 Universidad Católica 8-7-7 29-33 31; 4 Independiente del Valle 9-3-10 27-26 30; 5 Liga de Quito 8-6-8 21-30 30; 6 El Nacional 7-8-7 31-30 29; 7 Mushuc Runa 8-4-10 30-36 28; 8 Delfín 7-4-11 28-32 25; 9 Deportivo Cuenca 7-5-10 30-35 25; 10 Fuerza Amarilla 6-7-9 27-34 25; 11 Aucas 5-9-8 26-27 24; 12 River Ecuador 6-2-14 20-31 20 [flags as printed, not corrected: Primera etapa: sum GF 338 v GA 339 / Segunda etapa: Deportivo Cuenca printed 25 v 3W+D 26, sum GF 357 v GA 355] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171217-emelec-champions-campeonato-ecuatoriano-de-futbol-2017-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-17",
+    "effective": "2017-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171217-emelec-champions-campeonato-ecuatoriano-de-futbol-2017-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2017"
+    ],
+    "notes": "R-298: Campeonato Ecuatoriano de Fútbol 2017 (Serie A): champion Emelec, runner-up Delfín. Ecuadorian Serie A 2017 (12 clubs; Emelec 14th title). Final legs as printed: first leg in Guayaquil Emelec 4-2 Delfín, second leg in Manta \"Emelec 0-2 Delfín\" (the page lists the score as 0-2; leg dates are not printed); the infobox dates are 29 January and 17 December, not labelled as leg dates, so 17 December 2017 is taken as the end of the tournament, not a printed title day. Relegated: Clan Juvenil and Fuerza Amarilla. Top scorer Hernán Barcos (Liga de Quito) 23. Printed deduction: Barcelona 6 points by FIFA over a debt owed to Boca Juniors (the first-stage 35 already reflects it). Fuerza Amarilla 5 points deducted in the second stage for not presenting payroll records. Only the first 200,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Primera etapa: 1 Delfín 13-8-1 35-14 47; 2 Emelec 9-11-2 32-21 38; 3 Independiente del Valle 10-7-5 27-19 37; 4 Barcelona 12-5-5 36-21 35; 5 Macará 9-6-7 29-30 33; 6 Deportivo Cuenca 7-8-7 24-23 29; 7 Universidad Católica 7-7-8 33-26 28; 8 River Ecuador 6-8-8 20-25 26; 9 El Nacional 5-8-9 27-36 23; 10 Liga de Quito 3-10-9 25-32 19; 11 Fuerza Amarilla 2-10-10 17-31 16; 12 Clan Juvenil 2-6-14 19-46 12 | Segunda etapa: 1 Emelec 14-3-5 39-20 45; 2 El Nacional 12-5-5 46-26 41; 3 Macará 10-7-5 28-17 37; 4 Delfín 9-10-3 30-20 37; 5 Liga de Quito 10-5-7 41-32 35; 6 Independiente del Valle 9-7-6 41-30 34; 7 Barcelona 8-8-6 26-20 32; 8 Deportivo Cuenca 9-5-8 27-26 32; 9 Guayaquil City 4-7-11 15-31 19; 10 Universidad Católica 5-2-15 23-41 17; 11 Clan Juvenil 4-5-13 31-56 17; 12 Fuerza Amarilla 5-2-15 17-45 12 [flags as printed, not corrected: Primera etapa: Barcelona printed 35 v 3W+D 41 / Segunda etapa: Fuerza Amarilla printed 12 v 3W+D 17] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181231-liga-de-quito-champions-campeonato-ecuatoriano-de-futbol-2018-serie-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-31",
+    "effective": "2018-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181231-liga-de-quito-champions-campeonato-ecuatoriano-de-futbol-2018-serie-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2018"
+    ],
+    "notes": "R-298: Campeonato Ecuatoriano de Fútbol 2018 (Serie A): champion Liga de Quito, runner-up Emelec. Ecuadorian Serie A 2018 (12 clubs; Liga de Quito 11th title; third place Barcelona). Final legs as printed: first leg in Guayaquil 1-1, second leg in Quito 1-0 (teams and dates not printed in the text read, so the date is a year placeholder, 31 December). Relegated: El Nacional and Guayaquil City. Top scorer Jhon Cifuente (Universidad Católica) 37. No deductions printed. Only the first 200,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Primera etapa: 1 Liga de Quito 14-4-4 32-18 46; 2 Barcelona 13-6-3 41-21 45; 3 Universidad Católica 11-5-6 40-28 38; 4 Emelec 11-4-7 34-27 37; 5 Delfín 10-3-9 35-34 33; 6 Independiente del Valle 9-4-9 30-27 31; 7 Aucas 6-11-5 25-18 29; 8 Macará 7-6-9 25-29 27; 9 El Nacional 6-5-11 24-35 23; 10 Deportivo Cuenca 5-7-10 21-33 22; 11 Guayaquil City 3-7-12 15-28 16; 12 Técnico Universitario 3-6-13 15-39 15 | Segunda etapa: 1 Emelec 12-5-5 35-17 41; 2 Macará 10-8-4 31-24 38; 3 Liga de Quito 9-10-3 32-19 37; 4 Delfín 9-9-4 34-22 36; 5 Barcelona 9-8-5 28-21 35; 6 Independiente del Valle 9-6-7 31-24 33; 7 Aucas 10-3-9 25-25 33; 8 Universidad Católica 8-3-11 29-32 27; 9 Técnico Universitario 8-3-11 33-38 27; 10 Deportivo Cuenca 6-5-11 23-31 23; 11 El Nacional 3-7-12 29-47 16; 12 Guayaquil City 3-5-14 19-49 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150531-cerro-porteno-champions-torneo-apertura-2015-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-cerro-porteno-champions-torneo-apertura-2015-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2015_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Apertura 2015 (Paraguay): champion Cerro Porteño, runner-up Guaraní. Paraguayan División de Honor, Torneo Apertura 2015 (12 clubs, 22 matchdays; Cerro Porteño 31st title, confirmed with one matchday left; the date is the table's 31 May 2015 end of the season, not a printed title day). Relegation by three-season average after the Clausura 2015: the page lists 3 de Febrero CDE and 12 de Octubre (I) (its table rows are not clearly identified). Top scorers (11 each) Fernando Fernández (Guaraní), José Ortigoza (Cerro Porteño), Santiago Salcedo (Sol de América). No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Cerro Porteño 16-4-2 41-19 52; 2 Guaraní 15-2-5 40-26 47; 3 Libertad 10-8-4 30-23 38; 4 Olimpia 9-8-5 32-22 35; 5 Sportivo Luqueño 10-4-8 35-29 34; 6 Sol de América 8-7-7 26-26 31; 7 Rubio Ñu 6-8-8 34-36 26; 8 Nacional 5-7-10 28-37 22; 9 Deportivo Santaní 4-9-9 27-33 21; 10 General Díaz 5-6-11 26-32 21; 11 Deportivo Capiatá 5-6-11 29-41 21; 12 Sportivo San Lorenzo 2-5-15 24-48 11 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151209-olimpia-champions-torneo-clausura-2015-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-09",
+    "effective": "2015-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151209-olimpia-champions-torneo-clausura-2015-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2015_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Clausura 2015 (Paraguay): champion Olimpia, runner-up Cerro Porteño. Paraguayan División de Honor, Torneo Clausura 2015 (12 clubs; Olimpia 40th title, the league's 113th championship as printed). Olimpia and Cerro Porteño finished level on 44 points, so the title was decided in an extra match on 9 December 2015: Olimpia 2-1 Cerro Porteño at the Estadio Defensores del Chaco (table \"updated 5 December 2015\"). The page contradicts itself on relegation: the infobox and relegation table mark Deportivo Santaní and San Lorenzo, the \"Relevo anual de clubes\" section names 3 de Febrero and 12 de Octubre (Santaní as promoted). Top scorer Santiago Salcedo (Sol de América) 19 (6 penalties). No deductions printed. Both Olimpia and Cerro Porteño printed as position 1. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Olimpia 13-5-4 40-22 44; 2 Cerro Porteño 14-2-6 32-23 44; 3 Guaraní 12-3-7 52-29 39; 4 Libertad 9-11-2 35-23 38; 5 Deportivo Capiatá 9-6-7 31-34 33; 6 Sol de América 7-5-10 35-35 26; 7 Deportivo Santaní 7-5-10 29-37 26; 8 General Díaz 6-6-10 18-35 24; 9 Sportivo Luqueño 6-5-11 39-43 23; 10 Rubio Ñu 5-7-10 22-29 22; 11 San Lorenzo 5-7-10 29-38 22; 12 Nacional 5-6-11 21-35 21 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160522-libertad-champions-torneo-apertura-2016-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-22",
+    "effective": "2016-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160522-libertad-champions-torneo-apertura-2016-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2016_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Apertura 2016 (Paraguay): champion Libertad, runner-up Olimpia. Paraguayan División de Honor, Torneo Apertura 2016 (12 clubs; Libertad 19th title). The page prints only the tournament span (22 January to 22 May 2016) and \"table updated 22 May 2016\", so 22 May is the end date, not a printed title day. Relegation: Deportivo Santaní (2nd-worst average) and Sportivo San Lorenzo (worst average) as printed. Top scorer Brian Montenegro (Nacional) 18 (2 penalties). No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Libertad 14-2-6 38-23 44; 2 Olimpia 14-1-7 57-30 43; 3 Sol de América 9-8-5 41-36 35; 4 Guaraní 10-5-7 35-31 35; 5 Rubio Ñu 10-3-9 31-32 33; 6 Cerro Porteño 9-4-9 40-32 31; 7 Deportivo Capiatá 8-6-8 42-42 30; 8 Sportivo Luqueño 7-6-9 28-31 27; 9 General Caballero 7-5-10 36-47 26; 10 General Díaz 6-6-10 32-44 24; 11 Nacional 6-5-11 36-42 23; 12 River Plate 3-7-12 17-43 16 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161218-guarani-champions-torneo-clausura-2016-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-18",
+    "effective": "2016-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161218-guarani-champions-torneo-clausura-2016-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2016_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Clausura 2016 (Paraguay): champion Guaraní, runner-up Olimpia. Paraguayan División de Honor, Torneo Clausura 2016 (12 clubs; Guaraní 11th title). The page prints only the tournament span (8 July to 18 December 2016), so 18 December is the end date, not a printed title day. Relegation conflict kept: the infobox and table notes put General Caballero and River Plate down, the \"Relevo anual de clubes\" section names Deportivo Santaní and Sportivo San Lorenzo. Top scorers (14 each) Ernesto Álvarez (Sol de América) and Cecilio Domínguez (Cerro Porteño). Printed: Olimpia was sanctioned by FIFA with a six-point deduction on 24 August and FIFA reversed it on 29 August (original points restored). First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Guaraní 15-3-4 32-19 48; 2 Olimpia 14-5-3 44-22 47; 3 Libertad 11-6-5 33-22 39; 4 Deportivo Capiatá 10-7-5 33-25 37; 5 Cerro Porteño 9-8-5 45-30 35; 6 Nacional 9-4-9 33-34 31; 7 Sol de América 7-7-8 32-34 28; 8 Sportivo Luqueño 6-8-8 19-31 26; 9 General Díaz 5-8-9 20-28 22; 10 General Caballero 4-8-10 23-34 20; 11 Rubio Ñu 3-6-13 15-27 15; 12 River Plate 3-3-16 25-48 12 [flags as printed, not corrected: table: General Díaz printed 22 v 3W+D 23, sum W 96 v L 95] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20170624-libertad-champions-torneo-apertura-2017-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-24",
+    "effective": "2017-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170624-libertad-champions-torneo-apertura-2017-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2017_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Apertura 2017 (Paraguay): champion Libertad, runner-up Guaraní. Paraguayan División de Honor, Torneo Apertura 2017 (12 clubs; Libertad 20th title). The tournament ended 24 June 2017 (Libertad 2-0 Independiente (CG), matchday 22); the page does not say which match decided the title, so 24 June is the end date. Relegated to División Intermedia (three-season average): General Caballero ZC and River Plate. Top scorer Santiago Salcedo (Libertad) 15 (5 penalties). No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Libertad 15-4-3 40-14 49; 2 Guaraní 15-3-4 48-31 48; 3 Olimpia 9-9-4 32-23 36; 4 Cerro Porteño 11-2-9 26-26 35; 5 Sol de América 8-10-4 31-17 34; 6 Independiente (CG) 7-8-7 27-27 29; 7 General Díaz 6-7-9 22-32 25; 8 Deportivo Capiatá 7-3-12 21-31 24; 9 Nacional 5-8-9 24-30 23; 10 Rubio Ñu 4-8-10 25-35 20; 11 Sportivo Luqueño 3-8-11 21-33 17; 12 Sportivo Trinidense 1-12-9 23-41 15 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171210-cerro-porteno-champions-torneo-clausura-2017-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-10",
+    "effective": "2017-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171210-cerro-porteno-champions-torneo-clausura-2017-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2017_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Clausura 2017 (Paraguay): champion Cerro Porteño, runner-up Olimpia. Paraguayan División de Honor, Torneo Clausura 2017 (12 clubs; Cerro Porteño 32nd title). The tournament ran 21 July to 10 December 2017 (end date, not a printed title day). Relegation as the page prints it, with a conflict: the infobox lists Sportivo Trinidense and Rubio Ñu (a playoff on 15 December 2017, Independiente 3-1 Rubio Ñu, after a tie on 1.068 points per game), but the \"Relevo de plazas\" section names General Caballero ZC and River Plate relegated and Independiente and Trinidense promoted. Top scorers (11 each) Rodrigo Bogarín (Guaraní) and Diego Churín (Cerro Porteño). No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Cerro Porteño 14-3-5 41-23 45; 2 Olimpia 12-6-4 37-20 42; 3 Guaraní 12-1-9 36-29 37; 4 General Díaz 9-8-5 30-21 35; 5 Sportivo Luqueño 9-6-7 36-31 33; 6 Sol de América 7-7-8 26-32 28; 7 Nacional 6-9-7 26-30 27; 8 Libertad 7-5-10 26-27 26; 9 Deportivo Capiatá 6-8-8 19-22 26; 10 Rubio Ñu 6-7-9 16-25 25; 11 Sportivo Trinidense 4-7-11 20-28 19; 12 Independiente (CG) 5-3-14 16-41 18 [flags as printed, not corrected: table: Independiente (CG) GD printed -26 v -25] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181231-olimpia-champions-torneo-apertura-2018-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-31",
+    "effective": "2018-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181231-olimpia-champions-torneo-apertura-2018-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2018_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Apertura 2018 (Paraguay): champion Olimpia, runner-up Cerro Porteño. Paraguayan División de Honor, Torneo Apertura 2018 (12 clubs; Olimpia 41st title, clinched two matchdays early; no match or date printed, so 31 December is a year placeholder). Relegated to División Intermedia: Rubio Ñu (2nd-worst average) and Sportivo Trinidense (worst average); neither appears in the printed averages table (it ranks 3 de Febrero last, 0.636). Top scorer Néstor Camacho (Olimpia) 14. Printed: two goals deducted from Sebastián Ferreira (Independiente CG) for a match lost under protest against Nacional in matchday 2 (Nacional awarded the points after Independiente fielded Augusto Ruiz Díaz ineligibly; the original result was 4-0 for Independiente). First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Olimpia 16-5-1 52-22 53; 2 Cerro Porteño 12-6-4 43-17 42; 3 Libertad 11-6-5 37-24 39; 4 Nacional 10-8-4 32-21 38; 5 Independiente (CG) 9-4-9 30-32 31; 6 Sol de América 8-6-8 36-40 30; 7 General Díaz 6-6-10 27-39 24; 8 Guaraní 6-5-11 25-39 23; 9 Deportivo Santaní 4-10-8 22-25 22; 10 Sportivo Luqueño 5-6-11 25-37 21; 11 Deportivo Capiatá 5-6-11 31-45 21; 12 3 de Febrero 2-8-12 21-40 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181231-olimpia-champions-torneo-clausura-2018-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-31",
+    "effective": "2018-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181231-olimpia-champions-torneo-clausura-2018-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2018_(Paraguay)"
+    ],
+    "notes": "R-298: Torneo Clausura 2018 (Paraguay): champion Olimpia, runner-up Cerro Porteño. Paraguayan División de Honor, Torneo Clausura 2018 (12 clubs; Olimpia 42nd title, second in a row after the Apertura, crowned with two rounds left; no match or date printed, so 31 December is a year placeholder). Relegation conflict: \"Relevo de plazas\" lists Rubio Ñu and Sportivo Trinidense relegated to División Intermedia, the \"Descenso de categoría\" table marks 3 de Febrero relegated to Segunda División. Top scorer Óscar Cardozo (Libertad) 15. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Olimpia 15-4-3 48-20 49; 2 Cerro Porteño 11-7-4 36-21 40; 3 Libertad 10-7-5 33-20 37; 4 Sol de América 9-6-7 29-30 33; 5 Deportivo Santaní 7-7-8 22-29 28; 6 Nacional 6-9-7 28-31 27; 7 Guaraní 6-7-9 27-30 25; 8 3 de Febrero 6-7-9 32-37 25; 9 Sportivo Luqueño 6-7-9 23-30 25; 10 Deportivo Capiatá 6-6-10 25-36 24; 11 General Díaz 5-7-10 30-39 22; 12 Independiente (CG) 4-8-10 22-32 20 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150503-santos-champions-campeonato-paulista-de-futebol-de-2015-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-03",
+    "effective": "2015-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150503-santos-champions-campeonato-paulista-de-futebol-de-2015-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2015_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-298: Campeonato Paulista de Futebol de 2015 - Série A1: champion Santos, runner-up Palmeiras. Campeonato Paulista Série A1 2015 (Santos 21st title): four groups of five, each club 15 matches (the other groups' clubs only, so group sums do not balance). Final in two legs: 26 April 2015 Palmeiras 1-0 Santos (Allianz Parque) and the second leg dated 3 May 2015 (score not clearly printed in the page read); the introduction says Santos won the final on penalties. Relegated: Penapolense, Portuguesa, Bragantino, Marília. Top scorer Ricardo Oliveira (Santos) 11. First 100,000 characters of the page read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Grupo A: 1 São Paulo 10-2-3 30-10 32; 2 Red Bull Brasil 7-3-5 20-19 24; 3 Mogi Mirim 5-5-5 17-20 20; 4 Ituano 4-8-3 12-13 20; 5 São Bernardo 5-3-7 13-13 18 | Grupo B: 1 Corinthians 11-4-0 28-10 37; 2 Ponte Preta 8-3-4 22-17 28; 3 Audax 6-4-5 23-19 22; 4 São Bento 4-9-2 17-13 21; 5 Rio Claro 4-4-7 11-16 16 | Grupo C: 1 Palmeiras 10-1-4 23-10 31; 2 Botafogo-SP 6-4-5 16-14 22; 3 Linense 4-3-8 13-25 16; 4 Portuguesa 2-7-6 13-22 13; 5 Marília 0-2-13 6-35 2 | Grupo D: 1 Santos 10-4-1 29-12 34; 2 XV de Piracicaba 5-3-9 17-20 18; 3 Capivariano 4-4-7 20-23 16; 4 Penapolense 4-3-8 17-22 15; 5 Bragantino 2-1-12 8-22 7 [flags as printed, not corrected: Grupo A: sum GF 92 v GA 75, sum W 31 v L 23 / Grupo B: Ponte Preta printed 28 v 3W+D 27, sum GF 101 v GA 75, sum W 33 v L 18 / Grupo C: Linense printed 16 v 3W+D 15, sum GF 71 v GA 106, sum W 22 v L 36 / Grupo D: XV de Piracicaba W+D+L=17 v P 15, sum GF 91 v GA 99, sum W 25 v L 37] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160508-santos-champions-campeonato-paulista-de-futebol-de-2016-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-08",
+    "effective": "2016-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160508-santos-champions-campeonato-paulista-de-futebol-de-2016-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2016_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-298: Campeonato Paulista de Futebol de 2016 - Série A1: champion Santos, runner-up Audax. Campeonato Paulista Série A1 2016 (Santos 22nd title per the infobox): four groups of five, 15 matches each against the other groups' clubs. Final in two legs, 1 May and 8 May 2016; the bracket prints F1 Audax 1-0 and F2 Santos 1-1 (as the reader gave it; a single decisive score is not printed). Relegated: Água Santa, Mogi Mirim, XV de Piracicaba, Oeste, Capivariano, Rio Claro. Top scorer Roger (Red Bull Brasil) 11 (scorers table updated to 27 April 2016, so possibly not final). First 100,000 characters of the page read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Grupo A: 1 Santos 9-5-1 28-14 32; 2 São Bento 7-6-2 21-11 27; 3 Linense 4-8-3 21-19 20; 4 Botafogo-SP 4-7-4 15-14 19; 5 Oeste 3-4-8 13-19 13 | Grupo B: 1 Palmeiras 7-3-5 25-17 24; 2 São Bernardo 6-5-4 22-21 23; 3 Ponte Preta 6-4-5 22-16 22; 4 Ituano 6-4-5 19-19 22; 5 Novorizontino 5-6-4 24-21 21 | Grupo C: 1 Audax 7-3-5 25-21 24; 2 São Paulo 6-4-5 17-14 22; 3 Ferroviária 5-2-8 19-21 17; 4 XV de Piracicaba 3-6-6 12-19 15; 5 Capivariano 2-4-9 17-34 10 | Grupo D: 1 Corinthians 11-2-2 26-8 35; 2 Red Bull Brasil 7-1-7 24-22 22; 3 Água Santa 4-4-7 16-28 16; 4 Mogi Mirim 4-3-8 12-23 15; 5 Rio Claro 2-3-10 9-26 9 [flags as printed, not corrected: Grupo A: sum GF 98 v GA 77, sum W 27 v L 18 / Grupo B: sum GF 112 v GA 94, sum W 30 v L 23 / Grupo C: sum GF 90 v GA 109, sum W 23 v L 33 / Grupo D: sum GF 87 v GA 107, sum W 28 v L 34] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20170507-corinthians-champions-campeonato-paulista-de-futebol-de-2017-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-07",
+    "effective": "2017-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170507-corinthians-champions-campeonato-paulista-de-futebol-de-2017-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2017_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-298: Campeonato Paulista de Futebol de 2017 - Série A1: champion Corinthians, runner-up Ponte Preta. Campeonato Paulista Série A1 2017 (Corinthians 28th title): four groups of four, 12 matches each against the other groups' clubs. The bracket shows the final stage on 30 April and 7 May 2017; the leg scores are not legible in the page read. Relegated: São Bernardo and Audax. Top scorers Gilberto (São Paulo) and William Pottker (Ponte Preta), 9 goals each per the infobox. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Grupo A: 1 Corinthians 7-3-2 14-9 24; 2 Botafogo-SP 4-5-3 13-10 17; 3 Ituano 3-5-4 11-12 14; 4 São Bernardo 3-1-8 10-17 10 | Grupo B: 1 São Paulo 5-5-2 25-20 20; 2 Linense 5-2-5 16-25 17; 3 Red Bull Brasil 3-4-5 14-16 13; 4 Ferroviária 3-4-5 10-15 13 | Grupo C: 1 Palmeiras 8-1-3 23-8 25; 2 Novorizontino 4-3-5 17-21 15; 3 Santo André 3-5-4 15-18 14; 4 São Bento 4-1-7 8-12 13 | Grupo D: 1 Santos 7-1-4 23-13 22; 2 Ponte Preta 6-4-2 18-16 22; 3 Mirassol 4-3-5 17-17 15; 4 Audax 2-3-7 16-21 9 [flags as printed, not corrected: Grupo B: sum GF 65 v GA 76, sum W 16 v L 17 / Grupo C: sum GF 63 v GA 59 / Grupo D: sum GF 74 v GA 67, sum W 19 v L 18] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20180408-corinthians-champions-campeonato-paulista-de-futebol-de-2018-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-04-08",
+    "effective": "2018-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180408-corinthians-champions-campeonato-paulista-de-futebol-de-2018-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2018_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-298: Campeonato Paulista de Futebol de 2018 - Série A1: champion Corinthians, runner-up Palmeiras. Campeonato Paulista Série A1 2018 (Corinthians 29th title): four groups of four, 12 matches each against the other groups' clubs. The bracket shows the final's dates as 1 and 8 April 2018; the leg scores are not legible in the page read. Relegated: Linense and Santo André. Top scorer Miguel Borja (Palmeiras) 7. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Grupo A: 1 Corinthians 7-2-3 17-8 23; 2 Bragantino 4-5-3 9-8 17; 3 Ituano 4-5-3 13-13 17; 4 Linense 2-4-6 13-20 10 | Grupo B: 1 São Paulo 5-2-5 12-11 17; 2 São Caetano 4-3-5 8-14 15; 3 Ponte Preta 2-6-4 6-8 12; 4 Santo André 1-5-6 11-18 8 | Grupo C: 1 Palmeiras 8-2-2 19-8 26; 2 Novorizontino 6-2-4 18-17 20; 3 São Bento 4-5-3 11-8 17; 4 Ferroviária 2-7-3 11-12 13 | Grupo D: 1 Santos 5-3-4 17-13 18; 2 Botafogo-SP 4-4-4 9-11 16; 3 Red Bull Brasil 2-7-3 10-11 13; 4 Mirassol 2-6-4 9-13 12 [flags as printed, not corrected: Grupo A: sum GF 52 v GA 49, sum W 17 v L 15 / Grupo B: sum GF 37 v GA 51, sum W 12 v L 20 / Grupo C: sum GF 59 v GA 45, sum W 20 v L 12 / Grupo D: sum GF 45 v GA 48, sum W 13 v L 15] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20150614-nacional-champions-campeonato-uruguayo-2014-15-primera-division",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-06-14",
+    "effective": "2015-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150614-nacional-champions-campeonato-uruguayo-2014-15-primera-division",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-298: Campeonato Uruguayo 2014-15 (Primera División): champion Nacional, runner-up Peñarol. Uruguayan Primera División 2014-15 (45th Nacional title per the infobox; Apertura winner Nacional, Clausura winner Peñarol, no Intermedio table printed). Championship playoff 14 June 2015: Nacional 3-2 Peñarol (Nacional S. Fernández 19', I. Alonso 32' pen., S. Romero 111'; Peñarol L. Aguiar 70', 90+2'; the page tags the result \"citation needed\"). Relegation: the page does not name the relegated clubs; its relegation table puts the line below Atenas (14th) with Tacuarembó and Rampla Juniors under it. Cerro had 1 point deducted (in the Clausura and aggregate tables as printed). Top scorer not printed. The aggregate table is in the printed order (Danubio 46 above Defensor Sporting 48, and Fénix 37 above El Tanque Sisley 39, as read). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Apertura: 1 Nacional 14-0-1 34-7 42; 2 Racing 10-2-3 32-26 32; 3 Peñarol 7-4-4 28-16 25; 4 River Plate 8-1-6 26-18 25; 5 El Tanque Sisley 6-5-4 18-18 23; 6 Defensor Sporting 6-3-6 28-22 21; 7 Sud América 5-5-5 17-17 20; 8 Juventud 6-2-7 21-22 20; 9 Atenas 6-2-7 18-20 20; 10 Danubio 5-5-5 17-20 20; 11 Rentistas 6-2-7 18-24 20; 12 Montevideo Wanderers 6-1-8 21-21 19; 13 Fénix 5-2-8 20-26 17; 14 Rampla Juniors 5-2-8 18-27 17; 15 Cerro 3-2-10 10-31 11; 16 Tacuarembó 1-4-10 17-28 7 | Clausura: 1 Peñarol 9-4-2 28-13 31; 2 River Plate 9-2-4 30-17 29; 3 Defensor Sporting 7-6-2 20-16 27; 4 Danubio 8-2-5 17-12 26; 5 Juventud 7-4-4 25-17 25; 6 Tacuarembó 7-3-5 23-22 24; 7 Cerro 7-3-5 21-23 23; 8 Sud América 5-7-3 19-19 22; 9 Nacional 6-3-6 24-21 21; 10 Fénix 6-2-7 18-16 20; 11 El Tanque Sisley 4-4-7 17-25 16; 12 Montevideo Wanderers 4-3-8 19-18 15; 13 Atenas 4-2-9 27-37 14; 14 Rampla Juniors 4-2-9 18-28 14; 15 Rentistas 4-2-9 16-27 14; 16 Racing 4-1-10 17-28 13 | Aggregate: 1 Nacional 20-3-7 58-28 63; 2 Peñarol 16-8-6 56-29 56; 3 River Plate 17-3-10 56-35 54; 4 Danubio 13-7-10 34-32 46; 5 Defensor Sporting 13-9-8 48-38 48; 6 Juventud 13-6-11 46-39 45; 7 Racing 14-3-13 49-54 45; 8 Sud América 10-12-8 36-36 42; 9 Fénix 11-4-15 38-42 37; 10 El Tanque Sisley 10-9-11 35-43 39; 11 Montevideo Wanderers 10-4-16 40-39 34; 12 Atenas 10-4-16 45-57 34; 13 Rentistas 10-4-16 34-51 34; 14 Cerro 10-5-15 29-52 34; 15 Tacuarembó 8-7-15 40-50 31; 16 Rampla Juniors 9-4-17 36-55 31 [flags as printed, not corrected: Clausura: Cerro printed 23 v 3W+D 24 / Aggregate: Cerro printed 34 v 3W+D 35] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160612-penarol-champions-campeonato-uruguayo-2015-16-primera-division",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-06-12",
+    "effective": "2016-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160612-penarol-champions-campeonato-uruguayo-2015-16-primera-division",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-298: Campeonato Uruguayo 2015-16 (Primera División): champion Peñarol, runner-up Nacional. Uruguayan Primera División 2015-16: Apertura winner Peñarol, Clausura winner Plaza Colonia, no Intermedio. The infobox says \"48th title\" and the final box \"43rd title\" (both as printed). No final was played: Peñarol won the semi-final on 12 June 2016 (Estadio Centenario) and became champion as the team with the best aggregate record: Peñarol 3-1 Plaza Colonia a.e.t. (D. Rossi 79', M. Olivera 109', M. Affonso 112'; A. Furia 69'). Runner-up (second in the aggregate table) Nacional. Relegated: El Tanque Sisley and Villa Teresa. Top scorer not printed. The page note says Cerro had 1 point deducted in the aggregate (51 printed). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Apertura: 1 Peñarol 9-4-2 28-17 31; 2 Nacional 9-3-3 32-21 30; 3 Cerro 9-1-5 25-19 28; 4 Montevideo Wanderers 6-6-3 22-16 24; 5 River Plate 7-2-6 31-25 23; 6 Fénix 6-5-4 17-12 23; 7 Danubio 6-4-5 21-13 22; 8 Defensor Sporting 6-3-6 25-25 21; 9 El Tanque Sisley 5-4-6 17-17 19; 10 Rentistas 5-3-7 18-19 18; 11 Sud América 4-6-5 17-22 18; 12 Liverpool 5-3-7 15-24 18; 13 Plaza Colonia 3-8-4 15-16 17; 14 Racing 4-5-6 21-26 17; 15 Juventud 4-3-8 14-25 15; 16 Villa Teresa 1-2-12 9-30 5 | Clausura: 1 Plaza Colonia 9-5-1 20-9 32; 2 Peñarol 8-3-4 25-18 27; 3 Sud América 7-4-4 17-16 25; 4 Montevideo Wanderers 7-3-5 31-21 24; 5 Nacional 7-3-5 21-17 24; 6 Cerro 7-3-5 17-15 24; 7 Fénix 6-5-4 18-13 23; 8 Liverpool 7-1-7 16-18 22; 9 Rentistas 6-3-6 18-17 21; 10 Defensor Sporting 6-3-6 23-29 21; 11 Villa Teresa 5-4-6 15-19 19; 12 Juventud 4-6-5 19-19 18; 13 River Plate 5-3-7 15-16 18; 14 Racing 3-5-7 19-24 14; 15 Danubio 3-4-8 18-25 13; 16 El Tanque Sisley 2-1-12 14-30 7 | Aggregate: 1 Peñarol 17-7-6 53-35 58; 2 Nacional 16-6-8 53-38 54; 3 Cerro 16-4-10 42-34 51; 4 Plaza Colonia 12-13-5 35-25 49; 5 Montevideo Wanderers 13-9-8 53-37 48; 6 Fénix 12-10-8 35-25 46; 7 Sud América 11-10-9 34-38 43; 8 Defensor Sporting 12-6-12 48-54 42; 9 River Plate 12-5-13 46-41 41; 10 Liverpool 12-4-14 31-42 40; 11 Rentistas 11-6-13 36-36 39; 12 Danubio 9-8-13 39-38 35; 13 Juventud 8-9-13 33-44 33; 14 Racing 7-10-13 40-50 31; 15 El Tanque Sisley 7-5-18 31-47 26; 16 Villa Teresa 6-6-18 24-49 24 [flags as printed, not corrected: Aggregate: Cerro printed 51 v 3W+D 52] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161211-nacional-champions-campeonato-uruguayo-2016-campeonato-uruguayo-especial-transicion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-11",
+    "effective": "2016-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161211-nacional-champions-campeonato-uruguayo-2016-campeonato-uruguayo-especial-transicion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-298: Campeonato Uruguayo 2016 (Campeonato Uruguayo Especial / Transición): champion Nacional. Uruguayan Primera División 2016, a single short championship (one round-robin of 16 clubs, 15 matches) that the page prints as one table titled \"2016 Liga Profesional de Primera División\" with the alternate names \"Campeonato Uruguayo Especial\" and \"Campeonato Transición\"; no Apertura/Clausura/Intermedio and no playoff. Nacional champion (46th title as printed); runner-up not printed (Montevideo Wanderers and Danubio both on 29 points). The date is the table's \"updated to matches played on 11 December 2016\" source note, not a printed title day. Relegated: Villa Española. Top scorers Gabriel Fernández (Racing) and Pablo Silva (Villa Española), 8 each. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Nacional 11-1-3 27-12 34; 2 Montevideo Wanderers 8-5-2 22-14 29; 3 Danubio 9-2-4 24-18 29; 4 Defensor Sporting 7-4-4 22-15 25; 5 Liverpool 6-6-3 16-13 24; 6 Boston River 5-7-3 19-11 22; 7 Cerro 6-4-5 16-15 22; 8 Racing 5-5-5 24-26 20; 9 Fénix 5-4-6 19-19 19; 10 River Plate 5-3-7 18-28 18; 11 Juventud 4-5-6 9-11 17; 12 Sud América 5-2-8 17-20 17; 13 Rampla Juniors 4-5-6 9-16 17; 14 Peñarol 4-3-8 17-20 15; 15 Plaza Colonia 2-6-7 16-24 12; 16 Villa Española 1-4-10 14-26 7 [flags as printed, not corrected: table: sum GF 289 v GA 288] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171210-penarol-champions-campeonato-uruguayo-2017-primera-division",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-10",
+    "effective": "2017-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171210-penarol-champions-campeonato-uruguayo-2017-primera-division",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-298: Campeonato Uruguayo 2017 (Primera División): champion Peñarol, runner-up Defensor Sporting. Uruguayan Primera División 2017 (Peñarol 49th title): Apertura winner Defensor Sporting, Intermedio winner Nacional (final 16 July 2017 Defensor Sporting 0-1 Nacional), Clausura winner Peñarol. Aggregate-table first place was tied on 86 points (Peñarol and Defensor Sporting); playoff 6 December 2017 Defensor Sporting 0-1 Peñarol; championship semi-final 10 December 2017 Peñarol 0-0 Defensor Sporting a.e.t., Peñarol won 4-2 on penalties and were champions (no final played). Relegated: Sud América, Juventud, Plaza Colonia (relegation playoff El Tanque Sisley v Sud América 3-2, 0-1, tiebreaker 1-1, 4-2 on penalties as printed). Top scorer Cristian Palacios 29. Printed deductions: Danubio awarded two points and Sud América one point deducted for a rules breach by Sud América's manager in their Intermedio match (the Serie B and aggregate tables). Only the first 100,000 characters read; the Intermedio has two series (no combined table). Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Apertura: 1 Defensor Sporting 11-3-1 25-13 36; 2 Nacional 11-2-2 26-15 35; 3 Peñarol 7-7-1 29-12 28; 4 Cerro 7-4-4 26-18 25; 5 Boston River 7-2-6 21-15 23; 6 Montevideo Wanderers 7-1-7 26-24 22; 7 Rampla Juniors 6-3-6 20-23 21; 8 Danubio 4-7-4 17-16 19; 9 El Tanque Sisley 6-1-8 20-29 19; 10 River Plate 4-6-5 14-17 18; 11 Fénix 4-4-7 21-20 16; 12 Racing 4-3-8 16-23 15; 13 Liverpool 3-6-6 14-23 15; 14 Juventud 3-5-7 19-24 14; 15 Plaza Colonia 3-5-7 16-22 14; 16 Sud América 2-3-10 18-34 9 | Intermedio Serie A: 1 Defensor Sporting 5-2-0 15-7 17; 2 Peñarol 5-1-1 17-7 16; 3 Rampla Juniors 3-2-2 7-8 11; 4 Boston River 3-1-3 9-9 10; 5 Fénix 2-3-2 8-10 9; 6 Plaza Colonia 1-3-3 4-9 6; 7 Liverpool 1-2-4 7-10 5; 8 El Tanque Sisley 0-2-5 6-13 2 | Intermedio Serie B: 1 Nacional 6-1-0 16-5 19; 2 Montevideo Wanderers 5-2-0 9-3 17; 3 Racing 4-1-2 8-6 13; 4 Cerro 2-2-3 7-8 8; 5 Danubio 1-2-4 5-9 7; 6 Juventud 1-3-3 5-8 6; 7 Sud América 1-2-4 6-11 4; 8 River Plate 0-3-4 5-11 3 | Clausura: 1 Peñarol 14-0-1 39-7 42; 2 Defensor Sporting 10-3-2 27-17 33; 3 Nacional 9-2-4 29-15 29; 4 River Plate 6-6-3 23-16 24; 5 Sud América 6-4-5 26-24 22; 6 Danubio 5-5-5 18-24 20; 7 Cerro 6-2-7 17-24 20; 8 Boston River 5-4-6 13-15 19; 9 Rampla Juniors 4-6-5 15-19 18; 10 Fénix 4-5-6 17-17 17; 11 Liverpool 5-2-8 23-25 17; 12 Racing 4-5-6 18-22 17; 13 Montevideo Wanderers 4-4-7 21-26 16; 14 El Tanque Sisley 3-7-5 15-22 16; 15 Juventud 3-2-10 14-28 11; 16 Plaza Colonia 2-3-10 12-26 9 | Aggregate: 1 Peñarol 26-8-3 85-26 86; 2 Defensor Sporting 26-8-3 67-37 86; 3 Nacional 26-5-6 71-35 83; 4 Montevideo Wanderers 16-7-14 56-53 55; 5 Cerro 15-8-14 50-50 53; 6 Boston River 15-7-15 43-39 52; 7 Rampla Juniors 13-11-13 42-50 50; 8 Danubio 10-14-13 40-49 46; 9 River Plate 10-15-12 42-44 45; 10 Racing 12-9-16 42-51 45; 11 Fénix 10-12-15 46-47 42; 12 Liverpool 9-10-18 44-58 37; 13 El Tanque Sisley 9-10-18 41-64 37; 14 Sud América 9-9-19 50-69 35; 15 Juventud 7-10-20 38-59 31; 16 Plaza Colonia 6-11-20 32-57 29 [flags as printed, not corrected: Intermedio Serie B: Danubio printed 7 v 3W+D 5, Sud América printed 4 v 3W+D 5 / Aggregate: Danubio printed 46 v 3W+D 44, Sud América printed 35 v 3W+D 36, sum GF 789 v GA 788] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181111-penarol-champions-campeonato-uruguayo-2018-primera-division",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-11-11",
+    "effective": "2018-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181111-penarol-champions-campeonato-uruguayo-2018-primera-division",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-298: Campeonato Uruguayo 2018 (Primera División): champion Peñarol, runner-up Nacional. Uruguayan Primera División 2018 (Peñarol 50th title): Apertura winner Nacional, Intermedio winner Nacional (final 10 June 2018 Nacional 3-2 Torque), Clausura winner Peñarol. Championship playoff 11 November 2018, Estadio Centenario: Nacional 1-2 Peñarol a.e.t. (the page labels it \"Semi-final\"; its bracket is garbled, the scorer attribution is unclear). El Tanque Sisley withdrew over debts (Apertura and Clausura rows 0-0-0-0 with the opponents awarded three points and no goals counted, so the row is left out of the tables below). Liverpool were awarded two points and Boston River had one point deducted for a rules breach by a Boston River staff member in the Apertura. Relegated: Torque, Atenas, El Tanque Sisley (withdrawal). The aggregate table (Serie B points weighted x7/6, decimals such as 50.5) is not integer and is left out: printed top two Peñarol 86 and Nacional 85. Top scorers: Apertura David Terans 10, Intermedio Cristian Palacios 8, Clausura Gabriel Fernández 9. Only the first 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Apertura: 1 Nacional 12-2-1 26-8 38; 2 Peñarol 11-3-1 28-10 36; 3 Danubio 9-3-3 23-13 30; 4 Defensor Sporting 9-3-3 26-20 30; 5 Liverpool 7-4-4 17-16 27; 6 River Plate 7-4-4 28-22 25; 7 Cerro 7-4-4 16-18 25; 8 Progreso 6-3-6 25-17 21; 9 Fénix 6-2-7 18-18 20; 10 Boston River 5-5-5 17-21 19; 11 Montevideo Wanderers 5-3-7 14-20 18; 12 Atenas 5-1-9 11-27 16; 13 Racing 3-3-9 14-24 12; 14 Torque 2-4-9 13-27 10; 15 Rampla Juniors 2-4-9 12-27 10 | Intermedio Serie A: 1 Nacional 5-2-0 19-5 17; 2 Cerro 3-4-0 9-5 13; 3 Danubio 3-1-3 12-12 10; 4 Racing 3-1-3 5-9 10; 5 Montevideo Wanderers 3-0-4 8-10 9; 6 Liverpool 2-2-3 10-11 8; 7 Rampla Juniors 2-0-5 9-14 6; 8 Fénix 1-2-4 7-13 5 | Intermedio Serie B: 1 Torque 4-1-1 10-6 13; 2 Peñarol 4-0-2 20-10 12; 3 River Plate 2-3-1 5-9 9; 4 Atenas 2-2-2 6-5 8; 5 Progreso 1-3-2 5-7 6; 6 Defensor Sporting 2-0-4 4-8 6; 7 Boston River 1-1-4 2-7 4 | Clausura: 1 Peñarol 11-3-1 25-10 36; 2 Nacional 9-3-3 19-14 30; 3 Montevideo Wanderers 8-4-3 26-20 28; 4 Racing 7-4-4 17-13 25; 5 Liverpool 6-5-4 22-17 23; 6 Defensor Sporting 6-4-5 23-19 22; 7 Progreso 6-4-5 21-19 22; 8 Rampla Juniors 5-6-4 16-16 21; 9 Cerro 5-6-4 22-23 21; 10 Danubio 4-8-3 13-15 20; 11 Torque 4-6-5 16-18 18; 12 Fénix 5-3-7 16-19 18; 13 River Plate 4-3-8 20-33 15; 14 Boston River 4-2-9 14-22 14; 15 Atenas 2-7-6 12-24 13 [flags as printed, not corrected: Apertura: Liverpool printed 27 v 3W+D 25, Boston River printed 19 v 3W+D 20, sum W 96 v L 81 / Clausura: sum W 86 v L 71] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  }
+]
