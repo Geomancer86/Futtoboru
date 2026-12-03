@@ -76,6 +76,12 @@ public class ClubCommittee implements Serializable {
     /** GRD-01a: ground works paid for and not yet built (optional in saves). */
     private List<GroundWork> groundWorks = new ArrayList<>();
 
+    /** GRD-01b: ground works built, oldest first (optional in saves). */
+    private List<GroundWork> groundBuilt = new ArrayList<>();
+
+    /** GRD-01b: the loan the committee made for a ground work, null when none (optional in saves). */
+    private GroundLoan groundLoan;
+
     public ClubCommittee() {
     }
 
@@ -319,5 +325,22 @@ public class ClubCommittee implements Serializable {
             groundWorks = new ArrayList<>();
         }
         return groundWorks;
+    }
+
+    /** GRD-01b: the works built so far, oldest first */
+    public List<GroundWork> getGroundBuilt() {
+        if (groundBuilt == null) {
+            groundBuilt = new ArrayList<>();
+        }
+        return groundBuilt;
+    }
+
+    /** GRD-01b: the committee's loan for a ground work, or null */
+    public GroundLoan getGroundLoan() {
+        return groundLoan;
+    }
+
+    public void setGroundLoan(GroundLoan groundLoan) {
+        this.groundLoan = groundLoan;
     }
 }

@@ -6,6 +6,7 @@ import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.GroundLoan;
 import com.rndmodgames.futtoboru.data.GroundWork;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -116,7 +117,141 @@ public final class GroundWorks {
             return "motion_ground_full";
         }
         java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
-        return balance.compareTo(Shortlists.pounds(w.costPence())) >= 0 ? null : "motion_no_money";
+        if (balance.compareTo(Shortlists.pounds(w.costPence())) >= 0) {
+            return null;
+        }
+        return loanWhyNot(club, w);
+    }
+
+    // ---------------------------------------------------------------------------------------------- GRD-01b: the loan
+
+    /** the most the committee lends for one work, in pence (placeholder, D30) */
+    public static final int LOAN_CAP_PENCE = 700 * 240;
+    /** the committee lends this share of the cost over the shortfall, a purse to run on (placeholder) */
+    static final double LOAN_RESERVE = 0.1;
+    /** the share of each home gate that goes to the loan until it is clear (placeholder) */
+    public static final double LOAN_GATE_SHARE = 0.25;
+    /** a work lifts the crowd by these shares (placeholder; each kind counts once however often it is built) */
+    public static final double STAND_CROWD = 0.05;
+    public static final double FENCING_CROWD = 0.04;
+    /** the press seats warm the supporters by this many points of the mood, once (placeholder) */
+    public static final int PRESS_WARMTH = 3;
+    public static final String CAUSE_PRESS = "press_seats";
+
+    /** @return the bundle key of why no loan can meet {@code w} (the purse is short), or null when the committee would lend */
+    private static String loanWhyNot(Club club, Work w) {
+        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        ClubCommittee c = club.getCommittee();
+        if (balance.signum() < 0) {
+            return "motion_no_money"; // a club already in debt to the bank is not lent to
+        }
+        if (c.getGroundLoan() != null && !c.getGroundLoan().isClear()) {
+            return "motion_ground_loan_have";
+        }
+        return loanFor(club, w.kind()) > 0 ? null : "motion_ground_loan_limit";
+    }
+
+    /**
+     * @return the pence the committee would lend for this work now: the shortfall and a tenth of the cost over it,
+     *         0 when the purse meets the cost or the sum is past {@link #LOAN_CAP_PENCE}
+     */
+    public static int loanFor(Club club, String kind) {
+        Work w = of(kind);
+        if (w == null || club == null) {
+            return 0;
+        }
+        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal short1 = Shortlists.pounds(w.costPence()).subtract(balance);
+        if (short1.signum() <= 0) {
+            return 0;
+        }
+        int pence = short1.multiply(java.math.BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.CEILING).intValue()
+                + (int) Math.round(w.costPence() * LOAN_RESERVE);
+        return pence <= LOAN_CAP_PENCE ? pence : 0;
+    }
+
+    /** @return the loan the club still owes, or null */
+    public static GroundLoan loanOf(Club club) {
+        GroundLoan l = club != null && club.getCommittee() != null ? club.getCommittee().getGroundLoan() : null;
+        return l != null && !l.isClear() ? l : null;
+    }
+
+    /**
+     * Each home gate day: {@link #LOAN_GATE_SHARE} of the takings (what the club was paid) goes to its loan until it is
+     * clear, booked as one-off expenditure. The same for every club.
+     *
+     * @return the pounds repaid
+     */
+    public static java.math.BigDecimal repayFromGate(Club club, java.math.BigDecimal takings, LocalDateTime now) {
+        GroundLoan loan = loanOf(club);
+        if (loan == null || takings == null || takings.signum() <= 0) {
+            return java.math.BigDecimal.ZERO;
+        }
+        java.math.BigDecimal pay = takings.multiply(java.math.BigDecimal.valueOf(LOAN_GATE_SHARE))
+                .setScale(2, java.math.RoundingMode.HALF_UP).min(loan.getOwed());
+        if (pay.signum() <= 0) {
+            return java.math.BigDecimal.ZERO;
+        }
+        loan.setOwed(loan.getOwed().subtract(pay));
+        Shortlists.book(club, pay.multiply(java.math.BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP).intValue(), now);
+        return pay;
+    }
+
+    /** @return the pounds a club's home gates brought in over the last year to {@code now} (what could repay a loan) */
+    static java.math.BigDecimal gatesLastYear(Club club, LocalDateTime now) {
+        java.math.BigDecimal sum = java.math.BigDecimal.ZERO;
+        for (com.rndmodgames.futtoboru.data.MatchIncome i : club.getMatchIncomes()) {
+            if (i != null && i.getTicketRevenue() != null && i.getMatchDate() != null
+                    && i.getMatchDate().isAfter(now.minusDays(364)) && !i.getMatchDate().isAfter(now)) {
+                sum = sum.add(i.getTicketRevenue());
+            }
+        }
+        return sum;
+    }
+
+    /** @return true when the club's last year of gates, at the repaying share, would clear {@code pence} within a year */
+    public static boolean gatesCanRepay(Club club, int pence, LocalDateTime now) {
+        return gatesLastYear(club, now).multiply(java.math.BigDecimal.valueOf(LOAN_GATE_SHARE))
+                .compareTo(Shortlists.pounds(pence)) >= 0;
+    }
+
+    // ------------------------------------------------------------------------------------------- GRD-01b: the effects
+
+    /** @return the works of a kind built at the club */
+    public static boolean built(Club club, String kind) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c != null) {
+            for (GroundWork w : c.getGroundBuilt()) {
+                if (kind.equals(w.getKind())) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** @return the share of the crowd the club's works bring (1.0 for none): a stand and fencing, each counted once */
+    public static double crowdFactor(Club club) {
+        return (1.0 + (built(club, STAND) ? STAND_CROWD : 0)) * (1.0 + (built(club, FENCING) ? FENCING_CROWD : 0));
+    }
+
+    /** @return the bundle key of what a kind of work does beyond the room it adds */
+    public static String effectKey(String kind) {
+        return "ground_work_gain_" + kind.substring("ground_".length());
+    }
+
+    /** @return "stand (Aug 1889), fencing (Jun 1890)" for the club's built works, or null when none */
+    public static String builtLine(Club club) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c == null || c.getGroundBuilt().isEmpty()) {
+            return null;
+        }
+        List<String> parts = new ArrayList<>();
+        for (GroundWork w : c.getGroundBuilt()) {
+            parts.add(LanguageModLoader.format("ground_work_built_item", LanguageModLoader.getValue(nameKey(w.getKind())),
+                    GameFormat.mediumDate(w.getReadyOn().toLocalDate())));
+        }
+        return String.join(", ", parts);
     }
 
     /** A carried work: pays from the balance and puts the work under way. @return false when it cannot be done */
@@ -124,6 +259,11 @@ public final class GroundWorks {
         Work w = of(kind);
         if (w == null || whyNot(club, kind, now) != null) {
             return false;
+        }
+        int loan = loanFor(club, kind);
+        if (loan > 0) {
+            Shortlists.receive(club, loan, now);
+            club.getCommittee().setGroundLoan(new GroundLoan(kind, now, Shortlists.pounds(loan)));
         }
         Shortlists.book(club, w.costPence(), now);
         club.getCommittee().getGroundWorks().add(new GroundWork(kind, now, now.plusWeeks(w.weeks()), w.costPence(),
@@ -152,6 +292,10 @@ public final class GroundWorks {
                     continue;
                 }
                 c.getGroundWorks().remove(w);
+                c.getGroundBuilt().add(w);
+                if (PRESS.equals(w.getKind())) {
+                    warmSupporters(club, today);
+                }
                 if (ground != null && ground.getCapacity() != null) {
                     ground.setCapacity(Math.min(MAX_CAPACITY, ground.getCapacity() + w.getPlaces()));
                 }
@@ -162,6 +306,13 @@ public final class GroundWorks {
             }
         }
         return done;
+    }
+
+    private static void warmSupporters(Club club, LocalDateTime today) {
+        com.rndmodgames.futtoboru.data.SupportersMood mood = com.rndmodgames.futtoboru.engine.fans.Supporters.of(club);
+        mood.setMood(Math.min(100, mood.getMood() + PRESS_WARMTH));
+        mood.addCauses(List.of(new com.rndmodgames.futtoboru.data.CommitteeMover(today, CAUSE_PRESS, true,
+                PRESS_WARMTH, null)));
     }
 
     private static Message readyLetter(Club club, Stadium ground, GroundWork w, LocalDateTime today) {
@@ -221,9 +372,14 @@ public final class GroundWorks {
             for (Work w : PRICES) {
                 java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance()
                         : java.math.BigDecimal.ZERO;
-                if (whyNot(club, w.kind(), now) == null && Motions.whyNot(game, club, w.kind(), now) == null
-                        && balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
-                                java.math.BigDecimal.valueOf(AI_PURSE_TIMES))) >= 0) {
+                if (whyNot(club, w.kind(), now) != null || Motions.whyNot(game, club, w.kind(), now) != null) {
+                    continue;
+                }
+                boolean rich = balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
+                        java.math.BigDecimal.valueOf(AI_PURSE_TIMES))) >= 0;
+                // GRD-01b: or a loan its home gates can clear within the year
+                int loan = loanFor(club, w.kind());
+                if (rich || (loan > 0 && gatesCanRepay(club, loan, now))) {
                     may.add(w.kind());
                 }
             }

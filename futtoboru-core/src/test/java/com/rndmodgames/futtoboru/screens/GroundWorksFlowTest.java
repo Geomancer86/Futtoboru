@@ -73,4 +73,50 @@ class GroundWorksFlowTest extends SaveScreenHarness {
             assertTrue(b.isDisabled(), "one work at a time");
         }
     }
+
+    @Test
+    void aShortPurseIsOfferedALoanThatShowsInTheCommitteeAndTheBooks() {
+        Club mine = game.getCurrentClub();
+        ClubCommittee c = mine.getCommittee();
+        c.getMotions().clear();
+        c.getGroundWorks().clear();
+        c.getGroundBuilt().clear();
+        c.setGroundLoan(null);
+        c.setConfidence(90);
+        for (CommitteeMember m : c.getMembers()) {
+            m.setGenerosity(1.0);
+        }
+        mine.setClubBalance(new BigDecimal("100"));
+        game.setGameDate(LocalDateTime.of(1889, 5, 20, 4, 0));
+        openScreen(SIZES[0][0], SIZES[0][1]);
+        open(GameScreenId.COMMITTEE);
+        String offered = text(stage().getRoot());
+        assertTrue(offered.contains("The purse falls short") || offered.contains("La caja se queda corta"),
+                "the proposal says the committee would lend");
+        var puts = buttons(t("ground_work_put"));
+        assertFalse(puts.get(3).isDisabled(), "press seats (80) are within the cap with the loan or without");
+        pressAndFrame(puts.get(1)); // banking, 400: short of 100
+        assertTrue(dialogOpen());
+        answerYes("motion_yes");
+        assertNotNull(GroundWorks.loanOf(mine), "the loan is made");
+        String shown = text(stage().getRoot());
+        assertTrue(shown.contains(LanguageModLoader.format("ground_loan_owed",
+                com.rndmodgames.futtoboru.engine.finances.Money.format(GroundWorks.loanOf(mine).getOwed()),
+                t("motion_kind_ground_banking"), "25")), "the committee screen names the debt");
+        open(GameScreenId.FINANCES);
+        assertTrue(text(stage().getRoot()).contains(t("finances_debt_ground_loan")), "and the books show it");
+    }
+
+    @Test
+    void theGroundScreenNamesWhatWasBuilt() {
+        Club mine = game.getCurrentClub();
+        mine.getCommittee().getGroundBuilt().add(new com.rndmodgames.futtoboru.data.GroundWork(GroundWorks.STAND,
+                LocalDateTime.of(1889, 5, 20, 4, 0), LocalDateTime.of(1889, 7, 29, 4, 0), 1, 1500));
+        openScreen(SIZES[0][0], SIZES[0][1]);
+        screen.menuManager.setSelectedClubForDetail(mine);
+        open(GameScreenId.CLUB_DETAIL);
+        String shown = text(stage().getRoot());
+        assertTrue(shown.contains(t("ground_works_label")), "a ground works line");
+        assertTrue(shown.contains(t("motion_kind_ground_stand")), "naming the stand");
+    }
 }
