@@ -1033,3 +1033,33 @@ def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
 def test_atmosphere_unlisted_file_is_an_error(pack):
     edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/atmosphere.json"))
     assert "not listed in `files`" in errors(pack)
+
+# E-05 exhibition kinds and rules (era/exhibitions.json)
+def exh_edit(pack, fn):
+    edit(pack / "core" / "era" / "exhibitions.json", fn)
+
+
+def test_exhibition_bad_kind_fields_are_errors(pack):
+    def f(d):
+        d["kinds"][0].update({"lampCount": 0, "failChance": 1.5, "colourRgb": "red"})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "must be at least 1" in out and "must be between 0 and 1" in out and "six hex digits" in out
+
+
+def test_exhibition_duplicate_kind_and_reversed_years_are_errors(pack):
+    def f(d):
+        d["kinds"].append(dict(d["kinds"][0]))
+        d["kinds"][0].update({"from": 1900, "to": 1888})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "duplicate kind id" in out and "`to` is before `from`" in out
+
+
+def test_exhibition_bad_rules_are_errors(pack):
+    def f(d):
+        d["rules"].update({"months": [13], "weekdays": [], "failureMix": {"FLICKER": 1, "PARTIAL": 1, "TOTAL": 1},
+                           "failureMinuteMin": 90, "failureMinuteMax": 10})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "months 1..12" in out and "weekdays" in out and "adding to 1" in out and "failure minutes" in out
