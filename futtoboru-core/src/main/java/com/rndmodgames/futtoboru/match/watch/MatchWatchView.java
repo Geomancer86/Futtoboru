@@ -46,6 +46,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.HalfTimeScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
@@ -134,6 +135,10 @@ public final class MatchWatchView {
     /** ANIM-04: the full-time scene; set on the viewer when full time is seen, never before. */
     private PostMatchScene outro;
     private boolean outroStarted;
+    /** ANIM-05: the half-time scene, whether it started, and whether the half-time panel waits for it to end. */
+    private HalfTimeScene halfTime;
+    private boolean halfTimeStarted;
+    private boolean halfTimePanelPending;
     private final VisLabel tossLine = new VisLabel();
     private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
@@ -396,6 +401,8 @@ public final class MatchWatchView {
         scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
         outro = new PostMatchScene(frame.pitch());
         outro.setStands(frame.stands()); // ANIM-04: and off through it at full time
+        halfTime = new HalfTimeScene(frame.pitch());
+        halfTime.setStands(frame.stands()); // ANIM-05: the knots form beside the pavilion at the break
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
@@ -442,6 +449,31 @@ public final class MatchWatchView {
         return !started && over && !skipping && !replaying && !replayPending;
     }
 
+    /** ANIM-05: starts the half-time scene once, the tick the simulation turns the match about; live play only. */
+    private void startHalfTimeIfDue() {
+        if (halfTime == null || !halfTimeDue(halfTimeStarted, skipping, playback.phase() == ClipPlayback.Phase.LIVE)) {
+            return;
+        }
+        halfTimeStarted = true;
+        viewer.setHalfTime(halfTime);
+    }
+
+    /** ANIM-05: once, at the break, not while skipping and not while a clip is being run ahead. */
+    public static boolean halfTimeDue(boolean started, boolean skipping, boolean live) {
+        return !started && !skipping && live;
+    }
+
+    /** ANIM-05: ends the half-time scene now (Esc, SPACE, ENTER, a click, Skip). */
+    public void skipHalfTime() {
+        if (halfTime != null) {
+            halfTime.skip();
+        }
+    }
+
+    public boolean halfTimeActive() {
+        return halfTime != null && halfTimeStarted && halfTime.active();
+    }
+
     /** ANIM-04: ends the full-time scene now (Esc, SPACE, ENTER, a click, Skip). */
     public void skipOutro() {
         outroStarted = true;
@@ -481,8 +513,12 @@ public final class MatchWatchView {
         if (!live.finished()) {
             heldHome = live.homeGoals();
             heldAway = live.awayGoals();
+            boolean wasSecond = live.inSecondHalf();
             live.tick();
             sampleCrowd();
+            if (!wasSecond && live.inSecondHalf()) {
+                startHalfTimeIfDue();
+            }
         }
     }
 
@@ -981,6 +1017,8 @@ public final class MatchWatchView {
         pauseMenu.setVisible(false);
         holdLeft = 0;
         skipOutro();
+        skipHalfTime();
+        halfTimePanelPending = false;
         skipping = true;
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
@@ -1065,6 +1103,10 @@ public final class MatchWatchView {
                     skipOutro();
                     return true;
                 }
+                if (halfTimeActive()) {
+                    skipHalfTime();
+                    return true;
+                }
                 return false;
             }
 
@@ -1073,6 +1115,11 @@ public final class MatchWatchView {
                 if (outroActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
                         || keycode == Input.Keys.ESCAPE)) {
                     skipOutro();
+                    return true;
+                }
+                if (halfTimeActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                        || keycode == Input.Keys.ESCAPE)) {
+                    skipHalfTime();
                     return true;
                 }
                 if (over()) {
@@ -1217,6 +1264,12 @@ public final class MatchWatchView {
             }
         }
         syncTicker();
+        if (halfTimePanelPending && !halfTimeActive()) {
+            halfTimePanelPending = false;
+            if (!skipping && !over()) {
+                showStats(StatsMode.HALF_TIME);
+            }
+        }
         updateBanner();
         layoutSkipLine();
         layoutMinuteCard();
@@ -1329,7 +1382,11 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
                 halfTimeShown = true;
-                showStats(StatsMode.HALF_TIME);
+                if (halfTimeActive()) {
+                    halfTimePanelPending = true; // ANIM-05: the panel comes up when the scene is over
+                } else {
+                    showStats(StatsMode.HALF_TIME);
+                }
             }
             if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
                 autoReplayTick = e.tick() + 2L * 30;
@@ -1577,7 +1634,8 @@ public final class MatchWatchView {
 
     /** D-11: Esc pauses the match and opens the menu; not before kick-off, while skipping or after full time. */
     void openPauseMenu() {
-        if (pauseMenu.isVisible() || skipping || over() || intro.active() || statsPanel.isVisible()) {
+        if (pauseMenu.isVisible() || skipping || over() || intro.active() || halfTimeActive()
+                || statsPanel.isVisible()) {
             return;
         }
         pausedBeforeMenu = viewer.paused();
