@@ -126,15 +126,13 @@ public class PersonDetailsScreenTable extends VisTable {
         VisTable card = Cards.card("pd_post");
         pair(card, "current_job", PersonDisplay.postName(p, owner));
         if (d.hasClub()) {
-            pair(card, "current_club", PersonDisplay.orUnknown(d.club.getName()));
-            pair(card, "pd_league", PersonDisplay.orUnknown(
-                    d.club.getCurrentLeague() == null ? null : d.club.getCurrentLeague().getName()));
+            clubPair(card, "current_club", d.club);
+            leaguePair(card, d.club.getCurrentLeague());
         } else {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
         }
         Club previous = p.getPreviousClubId() == null || save == null ? null : save.getClubById(p.getPreviousClubId());
-        pair(card, "pd_previous_club", previous == null ? LanguageModLoader.getValue("person_no_club")
-                : PersonDisplay.orUnknown(previous.getName()));
+        previousClubPair(card, previous);
         return card;
     }
 
@@ -166,8 +164,8 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
             return card;
         }
-        pair(card, "current_club", PersonDisplay.orUnknown(d.club.getName()));
-        pair(card, "pd_league", PersonDisplay.orUnknown(d.club.getCurrentLeague() == null ? null : d.club.getCurrentLeague().getName()));
+        clubPair(card, "current_club", d.club);
+        leaguePair(card, d.club.getCurrentLeague());
         if (d.inPostSince != null) {
             pair(card, "pd_since", GameFormat.mediumDate(d.inPostSince));
         }
@@ -212,7 +210,7 @@ public class PersonDetailsScreenTable extends VisTable {
         VisTable card = Cards.card("pd_career");
         Person p = d.person;
         Club previous = p.getPreviousClubId() == null || save == null ? null : save.getClubById(p.getPreviousClubId());
-        pair(card, "pd_previous_club", previous == null ? LanguageModLoader.getValue("person_no_club") : PersonDisplay.orUnknown(previous.getName()));
+        previousClubPair(card, previous);
         if (!d.hasClub()) {
             return card;
         }
@@ -272,5 +270,26 @@ public class PersonDetailsScreenTable extends VisTable {
     /** a dim label (bundle key) and its value text */
     private static void pair(VisTable card, String labelKey, String value) {
         Cards.pair(card, LanguageModLoader.getValue(labelKey), new VisLabel(value));
+    }
+
+    /** LINK-04: a club value that opens the club's page (plain text without a live menu). */
+    private void clubPair(VisTable card, String labelKey, Club club) {
+        Cards.pair(card, LanguageModLoader.getValue(labelKey),
+                EntityLink.toClub(menuManager, club, PersonDisplay.orUnknown(club == null ? null : club.getName())));
+    }
+
+    /** LINK-04: the previous club, a link when known, "no club" otherwise. */
+    private void previousClubPair(VisTable card, Club previous) {
+        if (previous == null) {
+            pair(card, "pd_previous_club", LanguageModLoader.getValue("person_no_club"));
+        } else {
+            clubPair(card, "pd_previous_club", previous);
+        }
+    }
+
+    /** LINK-04: the club's competition (league), a link when known. */
+    private void leaguePair(VisTable card, com.rndmodgames.futtoboru.data.League league) {
+        Cards.pair(card, LanguageModLoader.getValue("pd_league"), EntityLink.toLeague(menuManager, league,
+                PersonDisplay.orUnknown(league == null ? null : league.getName())));
     }
 }

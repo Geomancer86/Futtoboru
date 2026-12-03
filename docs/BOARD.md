@@ -19,15 +19,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| LINK-04 (D54): wire EntityLink into every remaining mention — opposition XI/officials on the match preview, player's own club/league, person's current/previous club, club names in results, inbox-body entities (NOT the watch screen — engine session's surface); UI-only, headless tests | WORKSTATION | `ws/LINK-04` | 2026-12-03 |
-| LINK-05 (D54): Find box also finds people + competitions (known-only rule kept), FindBox only | WORKSTATION | `ws/LINK-05` | 2026-12-03 |
+| POLISH-01 (D54 UX-D8): strip ~21 `tables/**` classes of `Log.info(Log.UI_*)` debug spam (worst: ClubDetailScreenTable); LoggingStyleGuardTest-guarded, UI-only | WORKSTATION | `ws/POLISH-01` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
-| WORKSTATION | LINK-04 (D54) | `tables/match/preview/**`, `tables/person/**`, `tables/club/**`, `tables/inbox/**`, result/registration tables — wiring EntityLink; until LINK-04 merges (NOT touching `match/watch` or `match/ecs`) |
-| WORKSTATION | LINK-05 (D54) | `tables/main/FindBox.java` — until LINK-05 merges |
 | WORKSTATION | UI-LINKS-A (D54) | `menu/MainMenuManager`, `menu/GameScreenId`, `menu/MenuEntries`(+Tests), `tables/widgets/PlayerLink`(→EntityLink), `tables/person/PersonDetailsScreenTable`, new `tables/country/*` — until UI-LINKS-A merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
