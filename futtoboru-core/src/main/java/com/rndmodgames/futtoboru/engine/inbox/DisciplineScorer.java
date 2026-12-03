@@ -87,6 +87,45 @@ final class DisciplineScorer implements InboxDelegate.OptionScorer {
         return new InboxDelegate.Choice(OPTIONS[best], score, "inbox_deleg_choice_" + OPTIONS[best], why);
     }
 
+    /** DEL-01c: the three answers, each rated over the severities his doubt about the man allows */
+    @Override
+    public java.util.List<InboxDelegate.Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter,
+            RandomSource root, InboxDelegate.Choice choice) {
+        java.util.List<InboxDelegate.Weighed> out = new java.util.ArrayList<>();
+        DisciplineCase c = DisciplineCases.ofLetter(game, letter);
+        Player p = c != null ? DisciplineCases.playerOf(game, c) : null;
+        Range quality = p == null ? Perception.UNSEEN
+                : DelegateEyes.manQuality(game, club, delegate, p, root, ClubJudges.of(game, club, root),
+                        (float) w("ownMinutes", Perception.HEARD_MINUTES));
+        double gravity = c != null ? gravity(game, c) : 0;
+        double squad = DelegateEyes.squadMean(club);
+        double wc = quality.seen() ? worth(quality.centre(), squad) : 0;
+        double wlo = quality.seen() ? worth(quality.lo(), squad) : -1;
+        double whi = quality.seen() ? worth(quality.hi(), squad) : 1;
+        for (int i = 0; i < OPTIONS.length; i++) {
+            out.add(new InboxDelegate.Weighed(WhyLine.of("inbox_deleg_choice_" + OPTIONS[i]),
+                    rating(i, gravity, wc, wlo, whi),
+                    choice != null && OPTIONS[i].equals(choice.optionId())));
+        }
+        return out;
+    }
+
+    /** @return option {@code i}'s worth over the band of severities a doubt {@code wlo..whi} on his worth allows */
+    static PerceptionStars.Rating rating(int i, double gravity, double wc, double wlo, double whi) {
+        double sLo = gravity - whi;
+        double sHi = gravity - wlo;
+        double vc = value(i, gravity - wc);
+        double va = value(i, sLo);
+        double vb = value(i, sHi);
+        double lo = Math.min(va, Math.min(vb, vc));
+        double hi = Math.max(va, Math.max(vb, vc));
+        if (IDEAL[i] >= sLo && IDEAL[i] <= sHi) {
+            hi = 0;
+        }
+        return PerceptionStars.onScale(
+                Perception.seen((float) lo, (float) hi, (float) Math.max(lo, Math.min(hi, vc))), VALUE_CUTS);
+    }
+
     @Override
     public void apply(SaveGame game, Club club, Message letter, InboxDelegate.Choice choice, RandomSource root,
             MessageManager messages) {

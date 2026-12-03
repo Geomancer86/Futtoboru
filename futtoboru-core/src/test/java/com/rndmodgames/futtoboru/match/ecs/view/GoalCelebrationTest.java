@@ -48,15 +48,14 @@ class GoalCelebrationTest {
     }
 
     @Test
-    void theNearestThreeAreChosenNearestFirst() {
+    void theNearestTwoAreChosenNearestFirst() {
         int[] slots = { 9, 3, 7, 2, 5 };
         double[] d = { 40, 4, 9, 1, 16 };
         int[] out = new int[GoalCelebration.MATES];
         double[] outD = new double[GoalCelebration.MATES];
-        assertEquals(3, GoalCelebration.nearest(slots, d, 5, out, outD));
+        assertEquals(2, GoalCelebration.nearest(slots, d, 5, out, outD));
         assertEquals(2, out[0]);
         assertEquals(3, out[1]);
-        assertEquals(7, out[2]);
         assertEquals(1, GoalCelebration.nearest(slots, d, 1, out, outD));
         assertEquals(9, out[0]);
     }

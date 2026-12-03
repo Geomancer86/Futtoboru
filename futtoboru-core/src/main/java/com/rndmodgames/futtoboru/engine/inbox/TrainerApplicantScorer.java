@@ -70,6 +70,24 @@ final class TrainerApplicantScorer implements InboxDelegate.OptionScorer {
                 WhyLine.of("inbox_deleg_why_trainer_engage", name, word), order);
     }
 
+    /** DEL-01c: each applicant still to be had, his craft as the committee man sees it, then "decline them all" */
+    @Override
+    public List<InboxDelegate.Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter,
+            RandomSource root, InboxDelegate.Choice choice) {
+        List<InboxDelegate.Weighed> out = new ArrayList<>();
+        boolean engage = choice != null && InboxDelegate.OPT_ENGAGE.equals(choice.optionId());
+        boolean first = true;
+        for (Seen s : ranked(game, club, searchOf(game, letter), delegate, root)) {
+            PerceptionStars.Rating stars = PerceptionStars.onScale(s.skill(), Training.TRAINER_STAR_CUTS);
+            out.add(new InboxDelegate.Weighed(WhyLine.of("inbox_deleg_weigh_trainer", nameOf(s.man()),
+                    WhyLine.word(Training.trainerKey(Math.round(s.skill().centre())))), stars, engage && first));
+            first = false;
+        }
+        out.add(new InboxDelegate.Weighed(WhyLine.of("inbox_deleg_choice_trainer_decline"), PerceptionStars.NONE,
+                !engage));
+        return out;
+    }
+
     @Override
     public void apply(SaveGame game, Club club, Message letter, InboxDelegate.Choice choice, RandomSource root,
             MessageManager messages) {

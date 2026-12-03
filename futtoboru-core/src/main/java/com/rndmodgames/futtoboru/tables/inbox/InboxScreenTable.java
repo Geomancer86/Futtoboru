@@ -50,6 +50,8 @@ public class InboxScreenTable extends VisTable {
     private boolean filedView = false;
     /** NP-02: the back-numbers page of the papers (instead of the tray); kept while the screen is rebuilt */
     private BackNumbersView backNumbers = null;
+    /** DEL-01c: the secretary's-desk overview page (instead of the tray); kept while the screen is rebuilt */
+    private DeskOverview desk = null;
     /** QOL-14: what is typed in the tray's search field */
     private String query = "";
     private final com.kotcrab.vis.ui.widget.VisTextField searchField = new com.kotcrab.vis.ui.widget.VisTextField();
@@ -123,6 +125,7 @@ public class InboxScreenTable extends VisTable {
     /** U-21: opens {@code message} full width and marks it read */
     void open(Message message) {
         backNumbers = null; // NP-02
+        desk = null; // DEL-01c
         selectedMessage = message;
         reading = message != null;
         if (message != null && (message.getIsRead() == null || !message.getIsRead())) {
@@ -157,6 +160,7 @@ public class InboxScreenTable extends VisTable {
     /** QOL-14: opens (true) or closes (false) the Filed view */
     public void showFiled(boolean filed) {
         backNumbers = null; // NP-02
+        desk = null; // DEL-01c
         filedView = filed;
         reading = false;
         updateDynamicComponents();
@@ -166,11 +170,26 @@ public class InboxScreenTable extends VisTable {
     public void showBackNumbers(boolean show) {
         reading = false;
         filedView = false;
+        desk = null; // DEL-01c
         backNumbers = !show ? null : backNumbers != null ? backNumbers : new BackNumbersView(currentGame,
                 com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance() == null
                         ? com.rndmodgames.futtoboru.engine.messages.Press.none()
                         : com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getPress());
         updateDynamicComponents();
+    }
+
+    /** DEL-01c: opens (true) or closes (false) the secretary's-desk overview */
+    public void showDesk(boolean show) {
+        reading = false;
+        filedView = false;
+        backNumbers = null;
+        desk = show ? new DeskOverview(currentGame, ((Futtoboru) game).random()) : null;
+        updateDynamicComponents();
+    }
+
+    /** DEL-01c: true while the desk overview is open */
+    public boolean isDeskView() {
+        return desk != null;
     }
 
     /** NP-02: true while the back-numbers page is open */
@@ -300,7 +319,7 @@ public class InboxScreenTable extends VisTable {
         unread.put(InboxData.Tab.TO_ANSWER, toAnswer().size()); // DESK-01b: read or not, until answered
         for (InboxData.Tab t : InboxData.Tab.values()) {
             int n = unread.get(t);
-            boolean on = !filedView && backNumbers == null && tab == t;
+            boolean on = !filedView && backNumbers == null && desk == null && tab == t;
             Button tabButton = rowButton(on);
             tabButton.add(label(LanguageModLoader.getValue(t.key), on ? "selection" : "text.primary", false))
                     .left().growX();
@@ -313,6 +332,7 @@ public class InboxScreenTable extends VisTable {
                     tab = t;
                     filedView = false; // QOL-14: a tab is the tray again
                     backNumbers = null; // NP-02
+                    desk = null; // DEL-01c
                     Log.info(Log.UI_INBOX, "InboxScreenTable: Tab changed to " + t.name());
                     updateDynamicComponents();
                 }
@@ -349,6 +369,19 @@ public class InboxScreenTable extends VisTable {
             }
         });
         filtersTable.add(backButton).padBottom(UiTheme.space("xxs")).row();
+        // DEL-01c: the secretary's desk, who answers which letters (a toggle under the back numbers)
+        boolean deskOn = desk != null;
+        Button deskButton = rowButton(deskOn);
+        deskButton.setName("inbox-desk");
+        deskButton.add(label(LanguageModLoader.getValue("desk_view_tab"), deskOn ? "selection" : "text.primary", false))
+                .left().growX();
+        deskButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                showDesk(!isDeskView());
+            }
+        });
+        filtersTable.add(deskButton).padBottom(UiTheme.space("xxs")).row();
 
         filtersTable.add().height(UiTheme.space("sm")).row();
         VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
@@ -369,11 +402,12 @@ public class InboxScreenTable extends VisTable {
         // ========================================
         fillList(messagesToDisplay);
 
-        // NP-02: the back-numbers page takes the content area, the filters stay
-        if (backNumbers != null) {
+        // NP-02: the back-numbers page takes the content area, the filters stay (DEL-01c: so does the desk)
+        if (backNumbers != null || desk != null) {
             messageDetailTable.top().left();
             messageDetailTable.defaults().left();
-            messageDetailTable.add(backNumbers).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+            messageDetailTable.add(backNumbers != null ? backNumbers : desk).growX().minWidth(UiTheme.space("none"))
+                    .prefWidth(UiTheme.space("none"));
             this.row();
             this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
             this.add(messageDetailScrollPane).grow().top().minWidth(UiTheme.space("none"))
