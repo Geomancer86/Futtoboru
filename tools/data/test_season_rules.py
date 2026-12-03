@@ -218,6 +218,27 @@ def test_season_history_is_a_known_reference_file(pack):
     assert "unknown season file" not in out
 
 
+def test_history_adjustment_rules(pack):
+    d = add_season(pack, "1889-90")
+    base = {"id": "adj-1", "kind": "adjustment", "summary": "Two points off.", "clubs": ["burnley"],
+            "confidence": "medium", "sources": ["https://example.org"], "edition": "football-league-1889-90", "points": -2}
+    bad = [dict(base, points=0, clubs=["burnley", "stoke"]), {k: v for k, v in base.items() if k != "edition"},
+           dict(base, kind="other")]
+    (d / "history.json").write_text(json.dumps(bad), encoding="utf-8")
+    edit(pack / "core" / "pack.json", lambda m: m["files"].append("seasons/1889-90/history.json"))
+    out = errors(pack)
+    assert "an `adjustment` names exactly one club" in out and "non-zero whole `points`" in out
+    assert "an `adjustment` names its edition" in out and "belong to kind `adjustment` only" in out
+    (d / "history.json").write_text(json.dumps([base]), encoding="utf-8")
+    assert "adjustment" not in errors(pack)
+
+
+def test_pack_ready_applies_a_sourced_points_adjustment():
+    hist = [{"kind": "adjustment", "edition": "football-league-1890-91", "clubs": ["sunderland"], "points": -2}]
+    assert pack_ready.adjustments(hist, "1890-91", "football-league") == {"sunderland": -2}
+    assert pack_ready.adjustments(hist, "1889-90", "football-league") == {}
+
+
 def test_shipped_data_unchanged_for_the_old_squad_warning(pack):
     assert "in 2 squads: accrington, burnley" in warnings(pack)   # the 1888-89 copied-roster debt stays a warning
 
