@@ -21,6 +21,50 @@
     "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Matonense",
     "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1998"
    ]
+  },
+  "joinville-esporte-clube": {
+   "hook": "O Tricolor Catarinense, na Série A do Brasileiro de 1977 a 1987.",
+   "history": [
+    "O Joinville Esporte Clube foi fundado em 29 de janeiro de 1976, quando se fundiram os departamentos de futebol do América-SC e do Caxias. É conhecido como JEC, O Coelho e Nasceu Campeão.",
+    "Foi campeão catarinense em 1976 e em todos os anos de 1978 a 1985, e disputou a Série A de 1977 a 1987. Ganhou a Série C em 2011, a Série B em 2014 e voltou à Série A em 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joinville_Esporte_Clube",
+    "https://en.wikipedia.org/wiki/1984_Campeonato_Brasileiro_S%C3%A9rie_A"
+   ]
+  },
+  "aa-francana": {
+   "hook": "A Feiticeira de Franca, campeã da Série A2 paulista em 1977.",
+   "history": [
+    "A Associação Atlética Francana foi fundada em 12 de outubro de 1912, em Franca, interior de São Paulo, por David Carneiro Ewank, Homero Pacheco Alves e Beneglides Saraiva. Veste verde e branco e é chamada de Feiticeira e Veterana.",
+    "O título da Série A2 de 1977, com vitória por 2 a 0 sobre o Araçatuba, levou o clube à primeira divisão paulista em 1978-82, quando venceu São Paulo, Corinthians, Palmeiras e Santos. Manda seus jogos no Lanchão, construído em 1969."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Francana",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1978"
+   ]
+  },
+  "ec-taubate": {
+   "hook": "O Burro da Central do Vale do Paraíba, fundado em 1914.",
+   "history": [
+    "O Esporte Clube Taubaté foi fundado em assembleia geral em 1.º de novembro de 1914, tendo como primeiro presidente o prefeito Gastão da Câmara Leal, depois de uma primeira reunião em 1904 que deu ao time o nome de Club Sportivo Taubateense. Veste azul e branco e é chamado de Burro da Central.",
+    "Foi campeão da Série A2 paulista em 1918, 1926, 1928, 1942, 1954 e 1979 e do primeiro Campeonato Paulista do Interior, em 1919. Joga no Joaquinzão, inaugurado em 1968."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_Taubat%C3%A9",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+   ]
+  },
+  "america-fc-sao-jose-do-rio-preto": {
+   "hook": "O Mecão de Rio Preto, 31 temporadas seguidas na elite paulista.",
+   "history": [
+    "O América Futebol Clube foi fundado em São José do Rio Preto em 28 de janeiro de 1946 pelo engenheiro Antônio Tavares Pereira Lima, seu primeiro presidente, por Vítor Buongermino e outros 53 esportistas, e adotou o vermelho e branco na reunião de fundação.",
+    "Foi campeão da Série A2 paulista em 1957, 1963 e 1999 e disputou 31 temporadas seguidas na primeira divisão, de 1963 a 1997, marca inédita para um clube do interior na época. Estreou no Campeonato Brasileiro em 1978."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(S%C3%A3o_Jos%C3%A9_do_Rio_Preto)",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+   ]
   }
  },
  "person": {}

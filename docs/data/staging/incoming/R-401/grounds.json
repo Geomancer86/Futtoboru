@@ -108,5 +108,88 @@
   "notes": "R-401: Completed in 2020; first game 5 December 2020. Coordinates not read.",
   "capacity": 5061,
   "opened": 2020
+ },
+ {
+  "id": "megara-stadium",
+  "name": "Megara Stadium",
+  "description": "Megara Stadium, Megara; home of Vyzas Megara; capacity 2,350.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vyzas_F.C."
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 2350
+ },
+ {
+  "id": "trikala-municipal-stadium",
+  "name": "Trikala Municipal Stadium",
+  "description": "Trikala Municipal Stadium, Trikala; home of Trikala F.C.; capacity 15,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trikala_F.C."
+  ],
+  "notes": "R-401: The text says a Trikala Stadium was built in 1950; not confirmed as this venue, so no opening year. Coordinates not read.",
+  "capacity": 15000
+ },
+ {
+  "id": "stadion-hristo-botev-gabrovo",
+  "name": "Stadion Hristo Botev",
+  "description": "Stadion Hristo Botev, Gabrovo; home of FC Yantra Gabrovo; capacity 12,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Yantra"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "estadio-lanchao-franca",
+  "name": "Estádio Municipal Doutor José Lancha Filho",
+  "description": "Estádio Municipal Doutor José Lancha Filho (Lanchão), Franca, São Paulo; home of Associação Atlética Francana; capacity 10,400.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Francana"
+  ],
+  "notes": "R-401: Built 1969 as printed. Coordinates not read.",
+  "capacity": 10400,
+  "opened": 1969
+ },
+ {
+  "id": "estadio-joaquinzao-taubate",
+  "name": "Estádio Joaquim de Morais Filho",
+  "description": "Estádio Joaquim de Morais Filho (Joaquinzão), Taubaté, São Paulo; home of Esporte Clube Taubaté; capacity 9,600.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Esporte_Clube_Taubat%C3%A9"
+  ],
+  "notes": "R-401: Opened 1968 as printed. Coordinates not read.",
+  "capacity": 9600,
+  "opened": 1968
+ },
+ {
+  "id": "estadio-teixeirao-sao-jose-do-rio-preto",
+  "name": "Estádio Benedito Teixeira",
+  "description": "Estádio Benedito Teixeira (Teixeirão), São José do Rio Preto, São Paulo; home of América Futebol Clube (São José do Rio Preto); capacity 34,088 in the infobox.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(S%C3%A3o_Jos%C3%A9_do_Rio_Preto)"
+  ],
+  "notes": "R-401: Opened 10 February 1996 as printed (so after the club's early decades); the text says it was designed for about 50,000. Coordinates not read.",
+  "capacity": 34088,
+  "opened": 1996
+ },
+ {
+  "id": "robert-f-kennedy-memorial-stadium",
+  "name": "Robert F. Kennedy Memorial Stadium",
+  "description": "Robert F. Kennedy Memorial Stadium, Washington, D.C.; home of the Washington Diplomats; capacity 55,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Washington_Diplomats"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 55000
+ },
+ {
+  "id": "athletic-ground-maidstone",
+  "name": "Athletic Ground",
+  "description": "Athletic Ground, London Road, Maidstone; home of Maidstone United (1897) 1898-1988.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maidstone_United_F.C._(1897)"
+  ],
+  "notes": "R-401: The page prints the years of use 1898 to 1988; capacity not printed. Coordinates not read.",
+  "opened": 1898
  }
 ]

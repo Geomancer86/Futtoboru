@@ -248,5 +248,334 @@
   ],
   "notes": "R-401: Pasching, Upper Austria; the page prints founded 28 May 1946 in the infobox and 15 June 1946 as ATSV Pasching in the text (conflict kept); ASKÖ Pasching from 1986; SV PlusCity and FC Superfund for sponsors in 2002-2007 (FC Superfund from 2003). Black-Greens (Schwarz-Grün). Bundesliga 2002 to 2007 (best finish 5th in 2006-07 as printed); 2003 Intertoto Cup final lost 0-2 on aggregate to Schalke 04; UEFA Cup qualifying 2004-05 and 2005-06 (both 3-3 on aggregate v Zenit) and first round 2006-07 (0-3 on aggregate v Livorno). Insolvent in 2007 and dissolved on 1 June 2007; SK Austria Kärnten (Klagenfurt) took over its top-flight licence and the FC Pasching page says the 2007 club was newly founded after ASKÖ Pasching moved to Carinthia. Decision R-401: the 2003-04 Bundesliga page links 'Pasching' to ASKÖ_Pasching; fc-juniors-oo (FC Pasching, founded 2007) is the later club and keeps its own id (the ASKÖ page says the current FC Pasching traces its origins to the Austria Kärnten lineage: unsure pair); fc-karnten is a different club. Ground Waldstadion Pasching, capacity 7,152 on this page (staged voestalpine-stadion-pasching, 7,870). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
   "origin": "other"
+ },
+ {
+  "id": "altinordu-fk",
+  "name": "Altınordu",
+  "fullName": "Altınordu Futbol Kulübü",
+  "country": "turkey",
+  "founded": 1923,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_F.K.",
+   "https://en.wikipedia.org/wiki/1969%E2%80%9370_1.Lig"
+  ],
+  "notes": "R-401: İzmir; the page prints founded 1923 as a breakaway from Altay SK (founders not printed); red and navy; nickname not printed. Former names Altınordu Spor Kulübü (no year) and Üçokspor after a merger with Altay SK and Bucaspor 'between 1937 and 1939' (no exact years). Turkish Football Championship runners-up 1927, 1932 and 1935; top flight 1959-65 and 1966-70; TFF 2. Lig play-off runners-up 2020-21. Decision R-401: the 1969-70 1.Lig page links 'Altınordu' to Altınordu_F.K. (another table cell links 'Altınordu A.Ş.' to Altınordu_S.K., not read). Not altinordu-idman-yurdu (Istanbul, founded 1909). Ground today Bornova Aziz Kocaoğlu Stadium (capacity 9,138); the 1960s ground is not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "atvidabergs-ff",
+  "name": "Åtvidaberg",
+  "fullName": "Åtvidabergs Fotbollförening",
+  "country": "sweden",
+  "founded": 1907,
+  "nameHistory": [
+   {
+    "name": "Åtvidabergs IF",
+    "from": 1907,
+    "sources": [
+     "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF",
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup"
+  ],
+  "notes": "R-401: Åtvidaberg, Östergötland (the page says it was the smallest town to win a Swedish league title until Mjällby in 2025); founded 1 July 1907 as Åtvidabergs IF, the football section later separated into Åtvidabergs FF (no year printed); blue and white. Chairman Elof Ericsson, a local businessman whose company Facit funded the club, led the separation; the club scouted players nationally and hired foreign coaches such as Kálmán Konrád. Promoted to Allsvenskan 1967; Allsvenskan champions 1972 and 1973 (runners-up 1970, 1971); Svenska Cupen 1969-70 and 1970-71 (runners-up 1946, 1972-73, 1978-79, 2005); fell to the fourth tier in the 1990s, back in Allsvenskan 2009, relegated 2015. Ground Kopparvallen (staged kopparvallen), capacity 8,100, opening not printed. Decision R-401: the 1974-75 European Cup page links 'Åtvidaberg' to Åtvidabergs_FF. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "fostiras-fc",
+  "name": "Fostiras",
+  "fullName": "A.P.O. Fostiras Tavrou",
+  "country": "greece",
+  "founded": 1926,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fostiras_F.C.",
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_Alpha_Ethniki"
+  ],
+  "notes": "R-401: Tavros, Athens; the page prints founded 12 December 1926 by Sp. Gialampidis, G. Vavoulas, Th. Vafiadis, C.E. Apostolidis, I. Mavropoulos, K. Mavropoulos, Panag. Papadopoulos, G. Axarlis, St. Moschidis, Chr. Chatzopoulos and G. Zarifis; yellow and black; nickname Slayer of Giants (Giant Killer). Alpha Ethniki between 1960 and 1963 and between 1970 and 1974 (as printed); Beta Ethniki 1969-70; Gamma Ethniki 2012-13; Delta Ethniki five times from 1990-91. Ground Spyros Gialampidis Stadium (Tavros Stadium), capacity 4,000, opened 1969 (staged spyros-gialampidis-stadium-piraeus is probably the same stadium; the staged record places it in Piraeus: unsure pair). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "fc-yantra-gabrovo",
+  "name": "Yantra Gabrovo",
+  "fullName": "FC Yantra Gabrovo",
+  "country": "bulgaria",
+  "founded": 1919,
+  "nameHistory": [
+   {
+    "name": "Balkan",
+    "from": 1920,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Yantra"
+    ]
+   },
+   {
+    "name": "FC Yantra",
+    "from": 1973,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Yantra"
+    ]
+   },
+   {
+    "name": "FC Chardafon",
+    "from": 1994,
+    "to": 2001,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Yantra"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Yantra",
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_A_Group"
+  ],
+  "notes": "R-401: Gabrovo; the page prints founded summer 1919 (the infobox gives 21 September 1919, the first match, 1-0 over Gorna Oryahovitsa) by Hristo Bobchev, Dencho Nedyalkov, Simeon Kostov, Kosta Tepavicharov, Nikola Vulnarov, Nencho Dimitrov, Hristofor Negentsov, Hristofor Stomonyakov, Hristo Karafezov, Dimitar Popov, Sava Mihailov, Ivan Naniu and Georgi Nenov; green and white; nickname the Blacksmiths. Names as printed: FC City of Gabrovo (1919), Balkan (1920), later FC Oto, Aprilov, FC Chardafon and Chardafon-Orlovets (no years), FC Yantra from 1973 and again after 2001, FC Yantra 1919 (2008-09 merger) and Yantra Gabrovo 2019. Second League winners 1970, 1973, 1990; eight A Group seasons from 1970-71 (8th), relegated 1971-72, 12th in 1973-74. Ground Stadion Hristo Botev (Gabrovo), capacity 12,000, opening not printed. Decision R-401: the 1970-71 A Group page links 'Yantra Gabrovo' to FC_Yantra. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "shimshon-tel-aviv",
+  "name": "Shimshon Tel Aviv",
+  "fullName": "Shimshon Tel Aviv F.C.",
+  "country": "israel",
+  "founded": 1949,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shimshon_Tel_Aviv_F.C.",
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Liga_Leumit"
+  ],
+  "notes": "R-401: Tel Aviv (Kerem HaTeimanim quarter); the page prints founded 1949 in memory of Shimshon Rouzi, a former Maccabee Tel Aviv player killed in the 1948 war (founders not printed); colours not printed; refounded in 2014 after a 2000-2011 merger as Beitar Shimshon Tel Aviv. Second Division champions 1959-60 and promoted in 1960; relegated after 1972-73, back via play-offs after 1973-74, relegated after 1989-90; league runners-up 1970-71 and 1982-83; State Cup runners-up 1966, 1986, 1990; Toto Cup 1986-87 and 1987-88. Ground today Northern Sportech Ground (capacity not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "szegedi-eac",
+  "name": "Szegedi EAC",
+  "fullName": "Szegedi Egyetemi Athlétikai Club",
+  "country": "hungary",
+  "founded": 1921,
+  "nameHistory": [
+   {
+    "name": "Kitartás Egyetemi Athlétikai Club",
+    "from": 1921,
+    "to": 1940,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "Szegedi Haladás",
+    "from": 1949,
+    "to": 1956,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "Szegedi Egyetemi és Olajipari Sport Club",
+    "from": 1969,
+    "to": 1976,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "Szegedi Egyetemi és Olajipari Atlétikai Klub",
+    "from": 1977,
+    "to": 1985,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "SZEOL-Délép SE",
+    "from": 1985,
+    "to": 1987,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "Szeged Sport Club",
+    "from": 1987,
+    "to": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   },
+   {
+    "name": "Szeged Football Club",
+    "from": 1993,
+    "to": 1995,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Szegedi_EAC"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Szegedi_EAC",
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-401: Szeged; the page prints founded 1921 as Kitartás Egyetemi Athlétikai Club (KEAC); Szegedi Egyetemi Athlétikai Club (SZEAC) 1940-1948, 1956-1969 and again 1995-1999 (the page also lists Szeged Torna Egylet for 1993); SZEOL 1969-1976 is the name the 1970s First Division pages print. Nemzeti Bajnokság II winners 1958-59, 1966, 1971-72, 1974-75, 1980-81, 1989-90; the page says 21 seasons in the top tier without listing them. Dissolved 1999 (infobox). Decision R-401: the 1970-71 Hungarian page links 'SZEOL' to Szegedi_EAC. Colours, ground, capacity not printed. Not szeged-csanad-grosics-akademia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "joinville-esporte-clube",
+  "name": "Joinville",
+  "fullName": "Joinville Esporte Clube",
+  "country": "brazil",
+  "founded": 1976,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joinville_Esporte_Clube",
+   "https://en.wikipedia.org/wiki/1984_Campeonato_Brasileiro_S%C3%A9rie_A"
+  ],
+  "notes": "R-401: Joinville, Santa Catarina; the page prints founded 29 January 1976 after the football departments of América-SC and Caxias fused (founders not printed); nicknames JEC, Tricolor Catarinense, O Coelho and Nasceu Campeão; colours not printed. Campeonato Catarinense 12 titles (1976, 1978-85, 1987, 2000, 2001); Série C 2011; Série B 2014; Série A seasons 1977 to 1987 and 2015. Ground today Arena Joinville, capacity 22,675 (the earlier ground is not printed). Page read to 100,000 of 112,683 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "aa-francana",
+  "name": "Francana",
+  "fullName": "Associação Atlética Francana",
+  "country": "brazil",
+  "founded": 1912,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Francana",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1978"
+  ],
+  "notes": "R-401: Franca, São Paulo state; the pt page prints founded 12 October 1912 by David Carneiro Ewank, Homero Pacheco Alves and Beneglides Saraiva; green and white; nicknames Feiticeira and Veterana. Professional from 1948; Série A2 champion 1977 (2-0 over Araçatuba, 'the biggest title in its history') and runner-up 1927, 1929, 1968, 1969, 2002; in the Paulista top division 1978-1982, beating São Paulo, Corinthians, Palmeiras and Santos; third in the 1997 Série C; relegated in 2015. Ground Estádio Municipal Doutor José Lancha Filho (Lanchão), capacity 10,400, built 1969. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "ec-taubate",
+  "name": "Taubaté",
+  "fullName": "Esporte Clube Taubaté",
+  "country": "brazil",
+  "founded": 1914,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Esporte_Clube_Taubat%C3%A9",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+  ],
+  "notes": "R-401: Taubaté, São Paulo state; the pt page prints a general assembly on 1 November 1914 (first president Gastão da Câmara Leal, a mayor of Taubaté) after a first meeting on 10 June 1904 (José Pedro de Oliveira, Jayme Tindal and Frederico Livrero) that named the team Club Sportivo Taubateense; Sport Club Taubaté at foundation in 1914. Blue and white; nicknames Burro da Central, Gigante do Vale, Alviazul. Série A2 titles 1918, 1926, 1928, 1942, 1954, 1979; Série A3 2003, 2015; first Campeonato Paulista do Interior 1919. First match 25 December 1914 (lost 1-6 to Associação Atlética das Palmeiras). Ground Estádio Joaquim de Morais Filho (Joaquinzão), capacity 9,600, opened 1968. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "america-fc-sao-jose-do-rio-preto",
+  "name": "América-SP",
+  "fullName": "América Futebol Clube (São José do Rio Preto)",
+  "country": "brazil",
+  "founded": 1946,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(S%C3%A3o_Jos%C3%A9_do_Rio_Preto)",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1958"
+  ],
+  "notes": "R-401: São José do Rio Preto, São Paulo state; the pt page prints founded 28 January 1946 by the Estrada de Ferro Araraquarense engineer Antônio Tavares Pereira Lima (first president), Vítor Buongermino and 53 other sportsmen; red and white; nicknames América de Rio Preto, Mecão, Rubro, Diabo. Série A2 titles 1957, 1963, 1999; 31 straight seasons in the Paulista top division 1963-1997; first Campeonato Brasileiro in 1978 (Série A participation not printed); relegated in 2012 and again in 2014. Decision R-401: the Paulista pages (1958, 1992) link 'América-SP' to this page. Ground Estádio Benedito Teixeira (Teixeirão), capacity 34,088, opened 10 February 1996. Not america-football-club-rio nor the Americano club of the same state. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "slagelse-bi",
+  "name": "Slagelse B&I",
+  "fullName": "Slagelse Boldklub og Idrætsforening",
+  "country": "denmark",
+  "founded": 1887,
+  "nameHistory": [
+   {
+    "name": "Slagelse B&I",
+    "from": 1919,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Slagelse_B%26I"
+    ]
+   },
+   {
+    "name": "FC Vestsjælland",
+    "from": 2008,
+    "to": 2015,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Slagelse_B%26I"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slagelse_B%26I",
+   "https://en.wikipedia.org/wiki/1974_Danish_1st_Division"
+  ],
+  "notes": "R-401: Slagelse, Zealand; the page prints Slagelse Boldklub formed 23 May 1887 and Slagelse Idræts-Forening (founded 29 January 1907) merged into it on 27 August 1919 under the present name; the first team was FC Vestsjælland from January 2008 to 2015 (runners-up in the 2014-15 Danish Cup under that name). Danish 1st Division 1974, 1978, 1979 and 2009-2013 (as FC Vestsjælland); Zealand Series 1937-38, 1940-41, 1947-48, 1948-49, 1949-50, 1960, 1965. Colours and nicknames not printed. Ground Harboe Arena Slagelse (staged harboe-arena-slagelse), capacity 10,000, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "holbaek-bi",
+  "name": "Holbæk B&I",
+  "fullName": "Holbæk Boldklub og Idrætsforening",
+  "country": "denmark",
+  "founded": 1931,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Holb%C3%A6k_B%26I",
+   "https://en.wikipedia.org/wiki/1974_Danish_1st_Division"
+  ],
+  "notes": "R-401: Holbæk, Zealand; the page prints founded 1931 by merging Holbæk Idrætsforening and Holbæk Boldklub (the latter founded after a 1924 breakaway); no individual founders, colours or nicknames printed. First team named Nordvest FC 2008-2014. Danish Championship runners-up 1975; Danish Cup runners-up 1974-75 and 1975-76; Zealand Series 1936-37 (runners-up 1947-48, 1961, 1995); ten seasons in the second tier, which the page does not list. Ground today Holbæk Sportsby, capacity 4,000, played there since 2019 (earlier ground not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "vyzas-megara",
+  "name": "Vyzas",
+  "fullName": "Vyzas Megara Football Club",
+  "country": "greece",
+  "founded": 1928,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vyzas_F.C.",
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Alpha_Ethniki"
+  ],
+  "notes": "R-401: Megara; the page prints founded 1928 by students (no names); nickname Yellow-Black (Kitrinomauroi); colours not named. Second Division 1964-65 and 1965-66; Alpha Ethniki 1966-70 (four seasons, best result seventh); Third Division 1978-79. Ground Megara Stadium, capacity 2,350, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "trikala-fc",
+  "name": "Trikala",
+  "fullName": "Athletic Club Trikala",
+  "country": "greece",
+  "founded": 1963,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trikala_F.C.",
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Alpha_Ethniki"
+  ],
+  "notes": "R-401: Trikala, central Greece; the page prints founded 11 July 1963 in the infobox (merger decided 10 July, officially founded 16 July in the text) by merging Achilleas and A.E.T.; blue and red; nickname Kyanerythroi (the Blue-Reds). Second Division 1963-64, 1967-68, 1970-71, 1998-99; Alpha Ethniki 1964-65, 1965-66, 1966-67, 1968-69, 1971-72, 1972-73, 1999-2000; Greek Cup semi-finalists 1965-66. Ground Trikala Municipal Stadium, capacity 15,000; the text says a Trikala Stadium was built in 1950 (not confirmed as the same venue). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "malatyaspor",
+  "name": "Malatyaspor",
+  "fullName": "Malatya Spor Kulübü",
+  "country": "turkey",
+  "founded": 1966,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malatyaspor",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_1.Lig"
+  ],
+  "notes": "R-401: Malatya; the page prints founded 1966 (founders not printed); yellow and black before 1984; nickname Tigers of the East. TFF Third League 1972-73; First League 1983-84; Super League 1984-90 and 2001-06; amateur league 2022-23. Ground today Yeşiltepe Sports Complex (capacity 500). Not yeni-malatyaspor (a separate page, Yeni_Malatyaspor). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "washington-diplomats",
+  "name": "Washington Diplomats",
+  "fullName": "Washington Diplomats",
+  "country": "united-states",
+  "founded": 1974,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Washington_Diplomats",
+   "https://en.wikipedia.org/wiki/1976_North_American_Soccer_League_season"
+  ],
+  "notes": "R-401: Washington, D.C.; the page prints an NASL expansion franchise of 1974 (a local business group; sold in July 1975 to a consortium headed by Stephen I. Danzansky); nicknames Diplomats and Dips; colours not printed. NASL 1974 to 1981 with indoor tournaments 1975, 1976 and 1978; Eastern Division runners-up 1978, 1979, 1980; first-round playoff exit in 1976. The original club folded after the 1980 season; the Detroit Express franchise relocated and renamed itself the Diplomats for 1981 and folded after 1981 (the page covers both under one title). Ground Robert F. Kennedy Stadium, capacity 55,000 (other grounds Pat Cunningham Stadium, 5,000, and the D.C. Armory for indoor). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "maidstone-united-1897",
+  "name": "Maidstone United",
+  "fullName": "Maidstone United Football Club (1897)",
+  "country": "england",
+  "founded": 1897,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maidstone_United_F.C._(1897)",
+   "https://en.wikipedia.org/wiki/1989%E2%80%9390_Football_League"
+  ],
+  "notes": "R-401: Maidstone, Kent; the page prints founded 1897 (founders not printed); amber and black; nickname the Stones. Conference champions 1983-84 and 1988-89, which took them into the Football League; Fourth Division 1989 to 1992; resigned from the League on 17 August 1992 and went into liquidation. The successor club was known as Maidstone Invicta until 1994. Ground Athletic Ground, London Road, 1898 to 1988, then a groundshare at Watling Street, Dartford 1988-1992 (capacities not printed). Not the present Maidstone United (the page title carries (1897)). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
  }
 ]
