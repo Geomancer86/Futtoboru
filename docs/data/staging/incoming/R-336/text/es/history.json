@@ -1,0 +1,674 @@
+{
+  "club": {
+    "nk-celje": {
+      "hook": "El club de Celje, campeón de Eslovenia en 2019-20, 2023-24 y 2025-26.",
+      "history": [
+        "El NK Celje se fundó el 28 de diciembre de 1919 como SK Celje. Tras la guerra jugó como NK Kladivar, desde 1992 como NK Publikum y desde febrero de 2007 de nuevo como NK Celje.",
+        "Ganó la copa eslovena en 2004-05 y 2024-25 y la liga en 2019-20, 2023-24 y 2025-26. Su campo es el Stadion Z'dežele, con capacidad para 13.059 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Celje"
+      ]
+    },
+    "sabah-fc-azerbaijan": {
+      "hook": "Un joven club de la zona de Bakú, campeón de Azerbaiyán en 2025-26.",
+      "history": [
+        "El Sabah se fundó el 8 de septiembre de 2017 y tiene su sede en Mardakan, Azerbaiyán.",
+        "Ganó por primera vez la Liga Premier de Azerbaiyán en 2025-26 y la Copa de Azerbaiyán en 2024-25 y 2025-26. Juega en el Sabah Arena, con capacidad para 6.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabah_FC_(Azerbaijan)"
+      ]
+    },
+    "qarabag-fk": {
+      "hook": "El club de Agdam, en Karabaj, instalado en Bakú desde la guerra y el más laureado de Azerbaiyán en la década de 2010.",
+      "history": [
+        "El Qarabağ nació en 1951 como Məhsul y adoptó el nombre de Qarabağ en 1987. Su ciudad, Agdam, se perdió en la guerra y su estadio Imarat quedó destruido, y hoy el club juega en Bakú.",
+        "La página recoge doce títulos de liga, el último en 2024-25, y ocho copas. Desde junio de 2015 juega en el Azersun Arena, con capacidad para 5.800 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qaraba%C4%9F_FK"
+      ]
+    },
+    "hsk-zrinjski-mostar": {
+      "hook": "El club croata de Mostar, nueve veces campeón de Bosnia y Herzegovina.",
+      "history": [
+        "El Zrinjski se fundó en 1905 como Đački športski klub, un equipo de estudiantes, y en 1912 pasó a llamarse Gimnazijski nogometni klub Zrinjski. Fue prohibido en 1914 y de nuevo de 1945 a 1992, y se reformó en Međugorje en 1992.",
+        "Ha ganado la Liga Premier nueve veces, la última en 2024-25, y la copa bosnia en 2007-08, 2022-23, 2023-24 y 2025-26. Juega en el Stadion pod Bijelim Brijegom, inaugurado en 1958."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+      ]
+    },
+    "fc-petrocub-hincesti": {
+      "hook": "El club de Hîncești, campeón de Moldavia en 2023-24 y 2025-26.",
+      "history": [
+        "El Petrocub Hîncești se fundó el 27 de noviembre de 1999 según su ficha. Juega en la ciudad de Hîncești, en el Estadio Municipal, con capacidad para 1.633 personas.",
+        "Ganó la liga moldava en 2023-24 y 2025-26, esta última con 22 victorias, 7 empates y 2 derrotas, y la copa moldava en 2019-20 y 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Petrocub_Hîncești"
+      ]
+    },
+    "kf-egnatia": {
+      "hook": "El club de Rrogozhinë, campeón de Albania en 2023-24, 2024-25 y 2025-26.",
+      "history": [
+        "El Egnatia se fundó en Rrogozhinë como 22 Shtatori, fue Vullneti Rrogozhinë de 1991 a 1998 y se llama Egnatia desde 1998. La página da tanto 1962 como 1934 como año de fundación.",
+        "Ganó la Kategoria Superiore en 2023-24, 2024-25 y 2025-26 y la copa albanesa en 2022-23 y 2023-24. Juega en el Egnatia Arena, con capacidad para 5.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Egnatia"
+      ]
+    },
+    "fc-atert-bissen": {
+      "hook": "El club de Bissen, campeón de Luxemburgo por primera vez en 2025-26.",
+      "history": [
+        "La ficha del FC Atert Bissen da el 24 de junio de 1945 como fecha de fundación, pero su historia empieza en 1917 como FC Jeunesse Bissen, disuelto en 1923. Le siguió el Red Star Bissen en 1929, disuelto en 1934, y en 1942 se fundó el FC 42 Bissen, que cambió de nombre el 2 de junio de 1946.",
+        "Ganó la División Nacional en 2025-26, su primer título. Juega en el Terrain ZAC Klengbousbierg, con capacidad para 1.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Atert_Bissen"
+      ]
+    },
+    "fc-iberia-1999": {
+      "hook": "El club de Tiflis antes llamado Saburtalo, campeón de Georgia en 2018, 2024 y 2025.",
+      "history": [
+        "El club se fundó el 20 de agosto de 1999 como Saburtalo en el distrito de Saburtalo, en Tiflis, y cambió su nombre a Iberia 1999 para la temporada 2024.",
+        "Ganó la Erovnuli Liga en 2018, 2024 y 2025, la última con 24 victorias, 8 empates y 4 derrotas. Su campo es el Mikheil Meskhi Stadium, con capacidad para 27.223 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Iberia_1999"
+      ]
+    },
+    "fc-ararat-armenia": {
+      "hook": "Un club de Ereván fundado en 2017 que sumaba tres ligas armenias en 2026.",
+      "history": [
+        "El Ararat-Armenia se fundó en 2017 como FC Avan Academy y pasó a llamarse Ararat-Moskva a comienzos de 2018. La página dice que se reorganizó después de que el FC Ararat de Moscú, en Rusia, no obtuviera el certificado.",
+        "Ganó la Liga Premier de Armenia en 2018-19, 2019-20 y 2025-26 y la Copa de Armenia en 2023-24. Juega en el Yerevan Football Academy Stadium, con capacidad para 1.428 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ararat-Armenia"
+      ]
+    },
+    "fk-kauno-zalgiris": {
+      "hook": "Un club de Kaunas creado en la década de 2000 como FM Spyris, campeón de Lituania en 2025.",
+      "history": [
+        "El Kauno Žalgiris se fundó como FM Spyris en Kaunas, en 2004 o 2005 según la sección de la página, fue FM Aisčiai Kaunas durante una temporada en 2010 y FK Spyris Kaunas cuando llegó a la A Lyga en 2015. Se llama FK Kauno Žalgiris desde 2016.",
+        "Ganó la liga en 2025 con 22 victorias, 9 empates y 5 derrotas, su primer título. Juega en el Estadio Darius y Girėnas, con capacidad para 15.026 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Kauno_Žalgiris"
+      ]
+    },
+    "riga-fc": {
+      "hook": "Un club de Riga formado en 2014 con el FC Caramba y el Dinamo Rīga, cuatro veces campeón de Letonia.",
+      "history": [
+        "El Riga FC se registró en abril de 2014 y jugó la temporada 2015 como FC Caramba/Dinamo, tras la fusión del FC Caramba y el Dinamo Rīga. Adoptó el nombre de Riga FC tras ascender a la máxima categoría.",
+        "Ganó la liga letona en 2018, 2019, 2020 y 2025 y la copa letona en 2018 y 2023. Juega en el Estadio Skonto, con capacidad para 8.087 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Riga_FC"
+      ]
+    },
+    "kuopion-palloseura": {
+      "hook": "El club de Kuopio, ocho veces campeón de Finlandia, la última en 2025.",
+      "history": [
+        "El KuPS se fundó el 16 de marzo de 1923 en Kuopio y usa la abreviatura KuPS desde 1935. Juega en el Väre Areena, con capacidad para 5.000 personas.",
+        "Ganó el campeonato finlandés en 1956, 1958, 1966, 1974, 1976, 2019, 2024 y 2025. También ganó la copa finlandesa en 1968, 1989, 2021 y 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kuopion_Palloseura"
+      ]
+    },
+    "knattspyrnufelagid-vikingur": {
+      "hook": "El club del barrio de Fossvogur, en Reikiavik, fundado en 1908.",
+      "history": [
+        "El Víkingur se fundó el 21 de abril de 1908 y tiene su sede en el barrio de Fossvogur, en Reikiavik. Su equipo masculino ganó ocho campeonatos nacionales, uno de ellos dos años después de 1918, y cinco copas, la primera en 1971.",
+        "Juega en el Víkingsvöllur, construido en 2004 y terminado en 2005, con capacidad para 1.450 personas. La sección masculina de balonmano del club tiene ocho títulos nacionales."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Víkingur_Reykjavík"
+      ]
+    },
+    "sport-clube-uniao-torreense": {
+      "hook": "El club de Torres Vedras que ganó la Copa de Portugal en 2025-26.",
+      "history": [
+        "El Torreense se fundó el 1 de mayo de 1917 en Torres Vedras como Sport União Torreense. Ganó la segunda división en 1954-55 y la Liga 3 en 2021-22.",
+        "En 2025-26 ganó la Copa de Portugal. Juega en el Estádio Manuel Marques, construido en 1925, con capacidad para 2.431 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torreense"
+      ]
+    },
+    "fc-maxline-vitebsk": {
+      "hook": "Un club de Vítebsk, trasladado desde Rahachow en 2023, campeón de Bielorrusia en 2025.",
+      "history": [
+        "El club se fundó en 1983 como Avtomobilist y tuvo muchos nombres, entre ellos Dnepr, Rogachev y RMKK, antes de llamarse Maxline en 2021 y ML Vitebsk en 2025. Representó a Rahachow hasta 2023, cuando se trasladó a Vítebsk.",
+        "Ganó la Liga Premier de Bielorrusia en 2025 tras ser segundo en la Primera Liga en 2024. Juega en el Vitebsky Central Sport Complex, con capacidad para 8.144 personas. No es el FC Vitebsk, más antiguo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+      ]
+    },
+    "stade-lausanne-ouchy": {
+      "hook": "El club de Lausana nacido en 2001 de la fusión del Ouchy-Olympic y el Stade Lausanne, finalista de la Copa suiza en 2026.",
+      "history": [
+        "El Stade Lausanne nació en 1901 como FC Signal Lausanne y adoptó el nombre de Stade Lausanne en 1926. En 2001 se fusionó con el FC Ouchy-Olympic, cuyo antecesor, el FC La Villa Ouchy, databa de 1895.",
+        "Ganó la Promotion League suiza en 2019 y llegó por primera vez a la final de la Copa suiza en 2026. Desde 2020 juega en el Stade Olympique de la Pontaise, con capacidad para 15.700 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+      ]
+    },
+    "scr-altach": {
+      "hook": "El club de Altach, en Vorarlberg, finalista de la Copa de Austria en 2026.",
+      "history": [
+        "El Altach nació el 26 de diciembre de 1929 como sección de fútbol del Turnerbund Altach y se convirtió el 5 de marzo de 1949 en el Sportclub Rheindorf Altach, ya independiente. La página dice que el club dejó de existir temporalmente en 1937.",
+        "Ganó la Regionalliga en 1991 y 1997 y la Segunda Liga en 2005-06. Juega en el CASHPOINT Arena, antes Stadion Schnabelholz, inaugurado en junio de 1990, con capacidad para 8.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SCR_Altach"
+      ]
+    },
+    "mfk-karvina": {
+      "hook": "El club de Karviná, en la cuenca hullera de Ostrava, finalista de la Copa checa en 2026 y descendido por decisión del comité ese verano.",
+      "history": [
+        "La página sigue al club desde el PKS Polonia Karwina de 1919 a través de nombres como Baník Karviná y FC Karviná-Vítkovice, este último tras una fusión en 1994-95 con el FC Vítkovice Kovkor. Es el MFK Karviná desde 2003, tras fusionarse con el Jäkl Karviná, y el MFK OKD Karviná desde 2008.",
+        "Llegó a la final de la Copa checa de 2025-26. El 15 de junio de 2026 el comité de ética de la federación checa lo descendió administrativamente por presunto amaño de partidos, y el 28 de junio retiró su recurso. Su campo es el Městský stadion, con capacidad para 4.833 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MFK_Karviná"
+      ]
+    },
+    "fk-sileks": {
+      "hook": "El club de Kratovo, tres veces campeón de Macedonia del Norte en la década de 1990.",
+      "history": [
+        "El Sileks se fundó en 1965 en la ciudad de Kratovo. Ganó la Primera Liga macedonia en 1995-96, 1996-97 y 1997-98.",
+        "Su lista de honores incluye la Copa de Macedonia en 1993-94, 1996-97, 2020-21 y 2025-26. Juega en el Sileks Stadium, con capacidad para 1.800 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Sileks"
+      ]
+    },
+    "fc-chernihiv": {
+      "hook": "Un club de Chernígov fundado en 2003 que llegó a la final de la Copa de Ucrania en 2026.",
+      "history": [
+        "El FC Chernihiv se fundó en 2003 y se llamó antes YSB Chernihiv. Ganó el campeonato de la región de Chernígov en 2019 y su copa regional en 2012.",
+        "En 2025-26 llegó desde la Primera Liga a la final de la Copa de Ucrania y perdió 3-1 ante el Dinamo de Kiev. Juega en el Yunist Stadium, y el Chernihiv Arena, construido en 2017, tiene capacidad para 5.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chernihiv"
+      ]
+    },
+    "nk-brinje-grosuplje": {
+      "hook": "Un club de Grosuplje fundado en 2003 que llegó a la final de la Copa de Eslovenia en 2026.",
+      "history": [
+        "El Brinje Grosuplje se fundó el 3 de julio de 2003. La página dice que no es legalmente el sucesor del desaparecido NK Grosuplje, y que la federación eslovena mantiene separados los registros de ambos clubes.",
+        "Ganó la Tercera Liga Oeste en 2021-22 y la Segunda Liga en 2025-26, y fue subcampeón de la copa de 2025-26. Juega en el Brinje Football Park, con capacidad para 492 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Brinje_Grosuplje"
+      ]
+    },
+    "nk-aluminij": {
+      "hook": "El club de Kidričevo que ganó la Copa de Eslovenia en 2025-26.",
+      "history": [
+        "El Aluminij se fundó en 1946 en Kidričevo. Ganó la Liga de la República de Eslovenia en 1965-66 y la Segunda Liga en 2010-11, 2011-12 y 2024-25.",
+        "En 2025-26 ganó la Copa de Eslovenia. Juega en el Aluminij Sports Park, con capacidad para 789 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Aluminij"
+      ]
+    },
+    "fk-decic-tuzi": {
+      "hook": "El club de Tuzi, campeón de Montenegro en 2023-24.",
+      "history": [
+        "El Dečić se fundó en 1926 en Tuzi. Ganó la Primera Liga de Montenegro en 2023-24 y la Copa de Montenegro en 2024-25.",
+        "Fue subcampeón de la copa de 2025-26. Su campo es el Stadion Tuško Polje, construido en 2006, con capacidad para 2.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Dečić"
+      ]
+    },
+    "fc-differdange-03": {
+      "hook": "El club de Differdange formado en 2003 con el Red Boys y el AS Differdange.",
+      "history": [
+        "El Differdange 03 se fundó en 2003 con la fusión del FA Red Boys Differdange y el AS Differdange, a tiempo para la temporada 2003-04. El Red Boys había ganado seis ligas entre 1922-23 y 1978-79.",
+        "Como Differdange 03 ganó la División Nacional en 2023-24 y 2024-25 y la Copa de Luxemburgo en 2025-26. Juega en el Stade Municipal de la Ville de Differdange, con capacidad para 3.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Differdange_03"
+      ]
+    },
+    "fc-victoria-rosport": {
+      "hook": "El club de Rosport, en el este de Luxemburgo, fundado en 1928.",
+      "history": [
+        "El Victoria Rosport se fundó el 1 de octubre de 1928 en Rosport, en el este de Luxemburgo.",
+        "Juega en el Party-Rent-Arena, con capacidad para 1.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Rosport"
+      ]
+    },
+    "fc-ferizaj": {
+      "hook": "El club de Ferizaj, nacido en 1923 como FK Borci.",
+      "history": [
+        "El Ferizaj se fundó en 1923 como FK Borci y fue refundado en 1953 por aficionados locales como FC Ferizaj. Ganó la Primera Liga de Kosovo en 2012-13.",
+        "Juega en el Ferizaj Synthetic Grass Stadium, con capacidad para 3.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Ferizaj"
+      ]
+    },
+    "kf-dukagjini": {
+      "hook": "El club de Klina que ganó la Copa de Kosovo en 2025-26.",
+      "history": [
+        "El Dukagjini se fundó en 1958 en Klina. Ganó la Liga Independiente de Kosovo en 1993-94.",
+        "En 2025-26 ganó la Copa de Kosovo, al vencer al FC Ferizaj por 2-1 según la página. Juega en el Stadiumi 18 Qershori, con capacidad para 3.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Dukagjini"
+      ]
+    },
+    "fc-vaduz": {
+      "hook": "El club de Vaduz, fundado en 1932, que juega en el sistema de ligas suizo y ha ganado 52 veces la Copa de Liechtenstein.",
+      "history": [
+        "El FC Vaduz se fundó el 14 de febrero de 1932 y ganó el campeonato de Liechtenstein en 1932 y 1936. Ha ganado 52 veces la Copa de Liechtenstein, entre ellas la edición de 2025-26.",
+        "Juega en el Rheinpark Stadion, inaugurado oficialmente el 31 de julio de 1998, con capacidad para 7.584 personas. La página recoge cuatro títulos de la Challenge League suiza, el último en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vaduz"
+      ]
+    },
+    "gzira-united-fc": {
+      "hook": "El club del puerto de Gżira, fundado en 1947, ganador de la Copa FA de Malta en 1972-73.",
+      "history": [
+        "El Gżira United se fundó en 1947. Ganó la Copa FA de Malta en 1972-73 y la Primera División, de segundo nivel, en 1963-64 y 2015-16.",
+        "Juega en el Centenary Stadium, con capacidad para 3.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gżira_United_F.C."
+      ]
+    },
+    "1-fc-heidenheim": {
+      "hook": "El club de Heidenheim, en la Bundesliga de 2023-24 hasta su descenso en 2026.",
+      "history": [
+        "La página sitúa los orígenes del club en la Turngemeinde Heidenheim de 1846. Pasó por varios nombres y fusiones, y el club actual procede de la fusión del TSB y el VfL el 27 de mayo de 1972; su sección de fútbol se hizo independiente el 1 de enero de 2007.",
+        "Ganó la 3. Liga en 2013-14 y la 2. Bundesliga en 2022-23, jugó su primera temporada en la Bundesliga en 2023-24 (8.º) y acabó 17.º de 18 en 2025-26. Juega en el Voith-Arena, con capacidad para 15.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+      ]
+    },
+    "como-1907": {
+      "hook": "El club lombardo de Como, a orillas del lago, refundado en 2017 tras una quiebra y cuarto en la Serie A en 2025-26.",
+      "history": [
+        "El Como se fundó el 25 de mayo de 1907 como Como Foot-Ball Club y en 1927 pasó a ser Associazione Calcio Comense. Fue declarado en quiebra en diciembre de 2004 y de nuevo en 2016, y se refundó en 2017 como Como 1907, empezando otra vez en la Serie D.",
+        "Terminó 4.º de 20 en la Serie A en 2025-26. Juega en el Stadio Giuseppe Sinigaglia, inaugurado el 30 de julio de 1927, con capacidad para 13.602 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Como_1907"
+      ]
+    },
+    "elche-cf": {
+      "hook": "El club de Elche, en la provincia de Alicante, formado en 1923 con los clubes de la ciudad.",
+      "history": [
+        "El Elche se fundó en enero de 1923 como Elche Foot-ball Club, por la fusión de todos los clubes de la ciudad. Ganó la segunda división en 1958-59 y 2012-13 y fue subcampeón de la Copa del Rey en 1969.",
+        "Terminó 15.º de 20 en La Liga en 2025-26. Juega en el Estadio Martínez Valero, con capacidad para 33.732 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elche_CF"
+      ]
+    },
+    "futebol-clube-de-famalicao": {
+      "hook": "El club de Vila Nova de Famalicão, fundado en 1931, quinto en la Primeira Liga en 2025-26.",
+      "history": [
+        "El Famalicão se fundó el 21 de agosto de 1931. Jugó su primera temporada en la máxima categoría en 1946-47 y ganó la Segunda División en 1977-78 y 1987-88.",
+        "Terminó 5.º de 18 en la Primeira Liga en 2025-26. Juega en el Estádio Municipal 22 de Junho, inaugurado en 1952, con capacidad para 5.186 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Famalicão"
+      ]
+    },
+    "fc-vitebsk": {
+      "hook": "El club de Vítebsk fundado en 1960, ganador de la Copa de Bielorrusia en 1998.",
+      "history": [
+        "El FC Vitebsk se fundó en 1960 como Krasnoye Znamya Vitebsk y se llamó después Dvina, Vityaz, KIM y Lokomotiv, hasta adoptar el nombre de Vitebsk en 2006. Ganó la Copa de Bielorrusia en 1997-98.",
+        "Fue subcampeón de la Liga Premier de Bielorrusia en 1992-93 y 1994-95. Juega en el Vitebsky Central Sport Complex, con capacidad para 8.144 personas. No es el Maxline Vitebsk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vitebsk"
+      ]
+    },
+    "fc-winterthur": {
+      "hook": "El club de Winterthur, tres veces campeón de Suiza antes de 1920 y descendido en 2026.",
+      "history": [
+        "El Winterthur se fundó en 1896. De 1929 a 1946 jugó como Vereinigte Fussballclubs Winterthur, tras una fusión con dos clubes locales.",
+        "Ganó el título suizo en 1905-06, 1907-08 y 1916-17 y acabó último de la Superliga, de 12 equipos, en 2025-26. Juega en el Stadion Schützenwiese, con capacidad para 8.550 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Winterthur"
+      ]
+    },
+    "futebol-clube-de-arouca": {
+      "hook": "El club de Arouca, fundado en 1951, en la Primeira Liga desde 2013-14.",
+      "history": [
+        "El Arouca se fundó el 25 de diciembre de 1951. Ganó la Terceira Divisão en 2007-08 y la Segunda Divisão en 2009-10, y llegó a la Primeira Liga tras 2012-13.",
+        "Terminó 8.º de 18 en 2025-26. Juega en el Estádio Municipal de Arouca, con capacidad para 5.600 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Arouca"
+      ]
+    },
+    "paris-fc": {
+      "hook": "El club de París fundado en 1969 que se fusionó con el Paris Saint-Germain en 1970 y se separó de él en 1972.",
+      "history": [
+        "El Paris FC se fundó el 1 de agosto de 1969. En 1970 se fusionó con el Stade Saint-Germain para formar el Paris Saint-Germain, y en 1972 ambos se separaron, quedándose el Paris FC con la plaza de primera división.",
+        "Fue subcampeón de la Ligue 2 en 1977-78 y 2024-25 y acabó 11.º de 18 en la Ligue 1 en 2025-26. Juega en el Stade Jean-Bouin, con capacidad para 20.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paris_FC"
+      ]
+    },
+    "1-fc-union-berlin": {
+      "hook": "El club del este de Berlín, en Köpenick, fundado en 1966 como continuación de la línea de Oberschöneweide de 1906.",
+      "history": [
+        "La página remonta el Union Berlin al FC Olympia Oberschöneweide de 1906, y pasa por el SC Union 06 Oberschöneweide, el SG Oberschöneweide de posguerra y los nombres Motor y TSC hasta llegar al 1. FC Union Berlin del 20 de enero de 1966. El SC Union 06 Berlin, formado en el oeste hacia 1950, es otro club del mismo origen.",
+        "Ganó la copa de la RDA en 1968 y la 3. Liga en 2008-09, y acabó 11.º de 18 en la Bundesliga en 2025-26. Juega en el Stadion An der Alten Försterei, inaugurado en 1920, con capacidad para 22.012 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+      ]
+    },
+    "sc-telstar": {
+      "hook": "El club de la zona de IJmuiden formado en 1963 con las secciones profesionales del VSV y el Stormvogels.",
+      "history": [
+        "El Telstar se fundó el 17 de julio de 1963 con la fusión de las secciones profesionales del VSV y el Stormvogels. Se llamó Stormvogels Telstar de 2001 a 2008, tras una fusión con el club aficionado Stormvogels.",
+        "Ganó la promoción de 2025 y acabó 14.º de 18 en la Eredivisie en 2025-26. Juega en el BUKO Stadion, inaugurado en 1948, con capacidad para 6.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Telstar"
+      ]
+    },
+    "oud-heverlee-leuven": {
+      "hook": "El club de Lovaina formado en 2002 con tres equipos locales.",
+      "history": [
+        "El Oud-Heverlee Leuven se fundó en 2002 por la fusión del Zwarte Duivels Oud-Heverlee (1957), el Daring Club Leuven (1922) y el Stade Leuven (1905), y heredó la matrícula del Zwarte Duivels.",
+        "Ganó la Segunda División belga en 2010-11 y acabó 12.º de 16 en la Pro League en 2025-26. Juega en el Den Dreef, con capacidad para 10.020 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+      ]
+    },
+    "gil-vicente-fc": {
+      "hook": "El club de Barcelos, fundado en 1924, sexto en la Primeira Liga en 2025-26.",
+      "history": [
+        "El Gil Vicente se fundó el 3 de mayo de 1924 como Gil Vicente Football Barcelense. Jugó su primera temporada en primera división en 1990-91 y ganó la segunda división en 1998-99 y 2010-11.",
+        "Terminó 6.º de 18 en 2025-26. Juega en el Estádio Cidade de Barcelos, inaugurado el 30 de mayo de 2004, con capacidad para 12.046 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+      ]
+    },
+    "moreirense-fc": {
+      "hook": "El club de Moreira de Cónegos, ganador de la Taça da Liga en 2016-17.",
+      "history": [
+        "El Moreirense se fundó el 1 de noviembre de 1938 en Moreira de Cónegos, en el municipio de Guimarães. Jugó su primera temporada en primera división en 2002-03 y ganó la Taça da Liga en 2016-17.",
+        "Terminó 7.º de 18 en la Primeira Liga en 2025-26. Juega en el Parque de Jogos Comendador Joaquim de Almeida Freitas, con capacidad para 6.150 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moreirense_F.C."
+      ]
+    },
+    "avs-futebol-sad": {
+      "hook": "Un club de Vila das Aves formado en 2023 cuando la SAD del UD Vilafranquense se trasladó al norte.",
+      "history": [
+        "El AVS Futebol SAD se fundó el 5 de mayo de 2023 en Vila das Aves, después de que la SAD del UD Vilafranquense se trasladara desde Vila Franca de Xira. La página dice que no tiene relación con el desaparecido Desportivo das Aves, salvo compartir sus instalaciones.",
+        "Juega en el Estádio do CD Aves, con capacidad para 6.230 personas. La página lo sitúa 18.º de 18 en la Primeira Liga de 2025-26 en su ficha."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+      ]
+    },
+    "cf-estrela-da-amadora-sad": {
+      "hook": "El club de Amadora formado en 2020, sucesor del Estrela da Amadora de 1932, extinto en 2011.",
+      "history": [
+        "El Estrela da Amadora SAD se fundó el 11 de julio de 2020 por la fusión del Clube Desportivo Estrela, creado por aficionados tras el cierre del club de 1932 en 2011, con el Club Sintra Football. La página lo considera sucesor del club de 1932.",
+        "Terminó 15.º de 18 en la Primeira Liga en 2025-26. Juega en el Estádio José Gomes, con capacidad para 9.288 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+      ]
+    },
+    "cd-santa-clara": {
+      "hook": "El club azoreano de Ponta Delgada, fundado en 1921.",
+      "history": [
+        "El Santa Clara se fundó en 1921 en Ponta Delgada, en la isla de São Miguel, en las Azores. Ganó la segunda división en 2000-01 y 2023-24.",
+        "Terminó 13.º de 18 en la Primeira Liga en 2025-26. Juega en el Estádio de São Miguel, con capacidad para 12.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+      ]
+    },
+    "hapoel-haifa-fc": {
+      "hook": "El club de Haifa del movimiento Hapoel, campeón de Israel en 1998-99.",
+      "history": [
+        "El Hapoel Haifa se fundó el 24 de abril de 1924. Ganó el campeonato de Israel en 1998-99 y la Copa del Estado en 1962-63, 1965-66, 1973-74 y 2017-18.",
+        "Terminó 10.º de 14 en la Liga Premier de Israel en 2025-26. Juega en el Sammy Ofer Stadium, con capacidad para 30.950 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Haifa_F.C."
+      ]
+    },
+    "eyupspor": {
+      "hook": "El club del distrito de Eyüpsultan, en Estambul, en la Süper Lig desde 2024-25.",
+      "history": [
+        "El Eyüpspor se fundó en 1919 en el distrito de Eyüpsultan, en Estambul. Ganó la 1. Lig en 2023-24 y jugó su primera temporada en primera división en 2024-25.",
+        "Terminó 15.º de 18 en la Süper Lig en 2025-26. Juega en el Esenyurt Necmi Kadıoğlu Stadium, con capacidad para 4.274 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ey%C3%BCpspor"
+      ]
+    },
+    "fatih-karagumruk-sk": {
+      "hook": "El club de Karagümrük, en Fatih, Estambul, fundado en 1926.",
+      "history": [
+        "El Karagümrük se fundó en la primavera de 1926 como Karagümrük İdman Yurdu, uniendo dos grupos juveniles, se reinició como Karagümrük Gençlik Kulübü el 14 de julio de 1946 y adoptó el nombre de Fatih Karagümrük el 28 de abril de 1985.",
+        "La página lo sitúa último, 18.º de 18, en la Süper Lig de 2025-26 y descendido. Su campo tradicional es el Vefa Stadium, con unas 4.500 personas; también usó el Estadio Olímpico Atatürk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fatih_Karag%C3%BCmr%C3%BCk_S.K."
+      ]
+    },
+    "goztepe-sk": {
+      "hook": "El club de Esmirna, campeón de Turquía en 1950 y ganador de la copa en 1969 y 1970.",
+      "history": [
+        "El Göztepe se fundó el 14 de junio de 1925 como Göztepe Gençlik Kulübü. De 1937 a 1939 jugó como parte del Doğanspor, una fusión efímera con el İzmirspor y el Egespor, y en 1940 se recuperó el nombre de Göztepe.",
+        "Ganó el campeonato de Turquía en 1950 y la copa en 1968-69 y 1969-70, y acabó 6.º de 18 en la Süper Lig en 2025-26. Juega en el Gürsel Aksel Stadium, inaugurado el 26 de enero de 2020, con capacidad para 23.376 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6ztepe_S.K."
+      ]
+    },
+    "gaziantep-fk": {
+      "hook": "El club de Gaziantep fundado en 1988 como Sankospor, distinto del desaparecido Gaziantepspor.",
+      "history": [
+        "El club se fundó en 1988 como Sankospor, pasó a ser Gaziantep Büyükşehir Belediyespor en 1999, Gazişehir Gaziantep en 2017 y Gaziantep FK en 2019. La página dice que no tiene vínculo legal con el Gaziantepspor, disuelto en 2020.",
+        "Ganó la promoción de la Primera Liga en 2018-19. Su campo es el Gaziantep Stadium, inaugurado en 2017, con capacidad para 30.320 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+      ]
+    },
+    "apo-levadiakos": {
+      "hook": "El club de Livadeia formado en 1961 con el Trofonios y el Pallevadiaki.",
+      "history": [
+        "El Levadiakos se fundó el 20 de julio de 1961, cuando los clubes locales Trofonios y Pallevadiaki se fusionaron. Ganó la segunda división en 2021-22 y 2023-24.",
+        "Terminó 6.º de 14 en la Superliga en 2025-26 y llegó a las semifinales de la copa. Juega en el Estadio Municipal de Livadeia, construido en 1952, con capacidad para 5.915 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+      ]
+    },
+    "panetolikos-gfs": {
+      "hook": "El club de Agrinio, fundado en 1926.",
+      "history": [
+        "El Panetolikos se fundó el 9 de marzo de 1926 en Agrinio. Ganó la segunda división en 1974-75 y 2010-11.",
+        "Terminó 12.º de 14 en la Superliga en 2025-26. Juega en el Estadio Panetolikos, usado para el fútbol desde 1930, con capacidad para 7.321 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+      ]
+    },
+    "volos-nfc": {
+      "hook": "Un club de Volos fundado en 2017 con el Pydna Kitros rebautizado.",
+      "history": [
+        "El Volos se fundó el 2 de junio de 2017, cuando el Pydna Kitros se disolvió y cambió de nombre para crear el club, tras fracasar los intentos anteriores de fusionar el Niki Volos y el Olympiakos.",
+        "Ganó la tercera división en 2017-18 y la segunda en 2018-19, y acabó 8.º de 14 en la Superliga en 2025-26. Juega en el Panthessaliko Stadium, con capacidad para 22.700 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Volos_N.F.C."
+      ]
+    },
+    "fc-blau-weiss-linz": {
+      "hook": "El club de Linz fundado en 1997 sobre las tradiciones del desaparecido FC Linz.",
+      "history": [
+        "El Blau-Weiß Linz se fundó el 2 de julio de 1997 y asumió las tradiciones del FC Linz, disuelto por dificultades financieras. Ganó la segunda división austriaca en 2020-21 y 2022-23.",
+        "Acabó último, 12.º de 12, en la Bundesliga en 2025-26 y descendió. Juega en el Hofmann Personal Stadion, con capacidad para 5.595 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blau-Wei%C3%9F_Linz"
+      ]
+    },
+    "wsg-tirol": {
+      "hook": "El club de Wattens, en el Tirol, conocido como WSG Swarovski Tirol de 2019 a 2021.",
+      "history": [
+        "El WSG Tirol se fundó en 1930 en Wattens como SC Wattens y jugó después como SV Wattens, WSG Wattens y, de 2019 a 2021, WSG Swarovski Tirol. La página dice que se fusionó con el FC Wacker Innsbruck en algún momento entre 1971 y 1984.",
+        "Ganó la segunda división austriaca en 2018-19 y acabó 11.º de 12 en la Bundesliga en 2025-26. La página nombra el Gernot Langes Stadion de Wattens, con capacidad para 5.500 personas, y el Tivoli Stadion de Innsbruck."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WSG_Tirol"
+      ]
+    },
+    "fk-pardubice": {
+      "hook": "El club de Pardubice formado en 2008 con la fusión del Tesla Pardubice y el Loko Pardubice.",
+      "history": [
+        "El FK Pardubice se fundó en 2008, cuando el TJ Tesla Pardubice se fusionó con el FC Loko Pardubice.",
+        "Terminó 9.º de 16 en la Primera Liga checa en 2025-26 con 44 puntos. Juega en el CFIG Arena, con capacidad para 4.620 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Pardubice"
+      ]
+    },
+    "bruk-bet-termalica-nieciecza": {
+      "hook": "Un club de la aldea de Nieciecza, descendido de la Ekstraklasa en 2026.",
+      "history": [
+        "El club se remonta a 1922 en la aldea de Nieciecza, de 750 habitantes, y se hizo profesional con nombres como Bruk-Bet Nieciecza y Termalica Bruk-Bet Nieciecza; tomó su nombre actual en 2016-17.",
+        "Ganó la segunda categoría en 2009-10, fue subcampeón de la I liga en 2014-15, 2020-21 y 2024-25, y acabó último en la Ekstraklasa de 2025-26. Juega en el Stadion Sportowy Bruk-Bet Termalica, con capacidad para 4.595 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+      ]
+    },
+    "motor-lublin": {
+      "hook": "El club de Lublin fundado en 1950, en la Ekstraklasa en 2025-26.",
+      "history": [
+        "El Motor Lublin se fundó en diciembre de 1950 como Stal FSC Lublin, pasó a llamarse Motor en 1957 y se convirtió en sociedad anónima en 2010. Ha pasado 12 temporadas en primera división y 23 en segunda.",
+        "Terminó 12.º de 18 en la Ekstraklasa en 2025-26. Juega en el Arena Lublin, inaugurado en 2014, con capacidad para 15.247 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Motor_Lublin"
+      ]
+    },
+    "radomiak-radom": {
+      "hook": "El club de Radom que se remonta a la asociación deportiva de Radom de 1910.",
+      "history": [
+        "El Radomiak nació en 1910 como sección de fútbol del Radomskie Towarzystwo Sportowe. El equipo dejó de existir durante la Segunda Guerra Mundial y volvió en abril de 1945, como Sports Club Bata y desde julio de 1945 como Radomiak.",
+        "Ganó la segunda división en 2020-21 y ascendió a la Ekstraklasa, donde acabó 10.º de 18 en 2025-26. Juega en el Stadion im. Braci Czachorów, con capacidad para 14.440 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Radomiak_Radom"
+      ]
+    },
+    "fc-fredericia": {
+      "hook": "El club de Fredericia formado en 1991 con el Fredericia fF y el Fredericia KFUM.",
+      "history": [
+        "El FC Fredericia se fundó el 1 de enero de 1991 con el Fredericia fF y el Fredericia KFUM. El Fredericia fF se retiró en 2002, y el club quedó como la rama profesional del KFUM.",
+        "Fue subcampeón de la segunda categoría en 2024-25 y acabó 11.º de 12 en la Superliga en 2025-26, con 34 puntos, y descendió. Juega en el Monjasa Park, su casa desde 2006, con capacidad para 6.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Fredericia"
+      ]
+    },
+    "nk-varazdin": {
+      "hook": "Un club de Varaždin fundado en 2012, el club fénix del antiguo NK Varaždin.",
+      "history": [
+        "El NK Varaždin se fundó el 1 de julio de 2012 como FC Varaždin Football School. La página lo describe como un club fénix del antiguo NK Varaždin (1931-2015) tras la suspensión de este.",
+        "Terminó 3.º de 10 en la liga croata en 2025-26. Juega en el Stadion Varteks, con capacidad para 8.818 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Vara%C5%BEdin_(2012)"
+      ]
+    },
+    "fc-tatran-presov": {
+      "hook": "El club de Prešov, nacido en 1898 como sociedad de gimnasia y esgrima, dos veces subcampeón de Checoslovaquia y descendido en 2026.",
+      "history": [
+        "La página sigue al club desde la Eperjesi Torna és Vívó Egyesület del 25 de mayo de 1898 a través de nombres como Slávia, Dukla y, desde 1953, Tatran, hasta volver a ser FC Tatran Prešov en 2022.",
+        "Fue subcampeón de la liga de Checoslovaquia en 1964-65 y 1972-73, ganó la copa eslovaca en 1992 y la Copa Mitropa en 1981, y acabó último en la Niké liga de 2025-26. Juega en el Futbal Tatran Arena, con capacidad para 6.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+      ]
+    },
+    "kisvarda-fc": {
+      "hook": "El club de Kisvárda, fundado en 1911, subcampeón de la liga húngara en 2021-22.",
+      "history": [
+        "El Kisvárda nació en 1911 como Kisvárdai Sport Egyesület y fue oficialmente Kisvárda-Master Good FC desde la temporada 2013-14. Fue subcampeón de primera división en 2021-22.",
+        "Terminó 8.º de 16 en 2025-26. Juega en el Várkerti Stadion, inaugurado el 11 de agosto de 2018, con capacidad para 2.750 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC"
+      ]
+    },
+    "nyiregyhaza-spartacus-fc": {
+      "hook": "El club de Nyíregyháza, fundado en 1928 y refundado por una fusión en 1959.",
+      "history": [
+        "El Nyíregyháza Spartacus se fundó en 1928 y se refundó en 1959 mediante la fusión del Spartacus y el Építők. Ganó la segunda división en 1979-80, 1997-98, 2006-07, 2013-14 y 2023-24.",
+        "Terminó 9.º de 12 en primera división en 2025-26. Juega en el Városi Stadion, inaugurado el 25 de agosto de 2024, con capacidad para 10.500 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ny%C3%ADregyh%C3%A1za_Spartacus_FC"
+      ]
+    },
+    "fk-novi-pazar": {
+      "hook": "El club de Novi Pazar, en el Sandžak, fundado en 1928, quinto en la SuperLiga serbia en 2025-26.",
+      "history": [
+        "El Novi Pazar se fundó en 1928 como FK Sandžak y jugó después como FK Deževa. En 1962 el Deževa se fusionó con el FK Ras bajo el nombre de FK Novi Pazar.",
+        "Terminó 5.º de 16 en la SuperLiga en 2025-26. Juega en el Novi Pazar City Stadium, inaugurado oficialmente el 12 de abril de 2012, con capacidad para 10.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Novi_Pazar"
+      ]
+    },
+    "fk-spartak-subotica": {
+      "hook": "El club de Subotica fundado en 1945, finalista de la Copa de Yugoslavia en 1962 y 1994.",
+      "history": [
+        "El Spartak se fundó el 21 de abril de 1945 en Subotica. Tras una fusión en 2008 con el FK Zlatibor Voda, de Horgoš, jugó como Spartak Zlatibor Voda, y el nombre original volvió en 2013.",
+        "Fue subcampeón de la Copa de Yugoslavia en 1961-62 y 1993-94 y acabó 15.º de 16 en la SuperLiga de 2025-26, con descenso. Juega en el Subotica City Stadium, con capacidad para 13.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Spartak_Subotica"
+      ]
+    },
+    "nk-domzale": {
+      "hook": "El club de Domžale, campeón de Eslovenia en 2006-07 y 2007-08.",
+      "history": [
+        "El Domžale se fundó el 7 de noviembre de 1920 como SK Disk. Ganó la liga eslovena en 2006-07 y 2007-08 y la copa eslovena en 2010-11 y 2016-17.",
+        "La página señala que en 2025-26 el club se retiró de la competición tras 18 jornadas. Juega en el Domžale Sports Park, construido en 1948, con capacidad para 3.100 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Dom%C5%BEale"
+      ]
+    }
+  }
+}
