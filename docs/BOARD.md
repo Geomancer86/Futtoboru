@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| SAVE-02 (crossing: system/save unowned, from B3's GAP queue, noted): 4-season save load test over test/resources/saves, size probe, prune old read letters + ECS logs | WORKSTATION | `ws/SAVE-02` | 2026-12-03 |
 | AIP-02 (D31 bug, crossing into B3 recruitment, logged): AI clubs sign men at a believable rate (DIV-00: 0.33/club/season), find the cause, fix, measure | WORKSTATION | `ws/AIP-02` | 2026-12-03 |
 | E-19b-6: ECS PerceptionSystem.behind (and other sqrt-bound reads) compare squared distances where only an order/threshold is needed, bit-identical; DecisionSystem hot spots left to FUT-03 AI track | WORKSTATION | `ws/E-19b-6` | 2026-12-03 |
 | FLU-01 (engine/injuries, unowned; from B3's GAP queue, logged): influenza waves 1889-90 + 1891-92 lay men low by region, every club, with letters and a why line | WORKSTATION | `ws/FLU-01` | 2026-12-03 |
