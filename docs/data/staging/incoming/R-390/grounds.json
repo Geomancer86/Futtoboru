@@ -1,0 +1,154 @@
+[
+  {
+    "id": "keflavikurvollur-keflavik",
+    "name": "Keflavíkurvöllur",
+    "opened": 1968,
+    "description": "Keflavíkurvöllur, Keflavík (Reykjanesbær), home of Keflavík; capacity 5,200; built 1968.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Knattspyrnudeild_Keflavík"
+    ],
+    "notes": "R-390: Also called Nettó-völlur and HS Orku völlurinn on the page; 'built 1968' read as the opening year. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5200
+  },
+  {
+    "id": "thorsvollur-akureyri",
+    "name": "Þórsvöllur",
+    "description": "Þórsvöllur, Akureyri, home of Þór Akureyri; capacity 984.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Þór_Akureyri_(men's_football)"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 984
+  },
+  {
+    "id": "transinvest-stadium-galine",
+    "name": "FK Transinvest stadionas",
+    "description": "FK Transinvest stadionas, Galinė, Vilnius County, home of TransINVEST; capacity 1,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_TransINVEST"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1500
+  },
+  {
+    "id": "ogres-stadions-ogre",
+    "name": "Ogres Stadions",
+    "description": "Ogres Stadions, Ogre, home of Ogre United; capacity 1,262.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ogre_United"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1262
+  },
+  {
+    "id": "mannikus-stadium-nomme",
+    "name": "Männiku Stadium",
+    "description": "Männiku Stadium, home of Nõmme United; capacity 500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nõmme_United"
+    ],
+    "notes": "R-390: Opening and city not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
+  },
+  {
+    "id": "lokomotiv-stadium-baranovichi",
+    "name": "Lokomotiv Stadium Baranovichi",
+    "description": "Lokomotiv Stadium, Baranovichi, home of FC Baranovichi; capacity 3,749.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Baranovichi"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3749
+  },
+  {
+    "id": "spartak-stadium-bobruisk",
+    "name": "Spartak Stadium Bobruisk",
+    "description": "Spartak Stadium, Bobruisk, home of Belshina Bobruisk; capacity 3,700.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Belshina_Bobruisk"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3700
+  },
+  {
+    "id": "spartak-stadium-mogilev",
+    "name": "Spartak Stadium Mogilev",
+    "description": "Spartak Stadium, Mogilev, home of Dnepr Mogilev; capacity 7,350.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7350
+  },
+  {
+    "id": "zhastar-stadium-aktau",
+    "name": "Zhastar Stadium",
+    "description": "Zhastar Stadium, Aktau, home of Caspiy; capacity 5,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Caspiy"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "central-stadium-pavlodar",
+    "name": "Central Stadium Pavlodar",
+    "description": "Central Stadium, Pavlodar, home of Irtysh Pavlodar; capacity 12,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12000
+  },
+  {
+    "id": "vostok-stadium-oskemen",
+    "name": "Vostok Stadium",
+    "description": "Vostok Stadium, Oskemen, home of Altai; capacity 8,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Altai"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8500
+  },
+  {
+    "id": "kretinga-stadium",
+    "name": "Kretinga Stadium",
+    "description": "Kretinga stadium, Kretinga, home of Minija; capacity 900.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Minija_(2017)"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 900
+  },
+  {
+    "id": "janis-dalins-stadium-valmiera",
+    "name": "Jānis Daliņš Stadium",
+    "description": "Jānis Daliņš Stadium, Valmiera, home of Valmiera FC; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valmiera_FC"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "viimsi-stadium",
+    "name": "Viimsi Stadium",
+    "opened": 2015,
+    "description": "Viimsi Stadium, Haabneeme, Viimsi Parish, home of Viimsi JK; artificial turf; capacity 1,006.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viimsi_JK"
+    ],
+    "notes": "R-390: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1006
+  },
+  {
+    "id": "mustapekka-areena-helsinki",
+    "name": "Mustapekka Areena",
+    "description": "Mustapekka Areena, Oulunkylä, Helsinki, home of PK-35 from the 2025 season; capacity 2,700.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PK-35_(men)"
+    ],
+    "notes": "R-390: Opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2700
+  }
+]

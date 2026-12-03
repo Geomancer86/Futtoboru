@@ -1,0 +1,392 @@
+[
+  {
+    "id": "knattspyrnudeild-keflavik",
+    "name": "Keflavík",
+    "fullName": "Knattspyrnudeild Keflavíkur",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Knattspyrnudeild_Keflavík"
+    ],
+    "founded": 1929,
+    "notes": "R-390: Keflavík, part of Reykjanesbær; founded 1929 (day not printed); the football department of a multi-sports club. Nicknames, earlier names and earlier grounds not printed. Ground Keflavíkurvöllur (also called Nettó-völlur and HS Orku völlurinn on the page), capacity 5,200, built 1968 (keflavikurvollur-keflavik). Second division from 1956, promoted 1957 and again 1962; Icelandic champions 1964, 1969, 1971 and 1973; Icelandic Cup 1975, 1997, 2004 and 2006; Super Cup 1970, 1972, 1973, 1975, 1976 and 1998; European Cup debut 1965 lost 13-2 on aggregate to Ferencváros; first European tie won in the 1979-80 UEFA Cup against Kalmar FF on away goals; Europa League 2009-10 lost to Valletta 5-2 on aggregate. Black shirts and white shorts at first, yellow shirts and blue shorts from 1973, mostly all navy since 2017. In the Besta deild karla in 2026 (6th of 12 in the infobox). The Besta deild page links the club as Knattspyrnudeild_Keflavík. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "thor-akureyri",
+    "name": "Þór Akureyri",
+    "fullName": "Íþróttafélagið Þór",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Þór_Akureyri_(men's_football)"
+    ],
+    "founded": 1915,
+    "notes": "R-390: Akureyri; founded 6 June 1915; nickname Þórsarar. Earlier names, earlier grounds, titles, cups, European debut and colours not printed. Ground Þórsvöllur, capacity 984, opening not printed (thorsvollur-akureyri). 1. deild karla runner-up in 2010, which the page says returned the club to the top flight for the first time since 2002; lost the 2011 Icelandic Cup final 0-2 to KR; in the Besta deild karla in 2026 (10th of 12). Not the same club as staged KA (`ka-akureyri`), the other Akureyri side. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-transinvest",
+    "name": "TransINVEST",
+    "fullName": "Futbolo klubas Transinvest",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_TransINVEST"
+    ],
+    "founded": 2021,
+    "notes": "R-390: Galinė, Vilnius County; founded December 2021 (the text also says 2021); in December 2021 a licence applicant called Transekspedicijos was reported, which the page links to the founding without saying it was a rename. Ground FK Transinvest stadionas, Galinė, capacity 1,500, opening not printed (transinvest-stadium-galine); Širvintos Stadium used for a home match in April 2022. II Lyga debut 2022 (5-3 over Sūduva B at home in April, a 16-0 win in May) and II Lyga title 2022; I Lyga title 2023 and 2025; Lithuanian Cup 2023, 2-1 over FA Šiauliai in the final, the first non-A Lyga winner; A Lyga debut 2024 (3-2 over FC Hegelmann); 2024-25 Conference League second qualifying round lost 3-0 on aggregate to Mladá Boleslav; promoted back to the top tier in 2025 after a year away (relegation year not printed). 4th in the 2026 A Lyga table. Nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ogre-united",
+    "name": "Ogre United",
+    "fullName": "Ogre United",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ogre_United"
+    ],
+    "founded": 2022,
+    "notes": "R-390: Ogre, Latvia; founded 2022. Nicknames, earlier names, earlier grounds, cups, European debut and colours not printed. Ground Ogres Stadions, capacity 1,262, opening not printed (ogres-stadions-ogre). Started in the Third League in 2022 and won the North region, then lost the regional final to JDFS Alberts' reserve side; won the Eastern zone of the Second League in 2023 and was promoted to the First League; 11th in its first First League season; won the First League in 2025 and reached the Higher League for the first time. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-nomme-united",
+    "name": "Nõmme United",
+    "fullName": "Jalgpalliklubi FC Nõmme United",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nõmme_United"
+    ],
+    "founded": 2000,
+    "nameHistory": [
+      {
+        "name": "FC Elion",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nõmme_United"
+        ]
+      },
+      {
+        "name": "FC Nõmme United",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nõmme_United"
+        ]
+      }
+    ],
+    "notes": "R-390: Nõmme, a district of Tallinn; founded 2000 as FC Elion by Enn Loog, renamed FC Nõmme United in 2006; Mart Poom helped it grow from the early years and his football school later served as its academy. Ground Männiku Stadium, capacity 500, opening and earlier grounds not printed (mannikus-stadium-nomme). The first team spent 13 consecutive seasons in the fourth tier, 2005 to 2017; Esiliiga B champions 2019; Esiliiga champions 2023 (promoted to the Meistriliiga for its debut) and 2025 (a league-record 92 points); last in the 2024 Meistriliiga with 15 points and relegated; back in the top flight in 2026. Not the same club as staged Nõmme Kalju (`nomme-kalju-fc`). Nicknames, cups and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-baranovichi",
+    "name": "Baranovichi",
+    "fullName": "Football Club Baranavichy",
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Baranovichi"
+    ],
+    "founded": 1945,
+    "notes": "R-390: Baranovichi (Baranavichy), Brest Oblast; founded 1945; red and blue. The page prints a long list of names that has gaps and overlaps, so it is kept here as printed and not staged as nameHistory: Lokomotiv/Lakamatyw 1945, 1950-52, 1961, 1963-64 and 1968-84; a military unit 1946; Dinamo 1947-49; Pischevik/Kharchavik 1953-56; city team 1957-59; Promkombinat 1960; Salyut 1962; Tekstilschik 1965-67, 1985-89 and 1993; Baranovichi 1990; Khimik 1991-92; Metapol 1993-95; FC Baranavichy since 1995. Ground Lokomotiv Stadium, capacity 3,749, opening not printed (lokomotiv-stadium-baranovichi). Titles, cups and promotions not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-belshina-bobruisk",
+    "name": "Belshina Bobruisk",
+    "fullName": "Football Club Belshina",
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Belshina_Bobruisk"
+    ],
+    "founded": 1976,
+    "nameHistory": [
+      {
+        "name": "Shinnik Bobruisk",
+        "from": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Belshina_Bobruisk"
+        ]
+      },
+      {
+        "name": "Belshina Bobruisk",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Belshina_Bobruisk"
+        ]
+      }
+    ],
+    "notes": "R-390: Bobruisk; founded 1976 as Shinnik Bobruisk, Belshina from 1996. Ground Spartak Stadium, capacity 3,700, opening and earlier grounds not printed (spartak-stadium-bobruisk). Belarusian SSR league 1978 and 1987 and SSR Cup 1979 as Shinnik; First League 1992-93, 2005, 2009 and 2019; joined the First League in 1992 and went up to the Premier League in 1994; Premier League runners-up 1997 and champions 2001; Belarusian Cup 1996-97, 1998-99 and 2000-01; Cup Winners' Cup 1997-98, UEFA Cup 1998-99, 1999-2000 and 2001-02, Champions League 2002-03. Relegations, mergers, nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-dnepr-mogilev",
+    "name": "Dnepr Mogilev",
+    "fullName": "Football Club Dnepr-Mogilev",
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+    ],
+    "founded": 1960,
+    "nameHistory": [
+      {
+        "name": "Khimik Mogilev",
+        "from": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+        ]
+      },
+      {
+        "name": "Spartak Mogilev",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+        ]
+      },
+      {
+        "name": "Dnepr Mogilev",
+        "from": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+        ]
+      },
+      {
+        "name": "Dnepr-Transmash Mogilev",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+        ]
+      },
+      {
+        "name": "Dnepr Mogilev",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnepr_Mogilev"
+        ]
+      }
+    ],
+    "notes": "R-390: Mogilev; founded 4 January 1960 as Khimik. Dnepr-Transmash from 1998 after absorbing Transmash Mogilev; in 2019 merged with Luch Minsk as Dnyapro Mogilev, and in 2020 reestablished as Dnepr Mogilev after the merged club ceased to exist (joined the Second League in 2020). Ground Spartak Stadium, capacity 7,350, opening not printed (spartak-stadium-mogilev). A Soviet Class B club, relegated to the third tier in 1963; won its zone in 1982 and went up to the Soviet First League, relegated the next year; Belarusian Premier League from 1992 (runners-up 1992, champions 1998); First League champions 2012; relegated in 2011, returned, and relegated again in 2014; Intertoto Cup 1995, 1998 and 2000, Champions League 1999-2000, Europa League 2010-11. Not the staged `fc-maxline-vitebsk` (different lineage). Cups, nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-caspiy",
+    "name": "Caspiy",
+    "fullName": "Caspiy Football Club",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Caspiy"
+    ],
+    "founded": 1962,
+    "nameHistory": [
+      {
+        "name": "Trud",
+        "from": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      },
+      {
+        "name": "Aktau",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      },
+      {
+        "name": "Munaishy",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      },
+      {
+        "name": "Aktau",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      },
+      {
+        "name": "Mangystau",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      },
+      {
+        "name": "Caspiy",
+        "from": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Caspiy"
+        ]
+      }
+    ],
+    "notes": "R-390: Aktau; founded 1962 as Trud; nickname Sailors; the Premier League page spells the name Caspiy in the team list and Kaspiy in the statistics. Ground Zhastar Stadium, capacity 5,000, opening and earlier grounds not printed (zhastar-stadium-aktau). Kazakh SSR Top League 1978 and Kazakh SSR Cup 1964, 1977 and 1978; Soviet second league 1979-91, Kazakhstan championship from 1992; First Division 1994 and 2025; best finish 4th in the 1996 Premier League, also a Kazakhstan Cup semi-finalist that year; returned to the top flight after 19 seasons away (the page says promoted 2019 in the introduction and back in 2020 in the body: inconsistent); rebranded in 2021 with a new logo, colours and kit. Colours not named. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-irtysh-pavlodar",
+    "name": "Irtysh Pavlodar",
+    "fullName": "Ertis Football Club",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+    ],
+    "founded": 1965,
+    "nameHistory": [
+      {
+        "name": "Irtysh",
+        "from": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      },
+      {
+        "name": "Traktor",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      },
+      {
+        "name": "Ansat",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      },
+      {
+        "name": "Irtysh",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      },
+      {
+        "name": "Irtysh-Bastau",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      },
+      {
+        "name": "Irtysh",
+        "from": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Irtysh_Pavlodar"
+        ]
+      }
+    ],
+    "notes": "R-390: Pavlodar; founded 1965. Ground Central Stadium (Pavlodar Central Stadium), capacity 12,000, opening and earlier grounds not printed (central-stadium-pavlodar). Kazakhstan Premier League 1993 (as Ansat), 1997, 1999, 2002 and 2003; Kazakhstan Cup 1998; Kazakh SSR Cup 1988; IFA Shield runners-up 1993; AFC Champions League semi-finals 2001 and a UEFA Champions League qualifying round in 2003. The page says it was a founding member of the top league and never relegated before it was dissolved in 2020: it withdrew in May 2020 with financial problems, resumed, entered the Second League in 2024 and was promoted to the First League for 2025. The page was read to character 100,000 of 113,560. Colours not named. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-altai",
+    "name": "Altai",
+    "fullName": "Football Club Altai",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Altai"
+    ],
+    "founded": 2016,
+    "notes": "R-390: Oskemen; founded 6 January 2016 from the merger of two clubs, Spartak Semey (founded 1964) and Vostok (1963), as the page prints it; earlier names not printed. Ground Vostok Stadium, capacity 8,500, opening not printed (vostok-stadium-oskemen). Second in the 2016 First League; Second League winners 2017; third in the 2025 First Division and promoted to the Premier League for the first time; 2026 position printed as TBD. The Spartak Semey named here is on the page; the staged Semey club is `fc-yelimay` (Spartak 2008-2022), not decided to be the same. Nicknames, cups and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-minija-2017",
+    "name": "Minija",
+    "fullName": "Viešoji įstaiga – futbolo klubas \"Minija\"",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Minija_(2017)"
+    ],
+    "founded": 2017,
+    "notes": "R-390: Kretinga; founded 2017 as a phoenix club after FK Minija Kretinga went bankrupt at the end of 2016; reorganised in 2018 as a public organisation, Futbolo klubas Minija; blue and white. Ground Kretinga stadium, capacity 900, opening not printed (kretinga-stadium). Third in the II Lyga Western Zone in 2017; 2018 zone title after a golden match against FK Babrungas Plungė, level on points; I Lyga from 2019 (8th that year); French footballer Moussa Dembélé bought the club on 21 April 2025; second in the 2026 I Lyga and the Toplyga play-off club; lost the 2026 Lithuanian Cup final 0-3 to Kauno Žalgiris. Not the earlier bankrupt FK Minija Kretinga (no record staged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "valmiera-fc",
+    "name": "Valmiera",
+    "fullName": "Valmiera Football Club",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valmiera_FC"
+    ],
+    "founded": 1996,
+    "nameHistory": [
+      {
+        "name": "Valmieras FK",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Valmiera_FC"
+        ]
+      },
+      {
+        "name": "Valmiera Glass ViA",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Valmiera_FC"
+        ]
+      },
+      {
+        "name": "Valmiera FC",
+        "from": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Valmiera_FC"
+        ]
+      }
+    ],
+    "notes": "R-390: Valmiera; founded 1996 (day not printed) as Valmieras FK; the sports organisation SO Valmiera Glass / Vidzemes Augstskola (Valmiera Glass ViA) from 2016; Valmiera FC from 2020. Predecessor FK Gauja Valmiera was the city's main team 1978-93 and won the last Latvian SSR championship in 1990. Ground Jānis Daliņš Stadium, capacity 1,000, opening not printed (janis-dalins-stadium-valmiera). Virslīga debut 1997 (7th of 9); First League 2017 and back in the top flight in 2018; Latvian Higher League champions 2022; a licence denial and a top-tier ban in early 2025 over financial problems, then a licence for the third-level Altero.lv LIGA in 2025; Virslīga 2026 play-off club with Tukums 2000. Nicknames, cups and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "viimsi-jk",
+    "name": "Viimsi",
+    "fullName": "Viimsi Jalgpalliklubi",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viimsi_JK"
+    ],
+    "founded": 2016,
+    "notes": "R-390: Viimsi Parish (city not printed); founded 2016 by the merger of HÜJK Emmaste (founded 2000, Hiiumaa) and Viimsi MRJK (founded 2007); the tables list Emmaste seasons 2001-15 and Viimsi JK seasons from 2016. Ground Viimsi Stadium, Haabneeme, artificial turf, capacity 1,006, opened 2015 (viimsi-stadium). Esiliiga B champions 2021; second in the Esiliiga in 2023, 2024 and 2025 and lost the promotion play-offs each year (to Tartu Tammeka 6-1 on aggregate, to Tallinna Kalev 2-1 aet, to Kuressaare); 2023-24 Estonian Cup semi-finalist, losing 1-0 aet to FCI Levadia. Nicknames and colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pk-35",
+    "name": "PK-35",
+    "fullName": "Pallokerho-35",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PK-35_(men)"
+    ],
+    "founded": 1935,
+    "nameHistory": [
+      {
+        "name": "Viipurin Pallokerho",
+        "from": 1935,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PK-35_(men)"
+        ]
+      },
+      {
+        "name": "Pallokerho-35",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PK-35_(men)"
+        ]
+      },
+      {
+        "name": "PK-35 Vantaa",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PK-35_(men)"
+        ]
+      },
+      {
+        "name": "PK-35",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PK-35_(men)"
+        ]
+      }
+    ],
+    "notes": "R-390: Helsinki (Oulunkylä); founded in Vyborg as Viipurin Pallokerho in 1935 and refounded in Helsinki in 1948 by Karelian refugees; red, black and white. The men's and women's first teams became PK-35 Vantaa in 2008; PK-35 Vantaa was declared bankrupt at the end of 2016 and the Helsinki club continued as the only senior team. The first team was sold after 1998 and renamed FC Jokerit for 1999 (no Jokerit record staged). Ground Mustapekka Areena, capacity 2,700, opening not printed, used from the 2025 season (mustapekka-areena-helsinki); previous home Algeco Areena in Pihlajamäki, no capacity or opening printed. Veikkausliiga third place 1998 and Finnish Cup runners-up 1998; Kolmonen (fourth tier) 2019 and Kakkonen (third tier) 2020; Ykkösliiga (second tier) by 2024; a play-off club in the 2026 Veikkausliiga. Cups and nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]
