@@ -1,0 +1,974 @@
+[
+  {
+    "id": "press-20250918-ucl-2025-26-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-09-18",
+    "effective": "2025-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250918-ucl-2025-26-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 1 of 8 (16 Sep 2025 to 18 Sep 2025), 18 matches as printed on the match boxes of the league phase page: Athletic Bilbao 0-2 Arsenal (16 Sep 2025, San Mamés, Bilbao, attendance 51,059; goals Arsenal: Martinelli 72; Trossard 87); PSV Eindhoven 1-3 Union Saint-Gilloise (16 Sep 2025, Philips Stadion, Eindhoven, attendance 35,000; goals PSV Eindhoven: Van Bommel 90 / Union Saint-Gilloise: David 9 (pen.); Ait El Hadj 39; Mac Allister 81); Juventus 4-4 Borussia Dortmund (16 Sep 2025, Juventus Stadium, Turin, attendance 41,497; goals Juventus: Yıldız 63; Vlahović 67, 90+4; Kelly 90+6 / Borussia Dortmund: Adeyemi 52; Nmecha 65; Couto 74; Bensebaini 86 (pen.)); Real Madrid 2-1 Marseille (16 Sep 2025, Bernabéu (stadium), Madrid, attendance 74,610; goals Real Madrid: Mbappé 29 (pen.), 81 (pen.) / Marseille: Weah 22); Benfica 2-3 Qarabağ (16 Sep 2025, Estádio da Luz, Lisbon, attendance 53,257; goals Benfica: Barrenechea 6; Pavlidis 16 / Qarabağ: Andrade 30; Durán 48; Kashchuk 86); Tottenham Hotspur 1-0 Villarreal (16 Sep 2025, Tottenham Hotspur Stadium, London, attendance 54,755; goals Tottenham Hotspur: Luiz Júnior 4 (o.g.)); Olympiacos 0-0 Pafos (17 Sep 2025, Karaiskakis Stadium, Piraeus, attendance 32,050; no goals); Slavia Prague 2-2 Bodø/Glimt (17 Sep 2025, Fortuna Arena, Prague, attendance 18,922; goals Slavia Prague: Mbodji 23, 74 / Bodø/Glimt: Bassi 78; Fet 90); Ajax 0-2 Inter Milan (17 Sep 2025, Johan Cruyff Arena, Amsterdam, attendance 52,288; goals Inter Milan: Thuram 42, 47); Bayern Munich 3-1 Chelsea (17 Sep 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Chalobah 20 (o.g.); Kane 27 (pen.), 63 / Chelsea: Palmer 29); Liverpool 3-2 Atlético Madrid (17 Sep 2025, Anfield, Liverpool, attendance 59,507; goals Liverpool: Robertson 4; Salah 6; Van Dijk 90+2 / Atlético Madrid: Llorente 45+3, 81); Paris Saint-Germain 4-0 Atalanta (17 Sep 2025, Parc des Princes, Paris, attendance 47,151; goals Paris Saint-Germain: Marquinhos 3; Kvaratskhelia 39; Mendes 51; Ramos 90+1); Club Brugge 4-1 Monaco (18 Sep 2025, Jan Breydel Stadium, Bruges, attendance 25,007; goals Club Brugge: Tresoldi 32; Onyedika 39; Vanaken 42; Diakhon 75 / Monaco: Fati 90+1); Copenhagen 2-2 Bayer Leverkusen (18 Sep 2025, Parken Stadium, Copenhagen, attendance 34,504; goals Copenhagen: Larsson 9; Robert 87 / Bayer Leverkusen: Grimaldo 82; Hatzidiakos 90+1 (o.g.)); Eintracht Frankfurt 5-1 Galatasaray (18 Sep 2025, Waldstadion, Frankfurt, attendance 58,700; goals Eintracht Frankfurt: Sánchez 37 (o.g.); Uzun 45+2; Singo 45+4 (o.g.); Burkardt 66; Knauff 75 / Galatasaray: Akgün 8); Manchester City 2-0 Napoli (18 Sep 2025, City of Manchester Stadium, Manchester, attendance 49,531; goals Manchester City: Haaland 56; Doku 65); Newcastle United 1-2 Barcelona (18 Sep 2025, St James' Park, Newcastle upon Tyne, attendance 52,084; goals Newcastle United: Gordon 90 / Barcelona: Rashford 58, 67); Sporting CP 4-1 Kairat (18 Sep 2025, Estádio José Alvalade, Lisbon, attendance 38,696; goals Sporting CP: Trincão 44, 65; Alisson 67; Quenda 68 / Kairat: Edmilson 86). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251001-ucl-2025-26-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-01",
+    "effective": "2025-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251001-ucl-2025-26-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 2 of 8 (30 Sep 2025 to 1 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Atalanta 2-1 Club Brugge (30 Sep 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 21,950; goals Atalanta: Samardžić 74 (pen.); Pašalić 87 / Club Brugge: Tzolis 38); Kairat 0-5 Real Madrid (30 Sep 2025, Central Stadium, Almaty, attendance 22,788; goals Real Madrid: Mbappé 25 (pen.), 52, 73; Camavinga 83; Brahim 90+3); Atlético Madrid 5-1 Eintracht Frankfurt (30 Sep 2025, Metropolitano Stadium, Madrid, attendance 59,401; goals Atlético Madrid: Raspadori 4; Le Normand 33; Griezmann 45+1; Simeone 70; Alvarez 82 (pen.) / Eintracht Frankfurt: Burkardt 57); Chelsea 1-0 Benfica (30 Sep 2025, Stamford Bridge, London, attendance 38,636; goals Chelsea: Ríos 18 (o.g.)); Inter Milan 3-0 Slavia Prague (30 Sep 2025, San Siro, Milan, attendance 62,317; goals Inter Milan: L. Martínez 30, 65; Dumfries 34); Bodø/Glimt 2-2 Tottenham Hotspur (30 Sep 2025, Aspmyra Stadion, Bodø, attendance 7,988; goals Bodø/Glimt: Hauge 53, 66 / Tottenham Hotspur: Van de Ven 68; Gundersen 89 (o.g.)); Galatasaray 1-0 Liverpool (30 Sep 2025, Rams Park, Istanbul, attendance 50,651; goals Galatasaray: Osimhen 16 (pen.)); Marseille 4-0 Ajax (30 Sep 2025, Stade Vélodrome, Marseille, attendance 65,771; goals Marseille: Paixão 6, 12; Greenwood 26; Aubameyang 52); Pafos 1-5 Bayern Munich (30 Sep 2025, Alphamega Stadium, Limassol, attendance 9,187; goals Pafos: Oršić 45 / Bayern Munich: Kane 15, 34; Guerreiro 20; Jackson 31; Olise 68); Qarabağ 2-0 Copenhagen (1 Oct 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 30,250; goals Qarabağ: Zoubir 28; Addai 83); Union Saint-Gilloise 0-4 Newcastle United (1 Oct 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,038; goals Newcastle United: Woltemade 17; Gordon 43 (pen.), 64 (pen.); Barnes 80); Arsenal 2-0 Olympiacos (1 Oct 2025, Emirates Stadium, London, attendance 56,820; goals Arsenal: Martinelli 12; Saka 90+2); Monaco 2-2 Manchester City (1 Oct 2025, Stade Louis II, Monaco, attendance 11,275; goals Monaco: Teze 18; Dier 90 (pen.) / Manchester City: Haaland 15, 44); Bayer Leverkusen 1-1 PSV Eindhoven (1 Oct 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: Kofane 65 / PSV Eindhoven: Saibari 72); Borussia Dortmund 4-1 Athletic Bilbao (1 Oct 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Svensson 28; Chukwuemeka 50; Guirassy 82; Brandt 90+1 / Athletic Bilbao: Guruzeta 61); Barcelona 1-2 Paris Saint-Germain (1 Oct 2025, Estadi Olímpic Lluís Companys, Barcelona, attendance 50,207; goals Barcelona: Torres 19 / Paris Saint-Germain: Mayulu 38; Ramos 90); Napoli 2-1 Sporting CP (1 Oct 2025, Stadio Diego Armando Maradona, Naples, attendance 47,364; goals Napoli: Højlund 36, 79 / Sporting CP: Suárez 62 (pen.)); Villarreal 2-2 Juventus (1 Oct 2025, Estadio de la Cerámica, Villarreal, attendance 20,087; goals Villarreal: Mikautadze 18; Veiga 90 / Juventus: Gatti 49; Conceição 56). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251022-ucl-2025-26-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-22",
+    "effective": "2025-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251022-ucl-2025-26-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 3 of 8 (21 Oct 2025 to 22 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Barcelona 6-1 Olympiacos (21 Oct 2025, Estadi Olímpic Lluís Companys, Barcelona, attendance 46,264; goals Barcelona: López 7, 39, 76; Yamal 68 (pen.); Rashford 74, 79 / Olympiacos: El Kaabi 54 (pen.)); Kairat 0-0 Pafos (21 Oct 2025, Central Stadium, Almaty, attendance 16,478; no goals); Arsenal 4-0 Atlético Madrid (21 Oct 2025, Emirates Stadium, London, attendance 59,200; goals Arsenal: Gabriel 57; Martinelli 64; Gyökeres 67, 70); Bayer Leverkusen 2-7 Paris Saint-Germain (21 Oct 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: García 38, 54 (pen.) / Paris Saint-Germain: Pacho 7; Doué 41, 45+3; Kvaratskhelia 44; Mendes 50; Dembélé 66; Vitinha 90); Copenhagen 2-4 Borussia Dortmund (21 Oct 2025, Parken Stadium, Copenhagen, attendance 35,058; goals Copenhagen: Anton 33 (o.g.); Daðason 90 / Borussia Dortmund: Nmecha 20, 76; Bensebaini 61 (pen.); Silva 87); Newcastle United 3-0 Benfica (21 Oct 2025, St James' Park, Newcastle upon Tyne, attendance 52,073; goals Newcastle United: Gordon 32; Barnes 70, 83); PSV Eindhoven 6-2 Napoli (21 Oct 2025, Philips Stadion, Eindhoven, attendance 34,700; goals PSV Eindhoven: Buongiorno 35 (o.g.); Saibari 38; Man 54, 80; Pepi 87; Driouech 89 / Napoli: McTominay 31, 86); Union Saint-Gilloise 0-4 Inter Milan (21 Oct 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,632; goals Inter Milan: Dumfries 41; L. Martínez 45+1; Çalhanoğlu 53 (pen.); Esposito 76); Villarreal 0-2 Manchester City (21 Oct 2025, Estadio de la Cerámica, Villarreal, attendance 20,539; goals Manchester City: Haaland 17; Silva 40); Athletic Bilbao 3-1 Qarabağ (22 Oct 2025, San Mamés, Bilbao, attendance 50,471; goals Athletic Bilbao: Guruzeta 40, 88; Navarro 70 / Qarabağ: Andrade 1); Galatasaray 3-1 Bodø/Glimt (22 Oct 2025, Rams Park, Istanbul, attendance 45,275; goals Galatasaray: Osimhen 33; Akgün 60 (only two of the three goals listed in the read) / Bodø/Glimt: Helmersen 75); Monaco 0-0 Tottenham Hotspur (22 Oct 2025, Stade Louis II, Monaco, attendance 11,365; no goals); Atalanta 0-0 Slavia Prague (22 Oct 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 22,152; no goals); Chelsea 5-1 Ajax (22 Oct 2025, Stamford Bridge, London, attendance 38,947; goals Chelsea: Guiu 18; Caicedo 27; Fernández 45 (pen.); Estêvão 45+6 (pen.); George 48 / Ajax: Weghorst 33 (pen.)); Eintracht Frankfurt 1-5 Liverpool (22 Oct 2025, Waldstadion, Frankfurt, attendance 58,700; goals Eintracht Frankfurt: Kristensen 26 / Liverpool: Ekitike 35; Van Dijk 39; Konaté 44; Gakpo 66; Szoboszlai 70); Bayern Munich 4-0 Club Brugge (22 Oct 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Karl 5; Kane 14; Díaz 34; Jackson 79); Real Madrid 1-0 Juventus (22 Oct 2025, Santiago Bernabéu, Madrid, attendance 76,521; goals Real Madrid: Bellingham 57); Sporting CP 2-1 Marseille (22 Oct 2025, Estádio José Alvalade, Lisbon, attendance 46,766; goals Sporting CP: Catamo 69; Alisson 86 / Marseille: Paixão 14). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251105-ucl-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-05",
+    "effective": "2025-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251105-ucl-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 4 of 8 (4 Nov 2025 to 5 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Slavia Prague 0-3 Arsenal (4 Nov 2025, Fortuna Arena, Prague, attendance 19,222; goals Arsenal: Saka 32 (pen.); Merino 46, 68); Napoli 0-0 Eintracht Frankfurt (4 Nov 2025, Stadio Diego Armando Maradona, Naples, attendance 45,840; no goals); Atlético Madrid 3-1 Union Saint-Gilloise (4 Nov 2025, Metropolitano Stadium, Madrid, attendance 59,347; goals Atlético Madrid: Alvarez 39; Gallagher 72; Llorente 90+6 / Union Saint-Gilloise: Sykes 80); Bodø/Glimt 0-1 Monaco (4 Nov 2025, Aspmyra Stadion, Bodø, attendance 7,842; goals Monaco: Balogun 43); Juventus 1-1 Sporting CP (4 Nov 2025, Juventus Stadium, Turin, attendance 40,729; goals Juventus: Vlahović 34 / Sporting CP: Araújo 12); Liverpool 1-0 Real Madrid (4 Nov 2025, Anfield, Liverpool, attendance 59,916; goals Liverpool: Mac Allister 61); Olympiacos 1-1 PSV Eindhoven (4 Nov 2025, Karaiskakis Stadium, Piraeus, attendance 32,570; goals Olympiacos: Martins 17 / PSV Eindhoven: Pepi 90+3); Paris Saint-Germain 1-2 Bayern Munich (4 Nov 2025, Parc des Princes, Paris, attendance 45,747; goals Paris Saint-Germain: Neves 74 / Bayern Munich: Díaz 4, 32); Tottenham Hotspur 4-0 Copenhagen (4 Nov 2025, Tottenham Hotspur Stadium, London, attendance 49,565; goals Tottenham Hotspur: Johnson 19; Odobert 51; Van de Ven 64; Palhinha 67); Pafos 1-0 Villarreal (5 Nov 2025, Alphamega Stadium, Limassol, attendance 6,314; goals Pafos: Luckassen 46); Qarabağ 2-2 Chelsea (5 Nov 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 30,887; goals Qarabağ: Andrade 29; Janković 39 (pen.) / Chelsea: Estêvão 16; Garnacho 53); Ajax 0-3 Galatasaray (5 Nov 2025, Johan Cruyff Arena, Amsterdam, attendance 51,000; goals Galatasaray: Osimhen 59, 66 (pen.), 78 (pen.)); Club Brugge 3-3 Barcelona (5 Nov 2025, Jan Breydel Stadium, Bruges, attendance 27,037; goals Club Brugge: Tresoldi 6; Forbs 17, 63 / Barcelona: Torres 8; Yamal 61; Tzolis 77 (o.g.)); Inter Milan 2-1 Kairat (5 Nov 2025, San Siro, Milan, attendance 69,983; goals Inter Milan: L. Martínez 45; Carlos Augusto 67 / Kairat: Arad 55); Manchester City 4-1 Borussia Dortmund (5 Nov 2025, City of Manchester Stadium, Manchester, attendance 50,513; goals Manchester City: Foden 22, 57; Haaland 29; Cherki 90+1 / Borussia Dortmund: Anton 72); Newcastle United 2-0 Athletic Bilbao (5 Nov 2025, St James' Park, Newcastle upon Tyne, attendance 51,923; goals Newcastle United: Burn 11; Joelinton 49); Marseille 0-1 Atalanta (5 Nov 2025, Stade Vélodrome, Marseille, attendance 64,319; goals Atalanta: Samardžić 90); Benfica 0-1 Bayer Leverkusen (5 Nov 2025, Estádio da Luz, Lisbon, attendance 55,796; goals Bayer Leverkusen: Schick 65). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251126-ucl-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-26",
+    "effective": "2025-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251126-ucl-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 5 of 8 (25 Nov 2025 to 26 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Ajax 0-2 Benfica (25 Nov 2025, Johan Cruyff Arena, Amsterdam, attendance 51,154; goals Benfica: Dahl 6; Barreiro 90); Galatasaray 0-1 Union Saint-Gilloise (25 Nov 2025, Rams Park, Istanbul, attendance 45,444; goals Union Saint-Gilloise: David 57); Borussia Dortmund 4-0 Villarreal (25 Nov 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Guirassy 45+2, 54; Adeyemi 58; Svensson 90+5); Chelsea 3-0 Barcelona (25 Nov 2025, Stamford Bridge, London, attendance 39,323; goals Chelsea: Koundé 27 (o.g.); Estêvão 55; Delap 73); Bodø/Glimt 2-3 Juventus (25 Nov 2025, Aspmyra Stadion, Bodø, attendance 7,824; goals Bodø/Glimt: Blomberg 27; Fet 87 (pen.) / Juventus: Openda 48; McKennie 59; David 90+1); Manchester City 0-2 Bayer Leverkusen (25 Nov 2025, City of Manchester Stadium, Manchester, attendance 50,592; goals Bayer Leverkusen: Grimaldo 23; Schick 54); Marseille 2-1 Newcastle United (25 Nov 2025, Stade Vélodrome, Marseille, attendance 64,521; goals Marseille: Aubameyang 46, 50 / Newcastle United: Barnes 6); Slavia Prague 0-0 Athletic Bilbao (25 Nov 2025, Fortuna Arena, Prague, attendance 19,169; no goals); Napoli 2-0 Qarabağ (25 Nov 2025, Stadio Diego Armando Maradona, Naples, attendance 32,019; goals Napoli: McTominay 65; Janković 72 (o.g.)); Copenhagen 3-2 Kairat (26 Nov 2025, Parken Stadium, Copenhagen, attendance 30,231; goals Copenhagen: Daðason 26; Larsson 59 (pen.); Robert 73 / Kairat: Satpayev 81; Baybek 90); Pafos 2-2 Monaco (26 Nov 2025, Alphamega Stadium, Limassol, attendance 8,347; goals Pafos: David Luiz 18; Salisu 88 (o.g.) / Monaco: Minamino 5; Balogun 26); Arsenal 3-1 Bayern Munich (26 Nov 2025, Emirates Stadium, London, attendance 58,780; goals Arsenal: Timber 22; Madueke 69; Martinelli 77 / Bayern Munich: Karl 32); Atlético Madrid 2-1 Inter Milan (26 Nov 2025, Metropolitano Stadium, Madrid, attendance 68,069; goals Atlético Madrid: Alvarez 9; Giménez 90+3 / Inter Milan: Zieliński 54); Eintracht Frankfurt 0-3 Atalanta (26 Nov 2025, Waldstadion, Frankfurt, attendance 59,500; goals Atalanta: Lookman 60; Éderson 62; De Ketelaere 65); Liverpool 1-4 PSV Eindhoven (26 Nov 2025, Anfield, Liverpool, attendance 59,964; goals Liverpool: Szoboszlai 16 / PSV Eindhoven: Perišić 6 (pen.); Til 56; Driouech 73, 90+1); Olympiacos 3-4 Real Madrid (26 Nov 2025, Karaiskakis Stadium, Piraeus, attendance 32,325; goals Olympiacos: Chiquinho 8; Taremi 52; El Kaabi 81 / Real Madrid: Mbappé 22, 24, 29, 60); Paris Saint-Germain 5-3 Tottenham Hotspur (26 Nov 2025, Parc des Princes, Paris, attendance 47,574; goals Paris Saint-Germain: Vitinha 45, 53, 76 (pen.); Fabián 59; Pacho 65 / Tottenham Hotspur: Richarlison 35; Kolo Muani 50, 73); Sporting CP 3-0 Club Brugge (26 Nov 2025, Estádio José Alvalade, Lisbon, attendance 41,634; goals Sporting CP: Quenda 24; Suárez 31; Trincão 70). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251210-ucl-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-10",
+    "effective": "2025-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251210-ucl-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 6 of 8 (9 Dec 2025 to 10 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Kairat 0-1 Olympiacos (9 Dec 2025, Astana Arena, Astana, attendance 19,463; goals Olympiacos: Martins 73); Bayern Munich 3-1 Sporting CP (9 Dec 2025, Allianz Arena, Munich, attendance 75,000; goals Bayern Munich: Gnabry 65; Karl 69; Tah 77 / Sporting CP: Kimmich 54 (o.g.)); Monaco 1-0 Galatasaray (9 Dec 2025, Stade Louis II, Monaco, attendance 9,887; goals Monaco: Balogun 68); Atalanta 2-1 Chelsea (9 Dec 2025, Stadio Atleti Azzurri d'Italia, Bergamo, attendance 20,685; goals Atalanta: Scamacca 55; De Ketelaere 83 / Chelsea: João Pedro 25); Barcelona 2-1 Eintracht Frankfurt (9 Dec 2025, Camp Nou, Barcelona, attendance 38,439; goals Barcelona: Koundé 50, 53 / Eintracht Frankfurt: Knauff 21); Inter Milan 0-1 Liverpool (9 Dec 2025, San Siro, Milan, attendance 73,892; goals Liverpool: Szoboszlai 88 (pen.)); PSV Eindhoven 2-3 Atlético Madrid (9 Dec 2025, Philips Stadion, Eindhoven, attendance 34,800; goals PSV Eindhoven: Til 10; Pepi 85 / Atlético Madrid: Alvarez 37; Hancko 52; Sørloth 56); Union Saint-Gilloise 2-3 Marseille (9 Dec 2025, Constant Vanden Stock Stadium, Brussels, attendance 16,214; goals Union Saint-Gilloise: Khalaily 5, 71 / Marseille: Paixão 15; Greenwood 41, 58); Tottenham Hotspur 3-0 Slavia Prague (9 Dec 2025, Tottenham Hotspur Stadium, London, attendance 47,281; goals Tottenham Hotspur: Zima 26 (o.g.); Kudus 50 (pen.); Simons 79 (pen.)); Qarabağ 2-4 Ajax (10 Dec 2025, Tofiq Bahramov Republican Stadium, Baku, attendance 31,090; goals Qarabağ: Durán 10; Silva 47 / Ajax: Dolberg 39; Gloukh 79, 90; Gaaei 83); Villarreal 2-3 Copenhagen (10 Dec 2025, Estadio de la Cerámica, Villarreal, attendance 17,023; goals Villarreal: Comesaña 47; Oluwaseyi 56 / Copenhagen: Elyounoussi 2; Achouri 48; Cornelius 90); Athletic Bilbao 0-0 Paris Saint-Germain (10 Dec 2025, San Mamés, Bilbao, attendance 51,772; no goals); Bayer Leverkusen 2-2 Newcastle United (10 Dec 2025, BayArena, Leverkusen, attendance 30,210; goals Bayer Leverkusen: Guimarães 13 (o.g.); Grimaldo 88 / Newcastle United: Gordon 51 (pen.); Miley 74); Borussia Dortmund 2-2 Bodø/Glimt (10 Dec 2025, Westfalenstadion, Dortmund, attendance 81,365; goals Borussia Dortmund: Brandt 18, 51 / Bodø/Glimt: Aleesami 42; Hauge 75); Club Brugge 0-3 Arsenal (10 Dec 2025, Jan Breydel Stadium, Bruges, attendance 26,464; goals Arsenal: Madueke 25, 47; Martinelli 56); Juventus 2-0 Pafos (10 Dec 2025, Juventus Stadium, Turin, attendance 40,336; goals Juventus: McKennie 67; David 73); Real Madrid 1-2 Manchester City (10 Dec 2025, Bernabéu, Madrid, attendance 76,977; goals Real Madrid: Rodrygo 28 / Manchester City: O'Reilly 35; Haaland 43 (pen.)); Benfica 2-0 Napoli (10 Dec 2025, Estádio da Luz, Lisbon, attendance 54,353; goals Benfica: Ríos 20; Barreiro 49). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260121-ucl-2025-26-league-phase-matchday-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-21",
+    "effective": "2026-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260121-ucl-2025-26-league-phase-matchday-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 7 of 8 (20 Jan 2026 to 21 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Kairat 1-4 Club Brugge (20 Jan 2026, Astana Arena, attendance 11,324; goals Kairat: Sadybekov 90+2 / Club Brugge: Stanković 32; Vanaken 38; Vermant 74; Mechele 84); Bodø/Glimt 3-1 Manchester City (20 Jan 2026, Aspmyra Stadion, attendance 8,016; goals Bodø/Glimt: Høgh 22, 24; Hauge 58 / Manchester City: Cherki 60); Copenhagen 1-1 Napoli (20 Jan 2026, Parken Stadium, attendance 35,022; goals Copenhagen: Larsson 72 / Napoli: McTominay 39); Inter Milan 1-3 Arsenal (20 Jan 2026, San Siro, attendance 72,649; goals Inter Milan: Sučić 18 / Arsenal: Gabriel Jesus 10, 31; Gyökeres 84); Olympiacos 2-0 Bayer Leverkusen (20 Jan 2026, Karaiskakis Stadium, attendance 32,400; goals Olympiacos: Costinha 2; Taremi 45+1); Real Madrid 6-1 Monaco (20 Jan 2026, Bernabéu, attendance 73,599; goals Real Madrid: Mbappé 5, 26; Mastantuono 51; Kehrer 55 (o.g.); Vinícius 63; Bellingham 80 / Monaco: Teze 72); Sporting CP 2-1 Paris Saint-Germain (20 Jan 2026, Estádio José Alvalade, attendance 51,428; goals Sporting CP: Suárez 74, 90 / Paris Saint-Germain: Kvaratskhelia 79); Tottenham Hotspur 2-0 Borussia Dortmund (20 Jan 2026, Tottenham Hotspur Stadium, attendance 52,713; goals Tottenham Hotspur: Romero 14; Solanke 37); Villarreal 1-2 Ajax (20 Jan 2026, Estadio de la Cerámica, attendance 14,023; goals Villarreal: Oluwaseyi 49 / Ajax: Gloukh 61; Edvardsen 90); Galatasaray 1-1 Atlético Madrid (21 Jan 2026, Rams Park, attendance 48,443; goals Galatasaray: Llorente 20 (o.g.) / Atlético Madrid: Simeone 4); Qarabağ 3-2 Eintracht Frankfurt (21 Jan 2026, Tofiq Bahramov Republican Stadium, attendance 27,820; goals Qarabağ: Durán 4, 80; Mustafazade 90+4 / Eintracht Frankfurt: Uzun 10; Chaïbi 78 (pen.)); Atalanta 2-3 Athletic Bilbao (21 Jan 2026, Stadio Atleti Azzurri d'Italia, attendance 21,462; goals Atalanta: Scamacca 16; Krstović 88 / Athletic Bilbao: Guruzeta 58; Serrano 70; Navarro 74); Chelsea 1-0 Pafos (21 Jan 2026, Stamford Bridge, attendance 30,774; goals Chelsea: Caicedo 78); Bayern Munich 2-0 Union Saint-Gilloise (21 Jan 2026, Allianz Arena, attendance 66,000; goals Bayern Munich: Kane 52, 55 (pen.)); Juventus 2-0 Benfica (21 Jan 2026, Juventus Stadium, attendance 41,626; goals Juventus: Thuram 55; McKennie 64); Newcastle United 3-0 PSV Eindhoven (21 Jan 2026, St James' Park, attendance 52,076; goals Newcastle United: Wissa 8; Gordon 30; Barnes 65); Marseille 0-3 Liverpool (21 Jan 2026, Stade Vélodrome, attendance 65,631; goals Liverpool: Szoboszlai 45+1; Rulli 72 (o.g.); Gakpo 90+3); Slavia Prague 2-4 Barcelona (21 Jan 2026, Fortuna Arena, attendance 19,242; goals Slavia Prague: Kušej 10; Lewandowski 44 (o.g.) / Barcelona: López 34, 42; Olmo 63; Lewandowski 71). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260128-ucl-2025-26-league-phase-matchday-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-28",
+    "effective": "2026-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "kazakhstan",
+        "netherlands",
+        "norway",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260128-ucl-2025-26-league-phase-matchday-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Champions League 2025-26 league phase, matchday 8 of 8 (28 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Ajax 1-2 Olympiacos (28 Jan 2026, Johan Cruyff Arena, attendance 51,719; goals Ajax: Dolberg 69 (pen.) / Olympiacos: Martins 52; Hezze 79); Arsenal 3-2 Kairat (28 Jan 2026, Emirates Stadium, attendance 50,200; goals Arsenal: Gyökeres 3; Havertz 15; Martinelli 36 / Kairat: Jorginho 7 (pen.); Ricardinho 90+4); Monaco 0-0 Juventus (28 Jan 2026, Stade Louis II, attendance 10,287; no goals); Athletic Bilbao 2-3 Sporting CP (28 Jan 2026, San Mamés, attendance 52,065; goals Athletic Bilbao: Sancet 3; Guruzeta 28 / Sporting CP: Diomande 12; Trincão 62; Alisson 90+4); Atlético Madrid 1-2 Bodø/Glimt (28 Jan 2026, Metropolitano Stadium, attendance 58,910; goals Atlético Madrid: Sørloth 15 / Bodø/Glimt: Sjøvold 34; Høgh 59); Bayer Leverkusen 3-0 Villarreal (28 Jan 2026, BayArena, attendance 30,210; goals Bayer Leverkusen: Tillman 12, 35; Grimaldo 57); Borussia Dortmund 0-2 Inter Milan (28 Jan 2026, Westfalenstadion, attendance 81,365; goals Inter Milan: Dimarco 81; Diouf 90+4); Club Brugge 3-0 Marseille (28 Jan 2026, Jan Breydel Stadium, attendance 26,361; goals Club Brugge: Diakhon 4; Vermant 11; Stanković 79); Eintracht Frankfurt 0-2 Tottenham Hotspur (28 Jan 2026, Waldstadion, attendance 58,000; goals Tottenham Hotspur: Kolo Muani 47; Solanke 77); Barcelona 4-1 Copenhagen (28 Jan 2026, Camp Nou, attendance 44,609; goals Barcelona: Lewandowski 48; Yamal 60; Raphinha 69 (pen.); Rashford 85 / Copenhagen: Daðason 4); Liverpool 6-0 Qarabağ (28 Jan 2026, Anfield, attendance 60,043; goals Liverpool: Mac Allister 15, 61; Wirtz 21; Salah 50; Ekitike 57; Chiesa 90); Manchester City 2-0 Galatasaray (28 Jan 2026, City of Manchester Stadium, attendance 35,259; goals Manchester City: Haaland 11; Cherki 29); Pafos 4-1 Slavia Prague (28 Jan 2026, Alphamega Stadium, attendance 5,109; goals Pafos: Dragomir 17; Bruno 53; Anderson 84; Oršić 87 / Slavia Prague: Chaloupek 44); Paris Saint-Germain 1-1 Newcastle United (28 Jan 2026, Parc des Princes, attendance 47,637; goals Paris Saint-Germain: Vitinha 8 / Newcastle United: Willock 45+2); PSV Eindhoven 1-2 Bayern Munich (28 Jan 2026, Philips Stadion, attendance 35,000; goals PSV Eindhoven: Saibari 78 / Bayern Munich: Musiala 58; Kane 84); Union Saint-Gilloise 1-0 Atalanta (28 Jan 2026, Constant Vanden Stock Stadium, attendance 15,010; goals Union Saint-Gilloise: Khalaily 70); Benfica 4-2 Real Madrid (28 Jan 2026, Estádio da Luz, Lisbon, attendance 64,305; goals Benfica: Schjelderup 36, 54; Pavlidis 45+5 (pen.); Trubin 90+8 / Real Madrid: Mbappé 30, 58); Napoli 2-3 Chelsea (28 Jan 2026, Stadio Diego Armando Maradona, Naples, attendance 46,513; goals Napoli: Vergara 33; Højlund 43 / Chelsea: Fernández 19 (pen.); João Pedro 61, 82). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20250925-uel-2025-26-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-09-25",
+    "effective": "2025-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250925-uel-2025-26-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 1 of 8 (24 Sep 2025 to 25 Sep 2025), 18 matches as printed on the match boxes of the league phase page: Midtjylland 2-0 Sturm Graz (24 Sep 2025, MCH Arena, Herning, attendance 8,331; goals Midtjylland: Christensen 7 (o.g.); Diao 88); PAOK 0-0 Maccabi Tel Aviv (24 Sep 2025, Toumba Stadium, Thessaloniki, attendance 19,667; no goals); Red Star Belgrade 1-1 Celtic (24 Sep 2025, Red Star Stadium, Belgrade, attendance 35,721; goals Red Star Belgrade: Arnautović 65 / Celtic: Iheanacho 55); Dinamo Zagreb 3-1 Fenerbahçe (24 Sep 2025, Stadion Maksimir, Zagreb, attendance 13,926; goals Dinamo Zagreb: Beljo 21, 50; Bakrar 90+5 / Fenerbahçe: Szymański 25); Malmö 1-2 Ludogorets Razgrad (24 Sep 2025, Stadion, Malmö, attendance 11,478; goals Malmö: Berg Johnsen 78 / Ludogorets Razgrad: Stanić 8 (pen.); Bile 23); Nice 1-2 Roma (24 Sep 2025, Allianz Riviera, Nice, attendance 23,089; goals Nice: Moffi 77 (pen.) / Roma: Ndicka 52; Mancini 55); Real Betis 2-2 Nottingham Forest (24 Sep 2025, La Cartuja, Seville, attendance 57,257; goals Real Betis: Bakambu 15; Antony 85 / Nottingham Forest: Igor Jesus 18, 23); Braga 1-0 Feyenoord (24 Sep 2025, Estádio Municipal, Braga, attendance 12,769; goals Braga: Navarro 79); SC Freiburg 2-1 Basel (24 Sep 2025, Europa-Park Stadion, Freiburg im Breisgau, attendance 34,300; goals SC Freiburg: Osterhage 31; Eggestein 57 / Basel: Otele 84); Go Ahead Eagles 0-1 FCSB (25 Sep 2025, De Adelaarshorst, Deventer, attendance 9,578; goals FCSB: Miculescu 13); Lille 2-1 Brann (25 Sep 2025, Stade Pierre-Mauroy, Villeneuve-d'Ascq, attendance 17,529; goals Lille: Igamane 54; Giroud 80 / Brann: Magnússon 60); Aston Villa 1-0 Bologna (25 Sep 2025, Villa Park, Birmingham, attendance 30,909; goals Aston Villa: McGinn 13); Young Boys 1-4 Panathinaikos (25 Sep 2025, Stadion Wankdorf, Bern, attendance 20,023; goals Young Boys: Janko 25 / Panathinaikos: Świderski 10; Zaroury 13, 19, 68); Red Bull Salzburg 0-1 Porto (25 Sep 2025, Red Bull Arena, Salzburg, attendance 9,993; goals Porto: William Gomes 90+3); Utrecht 0-1 Lyon (25 Sep 2025, Stadion Galgenwaard, Utrecht, attendance 22,083; goals Lyon: Tessmann 75); Ferencváros 1-1 Viktoria Plzeň (25 Sep 2025, Ferencváros Stadion, Budapest, attendance 16,117; goals Ferencváros: Pešić 90+4 / Viktoria Plzeň: Durosinmi 16); Rangers 0-1 Genk (25 Sep 2025, Ibrox Stadium, Glasgow, attendance 37,898; goals Genk: Oh Hyeon-gyu 55); VfB Stuttgart 2-1 Celta Vigo (25 Sep 2025, MHPArena, Stuttgart, attendance 58,000; goals VfB Stuttgart: Bouanani 51; El Khannouss 68 / Celta Vigo: Iglesias 86). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251002-uel-2025-26-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-02",
+    "effective": "2025-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251002-uel-2025-26-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 2 of 8 (2 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Roma 0-1 Lille (2 Oct 2025, Stadio Olimpico, Rome, attendance 61,561; goals Lille: Haraldsson 6); Bologna 1-1 SC Freiburg (2 Oct 2025, Stadio Renato Dall'Ara, Bologna, attendance 24,428; goals Bologna: Orsolini 29 / SC Freiburg: Adamu 57 (pen.)); Celtic 0-2 Braga (2 Oct 2025, Celtic Park, Glasgow, attendance 46,232; goals Braga: Horta 20; Martínez 85); Viktoria Plzeň 3-0 Malmö (2 Oct 2025, Doosan Arena, Plzeň, attendance 10,811; goals Viktoria Plzeň: Vydra 34; Durosinmi 44; Spáčil 53); Fenerbahçe 2-1 Nice (2 Oct 2025, Şükrü Saracoğlu Stadium, Istanbul, attendance 35,523; goals Fenerbahçe: Aktürkoğlu 3, 25 / Nice: Kevin Carlos 37 (pen.)); FCSB 0-2 Young Boys (2 Oct 2025, Arena Națională, Bucharest, attendance 25,056; goals Young Boys: Monteiro 11, 36); Panathinaikos 1-2 Go Ahead Eagles (2 Oct 2025, Olympic Stadium, Athens, attendance 18,808; goals Panathinaikos: Świderski 55 / Go Ahead Eagles: Smit 75, 82); Ludogorets Razgrad 0-2 Real Betis (2 Oct 2025, Huvepharma Arena, Razgrad, attendance 5,844; goals Real Betis: Lo Celso 31; Son 53 (o.g.)); Brann 1-0 Utrecht (2 Oct 2025, Brann Stadion, Bergen, attendance 15,366; goals Brann: Magnússon 41); Basel 2-0 VfB Stuttgart (2 Oct 2025, St. Jakob-Park, Basel, attendance 33,650; goals Basel: Ajeti 3; Shaqiri 84); Porto 2-1 Red Star Belgrade (2 Oct 2025, Estádio do Dragão, Porto, attendance 42,812; goals Porto: William Gomes 8 (pen.); Mora 89 / Red Star Belgrade: Kostov 32); Feyenoord 0-2 Aston Villa (2 Oct 2025, De Kuip, Rotterdam, attendance 42,634; goals Aston Villa: Buendía 61; McGinn 79); Genk 0-1 Ferencváros (2 Oct 2025, Cegeka Arena, Genk, attendance 10,630; goals Ferencváros: Varga 44); Maccabi Tel Aviv 1-3 Dinamo Zagreb (2 Oct 2025, TSC Arena, Bačka Topola, Serbia, attendance 255; goals Maccabi Tel Aviv: Abu Farchi 14 / Dinamo Zagreb: Lisica 16; Ljubičić 19, 72); Nottingham Forest 2-3 Midtjylland (2 Oct 2025, City Ground, West Bridgford, attendance 29,323; goals Nottingham Forest: Ndoye 22; Wood 90+3 (pen.) / Midtjylland: Diao 18; Bech 24; Byskov 88); Lyon 2-0 Red Bull Salzburg (2 Oct 2025, Parc Olympique Lyonnais, Décines-Charpieu, attendance 31,767; goals Lyon: Satriano 11; Kluivert 57); Celta Vigo 3-1 PAOK (2 Oct 2025, Balaídos, Vigo, attendance 20,849; goals Celta Vigo: Aspas 45+2; Iglesias 53; Swedberg 70 / PAOK: Giakoumakis 37); Sturm Graz 2-1 Rangers (2 Oct 2025, Liebenauer Stadium, Graz, attendance 15,532; goals Sturm Graz: Horvat 7; Kiteishvili 35 / Rangers: Gassama 49). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251023-uel-2025-26-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-23",
+    "effective": "2025-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251023-uel-2025-26-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 3 of 8 (23 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Red Bull Salzburg 2-3 Ferencváros (23 Oct 2025, Red Bull Arena, Salzburg, attendance 8,342; goals Red Bull Salzburg: Baidoo 13; Vertessen 72 / Ferencváros: Varga 50; Zachariassen 56; Yusuf 58); Fenerbahçe 1-0 VfB Stuttgart (23 Oct 2025, Şükrü Saracoğlu Stadium, Istanbul, attendance 38,891; goals Fenerbahçe: Aktürkoğlu 34 (pen.)); FCSB 1-2 Bologna (23 Oct 2025, Arena Națională, Bucharest, attendance 27,643; goals FCSB: Bîrligea 54 / Bologna: Odgaard 9; Dallinga 12); Go Ahead Eagles 2-1 Aston Villa (23 Oct 2025, De Adelaarshorst, Deventer, attendance 9,598; goals Go Ahead Eagles: Suray 42; Deijl 61 / Aston Villa: Guessand 4); Genk 0-0 Real Betis (23 Oct 2025, Cegeka Arena, Genk, attendance 16,780; no goals); Lyon 2-0 Basel (23 Oct 2025, Parc Olympique Lyonnais, Décines-Charpieu, attendance 35,860; goals Lyon: Tolisso 3; Moreira 90); Braga 2-0 Red Star Belgrade (23 Oct 2025, Estádio Municipal, Braga, attendance 10,056; goals Braga: Navarro 22; Dorgeles 72); Brann 3-0 Rangers (23 Oct 2025, Brann Stadion, Bergen, attendance 15,800; goals Brann: Kornvig 40; Sørensen 55; Holm 79); Feyenoord 3-1 Panathinaikos (23 Oct 2025, De Kuip, Rotterdam, attendance 37,169; goals Feyenoord: Read 45+3; Hadj Moussa 55; Larin 90 / Panathinaikos: Świderski 18); Roma 1-2 Viktoria Plzeň (23 Oct 2025, Stadio Olimpico, Rome, attendance 52,263; goals Roma: Dybala 54 (pen.) / Viktoria Plzeň: Adu 20; Souaré 22); Young Boys 3-2 Ludogorets Razgrad (23 Oct 2025, Stadion Wankdorf, Bern, attendance 17,526; goals Young Boys: Raveloson 45; Fassnacht 53; Bedia 63 (pen.) / Ludogorets Razgrad: Stanić 26; Yordanov 90+2); Celtic 2-1 Sturm Graz (23 Oct 2025, Celtic Park, Glasgow, attendance 48,278; goals Celtic: Scales 61; Nygren 64 / Sturm Graz: Horvat 15); Lille 3-4 PAOK (23 Oct 2025, Stade Pierre-Mauroy, Villeneuve-d'Ascq, attendance 23,666; goals Lille: André 57; Igamane 68, 78 / PAOK: Meïté 18; Živković 23, 74; Konstantelias 42); Maccabi Tel Aviv 0-3 Midtjylland (23 Oct 2025, TSC Arena, Bačka Topola, Serbia, attendance 487; goals Midtjylland: Djú 44, 84; Billing 71); Malmö 1-1 Dinamo Zagreb (23 Oct 2025, Stadion, Malmö, attendance 14,212; goals Malmö: Lewicki 45+1 / Dinamo Zagreb: Varela 90+6); Nottingham Forest 2-0 Porto (23 Oct 2025, City Ground, West Bridgford, attendance 29,195; goals Nottingham Forest: Gibbs-White 19 (pen.); Igor Jesus 77 (pen.)); Celta Vigo 2-1 Nice (23 Oct 2025, Balaídos, Vigo, attendance 20,631; goals Celta Vigo: Aspas 2; Oppong 75 (o.g.) / Nice: Cho 16); SC Freiburg 2-0 Utrecht (23 Oct 2025, Europa-Park Stadion, Freiburg, attendance 34,195; goals SC Freiburg: Suzuki 20; Grifo 45). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251106-uel-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-06",
+    "effective": "2025-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251106-uel-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 4 of 8 (6 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Red Bull Salzburg 2-0 Go Ahead Eagles (6 Nov 2025, Red Bull Arena, attendance 10,852; goals Red Bull Salzburg: Vertessen 59; Terzić 80); Basel 3-1 FCSB (6 Nov 2025, St. Jakob-Park, attendance 21,925; goals Basel: Shaqiri 19 (pen.), 73 (pen.); Salah 88 / FCSB: Olaru 57); Midtjylland 3-1 Celtic (6 Nov 2025, MCH Arena, attendance 10,387; goals Midtjylland: Erlić 33; Gogorza 35; Djú 41 / Celtic: Hatate 81 (pen.)); Utrecht 1-1 Porto (6 Nov 2025, Stadion Galgenwaard, attendance 23,053; goals Utrecht: Rodríguez 48 / Porto: Sainz 66); Red Star Belgrade 1-0 Lille (6 Nov 2025, Red Star Stadium, attendance 32,711; goals Red Star Belgrade: Arnautović 85 (pen.)); Dinamo Zagreb 0-3 Celta Vigo (6 Nov 2025, Stadion Maksimir, attendance 19,431; goals Celta Vigo: Durán 4, 44; S. Domínguez 28 (o.g.)); Malmö 0-1 Panathinaikos (6 Nov 2025, Stadion, Malmö, attendance 12,531; goals Panathinaikos: Đuričić 85); Nice 1-3 SC Freiburg (6 Nov 2025, Allianz Riviera, attendance 15,274; goals Nice: Kevin Carlos 25 / SC Freiburg: Manzambi 29; Grifo 39 (pen.); Scherhant 42); Sturm Graz 0-0 Nottingham Forest (6 Nov 2025, Liebenauer Stadium, attendance 16,192; no goals); Aston Villa 2-0 Maccabi Tel Aviv (6 Nov 2025, Villa Park, attendance 29,429; goals Aston Villa: Maatsen 45+1; Malen 59 (pen.)); Bologna 0-0 Brann (6 Nov 2025, Stadio Renato Dall'Ara, attendance 22,508; no goals); Viktoria Plzeň 0-0 Fenerbahçe (6 Nov 2025, Doosan Arena, attendance 11,090; no goals); Ferencváros 3-1 Ludogorets Razgrad (6 Nov 2025, Ferencváros Stadion, attendance 18,789; goals Ferencváros: Kanichowsky 32; Cadu 53; Joseph 87 / Ludogorets Razgrad: Son 78); PAOK 4-0 Young Boys (6 Nov 2025, Toumba Stadium, attendance 21,608; goals PAOK: Bianco 54; Giakoumakis 67; Konstantelias 72; Baba 76); Rangers 0-2 Roma (6 Nov 2025, Ibrox Stadium, attendance 41,847; goals Roma: Soulé 13; Pellegrini 36); Real Betis 2-0 Lyon (6 Nov 2025, La Cartuja, Seville, attendance 55,836; goals Real Betis: Ezzalzouli 30; Antony 35); Braga 3-4 Genk (6 Nov 2025, Estádio Municipal, Braga, attendance 11,265; goals Braga: Zalazar 30, 71; Navarro 86 / Genk: Heymans 45+2; Sor 48; Oh Hyeon-gyu 59; Medina 72); VfB Stuttgart 2-0 Feyenoord (6 Nov 2025, MHPArena, attendance 60,000; goals VfB Stuttgart: El Khannouss 84; Undav 90+1). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251127-uel-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-27",
+    "effective": "2025-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251127-uel-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 5 of 8 (27 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Roma 2-1 Midtjylland (27 Nov 2025, Stadio Olimpico, attendance 61,653; goals Roma: El Aynaoui 7; El Shaarawy 83 / Midtjylland: Paulinho 86); Aston Villa 2-1 Young Boys (27 Nov 2025, Villa Park, attendance 32,158; goals Aston Villa: Malen 27, 42 / Young Boys: Monteiro 90); Porto 3-0 Nice (27 Nov 2025, Estádio do Dragão, attendance 37,254; goals Porto: Veiga 1, 33; Aghehowa 61 (pen.)); Viktoria Plzeň 0-0 SC Freiburg (27 Nov 2025, Doosan Arena, attendance 10,182; no goals); Fenerbahçe 1-1 Ferencváros (27 Nov 2025, Şükrü Saracoğlu Stadium, attendance 37,898; goals Fenerbahçe: Talisca 69 / Ferencváros: Varga 66); Feyenoord 1-3 Celtic (27 Nov 2025, De Kuip, attendance 31,582; goals Feyenoord: Ueda 11 / Celtic: Yang Hyun-jun 31; Hatate 43; Nygren 82); Lille 4-0 Dinamo Zagreb (27 Nov 2025, Stade Pierre-Mauroy, attendance 22,146; goals Lille: Correia 21; Mukau 36; Igamane 69; André 86); PAOK 1-1 Brann (27 Nov 2025, Toumba Stadium, attendance 16,005; goals PAOK: Ivanušec 64 / Brann: Kornvig 89); Ludogorets Razgrad 3-2 Celta Vigo (27 Nov 2025, Huvepharma Arena, attendance 4,779; goals Ludogorets Razgrad: Stanić 11 (pen.), 49, 62 (pen.) / Celta Vigo: Durán 70; El-Abdellaoui 90+6); Bologna 4-1 Red Bull Salzburg (27 Nov 2025, Stadio Renato Dall'Ara, attendance 21,025; goals Bologna: Odgaard 26; Dallinga 51; Bernardeschi 53; Orsolini 86 / Red Bull Salzburg: Vertessen 33); Red Star Belgrade 1-0 FCSB (27 Nov 2025, Red Star Stadium, attendance 26,054; goals Red Star Belgrade: Duarte 50); Go Ahead Eagles 0-4 VfB Stuttgart (27 Nov 2025, De Adelaarshorst, attendance 9,448; goals VfB Stuttgart: Leweling 20, 35; El Khannouss 59; Bouanani 90+3); Genk 2-1 Basel (27 Nov 2025, Cegeka Arena, attendance 13,104; goals Genk: Oh Hyeon-gyu 14; Karetsas 45+2 / Basel: Otele 57); Maccabi Tel Aviv 0-6 Lyon (27 Nov 2025, TSC Arena, Bačka Topola, attendance 320; goals Lyon: Abner 4; Tolisso 25, 51, 53; Niakhaté 35 (pen.); Karabec 62); Nottingham Forest 3-0 Malmö (27 Nov 2025, City Ground, attendance 28,941; goals Nottingham Forest: Yates 27; Kalimuendo 44; Milenković 59); Panathinaikos 2-1 Sturm Graz (27 Nov 2025, Olympic Stadium, Athens, attendance 21,013; goals Panathinaikos: Świderski 18; Calabria 74 / Sturm Graz: Kiteishvili 34); Rangers 1-1 Braga (27 Nov 2025, Ibrox Stadium, attendance 38,014; goals Rangers: Tavernier 45+3 (pen.) / Braga: Martínez 69); Real Betis 2-1 Utrecht (27 Nov 2025, La Cartuja, attendance 46,170; goals Real Betis: Hernández 42; Ezzalzouli 50 / Utrecht: Rodríguez 55). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251211-uel-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-11",
+    "effective": "2025-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251211-uel-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 6 of 8 (11 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Young Boys 1-0 Lille (11 Dec 2025, Stadion Wankdorf, attendance 20,168; goals Young Boys: Maleš 61); Midtjylland 1-0 Genk (11 Dec 2025, MCH Arena, attendance 9,820; goals Midtjylland: Cho Gue-sung 17); Utrecht 1-2 Nottingham Forest (11 Dec 2025, Stadion Galgenwaard, attendance 22,865; goals Utrecht: Van der Hoorn 73 / Nottingham Forest: Kalimuendo 52; Igor Jesus 88); Ferencváros 2-1 Rangers (11 Dec 2025, Ferencváros Stadion, attendance 19,567; goals Ferencváros: Ötvös 45+5; Varga 72 / Rangers: Miovski 27); Dinamo Zagreb 1-3 Real Betis (11 Dec 2025, Stadion Maksimir, attendance 11,437; goals Dinamo Zagreb: Galešić 89 / Real Betis: Domínguez 31 (o.g.); Riquelme 34; Antony 38); Nice 0-1 Braga (11 Dec 2025, Allianz Riviera, attendance 12,169; goals Braga: Víctor 28); Ludogorets Razgrad 3-3 PAOK (11 Dec 2025, Huvepharma Arena, attendance 6,433; goals Ludogorets Razgrad: Stanić 33; Verdon 70; Chochev 77 / PAOK: Despodov 39; Vogliacco 48; Mythou 90); Sturm Graz 0-1 Red Star Belgrade (11 Dec 2025, Liebenauer Stadium, attendance 16,077; goals Red Star Belgrade: Ivanić 55); VfB Stuttgart 4-1 Maccabi Tel Aviv (11 Dec 2025, MHPArena, attendance 57,000; goals VfB Stuttgart: Assignon 24; Tomás 37; Mittelstädt 50 (pen.); Vagnoman 90+4 / Maccabi Tel Aviv: Revivo 52); Celtic 0-3 Roma (11 Dec 2025, Celtic Park, attendance 56,188; goals Roma: Scales 6 (o.g.); Ferguson 36, 45+1); Porto 2-1 Malmö (11 Dec 2025, Estádio do Dragão, attendance 33,364; goals Porto: Aghehowa 30, 36 / Malmö: Moura 90+5 (o.g.)); Basel 1-2 Aston Villa (11 Dec 2025, St. Jakob-Park, attendance 27,509; goals Basel: Daniliuc 34 / Aston Villa: Guessand 12; Tielemans 53); FCSB 4-3 Feyenoord (11 Dec 2025, Arena Națională, attendance 22,857; goals FCSB: Ngezana 11; Toma 54; Thiam 87; Tănase 90+5 / Feyenoord: Tengstedt 41; Timber 44; Sauer 51); Lyon 2-1 Go Ahead Eagles (11 Dec 2025, Parc Olympique Lyonnais, attendance 26,403; goals Lyon: Moreira 3; Šulc 11 / Go Ahead Eagles: Smit 6); Panathinaikos 0-0 Viktoria Plzeň (11 Dec 2025, Olympic Stadium, Athens, attendance 17,335; no goals); Celta Vigo 1-2 Bologna (11 Dec 2025, Balaídos, attendance 20,302; goals Celta Vigo: Zaragoza 17 / Bologna: Bernardeschi 66 (pen.), 74); SC Freiburg 1-0 Red Bull Salzburg (11 Dec 2025, Europa-Park Stadion, attendance 31,016; goals SC Freiburg: Lienhart 50); Brann 0-4 Fenerbahçe (11 Dec 2025, Brann Stadion, attendance 15,620; goals Fenerbahçe: Aktürkoğlu 5; Talisca 36, 44, 65). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260122-uel-2025-26-league-phase-matchday-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-22",
+    "effective": "2026-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260122-uel-2025-26-league-phase-matchday-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 7 of 8 (22 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Bologna 2-2 Celtic (22 Jan 2026, Stadio Renato Dall'Ara, attendance 23,791; goals Bologna: Dallinga 58; Rowe 72 / Celtic: Hatate 6; Trusty 40); Young Boys 0-1 Lyon (22 Jan 2026, Stadion Wankdorf, attendance 22,746; goals Lyon: Maitland-Niles 45+1); Viktoria Plzeň 1-1 Porto (22 Jan 2026, Doosan Arena, attendance 11,108; goals Viktoria Plzeň: Červ 6 / Porto: Gül 90); Fenerbahçe 0-1 Aston Villa (22 Jan 2026, Şükrü Saracoğlu Stadium, attendance 41,414; goals Aston Villa: Sancho 25); Feyenoord 3-0 Sturm Graz (22 Jan 2026, De Kuip, attendance 32,858; goals Feyenoord: Watanabe 5; Hadj Moussa 68; Borges 90); Malmö 0-1 Red Star Belgrade (22 Jan 2026, Stadion, Malmö, attendance 16,852; goals Red Star Belgrade: Kostov 16); PAOK 2-0 Real Betis (22 Jan 2026, Toumba Stadium, attendance 22,221; goals PAOK: Živković 67; Giakoumakis 86 (pen.)); SC Freiburg 1-0 Maccabi Tel Aviv (22 Jan 2026, Europa-Park Stadion, attendance 17,956; goals SC Freiburg: Matanović 82); Brann 3-3 Midtjylland (22 Jan 2026, Brann Stadion, attendance 15,385; goals Brann: Holm 19; Kornvig 68 (pen.); Soltvedt 90+10 (pen.) / Midtjylland: Erlić 4, 70; Júnior Brumado 31); Roma 2-0 VfB Stuttgart (22 Jan 2026, Stadio Olimpico, attendance 65,183; goals Roma: Pisilli 40, 90+3); Red Bull Salzburg 3-1 Basel (22 Jan 2026, Red Bull Arena, attendance 6,741; goals Red Bull Salzburg: Alajbegović 4, 12; Krätzig 35 / Basel: Agbonifo 56); Ferencváros 1-1 Panathinaikos (22 Jan 2026, Ferencváros Stadion, attendance 17,879; goals Ferencváros: Yusuf 62 (pen.) / Panathinaikos: Zaroury 86); Dinamo Zagreb 4-1 FCSB (22 Jan 2026, Stadion Maksimir, attendance 9,040; goals Dinamo Zagreb: Bakrar 7; Beljo 11, 71; Kulenović 90+3 / FCSB: Bîrligea 42); Nice 3-1 Go Ahead Eagles (22 Jan 2026, Allianz Riviera, attendance 13,037; goals Nice: Vanhoutte 10; Gouveia 41, 59 / Go Ahead Eagles: Stokkers 68); Rangers 1-0 Ludogorets Razgrad (22 Jan 2026, Ibrox Stadium, attendance 37,105; goals Rangers: Diomande 33); Celta Vigo 2-1 Lille (22 Jan 2026, Balaídos, attendance 20,015; goals Celta Vigo: Swedberg 1; Starfelt 69 / Lille: Giroud 86); Braga 1-0 Nottingham Forest (22 Jan 2026, Estádio Municipal, Braga, attendance 12,377; goals Braga: Yates 54 (o.g.)); Utrecht 0-2 Genk (22 Jan 2026, Stadion Galgenwaard, attendance 21,416; goals Genk: El Ouahdi 54; Heymans 83 (pen.)). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260129-uel-2025-26-league-phase-matchday-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-01-29",
+    "effective": "2026-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "denmark",
+        "england",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "portugal",
+        "romania",
+        "scotland",
+        "serbia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260129-uel-2025-26-league-phase-matchday-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Europa League 2025-26 league phase, matchday 8 of 8 (29 Jan 2026), 18 matches as printed on the match boxes of the league phase page: Aston Villa 3-2 Red Bull Salzburg (29 Jan 2026, Villa Park, attendance 37,457; goals Aston Villa: Rogers 64; Mings 76; Jimoh-Aloba 87 / Red Bull Salzburg: Lindelöf 33 (o.g.); Yeo 49); Celtic 4-2 Utrecht (29 Jan 2026, Celtic Park, attendance 55,559; goals Celtic: Nygren 6; Viergever 10 (o.g.); Engels 19 (pen.); Trusty 66 / Utrecht: De Wit 44; Blake 62); Porto 3-1 Rangers (29 Jan 2026, Estádio do Dragão, attendance 38,213; goals Porto: Mora 27; Moura 36; Fernandez 41 (o.g.) / Rangers: Gassama 6); Basel 0-1 Viktoria Plzeň (29 Jan 2026, St. Jakob-Park, attendance 20,454; goals Viktoria Plzeň: Panoš 39); Midtjylland 2-0 Dinamo Zagreb (29 Jan 2026, MCH Arena, attendance 8,297; goals Midtjylland: Şimşir 49; Bak 74); Red Star Belgrade 1-1 Celta Vigo (29 Jan 2026, Red Star Stadium, attendance 39,116; goals Red Star Belgrade: Duarte 89 / Celta Vigo: López 88); FCSB 1-1 Fenerbahçe (29 Jan 2026, Arena Națională, attendance 27,751; goals FCSB: Cisotti 71 / Fenerbahçe: Yüksek 19); Go Ahead Eagles 0-0 Braga (29 Jan 2026, De Adelaarshorst, attendance 9,480; no goals); Genk 2-1 Malmö (29 Jan 2026, Cegeka Arena, attendance 11,450; goals Genk: Heymans 45 (pen.); Karetsas 82 / Malmö: Ali 4); Lille 1-0 SC Freiburg (29 Jan 2026, Stade Pierre-Mauroy, attendance 22,583; goals Lille: Giroud 90+2 (pen.)); Maccabi Tel Aviv 0-3 Bologna (29 Jan 2026, TSC Arena, Bačka Topola, attendance 81; goals Bologna: Rowe 35; Orsolini 47; Pobega 90+4); Nottingham Forest 4-0 Ferencváros (29 Jan 2026, City Ground, attendance 26,304; goals Nottingham Forest: Ötvös 17 (o.g.); Igor Jesus 21, 55; McAtee 90 (pen.)); Lyon 4-2 PAOK (29 Jan 2026, Parc Olympique Lyonnais, attendance 26,149; goals Lyon: Himbert 34; Merah 55; Karabec 88; Gomes Rodríguez 90+3 / PAOK: Giakoumakis 20; Meïté 66); Panathinaikos 1-1 Roma (29 Jan 2026, Olympic Stadium, Athens, attendance 27,432; goals Panathinaikos: Taborda 58 / Roma: Ziółkowski 80); Ludogorets Razgrad 1-0 Nice (29 Jan 2026, Huvepharma Arena, attendance 4,792; goals Ludogorets Razgrad: Stanić 42); Real Betis 2-1 Feyenoord (29 Jan 2026, La Cartuja, attendance 42,688; goals Real Betis: Antony 17; Ezzalzouli 32 / Feyenoord: Tengstedt 77); Sturm Graz 1-0 Brann (29 Jan 2026, Liebenauer Stadium, attendance 19,752; goals Sturm Graz: Kiteishvili 85); VfB Stuttgart 3-2 Young Boys (29 Jan 2026, MHPArena, attendance 57,000; goals VfB Stuttgart: Undav 6; Demirović 7; Andrés 90 / Young Boys: Gigović 42; Lauper 57). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251002-uecl-2025-26-league-phase-matchday-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-02",
+    "effective": "2025-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251002-uecl-2025-26-league-phase-matchday-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 1 of 6 (2 Oct 2025), 18 matches as printed on the match boxes of the league phase page: Dynamo Kyiv 0-2 Crystal Palace (2 Oct 2025, Arena Lublin, Lublin, attendance 6,839; goals Crystal Palace: Muñoz 31; Nketiah 58); Lausanne-Sport 3-0 Breiðablik (2 Oct 2025, Stade de la Tuilière, Lausanne, attendance 9,154; goals Lausanne-Sport: Lekweiry 7; Bair 11; Diakité 33); Noah 1-0 Rijeka (2 Oct 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 11,500; goals Noah: Mulahusejnović 6); Zrinjski Mostar 5-0 Lincoln Red Imps (2 Oct 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 4,200; goals Zrinjski Mostar: Bilbija 12; Dujmović 22; Jakovljević 40; Damașcan 69; Mikić 85); Jagiellonia Białystok 1-0 Hamrun Spartans (2 Oct 2025, Stadion Miejski, Białystok, attendance 17,469; goals Jagiellonia Białystok: Imaz 57); Lech Poznań 4-1 Rapid Wien (2 Oct 2025, Poznań Stadium, Poznań, attendance 24,779; goals Lech Poznań: Palma 13; Ishak 21; Ismaheel 45+2; Bengtsson 77 / Rapid Wien: Radulović 64); KuPS 1-1 Drita (2 Oct 2025, Tammelan Stadion, Tampere, attendance 2,129; goals KuPS: Parzyszek 74 / Drita: Dabiqaj 80); Omonia 0-1 Mainz 05 (2 Oct 2025, GSP Stadium, Nicosia, attendance 12,548; goals Mainz 05: Amiri 75 (pen.)); Rayo Vallecano 2-0 Shkëndija (2 Oct 2025, Campo de Fútbol de Vallecas, Madrid, attendance 8,842; goals Rayo Vallecano: López 28; Pérez 32); Aberdeen 2-3 Shakhtar Donetsk (2 Oct 2025, Pittodrie Stadium, Aberdeen, attendance 15,504; goals Aberdeen: Karlsson 8 (pen.); Devlin 69 / Shakhtar Donetsk: Nazaryna 39; Ferreira 54; Pedrinho 60); Sparta Prague 4-1 Shamrock Rovers (2 Oct 2025, Stadion Letná, Prague, attendance 17,104; goals Sparta Prague: Sadílek 33; Suchomel 44; Sørensen 50; Haraslín 90 / Shamrock Rovers: Mandroiu 82); Fiorentina 2-0 Sigma Olomouc (2 Oct 2025, Stadio Artemio Franchi, Florence, attendance 8,149; goals Fiorentina: Piccoli 27; Ndour 90+5); AEK Larnaca 4-0 AZ (2 Oct 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 3,404; goals AEK Larnaca: Rubio 25; Bajić 54; Ivanović 73; Rohdén 83); Legia Warsaw 0-1 Samsunspor (2 Oct 2025, Polish Army Stadium, Warsaw, attendance 18,712; goals Samsunspor: Musaba 10); Celje 3-1 AEK Athens (2 Oct 2025, Stadion Z'dežele, Celje, attendance 7,420; goals Celje: Kovačević 34, 55, 80 / AEK Athens: Kutesa 7); Raków Częstochowa 2-0 Universitatea Craiova (2 Oct 2025, Zagłębie Sports Park, Sosnowiec, attendance 6,557; goals Raków Częstochowa: Pieńko 47; Repka 80); Shelbourne 0-0 BK Häcken (2 Oct 2025, Tallaght Stadium, Dublin, attendance 5,675; no goals); Slovan Bratislava 1-2 Strasbourg (2 Oct 2025, Tehelné pole, Bratislava, attendance 15,204; goals Slovan Bratislava: Ibrahim 64 / Strasbourg: Yirajang 26 (o.g.); Ouattara 41). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251023-uecl-2025-26-league-phase-matchday-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-23",
+    "effective": "2025-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251023-uecl-2025-26-league-phase-matchday-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 2 of 6 (23 Oct 2025), 18 matches as printed on the match boxes of the league phase page: AEK Athens 6-0 Aberdeen (23 Oct 2025, Agia Sophia Stadium, Athens, attendance 20,921; goals AEK Athens: Koïta 11, 18; Eliasson 27; Marin 55; Jović 81; Kutesa 87); BK Häcken 2-2 Rayo Vallecano (23 Oct 2025, Gamla Ullevi, Gothenburg, attendance 6,408; goals BK Häcken: Lindberg 41; Brusberg 55 / Rayo Vallecano: Á. García 15; Rațiu 90+13 (pen.)); Breiðablik 0-0 KuPS (23 Oct 2025, Laugardalsvöllur, Reykjavík, attendance 821; no goals); Shakhtar Donetsk 1-2 Legia Warsaw (23 Oct 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 13,936; goals Shakhtar Donetsk: Meirelles 61 / Legia Warsaw: Augustyniak 16, 90+4); Drita 1-1 Omonia (23 Oct 2025, Fadil Vokrri Stadium, Pristina, attendance 2,250; goals Drita: Manaj 12 / Omonia: Masouras 45+1); Rijeka 1-0 Sparta Prague (23 Oct 2025, Stadion Rujevica, Rijeka, attendance 3,578; goals Rijeka: Adu-Adjei 75); Shkëndija 1-0 Shelbourne (23 Oct 2025, Toše Proeski Arena, Skopje, attendance 2,051; goals Shkëndija: Barrett 90+1 (o.g.)); Strasbourg 1-1 Jagiellonia Białystok (23 Oct 2025, Stade de la Meinau, Strasbourg, attendance 21,748; goals Strasbourg: Panichelli 79 / Jagiellonia Białystok: Stojinović 53); Rapid Wien 0-3 Fiorentina (23 Oct 2025, Allianz Stadion, Vienna, attendance 24,641; goals Fiorentina: Ndour 9; Džeko 48; Guðmundsson 88); AZ 1-0 Slovan Bratislava (23 Oct 2025, AFAS Stadion, Alkmaar, attendance 12,086; goals AZ: Mijnans 44); Mainz 05 1-0 Zrinjski Mostar (23 Oct 2025, Mewa Arena, Mainz, attendance 30,200; goals Mainz 05: Weiper 24); Crystal Palace 0-1 AEK Larnaca (23 Oct 2025, Selhurst Park, London, attendance 23,038; goals AEK Larnaca: Bajić 51); Hamrun Spartans 0-1 Lausanne-Sport (23 Oct 2025, National Stadium, Ta' Qali, attendance 3,198; goals Lausanne-Sport: Diakité 38); Lincoln Red Imps 2-1 Lech Poznań (23 Oct 2025, Europa Sports Park, Gibraltar, attendance 1,208; goals Lincoln Red Imps: Gómez 33; Rutjens 88 / Lech Poznań: Ishak 77 (pen.)); Samsunspor 3-0 Dynamo Kyiv (23 Oct 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 13,580; goals Samsunspor: Musaba 2; Mouandilmadji 34; Holse 62); Shamrock Rovers 0-2 Celje (23 Oct 2025, Tallaght Stadium, Dublin, attendance 6,076; goals Celje: Kovačević 33, 40); Sigma Olomouc 1-1 Raków Częstochowa (23 Oct 2025, Andrův stadion, Olomouc, attendance 8,136; goals Sigma Olomouc: Král 83 / Raków Częstochowa: Svarnas 90); Universitatea Craiova 1-1 Noah (23 Oct 2025, Ion Oblemenco Stadium, Craiova, attendance 18,004; goals Universitatea Craiova: Etim 38 / Noah: Mulahusejnović 73). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251106-uecl-2025-26-league-phase-matchday-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-06",
+    "effective": "2025-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251106-uecl-2025-26-league-phase-matchday-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 3 of 6 (6 Nov 2025), 18 matches as printed on the match boxes of the league phase page: Mainz 05 2-1 Fiorentina (6 Nov 2025, Mewa Arena, Mainz, attendance 30,300; goals Mainz 05: Hollerbach 68; Lee Jae-sung 90+5 / Fiorentina: Sohm 16); Sparta Prague 0-0 Raków Częstochowa (6 Nov 2025, Stadion Letná, Prague, attendance 17,688; no goals); AEK Athens 1-1 Shamrock Rovers (6 Nov 2025, Agia Sophia Stadium, Athens, attendance 20,210; goals AEK Athens: Jović 90 (pen.) / Shamrock Rovers: Burke 21 (pen.)); AEK Larnaca 0-0 Aberdeen (6 Nov 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 4,770; no goals); Shakhtar Donetsk 2-0 Breiðablik (6 Nov 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 5,252; goals Shakhtar Donetsk: Bondarenko 28; Kauã Elias 65); Noah 1-2 Sigma Olomouc (6 Nov 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 10,000; goals Noah: Mulahusejnović 21 / Sigma Olomouc: Slavíček 10; Sylla 24); KuPS 3-1 Slovan Bratislava (6 Nov 2025, Tammelan Stadion, Tampere, attendance 2,875; goals KuPS: Antwi 41; Parzyszek 48; Oksanen 81 / Slovan Bratislava: Marcelli 3); Celje 2-1 Legia Warsaw (6 Nov 2025, Stadion Z'dežele, Celje, attendance 8,000; goals Celje: Iosifov 72; Karničnik 77 / Legia Warsaw: Urbański 17); Samsunspor 3-0 Hamrun Spartans (6 Nov 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 17,600; goals Samsunspor: Holse 18; Kılınç 58; Mouandilmadji 77); BK Häcken 1-2 Strasbourg (6 Nov 2025, Gamla Ullevi, Gothenburg, attendance 4,082; goals BK Häcken: Dembe 61 / Strasbourg: Enciso 21; Godo 60); Crystal Palace 3-1 AZ (6 Nov 2025, Selhurst Park, London, attendance 21,459; goals Crystal Palace: Lacroix 22; Sarr 45+4 (the read also showed a minute 57 for the template, not attributed) / AZ: Mijnans 54); Lausanne-Sport 1-1 Omonia (6 Nov 2025, Stade de la Tuilière, Lausanne, attendance 9,873; goals Lausanne-Sport: Bair 40 / Omonia: Neophytou 34); Dynamo Kyiv 6-0 Zrinjski Mostar (6 Nov 2025, Arena Lublin, Lublin, attendance 1,576; goals Dynamo Kyiv: Popov 21; Guerrero 56; Kabayev 59; Buyalskyi 67; Yarmolenko 78; Blănuță 83); Shkëndija 1-1 Jagiellonia Białystok (6 Nov 2025, Toše Proeski Arena, Skopje, attendance 2,411; goals Shkëndija: Latifi 49 / Jagiellonia Białystok: Lozano 90+10); Lincoln Red Imps 1-1 Rijeka (6 Nov 2025, Europa Sports Park, Gibraltar, attendance 1,194; goals Lincoln Red Imps: Gómez 83 / Rijeka: Fruk 41); Rayo Vallecano 3-2 Lech Poznań (6 Nov 2025, Campo de Fútbol de Vallecas, Madrid, attendance 10,029; goals Rayo Vallecano: Palazón 58; De Frutos 83; García 90+4 / Lech Poznań: Palma 11; Kozubal 39); Shelbourne 0-1 Drita (6 Nov 2025, Tallaght Stadium, Dublin, attendance 4,503; goals Drita: Ajzeraj 57); Rapid Wien 0-1 Universitatea Craiova (6 Nov 2025, Allianz Stadion, Vienna, attendance 23,457; goals Universitatea Craiova: Romanchuk 37). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251127-uecl-2025-26-league-phase-matchday-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-27",
+    "effective": "2025-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251127-uecl-2025-26-league-phase-matchday-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 4 of 6 (27 Nov 2025), 18 matches as printed on the match boxes of the league phase page: AZ 2-0 Shelbourne (27 Nov 2025, AFAS Stadion, Alkmaar, attendance 15,210; goals AZ: De Wit 70; Jensen 86); Hamrun Spartans 3-1 Lincoln Red Imps (27 Nov 2025, National Stadium, Ta' Qali, attendance 2,134; goals Hamrun Spartans: El Fanis 65; Smajlagić 74; Ćorić 90+2 / Lincoln Red Imps: Lopes 57); Zrinjski Mostar 2-1 BK Häcken (27 Nov 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 3,100; goals Zrinjski Mostar: Ćuže 78; Bilbija 82 / BK Häcken: Andersen 40); Lech Poznań 2-0 Lausanne-Sport (27 Nov 2025, Poznań Stadium, Poznań, attendance 19,728; goals Lech Poznań: Ismaheel 67; Agnero 90+5); Omonia 2-0 Dynamo Kyiv (27 Nov 2025, GSP Stadium, Nicosia, attendance 8,979; goals Omonia: Semedo 34 (pen.); Neophytou 59); Raków Częstochowa 4-1 Rapid Wien (27 Nov 2025, Zagłębie Sports Park, Sosnowiec, attendance 8,457; goals Raków Częstochowa: Brunes 27 (pen.); Diaby-Fadiga 40, 51, 53 / Rapid Wien: Antiste 75); Sigma Olomouc 2-1 Celje (27 Nov 2025, Andrův stadion, Olomouc, attendance 7,267; goals Sigma Olomouc: Ghali 8, 42 / Celje: Vidović 29); Universitatea Craiova 1-0 Mainz 05 (27 Nov 2025, Ion Oblemenco Stadium, Craiova, attendance 24,284; goals Universitatea Craiova: Al Hamlawi 67 (pen.)); Slovan Bratislava 2-1 Rayo Vallecano (27 Nov 2025, Tehelné pole, Bratislava, attendance 16,502; goals Slovan Bratislava: Kashia 49; Yirajang 52 / Rayo Vallecano: Pérez 24); Aberdeen 1-1 Noah (27 Nov 2025, Pittodrie Stadium, Aberdeen, attendance 15,060; goals Aberdeen: Nisbet 45 / Noah: Mulahusejnović 52); Fiorentina 0-1 AEK Athens (27 Nov 2025, Stadio Artemio Franchi, Florence, attendance 10,964; goals AEK Athens: Gaćinović 35); Breiðablik 2-2 Samsunspor (27 Nov 2025, Laugardalsvöllur, Reykjavík, attendance 950; goals Breiðablik: Ingvarsson 6; Kristinsson 72 / Samsunspor: Mouandilmadji 20, 55); Drita 1-0 Shkëndija (27 Nov 2025, Fadil Vokrri Stadium, Pristina, attendance 6,935; goals Drita: Manaj 20); Rijeka 0-0 AEK Larnaca (27 Nov 2025, Stadion Rujevica, Rijeka, attendance 5,461; no goals); Jagiellonia Białystok 1-0 KuPS (27 Nov 2025, Stadion Miejski, Białystok, attendance 12,369; goals Jagiellonia Białystok: Pululu 51); Legia Warsaw 0-1 Sparta Prague (27 Nov 2025, Polish Army Stadium, Warsaw, attendance 17,743; goals Sparta Prague: Preciado 41); Strasbourg 2-1 Crystal Palace (27 Nov 2025, Stade de la Meinau, Strasbourg, attendance 29,528; goals Strasbourg: Emegha 53; El Mourabet 77 / Crystal Palace: Mitchell 35); Shamrock Rovers 1-2 Shakhtar Donetsk (27 Nov 2025, Tallaght Stadium, Dublin, attendance 9,226; goals Shamrock Rovers: Malley 87 / Shakhtar Donetsk: Kauã Elias 23; Nazaryna 77). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251211-uecl-2025-26-league-phase-matchday-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-11",
+    "effective": "2025-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251211-uecl-2025-26-league-phase-matchday-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 5 of 6 (11 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Fiorentina 2-1 Dynamo Kyiv (11 Dec 2025, Stadio Artemio Franchi, Florence, attendance 8,750; goals Fiorentina: Kean 18; Guðmundsson 74 / Dynamo Kyiv: Mykhaylenko 55); BK Häcken 1-1 AEK Larnaca (11 Dec 2025, Gamla Ullevi, Gothenburg, attendance 4,412; goals BK Häcken: Hammar 90+4 / AEK Larnaca: Helander 65 (o.g.)); Breiðablik 3-1 Shamrock Rovers (11 Dec 2025, Laugardalsvöllur, Reykjavík, attendance 1,003; goals Breiðablik: Margeirsson 35; Ómarsson 74; K. Jónsson 90+2 / Shamrock Rovers: Burke 32); Drita 0-3 AZ (11 Dec 2025, Fadil Vokrri Stadium, Pristina, attendance 2,231; goals AZ: Mijnans 17; Jensen 58; Sadiq 90); Noah 2-1 Legia Warsaw (11 Dec 2025, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 8,500; goals Noah: Aiás 57; Mulahusejnović 84 / Legia Warsaw: Rajović 3); Jagiellonia Białystok 1-2 Rayo Vallecano (11 Dec 2025, Stadion Miejski, Białystok, attendance 17,534; goals Jagiellonia Białystok: Imaz 44 / Rayo Vallecano: Camello 6; Espino 61); Shkëndija 2-0 Slovan Bratislava (11 Dec 2025, Toše Proeski Arena, Skopje, attendance 1,497; goals Shkëndija: Bajrić 33 (o.g.); Spahiu 45+1); Samsunspor 1-2 AEK Athens (11 Dec 2025, Samsun 19 Mayıs Stadium, Samsun, attendance 19,382; goals Samsunspor: Moukoudi 4 (o.g.) / AEK Athens: Marin 52; Koita 63); Universitatea Craiova 1-2 Sparta Prague (11 Dec 2025, Ion Oblemenco Stadium, Craiova, attendance 20,210; goals Universitatea Craiova: Nsimba 79 / Sparta Prague: Rrahmani 50; Ryneš 89); Aberdeen 0-1 Strasbourg (11 Dec 2025, Pittodrie Stadium, Aberdeen, attendance 15,404; goals Strasbourg: Godo 35); Hamrun Spartans 0-2 Shakhtar Donetsk (11 Dec 2025, National Stadium, Ta' Qali, attendance 2,578; goals Shakhtar Donetsk: Meirelles 61; Isaque 64); Rijeka 3-0 Celje (11 Dec 2025, Stadion Rujevica, Rijeka, attendance 5,693; goals Rijeka: Adu-Adjei 55; Petrovič 71; Fruk 78); Lech Poznań 1-1 Mainz 05 (11 Dec 2025, Poznań Stadium, Poznań, attendance 28,139; goals Lech Poznań: Ishak 41 (pen.) / Mainz 05: Kawasaki 28); KuPS 0-0 Lausanne-Sport (11 Dec 2025, Tammelan Stadion, Tampere, attendance 2,274; no goals); Lincoln Red Imps 2-1 Sigma Olomouc (11 Dec 2025, Europa Sports Park, Gibraltar, attendance 686; goals Lincoln Red Imps: Koutný 19 (o.g.); Pozo 73 / Sigma Olomouc: Vašulín 8); Raków Częstochowa 1-0 Zrinjski Mostar (11 Dec 2025, Zagłębie Sports Park, Sosnowiec, attendance 7,254; goals Raków Częstochowa: Brunes 45+5 (pen.)); Shelbourne 0-3 Crystal Palace (11 Dec 2025, Tallaght Stadium, Dublin, attendance 10,134; goals Crystal Palace: Uche 11; Nketiah 25; Yéremy 37); Rapid Wien 0-1 Omonia (11 Dec 2025, Allianz Stadion, Vienna, attendance 17,714; goals Omonia: Neophytou 19). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20251218-uecl-2025-26-league-phase-matchday-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-18",
+    "effective": "2025-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "austria",
+        "bosnia-and-herzegovina",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "england",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "malta",
+        "netherlands",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "scotland",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251218-uecl-2025-26-league-phase-matchday-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 6 of 6 (18 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Mainz 05 2-0 Samsunspor (18 Dec 2025, Mewa Arena, Mainz, attendance 33,000; goals Mainz 05: Widmer 44; Amiri 48 (pen.)); Sparta Prague 3-0 Aberdeen (18 Dec 2025, Stadion Letná, Prague, attendance 14,343; goals Sparta Prague: Mercado 16; Haraslín 29; Kuol 66); AEK Athens 3-2 Universitatea Craiova (18 Dec 2025, Agia Sophia Stadium, Athens, attendance 26,021; goals AEK Athens: Vida 65; Kutesa 90+8; Jović 90+14 (pen.) / Universitatea Craiova: Baiaram 30; Cicâldău 59); AEK Larnaca 1-0 Shkëndija (18 Dec 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 3,269; goals AEK Larnaca: Angielski 83); AZ 0-0 Jagiellonia Białystok (18 Dec 2025, AFAS Stadion, Alkmaar, attendance 13,017; no goals); Crystal Palace 2-2 KuPS (18 Dec 2025, Selhurst Park, London, attendance 21,306; goals Crystal Palace: Uche 5; Devenny 76 / KuPS: Parzyszek 50; Cissé 53); Shakhtar Donetsk 0-0 Rijeka (18 Dec 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 4,367; no goals); Dynamo Kyiv 2-0 Noah (18 Dec 2025, Arena Lublin, Lublin, attendance 640; goals Dynamo Kyiv: Kabayev 27; Ponomarenko 50); Lausanne-Sport 1-0 Fiorentina (18 Dec 2025, Stade de la Tuilière, Lausanne, attendance 11,971; goals Lausanne-Sport: Sigua 58); Zrinjski Mostar 1-1 Rapid Wien (18 Dec 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 5,601; goals Zrinjski Mostar: Cvetković 90+3 (o.g.) / Rapid Wien: Schaub 11); Legia Warsaw 4-1 Lincoln Red Imps (18 Dec 2025, Polish Army Stadium, Warsaw, attendance 9,429; goals Legia Warsaw: Čolak 21; Kapustka 62; Rajović 70; Bichakhchyan 83 / Lincoln Red Imps: De Barr 89); Celje 0-0 Shelbourne (18 Dec 2025, Stadion Z'dežele, Celje, attendance 5,240; no goals); Omonia 0-1 Raków Częstochowa (18 Dec 2025, GSP Stadium, Nicosia, attendance 10,327; goals Raków Częstochowa: Repka 49); Strasbourg 3-1 Breiðablik (18 Dec 2025, Stade de la Meinau, Strasbourg, attendance 24,416; goals Strasbourg: Nanasi 11; Godo 80; Enciso 90+4 / Breiðablik: Gunnlaugsson 37); Rayo Vallecano 3-0 Drita (18 Dec 2025, Campo de Fútbol de Vallecas, Madrid, attendance 9,300; goals Rayo Vallecano: Lejeune 33; Gumbau 66; Espino 83); Shamrock Rovers 3-1 Hamrun Spartans (18 Dec 2025, Tallaght Stadium, Dublin, attendance 5,810; goals Shamrock Rovers: Burke 14 (pen.); Grant 45+4; McGovern 90+3 / Hamrun Spartans: Koffi 20); Sigma Olomouc 1-2 Lech Poznań (18 Dec 2025, Andrův stadion, Olomouc, attendance 6,267; goals Sigma Olomouc: Král 84 / Lech Poznań: Ishak 35; Ishak 45+1 (pen.)); Slovan Bratislava 1-0 BK Häcken (18 Dec 2025, Tehelné pole, Bratislava, attendance 7,879; goals Slovan Bratislava: Blackman 85). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  }
+]
