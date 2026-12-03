@@ -16,8 +16,9 @@ import com.rndmodgames.futtoboru.ui.gfx.TickGate;
 
 /**
  * Crowd CR1 (D26): individual figures on the bank behind the far touchline (this pass, drawn behind the players) and
- * a thinner line at the near touchline ({@link Near}, drawn in front of them: two close rows between it and the
- * camera at a capped scale, {@link #drawScale}). Spectators are arrays, not entities
+ * a thinner line at the near touchline ({@link Near}, drawn in front of them; CROWD-ROW, FUT-04 P-3 A: one row of dark
+ * silhouettes no bigger than a man at halfway, kept under the near touchline so they never cover the pitch, and thinned
+ * out around the ball's screen x, {@link #nearAlpha}). Spectators are arrays, not entities
  * (plan §5 rule 4): places on a grid of rows with a little jitter, filled at the share {@link ViewFrame#crowdSize()} /
  * {@link #CAPACITY}; each figure has one of the 12 baked looks, a mood threshold and an animation phase. Positions and
  * looks come from the viewer's cosmetic random source, never the match.
@@ -58,17 +59,29 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     static final double ROW_M = 0.75;
     static final double PLACE_M = 0.55;
     /**
-     * Near side (E-21e): two close rows just in front of the near touchline (between it and the camera), so the first
-     * row stands whole above the bottom edge and only their heads and shoulders rise over the touchline.
+     * Near side (CROWD-ROW, was two rows in E-21e): one row just in front of the near touchline (between it and the
+     * camera), drawn under the touchline's screen row so no figure ever stands over the pitch.
      */
     static final double NEAR_FRONT_M = 0.45;
     static final double NEAR_ROW_M = 0.55;
-    static final int NEAR_ROWS = 2;
+    static final int NEAR_ROWS = 1;
     /**
-     * The near line is drawn at the near touchline's perspective scale, capped at this multiple of the view's halfway
-     * scale: a thin row that never covers much of the pitch (uncapped it would be over twice the halfway size).
+     * CROWD-ROW: the near row is drawn at this share of the view's halfway scale, so a spectator is never taller than a
+     * man at halfway (the men on the near half are bigger still). Placeholder (D30).
      */
-    static final double NEAR_MAX_SCALE = 1.5;
+    static final double NEAR_MAX_SCALE = 0.8;
+    /** CROWD-ROW: art pixels kept clear between the near touchline's row and the top of a near figure. */
+    static final double NEAR_GAP_PX = 1;
+    /** CROWD-ROW: at most this many art pixels lower a near figure stands (a ragged hat line, not a fence). */
+    static final double NEAR_DROP_PX = 2;
+    /**
+     * CROWD-ROW: near figures within this many metres (at the near touchline) of the ball's screen x are hidden, and
+     * fade back in up to {@link #NEAR_FADE_M}. Placeholder (D30).
+     */
+    static final double NEAR_CLEAR_M = 3;
+    static final double NEAR_FADE_M = 6;
+    /** CROWD-ROW: the tint that turns a near figure into a dark silhouette (cap or hat, coat, shoulders). */
+    static final int NEAR_SILHOUETTE = 0x2A2622;
     /** The near line is thinner (it must not hide the play). */
     static final double NEAR_SHARE = 0.55;
     /** How far past each goal line the banks run. */
@@ -118,6 +131,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     /** [look][mood][frame]. */
     private ActorSprites.Sprite[][][] table;
     private int drawn;
+    private int thinned;
     private final int[] moodCounts = new int[MOODS.length];
 
     /** The far bank (behind the players). */
@@ -141,6 +155,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     @Override
     public void draw(FrameContext frame) {
         drawn = 0;
+        thinned = 0;
         moved = 0;
         left = 0;
         tossing = 0;
@@ -182,6 +197,11 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         GoalMoment moment = view.moment();
         double now = frame.viewSeconds();
         CrowdMoments.State st = moments(quality, moment, now);
+        double halfWidth = view.pitch().halfWidth();
+        double nearGround = cam.scale(-cam.halfWidth());
+        float nearTexel = nearTexel(cam);
+        double ballSx = near && !Double.isNaN(view.ballViewX()) ? cam.screenX(view.ballViewX(), view.ballViewY())
+                : Double.NaN;
         for (int i = 0; i < count; i++) {
             double cheer = moment.cheer(xs[i], now);
             CrowdMoments.pose(st, stands[i], i, xs[i], ys[i], Math.max(0, cheer), pose);
@@ -213,6 +233,16 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             if (sx < -24 || sx > width + 24) {
                 continue;
             }
+            // CROWD-ROW: the near row (not a man who ran onto the pitch at the whistle) thins out around the ball
+            boolean inRow = near && fy <= -halfWidth;
+            float alpha = 1f;
+            if (inRow && !Double.isNaN(ballSx)) {
+                alpha = nearAlpha(Math.abs(sx - ballSx) / nearGround);
+                if (alpha <= 0f) {
+                    thinned++;
+                    continue;
+                }
+            }
             if (cheer > 0 && moment.side() != null) {
                 cheer = CrowdLayout.reaction(cheer, moment.side() == Team.HOME,
                         CrowdLayout.homeShareAt(xs[i], halfLength, view.crowdNeutral()));
@@ -241,22 +271,35 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             if (pose.moved() && !near) {
                 choice = SpriteScale.choose(drawScale(cam, fy), mag, 1, cam.pixelsPerMetre());
             }
-            double sy = cam.screenY(fy, 0) - (pose.slump ? 1 : 0);
-            if (toss) {
-                tossed(batch, art.white(), looks[i], cam.screenX(fx + pose.tossX, fy), cam.screenY(fy, pose.tossZ),
-                        choice, mag, pose.tossKind, pose.tossAge);
-            }
             ActorSprites.Sprite[] frames = table == null ? null : table[looks[i]][m];
-            if (frames == null || frames.length == 0) {
-                placeholder(batch, art.white(), looks[i], sx, sy, choice, mag);
-                continue;
-            }
+            boolean sheet = frames != null && frames.length > 0;
             int f = 0;
-            if (rolls[i] < animated && !pose.slump) {
+            if (sheet && rolls[i] < animated && !pose.slump) {
                 f = Math.floorMod((int) Math.floor(clock * MOOD_FPS[m] * (cheer > 0.3 ? 1.5 : 1) + phases[i] * frames.length),
                         frames.length);
             }
-            SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choice), mag);
+            float texel = near ? nearTexel : SpriteScale.texel(choice);
+            double ground = cam.screenY(fy, 0);
+            double sy = ground - (pose.slump ? 1 : 0);
+            if (inRow) {
+                int tall = sheet ? frames[f].height - frames[f].footY : PLACEHOLDER_TEXELS;
+                sy = nearFeetY(cam, tall * texel / mag, phases[i]) - (pose.slump ? 1 : 0);
+            }
+            if (toss) {
+                tossed(batch, art.white(), looks[i], cam.screenX(fx + pose.tossX, fy),
+                        sy + cam.screenY(fy, pose.tossZ) - ground, choice, mag, pose.tossKind, pose.tossAge);
+            }
+            if (!sheet) {
+                placeholder(batch, art.white(), looks[i], sx, sy, texel / mag, mag, near, alpha);
+                continue;
+            }
+            if (near) {
+                ViewColors.set(batch, NEAR_SILHOUETTE, alpha);
+            }
+            SpriteScale.draw(batch, frames[f], sx, sy, texel, mag);
+            if (near) {
+                ViewColors.white(batch);
+            }
         }
         if (batch != null) {
             ViewColors.white(batch);
@@ -302,13 +345,60 @@ public class CrowdPass extends EntitySystem implements DrawPass {
 
     /**
      * Art pixels per metre a figure on ground line {@code y} is drawn at: its perspective scale on the far bank; on
-     * the near line the near touchline's scale, capped at {@link #NEAR_MAX_SCALE} times the halfway scale.
+     * the near line {@link #nearScale}.
      */
     double drawScale(ViewCamera cam, double y) {
         if (!near) {
             return cam.scale(y);
         }
+        return nearScale(cam);
+    }
+
+    /**
+     * CROWD-ROW: art pixels per metre of the near row: the near touchline's scale, capped at {@link #NEAR_MAX_SCALE}
+     * times the halfway scale (below 1, so a spectator is never bigger than a man at halfway).
+     */
+    static double nearScale(ViewCamera cam) {
         return Math.min(cam.scale(-cam.halfWidth()), NEAR_MAX_SCALE * cam.pixelsPerMetre());
+    }
+
+    /** Texels tall of a 1x crowd frame (the figure, his raised arms and thrown hat included). */
+    static final int CROWD_TEXELS = 14;
+
+    /**
+     * CROWD-ROW: whole screen pixels per texel of the 1x crowd sheet in the near row: {@link #nearScale}, or less so a
+     * whole frame fits the strip between the near touchline and the bottom edge (the touchline sits at
+     * {@link ViewCamera#NEAR_TOUCHLINE_SHARE} of the view), at least one.
+     */
+    static float nearTexel(ViewCamera cam) {
+        int mag = cam.magnification();
+        double cap = SpriteScale.size(nearScale(cam), mag, 1);
+        double fit = (cam.screenY(-cam.halfWidth(), 0) - NEAR_GAP_PX) * mag / CROWD_TEXELS;
+        return Math.max(1, Math.round(Math.min(cap, fit)));
+    }
+
+    /**
+     * CROWD-ROW: the screen row (art pixels) of a near figure's feet, so that his top, {@code tallArt} art pixels above
+     * his feet, stays {@link #NEAR_GAP_PX} under the near touchline: the row never covers the pitch, the ball or a man
+     * on it. {@code drop} (0..1) lowers him up to {@link #NEAR_DROP_PX}; the bottom edge may cut his legs.
+     */
+    static double nearFeetY(ViewCamera cam, double tallArt, double drop) {
+        double clamped = drop < 0 ? 0 : (drop > 1 ? 1 : drop);
+        return cam.screenY(-cam.halfWidth(), 0) - NEAR_GAP_PX - tallArt - clamped * NEAR_DROP_PX;
+    }
+
+    /**
+     * CROWD-ROW: opacity of a near figure {@code metres} (at the near touchline's scale) across from the ball's screen
+     * x: hidden within {@link #NEAR_CLEAR_M}, fading in to whole at {@link #NEAR_FADE_M}.
+     */
+    static float nearAlpha(double metres) {
+        if (!(metres > NEAR_CLEAR_M)) {
+            return 0f;
+        }
+        if (metres >= NEAR_FADE_M) {
+            return 1f;
+        }
+        return (float) ((metres - NEAR_CLEAR_M) / (NEAR_FADE_M - NEAR_CLEAR_M));
     }
 
     /** A figure's mood for the crowd's mood and his threshold (0.15..0.85). */
@@ -429,6 +519,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             }
             density[sec.index] = f;
             rows[sec.index] = CrowdLayout.rows(sec.maxRows(), f);
+            if (sec.side == GroundStands.Side.NEAR) {
+                rows[sec.index] = Math.min(rows[sec.index], NEAR_ROWS); // CROWD-ROW: one row at the near rope
+            }
         }
         Random rng = new Random(view.crowdSeed());
         double hlSide = pitch.halfLength() + END_M;
@@ -571,15 +664,20 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private static final int[] COATS = { ArtMath.SOOT, ArtMath.COAL, ArtMath.WOOD_DK, ArtMath.SLATE, ArtMath.NAVY,
             ArtMath.BRICK_DK };
 
-    /** No sheet: a dark coat and a face, sized like the figure. */
-    private static void placeholder(Batch batch, TextureRegion white, int look, double sx, double sy, int choice,
-            int mag) {
-        float k = SpriteScale.texel(choice) / (float) mag;
+    /** Texels tall of the {@link #placeholder} figure. */
+    static final int PLACEHOLDER_TEXELS = 9;
+
+    /**
+     * No sheet: a dark coat and a face, sized like the figure ({@code k} art pixels per texel); in the near row
+     * ({@code silhouette}) both in the silhouette tone at {@code alpha}.
+     */
+    private static void placeholder(Batch batch, TextureRegion white, int look, double sx, double sy, float k, int mag,
+            boolean silhouette, float alpha) {
         float x = SpriteScale.snap(sx, mag);
         float y = SpriteScale.snap(sy, mag);
-        ViewColors.set(batch, COATS[look % COATS.length], 1f);
+        ViewColors.set(batch, silhouette ? NEAR_SILHOUETTE : COATS[look % COATS.length], alpha);
         batch.draw(white, x - 2 * k, y, 4 * k, 7 * k);
-        ViewColors.set(batch, ArtMath.SKIN, 1f);
+        ViewColors.set(batch, silhouette ? NEAR_SILHOUETTE : ArtMath.SKIN, alpha);
         batch.draw(white, x - k, y + 7 * k, 2 * k, 2 * k);
         ViewColors.white(batch);
     }
@@ -644,6 +742,11 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     /** Figures in view in the last frame. */
     public int drawn() {
         return drawn;
+    }
+
+    /** CROWD-ROW: near-row figures hidden around the ball in the last frame (0 on the far bank). */
+    public int thinned() {
+        return thinned;
     }
 
     /** Figures in view in the last frame in a mood ({@link #CALM} .. {@link #ENCROACH}). */
