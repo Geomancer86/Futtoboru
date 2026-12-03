@@ -190,6 +190,9 @@ public class SaveGame implements Serializable {
      */
     private transient String saveName;
 
+    /** START-AUG: the committee runs the player's club while an August start plays the close season (never saved) */
+    private transient boolean committeeInCharge;
+
     /** The seed of the game's root random source (P2-0): saved, and restored when the game is loaded */
     private Long seed;
 
@@ -297,10 +300,23 @@ public class SaveGame implements Serializable {
      * Returns null if player is unemployed (no current club)
      */
     public Club getCurrentClub() {
-        if (owner == null || owner.getCurrentClubId() == null) {
-            return null; // Player is unemployed
+        if (owner == null || owner.getCurrentClubId() == null || committeeInCharge) {
+            return null; // Player is unemployed (or START-AUG: not yet at his desk, the committee runs the club)
         }
         return getClubById(owner.getCurrentClubId());
+    }
+
+    /**
+     * START-AUG (D57 Q-G6): true while an August start plays the close season before the secretary arrives: the
+     * player keeps his post ({@code owner.currentClubId}, so no club fills it) but no system treats his club as the
+     * player's ({@link #getCurrentClub()} is null), so the committee and the AI run it as they run every other club.
+     */
+    public boolean isCommitteeInCharge() {
+        return committeeInCharge;
+    }
+
+    public void setCommitteeInCharge(boolean committeeInCharge) {
+        this.committeeInCharge = committeeInCharge;
     }
     
     /**

@@ -515,13 +515,13 @@ public class Futtoboru extends Game {
         
         if (FULLSCREEN){
 
-            if (!Gdx.graphics.isFullscreen()) {
-                Gdx.graphics.setFullscreenMode(Gdx.graphics.getDisplayMode());
-            }
+            // FULLSCREEN-2X: borderless at the display's size (2560x1440 keeps an exact 2x interface)
+            com.rndmodgames.futtoboru.ui.shell.DisplayOptions.applyBorderless(Gdx.graphics);
         } else {
 
-            // The selected resolution (at least 1280x720)
+            // The selected resolution (at least 1280x720), with the window's frame back
             int[] size = UiScale.windowSize(Futtoboru.RESOLUTION);
+            Gdx.graphics.setUndecorated(false);
 
             // Resize on this Screen updates the Viewport (for event coordinates)
             //  and is called automatically; skipped when the window already has this size

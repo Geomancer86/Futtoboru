@@ -49,7 +49,8 @@ public final class EraProfile {
      */
     public record Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
-            List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly) {
+            List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
+            String confidence, List<String> sources) {
     }
 
     /** The parameters on one date, and the ids of the events that produced them. */
@@ -196,7 +197,8 @@ public final class EraProfile {
                 strings(scope == null ? null : scope.get("competitions")), Collections.unmodifiableList(effects),
                 e.get("message").getString("key"), strings(e.get("requires")), strings(e.get("message").get("args")),
                 e.get("message").getString("priority", "NORMAL"), e.get("message").getBoolean("mandatory", false),
-                e.get("message").getBoolean("newsOnly", false));
+                e.get("message").getBoolean("newsOnly", false),
+                e.getString("confidence", null), strings(e.get("sources"))); // FILLER-MARK: the source line
     }
 
     private static List<String> strings(JsonValue list) {

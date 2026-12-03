@@ -110,6 +110,7 @@ class League1892CareerBotTest extends BaseTest {
             if (probe != null && r.bot.today().equals(PROBE)) {
                 probe[0] = GameFingerprint.of(r.bot.game()).toString();
             }
+            SaveSizeProbe.afterDay(r); // SAVE-93: size and load time of the save on each 1 May
             if (r.bot.today().getDayOfMonth() == 1) {
                 // ECS-CAREER2: the run's progress (wall time per month; the ECS career runs ~10 min a season)
                 System.out.println("LG-1892h " + r.bot.today() + " " + (System.currentTimeMillis() - t0) + " ms");
@@ -154,6 +155,7 @@ class League1892CareerBotTest extends BaseTest {
             write(elections(g, Leagues.footballLeague(g))); // FIX-APPLICANTS: the meetings, even when a check fails
         }
         assertEquals(STOP, run.bot.today());
+        SaveSizeProbe.assertMay1893Within(SaveSizeProbe.LIMIT_BYTES); // SAVE-93: info line only (no save-size gate)
         GameInvariants.reElectionFillsPlaces("end", g);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues: " + Leagues.inTwoLeagues(g));
 

@@ -32,9 +32,12 @@ public final class ViewFrame implements FrameContext {
     private Camera camera;
     private Batch batch;
     private PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+    private PitchGeometry simPitch;
+    private PitchMap pitchMap = PitchMap.IDENTITY;
     private PitchArt.Style pitchStyle = PitchArt.Style.of1888();
     private long groundSeed = DEFAULT_COSMETIC_SEED;
     private com.rndmodgames.futtoboru.match.ecs.PatchPitch patches;
+    private float[] turf; // WEAR-01
     private ActorSprites sprites = ActorSprites.NONE;
     private ViewCamera viewCamera = new ViewCamera(pitch);
     private ViewArt art;
@@ -572,6 +575,24 @@ public final class ViewFrame implements FrameContext {
         return cameraFocus == null ? Double.NaN : cameraFocus.getAsDouble();
     }
 
+    /** CROWD-ROW: the interpolated ball this frame, as the camera saw it (NaN until it has). View only. */
+    private double ballViewX = Double.NaN;
+    private double ballViewY = Double.NaN;
+
+    public double ballViewX() {
+        return ballViewX;
+    }
+
+    public double ballViewY() {
+        return ballViewY;
+    }
+
+    /** CROWD-ROW: set by {@link CameraPass} each frame, read by the near crowd row to thin out around the ball. */
+    public void setBallView(double x, double y) {
+        this.ballViewX = x;
+        this.ballViewY = y;
+    }
+
     /** MD-02b: which surname labels show (the ball carrier by default). */
     public LabelPass.Mode labelMode() {
         return labelMode;
@@ -653,11 +674,26 @@ public final class ViewFrame implements FrameContext {
         int w = viewCamera.viewWidth();
         int h = viewCamera.viewHeight();
         this.pitch = pitch;
+        this.pitchMap = PitchMap.of(simPitch, pitch);
         this.pitchStyle = style;
         this.groundSeed = groundSeed;
         this.viewCamera = new ViewCamera(pitch);
         viewCamera.resizeView(w, h);
         disposeArt();
+    }
+
+    /**
+     * PITCH-01a: the pitch the engine plays on, when it differs from the drawn one; the men are scaled from it into
+     * the drawn pitch ({@link #pitchMap()}). Null (the default): the engine's pitch is the drawn one.
+     */
+    public void setSimPitch(PitchGeometry simulated) {
+        this.simPitch = simulated;
+        this.pitchMap = PitchMap.of(simulated, pitch);
+    }
+
+    /** PITCH-01a: the map from simulated to drawn positions ({@link PitchMap#IDENTITY} unless a sim pitch was set). */
+    public PitchMap pitchMap() {
+        return pitchMap;
     }
 
     /**
@@ -671,6 +707,19 @@ public final class ViewFrame implements FrameContext {
 
     public void setPatches(com.rndmodgames.futtoboru.match.ecs.PatchPitch patches) {
         this.patches = patches;
+    }
+
+    /**
+     * WEAR-01: the ground's turf wear at kick-off, one value 0..1 per cell of the patch grid (row by row, column 0 at
+     * the WEST goal), or null for fresh turf. View only: the surface marks start from it ({@link MarksPass}); the sim
+     * never reads it.
+     */
+    public float[] turf() {
+        return turf;
+    }
+
+    public void setTurf(float[] turf) {
+        this.turf = turf;
     }
 
     /** The seed of the mud and puddles: the sim's ground seed when the match has patches, else {@link #groundSeed()}. */

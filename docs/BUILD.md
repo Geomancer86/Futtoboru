@@ -187,6 +187,13 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 git worktree add .worktrees/<item> -b b3/<item> origin/develop
 ```
 
+**Language keys (BUNDLE-FRAG, D57):** new keys go in `futtoboru-core/src/main/resources/mods/language/fragments/en_uk/<LANE-ID>.properties`
+(UTF-8, `key=value`), never in the four `BaseBundle_*.properties`; other languages fall back to en_uk until translated
+(a lane may add `fragments/<lang>/<LANE-ID>.properties` with the same keys). A key in a fragment and its base, or in two
+fragments, fails `BundleDuplicateKeysTest`; a test that reads a bundle uses `BundleFragments.builtIn("<lang>")`. The
+nightly translates en_uk fragments and runs `python tools/i18n/fold_fragments.py` (folds fragments present in all four
+languages into the base bundles and deletes them; `--check` reports only).
+
 ## CI
 - **GitHub is git storage only (D32):** no GitHub Actions (the workflow was removed), no PRs, Releases or API use.
 - **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION). `TEST_TIER=auto`

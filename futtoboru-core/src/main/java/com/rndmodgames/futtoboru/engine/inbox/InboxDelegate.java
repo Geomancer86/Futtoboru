@@ -411,8 +411,8 @@ public final class InboxDelegate {
                     continue;
                 }
                 DelegationPolicy p = resolvePolicyOrDefault(game, club, m);
-                if (p == null) {
-                    continue;
+                if (p == null || DeskPreset.keepsForSecretary(p, m)) {
+                    continue; // DESK-PRESET: a preset leaves anything URGENT on the secretary's desk
                 }
                 Observer d = resolveDelegate(game, club, p, m, root);
                 if (d == null) {

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "note": "PITCH-01a: each ground's own pitch as the match viewer draws it, view only (the engine keeps its default pitch until PITCH-01b; gamedata/core/grounds.json is not edited, D42). Keys are core ground ids; an unknown id fails the load. lengthYd/widthYd are within the 1888-89 Laws (100-200 x 50-100 yd). slope: omitted = flat; fallM metres from one end of the pitch to the other, toward 'town' or 'country' = the end it falls to (the viewer draws the town end on the right, the country end on the left). surface: lawn (a well-kept lawn), cricket (a cricket outfield), grass, rough (uneven, grazed, muddy) or sandy. sourced lists the fields (length, width, slope, surface) found in docs/data/history/GROUNDS_1888-89.md; every other field of the entry is a placeholder (D30) and placeholder:true marks an entry whose size is not sourced.",
+  "grounds": {
+    "deepdale": {
+      "lengthYd": 108,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "wellington-road": {
+      "lengthYd": 110,
+      "widthYd": 72,
+      "slope": {
+        "toward": "country",
+        "fallM": 1.0
+      },
+      "surface": "rough",
+      "sourced": [
+        "slope",
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#wellington-road",
+      "note": "sloped away from one goal, uneven, grazed not mown; direction and fall are placeholders, size not found"
+    },
+    "dudley-road": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "slope": {
+        "toward": "town",
+        "fallM": 1.2
+      },
+      "surface": "rough",
+      "sourced": [
+        "slope",
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#dudley-road",
+      "note": "a muddy, sloping pitch; direction and fall are placeholders, size not found"
+    },
+    "ewood-park": {
+      "lengthYd": 115,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "leamington-road": {
+      "lengthYd": 112,
+      "widthYd": 72,
+      "slope": {
+        "toward": "town",
+        "fallM": 1.5
+      },
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#leamington-road",
+      "note": "on rising ground with a hill behind one goal (a forum memory); slope assumed from the site, direction, fall and size are placeholders"
+    },
+    "pikes-lane": {
+      "lengthYd": 110,
+      "widthYd": 70,
+      "surface": "rough",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#pikes-lane",
+      "note": "a muddy field; slope and size not found"
+    },
+    "stoney-lane": {
+      "lengthYd": 106,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "thorneyholme-road": {
+      "lengthYd": 113,
+      "widthYd": 72,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "anfield": {
+      "lengthYd": 110,
+      "widthYd": 72,
+      "surface": "lawn",
+      "sourced": [
+        "slope",
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#anfield",
+      "note": "\"perfectly level ... a well-kept lawn\" (Cricket and Football Field, 8 Sep 1888); size not found"
+    },
+    "turf-moor": {
+      "lengthYd": 112,
+      "widthYd": 72,
+      "slope": {
+        "toward": "country",
+        "fallM": 0.8
+      },
+      "surface": "grass",
+      "sourced": [
+        "slope"
+      ],
+      "placeholder": true,
+      "source": "docs/data/history/GROUNDS_1888-89.md#turf-moor",
+      "note": "a slope existed until the 1974 relaying, direction not stated; direction, fall and size are placeholders"
+    },
+    "racecourse-ground": {
+      "lengthYd": 108,
+      "widthYd": 72,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "trent-bridge": {
+      "lengthYd": 106,
+      "widthYd": 68,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "victoria-ground": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "vincent-square": {
+      "lengthYd": 115,
+      "widthYd": 75,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "dolphin-ground": {
+      "lengthYd": 113,
+      "widthYd": 72,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "brighton-college-grounds": {
+      "lengthYd": 115,
+      "widthYd": 75,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "racecourse-ground-wrexham": {
+      "lengthYd": 108,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "gregory-ground": {
+      "lengthYd": 115,
+      "widthYd": 75,
+      "surface": "grass",
+      "sourced": [
+        "length",
+        "width",
+        "slope"
+      ],
+      "placeholder": false,
+      "source": "docs/data/history/GROUNDS_1888-89.md#gregory-ground",
+      "note": "115 x 75 yd, levelled Aug-Sep 1885 on a gravel bed"
+    },
+    "ulsterville-avenue": {
+      "lengthYd": 113,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "the-meadow-belfast": {
+      "lengthYd": 112,
+      "widthYd": 75,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "archway-ground": {
+      "lengthYd": 109,
+      "widthYd": 73,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "redlam-brow": {
+      "lengthYd": 108,
+      "widthYd": 69,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "hawthorne-road": {
+      "lengthYd": 108,
+      "widthYd": 76,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "maidstone-road-ground": {
+      "lengthYd": 113,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "great-lines-chatham": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "south-shore-ground": {
+      "lengthYd": 115,
+      "widthYd": 69,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "abbey-park": {
+      "lengthYd": 111,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "clee-park": {
+      "lengthYd": 110,
+      "widthYd": 73,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "blue-house-field": {
+      "lengthYd": 117,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "halliwell-road-ground": {
+      "lengthYd": 107,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "alexandra-recreation-ground": {
+      "lengthYd": 109,
+      "widthYd": 72,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "charterhouse-school-grounds": {
+      "lengthYd": 107,
+      "widthYd": 73,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "derby-junction-ground": {
+      "lengthYd": 108,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "castle-ground": {
+      "lengthYd": 107,
+      "widthYd": 71,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "meadow-lane-1886": {
+      "lengthYd": 109,
+      "widthYd": 74,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "olive-grove": {
+      "lengthYd": 110,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [
+        "length",
+        "width"
+      ],
+      "placeholder": false,
+      "source": "docs/data/history/GROUNDS_1888-89.md#olive-grove",
+      "note": "110 x 70 yd with a 6 ft cinder path round it; slope not found (flat is a placeholder)"
+    },
+    "cape-hill": {
+      "lengthYd": 106,
+      "widthYd": 76,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "recreation-ground": {
+      "lengthYd": 111,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "muntz-street": {
+      "lengthYd": 118,
+      "widthYd": 73,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "chuckery-ground": {
+      "lengthYd": 113,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "heeley-ground": {
+      "lengthYd": 108,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat"
+    },
+    "kennington-oval": {
+      "lengthYd": 110,
+      "widthYd": 69,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "bramall-lane": {
+      "lengthYd": 110,
+      "widthYd": 71,
+      "surface": "cricket",
+      "sourced": [
+        "surface"
+      ],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    }
+  }
+}

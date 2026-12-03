@@ -44,7 +44,9 @@ import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -119,6 +121,10 @@ public class NewCareerScreen implements Screen {
     // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
     private ShellChoice presetChoice;
     private Label presetWhy;
+    // DESK-PRESET: the desk preset dial of the Your start step and its why line
+    private Label deskWhy;
+    /** START-AUG: the start choice's why line */
+    private Label startWhy;
     /** E06-FLIP: the one-line why of the picked match engine mode */
     private Label engineWhy;
     private ShellChoice inflationChoice;
@@ -603,6 +609,22 @@ public class NewCareerScreen implements Screen {
         showPreset();
     }
 
+    /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
+    void pickDesk(int index) {
+        choices.deskPreset(DeskPreset.values()[index]);
+        if (deskWhy != null) {
+            deskWhy.setText(text(choices.deskPreset().whyKey()));
+        }
+    }
+
+    /** START-AUG (D57 Q-G6): the start picked (1 April or August), its why line follows */
+    void pickStart(int index) {
+        choices.startDate(StartDate.values()[index]);
+        if (startWhy != null) {
+            startWhy.setText(text(choices.startDate().whyKey()));
+        }
+    }
+
     /** SET-PRESET: the inflation row changed by hand: the dial turns to Custom */
     void pickInflation(int index) {
         Inflation.select(Inflation.MODES[index]);
@@ -733,6 +755,38 @@ public class NewCareerScreen implements Screen {
             hint.setWrap(true);
             shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
         }
+
+        // DESK-PRESET (D57 Q-G2): who answers which desk from the first day; any desk can be taken back later
+        content.add(caption("newcareer_desk")).padBottom(UiTheme.space("xs")).row();
+        DeskPreset[] desks = DeskPreset.values();
+        String[] deskLabels = new String[desks.length];
+        for (int i = 0; i < desks.length; i++) {
+            deskLabels[i] = text(desks[i].labelKey());
+        }
+        ShellChoice deskChoice = skin.segmented(deskLabels, choices.deskPreset().ordinal(), this::pickDesk);
+        deskChoice.setName("desk-dial");
+        content.add(deskChoice).left().row();
+        deskWhy = new Label(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
+        deskWhy.setName("desk-why");
+        deskWhy.setWrap(true);
+        shareWidth(content.add(deskWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("md")).row();
+
+        // START-AUG (D57 Q-G6): start on 1 April (the whole close season) or in August (the committee did it)
+        content.add(caption("newcareer_start_when")).padBottom(UiTheme.space("xs")).row();
+        StartDate[] starts = StartDate.values();
+        String[] startLabels = new String[starts.length];
+        for (int i = 0; i < starts.length; i++) {
+            startLabels[i] = text(starts[i].labelKey());
+        }
+        ShellChoice startChoice = skin.segmented(startLabels, choices.startDate().ordinal(), this::pickStart);
+        startChoice.setName("start-dial");
+        content.add(startChoice).left().row();
+        startWhy = new Label(text(choices.startDate().whyKey()), skin.smallDimStyle);
+        startWhy.setName("start-why");
+        startWhy.setWrap(true);
+        shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("md")).row();
 
         List<Country> selected = choices.countries();
         if (selected.size() > 1) {
@@ -1091,6 +1145,10 @@ public class NewCareerScreen implements Screen {
             choices.club(null);
         }
         Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
+        if (choices.startDate() == StartDate.AUGUST) {
+            startInAugust();
+            return;
+        }
         try {
             builder.start(choices);
         } catch (RuntimeException e) {
@@ -1102,6 +1160,39 @@ public class NewCareerScreen implements Screen {
         leaving = true;
         game.getSession().navigation().reset();
         game.changeScreen(Futtoboru.GAME_SCREEN);
+    }
+
+    /** START-AUG: the committee's close season takes some seconds: played off the render thread, the screen says so */
+    private boolean starting = false;
+
+    private void startInAugust() {
+        if (starting) {
+            return;
+        }
+        starting = true;
+        footerError.setText(text("newcareer_start_working"));
+        Thread worker = new Thread(() -> {
+            RuntimeException failure = null;
+            try {
+                builder.start(choices);
+            } catch (RuntimeException e) {
+                failure = e;
+            }
+            final RuntimeException failed = failure;
+            Gdx.app.postRunnable(() -> {
+                starting = false;
+                if (failed != null) {
+                    Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+                    footerError.setText(text("newcareer_start_failed"));
+                    return;
+                }
+                leaving = true;
+                game.getSession().navigation().reset();
+                game.changeScreen(Futtoboru.GAME_SCREEN);
+            });
+        }, "august-start");
+        worker.setDaemon(true);
+        worker.start();
     }
 
     private void leave(final int screen) {

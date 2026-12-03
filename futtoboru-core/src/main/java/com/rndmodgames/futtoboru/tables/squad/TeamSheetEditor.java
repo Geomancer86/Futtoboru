@@ -97,6 +97,13 @@ public class TeamSheetEditor extends VisTable {
         this.game = game;
     }
 
+    /** FILLER-MARK: the game data whose made-up men get a mark; null: no marks */
+    private com.rndmodgames.futtoboru.system.data.GameData gameData;
+
+    public void setGameData(com.rndmodgames.futtoboru.system.data.GameData gameData) {
+        this.gameData = gameData;
+    }
+
     public TeamSheetEditor() {
         super(true);
     }
@@ -264,6 +271,9 @@ public class TeamSheetEditor extends VisTable {
             places.add(isCaptain ? UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new VisLabel("")).left();
             places.add(unavailableMark(p)).left();
+            if (p != null && com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData, p.getPerson())) { // FILLER-MARK
+                places.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).left();
+            }
             places.row();
         }
         eleven.add(places).left();
@@ -286,7 +296,9 @@ public class TeamSheetEditor extends VisTable {
                 : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         VisTable restRows = new VisTable(true);
         for (Player p : rest) {
-            restRows.add(com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))).left().width(UiTheme.size("col.wide"));
+            restRows.add(com.rndmodgames.futtoboru.ui.FillerMark.beside( // FILLER-MARK
+                    com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p)), gameData, p.getPerson()))
+                    .left().width(UiTheme.size("col.wide"));
             restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
             restRows.add(condition(p)).left().minWidth(UiTheme.size("col.number"));
             restRows.add(spirits(p)).left().minWidth(UiTheme.size("col.value"));

@@ -254,6 +254,7 @@ public class AuthorityScreenTable extends VisTable {
             Object[] args = e.messageArgs().toArray();
             VisLabel title = new VisLabel(LanguageModLoader.format(e.messageKey() + TITLE, args));
             title.setColor(UiTheme.color("text.heading"));
+            com.rndmodgames.futtoboru.ui.FillerMark.source(title, e.confidence(), e.sources()); // FILLER-MARK
             t.add(title).left().row();
             String status = c.inForce() ? text("authority_in_force")
                     : LanguageModLoader.format("authority_takes_effect", GameFormat.mediumDate(e.effective()));
@@ -282,7 +283,8 @@ public class AuthorityScreenTable extends VisTable {
             t.add(wrapped(new VisLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
-            t.add(wrapped(new VisLabel(ruleFigure(r)))).width(UiTheme.size("col.long")).left().top();
+            t.add(com.rndmodgames.futtoboru.ui.FillerMark.source(wrapped(new VisLabel(ruleFigure(r))), r.getConfidence(), // FILLER-MARK
+                    r.getSources())).width(UiTheme.size("col.long")).left().top();
             t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left().top();
             t.row();
             shown++;

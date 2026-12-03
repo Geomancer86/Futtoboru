@@ -32,6 +32,8 @@ public class DelegationPolicy implements Serializable {
     private Long personId;
     private Boolean enabled;
     private LocalDateTime since;
+    /** DESK-PRESET: true when the New Career desk preset wrote this rule (it leaves URGENT letters to the player) */
+    private Boolean preset;
 
     public DelegationPolicy() {
     }
@@ -108,6 +110,19 @@ public class DelegationPolicy implements Serializable {
 
     public void setSince(LocalDateTime since) {
         this.since = since;
+    }
+
+    /** DESK-PRESET: true when the New Career desk preset wrote this rule, not the player by hand */
+    public boolean isPreset() {
+        return Boolean.TRUE.equals(preset);
+    }
+
+    public Boolean getPreset() {
+        return preset;
+    }
+
+    public void setPreset(Boolean preset) {
+        this.preset = preset;
     }
 
     /** @return true when this rule is more specific than {@code other} (a message-type rule beats a category rule) */

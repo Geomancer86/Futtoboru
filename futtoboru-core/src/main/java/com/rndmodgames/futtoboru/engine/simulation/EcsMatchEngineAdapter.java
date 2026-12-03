@@ -332,6 +332,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
                         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
         // A-10: the day's surface with the home ground's patches (worn goalmouths, hollows, crowns)
+        // WEAR-01: the ground's season wear (engine.grounds.Turf.cells, same grid) is NOT fed in here: results, StateHash
+        // and goldens stay as they are. PITCH-01 can blend it into the patches for the sim later; the viewer reads it today.
         com.rndmodgames.futtoboru.match.ecs.PitchConditions ground = com.rndmodgames.futtoboru.match.ecs.PatchPitch.of(
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
                 size.lengthM() / 2, size.widthM() / 2);

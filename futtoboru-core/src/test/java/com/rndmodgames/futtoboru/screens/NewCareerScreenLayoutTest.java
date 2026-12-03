@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 class NewCareerScreenLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;
-    private static final int[][] SIZES = { { 1280, 720 }, { 1920, 1080 }, { 960, 540 } };
+    private static final int[][] SIZES = { { 1280, 720 }, { 1920, 1080 }, { 960, 540 }, { 2560, 1440 } };
 
     private static boolean loadedVisUi;
 
@@ -203,6 +203,90 @@ class NewCareerScreenLayoutTest extends BaseTest {
             }
         } finally {
             screen.dispose();
+        }
+    }
+
+    /** DESK-PRESET: the Your start step carries the desk dial (Secretary's desk first) and its why line, fitting */
+    @Test
+    void deskPresetDialFitsAndFollowsThePick() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, screen.choices().deskPreset());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                for (com.rndmodgames.futtoboru.engine.inbox.DeskPreset p
+                        : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.values()) {
+                    screen.pickDesk(p.ordinal());
+                    screen.buildStepNow(NewCareerScreen.START, false);
+                    String where = size[0] + "x" + size[1] + " desk " + p.id();
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Actor dial = screen.stage().getRoot().findActor("desk-dial");
+                    assertNotNull(dial, where + ": desk dial");
+                    Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                    assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS,
+                            where + ": the dial ends past the step column");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("desk-why");
+                    assertNotNull(why, where + ": desk why line");
+                    assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(p.whyKey()),
+                            why.getText().toString(), where);
+                    assertFalse(why.getText().toString().isBlank(), where);
+                    assertEquals(p, screen.choices().deskPreset(), where);
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /** START-AUG (D57 Q-G6): the Your start step carries the start dial (1 April first) and its why line, fitting */
+    @Test
+    void startDialFitsAndFollowsThePick() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL, screen.choices().startDate());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                for (com.rndmodgames.futtoboru.system.newgame.StartDate s
+                        : com.rndmodgames.futtoboru.system.newgame.StartDate.values()) {
+                    screen.pickStart(s.ordinal());
+                    screen.buildStepNow(NewCareerScreen.START, false);
+                    String where = size[0] + "x" + size[1] + " start " + s.id();
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Actor dial = screen.stage().getRoot().findActor("start-dial");
+                    assertNotNull(dial, where + ": start dial");
+                    Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                    assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS,
+                            where + ": the dial ends past the step column");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("start-why");
+                    assertNotNull(why, where + ": start why line");
+                    assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(s.whyKey()),
+                            why.getText().toString(), where);
+                    assertFalse(why.getText().toString().isBlank(), where);
+                    assertEquals(s, screen.choices().startDate(), where);
+                }
+            }
+            screen.pickStart(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL.ordinal());
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /**
+     * WORD-PASS (FUT-04 M7): the period words are longer than the modern ones they replace ("Supporters" for "Fans",
+     * "Supporters' regard" for "Fan love"): the squad column header (with its sort arrow) and the player card's label
+     * still fit their fixed cells. The UI draws at one pixel per unit at every window size, so one check covers
+     * 1280x720 and 2560x1440.
+     */
+    @Test
+    void periodWordsFitTheirFixedCells() {
+        String[][] cells = { { "squad_col_fan", " v", "table.squad.fan" }, { "player_fan_tier", "", "col.label" },
+                { "player_fan_meter", "", "col.label" } };
+        for (String[] cell : cells) {
+            String text = com.rndmodgames.localization.LanguageModLoader.getValue(cell[0]) + cell[1];
+            float width = new com.kotcrab.vis.ui.widget.VisLabel(text).getPrefWidth();
+            float room = com.rndmodgames.futtoboru.ui.UiTheme.size(cell[2]);
+            assertTrue(width > text.length(), "\"" + text + "\" measured " + width + ": the font did not load");
+            assertTrue(width <= room + EPS, "\"" + text + "\" is " + width + " wide in a " + room + " cell (" + cell[2] + ")");
         }
     }
 

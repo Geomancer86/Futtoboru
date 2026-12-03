@@ -168,6 +168,9 @@ public class PlayersListTable extends VisTable {
             nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h"))
                     .padRight(UiTheme.space("xs"));
             nameCell.add(playerDetailLink).left().expandX();
+            if (com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData(), player.getPerson())) { // FILLER-MARK
+                nameCell.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).padLeft(UiTheme.space("xs"));
+            }
             nameCell.add(noteMark(player)).padLeft(UiTheme.space("xs"));
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
@@ -187,6 +190,11 @@ public class PlayersListTable extends VisTable {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
         }
+    }
+
+    /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
+    private com.rndmodgames.futtoboru.system.data.GameData gameData() {
+        return game.getSession().database() == null ? null : game.getSession().database().getGameData();
     }
 
     /** QOL-12: a small "note" mark on a man the secretary has written about; the note is its tooltip. */

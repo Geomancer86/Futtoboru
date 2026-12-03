@@ -76,6 +76,7 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
   history says clubs of that season didn't. Each gameplay lane builds the AI side too.
 
 ## Content rules
+- **New language keys go in `mods/language/fragments/en_uk/<LANE-ID>.properties`**, never in the base bundles (BUILD.md).
 - This repo is **public**: follow `PRIVACY.md`. Business-private material goes to the private Bitbucket repo
   `Geomancer/futtoboru-private`, cloned outside this clone (`C:\git\futtoboru-private`).
 - `docs/archive/` holds unverified AI drafts from 2025. Do not treat them as facts or specs.

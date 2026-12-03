@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMotion;
 import com.rndmodgames.futtoboru.data.GroundWork;
+import com.rndmodgames.futtoboru.engine.grounds.GroundLeases;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.Match;
@@ -142,6 +143,11 @@ public class CommitteeScreenTable extends VisTable {
 
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
         add(motionsCard(currentGame, club, c)).colspan(2).top().left().growX().pad(gap).row();
+        // GRD-03a: who owns the ground (landlord, rent, renewal, the choices)
+        VisTable leaseCard = leaseCard(currentGame, club);
+        if (leaseCard != null) {
+            add(leaseCard).colspan(2).top().left().growX().pad(gap).row();
+        }
 
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
@@ -220,6 +226,129 @@ public class CommitteeScreenTable extends VisTable {
         }
         return card;
     }
+
+    /** GRD-03a: who owns the ground: the landlord, the rent and its renewal, and the secretary's choices with a why on each. */
+    VisTable leaseCard(SaveGame currentGame, Club club) {
+        java.time.LocalDateTime now = currentGame.getGameDate();
+        com.rndmodgames.futtoboru.data.GroundLease lease = GroundLeases.ensure(club, now);
+        if (lease == null) {
+            return null;
+        }
+        float indent = UiTheme.space("lg");
+        float wide = UiTheme.size("text.wrap.narrow");
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("ground_lease_heading"), 2);
+        String who = GroundLeases.landlordText(lease);
+        if (GroundLeases.owned(club)) {
+            card.add(Cards.prose(LanguageModLoader.getValue("ground_lease_owned"), "text.primary")).colspan(2).left().width(wide).row();
+        } else {
+            card.add(Cards.prose(LanguageModLoader.format("ground_lease_terms", who, Money.format(GroundLeases.rent(club)),
+                    lease.getRenewalOn() != null ? GameFormat.mediumDate(lease.getRenewalOn().toLocalDate()) : "-",
+                    GameFormat.integer(lease.getNoticeDays())), "text.primary")).colspan(2).left().width(wide).row();
+            if (com.rndmodgames.futtoboru.data.GroundLease.PUBLICAN.equals(lease.getLandlordKind())) {
+                card.add(Cards.prose(LanguageModLoader.getValue("ground_lease_publican"), "text.secondary")).colspan(2)
+                        .left().width(wide).row();
+            }
+        }
+        if (lease.getLastOutcome() != null && lease.getLastOn() != null) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_lease_last", GameFormat.mediumDate(lease.getLastOn().toLocalDate()),
+                    LanguageModLoader.getValue(lease.getLastOutcome()), Money.format(lease.getLastRent())), "text.secondary"))
+                    .colspan(2).left().width(wide).row();
+        }
+        if (lease.patronOwing()) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_patron_owed_line", lease.getPatronName(),
+                    Money.format(lease.getPatronOwed()), GameFormat.integer((int) Math.round(GroundLeases.PATRON_GATE_SHARE * 100)),
+                    LanguageModLoader.getValue(tieKey(lease.getPatronTie()))), "text.primary")).colspan(2).left().width(wide).row();
+        }
+        if (lease.getSearchOn() != null) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_search_open_line",
+                    GameFormat.mediumDate(lease.getSearchOn().plusDays(GroundLeases.SEARCH_DAYS).toLocalDate())), "text.primary"))
+                    .colspan(2).left().width(wide).row();
+        }
+        if (GroundLeases.owned(club)) {
+            return card;
+        }
+        // the notice, if one is out: what is asked, why, and how the landlord leans
+        boolean notice = lease.getPendingRent() != null;
+        if (notice) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_rent_ask", Money.format(lease.getPendingRent()),
+                    Money.format(GroundLeases.rent(club)), LanguageModLoader.getValue(lease.getPendingWhy()),
+                    GameFormat.mediumDate(lease.getAnswerBy().toLocalDate())), "text.primary")).colspan(2).left().width(wide).row();
+            double lean = GroundLeases.leaning(club, lease);
+            VisTable leanRow = new VisTable();
+            leanRow.add(new VisLabel(LanguageModLoader.getValue("ground_rent_lean_label"))).left().padRight(UiTheme.space("xs"));
+            leanRow.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue(GroundLeases.leaningKey(lean)), GroundLeases.leaningStars(lean), null, false)).left();
+            card.add(leanRow).colspan(2).left().padLeft(indent).row();
+        }
+        leaseRow(card, "ground_rent_pay", notice ? null : "ground_rent_no_notice", wide, indent,
+                () -> GroundLeases.pay(club, currentGame.getGameDate()), null);
+        leaseRow(card, "ground_rent_negotiate", notice ? null : "ground_rent_no_notice", wide, indent,
+                () -> GroundLeases.negotiate(club, currentGame.getGameDate()), null);
+        java.math.BigDecimal price = GroundLeases.freeholdPrice(club);
+        String buyWhy = GroundLeases.buyWhyNot(club);
+        leaseRow(card, "ground_buy", buyWhy, wide, indent, () -> GroundLeases.buy(club, currentGame.getGameDate()),
+                price.signum() > 0 ? () -> {
+                    com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.spend(getStage(), club,
+                            price.multiply(java.math.BigDecimal.valueOf(240)).intValue(),
+                            () -> {
+                                GroundLeases.buy(club, currentGame.getGameDate());
+                                updateDynamicComponents();
+                            });
+                } : null, LanguageModLoader.format("ground_buy_price", Money.format(price),
+                        GameFormat.integer(GroundLeases.FREEHOLD_YEARS)));
+        java.math.BigDecimal lend = GroundLeases.patronLoan(club);
+        String patronWhy = GroundLeases.patronWhyNot(club);
+        for (String tie : new String[] { GroundLeases.TIE_SEAT, GroundLeases.TIE_SAY }) {
+            leaseRow(card, GroundLeases.TIE_SEAT.equals(tie) ? "ground_buy_patron_seat" : "ground_buy_patron_say", patronWhy, wide, indent,
+                    () -> GroundLeases.buyWithPatron(club, tie, currentGame.getGameDate()), null,
+                    lend != null ? LanguageModLoader.format("ground_patron_offer", Money.format(lend),
+                            LanguageModLoader.getValue(tieKey(tie))) : null);
+        }
+        leaseRow(card, "ground_seek", GroundLeases.seekWhyNot(club, now), wide, indent,
+                () -> GroundLeases.seek(club, currentGame.getGameDate()), null,
+                LanguageModLoader.format("ground_seek_line", Money.format(Shortlists.pounds(GroundLeases.SEARCH_PENCE)),
+                        GameFormat.integer(GroundLeases.SEARCH_DAYS), GameFormat.integer(
+                                (int) Math.round(GroundLeases.searchChance(club) * 100))));
+        return card;
+    }
+
+    private static String tieKey(String tie) {
+        return GroundLeases.TIE_SEAT.equals(tie) ? "ground_tie_seat" : "ground_tie_say";
+    }
+
+    /** One lease choice: a button (off with its why), and a line under it. */
+    private void leaseRow(VisTable card, String labelKey, String whyNot, float wide, float indent, Runnable act,
+            Runnable confirmed, String info) {
+        VisTextButton b = new VisTextButton(LanguageModLoader.getValue(labelKey));
+        b.setDisabled(whyNot != null);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (b.isDisabled()) {
+                    return;
+                }
+                if (confirmed != null) {
+                    confirmed.run();
+                    return;
+                }
+                act.run();
+                updateDynamicComponents();
+            }
+        });
+        card.add(b).colspan(2).left().row();
+        String line = whyNot != null ? LanguageModLoader.getValue(whyNot) : info;
+        if (line != null) {
+            card.add(Cards.prose(line, whyNot != null ? "text.secondary" : "text.primary")).colspan(2).left().width(wide)
+                    .padLeft(indent).padBottom(UiTheme.space("sm")).row();
+        }
+    }
+
+    private void leaseRow(VisTable card, String labelKey, String whyNot, float wide, float indent, Runnable act,
+            String info) {
+        leaseRow(card, labelKey, whyNot, wide, indent, act, null, info);
+    }
+
 
     /** One motion: what it asks (and costs), the button, then how the committee leans or why it cannot be put. */
     private void motionRow(VisTable card, SaveGame currentGame, Club club, String kind, java.time.LocalDateTime now) {

@@ -60,6 +60,7 @@ public final class RecruitmentLetterActions {
             final int fee = unpaid;
             String why = SpendConfirm.whyNot(club, fee);
             pay.setDisabled(why != null);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pay, why); // REC-READ: the reason on the greyed button
             pay.addListener(new ChangeListener() { // BUG-06: asks first
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

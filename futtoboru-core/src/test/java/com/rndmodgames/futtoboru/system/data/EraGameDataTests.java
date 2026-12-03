@@ -188,6 +188,10 @@ class EraGameDataTests {
                 t -> t.replace("\"param\": \"rules.penaltyKick\"", "\"param\": \"rules.penaltyKik\""));
         assertTrue(bad.getReport().errorsText().contains("unknown parameter `rules.penaltyKik`"),
                 bad.getReport().errorsText());
-        assertNull(bad.era());
+        // MOD-01b: a broken events file is skipped and reported; the era is built from the baseline and the files that parse
+        assertTrue(bad.getReport().errorsText().contains("era events skipped"), bad.getReport().errorsText());
+        assertNotNull(bad.era());
+        assertFalse(bad.era().at(LocalDate.of(1891, 9, 1)).getBoolean("rules.penaltyKick"),
+                "the broken core events file is left out, so its 1891 penalty kick is not applied");
     }
 }

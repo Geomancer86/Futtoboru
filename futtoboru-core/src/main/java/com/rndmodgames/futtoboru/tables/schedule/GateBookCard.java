@@ -75,6 +75,7 @@ final class GateBookCard {
                     LanguageModLoader.getValue(names[i]), price, GateBook.describe(GateBook.forecastKind(save, club, kind))),
                     UiTheme.style("label.small"));
             text.setWrap(true);
+            com.rndmodgames.futtoboru.ui.FillerMark.source(text, economy.getConfidence(), economy.getSources()); // FILLER-MARK
             line.add(text).growX().minWidth(UiTheme.space("none"));
             card.add(line).growX().padBottom(UiTheme.space("xs")).row();
         }
@@ -100,6 +101,7 @@ final class GateBookCard {
         // GATE-02: the season-ticket holders, who pay nothing more at the League gate
         VisLabel tickets = small(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.line(club, today), "text.secondary");
         tickets.setName("gate-tickets");
+        com.rndmodgames.futtoboru.ui.FillerMark.source(tickets, economy.getConfidence(), economy.getSources()); // FILLER-MARK
         card.add(tickets).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
     }
 

@@ -1159,7 +1159,8 @@ public class PlayerDetailScreenTable extends VisTable {
         VisLabel name = new VisLabel(person.getName() + " " + person.getLastname());
         name.setFontScale(UiTheme.fontScale("title"));
         name.setColor(UiTheme.color("text.heading"));
-        text.add(name).left();
+        text.add(com.rndmodgames.futtoboru.ui.FillerMark.beside(name, futtoboru.getSession().database().getGameData(),
+                person)).left(); // FILLER-MARK: a made-up man's mark beside the name
         text.row();
         String age = PersonDisplay.ageText(person, save.getGameDate());
         String position = currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")

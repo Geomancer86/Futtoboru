@@ -10,19 +10,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
-| DESK-PRESET (D57 Q-G2): desk presets at New Career, default Secretary's desk | WORKSTATION | `ws/DESK-PRESET` | 2026-12-03 |
-| FILLER-MARK (D57 Q-H3): filler mark + source lines on money/era tooltips | WORKSTATION | `ws/FILLER-MARK` | 2026-12-03 |
-| BUNDLE-FRAG (D57 Q-V4): per-lane language fragments + fold tool | WORKSTATION | `ws/BUNDLE-FRAG` | 2026-12-03 |
+| DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| SAVE-93 (GAP-1.0d card 6): save size and load time of the seed 1888 career on 1 May 1893 (ECS and instant worlds) against the 1.0 rule <= 30 MB; what grows per season; trim only if over | BOOK3PRO | `b3/SAVE-93` | 2026-12-03 |
-| CAL-PROBE (GAP-1.0d card 4, input for WS CAL-E per D55 Q-9 A): ECS career harness prints per-season goals (open play / penalties / set pieces), H/D/A, mean XI ratings, sendings-off, injuries next to the real per-season bands; harness only | BOOK3PRO | `b3/CAL-PROBE` | 2026-12-03 |
-| ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
-| PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
+| FIX-AIDEBT2 (D31, develop red): AiSigningRateTest AI debt guard fails in season 2 (summed AI debt £2,380 v £2,000) on develop without GRD-03a — find which merge moved it (GATE-02/GRD-02 gatemen/FAN-02/RES-02/TRN-02/MED-01/FLU-01...), fix the cause by rule, AI and player alike | BOOK3PRO | `b3/FIX-AIDEBT2` | 2026-12-03 |
+| TRN-03a (parity, 1.0 list): the trainer's methods — walks, baths, diet, the week away (special training at a resort before a cup tie); what a better trainer changes; choices with cost and why; AI committees the same (TR-6 profiles); placeholders D30 | BOOK3PRO | `b3/TRN-03a` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
-| CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| B3 grounds (producer pick, chained one lane): GRD-VIS ground works drawn (stands/banking/fence in viewer + ground art, saved per ground) → STANDS-ALL stands + locations for the ~28 generic grounds → WEAR-01 season-long pitch wear → PITCH-01 per-ground pitch size/slope/surface in engine (E-12, result-changing: CAL with WS) + viewer | BOOK3PRO | `b3/GRD-VIS`, `b3/STANDS-ALL`, `b3/WEAR-01`, `b3/PITCH-01` | 2026-12-03 |
+| PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

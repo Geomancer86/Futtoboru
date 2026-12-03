@@ -700,6 +700,13 @@ public final class SaveCodec {
                 }
                 json.writeArrayEnd();
             }
+            if (s.getTurf() != null) { // WEAR-01: optional, absent on a fresh ground and in old saves
+                json.writeArrayStart("turf");
+                for (float w : s.getTurf()) {
+                    json.writeValue(Math.round(w * 1000f) / 1000f);
+                }
+                json.writeArrayEnd();
+            }
             json.writeObjectEnd();
         }
 
@@ -746,6 +753,10 @@ public final class SaveCodec {
                     s.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(b.getString("kind", null),
                             b.getString("side", null), b.getInt("year", 0), b.getInt("places", 0)));
                 }
+            }
+            JsonValue turf = v.get("turf");
+            if (turf != null && turf.isArray() && turf.size == com.rndmodgames.futtoboru.engine.grounds.Turf.CELLS) {
+                s.setTurf(turf.asFloatArray());
             }
             return s;
         }

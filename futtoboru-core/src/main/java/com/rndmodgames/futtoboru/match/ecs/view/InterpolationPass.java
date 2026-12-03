@@ -53,6 +53,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private SetPieceRunUp runUp;
     private KnockBack knock;
     private double lastAlpha;
+    private ViewFrame mapFrame;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -62,6 +63,15 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         this.world = world;
         this.sources = sources.clone();
         this.entities = new ImmutableArray<?>[sources.length];
+    }
+
+    /**
+     * PITCH-01a: scales the simulated positions into the frame's drawn pitch ({@link ViewFrame#pitchMap()}) as they are
+     * captured; without a frame (or with the identity map) they pass through unchanged.
+     */
+    public InterpolationPass mapInto(ViewFrame frame) {
+        this.mapFrame = frame;
+        return this;
     }
 
     @Override
@@ -77,6 +87,8 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         if (now == capturedTick) {
             return;
         }
+        PitchMap map = mapFrame == null ? PitchMap.IDENTITY : mapFrame.pitchMap();
+        boolean mapped = !map.identity();
         for (int s = 0; s < sources.length; s++) {
             PoseSource source = sources[s];
             ImmutableArray<?> list = entities[s];
@@ -87,6 +99,10 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
                 Entity e = (Entity) list.get(i);
                 ViewTransform t = slot(e);
                 source.read(e, xyz);
+                if (mapped) {
+                    xyz[0] = map.x(xyz[0]);
+                    xyz[1] = map.y(xyz[1]);
+                }
                 if (t.tick >= 0 && t.tick == now - 1) {
                     t.prevX = t.currX;
                     t.prevY = t.currY;

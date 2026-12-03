@@ -63,6 +63,12 @@ public class Stadium implements Serializable {
     /** GRD-VIS: the works built at this ground, oldest first (optional in saves) */
     private java.util.List<GroundBuilt> built = new java.util.ArrayList<>();
 
+    /**
+     * WEAR-01: the turf's wear, one value 0 (fresh) .. 1 (bare) per cell of the patch grid (COLS x ROWS, row by row,
+     * see {@code engine.grounds.Turf}); null in old saves and on a fresh ground (optional in saves)
+     */
+    private float[] turf;
+
     // 
     public Long getId() {
         return id;
@@ -201,6 +207,14 @@ public class Stadium implements Serializable {
             built = new java.util.ArrayList<>();
         }
         return built;
+    }
+
+    public float[] getTurf() {
+        return turf;
+    }
+
+    public void setTurf(float[] turf) {
+        this.turf = turf;
     }
 
     public String getDataId() {

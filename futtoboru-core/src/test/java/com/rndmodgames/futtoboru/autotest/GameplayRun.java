@@ -623,6 +623,7 @@ public final class GameplayRun {
                 + " (" + ContractManager.MESSAGE_CLOSE_SEASON + " letters "
                 + bot.game().getAllMessages().stream().filter(m -> ContractManager.MESSAGE_CLOSE_SEASON
                         .equals(m.getMessageType())).count() + ")");
+        out.add("- levers pulled (LP-02): " + bot.leversPulled);
         out.addAll(loopLines().stream().map(l -> "- " + l).toList());
         return out;
     }
@@ -664,6 +665,16 @@ public final class GameplayRun {
             out.add(LoopProbe.decisionsPerWeekLine(r, leagueMatchDays));
         }
         return out;
+    }
+
+    /** LP-02: the loop probe of the days {@code from}..{@code to} played. */
+    public LoopProbe.Result loopResult(String title, LocalDate from, LocalDate to) {
+        return LoopProbe.analyse(title, bot.loop, from, to, dayMillis);
+    }
+
+    /** LP-02: the human's League match days so far. */
+    public Set<LocalDate> leagueMatchDays() {
+        return Collections.unmodifiableSet(leagueMatchDays);
     }
 
     /** Appends {@code lines} under {@code title} to target/autotest/{@code scenario}.md (the file is replaced per JVM). */

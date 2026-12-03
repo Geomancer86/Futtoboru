@@ -108,6 +108,14 @@ class NewCareerBuilderTests extends BaseTest {
         assertFalse(game.getGameScripts().isEmpty(), "season scripts");
         assertNotNull(app.getJobManager());
         assertNotNull(welcome(game), "the welcome letter");
+        // DESK-PRESET: Secretary's desk by default, its minor desks handed to a committee man from the first day
+        assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY,
+                com.rndmodgames.futtoboru.engine.inbox.DeskPreset.of(game));
+        assertEquals(3, game.getDelegationPolicies().size(), "trial letters, friendlies, petitions");
+        for (com.rndmodgames.futtoboru.data.DelegationPolicy p : game.getDelegationPolicies()) {
+            assertEquals(game.getCurrentClub().getId(), p.getClubId());
+            assertEquals("committee", p.getRole());
+        }
     }
 
     @Test
@@ -117,6 +125,7 @@ class NewCareerBuilderTests extends BaseTest {
         assertNull(unattached.getOwner().getCurrentClubId());
         assertNull(unattached.getCurrentClub());
         assertNotNull(welcome(unattached));
+        assertTrue(unattached.getDelegationPolicies().isEmpty(), "no club, no desk to hand on");
 
         app = freshApp(SEED);
         // a background without a club ignores a club given to it

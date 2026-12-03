@@ -198,9 +198,10 @@ public final class GroundWorks {
      * @return the pounds repaid
      */
     public static java.math.BigDecimal repayFromGate(Club club, java.math.BigDecimal takings, LocalDateTime now) {
+        java.math.BigDecimal patron = GroundLeases.repayPatron(club, takings, now); // GRD-03a: a patron's loan
         GroundLoan loan = loanOf(club);
         if (loan == null || takings == null || takings.signum() <= 0) {
-            return java.math.BigDecimal.ZERO;
+            return patron;
         }
         java.math.BigDecimal pay = takings.multiply(java.math.BigDecimal.valueOf(LOAN_GATE_SHARE))
                 .setScale(2, java.math.RoundingMode.HALF_UP).min(loan.getOwed());
@@ -209,7 +210,7 @@ public final class GroundWorks {
         }
         loan.setOwed(loan.getOwed().subtract(pay));
         Shortlists.book(club, pay.multiply(java.math.BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP).intValue(), now);
-        return pay;
+        return pay.add(patron);
     }
 
     /** @return the pounds a club's home gates brought in over the last year to {@code now} (what could repay a loan) */
