@@ -154,6 +154,13 @@ public final class MatchWatchView {
     private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
     /** MD-02a: the scoreboard strip over the pitch */
     private final Scoreboard scoreboard;
+    /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
+    private final StatPanelLayout panelLayout;
+    private StatPanels panels;
+    private final VisTextButton panelsButton = new VisTextButton("");
+    private float panelsAge = 1f;
+    /** the panels' refresh period, real seconds */
+    static final float PANELS_REFRESH_SECONDS = 0.5f;
     private boolean halfTimeShown;
     private boolean fullTimeShown;
     /** what the strip holds, newest first: the reporter's events and (MD-02g) the captain's, trainer's, crowd's lines */
@@ -219,6 +226,8 @@ public final class MatchWatchView {
         this.playback = new ClipPlayback(text.level(), live.events().tickHz());
         this.feed = ClipPlayback.of(live);
         this.preferences = game.preferences;
+        this.panelLayout = preferences == null || preferences.prefs == null ? new StatPanelLayout()
+                : preferences.getStatPanels();
         Club mine = managerSide == Team.HOME ? homeClub : awayClub;
         this.voices = new LiveVoices(fixture.matchKey(), managerSide,
                 MatchVoices.captainOf(match, mine, managerSide == Team.HOME), homeClub.getName(), surnameOf,
@@ -262,6 +271,8 @@ public final class MatchWatchView {
         scoreboard = new Scoreboard(homeClub.getName(), Scoreboard.chipColour(sprites.shirtColour(0)),
                 awayClub.getName(), Scoreboard.chipColour(sprites.shirtColour(1)));
         stage.addActor(scoreboard);
+        panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
+                surnameOf);
         buildBanner();
         buildMinuteCard();
         intro = buildIntro(game);
@@ -639,6 +650,14 @@ public final class MatchWatchView {
             }
         });
         controls.add(labelsButton).colspan(4).growX().row();
+        panelsButton.setText(LanguageModLoader.getValue("watch_panels"));
+        panelsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                panels.toggleMenu();
+            }
+        });
+        controls.add(panelsButton).colspan(4).growX().row();
         controls.add(skipButton).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
@@ -972,6 +991,9 @@ public final class MatchWatchView {
                 case Input.Keys.L:
                     cycleLabels();
                     return true;
+                case Input.Keys.P:
+                    panels.toggleMenu();
+                    return true;
                 case Input.Keys.ESCAPE:
                     if (viewer.replaying()) {
                         stopReplay();
@@ -1063,6 +1085,7 @@ public final class MatchWatchView {
         layoutIntro();
         layoutStats();
         layoutScoreboard();
+        layoutPanels(delta);
         dressDock();
         stage.getViewport().apply(true);
         stage.act(delta);
@@ -1417,6 +1440,29 @@ public final class MatchWatchView {
         scoreboard.pack();
         scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
                 Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));
+    }
+
+    /** STAT-WIDGETS: saves where the panels are (the preferences, never the save) */
+    private void savePanels() {
+        if (preferences != null && preferences.prefs != null) {
+            preferences.updateStatPanels(panelLayout);
+        }
+    }
+
+    /**
+     * STAT-WIDGETS: keeps the panels over the pitch, wholly inside the window left of the ticker column; their words
+     * refresh twice a second from the event log (read only). They stay away from the pre-match scene and the stats sheet.
+     */
+    private void layoutPanels(float delta) {
+        panels.setAllowed(!intro.active() && !statsPanel.isVisible());
+        panelsAge += delta;
+        if (panels.consumeDirty() || panelsAge >= PANELS_REFRESH_SECONDS) {
+            panelsAge = 0f;
+            int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+            panels.update(MatchStats.fromEvents(live.events(), tally), year,
+                    MatchMarks.of(live.events(), managerSide.ordinal()));
+        }
+        panels.layout(pitchWidth(stage.getViewport().getWorldWidth()), stage.getViewport().getWorldHeight());
     }
 
     /** MD-02a: the room over the pitch (the window left of the ticker column), in UI units. */
