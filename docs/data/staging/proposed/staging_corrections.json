@@ -169867,5 +169867,305 @@
     ],
     "notes": "R-373: birth date from the player's own Wikidata item, linked from the club's 2026 season page.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "a-jackson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-coulton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-shaw-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-richardson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-buxton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-raby-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-kelly-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-cameron-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-gresham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-roberts-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-mcdermid-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-graham-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (season page lists him with 1892-93 apps); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jim-cassidy-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcnee-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-munro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-mcfetteridge-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dickenson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jim-wilson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows a career span covering 1892-93); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-higgins-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (club players list shows Grimsby 1892-96); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-gallacher-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-mclafferty-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-hutcheson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "a-montgomery-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-clarkin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jim-brandon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "RS-SQ93b: name and club confirmed for 1892-93 (footballfacts.co.uk Bootle page lists him with 1892-93 apps; Blue Correspondent prints the Bootle XI of 26 Dec 1892); birth year stays a placeholder.",
+    "applied": true
   }
 ]
