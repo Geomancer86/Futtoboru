@@ -38,3 +38,19 @@ Northwich Victoria (9 of 11), Crewe Alexandra (10 of 11); every other participan
 1. Crewe and Northwich: the Wikipedia "1893-94 Northwich Victoria season" page lists surnames only; Crewe Heritage player pages (crewealex.net) need another path (not a bot-check workaround).
 2. Use the other lfchistory pages (Port Vale, Lincoln, Ardwick, Small Heath, Arsenal, Notts County, Birmingham) to refresh those 1893-94 squads with full-name XIs.
 3. First Division clubs (Darwen, Forest) in 1893-94: Everton/Blue Correspondent and lfchistory pages of the First Division visits could add XIs.
+
+## Fold (R-420, 2026-12-03)
+- `incoming/R-420/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 9 differing, 9 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `rotherham-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `middlesbrough-ironopolis` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)

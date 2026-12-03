@@ -1024,3 +1024,4 @@
 - 2026-12-03 · MERGE (research) · R-418 @ 4959b479 · 1888-93 gates, Everton accounts, £10 cap event, ground notes (core rents proposed); branch deleted (D49). CLAIM R-420 (pack A 1893-94 start squads), R-421 (crowds into CSVs).
 - 2026-12-03 · MERGE (research) · R-421 @ 140d7c4c · 181 crowds into 1889-93 reference CSVs; branch deleted (D49). CLAIM R-422 playupliverpool retry.
 - 2026-12-03 · MERGE (research) · R-422 @ 490a0fc1 · playupliverpool 429 again → dead source; branch deleted (D49). CLAIM R-423 match officials 1888-93.
+- 2026-12-03 · MERGE (research) · R-419 @ bd86ab03 (Blue Correspondent rest, Geary date settled, duplicate event merged), R-420 @ 1433112b (1893-94 start squads, +39 men, 37 lifts); branches deleted (D49). CLAIM R-424 (Northwich/Crewe + lfchistory 1893-94), R-425 (other leagues 1888-93).
