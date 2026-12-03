@@ -1,0 +1,28 @@
+[
+  {
+    "club": "burton-swifts",
+    "ground": "peel-croft",
+    "players": [
+      "walter-perry-1865"
+    ],
+    "notes": "R-386: Walter Perry (b. 11 Oct 1868, Wikidata/Wikipedia): Wikipedia infobox 'Burton Swifts 1891-1894' (Wikidata P54 1892-1893), covers 1892-93; the article gives no season detail. Surname Perry also appears in the Swifts XIs of the Blue Correspondent pages (R-37). Sources: https://en.wikipedia.org/wiki/Walter_Perry_(footballer) https://www.wikidata.org/wiki/Q2453321"
+  },
+  {
+    "club": "northwich-victoria",
+    "ground": "drill-field-northwich",
+    "players": [
+      "harry-fecitt-1864",
+      "robert-macbeth-1866",
+      "rowland-pennington-1870"
+    ],
+    "notes": "R-386: Wikipedia infoboxes, unverified, year spans only. Harry Fecitt: 'Northwich Victoria 1892-1893'. Robert Macbeth: 'Northwich Victoria 1892', stats table 16 apps / 5 goals for Northwich in 1892-93 (13 League); the article's infobox also lists Burton Swifts 1892, not staged here (no season given); the article's birth year (1862 on Wikidata) differs from the core id's 1866, same man by name and Accrington/Grimsby career, check. Rowland Pennington: 'Northwich Victoria 1892', 4 League apps (Northwich's League seasons were 1892-93 and 1893-94, year taken as 1892-93). Sources: https://en.wikipedia.org/wiki/Harry_Fecitt https://en.wikipedia.org/wiki/Robert_Macbeth https://en.wikipedia.org/wiki/Rowland_Pennington"
+  },
+  {
+    "club": "bootle",
+    "ground": "hawthorne-road",
+    "players": [
+      "john-whitehead-1865"
+    ],
+    "notes": "R-386: John Whitehead, goalkeeper: Wikipedia infobox 'Bootle 1892, 7 apps' then Everton 1893, Liverpool 1894-95 (Bootle's only League season was 1892-93); birth and first name not printed, id is the staged Liverpool 1895-96 placeholder. Source: https://en.wikipedia.org/wiki/John_Whitehead_(footballer)"
+  }
+]
