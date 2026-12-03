@@ -45,7 +45,6 @@ class AllianceFoundingBotTest extends BaseTest {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
         p.days = 435; // 1 April 1888 to about 10 June 1889
-        p.dismissalsPerSeason = 8; // not this test's subject (FIX-AGM bound is for the Stoke runs)
         GameplayRun run = GameplayRun.play(p);
         SaveGame g = run.bot.game();
 

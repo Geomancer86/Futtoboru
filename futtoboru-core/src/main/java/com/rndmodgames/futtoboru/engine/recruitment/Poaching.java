@@ -459,7 +459,10 @@ public final class Poaching {
         if (from.getTeamSheet() != null) {
             TeamSheets.standing(from);
         }
-        int season = r.getSeason() != null ? r.getSeason() : ContractCalendar.seasonOf(now.toLocalDate());
+        // FIX-DISMISS: a man registered in April whose move the council approves after the 1 May rollover is engaged
+        // for the running season (his old club re-engaged him for it), not for the one that has ended
+        int season = Math.max(r.getSeason() != null ? r.getSeason() : ContractCalendar.seasonOf(now.toLocalDate()),
+                CandidatePools.poolSeason(game, now.toLocalDate()));
         PlayerContract c = new PlayerContract();
         c.setId(game.getIdAllocator().nextId());
         c.setPlayerId(p.getId());

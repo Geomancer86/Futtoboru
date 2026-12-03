@@ -334,13 +334,19 @@ public final class Signings {
             if (root != null && game.getGameDate() != null) {
                 com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(game, club, root);
             }
-            Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(offer.getWeeklyPence()));
+            BigDecimal weekly = Shortlists.pounds(offer.getWeeklyPence());
+            Committee.WageDecision vote = Committee.approveSigning(game, club, weekly); // FIX-DISMISS: money in hand
             if (vote.voted() && Shortlists.isHuman(game, club)) {
-                post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
-                        CandidateSources.name(p.getPerson())),
-                        LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
+                String body = vote.shortOfMoney()
+                        ? LanguageModLoader.format(vote.approved() ? "signing_vote_money_yes_body" : "signing_vote_money_no_body",
                                 CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
-                                Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+                                Money.format(club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
+                                vote.yes(), vote.no(), Money.format(needed(club, weekly)))
+                        : LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
+                                CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
+                                Money.format(vote.bandWeekly()), vote.yes(), vote.no());
+                post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
+                        CandidateSources.name(p.getPerson())), body);
             }
             if (!vote.approved()) {
                 offer.setStatus(Offer.VOTED_DOWN);
@@ -660,10 +666,30 @@ public final class Signings {
      * even). Placeholder rule (D30 A3).
      */
     public static boolean affords(Club club, int weeklyPence) {
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        BigDecimal needed = Shortlists.pounds(weeklyPence).multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
+        return shortfall(club, Shortlists.pounds(weeklyPence)) <= 0;
+    }
+
+    /** @return the money in hand that S-02 asks for a new man at {@code weekly} (pounds): his season's wage and the reserve */
+    public static BigDecimal needed(Club club, BigDecimal weekly) {
+        return weekly.multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
                 .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
-        return balance.compareTo(needed) >= 0;
+    }
+
+    /**
+     * FIX-DISMISS: how short of {@link #needed} the club's balance is, as a share of it: 0 when it {@link #affords}
+     * the man, 1 with nothing in hand, above 1 in debt. The committee weighs it in its vote on a new man's wage
+     * ({@code Committee.approveSigning}), so the player's club keeps the same money rule as the AI's.
+     */
+    public static double shortfall(Club club, BigDecimal weekly) {
+        if (club == null || weekly == null || weekly.signum() <= 0) {
+            return 0;
+        }
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal needed = needed(club, weekly);
+        if (balance.compareTo(needed) >= 0 || needed.signum() <= 0) {
+            return 0;
+        }
+        return needed.subtract(balance).divide(needed, 4, java.math.RoundingMode.HALF_UP).doubleValue();
     }
 
     /** weeks of its current wage bill an AI club keeps in hand before it takes on a professional (placeholder) */
