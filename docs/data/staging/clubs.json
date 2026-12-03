@@ -1393,9 +1393,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
-      "https://rsssf.org/tablese/engmidlandhist.html"
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
     ],
-    "notes": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896."
+    "notes": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896. R-329: merged in 1925 with Rotherham County to form Rotherham United (staged `rotherham-united`)."
   },
   {
     "id": "burton-wanderers",
@@ -1461,7 +1462,7 @@
       "https://en.wikipedia.org/wiki/The_Combination",
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892."
+    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id."
   },
   {
     "id": "leek",
@@ -1641,9 +1642,10 @@
     "fullName": "Fleetwood Rangers Football Club",
     "country": "england",
     "sources": [
-      "https://www.rsssf.org/tablese/englancashirehist.html"
+      "https://www.rsssf.org/tablese/englancashirehist.html",
+      "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
     ],
-    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read. R-329: the Fleetwood Town page names Fleetwood Rangers (1890s) among the earlier Fleetwood clubs but does not say the 1997 club continues it; the present club is staged as `fleetwood-town`."
   },
   {
     "id": "west-manchester",
@@ -1740,9 +1742,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Druids_F.C.",
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
     ],
-    "notes": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger."
+    "notes": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger. R-329: Cefn Druids (staged `cefn-druids`) claims descent from this club; its page says Druids FC ceased after the First World War when it merged with Rhosymedre; not merged."
   },
   {
     "id": "newtown",
@@ -4913,7 +4916,7 @@
       "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
     ],
-    "notes": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire."
+    "notes": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire. R-329: the club page read (see RESEARCH.md): the present Chesterfield FC is described by its infobox as dated 24 April 1919 (council-formed Chesterfield Municipal, Chesterfield FC from December 1920), so it is staged as its own id `chesterfield-fc` and not as a rename of this 1884 Chesterfield Town."
   },
   {
     "id": "stockport-county",
@@ -5116,7 +5119,40 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
       "https://en.wikipedia.org/wiki/Millfields_Road"
     ],
-    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City."
+    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City. R-329: the club page read confirms Leyton Orient is the same club: renamed Leyton Orient after the Second World War (year not printed), Orient F.C. in 1966 and Leyton Orient again in 1987; Brisbane Road since 1937 (capacity 9,271), staged as `brisbane-road`; Lea Bridge Road 1930-37; Football League 1905-2017, National League champions 2018-19, League Two champions 2022-23; FA Cup semi-finalists 1977-78. The modern name Leyton Orient is carried here, never a second id.",
+    "nameHistory": [
+      {
+        "name": "Glyn Cricket Club",
+        "from": 1881,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Eagle Cricket Club",
+        "from": 1886,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1888,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Clapton Orient",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "croydon-common",
@@ -5306,9 +5342,10 @@
     "fullName": "Peterborough City Football Club",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
     ],
-    "notes": "R-76: table-only record. Newly elected to Division Two B 1909-10 (fourth, 4-2-4); left at the season's end."
+    "notes": "R-76: table-only record. Newly elected to Division Two B 1909-10 (fourth, 4-2-4); left at the season's end. R-329: not the later Peterborough United of 1934 (staged `peterborough-united`; its page names Peterborough & Fletton United as its predecessor, bankrupt in 1932)."
   },
   {
     "id": "romford",
@@ -7649,9 +7686,10 @@
     "country": "england",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Rotherham_County_F.C."
+      "https://en.wikipedia.org/wiki/Rotherham_County_F.C.",
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
     ],
-    "notes": "R-104: founded 1877 as Thornhill FC (later Thornhill United), renamed Rotherham County in 1905; Midland League from 1903 (champions four times, 1911-12 to 1914-15); Millmoor from 1907; elected to the Football League in 1919. Best finish 16th in the Second Division in 1921-22 (per the page; the staged table prints Rotherham County 16th, 39 points). Relegated from the Second Division in 1922-23 (21st, 35 points) and 22nd in the Third Division North in 1924-25; merged with Rotherham Town in 1925 to form Rotherham United."
+    "notes": "R-104: founded 1877 as Thornhill FC (later Thornhill United), renamed Rotherham County in 1905; Midland League from 1903 (champions four times, 1911-12 to 1914-15); Millmoor from 1907; elected to the Football League in 1919. Best finish 16th in the Second Division in 1921-22 (per the page; the staged table prints Rotherham County 16th, 39 points). Relegated from the Second Division in 1922-23 (21st, 35 points) and 22nd in the Third Division North in 1924-25; merged with Rotherham Town in 1925 to form Rotherham United. R-329: merged in 1925 with Rotherham Town to form Rotherham United (staged `rotherham-united`)."
   },
   {
     "id": "queen-of-the-south",
@@ -8645,9 +8683,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Aldershot_F.C.",
-      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League",
+      "https://en.wikipedia.org/wiki/Aldershot_Town_F.C."
     ],
-    "notes": "R-119: founded in 1926 as Aldershot Town FC after sports journalist Jack White persuaded council officials that the garrison town needed a professional club; joined the Southern League in 1927 (first game a 4-0 win over Grays Athletic before 3,500); elected to the Football League in 1932 in place of Thames; first League season 1932-33 (17th in the Third Division South, 36 points), then 14th in 1933-34 and 18th in 1934-35. Played at the Recreation Ground. Wound up in the High Court on 31 July 1990 (order lifted 7 August); out of business and resigned from the League on 25 March 1992. Election date and vote count not on the page."
+    "notes": "R-119: founded in 1926 as Aldershot Town FC after sports journalist Jack White persuaded council officials that the garrison town needed a professional club; joined the Southern League in 1927 (first game a 4-0 win over Grays Athletic before 3,500); elected to the Football League in 1932 in place of Thames; first League season 1932-33 (17th in the Third Division South, 36 points), then 14th in 1933-34 and 18th in 1934-35. Played at the Recreation Ground. Wound up in the High Court on 31 July 1990 (order lifted 7 August); out of business and resigned from the League on 25 March 1992. Election date and vote count not on the page. R-329: Aldershot Town (founded spring 1992) is staged as the separate id `aldershot-town`; the page describes it as a new club formed after this one collapsed, at the same ground."
   },
   {
     "id": "shamrock-rovers",
@@ -10066,7 +10105,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
     ],
-    "notes": "R-136: formed in 1899 as Scunthorpe United; merged with North Lindsey United in 1910 to become Scunthorpe & Lindsey United ('& Lindsey' dropped in 1958); joined the Midland League in 1912 and turned professional; Midland League champions 1926-27 and 1938-39, runners-up 1947-48; accepted into the Third Division North in 1950 'ahead of Workington and Wigan Athletic'; first League match v Shrewsbury Town. Nickname 'The Iron' (also 'The Nuts' early on). Old Show Ground 1899-1988."
+    "notes": "R-136: formed in 1899 as Scunthorpe United; merged with North Lindsey United in 1910 to become Scunthorpe & Lindsey United ('& Lindsey' dropped in 1958); joined the Midland League in 1912 and turned professional; Midland League champions 1926-27 and 1938-39, runners-up 1947-48; accepted into the Third Division North in 1950 'ahead of Workington and Wigan Athletic'; first League match v Shrewsbury Town. Nickname 'The Iron' (also 'The Nuts' early on). Old Show Ground 1899-1988. R-329: the club page read confirms the staged name Scunthorpe & Lindsey United became Scunthorpe United in 1958 (same club): Glanford Park since 1988 (capacity 9,088, staged as `glanford-park`); Third Division North 1957-58 and League One 2006-07 champions; out of the Football League in 2022 after 72 years.",
+    "nameHistory": [
+      {
+        "name": "Scunthorpe United",
+        "from": 1899,
+        "to": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      },
+      {
+        "name": "Scunthorpe & Lindsey United",
+        "from": 1910,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      },
+      {
+        "name": "Scunthorpe United",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "olaria-rio",
@@ -13297,9 +13361,171 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Fehérvár_FC",
-      "https://en.wikipedia.org/wiki/1985_UEFA_Cup_final"
+      "https://en.wikipedia.org/wiki/1985_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
     ],
-    "notes": "R-214: founded 1941 (year only on the page) as Székesfehérvári Vadásztölténygyár SK in Székesfehérvár; named Videoton Sport Club 1968-90; UEFA Cup finalists 1985 (lost 1-3 on aggregate to Real Madrid). Home ground in 1985 Sóstói Stadion, capacity 14,201 in the infobox and 14,300 in the stadium section (not reconciled); its record attendance came in the 1985 UEFA Cup final first leg. The page was read to 100,000 of 146,332 characters."
+    "notes": "R-214: founded 1941 (year only on the page) as Székesfehérvári Vadásztölténygyár SK in Székesfehérvár; named Videoton Sport Club 1968-90; UEFA Cup finalists 1985 (lost 1-3 on aggregate to Real Madrid). Home ground in 1985 Sóstói Stadion, capacity 14,201 in the infobox and 14,300 in the stadium section (not reconciled); its record attendance came in the 1985 UEFA Cup final first leg. The page was read to 100,000 of 146,332 characters. R-329: settled: the page 'Fehérvár FC' (title as read) presents Videoton, Fehérvár, MOL Vidi and MOL Fehérvár as one club founded in 1941, so the 2010-11, 2014-15 and 2017-18 champions printed as Videoton, Vidi, MOL Vidi, MOL Fehérvár and Fehérvár are all this id. Sóstói Stadion opened 1967 (capacity 14,201 infobox, 14,300 stadium section); the rebuilt MOL Aréna Sóstó opened in 2018 and was renamed Sóstói Stadion again on 1 July 2023. Honours: NB I 2010-11, 2014-15, 2017-18; Magyar Kupa 2005-06 and 2018-19; UEFA Cup runners-up 1984-85. Blue and red. Page read to 100,000 of 146,332 characters.",
+    "nameHistory": [
+      {
+        "name": "Vadásztölténygyári SK",
+        "from": 1941,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári MOVE Vadásztölténygyár Sport és Kultur Egyesület",
+        "from": 1942,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vadásztölténygyári SE",
+        "from": 1947,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvári Dolgozók SE",
+        "from": 1948,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vadásztölténygyári Vasas SK",
+        "from": 1950,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári Vasas SC",
+        "from": 1957,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Székesfehérvári VT Vasas",
+        "from": 1962,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton Sport Club",
+        "from": 1968,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton-Waltham SC",
+        "from": 1990,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton-Waltham FC",
+        "from": 1991,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Parmalat FC",
+        "from": 1993,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár-Parmalat FC",
+        "from": 1995,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár Parmalat '96 FC",
+        "from": 1996,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC Fehérvár",
+        "from": 1996,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "FC Fehérvár",
+        "from": 2004,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC",
+        "from": 2009,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "MOL Vidi FC",
+        "from": 2018,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "MOL Fehérvár FC",
+        "from": 2019,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Fehérvár FC",
+        "from": 2023,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      },
+      {
+        "name": "Videoton FC Fehérvár",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feh%C3%A9rv%C3%A1r_FC"
+        ]
+      }
+    ]
   },
   {
     "id": "wimbledon-old-centrals",
@@ -13310,9 +13536,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Wimbledon_F.C.",
-      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
     ],
-    "notes": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide."
+    "notes": "R-216: founded 1889 as Wimbledon Old Centrals, named after the Old Central School on Wimbledon Common (Wikipedia Wimbledon F.C. page); known as Wimbledon F.C. in the Football League era (elected in 1977, joining for 1977-78) and the 1988 FA Cup winners in this batch. Staged under the early name as the other early-name clubs are; the page says the club's ground was Plough Lane from 1912 to 1991 (no ground record staged: the Plough Lane page read describes the later stadium of the same name, not this one). The FA-appointed commission approved a move to Milton Keynes on 28 May 2002; supporters opposed to the move founded AFC Wimbledon in 2002 and Milton Keynes Dons was formed in 2004 (neutral wording from the page). Later splits are for the PM to decide. R-329: for the later clubs see `milton-keynes-dons` (formed 2004 after the relocation) and `afc-wimbledon` (founded 30 May 2002 by supporters); each page read, neither merged into this id."
   },
   {
     "id": "progreso-montevideo",
@@ -31771,5 +31998,1522 @@
         ]
       }
     ]
+  },
+  {
+    "id": "afc-bournemouth",
+    "name": "AFC Bournemouth",
+    "fullName": "AFC Bournemouth",
+    "country": "england",
+    "origin": "other",
+    "founded": 1899,
+    "nicknames": [
+      {
+        "name": "The Cherries",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Boscombe",
+        "from": 1899,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      },
+      {
+        "name": "Bournemouth & Boscombe Athletic",
+        "from": 1923,
+        "to": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      },
+      {
+        "name": "AFC Bournemouth",
+        "from": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+    ],
+    "notes": "R-329: formed in autumn 1899 as Boscombe out of the older Boscombe St. John's Institute Football Club (exact date unknown; the page does not print the name 'Boscombe St John's Lads Institute'); Bournemouth & Boscombe Athletic from 1923; AFC Bournemouth from the start of 1971-72. First two seasons at Castlemain Avenue (Pokesdown), then King's Park, Boscombe; Dean Court since 1910 (long lease granted that year), capacity 12,357 (infobox). Elected to the Football League (Third Division South) in 1923; Third Division champions 1986-87; Championship champions 2014-15, first Premier League promotion that year. No staged early-name id existed, so this is the one record for the club. Page read to 100,000 of 252,323 characters."
+  },
+  {
+    "id": "chesterfield-fc",
+    "name": "Chesterfield",
+    "fullName": "Chesterfield Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1919,
+    "nicknames": [
+      {
+        "name": "The Spireites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Chesterfield Municipal",
+        "from": 1919,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      },
+      {
+        "name": "Chesterfield",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "R-329: decision in RESEARCH.md. The page prints the infobox dates 19 October 1866 'original' and 24 April 1919 'current'; the text says the 1867 club (staged `chesterfield-town`, the 1884 Chesterfield Town that joined the Football League in 1899) was followed in April 1919 by a council-formed club, Chesterfield Municipal, renamed Chesterfield FC in December 1920. Kept as its own id, not a rename of `chesterfield-town`. Founder members of the Third Division North 1921-22; Saltergate 1872-2010, then the SMH Group Stadium (capacity 10,600, opened 2010 as the B2net Stadium); FA Cup semi-finalists 1996-97; League Two champions 2010-11 and 2013-14, National League champions 2023-24. Page read to 100,000 of 138,753 characters."
+  },
+  {
+    "id": "milton-keynes-dons",
+    "name": "Milton Keynes Dons",
+    "fullName": "Milton Keynes Dons Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 2004,
+    "nicknames": [
+      {
+        "name": "The Dons",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
+    ],
+    "notes": "R-329: infobox founded 21 June 2004; the page says the club was formed after the relocation of Wimbledon F.C. (staged `wimbledon-old-centrals`) from south London to Milton Keynes: an FA-appointed commission approved the move in May 2002, supporters opposed to it formed AFC Wimbledon, the original club went into administration in June 2003 and was renamed Milton Keynes Dons nine months after its sale out of administration. A 2006 agreement with fan groups returned the Wimbledon trophies and memorabilia to the London Borough of Merton and says references to Milton Keynes Dons relate only to events after 7 August 2004. Own id, not a name of the Wimbledon record. National Hockey Stadium until May 2007; Stadium MK (capacity 30,500; first game 18 July 2007, opened 29 November 2007). League Two champions and Football League Trophy winners 2007-08 (2-0 v Grimsby Town). Page read to 100,000 of 218,074 characters."
+  },
+  {
+    "id": "afc-wimbledon",
+    "name": "AFC Wimbledon",
+    "fullName": "AFC Wimbledon",
+    "country": "england",
+    "origin": "other",
+    "founded": 2002,
+    "nicknames": [
+      {
+        "name": "The Dons",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+        ]
+      },
+      {
+        "name": "The Wombles",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+    ],
+    "notes": "R-329: founded 30 May 2002 by former Wimbledon F.C. supporters after the FA approved that club's relocation to Milton Keynes, started from scratch as a community club (not the staged `wimbledon-old-centrals`). Combined Counties League Premier Division (ninth tier) in 2002; promoted six times in 13 seasons to League One; Football League in 2011 (Conference Premier play-off final v Luton Town); League One 2016 (League Two play-off final); relegated 2022, back up in 2025. Kingsmeadow (capacity 4,850) until May 2020; Plough Lane (capacity 9,215; first match 3 November 2020). Home royal blue. Page read to 100,000 of 246,739 characters; honours list not read."
+  },
+  {
+    "id": "fleetwood-town",
+    "name": "Fleetwood Town",
+    "fullName": "Fleetwood Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1997,
+    "nicknames": [
+      {
+        "name": "The Fishermen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+        ]
+      },
+      {
+        "name": "The Cods",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+    ],
+    "notes": "R-329: the page calls the club the fourth incarnation (established 1997 as Fleetwood Wanderers) of earlier Fleetwood sides: Fleetwood Rangers (1890s), Fleetwood Amateur (renamed Fleetwood in 1908), Fleetwood Windsor Villa (1928) and Fleetwood Town (1977); it does not say whether the 1997 club continues them, so the staged `fleetwood-rangers` is left apart. Highbury Stadium since 1939 (capacity 5,327); Conference champions 2011-12, first Football League season 2012-13; League Two play-off winners 2014 (v Burton Albion at Wembley); best League One finish fourth in 2016-17; relegated 2024. Page read to 100,000 of 135,442 characters."
+  },
+  {
+    "id": "forest-green-rovers",
+    "name": "Forest Green Rovers",
+    "fullName": "Forest Green Rovers Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1889,
+    "nicknames": [
+      {
+        "name": "The Green",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+        ]
+      },
+      {
+        "name": "Green Army",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+    ],
+    "notes": "R-329: founded 25 October 1889 by E. J. H. Peach for the Forest Green area of Nailsworth; the page lists Nailsworth Association FC, a 1911 merger as Nailsworth and Forest Green United and Stroud F.C. (renamed 1989); the Rovers name was taken in 1893 and the club re-established as Forest Green Rovers in 1898 (years as printed, order not reconciled). The Lawn, Forest Green, then a Nailsworth ground from 1924, back to the Lawn 1927; The New Lawn since 2006-07 (capacity 5,147; no opening year printed). Football League 2017 (National League play-offs); League Two champions 2021-22; relegated from League One 2023 and League Two 2024. FA Vase 1981-82. Page read to 100,000 of 194,825 characters."
+  },
+  {
+    "id": "burton-albion",
+    "name": "Burton Albion",
+    "fullName": "Burton Albion Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1950,
+    "nicknames": [
+      {
+        "name": "The Brewers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Burton_Albion_F.C."
+        ]
+      },
+      {
+        "name": "The Yellow and Black Army",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Burton_Albion_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Albion_F.C."
+    ],
+    "notes": "R-329: formed 6 July 1950 (infobox); Birmingham & District League from 1950, Southern League North Western zone 1958-59, Northern Premier League 1979, Southern League 1987-88; Northern Premier League champions 2001-02; Conference champions 2008-09 and into the Football League; League Two champions 2014-15; Championship 2016-17 and 2017-18. Eton Park (off Derby Road, opened 20 September 1958, demolished 2005), then the Pirelli Stadium (built 2005, £7.2 million, capacity 6,912; land given by Pirelli). The page calls Burton United 'Albion's predecessor club' without detail, so the staged `burton-united` is not merged. Page read to 100,000 of 177,872 characters."
+  },
+  {
+    "id": "cheltenham-town",
+    "name": "Cheltenham Town",
+    "fullName": "Cheltenham Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1887,
+    "nicknames": [
+      {
+        "name": "The Robins",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cheltenham_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheltenham_Town_F.C."
+    ],
+    "notes": "R-329: founded 1887 by Albert Close White, a local teacher; no former names printed. Whaddon Road since December 1931 (capacity 7,066); Birmingham Combination 1932, Southern League 1935; Southern League Premier Division 1984-85; Conference champions 1998-99 (first Football League entry); Third Division play-off winners 2002 and League Two play-off winners 2006; relegated 2015, National League champions 2015-16, League Two champions 2020-21; FA Trophy 1998. Page read to 100,000 of 179,274 characters."
+  },
+  {
+    "id": "crawley-town",
+    "name": "Crawley Town",
+    "fullName": "Crawley Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1896,
+    "nicknames": [
+      {
+        "name": "The Red Devils",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+        ]
+      },
+      {
+        "name": "The Reds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Crawley Football Club",
+        "from": 1896,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+        ]
+      },
+      {
+        "name": "Crawley Town",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+    ],
+    "notes": "R-329: founded 1896 as Crawley Football Club, Crawley Town from 1958 (the body text also says 'Crawley Town were formed in 1896'). Town Mead for 48 years until the land was sold in 1997; Broadfield Stadium since 1997 (capacity 5,567 in the infobox, 5,996 in the stadium section; no opening year). Southern League champions 2003-04; Conference champions 2010-11 and first Football League season; promoted from League Two (third) 2011-12; three League One seasons to 2015; promoted again through the 2024 League Two play-offs and relegated in 2025. Page read to 100,000 of 171,491 characters."
+  },
+  {
+    "id": "morecambe-fc",
+    "name": "Morecambe",
+    "fullName": "Morecambe Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1920,
+    "nicknames": [
+      {
+        "name": "The Shrimps",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Morecambe_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morecambe_F.C."
+    ],
+    "notes": "R-329: founded 7 May 1920 at a meeting at the West View Hotel; Lancashire Combination 1920-68 (champions five times), Northern Premier League 1968-95, Conference from 1995; Conference play-off winners 2007 and into the Football League; FA Trophy 1973-74; League Two play-off winners 2021; relegated 2023 and April 2025; suspended by the National League in July 2025 during an ownership crisis; Panjab Warriors takeover completed 17 August 2025; relegated to National League North in April 2026 (as the page prints). Christie Park until 2010; the present ground opened 2010 (Globe Arena, then Mazuma Mobile Stadium, now Halo Aerospace Stadium; capacity 6,476). Page read to 100,000 of 160,910 characters."
+  },
+  {
+    "id": "salford-city",
+    "name": "Salford City",
+    "fullName": "Salford City Football Club",
+    "country": "england",
+    "origin": "church",
+    "founded": 1940,
+    "nicknames": [
+      {
+        "name": "The Ammies",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salford_City_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Salford Central",
+        "from": 1940,
+        "to": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salford_City_F.C."
+        ]
+      },
+      {
+        "name": "Salford Amateurs",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salford_City_F.C."
+        ]
+      },
+      {
+        "name": "Salford City",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salford_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salford_City_F.C."
+    ],
+    "notes": "R-329: founded 1940 as Salford Central, named after the Salford church where it was founded; Salford Amateurs from 1963 (used into the early 1970s), Salford after the 'Amateurs' was dropped (late 1970s), Salford City from 1989. Moor Lane, Kersal (the page gives 1978 and 1979 for the move; capacity 5,108; Peninsula Stadium for sponsorship from 2017, now AIG Stadium). Class of '92 takeover agreed 2014 (Nicky Butt, Ryan Giggs, Gary Neville, Phil Neville, Paul Scholes), Peter Lim 50% in 2014, David Beckham 10% in 2019. Northern Premier League 2008; National League North 2016 (play-offs); National League champions 2018; Football League 2019 (National League play-off final); EFL Trophy 2020. Page read to 100,000 of 216,838 characters."
+  },
+  {
+    "id": "harrogate-town",
+    "name": "Harrogate Town",
+    "fullName": "Harrogate Town Association Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1919,
+    "nicknames": [
+      {
+        "name": "The Sulphurites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Harrogate Hotspurs",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C."
+    ],
+    "notes": "R-329: infobox and lead 1919 as Harrogate Hotspurs; the history section says a Harrogate A.F.C. was founded in 1914 (fixtures postponed by the First World War) and a club was brought back in 1935 as Harrogate Hotspurs; the page does not reconcile these, and gives Harrogate Town 'after the Second World War'. Wetherby Road opened 28 August 1920 (capacity 5,000). Northern Premier League Division One champions 2001-02; National League North play-off winners 2018; FA Trophy winners 2019-20; National League play-off final won 3-1 v Notts County at Wembley in 2020, first Football League promotion; relegated from League Two on 2 May 2026 after a 1-2 defeat to Barnet (as printed). Colours black and yellow. Page read to 100,000 of 101,638 characters."
+  },
+  {
+    "id": "sutton-united",
+    "name": "Sutton United",
+    "fullName": "Sutton United Football Club",
+    "country": "england",
+    "origin": "merger",
+    "founded": 1898,
+    "nicknames": [
+      {
+        "name": "The U's",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sutton_United_F.C."
+        ]
+      },
+      {
+        "name": "The Amber and Chocolates",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sutton_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sutton_United_F.C."
+    ],
+    "notes": "R-329: formed 5 March 1898 when Sutton Guild Rovers and Sutton Association (formerly Sutton St Barnabas) agreed to merge at the Robin Hood Hotel; amber and chocolate were the colours of Sutton Association. Gander Green Lane (capacity 7,032, 1,132 seated; played there since after the First World War, no opening year). Athenian League 1921, Isthmian League 1964, Conference 1986; FA Amateur Cup runners-up 1962-63 and 1968-69; Anglo-Italian Cup 1978-79; FA Cup fifth round 2016-17 (beat three Football League sides including Leeds United, lost 0-2 to Arsenal); National League champions 2020-21 and first Football League promotion; relegated 2023-24. Page read to 100,000 of 153,279 characters."
+  },
+  {
+    "id": "peterborough-united",
+    "name": "Peterborough United",
+    "fullName": "Peterborough United Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1934,
+    "nicknames": [
+      {
+        "name": "The Posh",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+    ],
+    "notes": "R-329: formed 17 May 1934 (infobox) at the Angel Hotel, Peterborough, to replace Peterborough & Fletton United, which went bankrupt in October 1932 and had folded two years earlier; not the staged `peterborough-city`. London Road, capacity 13,512 (no opening year; record attendance 30,096 v Swansea Town in the FA Cup, 20 February 1965). Midland League winners (five in a row; the page gives 1955-59 and 1956-60); elected to the Football League for 1960-61 and won the Fourth Division that season; Fourth Division again 1973-74; play-off winners 1992, 2000 and 2011; Championship in 2008-09 and 2021-22; EFL Trophy 2014, 2023-24 and 2024-25. Page read to 100,000 of 165,110 characters."
+  },
+  {
+    "id": "rotherham-united",
+    "name": "Rotherham United",
+    "fullName": "Rotherham United Football Club",
+    "country": "england",
+    "origin": "merger",
+    "founded": 1925,
+    "nicknames": [
+      {
+        "name": "The Millers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "R-329: infobox founded 27 May 1925, by the merger of Rotherham County (staged `rotherham-county`) and Rotherham Town (staged `rotherham-town`); the page traces its roots to 1877 as Thornhill FC. A merger of two staged clubs, so its own id. Millmoor 1907-2008, Don Valley Stadium in Sheffield 2008-12, New York Stadium since 2012 (capacity 12,021; AESSEAL New York Stadium). Football League 1925; Third Division North champions 1950-51; League Cup runners-up 1961 (inaugural); Third Division champions 1980-81; Fourth Division champions 1988-89; Football League/EFL Trophy winners 1995-96 and 2021-22; relegated to League Two in 2025-26. Colours yellow and black, red and white from about 1930. Page read to 100,000 of 173,756 characters."
+  },
+  {
+    "id": "cambridge-united",
+    "name": "Cambridge United",
+    "fullName": "Cambridge United Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1912,
+    "nicknames": [
+      {
+        "name": "The U's",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Abbey United",
+        "from": 1912,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      },
+      {
+        "name": "Cambridge United",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "R-329: founded 1912 as Abbey United, after the Abbey district of Cambridge; Cambridge United from 1951; professional from 1949; the page notes an unrelated club called Cambridge United existed from 1909. Abbey Stadium, Newmarket Road, since 1932 (opening match a friendly v Cambridge University Press on 31 August 1932; capacity 7,953 infobox, 8,127 stadium section, 7,937 introduction). Southern League Premier Division champions 1968-69 and 1969-70; elected to the Football League in 1970 in place of Bradford (Park Avenue); Fourth Division champions 1976-77; Third Division champions 1990-91; relegated 2005; Conference play-off winners 2014; FA Trophy 2013-14; promoted from League Two in 2026 (as printed). Page read to 100,000 of 186,096 characters."
+  },
+  {
+    "id": "aldershot-town",
+    "name": "Aldershot Town",
+    "fullName": "Aldershot Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1992,
+    "nicknames": [
+      {
+        "name": "The Shots",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aldershot_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldershot_Town_F.C."
+    ],
+    "notes": "R-329: founded in the spring of 1992 as a new club after the original Aldershot F.C. (staged `aldershot`, Football League member from 1932, insolvent in 1992) collapsed; plays at the same ground, the Recreation Ground (capacity 7,100, 2,000 seated; EBB Stadium for sponsorship; staged `recreation-ground-aldershot`). Isthmian League Division Three 1992-93 (champions); Isthmian First Division 1997-98 and Premier Division 2002-03; Conference Premier champions 2007-08 (101 points) and Football League 2008-09 to 2013; administration May 2013; FA Trophy winners 2024-25. Home red with blue and white trim. Page read to 100,000 of 166,427 characters."
+  },
+  {
+    "id": "barnet-fc",
+    "name": "Barnet",
+    "fullName": "Barnet Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1888,
+    "nicknames": [
+      {
+        "name": "The Bees",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barnet_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Woodville",
+        "from": 1882,
+        "to": 1885,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barnet_F.C."
+        ]
+      },
+      {
+        "name": "New Barnet",
+        "from": 1885,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barnet_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnet_F.C."
+    ],
+    "notes": "R-329: founded 1888 in Chipping Barnet; the page prints earlier names Woodville FC (1882-85) and New Barnet FC (1885-88); Barnet Avenue (1890, renamed Barnet FC in 1904) and Alston Works AFC (1901, later Barnet Alston) merged in 1912 as Barnet and Alston FC, Barnet FC after the First World War (1919 in the body text); amber and black from Alston Works. Underhill from 1907 (final capacity 6,023; last game 20 April 2013); The Hive Stadium (capacity 6,500, 5,419 seated; no opening year). Football League 1991 (Conference champions 1990-91); out in 2013; back as Conference Premier champions 2014-15; out again, then back as National League champions 2024-25. Page read to 100,000 of 158,978 characters."
+  },
+  {
+    "id": "dagenham-and-redbridge",
+    "name": "Dagenham & Redbridge",
+    "fullName": "Dagenham & Redbridge Football Club",
+    "country": "england",
+    "origin": "merger",
+    "founded": 1992,
+    "nicknames": [
+      {
+        "name": "The Daggers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dagenham_%26_Redbridge_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dagenham_%26_Redbridge_F.C."
+    ],
+    "notes": "R-329: founded 1992 by the merger of Dagenham F.C. and Redbridge Forest F.C.; Redbridge Forest traces its roots to 1881, when Ilford, Leytonstone and Walthamstow Avenue amalgamated (as printed). Victoria Road, Dagenham (capacity 6,078; football there since 1917, fully enclosed 1955). Conference 1992-93; Isthmian League champions 1999-2000; Conference champions 2006-07 and first Football League match on 11 August 2007 (0-1 v Stockport County); League Two play-off winners 2010; relegated 2016 and to National League South in 2024-25. Red and blue for the merged teams. Page read to 100,000 of 166,606 characters."
+  },
+  {
+    "id": "hereford-united",
+    "name": "Hereford United",
+    "fullName": "Hereford United Football Club",
+    "country": "england",
+    "origin": "merger",
+    "founded": 1924,
+    "nicknames": [
+      {
+        "name": "The Bulls",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "R-329: founded 1924 by the merger of St Martins and RAOC (Rotherwas); Edgar Street throughout (infobox capacity 5,250; no opening year). Football League 1972 by election after the FA Cup run of that year; Third Division champions 1975-76; Welsh Cup winners 1989-90; Conference runners-up 2003-04 to 2005-06; relegated from League Two in 2011-12; expelled from the Conference on 10 June 2014 over financial irregularities; wound up in the High Court in December 2014 (infobox date 19 December 2014, debts around £1.3 million); a successor club, Hereford F.C., was formed. Page read to 100,000 of 112,214 characters."
+  },
+  {
+    "id": "macclesfield-town",
+    "name": "Macclesfield Town",
+    "fullName": "Macclesfield Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1874,
+    "nicknames": [
+      {
+        "name": "The Silkmen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Macclesfield",
+        "from": 1874,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+        ]
+      },
+      {
+        "name": "Macclesfield Town",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+    ],
+    "notes": "R-329: founded 1874 as Macclesfield F.C., Macclesfield Town from 1946. Moss Rose since 1891 (first game 12 September 1891; infobox capacity 5,911, stadium section 6,335). Northern Premier League champions 1968-69, 1969-70 and 1986-87; FA Trophy 1969-70 and 1995-96; Conference champions 1994-95 (no promotion) and 1996-97; Football League 1997; relegated to the Conference 2012; National League champions 2017-18; relegated to the National League in August 2020 after a points deduction; High Court winding-up order 16 September 2020; assets bought by Macc Football Club Limited, which formed Macclesfield F.C. (North West Counties League 2021-22; the page does not call it a successor). Page read to 100,000 of 114,943 characters."
+  },
+  {
+    "id": "stevenage-fc",
+    "name": "Stevenage",
+    "fullName": "Stevenage Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1976,
+    "nicknames": [
+      {
+        "name": "The Boro",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stevenage_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Stevenage Borough",
+        "from": 1976,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stevenage_F.C."
+        ]
+      },
+      {
+        "name": "Stevenage",
+        "from": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stevenage_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stevenage_F.C."
+    ],
+    "notes": "R-329: founded 1976 as Stevenage Borough F.C. after the bankruptcy of Stevenage Athletic (the page does not mention Stevenage Town); Stevenage from June 2010. Broadhall Way since 1980, when the council re-acquired the ground (capacity 7,318; no opening year; later Lamex Stadium, Stevenage F.C. Stadium, SPORTA Arena from August 2026). United Counties League 1980; Isthmian League Division One 1991-92 and Premier Division 1993-94; Conference champions 1995-96 (denied promotion over ground standards) and 2009-10 (Football League); FA Trophy 2007 and 2009; League One by the 2011 League Two play-off final; relegated 2014; promoted 2022-23. Red and white. Page read to 100,000 of 182,292 characters."
+  },
+  {
+    "id": "yeovil-town",
+    "name": "Yeovil Town",
+    "fullName": "Yeovil Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1895,
+    "nicknames": [
+      {
+        "name": "The Glovers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Yeovil Casuals",
+        "from": 1895,
+        "to": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+        ]
+      },
+      {
+        "name": "Yeovil Town",
+        "from": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+    ],
+    "notes": "R-329: founded 27 August 1895 as Yeovil Casuals; Yeovil Town from 1907; Yeovil and Petters United after an amalgamation with Petters United (years not printed), Yeovil Town again before 1946-47; the page also mentions an earlier Yeovil Football Club of 1890. Huish Athletic Ground (a pitch with an 8 ft sideline slope), then Huish Park, opened 1990 (capacity 9,565, 5,212 seated). Alliance Premier League founder member 1979, Isthmian League 1985; Conference champions 2002-03; League Two champions 2004-05; League One play-off winners 2013 (Championship 2013-14); relegated 2019; National League South champions 2023-24; FA Trophy 2001-02. Page read to 100,000 of 182,133 characters."
+  },
+  {
+    "id": "york-city",
+    "name": "York City",
+    "fullName": "York City Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1922,
+    "nicknames": [
+      {
+        "name": "The Minstermen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/York_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/York_City_F.C."
+    ],
+    "notes": "R-329: formed in May 1922 (no day printed). Bootham Crescent for 88 years from its opening on 31 August 1932 to 2021 (capacity not printed); York Community Stadium (capacity 8,500, all seated; completed December 2020; moved in January 2021; first match 16 February 2021, a 3-1 defeat to AFC Fylde behind closed doors). Elected to the Football League (Third Division North) in June 1929; relegated from it in 2004 after 75 years; back in 2012 through the Conference Premier play-off final; relegated 2016; National League champions 2025-26 and back in the Football League in 2026 (as printed). Fourth Division/Third Division champions 1983-84; FA Trophy 2012 and 2017. Red shirts. Page read to 100,000 of 164,736 characters."
+  },
+  {
+    "id": "airbus-uk-broughton",
+    "name": "Airbus UK Broughton",
+    "fullName": "Airbus UK Broughton Football Club",
+    "country": "wales",
+    "origin": "works",
+    "founded": 1946,
+    "nicknames": [
+      {
+        "name": "The Wingmakers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+        ]
+      },
+      {
+        "name": "The Belugas",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Vickers-Armstrong",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+        ]
+      },
+      {
+        "name": "Airbus UK",
+        "from": 2000,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+        ]
+      },
+      {
+        "name": "Airbus UK Broughton",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+    ],
+    "notes": "R-329: founded 1946 as Vickers-Armstrong; the name followed the owners of the Broughton wing factory (de Havillands, Hawker Siddeley, British Aerospace, BAE Systems), Airbus UK when promoted in 2000, Airbus UK Broughton from 2007-08. Hollingsworth Group Stadium (formerly The Airfield), capacity 1,600 (500 seated; no opening year). Cymru Alliance champions 2003-04, top flight 2004-2017, Cymru Alliance again 2018-19, Cymru North champions 2021-22. Only Welsh Cup final 2015-16, lost 0-2 to The New Saints. Page prints no Vauxhall Motors link."
+  },
+  {
+    "id": "cefn-druids",
+    "name": "Cefn Druids",
+    "fullName": "Cefn Druids Association Football Club",
+    "country": "wales",
+    "origin": "other",
+    "founded": 1872,
+    "nicknames": [
+      {
+        "name": "The Ancients",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+        ]
+      },
+      {
+        "name": "Druids",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Rhosymedre Druids",
+        "from": 1918,
+        "to": 1927,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+        ]
+      },
+      {
+        "name": "Druids United",
+        "from": 1927,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+        ]
+      },
+      {
+        "name": "Cefn Druids",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+    ],
+    "notes": "R-329: decision in RESEARCH.md. The page says the club CLAIMS descent from Druids FC (staged `druids`, the Ruabon side of the 1870s-90s), gives the 1872 founding as disputed, and says Druids FC ceased to exist after the First World War when it merged with Rhosymedre; its own name history runs Ruabon Rovers/Plasmadoc 1872-76, Druids, reformed 1888 after merging with Ruabon Wanderers, Rhosymedre Druids after the First World War, Druids United 1927 (merged with Acrefair United), Cefn Druids 1992 (merged with Cefn Albion). Kept as its own id, not merged into `druids`. The Rock, Rhosymedre since August 2010 (capacity 3,000, 500 seated); before that Plas Kynaston Lane, Cefn Mawr. Cymru Alliance champions 1998-99 and 2013-14; top flight 1999-2010 and 2014-2022 (best fifth in 2017-18); Welsh Cup 2011-12 final lost 0-2 to The New Saints (the page lists no 2017 final); withdrew before 2023-24, reformed 2024-25 in the North East Wales league. Black and white stripes."
+  },
+  {
+    "id": "ballinamallard-united",
+    "name": "Ballinamallard United",
+    "fullName": "Ballinamallard United Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "founded": 1975,
+    "nicknames": [
+      {
+        "name": "The Mallards",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+        ]
+      },
+      {
+        "name": "The Ducks",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+    ],
+    "notes": "R-329: Northern Ireland club, staged under `ireland`. Re-formed in 1975 after being dormant since the 1960s. Ferney Park, capacity 2,000 (250 seated; no opening year; Holm Park in 2008-09 and early 2009-10 while it was upgraded, first match back 5 December 2009). IFA Championship 1 winners 2011-12 (first top-flight promotion); Premiership 2012-13 (fifth) onward; first Irish Cup final 2019 (beating Warrenpoint Town on penalties on the way, lost the final 0-3 to Crusaders on 4 May). Royal blue home. The page has no 2015 Irish Cup final."
+  },
+  {
+    "id": "fc-inhulets-petrove",
+    "name": "Inhulets Petrove",
+    "fullName": "Football Club Inhulets Petrove",
+    "country": "ukraine",
+    "origin": "other",
+    "founded": 2013,
+    "nameHistory": [
+      {
+        "name": "Ahrofirma Pyatykhatska Volodymyrivka",
+        "from": 2013,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove"
+        ]
+      },
+      {
+        "name": "Inhulets",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove"
+    ],
+    "notes": "R-329: founded in spring 2013 as FC Ahrofirma Pyatykhatska Volodymyrivka, sponsored by an agricultural firm in Kirovohrad region; renamed Inhulets in February 2015 (also played as 'AF Pyatykhatska' in the 2015 UEFA Regions' Cup). Town of Petrove, Kirovohrad Oblast; Inhulets Stadium, capacity 1,720 (no opening date). Ukrainian Second League 2015, First League after its first season, Premier League after 2019-20, relegated after 2022-23, First League winners 2023-24 and back up, 15th of 16 in 2024-25 and relegated. Ukrainian Cup runners-up 2018-19 (0-4 v Shakhtar Donetsk); Amateur Cup winners 2014. Yellow and red."
+  },
+  {
+    "id": "afc-eskilstuna",
+    "name": "AFC Eskilstuna",
+    "fullName": "Athletic Football Club Eskilstuna",
+    "country": "sweden",
+    "origin": "other",
+    "founded": 2007,
+    "nameHistory": [
+      {
+        "name": "Athletic FC",
+        "from": 2007,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+        ]
+      },
+      {
+        "name": "AFC United",
+        "from": 2013,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+        ]
+      },
+      {
+        "name": "AFC Eskilstuna",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+    ],
+    "notes": "R-329: founded 2007 as Athletic FC; in late 2012 FC Väsby United deepened its cooperation with Athletic FC and in 2013 Athletic replaced Väsby United in the league system as AFC United (played at Skytteholms IP, Solna); moved to Eskilstuna in 2016 and became AFC Eskilstuna before 2017. Tunavallen, capacity 7,800 (no opening date). Division 1 Norra champions 2014; Superettan runners-up 2016; Allsvenskan 2017 and 2019 (16th and relegated both times); Svenska Cupen runners-up 2019; relegated from Superettan 2023, Ettan Norra in 2025."
+  },
+  {
+    "id": "thonon-evian-grand-geneve",
+    "name": "Évian Thonon Gaillard",
+    "fullName": "Thonon Evian Grand Genève Football Club",
+    "country": "france",
+    "origin": "other",
+    "founded": 1909,
+    "nicknames": [
+      {
+        "name": "Les Croix de Savoie",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Les Roses",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Sportif de Thonon",
+        "from": 1909,
+        "to": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Olympique Thonon Chablais",
+        "from": 1987,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Olympique Croix-de-Savoie 74",
+        "from": 2007,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Evian Thonon Gaillard",
+        "from": 2009,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Thonon Evian Savoie",
+        "from": 2016,
+        "to": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Thonon Evian FC",
+        "from": 2018,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      },
+      {
+        "name": "Thonon Evian Grand Genève",
+        "from": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+    ],
+    "notes": "R-329: the infobox gives 1909 as Club Sportif de Thonon; the lead gives 1 July 2007 and 2020 for this incarnation; Olympique Croix-de-Savoie 74 in 2007 (merger of Croix-de-Savoie 74 and Thonon's club), Evian Thonon Gaillard in 2009, Thonon Evian Savoie December 2016, Thonon Evian FC 2018 (merger with US Evian Lugrin), Thonon Evian Grand Genève 2020. Stade Joseph-Moynat, Thonon-les-Bains (capacity 3,600; no opening date); Parc des Sports, Annecy, for Ligue 1 and 2 matches 2010-11 to 2015-16. Championnat National champions 2009-10, Ligue 2 champions 2010-11, Ligue 1 2011-12 to 2014-15 (ninth in 2011-12); Coupe de France final 2012-13 lost 2-3 to Bordeaux (the page describes no 2016 final). Receivership 2 August 2016, ceased operations in the CFA on 9 August 2016 and revived as amateurs. Pink kit from 2009 (Evian brand)."
+  },
+  {
+    "id": "fc-avangard-kursk",
+    "name": "Avangard Kursk",
+    "fullName": "Football Club Avangard Kursk",
+    "country": "russia",
+    "origin": "other",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Spartak",
+        "from": 1946,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+        ]
+      },
+      {
+        "name": "Trudovye Rezervy",
+        "from": 1958,
+        "to": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+        ]
+      },
+      {
+        "name": "Avangard",
+        "from": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+    ],
+    "notes": "R-329: founded 1946; Spartak 1946-57, Trudovye Rezervy 1958-65 and 1967-72, Trud in 1966, Avangard from 1973 (as printed). Trudovye Rezervy Stadium, Kursk, capacity 11,329 (no opening date). Russian Second Division 1992; First Division 2004-2007; promoted to the FNL in 2016-17; voluntary move to the third tier for 2020-21 for lack of money. Russian Cup final 2017-18 lost 1-2 to FC Tosno after beating CSKA and Amkar; FNL Cup winners February 2019 (on penalties v Rotor Volgograd after 1-1). Home blue."
+  },
+  {
+    "id": "fc-vestsjaelland",
+    "name": "Vestsjælland",
+    "fullName": "Football Club Vestsjælland",
+    "country": "denmark",
+    "origin": "merger",
+    "founded": 2008,
+    "nicknames": [
+      {
+        "name": "Vikingerne",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vestsj%C3%A6lland"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vestsj%C3%A6lland"
+    ],
+    "notes": "R-329: infobox founded 8 July 2008; the history section says January 2008 as the professional structure of Slagelse B&I's first team, an elite merger of Slagelse B&I, Vemmelev Fodbold and seven other local clubs. Harboe Arena Slagelse (Slagelse Stadium), capacity 10,000 (3,300 seats; no opening date). 2nd Division champions 2008-09; 1st Division runners-up 2012-13; Superliga 2013-14 (ninth) and 2014-15 (12th, relegated); Danish Cup runners-up 2014-15; declared bankrupt 9 December 2015. Red and blue, from Slagelse B&I."
+  },
+  {
+    "id": "follo-fk",
+    "name": "Follo",
+    "fullName": "Follo Fotballklubb",
+    "country": "norway",
+    "origin": "merger",
+    "founded": 2000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Follo_FK"
+    ],
+    "notes": "R-329: founded 29 September 2000 in Ski, Akershus, as the umbrella team of the football sections of Ås IL, Oppegård IL, Langhus IL, Ski IL and Nordby IL; no earlier names printed. Ski stadion, capacity 2,500 (no opening date). 1. divisjon 2005-06, 2010, 2013 and 2015 (relegated each time); Norwegian Cup runners-up 2010 (lost 0-2 to Strømsgodset; the page has no 2009 final). Light blue."
+  },
+  {
+    "id": "il-hodd",
+    "name": "Hødd",
+    "fullName": "Idrottslaget Hødd",
+    "country": "norway",
+    "origin": "other",
+    "founded": 1919,
+    "sources": [
+      "https://en.wikipedia.org/wiki/IL_H%C3%B8dd"
+    ],
+    "notes": "R-329: founded 1 August 1919; no name changes printed (the name comes from Höðr, the archer of Norse myth). Høddvoll Stadion 1920-2014, then Nye Høddvoll from 2015, capacity 4,081 (no opening date); record attendance 12,300 v Vålerenga in 1981. Top flight 1966, 1969-72 and 1995; relegated from the 1. divisjon in 2016 among other drops. Norwegian Cup winners 2012 (the only honour listed). Page read in full; no town of founding is printed."
+  },
+  {
+    "id": "fk-javor-ivanjica",
+    "name": "Javor Ivanjica",
+    "fullName": "Fudbalski klub Javor Ivanjica",
+    "country": "serbia",
+    "origin": "other",
+    "founded": 1912,
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica"
+    ],
+    "notes": "R-329: founded 1912 after the student Milan Radojevic brought the first football to Ivanjica; no name changes printed (sponsor name Javor Matis). Stadion kraj Moravice, capacity 5,000 (no opening date). Second League West champions 2002 and first promotion to the First League of FR Yugoslavia; top flight 2005 (relegated that season); Serbian First League champions 2007-08; SuperLiga best finish fourth in 2008-09; relegated 2014, back in 2015; Serbian Cup final 2015-16 lost 0-2 to Partizan at Stadion Metalac."
+  },
+  {
+    "id": "les-herbiers-vf",
+    "name": "Les Herbiers",
+    "fullName": "Vendée Les Herbiers Football",
+    "country": "france",
+    "origin": "other",
+    "founded": 1919,
+    "nicknames": [
+      {
+        "name": "VHF",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Alouette Sportive",
+        "from": 1919,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      },
+      {
+        "name": "Les Herbiers Sports",
+        "from": 1923,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      },
+      {
+        "name": "Entente Sportive Herbretaise",
+        "from": 1949,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      },
+      {
+        "name": "Les Herbiers Football",
+        "from": 2002,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      },
+      {
+        "name": "Vendée Les Herbiers Football",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+    ],
+    "notes": "R-329: founded 1919 by Father Rousseau as Alouette Sportive; Les Herbiers Sports 1923; merged with the Coqs du Bocage (formed 1941) effective 1 July 1947; Entente Sportive Herbretaise 1949; Les Herbiers Football 2002 and Vendée Les Herbiers Football 2006 (as printed; the page's name for the lead differs). Stade Massabielle, capacity 5,000. Fourth division from 1978 (the text also says 1975; relegated 1979), seventh tier at the lowest, national level again 2007, third division 2015, Championnat National 2016-2018; Coupe de France finalists 2017-18 (lost 0-2 to Paris Saint-Germain on 8 May 2018). Red and black."
+  },
+  {
+    "id": "mfk-skalica",
+    "name": "Skalica",
+    "fullName": "Mestský futbalový klub Skalica",
+    "country": "slovakia",
+    "origin": "other",
+    "founded": 1920,
+    "nameHistory": [
+      {
+        "name": "ŠK Skalica",
+        "from": 1920,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      },
+      {
+        "name": "Sokol Tekla Skalica",
+        "from": 1945,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      },
+      {
+        "name": "DŠO Tatran Skalica",
+        "from": 1953,
+        "to": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      },
+      {
+        "name": "TJ ZVL Skalica",
+        "from": 1963,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      },
+      {
+        "name": "Športový klub ŠK Skalica",
+        "from": 1990,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      },
+      {
+        "name": "MFK Skalica",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Skalica"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/MFK_Skalica"
+    ],
+    "notes": "R-329: founded 1920 as ŠK Skalica; names as printed (Sokol Tekla 1945-53, DŠO Tatran 1953-63, TJ ZVL 1963-90, ŠK 1990-2006, MFK Skalica from 2006). Mestský štadión Skalica, capacity 2,494 (no opening date). Second place in the 2. Liga 2014-15 and first top-flight promotion; relegated after 12th place in 2015-16; promoted again in 2022 (replacing FK Senica) and eighth in 2022-23; Slovak Cup final 2016-17 lost 0-3 to Slovan Bratislava. White and green."
+  },
+  {
+    "id": "mezokovesdi-se",
+    "name": "Mezőkövesd",
+    "fullName": "Mezőkövesdi Sport Egyesület",
+    "country": "hungary",
+    "origin": "other",
+    "founded": 1975,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mez%C5%91k%C3%B6vesd-Zs%C3%B3ry_SE"
+    ],
+    "notes": "R-329: founded 31 January 1975; the article's title once carried 'Zsóry' (the thermal-bath family of the town) but no name history is printed. Mezőkövesdi Városi Stadion, capacity 5,000 (first match 5 June 2016, a win over Dunaújváros PASE that took it up). NB II winners 2012-13; NB I from 2016-17; relegated after 2023-24; Magyar Kupa final 2019-20 lost 1-2 to Budapest Honvéd. Yellow and blue."
+  },
+  {
+    "id": "fk-mladost-lucani",
+    "name": "Mladost Lučani",
+    "fullName": "Fudbalski klub Mladost Lučani",
+    "country": "serbia",
+    "origin": "other",
+    "founded": 1952,
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mladost_Lu%C4%8Dani"
+    ],
+    "notes": "R-329: founded 1952; no name history printed. SRC Mr Radoš Milovanović, capacity 6,000 (no opening date). Won the Yugoslav Inter-Republic League East 1988-89; Second League of FR Yugoslavia 1994-95; first division until 1998; 2000-01 Second League West; 2006-07 Serbian First League and SuperLiga but withdrew in 2007-08 over money; First League winners 2013-14; fourth in 2016-17, its best, and its first European place; Serbian Cup final 2017-18 lost 1-2 to Partizan after leading 1-0."
+  },
+  {
+    "id": "asc-otelul-galati",
+    "name": "Oțelul Galați",
+    "fullName": "Asociația Clubul Sportiv Suporter Club Oțelul Galați",
+    "country": "romania",
+    "origin": "works",
+    "founded": 1964,
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_O%C8%9Belul_Gala%C8%9Bi"
+    ],
+    "notes": "R-329: founded 1964 as the team of the Galați steel works; reorganised 1970 as FC Galați and later FCM Galați, Oțelul revived 1972 by Dacia Galați, re-established 1975-76 (as printed); insolvency July 2013 and bankruptcy declared 1 April 2016; the present entity refounded 19 July 2016 by supporters as ASC Oțelul Galați. Stadionul Oțelul, capacity 13,500 (the linked article is dated 1982). Divizia A from 1986-87; Liga I champions 2010-11; relegated 2015 after 23 straight top-flight seasons; back in Liga I in 2023; Cupa României finals 2003-04 (0-2 v Dinamo Bucharest) and 2023-24 (lost on penalties to Corvinul Hunedoara after 2-2); Supercupa 2011. Red, white and blue. Page read to 100,000 of 218,177 characters."
+  },
+  {
+    "id": "skn-st-polten",
+    "name": "St. Pölten",
+    "fullName": "Sportklub Niederösterreich St. Pölten",
+    "country": "austria",
+    "origin": "other",
+    "founded": 2000,
+    "nameHistory": [
+      {
+        "name": "Leiner SKN St. Pölten",
+        "from": 2000,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SKN_St._P%C3%B6lten"
+        ]
+      },
+      {
+        "name": "SKN staff24 St. Pölten",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SKN_St._P%C3%B6lten"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/SKN_St._P%C3%B6lten"
+    ],
+    "notes": "R-329: founded June 2000 after its unofficial predecessor FCN St. Pölten (formerly VSE St. Pölten) dissolved, taking over its stadium and junior centre; Leiner SKN St. Pölten while sponsored by Leiner until 2005, SKN staff24 St. Pölten from 2006. NV Arena, capacity 8,000 (no opening date). 2nd League champions 2000-01 and 2001-02, Regional League East, First League from 2007-08, Austrian Cup final 2013-14 lost 2-4 to Red Bull Salzburg, First League winners 2015-16 and Bundesliga. The page does not list the Bundesliga seasons or colours."
+  },
+  {
+    "id": "puskas-akademia-fc",
+    "name": "Puskás Akadémia",
+    "fullName": "Puskás Akadémia Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "founded": 2005,
+    "nicknames": [
+      {
+        "name": "PAFC",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pusk%C3%A1s_Akad%C3%A9mia_FC"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pusk%C3%A1s_Akad%C3%A9mia_FC"
+    ],
+    "notes": "R-329: founded 2005 (infobox); no name history printed. Pancho Aréna, Felcsút, capacity 3,816 (all seated; no opening year). NB II winners 2012-13 and 2016-17; first NB I season 2013-14 (14th); relegated 2015-16; back for 2017-18 (sixth); Magyar Kupa final 2017-18; second in 2020-21 and 2024-25, third in 2023-24 (as printed). The page does not describe the colours."
+  },
+  {
+    "id": "sfc-opava",
+    "name": "Opava",
+    "fullName": "Slezský fotbalový club Opava a.s.",
+    "country": "czech-republic",
+    "origin": "other",
+    "founded": 1907,
+    "nicknames": [
+      {
+        "name": "Slezský",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "žlutomodří",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Troppauer Fussballverein",
+        "from": 1907,
+        "to": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "Deutscher Sportverein Troppau",
+        "from": 1909,
+        "to": 1939,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "SK Slezan Opava",
+        "from": 1945,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "TJ Baník Opava",
+        "from": 1953,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "TJ Ostroj Opava",
+        "from": 1958,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "FK Ostroj Opava",
+        "from": 1990,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "FC Kaučuk Opava",
+        "from": 1994,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      },
+      {
+        "name": "SFC Opava",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SFC_Opava"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/SFC_Opava"
+    ],
+    "notes": "R-329: founded 1907 as Troppauer Fussballverein; the page's name list: Deutscher Sportverein Troppau 1909-39, NS Turngemeinde Troppau 1939-45, SK Slezan 1945-48, Sokol Slezan 1948-50, ZSJ SPJP 1950-53, TJ Baník 1953-58, TJ Ostroj 1958-90, FK Ostroj 1990-94, FC Kaučuk 1994-98, SFC Opava since 1998. Stadion v Městských sadech, capacity 7,758 (no opening year). Top flight 1995-2000, 2001-02, 2003-05 and from 2018 (relegated 2021); regional division and second tier 2011; National Football League champions 2017-18; Czech Cup runners-up 2016-17 (the page prints the final but no opponent in the summary read)."
+  },
+  {
+    "id": "lechia-gdansk",
+    "name": "Lechia Gdańsk",
+    "fullName": "Klub Sportowy Lechia Gdańsk Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "founded": 1945,
+    "nicknames": [
+      {
+        "name": "Biało-Zieloni",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "BOP Baltia Gdańsk",
+        "from": 1945,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+        ]
+      },
+      {
+        "name": "Lechia Gdańsk",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+    ],
+    "notes": "R-329: founded 7 August 1945 in Gdańsk as BOP Baltia Gdańsk by the Port Reconstruction Office for its workers; the founders included people expelled from Lwów who supported Lechia Lwów (1903); renamed Lechia in 1946; 1995-96 Olimpia-Lechia Gdańsk (merger with Olimpia Poznań), 1998 Lechia-Polonia Gdańsk (merger with Polonia Gdańsk), and in 2001 a new independent Lechia started in the sixth tier. Polsat Plus Arena Gdańsk (Stadion Gdańsk), capacity 41,620, used from 2011-12 (no opening year); MOSiR Stadium until 2011. Top flight 1949; third in 1956; second-tier titles 1983-84 and 2007-08; Polish Cup and Super Cup winners 1983 and 2019 (runners-up in the Cup 1955); third in the league 2018-19; relegated to the I liga (the page gives 2023 and 2025-26 at once). Page read to 100,000 of 304,181 characters."
+  },
+  {
+    "id": "fc-wacker-innsbruck-2002",
+    "name": "Wacker Innsbruck",
+    "fullName": "Fußballclub Wacker Innsbruck",
+    "country": "austria",
+    "origin": "other",
+    "founded": 2002,
+    "nameHistory": [
+      {
+        "name": "FC Wacker Tirol",
+        "from": 2002,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Wacker_Innsbruck_(2002)"
+        ]
+      },
+      {
+        "name": "FC Wacker Innsbruck",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Wacker_Innsbruck_(2002)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Wacker_Innsbruck_(2002)"
+    ],
+    "notes": "R-329: founded 21 June 2002 as FC Wacker Tirol, renamed FC Wacker Innsbruck in 2007 to honour the heritage of the original club (the 1915 Wacker Innsbruck, dissolved 20 May 1999, per the page of that club, which says it was founded 4 February 1915 and won five Bundesliga titles 1970-71 to 1976-77); the page calls the 2002 club the 'spiritual continuation' of FC Tirol Innsbruck (staged `fc-tirol-innsbruck`, bankrupt 2002) and of the original club, so it is its own id and the three are not merged. The page says the original was founded in 1913, 1914 or 1915. Tivoli-Neu, Innsbruck, capacity 16,008 (no opening year). Bundesliga 2004-05 to 2007-08 (last, relegated), Erste Liga winners 2009-10, Bundesliga 2010-11 (sixth), 2011-12 (seventh), 2012-13 (eighth), last in 2013-14 and relegated; no licence application in 2022 so dropped to the Tiroler Liga; Regionalliga West champions 2025-26 and promoted. The page names no Austrian Cup final."
+  },
+  {
+    "id": "fc-juniors-oo",
+    "name": "Juniors OÖ",
+    "fullName": "Fußball Club Juniors OÖ",
+    "country": "austria",
+    "origin": "other",
+    "founded": 2007,
+    "nicknames": [
+      {
+        "name": "Schwarz-Grün",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pasching"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "FC Superfund Pasching",
+        "from": 2007,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pasching"
+        ]
+      },
+      {
+        "name": "SPG FC Pasching/LASK Juniors",
+        "from": 2014,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pasching"
+        ]
+      },
+      {
+        "name": "FC Juniors OÖ",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pasching"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pasching"
+    ],
+    "notes": "R-329: the page read (title FC Pasching) is FC Juniors OÖ: founded 16 May 2007 as FC Superfund Pasching, SPG FC Pasching/LASK Juniors 2014-15 to 2016-17, FC Juniors OÖ from July 2017; the page names no earlier Pasching club. voestalpine Stadion, capacity 7,870 (no opening date). Regionalliga Mitte 2009-10 to 2013-14; Austrian Cup winners 2012-13 (the page's narrative has Pasching leading Austria Wien 1-0 after a goal by Daniel Sobkova and holding on, no final score printed; the staged R-290 event prints Austria Wien 0-1 Pasching on 30 May 2013 at the Ernst-Happel-Stadion); Europa League play-off round 2013-14 lost 1-4 on aggregate to Estoril Praia; 2. Liga 2018-19. Schwarz-Grün."
   }
 ]

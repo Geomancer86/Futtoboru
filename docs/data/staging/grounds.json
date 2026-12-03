@@ -15484,5 +15484,530 @@
     ],
     "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
     "capacity": 3500
+  },
+  {
+    "id": "brisbane-road",
+    "name": "Brisbane Road",
+    "description": "Leyton Orient's ground in Leyton, home since 1937; completed as a four-sided ground before 2007-08.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "R-329: capacity 9,271; no opening year printed. Earlier grounds Glyn Road 1884-96, Millfields Road to 1930, Lea Bridge Road 1930-37; no coordinates read.",
+    "capacity": 9271
+  },
+  {
+    "id": "dean-court-bournemouth",
+    "name": "Dean Court",
+    "description": "Home of AFC Bournemouth since 1910, when the club was granted a long lease on the land.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+    ],
+    "notes": "R-329: capacity 12,357 (infobox); no opening year printed. Dorchester Town's ground used early in 2001-02 during redevelopment; no coordinates read.",
+    "capacity": 12357
+  },
+  {
+    "id": "vale-park",
+    "name": "Vale Park",
+    "description": "Port Vale's ground in Burslem, Stoke-on-Trent, opened in 1950 to replace the Old Recreation Ground in Hanley.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "R-329: listed capacity 16,800; it opened at 40,000 (360 seated) and was raised to 49,768 for a 1960 FA Cup tie as the page prints. Home of staged `burslem-port-vale` (the page does not give the year of the return to the name Port Vale); no coordinates read.",
+    "capacity": 16800,
+    "opened": 1950
+  },
+  {
+    "id": "smh-group-stadium-chesterfield",
+    "name": "SMH Group Stadium",
+    "description": "Chesterfield's ground, opened in 2010 as the B2net Stadium, later the Proact and Technique Stadium, renamed in 2023.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "R-329: capacity 10,600; record attendance there 10,108. It replaced Saltergate (staged `saltergate`), used 1872 to 2010; no coordinates read.",
+    "capacity": 10600,
+    "opened": 2010
+  },
+  {
+    "id": "glanford-park",
+    "name": "Glanford Park",
+    "description": "Scunthorpe United's ground, opened in 1988 to replace the Old Show Ground; the Attis Arena for sponsorship since January 2024.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-329: capacity 9,088; staged club `scunthorpe-united`; no coordinates read.",
+    "capacity": 9088,
+    "opened": 1988
+  },
+  {
+    "id": "stadium-mk-milton-keynes",
+    "name": "Stadium MK",
+    "description": "Milton Keynes Dons' ground in Denbigh, first used on 18 July 2007 and officially opened by the Queen on 29 November 2007.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
+    ],
+    "notes": "R-329: capacity 30,500 as printed; the club played at the National Hockey Stadium until May 2007; no coordinates read.",
+    "capacity": 30500,
+    "opened": 2007
+  },
+  {
+    "id": "plough-lane-afc-wimbledon",
+    "name": "Plough Lane (AFC Wimbledon)",
+    "description": "AFC Wimbledon's new ground, first used on 3 November 2020; initial capacity 9,215, expandable to 20,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+    ],
+    "notes": "R-329: the staged Wimbledon F.C. record notes that Plough Lane was the old club's ground 1912-91 (no old-ground record is staged); this is the stadium of the same name in use since November 2020; no coordinates read.",
+    "capacity": 9215,
+    "opened": 2020
+  },
+  {
+    "id": "kingsmeadow",
+    "name": "Kingsmeadow",
+    "description": "AFC Wimbledon's ground in Kingston upon Thames until May 2020.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+    ],
+    "notes": "R-329: capacity 4,850 as printed; no opening year; no coordinates read.",
+    "capacity": 4850
+  },
+  {
+    "id": "highbury-stadium-fleetwood",
+    "name": "Highbury Stadium (Fleetwood)",
+    "description": "Fleetwood Town's ground; the club moved there in 1939.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+    ],
+    "notes": "R-329: capacity 5,327 (2,672 seated); the Percy Ronson Stand opened in 2007, the Highbury and Memorial stands in August 2008 and the Parkside Stand in full in April 2011; no stadium opening year printed; no coordinates read.",
+    "capacity": 5327
+  },
+  {
+    "id": "the-new-lawn",
+    "name": "The New Lawn",
+    "description": "Forest Green Rovers' ground in Nailsworth, used since the start of 2006-07.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+    ],
+    "notes": "R-329: capacity 5,147 (2,000 seated); the club's earlier grounds were the Lawn Ground at Forest Green and a Nailsworth ground from 1924; no opening year printed; no coordinates read.",
+    "capacity": 5147
+  },
+  {
+    "id": "pirelli-stadium",
+    "name": "Pirelli Stadium",
+    "description": "Burton Albion's ground on Princess Way, built in 2005 for 7.2 million pounds on land donated by Pirelli.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Albion_F.C."
+    ],
+    "notes": "R-329: capacity 6,912; replaced Eton Park (opened 20 September 1958, demolished 2005); no coordinates read.",
+    "capacity": 6912,
+    "opened": 2005
+  },
+  {
+    "id": "whaddon-road",
+    "name": "Whaddon Road",
+    "description": "Cheltenham Town's ground, played at since 1932 after the move of December 1931.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheltenham_Town_F.C."
+    ],
+    "notes": "R-329: capacity 7,066; no opening year printed; no coordinates read.",
+    "capacity": 7066
+  },
+  {
+    "id": "broadfield-stadium-crawley",
+    "name": "Broadfield Stadium",
+    "description": "Crawley Town's ground since 1997, after 48 years at Town Mead.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+    ],
+    "notes": "R-329: capacity 5,567 in the infobox and 5,996 in the stadium section; sponsor names Checkatrade.com Stadium (2013-18) and People's Pension Stadium (2018 to 2021-22); no opening year printed; no coordinates read.",
+    "capacity": 5567
+  },
+  {
+    "id": "halo-aerospace-stadium-morecambe",
+    "name": "Halo Aerospace Stadium",
+    "description": "Morecambe's ground, opened in 2010, formerly the Mazuma Mobile Stadium and the Globe Arena.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morecambe_F.C."
+    ],
+    "notes": "R-329: capacity 6,476 (2,247 seated in the infobox, Main Stand 2,173 in the text); replaced Christie Park (first called Roseberry Park), last used in 2009-10; no coordinates read.",
+    "capacity": 6476,
+    "opened": 2010
+  },
+  {
+    "id": "moor-lane-salford",
+    "name": "Moor Lane",
+    "description": "Salford City's ground in Kersal, Salford; the Peninsula Stadium for sponsorship from 2017, now the AIG Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salford_City_F.C."
+    ],
+    "notes": "R-329: capacity 5,108 (2,246 seated); the page gives the move there as 1978 in one section and 1979 in another; redeveloped in 2016-17; no coordinates read.",
+    "capacity": 5108
+  },
+  {
+    "id": "wetherby-road-harrogate",
+    "name": "Wetherby Road",
+    "description": "Harrogate Town's ground, opened on 28 August 1920.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C."
+    ],
+    "notes": "R-329: capacity 5,000 (2,000 seated); no coordinates read.",
+    "capacity": 5000,
+    "opened": 1920
+  },
+  {
+    "id": "gander-green-lane",
+    "name": "Gander Green Lane",
+    "description": "Sutton United's ground in Sutton, used since after the First World War; the VBS Community Stadium for sponsorship.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sutton_United_F.C."
+    ],
+    "notes": "R-329: capacity 7,032 (1,132 seated); no opening year printed; no coordinates read.",
+    "capacity": 7032
+  },
+  {
+    "id": "london-road-peterborough",
+    "name": "London Road (Peterborough)",
+    "description": "Peterborough United's ground; record attendance 30,096 against Swansea Town in the FA Cup on 20 February 1965.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+    ],
+    "notes": "R-329: capacity 13,512; no opening year printed; no coordinates read.",
+    "capacity": 13512
+  },
+  {
+    "id": "new-york-stadium-rotherham",
+    "name": "New York Stadium",
+    "description": "Rotherham United's ground since 2012 (AESSEAL New York Stadium); the club had played at Millmoor 1907-2008 and the Don Valley Stadium 2008-12.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "R-329: capacity 12,021 (infobox); staged `millmoor` is the earlier ground; no coordinates read.",
+    "capacity": 12021,
+    "opened": 2012
+  },
+  {
+    "id": "abbey-stadium-cambridge",
+    "name": "Abbey Stadium",
+    "description": "Cambridge United's ground on Newmarket Road, used since 1932; the opening match was a friendly against Cambridge University Press on 31 August 1932.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "R-329: capacity 7,953 (4,321 seated) in the infobox, 8,127 in the stadium section and 7,937 in the introduction; no coordinates read.",
+    "capacity": 7953,
+    "opened": 1932
+  },
+  {
+    "id": "underhill-barnet",
+    "name": "Underhill",
+    "description": "Barnet's ground from 1907 to 2013; final capacity 6,023, record attendance 11,026 against Wycombe Wanderers in 1952; the last game was on 20 April 2013.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnet_F.C."
+    ],
+    "notes": "R-329: the page says 'in use from 1907'; no coordinates read.",
+    "capacity": 6023,
+    "opened": 1907
+  },
+  {
+    "id": "the-hive-stadium",
+    "name": "The Hive Stadium",
+    "description": "Barnet's ground in Harrow, approved by Harrow Council in July 2012 and ratified by the Football League in February 2013.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnet_F.C."
+    ],
+    "notes": "R-329: capacity 6,500 (5,419 seated); no opening year printed (the training ground of the same name opened 15 December 2009); no coordinates read.",
+    "capacity": 6500
+  },
+  {
+    "id": "victoria-road-dagenham",
+    "name": "Victoria Road (Dagenham)",
+    "description": "Dagenham & Redbridge's ground in Dagenham; football has been played there since 1917 and it was not fully enclosed until 1955.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dagenham_%26_Redbridge_F.C."
+    ],
+    "notes": "R-329: capacity 6,078; also called the Chigwell Construction Stadium; no coordinates read.",
+    "capacity": 6078
+  },
+  {
+    "id": "edgar-street-hereford",
+    "name": "Edgar Street",
+    "description": "Hereford United's ground throughout its history.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "R-329: infobox capacity 5,250; the club reported 5,966 in 2013 but held a safety certificate for 1,000 in 2014; no opening year printed; no coordinates read.",
+    "capacity": 5250
+  },
+  {
+    "id": "moss-rose",
+    "name": "Moss Rose",
+    "description": "Macclesfield Town's ground, played at since 1891 (first game on 12 September 1891).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+    ],
+    "notes": "R-329: capacity 5,911 (2,375 seated) in the infobox and 6,335 in the stadium section; no coordinates read.",
+    "capacity": 5911
+  },
+  {
+    "id": "broadhall-way",
+    "name": "Broadhall Way",
+    "description": "Stevenage's ground, used since the council re-acquired it in 1980; Lamex Stadium and Stevenage F.C. Stadium for sponsorship, SPORTA Arena from August 2026.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stevenage_F.C."
+    ],
+    "notes": "R-329: capacity 7,318; no opening year printed; no coordinates read.",
+    "capacity": 7318
+  },
+  {
+    "id": "huish-park",
+    "name": "Huish Park",
+    "description": "Yeovil Town's ground, opened in 1990 on the site of an old army camp, replacing the Huish Athletic Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+    ],
+    "notes": "R-329: capacity 9,565 (5,212 seated); the old Huish had a pitch sloping 8 feet from side to side; no coordinates read.",
+    "capacity": 9565,
+    "opened": 1990
+  },
+  {
+    "id": "bootham-crescent-york",
+    "name": "Bootham Crescent",
+    "description": "York City's home for 88 years, officially opened on 31 August 1932 and left in 2021.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/York_City_F.C."
+    ],
+    "notes": "R-329: no capacity printed; no coordinates read.",
+    "opened": 1932
+  },
+  {
+    "id": "york-community-stadium",
+    "name": "York Community Stadium",
+    "description": "York City's all-seated ground, completed in December 2020; the club moved in January 2021 and the first match was on 16 February 2021, a 3-1 defeat to AFC Fylde behind closed doors.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/York_City_F.C."
+    ],
+    "notes": "R-329: capacity 8,500; no coordinates read.",
+    "capacity": 8500,
+    "opened": 2021
+  },
+  {
+    "id": "hollingsworth-group-stadium",
+    "name": "Hollingsworth Group Stadium",
+    "description": "Airbus UK Broughton's ground in Broughton, formerly The Airfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+    ],
+    "notes": "R-329: capacity 1,600 (500 seated); no opening year printed; no coordinates read.",
+    "capacity": 1600
+  },
+  {
+    "id": "the-rock-rhosymedre",
+    "name": "The Rock",
+    "description": "Cefn Druids' ground at Rhosymedre, Wrexham, used since August 2010 (before that Plas Kynaston Lane, Cefn Mawr).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+    ],
+    "notes": "R-329: infobox capacity 3,000 (500 seated); the stadium section mentions a planned 3,500; no coordinates read.",
+    "capacity": 3000
+  },
+  {
+    "id": "ferney-park",
+    "name": "Ferney Park",
+    "description": "Ballinamallard United's ground; the club used Holm Park in 2008-09 and early 2009-10 during an upgrade and played its first match back on 5 December 2009.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+    ],
+    "notes": "R-329: capacity 2,000 (250 seated); no opening year printed; no coordinates read.",
+    "capacity": 2000
+  },
+  {
+    "id": "inhulets-stadium-petrove",
+    "name": "Inhulets Stadium",
+    "description": "Home ground of Inhulets in the town of Petrove, Kirovohrad Oblast.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove"
+    ],
+    "notes": "R-329: capacity 1,720; no opening date printed; no coordinates read.",
+    "capacity": 1720
+  },
+  {
+    "id": "tunavallen",
+    "name": "Tunavallen",
+    "description": "AFC Eskilstuna's ground in Eskilstuna.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+    ],
+    "notes": "R-329: capacity 7,800; no opening date printed; the club played at Skytteholms IP in Solna before 2017; no coordinates read.",
+    "capacity": 7800
+  },
+  {
+    "id": "stade-joseph-moynat",
+    "name": "Stade Joseph-Moynat",
+    "description": "The ground of the Thonon club in Thonon-les-Bains.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+    ],
+    "notes": "R-329: capacity 3,600; no opening date printed; it did not meet league standards, so Ligue 1 and Ligue 2 matches were played at the Parc des Sports in Annecy from 2010-11 to 2015-16; no coordinates read.",
+    "capacity": 3600
+  },
+  {
+    "id": "trudovye-rezervy-stadium-kursk",
+    "name": "Trudovye Rezervy Stadium",
+    "description": "Avangard Kursk's ground in Kursk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+    ],
+    "notes": "R-329: capacity 11,329; no opening date printed; no coordinates read.",
+    "capacity": 11329
+  },
+  {
+    "id": "harboe-arena-slagelse",
+    "name": "Harboe Arena Slagelse",
+    "description": "The Slagelse Stadium, home of FC Vestsjælland.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vestsj%C3%A6lland"
+    ],
+    "notes": "R-329: capacity 10,000 (3,300 seats); no opening date printed; no coordinates read.",
+    "capacity": 10000
+  },
+  {
+    "id": "ski-stadion",
+    "name": "Ski stadion",
+    "description": "Follo FK's ground in Ski, Akershus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Follo_FK"
+    ],
+    "notes": "R-329: capacity 2,500; no opening date printed; no coordinates read.",
+    "capacity": 2500
+  },
+  {
+    "id": "nye-hoddvoll",
+    "name": "Nye Høddvoll",
+    "description": "Hødd's ground since 2015, replacing the Høddvoll Stadion used 1920-2014.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IL_H%C3%B8dd"
+    ],
+    "notes": "R-329: stated capacity 4,081; the page gives 2015 as the start of use and no formal opening date; record attendance 12,300 v Vålerenga in 1981 was at the old ground; no coordinates read.",
+    "capacity": 4081,
+    "opened": 2015
+  },
+  {
+    "id": "stadion-kraj-moravice",
+    "name": "Stadion kraj Moravice",
+    "description": "Javor Ivanjica's ground in Ivanjica.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica"
+    ],
+    "notes": "R-329: capacity 5,000; no opening date printed; no coordinates read.",
+    "capacity": 5000
+  },
+  {
+    "id": "stade-massabielle",
+    "name": "Stade Massabielle",
+    "description": "The ground of Les Herbiers in the Vendée.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+    ],
+    "notes": "R-329: capacity 5,000; no opening date printed; no coordinates read.",
+    "capacity": 5000
+  },
+  {
+    "id": "mestsky-stadion-skalica",
+    "name": "Mestský štadión Skalica",
+    "description": "MFK Skalica's ground in Skalica.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MFK_Skalica"
+    ],
+    "notes": "R-329: capacity 2,494; no opening date printed; no coordinates read.",
+    "capacity": 2494
+  },
+  {
+    "id": "mezokovesdi-varosi-stadion",
+    "name": "Mezőkövesdi Városi Stadion",
+    "description": "Mezőkövesdi SE's ground in Mezőkövesd; the first match was played on 5 June 2016 against Dunaújváros PASE.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mez%C5%91k%C3%B6vesd-Zs%C3%B3ry_SE"
+    ],
+    "notes": "R-329: listed capacity 5,000; no coordinates read.",
+    "capacity": 5000,
+    "opened": 2016
+  },
+  {
+    "id": "src-mr-rados-milovanovic",
+    "name": "SRC Mr Radoš Milovanović",
+    "description": "FK Mladost Lučani's ground in Lučani.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mladost_Lu%C4%8Dani"
+    ],
+    "notes": "R-329: capacity 6,000; no opening date printed; no coordinates read.",
+    "capacity": 6000
+  },
+  {
+    "id": "stadionul-otelul-galati",
+    "name": "Stadionul Oțelul",
+    "description": "The ground of Oțelul Galați; the linked stadium article is dated 1982.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_O%C8%9Belul_Gala%C8%9Bi"
+    ],
+    "notes": "R-329: listed capacity 13,500; the municipality plans an expansion to 18,000; the page text gives no opening year; no coordinates read.",
+    "capacity": 13500
+  },
+  {
+    "id": "nv-arena-st-polten",
+    "name": "NV Arena",
+    "description": "SKN St. Pölten's ground in Sankt Pölten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SKN_St._P%C3%B6lten"
+    ],
+    "notes": "R-329: capacity 8,000; no opening date printed; no coordinates read.",
+    "capacity": 8000
+  },
+  {
+    "id": "pancho-arena",
+    "name": "Pancho Aréna",
+    "description": "Puskás Akadémia's all-seated ground in Felcsút.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pusk%C3%A1s_Akad%C3%A9mia_FC"
+    ],
+    "notes": "R-329: capacity 3,816; no opening year printed; no coordinates read.",
+    "capacity": 3816
+  },
+  {
+    "id": "stadion-v-mestskych-sadech",
+    "name": "Stadion v Městských sadech",
+    "description": "SFC Opava's ground in Opava.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SFC_Opava"
+    ],
+    "notes": "R-329: capacity 7,758; no opening year printed; no coordinates read.",
+    "capacity": 7758
+  },
+  {
+    "id": "polsat-plus-arena-gdansk",
+    "name": "Polsat Plus Arena Gdańsk",
+    "description": "Lechia Gdańsk's ground, also called Stadion Gdańsk; the club moved in for 2011-12 after playing at the MOSiR Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+    ],
+    "notes": "R-329: capacity 41,620; no opening year printed; no coordinates read.",
+    "capacity": 41620
+  },
+  {
+    "id": "tivoli-neu",
+    "name": "Tivoli-Neu",
+    "description": "FC Wacker Innsbruck's ground in Innsbruck.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Wacker_Innsbruck_(2002)"
+    ],
+    "notes": "R-329: capacity 16,008; no opening or rebuild year printed; no coordinates read.",
+    "capacity": 16008
+  },
+  {
+    "id": "voestalpine-stadion-pasching",
+    "name": "voestalpine Stadion (Pasching)",
+    "description": "The ground of FC Juniors OÖ (formerly FC Pasching).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pasching"
+    ],
+    "notes": "R-329: capacity 7,870; no opening date printed; no coordinates read.",
+    "capacity": 7870
   }
 ]

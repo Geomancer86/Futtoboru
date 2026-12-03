@@ -16650,6 +16650,466 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Resistencia_Sport_Club"
       ]
+    },
+    "afc-bournemouth": {
+      "hook": "Club de la costa sur fundado en 1899 como Boscombe, los Cherries de Dean Court.",
+      "history": [
+        "El club se formó en el otoño de 1899 como Boscombe, a partir del anterior Boscombe St. John's Institute. Jugó en Castlemain Avenue (Pokesdown) y luego en King's Park, y se estableció en Dean Court en 1910. Pasó a llamarse Bournemouth & Boscombe Athletic en 1923, el año en que fue elegido para la Tercera División Sur, y AFC Bournemouth en 1971.",
+        "Campeón de la Tercera División en 1986-87, ascendió desde la League Two en 2009-10 y desde la League One en 2012-13, ganó el Championship en 2014-15 y llegó por primera vez a la Premier League. Juega en Dean Court, con capacidad para 12.357 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+      ]
+    },
+    "chesterfield-fc": {
+      "hook": "Los Spireites, refundados en 1919 como club municipal y rebautizados Chesterfield en 1920.",
+      "history": [
+        "Tras la salida del anterior Chesterfield Town de la Football League en 1909, en abril de 1919 empezó un club creado por el ayuntamiento, el Chesterfield Municipal, que adoptó el nombre de Chesterfield en diciembre de 1920. Fue miembro fundador de la Tercera División Norte en 1921-22 y la ganó en 1930-31 y 1935-36.",
+        "Saltergate fue su campo de 1872 a 2010, cuando se mudó a un estadio nuevo (hoy SMH Group Stadium, con capacidad para 10.600). Su mejor momento en la copa fue la semifinal de la FA Cup de 1996-97, perdida en la repetición ante el Middlesbrough; ganó la League Two en 2010-11 y 2013-14 y la National League en 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+      ]
+    },
+    "milton-keynes-dons": {
+      "hook": "Club de Milton Keynes formado en 2004 tras la mudanza del Wimbledon F.C.",
+      "history": [
+        "El Milton Keynes Dons se formó en 2004 después de que el Wimbledon F.C. se trasladara desde el sur de Londres a Milton Keynes, un traslado aprobado en 2002 por una comisión nombrada por la FA que los aficionados rechazaron; ellos fundaron el AFC Wimbledon. Un acuerdo de 2006 devolvió los trofeos y recuerdos del Wimbledon al municipio londinense de Merton.",
+        "El club empezó en la League One en 2004-05, jugó en el National Hockey Stadium hasta 2007 y después en el Stadium MK, con capacidad para 30.500. Ganó la League Two y el Football League Trophy en 2007-08, llegó al Championship en 2014-15 durante una temporada y volvió a ascender desde la League Two en 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Milton_Keynes_Dons_F.C."
+      ]
+    },
+    "afc-wimbledon": {
+      "hook": "Club fundado por aficionados en 2002, tras la marcha del Wimbledon F.C. a Milton Keynes.",
+      "history": [
+        "Los aficionados contrarios al traslado del Wimbledon F.C. a Milton Keynes fundaron el club el 30 de mayo de 2002 como club comunitario, empezando en la novena categoría, la Combined Counties League. Ascendió seis veces en 13 temporadas, llegó a la Football League en 2011 por el play-off de la Conference Premier y a la League One en 2016.",
+        "Jugó en Kingsmeadow hasta 2020 y luego en el nuevo Plough Lane, con capacidad para 9.215 espectadores. Descendió de la League One en 2022 y volvió en 2025 por el play-off de la League Two."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AFC_Wimbledon"
+      ]
+    },
+    "fleetwood-town": {
+      "hook": "Los Fishermen de Highbury, el cuarto club de Fleetwood, establecido en 1997.",
+      "history": [
+        "Fleetwood ha tenido varios clubes: el Fleetwood Rangers en la década de 1890, el Fleetwood en 1908, el Fleetwood Windsor Villa en 1928, el Fleetwood Town en 1977 y, desde 1997, el club actual, llamado al principio Fleetwood Wanderers. Juega en Highbury Stadium, con capacidad para 5.327 espectadores, desde 1939.",
+        "Ganó la Conference en 2011-12 y entró en la Football League. Subió desde la League Two por el play-off de 2014 ante el Burton Albion, fue cuarto en la League One en 2016-17 y volvió a bajar en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+      ]
+    },
+    "forest-green-rovers": {
+      "hook": "Club de Nailsworth fundado en 1889 que ganó la League Two en 2021-22.",
+      "history": [
+        "El club fue fundado el 25 de octubre de 1889 por E. J. H. Peach para el barrio de Forest Green, en Nailsworth (Gloucestershire). Se llamó también Nailsworth and Forest Green United y, desde 1989, Stroud F.C., y juega en The New Lawn desde 2006, con capacidad para 5.147 espectadores.",
+        "Ganó la FA Vase en 1981-82 y la Southern League en 1996-97 y 1997-98. Llegó a la Football League en 2017 por los play-offs de la National League, ganó la League Two en 2021-22 y bajó de nuevo a la National League en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+      ]
+    },
+    "burton-albion": {
+      "hook": "Los Brewers, fundados en 1950, que llegaron al Championship en 2016.",
+      "history": [
+        "El Burton Albion se formó el 6 de julio de 1950 e ingresó en la Birmingham & District League. Jugó en Eton Park, inaugurado el 20 de septiembre de 1958, hasta que lo sustituyó en 2005 el Pirelli Stadium (capacidad para 6.912), construido en un terreno cedido por Pirelli.",
+        "Ganó la Northern Premier League en 2001-02, la Conference en 2008-09 y la League Two en 2014-15, y jugó en el Championship en 2016-17 y 2017-18 antes de volver a la League One."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burton_Albion_F.C."
+      ]
+    },
+    "cheltenham-town": {
+      "hook": "Los Robins de Whaddon Road, fundados en 1887 por un maestro local.",
+      "history": [
+        "Albert Close White, maestro de Cheltenham, fundó el club en 1887. Juega en Whaddon Road, con capacidad para 7.066 espectadores, desde 1931-32, ingresó en la Birmingham Combination en 1932 y en la Southern League en 1935, y ganó la Premier Division de la Southern League en 1984-85.",
+        "Ganó la FA Trophy en 1998 y la Conference en 1998-99, lo que le abrió la Football League. Ascendió por play-offs en 2002 y 2006, descendió en 2015, ganó la National League en 2015-16 y el título de la League Two en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cheltenham_Town_F.C."
+      ]
+    },
+    "crawley-town": {
+      "hook": "Los Red Devils de Sussex, fundados en 1896 y en la Football League desde 2011.",
+      "history": [
+        "El Crawley Football Club nació en 1896 y pasó a ser Crawley Town en 1958. Jugó en Town Mead durante 48 años, hasta que el terreno se vendió a promotores en 1997, y desde entonces usa el Broadfield Stadium, con una capacidad de entre 5.600 y 6.000 espectadores según las cifras de la página.",
+        "Ganó la Southern League en 2003-04 y la Conference en 2010-11, con lo que entró en la Football League. Ascendió desde la League Two en 2011-12, pasó tres temporadas en la League One y volvió en 2024 por los play-offs de la League Two antes de descender otra vez en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crawley_Town_F.C."
+      ]
+    },
+    "morecambe-fc": {
+      "hook": "Los Shrimps de la costa de Lancashire, club de la Football League de 2007 a 2025.",
+      "history": [
+        "El Morecambe se fundó el 7 de mayo de 1920 en el West View Hotel. Ganó cinco veces la Lancashire Combination, jugó en la Northern Premier League desde 1968 y ganó la FA Trophy en 1973-74. Christie Park fue su campo hasta 2010, cuando pasó a uno nuevo, el Globe Arena, hoy Halo Aerospace Stadium, con capacidad para 6.476 espectadores.",
+        "La final del play-off de la Conference de 2007 lo llevó a la Football League y la del play-off de la League Two de 2021 a la League One. Descendió en 2023 y de nuevo en 2025; la página describe una crisis de propiedad y la compra por Panjab Warriors en agosto de 2025, y un descenso a la National League North en 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morecambe_F.C."
+      ]
+    },
+    "salford-city": {
+      "hook": "Club de Salford fundado en 1940 como Salford Central, propiedad de la Class of '92.",
+      "history": [
+        "El Salford City nació en 1940 como Salford Central, con el nombre de una iglesia de la ciudad, y fue luego Salford Amateurs, Salford y, en 1989, Salford City. Juega en Moor Lane, en Kersal, con capacidad para 5.108 espectadores, reformado en 2016-17.",
+        "En 2014 se acordó la compra por la Class of '92 (Nicky Butt, Ryan Giggs, Gary Neville, Phil Neville y Paul Scholes). El club subió desde la Northern Premier League, ganó la National League en 2017-18 y la final del play-off de 2019 para entrar en la Football League, y ganó el EFL Trophy en 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salford_City_F.C."
+      ]
+    },
+    "harrogate-town": {
+      "hook": "Los Sulphurites de Wetherby Road, club de la Football League de 2020 a 2026.",
+      "history": [
+        "El Harrogate Town se remonta a 1919 como Harrogate Hotspurs, aunque la página recoge también un Harrogate A.F.C. de 1914 y un club refundado en 1935. Wetherby Road se inauguró el 28 de agosto de 1920 y tiene capacidad para 5.000 espectadores. Sus colores son el negro y el amarillo.",
+        "Ganó los play-offs de la National League North en 2018, la FA Trophy en 2019-20 y la final del play-off de la National League de 2020, por 3-1 al Notts County en Wembley, lo que le dio su primer puesto en la Football League. Pasó seis temporadas en ella y descendió de la League Two en mayo de 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C."
+      ]
+    },
+    "sutton-united": {
+      "hook": "Los U's de Gander Green Lane, formados en 1898 por la fusión de dos clubes de Sutton.",
+      "history": [
+        "El Sutton United se formó el 5 de marzo de 1898 en el Robin Hood Hotel, cuando el Sutton Guild Rovers y el Sutton Association acordaron fusionarse. Adoptó el ámbar y el chocolate del Sutton Association y juega en Gander Green Lane, con capacidad para 7.032 espectadores.",
+        "Ganó la Copa Anglo-Italiana en 1978-79 y fue dos veces subcampeón de la FA Amateur Cup. En 2016-17 llegó a la quinta ronda de la FA Cup, eliminó al Leeds United y cayó 2-0 ante el Arsenal. Ganó la National League en 2020-21 y con ello su primer puesto en la Football League, y descendió en 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sutton_United_F.C."
+      ]
+    },
+    "peterborough-united": {
+      "hook": "Los Posh, formados en 1934 para sustituir al quebrado Peterborough & Fletton United.",
+      "history": [
+        "El Peterborough United se formó en 1934 en el Angel Hotel para ocupar el lugar del Peterborough & Fletton United, quebrado en 1932. Juega en London Road, con capacidad para 13.512 espectadores, donde 30.096 vieron un partido de FA Cup contra el Swansea Town en 1965.",
+        "Tras una serie de títulos en la Midland League fue elegido para la Football League en 1960-61 y ganó la Cuarta División en su primera temporada. Desde entonces ha vuelto a ganar la Cuarta División (1973-74), tres finales de play-off de ascenso y el EFL Trophy en 2014, 2023-24 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+      ]
+    },
+    "rotherham-united": {
+      "hook": "Los Millers, formados en 1925 por la fusión del Rotherham County y el Rotherham Town.",
+      "history": [
+        "El Rotherham County y el Rotherham Town se fusionaron en 1925 para formar el Rotherham United, que fue reelegido para la Football League con el nuevo nombre pocos días después. La página rastrea sus raíces hasta el Thornhill FC de 1877. Jugó en Millmoor hasta 2008, en el Don Valley Stadium de Sheffield hasta 2012 y desde entonces en el New York Stadium, con capacidad para 12.021 espectadores.",
+        "El Rotherham ganó la Tercera División Norte en 1950-51, la Tercera División en 1980-81 y la Cuarta División en 1988-89, y fue el primer subcampeón de la Copa de la Liga, en 1961. Ganó el Football League Trophy en 1995-96 y 2021-22 y llegó al Championship en 2012-13 y 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+      ]
+    },
+    "cambridge-united": {
+      "hook": "Los U's, que empezaron en 1912 como Abbey United y entraron en la Liga en 1970.",
+      "history": [
+        "El Abbey United se fundó en 1912 en el barrio de Abbey, en Cambridge, se hizo profesional en 1949 y adoptó el nombre de Cambridge United en 1951. El Abbey Stadium, en Newmarket Road, es su campo desde 1932; su primer partido fue un amistoso el 31 de agosto de 1932.",
+        "Tras dos títulos en la Southern League fue elegido para la Football League en 1970 en lugar del Bradford (Park Avenue). Ganó la Cuarta División en 1976-77 y la Tercera en 1990-91, salió de la Liga en 2005 y volvió por la final del play-off de la Conference de 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+      ]
+    },
+    "aldershot-town": {
+      "hook": "Los Shots, un club nuevo fundado en 1992 tras la desaparición del antiguo Aldershot F.C.",
+      "history": [
+        "El Aldershot Town se fundó en la primavera de 1992, después de que el Aldershot F.C. original, miembro de la Football League desde 1932, quebrara. Juega en el mismo campo, el Recreation Ground, con capacidad para 7.100 espectadores, y viste de rojo.",
+        "Empezó en la Tercera División de la Isthmian League y la ganó en 1992-93, y fue subiendo hasta la Conference. Ganó la Conference Premier en 2007-08 con un récord de 101 puntos, pasó de 2008 a 2013 en la Football League, entró en administración en 2013 y ganó la FA Trophy en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aldershot_Town_F.C."
+      ]
+    },
+    "barnet-fc": {
+      "hook": "Los Bees de Underhill y The Hive, en la Football League de forma intermitente desde 1991.",
+      "history": [
+        "El Barnet se remonta a 1888 en Chipping Barnet, con los equipos anteriores Woodville y New Barnet; el Barnet Avenue y el Barnet Alston se fusionaron en 1912 y el club usa el ámbar y negro del Alston Works. Jugó en Underhill de 1907 a 2013, cuando se mudó a The Hive Stadium.",
+        "Ganó la Conference en 1990-91 y entró en la Football League. Descendió en 2013, volvió como campeón de la Conference Premier en 2014-15 y de nuevo tras ganar la National League en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barnet_F.C."
+      ]
+    },
+    "dagenham-and-redbridge": {
+      "hook": "Los Daggers de Victoria Road, formados en 1992 por la fusión del Dagenham y el Redbridge Forest.",
+      "history": [
+        "El Dagenham & Redbridge se formó en 1992 cuando el Dagenham F.C. se fusionó con el Redbridge Forest, cuyas raíces están en la unión, en el siglo XIX, de Ilford, Leytonstone y Walthamstow Avenue. Sus colores son el rojo y el azul, por los dos clubes, y juega en Victoria Road, con capacidad para 6.078 espectadores.",
+        "Ganó la Isthmian League en 1999-2000 y la Conference en 2006-07, jugó su primer partido de la Football League el 11 de agosto de 2007 y ganó los play-offs de la League Two en 2010. Salió de la Liga en 2016 y bajó a la National League South en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dagenham_%26_Redbridge_F.C."
+      ]
+    },
+    "hereford-united": {
+      "hook": "Los Bulls de Edgar Street, club de la Liga de 1972 a 2012, liquidado en 2014.",
+      "history": [
+        "El Hereford United se formó en 1924 por la fusión del St Martins y el RAOC (Rotherwas) y siempre jugó en Edgar Street. Fue elegido para la Football League en 1972 tras una célebre carrera en la FA Cup y ganó la Tercera División en 1975-76.",
+        "Descendido de la League Two en 2012, fue expulsado de la Conference el 10 de junio de 2014 por irregularidades financieras y liquidado en el Tribunal Superior en diciembre de 2014, con deudas de unos 1,3 millones de libras. Se formó un club sucesor, el Hereford F.C."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+      ]
+    },
+    "macclesfield-town": {
+      "hook": "Los Silkmen de Moss Rose, club de la Liga desde 1997 hasta su liquidación en 2020.",
+      "history": [
+        "El Macclesfield F.C. se fundó en 1874 y pasó a ser Macclesfield Town en 1946. Juega en Moss Rose desde el 12 de septiembre de 1891. Ganó tres veces la Northern Premier League y la FA Trophy en 1969-70 y 1995-96.",
+        "El título de la Conference de 1996-97 lo llevó a la Football League, donde estuvo hasta 2012 y de nuevo de 2018 a 2020. Descendido en 2020 por una sanción de puntos, fue liquidado por el Tribunal Superior el 16 de septiembre de 2020; un nuevo Macclesfield F.C. empezó en la North West Counties League en 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Macclesfield_Town_F.C."
+      ]
+    },
+    "stevenage-fc": {
+      "hook": "Los Boro de Broadhall Way, formados en 1976 como Stevenage Borough.",
+      "history": [
+        "El Stevenage Borough se fundó en 1976 tras la quiebra del Stevenage Athletic y suprimió 'Borough' en junio de 2010, antes de su primera temporada en la Football League. Juega en Broadhall Way, con capacidad para 7.318 espectadores, desde 1980 y siempre de rojo y blanco.",
+        "Ganó la Conference en 1995-96, pero se le negó el ascenso por el estadio, y de nuevo en 2009-10. Ganó la FA Trophy en 2007 y 2009, llegó a la League One por la final del play-off de 2011 y volvió a subir desde la League Two en 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stevenage_F.C."
+      ]
+    },
+    "yeovil-town": {
+      "hook": "Los Glovers de Huish Park, fundados en 1895 como Yeovil Casuals.",
+      "history": [
+        "El club nació el 27 de agosto de 1895 como Yeovil Casuals y pasó a ser Yeovil Town en 1907; tras unirse con el Petters United fue Yeovil and Petters United hasta que volvió a llamarse Yeovil Town antes de 1946-47. Huish Park, inaugurado en 1990, tiene capacidad para 9.565 espectadores y sustituyó al campo inclinado de Huish.",
+        "El Yeovil ganó la FA Trophy en 2001-02, la Conference en 2002-03 y la League Two en 2004-05. Un play-off de la League One en 2013 lo llevó al Championship en 2013-14, y salió de la Football League en 2019 tras 16 temporadas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yeovil_Town_F.C."
+      ]
+    },
+    "york-city": {
+      "hook": "Los Minstermen de York, club de la Liga de 1929 a 2004 y de 2012 a 2016.",
+      "history": [
+        "El York City se formó en mayo de 1922 y fue elegido para la Football League en junio de 1929. Bootham Crescent fue su campo durante 88 años, desde su apertura el 31 de agosto de 1932 hasta 2021, cuando se mudó al York Community Stadium, con capacidad para 8.500 espectadores.",
+        "El club salió de la Football League en 2004 tras 75 años, volvió por el play-off de la Conference Premier en 2012, ganó la FA Trophy en 2012 y 2017 y volvió a salir en 2016. La página lo recoge como campeón de la National League en 2025-26 y de nuevo ascendido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/York_City_F.C."
+      ]
+    },
+    "airbus-uk-broughton": {
+      "hook": "Club de empresa de la fábrica de alas de Broughton, finalista de la Copa de Gales en 2016.",
+      "history": [
+        "El club nació en 1946 como Vickers-Armstrong y cambió de nombre con los propietarios de la fábrica de aviones de Broughton: fue Airbus UK al ascender en 2000 y Airbus UK Broughton en 2007. Juega en el Hollingsworth Group Stadium, con capacidad para 1.600 espectadores.",
+        "Campeón de la Cymru Alliance en 2003-04, pasó 13 temporadas en la máxima categoría galesa, de 2004 a 2017. Su única final de la Copa de Gales, en 2015-16, la perdió por 2-0 ante The New Saints."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airbus_UK_Broughton_F.C."
+      ]
+    },
+    "cefn-druids": {
+      "hook": "Club de Rhosymedre que reclama la herencia de los antiguos Druids de 1872, finalista de la Copa de Gales en 2012.",
+      "history": [
+        "El Cefn Druids dice descender de los Druids de la década de 1870: la página cita al Ruabon Rovers y al Plasmadoc desde 1872, una refundación en 1888, el Rhosymedre Druids tras la Primera Guerra Mundial, el Druids United en 1927 y el Cefn Druids tras la fusión de 1992 con el Cefn Albion. Juega en The Rock, en Rhosymedre, con capacidad para 3.000 espectadores, desde 2010.",
+        "Ganó la Cymru Alliance en 1998-99 y 2013-14, fue quinto en la máxima categoría en 2017-18 y perdió por 2-0 la final de la Copa de Gales de 2012 ante The New Saints. Se retiró antes de 2023-24 y se refundó en 2024-25 en la liga del noreste de Gales."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cefn_Druids_A.F.C."
+      ]
+    },
+    "ballinamallard-united": {
+      "hook": "Club de Fermanagh refundado en 1975, finalista de la Copa de Irlanda en 2019.",
+      "history": [
+        "El Ballinamallard United se refundó en 1975, después de estar inactivo desde la década de 1960. Juega en Ferney Park, con capacidad para 2.000 espectadores, y viste de azul real.",
+        "Ganó el IFA Championship 1 en 2011-12 y con ello su primer puesto en la máxima categoría, y fue quinto en la Premiership en 2012-13. En 2019 llegó a su primera final de la Copa de Irlanda, eliminó al Warrenpoint Town en los penaltis y perdió 3-0 ante el Crusaders el 4 de mayo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ballinamallard_United_F.C."
+      ]
+    },
+    "fc-inhulets-petrove": {
+      "hook": "Joven club de Kirovohrad de 2013 que llegó a la final de la Copa de Ucrania en 2019.",
+      "history": [
+        "El club empezó en la primavera de 2013 como Ahrofirma Pyatykhatska Volodymyrivka, patrocinado por una empresa agrícola, y adoptó el nombre de Inhulets en febrero de 2015. Tiene su sede en la localidad de Petrove, en la región de Kirovohrad, y juega en el Inhulets Stadium, con capacidad para 1.720 espectadores, de amarillo y rojo.",
+        "Entró en la Segunda Liga en 2015, subió a la Primera Liga tras una temporada y llegó a la Liga Premier después de 2019-20. Perdió por 4-0 la final de la Copa de Ucrania de 2018-19 ante el Shakhtar Donetsk, ganó la Primera Liga en 2023-24 y volvió a descender en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Inhulets_Petrove"
+      ]
+    },
+    "afc-eskilstuna": {
+      "hook": "Club fundado en 2007 como Athletic FC, finalista de la Svenska Cupen en 2019.",
+      "history": [
+        "El AFC Eskilstuna nació en 2007 como Athletic FC y en 2013 ocupó la plaza en la liga del FC Väsby United con el nombre de AFC United, jugando en Skytteholms IP, en Solna. Se trasladó a Eskilstuna en 2016 y adoptó su nombre actual antes de 2017; juega en Tunavallen, con capacidad para 7.800 espectadores.",
+        "Ganó la Division 1 Norra en 2014 y fue subcampeón de la Superettan en 2016. Jugó en la Allsvenskan en 2017 y 2019 y descendió las dos veces, y perdió la final de la Svenska Cupen de 2019. Cayó a la tercera categoría tras 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AFC_Eskilstuna"
+      ]
+    },
+    "thonon-evian-grand-geneve": {
+      "hook": "Club de la Alta Saboya que jugó en la Ligue 1 de 2011 a 2015 y en la final de la Copa de Francia de 2013.",
+      "history": [
+        "El club se remonta al Club Sportif de Thonon de 1909 y tomó su forma profesional en 2007 como Olympique Croix-de-Savoie 74, y desde 2009 como Evian Thonon Gaillard, cuando la camiseta pasó a ser rosa por la marca Evian. Jugó en el Stade Joseph-Moynat de Thonon y, para los partidos de liga, en el Parc des Sports de Annecy.",
+        "Ganó el Championnat National en 2009-10 y la Ligue 2 en 2010-11, jugó en la Ligue 1 de 2011 a 2015 y perdió por 3-2 la final de la Copa de Francia de 2013 ante el Burdeos. Entró en administración judicial en agosto de 2016, bajó al fútbol aficionado y se reconstituyó con nuevos nombres, hoy Thonon Evian Grand Genève."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%89vian_Thonon_Gaillard_F.C."
+      ]
+    },
+    "fc-avangard-kursk": {
+      "hook": "Club de Kursk fundado en 1946 que llegó a la final de la Copa de Rusia en 2018.",
+      "history": [
+        "El Avangard nació en 1946 como Spartak, fue Trudovye Rezervy durante buena parte de 1958-72 y se llama Avangard desde 1973. Juega en el estadio Trudovye Rezervy de Kursk, con capacidad para 11.329 espectadores.",
+        "Tras años en las categorías inferiores llegó a la segunda división en 2004 y en 2016-17. En 2017-18 eliminó al CSKA y al Amkar en el camino hacia la final de la Copa de Rusia, que perdió por 2-1 ante el FC Tosno. En 2020 pasó voluntariamente a la tercera categoría por falta de dinero."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Avangard_Kursk"
+      ]
+    },
+    "fc-vestsjaelland": {
+      "hook": "Club de élite del oeste de Selandia fundado en 2008, finalista de la Copa de Dinamarca en 2015 y en quiebra ese diciembre.",
+      "history": [
+        "El FC Vestsjælland se creó en 2008 como estructura profesional del Slagelse B&I, una fusión de élite de ese club, el Vemmelev Fodbold y otros siete clubes locales. Jugaba en el estadio de Slagelse, con capacidad para 10.000 espectadores, de rojo y azul.",
+        "Ganó la Segunda División en 2008-09 y el ascenso en la Primera División en 2012-13, jugó dos temporadas en la Superliga y perdió la final de la Copa de Dinamarca de 2014-15. Descendió de la Superliga en 2015 y se declaró en quiebra el 9 de diciembre de 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vestsj%C3%A6lland"
+      ]
+    },
+    "follo-fk": {
+      "hook": "Club conjunto de Akershus de 2000, finalista de la Copa de Noruega en 2010.",
+      "history": [
+        "El Follo Fotballklubb se fundó en Ski el 29 de septiembre de 2000 como equipo común de las secciones de fútbol de cinco clubes locales: Ås, Oppegård, Langhus, Ski y Nordby. Juega en el Ski stadion, con capacidad para 2.500 espectadores, de azul claro.",
+        "El club subió de la Tercera División en 2001 a la Primera en 2005 y desde entonces ha subido y bajado varias veces. En 2010 llegó a la final de la Copa de Noruega y perdió por 2-0 ante el Strømsgodset."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Follo_FK"
+      ]
+    },
+    "il-hodd": {
+      "hook": "Los campeones de la Copa de Noruega de 2012, un pequeño club fundado en 1919.",
+      "history": [
+        "El Hødd se fundó el 1 de agosto de 1919 y toma su nombre de Höðr, el arquero de la mitología nórdica. Jugó en el Høddvoll Stadion de 1920 a 2014 y usa el Nye Høddvoll desde 2015, con capacidad para 4.081 espectadores.",
+        "El club subió por primera vez a la máxima categoría en 1965 y jugó en ella en 1966, 1969-72 y 1995. Su único título en la página es la Copa de Noruega de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IL_H%C3%B8dd"
+      ]
+    },
+    "fk-javor-ivanjica": {
+      "hook": "Club de Ivanjica fundado en 1912, finalista de la Copa de Serbia en 2016.",
+      "history": [
+        "El Javor se fundó en 1912, después de que un estudiante, Milan Radojević, llevara el primer balón a Ivanjica. Juega en el Stadion kraj Moravice, con capacidad para 5.000 espectadores.",
+        "Ganó el grupo Oeste de la Segunda Liga en 2002 y con él su primer ascenso a la máxima categoría, y la Primera Liga serbia en 2007-08, y fue cuarto en la SuperLiga en 2008-09. Perdió por 2-0 la final de la Copa de Serbia de 2015-16 ante el Partizan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica"
+      ]
+    },
+    "les-herbiers-vf": {
+      "hook": "Club de Vendée fundado en 1919 que llegó a la final de la Copa de Francia en 2018.",
+      "history": [
+        "El club nació en 1919 como Alouette Sportive, fundado por el padre Rousseau, y pasó a ser Les Herbiers Sports en 1923. Siguieron una fusión con los Coqs du Bocage en 1947 y el cambio a Entente Sportive Herbretaise en 1949; el nombre actual, Vendée Les Herbiers Football, es de 2006. Juega en el Stade Massabielle, con capacidad para 5.000 espectadores, de rojo y negro.",
+        "Tras años en el fútbol regional volvió a las ligas nacionales en 2007, llegó a la tercera división en 2015 y jugó en el Championnat National de 2016 a 2018. Llegó a la final de la Copa de Francia de 2018 y perdió por 2-0 ante el Paris Saint-Germain el 8 de mayo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Les_Herbiers_VF"
+      ]
+    },
+    "mfk-skalica": {
+      "hook": "Club de Skalica fundado en 1920, finalista de la Copa de Eslovaquia en 2017.",
+      "history": [
+        "El club nació en 1920 como ŠK Skalica y pasó por varios nombres de patrocinadores y empresas, entre ellos Sokol Tekla, Tatran y ZVL, hasta ser MFK Skalica en 2006. Juega en el Mestský štadión, con capacidad para 2.494 espectadores, de blanco y verde.",
+        "Llegó por primera vez a la máxima categoría en 2014-15 como subcampeón de la 2. Liga y descendió tras una temporada. En 2016-17 perdió por 3-0 la final de la Copa de Eslovaquia ante el Slovan Bratislava, y volvió a la máxima categoría en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MFK_Skalica"
+      ]
+    },
+    "mezokovesdi-se": {
+      "hook": "Club de Borsod fundado en 1975, finalista de la Copa de Hungría en 2020.",
+      "history": [
+        "El Mezőkövesdi SE se fundó el 31 de enero de 1975. Su estadio, el Mezőkövesdi Városi Stadion, con capacidad para 5.000 espectadores, vio su primer partido el 5 de junio de 2016, cuando el equipo local venció al Dunaújváros PASE y ascendió a la Nemzeti Bajnokság I.",
+        "El club ganó la segunda división en 2012-13 y jugó en la máxima categoría de 2016-17 a 2023-24. En 2019-20 llegó a la final de la Magyar Kupa y perdió por 2-1 ante el Budapest Honvéd."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mez%C5%91k%C3%B6vesd-Zs%C3%B3ry_SE"
+      ]
+    },
+    "fk-mladost-lucani": {
+      "hook": "Club de Lučani fundado en 1952, finalista de la Copa de Serbia en 2018.",
+      "history": [
+        "El Mladost se fundó en 1952 y juega en el SRC Mr Radoš Milovanović, con capacidad para 6.000 espectadores. Ganó la Segunda Liga de la RF de Yugoslavia en 1994-95 y de nuevo el grupo Oeste en 2000-01, y la Primera Liga serbia en 2006-07 y 2013-14.",
+        "Se retiró de la SuperLiga en 2007-08 por problemas económicos y regresó en 2014. Fue cuarto en 2016-17, su mejor puesto, y perdió por 2-1 la final de la Copa de Serbia de 2017-18 ante el Partizan después de ir ganando."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Mladost_Lu%C4%8Dani"
+      ]
+    },
+    "asc-otelul-galati": {
+      "hook": "El club de la siderurgia de Galați, campeón de Rumanía en 2011.",
+      "history": [
+        "El club nació en 1964 como equipo de la siderurgia de Galați, pasó por varias reorganizaciones y nombres en la década de 1970 y llegó a la máxima categoría en 1986. Juega en el Stadionul Oțelul, con capacidad para 13.500 espectadores.",
+        "El Oțelul ganó la Liga I en 2010-11, único título de un club moldavo. Perdió la final de la Copa de Rumanía en 2003-04 y, en los penaltis ante el Corvinul Hunedoara, en 2023-24. Tras la quiebra de 2016 los aficionados refundaron el club como ASC Oțelul Galați, que volvió a la Liga I en 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASC_O%C8%9Belul_Gala%C8%9Bi"
+      ]
+    },
+    "skn-st-polten": {
+      "hook": "Club de la Baja Austria fundado en 2000, finalista de la Copa de Austria en 2014.",
+      "history": [
+        "El SKN St. Pölten se fundó en junio de 2000 tras la disolución de su predecesor no oficial, el FCN St. Pölten, cuyo estadio y centro juvenil heredó. Sus patrocinadores le dieron nombres, Leiner y staff24, y juega en el NV Arena, con capacidad para 8.000 espectadores.",
+        "Ganó la 2. Liga en su primera temporada, 2000-01, y otra vez en 2001-02, llegó a la Primera Liga en 2007-08 y jugó la final de la Copa de Austria de 2013-14, perdida por 4-2 ante el Red Bull Salzburgo. Ganó la Primera Liga en 2015-16 y subió a la Bundesliga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SKN_St._P%C3%B6lten"
+      ]
+    },
+    "puskas-akademia-fc": {
+      "hook": "Club de academia de Felcsút fundado en 2005, finalista de la Copa de Hungría en 2018.",
+      "history": [
+        "El Puskás Akadémia se fundó en 2005 y juega en el Pancho Aréna de Felcsút, con capacidad para 3.816 espectadores, todos sentados. Ganó la segunda división en 2012-13 y 2016-17.",
+        "Su primera temporada en la máxima categoría fue la de 2013-14, en la que fue decimocuarto; descendió en 2015-16 y volvió en 2017-18, cuando fue sexto y llegó a la final de la Magyar Kupa. Fue segundo en la liga en 2020-21 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pusk%C3%A1s_Akad%C3%A9mia_FC"
+      ]
+    },
+    "sfc-opava": {
+      "hook": "Club de Silesia fundado en 1907, finalista de la Copa Checa en 2017.",
+      "history": [
+        "El SFC Opava nació en 1907 como Troppauer Fussballverein y tuvo muchos nombres, entre ellos Deutscher Sportverein Troppau, Slezan, Baník, Ostroj y Kaučuk, antes de adoptar el actual en 1998. Juega en el Stadion v Městských sadech, con capacidad para 7.758 espectadores.",
+        "Jugó en la Primera Liga checa en 1995-2000, 2001-02 y 2003-05, y otra vez tras ganar la Liga Nacional de Fútbol en 2017-18, para descender en 2021. Llegó a la final de la Copa Checa en 2016-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SFC_Opava"
+      ]
+    },
+    "lechia-gdansk": {
+      "hook": "Los blanquiverdes de Gdańsk, fundados en 1945, ganadores de la Copa de Polonia en 1983 y 2019.",
+      "history": [
+        "El Lechia se fundó el 7 de agosto de 1945 como BOP Baltia Gdańsk por la Oficina de Reconstrucción de Puertos, y tomó en 1946 el nombre del club de Lwów Lechia porque muchos fundadores procedían de esa ciudad. Se fusionó con el Olimpia Poznań en 1995 y con el Polonia Gdańsk en 1998, y en 2001 empezó un nuevo Lechia independiente en la sexta categoría.",
+        "El club ganó la Copa y la Supercopa de Polonia en 1983 y 2019, fue tercero en la liga en 1956 y 2018-19 y juega en el Polsat Plus Arena Gdańsk, con capacidad para 41.620 espectadores, desde 2011-12. La página lo sitúa en la I liga para 2026-27."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk"
+      ]
+    },
+    "fc-wacker-innsbruck-2002": {
+      "hook": "El club de Innsbruck de 2002, sucesor espiritual del Tirol y del antiguo Wacker.",
+      "history": [
+        "El FC Wacker Tirol se fundó el 21 de junio de 2002, después de la quiebra del FC Tirol Innsbruck, y adoptó el nombre de FC Wacker Innsbruck en 2007 para honrar al club original. Juega en el Tivoli-Neu, con capacidad para 16.008 espectadores.",
+        "El club llegó a la Bundesliga en 2004, fue sexto y séptimo en sus dos primeras temporadas en ella, descendió en 2008, ganó la Erste Liga en 2009-10 y volvió a jugar en la Bundesliga de 2010 a 2014. En 2022 no solicitó la licencia y fue colocado en la Tiroler Liga; ganó la Regionalliga West en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Wacker_Innsbruck_(2002)"
+      ]
+    },
+    "fc-juniors-oo": {
+      "hook": "Club de Pasching fundado en 2007, ganador de la Copa de Austria de 2013 desde la tercera categoría.",
+      "history": [
+        "El club se fundó el 16 de mayo de 2007 como FC Superfund Pasching, formó un sindicato con el filial del LASK desde 2014 y pasó a ser FC Juniors OÖ en 2017. Juega en el voestalpine Stadion, con capacidad para 7.870 espectadores, y se le apoda Schwarz-Grün, negriverde.",
+        "Jugando en la Regionalliga Mitte ganó la Copa de Austria de 2012-13, al vencer por 1-0 al Austria Wien en la final de Viena, y cayó ante el Estoril Praia en la ronda de play-off de la Europa League, por 4-1 en el global. Jugó en la 2. Liga en 2018-19 como club independiente."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Pasching"
+      ]
     }
   },
   "person": {
