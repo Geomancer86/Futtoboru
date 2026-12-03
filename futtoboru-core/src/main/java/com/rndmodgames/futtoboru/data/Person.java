@@ -44,6 +44,8 @@ public class Person implements Serializable {
     private Long currentClubId;
     /** R-05: the club he last left (G-04 rollover), for the May "not retained" lists; optional in saves */
     private Long previousClubId;
+    /** AGE-01: the season (its first year) at whose close he retired, null while he plays on; optional in saves */
+    private Integer retiredSeason;
     
     private Profession primaryProfession;
     private Country currentCountry;
@@ -166,6 +168,18 @@ public class Person implements Serializable {
 
     public Long getCurrentClubId() {
         return currentClubId;
+    }
+
+    public Integer getRetiredSeason() {
+        return retiredSeason;
+    }
+
+    public void setRetiredSeason(Integer retiredSeason) {
+        this.retiredSeason = retiredSeason;
+    }
+
+    public boolean isRetired() {
+        return retiredSeason != null;
     }
 
     public Long getPreviousClubId() {

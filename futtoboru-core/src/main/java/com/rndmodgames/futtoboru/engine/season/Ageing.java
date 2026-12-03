@@ -1,0 +1,167 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Random;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.PlayerInjury;
+import com.rndmodgames.futtoboru.data.recruitment.Candidate;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
+import com.rndmodgames.futtoboru.engine.training.TrainingDrift;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * AGE-01: the yearly ageing of every man at the 1 May rollover (called once from
+ * {@link ContractManager#rollover}, every club alike, plus free agents and candidate pools). Young men grow, the late
+ * twenties hold, from 30 the body falls, harder past 33; men retire with a chance that rises with age, is lower for
+ * good men and higher for the long injured. All numbers are placeholders (D30). Each man draws from his own
+ * {@link Random} derived from the game seed, the season and his id, never from the shared stream, so the result does
+ * not depend on iteration order and existing seeded runs do not move.
+ */
+public final class Ageing {
+
+    /** The trainable attributes ({@link TrainingDrift#get}) the years work on */
+    public static final String[] ATTRIBUTES = { "acceleration", "speed", "stamina", "strength", "endurance", "jumping",
+            "dexterity", "passing", "kicking", "longShots", "trickShots", "heading", "oneTwos", "freeKicks",
+            "cornerKicks", "penaltyKicks", "throwIns", "marking", "tackling", "dribbling" };
+
+    /** An injury of this many days or more counts as long (placeholder) */
+    static final int LONG_INJURY_DAYS = 60;
+    static final float MIN = 3f;
+    static final float MAX = 23f;
+
+    private Ageing() {
+    }
+
+    /** A man who retired this rollover and the club he played for (null for a free agent or a candidate). */
+    public record Retirement(Player player, Club club, int age) {
+    }
+
+    /** @return the mean yearly change of an attribute at this age (placeholder): growth, hold, decline */
+    public static double yearlyChange(int age) {
+        if (age <= 20) {
+            return 1.0;
+        } else if (age <= 23) {
+            return 0.6;
+        } else if (age <= 26) {
+            return 0.2;
+        } else if (age <= 29) {
+            return 0.0;
+        } else if (age <= 32) {
+            return -0.4;
+        }
+        return -0.9 - 0.2 * Math.min(8, age - 33);
+    }
+
+    /**
+     * @return the chance he retires this year: none before 30 (and none before 33 unless long injured); then it rises
+     *         with age, scaled down for a good man (ability 0-1) and doubled for a long-injured one
+     */
+    public static double retireChance(int age, double ability, boolean longInjured) {
+        if (age < 30 || (age < 33 && !longInjured)) {
+            return 0;
+        }
+        if (age >= 45) {
+            return 1.0; // nobody plays on past 45 (placeholder)
+        }
+        double base = age < 33 ? 0.05 : Math.min(1.0, 0.06 + 0.13 * (age - 33));
+        double skill = Math.max(0.4, Math.min(1.4, 1.4 - 1.2 * ability));
+        double chance = base * skill * (longInjured ? 2.0 : 1.0);
+        return Math.max(0, Math.min(1.0, chance));
+    }
+
+    static Random randomFor(SaveGame g, int season, Player p) {
+        long seed = g.getSeed() != null ? g.getSeed() : 0L;
+        long id = ContractManager.idOf(p) != null ? ContractManager.idOf(p) : 0L;
+        long x = seed * 0x9E3779B97F4A7C15L + season * 0xBF58476D1CE4E5B9L + id * 0x94D049BB133111EBL;
+        x ^= x >>> 31;
+        x *= 0xBF58476D1CE4E5B9L;
+        x ^= x >>> 29;
+        return new Random(x);
+    }
+
+    private static boolean longInjured(Player p) {
+        PlayerInjury i = p.getInjury();
+        return i != null && i.getDaysOut() != null && i.getDaysOut() >= LONG_INJURY_DAYS;
+    }
+
+    /** Ages one man: his attributes move; @return true when he retires */
+    static boolean age(SaveGame g, int season, LocalDate day, Player p) {
+        Random r = randomFor(g, season, p);
+        int age = ContractTerms.age(p, day);
+        double mean = yearlyChange(age);
+        for (String name : ATTRIBUTES) {
+            Float v = TrainingDrift.get(p, name);
+            if (v == null) {
+                continue;
+            }
+            double delta = mean + (r.nextDouble() - 0.5) * 0.4;
+            TrainingDrift.set(p, name, (float) Math.max(MIN, Math.min(MAX, v + delta)));
+        }
+        return r.nextDouble() < retireChance(age, ContractTerms.ability(p), longInjured(p));
+    }
+
+    /**
+     * Ages every man in the game for the season that ended and retires some of them.
+     *
+     * @param season the season that ended (its first year, as the rollover's argument)
+     * @return the men who retired, clubs in id order, then free agents, then candidates
+     */
+    public static List<Retirement> run(SaveGame g, int season, LocalDate day) {
+        List<Retirement> out = new ArrayList<>();
+        if (g == null) {
+            return out;
+        }
+        java.util.Set<Player> done = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+        for (Club club : ContractManager.uniqueClubs(g)) {
+            List<Player> men = new ArrayList<>(club.getPlayers());
+            for (Player p : men) {
+                if (p != null && p.getPerson() != null && done.add(p) && age(g, season, day, p)) {
+                    retire(g, club, p, season);
+                    out.add(new Retirement(p, club, ContractTerms.age(p, day)));
+                }
+            }
+        }
+        for (Player p : new ArrayList<>(g.getFreeAgents())) {
+            if (p != null && p.getPerson() != null && done.add(p) && age(g, season, day, p)) {
+                retire(g, null, p, season);
+                out.add(new Retirement(p, null, ContractTerms.age(p, day)));
+            }
+        }
+        for (Iterator<Candidate> it = g.getCandidates().iterator(); it.hasNext();) {
+            Player p = it.next().getPlayer();
+            if (p != null && p.getPerson() != null && !p.getPerson().isRetired() && done.add(p) && age(g, season, day, p)) {
+                p.getPerson().setRetiredSeason(season);
+                it.remove();
+                out.add(new Retirement(p, null, ContractTerms.age(p, day)));
+            }
+        }
+        return out;
+    }
+
+    /** He leaves his club, its books and the pools for good, marked retired in {@code season}. */
+    private static void retire(SaveGame g, Club club, Player p, int season) {
+        if (club != null) {
+            Registrations.cancelPending(g, club, p);
+            club.getPlayers().removeIf(x -> x == p);
+            PlayerContract c = club.getContractForPlayer(ContractManager.idOf(p));
+            while (c != null) {
+                club.getPlayerContracts().remove(c);
+                c = club.getContractForPlayer(ContractManager.idOf(p));
+            }
+            if (club.getId() != null) {
+                p.getPerson().setPreviousClubId(club.getId());
+            }
+        }
+        g.getFreeAgents().removeIf(x -> x == p);
+        p.getPerson().setCurrentClubId(null);
+        p.getPerson().setRetiredSeason(season);
+    }
+}

@@ -217,6 +217,13 @@ public class PlayerDetailScreenTable extends VisTable {
         }
         infoTable.add(new VisLabel(clubName)).left();
         infoTable.row();
+        // AGE-01: a man who has retired says in which season
+        String retired = PlayerDetailData.retiredSeasonText(currentPlayer);
+        if (retired != null) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("pd_retired_season"))).left().width(UiTheme.size("col.label"));
+            infoTable.add(new VisLabel(retired)).left();
+            infoTable.row();
+        }
         
         // G-02: fit, or the injury with the days left and the day he is back
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fitness"))).left().width(UiTheme.size("col.label"));
