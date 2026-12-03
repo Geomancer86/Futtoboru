@@ -85,8 +85,8 @@ public final class ClubFrontPage {
         }
         if (club.getStadium() != null) {
             String ground = club.getStadium().getName() == null ? "" : club.getStadium().getName();
-            if (club.getStadium().getCapacity() != null) {
-                ground += " (" + GameFormat.integer(club.getStadium().getCapacity()) + ")";
+            if (club.getStadium().getCapacity() != null) { // STARS-04 (D46): the size as a word, not a figure
+                ground += " (" + GroundRating.capacityText(club.getStadium(), save.getCurrentClub()) + ")";
             }
             line(info, "club_stadium", ground);
         }

@@ -502,6 +502,7 @@ public final class Signings {
         c.setIsActive(true);
         club.getPlayers().add(p);
         club.addPlayerContract(c);
+        com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, club);
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(club.getId());
         }

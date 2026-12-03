@@ -104,7 +104,7 @@ public class ClubDetailScreenTable extends VisTable {
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), Money.format(club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
-        VisTable stadiumCard = ClubFacts.stadiumCard(club);
+        VisTable stadiumCard = ClubFacts.stadiumCard(club, currentGame.getCurrentClub());
         VisTable story = ClubFacts.stadiumStory(club);
 
         VisTable details = Cards.card();
@@ -378,6 +378,8 @@ public class ClubDetailScreenTable extends VisTable {
             historyCard.add(historyPanel).left().growX();
             page.add(historyCard).colspan(2).top().left().growX().pad(gap).row();
         }
+        // AN-02: the club's record book
+        page.add(ClubRecordsPanel.records(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
         com.kotcrab.vis.ui.widget.VisScrollPane scroll = UiScroll.vertical(page);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);

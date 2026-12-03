@@ -658,7 +658,9 @@ public class MatchResultScreenTable extends VisTable {
         addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
         addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
         if (ground != null && ground.getCapacity() != null) {
-            addFact(facts, LanguageModLoader.getValue("match_capacity"), GameFormat.integer(ground.getCapacity()));
+            // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
+            addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
+                    .capacityText(ground, game.getSession().getGame().getCurrentClub()));
         }
         // P2-14: who took the gate at a neutral ground (1888-89: the Football Association)
         // MD-01i: the weather the match was played in (what the instant result knows: its weather stream)
