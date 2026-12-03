@@ -32,7 +32,9 @@ public final class PoseCues {
         /** D-01 (appended): a short side-foot pass (under {@link #LONG_PASS_M}); outfield only. */
         PASS("pass", 3, 10),
         /** VIEW-DIVE (appended): a keeper's hand-off in a dive (parry): the arm pushes the ball away. */
-        PARRY("parry", 3, 10);
+        PARRY("parry", 3, 10),
+        /** ANIM-06 (appended): a keeper's volley from the hands (punt) and drop-kick; keeper only. */
+        PUNT("punt", 4, 10), DROPKICK("dropkick", 4, 10);
 
         public final String anim;
         public final int frames;
@@ -155,7 +157,8 @@ public final class PoseCues {
             case ActionRecord.CAUGHT -> keeper ? (wide ? Cue.DIVE : Cue.CATCH) : Cue.NONE;
             case ActionRecord.PARRIED -> keeper ? (wide ? Cue.PARRY : Cue.PUNCH) : Cue.NONE;
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
-            case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : shortPass(r) && !keeper ? Cue.PASS : Cue.NONE;
+            case ActionRecord.KICKED -> keeper && r.handled ? (r.intent == ActionIntent.PASS ? Cue.DROPKICK : Cue.PUNT)
+                    : longKick(r) ? Cue.KICK : shortPass(r) && !keeper ? Cue.PASS : Cue.NONE;
             case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;
             case ActionRecord.TOUCHED -> r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
             default -> Cue.NONE;
@@ -226,7 +229,7 @@ public final class PoseCues {
         }
         grow(actor);
         cue[actor] = c;
-        start[actor] = c == Cue.KICK ? now - (double) KICK_CONTACT_FRAME / c.fps : now;
+        start[actor] = c == Cue.KICK || c == Cue.PUNT || c == Cue.DROPKICK ? now - (double) KICK_CONTACT_FRAME / c.fps : now;
         this.heading[actor] = heading;
     }
 

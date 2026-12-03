@@ -93,12 +93,14 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private int[] directions = new int[64];
     private int count;
     private boolean prepared;
+    private double takerDist;
 
     public ActorPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_ACTORS);
         this.view = view;
         this.interpolation = interpolation;
         interpolation.setTrainers(view.trainers());
+        interpolation.setRunUp(view.runUp());
     }
 
     @Override
@@ -173,7 +175,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         ballView = null;
         overheadBall = null;
         feedTrainers();
+        feedRunUp();
         interpolation.placeHelped();
+        interpolation.placeRunUp();
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
@@ -245,7 +249,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 officials(cues, law, now);
             }
         }
-        cues.setThrowReady(throwTaker());
+        int taker = throwTaker(RestartType.THROW_IN);
+        cues.setThrowReady(view.runUp().holdsReady(taker) ? -1 : taker);
     }
 
     /** ANIM-01: the {@link PoseCues#APPEALERS} outfield men of the claiming side nearest the spot raise an arm. */
@@ -405,10 +410,28 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         return null;
     }
 
-    /** The man of the throw-in side nearest the spot while a throw-in awaits, else -1. */
-    private int throwTaker() {
+    /**
+     * ANIM-06: while a goal kick or throw-in awaits, tells {@link SetPieceRunUp} the seconds to its ready tick and the
+     * man who will take it (the nearest of the side), so he is drawn stepping back and running up to the ball.
+     */
+    private void feedRunUp() {
+        SetPieceRunUp ru = view.runUp();
         PlayStateComponent state = ballView == null ? null : playStates.get(ballView.entity);
-        if (state == null || !state.stopped() || state.restartType() != RestartType.THROW_IN) {
+        if (state == null || !state.stopped() || state.restartType() == null) {
+            ru.clear();
+            return;
+        }
+        RestartType type = state.restartType();
+        int taker = type == RestartType.GOAL_KICK || type == RestartType.THROW_IN ? throwTaker(type) : -1;
+        double ttr = (state.readyTick - (view.tick() - 1 + view.alpha())) * view.tickSeconds();
+        ru.update(type, state.restartX, state.restartY, state.readyTick, ttr, taker, takerDist);
+    }
+
+    /** The man of the restart side nearest the spot while {@code type} awaits, else -1; his distance in takerDist. */
+    private int throwTaker(RestartType type) {
+        PlayStateComponent state = ballView == null ? null : playStates.get(ballView.entity);
+        takerDist = Double.MAX_VALUE;
+        if (state == null || !state.stopped() || state.restartType() != type) {
             return -1;
         }
         int best = -1;
@@ -423,6 +446,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (d < bestD) {
                 bestD = d;
                 best = ids.get(t.entity).index;
+                takerDist = Math.sqrt(d);
             }
         }
         return best;
@@ -574,6 +598,16 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
             PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
             p.holding = poss != null && poss.held && poss.holderIndex == id.index;
+            SetPieceRunUp runUp = view.runUp();
+            if (runUp.drives(id.index)) { // ANIM-06: drawn stepping back / running up: his own speed and facing, no wind-up
+                p.vx = runUp.velocityX();
+                p.vy = runUp.velocityY();
+                p.facing = runUp.facing();
+                p.hasFacing = true;
+                p.facingLocked = true;
+                p.windup = false;
+                p.anticipation = PoseCues.Anticipation.NONE;
+            }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
