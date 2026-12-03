@@ -104,7 +104,7 @@ public class ClubDetailScreenTable extends VisTable {
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), Money.format(club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
-        VisTable stadiumCard = ClubFacts.stadiumCard(club);
+        VisTable stadiumCard = ClubFacts.stadiumCard(club, currentGame.getCurrentClub());
         VisTable story = ClubFacts.stadiumStory(club);
 
         VisTable details = Cards.card();

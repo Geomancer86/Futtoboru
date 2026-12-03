@@ -18,7 +18,6 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.system.Log;
-import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -214,7 +213,7 @@ public final class GroundArt implements Disposable {
             if (stadium.getCapacity() != null) {
                 panel.row();
                 VisLabel capacity = new VisLabel(LanguageModLoader.getValue("ground_capacity") + ": "
-                        + GameFormat.integer(stadium.getCapacity()));
+                        + com.rndmodgames.futtoboru.tables.club.GroundRating.capacityText(stadium, null)); // D46
                 capacity.setColor(UiTheme.color("text.secondary"));
                 panel.add(capacity).center();
             }
