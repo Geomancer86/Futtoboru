@@ -789,6 +789,176 @@
       "sources": [
         "https://en.wikipedia.org/wiki/S.S._Virtus"
       ]
+    },
+    "kf-elbasani": {
+      "hook": "Un club de Elbasan de 1929, campeón de Albania en 1983-84 y 2005-06, disuelto en 2022.",
+      "history": [
+        "El KF Elbasani se fundó en 1929 en Elbasan por la fusión del Afërdita y el Përparimi, y se llamó Labinoti Elbasan de 1958 a 1991. Jugaba en el Elbasan Arena, inaugurado en 1967 como Estadio Labinot, con capacidad para unas 12.500 personas.",
+        "El club ganó la Kategoria Superiore en 1983-84 y 2005-06 y la Copa de Albania en 1975 y 1992, y se disolvió en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Elbasani"
+      ]
+    },
+    "kf-bylis-ballsh": {
+      "hook": "Un club de Ballsh de 1972, subcampeón de la Copa de Albania en 2012-13.",
+      "history": [
+        "El Bylis se fundó el 14 de julio de 1972 en Ballsh como Unaza e Përpunimit të Thellë të Naftës, y fue Ballshi i Ri desde 1980 y Ballshi de 1991 a 1992. Juega en el Estadio Adush Muça, con capacidad para 2.464 personas.",
+        "El club ganó la Kategoria e Parë cuatro veces, de 2007-08 a 2021-22, perdió la final de Copa de 2012-13 y descendió de la máxima categoría en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+      ]
+    },
+    "kf-teuta-durres": {
+      "hook": "Un club de Durrës de 1920, campeón de Albania en 1993-94 y 2020-21.",
+      "history": [
+        "El Teuta se fundó el 29 de enero de 1920 en Durrës como Klubi Sportiv Urani, tomó el nombre de Teuta en 1930, fue Lokomotiva Durrës de 1958 a 1991 y es el KS Teuta Durrës desde 1991. Juega en el Estadio Niko Dovana, con capacidad para 12.040 personas, inaugurado en 1965.",
+        "El club ganó la Kategoria Superiore en 1993-94 y 2020-21 y la Copa de Albania en 1994-95, 1999-2000, 2004-05 y 2019-20."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+      ]
+    },
+    "kf-vora": {
+      "hook": "Un club de Vorë de 1989, en la máxima categoría de Albania en 2025-26.",
+      "history": [
+        "El KF Vora se fundó en 1989 en Vorë. Juega en el Estadio Vora, con capacidad para 3.200 personas.",
+        "El club ganó la Kategoria e Parë en 2024-25 y terminó séptimo en la Kategoria Superiore en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Vora"
+      ]
+    },
+    "fc-alashkert": {
+      "hook": "Un club de Martuni refundado en 2011 y con sede en Ereván, cuatro veces campeón de Armenia.",
+      "history": [
+        "El Alashkert se fundó en 1990 en Martuni, se disolvió a principios de 2000 y fue refundado a finales de 2011 por Bagrat Navoyan; se trasladó a Ereván en 2013-14. Juega en el Estadio Alashkert, con capacidad para 6.850 personas.",
+        "El club ganó la Premier League de Armenia en 2015-16, 2016-17, 2017-18 y 2020-21 y la Copa en 2018-19."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Alashkert"
+      ]
+    },
+    "fc-bkma-yerevan": {
+      "hook": "Un club militar de Ereván, revivido en 2019 tras desaparecer en 1997.",
+      "history": [
+        "El BKMA Ereván, el Club Deportivo Central del Ejército, se fundó en 1947 y jugó en la era soviética como CSKA Ereván; desapareció a mediados de 1997 y revivió en 2019. Juega en el Estadio de la Academia de Fútbol de Ereván, con capacidad para 1.428 personas.",
+        "La página no recoge títulos; el club terminó séptimo en la Premier League de Armenia en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_BKMA_Yerevan"
+      ]
+    },
+    "fc-gandzasar-kapan": {
+      "hook": "Un club de Kapan fundado en 2004, ganador de la Copa de Armenia en 2017-18.",
+      "history": [
+        "El Gandzasar Kapan se fundó en 2004 en Kapan, en la provincia de Syunik. Juega en el Estadio de Kapan, con capacidad para 3.000 personas.",
+        "El club ganó la Copa de Armenia en 2017-18 y la Primera Liga en 2023-24, y terminó octavo de 11 en la Premier League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Gandzasar_Kapan"
+      ]
+    },
+    "fc-pyunik": {
+      "hook": "Un club de Ereván de 1992, muchas veces campeón de Armenia, el último en 2023-24.",
+      "history": [
+        "El Pyunik se fundó el 20 de enero de 1992 en Ereván como Homenetmen Yerevan y es el FC Pyunik desde 1995; se retiró tras 1998 y volvió al absorber al FC Armenicum. Juega en el Estadio Republicano Vazgen Sargsyan, con capacidad para 14.403 personas.",
+        "El club ganó la liga en 1992, 1995-96, 1996-97, todos los años de 2001 a 2010, y en 2014-15, 2021-22 y 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Pyunik"
+      ]
+    },
+    "fc-shirak": {
+      "hook": "Un club de Gyumri de 1958, campeón de Armenia en 1992, 1994, 1999 y 2012-13.",
+      "history": [
+        "El Shirak se fundó en 1958 en Gyumri como Shirak Leninakan y pasó a ser Shirak Gyumri a finales de 1992. Juega en el Estadio Municipal de Gyumri, con capacidad para 4.500 personas, inaugurado en 1924.",
+        "El club ganó la liga de Armenia en 1992, 1994, 1999 y 2012-13 y la Copa en 2011-12 y 2016-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Shirak"
+      ]
+    },
+    "fc-urartu": {
+      "hook": "Un club fundado en 1992 como Banants y rebautizado Urartu en 2019, campeón de Armenia en 2013-14 y 2022-23.",
+      "history": [
+        "El Urartu se fundó en 1992 en la aldea de Kotayk como Banants, se fusionó con el FC Kotayk en 1995, se trasladó a Ereván en 2001 y tomó el nombre de Urartu el 1 de agosto de 2019. Juega en el Estadio Urartu, con capacidad para 4.860 personas, inaugurado en 2008.",
+        "El club ganó la Premier League de Armenia en 2013-14 y 2022-23 y la Copa en 1992, 2007, 2016 y 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Urartu"
+      ]
+    },
+    "fc-noah": {
+      "hook": "Un club de Abovyan fundado en 2017 como Artsakh, campeón de Armenia en 2024-25.",
+      "history": [
+        "El Noah se fundó en 2017 en Abovyan como FC Artsakh y fue rebautizado FC Noah en 2019 tras ser vendido a Karen Abrahamyan. Juega en el Estadio Municipal de Abovyan, con capacidad para 3.946 personas.",
+        "El club ganó la Premier League de Armenia en 2024-25 y la Copa en 2019-20, 2024-25 y 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Noah"
+      ]
+    },
+    "zira-fk": {
+      "hook": "Un club de Bakú fundado en 2014, subcampeón de la Premier League en 2015-16, 2023-24 y 2024-25.",
+      "history": [
+        "El Zira se fundó el 28 de julio de 2014 y tiene su sede en Zirə, Bakú. Juega en el Zira Olympic Sport Complex Stadium, con capacidad para 1.500 personas.",
+        "La página no recoge una sección de títulos; el club fue subcampeón de la Premier League en 2015-16, 2023-24 y 2024-25 y perdió tres finales de Copa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zira_FK"
+      ]
+    },
+    "gabala-fc": {
+      "hook": "Un club de Qabala fechado en 2005, ganador de la Copa de Azerbaiyán en 2018-19 y 2022-23.",
+      "history": [
+        "El Gabala (Qəbələ İdman Klubu) da el 4 de mayo de 2005 como fecha de fundación, aunque la página dice que empezó como Goy Gol el 3 de julio de 1995, y pasó a ser Gilan PFK al trasladarse a Qabala en 2006 y Qəbələ PFK el 31 de agosto de 2007. Juega en el Gabala City Stadium, con capacidad para 3.748 personas.",
+        "El club ganó la Copa de Azerbaiyán en 2018-19 y 2022-23 y fue subcampeón de la Premier League en 2016-17 y 2017-18."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gabala_FC"
+      ]
+    },
+    "sumgayit-fk": {
+      "hook": "Un club de Sumgait fundado en 2010, subcampeón de la Copa de Azerbaiyán en 2018-19 y 2020-21.",
+      "history": [
+        "El Sumgayit se fundó en 2010 en Sumgait y entró en la máxima categoría en mayo de 2011 con una plaza de invitación, en lugar del desaparecido Absheron. Juega en el Estadio Municipal de Sumgayit, con capacidad para 9.502 personas.",
+        "El club perdió las finales de la Copa de Azerbaiyán de 2018-19 y 2020-21 y terminó séptimo de 12 en la Premier League en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sumgayit_FK"
+      ]
+    },
+    "kapaz-pfk": {
+      "hook": "Un club de Ganja de 1959, tres veces campeón de Azerbaiyán en los noventa y campeón de la Primera Liga soviética en 1967.",
+      "history": [
+        "El Kapaz se fundó en 1959 en Ganja como Toxucu, fue Dinamo Kirovobad desde 1968 y Kapaz desde 1982, y es el Kapaz PFC desde 2011. Juega en el Estadio Municipal de Ganja, con capacidad para 15.343 personas.",
+        "El club ganó la liga de Azerbaiyán en 1994-95, 1997-98 y 1998-99, la Copa cuatro veces en los noventa y la Primera Liga soviética en 1967."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kapaz_PFK"
+      ]
+    },
+    "shamakhi-fk": {
+      "hook": "Un club que fue Inter Bakú hasta 2017 y se trasladó a Shamakhi, campeón de Azerbaiyán en 2007-08 y 2009-10.",
+      "history": [
+        "El Shamakhi FK se fundó en 1997 y jugó como Khazar University (1999-2004), Inter Bakú (2004-2017) y Keşlə (2017-2022) antes de ser Şamaxı FK en abril de 2022. Juega en el Estadio Municipal de Shamakhi, con capacidad para 2.176 personas.",
+        "El club ganó la Premier League de Azerbaiyán en 2007-08 y 2009-10 y la Copa en 2017-18 y 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shamakhi_FK"
+      ]
+    },
+    "araz-naxcivan-pfk": {
+      "hook": "Un club de Najicheván de 1967, restablecido en 2013, tercero en la Premier League de Azerbaiyán en 2024-25.",
+      "history": [
+        "El Araz-Naxçıvan se fundó en 1967 en Najicheván, desapareció tras el colapso soviético, se reconstituyó en 2001 y volvió a quebrar en menos de un año, y fue restablecido el 23 de mayo de 2013. Juega en el Estadio Municipal de Najicheván, con capacidad para 12.800 personas.",
+        "El club ganó la Primera División en 2013-14 y 2022-23 y fue tercero en la Premier League en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Araz-Naxçıvan_PFK"
+      ]
     }
   }
 }

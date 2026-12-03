@@ -1517,5 +1517,444 @@
     ],
     "founded": 1964,
     "notes": "R-342: founded 1964 in Acquaviva; former names not printed. Ground Stadio di Acquaviva, capacity 2,000, opening not printed. Campionato Sammarinese 2023-24, 2024-25 (runners-up 1987-88, 2025-26); Coppa Titano 2022-23, 2024-25; Super Coppa 2023, 2024, 2025; Federal Trophy 1988; 2nd of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-elbasani",
+    "name": "Elbasani",
+    "fullName": "Klubi i Futbollit Elbasani",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Elbasani"
+    ],
+    "founded": 1929,
+    "notes": "R-342: founded 1929 in Elbasan from the fusion of Afërdita Elbasan and Përparimi Elbasan; names as printed: Urani Elbasan (1929), KS Skampa Elbasan (briefly, before 1930), Bashkimi Elbasanas (1933), KS Elbasani (1949), KF Puna Elbasan (1950), KS Labinoti Elbasan (1958-1991), KF Elbasani after 1991. Ground Elbasan Arena (opened 1967 as Labinot Stadium), capacity 12,500 (infobox) or 12,800 (text, after the 2014 reconstruction). Kategoria Superiore 1983-84, 2005-06; Kategoria e Parë 1933, 1958, 2001-02, 2013-14; Cup 1975, 1992; Supercup 1992; dissolved 2022 (last season Kategoria e Dytë 2021-22, 7th in Group A). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Urani Elbasan",
+        "from": 1929,
+        "to": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "Bashkimi Elbasanas",
+        "from": 1933,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KS Elbasani",
+        "from": 1949,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KF Puna Elbasan",
+        "from": 1950,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KS Labinoti Elbasan",
+        "from": 1958,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-bylis-ballsh",
+    "name": "Bylis",
+    "fullName": "Klubi i Futbollit Bylis",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+    ],
+    "founded": 1972,
+    "notes": "R-342: founded 14 July 1972 in Ballsh (Mallakastër municipality); names as printed: Unaza e Përpunimit të Thellë të Naftës (1972-80), Ballshi i Ri (1980-91), Ballshi (1991-92). Ground Adush Muça Stadium, capacity 2,464, city and opening not printed. Cup runners-up 2012-13; Kategoria e Parë 2007-08, 2009-10, 2014-15, 2021-22; Kategoria e Dytë 1984-85, 2006-07; finished 9th and was relegated from the Kategoria Superiore in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Unaza e Përpunimit të Thellë të Naftës",
+        "from": 1972,
+        "to": 1980,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      },
+      {
+        "name": "Ballshi i Ri",
+        "from": 1980,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      },
+      {
+        "name": "Ballshi",
+        "from": 1991,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-teuta-durres",
+    "name": "Teuta",
+    "fullName": "Klubi i Futbollit Teuta",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+    ],
+    "founded": 1920,
+    "notes": "R-342: founded 29 January 1920 in Durrës; names as printed: Klubi Sportiv Urani 1920-1922, Sport Klub Durrës 1922-1930, Klubi Sportiv Teuta Durrës from 1930, KS Ylli i Kuq Durrës (Communist era, year not printed), SK Durrës 1950, SK Puna Durrës 1951, KS Lokomotiva Durrës 1958-1991, KS Teuta Durrës since 1991. Ground Niko Dovana Stadium, capacity 12,040 (infobox) or around 13,000 (text), opened 1965. Kategoria Superiore 1993-94, 2020-21; Cup 1994-95, 1999-2000, 2004-05, 2019-20; Supercup 2020, 2021; Kategoria e Parë 1959, 1961; Kategoria Superiore 8th in 2025-26. Page read to 100,000 of 103,494 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Klubi Sportiv Urani",
+        "from": 1920,
+        "to": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "Sport Klub Durrës",
+        "from": 1922,
+        "to": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "SK Durrës",
+        "from": 1950,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "SK Puna Durrës",
+        "from": 1951,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "KS Lokomotiva Durrës",
+        "from": 1958,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-vora",
+    "name": "Vora",
+    "fullName": "Vora Futboll Klub",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Vora"
+    ],
+    "founded": 1989,
+    "notes": "R-342: founded 1989 in Vorë; former names not printed. Ground Vora Stadium, capacity 3,200, city and opening not printed. Kategoria e Parë 2024-25; Kategoria e Dytë 2017-18, 2019-20, 2022-23; Kategoria e Tretë 2011-12; Kategoria Superiore 7th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-alashkert",
+    "name": "Alashkert",
+    "fullName": "Football Club Alashkert",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Alashkert"
+    ],
+    "founded": 1990,
+    "notes": "R-342: founded 1990 in Martuni; dissolved in early 2000 and refounded in late 2011 by Bagrat Navoyan; moved from Martuni to Yerevan for 2013-14. Ground Alashkert Stadium, Yerevan, capacity 6,850, opening not printed. Premier League 2015-16, 2016-17, 2017-18, 2020-21; Cup 2018-19; First League 2012-13; Supercup 2016, 2018, 2021. Page read to 100,000 of 148,610 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-bkma-yerevan",
+    "name": "BKMA Yerevan",
+    "fullName": "Բանակի Կենտրոնական Մարզական Ակումբ Երևան (Central Sport Club of the Army, Yerevan)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_BKMA_Yerevan"
+    ],
+    "founded": 1947,
+    "notes": "R-342: founded 1947 in Yerevan (date not printed); CSKA Yerevan in the Soviet era (years not printed); folded in mid-1997 and was inactive until revived in 2019 by the then Defence Minister David Tonoyan. Ground Yerevan Football Academy Stadium (existing staged ground yerevan-football-academy-stadium), capacity 1,428, city and opening not printed. Honours not printed; Armenian Premier League 7th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-gandzasar-kapan",
+    "name": "Gandzasar Kapan",
+    "fullName": "Football Club Gandzasar Kapan",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gandzasar_Kapan"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Kapan, Syunik Province (date not printed); former names not printed. Ground Kapan Stadium, capacity 3,000 (infobox); the text names Gandzasar Stadium, capacity 3,500; opening not printed. First League 2023-24; Cup 2017-18 (runners-up 2013-14); Super Cup runners-up 2018; Premier League 8th of 11 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-pyunik",
+    "name": "Pyunik",
+    "fullName": "Football Club Pyunik (Փյունիկ Ֆուտբոլային ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pyunik"
+    ],
+    "founded": 1992,
+    "notes": "R-342: founded 20 January 1992 in Yerevan (Kentron) as Homenetmen Yerevan (1992-1995), FC Pyunik from 1995; withdrew from football after 1998 and returned by absorbing FC Armenicum; ownership passed from Artur Soghomonyan to Anton Farber on 31 December 2024. Ground Vazgen Sargsyan Republican Stadium, capacity 14,403, opening not printed. League titles 1992, 1995-96, 1996-97, 2001-2010, 2014-15, 2021-22, 2023-24; Premier League 3rd of 10 in 2025-26. Page read to 100,000 of 142,025 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Homenetmen Yerevan",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pyunik"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-shirak",
+    "name": "Shirak",
+    "fullName": "Football Club Shirak (Շիրակ Ֆուտբոլային Ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shirak"
+    ],
+    "founded": 1958,
+    "notes": "R-342: founded 1958 in Gyumri as Shirak Leninakan; Shirak Kumayri after the Soviet collapse (c. 1992), Shirak Gyumri from late 1992 (first season under that name 1993). Ground Gyumri City Stadium, capacity 4,500, opened 1924. Premier League 1992, 1994, 1999, 2012-13; Cup 2011-12, 2016-17; Super Cup 1997, 2000, 2003, 2013, 2017, 2023; Premier League 7th of 11 in 2024-25 (the page prints no later season). Page read to 100,000 of 106,620 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Shirak Leninakan",
+        "from": 1958,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shirak"
+        ]
+      },
+      {
+        "name": "Shirak Kumayri",
+        "from": 1992,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shirak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-urartu",
+    "name": "Urartu",
+    "fullName": "Football Club Urartu (Ուրարտու Ֆուտբոլային Ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Urartu"
+    ],
+    "founded": 1992,
+    "notes": "R-342: founded 1992 (infobox 20 January, body text 21 January) in the village of Kotayk as Banants Kotayk; FC Banants until 1 August 2019, then FC Urartu; merged with FC Kotayk of Abovyan in 1995, demerged and moved to Yerevan in 2001, merged with FC Spartak Yerevan in early 2003 (Spartak became the youth academy). Ground Urartu Stadium, Yerevan, capacity 4,860, opened 2008 (3,600 seats then, expanded 2011). Premier League 2013-14, 2022-23; Cup 1992, 2007, 2016, 2022-23; Supercup 2014; Premier League 5th of 10 in 2025-26. Page read to 100,000 of 116,990 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Banants Kotayk",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Urartu"
+        ]
+      },
+      {
+        "name": "FC Banants",
+        "from": 1995,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Urartu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-noah",
+    "name": "Noah",
+    "fullName": "Football Club Noah",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Noah"
+    ],
+    "founded": 2017,
+    "notes": "R-342: founded 2017 in Abovyan (date not printed) as FC Artsakh (2017-2019); sold to Karen Abrahamyan and renamed FC Noah in 2019. Ground Abovyan City Stadium, capacity 3,946, opening not printed. Premier League 2024-25; Cup 2019-20, 2024-25, 2025-26; Supercup 2020, 2025. Page read to 100,000 of 108,494 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Artsakh",
+        "from": 2017,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Noah"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zira-fk",
+    "name": "Zira",
+    "fullName": "Zirə Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zira_FK"
+    ],
+    "founded": 2014,
+    "notes": "R-342: founded 28 July 2014, based in Zirə, Baku; former names not printed. Ground Zira Olympic Sport Complex Stadium, capacity 1,500, city and opening not printed. Honours not printed as a section; Cup runners-up 2021-22, 2023-24, 2025-26; Premier League second in 2015-16, 2023-24, 2024-25; 5th of 12 in 2025-26 (retried under the title Zira_FK after the 404 of the earlier title). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gabala-fc",
+    "name": "Gabala",
+    "fullName": "Qəbələ İdman Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabala_FC"
+    ],
+    "founded": 2005,
+    "notes": "R-342: founded 4 May 2005 per the infobox in Qabala (originally founded as Goy Gol on 3 July 1995); names as printed: Goy Gol (1995), Gilan PFK (after the 2006 move to Qabala), Qəbələ PFK (from 31 August 2007). Ground Gabala City Stadium, capacity 3,748, opening not printed. Premier League runners-up 2016-17, 2017-18; Cup 2018-19, 2022-23 (runners-up 2013-14, 2016-17, 2017-18); First Division 2005-06, 2024-25. Page read to 100,000 of 140,346 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Goy Gol",
+        "from": 1995,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gabala_FC"
+        ]
+      },
+      {
+        "name": "Gilan PFK",
+        "from": 2006,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gabala_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sumgayit-fk",
+    "name": "Sumgayit",
+    "fullName": "Sumqayıt Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sumgayit_FK"
+    ],
+    "founded": 2010,
+    "notes": "R-342: founded 2010 in Sumgait; the club announced in January 2012 that its old name was restored (the page does not give the name); entered the top flight in May 2011 as a wildcard replacing the defunct Absheron. Ground Sumgayit City Stadium (Mehdi Huseynzade Stadium), Sumgait, capacity 9,502, opening not printed. Cup runners-up 2018-19, 2020-21; Premier League 7th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kapaz-pfk",
+    "name": "Kapaz",
+    "fullName": "Kapaz Professional Football Club",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapaz_PFK"
+    ],
+    "founded": 1959,
+    "notes": "R-342: founded 1959 in Ganja as Toxucu; names as printed: Taraggi (year not printed), Dinamo Kirovobad (1968), Kapaz (1982), Kapaz (1991), Ganja (2005), Kapaz PFC (2011). Ground Ganja City Stadium, capacity 15,343, opening not printed. League 1994-95, 1997-98, 1998-99; Cup 1993-94, 1996-97, 1997-98, 1999-00; First Division 2009-10; Soviet First League 1967; Premier League 10th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Toxucu",
+        "from": 1959,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      },
+      {
+        "name": "Dinamo Kirovobad",
+        "from": 1968,
+        "to": 1982,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      },
+      {
+        "name": "FK Ganja",
+        "from": 2005,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shamakhi-fk",
+    "name": "Shamakhi",
+    "fullName": "Şamaxı Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shamakhi_FK"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 1997 (date not printed) in Shamakhi; names as printed: Xəzər Universiteti FK (1999-2004), İnter Bakı PİK (2004-2017; in summer 2004 the Khazar University club's rights passed to the newly created Inter Baku), Keşlə FK (2017-2022), Şamaxı FK (April 2022). Ground Shamakhi City Stadium, capacity 2,176 (infobox) or 2,200 (text), opening not stated. Premier League 2007-08, 2009-10; Cup 2017-18, 2020-21; CIS Cup 2011; Premier League 8th of 12 in 2025-26. Page read to 100,000 of 115,517 characters. The strings \"Inter Baku\" and \"Keşlə\" of the tables are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Xəzər Universiteti FK",
+        "from": 1999,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      },
+      {
+        "name": "İnter Bakı PİK",
+        "from": 2004,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      },
+      {
+        "name": "Keşlə FK",
+        "from": 2017,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "araz-naxcivan-pfk",
+    "name": "Araz-Naxçıvan",
+    "fullName": "Araz-Naxçıvan Peşəkar Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Araz-Naxçıvan_PFK"
+    ],
+    "founded": 1967,
+    "notes": "R-342: founded 1967 in Nakhchivan; ceased after the Soviet collapse, re-formed in 2001 and folded again within a year over finances, re-established 23 May 2013; former names not printed. Ground Nakhchivan City Stadium, capacity 12,800 (infobox) or 12,000 (text), opening not printed. First Division 2013-14, 2022-23; Premier League third in 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

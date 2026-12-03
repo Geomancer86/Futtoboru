@@ -756,5 +756,165 @@
     ],
     "notes": "R-342: capacity 2,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 2000
+  },
+  {
+    "id": "elbasan-arena",
+    "name": "Elbasan Arena",
+    "description": "Elbasan Arena (opened 1967 as Labinot Stadium), Elbasan, home of KF Elbasani; capacity 12,500 (12,800 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Elbasani"
+    ],
+    "notes": "R-342: capacity 12,500 in the infobox and 12,800 in the text after the 2014 reconstruction; opened 1967 as Labinot Stadium. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12500
+  },
+  {
+    "id": "adush-muca-stadium-ballsh",
+    "name": "Adush Muça Stadium",
+    "description": "Adush Muça Stadium, Ballsh, home of Bylis; capacity 2,464.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+    ],
+    "notes": "R-342: capacity 2,464 as printed; city and opening not printed (Ballsh is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2464
+  },
+  {
+    "id": "niko-dovana-stadium-durres",
+    "name": "Niko Dovana Stadium",
+    "description": "Niko Dovana Stadium, Durrës, home of Teuta; capacity 12,040 (around 13,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+    ],
+    "notes": "R-342: capacity 12,040 in the infobox and around 13,000 in the text; opened 1965. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12040
+  },
+  {
+    "id": "vora-stadium",
+    "name": "Vora Stadium",
+    "description": "Vora Stadium, Vorë, home of KF Vora; capacity 3,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Vora"
+    ],
+    "notes": "R-342: capacity 3,200 as printed; city and opening not printed (Vorë is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3200
+  },
+  {
+    "id": "alashkert-stadium-yerevan",
+    "name": "Alashkert Stadium",
+    "description": "Alashkert Stadium, Yerevan, home of FC Alashkert; capacity 6,850.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Alashkert"
+    ],
+    "notes": "R-342: capacity 6,850 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6850
+  },
+  {
+    "id": "kapan-stadium",
+    "name": "Kapan Stadium",
+    "description": "Kapan Stadium (Gandzasar Stadium in the text), Kapan, home of Gandzasar Kapan; capacity 3,000 (3,500 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gandzasar_Kapan"
+    ],
+    "notes": "R-342: capacity 3,000 in the infobox, 3,500 for Gandzasar Stadium in the text; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "vazgen-sargsyan-republican-stadium-yerevan",
+    "name": "Vazgen Sargsyan Republican Stadium",
+    "description": "Vazgen Sargsyan Republican Stadium, Yerevan, home of Pyunik; capacity 14,403.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pyunik"
+    ],
+    "notes": "R-342: capacity 14,403 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 14403
+  },
+  {
+    "id": "gyumri-city-stadium",
+    "name": "Gyumri City Stadium",
+    "description": "Gyumri City Stadium, Gyumri, home of Shirak; capacity 4,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shirak"
+    ],
+    "notes": "R-342: capacity 4,500 as printed; opened 1924. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "urartu-stadium-yerevan",
+    "name": "Urartu Stadium",
+    "description": "Urartu Stadium, Yerevan, home of FC Urartu; capacity 4,860.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Urartu"
+    ],
+    "notes": "R-342: capacity 4,860 as printed; opened 2008 with 3,600 seats and expanded in 2011. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4860
+  },
+  {
+    "id": "abovyan-city-stadium",
+    "name": "Abovyan City Stadium",
+    "description": "Abovyan City Stadium, Abovyan, home of FC Noah; capacity 3,946.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Noah"
+    ],
+    "notes": "R-342: capacity 3,946 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3946
+  },
+  {
+    "id": "zira-olympic-sport-complex-stadium",
+    "name": "Zira Olympic Sport Complex Stadium",
+    "description": "Zira Olympic Sport Complex Stadium, Zirə, Baku, home of Zira FK; capacity 1,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zira_FK"
+    ],
+    "notes": "R-342: capacity 1,500 as printed; city and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1500
+  },
+  {
+    "id": "gabala-city-stadium",
+    "name": "Gabala City Stadium",
+    "description": "Gabala City Stadium, Qabala, home of Gabala FC; capacity 3,748.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabala_FC"
+    ],
+    "notes": "R-342: capacity 3,748 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3748
+  },
+  {
+    "id": "sumgayit-city-stadium",
+    "name": "Sumgayit City Stadium",
+    "description": "Sumgayit City Stadium (Mehdi Huseynzade Stadium), Sumgait, home of Sumgayit FK; capacity 9,502.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sumgayit_FK"
+    ],
+    "notes": "R-342: capacity 9,502 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 9502
+  },
+  {
+    "id": "ganja-city-stadium",
+    "name": "Ganja City Stadium",
+    "description": "Ganja City Stadium, Ganja, home of Kapaz; capacity 15,343.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapaz_PFK"
+    ],
+    "notes": "R-342: capacity 15,343 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15343
+  },
+  {
+    "id": "shamakhi-city-stadium",
+    "name": "Shamakhi City Stadium",
+    "description": "Shamakhi City Stadium, Shamakhi, home of Shamakhi FK; capacity 2,176 (2,200 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shamakhi_FK"
+    ],
+    "notes": "R-342: capacity 2,176 in the infobox and 2,200 in the text; opening not stated. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2176
+  },
+  {
+    "id": "nakhchivan-city-stadium",
+    "name": "Nakhchivan City Stadium",
+    "description": "Nakhchivan City Stadium, Nakhchivan, home of Araz-Naxçıvan; capacity 12,800 (12,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Araz-Naxçıvan_PFK"
+    ],
+    "notes": "R-342: capacity 12,800 in the infobox and 12,000 in the text; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12800
   }
 ]
