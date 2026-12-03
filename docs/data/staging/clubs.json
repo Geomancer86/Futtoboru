@@ -2463,9 +2463,33 @@
     "founded": 1888,
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/MTK_Budapest_FC"
+      "https://en.wikipedia.org/wiki/MTK_Budapest_FC",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
     ],
-    "notes": "Founded 16 Nov 1888 by the assimilated Jewish middle class of Budapest as Magyar Testgyakorlók Köre. Football entered the championship only in 1903; the Football in Hungary page lists its football section as 1901."
+    "notes": "Founded 16 Nov 1888 by the assimilated Jewish middle class of Budapest as Magyar Testgyakorlók Köre. Football entered the championship only in 1903; the Football in Hungary page lists its football section as 1901.",
+    "nameHistory": [
+      {
+        "name": "Textiles SE",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MTK_Budapest_FC"
+        ]
+      },
+      {
+        "name": "Bástya SE",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MTK_Budapest_FC"
+        ]
+      },
+      {
+        "name": "Vörös Lobogó SE",
+        "from": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MTK_Budapest_FC"
+        ]
+      }
+    ]
   },
   {
     "id": "magyar-uszo-egylet",
@@ -5667,9 +5691,44 @@
     "country": "spain",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+      "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo",
+      "https://es.wikipedia.org/wiki/Arenas_Club_de_Getxo",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Norte"
     ],
-    "notes": "Founded 1 July 1909 as Arenas Foot-ball Club in Las Arenas (Getxo); Club Arenas from 1912. Youth had played at Lamiako since 1901; Copa Athletic juvenile winners 1903; Campeonato Norte from 1912; moved to Jolaseta (Neguri) in 1914. Cup final 1917, winner 1919 (outside this batch). The page names no founders."
+    "notes": "Founded 1 July 1909 as Arenas Foot-ball Club in Las Arenas (Getxo); Club Arenas from 1912. Youth had played at Lamiako since 1901; Copa Athletic juvenile winners 1903; Campeonato Norte from 1912; moved to Jolaseta (Neguri) in 1914. Cup final 1917, winner 1919 (outside this batch). The page names no founders.",
+    "nameHistory": [
+      {
+        "name": "Arenas Foot-ball Club",
+        "from": 1909,
+        "to": 1912,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+        ]
+      },
+      {
+        "name": "Arenas Club",
+        "from": 1912,
+        "to": 1941,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+        ]
+      },
+      {
+        "name": "Club Arenas de Guecho",
+        "from": 1941,
+        "to": 1984,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+        ]
+      },
+      {
+        "name": "Arenas Club",
+        "from": 1984,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+        ]
+      }
+    ]
   },
   {
     "id": "racing-club-irun",
@@ -25843,10 +25902,34 @@
     "country": "indonesia",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Persija_Jakarta"
+      "https://en.wikipedia.org/wiki/Persija_Jakarta",
+      "https://en.wikipedia.org/wiki/Perserikatan"
     ],
     "notes": "R-272: Jakarta; founded 28 November 1928 (the infobox lists Voetbalbond Boemipoetera 1928 and Voetbal Indonesia Jacatra, V.I.J., on 30 June 1929; the Perserikatan page lists VIJ Batavia as champion 1931, 1933, 1934, 1938); one of the clubs that founded PSSI on 19 April 1930; renamed Persija in 1950; nickname Macan Kemayoran (Kemayoran Tigers); red home; Perserikatan titles 1953-54, 1962-64, 1971-73, 1973-75 (shared), 1978-79. Home Gelora Bung Karno Stadium, 77,193 (modern figure).",
-    "founded": 1928
+    "founded": 1928,
+    "nameHistory": [
+      {
+        "name": "Voetbalbond Boemipoetera (V.B.B.)",
+        "from": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persija_Jakarta"
+        ]
+      },
+      {
+        "name": "Voetbal Indonesia Jacatra (V.I.J.)",
+        "from": 1929,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persija_Jakarta"
+        ]
+      },
+      {
+        "name": "Persidja",
+        "from": 1942,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persija_Jakarta"
+        ]
+      }
+    ]
   },
   {
     "id": "persib-bandung",
@@ -60199,5 +60282,421 @@
       }
     ],
     "notes": "R-390: Helsinki (Oulunkylä); founded in Vyborg as Viipurin Pallokerho in 1935 and refounded in Helsinki in 1948 by Karelian refugees; red, black and white. The men's and women's first teams became PK-35 Vantaa in 2008; PK-35 Vantaa was declared bankrupt at the end of 2016 and the Helsinki club continued as the only senior team. The first team was sold after 1998 and renamed FC Jokerit for 1999 (no Jokerit record staged). Ground Mustapekka Areena, capacity 2,700, opening not printed, used from the 2025 season (mustapekka-areena-helsinki); previous home Algeco Areena in Pihlajamäki, no capacity or opening printed. Veikkausliiga third place 1998 and Finnish Cup runners-up 1998; Kolmonen (fourth tier) 2019 and Kakkonen (third tier) 2020; Ykkösliiga (second tier) by 2024; a play-off club in the 2026 Veikkausliiga. Cups and nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-wacker-wien",
+    "name": "Wacker Wien",
+    "fullName": "Sport-Club Wacker Wien",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://www.austriasoccer.at/data/diesunddas/verstat/wacker_wien.html",
+      "https://www.austriasoccer.at/menu/vereine.html",
+      "https://www.austriasoccer.at/data/nat/1920_29/cup_no_fussballverband_1922_23.htm"
+    ],
+    "founded": 1908,
+    "notes": "R-391: Vienna; founded 1908 as SC Wacker Wien. Grounds: Sportplatz Edelsinnstrasse (opened 1909, used until 8 Oct 1921) and Wacker-Platz (used until 1971, up to 20,000 earlier and 10,000 later). Top flight 53 seasons 1914-15 to 1970-71; one championship (1946-47) and one cup (1946-47); three Mitropa Cup entries (1951, 1955, 1956); lost the 1923 Lower Austria cup final 3-1 to Wiener Sportclub. 1971 merger with Admira-Energie Wien into Admira/Wacker (staged fc-admira-wacker, unsure link); 1972 partnership as Wacker Brunn and a Wacker 72 refounding (later part of ASK Liesing); club dissolved 13 Sep 1973; Wacker Wien re-founded 1980; 1988 merger as Wacker / Gross Viktoria, undone 1989; 1999 temporary SC Wacker Liechtenwoerth; re-founded 2005 at the Union 12-Platz in Meidling and dissolved again soon after. The page prints no colours or founders. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "estudiantil-porteno",
+    "name": "Estudiantil Porteño",
+    "fullName": "Club Atlético Estudiantil Porteño",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estudiantil_Porte%C3%B1o",
+      "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1902,
+    "notes": "R-391: Ramos Mejia, Greater Buenos Aires (founding place not printed); founded 6 Sep 1902. Primera debut 1913; amateur-league champion 1931 (beat Almagro 3-1 in the final) and 1934 (round-robin); stayed in the amateur league at the 1931 professional split; relegated to the Second Division after the leagues merged and disaffiliated from the AFA at the end of 1938. Colours (red stripes from kit images only), nicknames and ground not printed (a photo caption names the club stadium in 1936). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-el-porvenir",
+    "name": "El Porvenir",
+    "fullName": "Club El Porvenir",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_El_Porvenir",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1915,
+    "nicknames": [
+      {
+        "name": "Porve",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_El_Porvenir"
+        ]
+      }
+    ],
+    "notes": "R-391: Gerli, Lanus Partido, Greater Buenos Aires; founded 15 Sep 1915 in Villa Porvenir (Avellaneda) as a Greco-Roman wrestling club; football in official tournaments from 1918; Primera from 1920 (after the 1919 intermediate title), returned after winning the 1927 Primera B, best finish 5th of 23 in 1934. Nickname Porve. Ground Estadio Gildo Francisco Ghersinich, capacity 14,000, current stadium opened 24 Apr 1971 (earlier in Lanus to 1939 and Gerli 1942-68). Honours: Intermedia 1920, Primera B 1927 and 1997-98, Primera C 1943 and 1954, Primera D 2016; Primera C in 2024. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-progresista",
+    "name": "Progresista",
+    "fullName": "Club Progresista",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Progresista",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1902,
+    "nicknames": [
+      {
+        "name": "Progre",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Progresista"
+        ]
+      }
+    ],
+    "notes": "R-391: Pineyro district of Avellaneda Partido, Greater Buenos Aires; founded 1902; formerly Club Social y Deportivo Progresista (year of the change not printed, so no nameHistory). Nickname Progre. Primera debut 1922, in the top flight until 1926 (17th, relegated to Segunda); Tercera Division 1935; disaffiliated three years after that title (about 1938). Ground not named (located at Arenales y Sgto. Cabral, Gerli), no capacity or opening printed. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-atletico-alvear",
+    "name": "Alvear",
+    "fullName": "Club Atlético Alvear",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alvear",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1903,
+    "notes": "R-391: headquarters in Villa Crespo, played in Saavedra, Buenos Aires; founded 1 Jul 1903. Primera debut 1922 with the dissident Asociacion Amateurs de Football (7th of 17); top flight until 1926 (last in 1925); relegated to Primera B after the 1926 merger (14th of 18 in 1927). 1931 merger with Club Atletico Union de Caseros (Saavedra), undone a year later; believed to have disappeared soon after (listed dissolved in the 1930s). Honour: Copa Bullrich 1920. Ground name, capacity, colours and nicknames not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-atletico-del-plata",
+    "name": "Del Plata",
+    "fullName": "Club Atlético Del Plata",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Del_Plata",
+      "https://en.wikipedia.org/wiki/1921_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1915,
+    "notes": "R-391: Buenos Aires; founded 20 Sep 1915 by employees of the Mercado del Plata (produce market of 1856). First shirt white and light blue stripes 1915-22, half blue and white from 1922. Primera C 1915-18, Intermedia after promotion in 1918, Primera from 1920 (5th of 20), runners-up 1921 behind Huracan; Primera years listed as 1920-26; second division from 1927. Last ground in Quilmes (no ground name, capacity or opening printed). Dissolved 1947, re-established in the 1960s and closed for good in the 1990s. No honours listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "london-caledonians",
+    "name": "London Caledonians",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London_Caledonians_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1886,
+    "notes": "R-391: London, a club for Scottish exiles; nickname the Caleys; infobox founded 1886, the history text says Hugh Macpherson founded it in 1885. Ground Caledonian Park, Monnery Road, Holloway (no capacity or opening). Colours black and white with dark blue knickers. FA Cup third round 1886-87 (scratched against Old Carthusians); Isthmian League founder 1905, champions 1905-06, 1907-08, 1911-12, 1912-13, 1913-14, 1924-25; FA Amateur Cup winners 1922-23 (2-1 v Evesham Town); Middlesex Senior Cup five times; last season 1938-39 (14th), dissolved 1939. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cork-united",
+    "name": "Cork United",
+    "fullName": "Cork United F.C. (1940-1948)",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cork_United_F.C._(1940%E2%80%931948)",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_League_of_Ireland",
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "founded": 1940,
+    "notes": "R-391: Cork; founded Feb 1940 when Cork City (1938-40) dissolved and took over its place and record in the League of Ireland (staged cork-city-fc is a later club: not the same id). Ground The Mardyke (no capacity or opening printed). Green jerseys. League of Ireland champions 1940-41, 1941-42, 1942-43, 1944-45, 1945-46; FAI Cup 1940-41 and 1946-47; League of Ireland Shield 1942-43 and 1947-48; Dublin City Cup 1943-44 and 1945-46; Munster Senior Cup 1940-41, 1946-47. Resigned from the league on 10 Oct 1948 and disbanded after the Dublin City Cup; Cork Athletic took its place. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cork-athletic",
+    "name": "Cork Athletic",
+    "fullName": "Cork Athletic F.C.",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cork_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_League_of_Ireland",
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "founded": 1948,
+    "notes": "R-391: Cork; formed in Oct 1948 to take the League of Ireland place of Cork United (1940-48), which quit that month. Ground The Mardyke (no capacity or opening printed). Green shirts (inherited from the predecessor), white shorts, green socks. League of Ireland champions 1949-50 and 1950-51; FAI Cup 1950-51 and 1952-53 (the 1953 final, the first all-Cork final, v Evergreen United 2-1); lost the 1949-50 final to Transport after two replays; Munster Senior Cup 1950-51, 1952-53, 1954-55. Signed veteran English League players (Raich Carter first). Dissolved 1957 (finances); Cork Hibernians replaced it in the League. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-deportivo-ferrobadminton",
+    "name": "Ferrobádminton",
+    "fullName": "Club Deportivo Ferrobádminton",
+    "country": "chile",
+    "origin": "merger",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Ferrob%C3%A1dminton",
+      "https://es.wikipedia.org/wiki/Club_de_Deportes_Badminton",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1950"
+    ],
+    "founded": 1950,
+    "notes": "R-391: Santiago; founded 23 Feb 1950 by the merger of Badminton (staged badminton-santiago) and Union Ferroviario (Ferroviarios, no record staged); yellow and black (Badminton's colours). Ground Estadio San Eugenio (state railways' property, now Estadio Ferroviario Hugo Arqueros Rodriguez; no capacity or opening printed). 16 Primera seasons (1950-64 and 1966), 3 in Segunda (1965, 1967-68); Segunda title 1965. Merger undone 8 Jan 1969; Badminton re-founded as Badminton de Curico on 20 Jan 1970 (not the same record), Ferroviarios took back its name. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vereinigte-breslauer-sportfreunde",
+    "name": "Sportfreunde Breslau",
+    "fullName": "Vereinigte Breslauer Sportfreunde",
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sportfreunde_Breslau",
+      "https://en.wikipedia.org/wiki/1927_German_football_championship"
+    ],
+    "founded": 1919,
+    "notes": "R-391: Breslau, Lower Silesia (now Wroclaw); full name Vereinigte Breslauer Sportfreunde; founded 1919 by the merger of SC Preussen Breslau (established 15 Dec 1902) and Verein Breslauer Sportfreunde (SC 1904 Breslau renamed in 1911). Ground Suedpark (no capacity or opening printed). South Eastern German champions 1920, 1921, 1922, 1923, 1924 and 1927; national quarter-finals 1923 and 1924, last 16 in 1927, 1928 and 1930. 1933 merger with Breslauer SC 08 into Breslauer SpVg 02. Dissolution year not printed (infobox says defunct). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vfb-koenigsberg",
+    "name": "VfB Königsberg",
+    "fullName": "Verein für Bewegungsspiele 1900 Königsberg",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfB_K%C3%B6nigsberg",
+      "https://en.wikipedia.org/wiki/1927_German_football_championship"
+    ],
+    "founded": 1900,
+    "nameHistory": [
+      {
+        "name": "Fußball-Club Königsberg",
+        "from": 1900,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VfB_K%C3%B6nigsberg"
+        ]
+      }
+    ],
+    "notes": "R-391: Koenigsberg, East Prussia (now Kaliningrad); founded 7 Jul 1900 as Fussball-Club Koenigsberg, renamed VfB Koenigsberg in 1907 (full name Verein fuer Bewegungsspiele e.V. 1900 Koenigsberg). Ground the VfB sports field near the Maraunenhof Stadtgaertnerei; in 1940-41 the Sportplatz am Friedlaender Tor (no capacity or opening printed). Black crest with a white diagonal stripe edged gold; colours not printed. Baltic champions 1908, 1909, 1921-26, 1928-30; Gauliga Ostpreussen champions 1940-44; national semi-final 1923 (lost 2-3 to Hamburger SV). Disappeared in 1945 when Koenigsberg was annexed by the Soviet Union. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mariscal-sucre-fc",
+    "name": "Mariscal Sucre",
+    "fullName": "Club Mariscal Sucre de Deportes",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mariscal_Sucre_FC",
+      "https://en.wikipedia.org/wiki/1953_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "Sucre FC",
+        "from": 1925,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mariscal_Sucre_FC"
+        ]
+      },
+      {
+        "name": "Mariscal Sucre de Deportes",
+        "from": 1951,
+        "to": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mariscal_Sucre_FC"
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "Los Dinamiteros",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mariscal_Sucre_FC"
+        ]
+      }
+    ],
+    "notes": "R-391: Lima (La Victoria); founded 1 Sep 1925 as Sucre FC. Nickname Los Dinamiteros. Ground Estadio Municipal de San Isidro, capacity 1,000, opening not printed. Names: Sucre FC 1925-50, Mariscal Sucre de Deportes 1951-76, C.D. Mariscal Sucre Sport 2023 on. Promoted to the Primera in 1933, relegated 1968 after a play-off loss to Centro Iqueno. Honours: Primera 1944 and 1953 (runners-up 1939, 1949), Segunda 1959, 1962, 1965, Intermedia 1931-32, Apertura 1952. Merged with Deportivo Epsep in 1975; disaffiliated after not playing in 1977; the page says this ended the club; a 2023 club of the same name plays in the Liga Distrital de La Victoria (7th tier). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vila-isabel-futebol-clube",
+    "name": "Vila Isabel",
+    "fullName": "Vila Isabel Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Vila_Isabel_Futebol_Clube",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1917"
+    ],
+    "founded": 1912,
+    "notes": "R-391: Rio de Janeiro; founded 2 May 1912; black and white; nickname Raio de Sol (also Club do Boulevard); sometimes spelt Villa Izabel (the tables print Villa Isabel). Grounds the Praca Sete (now Praca Barao de Drummond) and, in the top division, the Jardim Zoologico de Vila Isabel (no capacity or opening printed). Carioca Serie B 1917-23 (first in 1921 and 1923), third division 1914; A2 title 1921; Torneio Inicio 1918-28. Extinct 1941. The page carries a missing-citations warning and an inconsistency over 1914. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "esporte-clube-sirio",
+    "name": "Sírio",
+    "fullName": "Esporte Clube Sírio",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Esporte_Clube_S%C3%ADrio",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1921"
+    ],
+    "founded": 1917,
+    "nameHistory": [
+      {
+        "name": "Sport Club Syrio",
+        "from": 1917,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Esporte_Clube_S%C3%ADrio"
+        ]
+      }
+    ],
+    "notes": "R-391: Sao Paulo; founded 14 Jul 1917 as Sport Club Syrio (football club first); red and white. Ground Ginasio do Sirio (no capacity or opening printed). Paulista Serie A2 champions 1920, 1936, 1938, 1939; football department closed for official matches in 1940; the club later became famous for basketball (not staged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dolphin-fc-dublin",
+    "name": "Dolphin",
+    "fullName": "Dolphin Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dolphin_F.C._(Dublin)",
+      "https://en.wikipedia.org/wiki/1931-32_FAI_Cup"
+    ],
+    "founded": 1921,
+    "notes": "R-391: Dolphin's Barn, Dublin; formed in 1921 by a group of butchers. Originally blue and white, white shirts with black shorts by the 1930s; nickname the Dolphins. Ground Dolphin Park (no capacity or opening printed); some games at Harold's Cross Stadium (1932-34) and Tolka Park (1935-37). Leinster Senior League 1929-30 and 1930-31; League of Ireland 1930-31 to 1936-37 (champions 1934-35, runners-up 1935-36); FAI Cup runners-up 1931-32 and 1932-33; Leinster Senior Cup 1931-32; Dublin City Cup 1934-35. Resigned after 1936-37 (replaced by Limerick); dissolved in the 1930s, year not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "old-st-marks",
+    "name": "Old St Mark's",
+    "fullName": "Old St Mark's F.C.",
+    "country": "england",
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_St_Mark's_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1885,
+    "notes": "R-391: old boys of St Mark's College, Chelsea (founding place not printed); founded 1885, dissolved 1903. Chocolate and light blue, probably in halves; nickname the Saints. Ground The Limes, Barnes (no capacity or opening printed). FA Cup from 1887-88 (beat East Sheen 7-2, lost to Old Etonians), qualifying rounds to 1892-93; London Senior Cup quarter-finals 1885-86 to 1888-89; elected to the 1892-93 Southern League and withdrew within a month. Honours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "port-clarence",
+    "name": "Port Clarence",
+    "fullName": "Port Clarence F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Clarence_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1881,
+    "notes": "R-391: Port Clarence near Middlesbrough (then Yorkshire); founded 1881 (day not printed); white jerseys; nicknames Port, the Clarencites, the Saltworkers. Ground Haverton Hill Ground (no capacity or opening printed). FA Cup 1888-89 to 1892-93 (only win 4-1 v Whitby in 1890-91, then out to South Bank); founder member of the North East Counties League 1889-90 and the Teesside League 1891; Cleveland Charity Cup final 1887-88 lost to Middlesbrough. Last match April 1894, dissolved 1894. The page says the name was later reused by other clubs. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "oldbury-town",
+    "name": "Oldbury Town",
+    "fullName": "Oldbury Town F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldbury_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1887,
+    "notes": "R-391: Oldbury, then Worcestershire; founded 1887, claiming to succeed Crosswells (a media listing of 1887 used that name); dissolved 1907 (not re-elected). Light and dark blue; nickname Town. Ground Birmingham Road (Low Town ground, near Anchor Bridge; no capacity or opening printed). FA Cup 1887 lost 4-0 at Aston Villa; 1888-89 beat Nottingham Forest 4-1 in the third round then lost to Stoke; Birmingham and District League member, final season Birmingham Junior League 1906-07. Honours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "wellington-st-georges",
+    "name": "Wellington St George's",
+    "fullName": "Wellington St George's F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_St_George's_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1884,
+    "notes": "R-391: St George's, near Oakengates, Shropshire (an offshoot of the St George's cricket club; founding place not printed); founded 1884, dissolved 1936. Light blue at first, claret with white shoulders and sleeves from about 1890; nicknames the Saints and the Dragons. Ground Vicarage Field (no capacity or opening printed). Birmingham League 1889 (did not finish), Shropshire League champions 1893-94 and 1894-95, Birmingham League again 1899 and 1924-31; FA Cup first round proper 1886-87 (lost 1-0 to Derby Junction); Welsh Cup semi-final 1908-09; Welsh Amateur Cup 1899-1900. Renamed St George's Victoria in the 1900s (year not printed, so no nameHistory). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "iberia-sport-club",
+    "name": "Iberia",
+    "fullName": "Iberia Sport Club",
+    "country": "spain",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Iberia_Sport_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "founded": 1917,
+    "nicknames": [
+      {
+        "name": "los avispas",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Iberia_Sport_Club"
+        ]
+      }
+    ],
+    "notes": "R-391: Zaragoza; founded 24 Mar 1917 by old boys of the Jesuits; yellow and black shirts, black shorts and socks; nickname los avispas. Ground Campo de Torrero (Torrero district), capacity 8,000, opened 7 Oct 1923. Twelve Aragon regional championships (1917-21, 1923, 1926-31), runners-up 1924 and 1925. In March 1932 it agreed with Zaragoza Club Deportivo to form one club, Zaragoza Foot-ball Club (first name of today's Real Zaragoza), and Iberia was dissolved. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-erzgebirge-aue",
+    "name": "Erzgebirge Aue",
+    "fullName": "Fußballclub Erzgebirge Aue",
+    "country": "germany",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "SG Aue",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Pneumatik Aue",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Zentra Wismut Aue",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "BSG Wismut Aue",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "SC Wismut Karl-Marx-Stadt",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "SC Karl-Marx-Stadt",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      },
+      {
+        "name": "FC Erzgebirge Aue",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "Veilchen",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+        ]
+      }
+    ],
+    "notes": "R-391: Aue-Bad Schlema, Saxony; infobox founded 4 Mar 1946, the text says SG Aue in 1945. Names printed: SG Aue (1945), BSG Pneumatik Aue (1 Nov 1948), BSG Zentra Wismut Aue (1949), BSG Wismut Aue (1951), SC Wismut Karl-Marx-Stadt (1954, football department assigned to it, team still played in Aue), SC Karl-Marx-Stadt (1963, merger; football department back to BSG Wismut Aue), FC Wismut Aue after 1990, FC Erzgebirge Aue (1993). Nickname Veilchen (Violets). Ground the eins Erzgebirgsstadion, capacity 15,500 (no opening printed). DDR-Oberliga from 1951; titles 1956, 1957, 1959 as SC Wismut Karl-Marx-Stadt (1955 a transition title; the page contradicts itself on four or three); FDGB-Pokal 1954-55; 1957-58 European Cup: beat Gwardia Warsaw in the preliminary round, lost to Ajax in the round of 16. 3. Liga in 2025-26 (relegated). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

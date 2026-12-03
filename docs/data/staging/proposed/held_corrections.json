@@ -103,5 +103,39 @@
     ],
     "notes": "R-348: the Newry City AFC page prints the 1918 Newry Town renamed Newry City when Newry became a city (year not printed), dissolved September 2012; the 2013 Newry City AFC is a phoenix with no legal link, a separate id (`newry-city-afc`). PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "internazionale-milano",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Società Sportiva Ambrosiana",
+        "from": 1928,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      },
+      {
+        "name": "Associazione Sportiva Ambrosiana-Inter",
+        "from": 1932,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      },
+      {
+        "name": "Football Club Internazionale",
+        "from": 1945,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      }
+    ],
+    "sources": [
+      "https://de.wikipedia.org/wiki/Inter_Mailand",
+      "https://de.wikipedia.org/wiki/Mitropapokal_1930"
+    ],
+    "notes": "R-391: the events print Ambrosiana / Ambrosiana-Inter (7 events, Mitropa Cup 1930-33). The de.wikipedia page says Inter was forced in 1928 to merge with US Milanese as Societa Sportiva Ambrosiana, was Associazione Sportiva Ambrosiana-Inter from 1932 (its heading prints 1929-1955 for the phase, so the years conflict) and became Football Club Internazionale again in 1945. The founding name Football Club Internazionale Milano (9 Mar 1908) is the staged record. No new club record. PM: held — the Inter page prints Ambrosiana from 1928 in the text and 1929-1955 in its own heading; years conflict, needs a page check before nameHistory is written."
   }
 ]
