@@ -60,6 +60,11 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private static final double THROW_TAKER_REACH_M = 4.0;
     /** BA2: the ball drawn at almost three times its size so it reads at 5 px/m. */
     private static final double BALL_DRAWN_M = 0.6;
+    /**
+     * VIEW-OVERHEAD: a ball higher than this (metres) leaves the depth sort and is drawn by {@link OverheadPass} after
+     * every actor, so a high ball is never hidden behind a head. Placeholder (D30): about head height.
+     */
+    public static final double OVERHEAD_Z_M = 2.0;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -74,6 +79,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
+    private ViewTransform overheadBall;
     private final TrainerFigures trainers = new TrainerFigures();
     private final DepthSort sort = new DepthSort();
     private int[] kinds = new int[64];
@@ -119,6 +125,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         int away = 0;
         int officials = 0;
         ballView = null;
+        overheadBall = null;
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
@@ -127,6 +134,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (id.role == SpawnRole.BALL && ballView == null) {
                 ballView = t;
+            }
+            if (id.role == SpawnRole.BALL && overhead(t.z)) {
+                if (overheadBall == null) {
+                    overheadBall = t; // VIEW-OVERHEAD: drawn above the actors; its shadow stays in ShadowPass
+                }
+                continue;
             }
             BodyComponent body = bodies.get(t.entity);
             int kit = body != null ? body.slot : switch (id.role) {
@@ -518,6 +531,23 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (keeper || role == SpawnRole.OFFICIAL) {
             ViewColors.set(batch, keeper ? ArtMath.mul(colours[0], 0.6) : ArtMath.INK, 1f);
             batch.draw(white, hx - 1, fy + h - 1, headW + 2, 1);
+        }
+    }
+
+    /** VIEW-OVERHEAD: true when a ball at height {@code z} (metres) is drawn in the overhead pass. */
+    public static boolean overhead(double z) {
+        return z > OVERHEAD_Z_M;
+    }
+
+    /** The ball above head height in the last frame (drawn by {@link OverheadPass}), or null when it is in the sort. */
+    public ViewTransform overheadBall() {
+        return overheadBall;
+    }
+
+    /** Draws the overhead ball, if any, inside the caller's batch (sprites already begun this frame). */
+    void drawOverheadBall(Batch batch, ViewArt art) {
+        if (overheadBall != null) {
+            ball(batch, art, overheadBall);
         }
     }
 
