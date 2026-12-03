@@ -159,5 +159,190 @@
       "https://es.wikipedia.org/wiki/Torneo_Final_2014"
     ],
     "notes": "R-291: Argentine Primera División, Torneo Final 2014: champion River Plate (36th title, coach Ramón Díaz, his seventh domestic title as a coach), runner-up Boca Juniors (32 points); the tournament closed on 19 May 2014 (the page does not say when River clinched the title). Qualified for the Copa Libertadores 2015 second stage. Top scorer Mauro Zárate (Vélez Sarsfield), 13 goals. All Boys and Argentinos Juniors are marked as relegated in the results section (matchdays 16 and 17); the page does not explain the mechanism. A Lanús v Tigre match was postponed at Lanús's request because of the Copa Libertadores 2014. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 11-4-4 28:15 37; 2. Boca Juniors 19 9-5-5 25:15 32; 3. Estudiantes (LP) 19 8-8-3 20:11 32; 4. Godoy Cruz 19 9-5-5 23:18 32; 5. Gimnasia y Esgrima (LP) 19 9-4-6 24:19 31; 6. Vélez Sarsfield 19 9-3-7 34:26 30; 7. Colón 19 8-6-5 14:13 30; 8. Rosario Central 19 7-7-5 21:21 28; 9. Lanús 19 8-4-7 21:23 28; 10. Olimpo 19 7-6-6 19:16 27; 11. San Lorenzo 19 7-6-6 19:20 27; 12. Newell's Old Boys 19 6-7-6 22:18 25; 13. Tigre 19 5-9-5 14:14 24; 14. Quilmes 19 7-3-9 16:22 24; 15. Belgrano 19 3-11-5 17:21 20; 16. Atlético de Rafaela 19 4-8-7 22:28 20; 17. Arsenal 19 5-3-11 19:28 18; 18. Racing Club 19 4-5-10 19:24 17; 19. Argentinos Juniors 19 3-6-10 9:21 15; 20. All Boys 19 3-6-10 14:27 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 400]"
+  },
+  {
+    "id": "press-20110515-santos-champions-campeonato-paulista-2011-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-15",
+    "effective": "2011-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110515-santos-champions-campeonato-paulista-2011-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2011_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2011 (Série A1): champion Santos (19th title), runner-up Corinthians; Campeão do Interior Oeste (beat Ponte Preta). Final: first leg 8 May 2011 at the Pacaembu Corinthians 0-0 Santos; second leg 15 May 2011 at the Vila Belmiro Santos 2-1 Corinthians (2-1 on aggregate). Top scorers Elano (Santos) and Liedson (Corinthians), 11 goals each. Relegated: São Bernardo, Grêmio Prudente, Noroeste, Santo André. No deductions listed. Footnotes: Americana is the former Guaratinguetá (move announced 15 October 2010); Palmeiras played at the Pacaembu while the Palestra Itália was under renovation. The page text was read to 100,000 of 150,639 characters. First phase, Serie A1 (printed columns PG, J, V, E, D, GP, GC, SG, CV, CA) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 19 13-2-4 39:19 41; 2. Palmeiras 19 12-5-2 28:8 41; 3. Corinthians 19 11-5-3 33:12 38; 4. Santos 19 11-5-3 40:20 38; 5. Ponte Preta 19 9-5-5 22:16 32; 6. Oeste 19 9-4-6 25:17 31; 7. Mirassol 19 9-3-7 26:26 30; 8. Portuguesa 19 8-4-7 24:23 28; 9. São Caetano 19 7-5-7 22:22 26; 10. Paulista 19 7-4-8 23:24 25; 11. Mogi Mirim 19 7-4-8 24:28 25; 12. Americana 19 7-2-10 20:19 23; 13. Botafogo-SP 19 5-7-7 22:27 22; 14. Linense 19 6-3-10 23:31 21; 15. Bragantino 19 5-4-10 21:30 19; 16. Ituano 19 5-3-11 21:33 18; 17. São Bernardo 19 5-3-11 21:36 18; 18. Grêmio Prudente 19 4-5-10 21:35 17; 19. Noroeste 19 3-8-8 21:35 17; 20. Santo André 19 2-9-8 14:29 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 490]"
+  },
+  {
+    "id": "press-20120513-santos-champions-campeonato-paulista-2012-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-13",
+    "effective": "2012-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120513-santos-champions-campeonato-paulista-2012-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2012_-_S%C3%A9rie_A1",
+      "https://en.wikipedia.org/wiki/2012_Campeonato_Paulista"
+    ],
+    "notes": "R-291: Campeonato Paulista 2012 (Série A1): champion Santos (20th state title), runner-up Guarani; third São Paulo, fourth Ponte Preta; Mogi Mirim Campeão do Interior. The competition ran from 21 January to 13 May 2012 (the date used; the pt page gives no dates for the finals, the en page cites 13 May 2012 for a Santos-Guarani match without saying it is the second leg). Final: first leg Guarani 0-3 Santos, second leg Santos 4-2 Guarani (7-2 on aggregate), Santos hosting the second leg as the better first-phase record. Top scorer Neymar (Santos), 20 goals. Biggest win Santos 6-1 Ponte Preta on 25 February at the Arena Barueri. Relegated: Portuguesa, Guaratinguetá, Catanduvense, Comercial. No deductions. The pt page prints no table; the table below is the en page's first-stage table, which it says was last updated after the matches of 15 April 2012 (all 19 rounds played by every club); en columns Pld, W, D, L, GF, GA, GD, Pts. First stage (en page) (columns: team, played, W-D-L, GF:GA, points): 1. Corinthians 19 14-4-1 28:11 46; 2. São Paulo 19 13-4-2 42:21 43; 3. Santos 19 12-3-4 46:18 39; 4. Guarani 19 11-3-5 26:18 36; 5. Palmeiras 19 10-6-3 37:24 36; 6. Mogi Mirim 19 10-5-4 32:22 35; 7. Bragantino 19 8-5-6 33:33 29; 8. Ponte Preta 19 8-4-7 34:31 28; 9. Mirassol 19 6-7-6 31:25 25; 10. Oeste 19 6-7-6 32:30 25; 11. Linense 19 6-5-8 31:40 23; 12. São Caetano 19 5-8-6 24:25 23; 13. Paulista 19 7-1-11 26:29 22; 14. Ituano 19 5-5-9 25:34 20; 15. Botafogo-SP 19 6-1-12 24:40 19; 16. XV de Piracicaba 19 5-3-11 23:29 18; 17. Portuguesa 19 4-6-9 22:29 18; 18. Guaratinguetá 19 4-3-12 22:43 15; 19. Catanduvense 19 2-7-10 19:36 13; 20. Comercial 19 3-3-13 18:37 12 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 575]"
+  },
+  {
+    "id": "press-20130519-corinthians-champions-campeonato-paulista-2013-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-19",
+    "effective": "2013-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130519-corinthians-champions-campeonato-paulista-2013-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2013_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2013 (Série A1): champion Corinthians (27th title), runner-up Santos. Final: first leg 12 May 2013 at the Pacaembu Corinthians 2-1 Santos; second leg 19 May 2013 at the Vila Belmiro Santos 1-1 Corinthians (3-2 on aggregate for Corinthians). Top scorer William (Ponte Preta), 13 goals. Relegated to Série A2: Mirassol, São Caetano, União Barbarense, Guarani (Guarani relegated in the 18th round without playing, after results elsewhere). No deductions mentioned; two footnotes about stadium availability. The page text was read to 100,000 of 170,095 characters. First phase, Serie A1 (printed columns Pts, J, V, E, D, GP, GC, SG, %) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 19 13-2-4 34:18 41; 2. Mogi Mirim 19 12-3-4 36:19 39; 3. Santos 19 11-6-2 35:21 39; 4. Ponte Preta 19 10-8-1 27:13 38; 5. Corinthians 19 9-8-2 31:16 35; 6. Palmeiras 19 9-7-3 34:24 34; 7. Botafogo-SP 19 9-4-6 26:23 31; 8. Penapolense 19 8-4-7 26:22 28; 9. Linense 19 7-6-6 26:22 27; 10. XV de Piracicaba 19 6-7-6 31:30 25; 11. Bragantino 19 6-7-6 25:28 25; 12. São Bernardo 19 5-5-9 24:30 20; 13. Paulista 19 5-5-9 19:25 20; 14. Ituano 19 5-5-9 20:29 20; 15. Atlético Sorocaba 19 5-4-10 26:30 19; 16. Oeste 19 5-4-10 21:32 19; 17. Mirassol 19 5-3-11 31:33 18; 18. União Barbarense 19 3-7-9 14:28 16; 19. São Caetano 19 2-7-10 19:35 13; 20. Guarani 19 2-4-13 20:41 10 [checked in code; flags (kept as printed): sum GF 525 differs from sum GA 519]"
+  },
+  {
+    "id": "press-20140413-ituano-champions-campeonato-paulista-2014-serie-a1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-13",
+    "effective": "2014-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140413-ituano-champions-campeonato-paulista-2014-serie-a1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2014_-_S%C3%A9rie_A1"
+    ],
+    "notes": "R-291: Campeonato Paulista 2014 (Série A1): champion Ituano (second title, the first in 2002), runner-up Santos. Final: Ituano 1-0 Santos (attendance 27,144) and Santos 1-0 Ituano (34,964) at the Pacaembu, 1-1 on aggregate, Ituano won 7-6 on penalties; the page prints 13 April for both legs, which it flags as probably an error and gives no separate first-leg date (13 April used as printed). Top scorers (9 goals each) Alan Kardec (Palmeiras), Cícero (Santos), Léo Costa (Rio Claro), Luís Fabiano (São Paulo). Relegated: Atlético Sorocaba, Comercial, Oeste, Paulista. No deductions. Audax was sold in September 2013 to the group running Grêmio Osasco and played as Grêmio Osasco Audax; Palmeiras played at the Pacaembu while the Palestra Itália was closed for the Allianz Parque works. Format: four groups of five, each club played 15 matches against the clubs of the other groups, so group tables do not sum to equal GF and GA. The page text was read to 100,000 of 156,374 characters. Group A (printed columns Pts, J, V, E, D, GP, GC, SG) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 15 8-3-4 28:15 27; 2. Penapolense 15 6-1-8 14:17 19; 3. Linense 15 5-1-9 9:21 16; 4. Comercial 15 3-3-9 13:21 12; 5. Atlético Sorocaba 15 2-5-8 16:29 11 [checked in code; flags (kept as printed): sum GF 80 differs from sum GA 103] Group B (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo-SP 15 9-1-5 23:20 28; 2. Ituano 15 8-4-3 16:10 28; 3. Corinthians 15 7-3-5 24:19 24; 4. Audax 15 6-5-4 17:15 23; 5. XV de Piracicaba 15 5-4-6 18:18 19 [checked in code; flags (kept as printed): sum GF 98 differs from sum GA 82] Group C (columns: team, played, W-D-L, GF:GA, points): 1. Santos 15 11-3-1 39:16 36; 2. Ponte Preta 15 8-0-7 17:23 24; 3. São Bernardo 15 6-5-4 23:18 23; 4. Portuguesa 15 6-2-7 23:19 20; 5. Paulista 15 0-4-11 14:31 4 [checked in code; flags (kept as printed): sum GF 116 differs from sum GA 107] Group D (columns: team, played, W-D-L, GF:GA, points): 1. Palmeiras 15 11-2-2 27:13 35; 2. Bragantino 15 7-2-6 17:18 23; 3. Rio Claro 15 5-5-5 29:27 20; 4. Mogi Mirim 15 4-5-6 25:30 17; 5. Oeste 15 3-2-10 16:28 11 [checked in code; flags (kept as printed): sum GF 114 differs from sum GA 116]"
+  },
+  {
+    "id": "press-20110501-flamengo-champions-campeonato-carioca-2011",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-01",
+    "effective": "2011-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110501-flamengo-champions-campeonato-carioca-2011",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2011"
+    ],
+    "notes": "R-291: Campeonato Carioca 2011: champion Flamengo, who won both turns (no third-phase final), runner-up Fluminense. Taça Guanabara final 27 February at the Engenhão Boavista-RJ 0-1 Flamengo (Flamengo's 19th Taça Guanabara); Taça Rio final 1 May (date used) at the Engenhão Vasco da Gama 0 (1) - 0 (3) Flamengo as printed; the page calls it Flamengo's 9th Taça Rio although the score printed favours Vasco on penalties (kept as printed). Top scorers Fred (Fluminense) and Frontini (Boavista-RJ), 10 goals each. Relegated: Cabofriense and America. No deductions mentioned. The page also prints an overall classification (semi-final and final points excluded; champion and runner-up placed 1st and 2nd regardless of points), not staged here. Copa do Brasil 2012 places went to Botafogo and Boavista-RJ. Taça Guanabara, Group A (printed columns Pos, Pts, J, V, E, D, GP, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 7 7-0-0 14:4 21; 2. Boavista-RJ 7 4-1-2 15:11 13; 3. Resende 7 4-1-2 9:5 13; 4. Nova Iguaçu 7 3-2-2 12:11 11; 5. Vasco da Gama 7 2-1-4 16:9 7; 6. Volta Redonda 7 1-2-4 4:7 5; 7. Americano 7 1-2-4 7:14 5; 8. America 7 1-1-5 6:22 4 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 83] Taça Guanabara, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 7 6-0-1 20:9 18; 2. Botafogo 7 5-2-0 19:7 17; 3. Olaria 7 3-1-3 10:14 10; 4. Bangu 7 2-3-2 7:7 9; 5. Duque de Caxias 7 2-1-4 13:14 7; 6. Macaé 7 1-4-2 11:13 7; 7. Madureira 7 1-2-4 8:13 5; 8. Cabofriense 7 1-1-5 7:18 4 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 95] Taça Rio, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 8 5-2-1 19:10 17; 2. Flamengo 8 4-4-0 13:7 16; 3. Americano 8 4-2-2 10:14 14; 4. Boavista-RJ 8 4-1-3 13:8 13; 5. Volta Redonda 8 3-2-3 11:12 11; 6. Resende 8 2-2-4 12:12 8; 7. Nova Iguaçu 8 2-1-5 7:12 7; 8. America 8 1-1-6 7:15 4 [checked in code; flags (kept as printed): sum GF 92 differs from sum GA 90] Taça Rio, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 8 5-2-1 13:6 17; 2. Olaria 8 4-3-1 11:6 15; 3. Botafogo 8 4-2-2 13:8 14; 4. Madureira 8 3-2-3 16:15 11; 5. Duque de Caxias 8 3-2-3 10:14 11; 6. Macaé 8 2-2-4 11:14 8; 7. Bangu 8 2-1-5 9:15 7; 8. Cabofriense 8 1-1-6 7:14 4 [checked in code; flags (kept as printed): sum GF 90 differs from sum GA 92]"
+  },
+  {
+    "id": "press-20120513-fluminense-champions-campeonato-carioca-2012",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-13",
+    "effective": "2012-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120513-fluminense-champions-campeonato-carioca-2012",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2012"
+    ],
+    "notes": "R-291: Campeonato Carioca 2012 (115th edition, 21 January to 13 May 2012; 13 May used as the date): champion Fluminense (31st title), runner-up Botafogo. Fluminense won both final matches against Botafogo, but the page gives neither dates nor scores. Top scorers (12 goals) Alecsandro (Vasco da Gama) and Somália (Boavista). Relegated: Bonsucesso and Americano. No deductions mentioned. The page names Botafogo as winner of the second turn (Taça Rio) but does not name the Taça Guanabara winner and prints no tables, so no table is staged. 16 participants, 128 matches, 363 goals (2.84 per match), attendance 362,130; best attack of the first phase Botafogo (35 goals), best defence Flamengo (9 goals)."
+  },
+  {
+    "id": "press-20130505-botafogo-champions-campeonato-carioca-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-05",
+    "effective": "2013-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130505-botafogo-champions-campeonato-carioca-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2013"
+    ],
+    "notes": "R-291: Campeonato Carioca 2013: champion Botafogo (20th title), who won both Taças so no third-phase final was played; runner-up Flamengo. Taça Guanabara final 10 March at the Engenhão Vasco da Gama 0-1 Botafogo (semi-finals Vasco 3-2 Fluminense on 2 March, Botafogo 2-0 Flamengo on 3 March); Taça Rio final 5 May at the Raulino de Oliveira Botafogo 1-0 Fluminense (semi-finals Botafogo 5-0 Resende on 27 April, Fluminense 4-1 Volta Redonda on 28 April). Top scorer Hernane (Flamengo), 12 goals. Relegated: Olaria and Quissamã. No deductions mentioned; no overall table is printed. Taça Guanabara, Group A (printed columns Pos, Pts, J, V, E, D, GP, GC) (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 8 5-1-2 18:11 16; 2. Botafogo 8 4-3-1 17:7 15; 3. Madureira 8 3-3-2 11:10 12; 4. Friburguense 8 2-3-3 10:14 9; 5. Volta Redonda 8 1-3-4 7:12 6; 6. Quissamã 8 1-3-4 2:9 6; 7. Nova Iguaçu 8 1-2-5 7:10 5; 8. Olaria 8 0-3-5 5:14 3 [checked in code; flags (kept as printed): sum GF 77 differs from sum GA 87] Taça Guanabara, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 8 7-1-0 16:3 22; 2. Fluminense 8 4-4-0 17:8 16; 3. Bangu 8 4-2-2 9:5 14; 4. Boavista-RJ 8 4-2-2 8:8 14; 5. Audax Rio 8 3-3-2 7:10 12; 6. Macaé 8 2-2-4 11:15 8; 7. Resende 8 1-5-2 13:15 8; 8. Duque de Caxias 8 1-2-5 6:13 5 [checked in code; flags (kept as printed): sum GF 87 differs from sum GA 77] Taça Rio, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 7 7-0-0 20:3 21; 2. Volta Redonda 7 4-1-2 5:3 13; 3. Friburguense 7 3-1-3 15:10 10; 4. Olaria 7 2-3-2 3:9 9; 5. Madureira 7 2-2-3 5:6 8; 6. Nova Iguaçu 7 2-2-3 7:10 8; 7. Vasco da Gama 7 2-1-4 5:9 7; 8. Quissamã 7 0-2-5 6:16 2 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 66] Taça Rio, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 7 5-1-1 11:4 16; 2. Resende 7 5-0-2 13:10 15; 3. Flamengo 7 3-2-2 12:9 11; 4. Audax Rio 7 3-1-3 7:7 10; 5. Duque de Caxias 7 2-3-2 9:9 9; 6. Boavista-RJ 7 2-2-3 9:11 8; 7. Macaé 7 2-0-5 8:14 6; 8. Bangu 7 0-3-4 5:10 3 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 74]"
+  },
+  {
+    "id": "press-20140413-flamengo-champions-campeonato-carioca-2014",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-13",
+    "effective": "2014-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140413-flamengo-champions-campeonato-carioca-2014",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2014"
+    ],
+    "notes": "R-291: Campeonato Carioca 2014: champion Flamengo (33rd title), runner-up Vasco da Gama. Final, both legs drawn 1-1 at the Maracanã: 6 April Vasco da Gama 1-1 Flamengo, 13 April Flamengo 1-1 Vasco da Gama; Flamengo won the title on the better Taça Guanabara record. Flamengo won the Taça Guanabara (its 20th), Boavista-RJ the Taça Rio (its first). Top scorer Edmilson (Vasco da Gama), 11 goals. Relegated: Audax Rio and Duque de Caxias. No deductions listed. The page also prints an overall classification (champion and runner-up first regardless of points, the other two semi-finalists next; Fluminense and Cabofriense show 17 matches), not staged here. The page text was read to 100,000 of 141,232 characters. The page labels goals against GS. Taça Guanabara (single table, 16 clubs; printed columns Pos, Pts, J, V, E, D, GP, GS, SG) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 15 12-2-1 36:16 38; 2. Fluminense 15 9-4-2 31:16 31; 3. Vasco da Gama 15 8-5-2 31:11 29; 4. Cabofriense 15 7-4-4 21:20 25; 5. Boavista-RJ 15 7-4-4 20:21 25; 6. Friburguense 15 6-4-5 18:24 22; 7. Macaé 15 5-4-6 22:20 19; 8. Nova Iguaçu 15 4-7-4 20:19 19; 9. Botafogo 15 4-5-6 16:17 17; 10. Bangu 15 4-5-6 15:19 17; 11. Volta Redonda 15 4-5-6 15:19 17; 12. Madureira 15 4-3-8 19:24 15; 13. Bonsucesso 15 3-6-6 15:18 15; 14. Resende 15 3-6-6 20:24 15; 15. Audax Rio 15 2-5-8 13:27 11; 16. Duque de Caxias 15 2-3-10 14:31 9 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 326] Taça Rio (12 clubs) (columns: team, played, W-D-L, GF:GA, points): 1. Boavista-RJ 11 6-3-2 14:10 21; 2. Friburguense 11 5-4-2 16:11 19; 3. Cabofriense 11 5-3-3 13:12 18; 4. Nova Iguaçu 11 4-5-2 16:12 17; 5. Volta Redonda 11 4-4-3 12:12 16; 6. Macaé 11 4-3-4 15:13 15; 7. Bangu 11 4-3-4 13:13 15; 8. Resende 11 3-5-3 19:17 14; 9. Bonsucesso 11 3-4-4 13:12 13; 10. Madureira 11 3-3-5 14:15 12; 11. Audax Rio 11 2-4-5 10:17 10; 12. Duque de Caxias 11 2-1-8 9:21 7 [checked in code; flags (kept as printed): sum GF 164 differs from sum GA 165]"
   }
 ]
