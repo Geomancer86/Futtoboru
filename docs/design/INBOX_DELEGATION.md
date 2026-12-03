@@ -280,6 +280,11 @@ playtest — without needing a new judgement model for discipline or unrest.
 8. A **`negotiator` role / committee delegate** for contract and approach haggling (needs the role to exist first).
 9. **Rival-club desks** as a scouting surface (who runs a rival's recruitment, how good his eye is) — `PerceptionStars`
    spread already widens with distance.
+   **DEL-RIV built** it: a club page's "Their desk" card (`RivalDesk` → `RivalDeskCard`) names who answers a rival's
+   recruitment letters and friendly invitations (its policy, else the data default role; its secretary when the office
+   is empty), with his office and his eye in words + stars through a range wider the less the secretary knows the club
+   (meetings on the field, the same district; `placeholder`), and a "lately" line from its registrations and the men its
+   desk listed (optional `ShortlistEntry.region`/`listedBy`, no save bump). The player's own page links to the Desk.
 10. Delegation **trust drift**: a delegate who picks well narrows the player's view of his judging stars over a season
     (he reads his own man closely), and a run of poor picks widens it — ties into `Perception` exposure.
     **DEL-01d built** it: the day step `inbox.trust` (`DelegateTrust.daily`) judges each delegated letter once when its

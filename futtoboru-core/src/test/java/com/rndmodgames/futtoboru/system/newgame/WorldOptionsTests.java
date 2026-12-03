@@ -53,7 +53,7 @@ class WorldOptionsTests {
         game.setSeed(42L);
         WorldOptions.record(game, season(1890), "ecs");
         String text = SaveCodec.encode(game, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(3, SaveCodec.SAVE_VERSION);
+        assertEquals(4, SaveCodec.SAVE_VERSION); // v4 = IQ-01 footballIq (with migration), not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals("1890", result.getGame().getWorld().get(WorldOptions.START_SEASON));

@@ -1,4 +1,4 @@
-# Playtest script: 1888-89 in four sittings (PT-01, D36)
+# Playtest script: 1888-89 in four sittings, seasons 2-4 in four more (PT-01, PT-02, D36)
 
 A 0.x.0 release needs this script played by hand (D36-1): it is the third net, after the fast tier and the daily
 verdict. Targets are in [VISION.md](VISION.md): first kick-off within 15 minutes of a new career, a game week in
@@ -90,6 +90,61 @@ the first League Saturday is 8 Sep, so use Continue to event and the pre-season 
 | 4.7 | Continue into August and September 1889. | New fixtures, a new cup edition (opens in October), training and sheet still yours. | No fixtures, or the sheet or plan is lost. |
 | 4.8 | Play the first 1889-90 League match. Save Game (`sitting4`), load it. | The season label, table (zeroed) and squads are right; the load matches. | A carry-over of last year's table, or a load failure. |
 
+## Seasons 2-4: sittings 5-8 (1889-90 to 1 May 1892, PT-02)
+Play these after sitting 4 on the same save (seed 1888, same club). Each sitting starts by loading the save from the one before
+and ends with a save named after it (`sitting5`, ...). Use Continue to event freely in the dull weeks; the steps
+below are the checks. Lines marked **(not yet built)** are listed so you know they are missing: do not report them, but
+say in the notes if you missed them. Decisions behind these sittings (GAP_1.0 §4): **D-1 A** (on 1 May 1892 the season
+page closes the 1.0 seasons; play may go on "beyond the packs") and **D-3 A** (the Football Alliance runs alongside the
+League, its clubs seek re-election; the secretary cannot take an Alliance post).
+
+## Sitting 5: the 1889 rollover and the Alliance (May 1889 - Dec 1889)
+**Goal:** the first 1 May rollover leaves a sound save and a second league appears beside the League.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 5.1 | Load `sitting4` (or `sitting3` and play to 1 May 1889). Look at 30 Apr then 1 May 1889. | Season label turns to 1889-90; contracts settle as in 4.4; men past 30 may retire ("Retired" in the close-season letter and on the man's page). | A man under 30 retires, or the label stays 1888-89. |
+| 5.2 | On 1 May 1889 Save Game (`rollover1889`), Quit to Menu, Load it. | Same date, squad, balance, inbox, sheet and table (zeroed) as before the save. | The load fails or anything differs. |
+| 5.3 | Early May 1889: Inbox and the paper. | Alliance invitations go out (voted-out League clubs first); if your club is invited, a Join / Decline letter (the committee accepts if you say nothing). | Your club is invited while still in the League, or a club ends up in two leagues. |
+| 5.4 | Mid May: Competitions (or Authorities). | The Football Alliance is listed beside the Football League with its members (founded with fewer than 12 is fine; it lapses below 6 and tries again next spring). | The Alliance never appears, or it shows League clubs. |
+| 5.5 | Squad: open a man who played last season; then a man of an AI club; then a free agent. | Each man's page has a Career card: a row per season and club, apps, goals, average mark as a word and stars, a "(now)" row; figures only with Show figures on. | A row is missing, a man's 1888-89 games vanished at the rollover, or an AI man's card shows exact figures. |
+| 5.6 | Settings > Gameplay: money as £sd, then decimal, then back. Open Finances. | Every amount flips (for example "£3 7s 6d"); wage boxes accept £sd input. | One screen keeps the other format. |
+| 5.7 | Play into autumn 1889; read a few Alliance results in the paper. | Alliance fixtures are played every Saturday like the League's. | No Alliance results by October. |
+| 5.8 | Save Game (`sitting5`). | As before. | Save fails. |
+
+## Sitting 6: the delegation desk and the 1890 rollover (Jan 1890 - Sep 1890)
+**Goal:** hand letters to your staff, take one back, and see whether they earned your trust; a second clean rollover.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 6.1 | Load `sitting5`. Inbox: open a recruitment or friendly letter, press Hand to and pick a man. | The letter is answered by him at the next day step; the thread is stamped with his name. | The letter stays unanswered, or he answers a letter of another kind. |
+| 6.2 | Inbox filter "Desk". | Per category: who handles it, his stars (a range, narrower for men you know), the standing policy, this month by him vs by you; Hand to and Answer myself work. | A category shows no one after you handed it, or Answer myself does not stick. |
+| 6.3 | On a letter he answered, open "why he chose". Then undo it the same day. | The reasons he weighed; undo takes the answer back where it can (recruited men go back while still in the pools; others say why not). | Undo works after the next day, or takes back more than he did. |
+| 6.4 | Play two or three months. Desk again. | Trust drifts with his results (a signing that played 4 games counts good, one released or never picked poor); a line says why. | His stars never move, or move with no line. |
+| 6.5 | Read the paper's "Elsewhere" lines and AI clubs' squads (Club Info). | AI clubs sign men and their secretaries warn poor or unruly men on Mondays (seen in those men's spirits). AI clubs signing at a believable rate **(not yet built: AIP-02 in progress)**. | An AI club plays a match short of 11, or its squad never changes across a season. |
+| 6.6 | 1 May 1890: Save Game (`rollover1890`), Quit, Load. | As 5.2. Both leagues roll over; the Alliance holds its own annual meeting after the League's. | Load differs, or a club is in both leagues. |
+| 6.7 | Finances: "Prices since 1888"; the season's-end letter. | Inflation (World option, default Historical, about 2% a year) shows a small rise in wages, rent and gates; the letter names prices. | Prices jump by more than a few per cent in a year. |
+| 6.8 | Save Game (`sitting6`). | As before. | Save fails. |
+
+## Sitting 7: the 1891 laws and a League of fourteen (May 1891 - Dec 1891)
+**Goal:** the 1891 meeting grows the League and the new laws show on the sheet and the pitch from 1 Sep 1891.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 7.1 | Load `sitting6`; play 1890-91 to May 1891. Annual meeting letters and screen. | The meeting names the extra places: the League grows to 14; 1891-92 has 26 League rounds. | Twelve clubs again, or a club meets another only once. |
+| 7.2 | 1 May 1891: Save Game (`rollover1891`), Quit, Load. | As 5.2. | Load differs. |
+| 7.3 | Team Sheet before a match in August 1891, then one after 1 Sep 1891. | No "Penalty kicks" picker before 1 Sep 1891; from then a picker for the taker; your choice is kept. | The picker shows in 1888-91, or forgets the man. |
+| 7.4 | Play League matches on the instant result; read reports. | Now and then a penalty kick: scored, saved or wide, named in the feed and report (about one match in four). | Penalties before Sep 1891, or several in most matches. |
+| 7.5 | Settings > Match engine: New (beta). Match Preview: "The officials" card. Watch match. | The referee is on the pitch (umpires flag, the referee signals); the goals have nets; a penalty goes to your chosen taker and the others stand back. | Referee still off the pitch, no nets, or another man takes the kick while yours is on the field. |
+| 7.6 | Save Game (`sitting7`). | As before. | Save fails. |
+
+## Sitting 8: 1 May 1892, the end of the 1.0 seasons
+**Goal:** reach the 1892 rollover without a break and learn what comes next.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 8.1 | Load `sitting7`; play to the end of 1891-92. | Final table of 14; prize and season-review letters as in 4.1-4.2. | A club played other than 26. |
+| 8.2 | 1 May 1892: Save Game (`rollover1892`), Quit, Load. | As 5.2; the game does not crash or freeze on the rollover. | Crash, freeze or load failure. |
+| 8.3 | The season page on 1 May 1892. | It says the 1.0 seasons are over and play goes on "beyond the packs" **(not yet built: END-92)**. | Until built, only report a crash or a missing 1892-93 fixture list. |
+| 8.4 | 1892 change: Competitions and the paper in May-Sep 1892. | A Second Division of 12 (most Alliance clubs) and the League of 16 **(not yet built: LG-1892, not in 1.0 under D-1 A)**; until then one division goes on. | Until built, report only a club with no league or no fixtures. |
+| 8.5 | Last line of the report: would you play on beyond 1892? | | |
+
 ## How to report
 Copy the template below to `docs/playtest/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
 in the same day and commit it with the fixes it started. Each "Report if" is one line: **date in game**, **screen and
@@ -139,3 +194,7 @@ Reports go in `docs/playtest/`. The bot's season (A-01) and the playthrough
 | 2 Autumn | | | [ ] | |
 | 3 Winter and spring | | | [ ] | |
 | 4 Close season and 1889-90 | | | [ ] | |
+| 5 1889 rollover and the Alliance | | | [ ] | |
+| 6 Delegation desk and 1890 rollover | | | [ ] | |
+| 7 1891 laws, League of 14 | | | [ ] | |
+| 8 1 May 1892 | | | [ ] | |

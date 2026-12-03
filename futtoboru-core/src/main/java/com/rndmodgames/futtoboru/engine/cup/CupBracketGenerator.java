@@ -86,6 +86,16 @@ public class CupBracketGenerator {
             Long competitionId,
             Long editionId,
             java.util.function.IntFunction<List<LocalDateTime>> roundDates) {
+        return generateCompleteBracket(teamIds, competitionId, editionId, roundDates, List.of());
+    }
+
+    /** @param byesFirst clubs that get the byes before the others (CUP-02: the exempt clubs), drawn among them */
+    private List<Match> generateCompleteBracket(
+            List<Long> teamIds,
+            Long competitionId,
+            Long editionId,
+            java.util.function.IntFunction<List<LocalDateTime>> roundDates,
+            List<Long> byesFirst) {
         
         List<Match> allMatches = new ArrayList<>();
         List<Long> teams = new ArrayList<>(teamIds);
@@ -108,8 +118,20 @@ public class CupBracketGenerator {
 
         // Draw the byes (none when the number of clubs is a power of two)
         List<Long> byeTeams = new ArrayList<>();
+        List<Long> preferred = new ArrayList<>();
+        for (Long id : byesFirst) {
+            if (teams.contains(id)) {
+                preferred.add(id);
+            }
+        }
         for (int i = bracketSize - teams.size(); i > 0; i--) {
-            byeTeams.add(teams.remove(rng.nextInt(teams.size())));
+            if (!preferred.isEmpty()) {
+                Long id = preferred.remove(rng.nextInt(preferred.size()));
+                teams.remove(id);
+                byeTeams.add(id);
+            } else {
+                byeTeams.add(teams.remove(rng.nextInt(teams.size())));
+            }
         }
 
         Log.info(Log.ENGINE_CUP, "CupBracketGenerator", "Tournament structure: " + teamIds.size() + " clubs, " + byeTeams.size()
@@ -166,6 +188,70 @@ public class CupBracketGenerator {
         return allMatches;
     }
     
+    /**
+     * CUP-02: the bracket of an edition entered by rule ({@link CupEntry}). Without qualifying rounds it is
+     * {@link #generateCompleteBracket(List, Long, Long, java.util.function.IntFunction)} with the byes given to the
+     * exempt clubs first. With them, the clubs that are not exempt play {@code qualifyingRounds} rounds (byes into the
+     * second round where the entry is short) for {@code places} places, then the exempt clubs join the winners in the
+     * first round proper and the bracket runs to the final.
+     */
+    public List<Match> generateEntryBracket(List<Long> entrants, List<Long> exempt, int qualifyingRounds, int places,
+            Long competitionId, Long editionId, java.util.function.IntFunction<List<LocalDateTime>> roundDates) {
+        List<Long> exemptIn = new ArrayList<>();
+        List<Long> others = new ArrayList<>();
+        for (Long id : entrants) {
+            (exempt.contains(id) ? exemptIn : others).add(id);
+        }
+        if (qualifyingRounds <= 0 || places <= 0 || others.size() <= places) {
+            return generateCompleteBracket(entrants, competitionId, editionId, roundDates, exemptIn);
+        }
+        int properSlots = Integer.highestOneBit(places + exemptIn.size());
+        if (properSlots < places + exemptIn.size()) {
+            properSlots <<= 1;
+        }
+        int numRounds = qualifyingRounds + Integer.numberOfTrailingZeros(properSlots);
+        List<LocalDateTime> dates = roundDates.apply(numRounds);
+        List<Match> allMatches = new ArrayList<>();
+
+        // qualifying round 1: byes (the entry short of the full qualifying bracket) into round 2, the rest paired
+        List<Long> teams = new ArrayList<>(others);
+        long capacity = (long) places << qualifyingRounds;
+        List<Long> byeTeams = new ArrayList<>();
+        for (long i = capacity - teams.size(); i > 0 && teams.size() > 2; i--) {
+            byeTeams.add(teams.remove(rng.nextInt(teams.size())));
+        }
+        List<Match> round1 = generateFirstRound(teams, competitionId, editionId, dates.get(0), allMatches);
+        List<Object> slots = interleave(new ArrayList<>(round1), byeTeams);
+        for (int round = 2; round <= qualifyingRounds; round++) {
+            slots = new ArrayList<>(generateNextRound(slots, competitionId, editionId, round, dates.get(round - 1),
+                    allMatches));
+        }
+        // the first round proper: the qualifiers and the exempt clubs (any empty place is a bye for an exempt club)
+        slots = interleave(slots, exemptIn);
+        for (int round = qualifyingRounds + 1; round <= numRounds; round++) {
+            slots = new ArrayList<>(generateNextRound(slots, competitionId, editionId, round, dates.get(round - 1),
+                    allMatches));
+        }
+        Log.info(Log.ENGINE_CUP, "CupBracketGenerator", "Entry bracket: " + others.size() + " in " + qualifyingRounds
+                + " qualifying rounds for " + places + " places, " + exemptIn.size() + " exempt, " + allMatches.size()
+                + " ties");
+        return allMatches;
+    }
+
+    /** Alternates the two lists (a, b, a, b...), the longer one's rest at the end */
+    private static List<Object> interleave(List<?> a, List<?> b) {
+        List<Object> out = new ArrayList<>();
+        for (int i = 0; i < Math.max(a.size(), b.size()); i++) {
+            if (i < a.size()) {
+                out.add(a.get(i));
+            }
+            if (i < b.size()) {
+                out.add(b.get(i));
+            }
+        }
+        return out;
+    }
+
     /**
      * Generate first round matches
      */

@@ -522,6 +522,7 @@ public final class Signings {
         c.setIsActive(true);
         club.getPlayers().add(p);
         club.addPlayerContract(c);
+        com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, club);
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(club.getId());
@@ -593,8 +594,8 @@ public final class Signings {
      * regular of his line ({@link #weakestRegulars}) by {@link #AI_IMPROVE_MARGIN}.
      * </ul>
      * Professional at what he would want (by the band's share of professionals, summer pay by its share, a job found at
-     * a club outside the League), AIP-02: semi-professional at half of it when only that is in hand (S-02), else
-     * amateur; terms it can only make amateur (no money in hand, or the band's share) go to the best man of the list who
+     * a club outside the League) when it can carry the wage ({@link #carries}), else amateur; AIP-02: terms it can only
+     * make amateur (no money in hand, or the band's share) go to the best man of the list who
      * would take them ({@link #takesAmateurTerms}) when the best would not. A list with nobody worth an offer sends the
      * trainer to see a man ({@link #scout}), else puts an advert in ({@link CandidateSources#aiAdvertFor}).
      */
@@ -633,7 +634,6 @@ public final class Signings {
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
                     && !gentleman(game, best);
             int s = 0;
-            boolean semiPro = false;
             if (pro) {
                 s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
                         : wantedShillings(game, club, best, day, root);
@@ -647,13 +647,9 @@ public final class Signings {
                     game.getOffers().add(no);
                     continue;
                 }
-                if (!affords(club, s * 12)) {
-                    // S-02: a wage it cannot pay from money in hand: AIP-02, half of it for his spare time (the
-                    // player's semi-professional terms), else it asks an amateur instead
-                    s = semiInHand(club, s);
-                    semiPro = s > 0;
-                    pro = semiPro;
-                }
+                // S-02: a wage it cannot pay from money in hand: it asks an amateur instead; FIX-AIMONEY: so too a wage
+                // its committee would vote down (beyond the club's means), as the secretary knows
+                pro = carries(game, club, s);
             }
             if (!pro) {
                 best = amateurChoice(game, club, best, ranked, now);
@@ -662,11 +658,10 @@ public final class Signings {
                     || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
                 continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
             }
-            Offer o = new Offer(club.getId(), best.getId(),
-                    semiPro ? Offer.SEMI_PROFESSIONAL : pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
+            Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
             if (pro) {
                 o.setWeeklyPence(s * 12);
-                if (!semiPro && rng.nextDouble() < band.getSummerPayShare()) {
+                if (rng.nextDouble() < band.getSummerPayShare()) {
                     o.setSummerPence(pence(ContractTerms.summerFor(Shortlists.pounds(s * 12), band)));
                 }
                 if (!ContractBand.LEAGUE.equals(band.getStanding())) {
@@ -807,14 +802,12 @@ public final class Signings {
     }
 
     /**
-     * AIP-02: S-02's money rule for semi-professional terms: half of the {@code shillings} a week he wants (at least
-     * one), when the club has that in hand.
-     *
-     * @return the semi-professional wage in shillings, or 0 when even that is not in hand
+     * S-02 and FIX-AIMONEY: an AI club puts a wage of {@code shillings} a week only with it in hand
+     * ({@link #affords}) and its committee's vote sure to pass it ({@code Committee.previewSigning}).
      */
-    static int semiInHand(Club club, int shillings) {
-        int semi = Math.max(1, (int) Math.ceil(shillings * TurnProfessional.SEMI_SHARE));
-        return affords(club, semi * 12) ? semi : 0;
+    static boolean carries(SaveGame game, Club club, int shillings) {
+        return affords(club, shillings * 12)
+                && Committee.previewSigning(game, club, Shortlists.pounds(shillings * 12)).approved();
     }
 
     /** wants that add nothing to a move: {@link #distance} is then 1.0 only for a man of the club's own region */

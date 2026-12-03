@@ -73,7 +73,7 @@ class RealismPresetTests {
         WorldOptions.recordPreset(balanced, RealismPreset.BALANCED);
         assertEquals("balanced", WorldOptions.nonDefault(balanced).get(WorldOptions.PRESET));
         String text = SaveCodec.encode(balanced, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(3, SaveCodec.SAVE_VERSION);
+        assertEquals(4, SaveCodec.SAVE_VERSION); // v4 = IQ-01 footballIq (with migration), not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals(RealismPreset.BALANCED, WorldOptions.preset(result.getGame()));

@@ -240,6 +240,12 @@ public class CupDrawScreenTable extends VisTable {
     }
     
     private String getRoundName(int roundNumber, int participants) {
+        // CUP-02: an edition with qualifying rounds names them and counts the proper rounds after them
+        int qualifying = currentEdition != null ? currentEdition.getQualifyingRounds() : 0;
+        if (roundNumber <= qualifying) {
+            return LanguageModLoader.format("msg_round_qualifying", roundNumber);
+        }
+        roundNumber -= qualifying;
         if (participants == 2) return LanguageModLoader.getValue("draw_round_final");
         if (participants == 4) return LanguageModLoader.getValue("draw_round_semi_final");
         if (participants == 8) return LanguageModLoader.getValue("draw_round_quarter_final");

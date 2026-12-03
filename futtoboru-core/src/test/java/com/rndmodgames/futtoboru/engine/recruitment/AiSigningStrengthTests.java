@@ -28,8 +28,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * AIP-02 (D31): AI clubs sign like a secretary, through the player's paths: a club with its numbers signs a man its
- * judges rate above the weakest regular of his line; terms it can only make amateur go to a man who would take them;
- * half a wage (semi-professional) when only that is in hand; a list with nobody worth an offer brings an advert.
+ * judges rate above the weakest regular of his line, only with money beyond its reserve; terms it can only make
+ * amateur go to a man who would take them; a list with nobody worth an offer brings an advert.
  * Hand-built clubs, no new game (fast tier).
  */
 class AiSigningStrengthTests extends BaseTest {
@@ -158,54 +158,6 @@ class AiSigningStrengthTests extends BaseTest {
         assertEquals(gentleman, Signings.amateurChoice(g, club, gentleman, List.of(wantsWages, gentleman), MON));
         assertEquals(wantsWages, Signings.amateurChoice(g, club, wantsWages, List.of(wantsWages), MON),
                 "nobody else: the best is asked all the same");
-    }
-
-    @Test
-    void halfAWageIsOfferedWhenOnlyHalfIsInHand() {
-        SaveGame g = world();
-        Club club = g.getAllClubs().get(1);
-        int wants = 30;
-        club.setClubBalance(Signings.needed(club, Shortlists.pounds(15 * 12)));
-        assertFalse(Signings.affords(club, wants * 12), "a full wage is not in hand");
-        assertEquals(15, Signings.semiInHand(club, wants), "half of it is");
-        club.setClubBalance(BigDecimal.ZERO);
-        assertEquals(0, Signings.semiInHand(club, wants), "nothing in hand: no wage at all");
-    }
-
-    @Test
-    void anAiClubSignsThroughTheSemiProfessionalTermsTheMoneyAllows() {
-        SaveGame g = world();
-        Club club = g.getAllClubs().get(1);
-        String region = CandidatePools.regionOf(club).dataId();
-        Player target = null;
-        for (Candidate c : CandidatePools.inRegion(g, region)) {
-            Player p = c.getPlayer();
-            if (!"amateur".equals(c.getSourceKind()) && p.getPerson() != null && p.getPerson().getBirthDate() != null
-                    && CandidatePools.age(p.getPerson(), MON) >= 22) {
-                target = p;
-                break;
-            }
-        }
-        assertNotNull(target);
-        Shortlists.add(g, club, target, MON);
-        // he asked 24s. a week before: the club follows his ask, but has only half of it in hand
-        Offer asked = new Offer(club.getId(), target.getId(), Offer.PROFESSIONAL);
-        asked.setStatus(Offer.ASKED);
-        asked.setAskedPence(24 * 12);
-        asked.setRound(1);
-        asked.setMade(MON.minusDays(7));
-        g.getOffers().add(asked);
-        club.setClubBalance(Signings.needed(club, Shortlists.pounds(12 * 12)));
-        RandomSource root = RandomSource.seeded(9L);
-        for (Observers.Observer ob : ClubJudges.of(g, club, root).observers()) {
-            Perception.watch(g, ob.key(), target, WatchTrips.MINUTES); // seen already: no trip, no trial
-        }
-        Signings.aiOffers(g, MON, root);
-        Offer o = Signings.lastOffer(g, club.getId(), target.getId());
-        assertTrue(o != asked, "terms were put to him");
-        assertTrue(o.isSemiProfessional(), "semi-professional, not amateur: " + o.getKind());
-        assertEquals(12 * 12, o.getWeeklyPence(), "half of what he asked");
-        assertEquals(0, o.getSummerPence(), "no summer pay on semi-professional terms");
     }
 
     @Test

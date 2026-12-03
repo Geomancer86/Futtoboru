@@ -1,12 +1,9 @@
 package com.rndmodgames.futtoboru.match.ecs.body;
 
-import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
-import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
@@ -41,12 +38,6 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     /** Impacts kept per tick; more are counted in {@link #droppedContacts()} but not recorded. */
     public static final int MAX_CONTACTS_PER_TICK = 64;
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<KitComponent> kitMap = ComponentMapper.getFor(KitComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> commandMap = ComponentMapper.getFor(MoveCommand.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
 
     private final MatchWorld world;
     private final BodyParams p;
@@ -61,7 +52,8 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     private long dropped;
     private long totalContacts;
 
-    private ImmutableArray<Entity> entities;
+    /** A-09: the movers' shared roster slice (Locomotion and Laws read the same one). */
+    private MatchRoster.Slice entities;
     private int cached = -1;
     private BodyComponent[] body = new BodyComponent[0];
     private AthleteComponent[] athlete = new AthleteComponent[0];
@@ -105,12 +97,12 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        entities = engine.getEntitiesFor(LocomotionSystem.family());
+        entities = world.roster().slice(LocomotionSystem.family());
     }
 
     @Override
     public void update(float ignoredFrameDelta) {
-        if (entities.size() != cached) {
+        if (entities.refresh() != cached) {
             cache();
         }
         recordCount = 0;
@@ -268,13 +260,13 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     }
 
     private void cache() {
-        int n = entities.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        kit = new KitComponent[n];
-        injury = new InjuryComponent[n];
-        command = new MoveCommand[n];
-        index = new int[n];
+        int n = entities.refresh();
+        body = entities.body;
+        athlete = entities.athlete;
+        kit = entities.kit;
+        injury = entities.injury;
+        command = entities.move;
+        index = entities.index;
         minX = new double[n];
         maxX = new double[n];
         minY = new double[n];
@@ -283,14 +275,6 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         rowMask = new long[n];
         for (int i = 0; i < n; i++) {
             order[i] = i;
-            Entity e = entities.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            kit[i] = kitMap.get(e);
-            injury[i] = injuryMap.get(e);
-            command[i] = commandMap.get(e);
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
         }
         cached = n;
     }

@@ -458,7 +458,9 @@ public final class GameOptions {
             return StopRule.CANDIDATES;
         }
         if (InjuryManager.MSG_INJURY.equals(type) || InjuryManager.MSG_FIT_AGAIN.equals(type)
-                || Training.MSG_TRAINING_INJURY.equals(type)) {
+                || Training.MSG_TRAINING_INJURY.equals(type)
+                || com.rndmodgames.futtoboru.engine.injuries.Influenza.MSG_ARRIVED.equals(type)
+                || com.rndmodgames.futtoboru.engine.injuries.Influenza.MSG_CASES.equals(type)) {
             return StopRule.INJURIES;
         }
         return null;
