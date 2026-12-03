@@ -350,6 +350,8 @@ public class PlayerDetailScreenTable extends VisTable {
     }
 
     /** Bundle key prefixes of the level words (0..4), checked by LanguageLabelsTest. */
+    /** STAT-01: name of the season block's count line (tests) */
+    public static final String SEASON_COUNT_NAME = "player-season-count";
     public static final String LANGUAGE_LEVEL_KEY = "language_level_";
     public static final String READ_WRITE_KEY = "language_read_write_";
     public static final String LANGUAGE_NAME_KEY = "language_";
@@ -1264,6 +1266,18 @@ public class PlayerDetailScreenTable extends VisTable {
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
         block.add(markVerdict(season.average)).left().colspan(2); // STARS-01
         block.row();
+        // STAT-01: his count this season from the matches that stored their events (none on the instant result)
+        String count = PlayerDetailData.seasonCountText(club, currentPlayer, save.getGameDate().toLocalDate(),
+                LanguageModLoader::getValue);
+        if (count != null) {
+            block.add(Cards.dim(LanguageModLoader.getValue("player_season_count"))).left().top()
+                    .width(UiTheme.size("col.label"));
+            VisLabel countLabel = new VisLabel(count);
+            countLabel.setName(SEASON_COUNT_NAME);
+            countLabel.setWrap(true);
+            block.add(countLabel).left().colspan(2).width(UiTheme.size("col.club") * 1.6f);
+            block.row();
+        }
         block.add(Cards.dim(LanguageModLoader.getValue("player_last_ratings"))).left().width(UiTheme.size("col.label"));
         VisTable spark = new VisTable();
         float maxH = UiTheme.size("spark.bar.h");
