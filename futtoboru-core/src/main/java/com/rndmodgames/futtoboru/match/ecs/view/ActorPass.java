@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawRecord;
@@ -101,6 +102,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         this.interpolation = interpolation;
         interpolation.setTrainers(view.trainers());
         interpolation.setRunUp(view.runUp());
+        interpolation.setKnock(view.knock());
     }
 
     @Override
@@ -236,6 +238,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                     lateral = -Math.sin(b.facing()) * (r.beforeX - b.x) + Math.cos(b.facing()) * (r.beforeY - b.y);
                 }
                 cues.onAction(r, keeper, lateral, b == null ? 0 : b.facing(), now);
+            }
+        }
+        ContactSystem contacts = getEngine().getSystem(ContactSystem.class);
+        if (contacts != null && cues.newContacts(view.tick())) {
+            for (int k = 0; k < contacts.contactCount(); k++) {
+                ChargeImpact.onContact(contacts.contact(k), cues, view.knock(), now); // ANIM-07
             }
         }
         LawsSystem laws = getEngine().getSystem(LawsSystem.class);

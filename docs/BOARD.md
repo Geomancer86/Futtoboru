@@ -21,28 +21,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | SJ-89 staged season.json + own calendar (from real fixture dates, Q-4 A) + cup format + history.json for 1889-90 and 1890-91, incl. Sunderlands 1890-91 points deduction as an era/reference record (GAP-1.0b card 3); staging only | BOOK3PRO | 3/SJ-89 | 2026-12-03 |
 | FIX-APPLICANTS plausible League applicants and winners: amateur old-boys/southern clubs dont apply, standing weighs gates/ground; folds in LG-1892h (career bot 1888-1893) and keeps the Alliance able to carry on (D31) | BOOK3PRO | 3/FIX-APPLICANTS | 2026-12-03 |
-| B3 engine/graphics (producer: more viewer life): ANIM-06 keeper punt/drop-kick + goal kick + throw-in run-up → ANIM-07 shoulder-charge impact (both men stagger/brace; limp, sprint, ball bounce squash already done by WS VIEW-POSES2/VIEW-BALL) — view-only | BOOK3PRO | `b3/ANIM-06`, `b3/ANIM-07` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
-| ENG-SHOT: FUT-03 wave 'Shot and save' (result-changing, serial): B-01 keeper dives, B-02 shot placement/power/lane, A-11 contact solver iterations (producer: add now) | WORKSTATION | `ws/ENG-SHOT` | 2026-12-03 |
-| CAL-SHOT: FUT-03 CAL pass for waves AI stage 1 + Shot and save (ecs-0.25): bring goals/game, H/D/A, stronger-side, 0-0s back into bands via data knobs | WORKSTATION | `ws/CAL-SHOT` | 2026-12-03 |
-| VIEW-DIVE: FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders) | WORKSTATION | `ws/VIEW-DIVE` | 2026-12-03 |
-| IQ-ATTR-2: FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs | WORKSTATION | `ws/IQ-ATTR-2` | 2026-12-03 |
-| STARS-FIX: D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop | WORKSTATION | `ws/STARS-FIX` | 2026-12-03 |
-| ENG-MEN1: FUT-03 wave 'Between men' part 1 (result-changing, serial): B-03 pass safety race + weight, B-05 close control, B-04 tackle + B-16 trips/pushes/handball | WORKSTATION | `ws/ENG-MEN1` | 2026-12-03 |
-| CAL-MEN1: FUT-03 CAL pass for Between men part 1 (ecs-0.27): fouls 82->band, passes, H/D/A back in band via data knobs | WORKSTATION | `ws/CAL-MEN1` | 2026-12-03 |
-| ENG-MEN2: FUT-03 wave 'Between men' part 2 (result-changing, serial): B-07 steering layer, B-14 wire the 21 unread ratings + real condition (D-T3), A-07 one shared ball ranking per side | WORKSTATION | `ws/ENG-MEN2` | 2026-12-03 |
-| CAL-MEN2: FUT-03 CAL pass for Between men part 2 (ecs-0.29): goals histogram/blowouts, H/D/A, passes back in band; contract green | WORKSTATION | `ws/CAL-MEN2` | 2026-12-03 |
-| VIEW-DRAWCALLS: D31: ViewerBenchmarkTest.drawCallsStayUnderTheCeiling red on develop (ActorPass 52 vs ceiling 43) | WORKSTATION | `ws/VIEW-DRAWCALLS` | 2026-12-03 |
-| AI-S2: FUT-03 B-06H stage 2 (wave 'Team and era', serial): behaviour trees from JSON for set pieces (B-13), 1888 keeper (B-12), throw-ins, kick-off | WORKSTATION | `ws/AI-S2` | 2026-12-03 |
-| AI-S3: FUT-03 B-06H stage 3 (wave 'Team and era', serial): GOAP short plans for the 3-4 men near the ball + B-09, scaled by Football IQ (depth 0/2/3, options seen 2/4/all) | WORKSTATION | `ws/AI-S3` | 2026-12-03 |
-| ENG-TEAM1: FUT-03 wave 'Team and era' part 1 (result-changing, serial): B-08 unit defending (full), B-09 support spots + S3-07, B-10 crosses/goalmouth, B-11 heading era-weighted | WORKSTATION | `ws/ENG-TEAM1` | 2026-12-03 |
-| ENG-TEAM2: FUT-03 wave 'Team and era' part 2 (result-changing, serial): B-15 knowledge model (noise now), B-17 tactics vocabulary + AI captain, A-10 wind then pitch patches | WORKSTATION | `ws/ENG-TEAM2` | 2026-12-03 |
-| ENG-VOICES: FUT-03 B-19 Voices on the pitch (result-changing, serial): shouts, captain relay, appeals, crowd-noise field, home-umpire bias to 1891-92, bench orders era-gated | WORKSTATION | `ws/ENG-VOICES` | 2026-12-03 |
-| VIEW-PATCHES: FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only) | WORKSTATION | `ws/VIEW-PATCHES` | 2026-12-03 |
-| CAL-C: FUT-03 CAL pass for wave 'Team and era' (ecs-0.35): AI-S2 BTs, AI-S3 GOAP+IQ, ENG-TEAM1/2, VOICES - contract green, shout volume to design | WORKSTATION | `ws/CAL-C` | 2026-12-03 |
-| PIN-FIX: D31: RetainedAdviceTests.theSplitChangesNoOutcome hash red on develop (suspect IQ-ATTR-2 ContractTerms.ability) | WORKSTATION | `ws/PIN-FIX` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
+| PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
+| ENG-PERF: FUT-03 carry-over: ECS CPU/match 1.67 s → ≤1.5 s before E-06 (DecisionSystem/GOAP hot path, no outcome change: goldens identical) | WORKSTATION | `ws/ENG-PERF` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
