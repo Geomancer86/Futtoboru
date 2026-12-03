@@ -1,0 +1,594 @@
+[
+  {
+    "id": "fc-ashdod",
+    "name": "F.C. Ashdod",
+    "fullName": "Moadon Sport Ashdod (מועדון ספורט אשדוד)",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Ashdod"
+    ],
+    "founded": 1999,
+    "notes": "R-342: founded 1999 in Ashdod by a merger of Hapoel Ashdod and Maccabi Ironi Ashdod (day not printed); also called M.S. Ashdod; \"Ironi\" was added before 2014-15 and the club was renamed Hapoel Ashdod during 2014-15 (years only as printed). Ground Yud-Alef Stadium, capacity 7,800, opening not printed. Won Liga Leumit in 2015-16, reached a Toto Cup final (year not printed); infobox: Israeli Premier League 13th of 14 and relegated in 2025-26, body text says Liga Leumit. The string \"Ironi Ashdod\" in the tables is this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Ironi Ashdod",
+        "from": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/F.C._Ashdod"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bnei-sakhnin",
+    "name": "Bnei Sakhnin",
+    "fullName": "Ihoud Bnei Sakhnin F.C.",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bnei_Sakhnin_F.C."
+    ],
+    "founded": 1991,
+    "notes": "R-342: founded 1991 in Sakhnin by a merger of Maccabi Sakhnin and Hapoel Sakhnin (day not printed). Ground Doha Stadium, capacity 8,500, opened 2006. State Cup 2003-04; Toto Cup runners-up 2020-21; no league title printed; Israeli Premier League, 11th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hapoel-jerusalem",
+    "name": "Hapoel Jerusalem",
+    "fullName": "Hapoel Jerusalem Football Club (מועדון כדורגל הפועל ירושלים)",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+    ],
+    "notes": "R-342: founded year left empty: the page gives 2007 (lead, Support) and 2009 (History) for the fan-founded club as Hapoel Katamon Jerusalem, and an infobox year of 1926 for the lineage; the club was disbanded in 2019 and officially recreated on 9 August 2020 when Hapoel Katamon renamed itself (briefly merged with Hapoel Mevaseret Zion before its establishment). Ground Teddy Stadium, Jerusalem, capacity 31,733, moved there in 1992 (opening not printed). Second tier 1949-50, 1979-80, 1987-88; third tier 2001-02, 2007-08, 2010-11; State Cup 1973; Raghib al-Nashashibi Cup 1929; Israeli Premier League, 12th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Hapoel Katamon Jerusalem",
+        "from": 2009,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ironi-tiberias",
+    "name": "Ironi Tiberias",
+    "fullName": "Ironi Tiberias Football Club",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+    ],
+    "founded": 2006,
+    "notes": "R-342: founded 2006 in Tiberias (date not printed); merged in 2001 with Hapoel Mo'atza Ezorit Galil Tahton to form Hapoel Galil Tahton/Tiberias; renamed Ironi Tiberias in 2007; Beitar Tiberias named only in the honours footnote. Ground Municipal Stadium, capacity 4,500, opening not printed. Fourth tier 1966-68 and fifth tier 1996-97 as Beitar Tiberias; Israeli Premier League, 9th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Hapoel Galil Tahton/Tiberias",
+        "from": 2001,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maccabi-bnei-reineh",
+    "name": "Maccabi Bnei Reineh",
+    "fullName": "Maccabi Bnei Reineh Football Club",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+    ],
+    "founded": 2016,
+    "notes": "R-342: founded 2016 in Reineh (date not printed): the club folded in 2008 and was refounded in 2016 by a local businessman, Saeed Basul. Ground Green Stadium, capacity 5,200, opening not printed; the page gives both Nazareth Illit (infobox) and Nof HaGalil (Stadium section) as its city. Liga Leumit 2021-22; Israeli Premier League, 14th of 14 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-banga-gargzdai",
+    "name": "Banga",
+    "fullName": "Futbolo klubas Banga",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Banga"
+    ],
+    "founded": 1966,
+    "notes": "R-342: founded 1966 in Gargždai; former names not printed. Ground Gargždai Stadium, capacity about 2,300, opening not printed. Lithuanian Cup 2024 (runners-up 2011, 2014, 2019); A Lyga fourth in 2020; Supercup runners-up 2025; TOPLYGA, 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-dainava-alytus",
+    "name": "Dainava Alytus",
+    "fullName": "Alytaus futbolo klubas Dainava",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+    ],
+    "founded": 2010,
+    "notes": "R-342: infobox founding December 2010 by a merger with FK Vidzgiris Alytus (the page also says FK Alytis was established in 1935 and lists its honours: I Lyga 2005 and 2007, runners-up 2006 and 2008-10); dissolved in 2014 after match-fixing scandals and financial problems. Ground Alytus Stadium, capacity 3,790, renovated 2010, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Alytis",
+        "from": 1935,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-dziugas-telsiai",
+    "name": "Džiugas Telšiai",
+    "fullName": "Telšių \"Džiugas\"",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+    ],
+    "founded": 1923,
+    "notes": "R-342: founded 1923 in Telšiai (infobox 23 November 1923, body text 2 November 1923); names as printed: SA Džiugas (1923), FK Džiugas (1991, re-established), FC Džiugas (2014); 1926 merged with the sports club Laimutė, 1946 attached to the Žalgiris sports union, 1994 team dissolved and Mastis formed as a new Telšiai team, 2014 club re-established by the town's football community. Ground Telšiai Central Stadium, capacity 2,400, opening not printed. I Lyga 2019; II Lyga runners-up 2014; TOPLYGA, 6th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "SA Džiugas",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      },
+      {
+        "name": "FK Džiugas",
+        "from": 1991,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      },
+      {
+        "name": "FC Džiugas",
+        "from": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-hegelmann",
+    "name": "Hegelmann",
+    "fullName": "Futbolo klubas Hegelmann",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Hegelmann"
+    ],
+    "founded": 2009,
+    "notes": "R-342: founded January 2009 in Raudondvaris, Kaunas district; named FC Hegelmann Litauen 2009 to January 2022, then FC Hegelmann. Ground Raudondvaris Stadium, capacity 1,550, first match there on 22 September 2024, opening not printed. A Lyga runners-up 2024 and 2025; I Lyga runners-up 2020; II Lyga Southern Zone 2018; Cup runners-up 2022, 2024, 2025; TOPLYGA, 8th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Hegelmann Litauen",
+        "from": 2009,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hegelmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-panevezys",
+    "name": "Panevėžys",
+    "fullName": "Futbolo Klubas Panevėžys",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Panevėžys"
+    ],
+    "founded": 2015,
+    "notes": "R-342: founded 2015 in Panevėžys at the start of the year to fill the void after FK Ekranas lost its licence and went bankrupt (not a refounding of Ekranas). Ground Aukštaitija Stadium, capacity 6,600, city and opening not printed. A Lyga 2023 (third 2022); Lithuanian Cup 2020, 2025 (runners-up 2021); Supercup 2021, 2024; TOPLYGA, 7th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-riteriai",
+    "name": "Riteriai",
+    "fullName": "Futbolo Klubas Riteriai",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Riteriai"
+    ],
+    "founded": 2005,
+    "notes": "R-342: founded 2005 as FK Trakai in Trakai (until 21 February 2019); FK Riteriai from the 2019 season, based in Vilnius; a 2026 agreement to sell parts of the club to 4ThePlayers Academy is mentioned. Ground LFF Stadium, Vilnius, capacity 5,067 (infobox) or up to 5,500 (Stadium section), opened 2004 as Vėtra Stadium. A Lyga runners-up 2015, 2016, third 2017-19; I Lyga 2024; Cup runners-up 2015-16; Super Cup runners-up 2016, 2017; TOPLYGA 2026. Page read to 100,000 of 105,580 characters. The Trakai rows of the tables are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Trakai",
+        "from": 2005,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Riteriai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-suduva-marijampole",
+    "name": "Sūduva",
+    "fullName": "Football Club Sūduva",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+    ],
+    "founded": 1942,
+    "notes": "R-342: founded 1942 in Marijampolė (no date printed); names as printed: Sūduva Kapsukas 1968, Sūduva-Žydrius 1993, Sūduva Marijampolė 1994. Ground Marijampolės Arena, capacity 6,250, opened 6 July 2008. A Lyga 2017, 2018, 2019 (second 2007, 2010, 2020, 2021); Cup 2006, 2008-09, 2019; Supercup 2009, 2018, 2019, 2022; Baltic League runners-up 2009-10. Page read to 100,000 of 137,490 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Sūduva Kapsukas",
+        "from": 1968,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      },
+      {
+        "name": "Sūduva-Žydrius",
+        "from": 1993,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      },
+      {
+        "name": "Sūduva Marijampolė",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fa-siauliai",
+    "name": "FA Šiauliai",
+    "fullName": "Football Academy of Šiauliai",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Šiauliai"
+    ],
+    "founded": 2007,
+    "notes": "R-342: founded 1 September 2007 (infobox) in Šiauliai after a merger between Napolis Šiauliai and the Klevas school of sport; former names not printed; honours not printed. Ground Savivaldybė Stadium, capacity 3,030 (infobox) or 4,000 (Stadium section), opening not printed; TOPLYGA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-auda",
+    "name": "Auda",
+    "fullName": "Futbola klubs Auda",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Auda"
+    ],
+    "founded": 1969,
+    "notes": "R-342: founded 1969 as \"9. maijs\", a fishing kolkhoz team; refounded as RFK 1992-1994 on the basis of the Auda squad, reverted to Auda in 1995; FK Auda/Alberts after a 2007 merger with FK Alberts, later separated (no end year printed). Based in Ķekava; recent games in Riga: Skonto Stadium (skonto-stadium-riga, capacity 7,000) and Mežaparks Sports Village (capacity not printed). Audas stadions, Ķekava, 520 seats, first game 15 October 2005. Virslīga third 2023, 2024; Latvian Cup 2022, 2025, 2026 (runners-up 2024); Virslīga 3rd of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "9. maijs",
+        "from": 1969,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      },
+      {
+        "name": "RFK",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      },
+      {
+        "name": "FK Auda/Alberts",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-grobina",
+    "name": "Grobiņa",
+    "fullName": "Futbola Klubs Grobiņa",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Grobiņa"
+    ],
+    "founded": 2009,
+    "notes": "R-342: founded 2009 in Grobiņa as Grobiņas SC; Grobiņas SC/LFS 2022 to mid-2024 (partnership with Liepāja Football School); renamed FK Grobiņa in 2025. Ground Grobiņa Stadium, capacity 200, opening not printed. Latvian Second League 2016; First League 2023; Virslīga 8th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Grobiņas SC",
+        "from": 2009,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Grobiņa"
+        ]
+      },
+      {
+        "name": "Grobiņas SC/LFS",
+        "from": 2022,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Grobiņa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-jelgava",
+    "name": "Jelgava",
+    "fullName": "Futbola klubs Jelgava",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jelgava"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Jelgava by a merger of FK Viola and RAF Jelgava; lost its professional licence in February 2021 over financial problems and reverted to a youth academy; the infobox lists it as dissolved in 2021 and its professional team was succeeded by the phoenix club FS Jelgava (2026 Higher League navbox lists \"Jelgava\" linked to FS Jelgava; the later club is not staged). Ground Zemgale Olympic Center, capacity 1,560, opened 2010. Latvian Cup 2009-10, 2013-14, 2014-15, 2015-16; Higher League runners-up 2016; First League 2009. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-liepaja",
+    "name": "Liepāja",
+    "fullName": "Futbola klubs Liepāja",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Liepāja"
+    ],
+    "founded": 2014,
+    "notes": "R-342: founded March 2014 in Liepāja; the page calls it an indirect legatee (phoenix club) of FK Liepājas Metalurgs (fk-liepajas-metalurgs), so it is a separate id; \"FK Liepāja/Mogo\" used in the history with no dates. Ground Daugava Stadium, capacity 5,100, opening not printed. Virslīga 2015; Latvian Cup 2017, 2020; Virslīga 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-metta",
+    "name": "Metta",
+    "fullName": "Futbola klubs Metta",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Metta"
+    ],
+    "founded": 2006,
+    "notes": "R-342: founded 2006 in Riga (officially 2 May 2006); named FS Metta/Latvijas Universitāte 2007-2018 after merging with Latvijas Universitāte as a senior team, FK Metta from 2019 when the university partnership expired. Ground Futbola centrs Rūpnīca, Sarkandaugava, Riga, capacity 500, opening not printed; Riga Hanza Secondary School Stadium until June 2018. First League 2011 and 2026; infobox \"Future League, 1st of 14 (promoted)\" for 2026, the lead says Higher League in 2027. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FS Metta/Latvijas Universitāte",
+        "from": 2007,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Metta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-rfs",
+    "name": "RFS",
+    "fullName": "Futbola klubs RFS",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_RFS"
+    ],
+    "founded": 2016,
+    "notes": "R-342: founded 2016 per the infobox (rebranded as RFS then); predecessor FSK Daugava 90 established 19 May 2005; names as printed: FSK Daugava (2003), FK Daugava (2008), Rīgas futbola skola 2009-2011, RFS 2016, FC RFS from May 2023; the legal entity was registered on 9 September 2009; in 2016 the Latvian Football Federation gave it Skonto FC's Virslīga place after Skonto lost its licence. Ground LNK Sporta Parks, Riga (city not printed), capacity 2,300, opening not printed. Higher League 2021, 2023, 2024, 2026 (runners-up 2019, 2020, 2025); Cup 2019, 2021, 2024; Virslīga champions 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Daugava",
+        "from": 2008,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      },
+      {
+        "name": "Rīgas futbola skola",
+        "from": 2009,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      },
+      {
+        "name": "FC RFS",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sk-super-nova",
+    "name": "Super Nova",
+    "fullName": "Sporta klubs Super Nova",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://lv.wikipedia.org/wiki/Super_Nova"
+    ],
+    "founded": 2000,
+    "notes": "R-342: read on the Latvian-language page (the English title 404s): association founded 2 August 2000 in Riga as \"Super Nova\", later Rīgas 62. vidusskolas sporta klubs \"Super Nova\", Sporta Klubs \"Super Nova\" from 24 April 2014; AFA Olaine formed in December 2013 uniting three children's clubs including its academy team; in 2017 Super Nova left AFA Olaine to form its senior team. Ground Jāņa Skredeļa stadions, capacity 432, opening not printed. Gothia Cup U-11 2013; 2. līga Kurzeme and Zemgale zone 2017; Nākotnes līga 2024; the infobox lists Virslīga (6th, 2026) while the lead says Nākotnes līga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-tukums-2000",
+    "name": "Tukums 2000",
+    "fullName": "Futbola klubs Tukums 2000",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Tukums_2000"
+    ],
+    "founded": 2000,
+    "notes": "R-342: founded 2000 (history: 20 May 2000) in Tukums as FK Tukums-2000; other names not printed. Ground Tukuma Pilsētas Stadions, capacity and opening not printed. Won the Latvian First League in 2008 and was promoted; Virslīga 9th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fci-levadia",
+    "name": "FCI Levadia",
+    "fullName": "Football Club Infonet Levadia Tallinn",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FCI_Levadia"
+    ],
+    "founded": 1998,
+    "notes": "R-342: founded 22 October 1998 in Maardu as FC Levadia Maardu (1998-2004), Levadia Tallinn from 2004, FCI Levadia after the 2017 merger of the first team with FCI Tallinn (not a refounding); an earlier name Olümp is printed with no year. Ground Lilleküla Stadium (A. Le Coq Arena), Tallinn, capacity 14,336, opened 2001, expanded 2016-2018. Meistriliiga 1999, 2000, 2004, 2006-2009, 2013, 2014, 2021, 2024, 2026; Esiliiga 1998; Cup 1998-99 to 2023-24 (11 wins); Supercup 1999-2001, 2010, 2013, 2015, 2018, 2022, 2025. Page read to 100,000 of 150,404 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Levadia Maardu",
+        "from": 1998,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      },
+      {
+        "name": "Levadia Tallinn",
+        "from": 2004,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      },
+      {
+        "name": "FCI Levadia",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-kuressaare",
+    "name": "Kuressaare",
+    "fullName": "FC Kuressaare",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kuressaare"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 14 March 1997 in Kuressaare on Saaremaa; predecessor youth club B.B. Sport (no year); other names not printed. Ground Kuressaare linnastaadion, capacity 2,000, opened 1958. Esiliiga 1999; Esiliiga B 2016; Meistriliiga in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jk-narva-trans",
+    "name": "Narva Trans",
+    "fullName": "Jalgpalliklubi Narva Trans",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+    ],
+    "founded": 1979,
+    "notes": "R-342: founded 1979 in Narva (date not printed) as Avtomobilist; Autobaas 1989; Narva Trans from 1992. Ground Narva Kalev-Fama Stadium, capacity 1,000, opening not printed; former ground Kreenholm Stadium, capacity 1,065. Meistriliiga runners-up 2006; Cup 2000-01, 2018-19, 2022-23; Supercup 2007, 2008; Meistriliiga 10th of 10 and relegated in 2026. Page read to 100,000 of 111,632 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Avtomobilist",
+        "from": 1979,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+        ]
+      },
+      {
+        "name": "Autobaas",
+        "from": 1989,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nomme-kalju-fc",
+    "name": "Nõmme Kalju",
+    "fullName": "Nõmme Kalju FC",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nõmme_Kalju_FC"
+    ],
+    "founded": 1923,
+    "notes": "R-342: founded 1923 in Tallinn (Nõmme) as a division of the Kalju Sports Club (date not printed); dissolved 1944 after the Soviet occupation; re-established 1997; other names not printed. Ground Hiiu Stadium, Tallinn, capacity 570, opened 1936. Meistriliiga 2012, 2018; Cup 2014-15, 2024-25; Supercup 2019, 2026; Meistriliiga 4th of 10 in 2026. Page read to 100,000 of 123,360 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "paide-linnameeskond",
+    "name": "Paide Linnameeskond",
+    "fullName": "Paide Linnameeskond",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paide_Linnameeskond"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Paide; other names not printed. Ground Paide kunstmuruväljak, capacity 542, opening not printed. Cup 2021-22 (runners-up 2014-15, 2023-24, 2025-26); Supercup 2023; Meistriliiga 2nd of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jk-tammeka-tartu",
+    "name": "Tammeka",
+    "fullName": "Tartu Jalgpallikool Tammeka",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+    ],
+    "founded": 1989,
+    "notes": "R-342: founded 13 June 1989 in Tartu; Maag Tammeka 2007 to after 2008 after a merger with Maag (FC Merkuur Tartu), then independent again; in 2014 the academy Jalgpallikool Tammeka split from the parent club, took the Meistriliiga licence in February 2014 and continued the club as a new legal entity. Ground Tartu Tamme Stadium, capacity 1,750, first opened 1932, renovated and reopened 2011 (the existing staged ground tammelan-stadion is the Finnish stadium, not this one). Esiliiga 2004; Cup runners-up 2007-08, 2016-17; Meistriliiga 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Maag Tammeka",
+        "from": 2007,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parnu-jk-vaprus",
+    "name": "Vaprus",
+    "fullName": "Pärnu Jalgpalliklubi Vaprus",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+    ],
+    "founded": 1922,
+    "notes": "R-342: formed May 1922 as Spordiselts Vaprus in Pärnu; dissolved after a 1937 merger into Pärnu Kalev; re-established 1999 as an amateur team; in 2003 several local clubs merged with Vaprus including Pärnu Levadia; 2010 united team Pärnu Linnameeskond with PJK and Pärnu Kalev; 2014 senior team re-entered lower leagues. Ground Pärnu Rannastaadion, capacity 1,501, opened 1929, reconstructed 2015-2016. Esiliiga 2005, 2020; II Liiga 2004; III Liiga 2000; Meistriliiga as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Spordiselts Vaprus",
+        "from": 1922,
+        "to": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+        ]
+      },
+      {
+        "name": "Pärnu Linnameeskond",
+        "from": 2010,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+        ]
+      }
+    ]
+  }
+]

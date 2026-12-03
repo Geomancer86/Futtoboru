@@ -1,0 +1,284 @@
+{
+  "club": {
+    "fc-ashdod": {
+      "hook": "An Ashdod club formed in 1999 by a merger of two city sides.",
+      "history": [
+        "F.C. Ashdod (Moadon Sport Ashdod) was formed in 1999 in Ashdod from Hapoel Ashdod and Maccabi Ironi Ashdod. It plays at the Yud-Alef Stadium, capacity 7,800.",
+        "The club won Liga Leumit in 2015-16 and was relegated from the Premier League in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Ashdod"
+      ]
+    },
+    "bnei-sakhnin": {
+      "hook": "A Sakhnin club formed in 1991, Israeli State Cup winners in 2003-04.",
+      "history": [
+        "Bnei Sakhnin was formed in 1991 by a merger of Maccabi Sakhnin and Hapoel Sakhnin. It plays at the Doha Stadium, capacity 8,500, opened in 2006.",
+        "The club won the State Cup in 2003-04, lost the 2020-21 Toto Cup final and finished 11th of 14 in the Premier League in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bnei_Sakhnin_F.C."
+      ]
+    },
+    "hapoel-jerusalem": {
+      "hook": "A Jerusalem club recreated in 2020 when Hapoel Katamon took its name.",
+      "history": [
+        "Hapoel Jerusalem was recreated on 9 August 2020, when Hapoel Katamon Jerusalem, a fan-founded club, renamed itself; the page dates the older lineage variously. It plays at Teddy Stadium, capacity 31,733.",
+        "The lineage won the State Cup in 1973 and the second tier in 1949-50, 1979-80 and 1987-88; the club finished 12th of 14 in the Premier League in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+      ]
+    },
+    "ironi-tiberias": {
+      "hook": "A Tiberias club formed after a 2001 merger, in the Premier League in 2025-26.",
+      "history": [
+        "Ironi Tiberias was founded in 2006 in Tiberias; its line goes back to a 2001 merger that made Hapoel Galil Tahton/Tiberias, renamed Ironi Tiberias in 2007. It plays at the Municipal Stadium, capacity 4,500.",
+        "The page lists only lower-division titles; the club finished 9th of 14 in the Premier League in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+      ]
+    },
+    "maccabi-bnei-reineh": {
+      "hook": "A Reineh club refounded in 2016, Liga Leumit winners in 2021-22.",
+      "history": [
+        "Maccabi Bnei Reineh folded in 2008 and was refounded in 2016 by a local businessman, Saeed Basul. It plays at the Green Stadium, capacity 5,200.",
+        "The club won Liga Leumit in 2021-22 and finished last in the Premier League in 2025-26, going down."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+      ]
+    },
+    "fk-banga-gargzdai": {
+      "hook": "A Gargždai club founded in 1966, Lithuanian Cup winners in 2024.",
+      "history": [
+        "Banga (Futbolo klubas Banga) was founded in 1966 in Gargždai. It plays at the Gargždai Stadium, capacity about 2,300.",
+        "The club won the Lithuanian Cup in 2024 after losing the finals of 2011, 2014 and 2019, and finished 5th of 10 in the TOPLYGA in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Banga"
+      ]
+    },
+    "fk-dainava-alytus": {
+      "hook": "An Alytus club formed in 2010 from FK Alytis and Vidzgiris, dissolved in 2014.",
+      "history": [
+        "Dainava Alytus was formed in December 2010 when FK Alytis (established 1935) merged with FK Vidzgiris Alytus. It played at the Alytus Stadium, capacity 3,790.",
+        "FK Alytis won the second tier in 2005 and 2007. Dainava was dissolved in 2014 after match-fixing scandals and money problems."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+      ]
+    },
+    "fk-dziugas-telsiai": {
+      "hook": "A Telšiai club of 1923, dissolved in 1994 and re-established in 2014.",
+      "history": [
+        "Džiugas was founded in Telšiai in 1923. The team was dissolved in 1994, when Mastis became the town's side, and the club was re-established by local football people in 2014. It plays at the Telšiai Central Stadium, capacity 2,400.",
+        "The club won the I Lyga in 2019 and finished 6th of 10 in the TOPLYGA in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+      ]
+    },
+    "fc-hegelmann": {
+      "hook": "A club of Raudondvaris near Kaunas, founded in 2009, A Lyga runners-up in 2024 and 2025.",
+      "history": [
+        "Hegelmann was founded in January 2009 in Raudondvaris, in the Kaunas district, and was called FC Hegelmann Litauen until January 2022. It plays at the Raudondvaris Stadium, capacity 1,550.",
+        "The club was A Lyga runners-up in 2024 and 2025, Cup runners-up in 2022, 2024 and 2025, and finished 8th of 10 in the TOPLYGA in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Hegelmann"
+      ]
+    },
+    "fk-panevezys": {
+      "hook": "A Panevėžys club founded in 2015 after Ekranas folded, Lithuanian champions in 2023.",
+      "history": [
+        "FK Panevėžys was founded in 2015 in Panevėžys to fill the void left when FK Ekranas, seven times champions, lost its licence and went bankrupt. It plays at the Aukštaitija Stadium, capacity 6,600.",
+        "The club won the A Lyga in 2023, the Cup in 2020 and 2025, and the Supercup in 2021 and 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Panevėžys"
+      ]
+    },
+    "fk-riteriai": {
+      "hook": "A club founded in 2005 as FK Trakai and based in Vilnius since 2019.",
+      "history": [
+        "Riteriai was founded in 2005 as FK Trakai and played in Trakai until 21 February 2019, then took the name FK Riteriai in Vilnius. It plays at the LFF Stadium, capacity 5,067, opened in 2004 as the Vėtra Stadium.",
+        "As Trakai the club was A Lyga runners-up in 2015 and 2016 and third in 2017, 2018 and 2019; it won the I Lyga in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Riteriai"
+      ]
+    },
+    "fk-suduva-marijampole": {
+      "hook": "A Marijampolė club of 1942, Lithuanian champions in 2017, 2018 and 2019.",
+      "history": [
+        "Sūduva was founded in 1942 in Marijampolė and was named Sūduva Kapsukas from 1968, Sūduva-Žydrius in 1993 and Sūduva Marijampolė in 1994. It plays at the Marijampolės Arena, capacity 6,250, opened on 6 July 2008.",
+        "The club won the A Lyga in 2017, 2018 and 2019, the Cup in 2006, 2008-09 and 2019, and was Baltic League runners-up in 2009-10."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+      ]
+    },
+    "fa-siauliai": {
+      "hook": "A Šiauliai club formed in 2007 from Napolis and a school of sport.",
+      "history": [
+        "FA Šiauliai (Football Academy of Šiauliai) was established on 1 September 2007 after a merger of Napolis Šiauliai and the Klevas school of sport. It plays at the Savivaldybė Stadium, capacity 3,030.",
+        "The page prints no honours; the club plays in the TOPLYGA."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FA_Šiauliai"
+      ]
+    },
+    "fk-auda": {
+      "hook": "A Ķekava club of 1969, Latvian Cup winners in 2022, 2025 and 2026.",
+      "history": [
+        "Auda began in 1969 as \"9. maijs\", a fishing kolkhoz team, and was refounded as RFK in 1992 before taking the name Auda in 1995. Its home ground is the Audas stadions in Ķekava, 520 seats; recent games were played in Riga.",
+        "The club was third in the Virslīga in 2023 and 2024 and won the Latvian Cup in 2022, 2025 and 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Auda"
+      ]
+    },
+    "fk-grobina": {
+      "hook": "A small-town club founded in 2009, in the Virslīga in 2026.",
+      "history": [
+        "FK Grobiņa was founded in 2009 in Grobiņa as Grobiņas SC; it was Grobiņas SC/LFS during a partnership with Liepāja Football School from 2022 to mid-2024 and took its present name in 2025. Its ground has a capacity of 200.",
+        "The club won the Latvian First League in 2023 and finished 8th of 10 in the Virslīga in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Grobiņa"
+      ]
+    },
+    "fk-jelgava": {
+      "hook": "A Jelgava club formed in 2004, Latvian Cup winners four times and runners-up in the league in 2016.",
+      "history": [
+        "FK Jelgava was formed in 2004 by a merger of FK Viola and RAF Jelgava. It played at the Zemgale Olympic Center, capacity 1,560, opened in 2010.",
+        "The club won the Latvian Cup in 2009-10, 2013-14, 2014-15 and 2015-16 and was league runners-up in 2016; it lost its professional licence in February 2021 and its senior side was succeeded by the phoenix club FS Jelgava."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Jelgava"
+      ]
+    },
+    "fk-liepaja": {
+      "hook": "A Liepāja club founded in 2014 as the legatee of Metalurgs, champions in 2015.",
+      "history": [
+        "FK Liepāja was founded in March 2014 in Liepāja and is described as an indirect legatee of FK Liepājas Metalurgs. It plays at the Daugava Stadium, capacity 5,100.",
+        "The club won the Virslīga in 2015 and the Latvian Cup in 2017 and 2020, and finished 5th of 10 in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Liepāja"
+      ]
+    },
+    "fk-metta": {
+      "hook": "A Riga club of 2006 that played as Metta/Latvijas Universitāte until 2018, promoted in 2026.",
+      "history": [
+        "FK Metta was founded in Riga on 2 May 2006 and played as FS Metta/Latvijas Universitāte from 2007 until the university partnership ended; it took its present name in 2019. It plays at Futbola centrs Rūpnīca in Sarkandaugava, capacity 500.",
+        "The club won the Latvian First League in 2011 and 2026 and is to play in the Higher League in 2027."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Metta"
+      ]
+    },
+    "fk-rfs": {
+      "hook": "A Riga club that grew from a 2005 youth team, Latvian champions in 2021, 2023, 2024 and 2026.",
+      "history": [
+        "RFS traces back to FSK Daugava 90, set up on 19 May 2005, and became RFS in 2016, when the federation gave it Skonto's Virslīga place. It plays at LNK Sporta Parks, capacity 2,300.",
+        "The club won the Higher League in 2021, 2023, 2024 and 2026 and the Latvian Cup in 2019, 2021 and 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_RFS"
+      ]
+    },
+    "sk-super-nova": {
+      "hook": "A Riga sports club of 2000 with a senior team since 2017, Nākotnes līga champions in 2024.",
+      "history": [
+        "SK Super Nova was founded as an association on 2 August 2000 in Riga and formed its senior team in 2017 after leaving AFA Olaine. It plays at the Jāņa Skredeļa stadions, capacity 432.",
+        "The club won the Nākotnes līga in 2024; the page lists it in the Virslīga in 2026, though its lead names the Nākotnes līga."
+      ],
+      "sources": [
+        "https://lv.wikipedia.org/wiki/Super_Nova"
+      ]
+    },
+    "fk-tukums-2000": {
+      "hook": "A Tukums club founded in 2000, First League winners in 2008.",
+      "history": [
+        "FK Tukums 2000 was founded on 20 May 2000 in Tukums. It plays at the Tukuma Pilsētas Stadions.",
+        "The club won the Latvian First League in 2008 and was promoted to the Higher League; it finished 9th of 10 in the Virslīga in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Tukums_2000"
+      ]
+    },
+    "fci-levadia": {
+      "hook": "A Tallinn club founded in 1998 at Maardu, Estonian champions twelve times.",
+      "history": [
+        "Levadia was founded on 22 October 1998 in Maardu and moved to Tallinn, being Levadia Tallinn from 2004 and FCI Levadia after a 2017 merger with FCI Tallinn. It plays at the Lilleküla Stadium, capacity 14,336, opened in 2001.",
+        "The club has won the Meistriliiga twelve times, from 1999 to 2026, and the Estonian Cup eleven times."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FCI_Levadia"
+      ]
+    },
+    "fc-kuressaare": {
+      "hook": "A Saaremaa club founded in 1997, in the Meistriliiga in 2026.",
+      "history": [
+        "FC Kuressaare was founded on 14 March 1997 in Kuressaare on the island of Saaremaa; a youth club, B.B. Sport, is named as its predecessor. It plays at the Kuressaare linnastaadion, capacity 2,000, opened in 1958.",
+        "The club won the Esiliiga in 1999 and the Esiliiga B in 2016 and played in the Meistriliiga in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kuressaare"
+      ]
+    },
+    "jk-narva-trans": {
+      "hook": "A Narva club of 1979, Estonian Cup winners in 2000-01, 2018-19 and 2022-23.",
+      "history": [
+        "Narva Trans was founded in 1979 in Narva as Avtomobilist, was Autobaas from 1989 and took its present name in 1992. It plays at the Narva Kalev-Fama Stadium, capacity 1,000.",
+        "The club was Meistriliiga runners-up in 2006, won the Estonian Cup three times and was relegated from the Meistriliiga in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+      ]
+    },
+    "nomme-kalju-fc": {
+      "hook": "A Nõmme club of 1923, re-established in 1997, Estonian champions in 2012 and 2018.",
+      "history": [
+        "Nõmme Kalju was founded in 1923 in Tallinn's Nõmme district as a division of the Kalju Sports Club, dissolved in 1944 after the Soviet occupation and was re-established in 1997. It plays at the Hiiu Stadium, capacity 570, opened in 1936.",
+        "The club won the Meistriliiga in 2012 and 2018 and the Estonian Cup in 2014-15 and 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nõmme_Kalju_FC"
+      ]
+    },
+    "paide-linnameeskond": {
+      "hook": "A Paide club founded in 2004, Estonian Cup winners in 2021-22.",
+      "history": [
+        "Paide Linnameeskond was founded in 2004 in Paide. It plays at the Paide kunstmuruväljak, an artificial-turf pitch, capacity 542.",
+        "The club won the Estonian Cup in 2021-22 and the Supercup in 2023 and finished 2nd of 10 in the Meistriliiga in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paide_Linnameeskond"
+      ]
+    },
+    "jk-tammeka-tartu": {
+      "hook": "A Tartu club founded in 1989, in the Meistriliiga in 2026.",
+      "history": [
+        "Tammeka was founded on 13 June 1989 in Tartu. It played as Maag Tammeka after a 2007 merger with Maag, and in 2014 its academy took over the Meistriliiga licence as a new legal entity. It plays at the Tartu Tamme Stadium, capacity 1,750, first opened in 1932.",
+        "The club won the Esiliiga in 2004, lost the Estonian Cup finals of 2007-08 and 2016-17 and finished 5th of 10 in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+      ]
+    },
+    "parnu-jk-vaprus": {
+      "hook": "A Pärnu club formed in 1922, re-established in 1999.",
+      "history": [
+        "Vaprus was formed in May 1922 in Pärnu as Spordiselts Vaprus, lost its identity in a 1937 merger into Pärnu Kalev and was re-established in 1999 as an amateur team. It plays at the Pärnu Rannastaadion, capacity 1,501, opened in 1929.",
+        "The club won the Esiliiga in 2005 and 2020 and is listed in the Meistriliiga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+      ]
+    }
+  }
+}
