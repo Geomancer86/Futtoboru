@@ -46,6 +46,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private ReplayBuffer replay;
     private double replayAt;
     private PreMatchScene intro;
+    private PostMatchScene outro;
     private TrainerLife trainers;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
@@ -132,6 +133,9 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         if (intro != null && intro.active()) {
             intro.apply(this);
         }
+        if (outro != null && outro.active()) {
+            outro.apply(this);
+        }
         placeHelped();
     }
 
@@ -158,6 +162,11 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     /** F-21: the pre-match scene that overrides the drawn positions of players and officials while it plays. */
     void setIntro(PreMatchScene scene) {
         this.intro = scene;
+    }
+
+    /** ANIM-04: the full-time scene that overrides the drawn positions while it plays. */
+    void setOutro(PostMatchScene scene) {
+        this.outro = scene;
     }
 
     /**
