@@ -741,3 +741,4 @@
 - 2026-12-03 · CLAIM · VIEW-LIGHTMAP · FUT-03 C-04 light-map FBO (first shader, fallback to today's look + Graphics note) reading C-06 emitter light
 - 2026-12-03 · MERGE · VIEW-POSES2 @ b7e93403 · FUT-03 D-08: baked limp/sprint/arms/handshake + keeper injured/header (placeholders, 8 dirs); limp at injury 1-2, sprint >=7.0 m/s (hyst 6.4); celebration = scorer arms up, 2 nearest shake hands, rest drift 1 m toward own half; replay flags F_ARMS/F_HANDSHAKE appended, no Cue added. View-only. Branch deleted (D49).
 - 2026-12-03 · CLAIM · VIEW-SMOKE · FUT-03 C-08 smoke/steam/breath family + E-03 tobacco haze, match flares, breath (era-gated)
+- 2026-12-03 · CLAIM · VIEW-NETS · FUT-03 D-15 goal nets from 1891-92 + bulge, D-13 match timeline under the scoreboard
