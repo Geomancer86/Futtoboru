@@ -121,9 +121,19 @@ public final class LightPass extends EntitySystem implements DrawPass {
             return false;
         }
         float keep = 1 - washAlpha;
-        map.draw(view, lights, keep + washAlpha * ((LightGrade.DUSK_RGB >> 16 & 0xFF) / 255f),
-                keep + washAlpha * ((LightGrade.DUSK_RGB >> 8 & 0xFF) / 255f),
-                keep + washAlpha * ((LightGrade.DUSK_RGB & 0xFF) / 255f));
+        try {
+            map.draw(view, lights, keep + washAlpha * ((LightGrade.DUSK_RGB >> 16 & 0xFF) / 255f),
+                    keep + washAlpha * ((LightGrade.DUSK_RGB >> 8 & 0xFF) / 255f),
+                    keep + washAlpha * ((LightGrade.DUSK_RGB & 0xFF) / 255f));
+        } catch (RuntimeException e) {
+            // GFX-FALLBACK: a buffer that was made but will not bind or draw: the wash from now on, one warning
+            Batch batch = view.batch();
+            if (batch.isDrawing()) {
+                batch.end();
+            }
+            map.fail("drawing failed (" + e.getMessage() + ")");
+            return false;
+        }
         mapDrawn = true;
         return true;
     }
