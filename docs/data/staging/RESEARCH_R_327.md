@@ -22,3 +22,8 @@ Fetch tool only (sv/de/en Wikipedia; no bot check or refusal met); text on fetch
 ## Next
 1. R-327b: clubs for the Swedish, Turkish, Russian and Hungarian finalists of these events after an alias check.
 2. 2025-26 national cup finals (played May 2026) for the countries staged up to 2024-25.
+
+## Fold (R-327, 2026-12-03)
+- `incoming/R-327/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
