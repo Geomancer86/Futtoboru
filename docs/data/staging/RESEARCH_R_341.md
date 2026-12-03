@@ -44,3 +44,20 @@ Mainz, Heidenheim, Cologne if in the table). Ligue 1: 17 other clubs. Primeira L
 ## Next
 1. The remaining 108 clubs in the order above (Spanish, Italian, German, French, Portuguese and Dutch champions first are done; then the rest by league).
 2. Placeholder births through Wikipedia player pages.
+
+## Fold (R-341, 2026-12-03)
+- `incoming/R-341/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 375 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025-26/squads.json`: 18 new, 0 identical, 11 differing, 11 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2025-26/squads.json: `internazionale-milano` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `fc-bayern-muenchen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `crystal-palace` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `rayo-vallecano` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `tottenham-hotspur` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `sporting-clube-de-portugal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `athletic-club-de-madrid` differs from the top-level record (top-level kept, sources/notes merged)

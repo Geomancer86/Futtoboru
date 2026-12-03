@@ -854,3 +854,4 @@
 - 2026-12-03 · CLAIM · ENG-TEAM1 · FUT-03 wave 'Team and era' part 1 (result-changing, serial): B-08 unit defending (full), B-09 support spots + S3-07, B-10 crosses/goalmouth, B-11 heading era-weighted
 - 2026-12-03 · MERGE · R-338 @ 0518f999, folded · 110 European clubs, 99 grounds; club dupes 0; validate 0 errors; branch deleted (D49). CLAIM R-342 European club gap fill 5.
 - 2026-12-03 · MERGE · R-340 @ 02808584, folded · 73 WC squad clubs, 132 squad men; merged seinajoen-jk→seinajoen-jalkapallokerho; validate 0 errors; branch deleted (D49). CLAIM R-343 full 2025 South American squads.
+- 2026-12-03 · MERGE · R-341 @ a4d8abf3, folded · 29 club squads 2025-26 (710 entries, 375 men); 5 placeholder dupes merged; ages 0; validate 0 errors; branch deleted (D49). CLAIM R-344 full 2025-26 squads part 2.
