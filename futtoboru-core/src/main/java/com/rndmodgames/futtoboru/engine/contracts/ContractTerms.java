@@ -68,6 +68,12 @@ public final class ContractTerms {
             values = new Float[] { p.getAcceleration(), p.getSpeed(), p.getStamina(), p.getStrength(), p.getPassing(),
                     p.getKicking(), p.getDribbling(), p.getTackling(), p.getHeading(), p.getPositioning(),
                     p.getTeamwork(), p.getDetermination() };
+            // FUT-03 IQ-05: halves and forwards are also judged on Football sense (as ClubJudges.idsFor)
+            Position.Line line = p.getPosition() != null ? p.getPosition().getLine() : null;
+            if (line == Position.Line.HALF || line == Position.Line.FORWARD) {
+                values = java.util.Arrays.copyOf(values, values.length + 1);
+                values[values.length - 1] = p.getFootballIq();
+            }
         }
         double sum = 0;
         for (Float v : values) {

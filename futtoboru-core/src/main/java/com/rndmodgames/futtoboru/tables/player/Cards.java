@@ -101,6 +101,18 @@ public final class Cards {
         return t.startsWith("+") ? "+" : t.startsWith("-") ? "-" : "";
     }
 
+    /**
+     * FUT-03 IQ-04: Football sense does not train, it grows with games played: a rise reads "learning the game"
+     * (the figure rides along with "Show figures" on); every other change and attribute is as shown.
+     */
+    public static String footballIqChange(String attributeKey, String shown) {
+        if (!"Football IQ".equals(attributeKey) || shown == null || !shown.startsWith("+")) {
+            return shown;
+        }
+        String word = com.rndmodgames.localization.LanguageModLoader.getValue("attr_change_learning");
+        return "+".equals(shown) ? word : word + " " + shown;
+    }
+
     /** a change of an attribute: small, green when up, red when down, empty when it did not move */
     public static VisLabel changeLabel(String display) {
         String text = change(display);

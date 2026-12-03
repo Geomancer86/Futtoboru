@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -43,6 +44,19 @@ public final class ClubJudges {
     /** the attributes of {@code ContractTerms.ability}: goalkeepers */
     public static final List<String> KEEPER = List.of("shot_stopping", "area_control", "punching", "hand_to_hand",
             "rushing_out", "area_positioning", "concentration", "courage");
+
+    /** FUT-03 IQ-05: the midfield and the forwards are also judged on Football sense (backs and keepers are not) */
+    public static List<String> idsFor(Player p) {
+        if (Perception.isKeeper(p)) {
+            return KEEPER;
+        }
+        Position.Line line = p.getPosition() != null ? p.getPosition().getLine() : null;
+        return line == Position.Line.HALF || line == Position.Line.FORWARD ? OUTFIELD_SENSE : OUTFIELD;
+    }
+
+    /** {@link #OUTFIELD} plus Football sense, for halves and forwards */
+    static final List<String> OUTFIELD_SENSE = List.of("acceleration", "speed", "stamina", "strength", "passing",
+            "kicking", "dribbling", "tackling", "heading", "positioning", "teamwork", "determination", "footballIq");
 
     private final SaveGame game;
     private final Club club;
@@ -184,7 +198,7 @@ public final class ClubJudges {
             return Perception.UNSEEN;
         }
         Map<Attr, Range> ranges = view(p, true);
-        List<String> ids = Perception.isKeeper(p) ? KEEPER : OUTFIELD;
+        List<String> ids = idsFor(p);
         double lo = 0;
         double hi = 0;
         double centre = 0;
@@ -226,7 +240,7 @@ public final class ClubJudges {
 
     /** @return {@code ContractTerms.ability} over the estimates; a man nobody has seen counts as unseen ability */
     static double ability(Map<Attr, Range> ranges, Player p) {
-        List<String> ids = Perception.isKeeper(p) ? KEEPER : OUTFIELD;
+        List<String> ids = idsFor(p);
         double sum = 0;
         for (String id : ids) {
             Range r = null;
