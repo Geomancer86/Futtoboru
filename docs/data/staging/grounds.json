@@ -23603,5 +23603,57 @@
     ],
     "notes": "R-359: Laagri; capacity 500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 500
+  },
+  {
+    "id": "estadio-roque-battilana",
+    "name": "Estadio Roque Battilana",
+    "description": "Estadio Roque Battilana, Recoleta ground in Asunción.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+    ],
+    "notes": "R-365: barrio Recoleta, Asunción, behind the Recoleta cemetery; named after a former club president; capacity 6,000; opening year not printed (site bought 1941, remodelled 2002); coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 6000
+  },
+  {
+    "id": "estadio-dr-carlos-villegas",
+    "name": "Estadio Dr. Carlos Villegas",
+    "description": "Estadio Dr. Carlos Villegas, San Antonio Bulo Bulo ground in Entre Ríos.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Antonio_Bulo_Bulo"
+    ],
+    "notes": "R-365: Entre Ríos, Cochabamba department, Bolivia; capacity 17,000; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 17000
+  },
+  {
+    "id": "estadio-hipolito-lazarte",
+    "name": "Estadio Hipólito Lazarte",
+    "description": "Estadio Hipólito Lazarte, Universitario de Vinto ground.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universitario_de_Vinto"
+    ],
+    "notes": "R-365: Vinto, Cochabamba department, calle Cochabamba near the municipal hospital; capacity about 2,000; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 2000
+  },
+  {
+    "id": "estadio-bello-horizonte-rey-pele",
+    "name": "Estadio Bello Horizonte Rey Pelé",
+    "description": "Estadio Bello Horizonte Rey Pelé, Llaneros ground in Villavicencio.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Llaneros"
+    ],
+    "notes": "R-365: Villavicencio, Meta; capacity 19,000 (infobox; about 15,000 elsewhere on the page); opened 1958; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 19000,
+    "opened": 1958
+  },
+  {
+    "id": "estadio-armando-maestre-pavajeau",
+    "name": "Estadio Armando Maestre Pavajeau",
+    "description": "Estadio Armando Maestre Pavajeau, Alianza Valledupar ground.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alianza_Valledupar"
+    ],
+    "notes": "R-365: Valledupar, Cesar; capacity 11,500; opened 1974; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 11500,
+    "opened": 1974
   }
 ]

@@ -26,3 +26,12 @@ Model: Sonnet 5.5. Pages read through the fetch tool (en/es.wikipedia.org); a sm
 1. Libertadores/Sudamericana quarter-finals and semi-finals in full (Fluminense v Platense, the semis, Sudamericana R16 rest and QF/SF) from another page layout (the club pages or match pages), and the Copa do Brasil 2026 final after 6 December.
 2. Argentina Clausura 2026 and Peru Liga 1 2026 once finished (12-13 December), Colombia Finalización finals, Ecuador finals, Paraguay/Chile/Bolivia closing rounds.
 3. People for the two finals' XIs (names are in the event notes).
+
+## Fold (R-365, 2026-12-03)
+- `incoming/R-365/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
