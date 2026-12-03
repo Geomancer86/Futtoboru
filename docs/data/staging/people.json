@@ -344611,9 +344611,11 @@
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
       "https://www.englandstats.com/matches.php?mid=964",
-      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
+      "https://en.wikipedia.org/wiki/Jesse_Lingard"
     ],
-    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-12-15; his club list holds Manchester United / eng. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united, press-2016-1115-england-v-spain, press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england, press-2017-0524-europa-league-final-ajax-manchester-united, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears. R-297: 2018 FIFA World Cup squad of England (shirt 7, MF; club Manchester United (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-12-15; his club list holds Manchester United / eng. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united, press-2016-1115-england-v-spain, press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england, press-2017-0524-europa-league-final-ajax-manchester-united, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears. R-297: 2018 FIFA World Cup squad of England (shirt 7, MF; club Manchester United (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate jesse-lingard-sport-club-corinthians-paulista-1865. R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ENG)."
   },
   {
     "id": "rob-holding-1995",
@@ -345586,9 +345588,10 @@
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
       "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
       "https://www.wikidata.org/wiki/Q327456",
-      "https://en.wikipedia.org/wiki/Hakim_Ziyech"
+      "https://en.wikipedia.org/wiki/Hakim_Ziyech",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season"
     ],
-    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-03-19; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears. R-297: 2018 FIFA World Cup squad of Morocco (shirt 7, MF; club Ajax (NED) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Morocco (shirt 7, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-03-19; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears. R-297: 2018 FIFA World Cup squad of Morocco (shirt 7, MF; club Ajax (NED) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Morocco (shirt 7, MF; club Chelsea (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged. Merged duplicate hakim-ziyech-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (MAR)."
   },
   {
     "id": "bertrand-traore-1995",
@@ -350283,9 +350286,13 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
-      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-297: 2018 FIFA World Cup squad of Brazil (shirt 18, MF; club Shakhtar Donetsk (UKR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Brazil (shirt 8, MF; club Manchester United (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+    "notes": "R-297: 2018 FIFA World Cup squad of Brazil (shirt 18, MF; club Shakhtar Donetsk (UKR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Brazil (shirt 8, MF; club Manchester United (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged. Merged duplicate fred-atletico-mineiro-1865. R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 7, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. Two staged Brazilian men are named Fred (fred-1983, fred-1993) and the Wikidata club lists of both hold the club; no page read says which is the shirt-7 man, so neither is reused (unsure pair).  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 7, Brazil)."
   },
   {
     "id": "frederik-rnnow-1992",
@@ -355983,9 +355990,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
+      "https://en.wikipedia.org/wiki/Walace_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 12, MF; club Grêmio (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team. Merged duplicate walace-1865. R-320: Cruzeiro E.C. (cruzeiro; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Cruzeiro E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 12, MF; club Grêmio (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team. Merged duplicate walace-1865. R-320: Cruzeiro E.C. (cruzeiro; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Cruzeiro E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate walace-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "weverton-1987",
@@ -372070,9 +372080,11 @@
       "https://en.wikipedia.org/wiki/2025_Copa_Libertadores_final",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2025",
       "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)",
-      "https://www.wikidata.org/wiki/Q48851846"
+      "https://www.wikidata.org/wiki/Q48851846",
+      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-320: Sociedade Esportiva Palmeiras (palmeiras; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Sociedade Esportiva Palmeiras in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Sociedade Esportiva Palmeiras (palmeiras; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Sociedade Esportiva Palmeiras in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate bruno-rodrigues-cruzeiro-esporte-clube-1865. R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "bruno-valdez-1865",
@@ -372180,9 +372192,12 @@
       "https://www.wikidata.org/wiki/Q85713528",
       "https://en.wikipedia.org/wiki/2023_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2023"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2023",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
+      "https://en.wikipedia.org/wiki/Cristian_Medina",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-320: in the XI or bench printed for press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors (Boca Juniors). Birth date 2002-06-01 from Wikidata Q85713528 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Boca Juniors, the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Argentina."
+    "notes": "R-320: in the XI or bench printed for press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors (Boca Juniors). Birth date 2002-06-01 from Wikidata Q85713528 (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Boca Juniors, the club the page places him at; read through the fetch tool, a small model copied the result rows). Country = his single Wikidata citizenship (P27): Argentina. Merged duplicate cristian-medina-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "cristian-pellerano-independiente-del-valle-1865",
@@ -372208,9 +372223,10 @@
       "https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2024",
       "https://en.wikipedia.org/wiki/Cuiabano",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season"
     ],
-    "notes": "R-320: Botafogo F.R. (botafogo; XI or bench printed on the page named in sources, press-20241130-copa-libertadores-2024-final-botafogo-v-atletico-mineiro, press-20250220-recopa-sudamericana-2025-first-leg-racing-v-botafogo). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Botafogo F.R. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Botafogo F.R. (botafogo; XI or bench printed on the page named in sources, press-20241130-copa-libertadores-2024-final-botafogo-v-atletico-mineiro, press-20250220-recopa-sudamericana-2025-first-leg-racing-v-botafogo). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Botafogo F.R. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate cuiabano-vasco-da-gama-1865. R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "daniel-1865",
@@ -372356,9 +372372,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
       "https://en.wikipedia.org/wiki/Emanuel_Br%C3%ADtez",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
     ],
-    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate emanuel-britez-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "emerson-royal-1999",
@@ -372647,9 +372664,11 @@
       "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final",
       "https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana",
       "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)",
-      "https://www.wikidata.org/wiki/Q26263573"
+      "https://www.wikidata.org/wiki/Q26263573",
+      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-320: Racing Club (racing; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro, press-20250220-recopa-sudamericana-2025-first-leg-racing-v-botafogo, press-20250227-recopa-sudamericana-2025-second-leg-botafogo-v-racing). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Racing Club in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Racing Club (racing; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro, press-20250220-recopa-sudamericana-2025-first-leg-racing-v-botafogo, press-20250227-recopa-sudamericana-2025-second-leg-botafogo-v-racing). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Racing Club in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate gabriel-rojas-cruzeiro-esporte-clube-1865. R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "gabriel-veron-1865",
@@ -373811,9 +373830,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
       "https://en.wikipedia.org/wiki/Marinho_(footballer,_born_1990)",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
     ],
-    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate marinho-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "marlon-1865",
@@ -374629,9 +374649,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final",
       "https://en.wikipedia.org/wiki/Santiago_Sosa",
-      "https://www.wikidata.org/wiki/Q56378908"
+      "https://www.wikidata.org/wiki/Q56378908",
+      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-320: Racing Club (racing; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Racing Club in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Racing Club (racing; XI or bench printed on the page named in sources, press-20241123-copa-sudamericana-2024-final-racing-v-cruzeiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Racing Club in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate santiago-sosa-vasco-da-gama-1865. R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "sasha-marcich-1865",
@@ -374776,9 +374798,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
       "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pochettino",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
     ],
-    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
+    "notes": "R-320: Fortaleza E.C. (fortaleza; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fortaleza E.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read). Merged duplicate tomas-pochettino-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "valentin-barco-1865",
@@ -381275,9 +381298,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q68224438",
-      "https://en.wikipedia.org/wiki/MLS_Cup_2024"
+      "https://en.wikipedia.org/wiki/MLS_Cup_2024",
+      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/Gabriel_Pec",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-324: named in the line-up of the final in event press-20241207-mls-2024-mls-cup-2024-la-galaxy-new-york-red-bulls for la-galaxy; birth date from Wikidata Q68224438 (SPARQL on query.wikidata.org read through the fetch tool, exact English label 'Gabriel Pec', footballer, full club statements p:P54/ps:P54 list LA Galaxy; a small model copied the result rows). Country = his single Wikidata citizenship (P27): Brazil."
+    "notes": "R-324: named in the line-up of the final in event press-20241207-mls-2024-mls-cup-2024-la-galaxy-new-york-red-bulls for la-galaxy; birth date from Wikidata Q68224438 (SPARQL on query.wikidata.org read through the fetch tool, exact English label 'Gabriel Pec', footballer, full club statements p:P54/ps:P54 list LA Galaxy; a small model copied the result rows). Country = his single Wikidata citizenship (P27): Brazil. Merged duplicate gabriel-pec-cruzeiro-esporte-clube-1865. R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "diego-fagundez-1995",
@@ -395164,15 +395190,18 @@
     "id": "vitao-clube-de-regatas-do-flamengo-1865",
     "firstName": "",
     "lastName": "Vitão",
-    "born": "1865-01-01",
+    "born": "2000-02-02",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
-      "https://en.wikipedia.org/wiki/2026_Recopa_Sudamericana"
+      "https://en.wikipedia.org/wiki/2026_Recopa_Sudamericana",
+      "https://en.wikipedia.org/wiki/Vit%C3%A3o_(footballer,_born_February_2000)",
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
+      "https://en.wikipedia.org/wiki/Vitão_(footballer,_born_February_2000)"
     ],
-    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians, press-20260226-recopa-sudamericana-2026-lanus-v-flamengo. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
+    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians, press-20260226-recopa-sudamericana-2026-lanus-v-flamengo. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read). Merged duplicate vitao-sport-club-internacional-porto-alegre-1865. R-343: first-team squad of 2025 printed on the season page (club sport-club-internacional-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "daniel-sales-clube-de-regatas-do-flamengo-1865",
@@ -395354,22 +395383,6 @@
       "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
       "https://en.wikipedia.org/wiki/Felipe_Longo",
       "https://www.wikidata.org/wiki/Q132859105"
-    ],
-    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama, press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
-  },
-  {
-    "id": "caca-sport-club-corinthians-paulista-1865",
-    "firstName": "",
-    "lastName": "Cacá",
-    "born": "1999-04-25",
-    "country": "brazil",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals",
-      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
-      "https://en.wikipedia.org/wiki/Cac%C3%A1_(footballer,_born_1999)",
-      "https://www.wikidata.org/wiki/Q59205578"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama, press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -395644,9 +395657,10 @@
     "sources": [
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals",
-      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)"
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)",
+      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season"
     ],
-    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
+    "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read). Merged duplicate paulinho-sport-club-internacional-porto-alegre-1865. R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "hugo-moura-vasco-da-gama-1865",
@@ -397908,12 +397922,13 @@
     "id": "pedro-milans-sport-club-corinthians-paulista-1865",
     "firstName": "Pedro",
     "lastName": "Milans",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
+    "born": "2002-03-24",
+    "country": "uruguay",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil"
+      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
+      "https://en.wikipedia.org/wiki/Pedro_Milans"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -397936,12 +397951,13 @@
     "id": "kaio-cesar-sport-club-corinthians-paulista-1865",
     "firstName": "Kaio",
     "lastName": "César",
-    "born": "1865-01-01",
+    "born": "2004-02-15",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil"
+      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
+      "https://en.wikipedia.org/wiki/Kaio_C%C3%A9sar"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
@@ -403487,9 +403503,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_CR_Flamengo_season",
       "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)",
-      "https://www.wikidata.org/wiki/Q20916833"
+      "https://www.wikidata.org/wiki/Q20916833",
+      "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club clube-de-regatas-do-flamengo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club clube-de-regatas-do-flamengo), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate allan-sport-club-corinthians-paulista-1865. R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "everton-soares-clube-de-regatas-do-flamengo-1865",
@@ -404262,9 +404280,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
       "https://en.wikipedia.org/wiki/Cauly",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate cauly-sao-paulo-futebol-clube-1865. R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "everaldo-esporte-clube-bahia-1865",
@@ -404333,9 +404352,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
       "https://en.wikipedia.org/wiki/Luciano_Rodr%C3%ADguez",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (URU)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (URU). Merged duplicate luciano-rodriguez-cruzeiro-esporte-clube-1865. R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
   },
   {
     "id": "caio-alexandre-esporte-clube-bahia-1865",
@@ -404441,9 +404461,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
       "https://en.wikipedia.org/wiki/Kayky",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-bahia), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate kayky-sport-club-internacional-porto-alegre-1865. R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "denis-junior-esporte-clube-bahia-1865",
@@ -404852,9 +404873,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Red_Bull_Bragantino_season",
       "https://en.wikipedia.org/wiki/Alerrandro",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club clube-atletico-bragantino), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club clube-atletico-bragantino), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate alerrandro-sport-club-internacional-porto-alegre-1865. R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "sorriso-clube-atletico-bragantino-1865",
@@ -405344,20 +405366,6 @@
       "https://www.wikidata.org/wiki/Q110914598"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "nahuel-ferraresi-sao-paulo-futebol-clube-1865",
-    "firstName": "Nahuel",
-    "lastName": "Ferraresi",
-    "born": "1998-11-19",
-    "country": "venezuela",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Nahuel_Ferraresi",
-      "https://www.wikidata.org/wiki/Q30301948"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (VEN)."
   },
   {
     "id": "luan-sao-paulo-futebol-clube-1865",
@@ -406720,9 +406728,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Clube_Atlético_Mineiro_season",
       "https://en.wikipedia.org/wiki/J%C3%BAnior_Santos_(footballer,_born_1994)",
-      "https://www.wikidata.org/wiki/Q56065071"
+      "https://www.wikidata.org/wiki/Q56065071",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club atletico-mineiro), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club atletico-mineiro), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate junior-santos-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "caio-maia-atletico-mineiro-1865",
@@ -407005,20 +407015,6 @@
       "https://en.wikipedia.org/wiki/2025_Clube_Atlético_Mineiro_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club atletico-mineiro), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "vitao-sport-club-internacional-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Vitão",
-    "born": "2000-02-02",
-    "country": "brazil",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Vitão_(footballer,_born_February_2000)",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club sport-club-internacional-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
     "id": "johan-carbonero-sport-club-internacional-porto-alegre-1865",
@@ -407470,9 +407466,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Grêmio_FBPA_season",
       "https://en.wikipedia.org/wiki/Edenilson",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club gremio-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club gremio-porto-alegre), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate edenilson-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "francis-amuzu-gremio-porto-alegre-1865",
@@ -407978,11 +407975,13 @@
     "id": "joao-ananias-santos-futebol-clube-1865",
     "firstName": "João",
     "lastName": "Ananias",
-    "born": "1865-01-01",
+    "born": "2007-02-12",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025_Santos_FC_season"
+      "https://en.wikipedia.org/wiki/2025_Santos_FC_season",
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Ananias_(footballer,_born_2007)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club santos-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
@@ -408244,9 +408243,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Santos_FC_season",
       "https://en.wikipedia.org/wiki/Tiquinho_Soares",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club santos-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club santos-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate tiquinho-soares-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "guilherme-santos-futebol-clube-1865",
@@ -408677,11 +408677,13 @@
     "id": "matheuzinho-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Matheuzinho",
-    "born": "1865-01-01",
+    "born": "1997-10-18",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Vitória_season"
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Vitória_season",
+      "https://en.wikipedia.org/wiki/Matheuzinho_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club esporte-clube-vitoria), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
@@ -409604,9 +409606,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season",
       "https://en.wikipedia.org/wiki/Luan_C%C3%A2ndido",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club sport-club-do-recife), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club sport-club-do-recife), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate luan-candido-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "ramon-menezes-sport-club-do-recife-1865",
@@ -409691,20 +409694,6 @@
       "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club sport-club-do-recife), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "emmanuel-martinez-fortaleza-esporte-clube-1865",
-    "firstName": "Emmanuel",
-    "lastName": "Martínez",
-    "born": "1994-06-04",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Emmanuel_Mart%C3%ADnez_(footballer,_born_1994)",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club fortaleza-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "eros-mancuso-fortaleza-esporte-clube-1865",
@@ -410177,9 +410166,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
       "https://en.wikipedia.org/wiki/Fabiano_(footballer,_born_2000)",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club ceara-sporting-club), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club ceara-sporting-club), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate fabiano-esporte-clube-vitoria-1865. R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "matheus-bahia-ceara-sporting-club-1865",
@@ -410191,9 +410181,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season",
       "https://en.wikipedia.org/wiki/Matheus_Bahia",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season"
     ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club ceara-sporting-club), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-343: first-team squad of 2025 printed on the season page (club ceara-sporting-club), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate matheus-bahia-sport-club-internacional-porto-alegre-1865. R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "fernando-sobral-ceara-sporting-club-1865",
@@ -411316,20 +411307,6 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club river-plate-buenos-aires), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
-    "id": "facundo-colidio-river-plate-buenos-aires-1865",
-    "firstName": "Facundo",
-    "lastName": "Colidio",
-    "born": "2000-01-04",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season",
-      "https://en.wikipedia.org/wiki/Facundo_Colidio",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club river-plate-buenos-aires), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
-  },
-  {
     "id": "bautista-dadin-river-plate-buenos-aires-1865",
     "firstName": "Bautista",
     "lastName": "Dadín",
@@ -411543,20 +411520,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Argentinos_Juniors_season",
       "https://en.wikipedia.org/wiki/Maximiliano_Romero",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club argentinos-juniors), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "alan-lescano-argentinos-juniors-1865",
-    "firstName": "Alan",
-    "lastName": "Lescano",
-    "born": "2001-11-11",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Argentinos_Juniors_season",
-      "https://en.wikipedia.org/wiki/Alan_Lescano",
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club argentinos-juniors), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
@@ -412186,20 +412149,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season",
       "https://en.wikipedia.org/wiki/Fabricio_Iacovich",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-343: first-team squad of 2025 printed on the season page (club estudiantes-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "roman-gomez-estudiantes-la-plata-1865",
-    "firstName": "Román",
-    "lastName": "Gómez",
-    "born": "2004-07-14",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season",
-      "https://en.wikipedia.org/wiki/Rom%C3%A1n_G%C3%B3mez_(footballer)",
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club estudiantes-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
@@ -417696,9 +417645,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Getafe_CF_season",
       "https://en.wikipedia.org/wiki/Domingos_Duarte",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season"
     ],
-    "notes": "R-344: named in the 2025-26 squad table of getafe-cf (https://en.wikipedia.org/wiki/2025%E2%80%9326_Getafe_CF_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
+    "notes": "R-344: named in the 2025-26 squad table of getafe-cf (https://en.wikipedia.org/wiki/2025%E2%80%9326_Getafe_CF_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read). Merged duplicate domingos-duarte-sao-paulo-futebol-clube-1865. R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (POR)."
   },
   {
     "id": "adrian-liso-getafe-cf-1865",
@@ -417885,9 +417835,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Sociedad_season",
       "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2005)",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season"
     ],
-    "notes": "R-344: named in the 2025-26 squad table of real-sociedad (https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Sociedad_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
+    "notes": "R-344: named in the 2025-26 squad table of real-sociedad (https://en.wikipedia.org/wiki/2025%E2%80%9326_Real_Sociedad_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read). Merged duplicate wesley-cruzeiro-esporte-clube-1865. R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "brais-mendez-1997",
@@ -419014,9 +418965,10 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season",
       "https://en.wikipedia.org/wiki/Calebe",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season"
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season"
     ],
-    "notes": "R-344: named in the 2025-26 squad table of deportivo-alaves (https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read). Merged duplicate calebe-fortaleza-esporte-clube-1865. R-343: first-team squad of 2025 printed on the season page (club fortaleza-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+    "notes": "R-344: named in the 2025-26 squad table of deportivo-alaves (https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read). Merged duplicate calebe-fortaleza-esporte-clube-1865. R-343: first-team squad of 2025 printed on the season page (club fortaleza-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA). Merged duplicate calebe-sport-club-internacional-porto-alegre-1865. R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "abde-rebbach-1998",
@@ -424679,9 +424631,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Augsburg_season",
       "https://en.wikipedia.org/wiki/Arthur_Chaves",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season"
     ],
-    "notes": "R-344: named in the 2025-26 squad table of fc-augsburg (https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Augsburg_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
+    "notes": "R-344: named in the 2025-26 squad table of fc-augsburg (https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Augsburg_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read). Merged duplicate arthur-chaves-botafogo-football-club-1865. R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "mert-komur-2005",
@@ -427539,9 +427492,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Atl%C3%A9tico_Nacional_season",
-      "https://www.wikidata.org/wiki/Q106766381"
+      "https://www.wikidata.org/wiki/Q106766381",
+      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
+      "https://en.wikipedia.org/wiki/Marino_Hinestroza",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q106766381; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+    "notes": "R-346: first-team squad of 2025 printed on the season page (club atletico-nacional). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q106766381; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page. Merged duplicate marino-hinestroza-vasco-da-gama-1865. R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (COL)."
   },
   {
     "id": "kevin-viveros-atletico-nacional-1865",
@@ -436049,12 +436005,14 @@
     "id": "larson-palestra-italia-sao-paulo-1865",
     "firstName": "",
     "lastName": "Larson",
-    "born": "1865-01-01",
+    "born": "2005-07-10",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_SE_Palmeiras_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+      "https://en.wikipedia.org/wiki/Larson_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (Palmeiras squad page, shirt 48, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Palmeiras squad page, shirt 48, Brazil)."
   },
@@ -436088,38 +436046,29 @@
     "id": "mamady-cisse-atletico-mineiro-1865",
     "firstName": "Mamady",
     "lastName": "Cissé",
-    "born": "1865-01-01",
+    "born": "2007-01-01",
     "country": "guinea",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Mamady_Ciss%C3%A9",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, Guinea). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, Guinea)."
-  },
-  {
-    "id": "fred-atletico-mineiro-1865",
-    "firstName": "",
-    "lastName": "Fred",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
-    ],
-    "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 7, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. Two staged Brazilian men are named Fred (fred-1983, fred-1993) and the Wikidata club lists of both hold the club; no page read says which is the shirt-7 man, so neither is reused (unsure pair).  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 7, Brazil)."
   },
   {
     "id": "kaua-pascini-atletico-mineiro-1865",
     "firstName": "Kauã",
     "lastName": "Pascini",
-    "born": "1865-01-01",
+    "born": "2008-03-05",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Kau%C3%A3_Pascini",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 36, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 36, Brazil)."
   },
@@ -436127,12 +436076,14 @@
     "id": "leo-duarte-atletico-mineiro-1865",
     "firstName": "Léo",
     "lastName": "Duarte",
-    "born": "1865-01-01",
+    "born": "1996-07-17",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/L%C3%A9o_Duarte",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 3, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 3, Brazil)."
   },
@@ -436140,12 +436091,14 @@
     "id": "tomas-perez-atletico-mineiro-1865",
     "firstName": "Tomás",
     "lastName": "Pérez",
-    "born": "1865-01-01",
+    "born": "2005-08-26",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_P%C3%A9rez_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, on loan from Porto, Argentina). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, on loan from Porto, Argentina)."
   },
@@ -436153,12 +436106,14 @@
     "id": "mateo-cassierra-atletico-mineiro-1865",
     "firstName": "Mateo",
     "lastName": "Cassierra",
-    "born": "1865-01-01",
+    "born": "1997-04-13",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Mateo_Cassierra",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 9, Colombia). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 9, Colombia)."
   },
@@ -436166,12 +436121,14 @@
     "id": "thiago-borbas-atletico-mineiro-1865",
     "firstName": "Thiago",
     "lastName": "Borbas",
-    "born": "1865-01-01",
+    "born": "2002-04-07",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Clube_Atl%C3%A9tico_Mineiro_season",
-      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/Thiago_Borbas",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, on loan from Red Bull Bragantino, Uruguay). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth.  Country = the nationality printed on the squad page (Atlético Mineiro squad page, on loan from Red Bull Bragantino, Uruguay)."
   },
@@ -436243,12 +436200,13 @@
     "id": "bruno-bertinato-palestra-italia-sao-paulo-1865",
     "firstName": "Bruno",
     "lastName": "Bertinato",
-    "born": "1865-01-01",
+    "born": "1998-05-31",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_SE_Palmeiras_season",
-      "https://en.wikipedia.org/wiki/Bruno_Bertinato"
+      "https://en.wikipedia.org/wiki/Bruno_Bertinato",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Palmeiras squad of the 2026 SE Palmeiras season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436282,12 +436240,13 @@
     "id": "ze-lucas-cruzeiro-esporte-clube-1865",
     "firstName": "Zé",
     "lastName": "Lucas",
-    "born": "1865-01-01",
+    "born": "2008-03-23",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Z%C3%A9_Lucas_(footballer,_born_2008)"
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Lucas_(footballer,_born_2008)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436295,38 +436254,13 @@
     "id": "gerson-cruzeiro-esporte-clube-1865",
     "firstName": "",
     "lastName": "Gerson",
-    "born": "1865-01-01",
+    "born": "1997-05-20",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Gerson_(footballer,_born_1997)"
-    ],
-    "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "bruno-rodrigues-cruzeiro-esporte-clube-1865",
-    "firstName": "Bruno",
-    "lastName": "Rodrigues",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)"
-    ],
-    "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "wesley-cruzeiro-esporte-clube-1865",
-    "firstName": "",
-    "lastName": "Wesley",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Wesley_(footballer,_born_2005)"
+      "https://en.wikipedia.org/wiki/Gerson_(footballer,_born_1997)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436357,19 +436291,6 @@
     "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "gabriel-rojas-cruzeiro-esporte-clube-1865",
-    "firstName": "Gabriel",
-    "lastName": "Rojas",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)"
-    ],
-    "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
     "id": "joao-costa-2005",
     "firstName": "João",
     "lastName": "Costa",
@@ -436383,41 +436304,16 @@
     "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; birth date as printed in the squad table of the page (read through the fetch tool; a small model copied the rows); not checked against Wikidata. Country = nationality code printed on the squad page (POR)."
   },
   {
-    "id": "gabriel-pec-cruzeiro-esporte-clube-1865",
-    "firstName": "Gabriel",
-    "lastName": "Pec",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Gabriel_Pec"
-    ],
-    "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "luciano-rodriguez-cruzeiro-esporte-clube-1865",
-    "firstName": "Luciano",
-    "lastName": "Rodríguez",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Cruzeiro_Esporte_Clube_season",
-      "https://en.wikipedia.org/wiki/Luciano_Rodr%C3%ADguez"
-    ],
-    "notes": "R-370: Cruzeiro current squad of the 2026 Cruzeiro Esporte Clube season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
-  },
-  {
     "id": "ronaldo-esporte-clube-bahia-1865",
     "firstName": "",
     "lastName": "Ronaldo",
-    "born": "1865-01-01",
+    "born": "1996-08-22",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_August_1996)"
+      "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_August_1996)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436438,12 +436334,13 @@
     "id": "mateo-sanabria-esporte-clube-bahia-1865",
     "firstName": "Mateo",
     "lastName": "Sanabria",
-    "born": "1865-01-01",
+    "born": "2004-03-31",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Mateo_Sanabria"
+      "https://en.wikipedia.org/wiki/Mateo_Sanabria",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
@@ -436451,38 +436348,28 @@
     "id": "roman-gomez-esporte-clube-bahia-1865",
     "firstName": "Román",
     "lastName": "Gómez",
-    "born": "1865-01-01",
+    "born": "2004-07-14",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Rom%C3%A1n_G%C3%B3mez_(footballer)"
+      "https://en.wikipedia.org/wiki/Rom%C3%A1n_G%C3%B3mez_(footballer)",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season"
     ],
-    "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "joao-paulo-esporte-clube-bahia-1865",
-    "firstName": "João",
-    "lastName": "Paulo",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)"
-    ],
-    "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
+    "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG). Merged duplicate roman-gomez-estudiantes-la-plata-1865. R-343: first-team squad of 2025 printed on the season page (club estudiantes-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "luiz-gustavo-esporte-clube-bahia-1865",
     "firstName": "Luiz",
     "lastName": "Gustavo",
-    "born": "1865-01-01",
+    "born": "2006-04-12",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_April_2006)"
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_April_2006)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436503,12 +436390,13 @@
     "id": "ruan-pablo-esporte-clube-bahia-1865",
     "firstName": "Ruan",
     "lastName": "Pablo",
-    "born": "1865-01-01",
+    "born": "2008-07-23",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Ruan_Pablo"
+      "https://en.wikipedia.org/wiki/Ruan_Pablo",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436516,12 +436404,13 @@
     "id": "dell-esporte-clube-bahia-1865",
     "firstName": "",
     "lastName": "Dell",
-    "born": "1865-01-01",
+    "born": "2008-06-09",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
-      "https://en.wikipedia.org/wiki/Dell_(footballer)"
+      "https://en.wikipedia.org/wiki/Dell_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436547,9 +436436,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Santos_FC_season",
-      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)"
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)",
+      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Bahia_season",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-370: Santos squad table of the 2026 Santos FC season page; birth date as printed in the squad table of the page (read through the fetch tool; a small model copied the rows); not checked against Wikidata. Country = nationality code printed on the squad page (BRA)."
+    "notes": "R-370: Santos squad table of the 2026 Santos FC season page; birth date as printed in the squad table of the page (read through the fetch tool; a small model copied the rows); not checked against Wikidata. Country = nationality code printed on the squad page (BRA). Merged duplicate joao-paulo-esporte-clube-bahia-1865. R-370: Bahia squad of the 2026 Esporte Clube Bahia season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "rodrigo-falcao-2005",
@@ -436798,12 +436689,13 @@
     "id": "alan-saldivia-vasco-da-gama-1865",
     "firstName": "Alan",
     "lastName": "Saldivia",
-    "born": "1865-01-01",
+    "born": "2002-04-06",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Alan_Saldivia"
+      "https://en.wikipedia.org/wiki/Alan_Saldivia",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
   },
@@ -436811,40 +436703,15 @@
     "id": "gabriel-pereira-vasco-da-gama-1865",
     "firstName": "Gabriel",
     "lastName": "Pereira",
-    "born": "1865-01-01",
+    "born": "2000-05-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Gabriel_Pereira_(footballer,_born_2000)"
+      "https://en.wikipedia.org/wiki/Gabriel_Pereira_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "cuiabano-vasco-da-gama-1865",
-    "firstName": "",
-    "lastName": "Cuiabano",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Cuiabano"
-    ],
-    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "santiago-sosa-vasco-da-gama-1865",
-    "firstName": "Santiago",
-    "lastName": "Sosa",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Santiago_Sosa"
-    ],
-    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "matheus-carvalho-vasco-da-gama-1865",
@@ -436863,12 +436730,13 @@
     "id": "ramon-rique-vasco-da-gama-1865",
     "firstName": "Ramon",
     "lastName": "Rique",
-    "born": "1865-01-01",
+    "born": "2007-10-02",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Ramon_Rique"
+      "https://en.wikipedia.org/wiki/Ramon_Rique",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436876,12 +436744,13 @@
     "id": "johan-rojas-vasco-da-gama-1865",
     "firstName": "Johan",
     "lastName": "Rojas",
-    "born": "1865-01-01",
+    "born": "2002-09-20",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Johan_Rojas_(footballer)"
+      "https://en.wikipedia.org/wiki/Johan_Rojas_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (COL)."
   },
@@ -436889,38 +436758,28 @@
     "id": "alan-lescano-vasco-da-gama-1865",
     "firstName": "Alan",
     "lastName": "Lescano",
-    "born": "1865-01-01",
+    "born": "2001-11-11",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Alan_Lescano"
+      "https://en.wikipedia.org/wiki/Alan_Lescano",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Argentinos_Juniors_season"
     ],
-    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "marino-hinestroza-vasco-da-gama-1865",
-    "firstName": "Marino",
-    "lastName": "Hinestroza",
-    "born": "1865-01-01",
-    "country": "colombia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Marino_Hinestroza"
-    ],
-    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (COL)."
+    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG). Merged duplicate alan-lescano-argentinos-juniors-1865. R-343: first-team squad of 2025 printed on the season page (club argentinos-juniors), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "bruno-duarte-vasco-da-gama-1865",
     "firstName": "Bruno",
     "lastName": "Duarte",
-    "born": "1865-01-01",
+    "born": "1996-03-24",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Bruno_Duarte"
+      "https://en.wikipedia.org/wiki/Bruno_Duarte",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436928,12 +436787,13 @@
     "id": "brenner-vasco-da-gama-1865",
     "firstName": "",
     "lastName": "Brenner",
-    "born": "1865-01-01",
+    "born": "2000-01-16",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Brenner_(footballer,_born_2000)"
+      "https://en.wikipedia.org/wiki/Brenner_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436941,12 +436801,13 @@
     "id": "claudio-spinelli-vasco-da-gama-1865",
     "firstName": "Claudio",
     "lastName": "Spinelli",
-    "born": "1865-01-01",
+    "born": "1997-06-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Claudio_Spinelli"
+      "https://en.wikipedia.org/wiki/Claudio_Spinelli",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
@@ -436954,25 +436815,28 @@
     "id": "facundo-colidio-vasco-da-gama-1865",
     "firstName": "Facundo",
     "lastName": "Colidio",
-    "born": "1865-01-01",
+    "born": "2000-01-04",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Facundo_Colidio"
+      "https://en.wikipedia.org/wiki/Facundo_Colidio",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season"
     ],
-    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
+    "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG). Merged duplicate facundo-colidio-river-plate-buenos-aires-1865. R-343: first-team squad of 2025 printed on the season page (club river-plate-buenos-aires), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "joao-vitor-vasco-da-gama-1865",
     "firstName": "João",
     "lastName": "Vitor",
-    "born": "1865-01-01",
+    "born": "2005-05-29",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Vitor_(footballer,_born_2005)"
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Vitor_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -436980,12 +436844,13 @@
     "id": "riquelme-avellar-vasco-da-gama-1865",
     "firstName": "Riquelme",
     "lastName": "Avellar",
-    "born": "1865-01-01",
+    "born": "2006-03-08",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Riquelme_Avellar"
+      "https://en.wikipedia.org/wiki/Riquelme_Avellar",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437032,12 +436897,13 @@
     "id": "guilherme-estrella-vasco-da-gama-1865",
     "firstName": "Guilherme",
     "lastName": "Estrella",
-    "born": "1865-01-01",
+    "born": "2005-01-06",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_CR_Vasco_da_Gama_season",
-      "https://en.wikipedia.org/wiki/Guilherme_Estrella"
+      "https://en.wikipedia.org/wiki/Guilherme_Estrella",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vasco da Gama squad table (first team, academy players and players who left during the season) of the 2026 CR Vasco da Gama season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437097,12 +436963,13 @@
     "id": "lucas-ramon-sao-paulo-futebol-clube-1865",
     "firstName": "Lucas",
     "lastName": "Ramon",
-    "born": "1865-01-01",
+    "born": "1994-03-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Lucas_Ramon"
+      "https://en.wikipedia.org/wiki/Lucas_Ramon",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437110,25 +436977,13 @@
     "id": "aurelio-buta-sao-paulo-futebol-clube-1865",
     "firstName": "Aurélio",
     "lastName": "Buta",
-    "born": "1865-01-01",
+    "born": "1997-02-10",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Aur%C3%A9lio_Buta"
-    ],
-    "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (POR)."
-  },
-  {
-    "id": "domingos-duarte-sao-paulo-futebol-clube-1865",
-    "firstName": "Domingos",
-    "lastName": "Duarte",
-    "born": "1865-01-01",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Domingos_Duarte"
+      "https://en.wikipedia.org/wiki/Aur%C3%A9lio_Buta",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (POR)."
   },
@@ -437136,12 +436991,13 @@
     "id": "victor-sa-sao-paulo-futebol-clube-1865",
     "firstName": "Victor",
     "lastName": "Sá",
-    "born": "1865-01-01",
+    "born": "1994-03-27",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Victor_S%C3%A1"
+      "https://en.wikipedia.org/wiki/Victor_S%C3%A1",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437149,12 +437005,13 @@
     "id": "newton-sao-paulo-futebol-clube-1865",
     "firstName": "",
     "lastName": "Newton",
-    "born": "1865-01-01",
+    "born": "2000-03-12",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Newton_(footballer,_born_2000)"
+      "https://en.wikipedia.org/wiki/Newton_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437175,12 +437032,13 @@
     "id": "pedro-lima-sao-paulo-futebol-clube-1865",
     "firstName": "Pedro",
     "lastName": "Lima",
-    "born": "1865-01-01",
+    "born": "2006-07-01",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Pedro_Lima_(footballer,_born_2006)"
+      "https://en.wikipedia.org/wiki/Pedro_Lima_(footballer,_born_2006)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437198,54 +437056,30 @@
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "cauly-sao-paulo-futebol-clube-1865",
-    "firstName": "",
-    "lastName": "Cauly",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Cauly"
-    ],
-    "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
     "id": "danielzinho-sao-paulo-futebol-clube-1865",
     "firstName": "",
     "lastName": "Danielzinho",
-    "born": "1865-01-01",
+    "born": "1994-11-04",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_FC_season",
-      "https://en.wikipedia.org/wiki/Danielzinho_(footballer,_born_1994)"
+      "https://en.wikipedia.org/wiki/Danielzinho_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: São Paulo first-team squad of the 2026 São Paulo FC season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "allan-sport-club-corinthians-paulista-1865",
-    "firstName": "",
-    "lastName": "Allan",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
-      "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)"
-    ],
-    "notes": "R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "zakaria-labyad-sport-club-corinthians-paulista-1865",
     "firstName": "Zakaria",
     "lastName": "Labyad",
-    "born": "1865-01-01",
+    "born": "1993-03-09",
     "country": "morocco",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
-      "https://en.wikipedia.org/wiki/Zakaria_Labyad"
+      "https://en.wikipedia.org/wiki/Zakaria_Labyad",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (MAR)."
   },
@@ -437253,12 +437087,13 @@
     "id": "luiz-gustavo-sport-club-corinthians-paulista-1865",
     "firstName": "Luiz",
     "lastName": "Gustavo",
-    "born": "1865-01-01",
+    "born": "2006-01-02",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
-      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_January_2006)"
+      "https://en.wikipedia.org/wiki/Luiz_Gustavo_(footballer,_born_January_2006)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437266,39 +437101,15 @@
     "id": "iago-machado-sport-club-corinthians-paulista-1865",
     "firstName": "Iago",
     "lastName": "Machado",
-    "born": "1865-01-01",
+    "born": "2009-02-17",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
-      "https://en.wikipedia.org/wiki/Iago_Machado"
+      "https://en.wikipedia.org/wiki/Iago_Machado",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "jesse-lingard-sport-club-corinthians-paulista-1865",
-    "firstName": "Jesse",
-    "lastName": "Lingard",
-    "born": "1865-01-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_SC_Corinthians_Paulista_season",
-      "https://en.wikipedia.org/wiki/Jesse_Lingard"
-    ],
-    "notes": "R-370: Corinthians squad table of the 2026 SC Corinthians Paulista season page (updated 11 August 2026); no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ENG)."
-  },
-  {
-    "id": "emanuel-britez-esporte-clube-vitoria-1865",
-    "firstName": "Emanuel",
-    "lastName": "Brítez",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
   {
     "id": "darlan-esporte-clube-vitoria-1865",
@@ -437317,12 +437128,13 @@
     "id": "camutanga-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Camutanga",
-    "born": "1865-01-01",
+    "born": "1993-09-27",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Camutanga_(footballer)"
+      "https://en.wikipedia.org/wiki/Camutanga_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437330,51 +437142,28 @@
     "id": "emmanuel-martinez-esporte-clube-vitoria-1865",
     "firstName": "Emmanuel",
     "lastName": "Martínez",
-    "born": "1865-01-01",
+    "born": "1994-06-04",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Emmanuel_Mart%C3%ADnez_(footballer,_born_1994)"
+      "https://en.wikipedia.org/wiki/Emmanuel_Mart%C3%ADnez_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season"
     ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "marinho-esporte-clube-vitoria-1865",
-    "firstName": "",
-    "lastName": "Marinho",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Marinho_(footballer,_born_1990)"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "tomas-pochettino-esporte-clube-vitoria-1865",
-    "firstName": "Tomás",
-    "lastName": "Pochettino",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pochettino"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
+    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG). Merged duplicate emmanuel-martinez-fortaleza-esporte-clube-1865. R-343: first-team squad of 2025 printed on the season page (club fortaleza-esporte-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
     "id": "alex-bruno-esporte-clube-vitoria-1865",
     "firstName": "Alex",
     "lastName": "Bruno",
-    "born": "1865-01-01",
+    "born": "1999-01-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Alex_Bruno_(footballer,_born_1999)"
+      "https://en.wikipedia.org/wiki/Alex_Bruno_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437382,12 +437171,13 @@
     "id": "diego-tarzia-esporte-clube-vitoria-1865",
     "firstName": "Diego",
     "lastName": "Tarzia",
-    "born": "1865-01-01",
+    "born": "2003-04-26",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Diego_Tarzia"
+      "https://en.wikipedia.org/wiki/Diego_Tarzia",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   },
@@ -437395,25 +437185,13 @@
     "id": "ramon-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Ramon",
-    "born": "1865-01-01",
+    "born": "2001-03-13",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Ramon_(footballer,_born_2001)"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "walace-esporte-clube-vitoria-1865",
-    "firstName": "",
-    "lastName": "Walace",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Walace_(footballer,_born_1995)"
+      "https://en.wikipedia.org/wiki/Ramon_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437421,12 +437199,13 @@
     "id": "ruben-ismael-esporte-clube-vitoria-1865",
     "firstName": "Rúben",
     "lastName": "Ismael",
-    "born": "1865-01-01",
+    "born": "1999-03-25",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/R%C3%BAben_Ismael"
+      "https://en.wikipedia.org/wiki/R%C3%BAben_Ismael",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (POR)."
   },
@@ -437460,12 +437239,13 @@
     "id": "dudu-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Dudu",
-    "born": "1865-01-01",
+    "born": "1999-06-05",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Dudu_(footballer,_born_June_1999)"
+      "https://en.wikipedia.org/wiki/Dudu_(footballer,_born_June_1999)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437486,14 +437266,18 @@
     "id": "caca-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Cacá",
-    "born": "1865-01-01",
+    "born": "1999-04-25",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Cac%C3%A1_(footballer,_born_1999)"
+      "https://en.wikipedia.org/wiki/Cac%C3%A1_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals",
+      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil",
+      "https://www.wikidata.org/wiki/Q59205578"
     ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
+    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA). Merged duplicate caca-sport-club-corinthians-paulista-1865. R-339: named in the line-up (XI, substitutes or printed bench) of event press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama, press-20260201-supercopa-do-brasil-2026-flamengo-v-corinthians. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
   },
   {
     "id": "edenilson-esporte-clube-vitoria-1865",
@@ -437522,28 +437306,16 @@
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "luan-candido-esporte-clube-vitoria-1865",
-    "firstName": "Luan",
-    "lastName": "Cândido",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Luan_C%C3%A2ndido"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
     "id": "wendell-santos-esporte-clube-vitoria-1865",
     "firstName": "Wendell",
     "lastName": "Santos",
-    "born": "1865-01-01",
+    "born": "2005-08-31",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Wendell_Santos"
+      "https://en.wikipedia.org/wiki/Wendell_Santos",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437564,25 +437336,13 @@
     "id": "nathan-mendes-esporte-clube-vitoria-1865",
     "firstName": "Nathan",
     "lastName": "Mendes",
-    "born": "1865-01-01",
+    "born": "2002-08-19",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Nathan_Mendes"
-    ],
-    "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "fabiano-esporte-clube-vitoria-1865",
-    "firstName": "",
-    "lastName": "Fabiano",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Fabiano_(footballer,_born_2000)"
+      "https://en.wikipedia.org/wiki/Nathan_Mendes",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437590,12 +437350,13 @@
     "id": "yuri-sena-esporte-clube-vitoria-1865",
     "firstName": "Yuri",
     "lastName": "Sena",
-    "born": "1865-01-01",
+    "born": "2001-01-03",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Yuri_Sena"
+      "https://en.wikipedia.org/wiki/Yuri_Sena",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437603,12 +437364,13 @@
     "id": "ze-vitor-esporte-clube-vitoria-1865",
     "firstName": "Zé",
     "lastName": "Vitor",
-    "born": "1865-01-01",
+    "born": "2000-05-02",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Z%C3%A9_Vitor_(footballer,_born_2000)"
+      "https://en.wikipedia.org/wiki/Z%C3%A9_Vitor_(footballer,_born_2000)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437616,12 +437378,13 @@
     "id": "rene-esporte-clube-vitoria-1865",
     "firstName": "",
     "lastName": "Renê",
-    "born": "1865-01-01",
+    "born": "2003-10-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Ren%C3%AA_(footballer,_born_2003)"
+      "https://en.wikipedia.org/wiki/Ren%C3%AA_(footballer,_born_2003)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -437655,12 +437418,13 @@
     "id": "ignacio-laquintana-esporte-clube-vitoria-1865",
     "firstName": "Ignacio",
     "lastName": "Laquintana",
-    "born": "1865-01-01",
+    "born": "1999-02-01",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Esporte_Clube_Vit%C3%B3ria_season",
-      "https://en.wikipedia.org/wiki/Ignacio_Laquintana"
+      "https://en.wikipedia.org/wiki/Ignacio_Laquintana",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
   },
@@ -438202,69 +437966,20 @@
     "notes": "R-370: Grêmio squad table of the 2026 Grêmio FBPA season page; birth date as printed in the squad table of the page (read through the fetch tool; a small model copied the rows); not checked against Wikidata. Country = nationality code printed on the squad page (COL)."
   },
   {
-    "id": "arthur-chaves-botafogo-football-club-1865",
-    "firstName": "Arthur",
-    "lastName": "Chaves",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Arthur_Chaves"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
     "id": "nahuel-ferraresi-botafogo-football-club-1865",
     "firstName": "Nahuel",
     "lastName": "Ferraresi",
-    "born": "1865-01-01",
+    "born": "1998-11-19",
     "country": "venezuela",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Nahuel_Ferraresi"
+      "https://en.wikipedia.org/wiki/Nahuel_Ferraresi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season",
+      "https://www.wikidata.org/wiki/Q30301948"
     ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (VEN)."
-  },
-  {
-    "id": "cristian-medina-botafogo-football-club-1865",
-    "firstName": "Cristian",
-    "lastName": "Medina",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Cristian_Medina"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "junior-santos-botafogo-football-club-1865",
-    "firstName": "Júnior",
-    "lastName": "Santos",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/J%C3%BAnior_Santos_(footballer,_born_1994)"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "tiquinho-soares-botafogo-football-club-1865",
-    "firstName": "Tiquinho",
-    "lastName": "Soares",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Tiquinho_Soares"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
+    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (VEN). Merged duplicate nahuel-ferraresi-sao-paulo-futebol-clube-1865. R-343: first-team squad of 2025 printed on the season page (club sao-paulo-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (VEN)."
   },
   {
     "id": "gabriel-batista-botafogo-football-club-1865",
@@ -438283,27 +437998,15 @@
     "id": "warleson-botafogo-football-club-1865",
     "firstName": "",
     "lastName": "Warleson",
-    "born": "1865-01-01",
+    "born": "1996-08-31",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Warleson"
+      "https://en.wikipedia.org/wiki/Warleson",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "hakim-ziyech-botafogo-football-club-1865",
-    "firstName": "Hakim",
-    "lastName": "Ziyech",
-    "born": "1865-01-01",
-    "country": "morocco",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Hakim_Ziyech"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (MAR)."
   },
   {
     "id": "anthony-botafogo-football-club-1865",
@@ -438322,12 +438025,13 @@
     "id": "paulinho-botafogo-football-club-1865",
     "firstName": "",
     "lastName": "Paulinho",
-    "born": "1865-01-01",
+    "born": "1995-01-03",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_1995)"
+      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -438335,12 +438039,13 @@
     "id": "lucas-monzon-botafogo-football-club-1865",
     "firstName": "Lucas",
     "lastName": "Monzón",
-    "born": "1865-01-01",
+    "born": "2001-09-29",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Lucas_Monz%C3%B3n_(Uruguayan_footballer)"
+      "https://en.wikipedia.org/wiki/Lucas_Monz%C3%B3n_(Uruguayan_footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
   },
@@ -438361,12 +438066,13 @@
     "id": "kadir-barria-botafogo-football-club-1865",
     "firstName": "Kadir",
     "lastName": "Barría",
-    "born": "1865-01-01",
+    "born": "2007-06-18",
     "country": "panama",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Kadir_Barr%C3%ADa"
+      "https://en.wikipedia.org/wiki/Kadir_Barr%C3%ADa",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (PAN)."
   },
@@ -438374,12 +438080,13 @@
     "id": "kadu-botafogo-football-club-1865",
     "firstName": "",
     "lastName": "Kadu",
-    "born": "1865-01-01",
+    "born": "2005-08-16",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Kadu_(footballer,_born_2005)"
+      "https://en.wikipedia.org/wiki/Kadu_(footballer,_born_2005)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -438387,12 +438094,13 @@
     "id": "kauan-toledo-botafogo-football-club-1865",
     "firstName": "Kauan",
     "lastName": "Toledo",
-    "born": "1865-01-01",
+    "born": "2006-04-15",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Kauan_Toledo"
+      "https://en.wikipedia.org/wiki/Kauan_Toledo",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -438413,12 +438121,13 @@
     "id": "lucas-villalba-botafogo-football-club-1865",
     "firstName": "Lucas",
     "lastName": "Villalba",
-    "born": "1865-01-01",
+    "born": "2001-05-11",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Lucas_Villalba_(footballer,_born_2001)"
+      "https://en.wikipedia.org/wiki/Lucas_Villalba_(footballer,_born_2001)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (URU)."
   },
@@ -438432,19 +438141,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
       "https://en.wikipedia.org/wiki/Lucas_Emanuel_Jales_do_Nascimento"
-    ],
-    "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "edenilson-botafogo-football-club-1865",
-    "firstName": "",
-    "lastName": "Edenilson",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Botafogo_FR_season",
-      "https://en.wikipedia.org/wiki/Edenilson"
     ],
     "notes": "R-370: Botafogo first-team squad of the 2026 Botafogo FR season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -438478,12 +438174,13 @@
     "id": "guillermo-maripan-sport-club-internacional-porto-alegre-1865",
     "firstName": "Guillermo",
     "lastName": "Maripán",
-    "born": "1865-01-01",
+    "born": "1994-05-06",
     "country": "chile",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Guillermo_Marip%C3%A1n"
+      "https://en.wikipedia.org/wiki/Guillermo_Marip%C3%A1n",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (CHI)."
   },
@@ -438491,66 +438188,15 @@
     "id": "rodrigo-villagra-sport-club-internacional-porto-alegre-1865",
     "firstName": "Rodrigo",
     "lastName": "Villagra",
-    "born": "1865-01-01",
+    "born": "2001-02-14",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Rodrigo_Villagra"
+      "https://en.wikipedia.org/wiki/Rodrigo_Villagra",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
-  },
-  {
-    "id": "matheus-bahia-sport-club-internacional-porto-alegre-1865",
-    "firstName": "Matheus",
-    "lastName": "Bahia",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Matheus_Bahia"
-    ],
-    "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "alerrandro-sport-club-internacional-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Alerrandro",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Alerrandro"
-    ],
-    "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "kayky-sport-club-internacional-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Kayky",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Kayky"
-    ],
-    "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "paulinho-sport-club-internacional-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Paulinho",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)"
-    ],
-    "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
     "id": "diego-esser-sport-club-internacional-porto-alegre-1865",
@@ -438562,19 +438208,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
       "https://en.wikipedia.org/wiki/Diego_Esser_Pereira"
-    ],
-    "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
-  },
-  {
-    "id": "calebe-sport-club-internacional-porto-alegre-1865",
-    "firstName": "",
-    "lastName": "Calebe",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2026_Sport_Club_Internacional_season",
-      "https://en.wikipedia.org/wiki/Calebe"
     ],
     "notes": "R-370: Internacional first-team squad of the 2026 Sport Club Internacional season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
@@ -439372,12 +439005,13 @@
     "id": "lucas-acosta-club-atletico-lanus-1865",
     "firstName": "Lucas",
     "lastName": "Acosta",
-    "born": "1865-01-01",
+    "born": "1995-03-12",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Lan%C3%BAs_season",
-      "https://en.wikipedia.org/wiki/Lucas_Acosta_(footballer,_born_1995)"
+      "https://en.wikipedia.org/wiki/Lucas_Acosta_(footballer,_born_1995)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Lanús current squad (27 February 2026) of the 2026 Club Atlético Lanús season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
   }
