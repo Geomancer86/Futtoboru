@@ -361,6 +361,13 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
         ]
+      },
+      {
+        "name": "Lisburn Distillery",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
       }
     ],
     "sources": [
@@ -1772,7 +1779,7 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
       "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
     ],
-    "notes": "Founded 1876 (later Bangor City). Played at Maes-y-Dref, Hirael, before 1919. Welsh Cup winners 1888-89: beat St Asaph 7-0, Ruthin 4-1, Wrexham 3-2 (semi-final, Chester) and Northwich Victoria 2-1 in the final (22 April 1889, Racecourse Ground, Wrexham; Whitley-Hughes and R. O. Roberts scored). 1889-90 semi-finalists (lost to Wrexham 3-1). 1891-92 lost to Chirk 1-0 in round three. Four Bangor men played for Wales in 1889 (Hughes, R. O. Jones, W. Lewis, Leary)."
+    "notes": "Founded 1876 (later Bangor City). Played at Maes-y-Dref, Hirael, before 1919. Welsh Cup winners 1888-89: beat St Asaph 7-0, Ruthin 4-1, Wrexham 3-2 (semi-final, Chester) and Northwich Victoria 2-1 in the final (22 April 1889, Racecourse Ground, Wrexham; Whitley-Hughes and R. O. Roberts scored). 1889-90 semi-finalists (lost to Wrexham 3-1). 1891-92 lost to Chirk 1-0 in round three. Four Bangor men played for Wales in 1889 (Hughes, R. O. Jones, W. Lewis, Leary). PM: later name(s) Bangor City printed without a year (held in proposed/held_corrections.json)."
   },
   {
     "id": "oswestry",
@@ -7973,7 +7980,16 @@
       "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One",
       "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
     ],
-    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club."
+    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club. PM: later name(s) Llanelli AFC printed without a year (held in proposed/held_corrections.json).",
+    "nameHistory": [
+      {
+        "name": "Llanelli Town",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "mid-rhondda",
@@ -7994,9 +8010,26 @@
     "country": "wales",
     "sources": [
       "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/Southern_Football_League"
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
     ],
-    "notes": "R-105: Barry club: Southern League Welsh Section champions 1920-21 (13-4-3, 35-12, 30 points from 20 games); lost the championship play-off to Brighton & Hove Albion 2-1. Table-only record."
+    "notes": "R-105: Barry club: Southern League Welsh Section champions 1920-21 (13-4-3, 35-12, 30 points from 20 games); lost the championship play-off to Brighton & Hove Albion 2-1. Table-only record.",
+    "nameHistory": [
+      {
+        "name": "Barry AFC",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
+        ]
+      },
+      {
+        "name": "Barry Town United",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "ebbw-vale",
@@ -8856,7 +8889,16 @@
       "https://en.wikipedia.org/wiki/Newry_City_A.F.C.",
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_League"
     ],
-    "notes": "R-117: Newry, County Down; formed in 1918 as Newry Town (later Newry City, dissolved in September 2012). Irish League from 1923-24. The page gives no 1920s detail."
+    "notes": "R-117: Newry, County Down; formed in 1918 as Newry Town (later Newry City, dissolved in September 2012). Irish League from 1923-24. The page gives no 1920s detail. PM: later name(s) Newry City printed without a year (held in proposed/held_corrections.json).",
+    "nameHistory": [
+      {
+        "name": "Newry Town",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "portadown",
@@ -44623,5 +44665,941 @@
     ],
     "founded": 1939,
     "notes": "R-345: Oslo; founded 1 January 1939. Ground KFUM Arena (Ekeberg), capacity 3,300, opening not printed. 3. divisjon group win 2008 and promotion to the 2. divisjon via the play-off; 2. divisjon group win 2015; first promotion to the Eliteserien in 2023 after a 1-0 win over Skeid; futsal department won the Norwegian Futsal Premier League 2009-10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ik-sirius",
+    "name": "IK Sirius",
+    "fullName": "Idrottsklubben Sirius",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IK_Sirius"
+    ],
+    "founded": 1907,
+    "notes": "R-348: Uppsala; founded 9 August 1907 and named IK Sirius on 5 April 1908 (Svartbäckens IK and IK Spurt were discussed). Men's football at Studenternas IP (capacity and opening not printed). The page prints 'Became Swedish champions 2026' for the men's side; no other league titles printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "if-brommapojkarna",
+    "name": "Brommapojkarna",
+    "fullName": "Idrottsföreningen Brommapojkarna",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IF_Brommapojkarna"
+    ],
+    "founded": 1942,
+    "notes": "R-348: Stockholm (Bromma borough); founded 13 April 1942. Ground Grimsta IP, capacity 6,820, opening not printed. Superettan winners 2017 and 2022, runners-up 2012; Division 1 Norra winners 2016; Division 2 Östra Svealand winners 1998, 2000, 2001. Promoted to Allsvenskan in 2006, 2008 (play-offs), 2012 and also 2016, 2017, 2021, 2022 as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ostersunds-fk",
+    "name": "Östersunds FK",
+    "fullName": "Östersunds Fotbollsklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%96stersunds_FK"
+    ],
+    "founded": 1996,
+    "notes": "R-348: Östersund; founded 31 October 1996. Ground Jämtkraft Arena, capacity 8,545, opened 2007. Division 2 Norrland winners 1999 (tier 3) and 2011 (tier 4), Division 1 Norra winners 2012, Superettan runners-up 2015; first Allsvenskan season 2016 (promoted 2015), relegated 2021; Svenska Cupen winners 2016-17; UEFA Europa League 2017-18 (group J runners-up, lost 4-2 on aggregate to Arsenal in the round of 32). Page read to 100,000 of 127,842 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "falkenbergs-ff",
+    "name": "Falkenbergs FF",
+    "fullName": "Falkenbergs Fotbollförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkenbergs_FF"
+    ],
+    "founded": 1928,
+    "notes": "R-348: Falkenberg; founded 3 January 1928. Ground Falcon Alkoholfri Arena, capacity 5,500, new stadium moved into in 2017. Superettan winners 2013; promoted to Allsvenskan 2013 and 2018; to Division 2 in 1986 and Division 1 in 1987; back to Superettan in 2024 (first in Ettan). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "atvidabergs-ff",
+    "name": "Åtvidabergs FF",
+    "fullName": "Åtvidabergs Fotbollförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+    ],
+    "founded": 1907,
+    "notes": "R-348: Åtvidaberg; founded 1 July 1907 as Åtvidabergs IF (the football section later became Åtvidabergs FF, year not printed). Ground Kopparvallen, capacity 8,100, opening not printed. Allsvenskan winners 1972 and 1973, runners-up 1970 and 1971; Superettan winners 2011, runners-up 2009; Svenska Cupen winners 1969-70 and 1970-71, runners-up 1946, 1972-73, 1978-79, 2005. Promoted to Allsvenskan 1967 and 2009 (first since 1982). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "varbergs-bois",
+    "name": "Varbergs BoIS",
+    "fullName": "Varbergs Boll- och Idrottssällskap",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Varbergs_BoIS"
+    ],
+    "founded": 1925,
+    "notes": "R-348: Varberg; founded 25 March 1925; the founders had earlier started Haga Bollklubb (no dates printed). Ground Påskbergsvallen, capacity 4,500, opening not printed. League titles not printed as such; season table shows first places in 1997, 2002, 2004, 2005, 2010, 2011; promotions listed 1997, 2002, 2004, 2005, 2010, 2011 and 2019, the last to Allsvenskan for its top-tier debut in 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ifk-varnamo",
+    "name": "IFK Värnamo",
+    "fullName": "Idrottsföreningen Kamraterna Värnamo",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFK_V%C3%A4rnamo"
+    ],
+    "founded": 1912,
+    "notes": "R-348: Värnamo; founded 1912 (day not printed). Ground Finnvedsvallen, capacity 5,000, opening not printed. Division 1 Södra winners 2010 and 2020; Superettan winners 2021; promotions 1996, 2000, 2005, 2010, 2020, 2021 as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "syrianska-fc",
+    "name": "Syrianska FC",
+    "fullName": "Syrianska Football Club",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Syrianska_FC"
+    ],
+    "founded": 1977,
+    "notes": "R-348: Södertälje; founded 1 July 1977 as Suryoyo SK, Syrianska SK from 1986 (year of the change to the present name not printed). Ground Södertälje Fotbollsarena, capacity 6,100 in the infobox and 6,700 in the text, opened 2005. Division 1 Norra winners 2008, Superettan winners 2010; first Allsvenskan season 2011 (promoted 2010); Division 2 win in 2001 mentioned in the history text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jonkopings-sodra-if",
+    "name": "Jönköpings Södra IF",
+    "fullName": "Jönköpings Södra Idrottsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF"
+    ],
+    "founded": 1922,
+    "notes": "R-348: Jönköping; founded 9 December 1922. Ground Stadsparksvallen, capacity 7,300, opening printed as 1902 (renovated 1927 and 2020). Allsvenskan runners-up 1949-50; Superettan winners 2015; first Allsvenskan promotion 1944-45 after winning all 18 league games and the play-offs; promoted again 2015. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dalkurd-ff",
+    "name": "Dalkurd FF",
+    "fullName": "Dalkurd Fotbollsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalkurd_FF"
+    ],
+    "founded": 2004,
+    "notes": "R-348: Founded 26 September 2004 in Borlänge, Dalarna; based in Uppsala. Ground Lötens IP, capacity 10,000, opening not printed. Division 1 Norra winners 2015; Division 2 Norra Svealand 2009; Division 3 Södra Norrland 2008; Division 4 Dalarna 2007; six promotions in a row from Division 6 (2005) to Allsvenskan (2017). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vasteras-sk",
+    "name": "Västerås SK",
+    "fullName": "Västerås Sportklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s_SK_FK"
+    ],
+    "founded": 1904,
+    "notes": "R-348: Västerås; founded 29 January 1904. Ground Hitachi Energy Arena, capacity 8,750, opened 2008. Division 1 Norra winners 1996, 2010, 2018; Superettan winners 2023 and 2025; first Allsvenskan season 1955-56; promoted 2018 (from Division 1 Norra), 2023 (via Superettan) and 2025 (to Allsvenskan after winning Superettan). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cardiff-metropolitan-university-fc",
+    "name": "Cardiff Met",
+    "fullName": "Cardiff Metropolitan University Football Club",
+    "country": "wales",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff_Metropolitan_University_F.C."
+    ],
+    "founded": 1957,
+    "notes": "R-348: Cyncoed, Cardiff; founded 1957 per the infobox ('sometime before 1964' in the history text) as Cardiff College of Education; later South Glamorgan Institute (1979), Cardiff Institute of Higher Education (1990-91), UWIC Inter Cardiff (2000-01 after merging with Inter Cardiff), UWIC (2009), Cardiff Metropolitan University (2012). Ground Cyncoed Stadium, capacity 1,620 (510 seated), opening not printed. Welsh Football League Division One 1975-76 and 2015-16; Welsh Amateur Cup 1968, 1969, 1976; Welsh League Cup 2019; beat Bala Town on penalties on 19 May 2019 for the Europa League, lost to Progrès Niederkorn on away goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "carmarthen-town-afc",
+    "name": "Carmarthen Town",
+    "fullName": "Carmarthen Town Association Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carmarthen_Town_A.F.C."
+    ],
+    "founded": 1950,
+    "notes": "R-348: Carmarthen; founded 1950 (day not printed); entered the Carmarthenshire League in 1950 and the Welsh Football League in 1953. Ground Richmond Park, capacity 3,000 (1,000 seated), played there since 1952, opening not printed. Welsh Cup winners 2006-07 (runners-up 1998-99, 2004-05); Welsh League Cup 2004-05, 2012-13, 2013-14; Welsh Football League Division One 1995-96; best league finish third in 2000-01; relegated from the top flight in 2019-20 after about 24 years; UEFA Intertoto Cup 2001-02 and 2006, UEFA Cup 2005-06 and 2007-08. Honours list is current to 10 January 2014. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "caernarfon-town-fc",
+    "name": "Caernarfon Town",
+    "fullName": "Caernarfon Town Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caernarfon_Town_F.C."
+    ],
+    "founded": 1937,
+    "notes": "R-348: Caernarfon; founded 1937 (day not printed). The page lists predecessors Carnarvon Athletic (1876), Caernarvon Ironopolis (1895) and Caernarvon United (1906) but prints no rename of the club itself. Ground The Oval, capacity 3,000 (600 seated), opening not printed (Carnarvon Athletic settled there in 1888); Maesdu Park used for 2025-26. Cymru Alliance champions 2000-01, 2015-16, 2017-18; Welsh League North champions 1946-47, 1965-66, 1977-78, 1978-79; FA Cup third round 1986-87; won the Cymru Premier play-off final on 18 May 2024 against Penybont for first European football; Welsh Cup winners 2025-26 (beat Flint Town United 3-0). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "haverfordwest-county-afc",
+    "name": "Haverfordwest County",
+    "fullName": "Haverfordwest County Association Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C."
+    ],
+    "founded": 1899,
+    "notes": "R-348: Haverfordwest; founded 1899 (day not printed) as Haverfordwest F.C.; Haverfordwest Town (1901), Haverfordwest Athletic (1936), present name adopted after the 1956 promotion (exact year not printed). Ground Bridge Meadow Stadium, capacity 2,100, opening not printed. Welsh League top flight champions 1956-57, 1980-81, 1989-90; founder members of the League of Wales 1992-93, resigned 1994, returned 1997; relegated 2010-11; promoted 2015 and for 2020-21; won the 2022-23 play-off final on penalties over Newtown; UEFA Cup 2004-05, Conference League 2023-24 and 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "port-talbot-town-fc",
+    "name": "Port Talbot Town",
+    "fullName": "Port Talbot Town Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Talbot_Town_F.C."
+    ],
+    "founded": 1901,
+    "notes": "R-348: Port Talbot; founded 1901 as Port Talbot Athletic (infobox and history text); Seaside Athletic from 1928-29; Port Talbot Town adopted 2001. Ground Victoria Road, capacity 6,000 (1,000 seated), opening not printed. Division 2 West champions 1961-62; promoted to the League of Wales in 2000; UEFA Europa League 2010-11 first qualifying round, lost 7-1 on aggregate to TPS Turku; lost the 2010 Welsh Cup final 3-2 to Bangor City; relegated 2016 when the FAW refused a domestic licence. No formal honours list printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "flint-town-united-fc",
+    "name": "Flint Town United",
+    "fullName": "Flint Town United Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+    ],
+    "founded": 1886,
+    "notes": "R-348: Flint; founded 1886 as Flint F.C.; Flint Town 1905 (after Flint UAC and Flint Town amalgamated); Flint Town United 1946 (Flint Town and Flint Athletic). Ground Cae-y-Castell (Essity Stadium by sponsorship), capacity 1,000 (250 seated), opening not printed. Welsh Cup winners 1953-54, finalists 1924-25 and 2025-26 (lost 3-0 to Caernarfon Town); first Cymru Alliance champions 1990-91; founder members of the League of Wales 1993; lost the 1890-91 Welsh Amateur Cup final 4-1 to Wrexham Victoria; goalkeeper Arthur Bartley died after a match in August 1891, described as the first known fatality in modern Welsh football. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "llandudno-fc",
+    "name": "Llandudno",
+    "fullName": "Llandudno Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llandudno_F.C."
+    ],
+    "founded": 1878,
+    "notes": "R-348: Llandudno; founded 1878 (as printed, c. 1878) as Gloddaeth Rovers (until about 1888); Llandudno Amateurs, formed 1966 per the page, with the present name adopted 1987; MBi Llandudno from July 2015 by sponsorship. Ground Maesdu Park, opened 1991, capacity 3,000 (1,100 seated). Welsh National League (North) champions 1922-23; Welsh League North champions 1935-36 and 1936-37; Cymru Alliance champions 2014-15; Cymru North champions 2025-26; hosted Wales v Ireland in 1898; first European tie 2016-17, lost 7-1 on aggregate to IFK Göteborg. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "afan-lido-fc",
+    "name": "Afan Lido",
+    "fullName": "Afan Lido Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Afan_Lido_F.C."
+    ],
+    "founded": 1967,
+    "notes": "R-348: Port Talbot (ground in Aberavon); founded 1967 (day not printed); joined the Welsh Football League in 1971-72 and were founder members of the League of Wales in 1992. Ground Marston Stadium (Lido Ground), capacity 4,200 (the page gives 701 seated in one place and 601 in another), opening not printed. Welsh League Cup 1992-93, 1993-94, 2011-12; second in 1994-95; relegated 1995-96; relegated 2004-05 after a points deduction for fielding an ineligible player; returned to the top flight in 2011. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "briton-ferry-llansawel-afc",
+    "name": "Briton Ferry Llansawel",
+    "fullName": "Briton Ferry Llansawel Athletic Football Club",
+    "country": "wales",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C."
+    ],
+    "founded": 2009,
+    "notes": "R-348: Briton Ferry; founded 2009 by the merger of Briton Ferry Athletic and Llansawel (full name Briton Ferry Llansawel Athletic in the infobox, Association Football Club in the lead). Ground Old Road, capacity 2,000, opening not printed. Cymru South champions 2023-24 and promoted to the Cymru Premier; first Premier season 2024-25 finished 10th; founder members of Cymru South in 2019; record attendance 1,384 on 31 December 2024 (0-0 with Barry Town United). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "colwyn-bay-fc",
+    "name": "Colwyn Bay",
+    "fullName": "Colwyn Bay Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colwyn_Bay_F.C."
+    ],
+    "founded": 1881,
+    "notes": "R-348: Old Colwyn; founded 1881 (first match January 1881); Colwyn Bay United from 1907. Ground Llanelian Road, capacity 3,000, club moved there in 1984, opening not printed. Welsh League (North) champions 1964-65, 1980-81, 1982-83, 1983-84; Northern Premier League Division One champions 1991-92; Cymru North champions 2022-23 and 2024-25; best FA Cup run second round 1995-96; 1992 dispute with the FAW over the League of Wales, played outside Wales until a court injunction allowed a return in 1994 (High Court case won April 1995); promoted to the Conference North 2011; back in the Welsh system for 2019-20; record attendance 5,000 v Borough United in 1964 at Eirias Park. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "neath-fc",
+    "name": "Neath",
+    "fullName": "Neath Football Club",
+    "country": "wales",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neath_F.C."
+    ],
+    "founded": 2005,
+    "notes": "R-348: Neath; founded 2005 as Neath Athletic by the merger of Neath and Skewen Athletic; renamed Neath F.C. in 2008 (exact end year of the old name not printed). Ground The Gnoll, capacity 6,000, shared with Neath RFC from 2008; opening not printed (groundbreaking listed as 1848). Welsh Football League Division One 2006-07; 7th in the first Welsh Premier League season 2007-08; beat Prestatyn Town 3-2 in the Europa League play-off on 21 May 2011; lost 1-6 on aggregate to Aalesunds FK in 2011-12; refused FAW and UEFA licences for 2012-13; wound up at the High Court on 28 May 2012. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pontypridd-united-afc",
+    "name": "Pontypridd United",
+    "fullName": "Pontypridd United Football Club",
+    "country": "wales",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontypridd_United_A.F.C."
+    ],
+    "founded": 1992,
+    "notes": "R-348: Pontypridd; founded 1992 as Pontypridd Town AFC after Pontypridd Sports & Social Club merged with Ynysybwl; renamed Pontypridd United in June 2022. Ground USW Sports Park, Treforest, capacity 1,000 (moved there in 2017-18), opening not printed. Welsh Football League Division Three 2015-16; promoted to the Cymru Premier after finishing runners-up in Cymru South in 2021-22. The page does not link it to the older Pontypridd club of the staged Southern League and Welsh Cup records (`pontypridd`), so it is a separate id. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cambrian-united-fc",
+    "name": "Cambrian United",
+    "fullName": "Cambrian United Football Club",
+    "country": "wales",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+    ],
+    "founded": 1965,
+    "notes": "R-348: Clydach Vale, Rhondda; founded 1965; merged with Clydach Vale Boys and Girls Club in 2002 (Cambrian & Clydach Vale B.G.C.), Cambrian United again from 2024-25. Ground The M&P 3G Stadium, capacity 1,000, opening not printed. Welsh Football League Division One champions 2011-12; Division Three 2005-06; Welsh League Cup runners-up 2018-19 (lost 2-0 to Cardiff Metropolitan University); Cymru South runners-up 2025-26 and promotion to the Cymru Premier confirmed April 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "carrick-rangers-fc",
+    "name": "Carrick Rangers",
+    "fullName": "Carrick Rangers Football Club",
+    "country": "ireland",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrick_Rangers_F.C."
+    ],
+    "founded": 1939,
+    "notes": "R-348: Carrickfergus, County Antrim; founded 1939 when Barn Mills and Bubbles merged. Ground Taylors Avenue (formerly the Barn Field), capacity 1,500, opening not printed. Irish Cup 1975-76 (the history text says 1976; beat Linfield in the final as a B Division side); County Antrim Shield 1992-93 and 2025-26; Irish League B Division / Championship 1 eight times (1961-62 to 2014-15); European Cup Winners' Cup 1976-77 (beat Aris Bonnevoie 4-3 on aggregate, lost 9-3 on aggregate to Southampton); promoted back to the top flight in 2011, 2015 and 2019. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bray-wanderers-fc",
+    "name": "Bray Wanderers",
+    "fullName": "Bray Wanderers Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bray_Wanderers_F.C."
+    ],
+    "founded": 1942,
+    "notes": "R-348: Bray, County Wicklow; founded 1942 in its present form (a Bray Wanderers club was also formed in 1922); Bray Wanderers A.F.C. until 2010. Ground Carlisle Grounds, capacity 3,200, opening not printed. FAI Cup 1990 (first First Division side to win it) and 1999; First Division 1985-86, 1995-96, 1999-2000; elected to the League of Ireland in 1985; European Cup Winners' Cup 1990-91 (lost to Trabzonspor), UEFA Cup 1999-2000 (lost to Grasshoppers); relegated October 2018; merged with Cabinteely in November 2021; lost the 2024 promotion/relegation final to Drogheda United; Leinster Senior Cup 2025-26. The page is read to 100,000 of 115,204 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ucd-afc",
+    "name": "UCD",
+    "fullName": "University College Dublin Association Football Club",
+    "country": "ireland",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UCD_A.F.C."
+    ],
+    "founded": 1895,
+    "notes": "R-348: Dublin (the page prints no city; named for University College Dublin); founded 1895 as Catholic University Medical School Football Club; University College Dublin AFC from 1908 when the university annexed the Medical School. Ground UCD Bowl, capacity 3,000 (1,500 seated), played there since 2008, opening not printed. FAI Cup 1983-84; First Division 1994-95, 2009, 2018; Leinster Senior Cup 1980-81, 1994-95, 1995-96; Irish Intermediate Cup 1914-15; elected to the League of Ireland in 1979; lost 0-1 on aggregate to Everton in the 1984-85 Cup Winners' Cup; 2015-16 Europa League beat F91 Dudelange on away goals then lost 1-6 on aggregate to Slovan Bratislava; relegated 2023; won the 2026 promotion/relegation play-off final 2-1 against Drogheda United. Page read to 100,000 of 178,623 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "warrenpoint-town-fc",
+    "name": "Warrenpoint Town",
+    "fullName": "Warrenpoint Town Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warrenpoint_Town_F.C."
+    ],
+    "founded": 1987,
+    "notes": "R-348: Warrenpoint, County Down; founded 1987 (day not printed). Ground Milltown, capacity 1,450 (150 seated), opening not printed. NIFL Championship 2016-17; IFA Championship 2 2010-11; Mid-Ulster Cup 2016-17 and 2021-22; first top-flight place 2012-13 via a play-off against Donegal Celtic on away goals; relegated 2015-16 and promoted again 2016-17; dropped to the NIFL Premier Intermediate League by agreement with the Irish FA in 2022-23 after licence refusal over an unpaid tax bill. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "galway-united-fc",
+    "name": "Galway United",
+    "fullName": "Galway United Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galway_United_F.C."
+    ],
+    "founded": 1937,
+    "notes": "R-348: Galway; founded 1937 per the club's website (a Galway Advertiser report says the club was active in 1933); Galway Rovers until 1981-82, Galway F.C. for the 2014 season, Galway United from 2015 as printed. Ground Eamonn Deacy Park (formerly Terryland Park), capacity 4,323 (3,300 seats), opening not printed. FAI Cup 1991; League of Ireland Cup 1985-86 and 1996-97; First Division 1992-93 and 2023 (record 94 points); lost the 1985 FAI Cup final 1-0 to Shamrock Rovers; League of Ireland debut 1977-78; dropped out in 2011 after debts and returned in 2014. Page read to 100,000 of 157,234 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "finn-harps-fc",
+    "name": "Finn Harps",
+    "fullName": "Finn Harps Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finn_Harps_F.C."
+    ],
+    "founded": 1954,
+    "notes": "R-348: Ballybofey, County Donegal; founded 1954 (day not printed). Ground Finn Park, capacity 4,458 (351 seated) in the infobox, about 6,000 in the body text, opening not printed. FAI Cup 1973-74; League of Ireland runners-up 1972-73, 1975-76, 1977-78; First Division winners 2004; admitted to the League of Ireland in May 1969 (lost 10-2 to Shamrock Rovers on 17 August 1969 in their first senior game); lost the 1999 FAI Cup final to Bray Wanderers after replays; played in the UEFA Cup and Cup Winners' Cup in the 1970s; relegated 2022. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "waterford-fc",
+    "name": "Waterford",
+    "fullName": "Waterford Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waterford_F.C."
+    ],
+    "founded": 1930,
+    "notes": "R-348: Waterford; founded 1930 (the original name is not stated); Waterford United from May 1982; back to Waterford FC announced 20 January 2017. Ground Waterford Regional Sports Centre, capacity 5,154 (3,052 seated), opening not printed. League of Ireland champions six times (1965-66, 1967-68 to 1969-70, 1971-72, 1972-73); FAI Cup 1936-37 and 1979-80; First Division 1989-90, 1997-98, 2002-03, 2017; Munster Senior Cup 16 times; lost 12-1 on aggregate to Vorwärts Berlin in the 1966-67 European Cup; relegated 2006; fully professional from 2018; owner Andrew Pilley sentenced to 13 years in prison in the UK in 2023 as printed. Page read to 100,000 of 166,084 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "limerick-fc",
+    "name": "Limerick",
+    "fullName": "Limerick Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limerick_F.C."
+    ],
+    "founded": 1937,
+    "notes": "R-348: Limerick; founded 1937, dissolved 2020. Names: Limerick (1937), Limerick United (1977 or 1979, sources differ, to 1983), Limerick City (1983-1992), Limerick 37 (2007 season), Limerick F.C. (restored 1992 and from 2009). Ground Markets Field, capacity 2,000, opening not printed. League of Ireland 1959-60 and 1979-80; FAI Cup 1970-71 and 1981-82; League of Ireland Cup 1975-76, 1992-93, 2001-02; First Division 1991-92, 2012, 2016; lost 2-1 to Real Madrid in the 1980 European Cup home leg at Lansdowne Road; first match a 1-0 win over Shamrock Rovers in 1937; 2020 no league licence, a new entity Limerick United was licensed and later renamed Treaty United. Page read to 100,000 of 105,229 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "newry-city-afc",
+    "name": "Newry City",
+    "fullName": "Newry City Athletic Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+    ],
+    "founded": 2013,
+    "notes": "R-348: Newry, County Down; launched 7 March 2013 by former Newry Town player Ollie Ralph as a phoenix of Newry City F.C. (founded 1918 as Newry Town, dissolved September 2012 after a winding-up petition); the page says it has no legal connection to the earlier club and did not inherit its honours, so the staged `newry-town` is the earlier club. Ground The Showgrounds, capacity 2,275, opening not printed. NIFL Championship 2021-22; Mid-Ulster Cup (the page counts 16 including 2022-23; the earlier club's wins are listed from 1936-37). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "donegal-celtic-fc",
+    "name": "Donegal Celtic",
+    "fullName": "Donegal Celtic Football & Social Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donegal_Celtic_F.C."
+    ],
+    "founded": 1970,
+    "notes": "R-348: Lenadoon, west Belfast; founded 1970. Ground Donegal Celtic Park, capacity 1,200, opening not printed. Irish Intermediate Cup 2005-06 and 2009-10; Steel & Sons Cup 2003-04; Northern Ireland Intermediate League eight times (1989-90 to 2001-02); entered the Irish League 2nd Division for 2002-03; runners-up in 2005-06 and promoted to the Premier League by beating Institute 3-1 on aggregate; 3 points deducted and fined 2012-13 for fielding a suspended player; relegated to the third tier March 2016 and the fourth tier 2018; now in the Ballymena & Provincial League. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "longford-town-fc",
+    "name": "Longford Town",
+    "fullName": "Longford Town Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Longford_Town_F.C."
+    ],
+    "founded": 1924,
+    "notes": "R-348: Longford; founded October 1924. Ground Strokestown Road (also called Bishopsgate by sponsorship), capacity 5,097, moved there in the 1990s, opening not printed. FAI Cup 2003 and 2004; League of Ireland Cup 2004; First Division 2014; elected to the League of Ireland in 1984; lost the 2001 FAI Cup final 1-0 to Bohemians; UEFA Cup 2001-02 qualifying round lost 3-1 on aggregate to Litex Lovech; relegated 2007 after a six-point deduction for licensing failures; beat Shelbourne 1-0 in the 2020 play-off final to return to the Premier Division. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "loughgall-fc",
+    "name": "Loughgall",
+    "fullName": "Loughgall Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughgall_F.C."
+    ],
+    "founded": 1967,
+    "notes": "R-348: Loughgall, near Armagh, County Armagh; founded 1967 (day not printed). Ground Lakeview Park, capacity 1,650, opening not printed. NIFL Championship 2022-23; Mid-Ulster Cup 2003-04, 2007-08, 2019-20; Irish Intermediate Cup 1997-98 and 2007-08; entered the old Irish League B Division in 1991; reached the Irish Premier League in 2004 and was relegated in 2007; Irish Cup semi-final on 3 March 2018 (beat Glenavon 2-1), first since 1997; returned to the top flight in April 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sporting-fingal-fc",
+    "name": "Sporting Fingal",
+    "fullName": "Sporting Fingal Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sporting_Fingal_F.C."
+    ],
+    "founded": 2007,
+    "notes": "R-348: Fingal (town not printed); set up as a limited company on 19 November 2007 and launched in February 2008; dissolved 2011. Ground Morton Stadium, capacity not printed. FAI Cup 2009 (beat Sligo Rovers 2-1 in the final); A Championship Cup 2010; promoted to the Premier Division for 2010 via a play-off win over Bray Wanderers (4-2 on aggregate); 2010-11 Europa League second qualifying round lost 6-4 on aggregate to Marítimo; in February 2011 the club could not pay wages, cancelled all playing contracts and withdrew. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "wexford-fc",
+    "name": "Wexford",
+    "fullName": "Wexford Football Club",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wexford_F.C."
+    ],
+    "founded": 2007,
+    "notes": "R-348: Crossabeg, County Wexford; founded 6 February 2007 as Wexford Youths; 'Youths' dropped for the 2017 season. Ground Ferrycarrig Park, capacity 2,500 (609 temporary seats) in the infobox, opening not printed. First Division 2015; League of Ireland Cup runners-up 2008 (lost the final 6-1 to Derry City); FAI Youth Cup 2008 and 2012; first league game a 2-2 draw at Monaghan United on 9 March 2007; promoted to the Premier Division 2015, relegated 2016 after losing the play-off to Drogheda United. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "waasland-beveren",
+    "name": "Waasland-Beveren",
+    "fullName": "Sportkring Beveren",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waasland-Beveren"
+    ],
+    "founded": 1936,
+    "notes": "R-348: Beveren, East Flanders; founded May 1936 in Haasdonk as Red Star (infobox KFC Red Star Haasdonk). Names: FC Red Star Haasdonk (1944), KV Red Star Waasland (2002, after the move to Sint-Niklaas), Waasland-Beveren (2010), KVRS Waasland - SK Beveren (2010-2022 per the lead), SK Beveren (July 2022). The page says it is not to be confused with KSK Beveren (staged `ksk-beveren`), which is listed as defunct; a June 2022 agreement let this club use the similar name SK Beveren, so it is a separate id. Ground Freethiel Stadion, capacity 8,190, moved there in summer 2010, opening not printed. First in the Promotion series 2000-01 and in its third-division series 2003-04; 2019-20 season suspended, the club took legal action over relegation and stayed in the First Division; September 2020 a US investment group bought 97%. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kas-eupen",
+    "name": "Eupen",
+    "fullName": "Königliche Allgemeine Sportvereinigung Eupen",
+    "country": "belgium",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.A.S._Eupen"
+    ],
+    "founded": 1945,
+    "notes": "R-348: Eupen, Province of Liège; founded 9 July 1945 by the merger of Jugend Eupen and FC Eupen 1920; AS Eupen from around 1979-81 (exact year not printed); 'Royal' prefix 28 September 1995. Ground Kehrwegstadion, capacity 8,363, in use since 1945, a stand built 1947, new all-seater stand inaugurated 2 January 1994. Second Division runners-up 2002-03, 2013-14, 2015-16; Third Division winners 1969-70, 1975-76, 2001-02; promoted to the top flight in 2010, the first club from the German-speaking Community to reach it; bought by Qatari interests June 2012; promoted again 2016; avoided relegation on the last matchday of 2018 ('miracle of the Kehrweg'); on 9 December 2025 Qatar Sports Investments announced its intention to buy the club from Aspire. Page read to 100,000 of 107,371 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "rfc-seraing",
+    "name": "Seraing",
+    "fullName": "Royale Football Club Seraing",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R.F.C._Seraing_(1922)"
+    ],
+    "founded": 1922,
+    "notes": "R-348: Seraing, Liège province; infobox founded 1922 (the history text says 'early 20th century' as RFC Bressoux, matricule 23, so the page is inconsistent). Names: Royale Union Liégeoise (1992, after a merger), Seraing RUL (1996), RFC Seresien (2006), RFC Seraing (2008, merger), Seraing United (2014-15 season, matricule 167), RFC Seraing again a season later. Ground Stade du Pairay, capacity 8,207, opening not printed. Belgian Second Division champions 1981-82 and 1992-93; acquired in 2014 by the owner of FC Metz (matricule swap with Boussu Dour Borinage); two promotions 2019-20 and 2020-21 to the 2021-22 First Division A; relegated 2022-23. The page says the 1996 default of the earlier R.F.C. Seraing (1904) was a different club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-rudes",
+    "name": "Rudeš",
+    "fullName": "Nogometni Klub Rudeš",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Rude%C5%A1"
+    ],
+    "founded": 1957,
+    "notes": "R-348: Rudeš, a neighbourhood of Zagreb; founded 1957. Grounds Stadion Kranjčevićeva (top-flight matches, capacity 5,350) and ŠC Rudeš (lower leagues, capacity 1,612), openings not printed. No honours list: league-winning seasons in the table are 4. HNL Zagreb 2002-03, 3. HNL West 2008-09, 2. HNL 2016-17, 1. NL 2022-23 and 2025-26 (promoted); first top-flight season 2017-18; relegated 2018-19 and 2023-24; ten-year feeder-club deal with Deportivo Alavés signed May 2017, ended after the first year. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-karlovac-1919",
+    "name": "Karlovac 1919",
+    "fullName": "Nogometni klub Karlovac 1919",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Karlovac"
+    ],
+    "founded": 1919,
+    "notes": "R-348: Karlovac; page prints 1919 as Borac and 2012 as NK Karlovac 1919. Names: Borac (1919-1920), NŠK Karlovac (1920-1941), HŠK Velebit (1941-1945), Udarnik (1945-1948), Slavija (1948-1954), Karlovac (1954-1958), KSD (1958-1960), Karlovac (1960-2012). Ground Stadion Branko Čavlović-Čavlek, capacity and opening not printed. Treća HNL Center 2004-05, Treća HNL West 2007-08, Druga HNL runners-up 2008-09; consecutive promotions 2007-08 and 2008-09 to the top flight, sixth in the 2009-10 Prva HNL debut season; financial trouble 2011-12 and suspension by the federation; in summer 2012 NK Karlovac 1919 was founded as a successor with the two clubs' records kept separate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-lucko",
+    "name": "Lučko",
+    "fullName": "Nogometni klub Lučko",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Lu%C4%8Dko"
+    ],
+    "founded": 1931,
+    "notes": "R-348: Lučko, a settlement on the south-west outskirts of Zagreb; founded 14 July 1931 as Velebit; adopted NK Lučko in February 1962 (intermediate names not printed). Ground Stadion Lučko, capacity 1,500, opening not printed. No honours list; promotions 2008-09 (3. HNL West) and 2010-11 (2. HNL); one top-flight season 2011-12, finishing 13th and relegated; in the third tier (3. HNL) in 2025-26, finishing 13th. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hnk-vukovar-1991",
+    "name": "Vukovar 1991",
+    "fullName": "Hrvatski nogometni klub Vukovar 1991",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_Vukovar_1991"
+    ],
+    "founded": 2012,
+    "notes": "R-348: Vukovar; founded February 2012, on the same day its predecessor Vukovar '91 was dissolved over bankruptcy (the page gives no name history). Ground Stadion Borovo naselje, capacity 6,000, opening not printed; Stadion Gradski vrt listed as temporary; home matches played at the Stadion HNK Cibalia in Vinkovci because its stadium does not meet first-tier requirements. 3. HNL East champions 2021-22 (play-off final won against NK Mladost Ždralovi), First Football League champions 2024-25 and promoted; second place in MŽNL Osijek-Vinkovci in 2012-13; first top-flight season 2025-26, finished 10th of 10 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hobro-ik",
+    "name": "Hobro IK",
+    "fullName": "Hobro Idræts Klub",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hobro_IK"
+    ],
+    "founded": 1913,
+    "notes": "R-348: Hobro; founded 13 June 1913 (origins traced to 27 May 1913) as Hobro Idrætsforening; Hobro Idræts Klub after merging with Hobro Boldklub in the late 1920s (exact year not printed). Ground DS Arena, capacity 7,500; the page says Hobro Stadium was inaugurated in 1958 and DS Arena has been the primary ground since 1958. Danish 1st Division winners 2016-17 (a photo caption names Thomasberg as 2017-18 winner, conflicting); promoted to the Superliga in 2014 and seventh in 2014-15; relegated 2016, back 2017, survived via a play-off against Vejle in 2019, relegated 2020; record home attendance 6,596 v AaB on 16 March 2015. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-helsingor",
+    "name": "FC Helsingør",
+    "fullName": "FC Helsingør",
+    "country": "denmark",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Helsing%C3%B8r"
+    ],
+    "founded": 2005,
+    "notes": "R-348: Helsingør; founded 1 August 2005 as Elite 3000 Fodbold by the merger of five Elsinore clubs; renamed FC Helsingør in 2012. Ground Helsingør Stadion, capacity 4,500, moved in summer 2019, opening not printed. Danish 2nd Division winners 2020 (promotion to the 1st Division); fourth in the 1st Division in 2020-21 and 2021-22; twelfth of twelve in the 2nd Division in 2025-26 and relegated per the infobox. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hvidovre-if",
+    "name": "Hvidovre IF",
+    "fullName": "Hvidovre Idrætsforening",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hvidovre_IF"
+    ],
+    "founded": 1925,
+    "notes": "R-348: Hvidovre, Capital Region; founded 15 October 1925. Ground Pro Ventilation Arena (Hvidovre Stadion), capacity 12,000 (4,600 seated), opening not printed. Danish Championship 1966, 1973, 1981 (runners-up 1971); Danish Cup 1979-80 (beat Lyngby 5-3 in 1980); 1st Division 1995-96; 2nd Division 1963, 2012-13, 2017-18; European Cup 1967 (beat Basel 5-4 on aggregate, drew 2-2 with Real Madrid at home, lost 4-1 in Madrid); first relegation to the fourth tier 1990; Peter Schmeichel signed in 1984; Superliga 1996-97, 2023-24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vendsyssel-ff",
+    "name": "Vendsyssel FF",
+    "fullName": "Vendsyssel Forenede Fodboldklubber",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vendsyssel_FF"
+    ],
+    "founded": 1886,
+    "notes": "R-348: Hjørring; founded 9 November 1886 as Hjørring Gymnastikforening; Hjørring IF (1921), FC Hjørring (2006), Vendsyssel FF (2013, merger with Frederikshavn fI, which left the senior partnership in 2014). Ground Nord Energi Arena (Hjørring Stadion), capacity 7,500, opened 1930 (renovated 2014). Promoted to the 1st Division after 2009-10 as FC Hjørring; first Superliga promotion summer 2018, relegated the next season; relegated to the 2nd Division on 16 May 2025; taken over by local investors November 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hb-koge",
+    "name": "HB Køge",
+    "fullName": "Herfølge Boldklub Køge",
+    "country": "denmark",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HB_K%C3%B8ge"
+    ],
+    "founded": 2009,
+    "notes": "R-348: Køge and Herfølge, Køge Municipality; founded 1 July 2009 by the merger of Herfølge Boldklub and Køge Boldklub (decided March 2009). Ground Køge Idrætspark, capacity 8,000 (3,440 seated), used from 2019, Herfølge Stadion 2009-2018; opening not printed. Relegated from the Superliga 2009-10; second in the 2010-11 1st Division and back; relegated again 2011-12; tenth of twelve in the 2025-26 1st Division; no honours printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ac-chievoverona",
+    "name": "ChievoVerona",
+    "fullName": "Associazione Calcio ChievoVerona",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.C._ChievoVerona"
+    ],
+    "founded": 1929,
+    "notes": "R-348: Verona (the Chievo suburb); founded 6 September 1929 as Opera Nazionale Dopolavoro Chievo; disbanded 1936 for economic reasons, refounded 1948; Cardi Chievo 1959; A.C. Chievo 1975-1981 and Paluani Chievo 1981-1986 per the crest gallery; A.C. ChievoVerona from 1990. Ground Stadio Aldo Olivieri, capacity 2,900, opening not printed. First Serie A season 2001-02, relegated 2007, back 2008; 3 points deducted in September 2018 for false accounting; relegated 14 April 2019; expelled from Serie B in July 2021 over unpaid taxes (three appeals failed), leaving the original club in no division; FC Clivense, a separate club founded by Pellissier, bought the logo and naming rights at auction on 10 May 2024 and was renamed AC ChievoVerona on 29 May 2024; 2025-26 won Serie D play-offs but was not admitted to Serie C. Honours list not printed. Page read to 100,000 of 132,318 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "empoli-fc",
+    "name": "Empoli",
+    "fullName": "Empoli Football Club S.p.A.",
+    "country": "italy",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Empoli_F.C."
+    ],
+    "founded": 1920,
+    "notes": "R-348: Empoli, Tuscany; born August 1920 from the merger of Foot Ball Club Empoli and the football section of Unione Sportiva Empoli; OND Empoli 1936-37, OND Interaziendale Italo Gambaccioni 1938-41, Associazione Calcio Empoli 1941 (printed as 'Empol'), Sports Group Azelio Landi Oct-Nov 1944, Empoli Foot Ball Club after WWII. Ground Stadio Carlo Castellani (Computer Gross Arena by sponsorship), capacity 16,800, opening not printed. Serie B 2004-05, 2017-18, 2020-21; Serie C1 1928-29 and 1982-83; Coppa Italia Serie C 1995-96; first Serie A promotion 1986 (debut a 1-0 win over Internazionale); relegated 1987 and 1989; UEFA Cup 2007-08 (lost 4-2 on aggregate to Zürich); stayed up in 2023-24 with a stoppage-time win over Roma. Page read to 100,000 of 147,089 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "benevento-calcio",
+    "name": "Benevento",
+    "fullName": "Benevento Calcio S.r.l.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benevento_Calcio"
+    ],
+    "founded": 1929,
+    "notes": "R-348: Benevento, Campania; founded 1929 as Associazione Calcio Benevento, refounded 1938 (name not printed); in 2005 F.C. Sporting Benevento folded and Benevento Calcio was founded with the same stadium and kit (the body text says S.p.A., the infobox S.r.l.). Ground Stadio Ciro Vigorito (originally Santa Colomba), capacity 16,867 in the infobox and 25,000 in the text, opened 1979 (construction began 1976). Serie B 2019-20 (play-off winners 2016-17); Serie C 2015-16 and 2025-26; Serie C2 Group C 2007-08; first Serie B 2016; first Serie A promotion June 2017, lost the first 14 Serie A matches of 2017-18 (a record for the top five leagues) then drew 2-2 with AC Milan, relegated; promoted again June 2020, relegated 2020-21; relegated to Serie C in 2022-23. Page read to 100,000 of 132,032 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "brescia-calcio",
+    "name": "Brescia",
+    "fullName": "Brescia Calcio S.p.A.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brescia_Calcio"
+    ],
+    "founded": 1911,
+    "notes": "R-348: Brescia, Lombardy; founded 17 July 1911 as Brescia Football Club; the page prints a dissolution on 28 July 2026 (declared bankrupt after exclusion from professional football in July 2025 for failing to obtain a Serie C licence, relegated from Serie B in 2024-25). Ground Stadio Mario Rigamonti, capacity 19,500 in the infobox and 19,550 in the lead, renovated stadium completed and named in 1959 (original opening not stated). Serie B 1964-65, 1991-92, 1996-97, 2018-19; Serie C/C1 North 1938-39 and 1984-85; Anglo-Italian Cup 1993-94; founding members of Serie A 1929-30; best Serie A finish 8th in 2000-01 (history text says seventh); lost the 2001 Intertoto Cup final to Paris Saint-Germain on away goals; a record 66 Serie B seasons. Page read to 100,000 of 112,434 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ac-carpi",
+    "name": "Carpi",
+    "fullName": "Associazione Calcio Carpi S.r.l.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carpi_F.C._1909"
+    ],
+    "founded": 1909,
+    "notes": "R-348: Carpi, province of Modena; founded 1909 by Adolfo Fanconi as Jucunditas, Associazione Calcio Carpi a few years later; the page prints foundings in 1909, 2000 and 2021 (the lead says re-founded in 2000 and 2022). The 2000 club was cancelled after relegation to Serie D and bankruptcy; Calcio Carpi 2000, Carpi F.C. 1909 from 2002 (merger with Dorando Pietri Carpi); admission to the 2021-22 Serie C rejected by COVISOC in July 2021 over unpaid taxes and contributions, the original club excluded from Italian football; Athletic Carpi, a distinct club in Serie D 2021-22, renamed A.C. Carpi on 13 September 2022 after acquiring the original club's naming and historical rights. Ground Stadio Sandro Cabassi, capacity 5,500, opening not printed. Serie B 2014-15; promoted to Serie A on 28 April 2015, relegated after one season; Serie C 1945-46; Lega Pro Seconda Divisione 2010-11; Seconda Divisione 1922-23; relegated to Serie C in 2019. Page read to 100,000 of 114,153 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "delfino-pescara-1936",
+    "name": "Pescara",
+    "fullName": "Delfino Pescara 1936 S.p.A.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Delfino_Pescara_1936"
+    ],
+    "founded": 1936,
+    "notes": "R-348: Pescara, Abruzzo; founded 1936, refounded 2009; forerunner AC Pescara 1932-1935; 'Pescara Calcio' in a 1979 photo caption. Ground Stadio Adriatico - Giovanni Cornacchia, capacity 20,476, opening not printed. Serie B 2011-12 (and 1986-87, marked citation needed); Serie C 1973-74; Serie D 1972-73; promoted to Serie A in 1977 via a play-off, last in the first top-flight season; 2009 takeover by Delfino Pescara 1936 after the previous club was declared out of business (Deborah Caldora the first woman to chair the club); promoted to Serie A in 2012 after 19 years; relegated 2012-13 and 2016-17; 2018 raised EUR 2.3 million by public mini-bond; promoted via the Serie C play-offs in 2025, relegated from Serie B in 2025-26. Page read to 100,000 of 154,705 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "us-salernitana-1919",
+    "name": "Salernitana",
+    "fullName": "Unione Sportiva Salernitana 1919 S.r.l.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.S._Salernitana_1919"
+    ],
+    "founded": 1919,
+    "notes": "R-348: Salerno, Campania; founded 19 June 1919 as Unione Sportiva Salernitana; Società Sportiva Salernitanaudax in the 1920s after merging with Audax Salerno; refounded 4 May 1927 as US Salernitana; Salernitana Sport 1978; refounded 2005 as Salernitana Calcio 1919 after bankruptcy; excluded in 2011 and refounded as Salerno Calcio; US Salernitana 1919 from 12 July 2012. Ground Stadio Arechi, capacity 37,800, opening not printed. Serie B 1946-47 (Group C) and 1997-98; Serie C/C1 1937-38, 1965-66, 2007-08, 2014-15; Serie C2 2012-13; Serie D 2011-12; Serie A 1947-48 and 1998-99, then 2021-22 (first match a 3-2 defeat to Bologna on 22 August 2021); stayed up in 2022 with 31 points, the lowest in Serie A history as printed; relegated 2024 and to Serie C in 2025 after a playoff loss 3-0 to Sampdoria. Page read to 100,000 of 168,784 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ufa",
+    "name": "Ufa",
+    "fullName": "Football Club Ufa",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ufa"
+    ],
+    "founded": 2010,
+    "notes": "R-348: Ufa, Bashkortostan; founded 23 December 2010 on the base of FC Bashinformsvyaz-Dynamo Ufa ('Sarmat' was considered, 'Ufa' chosen). Ground Neftyanik Stadium, capacity 15,234, moved there after renovation in 2015, opening not printed (BetBoom Arena until July 2022). Competitive league debut 24 April 2011; promoted to the First Division 2012-13 and to the Premier League in 2014 (play-off over Tom Tomsk); Europa League debut 2018-19; relegated to the Second League 2022-23, back in 2023-24; 15th of 18 in 2024-25. No trophies printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-orenburg",
+    "name": "Orenburg",
+    "fullName": "Football Club Orenburg",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Orenburg"
+    ],
+    "founded": 1976,
+    "notes": "R-348: Orenburg; founded 1976; Lokomotiv Orenburg played three Soviet First League seasons 1960-62; Gazovik 1976-1982 (and Progress Orenburg in 1989, then Gazovik again); renamed FC Orenburg on 25 May 2016. Ground Gazovik Stadium, capacity 10,046, opening not printed. Russian National Football League champions 2015-16 and 2017-18; promoted to the Premier League for the first time in 2016; relegated 2016-17 after losing a play-off shootout to SKA-Khabarovsk; back 2018; relegated 2019-20; second in the FNL in 2021 but refused a Premier League licence; won the 2022 play-off against FC Ufa 4-3 on aggregate; readmitted on 11 July 2025 to replace Torpedo Moscow. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pfc-sochi",
+    "name": "Sochi",
+    "fullName": "Football Club Sochi",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Sochi"
+    ],
+    "founded": 2018,
+    "notes": "R-348: Sochi; founded after FC Dynamo Saint Petersburg relocated to Sochi in 2018 (infobox 6 June 2018, the history text 4 July 2018). Ground Fisht Olympic Stadium, capacity 47,659 in the infobox, 40,000 seats in the Stadiums section, opening not printed. Promoted to the Premier League 11 May 2019; beat FC Rostov 10-1 on 19 June 2020; fifth in 2020-21 and first European qualification; Premier League runners-up 2021-22; relegated 18 May 2024, back via the 2024-25 play-offs against Pari Nizhny Novgorod, relegated again 10 May 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-baltika-kaliningrad",
+    "name": "Baltika Kaliningrad",
+    "fullName": "Football Club Baltika Kaliningrad",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Baltika_Kaliningrad"
+    ],
+    "founded": 1954,
+    "notes": "R-348: Kaliningrad; founded 23 August 1954 as Pishchevik Kaliningrad, renamed Baltika in 1958; reserve sides Baltika-d (1994) and Baltika-2 (2006-2007). Ground Kaliningrad Stadium, capacity 35,016, in use since 2018; Baltika Stadium used 1954-2018; opening not printed. No formal honours list (a regional group win in 1984 and a division win in 1995 are mentioned); 7th in the Russian Premier League in 1996; relegated 1998 and reached the third round of the Intertoto Cup; promoted 19 May 2023; Russian Cup final lost 1-2 to Zenit on 2 June 2024; promoted back 10 May 2025; 6th in 2025-26, its best league position. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-mordovia-saransk",
+    "name": "Mordovia Saransk",
+    "fullName": "Football Club Mordovia Saransk",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Mordovia_Saransk"
+    ],
+    "founded": 1961,
+    "notes": "R-348: Saransk, Republic of Mordovia; founded 1961 as Stroitel; Spartak 1962-71; Elektrosvet 1972-79; Svetotekhnika 1980-2002; Lisma-Mordovia 2003-04; Mordovia from 2005 (merged with Biokhimik-Mordovia). Ground Mordovia Arena, capacity 44,442, opening not printed. PFL Cup 2009; National Football League champions 2011-12 and 2013-14; promoted to the First Division 2010 and to the Premier League for the first time in 2012; failed FNL licensing in 2020 and lost professional status; listed in the infobox as dissolved in 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-tambov",
+    "name": "Tambov",
+    "fullName": "FK Tambov",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tambov"
+    ],
+    "founded": 2013,
+    "notes": "R-348: Tambov; founded 2013. Played Premier League home games at the Mordovia Arena in Saransk (capacity 44,442). Russian Football National League champions 2018-19; PFL Center group champions 2015-16; first professional season 2013-14 (third tier, 12th); promoted to the FNL in 2016-17 and to the Premier League on 11 May 2019; relegated 2 May 2021 after severe financial difficulties; on 19 May 2021 the club announced it would go bankrupt and be dissolved (2021). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ska-khabarovsk",
+    "name": "SKA-Khabarovsk",
+    "fullName": "Football Club SKA-Khabarovsk",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_SKA-Khabarovsk"
+    ],
+    "founded": 1946,
+    "notes": "R-348: Khabarovsk; founded 1946; names DKA (to 1953), ODO (1954), DO (1955-56), OSK (1957), SKVO (1957-59), SKA (1960-99), SKA-Energia (1999-2016), SKA-Khabarovsk (2016-). Ground Lenin Stadium, capacity 14,800, opening not printed. No trophies printed; best Soviet First League finish 6th in 1980, best Russian First Division finish 4th in 2012-13, Soviet Cup quarter-finalists 1963; lost a promotion play-off to FC Rostov 3-0 on aggregate in 2012-13; promoted to the Premier League for the first time on 28 May 2017 (beat FC Orenburg on penalties), finished 16th and relegated 2017-18; lost a play-off to FC Khimki 3-1 on aggregate in 2021-22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-tom-tomsk",
+    "name": "Tom Tomsk",
+    "fullName": "OOO Football Club Tom'",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tom_Tomsk"
+    ],
+    "founded": 1957,
+    "notes": "R-348: Tomsk, Siberia; founded 9 March 1957 as Burevestnik; Tomich (1958, 1961-63), Sibelektromotor (1959-60), Torpedo (1964-67, 1974-78), Tomles (1968-73), Manometr (1979-87); the present name comes from the Tom River. Ground Trud Stadium, capacity 10,028, opening not printed. No honours section; advanced to the First Division in 1997; second in 2004 and promoted to the Premier League, 10th in 2005; lost the 2018-19 promotion play-offs to FC Ufa (1-2 on aggregate); refused an FNL licence and then an FNL2 licence in 2022; listed as dissolved in 2022. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-yenisey-krasnoyarsk",
+    "name": "Yenisey Krasnoyarsk",
+    "fullName": "Futbolny Klub Yenisey Krasnoyarsk",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Yenisey_Krasnoyarsk"
+    ],
+    "founded": 1937,
+    "notes": "R-348: Krasnoyarsk; founded 1937 as Lokomotiv, re-formed 1957 (name not printed); Rassvet 1968, Avtomobilist 1970, Metallurg 1991, Metallurg-Yenisey February 2010, Yenisey 2011. Ground Central Stadium, capacity 15,000, opening not printed. No honours printed; second in Group 7 of Class B in 1959; third in the National Football League in 2016-17 and 2017-18; promoted to the Premier League for 2018-19, its first time, and relegated after one season; lost promotion play-offs to Arsenal Tula (2016-17) and Fakel Voronezh (2022-23). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stirling-albion-fc",
+    "name": "Stirling Albion",
+    "fullName": "Stirling Albion Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+    ],
+    "founded": 1945,
+    "notes": "R-348: Stirling; founded 1945 after the town's previous club King's Park failed to survive the war; 'Albion' chosen at a fans' meeting in 1945. Ground Forthbank Stadium, capacity 3,808 (2,508 seated), opened 1993; Annfield Stadium 1945-1992 (record 26,400 v Celtic, Scottish Cup, 1959). Scottish second tier champions 1952-53, 1957-58, 1960-61, 1964-65; third tier 1946-47, 1976-77, 1990-91, 1995-96, 2009-10; fourth tier 2022-23; first British team to play in Japan 1966; record 20-0 Scottish Cup win over Selkirk 1984; 100% fans' trust owned from 2010; beat Rangers 2012; League One play-off win 2014. Page read to 100,000 of 108,202 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "airdrie-united-fc",
+    "name": "Airdrie United",
+    "fullName": "Airdrieonians Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(2002)"
+    ],
+    "founded": 2002,
+    "notes": "R-348: Airdrie, North Lanarkshire; founded 2002 (day not printed) after the original Airdrieonians (staged `airdrieonians`, 1878) went bankrupt; Airdrie United 2002-2013; the scroll badge read Airdrie F.C. in 2012; renamed Airdrieonians Football Club on 1 June 2013 (formal change June 2013). The staged `airdrieonians` note already says the modern Airdrieonians is the renamed Airdrie United, a different club. Ground Excelsior Stadium (New Broomfield), capacity 10,101, opening not printed. Second Division 2003-04 (runners-up 2007-08); Challenge Cup 2008-09 and 2023-24; Championship play-off final 2022-23 and 2024-25; lost six league play-off finals; relegated to League One for 2026-27; record home attendance 9,044 v Rangers on 23 August 2013. Page read to 100,000 of 162,738 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "annan-athletic-fc",
+    "name": "Annan Athletic",
+    "fullName": "Annan Athletic Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annan_Athletic_F.C."
+    ],
+    "founded": 1942,
+    "notes": "R-348: Annan, Dumfries and Galloway; founded December 1942 as Annan Air Training Corps, Annan Athletic from the following April (year not printed, presumably 1943). Ground Galabank, capacity 2,504 (500 seated), opening not printed; at Mafeking Park 1946-1953. East of Scotland League 1989-90, 1999-2000, 2000-01, 2006-07; South of Scotland League 1983-84 and 1986-87; Cumberland Senior Cup 1952-53, 1968-69, 1971-72; admitted to the Scottish Football League in 2008 replacing Gretna; lost the 2010-11 Third Division play-off final to Albion Rovers 4-3 on aggregate; promoted to League One in 2023 beating Clyde 5-2 on aggregate; best SPFL finish 9th in League One 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "berwick-rangers-fc",
+    "name": "Berwick Rangers",
+    "fullName": "Berwick Rangers Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+    ],
+    "founded": 1881,
+    "notes": "R-348: Berwick-upon-Tweed, England (a club of the Scottish league system); infobox founded 1881 (the history says formed 7 January 1881, though recent research suggests 1884; first competitive match 16 February 1884). Name changes not printed. Ground Shielfield Park, capacity 4,099 (1,366 seated), settled there in 1954, opening not printed. Scottish League Division Two 1978-79 (runners-up 1993-94); Division Three 2006-07; East of Scotland League 1927-28 and 1946-47; King Cup five times; beat Rangers 1-0 in the 1967 Scottish Cup under player-manager Jock Wallace; relegated to the Lowland League in 2019 after a 7-0 aggregate loss to Cove Rangers; record league win 11-0 v Vale of Leithen in 2021. Page read to 100,000 of 112,137 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cove-rangers-fc",
+    "name": "Cove Rangers",
+    "fullName": "Cove Rangers Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cove_Rangers_F.C."
+    ],
+    "founded": 1922,
+    "notes": "R-348: Aberdeen (Altens area); founded 1922. Name history not printed. Ground Balmoral Stadium, capacity 2,602 (410 seated), opened 2018 (the club moved in July 2018; the first match there was abandoned after a player was seriously injured); Allan Park, Cove Bay 1948-2015. Scottish League Two 2019-20; League One 2021-22; Highland League 2000-01, 2007-08, 2008-09, 2012-13, 2015-16, 2017-18, 2018-19; joined the senior Highland League in 1986; relegated from the Championship in 2022-23 on goal difference level with Hamilton Academical. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "elgin-city-fc",
+    "name": "Elgin City",
+    "fullName": "Elgin City Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+    ],
+    "founded": 1893,
+    "notes": "R-348: Elgin, Moray; present club formed 10 August 1893 by merging Rovers (formed 1887) and Vale of Lossie (founded 1888); the page also prints earlier Elgin City sides of October 1879 and 1884-1887. Ground Borough Briggs, capacity 4,520 (478 seated), played there since 1921 when it replaced Cooper Park, opening not printed. Highland League 14 titles (1931-32 to 1989-90), a 1992-93 title later stripped; Highland League Cup five times; Scottish Qualifying Cup (North) seven times; North of Scotland Cup 18 times; reached the Scottish Cup quarter-finals in 1968, the furthest a Highland League club has gone; granted league status in 2000 as printed; lost the 2016 League Two promotion play-off 5-1 on aggregate to Clyde. Page read to 100,000 of 101,527 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "peterhead-fc",
+    "name": "Peterhead",
+    "fullName": "Peterhead Football Club",
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterhead_F.C."
+    ],
+    "founded": 1891,
+    "notes": "R-348: Peterhead, Aberdeenshire; founded 1891. Name history not printed. Ground Balmoor Stadium, capacity 3,150 (about 1,000 seated), opening not printed. Scottish League Two champions 2013-14, 2018-19, 2024-25; Scottish Challenge Cup runners-up 2015-16 (lost 4-0 to Rangers at Hampden on 14 November 2015); Highland League 1946-47, 1948-49, 1949-50, 1988-89, 1998-99; Aberdeenshire Cup 20 times; granted league status in 2000 when the SPL expanded; won League Two on 18 April 2014 with a 2-0 win over Clyde; hosted Rangers on 20 January 2013 (4,855 in the text, 4,885 in the club records section). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gfk-tikves-1930-kavadarci",
+    "name": "Tikveš",
+    "fullName": "Gradski Fudbalski Klub Tikveš 1930 Kavadarci",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://mk.wikipedia.org/wiki/%D0%A4%D0%9A_%D0%A2%D0%B8%D0%BA%D0%B2%D0%B5%D1%88"
+    ],
+    "founded": 1930,
+    "notes": "R-348: Kavadarci; founded 21 December 1930 at a meeting in the Balkan restaurant, first president Slavčo Temkov, as Tikveš; FK Tikveš Nacional 2007; renamed Gradski Fudbalski Klub Tikveš by the municipal council in 2009; in 2016 after Ljubanci 1974 took over it was renamed Ljubanci 1974 Kavadarci and midway through the season Tikveš 1930 Kavadarci. Ground Gradski Stadion Kavadarci, capacity 7,500, opening not printed. Macedonian Republic League champions 1971-72 and 1977-78; Macedonian Second League 2001-02; Macedonian Cup listed as 2023/24 in the honours table as printed; merged with FK Bor Kavadarci in 1983; first relegation from the top flight 2000-01; bankrupt 2005-06 per the page; lost the 2019 promotion play-off final 3-2 to FK Sileks Kratovo; the page says it never qualified for Europe. The Macedonian-language page, read through the fetch tool's summariser (the English title was dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "racing-fc-union-letzebuerg",
+    "name": "Racing Union",
+    "fullName": "Racing FC Union Lëtzebuerg",
+    "country": "luxembourg",
+    "origin": "merger",
+    "sources": [
+      "https://lb.wikipedia.org/wiki/Racing_FC_Union_L%C3%ABtzebuerg"
+    ],
+    "founded": 2005,
+    "notes": "R-348: Luxembourg City; founded 12 May 2005 by merging CA Spora Lëtzebuerg ('Racing'), Union Lëtzebuerg ('Union') and CS Alliance 01 Lëtzebuerg ('FC'; itself a merger of FC Aris Bouneweg and CS Hollerech). Ground Stade Achille Hammerel, Verluerekascht, capacity 5,814, opening not printed. Own honours: Cup 2018 and 2022; predecessors' titles listed on the page (Spora 11 championships, Union 6 plus earlier US Hollerich/Bouneweg, Aris Bouneweg 3); counting predecessors the page says 28 championships and 22 Cups. The Luxembourgish-language page, a stub, read through the fetch tool's summariser (the English title was dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sp-tre-penne",
+    "name": "Tre Penne",
+    "fullName": "Società Polisportiva Tre Penne",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://it.wikipedia.org/wiki/S.P._Tre_Penne"
+    ],
+    "founded": 1956,
+    "notes": "R-348: San Marino (Città di San Marino); founded 1956 as Società Polisportiva Tre Penne; took the name Società Libertas/Tre Penne in 1959 after recognition from the FIGC (name from the three spires of Monte Titano). Ground Stadio Fonte dell'Ovo, 500 seats. Campionato sammarinese five times (2011-12, 2012-13, 2015-16, 2018-19, 2022-23); Coppa Titano six times (1967, 1970, 1982, 1983, 2000, 2016-17); Supercoppa four times; beat Shirak 1-0 on 9 July 2013, described as the first win by a San Marino club in a UEFA club competition; lost 7-0 on aggregate to Dinamo Batumi in the 2021-22 Conference League. The Italian-language page read through the fetch tool's summariser (the English title was dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cs-concordia-chiajna",
+    "name": "Concordia Chiajna",
+    "fullName": "Clubul Sportiv Concordia Chiajna",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/CS_Concordia_Chiajna"
+    ],
+    "founded": 1957,
+    "notes": "R-348: Chiajna, Ilfov County; founded 1957 with a single football section; earlier names GAC Chiajna, AS Chiajna and ILF Militari (sponsor Întreprinderea de Legume-Fructe Militari), years not printed. Ground Stadionul Concordia, capacity 5,123, opening not printed. Liga a III-a 2006-07; Liga a II-a runners-up 2010-11; Cupa Ligii runners-up 2015-16 (lost the final 2-1 after extra time to Steaua București); won a 2013 relegation play-off against Rapid București 2-1 but the Court of Arbitration for Sport awarded Concordia Rapid's place in Liga I; relegated from Liga I in 2018-19. The Romanian-language page read through the fetch tool's summariser (the English title was dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "imisli-fk",
+    "name": "İmişli",
+    "fullName": "İmişli Peşəkar Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://az.wikipedia.org/wiki/%C4%B0mi%C5%9Fli_FK"
+    ],
+    "founded": 2004,
+    "notes": "R-348: İmişli, Azerbaijan; founded 2004 as MKT-Araz (three top-flight seasons, stopped before 2007/08 for financial shortfalls); reformed 2009-2012 in the First Division; Mil-Muğan 2013-2018 (First Division, stopped 2018); re-formed as İmişli FK in 2022. Ground İmişli city stadium (Heydər Əliyev adına), capacity 8,500, opened March 2006. Azerbaijan Cup runners-up (honours say 2006/07, the history text puts the lost final to Xəzər Lənkəran in 2008, an inconsistency); UEFA Intertoto Cup 2006 lost to Tiraspol; UEFA Cup tie lost 1-0 to 'Grotsin of Poland' as printed; second in the First Division 2024/25 with 44 points after 23 matches and promoted; Premier League 2025/26. The Azerbaijani-language page read through the fetch tool's summariser (the English title was dead). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

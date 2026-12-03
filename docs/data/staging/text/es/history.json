@@ -21281,6 +21281,786 @@
       "sources": [
         "https://en.wikipedia.org/wiki/KFUM_Oslo"
       ]
+    },
+    "ik-sirius": {
+      "hook": "Un club de Uppsala de 1907 cuyo equipo masculino figura como campeón de Suecia en 2026.",
+      "history": [
+        "El IK Sirius se fundó en Uppsala el 9 de agosto de 1907 y adoptó el nombre IK Sirius el 5 de abril de 1908, tras barajarse Svartbäckens IK e IK Spurt. Su equipo masculino de fútbol juega en el Studenternas IP.",
+        "La página recoge que el equipo masculino fue campeón de Suecia en 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IK_Sirius"
+      ]
+    },
+    "if-brommapojkarna": {
+      "hook": "Un club de Bromma de 1942 que ha ascendido una y otra vez a la máxima categoría sueca.",
+      "history": [
+        "El IF Brommapojkarna se fundó el 13 de abril de 1942 en el distrito de Bromma, en Estocolmo, y juega en el Grimsta IP, con capacidad para 6.820 personas.",
+        "El club ganó la Superettan en 2017 y 2022 y fue subcampeón en 2012; ganó la Division 1 Norra en 2016 y la Division 2 Östra Svealand en 1998, 2000 y 2001. Llegó a la Allsvenskan por la fase de ascenso en 2006 y 2008 y como segundo en 2012, y la página recoge más ascensos en 2016, 2017, 2021 y 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IF_Brommapojkarna"
+      ]
+    },
+    "ostersunds-fk": {
+      "hook": "Un club de 1996 de Östersund que ganó la Copa de Suecia en 2016-17 y se midió al Arsenal en Europa.",
+      "history": [
+        "El Östersunds FK se fundó el 31 de octubre de 1996 y juega en el Jämtkraft Arena, inaugurado en 2007 y con capacidad para 8.545 personas.",
+        "Tras ganar la Division 1 Norra en 2012 fue subiendo de categoría y jugó en la Allsvenskan desde 2016 hasta su descenso en 2021. Ganó la Svenska Cupen en 2016-17, lo que le dio acceso a la UEFA Europa League 2017-18: segundo de su grupo, cayó por 4-2 en el global ante el Arsenal en dieciseisavos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%96stersunds_FK"
+      ]
+    },
+    "falkenbergs-ff": {
+      "hook": "Un club de Halland de 1928 que ganó la Superettan en 2013.",
+      "history": [
+        "El Falkenbergs FF se fundó el 3 de enero de 1928 en Falkenberg. En 2017 se mudó al recién construido Falcon Alkoholfri Arena, con capacidad para 5.500 personas.",
+        "El club subió a la Division 2 en 1986 y a la Division 1 en 1987, ganó la Superettan en 2013 para llegar a la Allsvenskan y volvió a ascender en 2018 como subcampeón. Regresó a la Superettan en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falkenbergs_FF"
+      ]
+    },
+    "atvidabergs-ff": {
+      "hook": "Un pequeño club de Östergötland de 1907 que ganó la liga sueca en 1972 y 1973.",
+      "history": [
+        "El Åtvidabergs FF nació el 1 de julio de 1907 como Åtvidabergs IF; la sección de fútbol se separó después como club propio. Juega en el Kopparvallen, con capacidad para 8.100 personas.",
+        "El club llegó a la Allsvenskan en 1967, fue subcampeón en 1970 y 1971 y campeón en 1972 y 1973, y ganó la Svenska Cupen en 1969-70 y 1970-71. Volvió a Primera en 2009, por primera vez desde 1982, y ganó la Superettan en 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+      ]
+    },
+    "varbergs-bois": {
+      "hook": "Un club de Halland de 1925 que debutó en Primera en 2020.",
+      "history": [
+        "El Varbergs BoIS se fundó el 25 de marzo de 1925 en Varberg por hombres que antes habían creado el Haga Bollklubb. Juega en el Påskbergsvallen, con capacidad para 4.500 personas.",
+        "El club ascendió en 1997, 2002, 2004, 2005, 2010, 2011 y 2019; el último ascenso lo llevó a la Allsvenskan, donde debutó en la máxima categoría en 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Varbergs_BoIS"
+      ]
+    },
+    "ifk-varnamo": {
+      "hook": "Un club de Småland de 1912 que ganó la Superettan en 2021.",
+      "history": [
+        "El IFK Värnamo se fundó en 1912 y juega en el Finnvedsvallen de Värnamo, con capacidad para 5.000 personas.",
+        "El club fue escalando desde la Division 3 en 1996 con ascensos en 2000, 2005 y 2010, ganó la Division 1 Södra en 2010 y 2020 y la Superettan en 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IFK_V%C3%A4rnamo"
+      ]
+    },
+    "syrianska-fc": {
+      "hook": "Un club de Södertälje de 1977 que llegó a la Allsvenskan en 2010.",
+      "history": [
+        "El Syrianska FC se fundó el 1 de julio de 1977 en Södertälje como Suryoyo SK y se llamó Syrianska SK desde 1986, antes de adoptar su nombre actual. Juega en el Södertälje Fotbollsarena, inaugurado en 2005; la página da una capacidad de 6.100 personas en la ficha y de 6.700 en el texto.",
+        "El club ganó la Division 1 Norra en 2008 y la Superettan en 2010, con lo que logró su primer ascenso a la Allsvenskan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Syrianska_FC"
+      ]
+    },
+    "jonkopings-sodra-if": {
+      "hook": "Un club de Jönköping de 1922, subcampeón de la Allsvenskan en 1949-50 y campeón de la Superettan en 2015.",
+      "history": [
+        "El Jönköpings Södra IF se fundó el 9 de diciembre de 1922 y juega en el Stadsparksvallen, con capacidad para 7.300 personas; la página da 1902 como año de construcción del campo, con reformas en 1927 y 2020.",
+        "El club llegó por primera vez a la Allsvenskan en 1944-45, tras ganar los 18 partidos de liga y la fase de ascenso. Fue segundo en la Allsvenskan en 1949-50 y ganó la Superettan en 2015 para volver a Primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF"
+      ]
+    },
+    "dalkurd-ff": {
+      "hook": "Un club de 2004 que subió de la sexta división a la Allsvenskan en 2017.",
+      "history": [
+        "El Dalkurd FF se fundó el 26 de septiembre de 2004 en Borlänge, Dalarna, y hoy tiene su sede en Uppsala, donde juega en el Lötens IP, con capacidad para 10.000 personas.",
+        "El club fue ascendiendo desde la sexta división en 2005, ganó su categoría en 2007, 2008, 2009 y 2015, y subió de la Superettan a la Allsvenskan en 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalkurd_FF"
+      ]
+    },
+    "vasteras-sk": {
+      "hook": "Un club de Västerås de 1904 que ganó la Superettan en 2023 y 2025.",
+      "history": [
+        "El Västerås SK se fundó el 29 de enero de 1904 y juega en el Hitachi Energy Arena, inaugurado en 2008 y con capacidad para 8.750 personas.",
+        "El club jugó su primera temporada en la Allsvenskan en 1955-56. Ganó la Division 1 Norra en 1996, 2010 y 2018 y la Superettan en 2023 y 2025, esta última con ascenso a la Allsvenskan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s_SK_FK"
+      ]
+    },
+    "cardiff-metropolitan-university-fc": {
+      "hook": "Un equipo universitario de Cyncoed, Cardiff, que jugó en Europa en 2019.",
+      "history": [
+        "El Cardiff Met nació como Cardiff College of Education y, tras varios cambios de nombre (South Glamorgan Institute, Cardiff Institute of Higher Education, UWIC Inter Cardiff tras fusionarse con el Inter Cardiff en 2000-01, y UWIC), pasó a ser Cardiff Metropolitan University en 2012. La página da 1957 como año de fundación y dice que existía antes de 1964. Juega en el Cyncoed Stadium, con capacidad para 1.620 personas.",
+        "El club ganó la Welsh Football League Division One en 1975-76 y 2015-16, la Welsh Amateur Cup en 1968, 1969 y 1976 y la Welsh League Cup en 2019. El 19 de mayo de 2019 venció al Bala Town en los penaltis para entrar en la ronda previa de la Europa League 2019-20, donde cayó ante el Progrès Niederkorn por el valor doble de los goles fuera de casa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cardiff_Metropolitan_University_F.C."
+      ]
+    },
+    "carmarthen-town-afc": {
+      "hook": "Un club del oeste de Gales de 1950 que ganó la Copa de Gales en 2006-07 y jugó la Copa UEFA.",
+      "history": [
+        "El Carmarthen Town se fundó en 1950, entró ese año en la Carmarthenshire League y en 1953 en la Welsh Football League. Juega en el Richmond Park desde 1952, con capacidad para 3.000 personas.",
+        "El club ganó la Copa de Gales en 2006-07 tras perder las finales de 1998-99 y 2004-05, y la Copa de la Liga en 2004-05, 2012-13 y 2013-14. Un tercer puesto en 2000-01 le abrió las puertas de Europa por primera vez; jugó la Copa Intertoto y la Copa UEFA, con una victoria récord de 5-1 ante el Longford Town en 2005 y una derrota de 0-8 ante el SK Brann en 2007. Descendió de Primera en 2019-20, tras unos 24 años en ella."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carmarthen_Town_A.F.C."
+      ]
+    },
+    "caernarfon-town-fc": {
+      "hook": "Un club de Gwynedd de 1937 que ganó la Copa de Gales en 2025-26.",
+      "history": [
+        "El Caernarfon Town Football Club se fundó en 1937; la página cita como antecesores a los equipos de la ciudad Carnarvon Athletic (1876), Caernarvon Ironopolis (1895) y Caernarvon United (1906). Juega en The Oval, con capacidad para 3.000 personas, donde el Carnarvon Athletic se había establecido en 1888.",
+        "El club ganó la Cymru Alliance en 2000-01, 2015-16 y 2017-18, y en 1986-87 llegó a la tercera ronda de la FA Cup, donde cayó ante el Barnsley tras un partido de desempate. Ganó la final de ascenso de la Cymru Premier ante el Penybont el 18 de mayo de 2024 y con ella su primer acceso a Europa, y en 2025-26 ganó la Copa de Gales al vencer 3-0 al Flint Town United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Caernarfon_Town_F.C."
+      ]
+    },
+    "haverfordwest-county-afc": {
+      "hook": "Un club de Pembrokeshire de 1899 que disputó rondas previas europeas en 2004-05 y 2023-24.",
+      "history": [
+        "El Haverfordwest County nació en 1899 como Haverfordwest F.C., pasó a llamarse Haverfordwest Town en 1901 y Haverfordwest Athletic en 1936, y adoptó su nombre actual tras el ascenso de 1956. Juega en el Bridge Meadow Stadium, con capacidad para 2.100 personas.",
+        "El club ganó la máxima categoría de la Welsh League en 1956-57, 1980-81 y 1989-90. Fue miembro fundador de la Liga de Gales en 1992-93, la abandonó en 1994 y volvió en 1997. Jugó la Copa UEFA 2004-05 y, tras ganar en los penaltis la final de ascenso de 2022-23 al Newtown, entró en las rondas previas de la Conference League 2023-24, donde cayó ante el B36 Tórshavn."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C."
+      ]
+    },
+    "port-talbot-town-fc": {
+      "hook": "Un club de Neath Port Talbot de 1901 que jugó en Europa en 2010-11.",
+      "history": [
+        "El Port Talbot Town nació en 1901 como Port Talbot Athletic, se llamó Seaside Athletic desde la temporada 1928-29 y adoptó el nombre de Port Talbot Town en 2001. Juega en el Victoria Road, con capacidad para 6.000 personas.",
+        "El club ganó la División 2 Oeste en 1961-62 y ascendió a la Liga de Gales en 2000. Perdió por 3-2 la final de la Copa de Gales de 2010 ante el Bangor City y jugó la Europa League 2010-11, donde cayó por 7-1 en el global ante el TPS Turku. Descendió de Primera en 2016 después de que la FAW le negara la licencia nacional."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Talbot_Town_F.C."
+      ]
+    },
+    "flint-town-united-fc": {
+      "hook": "Un club de Flintshire de 1886, campeón de la Copa de Gales en 1953-54.",
+      "history": [
+        "El Flint Town United nació en 1886 como Flint F.C., pasó a ser Flint Town en 1905 y adoptó el nombre de Flint Town United en 1946, tras fusionarse el Flint Town con el Flint Athletic. Juega en el Cae-y-Castell, con capacidad para 1.000 personas.",
+        "El club perdió por 4-1 la final de la Welsh Amateur Cup de 1890-91 ante el Wrexham Victoria. En agosto de 1891 murió, a causa de las lesiones sufridas en un partido, su portero Arthur Bartley, descrito en la página como la primera víctima mortal conocida del fútbol moderno galés. El Flint perdió la final de la Copa de Gales de 1925 ante el Wrexham, la ganó en 1953-54 al vencer 2-0 al Chester City, fue el primer campeón de la Cymru Alliance en 1990-91 y miembro fundador de la Liga de Gales en 1993."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+      ]
+    },
+    "llandudno-fc": {
+      "hook": "Un club costero del norte de Gales de 1878 que acogió un partido internacional de Gales.",
+      "history": [
+        "El Llandudno F.C. se remonta a hacia 1878 como Gloddaeth Rovers; la página da también 1966 como fecha de formación del Llandudno Amateurs y dice que el club adoptó su nombre actual en 1987. En 1898 acogió un partido internacional, Gales contra Irlanda, en el council field. Juega en el Maesdu Park, inaugurado en 1991 y con capacidad para 3.000 personas.",
+        "El club fue miembro fundador de la Welsh National League (Norte) en 1921, ganó la Welsh League Norte en 1935-36 y 1936-37 y la Cymru Alliance en 2014-15, con su primer ascenso a la Welsh Premier League. En 2016-17 debutó en Europa y cayó por 7-1 en el global ante el IFK Göteborg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Llandudno_F.C."
+      ]
+    },
+    "afan-lido-fc": {
+      "hook": "Un club de Port Talbot de 1967, miembro fundador de la Liga de Gales.",
+      "history": [
+        "El Afan Lido se fundó en 1967 en Port Talbot e ingresó en la Welsh Football League en 1971-72. Juega en el Marston Stadium, llamado también Lido Ground, en Aberavon, con capacidad para 4.200 personas.",
+        "El club fue miembro fundador de la Liga de Gales en 1992, terminó segundo en 1994-95 y ganó la Welsh League Cup en 1992-93, 1993-94 y 2011-12. Descendió en 2004-05 por una deducción de puntos al alinear a un jugador no apto y volvió a Primera en 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Afan_Lido_F.C."
+      ]
+    },
+    "briton-ferry-llansawel-afc": {
+      "hook": "Un club de Neath Port Talbot de 2009 que ganó la Cymru South en 2023-24.",
+      "history": [
+        "El Briton Ferry Llansawel se formó en 2009 por la fusión del Briton Ferry Athletic y el Llansawel y empezó en la Tercera División de la Welsh Football League. Juega en el Old Road, con capacidad para 2.000 personas.",
+        "El club subió a la Primera División en 2014, fue miembro fundador de la Cymru South en 2019 y ganó esa liga en 2023-24, con ascenso a la Cymru Premier. En 2024-25 acabó décimo en su primera temporada en la Premier y reunió un récord de 1.384 espectadores en un 0-0 ante el Barry Town United el 31 de diciembre de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C."
+      ]
+    },
+    "colwyn-bay-fc": {
+      "hook": "Un club del norte de Gales de 1881 que se enfrentó en los tribunales a la Federación Galesa en los años noventa.",
+      "history": [
+        "El Colwyn Bay jugó su primer partido en enero de 1881 y entró en la North Wales Coast League en 1898; la página da el nombre Colwyn Bay United desde 1907. Juega en el Llanelian Road de Old Colwyn desde 1984, con capacidad para 3.000 personas; el récord de 5.000 espectadores ante el Borough United en 1964 se dio en el Eirias Park.",
+        "En 1992 un conflicto con la Federación Galesa por el ingreso en la Liga de Gales dejó al club jugando fuera de Gales hasta que una orden judicial permitió su regreso en 1994; el pleito en el Tribunal Superior se ganó en abril de 1995. El club ganó la Northern Premier League Division One en 1991-92, ascendió a la Conference North en 2011, volvió al sistema galés en 2019-20 y ganó la Cymru North en 2022-23 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colwyn_Bay_F.C."
+      ]
+    },
+    "neath-fc": {
+      "hook": "Un club de 2005 que llegó a Europa en 2011 y fue liquidado en 2012.",
+      "history": [
+        "El Neath F.C. se formó en 2005 como Neath Athletic, por la fusión del Neath y el Skewen Athletic, y en 2008 pasó a llamarse Neath F.C. al mudarse a The Gnoll, compartido con el Neath RFC; capacidad para 6.000 personas. Ganó la Welsh Football League Division One en 2006-07 y fue séptimo en su primera temporada de la Welsh Premier League.",
+        "El 21 de mayo de 2011 venció por 3-2 al Prestatyn Town en la eliminatoria de la Europa League y en 2011-12 cayó por 1-6 en el global ante el Aalesunds FK. Se le negaron las licencias de la FAW y de la UEFA para 2012-13 y fue liquidado en el Tribunal Superior el 28 de mayo de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neath_F.C."
+      ]
+    },
+    "pontypridd-united-afc": {
+      "hook": "Un club de Pontypridd de 1992 que pasó a llamarse United en 2022.",
+      "history": [
+        "El Pontypridd United se fundó en 1992 como Pontypridd Town AFC, cuando el Pontypridd Sports & Social Club se fusionó con el Ynysybwl, y adoptó su nombre actual en junio de 2022. Juega desde 2017-18 en el USW Sports Park de Treforest, con capacidad para 1.000 personas.",
+        "El club ganó la Welsh Football League Division Three en 2015-16 y, como subcampeón de la Cymru South en 2021-22, ascendió a la Cymru Premier."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pontypridd_United_A.F.C."
+      ]
+    },
+    "cambrian-united-fc": {
+      "hook": "Un club del Rhondda de 1965 ascendido a la Cymru Premier en 2026.",
+      "history": [
+        "El Cambrian United se fundó en 1965 en Clydach Vale. Tras una fusión en 2002 con el Clydach Vale Boys and Girls Club jugó como Cambrian & Clydach Vale B.G.C. y desde 2024-25 vuelve a llamarse Cambrian United. Juega en The M&P 3G Stadium, con capacidad para 1.000 personas.",
+        "El club ganó la Tercera División de la Welsh Football League en 2005-06 y la Primera en 2011-12, llegó a la final de la Welsh League Cup de 2018-19 (perdió 2-0 ante el Cardiff Metropolitan University) y en abril de 2026 confirmó su ascenso a la Cymru Premier como uno de los dos primeros de la Cymru South."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+      ]
+    },
+    "carrick-rangers-fc": {
+      "hook": "Un club de Carrickfergus de 1939 que ganó la Copa de Irlanda en 1976 desde la B Division.",
+      "history": [
+        "El Carrick Rangers se formó en 1939 por la fusión del Barn Mills y el Bubbles. Juega en el Taylors Avenue, antes llamado Barn Field, en Carrickfergus, con capacidad para 1.500 personas.",
+        "En 1976 el club ganó la Copa de Irlanda como equipo de la B Division, al vencer al Linfield en la final, y en 1976-77 eliminó al Aris Bonnevoie por 4-3 en el global de la Recopa antes de caer por 9-3 ante el Southampton. También ganó el County Antrim Shield en 1992-93 y 2025-26 y regresó a Primera en 2011, 2015 y 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carrick_Rangers_F.C."
+      ]
+    },
+    "bray-wanderers-fc": {
+      "hook": "Un club costero de Wicklow que ganó la FAI Cup en 1990 y 1999.",
+      "history": [
+        "El Bray Wanderers figura como fundado en 1942 en su forma actual, aunque ya se había formado un Bray Wanderers en 1922. Juega en el Carlisle Grounds, con capacidad para 3.200 personas, y fue Bray Wanderers A.F.C. hasta 2010.",
+        "El club fue elegido para la Liga de Irlanda en 1985 y ganó la Primera División esa misma temporada. En 1990 ganó la FAI Cup, descrito como el primer equipo de Primera División en lograrlo, y volvió a ganarla en 1999. Descendió de la Premier Division en octubre de 2018 y se fusionó con el Cabinteely en noviembre de 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bray_Wanderers_F.C."
+      ]
+    },
+    "ucd-afc": {
+      "hook": "Un club universitario de Dublín de 1895 que ganó la FAI Cup en 1984.",
+      "history": [
+        "El club nació en 1895 como Catholic University Medical School Football Club y pasó a ser University College Dublin AFC en 1908, cuando la universidad anexionó la Escuela de Medicina. Juega en el UCD Bowl, con capacidad para 3.000 personas, desde 2008.",
+        "El UCD fue elegido para la Liga de Irlanda en 1979, ganó la FAI Cup en 1983-84 y cayó por 0-1 en el global ante el Everton en la Recopa de 1984-85. Ganó la Primera División en 1994-95, 2009 y 2018, descendió en 2023 y ganó la final de ascenso y descenso de 2026 por 2-1 al Drogheda United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UCD_A.F.C."
+      ]
+    },
+    "warrenpoint-town-fc": {
+      "hook": "Un club del condado de Down de 1987 que llegó a Primera en 2012-13.",
+      "history": [
+        "El Warrenpoint Town se fundó en 1987 y juega en el Milltown de Warrenpoint, con capacidad para 1.450 personas.",
+        "El club ganó la IFA Championship 2 en 2010-11 y en 2012-13 llegó por primera vez a la máxima categoría tras una eliminatoria ante el Donegal Celtic ganada por goles fuera de casa. Descendió en 2015-16, ganó la NIFL Championship en 2016-17 y volvió a la Premiership. En 2022-23 se le rechazaron las licencias por una deuda fiscal impagada y bajó a la NIFL Premier Intermediate League de acuerdo con la federación irlandesa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Warrenpoint_Town_F.C."
+      ]
+    },
+    "galway-united-fc": {
+      "hook": "Un club de Galway de 1937 que ganó la FAI Cup en 1991.",
+      "history": [
+        "La web del Galway United da 1937 como año de fundación, aunque un periódico sitúa al club en activo en 1933. Se llamó Galway Rovers hasta 1981-82 y juega en el Eamonn Deacy Park, antes Terryland Park, con capacidad para 4.323 personas.",
+        "El club debutó en la Liga de Irlanda en 1977-78, perdió por 1-0 la final de la FAI Cup de 1985 ante el Shamrock Rovers y ganó la copa en 1991. En 2011 dejó la liga por deudas, volvió al fútbol en 2014 y ganó la Primera División en 2023 con un récord de 94 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galway_United_F.C."
+      ]
+    },
+    "finn-harps-fc": {
+      "hook": "Un club de Donegal de 1954 que ganó la FAI Cup en 1973-74.",
+      "history": [
+        "El Finn Harps se fundó en 1954 en Ballybofey, condado de Donegal, y juega en el Finn Park; la página da una capacidad de 4.458 personas en la ficha y de unas 6.000 en el texto.",
+        "El club ingresó en la Liga de Irlanda en mayo de 1969 y perdió por 10-2 ante el Shamrock Rovers en su primer partido sénior, el 17 de agosto de 1969. Fue subcampeón de liga en 1972-73, 1975-76 y 1977-78 y ganó la FAI Cup en 1973-74, y después jugó la Copa UEFA y la Recopa. Ganó la Primera División en 2004 y perdió la final de la FAI Cup de 1999 ante el Bray Wanderers tras varios partidos de desempate."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Finn_Harps_F.C."
+      ]
+    },
+    "waterford-fc": {
+      "hook": "Un club de Munster de 1930 que ganó seis ligas irlandesas entre 1966 y 1973.",
+      "history": [
+        "El Waterford se fundó en 1930. Jugó como Waterford United desde mayo de 1982 y el 20 de enero de 2017 anunció su regreso a Waterford FC. Juega en el Waterford Regional Sports Centre, con capacidad para 5.154 personas.",
+        "El club ganó seis veces la Liga de Irlanda entre 1965-66 y 1972-73 y la FAI Cup en 1936-37 y 1979-80; en 1966-67 cayó por 12-1 en el global ante el Vorwärts Berlin en la Copa de Europa. Descendió en 2006, ganó la Primera División en 2017 y se hizo totalmente profesional en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waterford_F.C."
+      ]
+    },
+    "limerick-fc": {
+      "hook": "Un club de Limerick de 1937 que ganó dos ligas irlandesas y se enfrentó al Real Madrid en 1980.",
+      "history": [
+        "El Limerick F.C. se fundó en 1937 y jugó su primer partido, una victoria por 1-0 sobre el Shamrock Rovers en la Dublin City Cup. Se llamó Limerick United (desde 1977 o 1979 hasta 1983, según las fuentes), Limerick City (1983-1992) y, en la temporada 2007, Limerick 37. Jugaba en el Markets Field, con capacidad para 2.000 personas.",
+        "El club ganó la Liga de Irlanda en 1959-60 y 1979-80 y la FAI Cup en 1970-71 y 1981-82. En 1980 cayó por 2-1 ante el Real Madrid en Lansdowne Road, en la Copa de Europa. En 2020 no recibió licencia y se disolvió; una nueva entidad, el Limerick United, obtuvo la licencia y después pasó a llamarse Treaty United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Limerick_F.C."
+      ]
+    },
+    "newry-city-afc": {
+      "hook": "Un club fénix de Newry creado en 2013 que ganó la NIFL Championship en 2021-22.",
+      "history": [
+        "El Newry City AFC se lanzó el 7 de marzo de 2013 de la mano del ex jugador del Newry Town Ollie Ralph, después de que el anterior Newry City F.C. (fundado en 1918 como Newry Town) fuera disuelto en septiembre de 2012 tras una petición de quiebra. La página dice que el nuevo club no tiene vínculo legal con el antiguo ni heredó su historia. Juega en The Showgrounds, con capacidad para 2.275 personas.",
+        "El club ganó la NIFL Championship en 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+      ]
+    },
+    "donegal-celtic-fc": {
+      "hook": "Un club del oeste de Belfast de 1970 que llegó a la Premier League irlandesa en 2006.",
+      "history": [
+        "El Donegal Celtic Football & Social Club se fundó en 1970 en el distrito de Lenadoon, al oeste de Belfast, y juega en el Donegal Celtic Park, con capacidad para 1.200 personas. Durante años se le negó el ingreso en la Irish League y jugó como aficionado.",
+        "El club ganó ocho veces la Intermediate League de Irlanda del Norte entre 1989-90 y 2001-02 y entró en la 2.ª División de la Irish League en 2002-03. En 2005-06 fue subcampeón, venció al Institute por 3-1 en el global para subir a la Premier League y ganó la Irish Intermediate Cup. Descendió a la tercera categoría en marzo de 2016 y a la cuarta en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donegal_Celtic_F.C."
+      ]
+    },
+    "longford-town-fc": {
+      "hook": "Un club de Longford de 1924 que ganó la FAI Cup en 2003 y 2004.",
+      "history": [
+        "El Longford Town se fundó en octubre de 1924 y entró en la Liga de Irlanda en 1984. Juega en el Strokestown Road, conocido también como Bishopsgate, con capacidad para 5.097 personas, adonde se mudó en los años noventa.",
+        "El club perdió por 1-0 la final de la FAI Cup de 2001 ante el Bohemians y ganó la copa en 2003 y 2004, además de la Copa de la Liga en 2004. Cayó por 3-1 en el global ante el Litex Lovech en la ronda previa de la Copa UEFA 2001-02, descendió en 2007 tras una deducción de seis puntos, ganó la Primera División en 2014 y venció por 1-0 al Shelbourne en la final de ascenso de 2020 para volver a la Premier Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Longford_Town_F.C."
+      ]
+    },
+    "loughgall-fc": {
+      "hook": "Un club de Armagh de 1967 que volvió a la máxima categoría irlandesa en 2023.",
+      "history": [
+        "El Loughgall F.C. se fundó en 1967 y juega en el Lakeview Park, con capacidad para 1.650 personas. Entró en la antigua B Division de la Irish League en 1991, tras jugar sobre todo a nivel juvenil.",
+        "El club llegó a la Premier League irlandesa en 2004 y descendió en 2007, año en que ganó la primera división, la Intermediate Cup y la Mid-Ulster Cup. El 3 de marzo de 2018 venció por 2-1 al Glenavon y llegó a las semifinales de la Copa de Irlanda por primera vez desde 1997, y en abril de 2023 regresó a Primera tras ganar la NIFL Championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Loughgall_F.C."
+      ]
+    },
+    "sporting-fingal-fc": {
+      "hook": "Un club de Fingal de 2007 que ganó la FAI Cup en 2009 y desapareció en 2011.",
+      "history": [
+        "El Sporting Fingal se constituyó como sociedad limitada el 19 de noviembre de 2007 y se presentó en febrero de 2008; debutó en la Liga de Irlanda el 8 de marzo de 2008 con una derrota por 5-1 ante el Longford Town. Disputó sus partidos como local en el Morton Stadium.",
+        "El club ascendió a la Premier Division para 2010 mediante una eliminatoria ante el Bray Wanderers y ganó la FAI Cup de 2009, al vencer 2-1 al Sligo Rovers en la final. Cayó por 6-4 en el global ante el Marítimo en la Europa League 2010-11. En febrero de 2011, incapaz de pagar los sueldos, canceló todos los contratos de sus jugadores y se retiró de la competición, y ese año se disolvió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sporting_Fingal_F.C."
+      ]
+    },
+    "wexford-fc": {
+      "hook": "Un club de Crossabeg de 2007 que ganó la Primera División en 2015, antes Wexford Youths.",
+      "history": [
+        "El Wexford F.C. se fundó el 6 de febrero de 2007 como Wexford Youths y quitó la palabra «Youths» de su nombre para la temporada 2017. Juega en el Ferrycarrig Park, con capacidad para 2.500 personas según la ficha.",
+        "El club jugó su primer partido de liga el 9 de marzo de 2007, un empate 2-2 en el campo del Monaghan United, y llegó a la final de la Copa de la Liga de 2008, que perdió 6-1 ante el Derry City. Ganó la Primera División en 2015 y ascendió, pero descendió en 2016 tras perder la eliminatoria ante el Drogheda United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wexford_F.C."
+      ]
+    },
+    "waasland-beveren": {
+      "hook": "Un club de Waasland de 1936, antes Red Star Haasdonk, rebautizado SK Beveren en 2022.",
+      "history": [
+        "El Waasland-Beveren nació en mayo de 1936 en Haasdonk como Red Star, ingresó en la federación belga como FC Red Star Haasdonk en 1944, pasó a ser KV Red Star Waasland en 2002 tras mudarse a Sint-Niklaas y Waasland-Beveren en 2010, y en julio de 2022 adoptó el nombre SK Beveren (Sportkring Beveren). La página subraya que no es el KSK Beveren, con el que un acuerdo de junio de 2022 le permitió usar un nombre parecido. Juega en el Freethiel Stadion, con capacidad para 8.190 personas, desde el verano de 2010.",
+        "La temporada 2019-20 se suspendió y el club acudió a los tribunales por su descenso, y se le permitió seguir en Primera División. En septiembre de 2020 un grupo inversor estadounidense compró el 97 % del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waasland-Beveren"
+      ]
+    },
+    "kas-eupen": {
+      "hook": "Un club de 1945 de la comunidad germanófona belga que llegó a Primera en 2010.",
+      "history": [
+        "El KAS Eupen se formó el 9 de julio de 1945 por la fusión del Jugend Eupen y el FC Eupen 1920, jugó su primer partido oficial el 21 de julio y llegó a las categorías nacionales en 1951. Pasó a llamarse AS Eupen hacia 1979-81 y recibió el título de Royal el 28 de septiembre de 1995. Juega en el Kehrwegstadion, con capacidad para 8.363 personas.",
+        "En 2010 el Eupen ascendió a Primera, el primer club de la comunidad germanófona en lograrlo; descendió en 2011, fue comprado por capital catarí en junio de 2012 y ascendió de nuevo en 2016. En 2018 se salvó en la última jornada, recordada como el «milagro del Kehrweg»."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K.A.S._Eupen"
+      ]
+    },
+    "rfc-seraing": {
+      "hook": "Un club de la provincia de Lieja que llegó a Primera belga en 2021 tras dos ascensos seguidos.",
+      "history": [
+        "El Royale Football Club Seraing hereda la matrícula 23 del RFC Bressoux; la ficha da 1922 y el texto solo habla de principios del siglo XX. Se llamó Royale Union Liégeoise desde 1992, Seraing RUL desde 1996, RFC Seresien desde 2006 y RFC Seraing desde 2008, y jugó una temporada, la 2014-15, como Seraing United. Juega en el Stade du Pairay, con capacidad para 8.207 personas. La página dice que el antiguo R.F.C. Seraing, que quebró en 1996, era un club distinto.",
+        "El club ganó la Segunda División en 1981-82 y 1992-93. Adquirido en 2014 por el propietario del FC Metz, logró dos ascensos seguidos en 2019-20 y 2020-21 y jugó en la Primera División A de 2021-22, de la que descendió en 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/R.F.C._Seraing_(1922)"
+      ]
+    },
+    "nk-rudes": {
+      "hook": "Un club de Zagreb de 1957 que ganó la segunda categoría croata en 2017 y jugó en Primera en 2017-18.",
+      "history": [
+        "El NK Rudeš se fundó en 1957 en el barrio de Rudeš, en Zagreb. Juega los partidos de Primera en el Stadion Kranjčevićeva, con capacidad para 5.350 personas, y los de categorías inferiores en el ŠC Rudeš, con 1.612.",
+        "El club subió a la Segunda Liga en 2009 y la ganó en 2016-17, con lo que debutó en Primera en 2017-18. En mayo de 2017 firmó un acuerdo de filial a diez años con el Deportivo Alavés, que terminó al cabo de un año. Descendió en 2018-19 y de nuevo en 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Rude%C5%A1"
+      ]
+    },
+    "nk-karlovac-1919": {
+      "hook": "Un club de Karlovac de 1919 que jugó en la primera división croata en 2009-10.",
+      "history": [
+        "El club de Karlovac nació en 1919 como Borac y fue después NŠK Karlovac, HŠK Velebit, Udarnik, Slavija, Karlovac, KSD y de nuevo Karlovac, nombre que llevó de 1960 a 2012. Juega en el Stadion Branko Čavlović-Čavlek.",
+        "Dos ascensos seguidos, en 2007-08 y 2008-09, lo llevaron por primera vez a Primera, y en su debut de 2009-10 acabó sexto. Los problemas económicos de 2011-12 provocaron su suspensión por la federación croata, y en el verano de 2012 se fundó el NK Karlovac 1919 como club sucesor, con los registros de ambos clubes separados."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Karlovac"
+      ]
+    },
+    "nk-lucko": {
+      "hook": "Un club de las afueras de Zagreb de 1931 que jugó una temporada en Primera en 2011-12.",
+      "history": [
+        "El NK Lučko se fundó el 14 de julio de 1931 como Velebit y adoptó el nombre NK Lučko en febrero de 1962. Juega en el Stadion Lučko, con capacidad para 1.500 personas.",
+        "Tras los ascensos de 2008-09 y 2010-11, el club llegó a la primera división croata en 2011-12, su mayor logro, y acabó decimotercero y descendió. En 2025-26 juega en la tercera categoría."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Lu%C4%8Dko"
+      ]
+    },
+    "hnk-vukovar-1991": {
+      "hook": "Un club de Vukovar fundado en 2012 que ascendió a la primera división croata en 2025.",
+      "history": [
+        "El HNK Vukovar 1991 se fundó en febrero de 2012, el mismo día en que se disolvió por quiebra su predecesor, el Vukovar '91. En su primera temporada, 2012-13, fue segundo en la MŽNL Osijek-Vinkovci y ascendió. Su campo es el Stadion Borovo naselje, con capacidad para 6.000 personas, aunque juega los partidos de Primera como local en el Stadion HNK Cibalia de Vinkovci.",
+        "El club ganó la 3. HNL Este en 2021-22 y la final de ascenso contra el NK Mladost Ždralovi, y después la Primera Liga en 2024-25, con su primer ascenso a la máxima categoría. Acabó décimo de diez en 2025-26 y descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HNK_Vukovar_1991"
+      ]
+    },
+    "hobro-ik": {
+      "hook": "Un club de Hobro de 1913 que jugó en la Superliga danesa desde 2014.",
+      "history": [
+        "El Hobro IK nació el 13 de junio de 1913 como Hobro Idrætsforening y se convirtió en Hobro Idræts Klub tras fusionarse con el Hobro Boldklub a finales de los años veinte. Juega en el DS Arena, con capacidad para 7.500 personas; el estadio de Hobro se inauguró en 1958.",
+        "El club llegó a la 1.ª División en 2010 y a la Superliga en 2014 tras ser segundo en 2013-14, y acabó séptimo en su debut. Descendió en 2016, ganó la 1.ª División en 2016-17, se salvó en 2019 en una eliminatoria contra el Vejle y volvió a descender en 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hobro_IK"
+      ]
+    },
+    "fc-helsingor": {
+      "hook": "Un club de Helsingør formado en 2005 con cinco clubes locales.",
+      "history": [
+        "El FC Helsingør se fundó el 1 de agosto de 2005 como Elite 3000 Fodbold, tras la fusión de cinco clubes de Elsinor, y adoptó su nombre actual en 2012. En el verano de 2019 se mudó al nuevo Helsingør Stadion, con capacidad para 4.500 personas.",
+        "El club ganó la 2.ª División danesa en 2020 y ascendió a la 1.ª División, donde acabó cuarto en 2020-21 y de nuevo en 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Helsing%C3%B8r"
+      ]
+    },
+    "hvidovre-if": {
+      "hook": "Un club de Hvidovre de 1925 que ganó tres ligas danesas entre 1966 y 1981.",
+      "history": [
+        "El Hvidovre IF se fundó el 15 de octubre de 1925 y juega en el Hvidovre Stadion (Pro Ventilation Arena), con capacidad para 12.000 personas.",
+        "El club ganó la liga danesa en 1966, 1973 y 1981 y la Copa de Dinamarca en 1979-80, al vencer 5-3 al Lyngby en la final de 1980. En la Copa de Europa de 1967 eliminó al Basilea por 5-4 en el global, empató 2-2 en casa con el Real Madrid y perdió 4-1 en Madrid. Fichó a Peter Schmeichel en 1984, descendió a la Serie de Dinamarca en 1990 y volvió a la Superliga en 2023, de la que descendió en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hvidovre_IF"
+      ]
+    },
+    "vendsyssel-ff": {
+      "hook": "Un club de Hjørring de 1886 que jugó una temporada en la Superliga en 2018-19.",
+      "history": [
+        "El Vendsyssel FF se remonta al 9 de noviembre de 1886 como Hjørring Gymnastikforening, después Hjørring IF (1921), FC Hjørring (2006) y, tras la fusión de 2013 con el Frederikshavn fI, Vendsyssel FF. Juega en el Nord Energi Arena (Hjørring Stadion), con capacidad para 7.500 personas, inaugurado en 1930 y renovado en 2014.",
+        "El club ascendió a la 1.ª División tras la temporada 2009-10 como FC Hjørring y llegó por primera vez a la Superliga en el verano de 2018, de la que descendió la temporada siguiente. Descendió a la 2.ª División el 16 de mayo de 2025 y en noviembre de 2025 fue adquirido por inversores locales."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vendsyssel_FF"
+      ]
+    },
+    "hb-koge": {
+      "hook": "Un club de Køge formado en 2009 por la fusión de Herfølge y Køge.",
+      "history": [
+        "El HB Køge se formó el 1 de julio de 2009 por la fusión del Herfølge Boldklub y el Køge Boldklub, decidida en marzo de 2009. Jugó en el Herfølge Stadion hasta 2018 y en el Køge Idrætspark desde 2019, con capacidad para 8.000 personas.",
+        "El club descendió de la Superliga al final de 2009-10, fue segundo en la 1.ª División en 2010-11 y volvió, y descendió de nuevo en 2011-12."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HB_K%C3%B8ge"
+      ]
+    },
+    "ac-chievoverona": {
+      "hook": "Un club del barrio veronés de Chievo, fundado en 1929, que llegó a la Serie A en 2001 y fue expulsado en 2021.",
+      "history": [
+        "El Chievo nació el 6 de septiembre de 1929 como Opera Nazionale Dopolavoro Chievo, se disolvió en 1936 y se refundó en 1948, y desde 1990 es el A.C. ChievoVerona. Juega en el Stadio Aldo Olivieri, con capacidad para 2.900 personas.",
+        "El club llegó a la Serie A en 2001-02, descendió en la última jornada de 2006-07 y volvió en 2008. Perdió 3 puntos en septiembre de 2018 por falsedad contable y descendió el 14 de abril de 2019. En julio de 2021 fue expulsado de la Serie B por impuestos impagados tras tres recursos fallidos; en 2024 un club distinto fundado por Pellissier adquirió su nombre y escudo y pasó a llamarse AC ChievoVerona."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.C._ChievoVerona"
+      ]
+    },
+    "empoli-fc": {
+      "hook": "Un club toscano de 1920 que ha ganado tres veces la Serie B y jugó la Copa UEFA en 2007-08.",
+      "history": [
+        "El Empoli nació en agosto de 1920 de la fusión del Foot Ball Club Empoli y la sección de fútbol de la Unione Sportiva Empoli. Llevó varios nombres breves bajo la organización deportiva de los años treinta y cuarenta y se llama Empoli Football Club desde la guerra. Juega en el Stadio Carlo Castellani, con capacidad para 16.800 personas.",
+        "El club llegó por primera vez a la Serie A en 1986, con una victoria por 1-0 sobre el Internazionale, y descendió en 1987 y 1989. Ganó la Serie B en 2004-05, 2017-18 y 2020-21 y jugó la Copa UEFA 2007-08, donde cayó por 4-2 en el global ante el Zürich. En 2023-24 se salvó con una victoria en el tiempo añadido ante la Roma en la última jornada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Empoli_F.C."
+      ]
+    },
+    "benevento-calcio": {
+      "hook": "Un club de Campania de 1929 que llegó a la Serie A en 2017 tras perder sus primeros 14 partidos.",
+      "history": [
+        "El Benevento se fundó en 1929 como Associazione Calcio Benevento y se refundó en 1938. En 2005 el F.C. Sporting Benevento desapareció y se creó el Benevento Calcio con el mismo estadio y la misma camiseta. Juega en el Stadio Ciro Vigorito, llamado en origen Santa Colomba, inaugurado en 1979 con una capacidad que la página da como 16.867 personas.",
+        "El club ganó la Serie C en 2015-16 y llegó por primera vez a la Serie B, y en junio de 2017 ascendió a la Serie A. En 2017-18 perdió sus primeros 14 partidos de Serie A, un récord en las cinco grandes ligas europeas, y después empató 2-2 con el AC Milan, y descendió. Ganó la Serie B en 2019-20, descendió en 2020-21 y de nuevo a la Serie C en 2022-23, y ganó la Serie C en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Benevento_Calcio"
+      ]
+    },
+    "brescia-calcio": {
+      "hook": "Un club lombardo de 1911, miembro fundador de la Serie A, cuya página recoge su disolución en 2026.",
+      "history": [
+        "El Brescia se fundó el 17 de julio de 1911 como Brescia Football Club y jugó la primera Serie A en 1929-30. Jugaba en el Stadio Mario Rigamonti, con capacidad para unas 19.500 personas, cuya forma renovada se terminó y recibió ese nombre en 1959.",
+        "El club ganó la Serie B en 1964-65, 1991-92, 1996-97 y 2018-19 y la Copa Anglo-Italiana en 1993-94, y jugó un récord de 66 temporadas en la Serie B. Fue octavo en la Serie A en 2000-01 y perdió la final de la Copa Intertoto de 2001 ante el Paris Saint-Germain por el valor doble de los goles fuera de casa. Tras descender de la Serie B en 2024-25, fue excluido del fútbol profesional en julio de 2025 por no obtener la licencia de Serie C, y la página recoge su quiebra y disolución legal en julio de 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brescia_Calcio"
+      ]
+    },
+    "ac-carpi": {
+      "hook": "Un club de Carpi, cerca de Módena, fundado en 1909, que jugó una temporada en la Serie A en 2015-16.",
+      "history": [
+        "El Carpi se fundó en 1909 por Adolfo Fanconi como Jucunditas y unos años después pasó a ser Associazione Calcio Carpi. Fue cancelado en 2000 tras descender a la Serie D y quebrar, se reconstituyó como Calcio Carpi y, desde 2002, como Carpi F.C. 1909 tras fusionarse con el Dorando Pietri Carpi. Juega en el Stadio Sandro Cabassi, con capacidad para 5.500 personas.",
+        "El club ganó la Serie B en 2014-15 y ascendió a la Serie A el 28 de abril de 2015, de la que descendió tras una temporada; bajó a la Serie C en 2019. En julio de 2021 la COVISOC rechazó su admisión en la Serie C por impuestos y contribuciones impagados, y el club original fue excluido del fútbol italiano. El Athletic Carpi, un club distinto, adoptó el nombre A.C. Carpi el 13 de septiembre de 2022 tras adquirir los derechos de nombre e históricos del club original."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carpi_F.C._1909"
+      ]
+    },
+    "delfino-pescara-1936": {
+      "hook": "Un club del Abruzzo de 1936 que volvió a la Serie A en 2012 tras 19 años.",
+      "history": [
+        "El Pescara se fundó en 1936, con el antecesor AC Pescara activo entre 1932 y 1935, y juega en el Stadio Adriatico - Giovanni Cornacchia, con capacidad para 20.476 personas.",
+        "El club ascendió a la Serie A en 1977 por una eliminatoria y acabó último en su primera temporada en Primera. Ganó la Serie B en 1986-87 con Giovanni Galeone. En 2009 el Delfino Pescara 1936 tomó el relevo tras declararse fuera de negocio el club anterior, y en 2012 ganó la Serie B y volvió a la Serie A tras 19 años, de la que descendió en 2012-13 y 2016-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Delfino_Pescara_1936"
+      ]
+    },
+    "us-salernitana-1919": {
+      "hook": "Un club de Campania de 1919 que ha renacido dos veces de la quiebra y volvió a la Serie A en 2021.",
+      "history": [
+        "La Salernitana se fundó el 19 de junio de 1919 como Unione Sportiva Salernitana, se fusionó con el Audax Salerno en los años veinte y se refundó como US Salernitana el 4 de mayo de 1927. Tras la quiebra de 2005 reapareció como Salernitana Calcio 1919 y, tras su exclusión en 2011, como Salerno Calcio, y adoptó el nombre US Salernitana 1919 el 12 de julio de 2012. Juega en el Stadio Arechi, con capacidad para 37.800 personas.",
+        "El club jugó la Serie A en 1947-48 y 1998-99 y ganó la Serie B en 1997-98. En 2020-21 ascendió a la Serie A como subcampeón de la Serie B y perdió 3-2 ante el Bologna en su primer partido, el 22 de agosto de 2021. Se salvó en 2022 con 31 puntos, el menor total de la historia de la Serie A según la página, y descendió en 2024 y a la Serie C en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/U.S._Salernitana_1919"
+      ]
+    },
+    "fc-ufa": {
+      "hook": "Un club de Baskortostán formado en 2010 que jugó en la Premier League rusa desde 2014.",
+      "history": [
+        "El FC Ufa se fundó el 23 de diciembre de 2010 sobre la base del FC Bashinformsvyaz-Dynamo Ufa y jugó su primer partido de liga el 24 de abril de 2011. Juega en el Neftyanik Stadium, con capacidad para 15.234 personas, desde que terminó su reforma en 2015.",
+        "El club ascendió a la Premier League en 2014 al vencer al Tom Tomsk en la eliminatoria, debutó en Europa en la Europa League 2018-19 y descendió a la Segunda Liga rusa en 2022-23. Volvió a la Primera Liga en 2023-24 y acabó decimoquinto de dieciocho en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ufa"
+      ]
+    },
+    "fc-orenburg": {
+      "hook": "Un club de Oremburgo de 1976, antes Gazovik, que llegó por primera vez a la Premier League rusa en 2016.",
+      "history": [
+        "El FC Orenburg se fundó en 1976 como Gazovik y adoptó su nombre actual el 25 de mayo de 2016; un Lokomotiv Orenburg anterior había jugado tres temporadas en la Primera Liga soviética en 1960-62. Juega en el Gazovik Stadium, con capacidad para 10.046 personas.",
+        "El club ganó la Liga Nacional en 2015-16 y 2017-18 y llegó a la Premier League por primera vez en 2016. Descendió tras perder una tanda de penaltis contra el SKA-Khabarovsk, volvió en 2018, descendió en 2019-20 y regresó en 2022 al vencer al FC Ufa por 4-3 en el global. En julio de 2025 fue readmitido en la Premier League en lugar del Torpedo Moscú, excluido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Orenburg"
+      ]
+    },
+    "pfc-sochi": {
+      "hook": "Un club de Sochi de 2018 que fue segundo en la Premier League rusa en 2021-22.",
+      "history": [
+        "El PFC Sochi se fundó en 2018 después de que el FC Dinamo San Petersburgo se trasladara a Sochi; la página da el 6 de junio de 2018 en la ficha y el 4 de julio de 2018 en la historia. Juega en el Estadio Olímpico Fisht.",
+        "El club ascendió a la Premier League el 11 de mayo de 2019 y venció 10-1 al FC Rostov el 19 de junio de 2020, su mayor victoria en la Premier League. Fue quinto en 2020-21, con su primera clasificación europea, y segundo en 2021-22. Descendió el 18 de mayo de 2024, ganó las eliminatorias de 2024-25 al Pari Nizhny Novgorod y volvió a descender el 10 de mayo de 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Sochi"
+      ]
+    },
+    "fc-baltika-kaliningrad": {
+      "hook": "Un club de Kaliningrado de 1954 que fue sexto en la Premier League rusa en 2025-26.",
+      "history": [
+        "El Baltika Kaliningrado se fundó el 23 de agosto de 1954 como Pishchevik Kaliningrado y pasó a llamarse Baltika en 1958. Usó el Estadio Baltika hasta 2018 y desde entonces juega en el Estadio de Kaliningrado, con capacidad para 35.016 personas.",
+        "El club fue séptimo en la Premier League rusa en 1996 y descendió en 1998. Ascendió el 19 de mayo de 2023, llegó a la final de la Copa de Rusia de 2024 (perdió 2-1 ante el Zenit el 2 de junio) mientras descendía, volvió a subir el 10 de mayo de 2025 y fue sexto en 2025-26, su mejor puesto en liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Baltika_Kaliningrad"
+      ]
+    },
+    "fc-mordovia-saransk": {
+      "hook": "Un club de Saransk de 1961 que jugó en la Premier League rusa y perdió el estatus profesional en 2020.",
+      "history": [
+        "El Mordovia Saransk se fundó en 1961 como Stroitel Saransk y fue después Spartak, Elektrosvet, Svetotekhnika y Lisma-Mordovia antes de adoptar su nombre actual en 2005 tras fusionarse con el Biokhimik-Mordovia. Su campo es el Mordovia Arena, con capacidad para 44.442 personas.",
+        "El club subió a la Primera División en 2010 y ascendió por primera vez a la Premier League en 2012, con una jornada de adelanto. Ganó la Liga Nacional en 2011-12 y 2013-14. En 2020 no superó la licencia de la FNL y perdió el estatus profesional, y la ficha lo da por disuelto ese año."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Mordovia_Saransk"
+      ]
+    },
+    "fc-tambov": {
+      "hook": "Un club de Tambov de 2013 que ganó la FNL en 2018-19 y se disolvió en 2021.",
+      "history": [
+        "El FK Tambov se fundó en 2013 y jugó su primera temporada profesional, la 2013-14, en la tercera categoría. Ganó su grupo en 2015-16, ascendió a la Liga Nacional en 2016-17 y la ganó en 2018-19, con ascenso a la Premier League asegurado el 11 de mayo de 2019. Jugó sus partidos de Premier como local en el Mordovia Arena de Saransk.",
+        "El club sufrió graves problemas económicos en 2020-21 y descendió el 2 de mayo de 2021. El 19 de mayo de 2021 anunció que rescindía los contratos y que se declararía en quiebra y se disolvería."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Tambov"
+      ]
+    },
+    "fc-ska-khabarovsk": {
+      "hook": "Un club militar de Jabárovsk de 1946 que jugó una temporada en la Premier League rusa en 2017-18.",
+      "history": [
+        "El club de Jabárovsk nació en 1946 como DKA, un equipo del ejército, y llevó los nombres ODO, DO, OSK, SKVO y SKA, después SKA-Energia de 1999 a 2016 y SKA-Khabarovsk desde 2016. Juega en el Estadio Lenin, con capacidad para 14.800 personas.",
+        "Su mejor puesto en la Primera Liga soviética fue el sexto, en 1980. El SKA-Khabarovsk ascendió por primera vez a la Premier League rusa el 28 de mayo de 2017, tras vencer al FC Orenburg en los penaltis en la eliminatoria, y descendió al acabar decimosexto en 2017-18."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_SKA-Khabarovsk"
+      ]
+    },
+    "fc-tom-tomsk": {
+      "hook": "Un club de Tomsk de 1957 que jugó en la Premier League rusa en 2005 y se disolvió en 2022.",
+      "history": [
+        "El Tom Tomsk se fundó el 9 de marzo de 1957 como Burevestnik y llevó los nombres Tomich, Sibelektromotor, Torpedo, Tomles y Manometr antes de adoptar el actual, que viene del río Tom. Jugaba en el Estadio Trud, con capacidad para 10.028 personas.",
+        "El club llegó a la Primera División en 1997 y, como segundo en 2004, ascendió a la Premier League, donde fue décimo en 2005. En 2018-19 perdió las eliminatorias de ascenso ante el FC Ufa. En 2022 se le negó la licencia para la FNL y luego para la FNL2, y la página lo da por disuelto ese año."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Tom_Tomsk"
+      ]
+    },
+    "fc-yenisey-krasnoyarsk": {
+      "hook": "Un club de Krasnoyarsk de 1937 que jugó una temporada en la Premier League rusa en 2018-19.",
+      "history": [
+        "El Yenisey Krasnoyarsk se remonta a 1937 como Lokomotiv y se reconstituyó en 1957. Fue Rassvet desde 1968, Avtomobilist desde 1970, Metallurg desde 1991, Metallurg-Yenisey en febrero de 2010 y Yenisey desde 2011. Juega en el Estadio Central, con capacidad para 15.000 personas.",
+        "El club fue tercero en la Liga Nacional en 2016-17 y 2017-18 y ascendió a la Premier League rusa para 2018-19, la primera vez que llegaba a ella; descendió tras una temporada. Perdió eliminatorias de ascenso ante el Arsenal Tula en 2016-17 y ante el Fakel Voronezh en 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Yenisey_Krasnoyarsk"
+      ]
+    },
+    "stirling-albion-fc": {
+      "hook": "Un club de Stirling formado en 1945 que ganó cuatro veces la segunda categoría escocesa.",
+      "history": [
+        "El Stirling Albion se fundó en 1945 después de que el King's Park, el club anterior de la ciudad, no sobreviviera a la guerra; el nombre Albion se eligió en una reunión de aficionados. Jugó en el Annfield Stadium hasta 1992 y desde 1993 está en el Forthbank Stadium, con capacidad para 3.808 personas.",
+        "El club ganó la segunda categoría escocesa en 1952-53, 1957-58, 1960-61 y 1964-65, estableció un récord de la Copa de Escocia con un 20-0 al Selkirk en 1984 y en 1966 fue el primer equipo británico en jugar en Japón. Es propiedad de un fideicomiso de aficionados desde 2010 y ganó la final de ascenso de la League One en 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+      ]
+    },
+    "airdrie-united-fc": {
+      "hook": "Un club de Lanarkshire formado en 2002 tras la quiebra del viejo Airdrieonians, renombrado Airdrieonians en 2013.",
+      "history": [
+        "El Airdrie United se formó en 2002 tras la quiebra del Airdrieonians original y adoptó el nombre Airdrieonians Football Club el 1 de junio de 2013. Juega en el Excelsior Stadium, llamado también New Broomfield, con capacidad para 10.101 personas, todas sentadas.",
+        "El club ganó la Segunda División en 2003-04 tras una racha de 18 partidos de liga invicto, ganó la Challenge Cup en 2008-09 y 2023-24 y la final de ascenso de la Championship en 2022-23 y 2024-25. Perdió seis finales de ascenso entre 2007 y 2022 y descendió a la League One para 2026-27."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(2002)"
+      ]
+    },
+    "annan-athletic-fc": {
+      "hook": "Un club de Dumfries y Galloway que nació como equipo del Cuerpo de Entrenamiento Aéreo en 1942 y entró en la Liga Escocesa en 2008.",
+      "history": [
+        "El Annan Athletic nació en diciembre de 1942 como Annan Air Training Corps y se convirtió en Annan Athletic al abril siguiente. Jugó en el Mafeking Park de 1946 a 1953 y desde entonces juega en el Galabank, con capacidad para 2.504 personas.",
+        "El club ganó cuatro veces la East of Scotland League entre 1989-90 y 2006-07 y fue admitido en la Scottish Football League en 2008, en sustitución del Gretna. Perdió por 4-3 en el global la final de ascenso de la Tercera División de 2010-11 ante el Albion Rovers y en 2023 ascendió a la League One al vencer al Clyde por 5-2 en el global, su primer ascenso a la tercera categoría."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Annan_Athletic_F.C."
+      ]
+    },
+    "berwick-rangers-fc": {
+      "hook": "Un club de Berwick-upon-Tweed dentro del sistema escocés que venció al Rangers en la Copa de Escocia en 1967.",
+      "history": [
+        "El Berwick Rangers tiene su sede en Berwick-upon-Tweed, en Inglaterra, pero juega en el sistema de ligas escocés. La página da 1881 como año de fundación y recoge que investigaciones posteriores sugieren 1884, año de su primer partido competitivo, el 16 de febrero. Juega en el Shielfield Park, con capacidad para 4.099 personas, desde 1954.",
+        "En 1967 el club venció por 1-0 al Rangers en la Copa de Escocia con Jock Wallace como jugador-entrenador. Ganó la División Dos escocesa en 1978-79 y la División Tres en 2006-07, y en 2019 descendió a la Lowland League tras perder 7-0 en el global ante el Cove Rangers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+      ]
+    },
+    "cove-rangers-fc": {
+      "hook": "Un club de Aberdeen de 1922 que ganó la League Two en 2019-20 y la League One en 2021-22.",
+      "history": [
+        "El Cove Rangers se fundó en 1922 y entró en la Highland League en 1986, tras jugar como equipo juvenil desde 1985. Jugó en el Allan Park de Cove Bay de 1948 a 2015 y en julio de 2018 se mudó al Balmoral Stadium, con capacidad para 2.602 personas.",
+        "El club ganó siete veces la Highland League entre 2000-01 y 2018-19 y después logró dos ascensos seguidos, con la League Two en 2019-20 y la League One en 2021-22. Descendió de la Championship en 2022-23 al acabar empatado a puntos con el Hamilton Academical y con peor diferencia de goles."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cove_Rangers_F.C."
+      ]
+    },
+    "elgin-city-fc": {
+      "hook": "Un club de Moray formado en 1893 que llegó a los cuartos de la Copa de Escocia en 1968 desde la Highland League.",
+      "history": [
+        "El Elgin City actual se formó el 10 de agosto de 1893 por la fusión del Rovers (1887) y el Vale of Lossie (1888); la página recoge además dos equipos Elgin City anteriores, de corta vida, de 1879 y de 1884-87. Juega en el Borough Briggs, con capacidad para 4.520 personas, desde 1921.",
+        "El Elgin City ganó catorce veces la Highland League, de 1931-32 a 1989-90, y en 1968 llegó a los cuartos de final de la Copa de Escocia, lo más lejos que ha llegado un club de la Highland League. La página dice que obtuvo el estatus de liga en 2000. En 2016 fue segundo en la League Two pero perdió por 5-1 en el global la eliminatoria de ascenso ante el Clyde."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+      ]
+    },
+    "peterhead-fc": {
+      "hook": "Un club de Aberdeenshire de 1891 que ha ganado tres veces la League Two escocesa.",
+      "history": [
+        "El Peterhead se fundó en 1891 y juega en el Balmoor Stadium, con capacidad para 3.150 personas. Obtuvo el estatus de liga en 2000, cuando se amplió la Scottish Premier League.",
+        "El club ganó cinco veces la Highland League entre 1946-47 y 1998-99 y la League Two escocesa en 2013-14, 2018-19 y 2024-25, la primera el 18 de abril de 2014 con un 2-0 al Clyde. Llegó a la final de la Scottish Challenge Cup en 2015-16 y perdió 4-0 ante el Rangers en Hampden Park."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peterhead_F.C."
+      ]
+    },
+    "gfk-tikves-1930-kavadarci": {
+      "hook": "Un club de Kavadarci de 1930 que ganó la liga republicana macedonia en 1972 y 1978.",
+      "history": [
+        "El Tikveš se fundó en Kavadarci el 21 de diciembre de 1930 en una reunión celebrada en el restaurante Balkan, con Slavčo Temkov como primer presidente. Juega en el Gradski Stadion Kavadarci, con capacidad para 7.500 personas. Tras una quiebra registrada en 2005-06 fue refundado, rebautizado por el ayuntamiento en 2009 y en 2016 pasó a llamarse Tikveš 1930 Kavadarci.",
+        "El club ganó la Liga Republicana de Macedonia en 1971-72 y 1977-78 y la Segunda Liga macedonia en 2001-02, se fusionó con el FK Bor Kavadarci en 1983 y descendió por primera vez de Primera en 2000-01. En 2019 perdió por 3-2 la final de ascenso ante el FK Sileks Kratovo."
+      ],
+      "sources": [
+        "https://mk.wikipedia.org/wiki/%D0%A4%D0%9A_%D0%A2%D0%B8%D0%BA%D0%B2%D0%B5%D1%88"
+      ]
+    },
+    "racing-fc-union-letzebuerg": {
+      "hook": "Un club de la ciudad de Luxemburgo formado en 2005 a partir de tres clubes, campeón de Copa en 2018 y 2022.",
+      "history": [
+        "El Racing FC Union Lëtzebuerg se formó el 12 de mayo de 2005 por la fusión de tres clubes de la ciudad de Luxemburgo: el CA Spora Lëtzebuerg, que aportó «Racing», el Union Lëtzebuerg, que aportó «Union», y el CS Alliance 01 Lëtzebuerg, que aportó «FC». Juega en el Stade Achille Hammerel, con capacidad para 5.814 personas.",
+        "El club ha ganado la Copa de Luxemburgo en 2018 y 2022. Contando a sus predecesores, la página le atribuye 28 campeonatos de liga, igualado con el Jeunesse Esch, y 22 copas."
+      ],
+      "sources": [
+        "https://lb.wikipedia.org/wiki/Racing_FC_Union_L%C3%ABtzebuerg"
+      ]
+    },
+    "sp-tre-penne": {
+      "hook": "Un club del Monte Titano, fundado en 1956, con cinco ligas de San Marino.",
+      "history": [
+        "La Società Polisportiva Tre Penne se fundó en 1956 y en 1959 adoptó el nombre Libertas/Tre Penne tras ser reconocida por la FIGC; su nombre procede de las tres torres del Monte Titano. Juega en el Stadio Fonte dell'Ovo.",
+        "El club ha ganado cinco veces el campeonato de San Marino, la primera en 2011-12, y seis veces la Coppa Titano. El 9 de julio de 2013 venció por 1-0 al Shirak en la fase previa de la Liga de Campeones, descrito como la primera victoria de un club sanmarinense en una competición de clubes de la UEFA."
+      ],
+      "sources": [
+        "https://it.wikipedia.org/wiki/S.P._Tre_Penne"
+      ]
+    },
+    "cs-concordia-chiajna": {
+      "hook": "Un club de 1957 de Chiajna, junto a Bucarest, que jugó en la Liga I rumana hasta 2019.",
+      "history": [
+        "El Concordia Chiajna se fundó en 1957 en Chiajna, condado de Ilfov, con el fútbol como única sección. Sus nombres anteriores fueron GAC Chiajna, AS Chiajna e ILF Militari. Juega en el Stadionul Concordia, con capacidad para 5.123 personas.",
+        "El club ganó la Liga a III-a en 2006-07, fue segundo en la Liga a II-a en 2010-11 y perdió por 2-1 tras la prórroga la final de la Cupa Ligii de 2015-16 ante el Steaua de Bucarest. En 2013 ganó una eliminatoria de descenso al Rapid de Bucarest, pero el Tribunal de Arbitraje Deportivo concedió después a Concordia la plaza del Rapid en la Liga I. Descendió de la Liga I en 2018-19."
+      ],
+      "sources": [
+        "https://ro.wikipedia.org/wiki/CS_Concordia_Chiajna"
+      ]
+    },
+    "imisli-fk": {
+      "hook": "Un club de İmişli de 2004, antes MKT-Araz, de vuelta en la Premier League azerí en 2025-26.",
+      "history": [
+        "El club de İmişli nació en 2004 como MKT-Araz, jugó tres temporadas en Primera y se retiró antes de 2007-08 por falta de dinero. Se reformó entre 2009 y 2012, jugó como Mil-Muğan de 2013 a 2018 y se refundó como İmişli FK en 2022. Juega en el estadio municipal de İmişli, con capacidad para 8.500 personas, inaugurado en marzo de 2006.",
+        "El club llegó a la final de la Copa de Azerbaiyán, que perdió ante el Xəzər Lənkəran, y jugó la Copa Intertoto de la UEFA en 2006. Fue segundo de la Primera División en 2024-25 con 44 puntos tras 23 partidos y ascendió a la Premier League."
+      ],
+      "sources": [
+        "https://az.wikipedia.org/wiki/%C4%B0mi%C5%9Fli_FK"
+      ]
     }
   },
   "person": {

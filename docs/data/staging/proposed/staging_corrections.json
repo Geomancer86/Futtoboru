@@ -107468,5 +107468,109 @@
     ],
     "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page.",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "barry",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Barry AFC",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
+        ]
+      },
+      {
+        "name": "Barry Town United",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Town_United_F.C."
+    ],
+    "notes": "R-348: the Barry Town United page prints the club as Barry AFC from 1912 (earlier identities Barry and Cadoxton District 1892, Barry District), 'Town' added after WWII (year not printed), Barry Town United from 2013, and lists the Southern League Welsh section title 1920-21 that the staged `barry` record shows; later names, so no second id.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "llanelli",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Llanelli Town",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+    ],
+    "notes": "R-348: the Llanelli Town page treats Llanelli AFC (Southern League and Welsh League from 1912) and Llanelli Town (re-formed 2013 as a phoenix; the FAW treats it as a direct continuation) as one club; later name, so no second id.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "distillery",
+    "field": "nameHistory",
+    "old": [
+      {
+        "name": "Distillery",
+        "from": 1880,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
+      }
+    ],
+    "new": [
+      {
+        "name": "Distillery",
+        "from": 1880,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
+      },
+      {
+        "name": "Lisburn Distillery",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ],
+    "notes": "R-348: the page prints Distillery until 1999 and Lisburn Distillery from 1999, the same club, not a new one.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "newry-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Newry Town",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+    ],
+    "notes": "R-348: the Newry City AFC page prints the 1918 Newry Town renamed Newry City when Newry became a city (year not printed), dissolved September 2012; the 2013 Newry City AFC is a phoenix with no legal link, a separate id (`newry-city-afc`).",
+    "applied": true
   }
 ]

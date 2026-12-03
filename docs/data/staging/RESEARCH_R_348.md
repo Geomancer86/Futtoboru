@@ -30,3 +30,12 @@ Sonnet. Fetch tool only (no curl); no bot check or refusal met. en.wikipedia clu
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`); mk, lb, it, ro, az wikipedia pages for the five retries.
+
+## Fold (R-348, 2026-12-03)
+- `incoming/R-348/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 73 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
