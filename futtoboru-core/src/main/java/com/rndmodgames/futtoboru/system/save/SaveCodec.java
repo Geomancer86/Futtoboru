@@ -84,6 +84,16 @@ public final class SaveCodec {
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
 
+    /**
+     * SAVE-FIX-062: a save older than this version is a career from before live perception tracking (R-04) and gets
+     * its observers' knowledge counted from its played matches on load ({@link
+     * com.rndmodgames.futtoboru.engine.recruitment.Perception#ensure}). A save written by the current version already
+     * tracks knowledge live, so the backfill is skipped: it sets {@code knowledgeCounted}, which would otherwise make a
+     * just-saved game differ from itself on its next save (the load would not be idempotent). A fresh career still gets
+     * its count on its first match through {@code Perception.afterMatch}.
+     */
+    public static final int KNOWLEDGE_BACKFILL_BEFORE = 5;
+
     static final String SAVE_VERSION_FIELD = "saveVersion";
 
     public static final String OLDER_VERSION_MESSAGE = "This save was made with an older version of Futtoboru and can't be loaded.";
@@ -443,7 +453,12 @@ public final class SaveCodec {
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
-                com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
+                // R-04 (SAVE-FIX-062): only a save from before live perception tracking is counted from its played
+                // matches on load; a current save already tracks knowledge, so counting it here would flip
+                // knowledgeCounted and make the next save differ (the load must be idempotent)
+                if (parsed.fileVersion < KNOWLEDGE_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
+                }
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
