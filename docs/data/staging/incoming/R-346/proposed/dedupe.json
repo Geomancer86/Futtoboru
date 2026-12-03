@@ -1,0 +1,56 @@
+[
+  {
+    "keep": "oscar-1991",
+    "drop": "oscar-sao-paulo-futebol-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_(footballer,_born_1991)"
+    ],
+    "notes": "R-346: Wikipedia infobox: 2025-2026 Sao Paulo (Serie A 2025: 6 league games); Wikidata club list holds Sao Paulo FC; same distinctive name and club in 2025."
+  },
+  {
+    "keep": "fagner-1989",
+    "drop": "fagner-cruzeiro-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fagner_(footballer,_born_1989)"
+    ],
+    "notes": "R-346: Wikidata full P54 statements of the footballer born 1989-06-11 hold Cruzeiro E.C. from 2025 (end absent); same distinctive name and club in 2025."
+  },
+  {
+    "keep": "franco-mastantuono-2007",
+    "drop": "franco-mastantuono-river-plate-buenos-aires-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Mastantuono"
+    ],
+    "notes": "R-346: Wikidata full P54 statements: Club Atletico River Plate 2024-01 to 2025-08-14; same distinctive name and club in 2025."
+  },
+  {
+    "keep": "willian-1988",
+    "drop": "willian-gremio-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1988)"
+    ],
+    "notes": "R-346: Wikidata full P54 statements: Gremio FBPA from 2025-09-01; same distinctive name and club in 2025."
+  },
+  {
+    "keep": "gabriel-1992",
+    "drop": "gabriel-sport-club-do-recife-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_(footballer,_born_September_1992)"
+    ],
+    "notes": "R-346: Wikipedia infobox: 2025 loan to Sport Recife (23 league games); same distinctive name and club in 2025."
+  },
+  {
+    "keep": "lucas-zelarayan-1992",
+    "drop": "lucas-zelarayan-club-atletico-belgrano-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Zelarayán"
+    ],
+    "notes": "R-346: Wikipedia infobox: 2023-2025 Al-Fateh, 2025- Belgrano; the staged dated record has country united-states while the placeholder (Armenia, as printed) matches his Armenian international career: country of the dated record to be checked; same distinctive name and club in 2025."
+  }
+]
