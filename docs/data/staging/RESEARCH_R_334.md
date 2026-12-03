@@ -25,3 +25,8 @@ No club records this batch; ids were not looked up one by one. Clubs seen in the
 ## Next
 1. R-334b: the cups of the calendar-year countries, Kosovo and Andorra leagues, Bulgaria championship group rows 5-8, Finland regular season, Czech middle group via another page, small UEFA countries not listed.
 2. Club records for the unmatched champions and cup winners (alias check first).
+
+## Fold (R-334, 2026-12-03)
+- `incoming/R-334/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 52 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
