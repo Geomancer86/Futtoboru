@@ -10719,5 +10719,37 @@
     ],
     "notes": "PM scan: same last name and same full birth date 2001-01-29 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "kang-min-soo-1986",
+    "drop": "kang-min-soo-19860214",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-375): same name and same full birth date 1986-02-14; R-375 re-created a staged man under a date-suffixed id.",
+    "applied": true
+  },
+  {
+    "keep": "kim-hyung-il-1984",
+    "drop": "kim-hyung-il-19840427",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-375): same name and same full birth date 1984-04-27; R-375 re-created a staged man under a date-suffixed id.",
+    "applied": true
+  },
+  {
+    "keep": "lee-jung-soo-1980",
+    "drop": "lee-jung-soo-19800108",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-375): same name and same full birth date 1980-01-08; R-375 re-created a staged man under a date-suffixed id.",
+    "applied": true
+  },
+  {
+    "keep": "lee-seung-yeoul-1989",
+    "drop": "lee-seung-yeoul-19890306",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-375): same name and same full birth date 1989-03-06; R-375 re-created a staged man under a date-suffixed id.",
+    "applied": true
   }
 ]
