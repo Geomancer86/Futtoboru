@@ -142,10 +142,23 @@ public final class MatchVoices {
      * @param bench      MD-01h: the secretary's side's captain and trainer, null for none (no such lines)
      * @param injuries   MD-01i: the men hurt on both sides (the reporter tells each at its minute), null for none
      * @param toss       MATCH-04: the toss and the wind ({@link MatchToss}), null when not recorded (no such lines)
+     * @param penalties  MATCH-05: the penalty kicks (from the 1891 laws), empty for none
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
             double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
-            MatchToss toss) {
+            MatchToss toss, List<MatchFacts.Penalty> penalties) {
+
+        public Input {
+            penalties = penalties == null ? List.of() : List.copyOf(penalties);
+        }
+
+        /** without penalty kicks */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries,
+                MatchToss toss) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, injuries,
+                    toss, null);
+        }
 
         /** without a toss */
         public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
@@ -169,19 +182,25 @@ public final class MatchVoices {
         /** the same match with this bench */
         public Input withBench(Bench b) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
-                    injuries, toss);
+                    injuries, toss, penalties);
         }
 
         /** MD-01i: the same match with these injuries */
         public Input withInjuries(List<Injury> list) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    list, toss);
+                    list, toss, penalties);
         }
 
         /** MATCH-04: the same match with this toss */
         public Input withToss(MatchToss t) {
             return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
-                    injuries, t);
+                    injuries, t, penalties);
+        }
+
+        /** MATCH-05: the same match with these penalty kicks */
+        public Input withPenalties(List<MatchFacts.Penalty> list) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    injuries, toss, list);
         }
     }
 
@@ -278,6 +297,10 @@ public final class MatchVoices {
                 "toss_wind_later", "toss_sun", "toss_slope", "ends_wind", "wind_told", "wind_little" }) {
             VARIANTS.put(t, 2);
         }
+        // MATCH-05: a penalty kick, scored (the goal's line), saved or put wide
+        VARIANTS.put("penalty_scored", 3);
+        VARIANTS.put("penalty_saved", 2);
+        VARIANTS.put("penalty_missed", 2);
     }
 
     /** order of the lines inside one minute */
@@ -362,7 +385,7 @@ public final class MatchVoices {
         }
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
                 facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries,
-                MatchToss.decode(match.getToss()));
+                MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match));
     }
 
     /**
@@ -565,6 +588,7 @@ public final class MatchVoices {
                 }
                 goal(g, home, away);
             }
+            penaltiesNotScored();
             quietSpells(goals);
             if (in.injuries() != null) {
                 for (Injury i : in.injuries()) {
@@ -634,10 +658,39 @@ public final class MatchVoices {
             add(in.length(), O_WIND_FULL, Voice.REPORTER, Side.NONE, pick(token, in.length(), with, against));
         }
 
+        /** MATCH-05: a penalty kick saved or put wide, told at its minute as a key event */
+        private void penaltiesNotScored() {
+            for (MatchFacts.Penalty p : in.penalties()) {
+                if (p.result() == com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.Result.SCORED) {
+                    continue;
+                }
+                int minute = Math.max(1, Math.min(in.length(), p.minute()));
+                String club = p.home() ? in.home() : in.away();
+                String taker = p.taker() != null ? p.taker() : text.apply("voices_unknown_man");
+                addKey(minute, O_GOAL, Voice.REPORTER, p.home() ? Side.HOME : Side.AWAY,
+                        pick("penalty_" + p.result().name().toLowerCase(java.util.Locale.ROOT), minute, club, taker));
+            }
+        }
+
+        /** MATCH-05: the scored penalty kick of this goal (its side and minute), null when it came from play */
+        private MatchFacts.Penalty scoredPenalty(Goal g) {
+            for (MatchFacts.Penalty p : in.penalties()) {
+                if (p.result() == com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.Result.SCORED
+                        && p.home() == g.home() && p.minute() == g.minute()) {
+                    return p;
+                }
+            }
+            return null;
+        }
+
         private void goal(Goal g, int home, int away) {
             Side side = g.home() ? Side.HOME : Side.AWAY;
             String club = g.home() ? in.home() : in.away();
-            String line = g.scorer() != null
+            MatchFacts.Penalty penalty = scoredPenalty(g);
+            String line = penalty != null
+                    ? pick("penalty_scored", g.minute(), club, g.scorer() != null ? g.scorer()
+                            : penalty.taker() != null ? penalty.taker() : text.apply("voices_unknown_man"), home, away)
+                    : g.scorer() != null
                     ? pick("goal", g.minute(), g.scorer(), club, home, away)
                     : pick("goal_unknown", g.minute(), text.apply("voices_unknown_scorer"), club, home, away);
             addKey(g.minute(), O_GOAL, Voice.REPORTER, side, line);

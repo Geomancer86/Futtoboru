@@ -23,6 +23,9 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
  * interval's choice on each hurt man and an injury that got worse), stored on the match in place of the kick-off
  * record; null when nothing was decided about a hurt man (the match keeps its record).
  *
+ * MATCH-05: from the 1891 laws the instant result gives the penalty kicks ({@code penalties}: minute, side, taker,
+ * result; a scored kick's goal is among the goals and its scorer among the scorers), empty before them.
+ *
  * MATCH-04: the instant result gives the toss ({@code toss}: who won it, the ends he chose and the wind), stored on
  * the match for the report and the feed; null from an engine without one.
  *
@@ -32,7 +35,17 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
-        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss) {
+        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
+        List<PenaltyKicks.Kick> penalties) {
+
+    /** MATCH-04: with a toss, no penalty kicks. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, toss, null);
+    }
 
     /** E-19d: without a toss (the ECS engine). */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
@@ -112,6 +125,7 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
             throw new IllegalArgumentException("more scorers than goals");
         }
         homeGoalMinutes = homeGoalMinutes == null ? List.of() : List.copyOf(homeGoalMinutes);
+        penalties = penalties == null ? List.of() : List.copyOf(penalties);
         awayGoalMinutes = awayGoalMinutes == null ? List.of() : List.copyOf(awayGoalMinutes);
         if ((!homeGoalMinutes.isEmpty() && homeGoalMinutes.size() != homeGoals)
                 || (!awayGoalMinutes.isEmpty() && awayGoalMinutes.size() != awayGoals)) {
