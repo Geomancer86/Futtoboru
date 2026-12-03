@@ -196,6 +196,7 @@ public final class MatchStats {
         int[] corners = new int[2], freeKicks = new int[2], passes = new int[2], found = new int[2],
                 fair = new int[2], tackles = new int[2];
         long[] ballControl = null;
+        java.util.Set<Integer> hurtRefs = new java.util.HashSet<>();
         boolean counted = false;
         long[] held = new long[2];
         long lastTick = 0;
@@ -246,7 +247,8 @@ public final class MatchStats {
                     }
                     break;
                 case INJURY:
-                    if (side >= 0) {
+                    // ECS-INJ: men hurt, each once (a knock then carried off is one man), as the match's list has them
+                    if (side >= 0 && (e.actor() < 0 || hurtRefs.add(e.actor()))) {
                         injuries[side]++;
                     }
                     break;

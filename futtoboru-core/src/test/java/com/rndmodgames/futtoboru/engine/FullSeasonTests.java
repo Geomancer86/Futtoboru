@@ -871,6 +871,8 @@ class FullSeasonTests extends BaseTest {
         /** E19-SOAK: stop after this many game days (0: the whole season); {@link #cutShort} when it did. */
         int dayLimit;
         boolean cutShort;
+        /** DAY-PERF: wall time of the presses made on each game day (the day's matches are played on that date). */
+        Map<LocalDate, Long> dayNanos = new HashMap<>();
 
         static SeasonRun play(long seed) {
             return play(seed, GameData::loadDefault);
@@ -886,6 +888,12 @@ class FullSeasonTests extends BaseTest {
          * {@link #collect()}, {@link #cutShort} true); 0 plays the whole season.
          */
         static SeasonRun play(long seed, java.util.function.Supplier<GameData> data, int dayLimit) {
+            return play(seed, data, dayLimit, null);
+        }
+
+        /** DAY-PERF: as above, with {@code stepClock} told each day step's name and cost (null: none). */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data, int dayLimit,
+                java.util.function.ObjLongConsumer<String> stepClock) {
             SeasonRun run = new SeasonRun();
             run.data = data;
             run.dayLimit = dayLimit;
@@ -897,6 +905,7 @@ class FullSeasonTests extends BaseTest {
             long start = System.currentTimeMillis();
             try {
                 run.newGame(seed);
+                run.engine.setStepClock(stepClock);
                 run.shortAtStart = run.shortSquads();
                 run.playUntilRolledOver();
                 run.shortAfterRollover = run.shortSquads();
@@ -990,6 +999,8 @@ class FullSeasonTests extends BaseTest {
                     cutShort = true;
                     return;
                 }
+                LocalDate pressedOn = save.getGameDate().toLocalDate();
+                long pressStart = System.nanoTime();
                 switch (engine.getNextGameAction()) {
                 case FuttoboruGameEngine.DRAW_ACTION:
                     readDrawMessages();
@@ -1002,6 +1013,7 @@ class FullSeasonTests extends BaseTest {
                     engine.continueGame();
                     break;
                 }
+                dayNanos.merge(pressedOn, System.nanoTime() - pressStart, Long::sum);
                 // a draw message delivered today: the player opens it before pressing Continue again
                 if (engine.getNextGameAction() == FuttoboruGameEngine.DRAW_ACTION) {
                     readDrawMessages();

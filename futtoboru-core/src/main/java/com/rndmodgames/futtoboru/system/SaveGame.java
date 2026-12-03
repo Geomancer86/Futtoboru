@@ -725,6 +725,17 @@ public class SaveGame implements Serializable {
         return trials;
     }
 
+    /** R-06b: the trial days clubs held on their grounds (the drill scenes). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.TrialDay> trialDays = new ArrayList<>();
+
+    /** @return the trial days (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.TrialDay> getTrialDays() {
+        if (trialDays == null) {
+            trialDays = new ArrayList<>();
+        }
+        return trialDays;
+    }
+
     /** TRN-01: the clubs' trainers in change (engine/jobs/TrainerHiring). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */

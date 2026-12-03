@@ -262,4 +262,82 @@ class PostponementsTests extends BaseTest {
         assertTrue(totalPostponed > 0, "some winter postponements over " + seeds + " seasons");
         assertTrue(perSeason < 2.0, "few postponements: " + perSeason + " a season");
     }
+
+    private static int frostCalls(LocalDate day, double share) {
+        Postponements.frostShare = d -> share;
+        try {
+            RandomSource root = RandomSource.seeded(SEED);
+            int n = 0;
+            for (int i = 0; i < 4000; i++) {
+                Postponements.CallOff c = Postponements.calledOff(root, day, "ground-" + i);
+                n += c != null && c.cause() == Postponements.Cause.FROST ? 1 : 0;
+            }
+            return n;
+        } finally {
+            Postponements.frostShare = com.rndmodgames.futtoboru.engine.era.EraRules::frostShare;
+        }
+    }
+
+    /** FROST-01: the era multiplier makes frost call-offs about three times likelier; share 1 leaves the draw alone. */
+    @Test
+    void aHardWinterTriplesTheFrostCallOffsAndOffIsUnchanged() {
+        LocalDate day = LocalDate.of(1890, 12, 20);
+        int normal = frostCalls(day, 1.0);
+        int hard = frostCalls(day, 3.0);
+        assertTrue(hard > normal * 2.4 && hard < normal * 3.6, "about x3: " + normal + " -> " + hard);
+        // the default (no era param in core yet) is the same draw as share 1
+        assertEquals(normal, frostCalls(day, 1.0));
+        Postponements.frostShare = d -> 1.0;
+        try {
+            RandomSource root = RandomSource.seeded(SEED);
+            for (int i = 0; i < 300; i++) {
+                Postponements.CallOff c = Postponements.calledOff(root, day, "ground-" + i);
+                assertTrue(c == null || !c.hardFrost(), "no hard-frost flag when the era is off");
+            }
+        } finally {
+            Postponements.frostShare = com.rndmodgames.futtoboru.engine.era.EraRules::frostShare;
+        }
+        // summer: the multiplier never freezes a ground
+        assertEquals(0, frostCalls(LocalDate.of(1890, 9, 20), 3.0));
+    }
+
+    /** FROST-01: the multiplier follows the date: only inside the window. */
+    @Test
+    void theMultiplierAppliesOnlyInsideTheWindow() {
+        Postponements.frostShare = d -> !d.isBefore(LocalDate.of(1890, 11, 25)) && d.isBefore(LocalDate.of(1891, 1, 22))
+                ? 3.0 : 1.0;
+        try {
+            RandomSource root = RandomSource.seeded(SEED);
+            LocalDate outside = LocalDate.of(1891, 2, 7);
+            LocalDate inside = LocalDate.of(1890, 12, 20);
+            int in = 0;
+            int out = 0;
+            for (int i = 0; i < 3000; i++) {
+                Postponements.CallOff a = Postponements.calledOff(root, inside, "ground-" + i);
+                Postponements.CallOff b = Postponements.calledOff(root, outside, "ground-" + i);
+                in += a != null && a.hardFrost() ? 1 : 0;
+                out += b != null && b.hardFrost() ? 1 : 0;
+            }
+            assertTrue(in > 0, "hard-frost call-offs inside the window");
+            assertEquals(0, out, "none outside it");
+        } finally {
+            Postponements.frostShare = com.rndmodgames.futtoboru.engine.era.EraRules::frostShare;
+        }
+    }
+
+    /** FROST-01: the player's letter names the hard frost; an ordinary frost letter does not. */
+    @Test
+    void theLetterNamesTheHardFrost() {
+        SaveGame game = new SaveGame();
+        Club home = club(game, "Preston", "g1");
+        Club away = club(game, "Bolton", "g2");
+        Match m = match(Match.LEAGUE_MATCH, home, away, FROSTY_SATURDAY);
+        LocalDateTime nd = FROSTY_SATURDAY.plusDays(10).atTime(KICK_OFF);
+        Message hard = Postponements.letter(game, new Postponements.Postponed(m,
+                new Postponements.CallOff(Postponements.Cause.FROST, false, true), FROSTY_SATURDAY, nd), home, away);
+        Message plain = Postponements.letter(game, new Postponements.Postponed(m,
+                new Postponements.CallOff(Postponements.Cause.FROST, false, false), FROSTY_SATURDAY, nd), home, away);
+        assertTrue(hard.getPlainTextMessage().contains("great frost of this winter"), hard.getPlainTextMessage());
+        assertFalse(plain.getPlainTextMessage().contains("great frost of this winter"));
+    }
 }

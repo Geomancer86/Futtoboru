@@ -52,6 +52,11 @@ public final class ClipPlayback {
         long eventTick(int i);
 
         MatchEventLevel eventLevel(int i);
+
+        /** WATCH-QOL: whether event {@code i} is one the "next incident" jump stops on ({@link NextIncident}) */
+        default boolean incident(int i) {
+            return false;
+        }
     }
 
     private final int tickHz;
@@ -66,6 +71,8 @@ public final class ClipPlayback {
     private long target;
     /** ticks of the lead-in clip (up to and including {@link #target}) */
     private int leadIn;
+    /** WATCH-QOL: the running jump stops on the next incident, whatever the level */
+    private boolean incidentJump;
 
     public ClipPlayback(MatchEventLevel level, int tickHz) {
         if (level == null || tickHz <= 0) {
@@ -157,6 +164,36 @@ public final class ClipPlayback {
     }
 
     /**
+     * WATCH-QOL: from live play, runs ahead to the next incident (goal, disputed goal, injury, sending-off, penalty)
+     * at any level, then shows it as a key clip; the level's own clips go on after it. The world is ticked as it
+     * always is, so the match is the same.
+     *
+     * @return true when the jump started (live play or a jump between clips, match not over)
+     */
+    public boolean jumpToIncident(Feed feed) {
+        if (feed.finished() || phase == Phase.LEAD_IN) {
+            return false;
+        }
+        if (phase == Phase.JUMP) { // between two clips: the running jump goes on to the next incident instead
+            incidentJump = true;
+            return true;
+        }
+        scanned = feed.events(); // what is logged is already past
+        incidentJump = true;
+        phase = Phase.JUMP;
+        jumpFrom = feed.tick();
+        target = jumpFrom;
+        leadIn = 0;
+        liveUntil = Long.MIN_VALUE;
+        return true;
+    }
+
+    /** WATCH-QOL: true while a jump to the next incident runs */
+    public boolean incidentJump() {
+        return incidentJump;
+    }
+
+    /**
      * During a jump, after each tick run ahead: true when the jump ends, on the first event of the level (the clip
      * starts: {@link Phase#LEAD_IN}, or {@link Phase#LIVE} when there is no lead-up to show), at the end of the match,
      * or when Full was chosen.
@@ -164,6 +201,9 @@ public final class ClipPlayback {
     public boolean afterJumpTick(Feed feed) {
         if (phase != Phase.JUMP) {
             return true;
+        }
+        if (incidentJump) {
+            return afterIncidentTick(feed);
         }
         boolean hit = false;
         for (; scanned < feed.events(); scanned++) {
@@ -189,6 +229,29 @@ public final class ClipPlayback {
         return false;
     }
 
+    /** WATCH-QOL: one tick of a jump to the next incident; the clip around it is timed as a key event's. */
+    private boolean afterIncidentTick(Feed feed) {
+        for (; scanned < feed.events(); scanned++) {
+            if (feed.incident(scanned)) {
+                target = feed.eventTick(scanned);
+                scanned++;
+                incidentJump = false;
+                liveUntil = target + afterTicks(MatchEventLevel.KEY, tickHz);
+                leadIn = (int) Math.max(0, Math.min(leadTicks(MatchEventLevel.KEY, tickHz), target - jumpFrom));
+                phase = leadIn > 1 ? Phase.LEAD_IN : Phase.LIVE;
+                return true;
+            }
+        }
+        if (feed.finished()) {
+            incidentJump = false;
+            target = feed.tick();
+            leadIn = 0;
+            phase = Phase.LIVE;
+            return true;
+        }
+        return false;
+    }
+
     /** The lead-in clip has been played (or cut short): the clip goes on live. */
     public void leadInDone() {
         if (phase == Phase.LEAD_IN) {
@@ -197,7 +260,7 @@ public final class ClipPlayback {
     }
 
     private int lead() {
-        return leadTicks(level, tickHz);
+        return leadTicks(incidentJump ? MatchEventLevel.KEY : level, tickHz);
     }
 
     private int after() {
@@ -262,6 +325,11 @@ public final class ClipPlayback {
             public MatchEventLevel eventLevel(int i) {
                 MatchEventLog log = live.events();
                 return log.get(i).level();
+            }
+
+            @Override
+            public boolean incident(int i) {
+                return NextIncident.isIncident(live.events().type(i));
             }
         };
     }

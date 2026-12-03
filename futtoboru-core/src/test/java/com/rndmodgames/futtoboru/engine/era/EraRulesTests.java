@@ -113,4 +113,21 @@ class EraRulesTests extends BaseTest {
         assertFalse(RulesProfile.fromEra(EraRules.at(LocalDate.of(1891, 8, 31)), 1890).penalties());
         assertTrue(RulesProfile.fromEra(EraRules.at(LocalDate.of(1891, 9, 1)), 1891).penalties());
     }
+
+    /** FROST-01: weather.frostShare is 1 when the era sets none, and follows a dated set/set-back window. */
+    @Test
+    void frostShareDefaultsToOffAndFollowsTheWindow() {
+        assertEquals(1.0, EraRules.frostShare(LocalDate.of(1890, 12, 20)), "core sets none yet: off");
+        String base = "{\"date\":\"1888-09-08\",\"parameters\":{\"weather\":{\"frostShare\":1}}}";
+        String ev = "[{\"id\":\"a\",\"kind\":\"authority\",\"authority\":\"press\",\"announced\":\"1890-11-25\","
+                + "\"effective\":\"1890-11-25\",\"effects\":[{\"param\":\"weather.frostShare\",\"op\":\"set\",\"value\":3}],"
+                + "\"message\":{\"key\":\"era.a\"}},{\"id\":\"b\",\"kind\":\"authority\",\"authority\":\"press\","
+                + "\"announced\":\"1891-01-22\",\"effective\":\"1891-01-22\",\"effects\":[{\"param\":\"weather.frostShare\","
+                + "\"op\":\"set\",\"value\":1}],\"message\":{\"key\":\"era.b\"}}]";
+        com.rndmodgames.futtoboru.system.data.EraProfile p = com.rndmodgames.futtoboru.system.data.EraProfile
+                .parse(base, List.of(ev));
+        assertEquals(1.0, EraRules.frostShare(p.at(LocalDate.of(1890, 11, 24))));
+        assertEquals(3.0, EraRules.frostShare(p.at(LocalDate.of(1890, 12, 20))));
+        assertEquals(1.0, EraRules.frostShare(p.at(LocalDate.of(1891, 1, 22))));
+    }
 }

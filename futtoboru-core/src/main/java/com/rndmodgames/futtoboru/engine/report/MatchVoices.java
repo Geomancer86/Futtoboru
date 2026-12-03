@@ -415,10 +415,11 @@ public final class MatchVoices {
         Bench bench = mine != null && mine == homeClub ? benchOf(match, homeClub, true)
                 : mine != null && mine == awayClub ? benchOf(match, awayClub, false) : null;
         List<Injury> injuries = new ArrayList<>();
-        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true) : List.<Hurt>of()) {
+        // ECS-INJ: a man the ECS engine hurt in play is told from his INJURY event ({@link #playLines}), not again
+        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true, false) : List.<Hurt>of()) {
             injuries.add(new Injury(true, h));
         }
-        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false) : List.<Hurt>of()) {
+        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false, false) : List.<Hurt>of()) {
             injuries.add(new Injury(false, h));
         }
         MatchEventLog log = MatchEvents.of(match);
@@ -526,6 +527,11 @@ public final class MatchVoices {
 
     /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
     static List<Hurt> hurtOf(Match match, Club club, boolean home) {
+        return hurtOf(match, club, home, true);
+    }
+
+    /** As {@link #hurtOf(Match, Club, boolean)}; ECS-INJ: without the men the ECS engine hurt in play unless asked. */
+    static List<Hurt> hurtOf(Match match, Club club, boolean home, boolean withInPlay) {
         Map<Long, String> byPerson = new HashMap<>();
         if (club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
@@ -537,7 +543,7 @@ public final class MatchVoices {
         List<Hurt> hurt = new ArrayList<>();
         List<MatchInjury> recorded = home ? match.getHomeInjuries() : match.getAwayInjuries();
         for (MatchInjury i : recorded != null ? recorded : List.<MatchInjury>of()) {
-            if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
+            if (i == null || i.getKindEnum() == null || i.getMinute() == null || !withInPlay && i.isInPlay()) {
                 continue;
             }
             String name = i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null;

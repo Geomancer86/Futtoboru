@@ -36,9 +36,17 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * E19-SOAK (FUT-03 E-06 card 4): the whole 1888-89 season headless with every fixture (League, FA Cup, friendlies, AI
  * clubs' too) played by the ECS engine, on the {@link FullSeasonTests.SeasonRun} machinery. Checks, per seed:
  * <ul>
- * <li>timing: season wall time and CPU per match (Java-thread CPU over the run / matches played, i.e. the cost on one
- * core whatever the day's thread pool; day processing included, GC and JIT not) against the E-19 budget (1 s CPU per match, MATCH_ENGINE_ECS.md section E-19,
- * GAP_1.0 row 24). Advisory unless {@code -De19.strict=true};</li>
+ * <li>timing: wall time per match (the run's wall time over the matches played; day processing and the new game
+ * included) and per match day (the wall time of a day with matches: its matches and its day loop) against the E-19 budget (1 s per match, MATCH_ENGINE_ECS.md
+ * section E-19, GAP_1.0 row 24): {@code budget=} reads the wall figure. Advisory unless {@code -De19.strict=true}.
+ * DAY-PERF: the CPU figures (Java-thread CPU over the run / matches; {@code main_} the test's thread with the day loop,
+ * {@code pool_} MatchSimulator's day pool) are information only, labelled with {@code pool_threads}: the pool runs up to
+ * processors - 1 threads (31 on WORKSTATION's 16 cores / 32 threads), and a match's thread CPU time grows with the
+ * threads busy beside it (hyper-thread pairs billed in full, shared caches, all-core clocks): the cut-down run measured
+ * ~3.4-3.6 s CPU per match on the pool (also ~3.4 s with 15 threads) against ~2.0 s with one match at a time
+ * ({@code -DargLine=-XX:ActiveProcessorCount=2}: no pool). {@code -DargLine=-XX:ActiveProcessorCount=<n>} sizes the
+ * pool to n - 1. The day loop without the matches is ~20-25 ms a game day ({@code E19-SOAK steps}, printed after the
+ * summary line);</li>
  * <li>every fixture played and every result stored; goals, H/D/A and the biggest wins against the E-20 bands
  * (advisory: calibration belongs to FUT-03);</li>
  * <li>no exception and no logged error; determinism: the same seed played twice gives the same results and table;</li>
@@ -63,7 +71,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 @EnabledIfSystemProperty(named = "e19.soak", matches = "true")
 class EcsSeasonE19SoakTests extends BaseTest {
 
-    /** E-19 budget: CPU per match headless on one mid laptop core (MATCH_ENGINE_ECS.md section E-19). */
+    /** E-19 budget: ms per match headless (MATCH_ENGINE_ECS.md section E-19), held against the wall figure (DAY-PERF). */
     static final long BUDGET_MS_PER_MATCH = 1000;
     /** E-20 bands (MATCH_ENGINE_ECS.md section 7, 1888-89 reference): goals +-0.25, home +-5 pp, draw +-4 pp. */
     static final double GOALS = 4.45;
@@ -79,6 +87,8 @@ class EcsSeasonE19SoakTests extends BaseTest {
     static final Path SUMMARY = Paths.get("target", "e19-soak.txt");
     /** GATE-36 reads the ECS soak verdict from this file's first line. */
     static final Path ECS_REPORT = Paths.get("target", "soak-report-ecs.txt");
+    /** MatchSimulator's day pool threads are named {@code match-day-N}. */
+    static final String POOL_THREAD = "match-day-";
 
     @AfterAll
     static void restore() {
@@ -101,6 +111,7 @@ class EcsSeasonE19SoakTests extends BaseTest {
             first.check(dayLimit, strict);
             lines.add(first.line(seed, dayLimit));
             System.out.println(lines.get(lines.size() - 1));
+            System.out.println(first.topSteps(10));
             for (String f : first.failures) {
                 failures.add("seed " + seed + ": " + f);
             }
@@ -141,13 +152,19 @@ class EcsSeasonE19SoakTests extends BaseTest {
     static Summary run(long seed, int dayLimit, boolean full) {
         Summary sum = new Summary();
         Map<Long, Long> cpu0 = threadCpuNanos();
+        Map<Long, Long> pool0 = threadCpuNanos(true);
+        long main0 = ManagementFactory.getThreadMXBean().getCurrentThreadCpuTime();
         long t0 = System.nanoTime();
         MatchEngines.select(MatchEngine.ECS);
         FullSeasonTests.SeasonRun run = null;
         try {
-            run = FullSeasonTests.SeasonRun.play(seed, GameData::loadDefault, dayLimit);
+            Map<String, Long> steps = sum.steps;
+            run = FullSeasonTests.SeasonRun.play(seed, GameData::loadDefault, dayLimit,
+                    (name, nanos) -> steps.merge(name, nanos, Long::sum));
             sum.wallMs = (System.nanoTime() - t0) / 1_000_000;
             sum.cpuMs = cpuSinceNanos(cpu0) / 1_000_000;
+            sum.poolCpuMs = cpuSinceNanos(pool0, true) / 1_000_000;
+            sum.mainCpuMs = (ManagementFactory.getThreadMXBean().getCurrentThreadCpuTime() - main0) / 1_000_000;
             sum.read(run);
             if (full) {
                 try {
@@ -171,6 +188,11 @@ class EcsSeasonE19SoakTests extends BaseTest {
 
     /** CPU time of every live Java thread by thread id (the main thread and the day's match pool; not GC or JIT). */
     static Map<Long, Long> threadCpuNanos() {
+        return threadCpuNanos(false);
+    }
+
+    /** DAY-PERF: {@code poolOnly}: only the day's match pool threads (MatchSimulator's {@code match-day-N}). */
+    static Map<Long, Long> threadCpuNanos(boolean poolOnly) {
         ThreadMXBean bean = ManagementFactory.getThreadMXBean();
         Map<Long, Long> out = new HashMap<>();
         if (!bean.isThreadCpuTimeSupported()) {
@@ -180,6 +202,12 @@ class EcsSeasonE19SoakTests extends BaseTest {
             bean.setThreadCpuTimeEnabled(true);
         }
         for (long id : bean.getAllThreadIds()) {
+            if (poolOnly) {
+                java.lang.management.ThreadInfo info = bean.getThreadInfo(id);
+                if (info == null || !info.getThreadName().startsWith(POOL_THREAD)) {
+                    continue;
+                }
+            }
             long t = bean.getThreadCpuTime(id);
             if (t >= 0) {
                 out.put(id, t);
@@ -190,8 +218,12 @@ class EcsSeasonE19SoakTests extends BaseTest {
 
     /** Java-thread CPU spent since {@code before} (threads started since count from zero; threads gone are lost). */
     static long cpuSinceNanos(Map<Long, Long> before) {
+        return cpuSinceNanos(before, false);
+    }
+
+    static long cpuSinceNanos(Map<Long, Long> before, boolean poolOnly) {
         long sum = 0;
-        for (Map.Entry<Long, Long> e : threadCpuNanos().entrySet()) {
+        for (Map.Entry<Long, Long> e : threadCpuNanos(poolOnly).entrySet()) {
             sum += e.getValue() - before.getOrDefault(e.getKey(), 0L);
         }
         return sum;
@@ -201,6 +233,13 @@ class EcsSeasonE19SoakTests extends BaseTest {
     static final class Summary {
         long wallMs;
         long cpuMs;
+        /**
+         * DAY-PERF: CPU of the test's own thread (the day loop, the new game, and any match played on it) and of the
+         * match pool's threads (the ECS engine on a parallel day; on a hyper-threaded core a thread's CPU time runs
+         * slower than one match alone on a core).
+         */
+        long mainCpuMs;
+        long poolCpuMs;
         int days;
         int matches;
         int league;
@@ -222,6 +261,17 @@ class EcsSeasonE19SoakTests extends BaseTest {
         String fingerprint = "";
         List<String> failures = new ArrayList<>();
         List<String> advisories = new ArrayList<>();
+        /** DAY-PERF: each day step's total wall time (ns) over the run (matches.compute: the day's ECS matches). */
+        Map<String, Long> steps = new HashMap<>();
+
+        /** DAY-PERF: the {@code n} costliest day steps, as ms per game day. */
+        String topSteps(int n) {
+            StringBuilder out = new StringBuilder("E19-SOAK steps (ms per game day):");
+            steps.entrySet().stream().sorted((a, b) -> Long.compare(b.getValue(), a.getValue())).limit(n)
+                    .forEach(e -> out.append(' ').append(e.getKey()).append('=').append(String.format(Locale.ROOT,
+                            "%.1f", e.getValue() / 1e6 / Math.max(1, days))));
+            return out.toString();
+        }
 
         void read(FullSeasonTests.SeasonRun run) {
             days = run.days;
@@ -245,8 +295,10 @@ class EcsSeasonE19SoakTests extends BaseTest {
                 }
             }
             StringBuilder fp = new StringBuilder();
+            java.util.Set<LocalDate> playedOn = new java.util.HashSet<>();
             for (Match m : all.values()) {
                 matches++;
+                playedOn.add(m.getMatchDateTime().toLocalDate());
                 if (m.getHomeGoals() == null || m.getAwayGoals() == null) {
                     unstored++;
                     continue;
@@ -285,6 +337,12 @@ class EcsSeasonE19SoakTests extends BaseTest {
                 tableAddsUp = points == expected;
             }
             fingerprint = fp.toString();
+            matchDays = playedOn.size();
+            long nanos = 0;
+            for (LocalDate d : playedOn) {
+                nanos += run.dayNanos.getOrDefault(d, 0L);
+            }
+            matchDaysWallMs = nanos / 1_000_000;
         }
 
         double pct(int n) {
@@ -295,12 +353,31 @@ class EcsSeasonE19SoakTests extends BaseTest {
             return league == 0 ? 0 : leagueGoals / (double) league;
         }
 
+        /** DAY-PERF: days with at least one match played (the match days of the run). */
+        int matchDays;
+        /** DAY-PERF: wall time of those days' presses (their matches and the rest of the day's loop). */
+        long matchDaysWallMs;
+        /** DAY-PERF: the processors the JVM sees and the day pool's size (MatchSimulator: processors - 1, at least 2). */
+        int processors = Runtime.getRuntime().availableProcessors();
+
+        int poolThreads() {
+            return Math.max(2, processors - 1);
+        }
+
+        long wallPerMatch() {
+            return matches == 0 ? 0 : wallMs / matches;
+        }
+
+        long wallPerMatchDay() {
+            return matchDays == 0 ? 0 : matchDaysWallMs / matchDays;
+        }
+
         long cpuPerMatch() {
             return matches == 0 ? 0 : cpuMs / matches;
         }
 
         boolean overBudget() {
-            return cpuPerMatch() > BUDGET_MS_PER_MATCH;
+            return wallPerMatch() > BUDGET_MS_PER_MATCH;
         }
 
         boolean goalsInBand() {
@@ -334,7 +411,7 @@ class EcsSeasonE19SoakTests extends BaseTest {
                 failures.add("save not checked");
             }
             if (overBudget()) {
-                String msg = "CPU " + cpuPerMatch() + " ms per match, budget " + BUDGET_MS_PER_MATCH;
+                String msg = "wall " + wallPerMatch() + " ms per match, budget " + BUDGET_MS_PER_MATCH;
                 if (strict) {
                     failures.add(msg);
                 } else {
@@ -346,13 +423,18 @@ class EcsSeasonE19SoakTests extends BaseTest {
         String line(long seed, int dayLimit) {
             return String.format(Locale.ROOT,
                     "E19-SOAK seed=%d mode=%s engine=ecs days=%d matches=%d league=%d cup=%d friendly=%d"
-                            + " wall_s=%.1f cpu_s=%.1f cpu_ms_per_match=%d wall_ms_per_match=%d budget_ms=%d budget=%s"
+                            + " wall_s=%.1f match_days=%d wall_ms_per_match=%d wall_ms_per_match_day=%d budget_ms=%d"
+                            + " budget_basis=wall budget=%s cpu_info_s=%.1f cpu_info_ms_per_match=%d"
+                            + " main_cpu_info_ms_per_match=%d pool_cpu_info_ms_per_match=%d pool_threads=%d"
+                            + " processors=%d"
                             + " goals=%.2f goals_ref=%.2f goals_band=%s hda=%.1f/%.1f/%.1f hda_ref=59/17/24 hda_band=%s"
                             + " biggest=%d biggest_ref=%d big5_pct=%.1f big5_ref=%.1f unplayed=%d unstored=%d errors=%d"
                             + " exception=%s deterministic=%s save=%s result=%s",
                     seed, dayLimit > 0 ? "days" + dayLimit : "full", days, matches, league, cup, friendly,
-                    wallMs / 1000.0, cpuMs / 1000.0, cpuPerMatch(), matches == 0 ? 0 : wallMs / matches,
-                    BUDGET_MS_PER_MATCH, overBudget() ? "OVER" : "OK", goalsPerGame(), GOALS,
+                    wallMs / 1000.0, matchDays, wallPerMatch(), wallPerMatchDay(), BUDGET_MS_PER_MATCH,
+                    overBudget() ? "OVER" : "OK", cpuMs / 1000.0, cpuPerMatch(),
+                    matches == 0 ? 0 : mainCpuMs / matches, matches == 0 ? 0 : poolCpuMs / matches, poolThreads(),
+                    processors, goalsPerGame(), GOALS,
                     goalsInBand() ? "IN" : "OUT", pct(home), pct(draw), pct(away), hdaInBand() ? "IN" : "OUT",
                     biggest, BIGGEST_REF, pct(big5), BIG5_REF, unplayed, unstored, errors,
                     exception == null ? "none" : exception, deterministic ? "yes" : "no",

@@ -458,6 +458,7 @@ public final class Signings {
             WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
             TurnProfessional.aiDaily(game, now, root); // AMATEUR-PRO (D31): AI clubs put paid terms to their amateurs
+            BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
     }
@@ -663,6 +664,7 @@ public final class Signings {
                     || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
                 continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
             }
+            TrialDays.aiDay(game, club, best, now, root, judges); // R-06b (D31): a trial day on its ground, then the offer
             Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
             if (pro) {
                 o.setWeeklyPence(s * 12);
