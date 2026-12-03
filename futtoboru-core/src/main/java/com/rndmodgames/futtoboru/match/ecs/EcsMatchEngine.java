@@ -143,6 +143,10 @@ public final class EcsMatchEngine {
         /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
         private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
         private boolean talked;
+        /** A-14A: ticks with the ball dead (restart pending) and throw-ins awarded; read after each tick, never hashed. */
+        private long deadBallTicks;
+        private int throwIns;
+        private boolean wasDead;
         /** F-12b: the live count behind the watched stats panel (the result's stats come from the log, MD-02h). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
@@ -271,6 +275,23 @@ public final class EcsMatchEngine {
             return tally;
         }
 
+        /** A-14A: ticks so far with the ball out of play or a restart pending (kick-offs and goal pauses included). */
+        public long deadBallTicks() {
+            return deadBallTicks;
+        }
+
+        /** A-14A: throw-ins awarded so far. */
+        public int throwIns() {
+            return throwIns;
+        }
+
+        /** A-14A: the tick profile's clock and how much of it the ball was dead, one line for logs and reports. */
+        public String tickStats() {
+            long t = s.world().tickCount();
+            return String.format(java.util.Locale.ROOT, "%s: %d ticks, %d dead-ball (%.1f %%)",
+                    TickProfile.of(s.world().params()), t, deadBallTicks, t == 0 ? 0.0 : 100.0 * deadBallTicks / t);
+        }
+
         /** The events so far (grows while the match is played). */
         public MatchEventLog events() {
             return s.events().log();
@@ -295,6 +316,14 @@ public final class EcsMatchEngine {
             s.events().afterTick();
             tally.afterTick();
             done++;
+            boolean dead = play.phase == PlayStateComponent.STOPPED;
+            if (dead) {
+                deadBallTicks++;
+                if (!wasDead && play.restartType() == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN) {
+                    throwIns++;
+                }
+            }
+            wasDead = dead;
             if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
                 talked = true;
                 for (Team t : autoTalks) {
