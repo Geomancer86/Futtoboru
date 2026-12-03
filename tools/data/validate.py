@@ -228,7 +228,9 @@ SPECS = {
                     # G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)
                     "reElectionPlaces": ("int", False), "reElectionFrom": ("int", False),
                     "reElectionUntil": ("int", False), "annualMeetingAfterDays": ("int", False),
-                    "annualMeetingConfidence": ("enum:confidence", False)},
+                    "annualMeetingConfidence": ("enum:confidence", False),
+                    # GD-PACK2: the level of the competition in the pyramid (1 = top); wins over the rule file
+                    "level": ("int", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),

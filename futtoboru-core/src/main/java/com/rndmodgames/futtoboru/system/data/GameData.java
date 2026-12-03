@@ -267,7 +267,7 @@ public class GameData {
         spec("competition", "id", "str!", "name", "str!", "longName", "str", "type", "enum:competition_type!",
                 "sources", "strs!", "notes", "str", "reElectionPlaces", "int", "reElectionFrom", "int",
                 "reElectionUntil", "int", "annualMeetingAfterDays", "int", "annualMeetingConfidence",
-                "enum:confidence");
+                "enum:confidence", "level", "int");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
@@ -816,6 +816,23 @@ public class GameData {
                 e == null ? null : e.getString("rule", null), e == null ? null : e.getString("round", null),
                 e != null && e.getBoolean("plusLeague", false), e == null ? 0 : e.getInt("count", 0),
                 e == null ? null : e.getString("confidence", null));
+    }
+
+    /**
+     * GD-PACK2: the entry rule of a cup's edition in a season ({@code <competition>-<season>}, e.g.
+     * {@code fa-cup-1890-91}), or null when the pack has no such edition or it has no {@code format}. Only the
+     * {@code format} field is read, never the edition's {@code participants}: a format is a RULE of the season (how
+     * many rounds, who skips them), so the rollover may take it from data; who enters comes from the save's own world
+     * (D17). That is why this lives here (the reference guard exempts GameData) and not in the engine.
+     */
+    public CupFormat cupFormat(String competitionId, String season) {
+        return competitionId == null || season == null ? null : cupFormat(get(EDITION, competitionId + "-" + season));
+    }
+
+    /** GD-PACK2: the {@code level} a competition record declares (1 = top), or null (then its rule file decides). */
+    public Integer competitionLevel(String competitionId) {
+        DataRecord c = competitionId == null ? null : get(COMPETITION, competitionId);
+        return c != null && c.has("level") ? c.integer("level") : null;
     }
 
     /**

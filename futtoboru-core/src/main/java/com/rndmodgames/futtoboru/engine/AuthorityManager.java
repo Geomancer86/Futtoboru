@@ -2277,7 +2277,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
                 currentGame, lastEdition, getMatchesForEdition(lastEdition),
-                SeasonCalendar.forSeason(startYear).withCup(cup.getDataId()).earlyRoundsAfterFirstDraw());
+                SeasonCalendar.forSeason(startYear).withCup(cup.getDataId()).earlyRoundsAfterFirstDraw(),
+                cupFormatOf(cup, startYear));
         nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
         nextEdition.setParticipantClubs(entry.entrants().size());
         nextEdition.setExemptClubsIds(new ArrayList<>(entry.exempt()));
@@ -2292,6 +2293,16 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // P2-14: drawn on the calendar's draw day by checkAndScheduleCupDraws (January), not on the opening day
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Opened the next cup edition: " + nextEdition.getName()
                 + ", drawn from " + cupCalendar(cup, nextEdition, currentDate).cupFirstDraw());
+    }
+
+    /**
+     * GD-PACK2: the season's entry rule (edition {@code format}) when the pack has one for the new edition; null
+     * (every edition of the shipped core data, until the 16 Dec pack) keeps the placeholders. A rule, not reference.
+     */
+    private static com.rndmodgames.futtoboru.system.data.CupFormat cupFormatOf(Competition cup, int startYear) {
+        com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
+        return data == null || cup.getDataId() == null ? null
+                : data.cupFormat(cup.getDataId(), com.rndmodgames.futtoboru.data.Season.label(startYear));
     }
 
     /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
