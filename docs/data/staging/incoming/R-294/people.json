@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "hector-bellerin-1995",
+    "firstName": "Héctor",
+    "lastName": "Bellerín",
+    "born": "1995-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-03-19; his club list holds Arsenal. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa, press-2017-0527-fa-cup-final-arsenal-chelsea, press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "francis-coquelin-1991",
+    "firstName": "Francis",
+    "lastName": "Coquelin",
+    "born": "1991-05-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-05-13; his club list holds Arsenal. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa, press-2017-0527-fa-cup-final-arsenal-chelsea. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "gabriel-paulista-1990",
+    "firstName": "Gabriel",
+    "lastName": "Paulista",
+    "born": "1990-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-11-26; his club list holds Arsenal. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jores-okore-1992",
+    "firstName": "Jores",
+    "lastName": "Okore",
+    "born": "1992-08-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-08-11; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ashley-westwood-1990",
+    "firstName": "Ashley",
+    "lastName": "Westwood",
+    "born": "1990-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-04-01; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "charles-n-zogbia-1986",
+    "firstName": "Charles",
+    "lastName": "N'Zogbia",
+    "born": "1986-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1986-05-28; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jack-grealish-1995",
+    "firstName": "Jack",
+    "lastName": "Grealish",
+    "born": "1995-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-09-10; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "christian-benteke-1990",
+    "firstName": "Christian",
+    "lastName": "Benteke",
+    "born": "1990-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-12-03; his club list holds Aston Villa / Liverpool. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa, press-2016-0228-league-cup-final-liverpool-manchester-city, press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "leandro-bacuna-1991",
+    "firstName": "Leandro",
+    "lastName": "Bacuna",
+    "born": "1991-08-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-08-21; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "nathan-baker-1991",
+    "firstName": "Nathan",
+    "lastName": "Baker",
+    "born": "1991-04-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-04-23; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "scott-sinclair-1989",
+    "firstName": "Scott",
+    "lastName": "Sinclair",
+    "born": "1989-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-03-25; his club list holds Aston Villa. Appears in press-2015-0530-fa-cup-final-arsenal-aston-villa. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "wayne-hennessey-1987",
+    "firstName": "Wayne",
+    "lastName": "Hennessey",
+    "born": "1987-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1987-01-24; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "joel-ward-1989",
+    "firstName": "Joel",
+    "lastName": "Ward",
+    "born": "1989-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-10-29; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "scott-dann-1987",
+    "firstName": "Scott",
+    "lastName": "Dann",
+    "born": "1987-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1987-02-14; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "damien-delaney-1981",
+    "firstName": "Damien",
+    "lastName": "Delaney",
+    "born": "1981-07-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1981-07-20; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "pape-souare-1990",
+    "firstName": "Pape",
+    "lastName": "Souaré",
+    "born": "1990-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-06-06; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "yannick-bolasie-1989",
+    "firstName": "Yannick",
+    "lastName": "Bolasie",
+    "born": "1989-05-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-05-24; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "connor-wickham-1993",
+    "firstName": "Connor",
+    "lastName": "Wickham",
+    "born": "1993-03-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-03-31; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jason-puncheon-1986",
+    "firstName": "Jason",
+    "lastName": "Puncheon",
+    "born": "1986-06-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1986-06-18; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "dwight-gayle-1989",
+    "firstName": "Dwight",
+    "lastName": "Gayle",
+    "born": "1989-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-10-17; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "adrian-mariappa-1986",
+    "firstName": "Adrian",
+    "lastName": "Mariappa",
+    "born": "1986-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1986-10-03; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "bakary-sako-1988",
+    "firstName": "Bakary",
+    "lastName": "Sako",
+    "born": "1988-04-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1988-04-26; his club list holds Crystal Palace. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "anthony-martial-1995",
+    "firstName": "Anthony",
+    "lastName": "Martial",
+    "born": "1995-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-12-05; his club list holds Manchester United. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united, press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0524-europa-league-final-ajax-manchester-united, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "marcus-rashford-1997",
+    "firstName": "Marcus",
+    "lastName": "Rashford",
+    "born": "1997-10-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=954"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-10-31; his club list holds Manchester United / eng. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united, press-2016-0527-england-v-australia, press-2016-0616-wales-v-england, press-2016-0627-iceland-v-england, press-2016-1115-england-v-spain, press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england, press-2017-0524-europa-league-final-ajax-manchester-united, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jesse-lingard-1992",
+    "firstName": "Jesse",
+    "lastName": "Lingard",
+    "born": "1992-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=964"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-12-15; his club list holds Manchester United / eng. Appears in press-2016-0521-fa-cup-final-crystal-palace-manchester-united, press-2016-1115-england-v-spain, press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england, press-2017-0524-europa-league-final-ajax-manchester-united, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "rob-holding-1995",
+    "firstName": "Rob",
+    "lastName": "Holding",
+    "born": "1995-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-09-20; his club list holds Arsenal. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "mohamed-elneny-1992",
+    "firstName": "Mohamed",
+    "lastName": "Elneny",
+    "born": "1992-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-07-11; his club list holds Arsenal. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea, press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "lucas-perez-1988",
+    "firstName": "Lucas",
+    "lastName": "Pérez",
+    "born": "1988-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1988-09-10; his club list holds Arsenal. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "alex-iwobi-1996",
+    "firstName": "Alex",
+    "lastName": "Iwobi",
+    "born": "1996-05-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-05-03; his club list holds Arsenal. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea, press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "n-golo-kante-1991",
+    "firstName": "N'Golo",
+    "lastName": "Kanté",
+    "born": "1991-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-03-29; his club list holds Chelsea. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "marcos-alonso-1990",
+    "firstName": "Marcos",
+    "lastName": "Alonso",
+    "born": "1990-12-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2014_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1990-12-28; the right man of the name for Sunderland 2013-14 (2014 League Cup final) (the same-name men staged earlier, ben-davies-1888 and marcos-alonso-1959, are other men). Appears at the staged final page."
+  },
+  {
+    "id": "michy-batshuayi-1993",
+    "firstName": "Michy",
+    "lastName": "Batshuayi",
+    "born": "1993-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-10-02; his club list holds Chelsea. Appears in press-2017-0527-fa-cup-final-arsenal-chelsea. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "kurt-zouma-1994",
+    "firstName": "Kurt",
+    "lastName": "Zouma",
+    "born": "1994-10-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-10-27; his club list holds Chelsea. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur, press-2017-0527-fa-cup-final-arsenal-chelsea. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "antonio-rudiger-1993",
+    "firstName": "Antonio",
+    "lastName": "Rüdiger",
+    "born": "1993-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-03-03; his club list holds Chelsea. Appears in press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "tiemoue-bakayoko-1865",
+    "firstName": "Tiémoué",
+    "lastName": "Bakayoko",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Tiémoué Bakayoko appears in press-2018-0519-fa-cup-final-chelsea-manchester-united as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "davide-zappacosta-1992",
+    "firstName": "Davide",
+    "lastName": "Zappacosta",
+    "born": "1992-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-06-11; his club list holds Chelsea. Appears in press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "trevoh-chalobah-1999",
+    "firstName": "Trevoh",
+    "lastName": "Chalobah",
+    "born": "1999-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1999-07-05; his club list holds Chelsea. Appears in press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "eric-bailly-1994",
+    "firstName": "Eric",
+    "lastName": "Bailly",
+    "born": "1994-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-04-12; his club list holds Manchester United. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton, press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "scott-mctominay-1996",
+    "firstName": "Scott",
+    "lastName": "McTominay",
+    "born": "1996-12-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-12-08; his club list holds Manchester United. Appears in press-2018-0519-fa-cup-final-chelsea-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "eric-dier-1994",
+    "firstName": "Eric",
+    "lastName": "Dier",
+    "born": "1994-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=949"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-01-15; his club list holds Tottenham Hotspur / eng. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur, press-2015-1113-spain-v-england, press-2015-1117-england-v-france, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0527-england-v-australia, press-2016-0602-england-v-portugal, press-2016-0611-russia-v-england, press-2016-0616-wales-v-england, press-2016-0620-slovakia-v-england, press-2016-0627-iceland-v-england, press-2016-1115-england-v-spain, press-2017-0322-germany-v-england, press-2017-0613-france-v-england, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "danny-rose-1990",
+    "firstName": "Danny",
+    "lastName": "Rose",
+    "born": "1990-07-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=951"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-07-02; his club list holds Tottenham Hotspur / eng. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0602-england-v-portugal, press-2016-0611-russia-v-england, press-2016-0616-wales-v-england, press-2016-0627-iceland-v-england, press-2016-1115-england-v-spain, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ryan-mason-1991",
+    "firstName": "Ryan",
+    "lastName": "Mason",
+    "born": "1991-06-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=942"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-06-13; his club list holds Tottenham Hotspur / eng. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur, press-2015-0331-italy-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "harry-kane-1993",
+    "firstName": "Harry",
+    "lastName": "Kane",
+    "born": "1993-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=941"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-07-28; his club list holds Tottenham Hotspur / eng. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur, press-2015-0327-england-v-lithuania, press-2015-0331-italy-v-england, press-2015-0905-san-marino-v-england, press-2015-0908-england-v-switzerland, press-2015-1009-england-v-estonia, press-2015-1012-lithuania-v-england, press-2015-1113-spain-v-england, press-2015-1117-england-v-france, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0602-england-v-portugal, press-2016-0611-russia-v-england, press-2016-0616-wales-v-england, press-2016-0620-slovakia-v-england, press-2016-0627-iceland-v-england, press-2017-0613-france-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "erik-lamela-1992",
+    "firstName": "Erik",
+    "lastName": "Lamela",
+    "born": "1992-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-03-04; his club list holds Tottenham Hotspur. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "roberto-soldado-1985",
+    "firstName": "Roberto",
+    "lastName": "Soldado",
+    "born": "1985-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1985-05-27; his club list holds Tottenham Hotspur. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ben-davies-1993",
+    "firstName": "Ben",
+    "lastName": "Davies",
+    "born": "1993-04-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2013_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54) gives birth 1993-04-24; the right man of the name for Swansea City 2012-13 (2013 League Cup final) (the same-name men staged earlier, ben-davies-1888 and marcos-alonso-1959, are other men). Appears at the staged final page. Country = the club nation rule (Swansea recorded as wales)."
+  },
+  {
+    "id": "benjamin-stambouli-1990",
+    "firstName": "Benjamin",
+    "lastName": "Stambouli",
+    "born": "1990-08-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-08-13; his club list holds Tottenham Hotspur. Appears in press-2015-0301-league-cup-final-chelsea-tottenham-hotspur. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "nathaniel-clyne-1991",
+    "firstName": "Nathaniel",
+    "lastName": "Clyne",
+    "born": "1991-04-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=939",
+      "https://www.englandstats.com/matches.php?mid=940"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-04-05; his club list holds Liverpool / eng. Appears in press-2014-1115-england-v-slovenia, press-2014-1118-scotland-v-england, press-2015-0327-england-v-lithuania, press-2015-0331-italy-v-england, press-2015-0614-slovenia-v-england, press-2015-0905-san-marino-v-england, press-2015-0908-england-v-switzerland, press-2015-1009-england-v-estonia, press-2015-1117-england-v-france, press-2016-0228-league-cup-final-liverpool-manchester-city, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0518-europa-league-final-liverpool-sevilla, press-2016-0527-england-v-australia, press-2016-0620-slovakia-v-england, press-2016-1115-england-v-spain, press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "emre-can-1994",
+    "firstName": "Emre",
+    "lastName": "Can",
+    "born": "1994-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-01-12; his club list holds Liverpool. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city, press-2016-0518-europa-league-final-liverpool-sevilla, press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "roberto-firmino-1991",
+    "firstName": "Roberto",
+    "lastName": "Firmino",
+    "born": "1991-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-10-02; his club list holds Liverpool. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city, press-2016-0518-europa-league-final-liverpool-sevilla, press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "adam-bogdan-1987",
+    "firstName": "Ádám",
+    "lastName": "Bogdán",
+    "born": "1987-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1987-09-27; his club list holds Liverpool. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "joe-allen-1990",
+    "firstName": "Joe",
+    "lastName": "Allen",
+    "born": "1990-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-03-14; his club list holds Liverpool. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city, press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jon-flanagan-1993",
+    "firstName": "Jon",
+    "lastName": "Flanagan",
+    "born": "1993-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-01-01; his club list holds Liverpool. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "fernando-manchester-city-1865",
+    "firstName": "",
+    "lastName": "Fernando",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Fernando appears in press-2016-0228-league-cup-final-liverpool-manchester-city as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "kelechi-iheanacho-1996",
+    "firstName": "Kelechi",
+    "lastName": "Iheanacho",
+    "born": "1996-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-10-03; his club list holds Manchester City. Appears in press-2016-0228-league-cup-final-liverpool-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "cedric-1865",
+    "firstName": "",
+    "lastName": "Cédric",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Cédric appears in press-2017-0226-efl-cup-final-manchester-united-southampton as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "jack-stephens-1994",
+    "firstName": "Jack",
+    "lastName": "Stephens",
+    "born": "1994-01-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-01-27; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "james-ward-prowse-1994",
+    "firstName": "James",
+    "lastName": "Ward-Prowse",
+    "born": "1994-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=965"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-11-01; his club list holds Southampton / eng. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "nathan-redmond-1994",
+    "firstName": "Nathan",
+    "lastName": "Redmond",
+    "born": "1994-03-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=965"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-03-06; his club list holds Southampton / eng. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton, press-2017-0322-germany-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "dusan-tadic-1988",
+    "firstName": "Dušan",
+    "lastName": "Tadić",
+    "born": "1988-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1988-11-20; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "manolo-gabbiadini-1991",
+    "firstName": "Manolo",
+    "lastName": "Gabbiadini",
+    "born": "1991-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-11-26; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "sofiane-boufal-1993",
+    "firstName": "Sofiane",
+    "lastName": "Boufal",
+    "born": "1993-09-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-09-17; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "shane-long-1987",
+    "firstName": "Shane",
+    "lastName": "Long",
+    "born": "1987-01-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1987-01-22; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "mouez-hassen-1995",
+    "firstName": "Mouez",
+    "lastName": "Hassen",
+    "born": "1995-03-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-03-05; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "sam-mcqueen-1995",
+    "firstName": "Sam",
+    "lastName": "McQueen",
+    "born": "1995-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-02-06; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "pierre-emile-hojbjerg-1995",
+    "firstName": "Pierre-Emile",
+    "lastName": "Højbjerg",
+    "born": "1995-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-08-05; his club list holds Southampton. Appears in press-2017-0226-efl-cup-final-manchester-united-southampton. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "calum-chambers-1995",
+    "firstName": "Calum",
+    "lastName": "Chambers",
+    "born": "1995-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=935",
+      "https://www.englandstats.com/matches.php?mid=937"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-01-20; his club list holds Arsenal / eng. Appears in press-2014-0903-england-v-norway, press-2014-1009-england-v-san-marino, press-2014-1012-estonia-v-england, press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "pierre-emerick-aubameyang-1989",
+    "firstName": "Pierre-Emerick",
+    "lastName": "Aubameyang",
+    "born": "1989-06-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-06-18; his club list holds Arsenal. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ainsley-maitland-niles-1997",
+    "firstName": "Ainsley",
+    "lastName": "Maitland-Niles",
+    "born": "1997-08-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-08-29; his club list holds Arsenal. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "danilo-1991",
+    "firstName": "",
+    "lastName": "Danilo",
+    "born": "1991-07-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-07-15; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "leroy-sane-1996",
+    "firstName": "Leroy",
+    "lastName": "Sané",
+    "born": "1996-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-01-11; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "bernardo-silva-1994",
+    "firstName": "Bernardo",
+    "lastName": "Silva",
+    "born": "1994-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-08-10; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "gabriel-jesus-1997",
+    "firstName": "Gabriel",
+    "lastName": "Jesus",
+    "born": "1997-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-04-03; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "phil-foden-2000",
+    "firstName": "Phil",
+    "lastName": "Foden",
+    "born": "2000-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 2000-05-28; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ederson-1993",
+    "firstName": "",
+    "lastName": "Ederson",
+    "born": "1993-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-08-17; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "aymeric-laporte-1994",
+    "firstName": "Aymeric",
+    "lastName": "Laporte",
+    "born": "1994-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-05-27; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "oleksandr-zinchenko-1996",
+    "firstName": "Oleksandr",
+    "lastName": "Zinchenko",
+    "born": "1996-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-12-15; his club list holds Manchester City. Appears in press-2018-0225-efl-cup-final-arsenal-manchester-city. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "danny-ward-1993",
+    "firstName": "Danny",
+    "lastName": "Ward",
+    "born": "1993-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-06-22; his club list holds Liverpool. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "david-soria-1993",
+    "firstName": "David",
+    "lastName": "Soria",
+    "born": "1993-04-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-04-04; his club list holds Sevilla. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "mariano-sevilla-fc-1865",
+    "firstName": "",
+    "lastName": "Mariano",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Mariano appears in press-2016-0518-europa-league-final-liverpool-sevilla as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "adil-rami-1985",
+    "firstName": "Adil",
+    "lastName": "Rami",
+    "born": "1985-12-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1985-12-27; his club list holds Sevilla. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "sergio-escudero-1865",
+    "firstName": "Sergio",
+    "lastName": "Escudero",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Sergio Escudero appears in press-2016-0518-europa-league-final-liverpool-sevilla as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "steven-nzonzi-1988",
+    "firstName": "Steven",
+    "lastName": "Nzonzi",
+    "born": "1988-12-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1988-12-15; his club list holds Sevilla. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "sergio-rico-1993",
+    "firstName": "Sergio",
+    "lastName": "Rico",
+    "born": "1993-09-01",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-09-01; his club list holds Sevilla. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "yevhen-konoplyanka-1989",
+    "firstName": "Yevhen",
+    "lastName": "Konoplyanka",
+    "born": "1989-09-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-09-29; his club list holds Sevilla. Appears in press-2016-0518-europa-league-final-liverpool-sevilla. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "andre-onana-1865",
+    "firstName": "André",
+    "lastName": "Onana",
+    "born": "1865",
+    "country": "netherlands",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: André Onana appears in press-2017-0524-europa-league-final-ajax-manchester-united as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "davinson-sanchez-1865",
+    "firstName": "Davinson",
+    "lastName": "Sánchez",
+    "born": "1865",
+    "country": "netherlands",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Davinson Sánchez appears in press-2017-0524-europa-league-final-ajax-manchester-united as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "matthijs-de-ligt-1999",
+    "firstName": "Matthijs",
+    "lastName": "de Ligt",
+    "born": "1999-08-12",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1999-08-12; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jairo-riedewald-1996",
+    "firstName": "Jaïro",
+    "lastName": "Riedewald",
+    "born": "1996-09-09",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-09-09; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "davy-klaassen-1993",
+    "firstName": "Davy",
+    "lastName": "Klaassen",
+    "born": "1993-02-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-02-21; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "lasse-schone-1986",
+    "firstName": "Lasse",
+    "lastName": "Schöne",
+    "born": "1986-05-27",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1986-05-27; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "hakim-ziyech-1993",
+    "firstName": "Hakim",
+    "lastName": "Ziyech",
+    "born": "1993-03-19",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-03-19; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "bertrand-traore-1995",
+    "firstName": "Bertrand",
+    "lastName": "Traoré",
+    "born": "1995-09-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-09-06; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "kasper-dolberg-1997",
+    "firstName": "Kasper",
+    "lastName": "Dolberg",
+    "born": "1997-10-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-10-06; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "amin-younes-1993",
+    "firstName": "Amin",
+    "lastName": "Younes",
+    "born": "1993-08-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-08-06; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "david-neres-1997",
+    "firstName": "David",
+    "lastName": "Neres",
+    "born": "1997-03-03",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-03-03; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "donny-van-de-beek-1997",
+    "firstName": "Donny",
+    "lastName": "van de Beek",
+    "born": "1997-04-18",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-04-18; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "frenkie-de-jong-1997",
+    "firstName": "Frenkie",
+    "lastName": "de Jong",
+    "born": "1997-05-12",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-05-12; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "diederik-boer-1980",
+    "firstName": "Diederik",
+    "lastName": "Boer",
+    "born": "1980-09-24",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1980-09-24; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "kenny-tete-1995",
+    "firstName": "Kenny",
+    "lastName": "Tete",
+    "born": "1995-10-09",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1995-10-09; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "heiko-westermann-1983",
+    "firstName": "Heiko",
+    "lastName": "Westermann",
+    "born": "1983-08-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1983-08-14; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "justin-kluivert-1999",
+    "firstName": "Justin",
+    "lastName": "Kluivert",
+    "born": "1999-05-05",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1999-05-05; his club list holds Ajax. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "henrikh-mkhitaryan-1989",
+    "firstName": "Henrikh",
+    "lastName": "Mkhitaryan",
+    "born": "1989-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1989-01-21; his club list holds Manchester United. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "timothy-fosu-mensah-1998",
+    "firstName": "Timothy",
+    "lastName": "Fosu-Mensah",
+    "born": "1998-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1998-01-02; his club list holds Manchester United. Appears in press-2017-0524-europa-league-final-ajax-manchester-united. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "casemiro-1992",
+    "firstName": "",
+    "lastName": "Casemiro",
+    "born": "1992-02-23",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-02-23; his club list holds Real Madrid. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "nacho-1990",
+    "firstName": "",
+    "lastName": "Nacho",
+    "born": "1990-01-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-01-18; his club list holds Real Madrid. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "marco-asensio-1996",
+    "firstName": "Marco",
+    "lastName": "Asensio",
+    "born": "1996-01-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-01-21; his club list holds Real Madrid. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "kiko-casilla-1986",
+    "firstName": "Kiko",
+    "lastName": "Casilla",
+    "born": "1986-10-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1986-10-02; his club list holds Real Madrid. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "theo-hernandez-1865",
+    "firstName": "Théo",
+    "lastName": "Hernández",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Théo Hernández appears in press-2018-0526-champions-league-final-real-madrid-liverpool as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "lucas-vazquez-1991",
+    "firstName": "Lucas",
+    "lastName": "Vázquez",
+    "born": "1991-07-01",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-07-01; his club list holds Real Madrid. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "loris-karius-1993",
+    "firstName": "Loris",
+    "lastName": "Karius",
+    "born": "1993-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-06-22; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "trent-alexander-arnold-1998",
+    "firstName": "Trent",
+    "lastName": "Alexander-Arnold",
+    "born": "1998-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1998-10-07; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "virgil-van-dijk-1991",
+    "firstName": "Virgil",
+    "lastName": "van Dijk",
+    "born": "1991-07-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1991-07-08; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "mohamed-salah-1992",
+    "firstName": "Mohamed",
+    "lastName": "Salah",
+    "born": "1992-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-06-15; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "sadio-mane-1992",
+    "firstName": "Sadio",
+    "lastName": "Mané",
+    "born": "1992-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-04-10; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "ragnar-klavan-1985",
+    "firstName": "Ragnar",
+    "lastName": "Klavan",
+    "born": "1985-10-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1985-10-30; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "dominic-solanke-1997",
+    "firstName": "Dominic",
+    "lastName": "Solanke",
+    "born": "1997-09-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-09-14; his club list holds Liverpool. Appears in press-2018-0526-champions-league-final-real-madrid-liverpool. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jamie-vardy-1987",
+    "firstName": "Jamie",
+    "lastName": "Vardy",
+    "born": "1987-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=943",
+      "https://www.englandstats.com/matches.php?mid=945"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1987-01-11; his club list holds eng. Appears in press-2015-0607-ireland-v-england, press-2015-0905-san-marino-v-england, press-2015-1009-england-v-estonia, press-2015-1012-lithuania-v-england, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0602-england-v-portugal, press-2016-0616-wales-v-england, press-2016-0620-slovakia-v-england, press-2016-0627-iceland-v-england, press-2016-1115-england-v-spain, press-2017-0322-germany-v-england, press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "dele-alli-1996",
+    "firstName": "Dele",
+    "lastName": "Alli",
+    "born": "1996-04-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=947",
+      "https://www.englandstats.com/matches.php?mid=948"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-04-11; his club list holds eng. Appears in press-2015-1009-england-v-estonia, press-2015-1012-lithuania-v-england, press-2015-1113-spain-v-england, press-2015-1117-england-v-france, press-2016-0326-germany-v-england, press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0602-england-v-portugal, press-2016-0611-russia-v-england, press-2016-0616-wales-v-england, press-2016-0620-slovakia-v-england, press-2016-0627-iceland-v-england, press-2017-0322-germany-v-england, press-2017-0613-france-v-england, press-2018-0323-netherlands-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "danny-ings-1992",
+    "firstName": "Danny",
+    "lastName": "Ings",
+    "born": "1992-07-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=948"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1992-07-23; his club list holds eng. Appears in press-2015-1012-lithuania-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "danny-drinkwater-1990",
+    "firstName": "Danny",
+    "lastName": "Drinkwater",
+    "born": "1990-03-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=952",
+      "https://www.englandstats.com/matches.php?mid=953"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-03-05; his club list holds eng. Appears in press-2016-0329-england-v-netherlands, press-2016-0522-england-v-turkey, press-2016-0527-england-v-australia. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "michael-keane-1993",
+    "firstName": "Michael",
+    "lastName": "Keane",
+    "born": "1993-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=965"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1993-01-11; his club list holds eng. Appears in press-2017-0322-germany-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "kieran-trippier-1990",
+    "firstName": "Kieran",
+    "lastName": "Trippier",
+    "born": "1990-09-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=968",
+      "https://www.englandstats.com/matches.php?mid=973"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1990-09-19; his club list holds eng. Appears in press-2017-0613-france-v-england, press-2017-1110-england-v-germany, press-2018-0323-netherlands-v-england, press-2018-0327-england-v-italy. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "jordan-pickford-1994",
+    "firstName": "Jordan",
+    "lastName": "Pickford",
+    "born": "1994-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=973",
+      "https://www.englandstats.com/matches.php?mid=975"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1994-03-07; his club list holds eng. Appears in press-2017-1110-england-v-germany, press-2018-0323-netherlands-v-england. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "harry-maguire-1865",
+    "firstName": "Harry",
+    "lastName": "Maguire",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=973",
+      "https://www.englandstats.com/matches.php?mid=974",
+      "https://www.englandstats.com/matches.php?mid=975"
+    ],
+    "notes": "R-294: Harry Maguire appears in press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england as printed; no Wikidata row with this exact label and a club statement at the club (or none returned) was found, so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "ruben-loftus-cheek-1996",
+    "firstName": "Ruben",
+    "lastName": "Loftus-Cheek",
+    "born": "1996-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=973",
+      "https://www.englandstats.com/matches.php?mid=974"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1996-01-23; his club list holds eng. Appears in press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "tammy-abraham-1997",
+    "firstName": "Tammy",
+    "lastName": "Abraham",
+    "born": "1997-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=973",
+      "https://www.englandstats.com/matches.php?mid=974"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-10-02; his club list holds eng. Appears in press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil. Country = the nation of the club (or England team) at which he appears."
+  },
+  {
+    "id": "joe-gomez-1997",
+    "firstName": "Joe",
+    "lastName": "Gomez",
+    "born": "1997-05-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=973",
+      "https://www.englandstats.com/matches.php?mid=974"
+    ],
+    "notes": "R-294: Wikidata (exact English label, footballer, full club statements p:P54/ps:P54, batch of <= 14 labels) gives birth 1997-05-23; his club list holds eng. Appears in press-2017-1110-england-v-germany, press-2017-1114-england-v-brazil, press-2018-0323-netherlands-v-england. Country = the nation of the club (or England team) at which he appears."
+  }
+]

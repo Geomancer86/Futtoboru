@@ -1,0 +1,26 @@
+[
+  {
+    "id": "london-stadium",
+    "name": "London Stadium",
+    "opened": 2012,
+    "capacity": 62500,
+    "ownedByClub": false,
+    "description": "Stadium at Queen Elizabeth Olympic Park, Stratford, London (the 2012 Olympic Stadium; names printed: Olympic Stadium 2012, The Stadium at Queen Elizabeth Olympic Park 2013-16, London Stadium). Opened 5 May 2012 (as printed); football capacity originally 60,000 under the lease terms, 62,500 regulated now, 68,013 seated in the infobox; owner London Stadium LLP (ultimately the Greater London Authority); anchor tenants West Ham United from the 2016 season (infobox 2016-present; no first-match date printed); coordinates 51.5386, -0.0164 (decimal as printed); cost 486 million pounds with 274 million for the 2013-16 renovations; architect Populous (formerly HOK Sport).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London_Stadium"
+    ],
+    "notes": "R-294: read through the fetch tool (a small model summarised the page; the first 100,000 characters only), so figures are unverified. West Ham United (club id west-ham-united) moved here from the Boleyn Ground (boleyn-ground-upton-park); squads dated 2016-17 or later belong at this ground."
+  },
+  {
+    "id": "king-power-stadium",
+    "name": "King Power Stadium",
+    "opened": 2002,
+    "capacity": 32259,
+    "ownedByClub": true,
+    "description": "Home of Leicester City, Leicester (Walkers Stadium 2002-2011, often called Filbert Way; the old ground is filbert-street). Opened 23 July 2002 (as printed); first match a friendly v Athletic Bilbao on 4 August 2002 (1-1); capacity 32,259; owner printed as King Power (the Leicester owners' company; the page does not say the club owns it, so ownedByClub follows the owner name); tenant Leicester City 2002-present; coordinates 52.6203, -1.1422 (decimal as printed); cost 35 to 37 million pounds; football record 32,241 (Leicester City v Sunderland, 8 August 2015); on 7 May 2016 Leicester City lifted the 2015-16 Premier League trophy here after a 3-1 win over Everton (printed).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/King_Power_Stadium"
+    ],
+    "notes": "R-294: read through the fetch tool (a small model summarised the page), so figures are unverified. Leicester City is staged under its early-name club id leicester-fosse; squads dated 2002-03 or later belong at this ground."
+  }
+]
