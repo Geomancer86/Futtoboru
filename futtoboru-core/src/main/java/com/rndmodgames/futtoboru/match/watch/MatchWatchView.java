@@ -76,7 +76,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * strip sits over the pitch (MD-02a). The pitch follows the feed level (MD-02d, {@link ClipPlayback}): every minute at
  * full; at key and extended, clips around the events of the level, the world run ahead between them under a
  * "minute N" card (the same ticks either way, so the same match). Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code S} stats,
- * {@code ESC} skip.
+ * {@code ESC} skip. WATCH-QOL: {@code N} jumps to the next incident ({@link NextIncident}), {@code M} swaps the stats
+ * panel to each man's count ({@link WatchMenTable}); a key line under the controls, a "why" tooltip on each control and
+ * a "match engine" note under the clock.
  *
  * <p>Owned by the game screen, which draws it in place of its own stage while it is {@link #active()}; call every
  * method on the render thread.
@@ -176,6 +178,19 @@ public final class MatchWatchView {
     /** C-14: view seconds of hold left after a goal (the picture stands still; the simulation is not touched) */
     private double holdLeft;
     private final VisTextButton statsButton;
+    /** WATCH-QOL: runs on to the next goal, disputed goal, injury, sending-off or penalty (key N) */
+    private final VisTextButton nextButton = new VisTextButton("");
+    /** WATCH-QOL: the stats panel shows each man's count instead of the sides' (key M) */
+    private boolean menView;
+    /** WATCH-QOL: the part of the stats panel the swap rebuilds (the team talk under it keeps its choice) */
+    private final VisTable statsBody = new VisTable();
+    private final VisTextButton menButton = new VisTextButton("");
+    /** the open stats panel carries the half-time talk (the men's list gets less room) */
+    private boolean statsTalks;
+    /** WATCH-QOL: the engine this match is played on, under the clock */
+    private final VisLabel engineNote = new VisLabel();
+    /** WATCH-QOL: the keys, one line under the controls */
+    private final VisLabel keysHint = new VisLabel();
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
@@ -345,6 +360,13 @@ public final class MatchWatchView {
         replayButton = new VisTextButton(LanguageModLoader.getValue("watch_replay"));
         replayButton.setDisabled(true);
         statsButton = new VisTextButton(LanguageModLoader.getValue("watch_stats"));
+        tip(menButton, "watch_tip_men"); // WATCH-QOL: the stats panel's swap, sides or each man
+        menButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleMenView();
+            }
+        });
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
         // MD-02b: the chips show the shirts the pitch draws, after the kit-clash rule
@@ -604,7 +626,9 @@ public final class MatchWatchView {
         scoreLabel.setWrap(true);
         column.add(scoreLabel).growX().row();
         minuteLabel.setColor(UiTheme.color("ticker.ink.soft"));
-        column.add(minuteLabel).center().padBottom(UiTheme.space("xs")).row();
+        column.add(minuteLabel).center().row();
+        dressEngineNote(engineNote, "ticker.ink.soft"); // WATCH-QOL
+        column.add(engineNote).center().padBottom(UiTheme.space("xs")).row();
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
 
         lines.top().left();
@@ -636,6 +660,46 @@ public final class MatchWatchView {
         return column;
     }
 
+    /** WATCH-QOL: "Match engine: ECS (beta)" in small soft type, the why on hover */
+    static VisLabel dressEngineNote(VisLabel note, String colour) {
+        note.setText(LanguageModLoader.getValue("watch_engine_note"));
+        note.setFontScale(UiTheme.fontScale("small"));
+        note.setColor(UiTheme.color(colour));
+        note.setAlignment(Align.center);
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tip(note, "watch_engine_tip");
+    }
+
+    /** WATCH-QOL: the keys line under the controls, small and wrapped to the column */
+    static VisLabel dressKeysHint(VisLabel hint, String colour) {
+        hint.setText(LanguageModLoader.getValue("watch_keys_hint"));
+        hint.setFontScale(UiTheme.fontScale("small"));
+        hint.setColor(UiTheme.color(colour));
+        hint.setWrap(true);
+        hint.setAlignment(Align.center);
+        return hint;
+    }
+
+    /** WATCH-QOL: the tooltip key of each speed button (why pick it) */
+    static String speedTipKey(double speed) {
+        return speed >= 4 ? "watch_tip_speed_4" : speed >= 2 ? "watch_tip_speed_2" : "watch_tip_speed_1";
+    }
+
+    /** WATCH-QOL: the tooltip key of each feed level button */
+    static String feedTipKey(MatchEventLevel level) {
+        return "watch_tip_" + feedKey(level).substring("watch_".length());
+    }
+
+    /** WATCH-QOL: the words of the stats panel's swap button: to the men, or back to the sides */
+    static String menButtonKey(boolean menView) {
+        return menView ? "watch_men_sides" : "watch_men_each";
+    }
+
+    /** WATCH-QOL: the most the men's list may take of the window's height before it scrolls (the panel stays in it) */
+    static float menPaneHeight(float worldH, float prefH, boolean talks) {
+        float room = worldH * (talks ? 0.32f : 0.5f);
+        return Math.max(0f, Math.min(prefH, room));
+    }
+
     /** whether the controls dock takes the front-end theme (any theme but the classic one) */
     private static boolean themedDock() {
         try {
@@ -663,6 +727,7 @@ public final class MatchWatchView {
                     }
                 }
             });
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, feedTipKey(level)); // WATCH-QOL: why this level
             group.add(b);
             feedButtons.add(b);
             t.add(b).growX();
@@ -804,10 +869,11 @@ public final class MatchWatchView {
                 setPaused(pauseButton.isChecked());
             }
         });
-        controls.add(pauseButton).growX();
+        controls.add(tip(pauseButton, "watch_tip_pause")).growX();
         ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
         for (final double s : SPEEDS) {
             final VisTextButton b = new VisTextButton((int) s + "x", UiTheme.style("button.toggle"));
+            tip(b, speedTipKey(s));
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
@@ -833,14 +899,23 @@ public final class MatchWatchView {
                 toggleReplay();
             }
         });
-        controls.add(replayButton).colspan(4).growX().row();
+        // WATCH-QOL: the replay and the jump to the next incident share a row
+        controls.add(tip(replayButton, "watch_tip_replay")).colspan(2).growX();
+        nextButton.setText(LanguageModLoader.getValue("watch_next"));
+        nextButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                nextIncident();
+            }
+        });
+        controls.add(tip(nextButton, "watch_tip_next")).colspan(2).growX().row();
         statsButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 toggleStats();
             }
         });
-        controls.add(statsButton).colspan(4).growX().row();
+        controls.add(tip(statsButton, "watch_tip_stats")).colspan(4).growX().row();
         labelsButton.setText(labelsText(frame.labelMode()));
         labelsButton.addListener(new ChangeListener() {
             @Override
@@ -848,7 +923,7 @@ public final class MatchWatchView {
                 cycleLabels();
             }
         });
-        controls.add(labelsButton).colspan(4).growX().row();
+        controls.add(tip(labelsButton, "watch_tip_labels")).colspan(4).growX().row();
         panelsButton.setText(LanguageModLoader.getValue("watch_panels"));
         panelsButton.addListener(new ChangeListener() {
             @Override
@@ -856,8 +931,8 @@ public final class MatchWatchView {
                 panels.toggleMenu();
             }
         });
-        controls.add(panelsButton).colspan(4).growX().row();
-        controls.add(skipButton).colspan(4).growX().row();
+        controls.add(tip(panelsButton, "watch_tip_panels")).colspan(4).growX().row();
+        controls.add(tip(skipButton, "watch_tip_skip")).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
             @Override
@@ -865,8 +940,15 @@ public final class MatchWatchView {
                 finish();
             }
         });
-        controls.add(resultButton).colspan(4).growX();
+        controls.add(resultButton).colspan(4).growX().row();
+        // WATCH-QOL: the keys, so the speed and jump keys are found without the menu
+        dressKeysHint(keysHint, themedDock() ? "text.secondary" : "ticker.ink.soft");
+        controls.add(keysHint).colspan(4).growX().padTop(UiTheme.space("xxs"));
         return controls;
+    }
+
+    private static <T extends Actor> T tip(T target, String key) {
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tip(target, key);
     }
 
     private void buildBanner() {
@@ -1146,6 +1228,31 @@ public final class MatchWatchView {
         skipButton.setDisabled(true);
         pauseButton.setDisabled(true);
         statsButton.setDisabled(true);
+        nextButton.setDisabled(true);
+    }
+
+    /** WATCH-QOL: whether the jump to the next incident may start now */
+    private boolean canJumpNow() {
+        return NextIncident.canJump(intro.active(), skipping, over(), viewer.replaying(), playback.phase(),
+                statsPanel.isVisible() || pauseMenu.isVisible() || halfTimeActive() || outroActive());
+    }
+
+    /**
+     * WATCH-QOL: runs the match on, not drawn, to the next goal, disputed goal, injury, sending-off or penalty and
+     * shows its lead-up (the button, key N). The match is ticked as always, so it is the same match; play resumes.
+     */
+    public void nextIncident() {
+        if (done || !canJumpNow()) {
+            return;
+        }
+        if (playback.jumpToIncident(feed)) {
+            autoReplayTick = -1;
+            holdLeft = 0;
+            if (viewer.paused()) {
+                setPaused(false);
+            }
+            Log.info(Log.UI_MATCH, "MatchWatchView", "jump to the next incident from tick " + live.world().tickCount());
+        }
     }
 
     /** Shows the clip of the last goal (the button, key R); while it plays, ends it. */
@@ -1251,6 +1358,10 @@ public final class MatchWatchView {
                     return true;
                 }
                 if (statsPanel.isVisible()) {
+                    if (keycode == Input.Keys.M) { // WATCH-QOL: the sides or each man
+                        toggleMenView();
+                        return true;
+                    }
                     if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
                             || (keycode == Input.Keys.S || keycode == Input.Keys.ESCAPE) && statsMode == StatsMode.LIVE) {
                         closeStats();
@@ -1277,6 +1388,13 @@ public final class MatchWatchView {
                     return true;
                 case Input.Keys.S:
                     toggleStats();
+                    return true;
+                case Input.Keys.M: // WATCH-QOL: the stats opened on each man's count
+                    menView = true;
+                    toggleStats();
+                    return true;
+                case Input.Keys.N: // WATCH-QOL
+                    nextIncident();
                     return true;
                 case Input.Keys.L:
                     cycleLabels();
@@ -1378,6 +1496,7 @@ public final class MatchWatchView {
             }
         }
         syncTicker();
+        nextButton.setDisabled(!canJumpNow()); // WATCH-QOL
         if (halfTimePanelPending && !halfTimeActive()) {
             halfTimePanelPending = false;
             if (!skipping && !over()) {
@@ -1703,12 +1822,14 @@ public final class MatchWatchView {
         statsPanel.add(title).center().padTop(UiTheme.space("xs")).row();
         statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
-        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-        statsPanel.add(new MatchStatsTable(MatchStats.fromEvents(live.events(), tally), homeClub.getName(),
-                awayClub.getName(), year, "ticker.ink", "ticker.ink.soft")).row();
+        boolean talks =mode == StatsMode.HALF_TIME && !session.readOnly();
+        statsTalks = talks;
+        fillStatsBody();
+        statsPanel.add(statsBody).row();
+        statsPanel.add(menButton).growX().padTop(UiTheme.space("xs")).row();
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("xs")).row();
-        if (mode == StatsMode.HALF_TIME && !session.readOnly()) {
+        if (talks) {
             statsPanel.add(teamTalks()).growX().padBottom(UiTheme.space("xs")).row();
         }
         VisTextButton go = new VisTextButton(LanguageModLoader.getValue(statsCloseKey(mode)));
@@ -1771,6 +1892,42 @@ public final class MatchWatchView {
         }
         live.order(managerSide, MatchCommand.Kind.TALK, talk.ordinal());
         Log.info(Log.UI_MATCH, "MatchWatchView", "team talk " + talk);
+    }
+
+    /** WATCH-QOL: the sides' table or each man's count (scrolled when the list is long), and the swap's words */
+    private void fillStatsBody() {
+        statsBody.clearChildren();
+        if (menView) {
+            WatchMenTable men = new WatchMenTable(
+                    com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.fromEvents(live.events()),
+                    homeClub.getName(), awayClub.getName(), surnameOf, "ticker.ink", "ticker.ink.soft");
+            men.pack();
+            VisScrollPane pane = new VisScrollPane(men);
+            pane.setFadeScrollBars(false);
+            pane.setScrollingDisabled(true, false);
+            statsBody.add(pane).width(men.getPrefWidth() + UiTheme.space("md"))
+                    .height(menPaneHeight(stage.getViewport().getWorldHeight(), men.getPrefHeight(), statsTalks));
+        } else {
+            int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+            statsBody.add(new MatchStatsTable(MatchStats.fromEvents(live.events(), tally), homeClub.getName(),
+                    awayClub.getName(), year, "ticker.ink", "ticker.ink.soft"));
+        }
+        menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));
+    }
+
+    /** WATCH-QOL: swaps the open stats panel between the sides and each man (its button, key M) */
+    public void toggleMenView() {
+        menView = !menView;
+        if (statsPanel.isVisible()) {
+            fillStatsBody();
+            statsPanel.pack();
+        }
+        Log.info(Log.UI_MATCH, "MatchWatchView", menView ? "stats: each man" : "stats: the sides");
+    }
+
+    /** WATCH-QOL: whether the stats panel shows each man's count */
+    public boolean menView() {
+        return menView;
     }
 
     private void closeStats() {
