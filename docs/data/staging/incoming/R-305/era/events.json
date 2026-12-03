@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "press-20181211-champions-league-2018-19-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-11",
+    "effective": "2018-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "monaco",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181211-champions-league-2018-19-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group A. Group A (all 12 matches, no British club in the group): 18 Sep 2018: Club Brugge 0-1 Borussia Dortmund | 18 Sep 2018: Monaco 1-2 Atlético Madrid | 3 Oct 2018: Atlético Madrid 3-1 Club Brugge | 3 Oct 2018: Borussia Dortmund 3-0 Monaco | 24 Oct 2018: Club Brugge 1-1 Monaco | 24 Oct 2018: Borussia Dortmund 4-0 Atlético Madrid | 6 Nov 2018: Monaco 0-4 Club Brugge | 6 Nov 2018: Atlético Madrid 2-0 Borussia Dortmund | 28 Nov 2018: Atlético Madrid 2-0 Monaco | 28 Nov 2018: Borussia Dortmund 0-0 Club Brugge | 11 Dec 2018: Club Brugge 0-0 Atlético Madrid | 11 Dec 2018: Monaco 0-2 Borussia Dortmund. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Borussia Dortmund P6 W4 D1 L1 GF10 GA2 Pts13; 2 Atlético Madrid P6 W4 D1 L1 GF9 GA6 Pts13; 3 Club Brugge P6 W1 D3 L2 GF6 GA5 Pts6; 4 Monaco P6 W0 D1 L5 GF2 GA14 Pts1. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181211-champions-league-2018-19-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-11",
+    "effective": "2018-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181211-champions-league-2018-19-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group B. Group B (a group with a British club (Tottenham Hotspur): only the 6 matches between the others are staged, no table): 18 Sep 2018: Barcelona 4-0 PSV Eindhoven | 3 Oct 2018: PSV Eindhoven 1-2 Inter Milan | 24 Oct 2018: Barcelona 2-0 Inter Milan | 6 Nov 2018: Inter Milan 1-1 Barcelona | 28 Nov 2018: PSV Eindhoven 1-2 Barcelona | 11 Dec 2018: Inter Milan 1-1 PSV Eindhoven. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181211-champions-league-2018-19-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-11",
+    "effective": "2018-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181211-champions-league-2018-19-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group C. Group C (a group with a British club (Liverpool): only the 6 matches between the others are staged, no table): 18 Sep 2018: Red Star Belgrade 0-0 Napoli | 3 Oct 2018: Paris Saint-Germain 6-1 Red Star Belgrade | 24 Oct 2018: Paris Saint-Germain 2-2 Napoli | 6 Nov 2018: Napoli 1-1 Paris Saint-Germain | 28 Nov 2018: Napoli 3-1 Red Star Belgrade | 11 Dec 2018: Red Star Belgrade 1-4 Paris Saint-Germain. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181211-champions-league-2018-19-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-11",
+    "effective": "2018-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "portugal",
+        "russia",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181211-champions-league-2018-19-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group D. Group D (all 12 matches, no British club in the group): 18 Sep 2018: Galatasaray 3-0 Lokomotiv Moscow | 18 Sep 2018: Schalke 04 1-1 Porto | 3 Oct 2018: Lokomotiv Moscow 0-1 Schalke 04 | 3 Oct 2018: Porto 1-0 Galatasaray | 24 Oct 2018: Lokomotiv Moscow 1-3 Porto | 24 Oct 2018: Galatasaray 0-0 Schalke 04 | 6 Nov 2018: Porto 4-1 Lokomotiv Moscow | 6 Nov 2018: Schalke 04 2-0 Galatasaray | 28 Nov 2018: Lokomotiv Moscow 2-0 Galatasaray | 28 Nov 2018: Porto 3-1 Schalke 04 | 11 Dec 2018: Galatasaray 2-3 Porto | 11 Dec 2018: Schalke 04 1-0 Lokomotiv Moscow. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Porto P6 W5 D1 L0 GF15 GA6 Pts16; 2 Schalke 04 P6 W3 D2 L1 GF6 GA4 Pts11; 3 Galatasaray P6 W1 D1 L4 GF5 GA8 Pts4; 4 Lokomotiv Moscow P6 W1 D0 L5 GF4 GA12 Pts3. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181212-champions-league-2018-19-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-12",
+    "effective": "2018-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece",
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181212-champions-league-2018-19-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group E. Group E (all 12 matches, no British club in the group): 19 Sep 2018: Ajax 3-0 AEK Athens | 19 Sep 2018: Benfica 0-2 Bayern Munich | 2 Oct 2018: Bayern Munich 1-1 Ajax | 2 Oct 2018: AEK Athens 2-3 Benfica | 23 Oct 2018: AEK Athens 0-2 Bayern Munich | 23 Oct 2018: Ajax 1-0 Benfica | 7 Nov 2018: Bayern Munich 2-0 AEK Athens | 7 Nov 2018: Benfica 1-1 Ajax | 27 Nov 2018: AEK Athens 0-2 Ajax | 27 Nov 2018: Bayern Munich 5-1 Benfica | 12 Dec 2018: Ajax 3-3 Bayern Munich | 12 Dec 2018: Benfica 1-0 AEK Athens. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Bayern Munich P6 W4 D2 L0 GF15 GA5 Pts14; 2 Ajax P6 W3 D3 L0 GF11 GA5 Pts12; 3 Benfica P6 W2 D1 L3 GF6 GA11 Pts7; 4 AEK Athens P6 W0 D0 L6 GF2 GA13 Pts0. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181212-champions-league-2018-19-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-12",
+    "effective": "2018-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181212-champions-league-2018-19-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group F. Group F (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 19 Sep 2018: Shakhtar Donetsk 2-2 TSG Hoffenheim | 2 Oct 2018: Lyon 2-2 Shakhtar Donetsk | 23 Oct 2018: TSG Hoffenheim 3-3 Lyon | 7 Nov 2018: Lyon 2-2 TSG Hoffenheim | 27 Nov 2018: TSG Hoffenheim 2-3 Shakhtar Donetsk | 12 Dec 2018: Shakhtar Donetsk 1-1 Lyon. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181212-champions-league-2018-19-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-12",
+    "effective": "2018-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181212-champions-league-2018-19-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group G. Group G (all 12 matches, no British club in the group): 19 Sep 2018: Real Madrid 3-0 Roma | 19 Sep 2018: Viktoria Plzeň 2-2 CSKA Moscow | 2 Oct 2018: CSKA Moscow 1-0 Real Madrid | 2 Oct 2018: Roma 5-0 Viktoria Plzeň | 23 Oct 2018: Roma 3-0 CSKA Moscow | 23 Oct 2018: Real Madrid 2-1 Viktoria Plzeň | 7 Nov 2018: CSKA Moscow 1-2 Roma | 7 Nov 2018: Viktoria Plzeň 0-5 Real Madrid | 27 Nov 2018: CSKA Moscow 1-2 Viktoria Plzeň | 27 Nov 2018: Roma 0-2 Real Madrid | 12 Dec 2018: Real Madrid 0-3 CSKA Moscow | 12 Dec 2018: Viktoria Plzeň 2-1 Roma. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Real Madrid P6 W4 D0 L2 GF12 GA5 Pts12; 2 Roma P6 W3 D0 L3 GF11 GA8 Pts9; 3 CSKA Moscow P6 W2 D1 L3 GF8 GA9 Pts7; 4 Viktoria Plzeň P6 W2 D1 L3 GF7 GA16 Pts7. The table is equal to the printed table for every row (order differs from the recomputed order: the page orders by head-to-head). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20181212-champions-league-2018-19-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-12",
+    "effective": "2018-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181212-champions-league-2018-19-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 group stage, group H. Group H (a group with a British club (Manchester United): only the 6 matches between the others are staged, no table): 19 Sep 2018: Valencia 0-2 Juventus | 2 Oct 2018: Juventus 3-0 Young Boys | 23 Oct 2018: Young Boys 1-1 Valencia | 7 Nov 2018: Valencia 3-1 Young Boys | 27 Nov 2018: Juventus 1-0 Valencia | 12 Dec 2018: Young Boys 2-1 Juventus. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191211-champions-league-2019-20-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-11",
+    "effective": "2019-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191211-champions-league-2019-20-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group A. Group A (all 12 matches, no British club in the group): 18 Sep 2019: Club Brugge 0-0 Galatasaray | 18 Sep 2019: Paris Saint-Germain 3-0 Real Madrid | 1 Oct 2019: Real Madrid 2-2 Club Brugge | 1 Oct 2019: Galatasaray 0-1 Paris Saint-Germain | 22 Oct 2019: Galatasaray 0-1 Real Madrid | 22 Oct 2019: Club Brugge 0-5 Paris Saint-Germain | 6 Nov 2019: Real Madrid 6-0 Galatasaray | 6 Nov 2019: Paris Saint-Germain 1-0 Club Brugge | 26 Nov 2019: Galatasaray 1-1 Club Brugge | 26 Nov 2019: Real Madrid 2-2 Paris Saint-Germain | 11 Dec 2019: Club Brugge 1-3 Real Madrid | 11 Dec 2019: Paris Saint-Germain 5-0 Galatasaray. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Paris Saint-Germain P6 W5 D1 L0 GF17 GA2 Pts16; 2 Real Madrid P6 W3 D2 L1 GF14 GA8 Pts11; 3 Club Brugge P6 W0 D3 L3 GF4 GA12 Pts3; 4 Galatasaray P6 W0 D2 L4 GF1 GA14 Pts2. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191211-champions-league-2019-20-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-11",
+    "effective": "2019-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191211-champions-league-2019-20-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group B. Group B (a group with a British club (Tottenham Hotspur): only the 6 matches between the others are staged, no table): 18 Sep 2019: Bayern Munich 3-0 Red Star Belgrade | 1 Oct 2019: Red Star Belgrade 3-1 Olympiacos | 22 Oct 2019: Olympiacos 2-3 Bayern Munich | 6 Nov 2019: Bayern Munich 2-0 Olympiacos | 26 Nov 2019: Red Star Belgrade 0-6 Bayern Munich | 11 Dec 2019: Olympiacos 1-0 Red Star Belgrade. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191211-champions-league-2019-20-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-11",
+    "effective": "2019-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "italy",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191211-champions-league-2019-20-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group C. Group C (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 18 Sep 2019: Dinamo Zagreb 4-0 Atalanta | 1 Oct 2019: Atalanta 1-2 Shakhtar Donetsk | 22 Oct 2019: Shakhtar Donetsk 2-2 Dinamo Zagreb | 6 Nov 2019: Dinamo Zagreb 3-3 Shakhtar Donetsk | 26 Nov 2019: Atalanta 2-0 Dinamo Zagreb | 11 Dec 2019: Shakhtar Donetsk 0-3 Atalanta. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191211-champions-league-2019-20-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-11",
+    "effective": "2019-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191211-champions-league-2019-20-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group D. Group D (all 12 matches, no British club in the group): 18 Sep 2019: Atlético Madrid 2-2 Juventus | 18 Sep 2019: Bayer Leverkusen 1-2 Lokomotiv Moscow | 1 Oct 2019: Lokomotiv Moscow 0-2 Atlético Madrid | 1 Oct 2019: Juventus 3-0 Bayer Leverkusen | 22 Oct 2019: Atlético Madrid 1-0 Bayer Leverkusen | 22 Oct 2019: Juventus 2-1 Lokomotiv Moscow | 6 Nov 2019: Lokomotiv Moscow 1-2 Juventus | 6 Nov 2019: Bayer Leverkusen 2-1 Atlético Madrid | 26 Nov 2019: Lokomotiv Moscow 0-2 Bayer Leverkusen | 26 Nov 2019: Juventus 1-0 Atlético Madrid | 11 Dec 2019: Atlético Madrid 2-0 Lokomotiv Moscow | 11 Dec 2019: Bayer Leverkusen 0-2 Juventus. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Juventus P6 W5 D1 L0 GF12 GA4 Pts16; 2 Atlético Madrid P6 W3 D1 L2 GF8 GA5 Pts10; 3 Bayer Leverkusen P6 W2 D0 L4 GF5 GA9 Pts6; 4 Lokomotiv Moscow P6 W1 D0 L5 GF4 GA11 Pts3. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191210-champions-league-2019-20-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-10",
+    "effective": "2019-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191210-champions-league-2019-20-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group E. Group E (a group with a British club (Liverpool): only the 6 matches between the others are staged, no table): 17 Sep 2019: Red Bull Salzburg 6-2 Genk | 2 Oct 2019: Genk 0-0 Napoli | 23 Oct 2019: Red Bull Salzburg 2-3 Napoli | 5 Nov 2019: Napoli 1-1 Red Bull Salzburg | 27 Nov 2019: Genk 1-4 Red Bull Salzburg | 10 Dec 2019: Napoli 4-0 Genk. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191210-champions-league-2019-20-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-10",
+    "effective": "2019-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191210-champions-league-2019-20-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group F. Group F (all 12 matches, no British club in the group): 17 Sep 2019: Inter Milan 1-1 Slavia Prague | 17 Sep 2019: Borussia Dortmund 0-0 Barcelona | 2 Oct 2019: Slavia Prague 0-2 Borussia Dortmund | 2 Oct 2019: Barcelona 2-1 Inter Milan | 23 Oct 2019: Slavia Prague 1-2 Barcelona | 23 Oct 2019: Inter Milan 2-0 Borussia Dortmund | 5 Nov 2019: Barcelona 0-0 Slavia Prague | 5 Nov 2019: Borussia Dortmund 3-2 Inter Milan | 27 Nov 2019: Slavia Prague 1-3 Inter Milan | 27 Nov 2019: Barcelona 3-1 Borussia Dortmund | 10 Dec 2019: Inter Milan 1-2 Barcelona | 10 Dec 2019: Borussia Dortmund 2-1 Slavia Prague. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Barcelona P6 W4 D2 L0 GF9 GA4 Pts14; 2 Borussia Dortmund P6 W3 D1 L2 GF8 GA8 Pts10; 3 Inter Milan P6 W2 D1 L3 GF10 GA9 Pts7; 4 Slavia Prague P6 W0 D2 L4 GF4 GA10 Pts2. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191210-champions-league-2019-20-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-10",
+    "effective": "2019-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "portugal",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191210-champions-league-2019-20-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group G. Group G (all 12 matches, no British club in the group): 17 Sep 2019: Lyon 1-1 Zenit Saint Petersburg | 17 Sep 2019: Benfica 1-2 RB Leipzig | 2 Oct 2019: Zenit Saint Petersburg 3-1 Benfica | 2 Oct 2019: RB Leipzig 0-2 Lyon | 23 Oct 2019: RB Leipzig 2-1 Zenit Saint Petersburg | 23 Oct 2019: Benfica 2-1 Lyon | 5 Nov 2019: Zenit Saint Petersburg 0-2 RB Leipzig | 5 Nov 2019: Lyon 3-1 Benfica | 27 Nov 2019: Zenit Saint Petersburg 2-0 Lyon | 27 Nov 2019: RB Leipzig 2-2 Benfica | 10 Dec 2019: Benfica 3-0 Zenit Saint Petersburg | 10 Dec 2019: Lyon 2-2 RB Leipzig. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 RB Leipzig P6 W3 D2 L1 GF10 GA8 Pts11; 2 Lyon P6 W2 D2 L2 GF9 GA8 Pts8; 3 Benfica P6 W2 D1 L3 GF10 GA11 Pts7; 4 Zenit Saint Petersburg P6 W2 D1 L3 GF7 GA9 Pts7. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20191210-champions-league-2019-20-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-10",
+    "effective": "2019-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191210-champions-league-2019-20-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 group stage, group H. Group H (a group with a British club (Chelsea): only the 6 matches between the others are staged, no table): 17 Sep 2019: Ajax 3-0 Lille | 2 Oct 2019: Valencia 0-3 Ajax | 23 Oct 2019: Lille 1-1 Valencia | 5 Nov 2019: Valencia 4-1 Lille | 27 Nov 2019: Lille 0-2 Ajax | 10 Dec 2019: Ajax 0-1 Valencia. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201209-champions-league-2020-21-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-09",
+    "effective": "2020-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "germany",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201209-champions-league-2020-21-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group A. Group A (all 12 matches, no British club in the group): 21 Oct 2020: Red Bull Salzburg 2-2 Lokomotiv Moscow | 21 Oct 2020: Bayern Munich 4-0 Atlético Madrid | 27 Oct 2020: Lokomotiv Moscow 1-2 Bayern Munich | 27 Oct 2020: Atlético Madrid 3-2 Red Bull Salzburg | 3 Nov 2020: Lokomotiv Moscow 1-1 Atlético Madrid | 3 Nov 2020: Red Bull Salzburg 2-6 Bayern Munich | 25 Nov 2020: Atlético Madrid 0-0 Lokomotiv Moscow | 25 Nov 2020: Bayern Munich 3-1 Red Bull Salzburg | 1 Dec 2020: Lokomotiv Moscow 1-3 Red Bull Salzburg | 1 Dec 2020: Atlético Madrid 1-1 Bayern Munich | 9 Dec 2020: Bayern Munich 2-0 Lokomotiv Moscow | 9 Dec 2020: Red Bull Salzburg 0-2 Atlético Madrid. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Bayern Munich P6 W5 D1 L0 GF18 GA5 Pts16; 2 Atlético Madrid P6 W2 D3 L1 GF7 GA8 Pts9; 3 Red Bull Salzburg P6 W1 D1 L4 GF10 GA17 Pts4; 4 Lokomotiv Moscow P6 W0 D3 L3 GF5 GA10 Pts3. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201209-champions-league-2020-21-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-09",
+    "effective": "2020-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201209-champions-league-2020-21-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group B. Group B (all 12 matches, no British club in the group): 21 Oct 2020: Real Madrid 2-3 Shakhtar Donetsk | 21 Oct 2020: Inter Milan 2-2 Borussia Mönchengladbach | 27 Oct 2020: Shakhtar Donetsk 0-0 Inter Milan | 27 Oct 2020: Borussia Mönchengladbach 2-2 Real Madrid | 3 Nov 2020: Shakhtar Donetsk 0-6 Borussia Mönchengladbach | 3 Nov 2020: Real Madrid 3-2 Inter Milan | 25 Nov 2020: Borussia Mönchengladbach 4-0 Shakhtar Donetsk | 25 Nov 2020: Inter Milan 0-2 Real Madrid | 1 Dec 2020: Shakhtar Donetsk 2-0 Real Madrid | 1 Dec 2020: Borussia Mönchengladbach 2-3 Inter Milan | 9 Dec 2020: Real Madrid 2-0 Borussia Mönchengladbach | 9 Dec 2020: Inter Milan 0-0 Shakhtar Donetsk. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Real Madrid P6 W3 D1 L2 GF11 GA9 Pts10; 2 Borussia Mönchengladbach P6 W2 D2 L2 GF16 GA9 Pts8; 3 Shakhtar Donetsk P6 W2 D2 L2 GF5 GA12 Pts8; 4 Inter Milan P6 W1 D3 L2 GF7 GA9 Pts6. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201209-champions-league-2020-21-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-09",
+    "effective": "2020-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "greece",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201209-champions-league-2020-21-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group C. Group C (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 21 Oct 2020: Olympiacos 1-0 Marseille | 27 Oct 2020: Porto 2-0 Olympiacos | 3 Nov 2020: Porto 3-0 Marseille | 25 Nov 2020: Marseille 0-2 Porto | 1 Dec 2020: Marseille 2-1 Olympiacos | 9 Dec 2020: Olympiacos 0-2 Porto. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201209-champions-league-2020-21-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-09",
+    "effective": "2020-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201209-champions-league-2020-21-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group D. Group D (a group with a British club (Liverpool): only the 6 matches between the others are staged, no table): 21 Oct 2020: Midtjylland 0-4 Atalanta | 27 Oct 2020: Atalanta 2-2 Ajax | 3 Nov 2020: Midtjylland 1-2 Ajax | 25 Nov 2020: Ajax 3-1 Midtjylland | 1 Dec 2020: Atalanta 1-1 Midtjylland | 9 Dec 2020: Ajax 0-1 Atalanta. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201208-champions-league-2020-21-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-08",
+    "effective": "2020-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201208-champions-league-2020-21-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group E. Group E (a group with a British club (Chelsea): only the 6 matches between the others are staged, no table): 20 Oct 2020: Rennes 1-1 Krasnodar | 28 Oct 2020: Sevilla 1-0 Rennes | 4 Nov 2020: Sevilla 3-2 Krasnodar | 24 Nov 2020: Krasnodar 1-2 Sevilla | 2 Dec 2020: Krasnodar 1-0 Rennes | 8 Dec 2020: Rennes 1-3 Sevilla. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201208-champions-league-2020-21-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-08",
+    "effective": "2020-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "italy",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201208-champions-league-2020-21-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group F. Group F (all 12 matches, no British club in the group): 20 Oct 2020: Zenit Saint Petersburg 1-2 Club Brugge | 20 Oct 2020: Lazio 3-1 Borussia Dortmund | 28 Oct 2020: Borussia Dortmund 2-0 Zenit Saint Petersburg | 28 Oct 2020: Club Brugge 1-1 Lazio | 4 Nov 2020: Zenit Saint Petersburg 1-1 Lazio | 4 Nov 2020: Club Brugge 0-3 Borussia Dortmund | 24 Nov 2020: Lazio 3-1 Zenit Saint Petersburg | 24 Nov 2020: Borussia Dortmund 3-0 Club Brugge | 2 Dec 2020: Borussia Dortmund 1-1 Lazio | 2 Dec 2020: Club Brugge 3-0 Zenit Saint Petersburg | 8 Dec 2020: Zenit Saint Petersburg 1-2 Borussia Dortmund | 8 Dec 2020: Lazio 2-2 Club Brugge. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Borussia Dortmund P6 W4 D1 L1 GF12 GA5 Pts13; 2 Lazio P6 W2 D4 L0 GF11 GA7 Pts10; 3 Club Brugge P6 W2 D2 L2 GF8 GA10 Pts8; 4 Zenit Saint Petersburg P6 W0 D1 L5 GF4 GA13 Pts1. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201208-champions-league-2020-21-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-08",
+    "effective": "2020-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201208-champions-league-2020-21-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group G. Group G (all 12 matches, no British club in the group): 20 Oct 2020: Dynamo Kyiv 0-2 Juventus | 20 Oct 2020: Barcelona 5-1 Ferencváros | 28 Oct 2020: Juventus 0-2 Barcelona | 28 Oct 2020: Ferencváros 2-2 Dynamo Kyiv | 4 Nov 2020: Barcelona 2-1 Dynamo Kyiv | 4 Nov 2020: Ferencváros 1-4 Juventus | 24 Nov 2020: Dynamo Kyiv 0-4 Barcelona | 24 Nov 2020: Juventus 2-1 Ferencváros | 2 Dec 2020: Juventus 3-0 Dynamo Kyiv | 2 Dec 2020: Ferencváros 0-3 Barcelona | 8 Dec 2020: Barcelona 0-3 Juventus | 8 Dec 2020: Dynamo Kyiv 1-0 Ferencváros. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Barcelona P6 W5 D0 L1 GF16 GA5 Pts15; 2 Juventus P6 W5 D0 L1 GF14 GA4 Pts15; 3 Dynamo Kyiv P6 W1 D1 L4 GF4 GA13 Pts4; 4 Ferencváros P6 W0 D1 L5 GF5 GA17 Pts1. The table is equal to the printed table for every row (order differs from the recomputed order: the page orders by head-to-head). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20201202-champions-league-2020-21-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-12-02",
+    "effective": "2020-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20201202-champions-league-2020-21-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 group stage, group H. Group H (a group with a British club (Manchester United): only the 6 matches between the others are staged, no table): 20 Oct 2020: RB Leipzig 2-0 İstanbul Başakşehir | 28 Oct 2020: İstanbul Başakşehir 0-2 Paris Saint-Germain | 4 Nov 2020: RB Leipzig 2-1 Paris Saint-Germain | 24 Nov 2020: Paris Saint-Germain 1-0 RB Leipzig | 2 Dec 2020: İstanbul Başakşehir 3-4 RB Leipzig | date not printed in the part read: Paris Saint-Germain 5-1 İstanbul Başakşehir. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified. A match whose date the part of the page read did not print is dated by the group event only (no date inferred)."
+  },
+  {
+    "id": "press-20211207-champions-league-2021-22-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-07",
+    "effective": "2021-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211207-champions-league-2021-22-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group A. Group A (a group with a British club (Manchester City): only the 6 matches between the others are staged, no table): 15 Sep 2021: Club Brugge 1-1 Paris Saint-Germain | 28 Sep 2021: RB Leipzig 1-2 Club Brugge | 19 Oct 2021: Paris Saint-Germain 3-2 RB Leipzig | 3 Nov 2021: RB Leipzig 2-2 Paris Saint-Germain | 24 Nov 2021: Club Brugge 0-5 RB Leipzig | 7 Dec 2021: Paris Saint-Germain 4-1 Club Brugge. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211207-champions-league-2021-22-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-07",
+    "effective": "2021-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211207-champions-league-2021-22-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group B. Group B (a group with a British club (Liverpool): only the 6 matches between the others are staged, no table): 15 Sep 2021: Atlético Madrid 0-0 Porto | 28 Sep 2021: Milan 1-2 Atlético Madrid | 19 Oct 2021: Porto 1-0 Milan | 3 Nov 2021: Milan 1-1 Porto | 24 Nov 2021: Atlético Madrid 0-1 Milan | 7 Dec 2021: Porto 1-3 Atlético Madrid. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211207-champions-league-2021-22-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-07",
+    "effective": "2021-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "netherlands",
+        "portugal",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211207-champions-league-2021-22-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group C. Group C (all 12 matches, no British club in the group): 15 Sep 2021: Beşiktaş 1-2 Borussia Dortmund | 15 Sep 2021: Sporting CP 1-5 Ajax | 28 Sep 2021: Ajax 2-0 Beşiktaş | 28 Sep 2021: Borussia Dortmund 1-0 Sporting CP | 19 Oct 2021: Beşiktaş 1-4 Sporting CP | 19 Oct 2021: Ajax 4-0 Borussia Dortmund | 3 Nov 2021: Borussia Dortmund 1-3 Ajax | 3 Nov 2021: Sporting CP 4-0 Beşiktaş | 24 Nov 2021: Beşiktaş 1-2 Ajax | 24 Nov 2021: Sporting CP 3-1 Borussia Dortmund | 7 Dec 2021: Ajax 4-2 Sporting CP | 7 Dec 2021: Borussia Dortmund 5-0 Beşiktaş. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Ajax P6 W6 D0 L0 GF20 GA5 Pts18; 2 Sporting CP P6 W3 D0 L3 GF14 GA12 Pts9; 3 Borussia Dortmund P6 W3 D0 L3 GF10 GA11 Pts9; 4 Beşiktaş P6 W0 D0 L6 GF3 GA19 Pts0. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211207-champions-league-2021-22-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-07",
+    "effective": "2021-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "moldova",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211207-champions-league-2021-22-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group D. Group D (all 12 matches, no British club in the group): 15 Sep 2021: Sheriff Tiraspol 2-0 Shakhtar Donetsk | 15 Sep 2021: Inter Milan 0-1 Real Madrid | 28 Sep 2021: Shakhtar Donetsk 0-0 Inter Milan | 28 Sep 2021: Real Madrid 1-2 Sheriff Tiraspol | 19 Oct 2021: Shakhtar Donetsk 0-5 Real Madrid | 19 Oct 2021: Inter Milan 3-1 Sheriff Tiraspol | 3 Nov 2021: Real Madrid 2-1 Shakhtar Donetsk | 3 Nov 2021: Sheriff Tiraspol 1-3 Inter Milan | 24 Nov 2021: Inter Milan 2-0 Shakhtar Donetsk | 24 Nov 2021: Sheriff Tiraspol 0-3 Real Madrid | 7 Dec 2021: Shakhtar Donetsk 1-1 Sheriff Tiraspol | 7 Dec 2021: Real Madrid 2-0 Inter Milan. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Real Madrid P6 W5 D0 L1 GF14 GA3 Pts15; 2 Inter Milan P6 W3 D1 L2 GF8 GA5 Pts10; 3 Sheriff Tiraspol P6 W2 D1 L3 GF7 GA11 Pts7; 4 Shakhtar Donetsk P6 W0 D2 L4 GF2 GA12 Pts2. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211208-champions-league-2021-22-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-08",
+    "effective": "2021-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "portugal",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211208-champions-league-2021-22-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group E. Group E (all 12 matches, no British club in the group): 14 Sep 2021: Barcelona 0-3 Bayern Munich | 14 Sep 2021: Dynamo Kyiv 0-0 Benfica | 29 Sep 2021: Benfica 3-0 Barcelona | 29 Sep 2021: Bayern Munich 5-0 Dynamo Kyiv | 20 Oct 2021: Barcelona 1-0 Dynamo Kyiv | 20 Oct 2021: Benfica 0-4 Bayern Munich | 2 Nov 2021: Bayern Munich 5-2 Benfica | 2 Nov 2021: Dynamo Kyiv 0-1 Barcelona | 23 Nov 2021: Dynamo Kyiv 1-2 Bayern Munich | 23 Nov 2021: Barcelona 0-0 Benfica | 8 Dec 2021: Bayern Munich 3-0 Barcelona | 8 Dec 2021: Benfica 2-0 Dynamo Kyiv. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Bayern Munich P6 W6 D0 L0 GF22 GA3 Pts18; 2 Benfica P6 W2 D2 L2 GF7 GA9 Pts8; 3 Barcelona P6 W2 D1 L3 GF2 GA9 Pts7; 4 Dynamo Kyiv P6 W0 D1 L5 GF1 GA11 Pts1. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211209-champions-league-2021-22-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-09",
+    "effective": "2021-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211209-champions-league-2021-22-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group F. Group F (a group with a British club (Manchester United): only the 6 matches between the others are staged, no table): 14 Sep 2021: Villarreal 2-2 Atalanta | 29 Sep 2021: Atalanta 1-0 Young Boys | 20 Oct 2021: Young Boys 1-4 Villarreal | 2 Nov 2021: Villarreal 2-0 Young Boys | 23 Nov 2021: Young Boys 3-3 Atalanta | 9 Dec 2021: Atalanta 2-3 Villarreal. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211208-champions-league-2021-22-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-08",
+    "effective": "2021-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211208-champions-league-2021-22-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group G. Group G (all 12 matches, no British club in the group): 14 Sep 2021: Sevilla 1-1 Red Bull Salzburg | 14 Sep 2021: Lille 0-0 VfL Wolfsburg | 29 Sep 2021: Red Bull Salzburg 2-1 Lille | 29 Sep 2021: VfL Wolfsburg 1-1 Sevilla | 20 Oct 2021: Red Bull Salzburg 3-1 VfL Wolfsburg | 20 Oct 2021: Lille 0-0 Sevilla | 2 Nov 2021: VfL Wolfsburg 2-1 Red Bull Salzburg | 2 Nov 2021: Sevilla 1-2 Lille | 23 Nov 2021: Sevilla 2-0 VfL Wolfsburg | 23 Nov 2021: Lille 1-0 Red Bull Salzburg | 8 Dec 2021: VfL Wolfsburg 1-3 Lille | 8 Dec 2021: Red Bull Salzburg 1-0 Sevilla. Table recomputed in code (pts = 3W+D, order by points, goal difference, goals scored; the page orders by head-to-head): 1 Lille P6 W3 D2 L1 GF7 GA4 Pts11; 2 Red Bull Salzburg P6 W3 D1 L2 GF8 GA6 Pts10; 3 Sevilla P6 W1 D3 L2 GF5 GA5 Pts6; 4 VfL Wolfsburg P6 W1 D2 L3 GF5 GA10 Pts5. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20211208-champions-league-2021-22-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-08",
+    "effective": "2021-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "russia",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211208-champions-league-2021-22-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 group stage, group H. Group H (a group with a British club (Chelsea): only the 6 matches between the others are staged, no table): 14 Sep 2021: Malmö FF 0-3 Juventus | 29 Sep 2021: Zenit Saint Petersburg 4-0 Malmö FF | 20 Oct 2021: Zenit Saint Petersburg 0-1 Juventus | 2 Nov 2021: Juventus 4-2 Zenit Saint Petersburg | 23 Nov 2021: Malmö FF 1-1 Zenit Saint Petersburg | 8 Dec 2021: Juventus 1-0 Malmö FF. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20190313-champions-league-2018-19-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-13",
+    "effective": "2019-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "netherlands",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190313-champions-league-2018-19-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 round of 16 (4 ties staged; ties involving British clubs are skipped). Scores home first: Atlético Madrid v Juventus: 20 Feb 2019: Atlético Madrid 2-0 Juventus; 12 Mar 2019: Juventus 3-0 Atlético Madrid; Juventus 3-2 on aggregate (leg sums checked in code: Atlético Madrid 2, Juventus 3) | Lyon v Barcelona: 19 Feb 2019: Lyon 0-0 Barcelona; 13 Mar 2019: Barcelona 5-1 Lyon; Barcelona 5-1 on aggregate (leg sums checked in code: Lyon 1, Barcelona 5) | Roma v Porto: 12 Feb 2019: Roma 2-1 Porto; 6 Mar 2019: Porto 3-1 Roma; Porto 4-3 on aggregate; second leg after extra time (leg sums checked in code: Roma 3, Porto 4) | Ajax v Real Madrid: 13 Feb 2019: Ajax 1-2 Real Madrid; 5 Mar 2019: Real Madrid 1-4 Ajax; Ajax 5-3 on aggregate (leg sums checked in code: Ajax 5, Real Madrid 3). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20190416-champions-league-2018-19-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-04-16",
+    "effective": "2019-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190416-champions-league-2018-19-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2018-19 quarter-final (1 tie staged; ties involving British clubs are skipped). Scores home first: Ajax v Juventus: 10 Apr 2019: Ajax 1-1 Juventus; 16 Apr 2019: Juventus 1-2 Ajax; Ajax 3-2 on aggregate (leg sums checked in code: Ajax 3, Juventus 2). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20200808-champions-league-2019-20-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-08",
+    "effective": "2020-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200808-champions-league-2019-20-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 round of 16 (4 ties staged; ties involving British clubs are skipped). Scores home first: Borussia Dortmund v Paris Saint-Germain: 18 Feb 2020: Borussia Dortmund 2-1 Paris Saint-Germain; 11 Mar 2020: Paris Saint-Germain 2-0 Borussia Dortmund; Paris Saint-Germain 3-2 on aggregate (leg sums checked in code: Borussia Dortmund 2, Paris Saint-Germain 3) | Atalanta v Valencia: 19 Feb 2020: Atalanta 4-1 Valencia; 10 Mar 2020: Valencia 3-4 Atalanta; Atalanta 8-4 on aggregate (leg sums checked in code: Atalanta 8, Valencia 4) | Lyon v Juventus: 26 Feb 2020: Lyon 1-0 Juventus; 7 Aug 2020: Juventus 2-1 Lyon; 2-2 on aggregate, Lyon on away goals; second leg played 7 Aug 2020 after the pandemic break (leg sums checked in code: Lyon 2, Juventus 2) | Napoli v Barcelona: 25 Feb 2020: Napoli 1-1 Barcelona; 8 Aug 2020: Barcelona 3-1 Napoli; Barcelona 4-2 on aggregate; second leg played 8 Aug 2020 after the pandemic break (leg sums checked in code: Napoli 2, Barcelona 4). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20200814-champions-league-2019-20-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-14",
+    "effective": "2020-08-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200814-champions-league-2019-20-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 quarter-final (3 ties staged; ties involving British clubs are skipped). Scores home first: RB Leipzig v Atlético Madrid: 13 Aug 2020: RB Leipzig 2-1 Atlético Madrid; single match, Estádio José Alvalade, Lisbon (single match) | Barcelona v Bayern Munich: 14 Aug 2020: Barcelona 2-8 Bayern Munich; single match, Estádio da Luz, Lisbon (single match) | Atalanta v Paris Saint-Germain: 12 Aug 2020: Atalanta 1-2 Paris Saint-Germain; single match, Estádio da Luz, Lisbon (single match). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20200819-champions-league-2019-20-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-19",
+    "effective": "2020-08-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200819-champions-league-2019-20-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 semi-final (2 ties staged; ties involving British clubs are skipped). Scores home first: Lyon v Bayern Munich: 19 Aug 2020: Lyon 0-3 Bayern Munich; single match, Estádio José Alvalade, Lisbon (single match) | RB Leipzig v Paris Saint-Germain: 18 Aug 2020: RB Leipzig 0-3 Paris Saint-Germain; single match, Estádio da Luz, Lisbon (single match). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210317-champions-league-2020-21-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-03-17",
+    "effective": "2021-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210317-champions-league-2020-21-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 round of 16 (5 ties staged; ties involving British clubs are skipped). Scores home first: Lazio v Bayern Munich: 23 Feb 2021: Lazio 1-4 Bayern Munich; 17 Mar 2021: Bayern Munich 2-1 Lazio; Bayern Munich 6-2 on aggregate (leg sums checked in code: Lazio 2, Bayern Munich 6) | Porto v Juventus: 17 Feb 2021: Porto 2-1 Juventus; 9 Mar 2021: Juventus 3-2 Porto; 4-4 on aggregate, Porto on away goals; second leg after extra time (leg sums checked in code: Porto 4, Juventus 4) | Barcelona v Paris Saint-Germain: 16 Feb 2021: Barcelona 1-4 Paris Saint-Germain; 10 Mar 2021: Paris Saint-Germain 1-1 Barcelona; Paris Saint-Germain 5-2 on aggregate (leg sums checked in code: Barcelona 2, Paris Saint-Germain 5) | Sevilla v Borussia Dortmund: 17 Feb 2021: Sevilla 2-3 Borussia Dortmund; 9 Mar 2021: Borussia Dortmund 2-2 Sevilla; Borussia Dortmund 5-4 on aggregate (leg sums checked in code: Sevilla 4, Borussia Dortmund 5) | Atalanta v Real Madrid: 24 Feb 2021: Atalanta 0-1 Real Madrid; 16 Mar 2021: Real Madrid 3-1 Atalanta; Real Madrid 4-1 on aggregate (leg sums checked in code: Atalanta 1, Real Madrid 4). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210413-champions-league-2020-21-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-04-13",
+    "effective": "2021-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210413-champions-league-2020-21-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2020-21 quarter-final (1 tie staged; ties involving British clubs are skipped). Scores home first: Bayern Munich v Paris Saint-Germain: 7 Apr 2021: Bayern Munich 2-3 Paris Saint-Germain; 13 Apr 2021: Paris Saint-Germain 0-1 Bayern Munich; 3-3 on aggregate, Paris Saint-Germain on away goals (leg sums checked in code: Bayern Munich 3, Paris Saint-Germain 3). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20220316-champions-league-2021-22-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-16",
+    "effective": "2022-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220316-champions-league-2021-22-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 round of 16 (4 ties staged; ties involving British clubs are skipped). Scores home first: Red Bull Salzburg v Bayern Munich: 16 Feb 2022: Red Bull Salzburg 1-1 Bayern Munich; 8 Mar 2022: Bayern Munich 7-1 Red Bull Salzburg; Bayern Munich 8-2 on aggregate (leg sums checked in code: Red Bull Salzburg 2, Bayern Munich 8) | Benfica v Ajax: 23 Feb 2022: Benfica 2-2 Ajax; 15 Mar 2022: Ajax 0-1 Benfica; Benfica 3-2 on aggregate (leg sums checked in code: Benfica 3, Ajax 2) | Villarreal v Juventus: 22 Feb 2022: Villarreal 1-1 Juventus; 16 Mar 2022: Juventus 0-3 Villarreal; Villarreal 4-1 on aggregate (leg sums checked in code: Villarreal 4, Juventus 1) | Paris Saint-Germain v Real Madrid: 15 Feb 2022: Paris Saint-Germain 1-0 Real Madrid; 9 Mar 2022: Real Madrid 3-1 Paris Saint-Germain; Real Madrid 3-2 on aggregate (leg sums checked in code: Paris Saint-Germain 2, Real Madrid 3). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20220412-champions-league-2021-22-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-12",
+    "effective": "2022-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220412-champions-league-2021-22-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Champions League 2021-22 quarter-final (1 tie staged; ties involving British clubs are skipped). Scores home first: Villarreal v Bayern Munich: 6 Apr 2022: Villarreal 1-0 Bayern Munich; 12 Apr 2022: Bayern Munich 1-1 Villarreal; Villarreal 2-1 on aggregate (leg sums checked in code: Villarreal 2, Bayern Munich 1). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20200823-champions-league-2019-20-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-23",
+    "effective": "2020-08-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200823-champions-league-2019-20-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_UEFA_Champions_League_final"
+    ],
+    "notes": "R-305: UEFA Champions League 2019-20 final: Paris Saint-Germain 0-1 Bayern Munich (a single match in Lisbon after the pandemic break). 23 Aug 2020, kick-off 20:00 (UTC+1), Estádio da Luz, Lisbon, attendance 0 (played behind closed doors), referee Daniele Orsato (Italy), half-time 0-0. Goal: Kingsley Coman 59' (Bayern). Yellow cards: Alphonso Davies 28', Leandro Paredes 52', Serge Gnabry 52', Neymar 81', Thiago Silva 83', Layvin Kurzawa 86', Thomas Müller 90+4'; no red card printed. Man of the match: Kingsley Coman. Paris Saint-Germain XI (manager Thomas Tuchel; captain Thiago Silva): Keylor Navas, Thilo Kehrer, Thiago Silva, Presnel Kimpembe, Juan Bernat, Ander Herrera, Marquinhos, Leandro Paredes, Ángel Di María, Kylian Mbappé, Neymar. Substitutes used: Marco Verratti (65'), Julian Draxler (72'), Layvin Kurzawa (80'), Eric Maxim Choupo-Moting (80'); off: Leandro Paredes 65', Ander Herrera 72', Juan Bernat 80', Ángel Di María 80'; pairings not printed. Named substitutes not used: Sergio Rico, Marcin Bułka, Abdou Diallo, Mitchel Bakker, Colin Dagba, Pablo Sarabia, Idrissa Gueye, Mauro Icardi. Bayern Munich XI (manager Hansi Flick; captain Manuel Neuer): Manuel Neuer, Joshua Kimmich, Jérôme Boateng, David Alaba, Alphonso Davies, Thiago, Leon Goretzka, Serge Gnabry, Thomas Müller, Kingsley Coman, Robert Lewandowski. Substitutes used: Niklas Süle (25', for Jérôme Boateng), Philippe Coutinho (68'), Ivan Perišić (68'), Corentin Tolisso (86'); off: Serge Gnabry 68', Kingsley Coman 68', Thiago 86'; pairings of Coutinho and Perišić not printed. Named substitutes not used: Sven Ulreich, Ron-Thorben Hoffmann, Álvaro Odriozola, Benjamin Pavard, Lucas Hernández, Javi Martínez, Michaël Cuisance, Joshua Zirkzee. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200821-europa-league-2019-20-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-21",
+    "effective": "2020-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200821-europa-league-2019-20-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_UEFA_Europa_League_final"
+    ],
+    "notes": "R-305: UEFA Europa League 2019-20 final: Sevilla 3-2 Inter Milan (Cologne, behind closed doors). 21 Aug 2020, kick-off 21:00 (UTC+2), RheinEnergieStadion, Cologne, attendance 0 (held behind closed doors because of the pandemic), referee Danny Makkelie (Netherlands). Half-time score not printed as a line (the first-half statistics show two goals each, so 2-2). Goals: Romelu Lukaku 5' (penalty, Inter), Luuk de Jong 12' (Sevilla), Luuk de Jong 33' (Sevilla), Diego Godín 36' (Inter), Lukaku 74' (own goal, Sevilla). Yellow cards: Diego Carlos 4', Éver Banega 45', Antonio Conte 18' (manager), Nicolò Barella 41', Alessandro Bastoni 55', Roberto Gagliardini 73'; no red card. Man of the match: Luuk de Jong. Sevilla XI (manager Julen Lopetegui; captain Jesús Navas): Yassine Bounou, Jesús Navas, Jules Koundé, Diego Carlos, Sergio Reguilón, Joan Jordán, Fernando, Éver Banega, Lucas Ocampos, Luuk de Jong, Suso. Substitutes used: Munir (71'), Franco Vázquez (77'), Youssef En-Nesyri (85'), Nemanja Gudelj (86'); off: Lucas Ocampos 71', Suso 77', Luuk de Jong 85', Diego Carlos 86'. Named substitutes not used: Tomáš Vaclík, Javi Díaz, Sergi Gómez, Sergio Escudero, Genaro Rodríguez, Pablo Pérez, Óliver Torres, José Lara. Inter Milan XI (manager Antonio Conte; captain Samir Handanović): Samir Handanović, Diego Godín, Stefan de Vrij, Alessandro Bastoni, Danilo D'Ambrosio, Nicolò Barella, Marcelo Brozović, Roberto Gagliardini, Ashley Young, Romelu Lukaku, Lautaro Martínez. Substitutes used: Victor Moses (78'), Christian Eriksen (78'), Alexis Sánchez (78'), Antonio Candreva (90'); off: Danilo D'Ambrosio 78', Roberto Gagliardini 78', Lautaro Martínez 78', Diego Godín 90'; pairings not printed. Named substitutes not used: Daniele Padelli, Andrea Ranocchia, Lorenzo Pirola, Cristiano Biraghi, Milan Škriniar, Stefano Sensi, Borja Valero, Sebastiano Esposito. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220525-europa-conference-league-2021-22-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-25",
+    "effective": "2022-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220525-europa-conference-league-2021-22-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-305: UEFA Europa Conference League 2021-22 final (the first): Roma 1-0 Feyenoord, Tirana. 25 May 2022, kick-off 21:00 (UTC+2), Arena Kombëtare, Tirana, attendance 19,597, referee István Kovács (Romania), half-time 1-0. Goal: Nicolò Zaniolo 32' (Roma). Cards: Roma Lorenzo Pellegrini 37', Nicola Zalewski 66', Rui Patrício 84', Leonardo Spinazzola 90+4' (and Salvatore Foti, staff, 59'); Feyenoord Gernot Trauner 25'. Man of the match: Chris Smalling. Roma XI (manager José Mourinho; captain Lorenzo Pellegrini): Rui Patrício, Rick Karsdorp, Roger Ibañez, Bryan Cristante, Chris Smalling, Lorenzo Pellegrini, Tammy Abraham, Nicolò Zaniolo, Gianluca Mancini, Nicola Zalewski, Henrikh Mkhitaryan. Substitutes used: Sérgio Oliveira (17', for Henrikh Mkhitaryan), Leonardo Spinazzola (67'), Jordan Veretout (67'), Matías Viña (89', for Rick Karsdorp), Eldor Shomurodov (89', for Tammy Abraham); off at 67': Nicola Zalewski and Nicolò Zaniolo; pairings of the 67' changes not printed. Named substitutes not used: Daniel Fuzato, Ainsley Maitland-Niles, Marash Kumbulla, Edoardo Bove, Carles Pérez, Felix Afena-Gyan, Stephan El Shaarawy (the page prints these as the named substitutes with no minute; the page does not call them unused). Feyenoord XI (manager Arne Slot; captain Justin Bijlow): Justin Bijlow, Lutsharel Geertruida, Marcos Senesi, Tyrell Malacia, Luis Sinisterra, Orkun Kökçü, Reiss Nelson, Fredrik Aursnes, Gernot Trauner, Guus Til, Cyriel Dessers. Substitutes used: Jens Toornstra (59', for Guus Til), Marcus Holmgren Pedersen (74'), Bryan Linssen (74'), Alireza Jahanbakhsh (88'), Patrik Wålemark (88'); off: Reiss Nelson and Gernot Trauner 74', Tyrell Malacia and Orkun Kökçü 88'; pairings of those changes not printed. Named substitutes not used: Valentin Cojocaru, Ofir Marciano, Thijs Jansen, Philippe Sandler, Ramon Hendriks, Denzel Hall, Jorrit Hendrix (the page prints these as the named substitutes with no minute; the page does not call them unused). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20180815-super-cup-2018",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-08-15",
+    "effective": "2018-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180815-super-cup-2018",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_UEFA_Super_Cup"
+    ],
+    "notes": "R-305: UEFA Super Cup 2018: Real Madrid 2-4 Atlético Madrid after extra time (Tallinn). 15 Aug 2018, kick-off 22:00 (UTC+3), Lilleküla Stadium, Tallinn, attendance 12,424, referee Szymon Marciniak (Poland), half-time score not printed as a line (one goal each in the first-half statistics). Goals: Karim Benzema 27', Sergio Ramos 63' (penalty) for Real Madrid; Diego Costa 1' and 79', Saúl 98', Koke 104' for Atlético Madrid (both Atlético goals after 90 minutes in extra time: Saúl and Koke). Yellow cards: Marco Asensio 35', Marcelo 54', Luka Modrić 101', Dani Ceballos 90+1', Sergio Ramos 112'; Ángel Correa 60', Diego Costa 62', Vitolo 105+3'. Man of the match: Diego Costa. Real Madrid XI (manager Julen Lopetegui; captain Sergio Ramos): Keylor Navas, Dani Carvajal, Sergio Ramos, Raphaël Varane, Marcelo, Casemiro, Toni Kroos, Isco, Gareth Bale, Karim Benzema, Marco Asensio. Substitutes used: Luka Modrić (57'), Dani Ceballos (76'), Lucas Vázquez (83'), Borja Mayoral (102'); off (matched by minute only, the page names no pairing): Marco Asensio 57', Casemiro 76', Isco 83', Toni Kroos 102'. Named substitutes not used: Kiko Casilla, Andriy Lunin, Nacho, Sergio Reguilón, Javi Sánchez, Marcos Llorente, Federico Valverde, Vinícius Júnior. Atlético Madrid XI (manager Germán Burgos (Diego Simeone was serving a touchline ban); captain Diego Godín): Jan Oblak, Juanfran, Stefan Savić, Diego Godín, Lucas Hernandez, Thomas Lemar, Rodri, Saúl, Koke, Diego Costa, Antoine Griezmann. Substitutes used: Ángel Correa (57'), Vitolo (71'), Thomas Partey (90+1'), José Giménez (109'); off (matched by minute only): Antoine Griezmann 57', Rodri 71', Thomas Lemar 90+1', Diego Costa 109'. Named substitutes not used: Antonio Adán, Álex dos Santos, Filipe Luís, Santiago Arias, Gelson Martins, Nikola Kalinić. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200924-super-cup-2020",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-24",
+    "effective": "2020-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "hungary",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200924-super-cup-2020",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_UEFA_Super_Cup"
+    ],
+    "notes": "R-305: UEFA Super Cup 2020: Bayern Munich 2-1 Sevilla after extra time (Budapest). 24 Sep 2020, kick-off 21:00 (UTC+2), Puskás Aréna, Budapest, attendance 15,180 (the page says the pilot allowed up to 30% of capacity; the capacity is not printed), referee Anthony Taylor (England), half-time score not printed as a line (one goal each in the first-half statistics). Goals: Lucas Ocampos 13' (penalty, Sevilla), Leon Goretzka 34' (Bayern), Javi Martínez 104' (Bayern, extra time). Yellow cards: David Alaba 12', Lucas Hernandez 90+1' (Bayern); Joan Jordán 45+1', Jules Koundé 55', Fernando 70', Sergio Escudero 119' (Sevilla); Hasan Salihamidžić (Bayern staff) 64', Pablo Sanz (Sevilla staff) 90+2'. Man of the match: Thomas Müller. Bayern Munich XI (manager Hansi Flick; captain Manuel Neuer): Manuel Neuer, Benjamin Pavard, Lucas Hernandez, Niklas Süle, David Alaba, Leon Goretzka, Joshua Kimmich, Serge Gnabry, Thomas Müller, Leroy Sané, Robert Lewandowski. Substitutes used: Corentin Tolisso (70'), Javi Martínez (99'), Alphonso Davies (99'), Jérôme Boateng (112'); off (matched by minute only): Leroy Sané 70', Leon Goretzka and Lucas Hernandez 99', David Alaba 112'. Named substitutes not used: Sven Ulreich, Alexander Nübel, Chris Richards, Michaël Cuisance, Adrian Fein, Malik Tillman, Jamal Musiala, Joshua Zirkzee. Sevilla XI (manager Julen Lopetegui; captain Jesús Navas): Yassine Bounou, Jesús Navas, Diego Carlos, Jules Koundé, Sergio Escudero, Joan Jordán, Fernando, Ivan Rakitić, Suso, Luuk de Jong, Lucas Ocampos. Substitutes used: Óliver Torres (56'), Youssef En-Nesyri (56'), Nemanja Gudelj (73'), Franco Vázquez (94'); off (matched by minute only): Ivan Rakitić and Luuk de Jong 56', Suso 73', Joan Jordán 94'. Named substitutes not used: Tomáš Vaclík, Javi Díaz, Sergi Gómez, Óscar, Marcos Acuña, Munir, Carlos Fernández, Bryan Gil. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190609-nations-league-2019-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-09",
+    "effective": "2019-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190609-nations-league-2019-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_UEFA_Nations_League_final"
+    ],
+    "notes": "R-305: UEFA Nations League 2019 final: Portugal 1-0 Netherlands (Porto). 9 Jun 2019, kick-off 19:45 (UTC+1), Estádio do Dragão, Porto, attendance 43,199, referee Alberto Undiano Mallenco (Spain), half-time 0-0. Goal: Gonçalo Guedes 60' (Portugal). Yellow cards (Netherlands): Denzel Dumfries 88', Virgil van Dijk 90+1'; none for Portugal; no red card. Man of the match: Rúben Dias. Semi-finals: Portugal 3-1 Switzerland (the Netherlands 3-1 England semi-final, after extra time, is not staged as a British side played in it). Portugal XI (manager Fernando Santos; captain Cristiano Ronaldo): Rui Patrício, Nélson Semedo, Rúben Dias, José Fonte, Raphaël Guerreiro, Danilo Pereira, William Carvalho, Bruno Fernandes, Cristiano Ronaldo, Gonçalo Guedes, Bernardo Silva. Substitutes used: Rafa Silva (75'), João Moutinho (81'), Rúben Neves (90+3'); off (matched by minute only): Gonçalo Guedes 75', Bruno Fernandes 81', William Carvalho 90+3'. Unused substitutes: not printed on the page. Netherlands XI (manager Ronald Koeman; captain Virgil van Dijk): Jasper Cillessen, Denzel Dumfries, Matthijs de Ligt, Virgil van Dijk, Daley Blind, Marten de Roon, Frenkie de Jong, Georginio Wijnaldum, Steven Bergwijn, Memphis Depay, Ryan Babel. Substitutes used: Quincy Promes (46'), Donny van de Beek (60'), Luuk de Jong (81'); off (matched by minute only): Ryan Babel 46', Steven Bergwijn 60', Marten de Roon 81'. Unused substitutes: not printed on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20211010-nations-league-2021-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-10-10",
+    "effective": "2021-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211010-nations-league-2021-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_final"
+    ],
+    "notes": "R-305: UEFA Nations League 2021 final: Spain 1-2 France (Milan). 10 Oct 2021, kick-off 20:45 (UTC+2), San Siro, Milan, attendance 31,511, referee Anthony Taylor (England), half-time 0-0. Goals: Mikel Oyarzabal 64' (Spain), Karim Benzema 66' (France), Kylian Mbappé 80' (France). Yellow cards: Aymeric Laporte 86' (Spain); Paul Pogba 46', Jules Koundé 55', Kylian Mbappé 90' (France); no red card printed. Man of the match: Karim Benzema. Semi-finals: Spain 2-1 Italy, France 3-2 Belgium; the third-place match is not printed on the page. Spain XI (manager Luis Enrique; captain Sergio Busquets): Unai Simón, César Azpilicueta, Aymeric Laporte, Eric García, Marcos Alonso, Gavi, Sergio Busquets, Rodri, Ferran Torres, Pablo Sarabia, Mikel Oyarzabal. Substitutes used: Yeremy Pino (61'), Koke (75'), Mikel Merino (84'), Pablo Fornals (84'); off (matched by minute only): Pablo Sarabia 61', Gavi 75', Rodri and Ferran Torres 84' (which replaced which is not printed). Unused substitutes: not printed on the page. France XI (manager Didier Deschamps; captain Hugo Lloris): Hugo Lloris, Jules Koundé, Raphaël Varane, Presnel Kimpembe, Benjamin Pavard, Théo Hernandez, Paul Pogba, Aurélien Tchouaméni, Antoine Griezmann, Karim Benzema, Kylian Mbappé. Substitutes used: Dayot Upamecano (43'), Léo Dubois (79'), Jordan Veretout (90+2'); off (matched by minute only): Raphaël Varane 43', Benjamin Pavard 79', Antoine Griezmann 90+2'. Unused substitutes: not printed on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  }
+]
