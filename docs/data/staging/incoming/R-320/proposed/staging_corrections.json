@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "person",
+    "id": "david-luiz-1987",
+    "field": "country",
+    "old": "england",
+    "new": "brazil",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193706"
+    ],
+    "notes": "R-320 nationality: Wikidata Q193706 gives one citizenship (P27): Brazil; matched by exact English label, birth date 1987-04-22 equal to the staged one and a club list that holds Clube de Regatas do Flamengo (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows)."
+  }
+]
