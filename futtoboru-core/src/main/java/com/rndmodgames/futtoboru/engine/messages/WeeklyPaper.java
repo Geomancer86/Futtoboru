@@ -80,12 +80,16 @@ public final class WeeklyPaper {
     private final LocalDate monday;
     private final Function<String, String> text;
     private final Press.Paper paper;
+    /** PRESS-FIN: the press the paper belongs to (to count the numbers the club keeps of it) */
+    private final Press press;
 
-    private WeeklyPaper(SaveGame game, LocalDate monday, Function<String, String> text, Press.Paper paper) {
+    private WeeklyPaper(SaveGame game, LocalDate monday, Function<String, String> text, Press.Paper paper,
+            Press press) {
         this.game = game;
         this.monday = monday;
         this.text = text;
         this.paper = paper;
+        this.press = press;
     }
 
     /** @return the paper of the week ending the day before {@code monday}, null when it is not due */
@@ -130,7 +134,7 @@ public final class WeeklyPaper {
             }
         }
         for (Press.Paper p : order) {
-            Message m = new WeeklyPaper(game, monday, text, p).write();
+            Message m = new WeeklyPaper(game, monday, text, p, press).write();
             if (m == null) {
                 return new ArrayList<>(); // no week to report: no paper at all
             }
@@ -153,7 +157,7 @@ public final class WeeklyPaper {
         if (!due(game, monday)) {
             return null;
         }
-        return new WeeklyPaper(game, monday, text, Press.FALLBACK).write();
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).write();
     }
 
     /** Every language key the paper can use (for the bundle tests). */
@@ -165,7 +169,9 @@ public final class WeeklyPaper {
                 "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere",
                 "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
-                "paper_else_result", "paper_authority", "paper_authority_row", "msg_date"));
+                "paper_else_result", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
+                "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
+                "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -614,7 +620,8 @@ public final class WeeklyPaper {
                 best = r;
             }
         }
-        return best == null ? null : t("paper_else_signing", clubName(best.getClub()), playerName(best.getPlayer()));
+        return best == null ? null
+                : rumour(t("paper_else_signing", clubName(best.getClub()), playerName(best.getPlayer())));
     }
 
     private String playerName(Long playerId) {
@@ -649,7 +656,31 @@ public final class WeeklyPaper {
                 key = k;
             }
         }
-        return pick == null ? null : t(key, clubName(pick.getClubId()));
+        if (pick == null) {
+            return null;
+        }
+        String line = t(key, clubName(pick.getClubId()));
+        // PRESS-FIN: a vote is on the record; a secretary not kept is hearsay from another club's room
+        return "paper_else_dismissed".equals(key) ? rumour(line) : line;
+    }
+
+    /**
+     * PRESS-FIN (D46): a line the paper only heard, marked "— a rumour" with the reader's own judgement of the paper
+     * (its reliability word and stars, as wide as the numbers the club has read of it).
+     */
+    String rumour(String line) {
+        PerceptionStars.Rating judged = PaperReliability.judged(paper,
+                PaperReliability.numbersRead(game, press, paper.id()));
+        String word = t(PaperReliability.of(paper).wordKey()).toLowerCase(java.util.Locale.ROOT);
+        String bare = line.endsWith(".") ? line.substring(0, line.length() - 1) : line;
+        String judgement = word;
+        if (judged.seen() && GameOptions.showStars()) {
+            String stars = judged.exact() ? t("stars_text_exact", PerceptionStars.starsText(judged.lo()))
+                    : t("stars_text_range", PerceptionStars.starsText(judged.lo()),
+                            PerceptionStars.starsText(judged.hi()));
+            judgement = t("stars_in_words", word, stars);
+        }
+        return t("paper_rumour", bare, judgement);
     }
 
     /** The widest League result of the week between two other clubs, the first on a tie. */
