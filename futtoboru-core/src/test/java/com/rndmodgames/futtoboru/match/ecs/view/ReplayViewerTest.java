@@ -148,13 +148,23 @@ class ReplayViewerTest {
                 .getThreadMXBean();
         ReplayBuffer ring2 = new ReplayBuffer(64);
         ViewFrame vf = MatchViewerTest.frame();
-        for (int i = 0; i < 70; i++) {
+        long tid = Thread.currentThread().getId();
+        // warm up record() and the probe itself (the probe's first calls allocate and the JIT is still tiering)
+        for (int i = 0; i < 3000; i++) {
             ring2.record(viewer.interpolation(), 100 + i, vf);
         }
-        long before = mx.getThreadAllocatedBytes(Thread.currentThread().getId());
-        for (int i = 0; i < 200; i++) {
-            ring2.record(viewer.interpolation(), 200 + i, vf);
+        for (int i = 0; i < 100; i++) {
+            mx.getThreadAllocatedBytes(tid);
         }
-        assertEquals(0, mx.getThreadAllocatedBytes(Thread.currentThread().getId()) - before, "record allocates nothing");
+        // per-thread counter; a real allocation shows in EVERY round, one-off probe/JIT noise does not -> take the min
+        long min = Long.MAX_VALUE;
+        for (int round = 0; round < 7; round++) {
+            long before = mx.getThreadAllocatedBytes(tid);
+            for (int i = 0; i < 200; i++) {
+                ring2.record(viewer.interpolation(), 5000 + round * 200 + i, vf);
+            }
+            min = Math.min(min, mx.getThreadAllocatedBytes(tid) - before);
+        }
+        assertEquals(0, min, "record allocates nothing");
     }
 }
