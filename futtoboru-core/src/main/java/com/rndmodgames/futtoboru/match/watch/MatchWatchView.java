@@ -305,7 +305,11 @@ public final class MatchWatchView {
         Log.info(Log.UI_MATCH, "MatchWatchView", "picture quality " + MatchGraphics.apply(gfx, saved, glRenderer()));
         shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.juice().setStrength(shakeAllowed ? 1.0 : 0.0); // C-14: the one setting that scales the juice to 0
-        frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
+        // FIX-SKYLINE: the ground's art (town behind it, pitch grain) is the ground's, the same on every visit
+        frame.setPitch(pitch, PitchArt.Style.of1888(), com.rndmodgames.futtoboru.match.ecs.view.GroundSeed.of(
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
+                id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
+                homeClub.getStadium(), fixture.matchKey().hashCode()));
         // CROWD-MOMENTS: the same match always draws the same crowd; a cup final or semi-final ends in a pitch invasion
         frame.setCrowdSeed(fixture.matchKey().hashCode());
         // VFX-01: the same match always throws up the same mud, spray and breath
