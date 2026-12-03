@@ -1,0 +1,743 @@
+[
+  {
+    "id": "jonny-williams-1993",
+    "firstName": "Jonny",
+    "lastName": "Williams",
+    "born": "1993-10-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jonny_Williams"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1993-10-09, and the man's club list holds Crystal Palace F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "hal-robson-kanu-1989",
+    "firstName": "Hal",
+    "lastName": "Robson-Kanu",
+    "born": "1989-05-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hal_Robson-Kanu"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-05-21, and the man's club list holds Reading F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "neil-taylor-1989",
+    "firstName": "Neil",
+    "lastName": "Taylor",
+    "born": "1989-02-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Neil_Taylor"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-02-07, and the man's club list holds Swansea City A.F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "jazz-richards-1991",
+    "firstName": "Jazz",
+    "lastName": "Richards",
+    "born": "1991-04-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jazz_Richards"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1991-04-12, and the man's club list holds Swansea City A.F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "simon-church-1988",
+    "firstName": "Simon",
+    "lastName": "Church",
+    "born": "1988-12-10",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Simon_Church"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-12-10, and the man's club list holds Charlton Athletic F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "sam-vokes-1989",
+    "firstName": "Sam",
+    "lastName": "Vokes",
+    "born": "1989-10-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sam_Vokes"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-10-21, and the man's club list holds Burnley F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "andy-king-1988",
+    "firstName": "Andy",
+    "lastName": "King",
+    "born": "1988-10-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andy_King"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-10-29, and the man's club list holds Leicester City F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "david-edwards-1986",
+    "firstName": "David",
+    "lastName": "Edwards",
+    "born": "1986-02-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/David_Edwards"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-02-03, and the man's club list holds Wolverhampton Wanderers F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "craig-cathcart-1989",
+    "firstName": "Craig",
+    "lastName": "Cathcart",
+    "born": "1989-02-06",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Craig_Cathcart"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-02-06, and the man's club list holds Watford F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "conor-washington-1992",
+    "firstName": "Conor",
+    "lastName": "Washington",
+    "born": "1992-05-18",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Conor_Washington"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1992-05-18, and the man's club list holds Queens Park Rangers F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "paddy-mcnair-1995",
+    "firstName": "Paddy",
+    "lastName": "McNair",
+    "born": "1995-04-27",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paddy_McNair"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1995-04-27, and the man's club list holds Manchester United F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "josh-magennis-1990",
+    "firstName": "Josh",
+    "lastName": "Magennis",
+    "born": "1990-08-15",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Josh_Magennis"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1990-08-15, and the man's club list holds Kilmarnock F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "gareth-mcauley-1979",
+    "firstName": "Gareth",
+    "lastName": "McAuley",
+    "born": "1979-12-05",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gareth_McAuley"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-12-05, and the man's club list holds West Bromwich Albion F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "corry-evans-1990",
+    "firstName": "Corry",
+    "lastName": "Evans",
+    "born": "1990-07-30",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Corry_Evans"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1990-07-30, and the man's club list holds Blackburn Rovers F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "oliver-norwood-1991",
+    "firstName": "Oliver",
+    "lastName": "Norwood",
+    "born": "1991-04-12",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Oliver_Norwood"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1991-04-12, and the man's club list holds Reading F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "jamie-ward-1986",
+    "firstName": "Jamie",
+    "lastName": "Ward",
+    "born": "1986-05-12",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jamie_Ward"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-05-12, and the man's club list holds Derby County F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "stuart-dallas-1991",
+    "firstName": "Stuart",
+    "lastName": "Dallas",
+    "born": "1991-04-19",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stuart_Dallas"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1991-04-19, and the man's club list holds Brentford F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "darren-randolph-1987",
+    "firstName": "Darren",
+    "lastName": "Randolph",
+    "born": "1987-05-12",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Darren_Randolph"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-05-12, and the man's club list holds West Ham United F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "seamus-coleman-1988",
+    "firstName": "Séamus",
+    "lastName": "Coleman",
+    "born": "1988-10-11",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Séamus_Coleman"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-10-11, and the man's club list holds Everton F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "shane-duffy-1992",
+    "firstName": "Shane",
+    "lastName": "Duffy",
+    "born": "1992-01-01",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Shane_Duffy"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1992-01-01, and the man's club list holds Everton F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Wikidata prints 1 January: possibly year-only precision, kept as printed. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "robbie-brady-1992",
+    "firstName": "Robbie",
+    "lastName": "Brady",
+    "born": "1992-01-14",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robbie_Brady"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1992-01-14, and the man's club list holds Norwich City F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "richard-keogh-1986",
+    "firstName": "Richard",
+    "lastName": "Keogh",
+    "born": "1986-08-11",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Richard_Keogh"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-08-11, and the man's club list holds Derby County F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "stephen-ward-1985",
+    "firstName": "Stephen",
+    "lastName": "Ward",
+    "born": "1985-08-20",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stephen_Ward"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-08-20, and the man's club list holds Burnley F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "daryl-murphy-1983",
+    "firstName": "Daryl",
+    "lastName": "Murphy",
+    "born": "1983-03-15",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Daryl_Murphy"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-03-15, and the man's club list holds Ipswich Town F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "james-mcclean-1989",
+    "firstName": "James",
+    "lastName": "McClean",
+    "born": "1989-04-22",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/James_McClean"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-04-22, and the man's club list holds West Bromwich Albion F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "ciaran-clark-1989",
+    "firstName": "Ciaran",
+    "lastName": "Clark",
+    "born": "1989-09-26",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ciaran_Clark"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-09-26, and the man's club list holds Aston Villa F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "wes-hoolahan-1982",
+    "firstName": "Wes",
+    "lastName": "Hoolahan",
+    "born": "1982-05-20",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wes_Hoolahan"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-05-20, and the man's club list holds Norwich City F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "jeff-hendrick-1992",
+    "firstName": "Jeff",
+    "lastName": "Hendrick",
+    "born": "1992-01-31",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jeff_Hendrick"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1992-01-31, and the man's club list holds Derby County F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "sean-st-ledger-1984",
+    "firstName": "Sean",
+    "lastName": "St Ledger",
+    "born": "1984-12-28",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sean_St_Ledger"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-12-28, and the man's club list holds Ipswich Town F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "keith-andrews-1980",
+    "firstName": "Keith",
+    "lastName": "Andrews",
+    "born": "1980-09-13",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Keith_Andrews"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-09-13, and the man's club list holds Ipswich Town F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "kevin-doyle-1983",
+    "firstName": "Kevin",
+    "lastName": "Doyle",
+    "born": "1983-09-18",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kevin_Doyle"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-09-18, and the man's club list holds Reading F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "simon-cox-1987",
+    "firstName": "Simon",
+    "lastName": "Cox",
+    "born": "1987-04-28",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Simon_Cox"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-04-28, and the man's club list holds Reading F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "paul-green-1983",
+    "firstName": "Paul",
+    "lastName": "Green",
+    "born": "1983-04-10",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paul_Green"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-04-10, and the man's club list holds Ipswich Town F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "matt-ritchie-1989",
+    "firstName": "Matt",
+    "lastName": "Ritchie",
+    "born": "1989-09-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Matt_Ritchie"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-09-10, and the man's club list holds A.F.C. Bournemouth, a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "johnny-russell-1990",
+    "firstName": "Johnny",
+    "lastName": "Russell",
+    "born": "1990-04-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Johnny_Russell"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1990-04-08, and the man's club list holds Derby County F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "kieran-tierney-1997",
+    "firstName": "Kieran",
+    "lastName": "Tierney",
+    "born": "1997-06-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kieran_Tierney"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1997-06-05, and the man's club list holds Celtic F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "liam-bridcutt-1989",
+    "firstName": "Liam",
+    "lastName": "Bridcutt",
+    "born": "1989-05-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Liam_Bridcutt"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-05-08, and the man's club list holds Scotland men's national football team, a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "tony-watt-1993",
+    "firstName": "Tony",
+    "lastName": "Watt",
+    "born": "1993-12-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Tony_Watt"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1993-12-29, and the man's club list holds Blackburn Rovers F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "tom-cairney-1991",
+    "firstName": "Tom",
+    "lastName": "Cairney",
+    "born": "1991-01-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Tom_Cairney"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1991-01-20, and the man's club list holds Fulham F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "ryan-fraser-1994",
+    "firstName": "Ryan",
+    "lastName": "Fraser",
+    "born": "1994-02-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ryan_Fraser"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1994-02-24, and the man's club list holds Scotland men's national football team, a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "jordan-archer-1993",
+    "firstName": "Jordan",
+    "lastName": "Archer",
+    "born": "1993-04-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jordan_Archer"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1993-04-12, and the man's club list holds Millwall F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "kevin-mcdonald-1988",
+    "firstName": "Kevin",
+    "lastName": "McDonald",
+    "born": "1988-11-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kevin_McDonald"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-11-04, and the man's club list holds Fulham F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "paul-caddis-1988",
+    "firstName": "Paul",
+    "lastName": "Caddis",
+    "born": "1988-04-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paul_Caddis"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-04-18, and the man's club list holds Birmingham City F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "oli-mcburnie-1996",
+    "firstName": "Oli",
+    "lastName": "McBurnie",
+    "born": "1996-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Oli_McBurnie"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1996-06-04, and the man's club list holds Swansea City A.F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "stephen-o-donnell-1992",
+    "firstName": "Stephen",
+    "lastName": "O'Donnell",
+    "born": "1992-05-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stephen_O'Donnell"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1992-05-11, and the man's club list holds Kilmarnock F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "oliver-burke-1997",
+    "firstName": "Oliver",
+    "lastName": "Burke",
+    "born": "1997-04-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Oliver_Burke"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1997-04-07, and the man's club list holds Nottingham Forest F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "stephen-kingsley-1994",
+    "firstName": "Stephen",
+    "lastName": "Kingsley",
+    "born": "1994-07-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stephen_Kingsley"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1994-07-23, and the man's club list holds Swansea City A.F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "callum-mcgregor-1993",
+    "firstName": "Callum",
+    "lastName": "McGregor",
+    "born": "1993-06-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Callum_McGregor"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1993-06-14, and the man's club list holds Celtic F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "dylan-mcgeouch-1993",
+    "firstName": "Dylan",
+    "lastName": "McGeouch",
+    "born": "1993-01-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dylan_McGeouch"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1993-01-15, and the man's club list holds Hibernian F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "lewis-morgan-1996",
+    "firstName": "Lewis",
+    "lastName": "Morgan",
+    "born": "1996-09-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Lewis_Morgan"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1996-09-30, and the man's club list holds Celtic F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "barrie-mckay-1994",
+    "firstName": "Barrie",
+    "lastName": "McKay",
+    "born": "1994-12-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Barrie_McKay"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1994-12-30, and the man's club list holds Rangers F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "jason-cummings-1995",
+    "firstName": "Jason",
+    "lastName": "Cummings",
+    "born": "1995-08-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jason_Cummings"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1995-08-01, and the man's club list holds Hibernian F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "callum-paterson-1994",
+    "firstName": "Callum",
+    "lastName": "Paterson",
+    "born": "1994-10-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Callum_Paterson"
+    ],
+    "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1994-10-13, and the man's club list holds Heart of Midlothian F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
+  },
+  {
+    "id": "scott-mckenna-1865",
+    "firstName": "Scott",
+    "lastName": "McKenna",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20180323.html"
+    ],
+    "notes": "R-301: named in a staged R-301 Scotland line-up (page club Aberdeen); the Wikidata row for this exact name did not show a club the page places him at in the part of the club list read, so the birth is not staged (placeholder 1865)."
+  },
+  {
+    "id": "barry-douglas-1865",
+    "firstName": "Barry",
+    "lastName": "Douglas",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20180327.html"
+    ],
+    "notes": "R-301: named in a staged R-301 Scotland line-up (page club Wolverhampton Wanderers); the Wikidata row for this exact name did not show a club the page places him at in the part of the club list read, so the birth is not staged (placeholder 1865)."
+  },
+  {
+    "id": "jamie-murphy-1865",
+    "firstName": "Jamie",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20180323.html"
+    ],
+    "notes": "R-301: named in a staged R-301 Scotland line-up (page club Rangers); the Wikidata row for this exact name did not show a club the page places him at in the part of the club list read, so the birth is not staged (placeholder 1865)."
+  },
+  {
+    "id": "chris-cadden-1865",
+    "firstName": "Chris",
+    "lastName": "Cadden",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20180529.html"
+    ],
+    "notes": "R-301: named in a staged R-301 Scotland line-up (page club Motherwell); the Wikidata row for this exact name did not show a club the page places him at in the part of the club list read, so the birth is not staged (placeholder 1865)."
+  }
+]
