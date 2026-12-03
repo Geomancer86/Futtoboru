@@ -260,6 +260,12 @@ RECRUITMENT; (c) the later ownership rungs (PLC, benefactor, sovereign) on the F
 rule; (f) the Guided-world lean on *which* clubs grow (never the caps), after DIV-D2.
 
 ## 8. Decisions to answer (default A; recommended)
+
+> **Resolved (producer, 2026-12-02, ROADMAP D50): all seven answered A.** The ground cap is era-gated (~90k top,
+> never 250k); "billions" only as an owner event capped by `means`; `Club.stature` is added as the growth spine in P1
+> (post-December); growth ceilings are dated parameters on the existing era-event machinery; feeders abroad are post-1.0
+> and modern-era only under the dated UEFA rule; Guided never lifts a ceiling; December is frame-only. Data-model
+> proposals (§5) stage after the 15 Dec freeze (D42).
 | # | Question | A (recommended) | B |
 |---|---|---|---|
 | CG-D1 | Hard ceiling on a club's own ground capacity | era-gated cap, ~90,000 top for the very best, ~100,000 only as a national/showcase edge; **never 250,000** | a single fixed cap for all eras |
