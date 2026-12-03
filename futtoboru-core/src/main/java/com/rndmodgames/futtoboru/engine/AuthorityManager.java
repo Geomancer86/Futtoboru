@@ -320,9 +320,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // the inbox, so titles without the season hid every later season's messages
         String seasonName = edition != null && edition.getName() != null ? edition.getName() : league.getName();
         
-        // Give prize money (historical estimation)
-        java.math.BigDecimal championPrize = LEAGUE_CHAMPION_PRIZE;
-        java.math.BigDecimal runnerUpPrize = LEAGUE_RUNNER_UP_PRIZE;
+        // Give prize money (ALL-01a: the league's own, from its competition record; the historical estimate else)
+        com.rndmodgames.futtoboru.engine.season.Leagues.Prizes prizes = prizesOf(league);
+        java.math.BigDecimal championPrize = prizes.champion();
+        java.math.BigDecimal runnerUpPrize = prizes.runnerUp();
         
         // BUG-09: the prize is season income (and the balance), not only a balance entry
         com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(champion, championPrize);
@@ -330,21 +331,28 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // Create completion and awards messages
         MessageManager messageManager = game.getGameEngine().getMessageManager();
+        // ALL-01a: the four season letters go to the player for his own league (the Football League for a club in
+        // none); another league's season ends with one NORMAL line, its final table
+        boolean playersLeague = com.rndmodgames.futtoboru.engine.season.Leagues.isPlayersLeague(currentGame, league);
         
         // 1. Standings Summary
         Message completionMessage = createLeagueCompletionMessage(league, standings, seasonName);
         if (completionMessage != null) {
+            if (!playersLeague) {
+                completionMessage.setPriority(MessagePriority.NORMAL);
+            }
             messageManager.deliverMessage(completionMessage);
         }
         
         // 2. Champion Announcement
-        Message championMessage = createChampionMessage(league, champion, seasonName);
+        Message championMessage = playersLeague ? createChampionMessage(league, champion, seasonName, championPrize)
+                : null;
         if (championMessage != null) {
             messageManager.deliverMessage(championMessage);
         }
         
         // 3. Top Scorer Announcement
-        if (topScorer != null) {
+        if (topScorer != null && playersLeague) {
             Message scorerMessage = createTopScorerMessage(league, topScorer, topScorerGoals, seasonName);
             if (scorerMessage != null) {
                 messageManager.deliverMessage(scorerMessage);
@@ -352,7 +360,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         
         // 4. Best Defense Announcement
-        if (bestDefense != null) {
+        if (bestDefense != null && playersLeague) {
             Message defenseMessage = createBestDefenseMessage(league, bestDefense, seasonName);
             if (defenseMessage != null) {
                 messageManager.deliverMessage(defenseMessage);
@@ -634,7 +642,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Create specific champion announcement message
      */
-    private Message createChampionMessage(League league, Club champion, String seasonName) {
+    private Message createChampionMessage(League league, Club champion, String seasonName,
+            java.math.BigDecimal prize) {
         Message message = new Message();
         message.setCategory(MessageCategory.LEAGUE);
         message.setMessageType("LEAGUE_CHAMPION");
@@ -643,7 +652,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         StringBuilder content = new StringBuilder();
         content.append(LanguageModLoader.format("msg_champion_text", champion.getName(), league.getName(),
-               Money.format(LEAGUE_CHAMPION_PRIZE)));
+               Money.format(prize)));
         
         message.setPlainTextMessage(content.toString());
         message.setIsRead(false);
@@ -652,6 +661,30 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         return message;
     }
     
+    /** ALL-01a: a league's season prizes, from its competition record (the Football League's estimate else). */
+    com.rndmodgames.futtoboru.engine.season.Leagues.Prizes prizesOf(League league) {
+        String dataId = com.rndmodgames.futtoboru.engine.season.Leagues.declaredIdOf(currentGame, league);
+        return com.rndmodgames.futtoboru.engine.season.Leagues.prizesOf(
+                dataId != null ? DatabaseLoader.getInstance().getGameData() : null, dataId,
+                LEAGUE_CHAMPION_PRIZE, LEAGUE_RUNNER_UP_PRIZE);
+    }
+
+    /**
+     * ALL-01a: the day a league's first fixtures start from: the game's start date, or the league's own open season
+     * when it starts later (a league founded during the game), never the game's start date for it.
+     */
+    LocalDateTime seasonStartFor(League league) {
+        LocalDateTime gameStart = getSeasonStartDate();
+        if (league != null && league.getEditions() != null) {
+            for (CompetitionEdition edition : league.getEditions()) {
+                if (edition != null && edition.getFinalStandings().isEmpty() && edition.getStartDate() != null) {
+                    return edition.getStartDate().isAfter(gameStart) ? edition.getStartDate() : gameStart;
+                }
+            }
+        }
+        return gameStart;
+    }
+
     /**
      * Check all leagues and generate fixtures if they don't have any scheduled
      */
@@ -677,12 +710,6 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 Log.debug(Log.ENGINE_AUTHORITY, "AuthorityManager", "No leagues found in main authority");
                 return;
             }
-            
-            // Get season start date (use game start date or season start date)
-            LocalDateTime seasonStart = getSeasonStartDate();
-            LocalDateTime seasonEnd = getSeasonEndDate(seasonStart);
-            
-            Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season dates: " + seasonStart + " to " + seasonEnd);
             
             for (League league : leagues) {
                 if (league == null) {
@@ -719,7 +746,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 if (!hasFixtures) {
                     Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating fixtures for league: " + league.getName());
                     
-                    // Generate fixtures
+                    // Generate fixtures (ALL-01a: from the league's own season start)
+                    LocalDateTime seasonStart = seasonStartFor(league);
+                    LocalDateTime seasonEnd = getSeasonEndDate(seasonStart);
+                    Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season dates: " + seasonStart + " to " + seasonEnd);
                     List<com.rndmodgames.futtoboru.data.Match> fixtures = 
                         fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
                     

@@ -222,5 +222,74 @@
       "claudio-pizarro-1865"
     ],
     "notes": "R-287: the XI, substitutes used and named unused substitutes of the match cl-final-2013 as printed on https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "ben-williams-1982",
+      "ryan-mcgivern-1990",
+      "paul-hanlon-1990",
+      "alan-maybury-1978",
+      "jordon-forster-1993",
+      "jorge-claros-1986",
+      "tom-taiwo-1990",
+      "alex-harris-1994",
+      "kevin-thomson-1984",
+      "leigh-griffiths-1990",
+      "eoin-doyle-1988",
+      "sean-murdoch-1986",
+      "lewis-stevenson-1988",
+      "scott-robertson-1985",
+      "danny-handling-1994",
+      "ross-caldwell-1993"
+    ],
+    "ground": "easter-road",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2013-0526-scottish-cup-final-hibernian-celtic as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "fraser-forster-1988",
+      "emilio-izaguirre-1986",
+      "kelvin-wilson-1985",
+      "charlie-mulgrew-1986",
+      "mikael-lustig-1986",
+      "scott-brown-1985",
+      "kris-commons-1983",
+      "joe-ledley-1987",
+      "james-forrest-1991",
+      "anthony-stokes-1988",
+      "gary-hooper-1988",
+      "lukasz-zaluska-1982",
+      "efe-ambrose-1988",
+      "tom-rogic-1865",
+      "paddy-mccourt-1983",
+      "georgios-samaras-1985"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2013-0526-scottish-cup-final-hibernian-celtic as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "jamie-macdonald-1986",
+      "dylan-mcgowan-1991",
+      "andy-webster-1982",
+      "danny-wilson-1991",
+      "kevin-mchattie-1993",
+      "ryan-stevenson-1984",
+      "darren-barr-1985",
+      "mehdi-taouil-1983",
+      "jamie-walker-1993",
+      "michael-ngoo-1992",
+      "john-sutton-1983",
+      "mark-ridgers-1990",
+      "brad-mckay-1865",
+      "jason-holt-1993",
+      "arvydas-novikovas-1990",
+      "dale-carrick-1994"
+    ],
+    "ground": "tynecastle-park",
+    "notes": "R-292: the XI, substitutes used and named unused substitutes of the match(es) 2013-0317-scottish-league-cup-final-st-mirren-hearts as printed on the pages named in the match events. Players listed once even if in several matches; one entry per club per season."
   }
 ]

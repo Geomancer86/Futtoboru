@@ -263,7 +263,12 @@ playtest — without needing a new judgement model for discipline or unrest.
    design than plumbing). **DEL-01a built** discipline (DIS-01 letters, gravity + an FA commission pending, vs. the man's
    worth through the delegate's own eyes) and **supporters' petitions** (a new FAN-01 letter: hear / promise / stand, vs.
    the eleven's standing as he sees it), with the stamp's one-line "why"; AI clubs get neither letter (answered at once).
-   Left: MOR-02 a man's unrest and trainer applicants.
+   **DEL-01b built** the last two: **MOR-02 a man's unrest** (`UnrestScorer`: mend his complaint / refuse / list / release
+   by his worth as the delegate sees him, only answers that can be done today, falling back as `UnrestRequests.settle`
+   does) and **trainer applicants** (`TrainerApplicantScorer`: each man's craft through the delegate's own eye,
+   `DelegateEyes.trainerSkill`, less his wage; engage the best via `TrainerHiring.engage` or decline them all). A
+   category standing policy no longer sweeps up a letter that has its own message-type rule (the trainer letter sits in
+   RECRUITMENT). AI clubs get neither letter (`UnrestRequests.settle`, `TrainerHiring.aiChoose` answer at once).
 7. The full **secretary's-desk overview** page, the undo window everywhere the engine allows, and per-letter "why he
    chose" expandable reasoning.
 8. A **`negotiator` role / committee delegate** for contract and approach haggling (needs the role to exist first).

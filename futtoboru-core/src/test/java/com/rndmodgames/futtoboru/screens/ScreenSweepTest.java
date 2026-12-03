@@ -179,7 +179,7 @@ class ScreenSweepTest {
     }
 
     /** One way into a screen: its name in the report, how to open it, the screen it must show. */
-    private record Target(String name, Consumer<MainMenuManager> open, GameScreenId expected) {
+    record Target(String name, Consumer<MainMenuManager> open, GameScreenId expected) {
     }
 
     @Test
@@ -248,7 +248,7 @@ class ScreenSweepTest {
     }
 
     /** the screens to open: the menu's entries, then every other screen id, then the extra views */
-    private List<Target> targets() {
+    static List<Target> targets(SaveGame game) {
         List<Target> targets = new ArrayList<>();
         Set<GameScreenId> covered = EnumSet.noneOf(GameScreenId.class);
         for (MenuEntries.MenuEntry entry : MenuEntries.forProfession(MenuEntries.hasClub(game))) {
@@ -260,15 +260,15 @@ class ScreenSweepTest {
                 continue;
             }
             targets.add(new Target(id.name(), m -> {
-                prepare(m, id);
+                prepare(m, id, game);
                 m.setActiveMainScreen(id);
             }, id));
         }
         targets.add(new Target("team sheet", MainMenuManager::openTeamSheet, GameScreenId.MAIN_SQUAD));
         // MD-01a: the preview of Preston's next match is the hub (four steps); its team sheet has the back bar
-        targets.add(new Target("match hub", m -> m.showMatchPreview(nextMatch()), GameScreenId.MATCH_PREVIEW));
+        targets.add(new Target("match hub", m -> m.showMatchPreview(nextMatch(game)), GameScreenId.MATCH_PREVIEW));
         targets.add(new Target("team sheet from the match hub", m -> {
-            m.showMatchPreview(nextMatch());
+            m.showMatchPreview(nextMatch(game));
             m.openTeamSheet();
         }, GameScreenId.MAIN_SQUAD));
         targets.add(new Target("match result with ticker", MainMenuManager::showLatestMatchResultWithTicker,
@@ -289,7 +289,7 @@ class ScreenSweepTest {
     }
 
     /** the club's next match with both sides known, not played (null: none) */
-    private static com.rndmodgames.futtoboru.data.Match nextMatch() {
+    private static com.rndmodgames.futtoboru.data.Match nextMatch(SaveGame game) {
         for (com.rndmodgames.futtoboru.data.Match m : game.getCurrentClub().getScheduledMatches()) {
             if (m != null && m.getHomeClubId() != null && m.getAwayClubId() != null
                     && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null) {
@@ -300,7 +300,7 @@ class ScreenSweepTest {
     }
 
     /** the selection a drill-down needs, as the screen that leads to it sets it */
-    private static void prepare(MainMenuManager menu, GameScreenId id) {
+    private static void prepare(MainMenuManager menu, GameScreenId id, SaveGame game) {
         Club club = game.getCurrentClub();
         Competition cup = game.getAllCups().isEmpty() ? null : game.getAllCups().get(0);
         switch (id) {
@@ -358,7 +358,7 @@ class ScreenSweepTest {
             }
             frame(screen);
             takeErrors(config + " game screen", findings);
-            for (Target target : targets()) {
+            for (Target target : targets(game)) {
                 String where = config + " " + target.name();
                 swept.add(target.name());
                 try {

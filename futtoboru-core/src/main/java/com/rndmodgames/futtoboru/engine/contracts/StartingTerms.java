@@ -158,12 +158,10 @@ public final class StartingTerms {
             return null;
         }
         int homeGames = 0;
-        if (ContractManager.hasLeagueClubs(g)) {
-            for (League league : g.getMainAuthority().getLeagues()) {
-                if (league != null && league.getLeagueClubs() != null && league.getLeagueClubs().stream()
-                        .anyMatch(c -> c != null && club.getId() != null && club.getId().equals(c.getId()))) {
-                    homeGames = league.getLeagueClubs().size() - 1;
-                }
+        if (ContractManager.hasLeagueClubs(g)) { // ALL-01a: the Football League's clubs, by id
+            League league = com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(g);
+            if (com.rndmodgames.futtoboru.engine.season.Leagues.lists(league, club)) {
+                homeGames = league.getLeagueClubs().size() - 1;
             }
         } else { // the League is not formed yet: the data season's clubs, as ContractManager.standingOf
             java.util.Collection<String> clubs = DatabaseLoader.getInstance().getSeasonLeagueClubs(season);
