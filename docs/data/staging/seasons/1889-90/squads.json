@@ -304,9 +304,13 @@
       "john-goodall-1863",
       "lewis-cooper-1864",
       "john-lees-1865",
-      "walter-roulstone-1864"
+      "walter-roulstone-1864",
+      "george-bakewell-1865",
+      "albert-williamson-1864",
+      "archibald-ferguson-1863",
+      "haydn-morley-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified (club-career years on the men's Wikipedia pages; the season is inferred from the span): Bakewell (Derby 1884-91), Williamson (Derby c.1884-91), Ferguson (Derby 1888-91), Morley (4 Derby league games in 1889, The Wednesday 1890). Sources: https://en.wikipedia.org/wiki/Bakewell,_George , /Albert_Williamson , /Archibald_Ferguson , /Haydn_Morley ."
   },
   {
     "club": "sheffield-wednesday",
@@ -356,9 +360,11 @@
     "club": "darwen",
     "ground": "barley-bank",
     "players": [
-      "bethell-robinson-1861"
+      "bethell-robinson-1861",
+      "william-holden-1860",
+      "billy-mcowen-1871"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q4897928"
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q4897928 ALL-00: William Holden (Darwen 1889, https://en.wikipedia.org/wiki/William_Holden_(footballer)); Billy McOwen, goalkeeper, Darwen 1889-92 (https://en.wikipedia.org/wiki/Billy_McOwen)."
   },
   {
     "club": "grimsby-town",
@@ -410,9 +416,11 @@
     "ground": "blue-house-field",
     "players": [
       "jimmy-hannah-1868",
-      "bob-brand-1865"
+      "bob-brand-1865",
+      "john-angus-1867",
+      "alec-brady-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Jimmy Hannah: Sunderland Albion 1889-91 (Wikipedia Jimmy_Hannah). Thin: source ceiling. RS-89: Bob Brand played most of 1889-90 here (Wikipedia Bob_Brand). Named but not staged (initial or surname only, no birth data): Sawers and McKechnie (ruled ineligible in the FA Cup, https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.), Bob Roberts (goalkeeper, debut May 1890; identity with a core Bob Roberts not established)."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Jimmy Hannah: Sunderland Albion 1889-91 (Wikipedia Jimmy_Hannah). Thin: source ceiling. RS-89: Bob Brand played most of 1889-90 here (Wikipedia Bob_Brand). Named but not staged (initial or surname only, no birth data): Sawers and McKechnie (ruled ineligible in the FA Cup, https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.), Bob Roberts (goalkeeper, debut May 1890; identity with a core Bob Roberts not established). ALL-00: John Angus, goalkeeper, Albion 1887-90 (https://en.wikipedia.org/wiki/John_Angus_(footballer,_born_1867)); Alec Brady, Albion 1889 (https://en.wikipedia.org/wiki/Alec_Brady; infobox year only, he moved to Everton/Sunderland later)."
   },
   {
     "club": "walsall",
@@ -437,9 +445,10 @@
     "ground": "cape-hill",
     "players": [
       "john-devey-1866",
-      "billy-siddons-1864"
+      "billy-siddons-1864",
+      "wilbert-harrison-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial: only men a club-history page places in the season (Devey top scorer with 17; Siddons 1889-91 per infobox). Squad otherwise unknown. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/William_Siddons"
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial: only men a club-history page places in the season (Devey top scorer with 17; Siddons 1889-91 per infobox). Squad otherwise unknown. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/William_Siddons ALL-00: Wilbert Harrison, Birmingham St George's 1886-91 per Wikidata Q8000103 (https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer))."
   },
   {
     "club": "wrexham",

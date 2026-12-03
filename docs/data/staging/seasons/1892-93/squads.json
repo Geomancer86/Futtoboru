@@ -911,18 +911,22 @@
   {
     "club": "burton-swifts",
     "players": [
-      "arthur-worrall-1865-2"
+      "arthur-worrall-1865-2",
+      "archie-bastock-1869",
+      "ted-hadley-1865"
     ],
-    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed.",
+    "ground": "peel-croft"
   },
   {
     "club": "grimsby-town",
     "players": [
       "harry-fletcher-1865",
       "tom-frith-1866",
-      "john-ackroyd-1868"
+      "john-ackroyd-1868",
+      "sandy-higgins-1865"
     ],
-    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109",
+    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man.",
     "ground": "abbey-park"
   },
   {
@@ -946,17 +950,28 @@
     "players": [
       "harry-stafford-1869",
       "billy-bennett-1872",
-      "robert-roberts-1866"
+      "robert-roberts-1866",
+      "edwin-williams-1868"
     ],
-    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896); Billy Bennett (1892-1896); Robert Roberts (1892-1894). Items: https://www.wikidata.org/wiki/Q10499403 https://www.wikidata.org/wiki/Q2347898 https://www.wikidata.org/wiki/Q4912189",
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896); Billy Bennett (1892-1896); Robert Roberts (1892-1894). Items: https://www.wikidata.org/wiki/Q10499403 https://www.wikidata.org/wiki/Q2347898 https://www.wikidata.org/wiki/Q4912189 RS-92, unverified: Edwin Williams was capped for Wales on 13 and 18 Mar 1893 while at Crewe Alexandra (British Home Championship 1892-93, via the staged people note).",
     "ground": "alexandra-recreation-ground"
   },
   {
     "club": "walsall",
     "players": [
-      "william-siddons-1864"
+      "william-siddons-1864",
+      "harry-withington-1868"
     ],
-    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Siddons (1892-1893). Items: https://www.wikidata.org/wiki/Q16062243",
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Siddons (1892-1893). Items: https://www.wikidata.org/wiki/Q16062243 RS-92, unverified: Wikipedia Harry Withington (full back, b. Q2 1868 Cannock), Walsall Town Swifts 1890-93.",
     "ground": "chuckery-ground"
+  },
+  {
+    "club": "northwich-victoria",
+    "ground": "drill-field-northwich",
+    "players": [
+      "ike-brookes-1865",
+      "jesse-stanley-1865"
+    ],
+    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list)."
   }
 ]

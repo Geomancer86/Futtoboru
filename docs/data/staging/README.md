@@ -34,3 +34,14 @@ The Scotland/Ireland row counts staged records by country (grounds: the 17 ids f
 | 1890-91 | 18 | 18 | 155 (57/21) | 6 | - |
 | 1891-92 | 18 | 18 | 193 (78/50) | 9 | - |
 | Scotland/Ireland | 25 | 17 | 101 (61/40) | 4 | 32 |
+
+## Fold FOLD-92 (2026-12-03)
+Folded `incoming/ALL-00, ALL-1892, RS-90, RS-90b, RS-91, RS-92` with `staging.py fold` (folders removed; ALL-00's
+`RESEARCH.md` is now `RESEARCH_ALL_00.md`). Events +16 (ALL-00 8, ALL-1892 4, RS-90 2, RS-91 2), people +6 (ALL-00), squads
+unioned per club/season by people id (no duplicates; 1892-93 gained `burton-swifts` etc. as new records). Reference
+outcomes stay in `proposed/` (never play data, D17): `competition_football-alliance`, `league_1889-91_reference`,
+`league_1891-92_reference`, `league_1892_reference`, `league_1892-93_reference`. Conflicts (21 differing squad records,
+tool rule: top-level record kept, sources and notes merged): ALL-00 darwen x4 seasons, newton-heath 1888-89,
+sunderland-albion 1889-91, birmingham-st-georges 1889-92; RS-90 preston 1890-91; RS-90b derby 1889-91; RS-91 preston and derby
+1891-92; RS-92 burton-swifts, walsall, grimsby-town, crewe-alexandra 1892-93. Validator warnings net +51 (0 errors; new kinds): 46
+"no position" (men now in more squads), 17 thin squads, 7 men listed in two squads (Alliance/League moves, not merged).

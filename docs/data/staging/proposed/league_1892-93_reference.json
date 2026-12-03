@@ -32,18 +32,54 @@
     "note": "6 in Wikipedia's 1891-92 Football League and Football Alliance tables (from The Owl / footballsite); 7 only in a forum list (nonleaguematters). Three tables agree on 6; no primary found. Elected either way."
   },
   "secondDivisionMembers": [
-    {"club": "small-heath", "how": "Alliance 3rd 1891-92; applied for the First Division and failed, then elected to the Second; champions 1892-93"},
-    {"club": "sheffield-united", "how": "Northern League (3rd 1891-92); application to the League accepted at the second attempt (5 votes in the First Division ballot); 2nd 1892-93"},
-    {"club": "darwen", "how": "failed re-election 1892 (4 votes), placed in the Second Division; 3rd 1892-93"},
-    {"club": "grimsby-town", "how": "Alliance"},
-    {"club": "ardwick", "how": "Alliance"},
-    {"club": "burton-swifts", "how": "Alliance (1 vote in the First Division ballot)"},
-    {"club": "northwich-victoria", "how": "The Combination, not the Alliance"},
-    {"club": "bootle", "how": "Alliance; liquidated at the end of 1892-93"},
-    {"club": "lincoln-city", "how": "Alliance"},
-    {"club": "crewe-alexandra", "how": "Alliance"},
-    {"club": "burslem-port-vale", "how": "Midland League (3rd 1891-92)"},
-    {"club": "walsall", "how": "Alliance (Walsall Town Swifts)"}
+    {
+      "club": "small-heath",
+      "how": "Alliance 3rd 1891-92; applied for the First Division and failed, then elected to the Second; champions 1892-93"
+    },
+    {
+      "club": "sheffield-united",
+      "how": "Northern League (3rd 1891-92); application to the League accepted at the second attempt (5 votes in the First Division ballot); 2nd 1892-93"
+    },
+    {
+      "club": "darwen",
+      "how": "failed re-election 1892 (4 votes), placed in the Second Division; 3rd 1892-93"
+    },
+    {
+      "club": "grimsby-town",
+      "how": "Alliance"
+    },
+    {
+      "club": "ardwick",
+      "how": "Alliance"
+    },
+    {
+      "club": "burton-swifts",
+      "how": "Alliance (1 vote in the First Division ballot)"
+    },
+    {
+      "club": "northwich-victoria",
+      "how": "The Combination, not the Alliance"
+    },
+    {
+      "club": "bootle",
+      "how": "Alliance; liquidated at the end of 1892-93"
+    },
+    {
+      "club": "lincoln-city",
+      "how": "Alliance"
+    },
+    {
+      "club": "crewe-alexandra",
+      "how": "Alliance"
+    },
+    {
+      "club": "burslem-port-vale",
+      "how": "Midland League (3rd 1891-92)"
+    },
+    {
+      "club": "walsall",
+      "how": "Alliance (Walsall Town Swifts)"
+    }
   ],
   "tables": {
     "first": "docs/data/league_table_1892-93_first.csv",
@@ -54,10 +90,43 @@
   "testMatches": {
     "rule": "bottom three of the First Division v top three of the Second, neutral grounds, replay if drawn; a Second Division winner is 'considered for election' to the First; first played April 1893. Who proposed them and when it was decided: not found (Wikipedia: 'it was decided to play a series of test matches').",
     "matches": [
-      {"date": "1893-04-22", "home": "small-heath", "away": "newton-heath", "score": "1-1", "venue": "Victoria Ground, Stoke", "attendance": 4000, "note": "Small Heath were Second Division champions; Newton Heath 16th in the First Division"},
-      {"date": "1893-04-27", "home": "newton-heath", "away": "small-heath", "score": "5-2", "venue": "Olive Grove, Sheffield", "attendance": 6000, "note": "replay; Newton Heath stayed up"},
-      {"date": "1893-04-22", "home": "darwen", "away": "notts-county", "score": "3-2", "venue": "Hyde Road, Manchester", "attendance": 5000, "note": "Darwen 3rd in the Second; Notts County 14th in the First. Darwen elected to the First, Notts County to the Second"},
-      {"date": "1893-04-22", "home": "accrington", "away": "sheffield-united", "score": "0-1", "venue": "Trent Bridge or Castle Ground, Nottingham (sources differ)", "attendance": 5000, "scorer": "John Drummond 55'", "note": "Accrington 15th in the First, nominal home side; Sheffield United 2nd in the Second, elected to the First; Accrington resigned. Attendance 6,000 in stevesfootballstats and the League article."}
+      {
+        "date": "1893-04-22",
+        "home": "small-heath",
+        "away": "newton-heath",
+        "score": "1-1",
+        "venue": "Victoria Ground, Stoke",
+        "attendance": 4000,
+        "note": "Small Heath were Second Division champions; Newton Heath 16th in the First Division"
+      },
+      {
+        "date": "1893-04-27",
+        "home": "newton-heath",
+        "away": "small-heath",
+        "score": "5-2",
+        "venue": "Olive Grove, Sheffield",
+        "attendance": 6000,
+        "note": "replay; Newton Heath stayed up"
+      },
+      {
+        "date": "1893-04-22",
+        "home": "darwen",
+        "away": "notts-county",
+        "score": "3-2",
+        "venue": "Hyde Road, Manchester",
+        "attendance": 5000,
+        "note": "Darwen 3rd in the Second; Notts County 14th in the First. Darwen elected to the First, Notts County to the Second"
+      },
+      {
+        "date": "1893-04-22",
+        "home": "accrington",
+        "away": "sheffield-united",
+        "score": "0-1",
+        "venue": "Trent Bridge or Castle Ground, Nottingham (sources differ)",
+        "attendance": 5000,
+        "scorer": "John Drummond 55'",
+        "note": "Accrington 15th in the First, nominal home side; Sheffield United 2nd in the Second, elected to the First; Accrington resigned. Attendance 6,000 in stevesfootballstats and the League article."
+      }
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
