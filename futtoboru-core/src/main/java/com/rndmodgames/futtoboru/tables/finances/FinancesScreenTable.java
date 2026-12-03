@@ -126,6 +126,12 @@ public class FinancesScreenTable extends VisTable {
         totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), club.getSeasonIncome(),
                 null, 3);
         this.add(ledger).left().pad(gap).row();
+        // GATE-02: the season tickets sold at the start of the season (in other income), and who passes the gate free
+        VisLabel tickets = Cards.tinted(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.line(club,
+                currentGame.getGameDate().toLocalDate()), "text.secondary");
+        tickets.setName("finance-tickets");
+        tickets.setWrap(true);
+        this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
 
         // ======================================== EXPENDITURE
         section(LanguageModLoader.getValue("finances_expenditure_season"));

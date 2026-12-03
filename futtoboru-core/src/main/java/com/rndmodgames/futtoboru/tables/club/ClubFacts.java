@@ -97,6 +97,10 @@ final class ClubFacts {
         if (works != null) {
             Cards.fact(card, t("ground_works_label"), works);
         }
+        String gate = com.rndmodgames.futtoboru.engine.finances.AiGatePrices.whyLine(club); // GATE-02: an AI club's price, why
+        if (gate != null) {
+            Cards.fact(card, t("gate_why_label"), gate);
+        }
         if (s.getBuiltYear() != null) {
             Cards.fact(card, t("club_built_year"), s.getBuiltYear().toString());
         }

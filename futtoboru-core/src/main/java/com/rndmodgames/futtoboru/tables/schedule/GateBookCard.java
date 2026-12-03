@@ -82,8 +82,25 @@ final class GateBookCard {
         for (int i = 0; i < kinds.length; i++) {
             dearer[i] = LanguageModLoader.format("gate_price_pence", penceText(GatePrice.occasionPence(club, economy, kinds[i])));
         }
-        card.add(small(LanguageModLoader.format("gate_price_occasion", dearer[0], dearer[1], dearer[2]), "text.muted"))
-                .growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
+        // GATE-02: the holiday and Cup step is the player's choice (on by default, as at every AI club)
+        boolean on = GatePrice.occasionStep(club);
+        VisTable occasion = new VisTable();
+        occasion.defaults().left();
+        VisTextButton toggle = MonthView.button(on ? "gate_occasion_off" : "gate_occasion_on", () -> {
+            GatePrice.setOccasionStep(club, !on);
+            refresh.run();
+        });
+        toggle.setName("gate-occasion");
+        toggle.setDisabled(refresh == null);
+        occasion.add(toggle).padRight(UiTheme.space("xs"));
+        VisLabel occasionText = small(on ? LanguageModLoader.format("gate_price_occasion", dearer[0], dearer[1], dearer[2])
+                : LanguageModLoader.getValue("gate_occasion_none"), "text.muted");
+        occasion.add(occasionText).growX().minWidth(UiTheme.space("none"));
+        card.add(occasion).growX().padBottom(UiTheme.space("xs")).row();
+        // GATE-02: the season-ticket holders, who pay nothing more at the League gate
+        VisLabel tickets = small(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.line(club, today), "text.secondary");
+        tickets.setName("gate-tickets");
+        card.add(tickets).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
     }
 
     private static String penceText(double pence) {

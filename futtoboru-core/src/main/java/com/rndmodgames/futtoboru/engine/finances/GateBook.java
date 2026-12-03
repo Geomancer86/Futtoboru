@@ -107,8 +107,11 @@ public final class GateBook {
         int days = (int) Math.min(SELLING_DAYS, until + 1);
         BigDecimal admission = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match))
                 .multiply(BigDecimal.valueOf(ExhibitionGate.admissionFactorOf(match))); // E-05: admission x2
-        int least = Math.min(ceiling, days * minPerDay);
-        int most = Math.min(ceiling, days * maxPerDay);
+        // GATE-02: the season-ticket holders pass a League gate free, so that many fewer pay on the days left
+        int holders = SeasonTickets.holdersAt(home, match);
+        int free = holders <= 0 ? 0 : (int) Math.round((double) holders * days / SELLING_DAYS);
+        int least = Math.max(0, Math.min(ceiling, days * minPerDay) - free);
+        int most = Math.max(0, Math.min(ceiling, days * maxPerDay) - free);
         return new ExpectedGate(pounds(admission, least), pounds(admission, most));
     }
 
