@@ -181146,5 +181146,96 @@
     ],
     "notes": "R-400: leg-1 label audit; hosts as staged confirmed (summary row B36 | 3-2 | Haverfordwest County | 2-1 | 1-1 a.e.t.); only the printed a.e.t. added",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "kv-mechelen",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Football Club Malinois",
+        "from": 1904,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Royal Football Club Malinois",
+        "from": 1929,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Koninklijke Football Club Malinois",
+        "from": 1952,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Koninklijke Voetbalclub Mechelen",
+        "from": 1970,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Yellow-Red KV Mechelen",
+        "from": 2003,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      }
+    ],
+    "sources": [
+      "https://fr.wikipedia.org/wiki/KV_Malines",
+      "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1966-1967"
+    ],
+    "notes": "R-399: Royal FC Malinois / R. FC Malinois (Scotland 1951 match, 1967 Belgian Cup final) is the staged club: the French 1966-67 Belgian Cup page links \"R. FC Malinois\" to KV Malines and \"K. FC Malinois\" to Yellow Red KV Malines; the KV Malines page prints Football Club Malinois 1904-1929, Royal Football Club Malinois 1929-1952, Koninklijke Football Club Malinois 1952-1970, Koninklijke Voetbalclub Mechelen 1970-2003 and Yellow-Red KV Mechelen from 1 July 2003; founded 21 October 1904, matricule 25 (1926).",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "genoa-cfc",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Genoa Cricket & Athletic Club",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genoa Cricket & Football Club",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genova 1893 Circolo del Calcio",
+        "from": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genoa Cricket and Foot-Ball Club",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Coppa_Italia"
+    ],
+    "notes": "R-399: Genova 1893 (1937 and 1940 Coppa Italia finals, Serie A 1930s) is the staged club: the 1936-37 Coppa Italia page links the label \"Genova 1893\" to the Genoa C.F.C. article, which prints Genoa Cricket & Athletic Club from the 1893 founding, Genoa Cricket & Football Club from 1899, Genova 1893 Circolo del Calcio from 1928 (name imposed by the fascist government) and Genoa Cricket and Foot-Ball Club from 1945.",
+    "applied": true
   }
 ]

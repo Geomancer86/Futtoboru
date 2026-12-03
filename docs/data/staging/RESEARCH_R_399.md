@@ -21,3 +21,12 @@ Grounds (capacity printed): ludo-coeckstadion-berchem, stadion-wilmersdorf-berli
 ## Next
 1. Eik Tønsberg and Llandrindod Wells: find a Norwegian Main League 1957-60 page and a Welsh league page that link them.
 2. A Hungarian NB I page of 1950-51 for EDOSz.
+
+## Fold (R-399, 2026-12-03)
+- `incoming/R-399/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

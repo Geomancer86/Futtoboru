@@ -26837,5 +26837,67 @@
     ],
     "notes": "R-398: Opening year not printed. Coordinates not read.",
     "capacity": 6000
+  },
+  {
+    "id": "ludo-coeckstadion-berchem",
+    "name": "Ludo Coeckstadion",
+    "capacity": 13607,
+    "description": "Ground of Berchem Sport in Berchem, Antwerp.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K_Berchem_Sport"
+    ],
+    "notes": "R-399: Capacity 13,607 as the club page prints it now; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stadion-wilmersdorf-berlin",
+    "name": "Stadion Wilmersdorf",
+    "capacity": 4000,
+    "description": "Ground of Berliner SV 1892 in Berlin-Wilmersdorf.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Berliner_SV_92"
+    ],
+    "notes": "R-399: 4,000 places as the German page prints it; opening not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "skovshoved-idraetspark",
+    "name": "Skovshoved Idrætspark",
+    "capacity": 1000,
+    "description": "Ground of Skovshoved IF in Klampenborg (also called Banen ved Krøyersvej).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Skovshoved_IF"
+    ],
+    "notes": "R-399: Capacity 1,000, no grandstands; opening not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "estadio-olimpico-de-sao-sebastiao-mococa",
+    "name": "Estádio Olímpico de São Sebastião",
+    "capacity": 7800,
+    "description": "Ground of Radium Futebol Clube in Mococa, São Paulo state.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Radium_Futebol_Clube"
+    ],
+    "notes": "R-399: Capacity 7,800 as the page prints it; opening not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "estadio-eduardo-santos-santa-marta",
+    "name": "Estadio Eduardo Santos",
+    "capacity": 8000,
+    "description": "Stadium of Santa Marta, home of Deportivo Samarios.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Samarios"
+    ],
+    "notes": "R-399: Capacity 8,000 (1951) as the Spanish page prints it; inaugurated 1951 per that page; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 1951
+  },
+  {
+    "id": "fortuna-sportpark-leipzig",
+    "name": "Fortuna-Sportpark",
+    "capacity": 25000,
+    "description": "Ground of SV Fortuna Leipzig 02 in Leipzig.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+    ],
+    "notes": "R-399: Opened 2 November 1913; capacity about 25,000 at opening, about 7,000 today (as the German page prints it); coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 1913
   }
 ]

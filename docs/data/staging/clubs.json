@@ -2320,9 +2320,40 @@
     "country": "italy",
     "origin": "cricket",
     "sources": [
-      "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Coppa_Italia"
     ],
-    "notes": "Founded 7 Sept 1893 as Genoa Cricket & Athletic Club (cricket and athletics at the Piazza d'Armi, Campasso); no Italians allowed at first; football section from 1893, main activity from 10 April 1897 under James Richardson Spensley, Italians admitted; renamed Genoa Cricket & Football Club 1899; football moved to Ponte Carrega after 1897. Champion 1898 (3-1 a.e.t. v Internazionale Torino, Velodromo Umberto I, Turin), 16 Apr 1899 (3-1 v Internazionale Torino), 1900 (3-1 v FBC Torinese; 7-0 v Sampierdarenese earlier). Early managers named on the page: Charles De Grave Sells, S. Blake, G. Green, W. Riley, D. G. Fawcus, Sandys, E. De Thierry, J. Summerhill Sr and Jr, Charles Alfred Payton (not staged)."
+    "notes": "Founded 7 Sept 1893 as Genoa Cricket & Athletic Club (cricket and athletics at the Piazza d'Armi, Campasso); no Italians allowed at first; football section from 1893, main activity from 10 April 1897 under James Richardson Spensley, Italians admitted; renamed Genoa Cricket & Football Club 1899; football moved to Ponte Carrega after 1897. Champion 1898 (3-1 a.e.t. v Internazionale Torino, Velodromo Umberto I, Turin), 16 Apr 1899 (3-1 v Internazionale Torino), 1900 (3-1 v FBC Torinese; 7-0 v Sampierdarenese earlier). Early managers named on the page: Charles De Grave Sells, S. Blake, G. Green, W. Riley, D. G. Fawcus, Sandys, E. De Thierry, J. Summerhill Sr and Jr, Charles Alfred Payton (not staged).",
+    "nameHistory": [
+      {
+        "name": "Genoa Cricket & Athletic Club",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genoa Cricket & Football Club",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genova 1893 Circolo del Calcio",
+        "from": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      },
+      {
+        "name": "Genoa Cricket and Foot-Ball Club",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "first-vienna-fc",
@@ -11121,9 +11152,48 @@
     "country": "belgium",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/K.V._Mechelen"
+      "https://en.wikipedia.org/wiki/K.V._Mechelen",
+      "https://fr.wikipedia.org/wiki/KV_Malines",
+      "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1966-1967"
     ],
-    "notes": "R-146: founded in 1904, a few months after its city rival KRC Mechelen; striped yellow and red shirts; nicknames De Kakkers, Malinois (former French name), Malinwa, Geel-rood; ground Achter de Kazerne (Behind the Barracks; capacity 16,672 on the page now). Belgian champion 1942-43, 1945-46 and 1947-48. Only person named for the 1940s: Desire Bourgeois, coach 1947-53 and 1954-55."
+    "notes": "R-146: founded in 1904, a few months after its city rival KRC Mechelen; striped yellow and red shirts; nicknames De Kakkers, Malinois (former French name), Malinwa, Geel-rood; ground Achter de Kazerne (Behind the Barracks; capacity 16,672 on the page now). Belgian champion 1942-43, 1945-46 and 1947-48. Only person named for the 1940s: Desire Bourgeois, coach 1947-53 and 1954-55.",
+    "nameHistory": [
+      {
+        "name": "Football Club Malinois",
+        "from": 1904,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Royal Football Club Malinois",
+        "from": 1929,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Koninklijke Football Club Malinois",
+        "from": 1952,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Koninklijke Voetbalclub Mechelen",
+        "from": 1970,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      },
+      {
+        "name": "Yellow-Red KV Mechelen",
+        "from": 2003,
+        "sources": [
+          "https://fr.wikipedia.org/wiki/KV_Malines"
+        ]
+      }
+    ]
   },
   {
     "id": "ado-den-haag",
@@ -65238,5 +65308,439 @@
     ],
     "notes": "R-398: Mesquita, Rio de Janeiro state; the pt page prints founded 9 May 1920; founders, colours, name changes not printed; nicknames Tubarão da Baixada and Alvinegro. Carioca 3rd Division 1981, Copa Vale do Paraíba 1976. Relegated to the Carioca Série C in 2020. Ground Estádio Niélsen Louzada (Louzadão), capacity 6,000, opening not printed. The Carioca 1986 and 1987 tables link to this page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "founded": 1920
+  },
+  {
+    "id": "dulwich-hamlet",
+    "name": "Dulwich Hamlet",
+    "fullName": "Dulwich Hamlet Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dulwich_Hamlet_F.C.",
+      "https://en.wikipedia.org/wiki/1929_FA_Charity_Shield"
+    ],
+    "founded": 1893,
+    "notes": "R-399: London (Champion Hill, Dulwich); founded 1893 by Lorraine \"Pa\" Wilson (founding place, name changes and colours not printed); nickname The Hamlet. Grounds: Woodwarde Road to 1895, College Farm from 1895, Sunray Avenue 1896-1902, Freeman's Ground Champion Hill 1902-1912, an adjacent plot 1912-1931, the old Champion Hill stadium from 1931 (record attendance 20,744; capacities not printed; staged ground champion-hill). Founder members and first champions of the Dulwich League in 1899 (kept the title the next season); Isthmian and Spartan Leagues from 1907; Isthmian champions 1919-20, 1925-26, 1932-33 and 1948-49; FA Amateur Cup winners 1919-20, 1931-32, 1933-34 and 1936-37. Champion Hill hosted amateur internationals including the 1948 Olympics; Edgar Kail (427 goals for the club) and Bert Coleman were England caps in the 1920s. Isthmian League Premier Division in 2026-27. The 1929 FA Charity Shield page links Dulwich Hamlet to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nicknames": [
+      {
+        "name": "The Hamlet",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dulwich_Hamlet_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kearny-scots",
+    "name": "Kearny Scots",
+    "fullName": "Kearny Scots",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kearny_Scots",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+    ],
+    "founded": 1895,
+    "notes": "R-399: Kearny, New Jersey; founded 1895 (infobox; the history text says late 19th century). Names printed: Scots-Americans when it joined the second American Soccer League in 1933, Kearny Americans from 1941-42, Kearny Scots restored before 1950-51 (staged as nameHistory from those years; the name before 1933 is not printed). Ground Harvey Field (capacity not printed). Founding member of the first National Association Football League (second in its first season, 1895; league folded after 1898-99), founding member of the second NAFBL in 1909 to 1918, left it in 1918-19 after five games (wartime player losses). American Cup winners 1915 (runners-up 1907, 1910, 1916); American Soccer League champions 1936-37 to 1940-41, runners-up 1947-48 and 1951-52; Lewis Cup 1940 and 1948; New Jersey state cups several times. Left the ASL after 1952-53 for financial reasons; back in semi-professional football from 2021 (Eastern Premier Soccer League), UPSL in 2026. The 1933-83 American Soccer League page links the label to this article. Distinct from staged kearny-rangers. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Scots-Americans",
+        "from": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kearny_Scots"
+        ]
+      },
+      {
+        "name": "Kearny Americans",
+        "from": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kearny_Scots"
+        ]
+      },
+      {
+        "name": "Kearny Scots",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kearny_Scots"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-york-americans",
+    "name": "New York Americans",
+    "fullName": "New York Americans",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_Americans_(soccer)",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+    ],
+    "founded": 1931,
+    "notes": "R-399: New York City; founded in 1931 by Erno Schwarz, who entered the club in the American Soccer League in fall 1931 as the league struggled in the Depression; after the original ASL broke up following spring 1933 the club played in the new, lower-level ASL of 1933-34. Honours as printed: ASL champions 1935-36 and 1953-54, Lewis Cup and Duffy Cup 1950, U.S. National Challenge Cup 1937 and 1954; an International Soccer League 1965 runners-up entry of the same name lost the final to Polonia Bytom. Shortly before 1956-57 it merged with Brooklyn Hakoah to form New York Hakoah. Ground, capacity and name changes not printed. The ASL page links the label to this article (the title carries \"(soccer)\"). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "uniao-lapa-fc",
+    "name": "União Lapa",
+    "fullName": "União Lapa Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Lapa_Futebol_Clube",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1916_(LPF)"
+    ],
+    "founded": 1910,
+    "notes": "R-399: Bairro da Lapa, São Paulo; founded 1 September 1910 (the page's categories list 1908, so the page is inconsistent); also called União Lapa Foot Ball Club in the body text; nickname Veterano; light blue shirt, white shorts, black socks. Played at the Campo da Rua Doze de Outubro (now the Mercado da Lapa; capacity and opening not printed). In the 1916 LPF Campeonato Paulista it was second when the tournament was halted, then played lower divisions for years; Série A2 title 1927. Inactive since the 1930s (the page says it ceased in that decade; a refounding is reportedly being organised). The 1916 Paulista (LPF) page links the label to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nicknames": [
+      {
+        "name": "Veterano",
+        "period": false,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Lapa_Futebol_Clube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tilleur-fc",
+    "name": "Tilleur",
+    "fullName": "Tilleur Football Club",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tilleur_FC",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Belgian_First_Division"
+    ],
+    "founded": 1899,
+    "notes": "R-399: Saint-Nicolas, a suburb of Liège; founded 1899 as Tilleur F.C. (matricule 21); R. Tilleur F.C. from 1925; merged in 1989 with R. Saint-Nicolas F.C. de Liège into R.F.C. Tilleur-Saint-Nicolas; in 1995 merged with R.F.C. Liégeois (staged rfc-liege, which prints R. Tilleur F.C. de Liège from 1995) and the matricule ended. Colours, nickname and ground not printed. Second Division winners 1919-20, 1924-25, 1932-33, 1938-39 and 1947-48 (runners-up 1927-28, 1963-64); top flight 1925-27, 1928-29, 1933-34, 1942-46, 1949-59 and 1964-67, best finish 4th in 1965. The 1948-49 Belgian First Division page links Tilleur FC to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "R. Tilleur F.C.",
+        "from": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tilleur_FC"
+        ]
+      },
+      {
+        "name": "R.F.C. Tilleur-Saint-Nicolas",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tilleur_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berchem-sport",
+    "name": "Berchem Sport",
+    "fullName": "Koninklijk Berchem Sport",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K_Berchem_Sport",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Belgian_First_Division"
+    ],
+    "founded": 1906,
+    "notes": "R-399: Berchem, Antwerp; founded 13 August 1906 as an athletic club, football club created 22 April 1908; matricule 28 received in 1926; \"Royal\" added in 1931, changed to \"Koninklijk\" in 1967 (nameHistory rows from those years; original name not printed). Nicknames Geel-zwart, Rooiploeg, Leeuwen; colours not printed in the text. Ground Ludo Coeckstadion (capacity 13,607; opening year not printed). Belgian top division runners-up 1948-49, 1949-50 and 1950-51 (top-flight season list not printed); Second Division winners 1933-34, 1942-43, 1961-62, 1971-72 and 1985-86; Cup semi-finalists 1953-54 and 1970-71. Belgian Division 2 in 2025-26 (relegated). The 1948-49 Belgian First Division page links K Berchem Sport to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Royal Berchem Sport",
+        "from": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K_Berchem_Sport"
+        ]
+      },
+      {
+        "name": "Koninklijk Berchem Sport",
+        "from": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K_Berchem_Sport"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berliner-sv-1892",
+    "name": "Berliner SV 1892",
+    "fullName": "Berliner Sport-Verein 1892 e. V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Berliner_SV_92",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1953/54"
+    ],
+    "founded": 1892,
+    "notes": "R-399: Berlin-Schmargendorf; founded 2 July 1892 as BTuFC Britannia 1892; Berliner SV 1892 from 10 December 1914; SG Wilmersdorf 1945-48. Black and white. Stadion Wilmersdorf, 4,000 places (opening not printed). Berlin champions 1897, 1898, 1903, 1904, 1936, 1938, 1943, 1946, 1949 and 1954; Berlin cup winners 1930, 1933 and 1946; qualified for the 1904 championship final, which was annulled after a protest (no champion that year); one of the 86 founding clubs of the DFB in 1900; relegated from the top Berlin league in 1914, when BFC Fortuna 1894 joined its football section. The sports club also won German handball titles in 1956 and 1964, hockey 1940. The 1953-54 German championship page links Berliner SV 92 to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "BTuFC Britannia 1892",
+        "from": 1892,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Berliner_SV_92"
+        ]
+      },
+      {
+        "name": "Berliner SV 1892",
+        "from": 1914,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Berliner_SV_92"
+        ]
+      },
+      {
+        "name": "SG Wilmersdorf",
+        "from": 1945,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Berliner_SV_92"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stade-francais",
+    "name": "Stade Français",
+    "fullName": "Stade Français",
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_French_Division_1"
+    ],
+    "founded": 1900,
+    "notes": "R-399: Paris (now Vaucresson); football section created in 1900 (the wider sports club dates from 1883). Names printed: Stade Français 1900-42, Stade-CAP 1942-43 (merger with Cercle Athlétique de Paris), Stade Français 1943-44, Stade-Capitale 1944-45, Stade Français 1945-48, Stade Français-Red Star 1948-50 (merger with Red Star; staged red-star-fc), Stade Français 1950-66, Stade de Paris FC 1966-68, Stade Français 92 1981-85 (rows below from those years). Colours and nickname not printed. Ground Haras Lupin, Vaucresson (capacity and opening not printed). Championnat de France 1928; Paris championships 1925, 1926, 1928, 1954, 1965 and 1979; Division 2 1951-52; Coupe de France semi-final 1949; in Division 1 from 1946 and relegated in 1954 after play-offs lost to Racing (full list not printed). The 1949-50 French Division 1 page links Stade Français-Red Star (and Stade Français in the results grid) to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Stade-CAP",
+        "from": 1942,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade-Capitale",
+        "from": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade Français-Red Star",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade Français",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade de Paris FC",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade Français",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade Français 92",
+        "from": 1981,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      },
+      {
+        "name": "Stade Français",
+        "from": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Fran%C3%A7ais_(association_football)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skovshoved-if",
+    "name": "Skovshoved IF",
+    "fullName": "Skovshoved Idrætsforening",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Skovshoved_IF",
+      "https://en.wikipedia.org/wiki/List_of_Danish_football_champions"
+    ],
+    "founded": 1909,
+    "notes": "R-399: Klampenborg, north of Copenhagen; founded 9 June 1909 (founding town, name changes and colours not printed). Skovshoved Idrætspark (also Banen ved Krøyersvej), capacity 1,000, no grandstands. Danish championship runners-up 1926-27 and 1952-53 (the champions list prints no title); Zealand champions 1921-22 and 1925-26 to 1928-29; Copenhagen champions 1939-40, 1941-42, 1946-47 and 1969; 11 seasons in the top league (years not printed); fifth-tier Denmark Series today. The List of Danish football champions page links Skovshoved IF to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "radium-fc",
+    "name": "Radium",
+    "fullName": "Radium Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Radium_Futebol_Clube",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1952"
+    ],
+    "founded": 1919,
+    "notes": "R-399: Mococa, interior of São Paulo state; founded 1 May 1919; the name Radium was proposed by Pedro Daniel at a meeting of local sports figures at the Teatro Variedades, in honour of Marie Curie and the element. Green and white; nicknames Verdão da Mogiana and Periquito. Estádio Olímpico de São Sebastião, capacity 7,800 (opening not printed). Amateur and regional only until 1948; professional from 1949; Série A2 champion 1950; 8th in the first division in 1951; relegated in 1952 (beat Palmeiras 3-2 that year); hiatus 1953, back 1954 to 1957; absent 1958-60; third division from 1961. The 1952 Paulista page links Radium to this article (the page does not mention Mococa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nicknames": [
+      {
+        "name": "Verdão da Mogiana",
+        "period": false,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Radium_Futebol_Clube"
+        ]
+      },
+      {
+        "name": "Periquito",
+        "period": false,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Radium_Futebol_Clube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deportivo-samarios",
+    "name": "Deportivo Samarios",
+    "fullName": "Deportivo Samarios",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Samarios",
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+    ],
+    "founded": 1951,
+    "notes": "R-399: Santa Marta; founded 10 March 1951 (full name not printed); the page calls it the precursor of Unión Magdalena and says the club was later refounded under that name (no year printed for the change; the infobox lists a refounding in 1993 and dissolution dates 1953 and 1994). Shirt described as lila y blanca, inspired by the albiceleste flag of Santa Marta. Played the Colombian top flight in 1951 and 1952, finishing 14th and 11th; 1952 was its last season; in 1951 it won 12-1 against Universidad Nacional, described as the biggest win in Colombian football history. Ground Estadio Eduardo Santos, inaugurated 1951, capacity 8,000. The 1951 Colombian championship page links Deportivo Samarios to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "askania-forst",
+    "name": "Askania Forst",
+    "fullName": "Fußballclub Askania e.V. Forst",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Askania_Forst",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_German_football_championship"
+    ],
+    "founded": 1901,
+    "notes": "R-399: Forst (Lausitz), Brandenburg (now Zasieki, Poland); founded 1901; name changes and colours not printed. Ground Askania-Platz, Heidestraße (capacity not printed). South Eastern German champions 1911, 1913 and 1914: lost the 1909-10 regional final 3-1 to VfR Breslau; won the 1910-11 regional title 3-2 over Germania Breslau and lost 2-3 to VfB Leipzig in the national first round; 1913 lost to VfB Leipzig in the national quarter-finals; 1914 lost to BBC 03 Berlin in the quarter-finals; after the First World War played on through the interwar years. Lost in 1945 in the aftermath of the war. The 1910-11 German championship page links Askania Forst to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-victoria-hamburg",
+    "name": "SC Victoria Hamburg",
+    "fullName": "Sport-Club Victoria Hamburg von 1895 e. V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Victoria_Hamburg",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_German_football_championship"
+    ],
+    "founded": 1895,
+    "notes": "R-399: Hamburg; founded 5 May 1895 as FC Victoria Hamburg (from the youth clubs Cito and Excelsior, briefly with SV Hamburg, independent by autumn 1897); SC Victoria Hamburg from 10 June 1908. Colours not printed. Ground Stadion Hoheluft (Victoria-Stadion Hoheluft; the infobox lists 8,000, the ground section 17,000; staged ground victoria-sportplatz-hamburg-hoheluft). Founding member of the DFB in 1901, HAFV member a year later; HAFV league title 1905; Northern German champions 1906 and 1907 (the history says 1907 and 1908, the page is inconsistent); Gyula Kertész coached 1924-28; Gauliga Nordmark 1934, Gauliga Hamburg 1943; Oberliga Nord in 1947-48 (last, relegated), top-flight returns in 1951-52 and 1953-54, then Amateurliga. The 1906-07 German championship page links Victoria Hamburg to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Victoria Hamburg",
+        "from": 1895,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SC_Victoria_Hamburg"
+        ]
+      },
+      {
+        "name": "SC Victoria Hamburg",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SC_Victoria_Hamburg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv-blitz-breslau",
+    "name": "SV Blitz Breslau",
+    "fullName": "Sportverein Blitz Breslau",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Blitz_Breslau",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
+    ],
+    "founded": 1897,
+    "notes": "R-399: Breslau (now Wrocław); founded 1 April 1897 by former members of the cycling club Radverein Blitz Breslau (SV Blitz Breslau). A split on 26 August 1901 created Sport Club Schlesien Breslau; the parent club adopted the name Verein für Rasenspiel 1897 Breslau on 2 May 1907; the two merged in 1924 as Schlesien 01 Rapid Breslau, were SC Schlesien Breslau again by 1925 and reunited in 1934 as VfR Schlesien 1897 Breslau. The 1905-06 and 1906-07 German championship pages link the label \"Schlesien Breslau\" to this article, which is why the name is staged under it (the split-off SC Schlesien is not a separate record). SC Schlesien: Breslau ball-game association champions 1904-07 and South Eastern German champions 1906 and 1907; VfR 1897: Breslau champions 1908-10 and South Eastern champions 1908. One of the founding clubs of the DFB in 1900. Colours and ground not printed. Lost in 1945; Śląsk Wrocław (1946) is not related. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Verein für Rasenspiel 1897 Breslau",
+        "from": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SV_Blitz_Breslau"
+        ]
+      },
+      {
+        "name": "VfR Schlesien 1897 Breslau",
+        "from": 1934,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SV_Blitz_Breslau"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fortuna-leipzig",
+    "name": "Fortuna Leipzig",
+    "fullName": "SV Fortuna Leipzig 02 e. V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Fortuna_Leipzig",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1925/26"
+    ],
+    "founded": 1902,
+    "notes": "R-399: Leipzig; founded 29 June 1902 as FC Fortuna Leipzig; SV Fortuna Leipzig from 1920; 1945 KSG Fortuna/Tapfer, then SG Paunsdorf; RAW-Transportpolizei Leipzig 1948, RAW-Polygraph Leipzig 1949, BSG Lokomotive Ost Leipzig 1950; back to Fortuna after reunification (year not printed). Red and white. Fortuna-Sportpark, opened 2 November 1913. 1904 merger with FC Hohenzollern Sellerhausen. Quarter-final of the 1925-26 German championship and runner-up of the Central German championship 1925-26 (0-3 to Dresdner SC); Gauliga Sachsen second 1937-38 and member 1934-45; DFB-Pokal round of 16 in 1942; dissolved 1945 and refounded as SG Paunsdorf; II. DDR-Liga 1956-57. Source is the German page (the English page title Fortuna Leipzig is a red link on the 1926 championship page; the German 1925-26 championship page links the club to this article). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "SV Fortuna Leipzig",
+        "from": 1920,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+        ]
+      },
+      {
+        "name": "KSG Fortuna/Tapfer Leipzig",
+        "from": 1945,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+        ]
+      },
+      {
+        "name": "RAW-Transportpolizei Leipzig",
+        "from": 1948,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+        ]
+      },
+      {
+        "name": "RAW-Polygraph Leipzig",
+        "from": 1949,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+        ]
+      },
+      {
+        "name": "BSG Lokomotive Ost Leipzig",
+        "from": 1950,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Fortuna_Leipzig"
+        ]
+      }
+    ]
   }
 ]
