@@ -3,7 +3,9 @@
   "sourceAdditions": [
     {
       "targetId": "league-1890-minimum-admission-sixpence",
-      "sources": ["https://archive.org/details/payupplaygamepro0000vamp"],
+      "sources": [
+        "https://archive.org/details/payupplaygamepro0000vamp"
+      ],
       "notes": "Wray Vamplew, Pay Up and Play the Game (1988), archive.org id payupplaygamepro0000vamp, full-text search snippets: main text 'both the Football League and the Scottish Football League set a minimum entry fee of 6d. for adult' (snippet ends there); a notes line 'Minutes of the Football League Management Committee, 28 March 1890; Athletic Journal, 13 May 1890.' (followed by 'Until 1895/96' in the next fragment). The snippets do not show the note number on the 6d sentence, so the note is NOT proved to cite that sentence: 28 March 1890 (Management Committee minutes) and 13 May 1890 (Athletic Journal) are two more leads for the 6d rule's day, beside Mason's identical 'Management Committee Minutes 28 March 1890'. Two historians print the same minute date in their football-money notes, still not tied to a sentence: keep dateCertainty year. Vamplew also prints 'the Football League second division was allowed to charge only 4d. (Rules of the Football League 1895/96' (a later rule, not 1888-93)."
     }
   ],
@@ -11,28 +13,36 @@
     {
       "id": "evidence-r415-inglis-annual-meetings",
       "topic": "League annual meetings 1889-93, archive.org full-text snippets of Inglis (leaguefootballme0000ingl)",
-      "sources": ["https://archive.org/details/leaguefootballme0000ingl"],
+      "sources": [
+        "https://archive.org/details/leaguefootballme0000ingl"
+      ],
       "confidence": "unverified",
       "text": "Snippets, each a few lines, no page read. 1891 Annual Meeting: McGregor and Sudell re-elected unopposed to their posts (fetch-tool paraphrase of the snippet; wording not verified). 1892 Annual Meeting: the expansion programme was settled there; the venue is cut off in the snippet. Stoke (just Alliance champions) and Darwen got seven votes each, Stoke was elected and Darwen was left with four (1891; matches the staged ballot). Undated fragments: 'vacancies, with 17 votes each', 'Unsuccessful applications by Accrington (7 votes), Blackpool (8)', 'Chesterfield and Middlesbrough with 17 votes each' (a later election; the year of the Accrington/Blackpool fragment is not shown). Nothing prints a day or hotel for 1889, 1890 or 1891."
     },
     {
       "id": "evidence-r415-mason-minutes-1890",
       "topic": "Management Committee minute dates cited by Mason (isbn_0855277971), not tied to a topic",
-      "sources": ["https://archive.org/details/isbn_0855277971"],
+      "sources": [
+        "https://archive.org/details/isbn_0855277971"
+      ],
       "confidence": "unverified",
       "text": "Notes line in the snippet: 'See, for example, Football League Management Committee Minutes 10 January, 30 May 1890, 20 March, 4 May' (rest cut off). Management Committee minutes exist for 10 Jan, 28 Mar and 30 May 1890; the topic of each is not printed in the snippet, so no meeting is staged. 30 May 1890 is a lead for the 1890 annual-meeting day (the Sunderland election), NOT confirmed."
     },
     {
       "id": "evidence-r415-notts-county-28-apr-1890",
       "topic": "Notts County history, 'annual meeting on 28 April 1890'",
-      "sources": ["https://archive.org/details/magpiesstoryofno0000wars"],
+      "sources": [
+        "https://archive.org/details/magpiesstoryofno0000wars"
+      ],
       "confidence": "unverified",
       "text": "Warsop, The Magpies (1984), snippet 'annual meeting' '28 April 1890' then 'Mr Arthur' and cut off. Not shown to be the League's meeting (probably the club's own); not staged."
     },
     {
       "id": "evidence-r415-athletic-news-may-1893",
       "topic": "1893 League meeting day",
-      "sources": ["https://www.bluecorrespondent.co.uk/1892-93/may1893.html"],
+      "sources": [
+        "https://www.bluecorrespondent.co.uk/1892-93/may1893.html"
+      ],
       "confidence": "unverified",
       "text": "Athletic News, Monday 22 May 1893 (article on Groves): the sub-committee 'will report to the League meeting next Friday'. Counting from Monday 22 May that is Friday 26 May 1893 (inference; the page gives no date). The staged event league-1893-woolwich-arsenal-elected says 31 May 1893 (a blog quote, 'it was not until 31 May 1893 that Woolwich Arsenal was elected to Division II'). They may be different meetings (Management Committee vs annual meeting) or one is wrong; nothing read settles it. Staged event not changed."
     }

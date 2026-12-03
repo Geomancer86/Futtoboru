@@ -24,3 +24,8 @@ Branch `ws/R-R-415`. Method: archive.org full-text search snippets (fetch tool) 
 1. playupliverpool.com League meeting pages after the rate limit, one page at a time.
 2. Inglis snippets with exact per-club vote phrases ("Sunderland", "Stoke", "Darwen") to attach years.
 3. Football in Sheffield 20 Apr 1891 meeting via shorter FTS phrases.
+
+## Fold (R-415, 2026-12-03)
+- `incoming/R-415/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/era_money_R-415.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
