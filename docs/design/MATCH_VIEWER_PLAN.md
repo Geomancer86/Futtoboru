@@ -118,7 +118,7 @@ Updated a few cells per tick, drawn as one quad: constant cost.
 | **E-21j** | Goal moment + replays: `ReplayBuffer` instant replays (slow motion, camera re-framing), full replay from seed with hash check | new | M | E-21e, E-22 | **done** (7bdc2f57; re-watch F-07) |
 | **E-21k** | Viewer perf: `FrameProfile`, GL counters, viewer benchmark scene, draw-call ceiling test; startup quality pick later | `FrameProfile` (adapt) | S | E-21b | **done** (058fb17c) |
 | **E-21l** | Screenshot regression: fixed seeded scenes (dry noon, rain, fog, snow dusk), stdlib pixel diff with A/A | `compare_shots.py` (re-write stdlib) | S | E-21b | **done** (ee6015ef) |
-| E-21m | Delete `MatchEngineScreen`, debug screen, Box2D and gdx-ai dependencies | — | S | E-21a..d | open (BOOK3PRO) |
+| E-21m | Delete `MatchEngineScreen`, debug screen, Box2D and gdx-ai dependencies | — | S | E-21a..d | done (BOOK3PRO, fe2a6bca) |
 
 E-21n (viewer bug fixes, not in the table): **done** (364b1b4c).
 

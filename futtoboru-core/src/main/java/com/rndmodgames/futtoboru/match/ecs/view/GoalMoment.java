@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class GoalMoment {
 
     public static final double CELEBRATE_S = 2.0;
+    public static final double DEJECTED_S = 3.0;
     public static final double BANNER_S = 2.6;
     public static final double CHEER_S = 4.0;
     /** The crowd within this many metres (along the pitch) of the goal reacts. */
@@ -76,6 +77,12 @@ public final class GoalMoment {
             return false;
         }
         return slot != 0 || MatchEvent.ref(team.ordinal(), slot) == scorerRef;
+    }
+
+    /** ANIM-01: the outfield men of the side that conceded stand dejected for {@link #DEJECTED_S} after the goal. */
+    public boolean dejected(Team team, int slot, double now) {
+        double a = age(now);
+        return side != null && team != side && slot != 0 && a >= 0 && a < DEJECTED_S;
     }
 
     /** The banner's opacity 0..1 (0 when none is showing). */

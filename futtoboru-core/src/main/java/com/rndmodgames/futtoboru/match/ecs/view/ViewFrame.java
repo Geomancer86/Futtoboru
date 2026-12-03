@@ -44,6 +44,7 @@ public final class ViewFrame implements FrameContext {
     private long tick;
     private double matchSpeed = 1;
     private boolean paused;
+    private boolean replaying;
     private double wetness;
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
@@ -131,6 +132,15 @@ public final class ViewFrame implements FrameContext {
 
     public boolean paused() {
         return paused;
+    }
+
+    /** Whether a goal replay is on screen (ANIM-01: the sprite chooser keeps its facing state apart meanwhile). */
+    public boolean replaying() {
+        return replaying;
+    }
+
+    void setReplaying(boolean replaying) {
+        this.replaying = replaying;
     }
 
     void setPaused(boolean paused) {
