@@ -708,6 +708,256 @@
     "notes": "R-335: 2026 FIFA World Cup qualification (CAF), second round (play-off of the four best group runners-up: Nigeria, Gabon, Cameroon, DR Congo), Rabat (3 matches, every match as the page prints it: date, teams, score, ground, attendance, referee, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Winner DR Congo advanced to the inter-confederation play-offs; the page prints no date, score, ground, attendance, referee or scorers for DR Congo's inter-confederation match with Jamaica (see the inter-confederation event). Runners-up table as printed (Pos Grp Team P W D L GF GA GD Pts): 1 F Gabon 8 6 1 1 15 9 +6 19; 2 B DR Congo 8 5 1 2 10 5 +5 16; 3 D Cameroon 8 4 3 1 14 5 +9 15; 4 C Nigeria 8 4 3 1 13 6 +7 15; 5 A Burkina Faso 8 4 3 1 13 7 +6 15; 6 E Niger 8 5 0 3 11 10 +1 15; 7 I Madagascar 8 4 1 3 11 11 0 13; 8 G Uganda 8 4 0 4 11 9 +2 12; 9 H Namibia 8 2 3 3 8 10 -2 9 (the reading printed only Gabon's qualification cell, 'second round'; the page names Cameroon, Nigeria and DR Congo as participants). The bracket names the second semi-final venue 'Rabat (Al Barid)' while the match details say Al Medina Stadium. Referees as printed: Abongile Tom (South Africa), Mahmood Ismail (Sudan), Jalal Jayed (Morocco). Semi-final scorers as printed (no pen/og markers). The final's shootout as printed: Nigeria 3, DR Congo 4 scored; Adams, Onyemaechi, Ejuke scored and Bassey, Simon, Ajayi missed for Nigeria; Sadiki, Mayele, Balikwisha, Mbemba scored and Moutoussamy, Tuanzebe missed for DR Congo. | 2025-11-13 Nigeria 4-1 aet Gabon (Moulay Hassan Stadium, Rabat; 2,500; referee Abongile Tom, South Africa; Adams 78, Ejuke 97, Osimhen 102, 110 (Nigeria); Lemina 89 (Gabon)) | 2025-11-13 Cameroon 0-1 DR Congo (Al Medina Stadium, Rabat; 10,000; referee Mahmood Ismail, Sudan; Mbemba 90+1 (DR Congo)) | 2025-11-16 Nigeria 1-1 aet (penalties 3-4) DR Congo (Moulay Hassan Stadium, Rabat; not printed; referee Jalal Jayed, Morocco; Onyeka 3 (Nigeria); Elia 32 (DR Congo)) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
   },
   {
+    "id": "press-20240326-world-cup-2026-concacaf-first-round-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-03-26",
+    "effective": "2024-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240326-world-cup-2026-concacaf-first-round-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_first_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), first round (Anguilla v Turks and Caicos Islands; U.S. Virgin Islands v British Virgin Islands; two legs each, 22 and 26 March 2024) (4 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Anguilla won 4-3 on penalties after 1-1 on aggregate and advanced; the British Virgin Islands won 4-2 on penalties after 1-1 on aggregate and advanced. Both ties were paired by FIFA ranking (29th v 32nd, 30th v 31st). Scorers: home side's, then ' / ', then the away side's, as printed. | 2024-03-22 Anguilla 0-0 Turks and Caicos Islands (Raymond E. Guishard Technical Centre, The Valley; 618; none / none) | 2024-03-26 Turks and Caicos Islands 1-1 aet (Anguilla won 4-3 on penalties) Anguilla (TCIFA National Academy, Providenciales; 337; Forbes 23 / Paris 45+3 pen) | 2024-03-22 U.S. Virgin Islands 1-1 British Virgin Islands (Bethlehem Soccer Stadium, Upper Bethlehem (U.S. Virgin Islands); 295; Blaschka 73 / Liziario 90+2) | 2024-03-26 British Virgin Islands 0-0 aet (British Virgin Islands won 4-2 on penalties) U.S. Virgin Islands (A. O. Shirley Recreation Ground, Road Town; 530; none / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "antigua-and-barbuda",
+        "honduras",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group A (Honduras, Bermuda, Cuba, Cayman Islands, Antigua and Barbuda) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Honduras 4 4 0 0 12 2 +10 12 (advanced to the third round); Bermuda 4 2 1 1 9 8 +1 7; Cuba 4 2 0 2 6 5 +1 6; Cayman Islands 4 1 0 3 1 9 -8 3; Antigua and Barbuda 4 0 1 3 1 5 -4 1. Cuba v Cayman Islands (11 June 2024) is a 3-0 award to Cuba: the Cayman Islands could not travel to Cuba because of visa issues tied to U.S. travel restrictions on Cuba, as the page prints. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Antigua and Barbuda 1-1 Bermuda (ABFA Technical Centre, Piggotts; 404; Deterville 26 / Ming 90) | 2024-06-06 Honduras 3-1 Cuba (Estadio Nacional Chelato Uclés, Tegucigalpa; 10,111; Lozano 26, Rodríguez 45+2, Castillo 82 / Reyes 23) | 2024-06-08 Cayman Islands 1-0 Antigua and Barbuda (Truman Bodden Sports Complex, George Town; 637; Campbell 90+1 / none) | 2024-06-09 Bermuda 1-6 Honduras (Bermuda National Stadium, Devonshire Parish; 1,021; Lewis 45+4 / Arriaga 15, Ruiz 49, Rodríguez 53, L. Vega 57, Najar 62, Róchez 90+1) | 2024-06-11 Cuba 3-0 Cayman Islands (Estadio Antonio Maceo, Santiago de Cuba; not printed; none / none (awarded 3-0 to Cuba)) | 2025-06-04 Bermuda 5-0 Cayman Islands (Bermuda National Stadium, Devonshire Parish; not printed; Lewis 12 pen, Parfitt 54, Hall 64, Lambe 79, Carpenter 84 / none) | 2025-06-06 Antigua and Barbuda 0-1 Cuba (ABFA Technical Centre, Piggotts; 428; none / Bravo 45+8) | 2025-06-07 Cayman Islands 0-1 Honduras (Truman Bodden Sports Complex, George Town; not printed; none / Robinson 86 og (Cayman Islands player)) | 2025-06-10 Cuba 1-2 Bermuda (Estadio Antonio Maceo, Santiago de Cuba; 3,600; Aguirre 58 / Parfitt 6, Lambe 74) | 2025-06-10 Honduras 2-0 Antigua and Barbuda (Estadio Nacional Chelato Uclés, Tegucigalpa; 7,905; Montes 49, A. Vega 80 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "grenada",
+        "costa-rica",
+        "saint-kitts-and-nevis"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group B (Costa Rica, Trinidad and Tobago, Grenada, Saint Kitts and Nevis, Bahamas) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Costa Rica 4 4 0 0 17 1 +16 12 (advanced to the third round); Trinidad and Tobago 4 2 1 1 16 7 +9 7; Grenada 4 2 1 1 11 7 +4 7; Saint Kitts and Nevis 4 1 0 3 5 13 -8 3; Bahamas 4 0 0 4 1 22 -21 0. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Trinidad and Tobago 2-2 Grenada (Hasely Crawford Stadium, Port of Spain; 8,500; Telfer 43, Moore 74 / Hippolyte 24 pen, 28) | 2024-06-06 Costa Rica 4-0 Saint Kitts and Nevis (Estadio Nacional, San José; 15,700; Galo 40, 50, Alcócer 83, Rojas 84 / none) | 2024-06-08 Bahamas 1-7 Trinidad and Tobago (SKNFA Technical Center, Basseterre (Saint Kitts and Nevis); 165; Julmis 86 / Shaw 6, 66, Jones 14 pen, Muckette 43, 45+1, Moore 56, James 84) | 2024-06-09 Grenada 0-3 Costa Rica (Kirani James Athletic Stadium, St. George's; 2,780; none / Ugalde 9, Zamora 34, Taylor 70) | 2024-06-11 Saint Kitts and Nevis 1-0 Bahamas (Warner Park, Basseterre; 539; Bristow 12 / none) | 2025-06-04 Grenada 6-0 Bahamas (Kirani James Athletic Stadium, St. George's; 2,235; Francis 15, Johnson 36, Francois 58, Isaac 72, Harrack 77, Lewis 90 / none) | 2025-06-06 Trinidad and Tobago 6-2 Saint Kitts and Nevis (Hasely Crawford Stadium, Port of Spain; 20,353; García 9, Sealy 29, 66, Molino 48 pen, Fortune 85, James 89 / Amory 27, Williams 45) | 2025-06-07 Bahamas 0-8 Costa Rica (Wildey Turf, Wildey (Barbados); not printed; none / Martínez 20, J. Mora 37, Bran 45+2, Galo 48, Ugalde 51, Madrigal 64, 79, Zamora 90) | 2025-06-10 Saint Kitts and Nevis 2-3 Grenada (Warner Park, Basseterre; 700; Simpson 34, Sawyers 90+4 / Charles-Cook 49, Francis 76, Johnson 90+1) | 2025-06-10 Costa Rica 2-1 Trinidad and Tobago (Estadio Nacional, San José; 17,000; Mitchell 23, Madrigal 38 / L. García 58) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-c-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "barbados",
+        "haiti",
+        "saint-lucia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-c-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group C (Curaçao, Haiti, Saint Lucia, Aruba, Barbados) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts, from the first reading): Curaçao 4 4 0 0 15 2 +13 12 (advanced to the third round); Haiti 4 3 0 1 11 7 +4 9; Saint Lucia 4 1 1 2 5 9 -4 4; Aruba 4 0 2 2 3 10 -7 2; Barbados 4 0 1 3 4 10 -6 1. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Curaçao 4-1 Barbados (Ergilio Hato Stadium, Willemstad; 4,254; Janga 25, 62, 86 pen, Kastaneer 90+2 / Reid-Stephen 90+2 pen) | 2024-06-06 Haiti 2-1 Saint Lucia (Wildey Turf, Wildey (Barbados); 88; Duverne 47, Nazon 78 / Elva 18) | 2024-06-08 Aruba 0-2 Curaçao (Trinidad Stadium, Oranjestad; not printed; none / J. Bacuna 59, Severina 90+6) | 2024-06-09 Barbados 1-3 Haiti (Wildey Turf, Wildey; not printed; Reid-Stephen 73 / Deedson 12, Lacroix 45+1, Labissiere 84) | 2024-06-11 Saint Lucia 2-2 Aruba (Wildey Turf, Wildey (Barbados); 41; Stanislas 45+2, Pearson 66 / Bennett 22, Marselia 43 pen) | 2025-06-04 Barbados 1-1 Aruba (Wildey Turf, Wildey; 500; Leacock 7 pen / Luydens 15) | 2025-06-06 Curaçao 4-0 Saint Lucia (Ergilio Hato Stadium, Willemstad; 7,715; Kastaneer 37, 52, 57, J. Bacuna 74 / none) | 2025-06-07 Aruba 0-5 Haiti (Trinidad Stadium, Oranjestad; 673; none / Jean Jacques 29, Pierrot 35, Providence 61, Nazon 67, Prunier 86) | 2025-06-10 Saint Lucia 2-1 Barbados (Daren Sammy Cricket Ground, Gros Islet; 144; Elva 42 pen, 90 / Richards 12) | 2025-06-10 Haiti 1-5 Curaçao (Trinidad Stadium, Oranjestad (Aruba); 1,115; Deedson 61 / Kastaneer 12, Gorré 15, Margaritha 69, Felida 89, Antonisse 90+3) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-d-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nicaragua",
+        "panama",
+        "guyana",
+        "belize"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-d-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group D (Panama, Nicaragua, Guyana, Montserrat, Belize) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Panama 4 4 0 0 10 1 +9 12 (advanced to the third round); Nicaragua 4 3 0 1 9 4 +5 9; Guyana 4 2 0 2 6 4 +2 6; Montserrat 4 1 0 3 3 10 -7 3; Belize 4 0 0 4 1 10 -9 0. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Nicaragua 4-1 Montserrat (Estadio Nacional, Managua; 14,320; Moreno 3, Daniels 23 og, Montes 69, Medina 90+3 / Barzey 9) | 2024-06-06 Panama 2-0 Guyana (Estadio Rommel Fernández, Panama City; 8,575; Martínez 62, Rodríguez 65 / none) | 2024-06-08 Belize 0-4 Nicaragua (FFB Field, Belmopan; not printed; none / Hernández 40, 65, Barrera 56, Moreno 89) | 2024-06-09 Montserrat 1-3 Panama (Estadio Nacional, Managua (Nicaragua); 155; Simon 49 / Welch 41, Fajardo 62, Rodríguez 71) | 2024-06-11 Guyana 3-1 Belize (Wildey Turf, Wildey (Barbados); 110; Moore 66, 72, Gordon 67 / Bernárdez 89) | 2025-06-04 Montserrat 1-0 Belize (Ato Boldon Stadium, Couva (Trinidad and Tobago); 93; Rogers 2 / none) | 2025-06-06 Nicaragua 1-0 Guyana (Estadio Nacional, Managua; 18,532; Moreno 41 / none) | 2025-06-07 Belize 0-2 Panama (FFB Field, Belmopan; not printed; none / Escobar 10, Guerrero 50) | 2025-06-10 Guyana 3-0 Montserrat (Synthetic Track and Field Facility, Leonora; 530; Ferguson 35, De Rosario 38, Glasgow 72 / none) | 2025-06-10 Panama 3-0 Nicaragua (Estadio Rommel Fernández, Panama City; 23,000; Yanis 56, Díaz 88, Davis 90+3 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-e-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "dominica",
+        "jamaica",
+        "dominican-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-e-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group E (Jamaica, Guatemala, Dominican Republic, Dominica, British Virgin Islands) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Jamaica 4 4 0 0 8 2 +6 12 (advanced to the third round); Guatemala 4 3 0 1 13 5 +8 9; Dominican Republic 4 2 0 2 11 5 +6 6; Dominica 4 1 0 3 5 14 -9 3; British Virgin Islands 4 0 0 4 0 11 -11 0. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Guatemala 6-0 Dominica (Estadio Doroteo Guamuch Flores, Guatemala City; 18,313; Galindo 4, 48, Yanes 27, Rubin 58, Martínez 78, Morales 83 / none) | 2024-06-06 Jamaica 1-0 Dominican Republic (Independence Park, Kingston; 9,266; Nicholson 17 / none) | 2024-06-08 British Virgin Islands 0-3 Guatemala (A. O. Shirley Recreation Ground, Road Town; not printed; none / Castellanos 23, Rubin 45+4, Pinto 47 pen) | 2024-06-09 Dominica 2-3 Jamaica (Windsor Park, Roseau; 6,500; George 83, Jules 89 / Nicholson 31, 80 pen, Dixon 43) | 2024-06-11 Dominican Republic 4-0 British Virgin Islands (Estadio Panamericano, San Cristóbal; 1,100; Núñez 2, 31, Romero 15 pen, 90+3 / none) | 2025-06-04 Dominica 3-0 British Virgin Islands (Windsor Park, Roseau; 754; Laville 29, 75, Jules 35 / none) | 2025-06-06 Guatemala 4-2 Dominican Republic (Estadio Cementos Progreso, Guatemala City; 13,642; Santis 6, 59, 62, Samayoa 53 / Romero 16, Mörschel 36) | 2025-06-07 British Virgin Islands 0-1 Jamaica (A. O. Shirley Recreation Ground, Road Town; 1,060; none / Brown 17) | 2025-06-10 Dominican Republic 5-0 Dominica (Félix Sánchez Olympic Stadium, Santo Domingo; 6,850; Romero 16, Kaparos 33, Dollenmayer 39, Reyes 44, Peter 89 / none) | 2025-06-10 Jamaica 3-0 Guatemala (Independence Park, Kingston; 7,000; Russell 26, Brown 37, 73 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250610-world-cup-2026-concacaf-second-round-group-f-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-10",
+    "effective": "2025-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "suriname",
+        "saint-vincent-and-the-grenadines",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250610-world-cup-2026-concacaf-second-round-group-f-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_second_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), second round, Group F (Suriname, El Salvador, Puerto Rico, Saint Vincent and the Grenadines, Anguilla) (10 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Suriname 4 3 1 0 10 2 +8 10 (advanced to the third round); El Salvador 4 2 2 0 7 2 +5 8; Puerto Rico 4 2 1 1 10 2 +8 7; Saint Vincent and the Grenadines 4 1 0 3 9 9 0 3; Anguilla 4 0 0 4 0 21 -21 0 (as the reading printed them). Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2024-06-05 Suriname 4-1 Saint Vincent and the Grenadines (Franklin Essed Stadion, Paramaribo; 3,220; Becker 39 pen, Hilterman 45+2, Lonwijk 46, Montnor 70 / Anderson 31) | 2024-06-06 El Salvador 0-0 Puerto Rico (Estadio Cuscatlán, San Salvador; 10,851; none / none) | 2024-06-08 Anguilla 0-4 Suriname (Raymond E. Guishard Technical Centre, The Valley; 600; none / Conraad 10, 75, Pinas 62, Austin 88 og (Anguilla player)) | 2024-06-09 Saint Vincent and the Grenadines 1-3 El Salvador (Franklin Essed Stadion, Paramaribo (Suriname); 200; Anderson 43 / Henríquez 10, Tejada 60, Bonilla 83) | 2024-06-11 Puerto Rico 8-0 Anguilla (Juan Ramón Loubriel Stadium, Bayamón; 10,000; De León 20 pen, 51, Ydrach 31, W. Rivera 48, 65, L. Antonetti 59, Ríos 71, Cardona 90+1 / none) | 2025-06-04 Saint Vincent and the Grenadines 6-0 Anguilla (Arnos Vale Stadium, Kingstown; 3,500; Anderson 20, 69, Stewart 25 pen, Joseph 59, Edwards 61, Franklyn 85 / none) | 2025-06-06 Suriname 1-0 Puerto Rico (Franklin Essed Stadion, Paramaribo; not printed; Montnor 79 / none) | 2025-06-07 Anguilla 0-3 El Salvador (Raymond E. Guishard Technical Centre, The Valley; 543; none / Ortiz 30, Gil 45+5, Alvarado 77) | 2025-06-10 Puerto Rico 2-1 Saint Vincent and the Grenadines (Mayagüez Athletics Stadium, Mayagüez; not printed; Antonetti 11, Echevarria 77 / Anderson 47) | 2025-06-10 El Salvador 1-1 Suriname (Estadio Cuscatlán, San Salvador; 20,675; Gil 32 / Lonwijk 19) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251118-world-cup-2026-concacaf-third-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-18",
+    "effective": "2025-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "suriname",
+        "panama",
+        "guatemala",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251118-world-cup-2026-concacaf-third-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), third round, Group A (Panama, Suriname, Guatemala, El Salvador) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Panama 6 3 3 0 9 4 +5 12 (qualified); Suriname 6 2 3 1 9 6 +3 9 (inter-confederation play-offs); Guatemala 6 2 2 2 8 7 +1 8; El Salvador 6 1 0 5 2 11 -9 3. Runners-up ranking as printed: 1 Jamaica (B) 11 pts and 2 Suriname (A) 9 pts (3-0 GD +8/+3) advanced to the play-offs, 3 Honduras (C) 9 pts (GD +3) did not. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2025-09-04 Suriname 0-0 Panama (Franklin Essed Stadion, Paramaribo; 2,685; none / none) | 2025-09-04 Guatemala 0-1 El Salvador (Estadio Cementos Progreso, Guatemala City; 13,600; none / Osorio 79) | 2025-09-08 El Salvador 1-2 Suriname (Estadio Cuscatlán, San Salvador; 28,186; Dijksteel 73 og / Balker 12, Klas 81) | 2025-09-08 Panama 1-1 Guatemala (Estadio Rommel Fernández, Panama City; 23,207; Harvey 37 / Santis 35) | 2025-10-10 Suriname 1-1 Guatemala (Franklin Essed Stadion, Paramaribo; 3,476; Misidjan 90+4 / Lom 75) | 2025-10-10 El Salvador 0-1 Panama (Estadio Cuscatlán, San Salvador; 22,805; none / Fajardo 55) | 2025-10-14 Panama 1-1 Suriname (Estadio Rommel Fernández, Panama City; 21,862; Díaz 90+6 / Margaret 21) | 2025-10-14 El Salvador 0-1 Guatemala (Estadio Cuscatlán, San Salvador; 26,931; none / Santis 46) | 2025-11-13 Suriname 4-0 El Salvador (Franklin Essed Stadion, Paramaribo; not printed; Chery 44 pen, Margaret 74, 76, Klas 83 / none) | 2025-11-13 Guatemala 2-3 Panama (Estadio Manuel Felipe Carrera, Guatemala City; 6,819; Ordóñez 69, Muñoz 72 / Waterman 30, 44, Fajardo 78) | 2025-11-18 Guatemala 3-1 Suriname (Estadio Manuel Felipe Carrera, Guatemala City; 5,017; Lom 49, Escobar 57, Santis 65 / Samayoa 90+3 og) | 2025-11-18 Panama 3-0 El Salvador (Estadio Rommel Fernández, Panama City; 21,255; Blackman 17, Davis 45+4 pen, Rodríguez 85 / none) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251118-world-cup-2026-concacaf-third-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-18",
+    "effective": "2025-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jamaica",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251118-world-cup-2026-concacaf-third-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), third round, Group B (Curaçao, Jamaica, Trinidad and Tobago, Bermuda) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Curaçao 6 3 3 0 13 3 +10 12 (qualified); Jamaica 6 3 2 1 11 3 +8 11 (inter-confederation play-offs); Trinidad and Tobago 6 1 4 1 7 6 +1 7; Bermuda 6 0 1 5 4 23 -19 1. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals). | 2025-09-05 Bermuda 0-4 Jamaica (Bermuda National Stadium, Devonshire Parish; 4,100; none / Lowe 6, Cephas 26, Palmer 58, Nicholson 90) | 2025-09-05 Trinidad and Tobago 0-0 Curaçao (Hasely Crawford Stadium, Port of Spain; 20,182; none / none) | 2025-09-09 Jamaica 2-0 Trinidad and Tobago (Independence Park, Kingston; 25,016; Cadamarteri 36, Russell 57 / none) | 2025-09-09 Curaçao 3-2 Bermuda (Ergilio Hato Stadium, Willemstad; 9,474; Chong 14, 26, Noslin 75 / Crichlow 35, Parfitt 42) | 2025-10-10 Bermuda 0-3 Trinidad and Tobago (Bermuda National Stadium, Devonshire Parish; 2,900; none / Sealy 10, Spicer 30, Henry 49) | 2025-10-10 Curaçao 2-0 Jamaica (Ergilio Hato Stadium, Willemstad; 9,850; Comenencia 14, Gorré 68 / none) | 2025-10-14 Curaçao 1-1 Trinidad and Tobago (Ergilio Hato Stadium, Willemstad; 10,000; Gorré 19 / Spicer 58) | 2025-10-14 Jamaica 4-0 Bermuda (Independence Park, Kingston; 16,214; Leverock 24 og, De Cordova-Reid 26, Nicholson 35, Richards 76 / none) | 2025-11-13 Bermuda 0-7 Curaçao (Bermuda National Stadium, Devonshire Parish; 1,181; none / Bacuna 6 pen, 32, Paulina 48 pen, 63, Hansen 59, Martha 82, Van Eijma 90+2) | 2025-11-13 Trinidad and Tobago 1-1 Jamaica (Hasely Crawford Stadium, Port of Spain; 16,629; Molino 85 / Cephas 53) | 2025-11-18 Jamaica 0-0 Curaçao (Independence Park, Kingston; 35,000; none / none) | 2025-11-18 Trinidad and Tobago 2-2 Bermuda (Hasely Crawford Stadium, Port of Spain; 7,527; Henry 9, James 66 / Tucker 60, Parfitt 65) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20251118-world-cup-2026-concacaf-third-round-group-c-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-18",
+    "effective": "2025-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "honduras",
+        "nicaragua",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251118-world-cup-2026-concacaf-third-round-group-c-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_third_round"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (CONCACAF), third round, Group C (Haiti, Honduras, Costa Rica, Nicaragua) (12 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Haiti 6 3 2 1 9 6 +3 11 (qualified); Honduras 6 2 3 1 5 2 +3 9 (third in the runners-up ranking, did not advance); Costa Rica 6 1 4 1 8 6 +2 7; Nicaragua 6 1 1 4 4 12 -8 4. Scorers: home side's, then ' / ', then the away side's, as printed ('none' = no goals; 'not printed' where the reading gave none). Several lines of the last matchdays were read in a second pass at the page's end. | 2025-09-05 Haiti 0-0 Honduras (Ergilio Hato Stadium, Willemstad (Curaçao); 2,997; none / none) | 2025-09-05 Nicaragua 1-1 Costa Rica (Estadio Nacional, Managua; 19,532; Bonilla 81 pen / Gamboa 60) | 2025-09-09 Costa Rica 3-3 Haiti (Estadio Nacional, San José; 12,000; K. Vargas 1, Martínez 35, J. Vargas 90+1 / Nazon 55, 58, 86) | 2025-09-09 Honduras 2-0 Nicaragua (Estadio Nacional Chelato Uclés, Tegucigalpa; 11,000; Quioto 47, Vega 90+1 / none) | 2025-10-09 Nicaragua 0-3 Haiti (Estadio Nacional, Managua; 18,660; none / Nazon 12, Jean Jacques 35, Deedson 90+2) | 2025-10-09 Honduras 0-0 Costa Rica (Estadio General Francisco Morazán, San Pedro Sula; 15,109; none / none) | 2025-10-13 Honduras 3-0 Haiti (Estadio Nacional Chelato Uclés, Tegucigalpa; 15,675; Rivas 18, Lozano 26, Quioto 40 / none) | 2025-10-13 Costa Rica 4-1 Nicaragua (Estadio Nacional, San José; 30,927; Martínez 12, 28, Ugalde 49, Calvo 90+4 / Arteaga 26) | 2025-11-13 Haiti 1-0 Costa Rica (Ergilio Hato Stadium, Willemstad (Curaçao); 1,571; Pierrot 44 / none) | 2025-11-13 Nicaragua 2-0 Honduras (Estadio Nacional, Managua; 9,893; Hernández 12, Moreno 82 / not printed) | 2025-11-18 Costa Rica 0-0 Honduras (Estadio Nacional, San José; 33,456; not printed / not printed) | 2025-11-18 Haiti 2-0 Nicaragua (Ergilio Hato Stadium, Willemstad (Curaçao); 1,500; Deedson 9, Providence 45+1 / not printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
     "id": "press-20250909-world-cup-2026-conmebol-qualifying-results",
     "kind": "authority",
     "authority": "press",
@@ -738,5 +988,104 @@
       "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_(CONMEBOL)"
     ],
     "notes": "R-335: 2026 FIFA World Cup qualification (CONMEBOL), ten teams, one league of 18 matchdays (90 matches, every match as the page prints it: date, teams, score, ground, attendance, referee, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): Argentina 18 12 2 4 31 10 +21 38; Ecuador 18 8 8 2 14 5 +9 29 (3-point deduction as printed); Colombia 18 7 7 4 28 18 +10 28; Uruguay 18 7 7 4 22 12 +10 28; Brazil 18 8 4 6 24 17 +7 28; Paraguay 18 7 7 4 14 10 +4 28; Bolivia 18 6 2 10 17 35 -18 20; Venezuela 18 4 6 8 18 28 -10 18; Peru 18 2 6 10 6 21 -15 12; Chile 18 2 5 11 9 27 -18 11. The first six qualified directly; Bolivia (seventh) went to the inter-confederation play-offs. The page text was cut at Peru v Colombia (matchday 7): its date (10 Sep 2024) and home/away order are as the readings gave them (one reading labelled it 5 Sep 2024, date not printed). | 2023-09-07 Paraguay 0-0 Peru (Estadio Antonio Aranda, Ciudad del Este; 16,211; referee Andrés Matonte, Uruguay; none printed) | 2023-09-07 Colombia 1-0 Venezuela (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,084; referee Anderson Daronco, Brazil; Borré 46) | 2023-09-07 Argentina 1-0 Ecuador (Estadio Monumental, Buenos Aires; 82,500; referee Wilmar Roldán, Colombia; Messi 78) | 2023-09-08 Uruguay 3-1 Chile (Estadio Centenario, Montevideo; 49,713; referee Darío Herrera, Argentina; De la Cruz 38, 71; Valverde 45+2; Vidal 74 (Chile)) | 2023-09-08 Brazil 5-1 Bolivia (Mangueirão, Belém; 48,183; referee Juan Gabriel Benítez, Paraguay; Rodrygo 24, 53; Raphinha 47; Neymar 61, 90+3; Ábrego 78 (Bolivia)) | 2023-09-12 Bolivia 0-3 Argentina (Estadio Hernando Siles, La Paz; 38,000; referee Esteban Ostojich, Uruguay; Fernández 31; Tagliafico 42; González 83) | 2023-09-12 Ecuador 2-1 Uruguay (Estadio Rodrigo Paz Delgado, Quito; 35,613; referee Wilton Sampaio, Brazil; Torres 45+5, 61; Canobbio 38 (Uruguay)) | 2023-09-12 Venezuela 1-0 Paraguay (Estadio Monumental de Maturín, Maturín; 48,523; referee Andrés Rojas, Colombia; Rondón 90+3 pen) | 2023-09-12 Chile 0-0 Colombia (Estadio Monumental David Arellano, Santiago; 22,153; referee Jesús Valenzuela, Venezuela; none printed) | 2023-09-12 Peru 0-1 Brazil (Estadio Nacional, Lima; 36,328; referee Fernando Rapallini, Argentina; Marquinhos 90 (Brazil)) | 2023-10-12 Colombia 2-2 Uruguay (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,915; referee Piero Maza, Chile; Rodríguez 35, Uribe 52; M. Olivera 47, Núñez 90+1 pen (Uruguay)) | 2023-10-12 Bolivia 1-2 Ecuador (Estadio Hernando Siles, La Paz; 34,200; referee Cristián Garay, Chile; Ramallo 83; Páez 45, Rodríguez 90+6 (Ecuador)) | 2023-10-12 Argentina 1-0 Paraguay (Estadio Monumental, Buenos Aires; 80,000; referee Raphael Claus, Brazil; Otamendi 3) | 2023-10-12 Chile 2-0 Peru (Estadio Monumental David Arellano, Santiago; 36,847; referee Wilmar Roldán, Colombia; Valdés 74, Núñez 90+1) | 2023-10-12 Brazil 1-1 Venezuela (Arena Pantanal, Cuiabá; 39,018; referee Kevin Ortega, Peru; Gabriel 50; Bello 85 (Venezuela)) | 2023-10-17 Venezuela 3-0 Chile (Estadio Monumental de Maturín, Maturín; 50,932; referee Flavio de Souza, Brazil; Soteldo 45+1, Rondón 72, Machís 79) | 2023-10-17 Paraguay 1-0 Bolivia (Estadio Defensores del Chaco, Asunción; 30,681; referee Gustavo Tejera, Uruguay; Sanabria 69) | 2023-10-17 Ecuador 0-0 Colombia (Estadio Rodrigo Paz Delgado, Quito; 38,702; referee Facundo Tello, Argentina; none printed) | 2023-10-17 Uruguay 2-0 Brazil (Estadio Centenario, Montevideo; 52,477; referee Alexis Herrera, Venezuela; Núñez 42, De la Cruz 77) | 2023-10-17 Peru 0-2 Argentina (Estadio Nacional, Lima; 37,675; referee Jesús Valenzuela, Venezuela; Messi 32, 42) | 2023-11-16 Bolivia 2-0 Peru (Estadio Hernando Siles, La Paz; 28,000; referee Guillermo Guerrero, Ecuador; H. Vaca 20, R. Vaca 87) | 2023-11-16 Venezuela 0-0 Ecuador (Estadio Monumental de Maturín, Maturín; 51,083; referee Juan Gabriel Benítez, Paraguay; none printed) | 2023-11-16 Colombia 2-1 Brazil (Estadio Metropolitano Roberto Meléndez, Barranquilla; 44,604; referee Andrés Matonte, Uruguay; Díaz 75, 79; Martinelli 4 (Brazil)) | 2023-11-16 Argentina 0-2 Uruguay (La Bombonera, Buenos Aires; 49,000; referee Wilmar Roldán, Colombia; R. Araújo 41, Núñez 87) | 2023-11-16 Chile 0-0 Paraguay (Estadio Monumental David Arellano, Santiago; 30,076; referee Fernando Rapallini, Argentina; none printed) | 2023-11-21 Paraguay 0-1 Colombia (Estadio Defensores del Chaco, Asunción; 25,298; referee Jesús Valenzuela, Venezuela; Borré 11 pen) | 2023-11-21 Uruguay 3-0 Bolivia (Estadio Centenario, Montevideo; 46,100; referee Kevin Ortega, Peru; Núñez 15, 71; Villamíl 39 og) | 2023-11-21 Ecuador 1-0 Chile (Estadio Rodrigo Paz Delgado, Quito; 36,873; referee Anderson Daronco, Brazil; Mena 21) | 2023-11-21 Brazil 0-1 Argentina (Estádio do Maracanã, Rio de Janeiro; 68,138; referee Piero Maza, Chile; Otamendi 63 (Argentina)) | 2023-11-21 Peru 1-1 Venezuela (Estadio Nacional, Lima; 27,323; referee Darío Herrera, Argentina; Yotún 17; Savarino 54 (Venezuela)) | 2024-09-05 Bolivia 4-0 Venezuela (Estadio Municipal de El Alto, El Alto; 20,500; referee Wilmar Roldán, Colombia; R. Vaca 13, Algarañaz 45+5 pen, Terceros 46, Monteiro 89) | 2024-09-05 Argentina 3-0 Chile (Estadio Monumental, Buenos Aires; 52,160; referee Jesús Valenzuela, Venezuela; Mac Allister 48, Alvarez 84, Dybala 90+1) | 2024-09-06 Uruguay 0-0 Paraguay (Estadio Centenario, Montevideo; 47,741; referee Darío Herrera, Argentina; none printed) | 2024-09-06 Brazil 1-0 Ecuador (Estádio Couto Pereira, Curitiba; 36,914; referee Facundo Tello, Argentina; Rodrygo 30) | 2024-09-10 Peru 1-1 Colombia (Estadio Nacional, Lima; 40,000; referee Esteban Ostojich, Uruguay; Callens 68 (Peru, page text cut so the team order is as the reading gave it); Díaz 82 (Colombia)) | 2024-09-10 Colombia 2-1 Argentina (Estadio Metropolitano Roberto Meléndez, Barranquilla; 45,000; referee Piero Maza, Chile; Mosquera 25, Rodríguez 60 pen (Colombia); González 48 (Argentina)) | 2024-09-10 Chile 1-2 Bolivia (Estadio Nacional Julio Martínez Prádanos, Santiago; 40,000; referee Juan Gabriel Benítez, Paraguay; Vargas 39 (Chile); Algarañaz 13, Terceros 45+1 (Bolivia)) | 2024-09-10 Ecuador 1-0 Peru (Estadio Rodrigo Paz Delgado, Quito; 35,000; referee Andrés Rojas, Colombia; Valencia 54) | 2024-09-10 Venezuela 0-0 Uruguay (Estadio Monumental de Maturín, Maturín; 50,000; referee Raphael Claus, Brazil; none printed) | 2024-09-10 Paraguay 1-0 Brazil (Estadio Defensores del Chaco, Asunción; 31,962; referee Andrés Matonte, Uruguay; Gómez 20) | 2024-10-10 Bolivia 1-0 Colombia (Estadio Municipal de El Alto, El Alto; 17,191; referee Wilton Sampaio, Brazil; Terceros 58) | 2024-10-10 Ecuador 0-0 Paraguay (Estadio Rodrigo Paz Delgado, Quito; 31,000; referee Raphael Claus, Brazil; none printed) | 2024-10-10 Venezuela 1-1 Argentina (Estadio Monumental de Maturín, Maturín; 50,000; referee Gustavo Tejera, Uruguay; Rondón 65 (Venezuela); Otamendi 13 (Argentina)) | 2024-10-10 Chile 1-2 Brazil (Estadio Nacional Julio Martínez Prádanos, Santiago; 43,059; referee Darío Herrera, Argentina; Vargas 2 (Chile); Igor Jesus 45+1, Luiz Henrique 89 (Brazil)) | 2024-10-11 Peru 1-0 Uruguay (Estadio Nacional, Lima; 43,000; referee Facundo Tello, Argentina; Araujo 88) | 2024-10-15 Colombia 4-0 Chile (Estadio Metropolitano Roberto Meléndez, Barranquilla; 45,000; referee Jesús Valenzuela, Venezuela; Sánchez 34, Díaz 52, Durán 84, Sinisterra 90+3) | 2024-10-15 Paraguay 2-1 Venezuela (Estadio Defensores del Chaco, Asunción; 28,531; referee Piero Maza, Chile; Sanabria 59, 74; Aramburu 25 (Venezuela)) | 2024-10-15 Uruguay 0-0 Ecuador (Estadio Centenario, Montevideo; 27,112; referee Cristián Garay, Chile; none printed) | 2024-10-15 Argentina 6-0 Bolivia (Estadio Monumental, Buenos Aires; 60,000; referee Kevin Ortega, Peru; Messi 19, 84, 86; La. Martínez 43; Alvarez 45+3; Almada 69) | 2024-10-15 Brazil 4-0 Peru (Estádio Nacional Mané Garrincha, Brasília; 60,139; referee Esteban Ostojich, Uruguay; Raphinha 38 pen, 54 pen; Pereira 71; Luiz Henrique 74) | 2024-11-14 Venezuela 1-1 Brazil (Estadio Monumental de Maturín, Maturín; 40,223; referee Andrés Rojas, Colombia; Segovia 46; Raphinha 43 (Brazil)) | 2024-11-14 Paraguay 2-1 Argentina (Estadio Defensores del Chaco, Asunción; 32,200; referee Anderson Daronco, Brazil; Sanabria 19, Alderete 47; La. Martínez 11 (Argentina)) | 2024-11-14 Ecuador 4-0 Bolivia (Estadio Monumental Isidro Romero Carbo, Guayaquil; 30,758; referee Maximiliano Ramírez, Argentina; Valencia 26 pen, Plata 28, 49, Minda 61) | 2024-11-15 Uruguay 3-2 Colombia (Estadio Centenario, Montevideo; 33,400; referee Kevin Ortega, Peru; Sánchez 57 og, Aguirre 60, Ugarte 90+13; Quintero 31, A. Gómez 90+6 (Colombia) (own goal as the reading lists it, credited to Uruguay)) | 2024-11-15 Peru 0-0 Chile (Estadio Monumental, Lima; 47,122; referee Wilton Sampaio, Brazil; none printed) | 2024-11-19 Bolivia 2-2 Paraguay (Estadio Municipal de El Alto, El Alto; 18,655; referee Andrés Matonte, Uruguay; E. Vaca 15, Terceros 80 pen; Almirón 71, Enciso 90+1 (Paraguay)) | 2024-11-19 Colombia 0-1 Ecuador (Estadio Metropolitano Roberto Meléndez, Barranquilla; 37,316; referee Esteban Ostojich, Uruguay; Valencia 7) | 2024-11-19 Argentina 1-0 Peru (La Bombonera, Buenos Aires; 52,000; referee Wilmar Roldán, Colombia; La. Martínez 55) | 2024-11-19 Chile 4-2 Venezuela (Estadio Nacional Julio Martínez Prádanos, Santiago; 31,906; referee Facundo Tello, Argentina; Vargas 20, Rincón 29 og, Cepeda 38, 47; Savarino 13, R. Ramírez 22 (Venezuela)) | 2024-11-19 Brazil 1-1 Uruguay (Arena Fonte Nova, Salvador; 41,511; referee Piero Maza, Chile; Gerson 62; Valverde 55 (Uruguay)) | 2025-03-20 Paraguay 1-0 Chile (Estadio Defensores del Chaco, Asunción; 31,193; referee Raphael Claus, Brazil; Alderete 60) | 2025-03-20 Brazil 2-1 Colombia (Estádio Nacional Mané Garrincha, Brasília; 70,027; referee Alexis Herrera, Venezuela; Raphinha 6 pen, Vinícius 90+9; Díaz 41 (Colombia)) | 2025-03-20 Peru 3-1 Bolivia (Estadio Nacional, Lima; 33,683; referee Yael Falcón, Argentina; Polo 37, Guerrero 45, Flores 82; Terceros 58 pen (Bolivia)) | 2025-03-21 Ecuador 2-1 Venezuela (Estadio Rodrigo Paz Delgado, Quito; 41,575; referee Ramon Abatti, Brazil; Valencia 39, 46; Cádiz 90+1 (Venezuela)) | 2025-03-21 Uruguay 0-1 Argentina (Estadio Centenario, Montevideo; 55,000; referee Juan Gabriel Benítez, Paraguay; Almada 68) | 2025-03-25 Bolivia 0-0 Uruguay (Estadio Municipal de El Alto, El Alto; 10,723; referee Augusto Aragón, Ecuador; none printed) | 2025-03-25 Colombia 2-2 Paraguay (Estadio Metropolitano Roberto Meléndez, Barranquilla; 42,262; referee Facundo Tello, Argentina; Díaz 1, Durán 13; Alonso 45+4, Enciso 62 (Paraguay)) | 2025-03-25 Venezuela 1-0 Peru (Estadio Monumental de Maturín, Maturín; 33,683; referee Cristián Garay, Chile; Rondón 41 pen) | 2025-03-25 Argentina 4-1 Brazil (Estadio Monumental, Buenos Aires; 85,015; referee Andrés Rojas, Colombia; Alvarez 4, Fernández 12, Mac Allister 37, Simeone 71; Cunha 26 (Brazil)) | 2025-03-25 Chile 0-0 Ecuador (Estadio Nacional Julio Martínez Prádanos, Santiago; 38,996; referee Gustavo Tejera, Uruguay; none printed) | 2025-06-05 Paraguay 2-0 Uruguay (Estadio Defensores del Chaco, Asunción; 30,005; referee Darío Herrera, Argentina; Galarza 13, Enciso 81 pen) | 2025-06-05 Ecuador 0-0 Brazil (Estadio Monumental Isidro Romero Carbo, Guayaquil; 59,283; referee Piero Maza, Chile; none printed) | 2025-06-05 Chile 0-1 Argentina (Estadio Nacional Julio Martínez Prádanos, Santiago; 45,000; referee Jesús Valenzuela, Venezuela; Alvarez 16) | 2025-06-06 Colombia 0-0 Peru (Estadio Metropolitano Roberto Meléndez, Barranquilla; 43,933; referee Wilton Sampaio, Brazil; none printed) | 2025-06-06 Venezuela 2-0 Bolivia (Estadio Monumental de Maturín, Maturín; 46,741; referee Yael Falcón, Argentina; Cuéllar 5 og, Rondón 30) | 2025-06-10 Bolivia 2-0 Chile (Estadio Municipal de El Alto, El Alto; 11,467; referee Esteban Ostojich, Uruguay; Terceros 5, Monteiro 90) | 2025-06-10 Uruguay 2-0 Venezuela (Estadio Centenario, Montevideo; 29,672; referee Raphael Claus, Brazil; Aguirre 43, De Arrascaeta 47) | 2025-06-10 Argentina 1-1 Colombia (Estadio Monumental, Buenos Aires; 77,791; referee Juan Gabriel Benítez, Paraguay; Almada 81; Díaz 24 (Colombia)) | 2025-06-10 Brazil 1-0 Paraguay (Arena Corinthians, São Paulo; 43,316; referee Facundo Tello, Argentina; Vinícius 44) | 2025-06-10 Peru 0-0 Ecuador (Estadio Nacional, Lima; 33,749; referee Andrés Rojas, Colombia; none printed) | 2025-09-04 Uruguay 3-0 Peru (Estadio Centenario, Montevideo; not printed; referee Facundo Tello, Argentina; Aguirre 14, De Arrascaeta 58, Viñas 80) | 2025-09-04 Colombia 3-0 Bolivia (Estadio Metropolitano Roberto Meléndez, Barranquilla; not printed; referee Darío Herrera, Argentina; J. Rodríguez 31, Córdoba 74, Quintero 83) | 2025-09-04 Paraguay 0-0 Ecuador (Estadio Defensores del Chaco, Asunción; not printed; referee Raphael Claus, Brazil; none printed) | 2025-09-04 Argentina 3-0 Venezuela (Estadio Monumental, Buenos Aires; 76,490; referee Piero Maza, Chile; Messi 39, 80; La. Martínez 76) | 2025-09-04 Brazil 3-0 Chile (Estádio do Maracanã, Rio de Janeiro; 57,326; referee Alexis Herrera, Venezuela; Estêvão 38, Paquetá 72, Bruno Guimarães 76) | 2025-09-09 Ecuador 1-0 Argentina (Estadio Monumental Isidro Romero Carbo, Guayaquil; not printed; referee Wilmar Roldán, Colombia; Valencia 45+13 pen) | 2025-09-09 Peru 0-1 Paraguay (Estadio Nacional, Lima; not printed; referee Maximiliano Ramírez, Argentina; Galarza 78) | 2025-09-09 Venezuela 3-6 Colombia (Estadio Monumental de Maturín, Maturín; not printed; referee Wilton Sampaio, Brazil; Segovia 3, J. Martínez 12, Rondón 76; Mina 10, Suárez 42, 50, 59, 67, Córdoba 78 (Colombia)) | 2025-09-09 Bolivia 1-0 Brazil (Estadio Municipal de El Alto, El Alto; not printed; referee Cristián Garay, Chile; Terceros 45+4 pen) | 2025-09-09 Chile 0-0 Uruguay (Estadio Nacional Julio Martínez Prádanos, Santiago; not printed; referee Anderson Daronco, Brazil; none printed) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20240909-world-cup-2026-ofc-first-round-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-09-09",
+    "effective": "2024-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cook-islands",
+        "tonga",
+        "samoa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240909-world-cup-2026-ofc-first-round-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_OFC"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (OFC), first round, Apia, Samoa (Cook Islands, American Samoa, Tonga, Samoa) (3 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Samoa won the final 2-1 after extra time and advanced to the second round (the reading printed it as the matchday-2 final). Scorers: home side's, then ' / ', then the away side's, as printed. | 2024-09-06 Cook Islands 1-3 Tonga (National Soccer Stadium (FFS Football Stadium Field 1), Apia, Samoa; 300; Kumsuz 63 / Tikoipau 27, Polovili 39 pen, Kefu 79) | 2024-09-06 American Samoa 0-2 Samoa (National Soccer Stadium (FFS Football Stadium Field 1), Apia, Samoa; 600; none / Tumua 59 pen, Vaai 90+8) | 2024-09-09 Tonga 1-2 aet Samoa (National Soccer Stadium (FFS Football Stadium Field 1), Apia, Samoa; 500; Sonasi 45+1 / Salisbury 82, Faamatau 105+3) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20241117-world-cup-2026-ofc-second-round-group-a-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-17",
+    "effective": "2024-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "papua-new-guinea",
+        "solomon-islands",
+        "fiji"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241117-world-cup-2026-ofc-second-round-group-a-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_OFC"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (OFC), second round, Group A (New Caledonia, Fiji, Solomon Islands, Papua New Guinea) (6 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): New Caledonia 3 2 1 0 7 4 +3 7; Fiji 3 1 2 0 5 4 +1 5; Solomon Islands 3 1 0 2 4 5 -1 3; Papua New Guinea 3 0 1 2 5 8 -3 1. The reading said New Caledonia advanced; Fiji also appear in the third round (semi-final v New Zealand), so the top two advanced. Scorers: home side's, then ' / ', then the away side's, as printed. | 2024-10-10 New Caledonia 3-1 Papua New Guinea (HFC Bank Stadium, Suva (Fiji); 1,000; Athale 20 pen, Gope-Fenepej 45, Haewegene 83 / Semmy 78) | 2024-10-10 Solomon Islands 0-1 Fiji (HFC Bank Stadium, Suva (Fiji); 2,000; none / Krishna 13) | 2024-11-14 Solomon Islands 2-3 New Caledonia (PNG Football Stadium, Port Moresby (Papua New Guinea); 1,000; Lea'i 9, J. Alick 39 / Athale 6 pen, 59 pen, Waia 69) | 2024-11-14 Papua New Guinea 3-3 Fiji (PNG Football Stadium, Port Moresby (Papua New Guinea); 1,428; Joe 2, Kepo 45, Gunemba 90+4 / Dunn 42, Krishna 54 pen, Nand 90+5) | 2024-11-17 Fiji 1-1 New Caledonia (PNG Football Stadium, Port Moresby (Papua New Guinea); 877; Krishna 45+4 pen / Katrawa 59) | 2024-11-17 Papua New Guinea 1-2 Solomon Islands (PNG Football Stadium, Port Moresby (Papua New Guinea); 1,284; Semmy 90+2 / David 41, Lea'alafa 68) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20241118-world-cup-2026-ofc-second-round-group-b-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-18",
+    "effective": "2024-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "new-zealand",
+        "vanuatu",
+        "samoa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241118-world-cup-2026-ofc-second-round-group-b-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_OFC"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (OFC), second round, Group B (New Zealand, Tahiti, Vanuatu, Samoa) (6 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). Final table as printed (P W D L GF GA GD Pts): New Zealand 3 3 0 0 19 1 +18 9; Tahiti 3 2 0 1 5 3 +2 6; Vanuatu 3 1 0 2 5 11 -6 3; Samoa 3 0 0 3 1 15 -14 0. The reading said New Zealand advanced; Tahiti also appear in the third round (semi-final v New Caledonia). For New Zealand 8-1 Vanuatu and Tahiti 2-0 Vanuatu the reading did not label the sides of the scorer list; the split follows the scoreline. Scorers: home side's, then ' / ', then the away side's. | 2024-10-11 New Zealand 3-0 Tahiti (VFF Freshwater Stadium, Port Vila (Vanuatu); 1,000; Just 2, Wood 67, Waine 89 / none) | 2024-10-12 Vanuatu 4-1 Samoa (VFF Freshwater Stadium, Port Vila (Vanuatu); 3,000; Cooper 7, Alick 36, 57, Kalo 90+1 / Viliamu 55) | 2024-11-15 Samoa 0-3 Tahiti (Waikato Stadium, Hamilton (New Zealand); 638; none / Kaspard 59, Mathon 65, T. Tehau 87) | 2024-11-15 New Zealand 8-1 Vanuatu (Waikato Stadium, Hamilton (New Zealand); 10,113; Garbett 11, Wood 23, 24, Bindon 32, Kaltak 38 og, Just 74, Singh 82, McCowatt 89 / Tasip 17) | 2024-11-18 Tahiti 2-0 Vanuatu (Mount Smart Stadium, Auckland (New Zealand); 395; Spokeyjack 8 og, Mathon 67 pen / none) | 2024-11-18 Samoa 0-8 New Zealand (Mount Smart Stadium, Auckland (New Zealand); 5,327; none / McCowatt 24, Wood 28, 34, 60, Stamenić 62, De Vries 75, Just 87, Waine 90+2 pen) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-20250324-world-cup-2026-ofc-third-round-qualifying-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-03-24",
+    "effective": "2025-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "new-zealand",
+        "fiji"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250324-world-cup-2026-ofc-third-round-qualifying-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_qualification_%E2%80%93_OFC"
+    ],
+    "notes": "R-335: 2026 FIFA World Cup qualification (OFC), third round (semi-finals and final: New Zealand, New Caledonia, Fiji, Tahiti) (3 matches, every match as the page prints it: date, teams, score, ground, attendance, scorers; og = own goal, pen = penalty; 'not printed' = the reading did not print it). New Zealand won the final 3-0 and qualified for the 2026 World Cup; New Caledonia went on to the inter-confederation play-offs as the OFC representative (the page's play-off bracket was not read in this event; see the inter-confederation event). The reading's Group A and B tables are in the second-round events. Scorers: home side's, then ' / ', then the away side's, as printed. | 2025-03-21 New Caledonia 3-0 Tahiti (Sky Stadium, Wellington (New Zealand); 1,948; Gope-Fenepej 50, 76, Waya 90+1 / none) | 2025-03-21 New Zealand 7-0 Fiji (Sky Stadium, Wellington (New Zealand); 20,947; Wood 6, 56, 60, Singh 16, Bindon 23, Payne 32, Barbarouses 73 / none) | 2025-03-24 New Caledonia 0-3 New Zealand (Eden Park, Auckland (New Zealand); 25,132; none / Boxall 61, Barbarouses 66, Just 80) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified; items the reading did not print are marked not printed)."
   }
 ]
