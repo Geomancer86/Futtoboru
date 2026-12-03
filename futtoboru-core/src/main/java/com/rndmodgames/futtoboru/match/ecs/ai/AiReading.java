@@ -1,0 +1,264 @@
+package com.rndmodgames.futtoboru.match.ecs.ai;
+
+import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
+import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
+
+/**
+ * How a player reads the game from his beliefs (B-06 split of {@link DecisionSystem}), shared by every role: the
+ * offside line he believes in, who of his side gets to the ball first ({@link #ranking}), his own offside judgement,
+ * time-to-ball and interception estimates, and the opponent scans (nearest man, a clear lane). Results that a think
+ * passes on go into the {@link AiContext} scratch fields.
+ */
+final class AiReading {
+
+    private final AiContext c;
+    private final AiParams p;
+
+    /** Believed positions of the carrier's on-field opponents, in player order; {@code oppN} valid. */
+    private double[] oppX = new double[0];
+    private double[] oppY = new double[0];
+    private int oppN;
+
+    AiReading(AiContext c) {
+        this.c = c;
+        this.p = c.p;
+    }
+
+    /** Team-frame x of the offside line from i's beliefs: the third-last opponent, or the ball if it is further. */
+    double onsideLine(int i) {
+        PerceptionComponent pc = c.perception[i];
+        int s = c.tactics[c.side[i]].attackSign;
+        double a = -AiGeometry.INF;
+        double b = -AiGeometry.INF;
+        double cc = -AiGeometry.INF;
+        for (int j = 0; j < c.cached; j++) {
+            if (c.side[j] == c.side[i] || !c.onField(j)) {
+                continue;
+            }
+            double x = s * pc.x[j];
+            if (x > a) {
+                cc = b;
+                b = a;
+                a = x;
+            } else if (x > b) {
+                cc = b;
+                b = x;
+            } else if (x > cc) {
+                cc = x;
+            }
+        }
+        double ball = s * pc.ballX;
+        double line = cc > -AiGeometry.INF ? cc : c.hl;
+        return Math.max(line, ball);
+    }
+
+    /**
+     * Quick time-to-ball for every player from i's beliefs: sets {@link AiContext#rank} (team-mates quicker than him,
+     * keeper left out of the outfield ranking), and for the keeper only {@link AiContext#tMateBest} and
+     * {@link AiContext#tOppBest}; his own run target in ix, iy.
+     */
+    void ranking(int i, boolean keeper) {
+        PerceptionComponent pc = c.perception[i];
+        // E-19b-b: the believed ball's planning velocity and its square are the same for every man i ranks: computed
+        // once per ranking with the very operations quickTime/solve use, so every time is bit-identical
+        double scale = pc.ballZ > 0.3 ? 0.85 : 0.7;
+        double bvx = pc.ballVx * scale;
+        double bvy = pc.ballVy * scale;
+        double bvv = bvx * bvx + bvy * bvy;
+        double tMe = quickTime(pc, pc.x[i], pc.y[i], c.sprint(i), bvx, bvy, bvv);
+        intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
+        int rank = 0;
+        double tMateBest = AiGeometry.INF;
+        double tOppBest = AiGeometry.INF;
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        for (int j = 0; j < c.cached; j++) {
+            if (j == i || !c.onField(j)) {
+                continue;
+            }
+            if (!keeper && c.side[j] != c.side[i]) {
+                continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
+            }
+            if (c.side[j] == c.side[i]) {
+                // skipped mates never use their time: test before solving (the tests do not read it)
+                int sj = tc.slotOf[c.body[j].slot];
+                if (!keeper && sj == 0) {
+                    continue;
+                }
+                if (c.injury[j] != null && c.injury[j].state == InjuryComponent.PASSENGER || holdsOff(j)) {
+                    continue;
+                }
+            }
+            double t = quickTime(pc, pc.x[j], pc.y[j], c.sprint(j), bvx, bvy, bvv);
+            if (c.side[j] == c.side[i]) {
+                if (t < tMe - p.rankMarginS || t <= tMe + p.rankMarginS && j < i) {
+                    rank++;
+                }
+                if (t < tMateBest) {
+                    tMateBest = t;
+                }
+            } else if (t < tOppBest) {
+                tOppBest = t;
+            }
+        }
+        if (holdsOff(i)) {
+            rank = c.cached; // he believes he was offside when the ball was played: he leaves it to others
+        }
+        c.rank = rank;
+        c.tMateBest = tMateBest;
+        c.tOppBest = tOppBest;
+    }
+
+    /**
+     * When a team-mate has played the ball with player i in the offside snapshot, i judges once whether he was
+     * offside: the true margin plus his misjudgement (perception noise growing with the distance to the third-last
+     * defender, and a forward's optimism), so he sometimes goes for a ball he should leave and the umpires give it.
+     */
+    void judgeOffside(int i) {
+        PlayStateComponent play = c.play;
+        int q = c.index[i];
+        if (play.snapshotTeam != c.side[i] || play.snapshotTick == c.judgedSnapshot[i] || q < 0
+                || q >= PlayStateComponent.MAX_TRACKED || (play.snapshotMask & (1L << q)) == 0) {
+            return;
+        }
+        c.judgedSnapshot[i] = play.snapshotTick;
+        PerceptionComponent pc = c.perception[i];
+        int s = c.tactics[c.side[i]].attackSign;
+        double toLine = Math.abs(c.onside - s * pc.x[i]);
+        double sigma = p.offsideJudgeSigmaM + p.playerSigmaPerM * toLine;
+        double believed = play.margin[q] + sigma * c.whims[i].nextGaussian() - p.offsideJudgeLeanM;
+        c.believesOffside[i] = believed > 0;
+    }
+
+    /** Player j leaves the ball alone because he believes he was offside when it was last played. */
+    boolean holdsOff(int j) {
+        return c.believesOffside[j] && c.judgedSnapshot[j] == c.play.snapshotTick && c.play.snapshotTeam == c.side[j];
+    }
+
+    /** Aim inside the post on the side away from where he believes the opposing keeper stands. */
+    double keeperSideAim(int i) {
+        PerceptionComponent pc = c.perception[i];
+        TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
+        int k = opp.playerIn(0);
+        int j = k < 0 ? -1 : c.member[1 - c.side[i]][k];
+        double ky = j < 0 ? 0 : pc.y[j];
+        double inside = c.postY - 0.7;
+        return ky > 0 ? -inside : inside;
+    }
+
+    // ---- estimates ---------------------------------------------------------------------------------------------------
+
+    /** Quick time for a man at (px, py) running at {@code speed} to reach the believed ball (one quadratic). */
+    double quickTime(PerceptionComponent pc, double px, double py, double speed) {
+        double scale = pc.ballZ > 0.3 ? 0.85 : 0.7; // the ball slows: plan with part of its speed
+        return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, pc.ballVx * scale, pc.ballVy * scale, speed, 0.8);
+    }
+
+    /**
+     * {@link #quickTime(PerceptionComponent, double, double, double)} with the ball's planning velocity
+     * ({@code bvx, bvy} = ball velocity x scale) and {@code bvv = bvx * bvx + bvy * bvy} hoisted by the caller: the same
+     * operations in the same order, so the same result bit for bit.
+     */
+    double quickTime(PerceptionComponent pc, double px, double py, double speed, double bvx, double bvy, double bvv) {
+        return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, bvx, bvy, bvv, speed, 0.8);
+    }
+
+    /** Where (ix, iy) and when he meets the believed ball, with constant deceleration (three refinements). */
+    double intercept(PerceptionComponent pc, double px, double py, double speed) {
+        double v = Math.sqrt(pc.ballVx * pc.ballVx + pc.ballVy * pc.ballVy);
+        double a = pc.ballZ > 0.3 ? p.airDecelBelief : p.rollDecelBelief;
+        double ux = v > 1e-6 ? pc.ballVx / v : 0;
+        double uy = v > 1e-6 ? pc.ballVy / v : 0;
+        double tStop = v / a;
+        double t = 2.0;
+        for (int k = 0; k < 3; k++) {
+            double veff = t <= 0 ? v : AiGeometry.travel(v, a, tStop, t) / t;
+            double tn = AiGeometry.solve(pc.ballX - px, pc.ballY - py, ux * veff, uy * veff, speed, 0.8);
+            t = tn >= AiGeometry.INF ? Math.max(tStop, 6) : tn;
+        }
+        double s = AiGeometry.travel(v, a, tStop, t);
+        c.ix = c.clampX(pc.ballX + ux * s);
+        c.iy = c.clampY(pc.ballY + uy * s);
+        return t + p.startDelayS;
+    }
+
+    // ---- opponent scans ----------------------------------------------------------------------------------------------
+
+    /**
+     * Distance to the nearest opponent (of {@code team}) as {@code pc} believes them, AiGeometry.INF when none. E-19b-b: the
+     * minimum is taken over the squared distances and rooted once; sqrt is correctly rounded and monotone, so
+     * sqrt(min d2) is bit-identical to min sqrt(d2).
+     */
+    double nearestOpponent(PerceptionComponent pc, int team, double x, double y) {
+        double best = Double.POSITIVE_INFINITY;
+        for (int j = 0; j < c.cached; j++) {
+            if (c.side[j] == team || !c.onField(j)) {
+                continue;
+            }
+            double dx = x - pc.x[j];
+            double dy = y - pc.y[j];
+            double d2 = dx * dx + dy * dy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return AiGeometry.rootOrInf(best);
+    }
+
+    /** E-19b-b: the carrier's believed on-field opponents, gathered once per decision on the ball. */
+    void gatherOpponents(PerceptionComponent pc, int team) {
+        if (oppX.length < c.cached) {
+            oppX = new double[c.cached];
+            oppY = new double[c.cached];
+        }
+        int n = 0;
+        for (int j = 0; j < c.cached; j++) {
+            if (c.side[j] == team || !c.onField(j)) {
+                continue;
+            }
+            oppX[n] = pc.x[j];
+            oppY[n] = pc.y[j];
+            n++;
+        }
+        oppN = n;
+    }
+
+    /** {@link #nearestOpponent} over the gathered opponents (same values, same order). */
+    double nearestGathered(double x, double y) {
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double dx = x - oppX[k];
+            double dy = y - oppY[k];
+            double d2 = dx * dx + dy * dy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return AiGeometry.rootOrInf(best);
+    }
+
+    /**
+     * Closest a gathered opponent stands to the segment from (x0, y0) to (x1, y1) (ends excluded behind the passer),
+     * AiGeometry.INF when none; minimum over squared distances, rooted once (see {@link #nearestOpponent}).
+     */
+    double laneGathered(double x0, double y0, double x1, double y1) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
+            if (t <= 0 || t > 1.05) {
+                continue;
+            }
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double d2 = qx * qx + qy * qy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return AiGeometry.rootOrInf(best);
+    }
+}
