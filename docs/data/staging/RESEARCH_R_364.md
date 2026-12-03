@@ -42,3 +42,9 @@ Every XI man of the AFCON, Arab Cup and Nations League events is named in the ev
 1. R-364B: AFCON 2025 squads (the squads section) and the awards, plus the Africa Cup of Nations qualification as group events; the Arab Cup squads and its qualifying matches.
 2. Grounds for the Asian Cup qualifying venues and the Arab Cup venue opening years (not read here), and club records for the AFCON, Arab Cup and Asian Cup men through R-330's matching.
 3. Women's and age-group events of 2025-26 (the 2026 AFC U-23 Asian Cup page exists; the 2025 AFC Women's Asian Cup, Africa Women's Cup of Nations 2024) if the producer wants them.
+
+## Fold (R-364, 2026-12-03)
+- `incoming/R-364/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 96 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

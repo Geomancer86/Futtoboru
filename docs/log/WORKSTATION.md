@@ -898,3 +898,4 @@
   - WS planned list is used up. Left (need B3 code or data first): DEL item 8 negotiator, DIV-05 drift rating; held: MP-03 (producer Q-A1), RF-03 (after Friday). Next engine hot spot = DecisionSystem (FUT-03 owns).
   - No playtest jars until right before Fri 4 Dec (producer rule): then build one jar from green develop into futtoboru-private/playable + update WHATS_NEW.
   - PM tooling notes: Spanish bundles must be plain UTF-8 without accents; resolve bundle conflicts keeping both, then run BundleDuplicateKeysTest; even clean merges get one compile of the lane's tests.
+- 2026-12-03 · MERGE · R-364 @ e7ae3b97, folded · AFCON 2025, Arab Cup 2025, Nations League semis, Asian Cup qualifying (96 events, 7 grounds); validate 0 errors; branch deleted (D49). Handover update: nothing in flight; next queued R-367, R-368.
