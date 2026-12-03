@@ -622,7 +622,14 @@ public class MatchResultScreenTable extends VisTable {
         Scoreboard board = scoreboard(homeClub, awayClub, chips(homeClub, awayClub, match));
         board.setName("result-scoreboard");
         board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
-        card.add(board).center().row();
+        // DESK-ART: each club's crest either side of the scoreboard
+        java.time.LocalDate crestDay = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        int crestScale = (int) UiTheme.size("crest.fixture.scale");
+        VisTable boardRow = new VisTable();
+        boardRow.add(MatchPreviewScreenTable.crest(homeClub, crestDay, crestScale)).padRight(UiTheme.space("sm"));
+        boardRow.add(board).center();
+        boardRow.add(MatchPreviewScreenTable.crest(awayClub, crestDay, crestScale)).padLeft(UiTheme.space("sm"));
+        card.add(boardRow).center().row();
 
         // Result
         String result;

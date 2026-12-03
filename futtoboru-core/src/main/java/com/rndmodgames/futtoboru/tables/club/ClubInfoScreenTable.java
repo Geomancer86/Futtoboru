@@ -55,7 +55,9 @@ public class ClubInfoScreenTable extends VisTable {
 
         float gap = UiTheme.space("sm");
         this.add(ClubFacts.header(club, game.getGroundArt().picture(GroundArt.groundId(club.getStadium()), false,
-                UiTheme.size("art.ground.panel.w"), UiTheme.size("art.ground.panel.h")))).colspan(2).growX().pad(gap);
+                UiTheme.size("art.ground.panel.w"), UiTheme.size("art.ground.panel.h")),
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate()))
+                .colspan(2).growX().pad(gap);
         this.row();
 
         // the club: its facts, its money, its staff (R-09: the secretary, who is the player, and the trainer)

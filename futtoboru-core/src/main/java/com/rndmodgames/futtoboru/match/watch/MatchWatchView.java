@@ -339,18 +339,17 @@ public final class MatchWatchView {
                 return MatchEvents.player(game.getCurrentGame(), match, MatchEvent.ref(team, slot));
             }
 
+            // DESK-ART: the same look source as the desk portrait (ui/gfx/ManLooks)
             @Override
             public long id(int team, int slot) {
-                var p = man(team, slot);
-                return p == null || p.getId() == null ? 0 : p.getId();
+                return com.rndmodgames.futtoboru.ui.gfx.ManLooks.id(man(team, slot));
             }
 
             @Override
             public int age(int team, int slot) {
-                var p = man(team, slot);
-                return p == null || p.getPerson() == null || p.getPerson().getBirthDate() == null
-                        || match.getMatchDateTime() == null ? 0
-                        : Math.max(0, match.getMatchDateTime().getYear() - p.getPerson().getBirthDate().getYear());
+                return match.getMatchDateTime() == null ? 0
+                        : com.rndmodgames.futtoboru.ui.gfx.ManLooks.age(man(team, slot),
+                                match.getMatchDateTime().getYear());
             }
         });
         frame.setLabelMode(GameOptions.labelMode());
