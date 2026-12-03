@@ -514,6 +514,11 @@ public final class Training {
         side(game.getClubById(match.getAwayClubId()), match.getAwaySheet(), rules);
     }
 
+    /** RES-01: a second-eleven match costs its men condition like any match ({@code condition-match}). */
+    public static void afterSheet(Club club, TeamSheet sheet, TrainingRules rules) {
+        side(club, sheet, rules);
+    }
+
     private static void side(Club club, TeamSheet sheet, TrainingRules rules) {
         if (club == null || sheet == null) {
             return;

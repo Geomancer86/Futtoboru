@@ -180,8 +180,41 @@ public final class InboxBudget {
             body.append('\n').append(LanguageModLoader.format("inbox_digest_line",
                     GameFormat.mediumDate(m.getMessageTime()), title));
         }
-        body.append("\n\n").append(LanguageModLoader.format("inbox_digest_footer", folded.size()));
+        // RES-01: the second eleven's results of the week, one line each (never a letter per match)
+        Club club = game.getCurrentClub();
+        if (club != null && digest.getMessageTime() != null) {
+            LocalDate from = weekStart(digest.getMessageTime().toLocalDate());
+            for (com.rndmodgames.futtoboru.data.ReserveResult r
+                    : com.rndmodgames.futtoboru.engine.team.SecondEleven.resultsBetween(club, from, from.plusDays(6))) {
+                body.append('\n').append(reserveLine(game, r));
+            }
+        }
+        if (!folded.isEmpty()) {
+            body.append("\n\n").append(LanguageModLoader.format("inbox_digest_footer", folded.size()));
+        }
         return body.toString();
+    }
+
+    /** RES-01: "Second eleven, Sat 6 Oct: 3-1 at home to Bolton Wanderers' reserves" */
+    public static String reserveLine(SaveGame game, com.rndmodgames.futtoboru.data.ReserveResult r) {
+        Club other = game.getClubById(r.getOpponentId());
+        return LanguageModLoader.format(r.isHome() ? "second_xi_digest_home" : "second_xi_digest_away",
+                GameFormat.mediumDate(r.getDate()), r.getGoalsFor(), r.getGoalsAgainst(),
+                other != null && other.getName() != null ? other.getName() : "");
+    }
+
+    /**
+     * RES-01: the player's second eleven played today: its result goes into the week's digest (made if the week has
+     * none yet), which comes back to the top of the tray.
+     */
+    public static Message reservesPlayed(SaveGame game, LocalDate today) {
+        if (game == null || today == null || game.getCurrentClub() == null || game.getAllMessages() == null) {
+            return null;
+        }
+        Message digest = digestOf(game, weekStart(today), today);
+        digest.setPlainTextMessage(digestBody(game, digest));
+        digest.setIsRead(false);
+        return digest;
     }
 
     /** @return the letters folded into {@code digest}, oldest first */
