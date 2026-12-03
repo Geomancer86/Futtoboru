@@ -225,6 +225,17 @@ public class Player implements Serializable {
     /** RES-01: the day his last injury or illness ended (he needs minutes in the second eleven); optional in saves. */
     private java.time.LocalDateTime fitAgainOn;
 
+    /** RES-02: the day of his last match, first or second eleven (match fitness, minutes); optional in saves. */
+    private java.time.LocalDateTime lastGameOn;
+
+    public java.time.LocalDateTime getLastGameOn() {
+        return lastGameOn;
+    }
+
+    public void setLastGameOn(java.time.LocalDateTime lastGameOn) {
+        this.lastGameOn = lastGameOn;
+    }
+
     public java.time.LocalDateTime getFitAgainOn() {
         return fitAgainOn;
     }

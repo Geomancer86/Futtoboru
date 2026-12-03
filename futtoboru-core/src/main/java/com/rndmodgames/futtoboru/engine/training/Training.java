@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.team.MatchFitness;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
@@ -510,16 +511,26 @@ public final class Training {
         if (game == null || match == null) {
             return;
         }
-        side(game.getClubById(match.getHomeClubId()), match.getHomeSheet(), rules);
-        side(game.getClubById(match.getAwayClubId()), match.getAwaySheet(), rules);
+        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        side(game.getClubById(match.getHomeClubId()), match.getHomeSheet(), rules, day);
+        side(game.getClubById(match.getAwayClubId()), match.getAwaySheet(), rules, day);
     }
 
     /** RES-01: a second-eleven match costs its men condition like any match ({@code condition-match}). */
     public static void afterSheet(Club club, TeamSheet sheet, TrainingRules rules) {
-        side(club, sheet, rules);
+        side(club, sheet, rules, null);
     }
 
-    private static void side(Club club, TeamSheet sheet, TrainingRules rules) {
+    /** RES-02: as {@link #afterSheet(Club, TeamSheet, TrainingRules)}, on {@code day}: match fitness counts. */
+    public static void afterSheet(Club club, TeamSheet sheet, TrainingRules rules, java.time.LocalDate day) {
+        side(club, sheet, rules, day);
+    }
+
+    /**
+     * Every man on the sheet loses {@code condition-match}; RES-02: on a known day, a man short of match fitness loses
+     * more ({@link MatchFitness#matchCostFactor}) and the game counts as his last.
+     */
+    private static void side(Club club, TeamSheet sheet, TrainingRules rules, java.time.LocalDate day) {
         if (club == null || sheet == null) {
             return;
         }
@@ -527,7 +538,9 @@ public final class Training {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
             if (p != null) {
-                setCondition(p, conditionOf(p, rules) - rules.value("condition-match"));
+                double factor = day != null ? MatchFitness.matchCostFactor(p, day) : 1.0;
+                setCondition(p, conditionOf(p, rules) - rules.value("condition-match") * factor);
+                MatchFitness.played(p, day);
             }
         }
     }

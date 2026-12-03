@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * RES-01: the second eleven. On a Saturday when a club's first eleven plays, its second eleven plays the second eleven
@@ -46,6 +47,10 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  *       read by {@code TeamSheets} at kick-off and by the committee's night).</li>
  *   <li><b>Minutes:</b> the men who played lose condition as in any match ({@link Training#afterSheet}) and take a
  *       small lift of spirits ({@link #SPIRITS_LIFT}); a man back from injury has had his minutes.</li>
+ *   <li><b>RES-02, who plays there matters:</b> men left out of the first eleven with no game for
+ *       {@link #LEFT_OUT_DAYS} days also need minutes; a man on trial gets a place; each man has a why line
+ *       ({@link #whyLine}); a game keeps his match fitness ({@link MatchFitness}), so his next match costs less
+ *       condition; each man gets a mark (words + stars, D46) kept on the result ({@link #lastMark}).</li>
  *   <li><b>Money:</b> the home club takes a small gate, the visitors pay their travel (placeholders, D30).</li>
  *   <li>A club that cannot raise {@link #MIN_MEN} fit men off the first eleven plays no reserve match; its partner
  *       plays another club left without a partner that day, if there is one.</li>
@@ -70,11 +75,19 @@ public final class SecondEleven {
     static final int KEEP_RESULTS = 8;
     /** D46: the cuts of the need-for-minutes stars (0..100) */
     public static final double[] NEED_CUTS = { 20, 40, 60, 80 };
+    /** placeholder (D30): RES-02: a fit man with no game (first or second eleven) for this many days is left out */
+    public static final int LEFT_OUT_DAYS = 14;
+    /** placeholder (D30): RES-02: how far a man's mark moves per goal of his side's margin (tenths, capped) */
+    static final int MARGIN_TENTHS = 2;
+    /** placeholder (D30): RES-02: a mark is lowered by a tenth per this many points of match fitness lacking */
+    static final double RUST_PER_TENTH = 6.0;
 
     /** Why a man needs minutes, most pressing first. */
     public enum Need {
         BACK_FROM_INJURY("second_xi_need_injury"),
         OUT_OF_SORTS("second_xi_need_spirits"),
+        /** RES-02: a fit man left out of the first eleven with no game for {@link #LEFT_OUT_DAYS} days */
+        LEFT_OUT("second_xi_need_left_out"),
         YOUNG("second_xi_need_young"),
         NONE("second_xi_need_none");
 
@@ -134,6 +147,14 @@ public final class SecondEleven {
                 score = 100 - 40.0 * since / RETURN_DAYS;
             }
         }
+        long idle = MatchFitness.daysWithoutGame(p, day);
+        if (idle >= LEFT_OUT_DAYS) {
+            double s = 40 + Math.min(15, (idle - LEFT_OUT_DAYS) / 2.0);
+            if (s > score) {
+                reason = Need.LEFT_OUT;
+                score = s;
+            }
+        }
         double low = Spirits.rules().get(Spirits.WHY_LOW);
         double spirits = Spirits.of(p);
         if (spirits < low) {
@@ -174,6 +195,16 @@ public final class SecondEleven {
      * men who are fit and not in the first eleven, then the men who need minutes, then the best man per place.
      */
     public static TeamSheet pick(Club club, TeamSheet first, LocalDate day) {
+        return pick(null, club, first, day);
+    }
+
+    /**
+     * RES-02: as {@link #pick(Club, TeamSheet, LocalDate)}; when the club has a man on trial that day
+     * ({@link com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting#trialistOf}), a full sheet leaves him one
+     * place: of the men picked only as the best left for a place (no need, not the player's choice), the one who fits
+     * his place worst gives way.
+     */
+    public static TeamSheet pick(SaveGame game, Club club, TeamSheet first, LocalDate day) {
         Set<Long> inFirst = first != null ? new LinkedHashSet<>(first.selectedIds()) : Set.of();
         List<Player> free = new ArrayList<>();
         for (Player p : TeamSheets.available(club)) {
@@ -208,7 +239,70 @@ public final class SecondEleven {
         }
         TeamSelector.fillEmpty(sheet, needy, null);
         TeamSelector.fillEmpty(sheet, free, null);
+        if (game != null && sheet.selectedCount() == TeamShape.SLOTS && trialistOn(game, club, day) != null) {
+            makeRoomForTrialist(club, sheet, chosen, day);
+        }
         return sheet;
+    }
+
+    /** RES-02: the man on trial who plays for the club's second eleven on {@code day}, or null */
+    public static Player trialistOn(SaveGame game, Club club, LocalDate day) {
+        com.rndmodgames.futtoboru.data.recruitment.Trial t = com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting
+                .trialistOf(game, club, day);
+        return t != null ? com.rndmodgames.futtoboru.engine.recruitment.Shortlists.man(game, t.getPlayer()) : null;
+    }
+
+    private static void makeRoomForTrialist(Club club, TeamSheet sheet, TeamSheet chosen, LocalDate day) {
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        int out = -1;
+        double worst = Double.MAX_VALUE;
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            if (p == null || (chosen != null && chosen.isSelected(id)) || need(p, day).reason() != Need.NONE) {
+                continue;
+            }
+            double fit = TeamRatings.inSlot(p, sheet.position(s));
+            if (fit < worst) {
+                worst = fit;
+                out = s;
+            }
+        }
+        if (out >= 0) {
+            sheet.setPlayerId(out, null);
+            if (sheet.getCaptainId() != null && !sheet.isSelected(sheet.getCaptainId())) {
+                sheet.setCaptainId(TeamSelector.captain(sheet, TeamSheets.available(club)));
+            }
+        }
+    }
+
+    /**
+     * RES-02: why {@code p} is in the second eleven on {@code day}, as a line for the player: his need for minutes
+     * (with the days or his age), else the player's own choice, else the best man left for the place.
+     */
+    public static String whyLine(Player p, LocalDate day, boolean chosenByPlayer) {
+        if (p == null) {
+            return "";
+        }
+        Minutes m = need(p, day);
+        switch (m.reason()) {
+        case BACK_FROM_INJURY:
+            return LanguageModLoader.format("second_xi_why_injury",
+                    ChronoUnit.DAYS.between(p.getFitAgainOn().toLocalDate(), day));
+        case OUT_OF_SORTS:
+            return LanguageModLoader.getValue("second_xi_why_spirits");
+        case LEFT_OUT:
+            return LanguageModLoader.format("second_xi_why_left_out", MatchFitness.daysWithoutGame(p, day));
+        case YOUNG:
+            return LanguageModLoader.format("second_xi_why_young", ContractTerms.age(p, day));
+        default:
+            return LanguageModLoader.getValue(chosenByPlayer ? "second_xi_why_yours" : "second_xi_why_place");
+        }
+    }
+
+    /** RES-02: the why line of the man on trial in the second eleven */
+    public static String trialistWhy() {
+        return LanguageModLoader.getValue("second_xi_why_trialist");
     }
 
     /**
@@ -216,6 +310,11 @@ public final class SecondEleven {
      * eleven without the men he put on the second sheet. Nothing is stored.
      */
     public static TeamSheet preview(Club club, LocalDate day) {
+        return preview(null, club, day);
+    }
+
+    /** RES-02: as {@link #preview(Club, LocalDate)}, leaving a place for the club's trialist when {@code game} is known */
+    public static TeamSheet preview(SaveGame game, Club club, LocalDate day) {
         TeamSheet first = TeamSheets.peek(club);
         TeamSheet chosen = club.getSecondSheet();
         if (chosen != null) {
@@ -226,7 +325,7 @@ public final class SecondEleven {
                 }
             }
         }
-        return pick(club, first, day);
+        return pick(game, club, first, day);
     }
 
     /** The player picks the second eleven himself, starting from the committee's pick for {@code day}. */
@@ -319,10 +418,10 @@ public final class SecondEleven {
             busy.add(firstHome.getId());
             busy.add(firstAway.getId());
             // the ground reversed: the first eleven's visitors are the reserves' hosts
-            TeamSheet homeSheet = pick(firstAway, m.getAwaySheet(), day);
-            TeamSheet awaySheet = pick(firstHome, m.getHomeSheet(), day);
-            boolean homeCan = homeSheet.selectedCount() >= MIN_MEN;
-            boolean awayCan = awaySheet.selectedCount() >= MIN_MEN;
+            TeamSheet homeSheet = pick(game, firstAway, m.getAwaySheet(), day);
+            TeamSheet awaySheet = pick(game, firstHome, m.getHomeSheet(), day);
+            boolean homeCan = men(game, firstAway, homeSheet, day) >= MIN_MEN;
+            boolean awayCan = men(game, firstHome, awaySheet, day) >= MIN_MEN;
             if (homeCan && awayCan) {
                 out.add(play(game, firstAway, homeSheet, firstHome, awaySheet, day, root, rules));
             } else if (homeCan) {
@@ -350,13 +449,18 @@ public final class SecondEleven {
                 if (club.getId() == null || busy.contains(club.getId())) {
                     continue;
                 }
-                TeamSheet sheet = pick(club, TeamSheets.peek(club), day);
-                if (sheet.selectedCount() >= MIN_MEN) {
+                TeamSheet sheet = pick(game, club, TeamSheets.peek(club), day);
+                if (men(game, club, sheet, day) >= MIN_MEN) {
                     out.add(playLocal(game, club, sheet, day, root, rules));
                 }
             }
         }
         return out;
+    }
+
+    /** RES-02: the men a second eleven turns out with: the sheet and the man on trial */
+    private static int men(SaveGame game, Club club, TeamSheet sheet, LocalDate day) {
+        return sheet.selectedCount() + (trialistOn(game, club, day) != null ? 1 : 0);
     }
 
     /** RES-01b: September to April (a local side plays in the season only) */
@@ -419,7 +523,7 @@ public final class SecondEleven {
         int gf = goals(rng.fork("for"), LOCAL_GOALS + LOCAL_EDGE * edge);
         int ga = goals(rng.fork("against"), LOCAL_GOALS - LOCAL_EDGE * edge);
         boolean home = (club.getId() + day.toEpochDay()) % 2 == 0;
-        after(club, sheet, gf, ga, null, home, day, rules);
+        after(club, sheet, gf, ga, null, home, day, root, rules);
         last(club).setOpponentName(side);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, club, home, side, day, root);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.localStandout(game, club, home, side, day, root);
@@ -434,8 +538,8 @@ public final class SecondEleven {
         MatchWeather weather = MatchWeather.of(root, day, MatchWeather.groundOf(home));
         MatchFixture fixture = new MatchFixture(key, home, away, kickOff, weather, false, homeSheet, awaySheet);
         MatchOutcome outcome = new InstantMatchEngine().play(fixture, root.fork(key));
-        after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, rules);
-        after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, rules);
+        after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, root, rules);
+        after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, root, rules);
         // RES-01b: a man on trial plays in his club's second eleven
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, home, true, away.getName(), day,
                 root);
@@ -445,16 +549,23 @@ public final class SecondEleven {
     }
 
     private static void after(Club club, TeamSheet sheet, int goalsFor, int goalsAgainst, Club opponent, boolean home,
-            LocalDate day, TrainingRules rules) {
-        if (rules != null) {
-            Training.afterSheet(club, sheet, rules);
-        }
+            LocalDate day, RandomSource root, TrainingRules rules) {
         Map<Long, Player> squad = TeamSheets.squadById(club);
+        // RES-02: every man gets his mark (before the game counts for his match fitness: a rusty man plays below it)
+        List<Integer> marks = new ArrayList<>();
+        for (Long id : sheet.selectedIds()) {
+            Player p = squad.get(id);
+            marks.add(p != null ? markOf(p, club, goalsFor - goalsAgainst, day, root) : null);
+        }
+        if (rules != null) {
+            Training.afterSheet(club, sheet, rules, day);
+        }
         for (Long id : sheet.selectedIds()) {
             Player p = squad.get(id);
             if (p != null) {
                 Spirits.shift(p, SPIRITS_LIFT);
                 p.setFitAgainOn(null); // he has had his minutes
+                MatchFitness.played(p, day);
             }
         }
         // FIN-OD (D31): the reserves' gate and travel go through the books as one-off records (before, they moved the
@@ -475,8 +586,10 @@ public final class SecondEleven {
             }
         }
         List<ReserveResult> results = club.getReserveResults();
-        results.add(new ReserveResult(day.atTime(15, 0), opponent != null ? opponent.getId() : null, home, goalsFor, goalsAgainst,
-                sheet.selectedIds()));
+        ReserveResult result = new ReserveResult(day.atTime(15, 0), opponent != null ? opponent.getId() : null, home,
+                goalsFor, goalsAgainst, sheet.selectedIds());
+        result.setMarks(marks);
+        results.add(result);
         while (results.size() > KEEP_RESULTS) {
             results.remove(0);
         }
@@ -495,6 +608,31 @@ public final class SecondEleven {
             }
         }
         return out;
+    }
+
+    /**
+     * RES-02: a man's mark (tenths) in a second-eleven match: his showing on a stream of its own
+     * ({@link com.rndmodgames.futtoboru.engine.recruitment.Trials#markOn}), moved by his side's margin and lowered when
+     * he was short of match fitness.
+     */
+    static int markOf(Player p, Club club, int margin, LocalDate day, RandomSource root) {
+        int mark = root != null ? com.rndmodgames.futtoboru.engine.recruitment.Trials.markOn(p,
+                "reserve:mark:" + day + ":" + club.getId() + ":" + p.getId(), root) : 50;
+        mark += Math.max(-3, Math.min(3, margin)) * MARGIN_TENTHS;
+        mark -= (int) Math.round((100 - MatchFitness.of(p, day)) / RUST_PER_TENTH);
+        return Math.max(10, Math.min(100, mark));
+    }
+
+    /** RES-02: the man's mark (tenths) in the club's latest second-eleven match he played, or null */
+    public static Integer lastMark(Club club, Long playerId) {
+        List<ReserveResult> r = club != null ? club.getReserveResults() : List.of();
+        for (int i = r.size() - 1; i >= 0; i--) {
+            Integer mark = r.get(i) != null ? r.get(i).markOf(playerId) : null;
+            if (mark != null) {
+                return mark;
+            }
+        }
+        return null;
     }
 
     /** The club's last reserve result, or null. */
