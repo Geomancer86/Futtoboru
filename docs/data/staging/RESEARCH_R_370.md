@@ -18,3 +18,21 @@ Model: Sonnet 5.5. Each squad is the squad table of the club's "2026 <club> seas
 ## Next
 1. R-370B: the 2026 pages again after the Argentine Clausura (Dec) when clubs get squad tables; Wikidata births for the 1865 placeholders by club.
 2. Fluminense, Athletico Paranaense, Bragantino, Coritiba, Chapecoense squads from ge.globo/club sites if fetchable.
+
+## Fold (R-370, 2026-12-03)
+- `incoming/R-370/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 240 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2026/squads.json`: 5 new, 0 identical, 12 differing, 12 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2026/squads.json: `clube-de-regatas-do-flamengo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `palestra-italia-sao-paulo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `santos-futebol-clube` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `vasco-da-gama` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `atletico-mineiro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `sao-paulo-futebol-clube` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `sport-club-corinthians-paulista` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `gremio-porto-alegre` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `botafogo-football-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `sport-club-internacional-porto-alegre` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `boca-juniors` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `club-atletico-lanus` differs from the top-level record (top-level kept, sources/notes merged)
