@@ -440,6 +440,66 @@
       "sources": [
         "https://ro.wikipedia.org/wiki/FC_ASA_Târgu_Mureș"
       ]
+    },
+    "fc-drita": {
+      "hook": "Los Intelectuales de Gjilan, de nuevo campeones de Kosovo en 2026.",
+      "history": [
+        "El FC Drita se fundó en 1947 y juega en el Estadio Municipal de Gjilan. Se le apoda los Intelectuales (Intelektualët).",
+        "Ganó la Superliga de Kosovo en 2002-03, 2017-18, 2019-20, 2024-25 y 2025-26, y la Copa de Kosovo en 2000-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Drita"
+      ]
+    },
+    "kf-flamurtari": {
+      "hook": "El Ejército Rojinegro de Kosovo, dos veces campeón de la Copa de Kosovo en los años noventa.",
+      "history": [
+        "El KF Flamurtari se fundó el 22 de agosto de 1968 y se le apoda el Ejército Rojinegro (Armata Kuq e Zi). Juega en el estadio Xhemail Ibishi (capacidad de 5.000 espectadores).",
+        "Ganó la Copa de Kosovo dos veces entre 1992 y 1999, perdió la final de 2006-07 ante el Liria en los penaltis y fue 8.º de 18 en la Segunda Liga de Kosovo en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Flamurtari"
+      ]
+    },
+    "un-kaerjeng-97": {
+      "hook": "Un club de Bascharage formado en 1997 con dos equipos locales.",
+      "history": [
+        "El UN Käerjeng 97 se fundó en 1997 por la fusión del Union Sportive Bascharage y el Jeunesse Hautcharage. Juega en el Stade Um Dribbel de Bascharage (capacidad de 2.500 espectadores).",
+        "La Copa de Luxemburgo de 1970-71 se ganó como Jeunesse Hautcharage; el club fue 8.º de 16 en la División Nacional en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UN_Käerjéng_97"
+      ]
+    },
+    "fk-spartak-dubnica": {
+      "hook": "Un equipo de la primera división eslovaca de los años 2000, hoy en la cuarta categoría.",
+      "history": [
+        "El fútbol en Dubnica nad Váhom empezó en 1926 como SK Dubnica y pasó por una docena de nombres (Sokol, Spartak, ZTS, MFK) hasta el FK Spartak Dubnica nad Váhom en 2024. Juega en el estadio municipal (capacidad de 5.450 espectadores).",
+        "Ganó la Segunda División eslovaca en 2000-01 y 2019-20, fue 4.º en la Primera Liga en 2004-05 y 3.º de 16 en la cuarta categoría en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Dubnica"
+      ]
+    },
+    "breidablik-ubk": {
+      "hook": "Los Blikar, un club polideportivo cuyo equipo femenino de fútbol ha ganado dieciséis títulos.",
+      "history": [
+        "El Breiðablik se fundó en 1950 y se le apoda los Blikar. Su equipo masculino ganó la Copa de Islandia en 2009 y la Úrvalsdeild en 2010.",
+        "Su equipo femenino ha ganado 16 campeonatos nacionales y 11 Copas femeninas, y su equipo femenino de baloncesto el campeonato nacional en 1995."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Breiðablik_UBK"
+      ]
+    },
+    "harju-jk-laagri": {
+      "hook": "Una escuela de fútbol de Laagri que ganó la segunda categoría estonia en 2022 y 2024.",
+      "history": [
+        "La Harju Jalgpallikool Laagri se fundó el 27 de agosto de 2009 y juega en el estadio de césped artificial de Laagri (capacidad de 500 espectadores).",
+        "Ganó la Esiliiga en 2022 y 2024 y fue 7.º en la Meistriliiga en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+      ]
     }
   }
 }

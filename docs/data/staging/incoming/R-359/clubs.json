@@ -1521,5 +1521,201 @@
       }
     ],
     "notes": "R-359: ASA Târgu Mureș; founded 1962; inactive 2005-08 and 2018-21; refounded in summer 2021 under the original brand (the club claims to be the successor, the page does not verify it; the page lists FCM Târgu Mureș 2008-13 and AS Ardealul Târgu Mureș 2013-18 as names between the two lives). Red and blue; nicknames Lanterna Roșie, ASA, Târgu-Mureșenii. Stadionul Trans-Sil, 8,250 seats (opening year not printed). Liga II 1966-67, 1970-71, 1986-87, 1990-91; Liga I runners-up 1974-75; Balkan Cup finalist 1973. Liga II 2025-26: 7th. The 2013 name is printed as AS Ardealul in the infobox and ASA 2013 in the text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-drita",
+    "name": "Drita",
+    "fullName": "Football Club Drita",
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Drita"
+    ],
+    "founded": 1947,
+    "nicknames": [
+      {
+        "name": "Intelektualët",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Drita"
+        ]
+      }
+    ],
+    "notes": "R-359: Drita (Gjilan); founded 1947. Nickname Intelektualët (the Intellectuals); colours not printed. Gjilan City Stadium, 9,000 in the infobox and 10,000 in the stadium section (no capacity staged; opening year not printed). Kosovo Superleague 2002-03, 2017-18, 2019-20, 2024-25, 2025-26; Kosovar Cup 2000-01; Supercup 2017-18 and 2025-26; Province League 1962-63. Name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-flamurtari",
+    "name": "Flamurtari",
+    "fullName": "Klubi Futbollistik Flamurtari",
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Flamurtari"
+    ],
+    "founded": 1968,
+    "nicknames": [
+      {
+        "name": "Armata Kuq e Zi",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Flamurtari"
+        ]
+      }
+    ],
+    "notes": "R-359: Flamurtari (Kosovo; not the Albanian club of Vlorë); founded 22 August 1968 (full date in the infobox, year only in the history section). Nickname Armata Kuq e Zi (the Red and Black Army); colours not stated. Xhemail Ibishi Stadium, capacity 5,000 (opening year not printed). Kosovar Cup twice between 1992 and 1999; Cup finalist 2006-07, lost to Liria on penalties. Kosovo Second League 2025-26: 8th of 18. Name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "un-kaerjeng-97",
+    "name": "Käerjeng",
+    "fullName": "Uewer Nidder Käerjeng 97",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UN_Käerjéng_97"
+    ],
+    "founded": 1997,
+    "notes": "R-359: Käerjeng; founded 1997 by the merger of Union Sportive Bascharage and Jeunesse Hautcharage. Stade Um Dribbel, Bascharage, capacity 2,500 (opening year not printed). Luxembourg Cup 1970-71, won as Jeunesse Hautcharage. National Division 2025-26: 8th of 16. Colours, nickname and name changes not printed (the page names the club U.N. Käerjeng 97 and, in its honours and European sections, Jeunesse Hautcharage). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-spartak-dubnica",
+    "name": "Dubnica",
+    "fullName": "Futbalový Klub Dubnica nad Váhom",
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dubnica"
+    ],
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "SK Dubnica",
+        "from": 1926,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "ŠK Sokol Škoda Dubnica",
+        "from": 1948,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "ŠK Sokol Vorošilov",
+        "from": 1952,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "DŠO Spartak ŠK Dubnica",
+        "from": 1953,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "TJ Spartak ŠK Dubnica",
+        "from": 1962,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "TJ Spartak SMZ Dubnica",
+        "from": 1965,
+        "to": 1978,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "TJ Spartak ZTS ŠK Dubnica",
+        "from": 1978,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "FK ZTS Kerametal Dubnica",
+        "from": 1993,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "FK ZTS Dubnica",
+        "from": 1999,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "MFK Dubnica",
+        "from": 2008,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "FK Dubnica nad Vahom",
+        "from": 2017,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      },
+      {
+        "name": "FK Spartak Dubnica nad Váhom",
+        "from": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dubnica"
+        ]
+      }
+    ],
+    "notes": "R-359: Dubnica (Dubnica nad Váhom); founded 1926 as SK Dubnica; nicknamed FK Spartak Dubnica; colours not printed. Names: ŠK Sokol Škoda 1948, ŠK Sokol Vorošilov 1952, DŠO Spartak ŠK 1953, TJ Spartak ŠK 1962, TJ Spartak SMZ 1965, TJ Spartak ZTS ŠK 1978, FK ZTS Kerametal 1993, FK ZTS 1999, MFK Dubnica 2008, FK Dubnica nad Váhom 2017, FK Spartak Dubnica nad Váhom 2024. Mestský futbalový štadión, capacity 5,450 (opening year not printed). Slovak Second Division 2000-01 and 2019-20; best First League finish 4th in 2004-05. 4. Liga 2025-26: 3rd of 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "breidablik-ubk",
+    "name": "Breiðablik",
+    "fullName": "Breiðablik",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Breiðablik_UBK"
+    ],
+    "founded": 1950,
+    "nicknames": [
+      {
+        "name": "Blikar",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Breiðablik_UBK"
+        ]
+      }
+    ],
+    "notes": "R-359: Breiðablik (Kópavogur); founded 1950 (the page says the club was founded in 1950; the full name is not printed and the club is called Breiðablik; the infobox photo is captioned Kópavogsvöllur but the page names no ground and no capacity). Nickname Blikar; colours not printed. Men: Icelandic Cup 2009 and Úrvalsdeild 2010 (no totals printed); the women's side has 16 national championships and 11 Women's Cups; women's basketball won the national championship in 1995. League position 2025-26 not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "harju-jk-laagri",
+    "name": "Harju",
+    "fullName": "Harju Jalgpallikool Laagri",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+    ],
+    "founded": 2009,
+    "notes": "R-359: Harju JK Laagri; founded 27 August 2009; commonly called Harju JK or Harju. Laagri Stadium (artificial turf), capacity 500 (opening year not printed). Esiliiga winners 2022 and 2024. Meistriliiga: 7th with 36 points in 2025; listed 6th of 10 with 47 points for 2026. Colours and name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

@@ -388,5 +388,54 @@
     ],
     "notes": "R-359: Târgu Mureș; 8,250 seats; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 8250
+  },
+  {
+    "id": "gjilan-city-stadium",
+    "name": "Gjilan City Stadium",
+    "description": "Gjilan City Stadium, Drita ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Drita"
+    ],
+    "notes": "R-359: Gjilan; the infobox prints 9,000 and the stadium section 10,000, so no capacity is staged; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "xhemail-ibishi-stadium",
+    "name": "Xhemail Ibishi Stadium",
+    "description": "Xhemail Ibishi Stadium, Flamurtari ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Flamurtari"
+    ],
+    "notes": "R-359: Capacity 5,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "stade-um-dribbel",
+    "name": "Stade Um Dribbel",
+    "description": "Stade Um Dribbel, Käerjeng ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UN_Käerjéng_97"
+    ],
+    "notes": "R-359: Bascharage; capacity 2,500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "mestsky-futbalovy-stadion-dubnica",
+    "name": "Mestský futbalový štadión (Dubnica)",
+    "description": "Mestský futbalový štadión (Dubnica), Dubnica ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dubnica"
+    ],
+    "notes": "R-359: Dubnica nad Váhom; capacity 5,450; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5450
+  },
+  {
+    "id": "laagri-stadium",
+    "name": "Laagri Stadium",
+    "description": "Laagri Stadium, Harju ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+    ],
+    "notes": "R-359: Laagri; capacity 500; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
   }
 ]
