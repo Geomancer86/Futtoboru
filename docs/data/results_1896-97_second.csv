@@ -14,7 +14,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackpool,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackpool,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,blackpool,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,burton-swifts,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+,burton-swifts,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (league page grid printed 2-0; corrected to the Blackpool season page, table reproduced)
 ,burton-swifts,burton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burton-swifts,darwen,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,burton-swifts,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
@@ -209,7 +209,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,small-heath,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,small-heath,walsall,3,3,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,small-heath,royal-arsenal,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
-,walsall,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
+,walsall,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (league page grid printed 2-2; corrected to the Blackpool season page, table reproduced)
 ,walsall,burton-swifts,5,2,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,walsall,burton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
 ,walsall,darwen,4,0,,SRC:https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League
