@@ -50,3 +50,9 @@ and footballleague180000butl are borrow-only: the fetch returns only the page fr
   it, a minimum of an unstated amount may have existed). Unresolved, flagged.
 - Wikipedia 1891-92 St. Mary's season: Reading's secretary "asked for, and received, an advance of GBP 3 on the share of the
   gate money" after an FA Cup tie (1891): a cup-tie gate was shared between the clubs, no rule or percentage printed.
+
+## Fold (R-411, 2026-12-03)
+- `incoming/R-411/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/era_bank_rate_R-411.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/era_money_R-411.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
