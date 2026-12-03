@@ -82,6 +82,13 @@ public class ClubCommittee implements Serializable {
     /** GRD-01b: the loan the committee made for a ground work, null when none (optional in saves). */
     private GroundLoan groundLoan;
 
+    /** GRD-02: the gatemen's honesty 0..100, null until first drawn (optional in saves). */
+    private Integer gatemenHonesty;
+    /** GRD-02: the day the committee last changed its gatemen, or null. */
+    private LocalDateTime gatemenChangedOn;
+    /** GRD-02: a committee man watches the gate (paid monthly). */
+    private boolean gateWatched;
+
     public ClubCommittee() {
     }
 
@@ -342,5 +349,30 @@ public class ClubCommittee implements Serializable {
 
     public void setGroundLoan(GroundLoan groundLoan) {
         this.groundLoan = groundLoan;
+    }
+
+    /** GRD-02: the gatemen's honesty, or null until drawn */
+    public Integer getGatemenHonesty() {
+        return gatemenHonesty;
+    }
+
+    public void setGatemenHonesty(Integer gatemenHonesty) {
+        this.gatemenHonesty = gatemenHonesty;
+    }
+
+    public LocalDateTime getGatemenChangedOn() {
+        return gatemenChangedOn;
+    }
+
+    public void setGatemenChangedOn(LocalDateTime gatemenChangedOn) {
+        this.gatemenChangedOn = gatemenChangedOn;
+    }
+
+    public boolean isGateWatched() {
+        return gateWatched;
+    }
+
+    public void setGateWatched(boolean gateWatched) {
+        this.gateWatched = gateWatched;
     }
 }

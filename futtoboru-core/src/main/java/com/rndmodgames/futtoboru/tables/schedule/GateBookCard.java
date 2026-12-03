@@ -204,6 +204,10 @@ final class GateBookCard {
                         : LanguageModLoader.format("gate_book_played_away", Money.format(row.net()));
                 lines.add(small(text, "text.secondary")).growX().minWidth(UiTheme.space("none")).row();
             }
+            String leak = GateLeakCard.rowLine(club, row); // GRD-02: paid at the gate v counted
+            if (leak != null) {
+                lines.add(small(leak, "text.secondary")).growX().minWidth(UiTheme.space("none")).row();
+            }
             card.add(lines).growX().padBottom(UiTheme.space("xs")).row();
         }
         return card;

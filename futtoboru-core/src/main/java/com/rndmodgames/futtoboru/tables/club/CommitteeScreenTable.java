@@ -245,11 +245,14 @@ public class CommitteeScreenTable extends VisTable {
         card.row();
         if (ground) {
             GroundWorks.Work w = GroundWorks.of(kind);
-            card.add(Cards.prose(LanguageModLoader.format("ground_work_effect", GameFormat.integer(w.places()),
-                    GameFormat.integer(w.weeks()), LanguageModLoader.getValue(GroundWorks.wordAfter(club, kind))),
-                    "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
-                    .padLeft(UiTheme.space("lg")).row();
-            if (GroundWorks.STAND.equals(kind) || GroundWorks.FENCING.equals(kind) || GroundWorks.PRESS.equals(kind)) {
+            if (w.places() > 0) { // GRD-02: turnstiles add no room
+                card.add(Cards.prose(LanguageModLoader.format("ground_work_effect", GameFormat.integer(w.places()),
+                        GameFormat.integer(w.weeks()), LanguageModLoader.getValue(GroundWorks.wordAfter(club, kind))),
+                        "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
+                        .padLeft(UiTheme.space("lg")).row();
+            }
+            if (GroundWorks.STAND.equals(kind) || GroundWorks.FENCING.equals(kind) || GroundWorks.PRESS.equals(kind)
+                    || GroundWorks.TURNSTILES.equals(kind)) {
                 card.add(Cards.prose(LanguageModLoader.getValue(GroundWorks.effectKey(kind)), "text.secondary"))
                         .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
             }
