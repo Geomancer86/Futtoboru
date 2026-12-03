@@ -19,6 +19,9 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import season_rules  # noqa: E402  VAL-03: the season-pack rules (SEASON_PACKS §7)
+
 DEFAULT_ROOT = Path(__file__).resolve().parents[2] / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 
 ID_RE = re.compile(r"^([a-z0-9]+(-[a-z0-9]+)*\.)?[a-z0-9]+(-[a-z0-9]+)*$")  # core: slug; mods: author.slug
@@ -57,6 +60,8 @@ CLUB_STANDINGS = {"league", "other", "amateur"}
 WEEKDAYS = {"monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"}
 CUP_ROUNDS = {"quarter-final", "semi-final", "final"}  # counted back from the final
 NEUTRAL_GATES = {"association", "shared", "home"}  # who books the gate of a tie at a neutral ground
+CUP_EXEMPT_RULES = {"previous-run"}  # VAL-03: clubs that reached `round` last season skip the qualifying rounds
+SEASON_HISTORY_KINDS = {"agm", "election", "re-election", "vote", "other"}
 LATER_DRAWS = {"open-draw", "bracket"}  # each round drawn after the one before, or paired by the first draw
 MONTHDAY_RE = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 DAYS_IN_MONTH = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
@@ -162,6 +167,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "position": POSITIONS, "position_source": POSITION_SOURCES, "data_confidence": DATA_CONFIDENCE,
          "rule_kind": RULE_KINDS, "rule_body": RULE_BODIES, "applies_to": APPLIES_TO, "wage_type": WAGE_TYPES,
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
+         "cup_exempt_rule": CUP_EXEMPT_RULES, "season_history_kind": SEASON_HISTORY_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
@@ -253,7 +259,21 @@ SPECS = {
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
-                "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False)},
+                "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
+                # VAL-03 (SEASON_PACKS §2): a cup edition's entry rule (a rule; `participants` stays start state/reference)
+                "format": ("obj:cup_format", False)},
+    "cup_format": {"qualifyingRounds": ("int", True), "properClubs": ("int", True), "exempt": ("obj:cup_exempt", True),
+                   "sources": ("strs", False), "notes": ("str", False)},
+    "cup_exempt": {"rule": ("enum:cup_exempt_rule", True), "round": ("str", True), "plusLeague": ("bool", False),
+                   "count": ("int", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
+    # VAL-03: a season's real AGM outcomes and dates (`seasons/<season>/history.json`): REFERENCE ONLY (D17), a running
+    # career never reads it (ReferenceDataGuardTest); the history screens may
+    "season_history": {"id": ("str", True), "kind": ("enum:season_history_kind", True), "date": ("date", False),
+                       "clubs": ("refs:club", False), "summary": ("str", True),
+                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # VAL-03: a sourced move of a man between two clubs inside one season (the one way he may be in two squads)
+    "squad_move": {"person": ("ref:person", True), "from": ("ref:club", True), "to": ("ref:club", True),
+                   "date": ("date", False), "source": ("str", True)},
     # P2-14 (D30 A9): the season's calendar rules; a later season without one keeps the latest earlier one's rules.
     # A date rule is a month-day and a weekday: the first such weekday on or after it, or the last on or before it;
     # months from July on fall in the season's first year, January to June in the next.
@@ -278,6 +298,8 @@ SPECS = {
                       "confidence": ("enum:confidence", True), "notes": ("str", False)},
     "squad": {"club": ("ref:club", True), "ground": ("ref:ground", False), "balance": ("num", False),
               "players": ("refs:person", True), "notes": ("str", False),
+              # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
+              "moves": ("list:squad_move", False),
               # E-01, keyed by a person id of `players`: this season's position, and a sourced dribbling value
               "positions": ("map:squad_position", False), "dribbling": ("map:squad_dribbling", False),
               # H-05: the club's fans' tier (0-5) of a player at the start of the season; missing = derived default
@@ -498,6 +520,7 @@ SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
     "region_modifiers.json": ("region", "region"),
     "results.json": ("result", None),
+    "history.json": ("season_history", None),
     "contracts.json": ("contract_band", None),
     "economy.json": ("economy", None),
 }
@@ -605,6 +628,19 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             v = rec.get(k)
             if isinstance(v, int) and not isinstance(v, bool) and not low <= v <= 60:
                 rep.error(f"{where}.{k}", f"{v} is outside {low}-60")
+    elif spec_name == "cup_format":
+        q, pc = rec.get("qualifyingRounds"), rec.get("properClubs")
+        if is_int(q) and not 0 <= q <= 10:
+            rep.error(f"{where}.qualifyingRounds", f"{q} is outside 0-10")
+        if is_int(pc) and (pc < 2 or pc & (pc - 1)):
+            rep.error(f"{where}.properClubs", f"{pc} is not a power of two (the first round proper is a knockout)")
+    elif spec_name == "cup_exempt":
+        c = rec.get("count")
+        if is_int(c) and c < 0:
+            rep.error(f"{where}.count", "must be 0 or more")
+        r = rec.get("round")
+        if isinstance(r, str) and not re.fullmatch(r"[RQ][1-9]\d*|quarter-final|semi-final|final", r):
+            rep.error(f"{where}.round", f"`{r}` is not a round (R1.., Q1.., quarter-final, semi-final, final)")
     elif spec_name == "calendar":
         cups = [c.get("competition") for c in rec.get("cups") or [] if isinstance(c, dict)]
         for c, n in Counter(cups).items():
@@ -2031,6 +2067,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
         if p not in packs:
             rep.error("index.txt", f"pack folder `{p}` is not listed")
 
+    manifests: list[tuple[str, dict]] = []
     pack = None
 
     def register(kind, rec, where):
@@ -2050,6 +2087,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
         if manifest is None:
             continue
         check_record(manifest, "pack", f"{pack}/pack.json", rep, refs)
+        manifests.append((pack, manifest))
         if manifest.get("id") != pack:
             rep.error(f"{pack}/pack.json", f"id `{manifest.get('id')}` differs from its folder `{pack}`")
         listed = sorted(manifest.get("files", []))
@@ -2160,6 +2198,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs)
+    season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events)
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
 
