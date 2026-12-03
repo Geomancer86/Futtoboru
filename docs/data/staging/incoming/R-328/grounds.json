@@ -285,5 +285,58 @@
   "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
   "capacity": 13000,
   "opened": 1970
+ },
+ {
+  "id": "estadio-heraclio-tapia-leon",
+  "name": "Estadio Municipal Heraclio Tapia León",
+  "description": "Ground of Alianza Universidad in Huánuco; capacity 25,000, opened 1972.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Alianza_Universidad_de_Hu%C3%A1nuco"
+  ],
+  "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 25000,
+  "opened": 1972
+ },
+ {
+  "id": "estadio-union-tarma",
+  "name": "Estadio Unión Tarma",
+  "description": "Ground of ADT in Tarma; capacity 7,010 in the infobox (about 6,000 in the text); opening year not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Tarma"
+  ],
+  "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 7010
+ },
+ {
+  "id": "estadio-obdulio-varela-montevideo",
+  "name": "Estadio Obdulio Varela",
+  "description": "Ground of Villa Española in Montevideo; capacity 3,500 in the infobox (5,000 in the text), opened 2003.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Villa_Espa%C3%B1ola"
+  ],
+  "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 3500,
+  "opened": 2003
+ },
+ {
+  "id": "estadio-roberto-bravo-santibanez",
+  "name": "Estadio Municipal Roberto Bravo Santibáñez",
+  "description": "Ground of Deportes Melipilla in Melipilla; capacity 6,000 in the infobox (6,500 in the text), opened 1942.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Melipilla"
+  ],
+  "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 6000,
+  "opened": 1942
+ },
+ {
+  "id": "estadio-tomas-beggan-correa",
+  "name": "Estadio Tomás Beggan Correa",
+  "description": "Ground of Resistencia in La Chacarita, Asunción; capacity 3,500 seated (about 5,000 standing); opening year not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Resistencia_Sport_Club"
+  ],
+  "notes": "R-328: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 3500
  }
 ]

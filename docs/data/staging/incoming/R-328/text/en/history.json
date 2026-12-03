@@ -289,6 +289,116 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Club_Deportivo_Comerciantes_Unidos"
    ]
+  },
+  "alianza-universidad-huanuco": {
+   "hook": "La UDH of Huánuco, founded in 1939 as Alianza Huánuco and Liga2 champion in 2024.",
+   "history": [
+    "Alianza Universidad was founded on 1 January 1939 in Huánuco by the merger of Sport Grau and Jorge Chávez, and took its present name in 2004 after joining the football team of the Universidad de Huánuco. It plays in blue with red stripes at the Estadio Heraclio Tapia León, opened in 1972.",
+    "It reached the Primera División in 1991, 2019-21 and 2025, with a best finish of tenth in 2020, was Copa Perú runner-up in 2018 and won the Liga2 in 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Alianza_Universidad_de_Hu%C3%A1nuco"
+   ]
+  },
+  "asociacion-deportiva-tarma": {
+   "hook": "The Vendaval Celeste of Tarma, founded in 1929 and third in the 1980 Peruvian league.",
+   "history": [
+    "Asociación Deportiva Tarma (ADT) was founded on 18 June 1929 in Tarma, Junín department, as Alianza Tarma. It plays in celeste and white at the Estadio Unión Tarma and is called El Vendaval Celeste.",
+    "It won the Copa Perú in 1979 and 2021 and the Región Centro in 1990, played in the Primera División in 1980-91 and again from 2022, and finished third in 1980."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Tarma"
+   ]
+  },
+  "deportivo-garcilaso": {
+   "hook": "La G of Cusco, a club of 1957 that won the Copa Perú in 2022 and reached Liga 1 in 2023.",
+   "history": [
+    "Club Deportivo Garcilaso was founded on 13 April 1957 in Cusco as Club Deportivo Lucre by the Garmendia brothers, then sold to Monsignor Publio B. Prada Torres of the San Blas church, who promoted football among the students of the Inca Garcilaso de la Vega school. It plays in celeste at the Estadio Inca Garcilaso de la Vega.",
+    "It won the Copa Perú in 2022 and so reached the Liga 1 for the first time in 2023. It is a different club from Cusco FC (Real Garcilaso)."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Garcilaso"
+   ]
+  },
+  "club-atletico-villa-teresa": {
+   "hook": "El Villa of Nuevo París, Montevideo, founded in 1941 and top-flight for one season, 2015-16.",
+   "history": [
+    "Club Atlético Villa Teresa was founded on 1 June 1941 in the Nuevo París neighbourhood of Montevideo by Manuel De León, with his children and former members of the Club Sacachispas. It wears red and white stripes and is known as El Villa.",
+    "It joined the AUF in 1965, won promotion to the Primera División for the first time in 2014-15, finished last in 2015-16 and went down. It was part of Alianza Fútbol Club from 2000 to 2004 and lost a relegation playoff to La Luz in 2021."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Villa_Teresa"
+   ]
+  },
+  "club-social-y-deportivo-villa-espanola": {
+   "hook": "The Villeros of Montevideo, a boxing club of 1940 that took up football in 1950.",
+   "history": [
+    "Villa Española was founded on 18 August 1940 in Montevideo as Villa Española Boxing Club; its football section began in 1950 as Centenario Juniors and the club took its present name in 1952. It plays in yellow and red at the Estadio Obdulio Varela, opened in 2003.",
+    "It won the Segunda División in 2001 and has played the Primera División in 1998, 2000, 2002, 2003, 2008, 2016 and 2021."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Villa_Espa%C3%B1ola"
+   ]
+  },
+  "deportivo-rayo-zuliano": {
+   "hook": "The Rayo of Maracaibo, a club of 2005 refounded in 2021 and in the Venezuelan top flight from 2023.",
+   "history": [
+    "Deportivo Rayo Zuliano is a Maracaibo club which the page dates to early 2005 and to a refoundation in 2021, when a board led by Fidel Madroñero took over the sporting rights of Atlético Furrial. It plays at the Estadio José Encarnación Romero.",
+    "It made its Primera División debut in 2023 and finished eighth, its best place; a merger with Zulia Fútbol Club was confirmed on 28 January 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Rayo_Zuliano"
+   ]
+  },
+  "deportivo-jbl-del-zulia": {
+   "hook": "The black-and-blue Depor of Maracaibo, formed in 2013 and a Primera División side in 2016-17.",
+   "history": [
+    "Deportivo JBL del Zulia was founded on 10 February 2013 in Maracaibo by a group of Colombian businessmen and wears blue and black, the colours of the Zulia flag. It plays at the Estadio José Encarnación Romero.",
+    "It played the Tercera División in 2012-15, the Primera División in 2016 and 2017, and the Segunda División from 2018."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_JBL_del_Zulia"
+   ]
+  },
+  "cumbaya-fc": {
+   "hook": "Los Leones of Cumbayá, Quito, refounded in 2020 and a Serie A side in 2022-24.",
+   "history": [
+    "Cumbayá Fútbol Club dates itself to 31 May 1970 in the Cumbayá parish of Quito and was refounded in 2020 from the earlier Club Deportivo Los Loros. It wears turquoise, white and black and plays at the Estadio Olímpico Atahualpa.",
+    "It won the Pichincha Segunda Categoría in 2019 and 2020 and the Serie B in 2021, and played the Serie A from 2022 until its relegation in November 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cumbay%C3%A1_F%C3%BAtbol_Club"
+   ]
+  },
+  "tigres-fc-bogota": {
+   "hook": "El equipo felino of Bogotá, created in 2016 from Expreso Rojo and top-flight for one season, 2017.",
+   "history": [
+    "Tigres Fútbol Club was founded on 20 January 2016 by renaming Expreso Rojo, after a ruling that that name belonged to Independiente Santa Fe. Owned by the Páez family, it is based in Bogotá, played in Soacha in 2016 and uses the Estadio Metropolitano de Techo.",
+    "It was Primera B runner-up in 2016, played the Primera A in 2017, went down and has been in the Primera B since 2018."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Tigres_F%C3%BAtbol_Club"
+   ]
+  },
+  "deportes-melipilla": {
+   "hook": "The Potros of Melipilla, successor of Soinca Bata from 1992 and a top-flight side in 2021.",
+   "history": [
+    "Deportes Melipilla was founded on 24 January 1992 in Melipilla as the successor of Club Deportivo Soinca Bata, which dated from 1 July 1963. It plays at the Estadio Roberto Bravo Santibáñez, opened in 1942, and is nicknamed the Potros.",
+    "It won the Primera B in 2004 and 2006, played the Primera División in 1993, 2005, 2007-08 and 2021, and was Segunda División runner-up in 2016-17, 2023 and 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Melipilla"
+   ]
+  },
+  "resistencia-sc": {
+   "hook": "The Triángulo Rojo of La Chacarita, Asunción, founded in 1917 from Club Criollo.",
+   "history": [
+    "Resistencia Sport Club was founded on 27 December 1917 in the Ricardo Brugada neighbourhood (La Chacarita) of Asunción out of the Club Criollo that Sandalio Riveros had started in 1915. It plays at the Estadio Tomás Beggan Correa and is called Resi and Triángulo Rojo.",
+    "It won the Segunda División in 1966, 1975, 1980 and 1998 and played in the Primera División in 1976-77, 1981, 1999, 2022 and 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Resistencia_Sport_Club"
+   ]
   }
  }
 }
