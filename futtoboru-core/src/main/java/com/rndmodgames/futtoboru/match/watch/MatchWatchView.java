@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
+import com.rndmodgames.futtoboru.match.ecs.view.GroundPlaces;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
@@ -289,9 +290,10 @@ public final class MatchWatchView {
             }
         });
         frame.setLabelMode(GameOptions.labelMode());
-        // E-21i: the daylight grade from the kick-off; grounds store no place coordinates yet (northern England)
-        frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(), Double.NaN,
-                Double.NaN);
+        // E-21i / FUT-03 C-02: the daylight and the sun from the kick-off and the home club's town (NaN: northern
+        // England); the pitch's compass bearing is not stored, so the view hashes one from the ground seed (placeholder)
+        frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(),
+                GroundPlaces.latitude(homeClub.getDataId()), GroundPlaces.longitude(homeClub.getDataId()));
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);

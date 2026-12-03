@@ -187,5 +187,24 @@ public interface ActorSprites {
         public String animation;
         public int direction;
         public int frame;
+
+        /** Copies every field of {@code o} into this frame (FUT-03 C-01: the chooser reuses its one frame). */
+        public Frame copyFrom(Frame o) {
+            sprite = o.sprite;
+            texel = o.texel;
+            overlay = o.overlay;
+            overlayAlpha = o.overlayAlpha;
+            hair = o.hair;
+            facial = o.facial;
+            cap = o.cap;
+            hairRgb = o.hairRgb;
+            capRgb = o.capRgb;
+            widthScale = o.widthScale;
+            look = o.look;
+            animation = o.animation;
+            direction = o.direction;
+            frame = o.frame;
+            return this;
+        }
     }
 }

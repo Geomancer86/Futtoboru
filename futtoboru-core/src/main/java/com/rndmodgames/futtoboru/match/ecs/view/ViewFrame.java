@@ -51,6 +51,7 @@ public final class ViewFrame implements FrameContext {
     private LocalDateTime kickOff;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
+    private double groundBearing = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
     private GroundStands.Layout stands;
@@ -486,6 +487,19 @@ public final class ViewFrame implements FrameContext {
     /** Seed of the ground's look (mud patches repeat from it). */
     public long groundSeed() {
         return groundSeed;
+    }
+
+    /**
+     * FUT-03 C-02: compass bearing (degrees clockwise from north) of the pitch's +x axis, for the sun's shadows. No
+     * ground stores one yet, so it is hashed from {@link #groundSeed()} ({@link CastShadow#groundBearing}, placeholder).
+     */
+    public double groundBearing() {
+        return Double.isNaN(groundBearing) ? CastShadow.groundBearing(groundSeed) : groundBearing;
+    }
+
+    /** Sets the ground's bearing from data; NaN goes back to the hashed placeholder. */
+    public void setGroundBearing(double degrees) {
+        this.groundBearing = degrees;
     }
 
     public PitchArt.Style pitchStyle() {

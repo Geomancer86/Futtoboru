@@ -87,7 +87,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private int[] kinds = new int[64];
     private int[] refs = new int[64];
     private int[] kits = new int[64];
+    /** FUT-03 C-01: the frame chosen for each ACTOR entry this frame (a copy; null = placeholder), and its direction. */
+    private ActorSprites.Frame[] frames = new ActorSprites.Frame[64];
+    private boolean[] hasFrame = new boolean[64];
+    private int[] directions = new int[64];
     private int count;
+    private boolean prepared;
 
     public ActorPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_ACTORS);
@@ -98,18 +103,18 @@ public final class ActorPass extends EntitySystem implements DrawPass {
 
     @Override
     public void draw(FrameContext frame) {
-        collect();
+        prepare();
+        prepared = false; // the next frame sorts and chooses again
         if (!view.draws()) {
             return;
         }
         ViewArt art = view.art();
-        art.sprites().begin(view);
         Batch batch = view.batch();
         batch.begin();
         for (int i = 0; i < sort.size(); i++) {
             int e = sort.order(i);
             switch (kinds[e]) {
-                case ACTOR -> actor(batch, art, interpolation.get(refs[e]), kits[e]);
+                case ACTOR -> actor(batch, art, e);
                 case BALL -> ball(batch, art, interpolation.get(refs[e]));
                 case POST -> post(batch, art.white(), refs[e]);
                 case TRAINER -> trainer(batch, art, refs[e]);
@@ -118,6 +123,44 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         }
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * FUT-03 C-01 (the pose hoist): sorts this frame's entries and chooses each man's frame once, before any pass of
+     * the frame needs it. {@link ShadowPass} calls it to throw the same silhouette that {@link #draw} then draws (the
+     * chooser keeps facing state, so it must not run twice a frame). Idempotent until this pass draws. Headless (no
+     * batch) it only sorts: frames need the art.
+     */
+    public void prepare() {
+        if (prepared) {
+            return;
+        }
+        collect();
+        prepared = true;
+        if (!view.draws()) {
+            return;
+        }
+        ViewArt art = view.art();
+        art.sprites().begin(view);
+        ViewCamera cam = view.viewCamera();
+        for (int e = 0; e < count; e++) {
+            hasFrame[e] = false;
+            if (kinds[e] != ACTOR) {
+                continue;
+            }
+            ViewTransform t = interpolation.get(refs[e]);
+            ActorSprites.Pose p = pose(t, ids.get(t.entity), kits[e], cam.scale(t.y));
+            ActorSprites.Frame chosen = art.sprites().actor(p);
+            if (chosen != null) {
+                if (frames[e] == null) {
+                    frames[e] = new ActorSprites.Frame();
+                }
+                frames[e].copyFrom(chosen);
+                hasFrame[e] = true;
+            } else {
+                directions[e] = IndexActorSprites.direction(p);
+            }
+        }
     }
 
     /** Sorts this frame's entries back to front. */
@@ -380,6 +423,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             kinds = java.util.Arrays.copyOf(kinds, count * 2);
             refs = java.util.Arrays.copyOf(refs, count * 2);
             kits = java.util.Arrays.copyOf(kits, count * 2);
+            frames = java.util.Arrays.copyOf(frames, count * 2);
+            hasFrame = java.util.Arrays.copyOf(hasFrame, count * 2);
+            directions = java.util.Arrays.copyOf(directions, count * 2);
         }
         kinds[count] = kind;
         refs[count] = ref;
@@ -403,19 +449,19 @@ public final class ActorPass extends EntitySystem implements DrawPass {
 
     // ---- drawing --------------------------------------------------------------------------------------------------
 
-    private void actor(Batch batch, ViewArt art, ViewTransform t, int kit) {
+    private void actor(Batch batch, ViewArt art, int e) {
+        ViewTransform t = interpolation.get(refs[e]);
+        int kit = kits[e];
         IdentityComponent id = ids.get(t.entity);
         ViewCamera cam = view.viewCamera();
         double scale = cam.scale(t.y);
-        ActorSprites.Pose p = pose(t, id, kit, scale);
         double sx = cam.screenX(t.x, t.y);
         double sy = cam.screenY(t.y, Math.max(0, t.z));
-        ActorSprites.Frame sprite = art.sprites().actor(p);
-        if (sprite != null) {
-            drawFrame(batch, sprite, sx, sy, p.magnification);
+        if (hasFrame[e]) {
+            drawFrame(batch, frames[e], sx, sy, cam.magnification());
             return;
         }
-        int direction = IndexActorSprites.direction(p);
+        int direction = directions[e];
         int step = (int) Math.floor((t.x + t.y) * 2.5);
         placeholder(batch, art.white(), id.role, kit, Math.round(sx), Math.round(sy), scale, direction, step);
     }
@@ -743,6 +789,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     // ---- inspection -------------------------------------------------------------------------------------------------
 
     /** Entries sorted in the last frame. */
+    /** FUT-03 C-01: the frame {@link #prepare} chose for the entry drawn in place {@code i} (null: placeholder or not an actor). */
+    public ActorSprites.Frame frameAt(int i) {
+        int e = sort.order(i);
+        return kinds[e] == ACTOR && hasFrame[e] ? frames[e] : null;
+    }
+
     public int size() {
         return sort.size();
     }
