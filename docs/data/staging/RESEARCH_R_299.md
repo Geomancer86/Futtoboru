@@ -96,3 +96,15 @@ Not tried (no page or ambiguous): North Korean clubs (Amrokgang, Pyongyang City,
 1. The remaining clubs above as minimal club records (MLS-era and Gulf clubs done; Turkish, Italian and French second-tier clubs, Ghanaian, Nigerian, Angolan, Trinidadian, Iranian smaller clubs left).
 2. The men of the squads wikitext without a note in `people.json` (reused ids): re-read the four squads pages for their printed clubs.
 3. Coordinates and opening years for the new grounds.
+
+## Fold (R-299, 2026-12-03)
+- `incoming/R-299/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2006/squads.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2010/squads.json`: 53 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2014/squads.json`: 47 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2018/squads.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

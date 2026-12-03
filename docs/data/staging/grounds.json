@@ -13011,5 +13011,882 @@
     "notes": "R-298: the page is inconsistent on capacity and opening year; coordinates not printed.",
     "capacity": 20900,
     "opened": 1951
+  },
+  {
+    "id": "estadio-de-la-ceramica",
+    "name": "Estadio de la Cerámica",
+    "ownedByClub": false,
+    "description": "Home ground of Villarreal CF as its club page prints it (formerly El Madrigal), capacity 23,008; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villarreal_CF"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 23008
+  },
+  {
+    "id": "stadio-renzo-barbera",
+    "name": "Stadio Renzo Barbera",
+    "ownedByClub": false,
+    "description": "Home ground of Palermo as its club page prints it: opened 1932 as the Stadio Littorio (first match a 5-1 win over Atalanta, 24 January 1932), renamed for Renzo Barbera in 2002; capacity 36,365 (infobox); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palermo_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 36365,
+    "opened": 1932
+  },
+  {
+    "id": "mewa-arena",
+    "name": "Mewa Arena",
+    "ownedByClub": false,
+    "description": "Home ground of Mainz 05 as its club page prints it (also linked as Opel Arena), opened 2011, capacity 33,305; the previous ground was the Bruchwegstadion (1928); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FSV_Mainz_05"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 33305,
+    "opened": 2011
+  },
+  {
+    "id": "dignity-health-sports-park",
+    "name": "Dignity Health Sports Park",
+    "ownedByClub": false,
+    "description": "Home ground of LA Galaxy as its club page prints it, Carson, California (called the Home Depot Center when the club moved there in 2003), capacity 27,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LA_Galaxy"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 27000
+  },
+  {
+    "id": "wellington-regional-stadium",
+    "name": "Wellington Regional Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Wellington Phoenix as its club page prints it (now Hnry Stadium, formerly Sky Stadium), capacity 34,500, opened 1999; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_Phoenix_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 34500,
+    "opened": 1999
+  },
+  {
+    "id": "todoroki-stadium",
+    "name": "Todoroki Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Kawasaki Frontale as its club page prints it (Todoroki Athletics Stadium, now Uvance Todoroki Stadium by Fujitsu), Nakahara-ku, Kawasaki, capacity about 26,232, opened 1962; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kawasaki_Frontale"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 26232,
+    "opened": 1962
+  },
+  {
+    "id": "krasnodar-stadium",
+    "name": "Krasnodar Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of FC Krasnodar as its club page prints it, opened 9 October 2016 (construction began in 2013), capacity 35,179 in the infobox and 35,074 seats in the text; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Krasnodar"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 35179,
+    "opened": 2016
+  },
+  {
+    "id": "coliseum-alfonso-perez",
+    "name": "Coliseum Alfonso Pérez",
+    "ownedByClub": false,
+    "description": "Home ground of Getafe CF as its club page prints it, inaugurated 1 January 1998, capacity 16,500 (infobox; the text says 14,400 seated and calls the figure variable); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Getafe_CF"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 16500,
+    "opened": 1998
+  },
+  {
+    "id": "america-first-field",
+    "name": "America First Field",
+    "ownedByClub": false,
+    "description": "Home ground of Real Salt Lake as its club page prints it, Sandy, Utah, opened 9 October 2008 as Rio Tinto Stadium and renamed in September 2022, capacity 20,213; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Salt_Lake"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20213,
+    "opened": 2008
+  },
+  {
+    "id": "wwk-arena",
+    "name": "WWK Arena",
+    "ownedByClub": false,
+    "description": "Home ground of FC Augsburg as its club page prints it (also the Augsburg Arena), completed 2009, capacity 30,660; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Augsburg"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30660,
+    "opened": 2009
+  },
+  {
+    "id": "stubhub-center",
+    "name": "StubHub Center",
+    "ownedByClub": false,
+    "description": "Home ground of Chivas USA as its club page prints it, Carson, California, capacity 27,000 (2005-11) and 18,800 (2011-12); the LA Galaxy page prints a Carson ground of the same capacity as Dignity Health Sports Park, but neither page says they are one stadium; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chivas_USA"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 27000
+  },
+  {
+    "id": "rhein-neckar-arena",
+    "name": "Rhein-Neckar-Arena",
+    "ownedByClub": false,
+    "description": "Home ground of TSG Hoffenheim as its club page prints it (sponsor names SNP Arena and PreZero Arena), Sinsheim, capacity 30,150; first match there 31 January 2009; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30150,
+    "opened": 2009
+  },
+  {
+    "id": "lumen-field",
+    "name": "Lumen Field",
+    "ownedByClub": false,
+    "description": "Home ground of Seattle Sounders FC as its club page prints it, Seattle, Washington, capacity 37,722 (a reduced figure for most matches); opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seattle_Sounders_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 37722
+  },
+  {
+    "id": "paypal-park",
+    "name": "PayPal Park",
+    "ownedByClub": false,
+    "description": "Home ground of San Jose Earthquakes as its club page prints it (Avaya Stadium opened 22 March 2015, now PayPal Park), capacity 18,000 in the infobox; the opening year is given only through the 2015 section; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18000,
+    "opened": 2015
+  },
+  {
+    "id": "red-bull-arena-leipzig",
+    "name": "Red Bull Arena (Leipzig)",
+    "ownedByClub": false,
+    "description": "Home ground of RB Leipzig as its club page prints it (formerly the Zentralstadion), capacity 47,800; the page says its opening was celebrated on 24 July 2010 (first built earlier, so no opening year is staged); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RB_Leipzig"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 47800
+  },
+  {
+    "id": "la-rosaleda",
+    "name": "La Rosaleda",
+    "ownedByClub": false,
+    "description": "Home ground of Málaga CF as its club page prints it, capacity 30,044; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30044
+  },
+  {
+    "id": "aami-park",
+    "name": "AAMI Park",
+    "ownedByClub": false,
+    "description": "Home ground of Melbourne Victory as its club page prints it (Melbourne Rectangular Stadium), capacity 30,050; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melbourne_Victory_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30050
+  },
+  {
+    "id": "shell-energy-stadium",
+    "name": "Shell Energy Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Houston Dynamo as its club page prints it, opened 12 May 2012 under a different sponsor name, capacity 20,656; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Houston_Dynamo_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20656,
+    "opened": 2012
+  },
+  {
+    "id": "nuevo-estadio-los-carmenes",
+    "name": "Nuevo Estadio de Los Cármenes",
+    "ownedByClub": false,
+    "description": "Home ground of Granada CF as its club page prints it, opened 16 May 1995, capacity 21,600 in the infobox and 22,524 after the 2011 promotion; earlier Estadio Los Cármenes (opened 1934); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Granada_CF"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 21600,
+    "opened": 1995
+  },
+  {
+    "id": "mcdonald-jones-stadium",
+    "name": "McDonald Jones Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Newcastle Jets as its club page prints it, at the Newcastle International Sports Centre, Broadmeadow, capacity 33,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_Jets_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 33000
+  },
+  {
+    "id": "gillette-stadium",
+    "name": "Gillette Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of the New England Revolution as its club page prints it, Foxborough, Massachusetts, capacity 20,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_England_Revolution"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20000
+  },
+  {
+    "id": "bmo-stadium-los-angeles",
+    "name": "BMO Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Los Angeles FC as its club page prints it (Banc of California Stadium until 19 January 2023), Exposition Park, capacity 22,000, first home match 29 April 2018; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Los_Angeles_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 22000,
+    "opened": 2018
+  },
+  {
+    "id": "bmo-field-toronto",
+    "name": "BMO Field",
+    "ownedByClub": false,
+    "description": "Home ground of Toronto FC as its club page prints it, Exhibition Place, Toronto, capacity 28,351 (infobox); completed before the 2007 MLS season, opening year not printed; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toronto_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 28351
+  },
+  {
+    "id": "bc-place",
+    "name": "BC Place",
+    "ownedByClub": false,
+    "description": "Home ground of Vancouver Whitecaps FC as its club page prints it, shared with the BC Lions, opened 1983, capacity 27,695 in the infobox (54,500 seats in all, about 22,120 for most matches); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 27695,
+    "opened": 1983
+  },
+  {
+    "id": "huadu-stadium",
+    "name": "Huadu Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Guangzhou FC as its club page prints it, capacity 13,394; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guangzhou_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 13394
+  },
+  {
+    "id": "huanglong-sports-center",
+    "name": "Huanglong Sports Center",
+    "ownedByClub": false,
+    "description": "Home ground of Zhejiang Professional (Hangzhou Greentown) as its club page prints it, Hangzhou, capacity 51,971; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hangzhou_Greentown_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 51971
+  },
+  {
+    "id": "dalian-suoyuwan-football-stadium",
+    "name": "Dalian Suoyuwan Football Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Dalian Professional as its club page prints it, capacity 63,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalian_Professional_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 63000
+  },
+  {
+    "id": "changchun-stadium",
+    "name": "Changchun Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Changchun Yatai as its club page prints it (the infobox says Nanling Stadium), Nanguan District, Changchun, capacity 41,638; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Changchun_Yatai_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 41638
+  },
+  {
+    "id": "tianjin-olympic-center-stadium",
+    "name": "Tianjin Olympic Center Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Tianjin Tianhai (Tianjin Quanjian) as its club page prints it, capacity 60,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tianjin_Tianhai_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 60000
+  },
+  {
+    "id": "teda-soccer-stadium",
+    "name": "TEDA Soccer Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Tianjin TEDA (Tianjin Jinmen Tiger) as its club page prints it, capacity 36,390, built 2004; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tianjin_Jinmen_Tiger_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 36390,
+    "opened": 2004
+  },
+  {
+    "id": "yuexiushan-stadium",
+    "name": "Yuexiushan Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Guangzhou City (Guangzhou R&F) as its club page prints it, capacity 18,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guangzhou_City_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18000
+  },
+  {
+    "id": "mohammed-bin-zayed-stadium",
+    "name": "Mohammed bin Zayed Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Al-Jazira as its club page prints it, Abu Dhabi, capacity 36,186; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Jazira_Club"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 36186
+  },
+  {
+    "id": "king-abdullah-sport-city-buraidah",
+    "name": "King Abdullah Sport City Stadium (Buraidah)",
+    "ownedByClub": false,
+    "description": "Home ground of Al-Taawoun and of Al Raed as their club pages print it, Buraidah, capacity 25,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Taawoun_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 25000
+  },
+  {
+    "id": "al-fateh-stadium",
+    "name": "Al-Fateh Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Al-Fateh as its club page prints it, Al-Mubarraz, capacity 11,851; opening year not stated (a reference mentions an opening ceremony on 15 April 2013); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Fateh_SC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 11851
+  },
+  {
+    "id": "allianz-stadium-sydney",
+    "name": "Allianz Stadium (Sydney)",
+    "ownedByClub": false,
+    "description": "Home ground of Sydney FC as its club page prints it (Sydney Football Stadium), capacity 42,500; the club returned to the rebuilt stadium in October 2022, first match there 8 October 2022; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sydney_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 42500
+  },
+  {
+    "id": "commbank-stadium",
+    "name": "CommBank Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Western Sydney Wanderers as its club page prints it (Western Sydney Stadium in the text), capacity 30,000, opening year 2019 in the stadium table; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Sydney_Wanderers_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30000,
+    "opened": 2019
+  },
+  {
+    "id": "suncorp-stadium",
+    "name": "Suncorp Stadium (Lang Park)",
+    "ownedByClub": false,
+    "description": "Main home ground of Brisbane Roar as its club page prints it (Lang Park, Milton), capacity 52,500 (the infobox also lists Kayo Stadium, 10,000); opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brisbane_Roar_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 52500
+  },
+  {
+    "id": "hindmarsh-stadium",
+    "name": "Hindmarsh Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Adelaide United as its club page prints it (Coopers Stadium, formerly Hindmarsh Stadium), capacity 16,500 in the infobox and 13,500 seats in the text; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adelaide_United_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 16500
+  },
+  {
+    "id": "coplick-family-sports-park",
+    "name": "Coplick Family Sports Park",
+    "ownedByClub": false,
+    "description": "Ground of Gold Coast United as its club page prints it (Coplick Family Sports Park, North), capacity 3,000; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gold_Coast_United_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 3000
+  },
+  {
+    "id": "central-coast-stadium",
+    "name": "Central Coast Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Central Coast Mariners as its club page prints it (Polytec Stadium in the infobox), Gosford, capacity 20,059; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Central_Coast_Mariners_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20059
+  },
+  {
+    "id": "providence-park",
+    "name": "Providence Park",
+    "ownedByClub": false,
+    "description": "Home ground of the Portland Timbers (MLS) as its club page prints it, Portland, Oregon, capacity 24,686, in use by the club since 2011; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portland_Timbers"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 24686
+  },
+  {
+    "id": "dicks-sporting-goods-park",
+    "name": "Dick's Sporting Goods Park",
+    "ownedByClub": false,
+    "description": "Home ground of Colorado Rapids as its club page prints it, Commerce City, Colorado, capacity 18,062 in the infobox (19,680 expanded) and opened in 2007 (the page gives both 7 April and March); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colorado_Rapids"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18062,
+    "opened": 2007
+  },
+  {
+    "id": "langfang-stadium",
+    "name": "Langfang Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Hebei FC (Hebei China Fortune) as its club page prints it, capacity 30,040; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hebei_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30040
+  },
+  {
+    "id": "kuban-stadium",
+    "name": "Kuban Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Kuban Krasnodar as its club page prints it, Krasnodar, capacity 35,200 (2017-18 infobox); opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kuban_Krasnodar"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 35200
+  },
+  {
+    "id": "arsenal-stadium-tula",
+    "name": "Arsenal Stadium (Tula)",
+    "ownedByClub": false,
+    "description": "Home ground of Arsenal Tula as its club page prints it, capacity 19,241; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Arsenal_Tula"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 19241
+  },
+  {
+    "id": "huvepharma-arena",
+    "name": "Huvepharma Arena",
+    "ownedByClub": false,
+    "description": "Home ground of Ludogorets Razgrad as its club page prints it, Razgrad, capacity 10,423; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Ludogorets_Razgrad"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 10423
+  },
+  {
+    "id": "konya-metropolitan-municipality-stadium",
+    "name": "Konya Metropolitan Municipality Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Konyaspor as its club page prints it, opened 2014, capacity 41,600 in the infobox (the lead says over 42,000); the earlier ground was the Konya Atatürk Stadium; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Konyaspor"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 41600,
+    "opened": 2014
+  },
+  {
+    "id": "recep-tayyip-erdogan-stadium",
+    "name": "Recep Tayyip Erdoğan Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Kasımpaşa as its club page prints it, Kasımpaşa, Beyoğlu, rebuilt 2004-05 and opened 2005, capacity 14,234 (infobox) or 13,797 all-seated (grounds section; not reconciled); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kas%C4%B1mpa%C5%9Fa_S.K."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 14234,
+    "opened": 2005
+  },
+  {
+    "id": "basaksehir-fatih-terim-stadium",
+    "name": "Başakşehir Fatih Terim Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of İstanbul Başakşehir as its club page prints it, opened 26 July 2014, capacity 17,067 in the infobox (the text says 17,800); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 17067,
+    "opened": 2014
+  },
+  {
+    "id": "rize-city-stadium",
+    "name": "Rize City Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Çaykur Rizespor as its club page prints it, opened 12 August 2009, capacity 14,879 in the infobox (the text says about 15,500); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%87aykur_Rizespor"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 14879,
+    "opened": 2009
+  },
+  {
+    "id": "estadi-montilivi",
+    "name": "Estadi Montilivi",
+    "ownedByClub": false,
+    "description": "Home ground of Girona FC as its club page prints it, capacity 14,624; construction began in 1968 and home matches were held there permanently from 1970; no explicit opening year and no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Girona_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 14624
+  },
+  {
+    "id": "stadio-angelo-massimino",
+    "name": "Stadio Angelo Massimino",
+    "ownedByClub": false,
+    "description": "Home ground of Catania as its club page prints it (formerly Stadio Cibali), inaugurated 27 November 1937, capacity 23,266 in the infobox and 23,420 in the stadium section; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catania_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 23266,
+    "opened": 1937
+  },
+  {
+    "id": "mapei-stadium-reggio-emilia",
+    "name": "Mapei Stadium - Città del Tricolore",
+    "ownedByClub": false,
+    "description": "Home ground of Sassuolo as its club page prints it, in Reggio Emilia, capacity 21,584; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sassuolo_Calcio"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 21584
+  },
+  {
+    "id": "stadio-paolo-mazza",
+    "name": "Stadio Paolo Mazza",
+    "ownedByClub": false,
+    "description": "Home ground of SPAL as its club page prints it, opened September 1928 as Stadio Comunale and renamed in February 1982, capacity 16,134 after a 2018 remodel; earlier Campo di Piazza d'Armi (1919-28); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P.A.L."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 16134,
+    "opened": 1928
+  },
+  {
+    "id": "stadio-artemio-franchi-siena",
+    "name": "Stadio Artemio Franchi (Siena)",
+    "ownedByClub": false,
+    "description": "Home ground of Siena as its club page prints it (also Montepaschi Arena), capacity 15,373; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Siena"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 15373
+  },
+  {
+    "id": "stadio-oreste-granillo",
+    "name": "Stadio Oreste Granillo",
+    "ownedByClub": false,
+    "description": "Home ground of Reggina as its club page prints it, Reggio Calabria, capacity 27,763; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reggina_1914"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 27763
+  },
+  {
+    "id": "euroborg",
+    "name": "Euroborg",
+    "ownedByClub": false,
+    "description": "Home ground of FC Groningen as its club page prints it, opened January 2006 (official opening match 13 January 2006), capacity 22,550; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Groningen"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 22550,
+    "opened": 2006
+  },
+  {
+    "id": "stade-des-alpes",
+    "name": "Stade des Alpes",
+    "ownedByClub": false,
+    "description": "Home ground of Grenoble Foot 38 as its club page prints it, opened February 2008 with an initial capacity of 20,000, 20,068 in the infobox; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20068,
+    "opened": 2008
+  },
+  {
+    "id": "stade-michel-moretti",
+    "name": "Stade Michel Moretti",
+    "ownedByClub": false,
+    "description": "Home ground of AC Ajaccio as its club page prints it, capacity 10,446; opening year and coordinates not printed (an earlier 5,000-seat stadium was in use until 1969).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Ajaccio"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 10446
+  },
+  {
+    "id": "foolad-arena",
+    "name": "Foolad Arena",
+    "ownedByClub": false,
+    "description": "Home ground of Foolad Khuzestan as its club page prints it, northern Ahvaz, capacity 30,655, in use since 2019 (earlier Takhti Stadium until 2012 and Ghadir Stadium 2012-2019); opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foolad_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 30655
+  },
+  {
+    "id": "yadegar-emam-stadium-qom",
+    "name": "Yadegar Emam Stadium (Qom)",
+    "ownedByClub": false,
+    "description": "Home ground of Saba Qom as its club page prints it, Qom, capacity 10,610; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saba_Qom_F.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 10610
+  },
+  {
+    "id": "sahand-stadium",
+    "name": "Sahand Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Tractor as its club page prints it (Yadegar-e Emam Stadium), Tabriz, capacity 66,833; opening year not clearly stated and no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tractor_S.C."
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 66833
+  },
+  {
+    "id": "estadio-de-ipurua",
+    "name": "Estadio Municipal de Ipurúa",
+    "ownedByClub": false,
+    "description": "Home ground of SD Eibar as its club page prints it, capacity 8,164; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SD_Eibar"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 8164
+  },
+  {
+    "id": "estadio-gran-canaria",
+    "name": "Estadio Gran Canaria",
+    "ownedByClub": false,
+    "description": "Home ground of UD Las Palmas as its club page prints it, capacity 32,400, home matches there since 2003 (the club first played at the Estadio Insular); opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UD_Las_Palmas"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 32400
+  },
+  {
+    "id": "stade-du-moustoir",
+    "name": "Stade du Moustoir",
+    "ownedByClub": false,
+    "description": "Home ground of FC Lorient as its club page prints it (also named Stade Yves Allainmat), capacity 18,110; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lorient"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18110
+  },
+  {
+    "id": "stade-de-roudourou",
+    "name": "Stade de Roudourou",
+    "ownedByClub": false,
+    "description": "Home ground of EA Guingamp as its club page prints it, opened 1990, capacity 19,033 in the infobox (the text says 18,000); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/EA_Guingamp"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 19033,
+    "opened": 1990
+  },
+  {
+    "id": "stade-francis-le-ble",
+    "name": "Stade Francis-Le Blé",
+    "ownedByClub": false,
+    "description": "Home ground of Stade Brestois 29 as its club page prints it, capacity 15,220; the page says a stadium on the same site was inaugurated on 9 February 1923 (no explicit opening year for the present ground); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Brestois_29"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 15220
+  },
+  {
+    "id": "stade-michel-dornano",
+    "name": "Stade Michel d'Ornano",
+    "ownedByClub": false,
+    "description": "Home ground of SM Caen as its club page prints it, opened 1993, capacity 20,300 in the infobox (the history says built for 21,500); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Malherbe_Caen"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 20300,
+    "opened": 1993
+  },
+  {
+    "id": "inter-co-stadium",
+    "name": "Inter.co Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of Orlando City as its club page prints it, downtown Orlando; the club moved there for the 2017 season, capacity 24,453; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 24453,
+    "opened": 2017
+  },
+  {
+    "id": "yankee-stadium-nycfc",
+    "name": "Yankee Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of New York City FC as its club page prints it, the Bronx, capacity 28,743 (expandable to 47,422), used since 2015; the club has used Citi Field (41,922) since 2022; opening years and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_City_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 28743
+  },
+  {
+    "id": "allianz-field",
+    "name": "Allianz Field",
+    "ownedByClub": false,
+    "description": "Home ground of Minnesota United as its club page prints it, Saint Paul, Minnesota, opened March 2019, capacity 19,400; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minnesota_United_FC"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 19400,
+    "opened": 2019
+  },
+  {
+    "id": "stade-gaston-gerard",
+    "name": "Stade Gaston Gérard",
+    "ownedByClub": false,
+    "description": "Home ground of Dijon FCO as its club page prints it, capacity 15,459; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dijon_FCO"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 15459
+  },
+  {
+    "id": "stadio-ezio-scida",
+    "name": "Stadio Ezio Scida",
+    "ownedByClub": false,
+    "description": "Home ground of Crotone as its club page prints it, capacity 16,647; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Crotone"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 16647
+  },
+  {
+    "id": "ud-almeria-stadium",
+    "name": "UD Almería Stadium",
+    "ownedByClub": false,
+    "description": "Home ground of UD Almería as its club page prints it, capacity 18,311 in the infobox and 17,400 in the text; opening year and coordinates not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UD_Almer%C3%ADa"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 18311
+  },
+  {
+    "id": "estadio-da-madeira",
+    "name": "Estádio da Madeira",
+    "ownedByClub": false,
+    "description": "Home ground of CD Nacional as its club page prints it (Estádio da Choupana), built 1998 as Estádio Eng. Rui Alves, capacity about 5,200; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Nacional"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 5200,
+    "opened": 1998
+  },
+  {
+    "id": "eintracht-stadion-braunschweig",
+    "name": "Eintracht-Stadion",
+    "ownedByClub": false,
+    "description": "Home ground of Eintracht Braunschweig as its club page prints it, built 1923, capacity 23,325 (infobox), 24,406 (lead) or about 25,000 (stadium section); no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eintracht_Braunschweig"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+    "capacity": 23325,
+    "opened": 1923
+  },
+  {
+    "id": "estadio-universitario-buap",
+    "name": "Estadio Universitario BUAP",
+    "ownedByClub": false,
+    "description": "Home ground of Lobos BUAP as its club page prints it, Puebla; the page says it was to expand from 9,000 to 20,700 with the opening set for January 2012, without confirming that this was completed; no coordinates read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos_BUAP"
+    ],
+    "notes": "R-299: name, capacity and opening year only as the club page prints them, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
   }
 ]

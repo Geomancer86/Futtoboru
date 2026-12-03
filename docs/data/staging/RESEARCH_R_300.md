@@ -30,3 +30,8 @@ Not checked against clubs.json in this lane (no club records were added). Names 
 
 ## Sources (fetch tool)
 en.wikipedia.org league season pages and cup season pages / final pages (URLs in each event's `sources`).
+
+## Fold (R-300, 2026-12-03)
+- `incoming/R-300/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 101 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
