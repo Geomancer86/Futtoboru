@@ -746,3 +746,4 @@
 - 2026-12-03 · CLAIM · VIEW-FOG · FUT-03 C-11 fog/smog v2 (depth haze by row, breathing banks, readability floor) + E-07 fog and smog by town and month
 - 2026-12-03 · CLAIM · VIEW-SKY · FUT-03 C-12 cloud shadows on bright days (high only) + E-04 dusk and the town's lamps on the skyline (no pitch lamps)
 - 2026-12-03 · MERGE · VIEW-LIGHTMAP @ 51eefc27 · FUT-03 C-04: LightMap (first FBO) clears to dusk ambient, soft ground pools per light, multiplied over the frame before Emissive 1810; ViewLights (32 cap), emitter 'light' field read; 8 pitch lamps ONLY on exhibition nights (ViewFrame.exhibition, producer rule); light knobs map/cap/resolution; FBO failure -> flat wash + 'Lighting unavailable' row. GL path not yet seen on screen (playtest Fri). Branch deleted (D49).
+- 2026-12-03 · CLAIM · VIEW-EXHIB · FUT-03 C-05 era light set + exhibition lamp kinds (arc/Wells, four-shadow look) + C-07 lamp moths, on the C-04 light map, exhibition nights only
