@@ -293,10 +293,11 @@ public class PlayersListTable extends VisTable {
     /** F-10: the player's pixel portrait, tiny; an empty image when anything is missing. */
     private com.badlogic.gdx.scenes.scene2d.ui.Image thumbnail(Player player) {
         try {
-            com.rndmodgames.futtoboru.data.Person person = player.getPerson();
             Club club = clubOf(player);
-            return com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(person.getId(), person.getDataId(),
-                    club == null ? null : club.getDataId(), 1);
+            LocalDateTime now = game.getSession().getGame().getGameDate();
+            // DESK-ART: the same look as his sprite on the pitch (one look source)
+            return com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(player, club == null ? null : club.getDataId(),
+                    now == null ? null : now.toLocalDate(), 1);
         } catch (RuntimeException e) {
             Log.warn(Log.UI_CLUB, "PlayersListTable", "no portrait: " + e);
             return new com.badlogic.gdx.scenes.scene2d.ui.Image();

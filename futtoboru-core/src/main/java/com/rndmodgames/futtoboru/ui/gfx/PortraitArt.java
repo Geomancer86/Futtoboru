@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.ui.gfx;
 
+import java.time.LocalDate;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
@@ -9,13 +10,20 @@ import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.Texture.TextureFilter;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.utils.Scaling;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
+import com.rndmodgames.futtoboru.match.ecs.view.ManLook;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * F-10: a small deterministic pixel portrait (head and shoulders, {@link #W} x {@link #H}) from a person id and the
  * club kit: skin, hair colour and style, moustache or beard, a cap for some, and a shirt in the club colours and
  * pattern. No Random: every choice is a seeded integer hash of the id. The pixel core ({@link #pixels}) needs no GL;
- * {@link #image} builds a nearest-filtered texture, cached per (id, club).
+ * {@link #image} builds a nearest-filtered texture, cached per (id, look, kit).
+ *
+ * <p>DESK-ART (G-5b): hair colour, moustache or beard and cap come from the man's {@link ManLook} (the look the pitch
+ * sprites wear, from {@link ManLooks}); a player's shirt and the side's cap come from the pitch's kit sheet
+ * ({@link ClubKits}). Only what the pitch cannot show at its size (skin tone, the cut of the hair) is the portrait's own.
  */
 public final class PortraitArt {
 
@@ -27,7 +35,6 @@ public final class PortraitArt {
     private static final int DEFAULT_SHIRT = 0xE8E4D6;
     private static final int BACKDROP = 0xFF2A2F36;
     private static final int[] SKIN = {0xF0C8A0, 0xE2AC80, 0xD09468, 0xC08060};
-    private static final int[] HAIR = {0x1C1A1C, 0x3A2A1E, 0x5A3A22, 0x8A5A2E, 0xB88A4A, 0xC8C0B0, 0x8C3A22};
 
     /** Club data id | pattern | rrggbb colours (tools/art/match/kits.json, 1888-89). */
     private static final String[] KITS = {
@@ -104,8 +111,36 @@ public final class PortraitArt {
         return hash(id, salt) % n;
     }
 
-    /** ARGB pixels, row-major, {@link #W} x {@link #H}. kit = {pattern, rgb colours...}. */
+    /** ARGB pixels of someone who is not a player (a manager): his look from his id, no age, an outfield man. */
     public static int[] pixels(long id, int[] kit) {
+        int[] k = kit == null || kit.length < 2 ? new int[] {PLAIN, DEFAULT_SHIRT} : kit;
+        int look = ManLook.of(id, 0, false);
+        return pixels(id, look, k, capColour(look, false, -1, k));
+    }
+
+    /**
+     * The cap a man wears, as the pitch draws it (IndexActorSprites.applyLook): a keeper's dark cap, else the side's
+     * cap when its kit has one, else his own cap in the shirt colour; -1 for no cap.
+     */
+    public static int capColour(int look, boolean keeper, int sideCap, int[] kit) {
+        boolean capped = ManLook.cap(look) || (!keeper && sideCap >= 0);
+        if (!capped) {
+            return -1;
+        }
+        if (keeper) {
+            return IndexActorSprites.KEEPER_CAP_RGB;
+        }
+        if (sideCap >= 0) {
+            return sideCap;
+        }
+        return kit != null && kit.length > 1 ? kit[1] : DEFAULT_SHIRT;
+    }
+
+    /**
+     * ARGB pixels, row-major, {@link #W} x {@link #H}. {@code look} is the man's packed {@link ManLook}, kit =
+     * {pattern, rgb colours...}, {@code capRgb} the cap colour or -1 (see {@link #capColour}).
+     */
+    public static int[] pixels(long id, int look, int[] kit, int capRgb) {
         if (kit == null || kit.length < 2) {
             kit = new int[] {PLAIN, DEFAULT_SHIRT};
         }
@@ -113,11 +148,11 @@ public final class PortraitArt {
         Arrays.fill(p, BACKDROP);
         int skin = 0xFF000000 | SKIN[pick(id, 1, SKIN.length)];
         int skinShade = shade(skin, 0.82f);
-        int hair = 0xFF000000 | HAIR[pick(id, 2, HAIR.length)];
+        int hair = 0xFF000000 | ManLook.hairRgb(look);
         int style = pick(id, 3, 4); // 0 short, 1 parted, 2 receding, 3 long
-        int facial = pick(id, 4, 6); // 0,1 none; 2,3 moustache; 4 full beard; 5 side whiskers
-        boolean cap = pick(id, 5, 100) < 35;
-        int capCol = 0xFF000000 | kit[1];
+        int facial = ManLook.facial(look);
+        boolean cap = capRgb >= 0;
+        int capCol = 0xFF000000 | Math.max(0, capRgb);
 
         // shoulders and shirt
         for (int y = 29; y < H; y++) {
@@ -166,27 +201,21 @@ public final class PortraitArt {
                 p[y * W + 16] = skin;
             }
         }
-        // moustache / beard / whiskers
-        if (facial == 2 || facial == 3 || facial == 4) {
+        // moustache / full beard (with its moustache), as the pitch look
+        if (facial == ManLook.MOUSTACHE || facial == ManLook.BEARD) {
             for (int x = 12; x < 20; x++) {
                 p[21 * W + x] = hair;
             }
             p[20 * W + 14] = hair;
             p[20 * W + 17] = hair;
         }
-        if (facial == 4) {
+        if (facial == ManLook.BEARD) {
             for (int y = 22; y < 26; y++) {
                 for (int x = 10; x < 22; x++) {
                     if (p[y * W + x] == skin) {
                         p[y * W + x] = hair;
                     }
                 }
-            }
-        }
-        if (facial == 5) {
-            for (int y = 15; y < 23; y++) {
-                p[y * W + 10] = hair;
-                p[y * W + 21] = hair;
             }
         }
         // cap: crown and a darker band
@@ -233,32 +262,62 @@ public final class PortraitArt {
         return 0xFF000000 | (r << 16) | (g << 8) | b;
     }
 
-    /** Portrait image of W*scale x H*scale (nearest); null-safe: an empty Image when anything fails. */
-    public static Image image(Long personId, String personDataId, String clubDataId, int scale) {
+    /**
+     * DESK-ART: a player's portrait on {@code date}: his pitch look ({@link ManLooks}), his club's pitch kit and cap
+     * ({@link ClubKits}, else {@link #kit}); W*scale x H*scale, nearest; an empty Image when anything fails.
+     */
+    public static Image image(Player player, String clubDataId, LocalDate date, int scale) {
         try {
-            long id = personId != null ? personId : (personDataId != null ? personDataId.hashCode() : 0);
-            String key = id + "|" + clubDataId;
-            Texture t = CACHE.get(key);
-            if (t == null) {
-                int[] px = pixels(id, kit(clubDataId));
-                Pixmap pm = new Pixmap(W, H, Pixmap.Format.RGBA8888);
-                for (int y = 0; y < H; y++) {
-                    for (int x = 0; x < W; x++) {
-                        pm.drawPixel(x, y, (px[y * W + x] << 8) | 0xFF);
-                    }
-                }
-                t = new Texture(pm);
-                t.setFilter(TextureFilter.Nearest, TextureFilter.Nearest);
-                pm.dispose();
-                CACHE.put(key, t);
+            if (player == null) {
+                return new Image();
             }
-            Image img = new Image(t);
-            img.setScaling(Scaling.fit);
-            img.setSize(W * scale, H * scale);
-            return img;
+            long id = ManLooks.id(player);
+            int look = ManLooks.of(player, date);
+            int[] k = ClubKits.kit(clubDataId, date);
+            if (k == null) {
+                k = kit(clubDataId);
+            }
+            int cap = capColour(look, ManLooks.keeper(player), ClubKits.cap(clubDataId, date), k);
+            long faceId = player.getPerson() != null && player.getPerson().getId() != null ? player.getPerson().getId() : id;
+            return image(faceId, look, k, cap, scale);
         } catch (RuntimeException e) {
             Log.warn(Log.UI_CLUB, "PortraitArt", "portrait failed: " + e);
             return new Image();
         }
+    }
+
+    /** Portrait image of W*scale x H*scale (nearest); null-safe: an empty Image when anything fails. */
+    public static Image image(Long personId, String personDataId, String clubDataId, int scale) {
+        try {
+            long id = personId != null ? personId : (personDataId != null ? personDataId.hashCode() : 0);
+            int[] k = kit(clubDataId);
+            int look = ManLook.of(id, 0, false);
+            return image(id, look, k, capColour(look, false, -1, k), scale);
+        } catch (RuntimeException e) {
+            Log.warn(Log.UI_CLUB, "PortraitArt", "portrait failed: " + e);
+            return new Image();
+        }
+    }
+
+    private static Image image(long id, int look, int[] kit, int cap, int scale) {
+        String key = id + "|" + look + "|" + Arrays.toString(kit) + "|" + cap;
+        Texture t = CACHE.get(key);
+        if (t == null) {
+            int[] px = pixels(id, look, kit, cap);
+            Pixmap pm = new Pixmap(W, H, Pixmap.Format.RGBA8888);
+            for (int y = 0; y < H; y++) {
+                for (int x = 0; x < W; x++) {
+                    pm.drawPixel(x, y, (px[y * W + x] << 8) | 0xFF);
+                }
+            }
+            t = new Texture(pm);
+            t.setFilter(TextureFilter.Nearest, TextureFilter.Nearest);
+            pm.dispose();
+            CACHE.put(key, t);
+        }
+        Image img = new Image(t);
+        img.setScaling(Scaling.fit);
+        img.setSize(W * scale, H * scale);
+        return img;
     }
 }

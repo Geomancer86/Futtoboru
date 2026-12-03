@@ -242,10 +242,13 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable fixture = new VisTable();
         Color[] chips = kitColours(homeClub, awayClub, day); // MD-02b: the clash rule, as on the pitch
         fixture.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
+        int crestScale = (int) UiTheme.size("crest.fixture.scale"); // DESK-ART: each club's crest by its name
+        fixture.add(crest(homeClub, day, crestScale)).padRight(UiTheme.space("xs"));
         fixture.add(CompetitionUi.title(homeClub.getName()));
         VisLabel vs = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
         fixture.add(vs).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
         fixture.add(CompetitionUi.title(awayClub.getName()));
+        fixture.add(crest(awayClub, day, crestScale)).padLeft(UiTheme.space("xs"));
         fixture.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
 
         // P2-14: the match's neutral ground (a cup semi-final or final), else the home club's season ground
@@ -1183,6 +1186,20 @@ public class MatchPreviewScreenTable extends VisTable {
         chips.add(CompetitionUi.formChips(MatchPreviewData.recentForm(club))).left();
         column.add(chips).left().colspan(4).padBottom(UiTheme.space("xs"));
         column.row();
+    }
+
+    /** DESK-ART: actor name of a club crest in the preview and result headers (layout tests). */
+    public static final String CREST_NAME = "match-header-crest";
+
+    /** DESK-ART: a club's crest for a match header, named {@link #CREST_NAME}; an empty actor without a club. */
+    public static com.badlogic.gdx.scenes.scene2d.Actor crest(Club club, LocalDate day, int scale) {
+        com.rndmodgames.futtoboru.ui.gfx.PixelPicture crest = com.rndmodgames.futtoboru.ui.gfx.ClubCrest.picture(club, day,
+                scale);
+        if (crest == null) {
+            return new com.badlogic.gdx.scenes.scene2d.Actor();
+        }
+        crest.setName(CREST_NAME);
+        return crest;
     }
 
     private Image swatch(Color colour) {

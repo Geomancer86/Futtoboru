@@ -47,7 +47,8 @@ public final class ClubFrontPage {
         page.add(header(club, data, game, save, menu)).left().row();
         if (!data.strip.isEmpty()) {
             page.add(heading(LanguageModLoader.getValue("club_front_squad"))).left().row();
-            page.add(strip(data, club, menu)).left().row();
+            page.add(strip(data, club, menu,
+                    save.getGameDate() == null ? null : save.getGameDate().toLocalDate())).left().row();
         }
         page.add(heading(LanguageModLoader.getValue("club_front_results"))).left().row();
         page.add(results(data, menu)).left().row();
@@ -73,9 +74,13 @@ public final class ClubFrontPage {
         VisTable info = new VisTable(true);
         // the badge and the name in the title font
         VisTable title = new VisTable(true);
-        com.badlogic.gdx.scenes.scene2d.ui.Table badge = Cards.badge(club.getName(), UiTheme.size("game.badge"));
-        if (badge != null) {
-            title.add(badge).size(UiTheme.size("game.badge")).padRight(UiTheme.space("sm"));
+        // DESK-ART: the club's code-drawn crest in place of the initials badge
+        com.rndmodgames.futtoboru.ui.gfx.PixelPicture crest = com.rndmodgames.futtoboru.ui.gfx.ClubCrest.picture(club,
+                save.getGameDate() == null ? null : save.getGameDate().toLocalDate(),
+                (int) UiTheme.size("crest.header.scale"));
+        if (crest != null) {
+            crest.setName(com.rndmodgames.futtoboru.ui.gfx.ClubCrest.CREST_NAME);
+            title.add(crest).padRight(UiTheme.space("sm"));
         }
         title.add(Cards.heading(club.getName(), "title")).left();
         info.add(title).left().colspan(2).padBottom(UiTheme.space("xs")).row();
@@ -129,12 +134,12 @@ public final class ClubFrontPage {
         t.add(new VisLabel(value)).left().row();
     }
 
-    private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu) {
+    private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu, LocalDate today) {
         VisTable strip = new VisTable(true);
         for (Player p : data.strip) {
             Person person = p.getPerson();
             VisTable cell = new VisTable();
-            cell.add(PortraitArt.image(person.getId(), person.getDataId(), club.getDataId(), 2)).row();
+            cell.add(PortraitArt.image(p, club.getDataId(), today, 2)).row(); // DESK-ART: his pitch look
             VisLabel last = new VisLabel(person.getLastname() == null ? "" : person.getLastname());
             last.setFontScale(UiTheme.fontScale("small"));
             cell.add(last).row();

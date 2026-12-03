@@ -132,9 +132,9 @@ class ClubOfficeScreensLayoutTest extends ScreenHarness {
     void personalDetailsOfAManWithoutAClubSayWhyAndOfNobodyOpenEmpty() {
         Stage stage = stage();
         try {
-            Person free = new Person();
-            free.setName("Free");
-            free.setLastname("Agent");
+            // UI-LINKS-A: the "no club yet" note is for the player's own page, so the man is the player, out of a post
+            Person free = save.getOwner();
+            free.setCurrentClubId(null);
             PersonDetailsScreenTable screen = new PersonDetailsScreenTable(application);
             screen.updateDynamicPersonComponents(free);
             place(stage, SIZES[0], screen);

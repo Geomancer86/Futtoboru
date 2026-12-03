@@ -47,7 +47,16 @@
     "press-slate": "DADFE3",
     "press-slate-ink": "1E2630",
     "press-slate-soft": "55616E",
-    "press-navy": "1F3A63"
+    "press-navy": "1F3A63",
+    "art-ink": "2B2620",
+    "art-sky": "A7B6C2",
+    "art-smoke": "8C949A",
+    "art-turf": "4F7A3C",
+    "art-turf-dark": "3D6230",
+    "art-timber": "6B4A2E",
+    "art-roof": "3E4148",
+    "art-paint": "E8E4D6",
+    "art-crowd": "2E2824"
   },
   "colors": {
     "bg.screen": "black",
@@ -123,7 +132,16 @@
     "press.slate.ink": "press-slate-ink",
     "press.slate.soft": "press-slate-soft",
     "press.slate.accent": "press-navy",
-    "tint.none": "white"
+    "tint.none": "white",
+    "art.ink": "art-ink",
+    "art.sky": "art-sky",
+    "art.smoke": "art-smoke",
+    "art.turf": "art-turf",
+    "art.turf.dark": "art-turf-dark",
+    "art.timber": "art-timber",
+    "art.roof": "art-roof",
+    "art.paint": "art-paint",
+    "art.crowd": "art-crowd"
   },
   "fonts": {
     "display":    { "font": "default-font", "scale": 1.5, "file": null },
@@ -196,6 +214,10 @@
     "art.ground.header.w": 640,
     "art.ground.header.h": 360,
     "preview.swatch": 14,
+    "crest.row.scale": 1,
+    "crest.fixture.scale": 2,
+    "crest.header.scale": 3,
+    "vignette.scale": 2,
     "preview.chip": 22,
     "preview.col.name": 170,
     "preview.col.pos": 110,
