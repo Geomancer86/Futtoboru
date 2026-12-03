@@ -1,0 +1,17 @@
+[
+ {
+  "id": "quini-1989",
+  "firstName": "",
+  "lastName": "Quini",
+  "born": "1989-09-24",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Quini_(footballer,_born_1989)",
+   "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+  ],
+  "notes": "R-321: the Olympiacos substitute 'Quini' (91', for Francisco Ortega) of the staged 2024 Conference League final event; the staged quini-1949 (Sporting Gijón, 1978) was the wrong man. Birth date 1989-09-24 from a Wikidata SPARQL row (exact label Quini, full club statements p:P54/ps:P54: Q6206493 lists Olympiacos F.C., Granada CF, Rayo Vallecano, Real Madrid Castilla); full name Joaquín José Marín Ruiz, born Fernán Núñez (Cordoba), and Olympiacos 2023-24 as printed on his en.wikipedia article. Country from his single Wikidata citizenship (P27) Spain. Read through the fetch tool (a small model summarised the result), so unverified.",
+  "knownAs": "Quini"
+ }
+]
