@@ -34,3 +34,15 @@ Model: Sonnet 5.5. Pages read through the fetch tool (a small model summarised e
 1. Copa do Brasil 2026 final (6 December) and the semi-finals; Argentina Clausura / Peru Liga 1 after 12-13 December.
 2. Final-stage XIs of the 2026 semi-finals and quarter-finals (match pages) if wanted.
 3. `staging.py dedupe` for the three duplicate pairs above.
+
+## Fold (R-367, 2026-12-03)
+- `incoming/R-367/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 15 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2026/squads.json`: 1 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `fabricio-perez-estudiantes-la-plata-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `palestra-italia-sao-paulo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `atletico-mineiro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `boca-juniors` differs from the top-level record (top-level kept, sources/notes merged)

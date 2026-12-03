@@ -10025,5 +10025,28 @@
     ],
     "notes": "R-361: same name and same full birth date 1988-05-20.",
     "applied": true
+  },
+  {
+    "keep": "murilo-cerqueira-1997",
+    "drop": "murilo-palmeiras-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM: Murilo of the Palmeiras squads is Murilo Cerqueira (b. 1997), the dated record; R-367 flag.",
+    "applied": true
+  },
+  {
+    "keep": "jhon-arias-1997",
+    "drop": "jhon-arias-1997-fluminense",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM: same name and birth year, the -fluminense suffix id is a parallel-lane duplicate; R-367 flag.",
+    "applied": true
+  },
+  {
+    "keep": "dudu-1992",
+    "drop": "dudu-cruz-atletico-mineiro-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "PM: R-367 flag: possibly the same Dudu at Atlético Mineiro — probable only, needs a page check."
   }
 ]
