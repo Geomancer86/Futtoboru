@@ -975,7 +975,7 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(func=cmd_split_club)
     p = sub.add_parser("promote", parents=[common], help="dry-run promote one staged season into a temp gamedata copy")
-    p.add_argument("--season", required=True)
+    p.add_argument("--season", required=True, help="one season or a comma list, chained on one copy")
     p.add_argument("--dry-run", action="store_true", required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--strict", action="store_true")

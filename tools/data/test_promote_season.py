@@ -72,8 +72,9 @@ def test_unknown_season_is_a_blocker(tmp_path):
     assert res.blockers and not res.files
 
 
-def test_strict_flags_a_double_squad_man_and_restores_the_flag(tmp_path):
+def test_strict_flags_a_double_squad_man_and_restores_the_flag(tmp_path, monkeypatch):
     stg = season_staging(tmp_path, dupes=True)
+    monkeypatch.setattr(pseason.season_rules, "STRICT_SQUAD_DUPLICATES", False)  # the repo flag is on since PREP-DRY2
     flag = pseason.season_rules.STRICT_SQUAD_DUPLICATES
     lax = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "a")
     strict = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "b", strict=True)
@@ -88,3 +89,20 @@ def test_staging_promote_command_runs_and_reports(tmp_path, capsys):
                     "--staging", str(stg)])
     assert code == 0
     assert "0 blockers, 0 validator errors" in capsys.readouterr().out
+
+
+def test_chained_seasons_build_on_one_copy_in_order(tmp_path, capsys):
+    stg = season_staging(tmp_path)
+    nxt = stg / "seasons" / "1890-91"
+    nxt.mkdir(parents=True)
+    for f in ("season.json", "squads.json"):
+        text = (stg / "seasons" / "1889-90" / f).read_text(encoding="utf-8").replace("1889-90", "1890-91").replace("1889-04", "1890-04")
+        (nxt / f).write_text(text, encoding="utf-8")
+    out = tmp_path / "chain"
+    code = st.main(["promote", "--season", "1889-90,1890-91", "--dry-run", "--out", str(out), "--staging", str(stg)])
+    text = capsys.readouterr().out
+    assert code == 0 and text.count("PACK dry run") == 2, text
+    manifest = json.loads((out / "core" / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["seasons"][-2:] == ["1889-90", "1890-91"]
+    # the second season finds tiny-town already in the copy: nothing is added twice
+    assert text.split("PACK dry run")[2].count("0 club") == 1

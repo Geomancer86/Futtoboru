@@ -518,13 +518,13 @@
       "frank-forman-1875",
       "john-mcpherson-1863",
       "willie-wragg-1865",
-      "tom-mcinnes-1869",
+      "tom-mcinnes-1873",
       "charlie-richards-1865-2",
       "len-benbow-1865-2",
       "arthur-capes-1865-2",
       "alf-spouncer-1877"
     ],
     "ground": "town-ground-nottingham",
-    "notes": "R-65: the Nottingham Forest XI of the 1898 FA Cup final (16 April 1898; captain Frank Forman, secretary Harry Hallam); not a full squad; nationality unsourced here, club country used. Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): dan-allsopp-1865, archie-ritchie-1872, adam-scott-1865, john-mcpherson-1863, tom-mcinnes-1869. Sources: https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+    "notes": "R-65: the Nottingham Forest XI of the 1898 FA Cup final (16 April 1898; captain Frank Forman, secretary Harry Hallam); not a full squad; nationality unsourced here, club country used. Not copied from another season: only men the page places in 1897-98. Reused ids (same club already had the man): dan-allsopp-1865, archie-ritchie-1872, adam-scott-1865, john-mcpherson-1863, tom-mcinnes-1869. Sources: https://en.wikipedia.org/wiki/1898_FA_Cup_final | PREP-DRY2: tom-mcinnes-1869 re-pointed to tom-mcinnes-1873 (Forest 1892-99, Wikipedia infobox https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873); the 1869 man is Notts County's, see people.json)."
   }
 ]
