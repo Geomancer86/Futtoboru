@@ -169,17 +169,18 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
             if (play.stopped()) {
                 tactics[t].applyPending(); // the manager's orders (F-01) take effect at a dead ball
+                Team other = tactics[t].team == Team.HOME ? Team.AWAY : Team.HOME;
+                if (tick % think == 0) {
+                    // B-17: the captain (the best leader on the field) shifts the side's stance at a dead ball, at
+                    // the think rate (stateless and cheap: a stoppage lasts longer than one think)
+                    c.phases[t].stance = Captain.stance(play.goals(tactics[t].team) - play.goals(other),
+                            Captain.minute(tick, play.halfTicks), c.bestLeadership(t));
+                }
                 if (play.half == 2) { // F-16: the half-time talk
-                    Team other = tactics[t].team == Team.HOME ? Team.AWAY : Team.HOME;
                     TeamTalk.Effect talk = tactics[t].applyTalk(play.goals(tactics[t].team) - play.goals(other));
                     if (talk != null && talk.reserveDelta() != 0) {
                         // B-14: the talk goes through the best leader on the field
-                        double lead = 0;
-                        for (int i = 0; i < c.cached; i++) {
-                            if (c.side[i] == t && c.onField(i) && c.skill[i].leadership > lead) {
-                                lead = c.skill[i].leadership;
-                            }
-                        }
+                        double lead = c.bestLeadership(t);
                         double delta = talk.reserveDelta() * (1 + c.p.leadershipTalkGain * (lead - 0.5));
                         for (int i = 0; i < c.cached; i++) {
                             if (c.side[i] == t) {

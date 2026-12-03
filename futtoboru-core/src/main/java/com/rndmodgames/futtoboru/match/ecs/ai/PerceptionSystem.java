@@ -156,7 +156,7 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
                 at2 = (int) ((tick - back2) % history);
             }
             perception[i].refresh(p, i, past[at2], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back2,
-                    pastBall[at2], scale);
+                    pastBall[at2], scale, p.behindScale(sk.perception));
         }
     }
 

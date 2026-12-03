@@ -167,6 +167,17 @@ final class AiContext {
         this.maxRadius = rMax;
     }
 
+    /** B-14 / B-17: the best leadership share among side {@code team}'s men on the field (0 with nobody). */
+    double bestLeadership(int team) {
+        double lead = 0;
+        for (int i = 0; i < cached; i++) {
+            if (side[i] == team && onField(i) && skill[i].leadership > lead) {
+                lead = skill[i].leadership;
+            }
+        }
+        return lead;
+    }
+
     /** The shape knobs of side {@code team}'s current phase (S1-03). */
     double[] knobs(int team) {
         return knobs[phases[team].phase];

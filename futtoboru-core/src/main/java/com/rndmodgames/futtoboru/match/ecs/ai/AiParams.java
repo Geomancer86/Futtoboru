@@ -362,6 +362,12 @@ public final class AiParams {
 
     /** Perception noise: x (1 + gain x (0.5 - perception)) x (1 + gain x (0.5 - sharp concentration)). */
     public double perceptionNoiseGain = 0.8, concentrationNoiseGain = 0.6;
+    /**
+     * B-15 (FUT-03 "team and era" part 2, option B: noise now, the full knowledge model later): what is behind his back
+     * is {@code behindFactor x (1 + behindPerceptionGain x (0.5 - perception))} noisier, never below what is in front;
+     * a perceptive man glances over his shoulder. Placeholder (D30).
+     */
+    public double behindPerceptionGain = 0.8;
     /** Concentration falls with fatigue: sharp = concentration x (1 - loss x (1 - match reserve)). */
     public double concentrationFatigueLoss = 0.5;
     /** Courage: the tackle score against a shoulder charge. */
@@ -378,12 +384,20 @@ public final class AiParams {
     public double oneTwoGain = 0.8, oneTwoWindowS = 3.0;
     /** Marking: the weight of the goal-side mark against the shape anchor. */
     public double markingWeightGain = 0.6;
+    /** B-17: metres the outfield lines move up (stance "go at them") or back ("hold what we have"), placeholder D30. */
+    public double stanceLineM = 4;
     /** Area control: the keeper punches a high ball when an opponent is within {@code 2.5 m x (1.5 - areaControl)}. */
     public double areaControlCrowdM = 2.5;
     /** Rushing out: the margin (s) by which he must beat the quickest opponent to a loose ball, worst to best. */
     public double rushMarginWorstS = 0.4, rushMarginBestS = 0.0;
     /** Area positioning: how far out on the ball's line he stands, x (1 + gain x (u - 0.5)). */
     public double areaPositioningGain = 0.5;
+
+    /** B-15: the noise factor behind his back for a man of this perception share (see {@link #behindPerceptionGain}). */
+    public double behindScale(double perception) {
+        double f = behindFactor * (1 + behindPerceptionGain * (0.5 - perception));
+        return f < 1 ? 1 : f;
+    }
 
     /**
      * B-14: the perception noise factor of a man with these perception and concentration shares and this match
@@ -488,7 +502,8 @@ public final class AiParams {
                 && senseHigh <= 1 && senseMaxExtraTicks >= 0 && senseMaxExtraTicks <= 15 && senseBallPull >= 0
                 && senseBallPull <= 1 && senseSimplicity >= 0 && eraSimplicity >= 0 && partnerMinSense >= 0,
                 "football sense");
-        req(perceptionNoiseGain >= 0 && concentrationNoiseGain >= 0 && concentrationFatigueLoss >= 0
+        req(perceptionNoiseGain >= 0 && behindPerceptionGain >= 0 && stanceLineM >= 0 && concentrationNoiseGain >= 0
+                && concentrationFatigueLoss >= 0
                 && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
                 && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0
                 && teamworkPassGain >= 0 && teamworkPassGain < 2 && oneTwoGain >= 0 && oneTwoWindowS >= 0
