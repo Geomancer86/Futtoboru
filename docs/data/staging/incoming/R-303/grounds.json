@@ -1,0 +1,102 @@
+[
+ {
+  "id": "alphamega-stadium-limassol",
+  "name": "Alphamega Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Apollon Limassol as the club page prints it; the page gives capacity 10,830 in the infobox and 10,700 in the stadium section, city and opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apollon_Limassol"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 10830
+ },
+ {
+  "id": "aek-arena-georgios-karapatakis",
+  "name": "AEK Arena - Georgios Karapatakis",
+  "ownedByClub": false,
+  "description": "Larnaca stadium; the club page says AEK Larnaca has played there since October 2016, first match against Aris Limassol; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEK_Larnaca_FC"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 8058
+ },
+ {
+  "id": "stadion-sihot-trencin",
+  "name": "Stadion Sihot",
+  "ownedByClub": false,
+  "description": "Home ground of AS Trencin in Trencin; capacity 6,366 in the infobox and 10,000 in the introduction of the club page, opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Tren%C4%8D%C3%ADn"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 6366
+ },
+ {
+  "id": "marin-anastasovici-stadium",
+  "name": "Marin Anastasovici Stadium",
+  "ownedByClub": false,
+  "description": "Giurgiu stadium; the club page says Astra moved there in September 2012 with the first match on 23 September 2012 (2012 is the move, not an opening year); capacity 8,500 in the text and 8,200 in the infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Astra_Giurgiu"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 8500
+ },
+ {
+  "id": "stadionul-viitorul-ovidiu",
+  "name": "Stadionul Viitorul",
+  "ownedByClub": false,
+  "description": "Ovidiu stadium of Viitorul Constanta, capacity 4,500 as the club page prints it; the club returned to the expanded ground in summer 2015, opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Viitorul_Constan%C8%9Ba"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 4500
+ },
+ {
+  "id": "anghel-iordanescu-stadium",
+  "name": "Anghel Iordanescu Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of FC Voluntari in Voluntari, capacity 4,600 as the club page prints it; opening year not printed (the page also mentions a Nita Pintea Stadium linked to the same ground).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Voluntari"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 4600
+ },
+ {
+  "id": "petrovsky-stadium-saint-petersburg",
+  "name": "Petrovsky Stadium",
+  "ownedByClub": false,
+  "description": "Saint Petersburg stadium used by FC Tosno from 2017-18; capacity 21,405 in the infobox and 20,985 in the text of the club page; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tosno"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 21405
+ },
+ {
+  "id": "estadio-do-clube-desportivo-das-aves",
+  "name": "Estadio do Clube Desportivo das Aves",
+  "ownedByClub": false,
+  "description": "Vila das Aves stadium, inaugurated 8 December 1981 as the club page prints it; capacity 6,230, built with 12,500 seats and chairs later removed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.D._Aves"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "opened": 1981,
+  "capacity": 6230
+ },
+ {
+  "id": "spor-toto-akhisar-stadium",
+  "name": "Spor Toto Akhisar Stadium",
+  "ownedByClub": false,
+  "description": "Akhisar stadium used by Akhisarspor since 2018, capacity 12,139 as the club page prints it; construction began in 2014, opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Akhisar_Belediyespor"
+  ],
+  "notes": "R-303: only as the club page prints it, read through the fetch tool (a small model summarised the page); ownership and coordinates not printed, so ownedByClub is false as a default.",
+  "capacity": 12139
+ }
+]
