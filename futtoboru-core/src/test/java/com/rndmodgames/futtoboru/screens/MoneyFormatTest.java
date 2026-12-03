@@ -137,7 +137,9 @@ class MoneyFormatTest extends BaseTest {
                 String where = w + "x" + h;
                 Set<String> texts = new HashSet<>();
                 check(settings.stage().getRoot(), where, texts);
-                for (String key : new String[] { "settings_money_format", "money_format_sd", "money_format_decimal" }) {
+                for (String key : new String[] { "settings_money_format", "money_format_sd", "money_format_decimal",
+                        "settings_money_lsd_style", "settings_money_lsd_style_ledger",
+                        "settings_money_lsd_style_short", "settings_today_value" }) {
                     assertTrue(texts.contains(LanguageModLoader.getValue(key)), where + ": " + key);
                 }
             } finally {

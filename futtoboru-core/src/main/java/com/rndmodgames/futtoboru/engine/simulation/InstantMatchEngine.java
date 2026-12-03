@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
 
 /**
  * The instant result (v1.0 with G-01 team sheets; moved out of {@link MatchSimulator} by E-17a):
@@ -39,6 +40,9 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
  * - MATCH-02: each side's word at the interval multiplies its second-half goal expectation (placeholder sizes, D30)
  * - MATCH-03: each man hurt in the first half who can stand is kept on, sent to the wing or taken off at the interval
  *   ({@link HurtMen}); the second half counts him by that choice, and a worsening is drawn on {@code "hurt:<side>"}
+ * - MATCH-04: the captains toss ({@link MatchToss}, its own {@code "toss"} fork) and the winner chooses ends; a wind
+ *   down the ground lifts the goals of the side with it at its back in each half and lowers the other's; heavy mud
+ *   lowers both sides' goals and widens the form on the day a little, frost widens it more (placeholders, D30)
  *
  * @author Geomancer86
  */
@@ -54,6 +58,15 @@ public final class InstantMatchEngine implements MatchEngine {
     /** How hard the attack-against-defence share moves the mean (higher: the stronger side wins more). */
     private static final double STRENGTH_EXPONENT = 3.0;
     private static final int MAX_GOALS = 9;
+
+    // MATCH-04 (D30 placeholders until CAL-01): hard frozen ground makes the day a lottery (a wider form range), heavy
+    // mud brings more errors (a little wider) and fewer goals; the wind's edge is MatchWeather.Wind#edge
+    static final double FROST_RANDOMNESS_MIN = 0.65;
+    static final double FROST_RANDOMNESS_MAX = 1.35;
+    static final double MUD_RANDOMNESS_MIN = 0.75;
+    static final double MUD_RANDOMNESS_MAX = 1.25;
+    /** placeholder (D30): both sides' goal expectation in heavy mud */
+    static final double MUD_GOALS = 0.85;
 
     /** MATCH-01: the change of ends, the minute the first half ends. */
     static final int HALF = GoalMinutes.HALF;
@@ -98,13 +111,25 @@ public final class InstantMatchEngine implements MatchEngine {
         Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries());
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
-        double homeRandom = RANDOMNESS_MIN + (random.nextDouble() * (RANDOMNESS_MAX - RANDOMNESS_MIN));
-        double awayRandom = RANDOMNESS_MIN + (random.nextDouble() * (RANDOMNESS_MAX - RANDOMNESS_MIN));
+        // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
+        // keeps CAL-00's range bit for bit
+        Surface surface = fixture.weather().surface();
+        double formMin = surface == Surface.FROZEN ? FROST_RANDOMNESS_MIN
+                : surface == Surface.MUDDY ? MUD_RANDOMNESS_MIN : RANDOMNESS_MIN;
+        double formMax = surface == Surface.FROZEN ? FROST_RANDOMNESS_MAX
+                : surface == Surface.MUDDY ? MUD_RANDOMNESS_MAX : RANDOMNESS_MAX;
+        double homeRandom = formMin + (random.nextDouble() * (formMax - formMin));
+        double awayRandom = formMin + (random.nextDouble() * (formMax - formMin));
         home.form = homeAdvantage * homeRandom;
         away.form = awayRandom;
 
+        // MATCH-04: the toss, on its own fork (the other draws are untouched); mud lowers both sides' goals
+        MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"));
+        double ground = surface == Surface.MUDDY ? MUD_GOALS : 1.0;
+
         double firstShare = GoalMinutes.FIRST_HALF_SHARE;
-        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, 1.0, 1.0, random.fork("half:1"));
+        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, ground * wind(toss, 1, true),
+                ground * wind(toss, 1, false), random.fork("half:1"));
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
                 away.condition);
@@ -123,7 +148,8 @@ public final class InstantMatchEngine implements MatchEngine {
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
-                decisions.homeGoalFactor(), decisions.awayGoalFactor(), random.fork("half:2"));
+                decisions.homeGoalFactor() * ground * wind(toss, 2, true),
+                decisions.awayGoalFactor() * ground * wind(toss, 2, false), random.fork("half:2"));
 
         List<Long> homeScorers = new ArrayList<>(first.homeScorers);
         homeScorers.addAll(second.homeScorers);
@@ -133,8 +159,20 @@ public final class InstantMatchEngine implements MatchEngine {
                 homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
-                awayAfter != fixture.awayInjuries() ? awayAfter : null);
+                awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss);
         return new Halves(state, outcome);
+    }
+
+    /**
+     * MATCH-04: a side's goal factor from the wind in a half: 1 + edge with the wind at its back, 1 - edge against it,
+     * exactly 1 when the wind favours no end.
+     */
+    static double wind(MatchToss toss, int half, boolean home) {
+        int with = toss.windWith(half);
+        if (with == 0) {
+            return 1.0;
+        }
+        return (with > 0) == home ? 1.0 + toss.edge() : 1.0 - toss.edge();
     }
 
     private static InjuryRules rules(MatchFixture fixture) {

@@ -106,12 +106,16 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         batch.begin();
         ViewColors.white(batch);
         if (buildings) {
-            // back to front
-            prop(batch, POLE, 0.12 * hl, hw + 9.8, t);
-            prop(batch, PAVILION, -0.42 * hl, hw + 9.6, t);
-            prop(batch, SHED, 0.38 * hl, hw + 9.4, t);
-            prop(batch, TENT, 0.62 * hl, hw + 9.1, t);
-            prop(batch, CARRIAGE, -0.8 * hl, hw + 8.9, t);
+            // back to front; STANDS-01: a ground with its own stands keeps only the props that are not inside a far
+            // structure, and drops the stock pavilion when it has its own
+            GroundStands.Layout stands = view.stands();
+            backProp(batch, stands, POLE, 0.12 * hl, hw + 9.8, t);
+            if (stands == null || !stands.hasPavilion()) {
+                backProp(batch, stands, PAVILION, -0.42 * hl, hw + 9.6, t);
+            }
+            backProp(batch, stands, SHED, 0.38 * hl, hw + 9.4, t);
+            backProp(batch, stands, TENT, 0.62 * hl, hw + 9.1, t);
+            backProp(batch, stands, CARRIAGE, -0.8 * hl, hw + 8.9, t);
         } else {
             double tableX = 0.22 * hl;
             double poleX = 0.12 * hl;
@@ -188,6 +192,18 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     }
 
     // ---- drawing ---------------------------------------------------------------------------------------------------
+
+    /** A prop at the back of the bank, unless a far structure of the ground's stands stands there. */
+    private void backProp(Batch batch, GroundStands.Layout stands, int prop, double x, double y, double t) {
+        if (stands != null) {
+            for (GroundStands.Section s : stands.structures(GroundStands.Side.FAR)) {
+                if (x >= s.from(view.pitch()) - 3 && x <= s.to(view.pitch()) + 3) {
+                    return;
+                }
+            }
+        }
+        prop(batch, prop, x, y, t);
+    }
 
     private void prop(Batch batch, int prop, double x, double y, double t) {
         ActorSprites.Sprite[] frames = props == null ? null : props[prop];

@@ -11,6 +11,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
+import com.rndmodgames.futtoboru.engine.simulation.MatchToss;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
@@ -85,6 +87,13 @@ public final class MatchReport {
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
         VARIANTS.put("report_motm", 4);
+        // MATCH-04: the toss, the ends chosen and whether the wind told
+        VARIANTS.put("report_toss_wind_first", 2);
+        VARIANTS.put("report_toss_wind_later", 2);
+        VARIANTS.put("report_toss_sun", 2);
+        VARIANTS.put("report_toss_slope", 2);
+        VARIANTS.put("report_wind_told", 2);
+        VARIANTS.put("report_wind_little", 2);
     }
 
     /** E-17: most sentences a report from events may have (one without events has 3 to 6). */
@@ -157,11 +166,16 @@ public final class MatchReport {
 
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
-        return write(MatchFacts.of(game, match), text);
+        return write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()), text);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {
-        return new Writer(facts, text).write();
+        return write(facts, null, text);
+    }
+
+    /** MATCH-04: with the toss the instant result recorded (null: none, no toss sentence). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, Function<String, String> text) {
+        return new Writer(facts, toss, text).write();
     }
 
     /** Every language key a report can use (for the bundle tests). */
@@ -188,6 +202,9 @@ public final class MatchReport {
                 "report_round_semi", "report_round_quarter", "report_round_ordinal", "report_round_number",
                 "report_man_of", "report_a_man_of", "report_when_early", "report_when_first", "report_when_second",
                 "report_when_late"));
+        for (MatchWeather.Wind w : MatchWeather.Wind.values()) {
+            keys.add("report_wind_" + w.name().toLowerCase(java.util.Locale.ROOT)); // MATCH-04
+        }
         return keys;
     }
 
@@ -237,11 +254,16 @@ public final class MatchReport {
         private final MatchFacts f;
         private final Function<String, String> text;
         private final RandomSource random;
+        private final MatchToss toss;
+        /** MATCH-04: the toss sentence's own stream, so the other sentences read as before */
+        private final RandomSource tossRandom;
 
-        Writer(MatchFacts facts, Function<String, String> text) {
+        Writer(MatchFacts facts, MatchToss toss, Function<String, String> text) {
             this.f = facts;
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
+            this.toss = toss;
+            this.tossRandom = RandomSource.seeded(facts.seed()).fork("report-toss:" + facts.matchKey());
         }
 
         MatchReport write() {
@@ -350,6 +372,10 @@ public final class MatchReport {
                 sentences.add(format(variant("report_motm"), f.motm()));
             }
             sentences.add(close(s, winner, loser));
+            // MATCH-04: who won the toss and why it mattered, second, while the report has room for it
+            if (toss != null && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                sentences.add(1, tossSentence(lines, known));
+            }
 
             StringBuilder paragraph = new StringBuilder();
             for (String sentence : sentences) {
@@ -363,6 +389,37 @@ public final class MatchReport {
         }
 
         // ------------------------------------------------------------------------------------- sentences
+
+        /**
+         * MATCH-04: the toss: who won it and the end he chose; with the wind, whether it told (goals with it at a man's
+         * back against goals into it, when the minutes are known); on mud or frost, what the ground did.
+         */
+        private String tossSentence(List<GoalLine> goals, boolean known) {
+            String winner = toss.homeWon() ? f.home() : f.away();
+            String loser = toss.homeWon() ? f.away() : f.home();
+            String windWord = t("report_wind_" + toss.wind().name().toLowerCase(java.util.Locale.ROOT));
+            StringBuilder out = new StringBuilder(format(tossVariant("report_toss_"
+                    + toss.choice().name().toLowerCase(java.util.Locale.ROOT)), winner, loser, windWord));
+            if (toss.windMatters() && known && !goals.isEmpty()) {
+                int with = 0;
+                int against = 0;
+                for (GoalLine g : goals) {
+                    int side = toss.windWith(g.minute() <= 45 ? 1 : 2);
+                    if ((side > 0) == g.home()) {
+                        with++;
+                    } else {
+                        against++;
+                    }
+                }
+                out.append(' ').append(capitalise(format(tossVariant(with > against ? "report_wind_told"
+                        : "report_wind_little"), num(with), num(against))));
+            }
+            return out.toString();
+        }
+
+        private String tossVariant(String group) {
+            return group + "_" + (1 + tossRandom.nextInt(VARIANTS.get(group)));
+        }
 
         private String occasion() {
             String ground = f.ground() != null ? f.ground() : format("report_ground_of", f.home());

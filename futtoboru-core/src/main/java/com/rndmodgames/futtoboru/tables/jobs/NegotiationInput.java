@@ -70,7 +70,8 @@ public final class NegotiationInput {
      * either way). Kept to four places so 7d survives the round trip. Null when the text is not in this form.
      */
     static BigDecimal parseSd(String text) {
-        String t = text.replace("£", "").trim();
+        // FIN-WORDS: the short style as typed, "3/7/6" or "5/-", reads like "3 7 6" and "5 0"
+        String t = text.replace("£", "").replace("/-", "/0").replace('/', ' ').trim();
         boolean letters = t.matches(".*[sdSD].*");
         if (!letters && com.rndmodgames.futtoboru.system.GameOptions.moneyFormat()
                 != com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.SD) {
