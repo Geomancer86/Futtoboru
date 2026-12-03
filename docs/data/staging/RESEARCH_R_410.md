@@ -25,3 +25,7 @@ All five: `results_<s>_first.csv` and `_second.csv` missing (R-409 writes them);
 - 1897-98: 4 blockers. Results; clubs not in core (16); no squad record for 23 clubs. 7 of 32 clubs 11+ sourced.
 Notes only (not blocking): placeholders/unsourced squad men (61, 41, 30, 38, 21), open dedupe pairs (4, 2, 2, 5, 2), double-squad men (3, 0, 1, 0, 2).
 Once R-409 lands the results CSVs, the table-reproduction check runs by itself and any wrong figure in either source shows up as a mismatch.
+
+## Fold (R-410, 2026-12-03)
+- `incoming/R-410/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
