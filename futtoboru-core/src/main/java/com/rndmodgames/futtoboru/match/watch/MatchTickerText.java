@@ -65,6 +65,11 @@ public final class MatchTickerText {
         commentary.officials(referee, homeUmpire, awayUmpire);
     }
 
+    /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92) instead of two deciding umpires. */
+    public void linesmen(boolean linesmen) {
+        commentary.linesmen(linesmen);
+    }
+
     /** True for the lines the ticker sets in heavier type (goals, the whistles, the woodwork). */
     public static boolean emphasised(MatchEvent e) {
         switch (e.type()) {

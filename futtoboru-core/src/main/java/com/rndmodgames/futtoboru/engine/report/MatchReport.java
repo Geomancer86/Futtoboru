@@ -88,6 +88,10 @@ public final class MatchReport {
         VARIANTS.put("report_voice_lean", 2); // B-19: the home umpire's lean decided an appeal
         VARIANTS.put("report_voice_lean_named", 2); // REF-01: the same, the home umpire named ({2})
         VARIANTS.put("report_voice_crowd", 2); // B-19: the crowd's roar did
+        // ERA-1891-VIEW: the same counts as the umpire-era groups, so a report's stream does not move with the era
+        VARIANTS.put("report_disputed_lm", 3);
+        VARIANTS.put("report_disputed_denied_lm", 2);
+        VARIANTS.put("report_voice_crowd_lm", 2);
         VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
@@ -284,11 +288,14 @@ public final class MatchReport {
         private final RandomSource penaltyRandom;
         /** REF-01: the officials (null: unnamed) */
         private final MatchOfficials.Crew crew;
+        /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92), not two deciding umpires */
+        private final boolean linesmen;
 
         Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, MatchOfficials.Crew crew,
                 Function<String, String> text) {
             this.f = facts;
             this.crew = crew;
+            this.linesmen = crew != null ? crew.linesmen() : EraRules.refereeOnField(facts.date());
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
             this.toss = toss;
@@ -348,6 +355,8 @@ public final class MatchReport {
                 for (MatchFacts.Incident i : play.incidents()) {
                     if (i.type() == MatchEventType.DISPUTED_GOAL) {
                         dispute = dispute == null ? i : dispute;
+                    } else if (linesmen && umpiresLean(i)) {
+                        continue; // ERA-1891-VIEW: linesmen did not decide, so no umpire's partiality to tell
                     } else {
                         others.add(i);
                     }
@@ -618,6 +627,11 @@ public final class MatchReport {
             return saves >= BUSY_KEEPER_SAVES && name != null ? (home ? 1 : -1) : 0;
         }
 
+        /** ERA-1891-VIEW: an appeal the home umpire's lean decided (not the crowd's roar, detail 2) */
+        static boolean umpiresLean(MatchFacts.Incident i) {
+            return (i.type() == MatchEventType.OFFSIDE_APPEAL || i.type() == MatchEventType.FOUL) && i.detail() != 2;
+        }
+
         /** How telling an incident is: a sending-off over a man carried off over a lace cut over a passenger. */
         private static int rank(MatchFacts.Incident i) {
             switch (i.type()) {
@@ -643,8 +657,9 @@ public final class MatchReport {
                 case DISPUTED_GOAL: {
                     String attackers = team(i.home());
                     String defenders = team(!i.home());
-                    return i.detail() == 1 ? format(variant("report_disputed"), defenders, attackers)
-                            : format(variant("report_disputed_denied"), attackers, defenders);
+                    String lm = linesmen ? "_lm" : ""; // ERA-1891-VIEW: the referee rules on the field
+                    return i.detail() == 1 ? format(variant("report_disputed" + lm), defenders, attackers)
+                            : format(variant("report_disputed_denied" + lm), attackers, defenders);
                 }
                 case SENDING_OFF:
                     return format(variant("report_sent_off"), man(i), when);
@@ -659,7 +674,7 @@ public final class MatchReport {
                 case OFFSIDE_APPEAL:
                 case FOUL: // B-19 (MATCH_VOICES 5.1): only when the lean changed the outcome
                     if (i.detail() == 2) {
-                        return format(variant("report_voice_crowd"), f.home(), when);
+                        return format(variant(linesmen ? "report_voice_crowd_lm" : "report_voice_crowd"), f.home(), when);
                     }
                     // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
                     return crew == null ? format(variant("report_voice_lean"), f.home(), when)

@@ -365,6 +365,30 @@
     ]
   },
   {
+    "id": "press-1894-trainer-at-dead-ball",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1894-09-01",
+    "effective": "1894-09-01",
+    "dateCertainty": "season",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 1
+      }
+    ],
+    "message": {
+      "key": "era.press-1894-trainer-at-dead-ball",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manager_(association_football)"
+    ],
+    "notes": "VOICE-ERA (D30 placeholder): no source dates when clubs began passing word through the captain at stoppages; the secretary-manager and trainer on the touchline grew through the 1890s. Value 1 = orders through the captain at any dead ball (VoiceParams.benchOrders)."
+  },
+  {
     "id": "ifab-1897-eleven-players",
     "kind": "rule",
     "authority": "ifab",
@@ -1074,6 +1098,30 @@
     ]
   },
   {
+    "id": "press-1934-dugout-touchline-voice",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1934-06-01",
+    "effective": "1934-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.press-1934-dugout-touchline-voice",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "VOICE-ERA (D30 placeholder): Donald Colman's dugout at Pittodrie (summer 1934) marks the bench sitting at the touchline; the date of the first dugout is sourced, the step to 2 (the touchline voice, orders in play) is gameplay."
+  },
+  {
     "id": "ifab-1937-ball-weight",
     "kind": "ball",
     "authority": "ifab",
@@ -1145,5 +1193,28 @@
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1993-technical-area",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1993-06-01",
+    "effective": "1993-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1993-technical-area"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Technical_area"
+    ],
+    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
   }
 ]

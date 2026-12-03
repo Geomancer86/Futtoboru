@@ -8,6 +8,7 @@ import java.util.Map;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
@@ -46,8 +47,15 @@ public final class MatchOfficials {
      * @param referee    the referee (off the pitch before 1891-92)
      * @param homeUmpire the home club's umpire
      * @param awayUmpire the away club's umpire
+     * @param linesmen   ERA-1891-VIEW: true from 1891-92, when the referee is on the field and the two club men run
+     *                   the lines as linesmen with flags (they no longer decide); false in the umpire era
      */
-    public record Crew(Official referee, Official homeUmpire, Official awayUmpire) {
+    public record Crew(Official referee, Official homeUmpire, Official awayUmpire, boolean linesmen) {
+
+        /** a crew of the umpire era (1888-89 to 1890-91) */
+        public Crew(Official referee, Official homeUmpire, Official awayUmpire) {
+            this(referee, homeUmpire, awayUmpire, false);
+        }
 
         /** @return the umpire of the home or the away club */
         public Official umpireOf(boolean home) {
@@ -82,7 +90,9 @@ public final class MatchOfficials {
         int season = seasonOf(match);
         Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
         Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
-        return recorded(new Crew(referee, homeUmpire, awayUmpire), match.getOfficials());
+        boolean linesmen = match.getMatchDateTime() != null
+                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate());
+        return recorded(new Crew(referee, homeUmpire, awayUmpire, linesmen), match.getOfficials());
     }
 
     /** the version tag of {@link #encode} */
@@ -123,7 +133,8 @@ public final class MatchOfficials {
         Official referee = names[0].isEmpty() ? r
                 : new Official(names[0].equals(r.name()) ? r.id() : "rec:" + names[0], names[0],
                         names[1].isEmpty() ? r.town() : names[1], r.strictness(), r.eye(), r.clubId(), r.fromClub());
-        return new Crew(referee, renamed(crew.homeUmpire(), names[2]), renamed(crew.awayUmpire(), names[3]));
+        return new Crew(referee, renamed(crew.homeUmpire(), names[2]), renamed(crew.awayUmpire(), names[3]),
+                crew.linesmen());
     }
 
     /** an umpire under his recorded name: the same man when it matches, else the recorded man for that club */

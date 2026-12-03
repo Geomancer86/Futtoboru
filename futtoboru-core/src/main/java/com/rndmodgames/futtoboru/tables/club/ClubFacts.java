@@ -93,6 +93,10 @@ final class ClubFacts {
         }
         Cards.fact(card, t("ground_pitch"), GroundRating.pitch(s, observer));
         Cards.fact(card, t("ground_accommodation"), GroundRating.accommodation(s, observer));
+        String works = com.rndmodgames.futtoboru.engine.grounds.GroundWorks.builtLine(club); // GRD-01b
+        if (works != null) {
+            Cards.fact(card, t("ground_works_label"), works);
+        }
         if (s.getBuiltYear() != null) {
             Cards.fact(card, t("club_built_year"), s.getBuiltYear().toString());
         }

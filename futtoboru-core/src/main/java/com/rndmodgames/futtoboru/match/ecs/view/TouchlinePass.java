@@ -2,12 +2,17 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 
 import java.util.List;
 
+import com.badlogic.ashley.core.Engine;
+import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.ashley.utils.ImmutableArray;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
+import com.rndmodgames.futtoboru.match.ecs.Families;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 
 /**
@@ -71,6 +76,8 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     private double releaseAt = Double.NEGATIVE_INFINITY;
     private boolean wasHalfTime;
     private boolean wasFullTime;
+    /** ERA-1891-VIEW: the match's own officials (OfficialComponent), drawn by ActorPass; null before added */
+    private ImmutableArray<Entity> officialActors;
 
     /** The strip in front of the bank. */
     public TouchlinePass(ViewFrame view) {
@@ -88,6 +95,11 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         public Buildings(ViewFrame view) {
             super(view, true, SystemPriority.DRAW_TOUCHLINE_BACK);
         }
+    }
+
+    @Override
+    public void addedToEngine(Engine engine) {
+        officialActors = engine.getEntitiesFor(Families.all(OfficialComponent.class));
     }
 
     @Override
@@ -295,11 +307,19 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         }
         var q = view.quality();
         int cap = Math.round(q.knob(MODULE, "figures"));
-        return new TouchlineLife.Plan(AtmosphereEmitters.allowed(view, "umpires-with-flags"),
-                AtmosphereEmitters.allowed(view, "referee-linesmen"),
+        // ERA-1891-VIEW: a match world has its own referee and umpires/linesmen (placed by the season's Laws and drawn
+        // as actors), so the stand-in officials of the touchline are drawn only for a world without them
+        boolean standIns = !hasOfficialActors();
+        return new TouchlineLife.Plan(standIns && AtmosphereEmitters.allowed(view, "umpires-with-flags"),
+                standIns && AtmosphereEmitters.allowed(view, "referee-linesmen"),
                 AtmosphereEmitters.allowed(view, "reporter-pigeon"),
                 AtmosphereEmitters.allowed(view, "wall-watchers"), AtmosphereEmitters.allowed(view, "band"), cap,
                 Math.round(q.knob(MODULE, "watchers")), Math.round(q.knob(MODULE, "band")));
+    }
+
+    /** ERA-1891-VIEW: true when the world spawned its own officials (every ECS match does). */
+    boolean hasOfficialActors() {
+        return officialActors != null && officialActors.size() > 0;
     }
 
     private double fill() {

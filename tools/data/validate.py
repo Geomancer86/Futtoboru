@@ -125,7 +125,7 @@ READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
 ERA_KINDS = {"rule", "equipment", "ball", "authority"}
 ERA_AUTHORITIES = {"ifab", "fa", "football-league", "press"}
-ERA_CONFIDENCE = {"verified", "unverified", "disputed"}
+ERA_CONFIDENCE = {"verified", "unverified", "disputed", "placeholder"}  # placeholder: a gameplay step (D30)
 ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
 ERA_CATEGORIES = {"AUTHORITY", "LEAGUE", "SYSTEM"}

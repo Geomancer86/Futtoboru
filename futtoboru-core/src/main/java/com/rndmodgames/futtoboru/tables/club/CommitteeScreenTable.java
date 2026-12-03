@@ -171,6 +171,19 @@ public class CommitteeScreenTable extends VisTable {
                     GameFormat.mediumDate(building.getReadyOn().toLocalDate())), "text.primary")).colspan(2).left()
                     .width(UiTheme.size("text.wrap.narrow")).row();
         }
+        // GRD-01b: the loan still owed, and what has been built
+        com.rndmodgames.futtoboru.data.GroundLoan loan = GroundWorks.loanOf(club);
+        if (loan != null) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_loan_owed", Money.format(loan.getOwed()),
+                    LanguageModLoader.getValue(Motions.kindKey(loan.getKind())),
+                    GameFormat.integer((int) Math.round(GroundWorks.LOAN_GATE_SHARE * 100))), "text.primary"))
+                    .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        String builtLine = GroundWorks.builtLine(club);
+        if (builtLine != null) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_works_built", builtLine), "text.secondary"))
+                    .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
+        }
         for (String kind : GroundWorks.KINDS) {
             motionRow(card, currentGame, club, kind, now);
         }
@@ -236,6 +249,16 @@ public class CommitteeScreenTable extends VisTable {
                     GameFormat.integer(w.weeks()), LanguageModLoader.getValue(GroundWorks.wordAfter(club, kind))),
                     "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
                     .padLeft(UiTheme.space("lg")).row();
+            if (GroundWorks.STAND.equals(kind) || GroundWorks.FENCING.equals(kind) || GroundWorks.PRESS.equals(kind)) {
+                card.add(Cards.prose(LanguageModLoader.getValue(GroundWorks.effectKey(kind)), "text.secondary"))
+                        .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
+            }
+            int lend = why == null ? GroundWorks.loanFor(club, kind) : 0;
+            if (lend > 0) {
+                card.add(Cards.prose(LanguageModLoader.format("ground_loan_offer", Money.format(Shortlists.pounds(lend)),
+                        GameFormat.integer((int) Math.round(GroundWorks.LOAN_GATE_SHARE * 100))), "text.primary"))
+                        .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
+            }
         }
         card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm"))

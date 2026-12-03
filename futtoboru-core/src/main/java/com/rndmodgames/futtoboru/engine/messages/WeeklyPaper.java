@@ -170,7 +170,7 @@ public final class WeeklyPaper {
         List<String> keys = new ArrayList<>(List.of("paper_title", "paper_house", "paper_house_row", "paper_results", "paper_result_line",
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
-                "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
+                "paper_tp_disputed_off", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
                 "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
@@ -544,8 +544,10 @@ public final class WeeklyPaper {
                 if (inc.type() == MatchEventType.SENDING_OFF && inc.name() != null) {
                     sentOff.add(t("paper_tp_sent_off", inc.name(), club, inc.minute()));
                 } else if (inc.type() == MatchEventType.DISPUTED_GOAL) {
-                    disputed.add(t(inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off", club,
-                            other, inc.minute()));
+                    // ERA-1891-VIEW: from 1891-92 the referee rules on the field, not the umpires
+                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date()) ? "_lm" : "";
+                    disputed.add(t((inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off") + lm,
+                            club, other, inc.minute()));
                 } else if (inc.type() == MatchEventType.LACE_CUT && inc.name() != null) {
                     lace.add(t("paper_tp_lace", inc.name(), club));
                 } else if (inc.type() == MatchEventType.HEAVY_BALL) {

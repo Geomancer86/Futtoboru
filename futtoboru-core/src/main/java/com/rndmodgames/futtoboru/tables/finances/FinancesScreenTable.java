@@ -483,6 +483,11 @@ public class FinancesScreenTable extends VisTable {
                     BudgetManager.bankDebt(club));
             displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_patrons"), BudgetManager.patronDebt(club));
         }
+        com.rndmodgames.futtoboru.data.GroundLoan groundLoan = com.rndmodgames.futtoboru.engine.grounds.GroundWorks
+                .loanOf(club);
+        if (groundLoan != null) { // GRD-01b: the committee's loan for a ground work, repaid from the home gates
+            namedRow(d, "finance-ground-loan", LanguageModLoader.getValue("finances_debt_ground_loan"), groundLoan.getOwed());
+        }
         namedRow(d, "finance-overdraft-limit", LanguageModLoader.getValue("finances_debt_facility"),
                 b.getFacilityLimit());
         // FIN-OD: this week's interest at Bank Rate plus the margin, the rate and why it stands where it does
