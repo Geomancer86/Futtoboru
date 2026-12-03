@@ -275,9 +275,13 @@
       "jimmy-dale-1865",
       "john-auld-1862",
       "will-gibson-1865",
-      "jimmy-hannah-1868"
+      "jimmy-hannah-1868",
+      "john-campbell-1865-3",
+      "jimmy-dale-1869",
+      "tom-porteous-1865",
+      "tommy-hyslop-1874"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309181.html, https://londonhearts.com/scores/games/189401031.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309181.html, https://londonhearts.com/scores/games/189401031.html R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "third-lanark",
@@ -328,9 +332,14 @@
       "john-drummond-1865",
       "rab-howell-1869",
       "walter-hill-1865",
-      "will-lilley-1865"
+      "will-lilley-1865",
+      "jimmy-yates-1865-2",
+      "frank-gamble-1871",
+      "harry-thickitt-1873",
+      "walter-wigmore-1865-2",
+      "frederick-h-davies-1871"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Sheffield United XIs v Everton 2 Sep, 9-11 Dec 1893, 12 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia List of Sheffield United players); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Sheffield United XIs v Everton 2 Sep, 9-11 Dec 1893, 12 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia List of Sheffield United players); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "wolverhampton-wanderers",
@@ -346,9 +355,10 @@
       "harry-haynes-1865",
       "joe-butcher-1865",
       "tommy-dunn-1865",
-      "william-rose-1861"
+      "william-rose-1861",
+      "harry-wood-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton Sep-Dec 1893, Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton Sep-Dec 1893, Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "nottingham-forest",
@@ -362,9 +372,10 @@
       "alexander-barbour-1862",
       "arthur-shaw-1865",
       "john-mcpherson-1867-2",
-      "tom-mcinnes-1873"
+      "tom-mcinnes-1873",
+      "john-brodie-nottingham-forest-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XIs v Everton 5 Sep 1893, 19 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Allsopp 1892-1900, Ritchie 1891-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XIs v Everton 5 Sep 1893, 19 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Allsopp 1892-1900, Ritchie 1891-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "derby-county",
@@ -382,9 +393,11 @@
       "steve-bloomer-1874",
       "thomas-towie-1865",
       "walter-roulstone-1864",
-      "watty-keay-1865"
+      "watty-keay-1865",
+      "jimmy-mclachlan-1865",
+      "johnny-mcmillan-1871"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Derby XIs v Everton 8 Sep, 13 Nov 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and pages: Staley 1891-1901, McMillan 1890-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Derby XIs v Everton 8 Sep, 13 Nov 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and pages: Staley 1891-1901, McMillan 1890-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "aston-villa",
@@ -400,9 +413,12 @@
       "john-baird-1865",
       "steve-smith-1874",
       "will-devey-1866",
-      "willie-groves-1869"
+      "willie-groves-1869",
+      "dennis-hodgetts-1865",
+      "bob-chatt-1869",
+      "jack-devey-1866"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 and 25 Sep 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Jack Reynolds page: Aston Villa 1893-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 and 25 Sep 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Jack Reynolds page: Aston Villa 1893-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "burnley",
@@ -427,9 +443,12 @@
       "sandy-lang-1865",
       "william-mcnab-1865",
       "william-ryan-1865",
-      "william-smith-1865"
+      "william-smith-1865",
+      "walter-place-1865",
+      "thomas-chambers-1872",
+      "tom-mclintock-burnley-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 9 Oct, 27 Nov 1893, Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list: Bowes 1891-1901, Nicol 1891-96, Hill 1889-97, McLintock 1893-1903, Livingstone 1893-1900); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 9 Oct, 27 Nov 1893, Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list: Bowes 1891-1901, Nicol 1891-96, Hill 1889-97, McLintock 1893-1903, Livingstone 1893-1900); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "west-bromwich-albion",
@@ -446,9 +465,10 @@
       "sammy-nicholls-1865",
       "charlie-perry-1864",
       "william-neale-1865",
-      "ben-hadley-1865"
+      "ben-hadley-1865",
+      "john-banks-1875"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 19 Sep 1893, 30 Dec 1893, 1 Jan and 5 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Bassett 1886-99, Pearson 1886-94, McLeod 1891-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 19 Sep 1893, 30 Dec 1893, 1 Jan and 5 Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Bassett 1886-99, Pearson 1886-94, McLeod 1891-97); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "blackburn-rovers",
@@ -465,9 +485,13 @@
       "john-winning-murray-1865",
       "jimmy-whitehead-1870",
       "thomas-brandon-1869-2",
-      "coombe-hall-1871"
+      "coombe-hall-1871",
+      "harry-chippendale-1865",
+      "geordie-anderson-blackburn-rovers-1865",
+      "john-murray-1865",
+      "tom-brandon-1869"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Blackburn XIs v Everton 16 Oct, 16-18 Dec 1893, 19 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Forrest 1883-95, Brandon 1893-1900, Dewar 1889-97, Chippendale 1891-97, Anderson 1892-97, Townley 1887-92 and 1893-94, Campbell 1889-94, Ogilvie 1893-97, Murray 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Blackburn XIs v Everton 16 Oct, 16-18 Dec 1893, 19 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Forrest 1883-95, Brandon 1893-1900, Dewar 1889-97, Chippendale 1891-97, Anderson 1892-97, Townley 1887-92 and 1893-94, Campbell 1889-94, Ogilvie 1893-97, Murray 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "preston-north-end",
@@ -484,9 +508,12 @@
       "archibald-pinnell-1865",
       "davie-russell-1865-3",
       "james-sharp-1869",
-      "john-cowan-1865"
+      "john-cowan-1865",
+      "jimmy-ross-1865",
+      "jack-gordon-1863",
+      "bob-holmes-1867"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 30 Oct 1893, 15 Jan and 20 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list: Trainer, Holmes, Ross, Sanders, Becton, Drummond, Gordon, Dunn named); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 30 Oct 1893, 15 Jan and 20 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list: Trainer, Holmes, Ross, Sanders, Becton, Drummond, Gordon, Dunn named); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "newton-heath",
@@ -504,9 +531,11 @@
       "william-davidson-1865-3",
       "tommy-fitzsimmons-1870",
       "william-mathieson-1865",
-      "john-clarkin-1865-2"
+      "john-clarkin-1865-2",
+      "bob-donaldson-1868",
+      "william-campbell-1865-3"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Newton Heath XIs v Everton 17 Oct, 2 Dec 1893, 8 and 22 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Manchester United list: Perrins 1892-96, Erentz 1892-1902, Donaldson 1892-97, McNaught 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Newton Heath XIs v Everton 17 Oct, 2 Dec 1893, 8 and 22 Jan 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Manchester United list: Perrins 1892-96, Erentz 1892-1902, Donaldson 1892-97, McNaught 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/january1894.html R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "small-heath",
@@ -552,9 +581,10 @@
       "alec-brady-1865-3",
       "billy-betts-1864",
       "jimmy-massey-1869",
-      "john-smith-1866-2"
+      "john-smith-1866-2",
+      "john-miller-1870"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 6 Nov and 23 Dec 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, Brown 1892-94, Brady 1892-99; Spiksley per his page 1891-1903); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html R-46: list rows 1893-1900 and 1893-1898 (Wednesday list, second half). Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record.",
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 6 Nov and 23 Dec 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, Brown 1892-94, Brady 1892-99; Spiksley per his page 1891-1903); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html R-46: list rows 1893-1900 and 1893-1898 (Wednesday list, second half). Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
     "ground": "olive-grove"
   },
   {
@@ -614,17 +644,23 @@
       "john-bell-1865-4",
       "james-mcewen-1865",
       "richard-williams-1869",
-      "william-stewart-1867"
+      "william-stewart-1867",
+      "jack-bell-1869",
+      "edgar-chadwick-1865",
+      "alf-milward-1865-2",
+      "fred-geary-1865"
     ],
-    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth 1893-94 and Williams 1891-94 per list. Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth 1893-94 and Williams 1891-94 per list. Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "bury",
     "ground": "gigg-lane",
     "players": [
-      "jack-plant-1871"
+      "jack-plant-1871",
+      "david-skea-1871",
+      "thomas-wyllie-1872"
     ],
-    "notes": "R-46: Wikipedia list gives Bury 1890-98 (page: signed 1890); the list rows of the 1894 arrivals start 1894, so only Plant is staged for 1893-94. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, https://en.wikipedia.org/wiki/Jack_Plant"
+    "notes": "R-46: Wikipedia list gives Bury 1890-98 (page: signed 1890); the list rows of the 1894 arrivals start 1894, so only Plant is staged for 1893-94. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, https://en.wikipedia.org/wiki/Jack_Plant R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "notts-county",
@@ -653,9 +689,11 @@
       "archie-osborne-1869",
       "henry-sissons-1865",
       "george-shepperson-1865",
-      "frank-wilkinson-1865"
+      "frank-wilkinson-1865",
+      "daniel-bruce-1870",
+      "archie-osborne-1868"
     ],
-    "notes": "R-46: list row 1888-1894. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players R-54: the 11 of the 1894 FA Cup final plus the other 13 named men of the Wikipedia 1893-94 Notts County season table (28 men there; 4 initial-only/surname-only entries Askew, Dean, I. Gadsby, W. L. Murray left out). Second Division, 3rd; FA Cup winners 31 March 1894; lost the 28 April test match 0-4 to Preston."
+    "notes": "R-46: list row 1888-1894. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players R-54: the 11 of the 1894 FA Cup final plus the other 13 named men of the Wikipedia 1893-94 Notts County season table (28 men there; 4 initial-only/surname-only entries Askew, Dean, I. Gadsby, W. L. Murray left out). Second Division, 3rd; FA Cup winners 31 March 1894; lost the 28 April test match 0-4 to Preston. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "liverpool",
@@ -760,9 +798,10 @@
       "joe-dickenson-1865",
       "handel-bentley-1865",
       "jimmy-turner-1865-2",
-      "john-willie-sutcliffe-1868"
+      "john-willie-sutcliffe-1868",
+      "davie-weir-1863"
     ],
-    "notes": "R-54: only the eleven of the 1894 FA Cup final (Wikipedia 1894 FA Cup final); not a full 1893-94 squad. Nationalities of Paton, Hughes, Tannahill, Dickenson are guesses from the names (flagged placeholders). R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-54: only the eleven of the 1894 FA Cup final (Wikipedia 1894 FA Cup final); not a full 1893-94 squad. Nationalities of Paton, Hughes, Tannahill, Dickenson are guesses from the names (flagged placeholders). R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "royal-arsenal",
@@ -792,9 +831,15 @@
       "john-storrs-1865",
       "charlie-williams-1873",
       "walter-williams-1865",
-      "arthur-worrall-1865-2"
+      "arthur-worrall-1865-2",
+      "gavin-crawford-1867",
+      "joe-powell-1870",
+      "charles-ambler-1868",
+      "fred-davis-1871",
+      "george-groves-1868",
+      "william-jeffrey-1868"
     ],
-    "notes": "R-54: the named men of the Wikipedia 1893-94 Woolwich Arsenal season table (all-competition apps incl. friendlies; initial-only and no-appearance entries Cook, Watson, C. McGahey, P. Mortimer, W. C. Muir, G. H. Jacques, Robert Buchanan left out). First season in the League, Second Division, 9th."
+    "notes": "R-54: the named men of the Wikipedia 1893-94 Woolwich Arsenal season table (all-competition apps incl. friendlies; initial-only and no-appearance entries Cook, Watson, C. McGahey, P. Mortimer, W. C. Muir, G. H. Jacques, Robert Buchanan left out). First season in the League, Second Division, 9th. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "middlesbrough-ironopolis",
@@ -816,9 +861,11 @@
       "jack-l-jones-1869",
       "jimmy-whitehouse-1865-2",
       "john-ackroyd-1868",
-      "thomas-mccairns-1865"
+      "thomas-mccairns-1865",
+      "tommy-mccairns-1873",
+      "jack-jones-1869"
     ],
-    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "crewe-alexandra",
@@ -846,9 +893,11 @@
       "quentin-neill-1865",
       "slotch-shaw-1865",
       "william-graham-1865-2",
-      "william-gresham-1865"
+      "william-gresham-1865",
+      "jack-chadburn-1873"
     ],
-    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
+    "ground": "sincil-bank"
   },
   {
     "club": "ardwick",
@@ -862,9 +911,11 @@
       "tom-forrester-1865",
       "walter-bowman-1865",
       "william-egan-1872",
-      "wilmot-turner-1865"
+      "wilmot-turner-1865",
+      "david-russell-1862",
+      "hugh-morris-1865"
     ],
-    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },
   {
     "club": "northwich-victoria",
@@ -883,6 +934,47 @@
       "joe-lofthouse-1864",
       "tom-bayley-1868"
     ],
-    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "darwen",
+    "ground": "barley-bank",
+    "players": [
+      "allan-maxwell-1870",
+      "david-owen-1865",
+      "james-haddow-1872",
+      "john-leach-1866",
+      "jonty-entwistle-1868",
+      "malcolm-sutherland-darwen-1865",
+      "robert-smith-1865-2",
+      "timothy-marsden-1865",
+      "william-mckennie-1865"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "alf-spouncer-1877",
+      "john-scott-1865-2",
+      "harry-munro-gainsborough-trinity-1865"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "harry-edwards-1870",
+      "harry-bailey-1865"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "fred-allen-1860",
+      "hugh-galbraith-1866"
+    ],
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   }
 ]
