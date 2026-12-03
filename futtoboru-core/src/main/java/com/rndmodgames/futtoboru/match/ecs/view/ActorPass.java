@@ -551,6 +551,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.cueAge = cues.age(id.index, view.viewSeconds());
             p.cueHeading = cues.heading(id.index);
             p.stumble = !p.down && body.stumbleTicks > 0;
+            p.diving = body.diveTicks > 0;
+            p.dived = body.diveTicks <= 0 && body.diveRecoverTicks > 0;
             ActionCommand armed = actionCommands.get(t.entity);
             if (armed != null && ballView != null) {
                 double dx = ballView.x - t.x;

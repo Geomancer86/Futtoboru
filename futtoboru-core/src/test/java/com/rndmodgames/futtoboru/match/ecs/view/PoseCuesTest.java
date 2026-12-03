@@ -55,7 +55,7 @@ class PoseCuesTest {
         assertEquals(Cue.DIVE, PoseCues.forAction(caught, true, -1.5));
         assertEquals(Cue.PUNCH, PoseCues.forAction(action(ActionRecord.PUNCHED, ActionIntent.KEEPER_PUNCH, 0), true, 3));
         assertEquals(Cue.PUNCH, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 0));
-        assertEquals(Cue.DIVE, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 2));
+        assertEquals(Cue.PARRY, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 2));
         assertEquals(Cue.THROW, PoseCues.forAction(action(ActionRecord.THROWN, ActionIntent.THROW_IN, 0), true, 0));
     }
 

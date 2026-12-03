@@ -125,6 +125,9 @@ public final class IndexActorSprites implements ActorSprites {
     private double[] plantUntil = negativeInfinity(64);
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
+    /** VIEW-DIVE: per man, view time his dive started / its ground phase started, and the heading he dived in. */
+    private double[] diveSince = new double[64], diveDownSince = new double[64], diveHeading = new double[64];
+    private int[] diveState = new int[64];
     private int[] lastDir = filled(64, -1);
     private boolean[] facingMove = new boolean[64];
     private boolean[] walking = new boolean[64];
@@ -368,7 +371,22 @@ public final class IndexActorSprites implements ActorSprites {
                 p.viewPixelsPerMetre);
         Loaded sheet = set[SpriteScale.sheet(choice)];
         ensure(p.key);
-        boolean down = !official && (p.down || p.injury == 3);
+        boolean diveKeeper = !official && p.index == 0 && (p.diving || p.dived);
+        int diveNow = !diveKeeper ? 0 : p.diving ? 1 : 2;
+        if (diveNow != diveState[p.key]) {
+            if (diveNow == 1) {
+                diveSince[p.key] = viewSeconds;
+                diveHeading[p.key] = p.facing;
+            } else if (diveNow == 2) {
+                diveDownSince[p.key] = viewSeconds;
+            }
+            diveState[p.key] = diveNow;
+        }
+        if (diveNow == 1 && p.speed() > 0.3) {
+            diveHeading[p.key] = Math.atan2(p.vy, p.vx); // the committed launch direction
+        }
+        // the sim's "down" covers the getting up after a dive: that has its own frames, not the fall
+        boolean down = !official && (p.down || p.injury == 3) && diveNow != 2;
         if (down && !wasDown[p.key]) {
             downSince[p.key] = viewSeconds;
         }
@@ -423,7 +441,24 @@ public final class IndexActorSprites implements ActorSprites {
             String overName = null;
             int of = 0;
             String who = keeper ? "keeper/" : "player/";
-            if (p.cue != PoseCues.Cue.NONE) {
+            if (diveNow != 0) {
+                dir = direction(diveHeading[p.key]);
+                if (diveNow == 1 && p.cue == PoseCues.Cue.PARRY) {
+                    overName = "keeper/parry";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(p.cue, p.cueAge, over.info.fps(), over.info.frames());
+                } else if (diveNow == 1) {
+                    overName = "keeper/dive";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveSince[p.key], over.info.fps(),
+                            over.info.frames());
+                } else {
+                    overName = "keeper/divedown";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveDownSince[p.key],
+                            over.info.fps(), over.info.frames());
+                }
+            } else if (p.cue != PoseCues.Cue.NONE) {
                 overName = who + p.cue.anim;
                 over = sheet.animations.get(overName);
                 if (over != null) {
@@ -786,6 +821,10 @@ public final class IndexActorSprites implements ActorSprites {
             phase = Arrays.copyOf(phase, n);
             downSince = Arrays.copyOf(downSince, n);
             wasDown = Arrays.copyOf(wasDown, n);
+            diveSince = Arrays.copyOf(diveSince, n);
+            diveDownSince = Arrays.copyOf(diveDownSince, n);
+            diveHeading = Arrays.copyOf(diveHeading, n);
+            diveState = Arrays.copyOf(diveState, n);
             int oldDirs = lastDir.length;
             lastDir = Arrays.copyOf(lastDir, n);
             Arrays.fill(lastDir, oldDirs, n, -1);
