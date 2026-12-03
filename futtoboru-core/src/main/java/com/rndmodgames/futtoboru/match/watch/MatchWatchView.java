@@ -333,6 +333,7 @@ public final class MatchWatchView {
         int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
                 : live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
         frame.setCrowdSize(gate);
+        frame.setCrowdNeutral(com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match));
         frame.setCrowdCapacity(com.rndmodgames.futtoboru.match.ecs.view.CrowdLayout.groundCapacity(
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),

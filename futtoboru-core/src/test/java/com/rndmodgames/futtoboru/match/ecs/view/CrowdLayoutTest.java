@@ -17,7 +17,7 @@ class CrowdLayoutTest {
     @Test
     void fullGroundFillsTheMainSideAndLeavesTheNearLineThin() {
         assertEquals(1.0, CrowdLayout.standFill(CrowdLayout.MAIN, 10000, 10000), 1e-12);
-        assertEquals(0.85, CrowdLayout.standFill(CrowdLayout.END, 10000, 10000), 1e-12);
+        assertEquals(1.0, CrowdLayout.standFill(CrowdLayout.END, 10000, 10000), 1e-12);
         assertEquals(0.55, CrowdLayout.standFill(CrowdLayout.NEAR, 10000, 10000), 1e-12);
         assertEquals(1.0, CrowdLayout.standFill(CrowdLayout.MAIN, 99999, 10000), 1e-12, "oversold is still full");
     }
@@ -32,8 +32,9 @@ class CrowdLayoutTest {
                 last = f;
             }
         }
-        assertTrue(CrowdLayout.standFill(CrowdLayout.MAIN, 4000, 10000) > CrowdLayout.standFill(CrowdLayout.END, 4000, 10000));
-        assertTrue(CrowdLayout.standFill(CrowdLayout.END, 4000, 10000) > CrowdLayout.standFill(CrowdLayout.NEAR, 4000, 10000));
+        assertTrue(CrowdLayout.standFill(CrowdLayout.END, 4000, 10000) > CrowdLayout.standFill(CrowdLayout.MAIN, 4000, 10000),
+                "the ends are packed first");
+        assertTrue(CrowdLayout.standFill(CrowdLayout.MAIN, 4000, 10000) > CrowdLayout.standFill(CrowdLayout.NEAR, 4000, 10000));
     }
 
     @Test
@@ -54,5 +55,39 @@ class CrowdLayoutTest {
         assertEquals(5000, CrowdLayout.groundCapacity(false, "oval", grounds, home));
         assertEquals(5000, CrowdLayout.groundCapacity(true, "oval", id -> null, home), "unknown venue: home ground");
         assertEquals(0, CrowdLayout.groundCapacity(false, null, grounds, null));
+    }
+
+    @Test
+    void unknownCapacityFallsBackToTheNominal8000() {
+        assertEquals(8000, CrowdLayout.FALLBACK_CAPACITY);
+        assertEquals(0.5, CrowdLayout.groundFill(4000, 0), 1e-12);
+    }
+
+    @Test
+    void rowsDrawnFollowTheFillAndAFewFansStillShowARow() {
+        assertEquals(0, CrowdLayout.rows(14, 0));
+        assertEquals(0, CrowdLayout.rows(14, 0.03));
+        assertEquals(1, CrowdLayout.rows(14, 0.04), "min one row above 3%");
+        assertEquals(7, CrowdLayout.rows(14, 0.5));
+        assertEquals(14, CrowdLayout.rows(14, 1));
+        assertEquals(3, CrowdLayout.rows(6, 0.5));
+        int last = 0;
+        for (double f = 0; f <= 1.0001; f += 0.05) {
+            int r = CrowdLayout.rows(14, f);
+            assertTrue(r >= last);
+            last = r;
+        }
+    }
+
+    @Test
+    void sectionsCheerTheirOwnSideAndGroanMutedAtTheOther() {
+        double homeEnd = CrowdLayout.homeShareAt(-60, 52.5, false);
+        double awayPocket = CrowdLayout.homeShareAt(60, 52.5, false);
+        assertEquals(0.8, CrowdLayout.reaction(0.8, true, homeEnd), 1e-12);
+        assertEquals(-0.4, CrowdLayout.reaction(0.8, false, homeEnd), 1e-12, "muted groan");
+        assertEquals(0.8, CrowdLayout.reaction(0.8, false, awayPocket), 1e-12, "the away pocket cheers its goal");
+        assertTrue(CrowdLayout.reaction(0.8, true, awayPocket) < 0);
+        assertEquals(0.2, CrowdLayout.homeShareAt(10, 52.5, true), 1e-12, "neutral: split by half");
+        assertEquals(0.8, CrowdLayout.homeShareAt(-10, 52.5, true), 1e-12);
     }
 }

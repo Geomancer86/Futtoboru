@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 import com.rndmodgames.futtoboru.ui.gfx.TickGate;
 
@@ -48,7 +49,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
 
     /** Far bank: first row behind the far touchline, last row, row and place spacing, metres. */
     static final double FAR_FRONT_M = 2.7;
-    static final double FAR_BACK_M = 9.3;
+    static final double FAR_BACK_M = FAR_FRONT_M + (CrowdLayout.MAX_ROWS_TOUCHLINE - 1) * 0.75;
     static final double ROW_M = 0.75;
     static final double PLACE_M = 0.55;
     /**
@@ -69,7 +70,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     static final double END_M = 14;
     /** Banks behind the goals (E-21-CROWD): first and last row behind the goal line, metres. */
     static final double GOAL_FRONT_M = 2.7;
-    static final double GOAL_BACK_M = 9.3;
+    static final double GOAL_BACK_M = GOAL_FRONT_M + (CrowdLayout.MAX_ROWS_END - 1) * 0.55;
 
     protected final ViewFrame view;
     private final boolean near;
@@ -150,6 +151,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             ViewColors.white(batch);
         }
         double width = cam.orthoWidth();
+        double halfLength = view.pitch().halfLength();
         GoalMoment moment = view.moment();
         double now = frame.viewSeconds();
         for (int i = 0; i < count; i++) {
@@ -158,8 +160,12 @@ public class CrowdPass extends EntitySystem implements DrawPass {
                 continue;
             }
             double cheer = moment.cheer(xs[i], now);
+            if (cheer > 0 && moment.side() != null) {
+                cheer = CrowdLayout.reaction(cheer, moment.side() == Team.HOME,
+                        CrowdLayout.homeShareAt(xs[i], halfLength, view.crowdNeutral()));
+            }
             double base = simulated ? sim.moodAt(xs[i], ys[i]) : mood;
-            int m = mood(cheer > base ? cheer : base, thresholds[i]);
+            int m = mood(cheer > 0 ? Math.max(cheer, base) : cheer < 0 ? Math.min(cheer, base) : base, thresholds[i]);
             moodCounts[m]++;
             drawn++;
             if (batch == null) {
@@ -224,15 +230,17 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         double hl = pitch.halfLength() + END_M;
         double hw = pitch.halfWidth();
         int places = (int) Math.ceil(2 * hl / PLACE_M);
-        int rows = near ? NEAR_ROWS : (int) Math.floor((FAR_BACK_M - FAR_FRONT_M) / ROW_M) + 1;
+        // rows drawn = round(maxRows * fill), filled from the rope outward; each row's density is the fill (polish s2)
+        int rows = CrowdLayout.rows(near ? NEAR_ROWS : CrowdLayout.MAX_ROWS_TOUCHLINE, share);
         int endRows = near ? 0 : (int) Math.floor(2 * hw / ROW_M) + 1;
         int endPlaces = (int) Math.floor((GOAL_BACK_M - GOAL_FRONT_M) / PLACE_M) + 1;
-        int capacity = places * rows + endRows * endPlaces * 2;
+        int endDepth = near ? 0 : CrowdLayout.rows(endPlaces, endShare);
+        int capacity = places * rows + endRows * endDepth * 2;
         ensure(capacity);
         count = 0;
         // far to near (descending y): the far bank from its back row, the near line from the touchline outward
-        for (int r = 0; r < rows; r++) {
-            double y = near ? -(hw + NEAR_FRONT_M + r * NEAR_ROW_M) : hw + FAR_BACK_M - r * ROW_M;
+        for (int r = rows - 1; r >= 0; r--) {
+            double y = near ? -(hw + NEAR_FRONT_M + (rows - 1 - r) * NEAR_ROW_M) : hw + FAR_FRONT_M + r * ROW_M;
             double offset = (r & 1) * PLACE_M * 0.5;
             for (int k = 0; k < places; k++) {
                 double fill = rng.nextDouble();
@@ -261,7 +269,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             double offset = (r & 1) * PLACE_M * 0.5;
             for (int side = 0; side < 2; side++) {
                 double dir = side == 0 ? -1 : 1;
-                for (int k = 0; k < endPlaces; k++) {
+                for (int k = endPlaces - endDepth; k < endPlaces; k++) {
                     double fill = rng.nextDouble();
                     double jx = (rng.nextDouble() - 0.5) * PLACE_M * 0.6;
                     double jy = (rng.nextDouble() - 0.5) * ROW_M * 0.3;
