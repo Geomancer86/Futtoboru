@@ -16,6 +16,8 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -52,7 +54,8 @@ public final class DisciplineCases {
     public static final String INSOLENCE = "insolence";
     public static final String[] KINDS = { ABSENCE, LATE_TRAIN, DRINK, INSOLENCE };
 
-    public enum Answer { ACCEPT, FINE, LEAVE_OUT }
+    /** VH-5a: PLEDGE, RETREAT and RELEASE answer a drink case that asks for a choice ({@link DrinkHabits}). */
+    public enum Answer { ACCEPT, FINE, LEAVE_OUT, PLEDGE, RETREAT, RELEASE }
 
     private static GameData cachedFor;
     private static Map<String, Double> cached;
@@ -157,49 +160,96 @@ public final class DisciplineCases {
             double low = Math.max(0, (level - Spirits.of(p)) / level);
             // DIS-03: a soft book lets the trouble spread, a strict one keeps the men careful
             double chance = rules.get("man-week-rate") * (1 + rules.get("low-spirits-weight") * low) * RuleBook.rate(club);
+            // VH-5a: his drink habit moves the drink share of that chance (a club of average men offends as before)
+            chance *= habitScale(rules, club, p);
             if (r.nextDouble() >= chance || !Availability.isAvailable(p)) {
                 continue;
             }
-            DisciplineCase c = new DisciplineCase();
-            c.setId(nextId(game));
-            c.setClubId(club.getId());
-            c.setPlayerId(p.getId());
-            c.setKind(drawKind(r, rules, club));
-            c.setOffenceDate(today.toLocalDate().minusDays(1).atStartOfDay());
-            c.setRepeat(repeatOf(game, p, today, rules));
-            c.setFine(RuleBook.fineFor(club, c.getKind())); // DIS-03: the posted scale, not a draw
-            c.setNth(RuleBook.offencesThisYear(game, p, today) + 1);
-            game.getDisciplineCases().add(c);
-            if (c.getNth() >= RuleBook.HEARD_AT) {
-                heardByCommittee(game, club, c, p, today, messages);
-            } else if (TeamSheets.isManaged(club, game)) {
-                c.setReplyBy(today.toLocalDate().plusDays(rules.get("reply-days").longValue()).atTime(23, 59, 59));
-                Message letter = letter(c, p, today, club);
-                if (messages != null) {
-                    messages.deliverMessage(letter);
-                }
-                c.setLetterId(letter.getId());
-            } else {
-                answer(game, c, advise(game, c, root), today, null); // D31: the AI secretary, same function
-            }
-            return c;
+            return open(game, club, p, drawKind(r, rules, club, p), today, false, rules, root, messages);
         }
         return null;
     }
 
-    private static String drawKind(RandomSource r, Map<String, Double> rules, Club club) {
+    /** One offence recorded and handled: the letter (or the choice letter) for the player's club, the answer for an AI club. */
+    static DisciplineCase open(SaveGame game, Club club, Player p, String kind, LocalDateTime today, boolean relapse,
+            Map<String, Double> rules, RandomSource root, MessageManager messages) {
+        DisciplineCase c = new DisciplineCase();
+        c.setId(nextId(game));
+        c.setClubId(club.getId());
+        c.setPlayerId(p.getId());
+        c.setKind(kind);
+        c.setOffenceDate(today.toLocalDate().minusDays(1).atStartOfDay());
+        c.setRepeat(repeatOf(game, p, today, rules));
+        c.setFine(RuleBook.fineFor(club, c.getKind())); // DIS-03: the posted scale, not a draw
+        c.setNth(RuleBook.offencesThisYear(game, p, today) + 1);
+        c.setRelapse(relapse ? Boolean.TRUE : null);
+        // VH-5a: his second drink offence of the year, or a broken pledge, asks for a choice (not the three answers)
+        c.setDrinkChoice(DRINK.equals(kind) && (relapse || drinkOffencesThisYear(game, p, today) >= 1) ? Boolean.TRUE : null);
+        game.getDisciplineCases().add(c);
+        if (c.getNth() >= RuleBook.HEARD_AT) {
+            heardByCommittee(game, club, c, p, today, messages);
+        } else if (TeamSheets.isManaged(club, game)) {
+            c.setReplyBy(today.toLocalDate().plusDays(rules.get("reply-days").longValue()).atTime(23, 59, 59));
+            Message letter = letter(game, c, p, today, club);
+            if (messages != null) {
+                messages.deliverMessage(letter);
+            }
+            c.setLetterId(letter.getId());
+        } else {
+            answer(game, c, advise(game, c, root), today, null); // D31: the AI secretary, same function
+        }
+        return c;
+    }
+
+    /** VH-5a: a pledged man broke it: a new drink case, answered by the letter's choice (or at once by an AI club). */
+    static DisciplineCase relapse(SaveGame game, Club club, Player p, LocalDateTime today, RandomSource root,
+            MessageManager messages) {
+        return open(game, club, p, DRINK, today, true, rules(), root, messages);
+    }
+
+    /** @return how many drink offences the man has on the books this football year */
+    static int drinkOffencesThisYear(SaveGame game, Player p, LocalDateTime day) {
+        int year = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.footballYear(day);
+        int n = 0;
+        for (DisciplineCase c : game.getDisciplineCases()) {
+            if (DRINK.equals(c.getKind()) && p.getId().equals(c.getPlayerId()) && c.getOffenceDate() != null
+                    && com.rndmodgames.futtoboru.engine.committee.CommitteeManager.footballYear(c.getOffenceDate()) == year) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** VH-5a: his chance of an offence over an average man's: the drink part of the weights moves with his habit. */
+    static double habitScale(Map<String, Double> rules, Club club, Player p) {
+        double other = 0;
+        for (String k : KINDS) {
+            if (!DRINK.equals(k)) {
+                other += rules.get("kind-" + k);
+            }
+        }
+        double drink = weight(rules, DRINK, club);
+        return (other + drink * DrinkHabits.factor(p)) / (other + drink);
+    }
+
+    private static String drawKind(RandomSource r, Map<String, Double> rules, Club club, Player p) {
         double total = 0;
         for (String k : KINDS) {
-            total += weight(rules, k, club);
+            total += weight(rules, k, club, p);
         }
         double x = r.nextDouble() * total;
         for (String k : KINDS) {
-            x -= weight(rules, k, club);
+            x -= weight(rules, k, club, p);
             if (x < 0) {
                 return k;
             }
         }
         return KINDS[0];
+    }
+
+    private static double weight(Map<String, Double> rules, String kind, Club club, Player p) {
+        double w = weight(rules, kind, club);
+        return DRINK.equals(kind) ? w * DrinkHabits.factor(p) : w;
     }
 
     private static double weight(Map<String, Double> rules, String kind, Club club) {
@@ -279,9 +329,12 @@ public final class DisciplineCases {
      */
     public static Answer advise(SaveGame game, DisciplineCase c, RandomSource root) {
         Map<String, Double> rules = rules();
+        Player p = playerOf(game, c);
+        if (c.isDrinkChoice() && p != null) {
+            return DrinkHabits.advise(game.getClubById(c.getClubId()), p); // VH-5a: by the rule book and the purse, no dice
+        }
         RandomSource r = root.fork("discipline-answer:" + c.getClubId() + ":" + c.getId());
         double lenient = r.nextDouble();
-        Player p = playerOf(game, c);
         if (p == null) {
             return Answer.ACCEPT;
         }
@@ -314,8 +367,28 @@ public final class DisciplineCases {
             return null;
         }
         Map<String, Double> rules = rules();
+        // VH-5a: a release that cannot be done (squad at eleven, no money) falls back to the rule book's fine
+        if (a == Answer.RELEASE && (MidSeasonRelease.whyNot(club, p) != null
+                || !MidSeasonRelease.release(game, club, p, today, TeamSheets.isManaged(club, game)))) {
+            a = Answer.FINE;
+            c.setAnswer(a.name());
+        }
         switch (a) {
+            case RELEASE -> {
+                // gone: the club pays him up (MidSeasonRelease); a man released for drink is no longer its habit
+            }
+            case PLEDGE -> DrinkHabits.pledge(club, p, today);
+            case RETREAT -> {
+                if (CandidateSources.canAfford(club, DrinkHabits.defaults().get("retreat-pence").intValue())) {
+                    DrinkHabits.retreat(club, p, today);
+                } else {
+                    a = Answer.PLEDGE; // cannot pay for the stay: he takes the pledge instead
+                    c.setAnswer(a.name());
+                    DrinkHabits.pledge(club, p, today);
+                }
+            }
             case FINE -> {
+                DrinkHabits.fined(p);
                 Spirits.fine(p);
                 BigDecimal fine = c.getFine() != null ? c.getFine() : BigDecimal.ZERO;
                 // FIX-RED5: booked once as a one-off income line (otherIncome), so the books explain the balance
@@ -394,8 +467,11 @@ public final class DisciplineCases {
         });
     }
 
-    private static Message letter(DisciplineCase c, Player p, LocalDateTime today, Club club) {
+    private static Message letter(SaveGame game, DisciplineCase c, Player p, LocalDateTime today, Club club) {
         String name = TeamSheets.nameOf(p);
+        if (c.isDrinkChoice()) {
+            return drinkLetter(game, c, p, today, club, name);
+        }
         StringBuilder text = new StringBuilder(LanguageModLoader.format(kindKey(c.getKind()), name, day(c.getOffenceDate())));
         if (c.isRepeat()) {
             text.append(" ").append(LanguageModLoader.getValue("discipline_repeat"));
@@ -412,6 +488,23 @@ public final class DisciplineCases {
         return m;
     }
 
+    /** VH-5a: the choice letter of a second drink offence or a broken pledge: why it comes, the trainer's note, the choices. */
+    private static Message drinkLetter(SaveGame game, DisciplineCase c, Player p, LocalDateTime today, Club club,
+            String name) {
+        StringBuilder text = new StringBuilder(LanguageModLoader.format(
+                c.isRelapse() ? "drink_letter_relapse" : "drink_letter_second", name, day(c.getOffenceDate())));
+        text.append("\n").append(LanguageModLoader.format("drink_note_line", name,
+                LanguageModLoader.getValue(DrinkHabits.noteKey(game, p))));
+        text.append("\n").append(LanguageModLoader.format("rules_letter_scale",
+                LanguageModLoader.getValue(RuleBook.scaleKey(RuleBook.scaleOf(club))), Money.format(c.getFine()),
+                GameFormat.integer(c.getNth())));
+        Message m = base(MSG_CASE, LanguageModLoader.format("drink_letter_title", name,
+                GameFormat.mediumDate(c.getOffenceDate().toLocalDate())), text.toString(), today);
+        m.setActionData(c.getId());
+        ReplyMarks.mark(m, c.getReplyBy().toLocalDate());
+        return m;
+    }
+
     private static Message followUp(DisciplineCase c, Player p, Answer a, LocalDateTime today) {
         String name = TeamSheets.nameOf(p);
         String key = a.name().toLowerCase(java.util.Locale.ROOT);
@@ -419,6 +512,9 @@ public final class DisciplineCases {
         String text = LanguageModLoader.format(switch (a) {
             case FINE -> "discipline_him_fine";
             case LEAVE_OUT -> "discipline_him_leave_out";
+            case PLEDGE -> "discipline_him_pledge";
+            case RETREAT -> "discipline_him_retreat";
+            case RELEASE -> "discipline_him_release";
             default -> "discipline_him_accept";
         }, name,
                 LanguageModLoader.getValue(Spirits.of(p) < 35 ? "discipline_mood_low" : "discipline_mood_ok"))

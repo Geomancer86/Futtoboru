@@ -31,6 +31,8 @@ public final class Availability {
         FA_SUSPENDED("availability_fa_suspended"),
         /** MOR-02: gone home, unhappy */
         AWAY("availability_away"),
+        /** VH-5a: in a retreat for the drink */
+        IN_RETREAT("availability_retreat"),
         /** CALL-UP (D44): away with his country for an international on that day */
         CALLED_UP("availability_called_up");
 
@@ -108,6 +110,12 @@ public final class Availability {
         if (player != null && player.getAwayUntil() != null && (date == null
                 || !date.toLocalDate().isAfter(player.getAwayUntil().toLocalDate()))) {
             return new Status(Reason.AWAY, null, 1);
+        }
+        if (player != null && player.getRetreatUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getRetreatUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getRetreatUntil().toLocalDate()) + 1;
+            return new Status(Reason.IN_RETREAT, null, (int) Math.max(1, left));
         }
         if (player != null && player.getCallUpDate() != null && (date == null ? player.isCallUpActive()
                 : date.toLocalDate().equals(player.getCallUpDate().toLocalDate()))) {

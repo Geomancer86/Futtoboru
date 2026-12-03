@@ -35,6 +35,27 @@ public class DisciplineCase implements Serializable {
     /** DIS-03: the man's offences this football year, this one included. */
     private Integer nth;
 
+    /** VH-5a: a drink case that asks for a choice (pledge / fine / retreat / release), not the three answers. */
+    private Boolean drinkChoice;
+    /** VH-5a: a pledged man broke his pledge. */
+    private Boolean relapse;
+
+    public boolean isDrinkChoice() {
+        return Boolean.TRUE.equals(drinkChoice);
+    }
+
+    public void setDrinkChoice(Boolean drinkChoice) {
+        this.drinkChoice = drinkChoice;
+    }
+
+    public boolean isRelapse() {
+        return Boolean.TRUE.equals(relapse);
+    }
+
+    public void setRelapse(Boolean relapse) {
+        this.relapse = relapse;
+    }
+
     public DisciplineCase() {
     }
 

@@ -191,7 +191,7 @@ public final class Treatments {
     // ------------------------------------------------------------------------------------------------ the rule
 
     /** @return true when {@code p} is one of his club's best {@link #BEST_ELEVEN} men by ability (ties by id) */
-    static boolean oneOfTheEleven(Club club, Player p) {
+    public static boolean oneOfTheEleven(Club club, Player p) {
         if (club == null || club.getPlayers() == null || p == null) {
             return false;
         }
