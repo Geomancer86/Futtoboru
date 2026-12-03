@@ -127,6 +127,35 @@ class AiSystemsTest {
 
     // ---- perception ---------------------------------------------------------------------------------------------
 
+    /** A-06: counter-based noise, so a belief's value does not depend on which beliefs were read before it. */
+    @Test
+    void lazyBeliefsDoNotDependOnReadOrder() {
+        AiParams ap = new PhysicsParams().ai;
+        double[] snap = new double[4 * 4];
+        for (int j = 0; j < snap.length; j++) {
+            snap[j] = j * 1.5 - 7;
+        }
+        double[] ball = {3, -2, 0.1, 4, 1, 0};
+        PerceptionComponent a = new PerceptionComponent(4);
+        PerceptionComponent b = new PerceptionComponent(4);
+        a.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 100L, ball);
+        b.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 100L, ball);
+        double ax3 = a.vx(3);
+        double ay0 = a.y(0);
+        for (int j = 3; j >= 0; j--) {
+            assertEquals(b.vy(j), a.vy(j), 0);
+            assertEquals(b.x(j), a.x(j), 0);
+        }
+        assertEquals(b.vx(3), ax3, 0);
+        assertEquals(b.y(0), ay0, 0);
+        assertEquals(0.5, a.x(1), 0, "his own entry is the truth");
+        assertEquals(2, a.vy(1), 0);
+        assertNotEquals(snap[0], a.x(0), "others are seen with noise");
+        assertEquals(a.ballX, b.ballX, 0);
+        b.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 101L, ball);
+        assertNotEquals(a.x(0), b.x(0), "a new snapshot tick draws new noise");
+    }
+
     @Test
     void perceptionIsDelayedNoisyAndStaggered() {
         Match m = new Match(7, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45);
@@ -147,7 +176,7 @@ class AiSystemsTest {
             if (pc.seenTick == tick - p.ai.reactionTicks) {
                 refreshed++;
                 BodyComponent me = m.players[i].getComponent(BodyComponent.class);
-                assertEquals(me.prevX, pc.x[i], 0, "his own position is the truth (as perception saw it, before moving)");
+                assertEquals(me.prevX, pc.x(i), 0, "his own position is the truth (as perception saw it, before moving)");
             } else {
                 long age = tick - p.ai.reactionTicks - pc.seenTick;
                 assertTrue(age > 0 && age < p.thinkEveryTicks, "refreshed at the think rate: age " + age);

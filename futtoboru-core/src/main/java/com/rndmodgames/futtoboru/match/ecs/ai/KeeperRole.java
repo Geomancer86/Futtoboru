@@ -50,11 +50,11 @@ final class KeeperRole {
             if (j == h || c.side[j] != c.side[h] || !c.onField(j)) {
                 continue;
             }
-            double d = AiGeometry.dist(b.x, b.y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(b.x, b.y, pc.x(j), pc.y(j));
             if (d < 8 || d > 30) {
                 continue;
             }
-            double open = r.nearestOpponent(pc, c.side[h], pc.x[j], pc.y[j]);
+            double open = r.nearestOpponent(pc, c.side[h], pc.x(j), pc.y(j));
             double score = Math.min(1, open / 10) * (1 - d / 40);
             if (open > 7 && score > bestScore) {
                 bestScore = score;
@@ -62,7 +62,7 @@ final class KeeperRole {
             }
         }
         if (best >= 0) {
-            c.act[h].set(ActionIntent.THROW_IN, pc.x[best], pc.y[best], 0, 0.6, c.armTicks);
+            c.act[h].set(ActionIntent.THROW_IN, pc.x(best), pc.y(best), 0, 0.6, c.armTicks);
         } else {
             double ty = b.y >= 0 ? c.hw * 0.5 : -c.hw * 0.5;
             c.act[h].set(ActionIntent.CLEAR, c.clearX(b.x + s * 50, s), ty, 0, 1, c.armTicks);
