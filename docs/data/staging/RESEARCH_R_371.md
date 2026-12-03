@@ -25,3 +25,11 @@ Johor Darul Ta'zim, Gol Gohar, Chadormalou, Fajr Sepasi, Kheybar, Paykan, Shams 
 1. R-371B: the remaining 131 names (page titles from each league page: Iran Persian Gulf Pro League, Qatar, UAE, Tunisia Ligue 1, Algeria Ligue 1, Uzbekistan Super League, Thai League 1 rest, Nigeria rest, Iraq rest, V.League rest, Indian Super League rest, then the CAF Champions League 2026-27 small clubs).
 2. Coordinates for the grounds (pages read printed them only for a few).
 3. A check that the CF Montreal -> `montreal-impact-apsl` alias and the `fc-tulsa` / `tulsa-roughnecks` separation hold, by a PM decision.
+
+## Fold (R-371, 2026-12-03)
+- `incoming/R-371/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
