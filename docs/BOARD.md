@@ -32,6 +32,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-01 (producer HIGH): build the INBOX_DELEGATION December slice — Recruitment + Friendly categories, InboxDelegate.choose chooser (word+stars), on-letter "Hand to…" + standing policy, answered-thread stamp, Responsibilities card on person page; additive, no save bump; player path only | WORKSTATION | `ws/DELEG-01` | 2026-12-02 |
 | AMATEUR-PRO amateurs can be offered a professional / semi-professional contract (playtest, handed over by WS, D31) | BOOK3PRO | `b3/AMATEUR-PRO` | 2026-12-02 |
 | STAT-WIDGETS watch screen: movable, persistent match-stat panels (producer pick; WS named it open) | BOOK3PRO | `b3/STAT-WIDGETS` | 2026-12-02 |
+| AGE-01 ageing + retirement at the 1 May rollover (WS handover; blocks season 2 / PK-01): yearly age curve on attributes, retirements (player + AI clubs, one path), "Retired" in the close-season letter | BOOK3PRO | `b3/AGE-01` | 2026-12-02 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
