@@ -1,0 +1,62 @@
+[
+  {
+    "id": "arthur-wilkinson-1868",
+    "firstName": "Arthur",
+    "lastName": "Wilkinson",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Wilkinson_(footballer)"
+    ],
+    "notes": "R-388: Wikipedia \"born in 1868\" (no day); Accrington 1888-90 infobox, table row 1890-91 Football League 2 apps 1 goal, FA Cup 3 apps. Country not stated by the page; set from the club (check)."
+  },
+  {
+    "id": "robert-macbeth-1862",
+    "firstName": "Robert",
+    "lastName": "Macbeth",
+    "born": "1862",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Macbeth"
+    ],
+    "notes": "R-388: Wikipedia Robert Macbeth, born Q2 1862 (no day); table row Accrington 1890-91 League 3 apps 0 goals; infobox also lists Grimsby Town 1891 and Burton Swifts 1892. Country is a guess from the surname/club history (the page excerpt read did not state it): check."
+  },
+  {
+    "id": "luther-pemberton-1866-02-21",
+    "firstName": "Luther",
+    "lastName": "Pemberton",
+    "born": "1866-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luther_Pemberton"
+    ],
+    "notes": "R-388: Wikipedia Luther Pemberton, born 21 Feb 1866; table rows Accrington 1889-90 (20 League apps, 3 FA Cup) and 1890-91 (9 League apps, 0 goals). Country set from the club (check)."
+  },
+  {
+    "id": "joe-barr-1868",
+    "firstName": "Joe",
+    "lastName": "Barr",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Barr_(footballer)"
+    ],
+    "notes": "R-388: Wikipedia Joseph Hilrick Barr, born 1868 (year only); \"He joined Accrington in 1891\", table row 1891-92 League 12 apps 0 goals (Port Vale footballer). Not shown to be the staged joe-barr-1865 (Rotherham Town 1893, placeholder): kept apart. Country set from the club (check)."
+  },
+  {
+    "id": "joseph-irvine-1865",
+    "firstName": "Joseph",
+    "lastName": "Irvine",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Irvine"
+    ],
+    "notes": "R-388: Wikipedia Joseph Irvine, Accrington 1891-92 infobox, 16 apps 7 goals (Joyce 2004); the page gives no birth date (Wikidata shows a 1850-01-01 placeholder date that the page does not print), so 1865 placeholder. Country set from the club (check)."
+  }
+]

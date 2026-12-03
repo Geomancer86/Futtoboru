@@ -1,0 +1,23 @@
+[
+  {
+    "club": "accrington",
+    "ground": "thorneyholme-road",
+    "players": [
+      "arthur-wilkinson-1868",
+      "john-sneddon-1865-2",
+      "robert-macbeth-1862",
+      "jonathan-wilkinson-1859",
+      "luther-pemberton-1866-02-21",
+      "william-shuttleworth-1865"
+    ],
+    "notes": "R-388: Wikipedia player-page table rows / infobox spans (en.wikipedia.org API read 2026-12-03; a page naming the man with his season at the club). 1890-91 table rows: Arthur Wilkinson (2 League apps), John Sneddon (1 app), Robert Macbeth (3 apps), Jonathan Wilkinson (1 app), Luther Pemberton (9 apps); William Shuttleworth only as the span Accrington 1890-93 on his page (unverified, span only). Sources: https://en.wikipedia.org/wiki/Arthur_Wilkinson_(footballer), https://en.wikipedia.org/wiki/John_Sneddon, https://en.wikipedia.org/wiki/Robert_Macbeth, https://en.wikipedia.org/wiki/Jonathan_Wilkinson_(footballer), https://en.wikipedia.org/wiki/Luther_Pemberton, https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)"
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "bob-brand-1865"
+    ],
+    "notes": "R-388: Wikipedia player-page table rows / infobox spans (en.wikipedia.org API read 2026-12-03; a page naming the man with his season at the club). Bob Brand (core bob-brand-1865): table row Derby County 1890-91, 3 League apps, \"in 1891 he returned to Sunderland Albion\". Source: https://en.wikipedia.org/wiki/Bob_Brand"
+  }
+]
