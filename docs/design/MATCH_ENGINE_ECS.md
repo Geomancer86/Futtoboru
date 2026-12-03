@@ -44,7 +44,7 @@ taught these lessons. We take the ideas, not code or details.
 | **Lessons on Box2D** | Per-body JNI reads every step become a large cost as body counts grow. We have only ~25 bodies, so the decisive reason to drop it is another one (3.1: cross-machine bits). |
 
 ### 1.2 From our prototype (`match/engine/**`, `MatchEngineScreen`, `MatchEngineDebugScreen`)
-**Status:** `match/engine/**` and the Box2D / gdx-ai dependencies are still in the tree; their removal is E-21m (pending).
+**Status:** `match/engine/**` and the Box2D / gdx-ai dependencies were removed by E-21m (fe2a6bca).
 
 | Keep | Drop / fix |
 |---|---|
@@ -83,7 +83,7 @@ MatchInput (V2 §3) + rng = game.random().fork("match:" + matchKey)
 
 - **Package** `com.rndmodgames.futtoboru.match.ecs` (sim, no `com.badlogic.gdx.graphics` imports, enforced by a
   guard test like `LoggingStyleGuardTest`) and `match.ecs.view` (draw passes). The old `match.engine` is deleted at
-  E-21. (**Status:** not deleted yet; E-21m is pending.)
+  E-21. (**Status:** deleted by E-21m, fe2a6bca.)
 - **Fixed step.** Recommended **30 Hz** for bodies, contacts and laws, **ball integrated in 2 substeps (60 Hz)**,
   AI thinking at **10 Hz** (each player every 3rd tick, offset by index so the cost is flat). A 90-minute match is
   162,000 ticks. 60 Hz everywhere is the fallback if 30 Hz feels coarse in the viewer (cost x2, section 6).
