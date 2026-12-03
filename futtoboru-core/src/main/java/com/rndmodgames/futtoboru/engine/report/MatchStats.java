@@ -118,19 +118,6 @@ public final class MatchStats {
     }
 
     /**
-     * ECS-INJ: the saved stats {@code saved} with the men hurt of each side set to {@code home} / {@code away} (the
-     * match's list of men hurt, so the stats and the list agree); {@code saved} as it is when it does not decode.
-     */
-    public static String withInjuries(String saved, int home, int away) {
-        MatchStats s = decode(saved);
-        if (s == null) {
-            return saved;
-        }
-        s.set(Row.INJURIES, home, away);
-        return s.encode();
-    }
-
-    /**
      * @return the stats of a saved form ({@code T2:}, or the older {@code T1:} whose missing rows stay unknown), null
      *         when it is not one this version reads
      */
@@ -209,6 +196,7 @@ public final class MatchStats {
         int[] corners = new int[2], freeKicks = new int[2], passes = new int[2], found = new int[2],
                 fair = new int[2], tackles = new int[2];
         long[] ballControl = null;
+        java.util.Set<Integer> hurtRefs = new java.util.HashSet<>();
         boolean counted = false;
         long[] held = new long[2];
         long lastTick = 0;
@@ -259,7 +247,8 @@ public final class MatchStats {
                     }
                     break;
                 case INJURY:
-                    if (side >= 0) {
+                    // ECS-INJ: men hurt, each once (a knock then carried off is one man), as the match's list has them
+                    if (side >= 0 && (e.actor() < 0 || hurtRefs.add(e.actor()))) {
                         injuries[side]++;
                     }
                     break;

@@ -63,10 +63,11 @@ class EcsParityMatchTest extends BaseTest {
             assertEquals(count(log, MatchEventType.SAVE, t), s.value(MatchStats.Row.SAVES, h), t + " saves");
             assertEquals(count(log, MatchEventType.CORNER, t), s.value(MatchStats.Row.CORNERS, h), t + " corners");
             assertEquals(count(log, MatchEventType.FOUL, t), s.value(MatchStats.Row.FOULS, h), t + " fouls");
-            // ECS-INJ: the stats count the men on the match's list of men hurt (each man once)
+            // ECS-INJ: the stats count the men hurt in play, each once: the list's in-play records
             List<com.rndmodgames.futtoboru.data.MatchInjury> hurt = h ? match.getHomeInjuries()
                     : match.getAwayInjuries();
-            assertEquals(hurt.size(), s.value(MatchStats.Row.INJURIES, h), t + " hurt");
+            assertEquals(hurt.stream().filter(com.rndmodgames.futtoboru.data.MatchInjury::isInPlay).count(),
+                    s.value(MatchStats.Row.INJURIES, h), t + " hurt");
             assertEquals(count(log, MatchEventType.OFFSIDE_APPEAL, t.other()), s.value(MatchStats.Row.OFFSIDES, h),
                     t + " offsides");
         }
@@ -124,7 +125,8 @@ class EcsParityMatchTest extends BaseTest {
                 List<Long> ids = new ArrayList<>();
                 Set<Long> inPlay = new HashSet<>();
                 for (com.rndmodgames.futtoboru.data.MatchInjury i : list) {
-                    assertFalse(ids.contains(i.getPersonId()), "counted twice: " + i.getPersonId());
+                    assertFalse(i.getPersonId() != null && ids.contains(i.getPersonId()),
+                            "counted twice: " + i.getPersonId()); // null: a stand-in, unnamed
                     ids.add(i.getPersonId());
                     if (i.isInPlay()) {
                         inPlay.add(i.getPersonId());
@@ -143,10 +145,14 @@ class EcsParityMatchTest extends BaseTest {
                     }
                 }
                 assertTrue(ids.containsAll(eventMen), t + " every man the engine hurt is on the list");
+                Set<Integer> refs = new HashSet<>();
+                log.of(MatchEventType.INJURY).stream().filter(e -> e.side() == t).forEach(e -> refs.add(e.actor()));
+                assertEquals(refs.size(), list.stream().filter(com.rndmodgames.futtoboru.data.MatchInjury::isInPlay)
+                        .count(), t + " one in-play record per man the engine hurt, stand-ins too");
             }
             for (com.rndmodgames.futtoboru.data.MatchInjury r : rolledHome) {
                 if (EcsMatchEngineAdapter.hurtShare(r, com.rndmodgames.futtoboru.engine.injuries.InjuryRules.current()) > 0) {
-                    assertTrue(match.getHomeInjuries().stream().anyMatch(i -> i.getPersonId().equals(r.getPersonId())),
+                    assertTrue(match.getHomeInjuries().stream().anyMatch(i -> r.getPersonId().equals(i.getPersonId())),
                             "a man played weakened stays on the list");
                 }
             }
