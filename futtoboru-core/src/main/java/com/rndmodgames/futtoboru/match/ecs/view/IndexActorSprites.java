@@ -23,7 +23,7 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  * <li><b>Animation</b> ({@link #motion}): down -> {@code fall} (once, from the moment he went down), then
  * {@code injured} (lying, looped) if he is hurt; injury "off" -> {@code injured}; moving -> {@code run} (or
  * {@code charge} while charging), its frame rate from the speed ({@link #RUN_REFERENCE_MPS} = the baked rate);
- * otherwise {@code idle}. Slot 0 uses the keeper set (G2; no charge or injured frames there: run, and the last fall
+ * otherwise {@code idle}. The keeper (his side's keeper slot, VIEW-NOKEEPER) uses the keeper set (G2; no charge or injured frames there: run, and the last fall
  * frame). Officials walk (rate from speed) or stand.</li>
  * <li><b>Direction</b> ({@link #direction(ActorSprites.Pose, int, boolean)}): a scene's locked facing (pre-match), else
  * his running direction (the velocity, not the body's lagging facing), else toward the ball when standing, else the
@@ -371,7 +371,7 @@ public final class IndexActorSprites implements ActorSprites {
                 p.viewPixelsPerMetre);
         Loaded sheet = set[SpriteScale.sheet(choice)];
         ensure(p.key);
-        boolean diveKeeper = !official && p.index == 0 && (p.diving || p.dived);
+        boolean diveKeeper = !official && p.keeps() && (p.diving || p.dived);
         int diveNow = !diveKeeper ? 0 : p.diving ? 1 : 2;
         if (diveNow != diveState[p.key]) {
             if (diveNow == 1) {
@@ -395,7 +395,7 @@ public final class IndexActorSprites implements ActorSprites {
         }
         wasDown[p.key] = down;
         double speed = p.speed();
-        boolean keeper = !official && p.index == 0;
+        boolean keeper = !official && p.keeps();
         Motion m = p.handshake && !official && !down ? Motion.HANDSHAKE
                 : p.arms && !official && !down ? Motion.ARMS
                 : p.celebrate && !official && !down ? Motion.CELEBRATE

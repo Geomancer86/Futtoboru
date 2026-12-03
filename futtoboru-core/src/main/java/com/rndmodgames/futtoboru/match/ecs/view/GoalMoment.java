@@ -90,17 +90,27 @@ public final class GoalMoment {
      * of the side the goal counts for, for {@link #CELEBRATE_S} seconds.
      */
     public boolean celebrating(Team team, int slot, double now) {
+        return celebrating(team, slot, slot == 0, now);
+    }
+
+    /** VIEW-NOKEEPER: {@link #celebrating(Team, int, double)} with who keeps goal said ({@code keeper}); none may. */
+    public boolean celebrating(Team team, int slot, boolean keeper, double now) {
         double a = age(now);
         if (side == null || team != side || a < 0 || a >= CELEBRATE_S) {
             return false;
         }
-        return slot != 0 || MatchEvent.ref(team.ordinal(), slot) == scorerRef;
+        return !keeper || MatchEvent.ref(team.ordinal(), slot) == scorerRef;
     }
 
     /** ANIM-01: the outfield men of the side that conceded stand dejected for {@link #DEJECTED_S} after the goal. */
     public boolean dejected(Team team, int slot, double now) {
+        return dejected(team, slot, slot == 0, now);
+    }
+
+    /** VIEW-NOKEEPER: {@link #dejected(Team, int, double)} with who keeps goal said ({@code keeper}). */
+    public boolean dejected(Team team, int slot, boolean keeper, double now) {
         double a = age(now);
-        return side != null && team != side && slot != 0 && a >= 0 && a < DEJECTED_S;
+        return side != null && team != side && !keeper && a >= 0 && a < DEJECTED_S;
     }
 
     /** The banner's opacity 0..1 (0 when none is showing). */
