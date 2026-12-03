@@ -454259,9 +454259,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7342486"
+      "https://www.wikidata.org/wiki/Q7342486",
+      "https://en.wikipedia.org/wiki/Robert_Buchanan_(footballer,_born_1867)",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
     ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
+    "notes": "R-405: Wikidata P54 member-of statement places him at burnley with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label. R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
   },
   {
     "id": "william-ryan-1865",
@@ -454415,9 +454418,14 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4721712"
+      "https://www.wikidata.org/wiki/Q4721712",
+      "https://en.wikipedia.org/wiki/Alf_Littlehales",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
     ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at stoke with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
+    "notes": "R-405: Wikidata P54 member-of statement places him at stoke with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label. R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
   },
   {
     "id": "arthur-evans-1869",
@@ -454694,5 +454702,1218 @@
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_West_Bromwich_Albion_F.C._season"
     ],
     "notes": "R-405: named on the Wikipedia 1893-94 season/club page cited as one of west-bromwich-albion players that season (squad table or match scorers). Name as printed there; no birth printed. No birth date on Wikidata: 1865 is a placeholder (Burnley precedent). Nationality not read: country defaults to England (R-01 precedent), to be corrected from a page that states it."
+  },
+  {
+    "id": "alex-hall-tottenham-hotspur-1865",
+    "firstName": "Alex",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "alf-hobson-swindon-town-1865",
+    "firstName": "Alf",
+    "lastName": "Hobson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "alf-jenner-new-brompton-1865",
+    "firstName": "Alf",
+    "lastName": "Jenner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "alf-meager-new-brompton-1865",
+    "firstName": "Alf",
+    "lastName": "Meager",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "arthur-dibsdale-swindon-town-1865",
+    "firstName": "Arthur",
+    "lastName": "Dibsdale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "arthur-nineham-1873",
+    "firstName": "Arthur",
+    "lastName": "Nineham",
+    "born": "1873-07-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Nineham",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "arthur-rule-new-brompton-1865",
+    "firstName": "Arthur",
+    "lastName": "Rule",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bert-vowles-swindon-town-1865",
+    "firstName": "Bert",
+    "lastName": "Vowles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bert-walman-swindon-town-1865",
+    "firstName": "Bert",
+    "lastName": "Walman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bill-furby-southampton-1865",
+    "firstName": "Bill",
+    "lastName": "Furby",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bill-joyce-1877",
+    "firstName": "Bill",
+    "lastName": "Joyce",
+    "born": "1877-04-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Joyce",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "billy-fleming-tottenham-hotspur-1865",
+    "firstName": "Billy",
+    "lastName": "Fleming",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "billy-griffin-swindon-town-1865",
+    "firstName": "Billy",
+    "lastName": "Griffin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bob-brown-1869",
+    "firstName": "Bob",
+    "lastName": "Brown",
+    "born": "1869",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1869)",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. Nationality flag not shown on the page: club country used (check)."
+  },
+  {
+    "id": "bob-donaldson-luton-town-1865",
+    "firstName": "Bob",
+    "lastName": "Donaldson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Donaldson"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865. R-408: Wikidata P54 span (full statement, with start and end years) at Luton Town, seasons 1897-98 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "bob-fulton-swindon-town-1865",
+    "firstName": "Bob",
+    "lastName": "Fulton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "bob-kiddle-1869",
+    "firstName": "Bob",
+    "lastName": "Kiddle",
+    "born": "1869-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kiddle",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "charles-lanham-tottenham-hotspur-1865",
+    "firstName": "Charles",
+    "lastName": "Lanham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "charlie-done-swindon-town-1865",
+    "firstName": "Charlie",
+    "lastName": "Done",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "charlie-shelwood-swindon-town-1865",
+    "firstName": "Charlie",
+    "lastName": "Shelwood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "charlie-williams-swindon-town-1865",
+    "firstName": "Charlie",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "chris-lawless-swindon-town-1865",
+    "firstName": "Chris",
+    "lastName": "Lawless",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "cliff-hamlin-swindon-town-1865",
+    "firstName": "Cliff",
+    "lastName": "Hamlin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "dan-pellatt-new-brompton-1865",
+    "firstName": "Dan",
+    "lastName": "Pellatt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "david-hamer-southampton-1865",
+    "firstName": "David",
+    "lastName": "Hamer",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "david-hutcheson-new-brompton-1865",
+    "firstName": "David",
+    "lastName": "Hutcheson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "david-steven-1878",
+    "firstName": "David",
+    "lastName": "Steven",
+    "born": "1878-03-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Steven",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "dick-jones-swindon-town-1865",
+    "firstName": "Dick",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "donald-mckay-1875",
+    "firstName": "Donald",
+    "lastName": "McKay",
+    "born": "1875",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_McKay_(footballer)",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "edwin-downie-tottenham-hotspur-1865",
+    "firstName": "Edwin",
+    "lastName": "Downie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "ernie-payne-tottenham-hotspur-1865",
+    "firstName": "Ernie",
+    "lastName": "Payne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "ernie-taylor-1871",
+    "firstName": "Ernie",
+    "lastName": "Taylor",
+    "born": "1871-07-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Taylor_(footballer,_born_1871)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "frank-paynter-swindon-town-1865",
+    "firstName": "Frank",
+    "lastName": "Paynter",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "frank-wilson-tottenham-hotspur-1865",
+    "firstName": "Frank",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "fred-hayter-southampton-1865",
+    "firstName": "Fred",
+    "lastName": "Hayter",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "fred-hollands-1870",
+    "firstName": "Fred",
+    "lastName": "Hollands",
+    "born": "1870-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Hollands",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Millwall Athletic, seasons 1895-96 to 1895-96 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "fred-manning-new-brompton-1865",
+    "firstName": "Fred",
+    "lastName": "Manning",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "george-kemp-swindon-town-1865",
+    "firstName": "George",
+    "lastName": "Kemp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "george-marshall-1869",
+    "firstName": "George",
+    "lastName": "Marshall",
+    "born": "1869-07-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Marshall_(footballer,_born_1869)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "george-nash-swindon-town-1865",
+    "firstName": "George",
+    "lastName": "Nash",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "george-seeley-1877",
+    "firstName": "George",
+    "lastName": "Seeley",
+    "born": "1877-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Seeley_(footballer)",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "george-shenton-southampton-1865",
+    "firstName": "George",
+    "lastName": "Shenton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-buckland-new-brompton-1865",
+    "firstName": "Harry",
+    "lastName": "Buckland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-jerrom-swindon-town-1865",
+    "firstName": "Harry",
+    "lastName": "Jerrom",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-offer-southampton-1865",
+    "firstName": "Harry",
+    "lastName": "Offer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-southall-swindon-town-1865",
+    "firstName": "Harry",
+    "lastName": "Southall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-spackman-swindon-town-1865",
+    "firstName": "Harry",
+    "lastName": "Spackman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "harry-webb-swindon-town-1865",
+    "firstName": "Harry",
+    "lastName": "Webb",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "herbert-ward-1873",
+    "firstName": "Herbert",
+    "lastName": "Ward",
+    "born": "1873-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Ward_(sportsman)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "herbert-williamson-1871",
+    "firstName": "Herbert",
+    "lastName": "Williamson",
+    "born": "1871",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Williamson",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jack-angus-1868",
+    "firstName": "Jack",
+    "lastName": "Angus",
+    "born": "1868-12-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Angus_(footballer,_born_1868)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jack-barrett-1874",
+    "firstName": "Jack",
+    "lastName": "Barrett",
+    "born": "1874",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Barrett_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jack-dorkin-1866",
+    "firstName": "Jack",
+    "lastName": "Dorkin",
+    "born": "1866-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Dorkin",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "james-almond-1874",
+    "firstName": "James",
+    "lastName": "Almond",
+    "born": "1874-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Almond"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Swindon Town, seasons 1897-98 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "james-collins-tottenham-hotspur-1865",
+    "firstName": "James",
+    "lastName": "Collins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "james-devlin-tottenham-hotspur-1865",
+    "firstName": "James",
+    "lastName": "Devlin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "james-mair-tottenham-hotspur-1865",
+    "firstName": "James",
+    "lastName": "Mair",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "james-mckie-1873",
+    "firstName": "James",
+    "lastName": "McKie",
+    "born": "1873-04-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McKie_(footballer,_born_1873)",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "james-milliken-tottenham-hotspur-1865",
+    "firstName": "James",
+    "lastName": "Milliken",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "james-spellacy-southampton-1865",
+    "firstName": "James",
+    "lastName": "Spellacy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "jimmy-allen-tottenham-hotspur-1865",
+    "firstName": "Jimmy",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "jimmy-dale-1869",
+    "firstName": "Jimmy",
+    "lastName": "Dale",
+    "born": "1869-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Dale_(footballer)",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jimmy-davidson-1873",
+    "firstName": "Jimmy",
+    "lastName": "Davidson",
+    "born": "1873-10-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Davidson_(footballer,_born_1873)",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jimmy-hartley-1876",
+    "firstName": "Jimmy",
+    "lastName": "Hartley",
+    "born": "1876-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "jimmy-hayward-swindon-town-1865",
+    "firstName": "Jimmy",
+    "lastName": "Hayward",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "jimmy-munro-1870",
+    "firstName": "Jimmy",
+    "lastName": "Munro",
+    "born": "1870-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Swindon Town, seasons 1895-96 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "joe-dickenson-new-brompton-1865",
+    "firstName": "Joe",
+    "lastName": "Dickenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "joe-knowles-tottenham-hotspur-1865",
+    "firstName": "Joe",
+    "lastName": "Knowles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "joe-obrien-1875",
+    "firstName": "Joe",
+    "lastName": "O'Brien",
+    "born": "1875-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_O%27Brien_(footballer)"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Reading, seasons 1896-97 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "joe-rogers-southampton-1865",
+    "firstName": "Joe",
+    "lastName": "Rogers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "john-hodgkinson-1871",
+    "firstName": "John",
+    "lastName": "Hodgkinson",
+    "born": "1871",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hodgkinson_(footballer,_born_1871)",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at New Brompton, seasons 1897-98 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "johnny-madden-tottenham-hotspur-1865",
+    "firstName": "Johnny",
+    "lastName": "Madden",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "joseph-cullen-tottenham-hotspur-1865",
+    "firstName": "Joseph",
+    "lastName": "Cullen",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "lachie-thomson-southampton-1865",
+    "firstName": "Lachie",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "lycurgus-burrows-tottenham-hotspur-1865",
+    "firstName": "Lycurgus",
+    "lastName": "Burrows",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "percy-mills-swindon-town-1865",
+    "firstName": "Percy",
+    "lastName": "Mills",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "philip-bach-1872",
+    "firstName": "Philip",
+    "lastName": "Bach",
+    "born": "1872-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Bach"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Reading, seasons 1895-96 to 1896-97 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "ralph-mcelhaney-1877",
+    "firstName": "Ralph",
+    "lastName": "McElhaney",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_McElhaney",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at Swindon Town, seasons 1897-98 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "robbie-reynolds-swindon-town-1865",
+    "firstName": "Robbie",
+    "lastName": "Reynolds",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "robert-clements-tottenham-hotspur-1865",
+    "firstName": "Robert",
+    "lastName": "Clements",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "robert-tannahill-tottenham-hotspur-1865",
+    "firstName": "Robert",
+    "lastName": "Tannahill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "sid-hamlin-swindon-town-1865",
+    "firstName": "Sid",
+    "lastName": "Hamlin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "stanley-briggs-tottenham-hotspur-1865",
+    "firstName": "Stanley",
+    "lastName": "Briggs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "syd-king-1873",
+    "firstName": "Syd",
+    "lastName": "King",
+    "born": "1873-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Syd_King"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1. R-408: Wikidata P54 span (full statement, with start and end years) at New Brompton, seasons 1897-98 to 1897-98 (unverified); nationality not read: club country used (check)."
+  },
+  {
+    "id": "thomas-hatfield-tottenham-hotspur-1865",
+    "firstName": "Thomas",
+    "lastName": "Hatfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "thomas-meade-tottenham-hotspur-1865",
+    "firstName": "Thomas",
+    "lastName": "Meade",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "tom-cain-1874",
+    "firstName": "Tom",
+    "lastName": "Cain",
+    "born": "1874-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Cain_(footballer)",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "tommy-allen-swindon-town-1865",
+    "firstName": "Tommy",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "wally-price-swindon-town-1865",
+    "firstName": "Wally",
+    "lastName": "Price",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "wally-richardson-swindon-town-1865",
+    "firstName": "Wally",
+    "lastName": "Richardson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "will-mantell-swindon-town-1865",
+    "firstName": "Will",
+    "lastName": "Mantell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "will-noble-swindon-town-1865",
+    "firstName": "Will",
+    "lastName": "Noble",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "will-pope-swindon-town-1865",
+    "firstName": "Will",
+    "lastName": "Pope",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "william-almond-tottenham-hotspur-1865",
+    "firstName": "William",
+    "lastName": "Almond",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "william-jeffrey-1868",
+    "firstName": "William",
+    "lastName": "Jeffrey",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Jeffrey_(footballer)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "william-mcmillan-southampton-1865",
+    "firstName": "William",
+    "lastName": "McMillan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
+  },
+  {
+    "id": "william-ponting-1872",
+    "firstName": "William",
+    "lastName": "Ponting",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Ponting",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "willie-newbigging-tottenham-hotspur-1865",
+    "firstName": "Willie",
+    "lastName": "Newbigging",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season"
+    ],
+    "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
   }
 ]

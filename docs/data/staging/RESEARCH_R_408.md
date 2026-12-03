@@ -35,3 +35,15 @@ W. Webb, E Markham, Robertson, and the initial-only New Brompton men); Tottenham
 1. Clapton, Ilford, Chatham, Royal Ordnance squads from club history sites; Millwall Athletic from a club history page.
 2. Southampton 1894-98 men's origins (previous clubs) from the players' articles.
 3. Argentina: CIHF-style studies for Lomas/Belgrano/Alumni if a page prints names.
+
+## Fold (R-408, 2026-12-03)
+- `incoming/R-408/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 98 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alf-littlehales-1867` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-buchanan-1867` differs from the top-level record (top-level kept, sources/notes merged)

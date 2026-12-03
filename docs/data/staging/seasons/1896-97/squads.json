@@ -510,5 +510,97 @@
     ],
     "ground": "wellington-road",
     "notes": "R-62: the 1897 FA Cup final line-up (Villa, 1896-97 First Division champions, secretary-manager George Ramsay, captain John Devey); the page labels of the two XIs are swapped and were assigned by scorers and manager labels; no season page squad table exists. Not copied from another season: only men the page places in 1896-97. Everton XI is in the Everton entry. Reused ids (same club already had the man): howard-spencer-1875, jack-reynolds-1865, jimmy-cowan-1868, charlie-athersmith-1865, jack-devey-1866. Sources: https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "robert-buchanan-1867",
+      "george-clawley-1865",
+      "walter-cox-1865-3",
+      "jack-farrell-1865-2",
+      "david-hamer-southampton-1865",
+      "harry-haynes-1865",
+      "fred-hayter-southampton-1865",
+      "john-hodgkinson-1871",
+      "watty-keay-1865",
+      "alf-littlehales-1867",
+      "donald-mckay-1875",
+      "james-mckie-1873",
+      "william-mcmillan-southampton-1865",
+      "samuel-meston-1865",
+      "willie-naughton-1870",
+      "william-ponting-1872",
+      "george-seeley-1877",
+      "george-shenton-southampton-1865",
+      "victor-smith-1865",
+      "james-spellacy-southampton-1865",
+      "joe-turner-1865-2"
+    ],
+    "notes": "R-408: Southampton St Mary's 1896-97. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "charles-ambler-1868",
+      "thomas-hatfield-tottenham-hotspur-1865",
+      "jimmy-allen-tottenham-hotspur-1865",
+      "james-mair-tottenham-hotspur-1865",
+      "william-almond-tottenham-hotspur-1865",
+      "stanley-briggs-tottenham-hotspur-1865",
+      "lycurgus-burrows-tottenham-hotspur-1865",
+      "james-devlin-tottenham-hotspur-1865",
+      "james-collins-tottenham-hotspur-1865",
+      "charles-lanham-tottenham-hotspur-1865",
+      "ralph-mcelhaney-1877",
+      "james-milliken-tottenham-hotspur-1865",
+      "willie-newbigging-tottenham-hotspur-1865",
+      "ernie-payne-tottenham-hotspur-1865",
+      "frank-wilson-tottenham-hotspur-1865",
+      "billy-fleming-tottenham-hotspur-1865",
+      "robert-clements-tottenham-hotspur-1865"
+    ],
+    "notes": "R-408: Tottenham Hotspur 1896-97. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1896%E2%80%9397_Tottenham_Hotspur_F.C._season."
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "alfred-geddes-1865",
+      "joe-davies-1870"
+    ],
+    "notes": "R-408: Millwall Athletic 1896-97. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "george-ekins-1871",
+      "hugh-galbraith-1866",
+      "willie-stewart-1870"
+    ],
+    "notes": "R-408: Luton Town 1896-97. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+  },
+  {
+    "club": "reading",
+    "players": [
+      "bill-capewell-1865",
+      "joe-obrien-1875",
+      "philip-bach-1872"
+    ],
+    "notes": "R-408: Reading 1896-97. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "jack-hallam-1865",
+      "jimmy-munro-1870"
+    ],
+    "notes": "R-408: Swindon Town 1896-97. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+  },
+  {
+    "club": "new-brompton",
+    "players": [
+      "david-skea-1865",
+      "john-watson-1865"
+    ],
+    "notes": "R-408: New Brompton 1896-97. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
   }
 ]
