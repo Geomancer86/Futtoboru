@@ -238,6 +238,39 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** START-AUG (D57 Q-G6): the Your start step carries the start dial (1 April first) and its why line, fitting */
+    @Test
+    void startDialFitsAndFollowsThePick() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL, screen.choices().startDate());
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                for (com.rndmodgames.futtoboru.system.newgame.StartDate s
+                        : com.rndmodgames.futtoboru.system.newgame.StartDate.values()) {
+                    screen.pickStart(s.ordinal());
+                    screen.buildStepNow(NewCareerScreen.START, false);
+                    String where = size[0] + "x" + size[1] + " start " + s.id();
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Actor dial = screen.stage().getRoot().findActor("start-dial");
+                    assertNotNull(dial, where + ": start dial");
+                    Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                    assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS,
+                            where + ": the dial ends past the step column");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("start-why");
+                    assertNotNull(why, where + ": start why line");
+                    assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(s.whyKey()),
+                            why.getText().toString(), where);
+                    assertFalse(why.getText().toString().isBlank(), where);
+                    assertEquals(s, screen.choices().startDate(), where);
+                }
+            }
+            screen.pickStart(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL.ordinal());
+        } finally {
+            screen.dispose();
+        }
+    }
+
     @Test
     void gridColumnsComeFromTheWidth() {
         assertEquals(1, FlowGrid.columns(0f, 190f, 8f)); // at least one

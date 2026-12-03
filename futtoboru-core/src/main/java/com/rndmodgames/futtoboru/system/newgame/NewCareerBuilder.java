@@ -578,10 +578,27 @@ public final class NewCareerBuilder {
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
 
+        // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
+        // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here
+        AugustStart.Summary closeSeason = null;
+        if (choices.startDate() == StartDate.AUGUST) {
+            currentGame.getWorld().put(StartDate.WORLD_KEY, StartDate.AUGUST.id());
+            closeSeason = AugustStart.playCloseSeason(app, currentGame,
+                    StartDate.AUGUST.deskDay(startingSeason.getStartDate()));
+        }
+
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
         Club deskClub = currentGame.getCurrentClub();
         int handed = choices.deskPreset().apply(currentGame, deskClub, currentGame.getGameStartDate());
         Log.info(Log.UI_MENU, TAG, "desk preset " + choices.deskPreset().id() + ": " + handed + " desks handed on");
+
+        // Step 12d (START-AUG): the committee's letter on what it did in the close season and why
+        if (closeSeason != null && app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
+            Message summary = AugustStart.letter(currentGame, deskClub, closeSeason);
+            if (summary != null) {
+                app.getGameEngine().getMessageManager().deliverMessage(summary);
+            }
+        }
 
         // Step 13: the welcome letter (not fatal); no club: the unattached letter
         try {

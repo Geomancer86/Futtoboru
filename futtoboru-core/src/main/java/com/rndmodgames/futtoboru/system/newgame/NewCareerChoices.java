@@ -52,6 +52,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** START-AUG (D57 Q-G6): when the career begins (1 April by default) */
+    private StartDate startDate = StartDate.DEFAULT;
+
+    public StartDate startDate() {
+        return startDate;
+    }
+
+    public NewCareerChoices startDate(StartDate start) {
+        this.startDate = start != null ? start : StartDate.DEFAULT;
+        return this;
+    }
+
     /** E06-PLUMB: true when the world plays its matches on the ECS engine ({@link WorldOptions#ECS_BY_DEFAULT}) */
     private boolean ecsEngine = WorldOptions.ECS_BY_DEFAULT;
 
