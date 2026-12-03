@@ -27,6 +27,7 @@
     "era/events.json",
     "era/exhibitions.json",
     "fans.json",
+    "finances/rules.json",
     "grounds.json",
     "health/influenza.json",
     "ids.json",
