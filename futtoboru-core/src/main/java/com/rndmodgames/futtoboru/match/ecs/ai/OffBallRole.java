@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 
@@ -71,7 +72,7 @@ final class OffBallRole {
         double ballT = s * pc.ballX;
         double onside = c.onside;
         if (dBall > p.runCarrierRangeM || ballT > me || me < onside - p.runFromBehindM || me > onside
-                || onside > c.hl - 12 || draw >= c.runStartChance) {
+                || onside > c.hl - 12 || draw >= c.runStartByPhase[c.phases[c.side[i]].phase]) {
             return false;
         }
         c.runUntil[i] = tick + Math.round(p.runSeconds * c.world.params().tickHz);
@@ -111,8 +112,9 @@ final class OffBallRole {
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
                 double mx = pc.x[mark] + ux / n * p.markGoalSideM;
                 double my = pc.y[mark] + uy / n * p.markGoalSideM;
-                tx = ax + (mx - ax) * p.markWeight;
-                ty = ay + (my - ay) * p.markWeight;
+                double w = c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT];
+                tx = ax + (mx - ax) * w;
+                ty = ay + (my - ay) * w;
             }
         }
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
@@ -122,16 +124,17 @@ final class OffBallRole {
 
     /**
      * B-06H marker hysteresis: he keeps the man he marks ({@code BrainComponent#roleTarget}) until that man is
-     * {@link AiParams#markLeaveM} beyond the mark radius of his anchor, and switches to the nearest only if he is
-     * closer by {@link AiParams#markSwitchM}. Records and returns the man he marks, -1 none.
+     * {@code markLeaveM} beyond the mark radius of his anchor, and switches to the nearest only if he is closer by
+     * {@code markSwitchM} (his brain profile, S1-07). Records and returns the man he marks, -1 none.
      */
     private int keepMark(int i, int nearest, double nearestD, double ax, double ay) {
         int keep = c.brain[i].roleTarget;
+        BrainTuning t = c.tuning(i);
         int mark = nearest;
         if (keep >= 0 && keep < c.cached && keep != nearest && c.side[keep] != c.side[i] && c.onField(keep)) {
             PerceptionComponent pc = c.perception[i];
             double dk = AiGeometry.dist(ax, ay, pc.x[keep], pc.y[keep]);
-            if (dk < p.markRadiusM + p.markLeaveM && (nearest < 0 || nearestD > dk - p.markSwitchM)) {
+            if (dk < p.markRadiusM + t.markLeaveM && (nearest < 0 || nearestD > dk - t.markSwitchM)) {
                 mark = keep;
             }
         }
@@ -141,7 +144,8 @@ final class OffBallRole {
 
     /**
      * Anchor of shape slot {@code slot} (into {@link AiContext#ax}, {@link AiContext#ay}): its kick-off depth shifted
-     * with the ball, spread across and pulled toward the ball; kept inside the pitch and in line order.
+     * with the ball, spread across and pulled toward the ball; kept inside the pitch and in line order. The shape knobs
+     * are those of his side's current team phase (B-06H S1-03, {@code brains.json} phases).
      */
     void anchor(int i, int slot, boolean attacking, double ballX, double ballY) {
         TeamTacticsComponent tc = c.tactics[c.side[i]];
@@ -154,15 +158,16 @@ final class OffBallRole {
         double byT = s * ballY;
         double baseX = -hl + Math.min(sl.depth(), 1) * hl;
         Position.Line line = sl.position().getLine();
+        double[] k = c.knobs(c.side[i]);
         double x;
         double lo;
         double hi;
         if (attacking) {
-            x = baseX + p.shiftAttack * bxT + p.pushAttackM;
+            x = baseX + k[BrainProfiles.K_SHIFT_ATTACK] * bxT + k[BrainProfiles.K_PUSH];
         } else {
-            double shift = line == Position.Line.BACK ? p.shiftDefendBacks
-                    : (line == Position.Line.HALF ? p.shiftDefendHalves : p.shiftDefendForwards);
-            x = baseX + shift * bxT - p.dropDefendM;
+            double shift = line == Position.Line.BACK ? k[BrainProfiles.K_SHIFT_BACKS]
+                    : (line == Position.Line.HALF ? k[BrainProfiles.K_SHIFT_HALVES] : k[BrainProfiles.K_SHIFT_FORWARDS]);
+            x = baseX + shift * bxT - k[BrainProfiles.K_DROP];
         }
         switch (line) {
             case GOAL:
@@ -189,9 +194,9 @@ final class OffBallRole {
         if (line == Position.Line.FORWARD && x > onside - p.onsideMarginM) {
             x = Math.max(onside - p.onsideMarginM, lo); // keep onside of the third-last man
         }
-        double spread = attacking ? (tc.style == TeamStyle.COMBINATION ? p.spreadCombination : p.spreadDribbling)
-                + tc.instruction.spreadBias() : p.spreadDefend;
-        double y = sl.lateral() * hw * spread + p.lateralPull * byT;
+        double spread = attacking ? (tc.style == TeamStyle.COMBINATION ? k[BrainProfiles.K_SPREAD_COMBINATION]
+                : k[BrainProfiles.K_SPREAD_DRIBBLING]) + tc.instruction.spreadBias() : k[BrainProfiles.K_SPREAD_DEFEND];
+        double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT;
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;

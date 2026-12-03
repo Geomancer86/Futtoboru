@@ -1083,3 +1083,28 @@ def test_exhibition_bad_rules_are_errors(pack):
     exh_edit(pack, f)
     out = errors(pack)
     assert "months 1..12" in out and "weekdays" in out and "adding to 1" in out and "failure minutes" in out
+
+
+def test_brains_profile_coverage_and_known_names(pack):
+    """B-06H S1-07: engine/brains.json needs a profile per slot line and club style, known plans, roles and knobs."""
+    path = pack / "core" / "engine" / "brains.json"
+
+    def bad(d):
+        del d["profiles"]["back"]
+        d["profiles"]["half-back"]["plans"].append("tiki-taka")
+        d["profiles"]["keeper"]["hold"]["SWEEPER"] = 1.0
+        d["phases"]["PRESS"]["pressHeight"] = 3
+        d["profiles"]["keeper"]["stick"] = 2
+    edit(path, bad)
+    out = errors(pack)
+    assert "no profile for BACK dribbling" in out
+    assert "unknown plan `tiki-taka`" in out
+    assert "hold: unknown key `SWEEPER`" in out
+    assert "unknown knob `pressHeight`" in out
+    assert "`stick` must be a number 0..1" in out
+
+
+def test_brains_two_profiles_for_one_line_is_an_error(pack):
+    path = pack / "core" / "engine" / "brains.json"
+    edit(path, lambda d: d["profiles"]["back"]["lines"].append("HALF"))
+    assert "a second profile for HALF" in errors(pack)

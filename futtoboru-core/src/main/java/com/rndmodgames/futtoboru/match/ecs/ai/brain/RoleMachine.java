@@ -29,13 +29,17 @@ public final class RoleMachine {
         return tick - since >= holdTicks[current] ? wanted : current;
     }
 
-    /** Applies {@link #decide} to {@code brain}: the role, and its start tick when it changes. Returns the role. */
+    /**
+     * Applies {@link #decide} to {@code brain}: the role, and its start tick when it changes (a new role also drops the
+     * marked man and the on-ball choice). Returns the role.
+     */
     public static int step(BrainComponent brain, int wanted, long tick, long[] holdTicks, boolean interrupt) {
         int next = decide(brain.role, brain.roleSince, wanted, tick, holdTicks, interrupt);
         if (next != brain.role) {
             brain.role = next;
             brain.roleSince = tick;
             brain.roleTarget = -1;
+            brain.clearChoice(); // S1-06: stickiness lives inside one role
         }
         return next;
     }
