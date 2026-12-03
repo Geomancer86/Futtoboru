@@ -96,7 +96,8 @@ public class RegistrationsScreenTable extends VisTable {
             t.add(other).left().minWidth(UiTheme.size("col.label"));
             VisLabel state = new VisLabel(LanguageModLoader.format(r.stateKey(),
                     r.pence() > 0 ? Money.format(Shortlists.pounds(r.pence())) : "-",
-                    r.date() != null ? GameFormat.mediumDate(r.date()) : "-"));
+                    r.date() != null ? GameFormat.mediumDate(r.date()) : "-",
+                    r.whyKey() != null ? LanguageModLoader.getValue(r.whyKey()) : "-"));
             state.setColor(UiTheme.color("text.secondary"));
             t.add(state).left().minWidth(UiTheme.size("col.wide"));
             VisTextButton link = new VisTextButton(text(linkKey(r)));

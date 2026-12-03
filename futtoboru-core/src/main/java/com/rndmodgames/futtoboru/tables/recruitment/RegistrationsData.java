@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.data.recruitment.Offer;
+import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.WatchTrip;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
@@ -52,7 +53,12 @@ public final class RegistrationsData {
      * @param player   the man when he is in the club's squad (for {@link Target#PLAYER}), or null
      */
     public record Row(Section section, Long playerId, String man, String other, int pence, LocalDate date,
-            String stateKey, Target target, Message letter, Player player) {
+            String stateKey, Target target, Message letter, Player player, String whyKey) {
+
+        public Row(Section section, Long playerId, String man, String other, int pence, LocalDate date,
+                String stateKey, Target target, Message letter, Player player) {
+            this(section, playerId, man, other, pence, date, stateKey, target, letter, player, null);
+        }
     }
 
     private RegistrationsData() {
@@ -184,8 +190,11 @@ public final class RegistrationsData {
                     key = "regs_of_accepted";
                     break;
             }
+            // WHY-AUDIT: a refusal or a vote lost shows its reason on the row
+            String why = Offer.REFUSED.equals(o.getStatus()) ? Signings.reasonKey(o.getReason())
+                    : Offer.VOTED_DOWN.equals(o.getStatus()) ? "regs_of_voted_down_why" : null;
             Row row = new Row(Section.OFFERS, o.getPlayer(), CandidateSourcesText.name(man.getPerson()), "", pence,
-                    o.getDue() != null ? o.getDue().toLocalDate() : null, key, Target.SHORTLIST, null, null);
+                    o.getDue() != null ? o.getDue().toLocalDate() : null, key, Target.SHORTLIST, null, null, why);
             (o.isOpen() || Offer.ASKED.equals(o.getStatus()) ? open : rest).add(row);
         }
         out.addAll(open);

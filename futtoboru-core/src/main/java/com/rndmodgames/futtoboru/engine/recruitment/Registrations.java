@@ -252,9 +252,11 @@ public final class Registrations {
                 continue;
             }
             boolean ok = true;
+            String why = null; // WHY-AUDIT: the Council's letter gives the reason of a refusal
             if (r.isConsent()) {
                 RandomSource rng = root.fork("recruit:council:" + r.getPlayer() + ":" + r.getClub() + ":" + r.getSeason());
                 ok = rng.nextDouble() >= COUNCIL_REFUSES;
+                why = ok ? null : COUNCIL_WHY_SECOND;
             }
             Club from = r.getFromClub() != null ? game.getClubById(r.getFromClub()) : null;
             if (ok && from != null && from.getPlayers().contains(p) && !club.getPlayers().contains(p)
@@ -264,6 +266,7 @@ public final class Registrations {
                 // player's club). The same for every club: one that can no longer spare him objects, the Council
                 // refuses the second registration and he stays
                 ok = false;
+                why = COUNCIL_WHY_SPARE;
             }
             if (ok) {
                 r.setStatus(Registration.APPROVED);
@@ -279,15 +282,23 @@ public final class Registrations {
                 }
             }
             if (r.isConsent()) {
-                councilLetter(game, club, from, p, ok, now);
+                councilLetter(game, club, from, p, why, now);
             }
         }
     }
 
-    private static void councilLetter(SaveGame game, Club club, Club from, Player p, boolean ok, LocalDateTime now) {
+    /** WHY-AUDIT: bundle keys of why the Council refuses its consent (a second registration; the old club cannot spare him). */
+    public static final String COUNCIL_WHY_SECOND = "signing_council_why_second";
+    public static final String COUNCIL_WHY_SPARE = "signing_council_why_spare";
+
+    /** @param why null when the Council consented, else one of the {@code COUNCIL_WHY_*} keys */
+    public static void councilLetter(SaveGame game, Club club, Club from, Player p, String why, LocalDateTime now) {
         String name = CandidateSources.name(p.getPerson());
-        String key = ok ? "signing_council_yes_body" : "signing_council_no_body";
+        String key = why == null ? "signing_council_yes_body" : "signing_council_no_body";
         String body = LanguageModLoader.format(key, name, club.getName(), from != null ? from.getName() : "-");
+        if (why != null) {
+            body += " " + LanguageModLoader.getValue(why);
+        }
         String title = LanguageModLoader.format("signing_council_title", name);
         for (Club c : new Club[] { club, from }) {
             if (c != null && Shortlists.isHuman(game, c)) {

@@ -953,7 +953,7 @@ public final class Signings {
     static final String RESULT_KEY = "signing_result_";
 
     public static String reasonKey(String reason) {
-        return REASON_KEY + reason;
+        return REASON_KEY + (reason != null ? reason : REASON_ENGAGED); // WHY-AUDIT: never a missing key
     }
 
     public static String jobKey(String job) {

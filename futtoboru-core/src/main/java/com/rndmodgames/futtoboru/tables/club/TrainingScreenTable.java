@@ -239,7 +239,9 @@ public class TrainingScreenTable extends VisTable {
                 key = "training_trainer_result_no_search";
                 break;
             }
-            VisLabel answer = new VisLabel(LanguageModLoader.format(key, yes, no));
+            String band = lastEngage.vote() != null && lastEngage.vote().bandWeekly() != null
+                    ? Money.format(lastEngage.vote().bandWeekly()) : "-";
+            VisLabel answer = new VisLabel(LanguageModLoader.format(key, yes, no, band));
             answer.setWrap(true);
             answer.setColor(UiTheme.color(lastEngage.result() == TrainerHiring.Result.ENGAGED ? "state.positive"
                     : "state.warning"));
