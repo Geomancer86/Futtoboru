@@ -34,3 +34,8 @@ Order was Spain, Argentina, Brazil, Portugal, Uruguay, Austria by earliest seaso
 1. The es.wikipedia pages of the 18 club-less Wikidata matches above (Real Madrid, Athletic, Ciclista 1903-1916) for births with the club named.
 2. The unqueried clubs (list above) with the same per-club regex method, then the 1930s-60s Argentine and Brazilian clubs (Flores, Lomas, Belgrano, Paulistano, Germania).
 3. Brazilian and Spanish single-name men (nicknames) through the pt/es Wikipedia article linked by the match page that printed them (the R-257 method).
+
+## Fold (R-281, 2026-12-02)
+- `incoming/R-281/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 192 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

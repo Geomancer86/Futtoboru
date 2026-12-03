@@ -179,5 +179,13 @@
     "removed": "marcos-alonso-1959",
     "candidates": [],
     "reason": "age 54 in 2013-14: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1920-21",
+    "club": "bfc-vorwaerts-90",
+    "removed": "walter-probst-1865",
+    "candidates": [],
+    "reason": "age 2 in 1920-21: wrong same-name reuse; the right man is not staged (or ambiguous)",
+    "resolved": "PM split: walter-probst-vorwaerts-1865 placeholder added to BFC Vorwärts 1920-21"
   }
 ]

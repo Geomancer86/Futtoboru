@@ -4971,14 +4971,17 @@
     "id": "bolivar-cespedes-1865",
     "firstName": "Bolívar",
     "lastName": "Céspedes",
-    "born": "1865",
+    "born": "1883-12-15",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
       "https://es.wikipedia.org/wiki/Albion_Football_Club",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
-      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905",
+      "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%91%D0%BE%D0%BB%D0%B8%D0%B2%D0%B0%D1%80",
+      "https://www.wikidata.org/wiki/Q28099626",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; scored in the 1901 match v an Argentine side (Albion article) and joined Nacional in 1900.",
     "knownAs": "Bolívar Céspedes"
@@ -5000,13 +5003,16 @@
     "id": "carlos-cespedes-1865",
     "firstName": "Carlos",
     "lastName": "Céspedes",
-    "born": "1865",
+    "born": "1884-12-31",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
-      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905",
+      "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%81%D0%BF%D0%B5%D0%B4%D0%B5%D1%81,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+      "https://www.wikidata.org/wiki/Q28099627",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; joined Nacional 1900.",
     "knownAs": "Carlos Céspedes"
@@ -5063,11 +5069,14 @@
     "id": "carlos-carve-urioste-1865",
     "firstName": "Carlos",
     "lastName": "Carve Urioste",
-    "born": "1865",
+    "born": "1882-06-28",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B2%D0%B5_%D0%A3%D1%80%D0%B8%D0%BE%D1%81%D1%82%D0%B5,_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D1%81",
+      "https://www.wikidata.org/wiki/Q28357304",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional's line-up in its first match, 25 June 1899 (2-0 v Uruguay Athletic). Six of the eleven later served as club president. Nationality assumed (Uruguayan-born club)."
   },
@@ -5172,13 +5181,16 @@
     "id": "edwin-cox-1865",
     "firstName": "Edwin Horácio",
     "lastName": "Cox",
-    "born": "1865",
+    "born": "1886-08-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/Oscar_Cox",
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907",
+      "https://en.wikipedia.org/wiki/Edwin_Cox_(footballer)",
+      "https://www.wikidata.org/wiki/Q10270915",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Oscar Cox's brother, a dribbler and Fluminense's first star; 1906 champion; scored 1 on 3 May and 1 on 6 May 1906 and 3 on 2 Jun 1907 (v Botafogo). In the 1901 Rio XI he is not named (Oscar Cox is)."
   },
@@ -5487,12 +5499,15 @@
     "id": "horacio-costa-santos-1865",
     "firstName": "Horácio",
     "lastName": "Costa Santos",
-    "born": "1865",
+    "born": "1880-01-09",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
-      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html",
+      "https://en.wikipedia.org/wiki/Hor%C3%A1cio_da_Costa",
+      "https://www.wikidata.org/wiki/Q10298306",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, top scorer of the 1906 league (18 goals); also 'Horácio Costa' / 'Costa dos Santos'; in the 1901 Rio XI as Horácio da Costa Santos (caption). Scored 3 on 3 May 1906 and 3 on 6 May 1906.",
     "knownAs": "Horácio Costa"
@@ -6928,13 +6943,16 @@
     "id": "miguel-nebel-1865",
     "firstName": "Miguel",
     "lastName": "Nebel",
-    "born": "1865",
+    "born": "1884",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
       "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
-      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141"
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141",
+      "https://ce.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C,_%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C",
+      "https://www.wikidata.org/wiki/Q18341698",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder, captain and organiser of the 1902 title side; captain and coach of the 1902 Uruguay side (aged about 18 per the 1902 season page)."
   },
@@ -31590,11 +31608,14 @@
     "id": "ricardo-pepe-1865",
     "firstName": "Ricardo",
     "lastName": "Pepe",
-    "born": "1865",
+    "born": "1896",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://albicelestes.com/1913"
+      "https://albicelestes.com/1913",
+      "https://it.wikipedia.org/wiki/Ricardo_Pepe",
+      "https://www.wikidata.org/wiki/Q3934330",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "In the albicelestes Argentina XI (Racing Club): 1913-08-15. Birth not found (es/en/pl Wikipedia page missing or undated); 1865 placeholder (Burnley precedent). Name as printed by albicelestes."
   },
@@ -56328,11 +56349,14 @@
     "id": "juan-astorquia-1865",
     "firstName": "Juan",
     "lastName": "Astorquia",
-    "born": "1865",
+    "born": "1876-06",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "https://en.wikipedia.org/wiki/Juan_Astorquia",
+      "https://www.wikidata.org/wiki/Q47489482",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Founder of Athletic (18 July 1898 at Lamiako), captain, president 1902-03. 1865 placeholder."
   },
@@ -56495,12 +56519,15 @@
     "id": "george-mcguinness-1865",
     "firstName": "George",
     "lastName": "McGuinness",
-    "born": "1865",
+    "born": "1887-10-06",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909_Copa_del_Rey",
-      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/George_McGuinness",
+      "https://www.wikidata.org/wiki/Q106193122",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "Scored the 1909 penalty (30') for Club Ciclista and both Vasconia goals v Madrid FC in 1910. Nationality not on the page. 1865 placeholder."
   },
@@ -62336,15 +62363,18 @@
     "id": "federico-revuelto-1865",
     "firstName": "Federico",
     "lastName": "Revuelto",
-    "born": "1865",
+    "born": "1883",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908",
+      "https://en.wikipedia.org/wiki/Federico_Revuelto",
+      "https://www.wikidata.org/wiki/Q5857826",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62364,11 +62394,14 @@
     "id": "alejandro-acha-1865",
     "firstName": "Alejandro",
     "lastName": "Acha",
-    "born": "1865",
+    "born": "1878-07-22",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/Alejandro_Acha",
+      "https://www.wikidata.org/wiki/Q132858626",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62376,12 +62409,15 @@
     "id": "luis-silva-1865",
     "firstName": "Luis",
     "lastName": "Silva",
-    "born": "1865",
+    "born": "1879-09-28",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://en.wikipedia.org/wiki/Luis_Silva_(footballer,_born_1879)",
+      "https://www.wikidata.org/wiki/Q125243556",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62389,11 +62425,14 @@
     "id": "amado-arana-1865",
     "firstName": "Amado",
     "lastName": "Arana",
-    "born": "1865",
+    "born": "1879-03-03",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/Amado_Arana",
+      "https://www.wikidata.org/wiki/Q115812974",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62401,11 +62440,14 @@
     "id": "enrique-goiri-1865",
     "firstName": "Enrique",
     "lastName": "Goiri",
-    "born": "1865",
+    "born": "1877-03-01",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/Enrique_Goiri",
+      "https://www.wikidata.org/wiki/Q47489569",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62413,11 +62455,14 @@
     "id": "george-cockram-1865",
     "firstName": "George",
     "lastName": "Cockram",
-    "born": "1865",
+    "born": "1870-08-21",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/George_Cochran_(footballer)",
+      "https://www.wikidata.org/wiki/Q115293736",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62425,11 +62470,14 @@
     "id": "manuel-ansoleaga-1865",
     "firstName": "Manuel",
     "lastName": "Ansoleaga",
-    "born": "1865",
+    "born": "1879-12-17",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/Manuel_Ansoleaga",
+      "https://www.wikidata.org/wiki/Q125163554",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62489,14 +62537,17 @@
     "id": "jose-angel-berraondo-1865",
     "firstName": "José Ángel",
     "lastName": "Berraondo",
-    "born": "1865",
+    "born": "1878-11-04",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908",
+      "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D8%A8%D9%8A%D8%B1%D8%A7%D9%88%D9%86%D8%AF%D9%88",
+      "https://www.wikidata.org/wiki/Q2472108",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62504,11 +62555,14 @@
     "id": "telesforo-alvarez-1865",
     "firstName": "Telesforo",
     "lastName": "Álvarez",
-    "born": "1865",
+    "born": "1881-01-05",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%8A%D8%B3%D9%81%D9%88%D8%B1%D9%88_%D8%A3%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2",
+      "https://www.wikidata.org/wiki/Q77396623",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62662,11 +62716,14 @@
     "id": "william-llewellyn-dyer-1865",
     "firstName": "William Llewellyn",
     "lastName": "Dyer",
-    "born": "1865",
+    "born": "1883-09-11",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://en.wikipedia.org/wiki/William_Dyer_(footballer)",
+      "https://www.wikidata.org/wiki/Q106324548",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62788,11 +62845,14 @@
     "id": "jose-quirante-1865",
     "firstName": "José",
     "lastName": "Quirante",
-    "born": "1865",
+    "born": "1883-05-10",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D9%83%D9%8A%D8%B1%D8%A7%D9%86%D8%AA%D9%8A",
+      "https://www.wikidata.org/wiki/Q3623264",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -62838,13 +62898,16 @@
     "id": "juan-arzuaga-1865",
     "firstName": "Juan",
     "lastName": "Arzuaga",
-    "born": "1865",
+    "born": "1880-09-03",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://ca.wikipedia.org/wiki/Juan_Sandalio_Arzuaga_Anitua",
+      "https://www.wikidata.org/wiki/Q113237056",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -63248,12 +63311,15 @@
     "id": "luis-astorquia-1865",
     "firstName": "Luis",
     "lastName": "Astorquia",
-    "born": "1865",
+    "born": "1883-10-04",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://en.wikipedia.org/wiki/Luis_Astorquia",
+      "https://www.wikidata.org/wiki/Q113262627",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -63329,12 +63395,15 @@
     "id": "remigio-iza-1865",
     "firstName": "Remigio",
     "lastName": "Iza",
-    "born": "1865",
+    "born": "1883-01-19",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://en.wikipedia.org/wiki/Remigio_Iza",
+      "https://www.wikidata.org/wiki/Q113242522",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -63470,11 +63539,14 @@
     "id": "arsenio-comamala-1865",
     "firstName": "Arsenio",
     "lastName": "Comamala",
-    "born": "1865",
+    "born": "1888",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B3%D9%8A%D9%86%D9%8A%D9%88_%D9%83%D9%88%D9%85%D8%A7%D9%85%D8%A7%D9%84%D8%A7",
+      "https://www.wikidata.org/wiki/Q21001175",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -63506,11 +63578,14 @@
     "id": "jose-rodriguez-1865",
     "firstName": "José",
     "lastName": "Rodríguez",
-    "born": "1865",
+    "born": "1889-08-20",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://ca.wikipedia.org/wiki/Jos%C3%A9_Rodr%C3%ADguez_V%C3%A1zquez",
+      "https://www.wikidata.org/wiki/Q18059140",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -63780,12 +63855,15 @@
     "id": "luis-rene-1865",
     "firstName": "Luis",
     "lastName": "Reñé",
-    "born": "1865",
+    "born": "1889-09-18",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Re%C3%B1%C3%A9_i_Padrisa",
+      "https://www.wikidata.org/wiki/Q17094164",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
   },
@@ -77613,11 +77691,14 @@
     "id": "eduardo-teus-1865",
     "firstName": "Eduardo",
     "lastName": "Teus",
-    "born": "1865",
+    "born": "1896-11-06",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1916"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1916",
+      "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D9%88%D8%A7%D8%B1%D8%AF%D9%88_%D8%AA%D9%8A%D9%88%D8%B3",
+      "https://www.wikidata.org/wiki/Q18715845",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder."
   },
@@ -77868,11 +77949,14 @@
     "id": "pedro-barturen-1865",
     "firstName": "Pedro",
     "lastName": "Barturen",
-    "born": "1865",
+    "born": "1895-05",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1917"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1917",
+      "https://en.wikipedia.org/wiki/Pedro_Barturen",
+      "https://www.wikidata.org/wiki/Q113111374",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder."
   },
@@ -78039,11 +78123,14 @@
     "id": "jose-maria-sansinenea-1865",
     "firstName": "José María",
     "lastName": "Sansinenea",
-    "born": "1865",
+    "born": "1896-08-01",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1918"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1918",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Sansinenea",
+      "https://www.wikidata.org/wiki/Q112999908",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder. Josechu Sansinenea; link target José María Sansinenea.",
     "knownAs": "Josechu"
@@ -78052,11 +78139,14 @@
     "id": "domingo-careaga-1865",
     "firstName": "Domingo",
     "lastName": "Careaga",
-    "born": "1865",
+    "born": "1897-08-03",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1919"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1919",
+      "https://en.wikipedia.org/wiki/Domingo_Careaga",
+      "https://www.wikidata.org/wiki/Q28779268",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder. Arenas defender 1919."
   },
@@ -91720,12 +91810,15 @@
     "id": "francisco-olazar-1865",
     "firstName": "Francisco",
     "lastName": "Olazar",
-    "born": "1865",
+    "born": "1885-07-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://albicelestes.com/1916/argentina-chile",
-      "https://albicelestes.com/1917/argentina-brazil"
+      "https://albicelestes.com/1917/argentina-brazil",
+      "https://en.wikipedia.org/wiki/Francisco_Olazar",
+      "https://www.wikidata.org/wiki/Q971741",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-99: Racing Club; Argentina XI 6, 10 and 17 Jul 1916 and 3, 6, 14 Oct 1917. Birth not found on Wikidata under this label: placeholder year."
   },
@@ -101327,11 +101420,14 @@
     "id": "jose-domingo-legarreta-1865",
     "firstName": "José Domingo",
     "lastName": "Legarreta",
-    "born": "1865",
+    "born": "1903-02-12",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1923"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1923",
+      "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D9%84%D9%8A%D8%AC%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+      "https://www.wikidata.org/wiki/Q12260645",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-108: named in the es.wikipedia XI / league page for Athletic Club 1923 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
@@ -101971,12 +102067,15 @@
     "id": "robustiano-bilbao-1865",
     "firstName": "Robustiano",
     "lastName": "Bilbao",
-    "born": "1865",
+    "born": "1900-12-18",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1925",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1927"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1927",
+      "https://en.wikipedia.org/wiki/Robustiano_Bilbao",
+      "https://www.wikidata.org/wiki/Q12266640",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-108: named in the es.wikipedia XI / league page for Arenas Club 1925; Arenas Club 1927 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder.",
     "knownAs": "Robus"
@@ -102037,14 +102136,17 @@
     "id": "vicente-piera-1865",
     "firstName": "Vicente",
     "lastName": "Piera",
-    "born": "1865",
+    "born": "1903-06-11",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1922",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1925",
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1926",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928",
+      "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D9%86%D8%AA%D9%8A_%D8%A8%D9%8A%D9%8A%D8%B1%D8%A7",
+      "https://www.wikidata.org/wiki/Q961112",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-108: named in the es.wikipedia XI / league page for FC Barcelona 1922; FC Barcelona 1925; FC Barcelona 1926; FC Barcelona 1928 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
@@ -103953,10 +104055,14 @@
     "id": "walter-probst-1865",
     "firstName": "Walter",
     "lastName": "Probst",
-    "born": "1865",
+    "born": "1918-04-17",
     "country": "germany",
-    "confidence": "placeholder",
-    "sources": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Probst",
+      "https://www.wikidata.org/wiki/Q6056719",
+      "https://query.wikidata.org/sparql"
+    ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). BFC Vorwärts 90 right back, 1921 final; Wikidata namesakes (born 1918, 1900 stub) not used."
   },
   {
@@ -104033,10 +104139,14 @@
     "id": "karl-schneider-1865",
     "firstName": "Karl",
     "lastName": "Schneider",
-    "born": "1865",
+    "born": "1902-12-16",
     "country": "germany",
-    "confidence": "placeholder",
-    "sources": [],
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karl_Schneider_(Austrian_footballer)",
+      "https://www.wikidata.org/wiki/Q1646731",
+      "https://query.wikidata.org/sparql"
+    ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Hamburger SV inside left, 1922 to 1924 finals; Wikidata has two footballers of the name (born 1902 in Vienna, born 1895 in Ettlingen) and the club was not cross-checked."
   },
   {
@@ -120258,11 +120368,14 @@
     "id": "franz-hribar-1865",
     "firstName": "Franz",
     "lastName": "Hribar",
-    "born": "1865",
+    "born": "1909-06-05",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1928_Mitropa_Cup"
+      "https://en.wikipedia.org/wiki/1928_Mitropa_Cup",
+      "https://cs.wikipedia.org/wiki/Franz_Hribar",
+      "https://www.wikidata.org/wiki/Q26492884",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-122: Rapid Wien goalkeeper, 1928 Mitropa Cup final; Wikidata has a Franz Hribar born 1909-06-05 without occupation or article, not proven to be him, so the 1865 placeholder is kept."
   },
@@ -126804,11 +126917,14 @@
     "id": "juan-bautista-besuzzo-1865",
     "firstName": "Juan Bautista",
     "lastName": "Besuzzo",
-    "born": "1865",
+    "born": "1913-01-18",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/Juan_Besuzzo",
+      "https://www.wikidata.org/wiki/Q3810778",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Montevideo Wanderers'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
   },
@@ -137603,11 +137719,14 @@
     "id": "juan-gayol-1865",
     "firstName": "Juan",
     "lastName": "Gayol",
-    "born": "1865",
+    "born": "1916",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://it.wikipedia.org/wiki/Juan_Gayol",
+      "https://www.wikidata.org/wiki/Q11728773",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-135: 1941 South American Championship squad of argentina (club printed 'Newell's Old Boys'). No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -154119,12 +154238,15 @@
     "id": "isidro-rovira-espanyol-1865",
     "firstName": "Isidro",
     "lastName": "Rovira",
-    "born": "1865",
+    "born": "1916",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1940",
-      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1941"
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1941",
+      "https://en.wikipedia.org/wiki/Isidro_Rovira",
+      "https://www.wikidata.org/wiki/Q11926917",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-147: in the Copa del Generalísimo final XI of RCD Español 1940; RCD Español 1941 (as printed, surname or nickname as the page gives it). No birth read: 1865 placeholder (Burnley precedent). One id for the same surname in the same club across 1940-47 (not confirmed by the pages)."
   },
@@ -166732,11 +166854,14 @@
     "id": "jose-maria-orue-athletic-1865",
     "firstName": "José María",
     "lastName": "Orúe",
-    "born": "1865",
+    "born": "1931-03-17",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D8%A7%D9%88%D8%B1%D9%88",
+      "https://www.wikidata.org/wiki/Q1646510",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-157: in the Copa del Generalísimo final XI of Athletic Club 1953 (as printed, \"José María Orúe\"). No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -176709,11 +176834,14 @@
     "id": "omar-abreo-1865",
     "firstName": "Omar",
     "lastName": "Abreo",
-    "born": "1865",
+    "born": "1928",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://it.wikipedia.org/wiki/Omar_Abreo",
+      "https://www.wikidata.org/wiki/Q11798191",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Liverpool'). No birth date printed on the page: 1865 placeholder."
   },
@@ -179008,11 +179136,14 @@
     "id": "jose-luis-artetxe-athletic-1865",
     "firstName": "José Luis",
     "lastName": "Artetxe",
-    "born": "1865",
+    "born": "1930-06-28",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955",
+      "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B2%D9%8A_%D8%A3%D8%B1%D8%AA%D9%8A%D8%AA%D9%83%D8%B3%D9%8A",
+      "https://www.wikidata.org/wiki/Q579278",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-165: Athletic Club forward/half-back in the Copa finals of 1955, 1956 (scored 37') and 1958; Wikidata exact-label 'José Luis Artetxe' found nothing. No birth read: 1865 placeholder (Burnley precedent)."
   },
@@ -186328,11 +186459,14 @@
     "id": "jupiter-crescio-1865",
     "firstName": "Júpiter",
     "lastName": "Crescio",
-    "born": "1865",
+    "born": "1930-05-09",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960"
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://de.wikipedia.org/wiki/J%C3%BApiter_Crescio",
+      "https://www.wikidata.org/wiki/Q19959220",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-170: in the XI printed for the 1960 Copa de Campeones final (lib60-l1-pen); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
@@ -186556,11 +186690,14 @@
     "id": "geraldo-da-silva-1865",
     "firstName": "Geraldo da",
     "lastName": "Silva",
-    "born": "1865",
+    "born": "1936-04-06",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961"
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/Geraldo_Jos%C3%A9",
+      "https://www.wikidata.org/wiki/Q10289068",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-170: in the XI printed for the 1961 Copa de Campeones final (lib61-l1-pal); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
@@ -186581,11 +186718,14 @@
     "id": "geraldo-scotto-1865",
     "firstName": "Geraldo",
     "lastName": "Scotto",
-    "born": "1865",
+    "born": "1934-09-11",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961"
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://pl.wikipedia.org/wiki/Geraldo_Scotto",
+      "https://www.wikidata.org/wiki/Q660710",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-170: in the XI printed for the 1961 Copa de Campeones final (lib61-l1-pal); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
@@ -186951,11 +187091,14 @@
     "id": "mario-rodrigues-joao-1865",
     "firstName": "Mário Rodrigues",
     "lastName": "João",
-    "born": "1865",
+    "born": "1935-06-06",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961"
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961",
+      "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
+      "https://www.wikidata.org/wiki/Q3869207",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-170: in the XI printed for the 1961 Intercontinental Cup (the three matches) (ic61-ben); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
@@ -187144,11 +187287,14 @@
     "id": "jair-rosa-pinto-1865",
     "firstName": "Jair Rosa",
     "lastName": "Pinto",
-    "born": "1865",
+    "born": "1921-03-21",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1959"
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1959",
+      "https://en.wikipedia.org/wiki/Jair_(footballer,_born_1921)",
+      "https://www.wikidata.org/wiki/Q978042",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-170: in the XI printed for the 1959 Taça Brasil final (tb59-san); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
@@ -194182,11 +194328,14 @@
     "id": "anton-arieta-athletic-club-1865",
     "firstName": "Antón",
     "lastName": "Arieta",
-    "born": "1865",
+    "born": "1946-01-06",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final"
+      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final",
+      "https://arz.wikipedia.org/wiki/%D8%A7%D9%86%D8%AA%D9%88%D9%86_%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+      "https://www.wikidata.org/wiki/Q1747791",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: Antón Arieta in an XI printed on a source page (athletic-club); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -194374,11 +194523,14 @@
     "id": "fidel-uriarte-athletic-club-1865",
     "firstName": "Fidel",
     "lastName": "Uriarte",
-    "born": "1865",
+    "born": "1945-03-01",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final"
+      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final",
+      "https://arz.wikipedia.org/wiki/%D9%81%D9%8A%D8%AF%D9%8A%D9%84_%D9%88%D8%B1%D9%8A%D8%A7%D8%B1%D8%AA",
+      "https://www.wikidata.org/wiki/Q1411240",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: Fidel Uriarte in an XI printed on a source page (athletic-club); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -194641,11 +194793,14 @@
     "id": "jose-armando-ufarte-athletic-club-de-madrid-1865",
     "firstName": "José Armando",
     "lastName": "Ufarte",
-    "born": "1865",
+    "born": "1941-05-17",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1965_Copa_del_General%C3%ADsimo_final"
+      "https://en.wikipedia.org/wiki/1965_Copa_del_General%C3%ADsimo_final",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Ufarte",
+      "https://www.wikidata.org/wiki/Q2638092",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: José Armando Ufarte in an XI printed on a source page (athletic-club-de-madrid); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -195114,11 +195269,14 @@
     "id": "pedro-lavin-athletic-club-1865",
     "firstName": "Pedro",
     "lastName": "Lavín",
-    "born": "1865",
+    "born": "1948-01-06",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final"
+      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Pedro_Lav%C3%ADn",
+      "https://www.wikidata.org/wiki/Q3898674",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: Pedro Lavín in an XI printed on a source page (athletic-club); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -195238,11 +195396,14 @@
     "id": "raul-machado-sport-lisboa-e-benfica-1865",
     "firstName": "Raul",
     "lastName": "Machado",
-    "born": "1865",
+    "born": "1937-09-22",
     "country": "portugal",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1963_European_Cup_final",
+      "https://en.wikipedia.org/wiki/Raul_Machado",
+      "https://www.wikidata.org/wiki/Q3930837",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: Raul Machado in an XI printed on a source page (sport-lisboa-e-benfica); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -195330,11 +195491,14 @@
     "id": "roque-avallay-club-atletico-independiente-1865",
     "firstName": "Roque",
     "lastName": "Avallay",
-    "born": "1865",
+    "born": "1945-12-14",
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Roque_Avallay",
+      "https://www.wikidata.org/wiki/Q6112052",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-176: Roque Avallay in an XI printed on a source page (club-atletico-independiente); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -195489,13 +195653,16 @@
     "id": "ruben-magdalena-1865",
     "firstName": "Rubén",
     "lastName": "Magdalena",
-    "born": "1865-01-01",
+    "born": "1942-03-30",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+      "https://www.wikidata.org/wiki/Q21208682",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195503,13 +195670,16 @@
     "id": "angel-clemente-rojas-1865",
     "firstName": "Ángel Clemente",
     "lastName": "Rojas",
-    "born": "1865-01-01",
+    "born": "1944-08-28",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Clemente_Rojas",
+      "https://www.wikidata.org/wiki/Q3577001",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195517,13 +195687,16 @@
     "id": "alberto-mario-gonzalez-1865",
     "firstName": "Alberto Mario",
     "lastName": "González",
-    "born": "1865-01-01",
+    "born": "1941-08-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+      "https://www.wikidata.org/wiki/Q980161",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195531,13 +195704,16 @@
     "id": "elgar-baeza-1865",
     "firstName": "Elgar",
     "lastName": "Baeza",
-    "born": "1865-01-01",
+    "born": "1939-11-08",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://en.wikipedia.org/wiki/Elgar_Baeza",
+      "https://www.wikidata.org/wiki/Q9252668",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195573,13 +195749,16 @@
     "id": "hector-zerrillo-1865",
     "firstName": "Héctor",
     "lastName": "Zerrillo",
-    "born": "1865-01-01",
+    "born": "1941-01-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://it.wikipedia.org/wiki/H%C3%A9ctor_Zerrillo",
+      "https://www.wikidata.org/wiki/Q16563788",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195615,13 +195794,16 @@
     "id": "juan-c-guzman-1865",
     "firstName": "Juan C.",
     "lastName": "Guzmán",
-    "born": "1865-01-01",
+    "born": "1941-07-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://it.wikipedia.org/wiki/Juan_Carlos_Guzm%C3%A1n",
+      "https://www.wikidata.org/wiki/Q3810796",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
   },
@@ -195629,13 +195811,16 @@
     "id": "jorge-oyarbide-1865",
     "firstName": "Jorge",
     "lastName": "Oyarbide",
-    "born": "1865-01-01",
+    "born": "1944-06-06",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://en.wikipedia.org/wiki/Jorge_Oyarbide",
+      "https://www.wikidata.org/wiki/Q11728271",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
   },
@@ -195735,13 +195920,16 @@
     "id": "miguel-reznik-1865",
     "firstName": "Miguel",
     "lastName": "Reznik",
-    "born": "1865-01-01",
+    "born": "1932",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://de.wikipedia.org/wiki/Miguel_Reznik",
+      "https://www.wikidata.org/wiki/Q15835189",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
   },
@@ -195777,13 +195965,16 @@
     "id": "abel-vieytez-1865",
     "firstName": "Abel",
     "lastName": "Vieytez",
-    "born": "1865-01-01",
+    "born": "1942-12-07",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Abel_Vieytez",
+      "https://www.wikidata.org/wiki/Q3603437",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195808,13 +195999,16 @@
     "id": "daniel-bayo-1865",
     "firstName": "Daniel",
     "lastName": "Bayo",
-    "born": "1865-01-01",
+    "born": "1940-10-25",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Daniel_Carlos_Bayo",
+      "https://www.wikidata.org/wiki/Q5798196",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
@@ -195866,13 +196060,16 @@
     "id": "tabare-gonzalez-1865",
     "firstName": "Tabaré",
     "lastName": "González",
-    "born": "1865-01-01",
+    "born": "1943-10-04",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Tabar%C3%A9_Gonz%C3%A1lez_(futbolista)",
+      "https://www.wikidata.org/wiki/Q19959614",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
   },
@@ -196315,11 +196512,14 @@
     "id": "juan-alberto-oleinicki-1865",
     "firstName": "Juan Alberto",
     "lastName": "Oleinicki",
-    "born": "1865-01-01",
+    "born": "1939",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://pl.wikipedia.org/wiki/Juan_Oleinicki",
+      "https://www.wikidata.org/wiki/Q16563726",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Estudiantes (LP)'); no birth printed (placeholder). Country is the team he played for."
   },
@@ -205141,11 +205341,14 @@
     "id": "ruben-oswaldo-diaz-1865",
     "firstName": "Rubén Oswaldo",
     "lastName": "Díaz",
-    "born": "1865-01-01",
+    "born": "1946-01-08",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Panadero_D%C3%ADaz",
+      "https://www.wikidata.org/wiki/Q7376515",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
@@ -205240,11 +205443,14 @@
     "id": "alberto-jose-poletti-1865",
     "firstName": "Alberto José",
     "lastName": "Poletti",
-    "born": "1865-01-01",
+    "born": "1946-07-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Alberto_Jos%C3%A9_Poletti",
+      "https://www.wikidata.org/wiki/Q26924469",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-184: printed in Intercontinental Cup 1968, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
@@ -205491,11 +205697,14 @@
     "id": "eduardo-lujan-manera-1865",
     "firstName": "Eduardo Luján",
     "lastName": "Manera",
-    "born": "1865-01-01",
+    "born": "1944-08-22",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1969_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1969_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Eduardo_Manera",
+      "https://www.wikidata.org/wiki/Q3719824",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-184: printed in Intercontinental Cup 1969, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
@@ -205855,12 +206064,15 @@
     "id": "geraldo-scalera-1865",
     "firstName": "Geraldo",
     "lastName": "Scalera",
-    "born": "1865-01-01",
+    "born": "1942-02-25",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores",
+      "https://pt.wikipedia.org/wiki/Geraldo_Scalera",
+      "https://www.wikidata.org/wiki/Q61000679",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
@@ -206131,12 +206343,15 @@
     "id": "mario-gonzalez-1865",
     "firstName": "Mario",
     "lastName": "González",
-    "born": "1865-01-01",
+    "born": "1950-05-27",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+      "https://en.wikipedia.org/wiki/Mario_Gonz%C3%A1lez_(footballer,_born_1950)",
+      "https://www.wikidata.org/wiki/Q602241",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-184: printed in Copa Libertadores 1970 final, first leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
@@ -234612,11 +234827,14 @@
     "id": "jose-luis-manzanedo-1865",
     "firstName": "José Luis",
     "lastName": "Manzanedo",
-    "born": "1865",
+    "born": "1956-02-10",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1979_Copa_del_Rey_final"
+      "https://en.wikipedia.org/wiki/1979_Copa_del_Rey_final",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Manzanedo",
+      "https://www.wikidata.org/wiki/Q3186363",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Valencia 1978-79."
   },
@@ -253336,11 +253554,14 @@
     "id": "victor-ramos-1865",
     "firstName": "Víctor",
     "lastName": "Ramos",
-    "born": "1865",
+    "born": "1958-09-04",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Ramos_(footballer,_born_1958)",
+      "https://www.wikidata.org/wiki/Q3051668",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-218: printed in the XI or substitutes of the staged events press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys (Newell's Old Boys). No usable Wikidata birth (no row for the exact English label whose club list holds Newell's Old Boys, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -274578,13 +274799,16 @@
     "id": "rubens-cardoso-1865",
     "firstName": "Rubens",
     "lastName": "Cardoso",
-    "born": "1865",
+    "born": "1976-09-06",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://en.wikipedia.org/wiki/Rubens_Cardoso",
+      "https://www.wikidata.org/wiki/Q4399058",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -290237,9 +290461,13 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_Peixoto",
+      "https://www.wikidata.org/wiki/Q981657",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. Merged duplicate cesar-peixoto-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "chidi-odiah-1983",
@@ -290625,9 +290853,13 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/H%C3%A9lder_Postiga",
+      "https://www.wikidata.org/wiki/Q214117",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 23, FW; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page)."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 23, FW; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Merged duplicate helder-postiga-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "hugo-almeida-1984",
@@ -290746,9 +290978,13 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup",
       "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Bosingwa",
+      "https://www.wikidata.org/wiki/Q211996",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.. Merged duplicate jose-bosingwa-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "joseph-enakarhire-1982",
@@ -291224,9 +291460,13 @@
       "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup",
       "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final",
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Pedro_Emanuel",
+      "https://www.wikidata.org/wiki/Q933886",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. Merged duplicate pedro-emanuel-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "pedro-mendes-1979",
@@ -291301,9 +291541,13 @@
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads",
-      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ricardo_Costa_(footballer,_born_1981)",
+      "https://www.wikidata.org/wiki/Q154390",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 4, DF; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 4, DF; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). R-271: 2010 FIFA World Cup squad of Portugal (shirt 21, DF; club Lille (FRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 4, DF; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003 UEFA Super Cup: Milan 1-0 Porto.; 2003-04 UEFA Champions League final: Monaco 0-3 Porto.; 2004 UEFA Super Cup: Porto 1-2 Valencia.. R-261: 2006 FIFA World Cup squad of Portugal (shirt 4, DF; club Porto (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). R-271: 2010 FIFA World Cup squad of Portugal (shirt 21, DF; club Lille (FRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate ricardo-costa-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "ricardo-fernandes-1865",
@@ -291326,9 +291570,13 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ricardo_Quaresma",
+      "https://www.wikidata.org/wiki/Q188241",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.. Merged duplicate ricardo-quaresma-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "ricardo-sa-pinto-1972",
@@ -292784,9 +293032,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Luís_Fabiano",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fabiano",
+      "https://www.wikidata.org/wiki/Q192963"
     ],
-    "notes": "R-253: birth 1980-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s. R-253: birth 1980-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s. R-271: 2010 FIFA World Cup squad of Brazil (shirt 9, FW; club Sevilla (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-253: birth 1980-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s. R-253: birth 1980-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s. R-271: 2010 FIFA World Cup squad of Brazil (shirt 9, FW; club Sevilla (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate luis-fabiano-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "luis-garcia-1978",
@@ -293511,9 +293762,13 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Thiago_Motta",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D9%85%D9%88%D8%AA%D8%A7",
+      "https://www.wikidata.org/wiki/Q191885"
     ],
-    "notes": "R-253: birth 1982-08-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+    "notes": "R-253: birth 1982-08-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo. Merged duplicate thiago-motta-1865. R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "tim-cahill-1979",
@@ -293709,12 +293964,15 @@
     "id": "pablo-jerez-1865",
     "firstName": "Pablo",
     "lastName": "Jerez",
-    "born": "1865",
+    "born": "1984-07-26",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://en.wikipedia.org/wiki/Pablo_Jerez",
+      "https://www.wikidata.org/wiki/Q7121654",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -293778,12 +294036,15 @@
     "id": "reginaldo-araujo-1865",
     "firstName": "Reginaldo",
     "lastName": "Araújo",
-    "born": "1865",
+    "born": "1977-10-02",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://en.wikipedia.org/wiki/Reginaldo_Ara%C3%BAjo",
+      "https://www.wikidata.org/wiki/Q7308932",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -293830,12 +294091,15 @@
     "id": "paulo-almeida-1865",
     "firstName": "Paulo",
     "lastName": "Almeida",
-    "born": "1865",
+    "born": "1981-04-20",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://en.wikipedia.org/wiki/Paulo_Almeida",
+      "https://www.wikidata.org/wiki/Q2011790",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294626,19 +294890,6 @@
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "diego-lugano-1865",
-    "firstName": "Diego",
-    "lastName": "Lugano",
-    "born": "1865",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
-    ],
-    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "alex-sao-paulo-1865",
     "firstName": "",
     "lastName": "Alex",
@@ -294766,12 +295017,15 @@
     "id": "fabio-santos-1865",
     "firstName": "Fábio",
     "lastName": "Santos",
-    "born": "1865",
+    "born": "1985-09-16",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/F%C3%A1bio_Santos_(footballer,_born_1985)",
+      "https://www.wikidata.org/wiki/Q2316179",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294833,12 +295087,15 @@
     "id": "marco-antonio-sao-paulo-1865",
     "firstName": "Marco",
     "lastName": "Antônio",
-    "born": "1865",
+    "born": "1978-10-23",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/Marco_Ant%C3%B4nio_(footballer,_born_1978)",
+      "https://www.wikidata.org/wiki/Q6757441",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-second-leg-sao-paulo-v-atletico-paranaense (2005-07-14) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294898,12 +295155,15 @@
     "id": "alex-silva-1865",
     "firstName": "Alex",
     "lastName": "Silva",
-    "born": "1865",
+    "born": "1985-03-10",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://en.wikipedia.org/wiki/Alex_Silva_(footballer,_born_1985)",
+      "https://www.wikidata.org/wiki/Q439450",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -294911,12 +295171,15 @@
     "id": "thiago-ribeiro-1865",
     "firstName": "Thiago",
     "lastName": "Ribeiro",
-    "born": "1865",
+    "born": "1986-02-24",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://en.wikipedia.org/wiki/Thiago_Ribeiro",
+      "https://www.wikidata.org/wiki/Q1031999",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295105,12 +295368,15 @@
     "id": "marcelo-boeck-1865",
     "firstName": "Marcelo",
     "lastName": "Boeck",
-    "born": "1865",
+    "born": "1984-11-28",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://en.wikipedia.org/wiki/Marcelo_Boeck",
+      "https://www.wikidata.org/wiki/Q737296",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295157,12 +295423,15 @@
     "id": "wason-renteria-1865",
     "firstName": "Wason",
     "lastName": "Rentería",
-    "born": "1865",
+    "born": "1985-07-04",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://en.wikipedia.org/wiki/Wason_Renter%C3%ADa",
+      "https://www.wikidata.org/wiki/Q972750",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295226,12 +295495,15 @@
     "id": "alex-dias-1865",
     "firstName": "Alex",
     "lastName": "Dias",
-    "born": "1865",
+    "born": "1972-05-26",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://en.wikipedia.org/wiki/Alex_Dias",
+      "https://www.wikidata.org/wiki/Q2832937",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295318,25 +295590,16 @@
     "id": "roberto-colautti-1865",
     "firstName": "Roberto",
     "lastName": "Colautti",
-    "born": "1865",
+    "born": "1982-05-24",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Roberto_Colautti",
+      "https://www.wikidata.org/wiki/Q952054",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "pedro-emanuel-1865",
-    "firstName": "Pedro",
-    "lastName": "Emanuel",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "costinha-fc-porto-1865",
@@ -295349,18 +295612,6 @@
       "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/Costinha"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "ricardo-costa-1865",
-    "firstName": "Ricardo",
-    "lastName": "Costa",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
     ],
     "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295405,18 +295656,6 @@
     "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "luis-fabiano-1865",
-    "firstName": "Luís",
-    "lastName": "Fabiano",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "nuno-fc-porto-1865",
     "firstName": "",
     "lastName": "Nuno",
@@ -295432,54 +295671,6 @@
     "id": "pepe-fc-porto-1865",
     "firstName": "",
     "lastName": "Pepe",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "jose-bosingwa-1865",
-    "firstName": "José",
-    "lastName": "Bosingwa",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "cesar-peixoto-1865",
-    "firstName": "César",
-    "lastName": "Peixoto",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "ricardo-quaresma-1865",
-    "firstName": "Ricardo",
-    "lastName": "Quaresma",
-    "born": "1865",
-    "country": "portugal",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
-    ],
-    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "helder-postiga-1865",
-    "firstName": "Hélder",
-    "lastName": "Postiga",
     "born": "1865",
     "country": "portugal",
     "confidence": "placeholder",
@@ -295656,19 +295847,6 @@
     "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "thiago-motta-1865",
-    "firstName": "Thiago",
-    "lastName": "Motta",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
-      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
-    ],
-    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "deco-fc-barcelona-1865",
     "firstName": "",
     "lastName": "Deco",
@@ -295702,12 +295880,15 @@
     "id": "eiur-gujohnsen-1865",
     "firstName": "Eiður",
     "lastName": "Guðjohnsen",
-    "born": "1865",
+    "born": "1978-09-15",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
-      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%AF%D9%88%D8%B1_%D8%BA%D9%88%D8%AF%D9%8A%D9%88%D9%86%D8%B3%D9%86",
+      "https://www.wikidata.org/wiki/Q187396",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295728,12 +295909,15 @@
     "id": "santiago-ezquerro-1865",
     "firstName": "Santiago",
     "lastName": "Ezquerro",
-    "born": "1865",
+    "born": "1976-12-14",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
-      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%A3%D8%B2%D9%83%D9%88%D9%8A%D8%B1%D9%88",
+      "https://www.wikidata.org/wiki/Q311972",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -315280,9 +315464,14 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://en.wikipedia.org/wiki/Diego_Lugano",
+      "https://www.wikidata.org/wiki/Q373547",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-271: 2010 FIFA World Cup squad of Uruguay (shirt 2, DF; club Fenerbahçe (TUR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) diego-lugano-1865 (not merged here: birth year unknown there)."
+    "notes": "R-271: 2010 FIFA World Cup squad of Uruguay (shirt 2, DF; club Fenerbahçe (TUR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) diego-lugano-1865 (not merged here: birth year unknown there). Merged duplicate diego-lugano-1865. R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "jorge-fucile-1984",
@@ -324801,5 +324990,17 @@
       "https://www.londonhearts.com/scores/games/191811091.html"
     ],
     "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "walter-probst-vorwaerts-1865",
+    "firstName": "Walter",
+    "lastName": "Probst",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_German_football_championship"
+    ],
+    "notes": "PM split (age check): the BFC Vorwärts 90 man of 1920-21, kept apart from walter-probst-1865, whose birth (1918) R-281 set from the Austrian Walter Probst. Birth unknown — placeholder."
   }
 ]

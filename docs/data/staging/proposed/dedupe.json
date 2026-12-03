@@ -8365,5 +8365,104 @@
     ],
     "notes": "R-280: both ids are Wikidata Q16031804 (John Winning Murray), same birth 1865-04-24.",
     "applied": true
+  },
+  {
+    "keep": "diego-lugano-1980",
+    "drop": "diego-lugano-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1980-11-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "pedro-emanuel-1975",
+    "drop": "pedro-emanuel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Pedro_Emanuel"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1975-02-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-costa-1981",
+    "drop": "ricardo-costa-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ricardo_Costa_(footballer,_born_1981)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-05-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "luis-fabiano-1980",
+    "drop": "luis-fabiano-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fabiano"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1980-11-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jose-bosingwa-1982",
+    "drop": "jose-bosingwa-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Bosingwa"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1982-08-24 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "cesar-peixoto-1980",
+    "drop": "cesar-peixoto-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_Peixoto"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1980-05-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-quaresma-1983",
+    "drop": "ricardo-quaresma-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ricardo_Quaresma"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-09-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "helder-postiga-1982",
+    "drop": "helder-postiga-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/H%C3%A9lder_Postiga"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1982-08-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "thiago-motta-1982",
+    "drop": "thiago-motta-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1982-08-28 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
