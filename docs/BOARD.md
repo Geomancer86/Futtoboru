@@ -10,9 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | E06-FLIP (D53 C-4/C-6): ECS default for every match and every career (old saves too, from the next match); legacy engines stay player-pickable modes + fallback; re-pin seeded tests to an explicit engine | WORKSTATION | `ws/E06-FLIP` | 2026-12-03 |
-| TRN-02 (D53 C-1, B3 crossing): AI clubs change trainers; a dismissed trainer is on the market | WORKSTATION | `ws/TRN-02` | 2026-12-03 |
-| GATE-02 (D53 C-1, B3 crossing): AI prices, holiday/cup prices, season tickets + subscriptions at the annual meeting | WORKSTATION | `ws/GATE-02` | 2026-12-03 |
-| GRD-02 (D53 C-1, B3 crossing): turnstiles and gatemen, less of the gate goes missing | WORKSTATION | `ws/GRD-02` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | PREP-FILL (producer Q-1 A, for ALL-01g on 16 Dec): a deterministic, era-true placeholder-man generator that brings Darwen's 1888 squad from its 2 sourced men to a playable squad (names from the town's era name pool, ages, positions, abilities in the club's band), output as a staged batch marked placeholder (PH-01); reusable for any thin club | BOOK3PRO | `b3/PREP-FILL` | 2026-12-03 |
 | PREP-DEDUPE (staging, for PACK-89..92): apply the pending dedupe pairs touching the 1889-93 seasons' men and resolve the ~80 double-squad men (sourced `moves` entries or remove the wrong squad), so STRICT_SQUAD_DUPLICATES can flip at PACK-89 (GAP-1.0c card 3) | BOOK3PRO | `b3/PREP-DEDUPE` | 2026-12-03 |
