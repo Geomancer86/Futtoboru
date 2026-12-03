@@ -1,0 +1,836 @@
+[
+  {
+    "id": "fc-sliven",
+    "name": "Sliven",
+    "fullName": "Football Club Sliven",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFC_Sliven_2000"
+    ],
+    "founded": 1914,
+    "notes": "R-352: Sliven; original club founded 1914 (the page also prints 29 February 2000 for OFC Sliven 2000, the club after the bankruptcy); earlier local clubs Sportist, Asenovetz, DNA, General Zaimov and Mlada Gvardia. Bulgarian Cup 1989-90; First League 6th in 1983, 1986 and 1992; promoted to the top flight 2008, relegated 2011; 1984-85 UEFA Cup and 1990-91 Cup Winners' Cup (lost to Juventus 0-2, 1-6). Practically dissolved by 2016; a new FC Sliven (2021) absorbed OFC Sliven but the Bulgarian Football Union does not recognise it as the legal successor. Ground Hadzhi Dimitar Stadium (built in the 1950s), capacity 10,000 in the infobox and 15,000 in the text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pfc-vidima-rakovski",
+    "name": "Vidima-Rakovski",
+    "fullName": "Professional Football Club Vidima-Rakovski Sevlievo",
+    "country": "bulgaria",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Vidima-Rakovski_Sevlievo"
+    ],
+    "founded": 1922,
+    "notes": "R-352: Sevlievo; founded 29 December 1922 as SC Rakovski per the infobox and history section (the body text also prints 2 September 1997 for Vidima-Rakovski and 19 December 1922 for Rakovski); renamed F.C. Rositsa in 1980; Vidima-Rakovski from 1997 after Rakovski and F.C. Vidima merged. Rakovski Stadium, capacity 8,816, opened 1958, renovated 2001. B Group champions 2009-10; A PFG 12th in 2003-04; first A Group promotion 2002-03 under Plamen Markov. Dissolved 29 January 2015 after financial problems; reformed in 2015 as FC Sevlievo, which carries the records. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pfc-akademik-sofia",
+    "name": "Akademik Sofia",
+    "fullName": "Professional Football Club Akademik Sofia",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Akademik_Sofia"
+    ],
+    "founded": 1947,
+    "notes": "R-352: Sofia; founded 1947 (exact date not printed). A Group third 1950 and 1975-76; B Group champions 1963-64 and 1979-80; Bulgarian Cup runners-up 1951; Balkans Cup 1974; UEFA Cup 1976-77 (beat Slavia Prague, lost to Milan 4-5 on aggregate). Ground Akademik Stadium in Slatina, capacity 10,000. Relegated 2011, 7th in the 2011-12 B Group, did not play the next season and was dissolved in 2012; the unofficial successor Akademik 1947 Sofia (2013) is a separate entity per the Bulgarian Football Union; the page says the team was restored in August 2026 in the fifth league. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pfc-svetkavitsa",
+    "name": "Svetkavitsa",
+    "fullName": "Professional Football Club Svetkavitsa 1922",
+    "country": "bulgaria",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Svetkavitsa_Targovishte"
+    ],
+    "founded": 1922,
+    "notes": "R-352: Targovishte; founded 6 July 1922 from a merger of the neighbourhood teams Levski and Botev. Dimitar Burkov Stadium, capacity 8,000, used since 1971. Promoted to the B PFG 1961-62; second-division runners-up 1974; first top-flight season 2011-12 (relegated); 49 second-division seasons per the page. Dissolved 2013 for financial reasons and refounded in 2013 (lead) or 2014 (history section) from the First Regional level. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "aez-zakakiou",
+    "name": "AEZ Zakakiou",
+    "fullName": "Athletic Union of Zakaki",
+    "country": "cyprus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AEZ_Zakakiou"
+    ],
+    "founded": 1956,
+    "notes": "R-352: Zakaki, Limassol; founded 1956 (chairman Stelios Christou co-founder, chairman since 1986). Cypriot Third Division 1992-93 and 1997-98; Fourth Division 1986-87 and 1991-92. First Division 2016-17 and 2023-24 seasons after promotion from the Second Division, relegated both times; infobox shows relegation from the Second Division after 15th of 16 in 2025-26. Infobox ground Parekklisia Community Stadium; the text says the home is Zakaki Municipal Stadium but the club plays at Ammochostos Stadium in Larnaca; capacities not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "omonia-29m",
+    "name": "Omonia 29M",
+    "fullName": "People's Athletic Club Omonia 29 May",
+    "country": "cyprus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omonia_29M"
+    ],
+    "founded": 2018,
+    "notes": "R-352: Nicosia; formed on 29 May 2018 by AC Omonia's Gate 9 ultras after a dispute over club ownership, officially founded 23 July 2018. Called PAC Omonia 1948 in 2018 and renamed PAC Omonia 29M in 2020 'for legal reasons'. Cypriot Third Division winners 2020-21; 2019-20 STOK Elite Division season abandoned (promoted to the Third Division); promoted to the First Division after finishing 2nd in the Second Division in 2023-24. Ground Katokopia Stadium, Peristerona, capacity 3,500; earlier Dimitris Hamatsos, also 3,500. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "if-gnistan",
+    "name": "Gnistan",
+    "fullName": "IF Gnistan",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gnistan"
+    ],
+    "founded": 1924,
+    "notes": "R-352: Helsinki (Oulunkylä); founded 1924 (exact date not printed) by students of two Swedish-language schools; multi-sport club (ski, athletics, swimming, pesapallo); football department founded 1935; nickname Kipinä ('the Spark'). Oulunkylä Football Stadium, capacity 2,700; a fire destroyed its main stand on 13 July 2024. Kakkonen 2000, Group A 2016, Group B 2019; first reached Ykkönen after 1994; 2nd in Ykkönen in 2023 and entered the Veikkausliiga via a supplemental licence after FC Honka's bankruptcy; 2024 first top-tier season. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ff-jaro",
+    "name": "Jaro",
+    "fullName": "Fotbollsföreningen Jaro Jalkapalloseura",
+    "country": "finland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FF_Jaro"
+    ],
+    "founded": 1965,
+    "notes": "R-352: Jakobstad (Pietarsaari); founded 18 December 1965 by employees of Oy Jakobstads Rostfria Ab, the first sponsor. Top flight 1988 (one season) and 1991-98; 5th in 1995 and the 1996 Intertoto Cup; lost the 1999 Finnish Cup final to FC Jokerit; relegated to Ykkonen in 2015 and back in the Veikkausliiga in 2024. Current ground Project Liv Arena, opened July 2025, capacity 3,616; earlier Jakobstads Centralplan, opened 1971, renovated 2003, about 5,000, record 5,611 against VPS in 2007. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "amiens-sc",
+    "name": "Amiens",
+    "fullName": "Amiens Sporting Club",
+    "country": "france",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amiens_SC"
+    ],
+    "founded": 1901,
+    "nameHistory": [
+      {
+        "name": "Amiens Athlétic Club",
+        "from": 1901,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amiens_SC"
+        ]
+      },
+      {
+        "name": "Sporting Club d'Amiens",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amiens_SC"
+        ]
+      },
+      {
+        "name": "Amiens Sporting Club",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amiens_SC"
+        ]
+      }
+    ],
+    "notes": "R-352: Amiens; founded 1901 (exact date not printed) as Amiens Athlétic Club by players from the Association du Lycée d'Amiens; Sporting Club d'Amiens from 1961, Amiens Sporting Club from 1989. Stade de la Licorne, capacity 12,097. Ligue 1 runners-up 1926-27 (page wording), Coupe de France runners-up 2000-01, Championnat National champions 1977-78; USFSA Picardie champions 1903-06 and 1908-14; professional section 1933-52 and again from 1993; Ligue 2 2001-09; promoted to Ligue 1 in 2016-17 (runners-up), relegated 2019-20. The page is inconsistent about the current league: Ligue 3 in the lead, Ligue 2 18th of 18 and relegated in 2025-26 in the infobox. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "clermont-foot",
+    "name": "Clermont Foot",
+    "fullName": "Clermont Foot 63",
+    "country": "france",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clermont_Foot"
+    ],
+    "founded": 1911,
+    "notes": "R-352: Clermont-Ferrand; founded 1911 as Stade Clermontois (exact date not printed); Stade Clermontois and AS Montferrand merged in 1984 as Clermont-Ferrand Football Club, then Clermont Foot Auvergne (year not printed); the lead says the club was created in 1990 by a merger, which the page does not reconcile. Stade Gabriel-Montpied, capacity 11,980. Championnat National champions 2001-02 and 2006-07; Coupe de France semi-finals 1945-46; professional status dropped after 1946-47 and regained in 1966; Ligue 2 from 1993; Ligue 1 from 2021 (2nd in Ligue 2 in 2020-21), relegated after 2023-24. Helena Costa, appointed manager in 2014, was described as the first woman to manage a French professional men's team; she quit under a month later. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gazelec-ajaccio",
+    "name": "Gazélec Ajaccio",
+    "fullName": "Gazélec Football Club Ajaccio",
+    "country": "france",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gazélec_Ajaccio"
+    ],
+    "founded": 1910,
+    "notes": "R-352: Ajaccio, Corsica; the infobox gives 1910 and the history section 1960 (merger of FC Ajaccien, founded 1930, and Gazélec Corse Club, founded 1910); the page does not reconcile the dates. Stade Ange Casanova, capacity 8,000. Ligue 2 runners-up 2014-15; Championnat de France Amateurs champions 1963, 1965, 1966, 1968, 2002-03 and 2010-11; Corsican champions 1937, 1938, 1956, 1957 and 1961; Régional 2 champions 2023-24; Coupe de France semi-finals 2011-12. Promoted to Ligue 1 on 15 May 2015 (first time), relegated after 2015-16 in 19th. Receivership began 20 December 2022 and liquidation was confirmed about a week after late January 2023; on 13 July 2023 the FFF allowed the club to enter Régional 2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sv-darmstadt-98",
+    "name": "Darmstadt 98",
+    "fullName": "Sportverein Darmstadt 1898 e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Darmstadt_98"
+    ],
+    "founded": 1898,
+    "notes": "R-352: Darmstadt, Hesse; founded 22 May 1898 as FC Olympia Darmstadt; SV Darmstadt 98 formed on 11 November 1919 by merging with Darmstädter Sport Club 1905 (itself formed from Viktoria 1900 and Germania 1903). Ground Merck-Stadion am Böllenfalltor, capacity 17,810 (renamed Jonathan-Heimes-Stadion am Böllenfalltor for 2016-17). Regionalliga Süd champions 1972-73 (II) and 2011 (IV); 2. Bundesliga Süd 1978 and 1981; 2. Bundesliga runners-up 2014-15 and 2022-23; Hessenliga 1950, 1962, 1964, 1971, 1999, 2004, 2008; Hesse Cup 1966, 1999, 2001, 2006-08 and 2013. Bundesliga 1978-79, 1981-82, 2015-17 and 2023-24 (18th); insolvency proceedings opened 6 March 2008. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ktp-kotka",
+    "name": "KTP",
+    "fullName": "Kotkan Työväen Palloilijat",
+    "country": "finland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kotkan_Työväen_Palloilijat"
+    ],
+    "founded": 1927,
+    "notes": "R-352: Kotka; founded 22 September 1927; merged in December 2013 with FC KooTeePee, which took the name FC Kotkan Työväen Palloilijat; bankrupt after relegation from the Veikkausliiga in 2000, then re-formed. Arto Tolsa Areena, capacity 4,780, opened 1952 as Kotkan Urheilukeskus and renamed in 2000 after a full renovation. Finnish champions 1951 and 1952; Finnish Cup 1958, 1961, 1967 and 1980; Ykkönen champions 2022; Ykkösliiga champions 2024 and 2026 (as printed); 1981-82 Cup Winners' Cup lost 0-5 on aggregate to SC Bastia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ingolstadt-04",
+    "name": "FC Ingolstadt",
+    "fullName": "Fußballclub Ingolstadt 04 e. V.",
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ingolstadt_04"
+    ],
+    "founded": 2004,
+    "notes": "R-352: Ingolstadt, Bavaria; founded 5 February 2004 by merging the football sides of ESV Ingolstadt-Ringsee 1919 (founded 1919 as FC Viktoria) and MTV Ingolstadt 1881. Audi Sportpark, capacity 15,200, opened 24 July 2010; earlier MTV stadium (opened 1971, 8,000) and ESV Stadium (opened 1932, 11,418). 2. Bundesliga champions 2014-15; Bundesliga 2015-17; Bavarian Cup 2024; head coach Sabrina Wittmann (2024-2026) was the first woman in charge of a German men's professional side per the page; 3. Liga 12th in 2025-26. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-paderborn-07",
+    "name": "SC Paderborn",
+    "fullName": "Sport-Club Paderborn 07 e.V.",
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Paderborn_07"
+    ],
+    "founded": 1907,
+    "notes": "R-352: Paderborn, North Rhine-Westphalia; founded 1907 (exact day not printed); TuS Schloss Neuhaus and FC Paderborn merged in 1985 as TuS Paderborn/Neuhaus, renamed SC Paderborn 07 in 1997. Home Deluxe Arena, capacity 15,000, replacing the Hermann-Löns-Stadion (construction began 2005; opening year not printed). Oberliga Westfalen 1993-94 and 2000-01; Bundesliga 2014-15 and 2019-20; saved from relegation in 2016-17 when 1860 Munich were refused a licence; promoted again via the play-off after 2025-26 per the page. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "spvgg-greuther-furth",
+    "name": "Greuther Fürth",
+    "fullName": "Spielvereinigung Greuther Fürth e. V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth"
+    ],
+    "founded": 1903,
+    "notes": "R-352: Fürth, Bavaria; founded 23 September 1903 as a football department of Turnverein 1860 Fürth, independent from November 1906; historic name SpVgg Fürth; became SpVgg Greuther Fürth after the football branch of TSV Vestenbergsgreuth was incorporated in 1996; Tuspo Fürth merged in on 1 July 2003. Sportpark Ronhof (Thomas Sommer), capacity 16,626; the page says the club built the stadium in 1910. German champions 1914 (golden-goal final v VfB Leipzig), 1926 and 1929; 2. Bundesliga 2011-12; Bundesliga 2012-13 and 2021-22; 16th of 18 in the 2. Bundesliga in 2025-26. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-cambuur",
+    "name": "Cambuur",
+    "fullName": "Sportclub Cambuur",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Cambuur"
+    ],
+    "founded": 1964,
+    "notes": "R-352: Leeuwarden, Friesland; founded 19 June 1964; season records list VV Leeuwarden for 1956-57 to 1963-64 (change of name not dated on the page). Kooi Stadion, capacity 15,000, in use since August 2024 (opening date not printed); replaced Cambuur Stadion. Eerste Divisie winners 1991-92, 2012-13 and 2020-21; Tweede Divisie 1956-57 and 1964-65; relegated from the Eredivisie 1994, 2016 and 2023; highest finish 9th in 2021-22; narrowly avoided bankruptcy in 2005; runners-up in the 2025-26 Eerste Divisie and promoted for 2026-27. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-emmen",
+    "name": "FC Emmen",
+    "fullName": "Football Club Emmen",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Emmen"
+    ],
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "BVO Emmen",
+        "from": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Emmen"
+        ]
+      },
+      {
+        "name": "FC Emmen",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Emmen"
+        ]
+      }
+    ],
+    "notes": "R-352: Emmen; founded 21 August 1925 as NEC (soon changed to avoid confusion with NEC Nijmegen), then VV Emmen; BVO Emmen from 1988 (professional section); FC Emmen from 2005. De Oude Meerdijk (formerly JenS Vesting, popularly De Meerdijk), capacity 8,600, opened 1977. Eerste Divisie winners 2021-22; Sunday amateur title and Sunday Hoofdklasse C 1974-75; first Eredivisie promotion 2018; relegated from the Eredivisie 2021 and 2023; Eerste Divisie play-offs eleven times. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-pacos-de-ferreira",
+    "name": "Paços de Ferreira",
+    "fullName": "Futebol Clube Paços de Ferreira",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Pa%C3%A7os_de_Ferreira"
+    ],
+    "founded": 1950,
+    "notes": "R-352: Paços de Ferreira, Porto District; founded 5 April 1950 (infobox); origins in Sport Club Pacense (1930s) and Futebol Clube Vasco da Gama (1950, entering the lower divisions). Estádio Capital do Móvel, capacity 9,076, opening not printed. Segunda Liga 1990-91, 1999-2000, 2004-05 and 2018-19; Terceira Divisão 1973-74; Taça de Portugal runners-up 2008-09; Supertaça runners-up 2009; Taça da Liga runners-up 2010-11; first European campaign 2007-08 (UEFA Cup); third in the 2012-13 Primeira Liga; relegated 2022-23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "portimonense-sc",
+    "name": "Portimonense",
+    "fullName": "Portimonense Sporting Clube",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portimonense_S.C."
+    ],
+    "founded": 1914,
+    "notes": "R-352: Portimão, Algarve; founded 14 August 1914. Estádio Municipal de Portimão, capacity 4,961 after renovation in early 2011, opening not printed. LigaPro 2016-17; Portuguese Second Division 1978-79 and 2000-01; the page says the club has never won a major trophy; fifth in the Primeira Divisão 1984-85 and the 1985-86 UEFA Cup (lost to Partizan in the first round); Taça de Portugal semi-finals 1983, 1987 and 1988; promoted 2009-10 and 2016-17; avoided relegation in 2019-20 when other clubs went down for off-pitch issues. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-gloria-buzau",
+    "name": "Gloria Buzău",
+    "fullName": "Asociația Sportivă Fotbal Club Buzău",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gloria_Buz%C4%83u"
+    ],
+    "founded": 1973,
+    "notes": "R-352: Buzău; founded 16 June 1973 as CSM Buzău, refounded 25 August 2016 as FC Buzău; SCM Gloria Buzău from summer 2017; FC Buzău again (year not printed); FC Gloria Buzău from summer 2022. Buzău Municipal Stadium (Crâng Stadium), capacity 12,321, opened 1942. Divizia B/Liga II 1977-78 and 1983-84; best Liga I finish 5th in 1984-85 (Balkans Cup semi-finals); first top-flight season 1978-79; Cupa României semi-finals 2007-08; 2016 sanctions for 14 players and three officials for match-fixing; back in Liga I 2024, relegated 2024-25. On 29 July 2025 the county council announced the club would be dissolved; it did not register for 2025-26. The honours list prints seasons before the stated 1973 founding (1971-72), not explained on the page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-dinamo-vranje",
+    "name": "Dinamo Vranje",
+    "fullName": "Fudbalski klub Dinamo Vranje",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dinamo_Vranje"
+    ],
+    "founded": 1947,
+    "notes": "R-352: Vranje; founded 24 January 1947. Stadion Yumco, capacity 2,700 (opening not printed). Serbian League East 2005-06, 2007-08 and 2014-15; first second-tier season 2006; promoted to the SuperLiga as 2017-18 runners-up; lost a 2019 play-off to Inđija and was relegated; withdrew from the Serbian League East in February 2022 (infobox dissolution 2022) and was expelled from the Pčinja District League in 2022-23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-tekstilac-odzaci",
+    "name": "Tekstilac Odžaci",
+    "fullName": "Fudbalski Klub Tekstilac Odžaci",
+    "country": "serbia",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Tekstilac_Od%C5%BEaci"
+    ],
+    "founded": 1919,
+    "notes": "R-352: Odžaci, Vojvodina; founded 1919 (exact date not printed). City Stadium, capacity 3,000 (opening not printed). Vojvodina League North 2020-21; Serbian League Vojvodina 2022-23; Serbian League North runners-up 1962-63; 1977-78 Yugoslav Cup first-round loss 1-2 to Dinamo Vinkovci; promoted to the First League in 2023 and, after a play-off win over Javor Ivanjica, to the SuperLiga for the first time; 15th of 16 in 2024-25 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-zlatibor-cajetina",
+    "name": "Zlatibor Čajetina",
+    "fullName": "Fudbalski klub Zlatibor Čajetina",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Zlatibor_Cajetina"
+    ],
+    "founded": 1945,
+    "notes": "R-352: Čajetina; founded 1945 (exact date not printed). Švajcarija Stadium, capacity 3,000 (opening not printed). Zlatibor District League 2013-14; Drina Zone League 2015-16; Serbian League West 2017-18; Serbian First League 2019-20 (first in the COVID-shortened season, promoted); Serbian Cup round of 16 in 2017-18 (lost 0-1 to Čukarički); finished third from bottom in its 2020-21 SuperLiga debut and was relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cd-feirense",
+    "name": "Feirense",
+    "fullName": "Clube Desportivo Feirense",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Feirense"
+    ],
+    "founded": 1918,
+    "notes": "R-352: Santa Maria da Feira; founded 18 March 1918. Estádio Marcolino de Castro, capacity 5,401, opened 1962. Portuguese Second Division 2002-03; Segunda Liga runners-up 2010-11; Primeira Liga seasons 1962-63, 1977-78, 1989-90 (relegated each time), then after 2010-11 and 2016; best-ever eighth place under Nuno Manta Santos; relegated in April 2019. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-penafiel",
+    "name": "Penafiel",
+    "fullName": "Futebol Clube de Penafiel",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Penafiel"
+    ],
+    "founded": 1951,
+    "notes": "R-352: Penafiel; founded 8 February 1951. Estádio Municipal 25 de Abril, capacity 5,230 (opening not printed). Taça de Honra do Porto 1981-82; top flight 1980-81 (two seasons), 1983-86, 1987-92 and 2004-06; Taça de Portugal semi-finals 1985-86; relegated to the third tier after 2007-08; third in the 2013-14 Segunda Liga and back in the Primeira Liga after eight years; relegated after 2014-15; Liga Portugal 2 14th of 18 in 2025-26 per the infobox. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cf-uniao-da-madeira",
+    "name": "União da Madeira",
+    "fullName": "Clube de Futebol União",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Uni%C3%A3o_da_Madeira"
+    ],
+    "founded": 1913,
+    "nameHistory": [
+      {
+        "name": "Clube de Futebol União",
+        "from": 1916,
+        "sources": [
+          "https://en.wikipedia.org/wiki/C.F._Uni%C3%A3o_da_Madeira"
+        ]
+      }
+    ],
+    "notes": "R-352: Funchal, Madeira; founded 1 November 1913 as União Futebol Clube, renamed Clube de Futebol União in 1916; founding member of the Madeira Football Association. Campo do Adelino Rodrigues, capacity 3,000 (opening not printed). Portuguese Second Division 1988-89, 2001-02 and 2010-11 (the page also calls 2010-11 a third-tier win); AF Madeira Championship 16 times and AF Madeira Cup 17 times; Primeira Liga 1989-92, 1993-95 and 2015-16; Segunda Liga runners-up 2014-15; sponsored by the Museu CR7. Forcibly dissolved: officially closed on 23 November 2021 after debts and unplayed matches led to disqualification from the Campeonato de Portugal; the phoenix União da Bola Futebol Clube was founded in 2022. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "afc-sageata-navodari",
+    "name": "Săgeata Năvodari",
+    "fullName": "AFC Săgeata Năvodari",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S%C4%83geata_N%C4%83vodari"
+    ],
+    "founded": 2010,
+    "notes": "R-352: Năvodari, Constanța County; founded 2010 (exact date not printed) by investors who left AS Săgeata Stejaru. Stadionul Flacăra, capacity 5,000 (opening not printed). Liga II runners-up 2012-13; lost a 2010-11 play-off to Voința Sibiu (0-2 aggregate); promoted to Liga I in 2013; 2013-14 relegation fight failed and the club went bankrupt and was dissolved in the winter break (the infobox gives 2015 and 12th in Liga II Seria I in 2014-15, which conflicts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cs-turnu-severin",
+    "name": "Turnu Severin",
+    "fullName": "Clubul Sportiv Turnu Severin",
+    "country": "romania",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CS_Turnu_Severin"
+    ],
+    "founded": 2007,
+    "notes": "R-352: Drobeta-Turnu Severin, Mehedinți County; founded 2007 (exact date not printed) from the merger of Gaz Metan Podari and CFR Craiova in summer 2007; Gaz Metan Severin until renamed CS Turnu Severin on 18 June 2012 (earlier year not printed). Moved from Craiova to Drobeta-Turnu Severin in summer 2011. Stadionul Municipal, capacity 20,322 (opening not printed). Liga III runners-up 2007-08 and winners 2008-09; Liga II third 2011-12; promoted to Liga I in 2012 after the title winner was denied a licence, relegated after one season two points from safety; dissolved in 2013. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cs-branesti",
+    "name": "Victoria Brănești",
+    "fullName": "Clubul Sportiv Brănești",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Victoria_Br%C4%83ne%C8%99ti"
+    ],
+    "founded": 1968,
+    "nameHistory": [
+      {
+        "name": "Victoria Brănești",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Victoria_Br%C4%83ne%C8%99ti"
+        ]
+      }
+    ],
+    "notes": "R-352: Brănești, Ilfov County; founded 1968 as Victoria Brănești (exact date not printed); disaffiliated by the federation in February 2012 for financial problems; played as Vulturii Pasărea until 2019 and refounded in 2019 as CS Brănești. Cătălin Hîldan Stadium, capacity 2,500 (opening not printed). Liga III Series III 2008-09; Liga II 2009-10; one Liga I season, 2010-11 (relegated), the smallest locality to play in Liga I; Cupa României Ilfov County 2018-19 and 2020-21; Liga IV Ilfov runners-up 2021-22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-mladost-gat",
+    "name": "Mladost GAT",
+    "fullName": "Fudbalski Klub Mladost GAT",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mladost_GAT"
+    ],
+    "founded": 1972,
+    "notes": "R-352: Novi Sad, Vojvodina; founded 1972; Mladost GAT, the years of any earlier names not printed. GAT Arena, capacity 1,400 (opening not printed). Vojvodina League South 2019-20; Serbian League Vojvodina 2020-21; Serbian First League 2021-22 (four consecutive promotions from 2018-19 to the SuperLiga); bottom in its 2022-23 SuperLiga debut; 3rd of 16 in the 2024-25 First League; withdrew from all competitions in summer 2025. Managed by GAT doo (owner Dejan Slijepčević, whose ties to the Serbian Progressive Party led to controversy). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cadiz-cf",
+    "name": "Cádiz",
+    "fullName": "Cádiz Club de Fútbol, S.A.D.",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%A1diz_CF"
+    ],
+    "founded": 1910,
+    "notes": "R-352: Cádiz, Andalusia; founded 10 September 1910 as Cádiz Foot-ball Club. Nuevo Mirandilla (infobox JP Financial Estadio; later Estadio Carranza from July 2024), opened 1955, capacity 20,724 in the infobox and lead and 25,033 in the stadium section; earlier name Estadio Ramón de Carranza. Segunda División 2004-05 (the history also says Segunda División B 2008-09); first La Liga promotion 1977; promoted 2005 and 2020; relegated May 2024; near-extinction in 1995, reorganised by supporters. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sd-huesca",
+    "name": "Huesca",
+    "fullName": "Sociedad Deportiva Huesca, S.A.D.",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SD_Huesca"
+    ],
+    "founded": 1960,
+    "notes": "R-352: Huesca, Aragon; infobox founding 29 March 1960; the history section says Huesca Fútbol Club was founded in 1910 (Huesca Sport Club, Huesca Fútbol Club from 1913, CD Huesca from 1929, UD Huesca from 1943) and that the earlier club folded and disappeared again in 1956 for financial reasons. Estadio El Alcoraz, capacity 9,100; construction began in 1971-72, opening not printed. Segunda División champions 2019-20; first promotion to La Liga in 2018, relegated 2019, promoted again 2020 and relegated 2021; relegated to the third division at the end of 2025-26 per the page. Page read to the first 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-biel-bienne",
+    "name": "FC Biel-Bienne",
+    "fullName": "Fussballclub Biel/Football Club Bienne",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Biel-Bienne"
+    ],
+    "founded": 1896,
+    "notes": "R-352: Biel/Bienne; founded 13 November 1896. Tissot Arena, capacity 5,200 (opening not printed). Swiss champions 1946-47; runners-up 1947-48 and 1959-60; Swiss Cup runners-up 1960-61 and 2024-25; the page prints no other history; Promotion League (third tier), third of 18 in 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-kudrivka",
+    "name": "Kudrivka",
+    "fullName": "Football Club Kudrivka",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kudrivka"
+    ],
+    "founded": 1982,
+    "notes": "R-352: Kudrivka, Chernihiv Oblast; founded June 1982. Main ground Kudrivka Arena, built 2018, capacity 500; other grounds used include Yunist Stadium, Stadium Yuvileinyi, Obolon Arena, Avanhard Stadium (Rivne) and Chernihiv Arena. Chernihiv Oblast championship 2022 and 2025; Chernihiv Oblast Cup 2016, 2019, 2021, 2022, 2025 and 2026; admitted to the 2023-24 Second League; moved to Irpin in 2024; merged with FC Nyva Buzova in the 2024 reorganisation; promoted to the Premier League in June 2025 (first time); stayed up in 2025-26 by beating Ahrobiznes Volochysk on penalties in a play-off. Unpaid salaries are noted only as rumours. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-epitsentr-kamianets-podilskyi",
+    "name": "Epitsentr",
+    "fullName": "Football Club Epitsentr Kamianets-Podilskyi",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+    ],
+    "founded": 1960,
+    "nameHistory": [
+      {
+        "name": "Kolhospnyk Dunaivtsi",
+        "from": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Tekstylnyk Dunaivtsi",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Ternava Dunaivtsi",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Nyva-Tekstylnyk",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "INAPiK Dunaivtsi",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Verest-INAPiK Dunaivtsi",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Dunaivtsi",
+        "from": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Epitsentr Dunaivtsi",
+        "from": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      },
+      {
+        "name": "Epitsentr Kamianets-Podilskyi",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+        ]
+      }
+    ],
+    "notes": "R-352: Kamianets-Podilskyi (until 2022 Dunaivtsi); formed in Dunaivtsi in 1960 as Kolhospnyk Dunaivtsi; renamed 1991 Tekstylnyk, 1992 Ternava, 1993-2006 Nyva-Tekstylnyk (Kolos-Tekstylnyk), 2007 INAPiK, 2009 Verest-INAPiK, 2014 Dunaivtsi, 2019 Epitsentr Dunaivtsi, and moved to Kamianets-Podilskyi in 2022; named after the retailer Epitsentr K. Grounds Tonkocheyev Stadium (2,587) and Kolos Stadium (2,500), openings not printed. Second League debut 2020 on gaining professional status; Ukrainian First League champions 2024-25; Premier League 2025-26, 10th of 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-stal-kamianske",
+    "name": "Stal Kamianske",
+    "fullName": "FC Stal Kamianske",
+    "country": "ukraine",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+    ],
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "Dzerzhynka Kamianske",
+        "from": 1934,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+        ]
+      },
+      {
+        "name": "Metalurh Dniprodzerzhynsk",
+        "from": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+        ]
+      },
+      {
+        "name": "Stal Dniprodzerzhynsk",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+        ]
+      },
+      {
+        "name": "Stal Kamianske",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+        ]
+      }
+    ],
+    "notes": "R-352: Kamianske (formerly Dniprodzerzhynsk), Dnipropetrovsk Oblast; founded 1926 as the factory team Metalist Kamianske; Dzerzhynka 1934, city team Kamianske 1935-36, Metalurh Dniprodzerzhynsk (1976 revival), Stal Dniprodzerzhynsk 1998, Stal Kamianske May 2016. Metalurh Stadium (to 2015), capacity 2,900; then Meteor Stadium, Dnipro (2015-17) and Obolon Arena, Kyiv (2017-18); openings not printed. Ukrainian SSR championship runners-up 1938 and 1949; Second League 2003-04; First League runners-up 2014-15; Premier League from 2015 (8th in 2016-17, 12th and relegated in 2017-18); took Metalurh Donetsk's place after its bankruptcy on 11 July 2015. Re-registered in Bucha as PFC Feniks Bucha, withdrew from the 2018-19 First League and was dissolved on 9 July 2018. Not the same id as `fc-dnipro`. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-yelimay",
+    "name": "Yelimay",
+    "fullName": "Football Club Yelimay",
+    "country": "kazakhstan",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Elimai"
+    ],
+    "founded": 1964,
+    "nameHistory": [
+      {
+        "name": "Tsementnik",
+        "from": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Spartak",
+        "from": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Yelimay",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "AES-Yelimay",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Yelimay",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Semey",
+        "from": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Spartak",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      },
+      {
+        "name": "Yelimay",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Elimai"
+        ]
+      }
+    ],
+    "notes": "R-352: Semey; founded 1964 as Tsementnik (a local brick factory side that spent about 28 seasons in the Soviet Second League); Spartak 1971, Yelimay 1994, AES-Yelimay 1999, Yelimay 2001, Semey 2004, Spartak 2008, Yelimay 2022. Spartak Stadium, capacity 8,196 (marked citation needed), opening not printed. Kazakhstan Premier League 1994, 1995 and 1998; Kazakhstan Cup and Super Cup 1995; First Division 2023; Asian Club Championship 1995 and 1996-97; relegated to the First Division after Kazakhstan moved to UEFA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-zhenis",
+    "name": "Zhenis",
+    "fullName": "Football Club Zhenis",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Jenis"
+    ],
+    "founded": 1964,
+    "nameHistory": [
+      {
+        "name": "Dinamo",
+        "from": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Tselinnik",
+        "from": 1975,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Tsesna",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Tselinnik",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Astana",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Zhenis",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Astana",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Namys",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Astana",
+        "from": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Astana-1964",
+        "from": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      },
+      {
+        "name": "Zhenis",
+        "from": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jenis"
+        ]
+      }
+    ],
+    "notes": "R-352: Astana; founded 1964 (exact date not printed) as Dinamo; Tselinnik 1975, Tsesna 1994, Tselinnik 1996, Astana 1997, Zhenis 1999, Astana 2006, Namys 2009, Astana 2010, Astana-1964 2011, Zhenis 2021. K. Munaitpasov Stadium per the text (12,350); the infobox lists Astana Arena with 23,000, which conflicts; opening not printed. Kazakhstan Premier League 2000, 2001 and 2006; Kazakhstan Cup 2001, 2002 and 2005; founding member of the Premier League; 2007-08 Champions League (beat Metalurgi Rustavi 3-0 on aggregate, lost 2-10 to Rosenborg). Declared bankrupt and relegated to the First Division in 2009; in January 2015 Astana-1964 dropped to the regional Astana Championship. Not the same id as the later Astana club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-ulytau",
+    "name": "Ulytau",
+    "fullName": "Football Club Ulytau",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ulytau"
+    ],
+    "founded": 1967,
+    "nameHistory": [
+      {
+        "name": "Yenbek",
+        "from": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Gornyak",
+        "from": 1975,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Dzhezkazganets",
+        "from": 1980,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Metallurg",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Metallist",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Yenbek",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Ulytau",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Yenbek",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      },
+      {
+        "name": "Ulytau",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Ulytau"
+        ]
+      }
+    ],
+    "notes": "R-352: Jezkazgan; founded 1967 as Yenbek; Gornyak 1975, Dzhezkazganets 1980, Metallurg 1991, Metallist 1992, Yenbek 1993, Ulytau 1997, Yenbek 2001, Ulytau 2022. Metallurg Stadium, capacity 2,500, opening not printed. The page prints no honours; promoted to the Kazakhstan Premier League in 2024 after finishing 2nd in the First Division. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]
