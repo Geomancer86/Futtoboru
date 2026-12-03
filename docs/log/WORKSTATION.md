@@ -703,3 +703,4 @@
 - 2026-12-02 · MERGE · DSN-ERA-ATMO @ c34b4dcf · FUT-03 E-02/E-05/E-06 design: docs/design/MATCH_ERA_ATMOSPHERE.md (era gate table core/era/atmosphere.json ~28 rows, exhibition night via friendlies, fireworks occasions, 20 slices S1-S20). Docs only. Branch deleted (D49).
 - 2026-12-02 · CLAIM · ERA-ATMO-1 · FUT-03 E-02 era gate table + AtmosphereEra resolver (MATCH_ERA_ATMOSPHERE.md first slices)
 - 2026-12-02 · MERGE · DSN-VOICES @ 6b750873 · FUT-03 B-19 design: docs/design/MATCH_VOICES.md (10 slices V1-V10; builds on existing appeals/club-umpire partisanship in LawsSystem/Adjudicator; NoiseField port on CrowdComponent; V8 captain relay needs B-06H stage 1, V7 names need REF-01). Docs only. Branch deleted (D49).
+- 2026-12-02 · MERGE · R-289 @ 8518ae6b, folded (4 corrections) · 2014 World Cup; every World Cup 1930-2014 staged; validate 0 errors; branch deleted (D49). CLAIM R-293 rest of the world 2010-14.
