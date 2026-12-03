@@ -13,8 +13,8 @@ import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
  * <li>a MUDDY day: crowns are WET, the rest MUDDY.</li>
  * </ul>
  * The ball's bounce and roll and the men's footing read {@link #surfaceAt} (ball system, launch planner, locomotion),
- * so a patch changes both. Layout and mapping are placeholders (D30) until a sourced ground model; the viewer does not
- * draw these cells yet. Deterministic and allocation-free: the cell surfaces are fixed at construction.
+ * so a patch changes both. Layout and mapping are placeholders (D30) until a sourced ground model; the viewer draws
+ * these cells read only (PatchTint). Deterministic and allocation-free: the cell surfaces are fixed at construction.
  */
 public final class PatchPitch implements PitchConditions {
 
