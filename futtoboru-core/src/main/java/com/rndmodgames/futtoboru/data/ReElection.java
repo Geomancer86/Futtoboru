@@ -63,6 +63,66 @@ public class ReElection implements Serializable {
         }
     }
 
+    /** ALL-01d: the player's answer to "Apply?" (or, for a League loser, "Seek a place?"). */
+    public static final String APPLY = "apply";
+    public static final String DECLINE = "decline";
+
+    /** ALL-01d: the player's club asked by letter to apply to this vote; null in older saves and when nobody was asked. */
+    private Long ownClubId;
+    /** ALL-01d: the letter that asks (its id), to find this vote from the inbox. */
+    private Long ownLetterId;
+    /** ALL-01d: {@link #APPLY} / {@link #DECLINE} as the secretary answered; null = no reply yet. */
+    private String ownAnswer;
+    /** ALL-01d: what the committee does when no reply comes (said in the letter). */
+    private String ownDefault;
+    /** ALL-01d: true once the notice and canvass letters went out after the secretary applied. */
+    private Boolean ownCanvassSent;
+
+    public Long getOwnClubId() {
+        return ownClubId;
+    }
+
+    public void setOwnClubId(Long ownClubId) {
+        this.ownClubId = ownClubId;
+    }
+
+    public Long getOwnLetterId() {
+        return ownLetterId;
+    }
+
+    public void setOwnLetterId(Long ownLetterId) {
+        this.ownLetterId = ownLetterId;
+    }
+
+    public String getOwnAnswer() {
+        return ownAnswer;
+    }
+
+    public void setOwnAnswer(String ownAnswer) {
+        this.ownAnswer = ownAnswer;
+    }
+
+    public String getOwnDefault() {
+        return ownDefault;
+    }
+
+    public void setOwnDefault(String ownDefault) {
+        this.ownDefault = ownDefault;
+    }
+
+    public boolean isOwnCanvassSent() {
+        return Boolean.TRUE.equals(ownCanvassSent);
+    }
+
+    public void setOwnCanvassSent(boolean ownCanvassSent) {
+        this.ownCanvassSent = ownCanvassSent;
+    }
+
+    /** ALL-01d: the answer that stands: the secretary's, else the committee's default (null when nobody was asked). */
+    public String ownDecision() {
+        return ownAnswer != null ? ownAnswer : ownDefault;
+    }
+
     /** LG-14: new League places in this vote (the League grows); null in older saves and when it keeps its size. */
     private Integer extraPlaces;
     /** LG-14: the League's size next season when it grows; null otherwise. */

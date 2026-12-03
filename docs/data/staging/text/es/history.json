@@ -14157,6 +14157,876 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol"
       ]
+    },
+    "juventud-las-piedras": {
+      "hook": "Club de Las Piedras que ganó la Segunda División en 1999, el primer club del interior en lograrlo.",
+      "history": [
+        "El Club Atlético Juventud fue fundado en Las Piedras, Canelones, el 24 de diciembre de 1935 y viste de azul y blanco. Ingresó a la Asociación Uruguaya de Fútbol en 1981, comenzando en la Primera C, que ganó en 1995.",
+        "En 1999 ganó la Segunda División, el primer club del interior en conseguirlo, y debutó en Primera en 2000. Ganó el Torneo di Viareggio en 2006, el primer campeón de fuera de Europa, y disputó su primer torneo internacional en la Copa Sudamericana 2015. Su sede es el Parque Artigas, en Las Piedras."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_de_Las_Piedras"
+      ]
+    },
+    "boston-river": {
+      "hook": "Club montevideano fundado en 1939 que llegó a Primera División en 2016.",
+      "history": [
+        "El Club Atlético Boston River fue fundado el 20 de febrero de 1939 en el barrio Simón Bolívar de Montevideo, con Juan Deri como primer presidente, y viste de verde y rojo. Ingresó a la Asociación Uruguaya de Fútbol en 1953 y ganó su primer partido oficial por 2-0 ante Estrella Roja.",
+        "Ganó la Extra A en 1956 y la Liga Metropolitana en 2006, y ascendió a la Primera División en 2016, donde terminó sexto en su primera temporada. Su sede es el Estadio Campeones Olímpicos, en Florida."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Boston_River"
+      ]
+    },
+    "defensa-y-justicia": {
+      "hook": "Club de Florencio Varela fundado en 1935 que ganó la Copa Sudamericana en 2020.",
+      "history": [
+        "Defensa y Justicia fue fundado el 20 de marzo de 1935 en Florencio Varela, provincia de Buenos Aires, por un grupo de aficionados al fútbol. Su apodo, El Halcón, se vincula con la empresa de colectivos Línea 148. Sus primeros colores fueron el azul y el blanco; hoy viste de amarillo con rayas verdes.",
+        "Ascendió en 1997, llegó a Primera División en 2014 y fue subcampeón en 2018-19. Sus dos primeros títulos fueron internacionales: la Copa Sudamericana en 2020 y la Recopa Sudamericana en 2021. Juega en el Estadio Norberto Tomaghello, inaugurado el 26 de febrero de 1978."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Defensa_y_Justicia"
+      ]
+    },
+    "aldosivi": {
+      "hook": "Club de Mar del Plata cuyo nombre es un acrónimo de cuatro ingenieros del puerto.",
+      "history": [
+        "El Club Atlético Aldosivi fue fundado en Mar del Plata el 29 de marzo de 1913 y viste de verde y amarillo. Su nombre se forma con los apellidos de los ingenieros dueños de la empresa que construyó el puerto: Allard, Doulfus, Sillard y Wiriott. Su apodo es El Tiburón.",
+        "Ganó seis títulos de la liga marplatense entre 1973 y 1994, obtuvo el Clausura del Argentino A en 2005 y ascendió ese julio a la Primera B Nacional. Descendió en octubre de 2022 y ganó la final del ascenso de 2024 ante San Martín de Tucumán. Su sede es el Estadio José María Minella."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Aldosivi"
+      ]
+    },
+    "deportivo-la-guaira": {
+      "hook": "Club venezolano fundado en 2008 como Real Esppor y rebautizado Deportivo La Guaira en 2013.",
+      "history": [
+        "El Deportivo La Guaira fue fundado el 21 de julio de 2008 como Real Esppor Club y adoptó su nombre actual en agosto de 2013. Viste de naranja y llegó a la Primera División en la temporada 2009-10.",
+        "Ganó la Copa Venezuela en 2014 y 2015, llegó a los octavos de final de la Copa Sudamericana 2016 y debutó en la Copa Libertadores en 2019. Juega en el Estadio Olímpico de la UCV, en Caracas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_La_Guaira_F%C3%BAtbol_Club"
+      ]
+    },
+    "villarreal-cf": {
+      "hook": "El submarino amarillo de un pueblo castellonense que llegó a las semifinales de la Liga de Campeones en 2006.",
+      "history": [
+        "El Villarreal CF se fundó el 10 de marzo de 1923 como Club Deportivo Villarreal y adoptó su nombre actual en junio de 1954; su estadio es el de la Cerámica (23.008 espectadores), antes llamado El Madrigal.",
+        "Ganó la Copa Intertoto en 2003 y 2004, alcanzó las semifinales de la Liga de Campeones en 2006 (eliminado por el Arsenal) y ganó la Liga Europa en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Villarreal_CF"
+      ]
+    },
+    "palermo-fc": {
+      "hook": "Los rosaneri sicilianos, fundados por ingleses en 1900 y de vuelta en la Serie A en 2004.",
+      "history": [
+        "El Palermo se fundó el 1 de noviembre de 1900 como Anglo-Palermitan Athletic and Foot-Ball Club y desde 1932 juega en el estadio Littorio, hoy Renzo Barbera (36.365 espectadores); la página recoge varias refundaciones (1928, 1987, 2019).",
+        "Ascendió a la Serie A en 2004 tras 31 años, terminó sexto en 2004-05 y logró su primera plaza europea, y perdió la final de la Copa de Italia de 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palermo_F.C."
+      ]
+    },
+    "1-fsv-mainz-05": {
+      "hook": "El club carnavalero del Rin que Klopp llevó a la Bundesliga en 2003-04.",
+      "history": [
+        "El Mainz 05 se fundó el 16 de marzo de 1905 como 1. Mainzer Fussballclub Hassia 1905 y jugó en el Bruchwegstadion (construido en 1928) hasta la apertura del Mewa Arena (33.305) en 2011.",
+        "Llegó a la Bundesliga en 2003-04 con Jürgen Klopp, descendió en 2006-07, regresó tras 2008-09 y acabó quinto en 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FSV_Mainz_05"
+      ]
+    },
+    "la-galaxy": {
+      "hook": "Los Ángeles en la MLS desde la primera temporada, el equipo más laureado de la liga con seis MLS Cups.",
+      "history": [
+        "Los LA Galaxy se fundaron el 15 de junio de 1994 y juegan desde 2003 en el actual Dignity Health Sports Park de Carson (27.000), entonces llamado Home Depot Center.",
+        "Tienen el récord de seis MLS Cups (2002, 2005, 2011, 2012, 2014 y 2024 según la página) y ficharon a David Beckham en 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/LA_Galaxy"
+      ]
+    },
+    "fc-tokyo": {
+      "hook": "El equipo de la empresa Tokyo Gas que se convirtió en club de la J.League en 1999.",
+      "history": [
+        "El FC Tokyo nació en 1935 como equipo de la empresa Tokyo Gas FC y adoptó su nombre actual en 1999; juega en el estadio Ajinomoto (Tokyo Stadium) de Chofu, con 49.970 plazas.",
+        "La página recoge la J2 League y la Copa del Emperador en 2011 y la Copa de la J.League en 2004 y 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Tokyo"
+      ]
+    },
+    "wellington-phoenix": {
+      "hook": "El único club neozelandés de la A-League australiana, confirmado en marzo de 2007.",
+      "history": [
+        "El Wellington Phoenix se confirmó el 19 de marzo de 2007 y juega en el Wellington Regional Stadium (34.500, inaugurado en 1999), hoy Hnry Stadium.",
+        "En 2009-10 fue el primer equipo neozelandés en llegar a los play-off de la A-League y perdió la semifinal preliminar ante el Sydney FC."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wellington_Phoenix_FC"
+      ]
+    },
+    "kawasaki-frontale": {
+      "hook": "El club de la empresa Fujitsu, profesional en Kawasaki desde 1997.",
+      "history": [
+        "El Kawasaki Frontale nació en 1955 como Fujitsu Soccer Club y se hizo profesional en Kawasaki en 1997; juega en el estadio Todoroki (unas 26.232 plazas, abierto en 1962).",
+        "Ganó la J2 League en 1999 y 2004 y la J1 League en 2017, 2020 y 2021, entre los cuatro títulos que enumera la página."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kawasaki_Frontale"
+      ]
+    },
+    "jeonbuk-hyundai-motors": {
+      "hook": "El club de Hyundai Motors en Jeonju, los Guerreros Verdes, campeón de Asia en 2006.",
+      "history": [
+        "El Jeonbuk Hyundai Motors lo creó Hyundai Motors como Chonbuk Dinos el 12 de diciembre de 1994 y juega desde 2002 en el estadio Mundialista de Jeonju (34.207).",
+        "Ganó la Liga de Campeones de la AFC en 2006 y 2016 y diez títulos de la K League 1 según la página."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors"
+      ]
+    },
+    "fc-krasnodar": {
+      "hook": "El club de Serguéi Galitski desde 2008, campeón de Rusia en 2024-25.",
+      "history": [
+        "El FC Krasnodar lo fundó Serguéi Galitski el 22 de febrero de 2008 y estrenó su propio estadio (unas 35.000 plazas) el 9 de octubre de 2016.",
+        "Disputó su primer partido europeo en julio de 2014, llegó a la fase de grupos de la Liga de Campeones en 2020-21 y ganó la Liga Premier rusa en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Krasnodar"
+      ]
+    },
+    "getafe-cf": {
+      "hook": "Un club de la periferia de Madrid fundado en 1983 que llegó a dos finales de Copa del Rey.",
+      "history": [
+        "El Getafe CF se fundó oficialmente el 8 de julio de 1983 tras una fusión y juega en el Coliseum Alfonso Pérez, inaugurado el 1 de enero de 1998 (16.500 según la ficha).",
+        "Llegó por primera vez a La Liga en 2003-04, perdió las finales de Copa del Rey de 2006-07 y 2007-08 y alcanzó los cuartos de final de la Copa de la UEFA en 2007-08."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Getafe_CF"
+      ]
+    },
+    "real-salt-lake": {
+      "hook": "El club de la MLS en Utah, concedido en 2004 y campeón de la MLS en 2009.",
+      "history": [
+        "La Major League Soccer concedió la franquicia del Real Salt Lake el 14 de julio de 2004; el club juega en el America First Field de Sandy, Utah (20.213), inaugurado el 9 de octubre de 2008 como Rio Tinto Stadium.",
+        "Ganó la MLS Cup en 2009 y perdió la final de 2013 y la de la Liga de Campeones de la CONCACAF 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Salt_Lake"
+      ]
+    },
+    "fc-augsburg": {
+      "hook": "El club de la ciudad de los Fugger, en la Bundesliga desde 2011.",
+      "history": [
+        "El FC Augsburg se fundó el 8 de agosto de 1907 como Fußball-Klub Alemannia Augsburg y adoptó su nombre actual tras una fusión en 1969; el WWK Arena (30.660) se terminó en 2009.",
+        "Fue subcampeón de la 2. Bundesliga en 2010-11 y logró su primer ascenso a la Bundesliga, terminó quinto en 2014-15 y jugó la Liga Europa en 2015-16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Augsburg"
+      ]
+    },
+    "chivas-usa": {
+      "hook": "El club de la MLS vinculado a las Chivas de Guadalajara, de 2004 a 2014.",
+      "history": [
+        "El Chivas USA se fundó el 2 de agosto de 2004, jugó en el StubHub Center de Carson, California, y se disolvió el 27 de octubre de 2014.",
+        "La página no recoge títulos, solo participaciones en la fase de grupos de la SuperLiga norteamericana en 2008, 2009 y 2010."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chivas_USA"
+      ]
+    },
+    "tsg-hoffenheim": {
+      "hook": "Un club de pueblo del Kraichgau que llegó a la Bundesliga en 2008 y a la Liga de Campeones en 2018.",
+      "history": [
+        "El TSG Hoffenheim se remonta al Turnverein Hoffenheim del 1 de julio de 1899 y adoptó su forma actual en 1945; el primer partido en el Rhein-Neckar-Arena (30.150) se jugó el 31 de enero de 2009.",
+        "Pasó de la Oberliga en 2001 a la Bundesliga en 2008, terminó tercero en 2017-18 y debutó en la fase de grupos de la Liga de Campeones."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim"
+      ]
+    },
+    "seattle-sounders-fc": {
+      "hook": "El club de la MLS en Seattle desde 2007, campeón de la MLS en 2016 y 2019.",
+      "history": [
+        "El Seattle Sounders FC se fundó el 13 de noviembre de 2007 y juega en el Lumen Field de Seattle (37.722 en la mayoría de los partidos).",
+        "Ganó la MLS Cup en 2016 y 2019, el Supporters' Shield en 2014 y la Liga de Campeones de la CONCACAF en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seattle_Sounders_FC"
+      ]
+    },
+    "san-jose-earthquakes": {
+      "hook": "El club de San José que conservó el nombre y los récords de los Earthquakes durante su parón de 2006-07.",
+      "history": [
+        "Los San Jose Earthquakes datan su franquicia del 15 de junio de 1994 (como San Jose Clash), recuperaron el nombre Earthquakes en 1999 y estuvieron en pausa en 2006 y 2007 antes de volver en 2008.",
+        "Ganaron la MLS Cup en 2001 y 2003 y el Supporters' Shield en 2005 y 2012, y juegan en el PayPal Park (18.000) desde 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+      ]
+    },
+    "rb-leipzig": {
+      "hook": "Un club creado en 2009 que llegó a la Bundesliga en 2016 tras cuatro ascensos.",
+      "history": [
+        "El RB Leipzig se fundó el 19 de mayo de 2009 y juega en el Red Bull Arena (47.800), el antiguo Zentralstadion, cuya reapertura se celebró el 24 de julio de 2010.",
+        "Ascendió cuatro veces, en 2010, 2013, 2014 y 2016 (a la Bundesliga), y ganó la Copa de Alemania en 2022 y 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RB_Leipzig"
+      ]
+    },
+    "malaga-cf": {
+      "hook": "Los boquerones de la Costa del Sol, un club de 1948 que llegó a cuartos de final de la Liga de Campeones en 2013.",
+      "history": [
+        "El Málaga CF se fundó el 25 de mayo de 1948 como Club Atlético Malagueño y adoptó su nombre actual el 29 de junio de 1994; juega en La Rosaleda (30.044).",
+        "Ganó la Copa Intertoto en 2002, alcanzó los cuartos de la Copa de la UEFA en 2002-03 y los cuartos de la Liga de Campeones en 2012-13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+      ]
+    },
+    "melbourne-victory": {
+      "hook": "El club de Melbourne en la A-League desde 2004, cuatro veces campeón.",
+      "history": [
+        "El Melbourne Victory se fundó el 28 de octubre de 2004 y juega en el AAMI Park (30.050).",
+        "Ganó el campeonato de la A-League en 2007, 2009, 2015 y 2018 y la Pre-Season Challenge Cup en 2008."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Melbourne_Victory_FC"
+      ]
+    },
+    "houston-dynamo": {
+      "hook": "El club de la MLS en Houston, formado en 2005 al trasladarse los jugadores de San José, campeón en 2006 y 2007.",
+      "history": [
+        "El Houston Dynamo se fundó el 15 de diciembre de 2005, cuando la MLS trasladó a Texas a los jugadores y técnicos del San Jose Earthquakes; el estadio hoy llamado Shell Energy Stadium (20.656) se inauguró el 12 de mayo de 2012.",
+        "Ganó la MLS Cup en 2006 y 2007 y la US Open Cup en 2018 y 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Houston_Dynamo_FC"
+      ]
+    },
+    "granada-cf": {
+      "hook": "Los nazaríes de Andalucía, un club de 1931 que volvió a La Liga en 2011.",
+      "history": [
+        "El Granada CF se fundó el 6 de abril de 1931 como Club Recreativo Granada y juega en el Nuevo Estadio de Los Cármenes (21.600), inaugurado el 16 de mayo de 1995.",
+        "Debutó en La Liga en 1941-42, perdió la final de la Copa del Rey de 1958-59 y llegó a los cuartos de la Liga Europa tras ser séptimo en 2019-20."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Granada_CF"
+      ]
+    },
+    "newcastle-jets": {
+      "hook": "El club del valle del Hunter que ganó la A-League en 2007-08.",
+      "history": [
+        "El Newcastle Jets se formó a partir de los restos del Newcastle Breakers (la ficha da el 1 de agosto de 1999) y juega en el McDonald Jones Stadium de Broadmeadow (33.000).",
+        "Ganó el campeonato de la A-League en 2007-08 con un 1-0 en la final ante el Central Coast Mariners."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newcastle_Jets_FC"
+      ]
+    },
+    "new-england-revolution": {
+      "hook": "El club de la MLS en Boston, cinco veces derrotado en la final de la MLS Cup.",
+      "history": [
+        "Los New England Revolution se fundaron en 1995 y juegan en el Gillette Stadium de Foxborough (20.000 para el club).",
+        "Ganaron la US Open Cup en 2007, la SuperLiga norteamericana en 2008 y el Supporters' Shield en 2021, y perdieron finales de la MLS Cup en 2002, 2005, 2006, 2007 y 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_England_Revolution"
+      ]
+    },
+    "los-angeles-fc": {
+      "hook": "Un club de expansión de la MLS fundado en 2014, campeón de la MLS Cup en 2022.",
+      "history": [
+        "El Los Angeles FC se fundó el 30 de octubre de 2014 y juega en el BMO Stadium (22.000) desde su primer partido en casa, el 29 de abril de 2018.",
+        "Ganó el Supporters' Shield en 2019 y 2022, la MLS Cup en 2022 y la US Open Cup en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_FC"
+      ]
+    },
+    "toronto-fc": {
+      "hook": "El primer club canadiense de la MLS, fundado en 2005 y campeón de la MLS en 2017.",
+      "history": [
+        "El Toronto FC se fundó el 27 de octubre de 2005 y juega en el BMO Field del Exhibition Place (28.351 según la ficha), terminado antes de la temporada 2007.",
+        "Ganó la MLS Cup y el Supporters' Shield en 2017 y perdió las finales de la MLS Cup de 2016 y 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toronto_FC"
+      ]
+    },
+    "vancouver-whitecaps-fc": {
+      "hook": "El tercer club con el nombre Whitecaps, en la MLS desde 2011.",
+      "history": [
+        "El Vancouver Whitecaps FC entró en la MLS en 2011 como club resurgido tras los Whitecaps de la NASL (1974-84) y los Vancouver 86ers; juega en el BC Place, inaugurado en 1983.",
+        "Ganó el Campeonato Canadiense en 2015, 2022, 2023, 2024 y 2025 y llegó a la final de la MLS Cup de 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC"
+      ]
+    },
+    "guangzhou-fc": {
+      "hook": "El club de Cantón que ganó ocho ligas chinas y dos Ligas de Campeones de Asia y se disolvió en 2025.",
+      "history": [
+        "El Guangzhou FC se fundó en junio de 1954 por el organismo deportivo de la ciudad y, como Guangzhou Evergrande, ganó la Superliga china en 2011-2017 y 2019 y la Liga de Campeones de la AFC en 2013 y 2015.",
+        "Descendido tras 2022, fue expulsado del fútbol profesional chino en enero de 2025 por sus deudas y anunció su disolución."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guangzhou_F.C."
+      ]
+    },
+    "zhejiang-professional-fc": {
+      "hook": "Los Gigantes Verdes de Hangzhou, conocidos como Hangzhou Greentown de 2009 a 2018.",
+      "history": [
+        "El club se fundó el 14 de enero de 1998 como Zhejiang Green Town, se llamó Hangzhou Greentown de 2009 a 2018 y es Zhejiang Professional desde 2021; juega en el Huanglong Sports Center (51.971).",
+        "Fue subcampeón de la China League One en 2006 y 2020 y tercero de la Superliga china en 2022 y 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hangzhou_Greentown_F.C."
+      ]
+    },
+    "dalian-professional-fc": {
+      "hook": "Los Halcones Azules de Dalian, fundados en 2009 como Dalian Aerbin y disueltos en 2024.",
+      "history": [
+        "El club se fundó el 20 de septiembre de 2009 como Dalian Aerbin, fue Dalian Yifang de 2015/16 a 2020 y Dalian Professional hasta su disolución el 17 de enero de 2024.",
+        "Ganó la China League One en 2011 y 2017 y terminó quinto en la Superliga china de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalian_Professional_F.C."
+      ]
+    },
+    "changchun-yatai": {
+      "hook": "El club del grupo Jilin Yatai en Changchun, campeón de China en 2007.",
+      "history": [
+        "El Changchun Yatai se fundó el 6 de junio de 1996 por el grupo Jilin Yatai y juega en el estadio de Changchun (41.638).",
+        "Ganó la Superliga china en 2007, fue subcampeón en 2009 y venció 9-0 al Persipura Jayapura en la Liga de Campeones de la AFC de 2010."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Changchun_Yatai_F.C."
+      ]
+    },
+    "tianjin-tianhai-fc": {
+      "hook": "Un club fundado en Hohhot en 2006 que, como Tianjin Quanjian, fue tercero de la Superliga en 2017.",
+      "history": [
+        "El club se fundó el 6 de junio de 2006 como Hohhot Binhai, se trasladó a Tianjin y fue Tianjin Quanjian de 2015 a 2018 y Tianjin Tianhai en 2019-2020.",
+        "Ganó la China League One en 2016, fue tercero de la Superliga en 2017 y llegó a cuartos de la Liga de Campeones de la AFC de 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tianjin_Tianhai_F.C."
+      ]
+    },
+    "tianjin-jinmen-tiger": {
+      "hook": "Los Tigres Jinmen de Tianjin, conocidos como Tianjin TEDA de 1998 a 2020.",
+      "history": [
+        "El club se remonta a 1951 (North China) y 1956 (Tianjin F.C.), fue Tianjin TEDA desde el 16 de febrero de 1998 y Tianjin Jinmen Tiger desde 2021; su estadio es el TEDA Soccer Stadium (36.390), construido en 2004.",
+        "Ganó la Liga Jia-A en 1960, 1980 y 1983, la Copa de China en 1960 y 2011, y fue subcampeón de la Superliga en 2010."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tianjin_Jinmen_Tiger_F.C."
+      ]
+    },
+    "guangzhou-city-fc": {
+      "hook": "El Guangzhou R&F, club rebautizado Guangzhou City en 2020 y disuelto en 2023.",
+      "history": [
+        "El club jugó como Guangzhou R&F de 2011 a 2020 y como Guangzhou City hasta su disolución el 29 de marzo de 2023; la página da tanto 2011 como 1986 (como Shenyang) para su origen.",
+        "Fue tercero de la Superliga china en 2014, lo que le dio acceso a la Liga de Campeones de la AFC de 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guangzhou_City_F.C."
+      ]
+    },
+    "al-jazira-club": {
+      "hook": "El club de Abu Dabi creado en 1974 por la fusión del Khalidiyah y el Al Bateen.",
+      "history": [
+        "El Al-Jazira se fundó en 1974 al fusionarse Khalidiyah y Al Bateen y juega en el estadio Mohammed bin Zayed (36.186).",
+        "Ganó la Liga Profesional de los EAU en 2010-11, 2016-17 y 2020-21 y la Liga de Campeones del CCG en 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Jazira_Club"
+      ]
+    },
+    "al-taawoun-fc": {
+      "hook": "Los Lobos de Buraidah, campeones de la Copa del Rey saudí en 2019.",
+      "history": [
+        "El Al-Taawoun se fundó en 1956 como Al-Shabab y se registró como club profesional en 1960; juega en Buraidah, en el estadio King Abdullah Sport City (25.000).",
+        "Ganó la Copa del Rey en 2019 y la Primera División saudí en 1996-97."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Taawoun_FC"
+      ]
+    },
+    "al-fateh-sc": {
+      "hook": "El club de Al-Ahsa que ganó la liga saudí en 2012-13.",
+      "history": [
+        "El Al-Fateh se fundó en 1958 y tiene su sede en Al-Mubarraz, Al-Ahsa; juega en el estadio Al-Fateh (11.851).",
+        "Ganó la Liga Profesional saudí en 2012-13 y la Supercopa saudí en 2013."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Fateh_SC"
+      ]
+    },
+    "al-raed-fc": {
+      "hook": "El club de Buraidah cuyo nombre en árabe significa Pionero.",
+      "history": [
+        "El Al Raed se fundó en 1954, tiene su sede en Buraidah y juega en el estadio King Abdullah Sports City (25.000).",
+        "Ganó la Primera División saudí en 1991-92 y 2007-08."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Raed_FC"
+      ]
+    },
+    "sydney-fc": {
+      "hook": "El primer equipo de Sídney en la A-League, cinco veces campeón.",
+      "history": [
+        "El Sydney FC se fundó el 8 de septiembre de 2004 y juega en el Allianz Stadium (42.500), al que volvió el 8 de octubre de 2022 tras su reconstrucción.",
+        "Tiene el récord de cinco campeonatos de la A-League (entre ellos 2006, 2010, 2017 y 2019-20) y ganó la Copa de Australia en 2017 y 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sydney_FC"
+      ]
+    },
+    "western-sydney-wanderers": {
+      "hook": "Un club creado por la FFA en 2012 que ganó la Liga de Campeones de la AFC en 2014.",
+      "history": [
+        "El Western Sydney Wanderers se fundó el 4 de abril de 2012 por la Federación Australiana y juega hoy en el CommBank Stadium (30.000, abierto en 2019).",
+        "Ganó la liguilla regular de la A-League en su primera temporada, 2012-13, y la Liga de Campeones de la AFC en 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Western_Sydney_Wanderers_FC"
+      ]
+    },
+    "brisbane-roar": {
+      "hook": "El club de inmigrantes neerlandeses de 1957 que fue Queensland Roar y luego Brisbane Roar, tres veces campeón de la A-League.",
+      "history": [
+        "El Brisbane Roar nació en 1957 como Hollandia-Inala F.C. y jugó en la A-League como Queensland Roar de 2005-06 a 2008-09; su sede principal es el Lang Park (52.500).",
+        "Ganó las liguillas regulares de 2010-11 y 2013-14, los campeonatos de 2011, 2012 y 2014 y estableció una racha de 36 partidos de liga sin perder."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brisbane_Roar_FC"
+      ]
+    },
+    "adelaide-united": {
+      "hook": "El club de Adelaida en la A-League, formado en 2003, líder en 2005-06 y campeón en 2016.",
+      "history": [
+        "El Adelaide United se fundó el 12 de septiembre de 2003 para disputar la última temporada de la National Soccer League y juega en el Hindmarsh Stadium (16.500).",
+        "Ganó la liguilla regular de la A-League en 2005-06, el campeonato en 2016, la Copa FFA en 2014, 2018 y 2019 y fue subcampeón de la Liga de Campeones de la AFC en 2008."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adelaide_United_FC"
+      ]
+    },
+    "gold-coast-united": {
+      "hook": "El club de la A-League en la Costa Dorada de 2008 a 2012, cerrado al revocarse su licencia.",
+      "history": [
+        "El Gold Coast United de la A-League se anunció el 28 de agosto de 2008 y cerró en 2012 al revocársele la licencia; la página trata también un club de 1966 y otro de la NPL de 2017.",
+        "Terminó entre los cuatro primeros con presencia en la fase final en 2009-10 y 2010-11, pero no ganó títulos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gold_Coast_United_FC"
+      ]
+    },
+    "central-coast-mariners": {
+      "hook": "El club de Gosford fundado en 2004, campeón de la A-League en 2013, 2023 y 2024.",
+      "history": [
+        "El Central Coast Mariners se fundó el 1 de noviembre de 2004 y juega en el Central Coast Stadium (20.059) de Gosford.",
+        "La página le atribuye los campeonatos de la A-League de 2013, 2023 y 2024, las liguillas regulares de 2008, 2012 y 2024 y la Copa AFC de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_Coast_Mariners_FC"
+      ]
+    },
+    "portland-timbers-mls": {
+      "hook": "El club de la MLS en Portland, anunciado el 20 de marzo de 2009 y campeón de la MLS en 2015.",
+      "history": [
+        "Los Portland Timbers se anunciaron como equipo de expansión de la MLS el 20 de marzo de 2009 y juegan en el Providence Park (24.686) desde 2011.",
+        "Ganaron la MLS Cup en 2015 y el torneo MLS is Back en 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portland_Timbers"
+      ]
+    },
+    "colorado-rapids": {
+      "hook": "El club de la MLS en Denver desde 1995, campeón de la MLS Cup en 2010.",
+      "history": [
+        "Los Colorado Rapids se fundaron el 6 de junio de 1995 y desde 2007 juegan en el Dick's Sporting Goods Park de Commerce City (18.062).",
+        "Ganaron la MLS Cup en 2010 y fueron subcampeones de la US Open Cup en 1999."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colorado_Rapids"
+      ]
+    },
+    "hebei-fc": {
+      "hook": "El club de Langfang conocido como Hebei China Fortune, ascendido a la Superliga en 2015 y disuelto en 2023.",
+      "history": [
+        "El Hebei FC se fundó el 28 de mayo de 2010 (la ficha dice 2009) y fue Hebei China Fortune de 2015 a 2020; jugaba en el Langfang Stadium (30.040).",
+        "Llegó a la Superliga china como subcampeón de la China League One en 2015 y se disolvió el 29 de marzo de 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hebei_F.C."
+      ]
+    },
+    "fc-kuban-krasnodar": {
+      "hook": "El club de Krasnodar de 1928 que jugó la final de la Copa de Rusia de 2014-15 y quebró en 2018.",
+      "history": [
+        "El Kuban Krasnodar se fundó en 1928 como Dynamo NKVD y llevó el nombre Kuban desde 1963 hasta su disolución en 2018, tras anunciarse la quiebra el 17 de mayo.",
+        "Ganó la Primera División rusa en 2010 y fue subcampeón de la Copa de Rusia en 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kuban_Krasnodar"
+      ]
+    },
+    "fc-arsenal-tula": {
+      "hook": "Un club de Tula, subcampeón de la Liga Nacional de Fútbol rusa en 2013-14 y 2015-16.",
+      "history": [
+        "El Arsenal Tula juega en el Arsenal Stadium (19.241); la página sitúa su origen en 1923 en la introducción y en 1946 en la ficha.",
+        "Fue subcampeón de la Liga Nacional de Fútbol rusa en 2013-14 y 2015-16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Arsenal_Tula"
+      ]
+    },
+    "pfc-ludogorets-razgrad": {
+      "hook": "El club de Razgrad que ganó catorce ligas búlgaras seguidas desde 2011-12.",
+      "history": [
+        "El Ludogorets se fundó en noviembre de 1945 al fusionarse clubes rurales de la región de Ludogorie y juega en el Huvepharma Arena (10.423) de Razgrad.",
+        "Ganó la Primera Liga búlgara todas las temporadas de 2011-12 a 2024-25 y alcanzó la fase de grupos de la Liga de Campeones en 2014-15 y 2016-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Ludogorets_Razgrad"
+      ]
+    },
+    "konyaspor": {
+      "hook": "El Águila de Anatolia de Konya, campeón de la Copa de Turquía en 2016-17.",
+      "history": [
+        "El Konyaspor se fundó el 22 de junio de 1922 como Konya Gençlerbirliği y se llama Konyaspor desde 1965; desde 2014 juega en el Estadio Municipal Metropolitano de Konya (41.600).",
+        "Ganó la Copa de Turquía en 2016-17 y la Supercopa de Turquía en 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Konyaspor"
+      ]
+    },
+    "kasimpasa-sk": {
+      "hook": "El club del barrio estambulí de Beyoğlu, fundado en 1921.",
+      "history": [
+        "El Kasımpaşa se fundó el 15 de enero de 1921 como Kasımpaşa Gençlik Kulübü y juega en el estadio Recep Tayyip Erdoğan, reconstruido en 2004-05 e inaugurado en 2005 (14.234 según la ficha).",
+        "Ganó la TFF 2. Lig en 2005-06 y la TFF 3. Lig en 1988-89, 1996-97 y 2004-05."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kas%C4%B1mpa%C5%9Fa_S.K."
+      ]
+    },
+    "istanbul-basaksehir": {
+      "hook": "Un club del municipio de Estambul que ganó la Superliga turca en 2019-20.",
+      "history": [
+        "El İstanbul Başakşehir data del 15 de junio de 1990 como İstanbul Büyükşehir Belediyespor y del 4 de junio de 2014 con su nombre actual; juega en el estadio Başakşehir Fatih Terim, inaugurado el 26 de julio de 2014.",
+        "Ganó la Süper Lig en 2019-20 y la 1. Lig en 2013-14."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K."
+      ]
+    },
+    "caykur-rizespor": {
+      "hook": "El club de la empresa de té de Rize, en el mar Negro, fundado en 1953.",
+      "history": [
+        "El Çaykur Rizespor se fundó el 19 de mayo de 1953 en Rize, adoptó el nombre Çaykur tras una fusión en 1991 con la empresa estatal de té y juega en el Estadio Municipal de Rize, inaugurado el 12 de agosto de 2009.",
+        "Ganó la TFF 1. Lig en 1978-79, 1984-85 y 2017-18 y llegó a semifinales de la Copa de Turquía en 2002-03, 2007-08 y 2015-16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%87aykur_Rizespor"
+      ]
+    },
+    "girona-fc": {
+      "hook": "Un club catalán fundado en un café de Girona en 1930, tercero de La Liga en 2023-24.",
+      "history": [
+        "El Girona FC se fundó el 23 de julio de 1930 en el café Norat de la Rambla y juega en el Estadi Montilivi (14.624), de uso permanente desde 1970.",
+        "Llegó por primera vez a La Liga tras 2016-17 y fue tercero en 2023-24 con 81 puntos, lo que le dio plaza en la Liga de Campeones."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Girona_FC"
+      ]
+    },
+    "catania-fc": {
+      "hook": "Los Elefantes sicilianos, fundados en 1908 y octavos en la Serie A en 2012-13.",
+      "history": [
+        "El Catania se fundó el 19 de junio de 1908 como Pro Patria y juega en el estadio Angelo Massimino, antes Cibali, inaugurado el 27 de noviembre de 1937.",
+        "Su mejor puesto en la Serie A es el octavo, logrado en 1960-61, 1964-65 y 2012-13; se refundó como Catania FC SSD en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Catania_FC"
+      ]
+    },
+    "us-sassuolo-calcio": {
+      "hook": "Los neroverdi de Sassuolo, un club pequeño que ganó la Serie B en 2012-13.",
+      "history": [
+        "El US Sassuolo Calcio data de 1920 como Sassuolo FC y juega en el Mapei Stadium de Reggio Emilia (21.584).",
+        "Ganó la Serie C1 en 2007-08 y la Serie B en 2012-13 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sassuolo_Calcio"
+      ]
+    },
+    "spal-ferrara": {
+      "hook": "El club de Ferrara, los Estensi, fundado en 1907 como Ars et Labor.",
+      "history": [
+        "El SPAL nació en marzo de 1907 como Circolo Ars et Labor y juega en el estadio Paolo Mazza desde septiembre de 1928; se refundó tras las quiebras de 2005 y 2012.",
+        "Fue quinto en la Serie A en 1959-60, perdió la final de la Copa de Italia de 1961-62 y volvió a ascender a la Serie A en 2016-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.P.A.L."
+      ]
+    },
+    "ac-siena": {
+      "hook": "El club blanquinegro de Siena, en la Serie A por primera vez en 2003-04 y refundado en 2014.",
+      "history": [
+        "El Siena data su club de 1904 (Società Studio e Divertimento) y de 1908 su sección de fútbol, la Robur; juega en el Stadio Artemio Franchi (15.373).",
+        "Ganó la Serie B en 2002-03, jugó su primera temporada de Serie A en 2003-04 (13.º), volvió en 2011 y descendió en 2013; el club se refundó en 2014 tras la quiebra."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AC_Siena"
+      ]
+    },
+    "reggina-1914": {
+      "hook": "El club amaranto de Reggio Calabria, nueve temporadas en la Serie A desde 1999.",
+      "history": [
+        "El Reggina se fundó el 11 de enero de 1914 como Unione Sportiva Reggio Calabria y juega en el Stadio Oreste Granillo (27.763).",
+        "Llegó a la Serie A en 1999 y permaneció nueve temporadas (1999-2009); la página registra una nueva entidad jurídica tras la quiebra de 2015 y el nombre AS Reggina 1914 desde julio de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reggina_1914"
+      ]
+    },
+    "fc-groningen": {
+      "hook": "El Orgullo del Norte, creado en 1971 como sucesor del GVAV y campeón de la Copa neerlandesa en 2015.",
+      "history": [
+        "El FC Groningen se fundó el 16 de junio de 1971 como sucesor del GVAV y juega en el Euroborg (22.550), inaugurado en enero de 2006.",
+        "Ganó la Copa KNVB en 2014-15 y la Eerste Divisie en 1979-80."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Groningen"
+      ]
+    },
+    "toulouse-fc": {
+      "hook": "Los Violetas de Toulouse, un club de 1970 creado tras disolverse en 1967 el primer Toulouse FC.",
+      "history": [
+        "El Toulouse FC data de 1970 (como Union Sportive Toulouse; nombre actual desde 1979) y juega en el Stadium de Toulouse, construido en 1937 (33.150).",
+        "Ganó la Ligue 2 en 1981-82, 2002-03 y 2021-22 y la Copa de Francia en 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toulouse_FC"
+      ]
+    },
+    "grenoble-foot-38": {
+      "hook": "El club del Isère fundado en 1911 que llegó a semifinales de la Copa de Francia en 2009.",
+      "history": [
+        "El Grenoble Foot 38 se fundó en 1911 como Football Club de Grenoble y usa su nombre actual desde la fusión de 1997; el Stade des Alpes (20.068) se inauguró en febrero de 2008.",
+        "Fue tercero de la Ligue 2 en 2007-08, decimotercero de la Ligue 1 en 2008-09 y perdió 1-0 ante el Rennes la semifinal de la Copa de Francia de 2009."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+      ]
+    },
+    "ac-ajaccio": {
+      "hook": "El Oso corso de Ajaccio, fundado en 1910.",
+      "history": [
+        "El AC Ajaccio (Athletic Club Ajaccien) se fundó en 1910 y juega en el Stade Michel Moretti (10.446), tras un estadio anterior de 5.000 plazas usado hasta 1969.",
+        "Ganó la Ligue 2 en 1966-67 y 2001-02 y once títulos de la Régional 1 de Córcega."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AC_Ajaccio"
+      ]
+    },
+    "foolad-khuzestan": {
+      "hook": "Los Hombres de Acero de Ahvaz, campeones de Irán en 2004-05 y 2013-14.",
+      "history": [
+        "El Foolad Khuzestan se fundó el 2 de marzo de 1971 en Ahvaz por el jefe de la Compañía Siderúrgica de Juzestán y juega en el Foolad Arena (30.655) desde 2019.",
+        "Ganó la Liga del Golfo Pérsico en 2004-05 y 2013-14 y la Copa Hazfi en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foolad_F.C."
+      ]
+    },
+    "saba-qom": {
+      "hook": "Saba Battery, el club de empresa de Teherán que ganó la Copa Hazfi en 2005 y pasó a ser Saba Qom en 2008.",
+      "history": [
+        "El club se fundó en 1974 en Teherán como Mohemmat Sazi, jugó como Saba Battery a mediados de los 2000 y se trasladó a Qom en 2008 como Saba Qom; se disolvió el 22 de octubre de 2018.",
+        "Como Saba Battery ganó la Copa Hazfi y la Supercopa de Irán en 2005, derrotando 4-0 al Foolad en esta última."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saba_Qom_F.C."
+      ]
+    },
+    "tractor-sc": {
+      "hook": "Los Lobos Rojos de Tabriz, un club de empresa de 1970 que ganó la Copa Hazfi en 2014 y 2020.",
+      "history": [
+        "El Tractor se fundó en 1970 por la Iran Tractor Manufacturing Company en Tabriz y juega en el estadio Sahand (66.833).",
+        "Ganó la Copa Hazfi en 2013-14 y 2019-20 y la Liga Profesional de Irán en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tractor_S.C."
+      ]
+    },
+    "sd-eibar": {
+      "hook": "Los Armeros de Éibar, un club de pueblo vasco creado por fusión en 1940.",
+      "history": [
+        "La SD Eibar se fundó el 30 de noviembre de 1940 por la fusión del Deportivo Gallo y la Unión Deportiva Eibarresa y juega en el Estadio Municipal de Ipurúa (8.164).",
+        "Ganó la Segunda División en 2013-14 con ascenso directo y la Segunda División B en 1987-88, 2006-07 y 2010-11."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SD_Eibar"
+      ]
+    },
+    "ud-las-palmas": {
+      "hook": "El club canario creado en 1949 con cinco clubes, subcampeón de Liga en 1968-69.",
+      "history": [
+        "La UD Las Palmas se fundó el 22 de agosto de 1949 con la fusión de cinco clubes canarios en el Real Club Náutico y juega en el Estadio Gran Canaria (32.400) desde 2003.",
+        "Fue subcampeona de Liga en 1968-69, subcampeona de la Copa del Rey en 1977-78 y volvió a La Liga en 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UD_Las_Palmas"
+      ]
+    },
+    "fc-lorient": {
+      "hook": "Los Merlus de Bretaña, campeones de la Copa de Francia en 2001-02.",
+      "history": [
+        "El FC Lorient se fundó el 2 de abril de 1926 y juega en el Stade du Moustoir (18.110).",
+        "Ganó la Copa de Francia en 2001-02, el Championnat National en 1994-95 y la Ligue 2 en 2019-20 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lorient"
+      ]
+    },
+    "ea-guingamp": {
+      "hook": "El pequeño club bretón que ganó la Copa de Francia en 2009 y 2014.",
+      "history": [
+        "El En Avant Guingamp se fundó en 1912 y juega en el Stade de Roudourou, inaugurado en 1990 (19.033 según la ficha).",
+        "Ganó la Copa de Francia en 2008-09 y 2013-14 y la Copa Intertoto en 1996."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/EA_Guingamp"
+      ]
+    },
+    "stade-brestois-29": {
+      "hook": "Los Piratas de Brest, formados con cinco patronatos en 1950 y terceros de la Ligue 1 en 2023-24.",
+      "history": [
+        "El Stade Brestois se fundó el 26 de junio de 1950 con la fusión de cinco patronatos locales (la página fecha además una Armoricaine de Brest en 1903) y juega en el Stade Francis-Le Blé (15.220).",
+        "Ganó la Ligue 2 en 1980-81 y fue tercero de la Ligue 1 en 2023-24, con plaza en la Liga de Campeones 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Brestois_29"
+      ]
+    },
+    "sm-caen": {
+      "hook": "El club normando creado en 1913 por la fusión de dos clubes de Caen.",
+      "history": [
+        "El Stade Malherbe Caen se fundó el 17 de noviembre de 1913 al fusionarse el Club Malherbe Caennais y el Club Sportif Caennais y juega en el Stade Michel d'Ornano desde 1993.",
+        "Ganó la Ligue 2 en 1995-96 y 2009-10, fue quinto de la Ligue 1 en 1991-92 y llegó a semifinales de la Copa de Francia en 2017-18."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Malherbe_Caen"
+      ]
+    },
+    "orlando-city-sc": {
+      "hook": "Los Leones de Orlando, fundados en 2010 y club de la MLS desde 2015.",
+      "history": [
+        "El Orlando City se fundó en 2010, se anunció como la vigesimoprimera franquicia de la MLS el 19 de noviembre de 2013 y juega en el Inter.co Stadium (24.453) desde 2017.",
+        "Ganó la USL Pro en 2011 y 2013 y la US Open Cup en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orlando_City_SC"
+      ]
+    },
+    "new-york-city-fc": {
+      "hook": "El segundo equipo de Nueva York en la MLS, anunciado en 2013 y campeón de la MLS en 2021.",
+      "history": [
+        "El New York City FC se anunció como la vigésima franquicia de la MLS el 21 de mayo de 2013, jugó en el Yankee Stadium desde 2015 y usa el Citi Field desde 2022.",
+        "Ganó la MLS Cup en 2021 y la Campeones Cup en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_York_City_FC"
+      ]
+    },
+    "minnesota-united-fc": {
+      "hook": "Los Loons de Minnesota, un club de la MLS de 2015 que estrenó el Allianz Field en 2019.",
+      "history": [
+        "El Minnesota United FC se fundó en 2015 y juega en el Allianz Field de Saint Paul (19.400) desde marzo de 2019.",
+        "Fue subcampeón de la US Open Cup en 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minnesota_United_FC"
+      ]
+    },
+    "melbourne-city-fc": {
+      "hook": "El Melbourne Heart rebautizado City, campeón de la A-League en 2021 y 2025.",
+      "history": [
+        "El Melbourne City se fundó el 12 de junio de 2009 como Melbourne Heart y cambió de nombre tras 2013-14; juega en el AAMI Park (30.050).",
+        "Ganó la liguilla regular de la A-League en 2020-21, 2021-22 y 2022-23, el campeonato en 2021 y 2025 y la Copa de Australia en 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Melbourne_City_FC"
+      ]
+    },
+    "dijon-fco": {
+      "hook": "El club borgoñón creado en 1998 por la fusión de dos equipos de Dijon, en la Ligue 1 desde 2011.",
+      "history": [
+        "El Dijon FCO se fundó en 1998 al fusionarse el Cercle Sportif Laïque Dijonnais y el Dijon FC y juega en el Stade Gaston Gérard (15.459).",
+        "Llegó por primera vez a la Ligue 1 tras 2010-11, volvió en 2016 y descendió de nuevo en 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dijon_FCO"
+      ]
+    },
+    "fc-crotone": {
+      "hook": "Los Pitagóricos de Calabria, ascendidos por primera vez a la Serie A en 2016.",
+      "history": [
+        "El FC Crotone data del 20 de septiembre de 1910 y se refundó tras varias quiebras; juega en el Stadio Ezio Scida (16.647).",
+        "Llegó a la Serie B en 2000 y a la Serie A en 2016, descendió en 2018 y volvió a la Serie A en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Crotone"
+      ]
+    },
+    "ud-almeria": {
+      "hook": "Los Cowboys andaluces, fundados en 1989 y octavos de La Liga en 2007-08.",
+      "history": [
+        "La UD Almería se fundó el 26 de julio de 1989 como Almería Club de Fútbol y adoptó su nombre actual en 2001; su estadio tiene 18.311 plazas según la ficha.",
+        "Llegó a La Liga como subcampeona de 2006-07, fue octava en 2007-08 y ganó la Segunda División en 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UD_Almer%C3%ADa"
+      ]
+    },
+    "cd-nacional-madeira": {
+      "hook": "El club madeirense de Funchal, cuarto de la Primeira Liga en 2003-04 y 2008-09.",
+      "history": [
+        "El CD Nacional se fundó el 8 de diciembre de 1910 y juega en el Estádio da Madeira (unas 5.200 plazas), construido en 1998.",
+        "Su mejor puesto en la Primeira Liga es el cuarto, en 2003-04 y 2008-09; ganó la Segunda Liga en 2017-18."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Nacional"
+      ]
+    },
+    "eintracht-braunschweig": {
+      "hook": "Los Leones de Brunswick, campeones de la Bundesliga en 1966-67.",
+      "history": [
+        "El Eintracht Braunschweig se fundó el 15 de diciembre de 1895 como FuCC Eintracht 1895 y usa el Eintracht-Stadion, construido en 1923.",
+        "Ganó la Bundesliga en 1966-67 y la 3. Liga en 2010-11, y fue subcampeón de la 2. Bundesliga en 1980-81 y 2012-13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eintracht_Braunschweig"
+      ]
+    },
+    "lobos-buap": {
+      "hook": "Los lobos universitarios de Puebla, campeones del Ascenso MX en 2017 y disueltos en 2019.",
+      "history": [
+        "Los Lobos BUAP se fundaron el 28 de mayo de 1967 como Carolinos UAP, jugaron en el Estadio Universitario BUAP y se disolvieron el 11 de junio de 2019.",
+        "Ganaron el Ascenso MX en el Clausura 2017 y la Segunda División Profesional en el Apertura 2003."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lobos_BUAP"
+      ]
     }
   },
   "person": {

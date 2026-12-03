@@ -236,6 +236,34 @@ class WeeklyPaperTests {
         assertFalse(body.contains("{") || body.contains("paper_"), body);
     }
 
+    /** ALL-01f: another league's table is printed under its own name and never mixed into the player's League table. */
+    @Test
+    void anotherLeaguesTableStaysItsOwn() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club darwen = club("Darwen", "Smith", "Brown");
+        Club sheffield = club("Sheffield Wednesday", "Jones", "Green");
+        darwen.setPoints(5);
+        darwen.setMatchesPlayed(3);
+        sheffield.setPoints(2);
+        sheffield.setMatchesPlayed(3);
+        League alliance = new League();
+        alliance.setId(game.getIdAllocator().nextId());
+        alliance.setName("Football Alliance");
+        alliance.setLeagueClubs(new ArrayList<>(List.of(darwen, sheffield)));
+        game.getMainAuthority().getLeagues().add(alliance);
+
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+
+        int leagueAt = body.indexOf(WeeklyPaper.HEADING + "The Football League Table");
+        int allianceAt = body.indexOf(WeeklyPaper.HEADING + "The Football Alliance Table");
+        assertTrue(leagueAt >= 0 && allianceAt > leagueAt, body);
+        String league = body.substring(leagueAt, allianceAt);
+        String other = body.substring(allianceAt);
+        assertTrue(league.contains("Preston North End") && !league.contains("Darwen") && !league.contains("Sheffield"), league);
+        assertTrue(other.contains("1. Darwen") && other.contains("2. Sheffield Wednesday"), other);
+        assertFalse(other.substring(0, other.indexOf("\n\n")).contains("Preston"), other);
+    }
+
     @Test
     void noPaperOutsideTheSeasonOrWithoutAWeek() {
         play(LocalDate.of(1888, 10, 6), week());

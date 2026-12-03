@@ -97,6 +97,10 @@ public final class ClubFrontPage {
         if (data.secretary != null) {
             line(info, "club_secretary", data.secretary);
         }
+        com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(save, club);
+        if (inLeague != null && inLeague.getName() != null && com.rndmodgames.futtoboru.engine.season.Leagues.all(save).size() > 1) {
+            line(info, "club_league", inLeague.getName()); // ALL-01f: only where the game has more than one league
+        }
         if (data.position > 0) {
             VisLabel pos = new VisLabel(LanguageModLoader.format("club_front_position", data.position, data.leagueSize));
             pos.setColor(UiTheme.color("text.secondary"));

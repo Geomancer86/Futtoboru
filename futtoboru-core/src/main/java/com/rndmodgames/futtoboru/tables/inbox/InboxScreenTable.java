@@ -867,6 +867,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(alliance).left().pad(UiTheme.space("xs")).row();
         }
 
+        // ALL-01d: "Apply to the League?" (Apply / Not this year), a League loser's "Seek a place" in the Alliance
+        VisTable application = ApplicationLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (application != null) {
+            messageDetailTable.add(application).left().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {

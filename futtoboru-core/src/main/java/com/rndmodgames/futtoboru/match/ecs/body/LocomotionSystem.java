@@ -31,7 +31,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
  * {@link BodyParams#carryOffSeconds} (E-21-PUSH).</li>
  * </ul>
  * No allocation per tick: heading is a unit vector, turned with a short series ({@link #sinSmall}); StrictMath.atan2
- * only (on JDK 17 StrictMath.sin/cos allocate during argument reduction).
+ * only (on JDK 17 StrictMath.sin/cos allocate during argument reduction), and since E-19b-5 only when a turn is within
+ * 1e-6 of the tick's limit (otherwise a cosine test decides, with the same outcome).
  */
 public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
@@ -173,14 +174,11 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             double cross = hx * dy - hy * dx;
             double dot = hx * dx + hy * dy;
             double maxTurn = Math.min(turn * dt, MAX_TURN_PER_TICK);
-            // |atan2(cross, dot)| <= |cross| / dot for dot > 0: well inside maxTurn, no need for the angle itself
-            boolean aligned = dot > 0 && Math.abs(cross) <= 0.99 * maxTurn * dot;
-            double delta = aligned ? 0 : StrictMath.atan2(cross, dot); // signed angle still to turn
-            if (delta <= maxTurn && delta >= -maxTurn) {
+            double step = turnStep(cross, dot, maxTurn);
+            if (Double.isNaN(step)) {
                 hx = dx;
                 hy = dy;
             } else {
-                double step = delta > 0 ? maxTurn : -maxTurn;
                 double c = cosSmall(step);
                 double s = sinSmall(step);
                 double rx = hx * c - hy * s;
@@ -234,6 +232,11 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     /** Largest turn in one tick, rad: keeps the series below exact to ~1e-8 even at low tick rates. */
     private static final double MAX_TURN_PER_TICK = StrictMath.PI / 2;
+    /**
+     * E-19b-5: half-width of the band round cos(maxTurn) where the turn test falls back to atan2. Far above the error
+     * of {@link #cosSmall} (~1e-8 at pi/2) and of the unit vectors, so outside it the cosine test and atan2 agree.
+     */
+    private static final double TURN_EDGE = 1e-6;
 
     /** sin(x) for |x| <= pi/2 by its Taylor series to x^13: plain arithmetic, same bits everywhere, no allocation. */
     static double sinSmall(double x) {
@@ -246,6 +249,32 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         double x2 = x * x;
         return 1 - x2 / 2 * (1 - x2 / 12 * (1 - x2 / 30 * (1 - x2 / 56 * (1 - x2 / 90 * (1 - x2 / 132 * (1 - x2
                 / 182))))));
+    }
+
+    /**
+     * The turn of this tick from heading h toward unit direction d ({@code cross} = h x d, {@code dot} = h . d): NaN
+     * when the angle still to turn, {@code atan2(cross, dot)}, is within +-maxTurn (face d at once), else +-maxTurn
+     * with that angle's sign.
+     * E-19b-5: decided by comparing dot (the cosine of the angle) with cos(maxTurn); StrictMath.atan2 only in a band of
+     * {@link #TURN_EDGE} round that limit, so the outcome is the one atan2 gives, bit for bit, at a fraction of the cost.
+     */
+    static double turnStep(double cross, double dot, double maxTurn) {
+        // |atan2(cross, dot)| <= |cross| / dot for dot > 0: well inside maxTurn, no need for the angle itself
+        if (dot > 0 && Math.abs(cross) <= 0.99 * maxTurn * dot) {
+            return Double.NaN;
+        }
+        double cosMax = cosSmall(maxTurn);
+        if (dot > cosMax + TURN_EDGE) {
+            return Double.NaN;
+        }
+        if (dot < cosMax - TURN_EDGE) {
+            return Math.copySign(maxTurn, cross); // atan2's sign is that of cross (+-0 with dot < 0 gives +-pi)
+        }
+        double delta = StrictMath.atan2(cross, dot); // signed angle still to turn
+        if (delta <= maxTurn && delta >= -maxTurn) {
+            return Double.NaN;
+        }
+        return delta > 0 ? maxTurn : -maxTurn;
     }
 
     /** Angle in [-pi, pi). */
