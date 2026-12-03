@@ -1031,3 +1031,4 @@
 - 2026-12-03 · MERGE (research) · R-427 @ 323900a2 (7 clubs + 5 links), R-428 @ 4cbba18c (564 FA Cup qualifying rows 1888-93; validate.py 0 errors, pytest tools/data 230 passed); branches deleted (D49). CLAIM R-431 FA Cup clubs, R-432 international XIs.
 - 2026-12-03 · MERGE (research) · R-430 @ 116c5f36 · 20 other-league tables 1893-98; branch deleted (D49). CLAIM R-433 Pack A clubs.
 - 2026-12-03 · MERGE (research) · R-431 @ fb3db206 (111 FA Cup clubs 1888-93), R-433 @ 9d4f235a (31 Pack A clubs); PM merged whitby/irwell-springs duplicates, linked 5 clubs in tables; validate.py 0 errors, facup/results pytest 15 passed; branches deleted (D49). CLAIM R-434 moves 1888-93, R-435 FA Cup qualifying 1893-98.
+- 2026-12-03 · MERGE (research) · R-432 @ 225d1b47 · home international XIs 1889-93 (889 rows); Ewood Park date → 4 Apr 1891 (PM accepted, 3 sources); branch deleted (D49). CLAIM R-436 international ids dedupe.

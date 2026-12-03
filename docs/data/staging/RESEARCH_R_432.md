@@ -46,3 +46,10 @@ Not fetched (budget): Welsh Soccer Archive ids 35-39, 41-46 (Welsh XIs already s
 1. Irish XIs of 27 Apr 1889 and 7 Feb 1891 (Belfast News-Letter via a free archive) and Irish clubs for the 1890 and 1893 XIs.
 2. Apply the `W Harper` -> Charlie Athersmith note fix and the Wales/Ireland first-name fixes as staging corrections; merge the duplicate-id pairs above.
 3. Welsh captains and Welsh clubs for 1893 (WSA ids 43-46) and England v Wales/Ireland umpires for 1889, 1891-93 (englandstats prints none).
+
+## Fold (R-432, 2026-12-03)
+- `incoming/R-432/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/international_caps_1888-93.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
