@@ -196,25 +196,67 @@ public final class SpriteIndex {
     }
 
     /**
-     * The club whose kit is drawn for {@code club}: itself when the season has its kit, otherwise the first club of
-     * the season (index order) that is not {@code avoid} (the other side's resolved kit), so two missing kits never
-     * draw both teams alike. Null when the season has no kit at all.
+     * ERA-KIT: the season whose kit sheet {@code club} wears in a match of {@code season}: the season itself when the
+     * index has the club's kit for it, else the nearest earlier season that has it, else
+     * {@link IndexActorSprites#DEFAULT_SEASON} when the club has a kit there. Null when the club has no kit at all (it
+     * then wears the plain neutral kit, never another club's). A null season takes the latest kit the club has.
      */
-    public String resolveKit(String season, String club, String avoid) {
-        if (kit(season, club, 1) != null) {
-            return club;
+    public String kitSeason(String season, String club) {
+        if (club == null) {
+            return null;
         }
-        String first = null;
+        if (season != null && kit(season, club, 1) != null) {
+            return season;
+        }
+        int wanted = season == null ? Integer.MAX_VALUE : startYear(season);
+        String best = null;
+        int bestYear = Integer.MIN_VALUE;
         for (Sheet s : sheets) {
-            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && (season == null || season.equals(s.season()))) {
-                if (first == null) {
-                    first = s.club();
+            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && club.equals(s.club()) && s.season() != null) {
+                int year = startYear(s.season());
+                if (year != Integer.MIN_VALUE && year <= wanted && year > bestYear) {
+                    best = s.season();
+                    bestYear = year;
                 }
-                if (!s.club().equals(avoid)) {
-                    return s.club();
+            }
+        }
+        if (best != null) {
+            return best;
+        }
+        return kit(IndexActorSprites.DEFAULT_SEASON, club, 1) != null ? IndexActorSprites.DEFAULT_SEASON : null;
+    }
+
+    /** The first year of a "1888-89" season label, {@link Integer#MIN_VALUE} when it does not parse. */
+    static int startYear(String season) {
+        int dash = season == null ? -1 : season.indexOf('-');
+        try {
+            return Integer.parseInt(dash < 0 ? season : season.substring(0, dash));
+        } catch (NumberFormatException e) {
+            return Integer.MIN_VALUE;
+        }
+    }
+
+    /**
+     * ERA-KIT: the plain kit sheet (scale 1) the neutral kit is drawn from, its shirt recoloured at load: the
+     * {@link #NEUTRAL_TEMPLATE_CLUB}'s plain sheet (white shirt, dark knickers and stockings) when the index has one,
+     * else the first plain kit. Null when the index has no plain kit.
+     */
+    public Sheet neutralTemplate() {
+        Sheet first = null;
+        for (Sheet s : sheets) {
+            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && "plain".equals(s.pattern())
+                    && s.colours().size() == 1) {
+                if (NEUTRAL_TEMPLATE_CLUB.equals(s.club())) {
+                    return s;
+                }
+                if (first == null) {
+                    first = s;
                 }
             }
         }
         return first;
     }
+
+    /** The club whose plain sheet carries the neutral kit: a one-colour shirt with dark knickers (kits.json). */
+    public static final String NEUTRAL_TEMPLATE_CLUB = "preston-north-end";
 }
