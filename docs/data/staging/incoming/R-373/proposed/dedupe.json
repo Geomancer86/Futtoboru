@@ -1,0 +1,82 @@
+[
+ {
+  "keep": "fred-1993",
+  "drop": "fred-atletico-mineiro-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 1993-03-05 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "cristian-medina-2002",
+  "drop": "cristian-medina-botafogo-football-club-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cristian_Medina",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 2002-06-01 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "hakim-ziyech-1993",
+  "drop": "hakim-ziyech-botafogo-football-club-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hakim_Ziyech",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 1993-03-19 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "gabriel-pec-2001",
+  "drop": "gabriel-pec-cruzeiro-esporte-clube-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Pec",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 2001-02-11 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "joao-paulo-1995",
+  "drop": "joao-paulo-esporte-clube-bahia-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jo%C3%A3o_Paulo_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 1995-06-29 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "walace-1995",
+  "drop": "walace-esporte-clube-vitoria-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walace_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 1995-04-04 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "jesse-lingard-1992",
+  "drop": "jesse-lingard-sport-club-corinthians-paulista-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jesse_Lingard",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 1992-12-15 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ },
+ {
+  "keep": "marino-hinestroza-2002",
+  "drop": "marino-hinestroza-vasco-da-gama-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marino_Hinestroza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-373: same name and same full birth date 2002-07-08 as the dated man (placeholder id with a club suffix whose birth was set from Wikidata)."
+ }
+]
