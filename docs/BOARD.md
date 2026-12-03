@@ -32,7 +32,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | B3 engine/graphics queue (chained, one lane): E-21j-FIX replay facing → ANIM-01 player animation set from ECS actions → E-21m delete old engine (Box2D, gdx-ai) → E-21h pitch wear | BOOK3PRO | `b3/E-21j-FIX`, `b3/ANIM-01`, `b3/E-21m`, `b3/E-21h` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
-| E-21m delete MatchEngineScreen, the debug screen, Box2D and gdx-ai dependencies (standalone, WS route offer) | BOOK3PRO | `b3/E-21m` | 2026-12-02 |
+| RGL real-GL viewer check: dev launcher for ViewerBenchmarkApp, confirm E-21k draw counts on real GL; Jenkins llvmpipe baselines + runbook for E-21l shots (queue item 2) | BOOK3PRO | `b3/RGL` | 2026-12-02 |
 | GAP-1.0 analysis: VISION 1.0 (1888-89..1891-92) vs code today → prioritised gap list + lane cards (systems, design, research, polish) for B3 | BOOK3PRO | `b3/GAP-1.0` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
