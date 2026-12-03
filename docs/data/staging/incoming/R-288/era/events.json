@@ -851,6 +851,29 @@
   "notes": "R-288: Internacional 3-1 Independiente at Estádio Beira-Rio, Porto Alegre, 24 August 2011 (21:50 UTC-3) (half-time 2-0). Goals: Leandro Damião 19', 25', Kléber 83' penalty (Internacional); Maximiliano Velázquez 48' (Independiente); Internacional win 4-3 on aggregate. Attendance 39,000; referee Jorge Larrionda (Uruguay), assistants Pablo Fandiño and Mauricio Espinosa, fourth official Líber Prudente. Internacional XI (coach Dorival Júnior): Muriel; Nei; Bolívar (the es page prints the name with the link to Fabian Guedes); Índio; Kléber; Elton; Pablo Guiñazú (captain); Oscar; Andrés D'Alessandro (off 68'); Dellatorre (off 71'); Leandro Damião; substitutes: Andrézinho (on 68'); Jô (on 71'). Independiente XI (coach Antonio Mohamed): Hilario Navarro; Eduardo Tuzzio; Julián Velázquez; Gabriel Milito (captain); Maximiliano Velázquez; Hernán Fredes (off 86'); Cristian Pellerano; Iván Pérez (off 45'); Osmar Ferreyra (off 86'); Marco Pérez; Facundo Parra; substitutes: Iván Vélez (on 45'); Matías Defederico (on 86'); Leonel Núñez (on 86')."
  },
  {
+  "id": "press-20111204-corinthians-champions-campeonato-brasileiro-2011",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2011-12-04",
+  "effective": "2011-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20111204-corinthians-champions-campeonato-brasileiro-2011",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2011_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Corinthians won the 2011 Campeonato Brasileiro Série A. Corinthians won the title on 4 December 2011 in round 38 with a 0-0 draw against Palmeiras at the Pacaembu, their fifth national title. Top scorer Borges (Santos), 23 goals. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Corinthians 38 21-8-9 53:36 71; 2. Vasco da Gama 38 19-12-7 57:40 69; 3. Fluminense 38 20-3-15 60:51 63; 4. Flamengo 38 15-16-7 59:47 61; 5. Internacional 38 16-12-10 57:43 60; 6. São Paulo 38 16-11-11 57:46 59; 7. Figueirense 38 15-13-10 46:45 58; 8. Coritiba 38 16-9-13 57:41 57; 9. Botafogo 38 16-8-14 52:49 56; 10. Santos 38 15-8-15 55:55 53; 11. Palmeiras 38 11-17-10 43:39 50; 12. Grêmio 38 13-9-16 49:57 48; 13. Atlético Goianiense 38 12-12-14 50:45 48; 14. Bahia 38 11-13-14 43:49 46; 15. Atlético Mineiro 38 13-6-19 50:60 45; 16. Cruzeiro 38 11-10-17 48:51 43; 17. Atlético Paranaense 38 10-11-17 38:55 41; 18. Ceará 38 10-9-19 47:64 39; 19. América Mineiro 38 8-13-17 51:69 37; 20. Avaí 38 7-10-21 45:75 31."
+ },
+ {
   "id": "press-20111208-copa-sudamericana-2011-final-first-leg-liga-de-quito-v-universidad-de-chile",
   "kind": "authority",
   "authority": "press",
@@ -1338,6 +1361,29 @@
   "notes": "R-288: Corinthians 1-0 Chelsea at International Stadium Yokohama, 16 December 2012, 19:30 JST. Goals: Paolo Guerrero 69'. Referee Cüneyt Çakır (Turkey), assistants Bahattin Duran and Tarık Ongun (Turkey), fourth official Alireza Faghani (Iran), fifth official Hassan Kamranifar (Iran); attendance 68,275; man of the match not stated. Cards: Corinthians: Jorge Henrique 56' (yellow); Chelsea: David Luiz 72' (yellow), Gary Cahill 90' (sent off). The en page prints the headings over the wrong line-ups (Corinthians above Chelsea's XI); each is assigned by coach and scorer. Only the substitutes who came on are printed. Corinthians XI (coach Tite): Cássio; Alessandro (captain); Chicão; Paulo André; Fábio Santos; Ralf; Paulinho; Jorge Henrique; Danilo; Emerson; Paolo Guerrero (off 87'); substitutes: Juan Manuel Martínez (on 87'); Wallace (on 90+1'). Chelsea XI (coach Rafael Benítez): Petr Čech; Branislav Ivanović (off 83'); Gary Cahill (sent off 90'); David Luiz; Ashley Cole; Ramires; Frank Lampard (captain); Victor Moses (off 73'); Juan Mata; Eden Hazard (off 87'); Fernando Torres; substitutes: Oscar (on 73'); César Azpilicueta (on 83'); Marko Marin (on 87')."
  },
  {
+  "id": "press-20121231-fluminense-champions-campeonato-brasileiro-2012",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2012-12-31",
+  "effective": "2012-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20121231-fluminense-champions-campeonato-brasileiro-2012",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2012_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Fluminense won the 2012 Campeonato Brasileiro Série A. Fluminense won the title three rounds before the end (the page prints no calendar date; 31 December is the year-certainty placeholder), their fourth national title. Top scorer Fred (Fluminense), 20 goals. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Fluminense 38 22-11-5 61:33 77; 2. Atlético Mineiro 38 20-12-6 64:37 72; 3. Grêmio 38 20-11-7 56:33 71; 4. São Paulo 38 20-6-12 59:37 66; 5. Vasco da Gama 38 16-10-12 45:44 58; 6. Corinthians 38 15-12-11 51:39 57; 7. Botafogo 38 15-10-13 60:50 55; 8. Santos 38 13-14-11 50:44 53; 9. Cruzeiro 38 15-7-16 47:51 52; 10. Internacional 38 13-13-12 44:40 52; 11. Flamengo 38 12-14-12 39:46 50; 12. Náutico 38 14-7-17 44:51 49; 13. Coritiba 38 14-6-18 53:60 48; 14. Ponte Preta 38 12-12-14 37:44 48; 15. Bahia 38 11-14-13 37:41 47; 16. Portuguesa 38 10-15-13 39:41 45; 17. Sport 38 10-11-17 39:56 41; 18. Palmeiras 38 9-7-22 39:54 34; 19. Atlético Goianiense 38 7-9-22 37:67 30; 20. Figueirense 38 7-9-22 39:72 30."
+ },
+ {
   "id": "press-20130703-recopa-sudamericana-2013-first-leg-sao-paulo-v-corinthians",
   "kind": "authority",
   "authority": "press",
@@ -1657,6 +1703,29 @@
    "https://en.wikipedia.org/wiki/2013_FIFA_Club_World_Cup"
   ],
   "notes": "R-288: Third place: Guangzhou Evergrande 2-3 Atlético Mineiro at Stade de Marrakech, Marrakesh, 21 December 2013, 16:30 WET. Scorers: Muriqui 9', Conca 15' pen. (Guangzhou); Diego Tardelli 2', Ronaldinho 45+1', Luan 90+1' (Atlético Mineiro). Attendance 37,774; referee Alireza Faghani (Iran). No line-up printed on the tournament page."
+ },
+ {
+  "id": "press-20131231-cruzeiro-champions-campeonato-brasileiro-2013",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2013-12-31",
+  "effective": "2013-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20131231-cruzeiro-champions-campeonato-brasileiro-2013",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2013_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Cruzeiro won the 2013 Campeonato Brasileiro Série A. Cruzeiro won the title in round 34 with a 3-1 win over Vitória in Salvador (the page prints no calendar date; 31 December is the year-certainty placeholder). Top scorer Éderson (Atlético Paranaense), 21 goals. The page footnotes: Flamengo lost 4 points and Portuguesa lost 4 points before the STJD for fielding an ineligible player; the table printed here already shows 45 and 44 points. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Cruzeiro 38 23-7-8 77:37 76; 2. Grêmio 38 18-11-9 42:35 65; 3. Atlético Paranaense 38 18-10-10 65:49 64; 4. Botafogo 38 17-10-11 55:41 61; 5. Vitória 38 16-11-11 59:53 59; 6. Goiás 38 16-11-11 48:44 59; 7. Santos 38 15-12-11 51:38 57; 8. Atlético Mineiro 38 15-12-11 49:38 57; 9. São Paulo 38 14-8-16 39:40 50; 10. Corinthians 38 11-17-10 27:22 50; 11. Coritiba 38 12-12-14 42:45 48; 12. Bahia 38 12-12-14 37:45 48; 13. Internacional 38 11-15-12 51:52 48; 14. Criciúma 38 13-7-18 49:63 46; 15. Fluminense 38 12-10-16 43:47 46; 16. Flamengo 38 12-13-13 43:46 45; 17. Portuguesa 38 12-12-14 50:46 44; 18. Vasco da Gama 38 11-11-16 50:61 44; 19. Ponte Preta 38 9-10-19 37:55 37; 20. Náutico 38 5-5-28 22:79 20. FLAG (as printed, not corrected): Flamengo: 3W+D=49 printed 45; Portuguesa: 3W+D=48 printed 44."
  },
  {
   "id": "press-20140716-recopa-sudamericana-2014-first-leg-lanus-v-atletico-mineiro",
@@ -1983,5 +2052,28 @@
    "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
   ],
   "notes": "R-288: Real Madrid won the 2014 FIFA Club World Cup. Matches of the tournament as printed on the en page (8 matches): Play-off for QF: 10 December 2014, 19:30 WET, Prince Moulay Abdellah Stadium, Rabat: Moghreb Tétouan 0-0 Auckland City (after extra time; Auckland City won 4-3 on penalties); scorers none; attendance 35,247; referee Walter López (Guatemala) | Quarter-final: 13 December 2014, 16:00 WET, Prince Moulay Abdellah Stadium, Rabat: ES Sétif 0-1 Auckland City; scorers Irving 52'; attendance 22,153; referee Pedro Proença (Portugal) | Quarter-final: 13 December 2014, 19:30 WET, Prince Moulay Abdellah Stadium, Rabat: Cruz Azul 3-1 Western Sydney Wanderers (after extra time); scorers Torrado 89' pen., 118' pen., Pavone 108' (Cruz Azul); La Rocca 65' (Western Sydney); attendance 22,153; referee Noumandiez Doué (Ivory Coast) | Semi-final: 16 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: Cruz Azul 0-4 Real Madrid; scorers Ramos 15', Benzema 36', Bale 50', Isco 72'; attendance 34,862; referee Enrique Osses (Chile) | Semi-final: 17 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: San Lorenzo 2-1 Auckland City (after extra time); scorers Barrientos 45+2', Matos 93' (San Lorenzo); Berlanga 67' (Auckland City); attendance 18,458; referee Benjamin Williams (Australia) | Fifth place: 17 December 2014, 16:30 WET, Stade de Marrakech, Marrakesh: ES Sétif 2-2 Western Sydney Wanderers (ES Sétif won 5-4 on penalties); scorers Mullen 50' own goal, Ziaya 57' (Sétif); Castelen 5', Saba 89' (Western Sydney); attendance 18,458; referee Norbert Hauata (Tahiti) | Third place: 20 December 2014, 16:30 WET, Stade de Marrakech, Marrakesh: Cruz Azul 1-1 Auckland City (Auckland City won 4-2 on penalties); scorers Rojas 57' (Cruz Azul); De Vries 45+2' (Auckland City); attendance 38,345; referee Pedro Proença (Portugal) | Final: 20 December 2014, 19:30 WET, Stade de Marrakech, Marrakesh: Real Madrid 2-0 San Lorenzo; scorers Ramos 37', Bale 51'; attendance 38,345; referee Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20141231-cruzeiro-champions-campeonato-brasileiro-2014",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2014-12-31",
+  "effective": "2014-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20141231-cruzeiro-champions-campeonato-brasileiro-2014",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2014_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-288: Cruzeiro won the 2014 Campeonato Brasileiro Série A. Cruzeiro won the title two rounds before the end after a 2-1 win over Goiás in Belo Horizonte (the page prints no calendar date; 31 December is the year-certainty placeholder). Top scorer Fred (Fluminense), 18 goals. Vitória, Bahia, Botafogo and Criciúma were relegated. Final table (columns: team, played, W-D-L, GF:GA, points; 20 teams, 38 rounds; W+D+L = played and goal difference checked in code, points = 3W+D checked in code): 1. Cruzeiro 38 24-8-6 67:38 80; 2. São Paulo 38 20-10-8 59:40 70; 3. Internacional 38 21-6-11 53:41 69; 4. Corinthians 38 19-12-7 49:31 69; 5. Atlético Mineiro 38 17-11-10 51:38 62; 6. Fluminense 38 17-10-11 61:42 61; 7. Grêmio 38 17-10-11 36:24 61; 8. Atlético Paranaense 38 15-9-14 43:42 54; 9. Santos 38 15-8-15 42:35 53; 10. Flamengo 38 14-10-14 46:47 52; 11. Sport 38 14-10-14 36:46 52; 12. Goiás 38 13-8-17 38:40 47; 13. Figueirense 38 13-8-17 37:47 47; 14. Coritiba 38 12-11-15 42:45 47; 15. Chapecoense 38 11-10-17 39:44 43; 16. Palmeiras 38 11-7-20 34:59 40; 17. Vitória 38 10-8-20 37:54 38; 18. Bahia 38 9-10-19 31:43 37; 19. Botafogo 38 9-7-22 31:48 34; 20. Criciúma 38 7-11-20 28:56 32."
  }
 ]
