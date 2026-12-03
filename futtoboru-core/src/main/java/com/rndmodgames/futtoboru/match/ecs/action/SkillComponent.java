@@ -25,18 +25,30 @@ public final class SkillComponent implements Component, HashedComponent {
     public final double handling;
     /** Close control: dribble touches and first touch (E-01 {@code dribbling}). */
     public final double dribbling;
+    /** B-04: reach and poke of a lunging tackle ({@code tackling}). */
+    public final double tackling;
+    /** B-16: keeps his hands down when a ball comes at him ({@code concentration}). */
+    public final double concentration;
 
     public SkillComponent(double kicking, double technique, double heading, double handling, double dribbling) {
+        this(kicking, technique, heading, handling, dribbling, 0.5, 0.5);
+    }
+
+    public SkillComponent(double kicking, double technique, double heading, double handling, double dribbling,
+            double tackling, double concentration) {
         this.kicking = kicking;
         this.technique = technique;
         this.heading = heading;
         this.handling = handling;
         this.dribbling = dribbling;
+        this.tackling = tackling;
+        this.concentration = concentration;
     }
 
     public static SkillComponent from(AthleteInputs in, BodyParams p) {
         return new SkillComponent(unit(in.kicking(), p), unit(in.technique(), p), unit(in.heading(), p),
-                unit(in.handling(), p), unit(in.dribbling(), p));
+                unit(in.handling(), p), unit(in.dribbling(), p), unit(in.tackling(), p),
+                unit(in.concentration(), p));
     }
 
     private static double unit(double rating, BodyParams p) {
@@ -51,5 +63,7 @@ public final class SkillComponent implements Component, HashedComponent {
         h.mix("skill.heading", heading);
         h.mix("skill.handling", handling);
         h.mix("skill.dribbling", dribbling);
+        h.mix("skill.tackling", tackling);
+        h.mix("skill.concentration", concentration);
     }
 }

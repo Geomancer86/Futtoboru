@@ -119,7 +119,7 @@ public final class Commentary {
             case OFFSIDE_APPEAL:
                 return e.given() ? "offside" : null;
             case FOUL:
-                return e.given() ? "foul_" + Math.max(1, Math.min(5, e.foulKind())) : null;
+                return e.given() ? "foul_" + Math.max(1, Math.min(7, e.foulKind())) : null; // B-16: 6 trip, 7 push
             case INJURY:
                 return "injury_" + Math.max(1, Math.min(3, e.severity()));
             case LACE_CUT:

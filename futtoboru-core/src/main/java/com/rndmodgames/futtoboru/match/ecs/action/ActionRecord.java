@@ -11,7 +11,11 @@ public final class ActionRecord {
     public static final int KICKED = 1, TOUCHED = 2, HEADED = 3, CAUGHT = 4, PARRIED = 5, PUNCHED = 6, THROWN = 7,
             BOUNCED = 8, RELEASED_CARRY_LIMIT = 9, DROPPED_KNOCKED_DOWN = 10,
             /** FIX-CORNERS: the ball hit a player who did not play it and turned off his body. */
-            BLOCKED = 11;
+            BLOCKED = 11,
+            /** B-04: a lunging tackle poked the ball away. */
+            TACKLED = 12,
+            /** B-16: an outfielder handled a ball that came at him (by instinct; {@link #handled} is set). */
+            HANDLED = 13;
 
     public long tick;
     /** Creation index of the player and his {@code Team.ordinal()}. */

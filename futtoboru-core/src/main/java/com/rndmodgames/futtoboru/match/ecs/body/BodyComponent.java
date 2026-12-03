@@ -50,6 +50,11 @@ public final class BodyComponent implements Component, HashedComponent {
     public int diveTicks;
     /** B-01: ticks left on the ground after a dive (no control, the ball only if he holds it). */
     public int diveRecoverTicks;
+    /**
+     * B-04: ticks left in a tackler's lunge (committed: he runs on at the launch velocity, his foot reaches further,
+     * {@code ActionParams#tackleReachMinM}); ended early when he plays the ball or meets a man (a trip, B-16).
+     */
+    public int lungeTicks;
 
     public BodyComponent(Team team, int slot, double radius, double bodyMassKg, double x, double y, double facing) {
         if (team == null || !(radius > 0) || !(bodyMassKg > 0)) {
@@ -140,5 +145,6 @@ public final class BodyComponent implements Component, HashedComponent {
         h.mix("body.down", downTicks);
         h.mix("body.dive", diveTicks);
         h.mix("body.diveRecover", diveRecoverTicks);
+        h.mix("body.lunge", lungeTicks);
     }
 }

@@ -55,8 +55,13 @@ public final class ActionParams {
      * 1888 boots, toe-punt; with the 1.2 kg foot a 400 g ball leaves at ~1.125 x foot speed).
      */
     public double footSpeedMin = 16.0, footSpeedMax = 23.0;
-    /** Ground passes are planned to arrive at this speed, m/s (D: a receivable pass). */
+    /**
+     * Ground passes are planned to arrive at this speed at power 0.5, m/s (D: a receivable pass). B-03 (D, placeholder
+     * D30): the power sets the weight, {@link #passArrivalSoftMps} at 0, this at 0.5, {@link #passArrivalFirmMps} at 1
+     * (linear between; {@link #groundArrival}).
+     */
     public double passArrivalMps = 3.0;
+    public double passArrivalSoftMps = 1.5, passArrivalFirmMps = 9.0;
     /**
      * Share of the true roll drag (beyond firm turf) a kicker allows for when he plans a ground ball (D: the period's
      * complaint that the ball "held up in the mud"; 0 = plans for firm turf, 1 = reads the ground perfectly).
@@ -169,6 +174,43 @@ public final class ActionParams {
     public double blockLegM = 0.35;
     public double blockRestitution = 0.4, blockTangentKeep = 0.85, blockVerticalKeep = 0.5;
 
+    // ---- B-04 the tackle, B-16 outfield handball (FUT-03 "between men", D, placeholder D30) ------------------------
+
+    /**
+     * A lunging tackler's foot reaches this much further, worst / best {@code tackling}, m; he pokes the ball away at
+     * worst / best m/s; the lunge (and the armed tackle) lasts {@code tackleLungeTicks} (at 30 Hz); a miss leaves him
+     * wrong-footed (stumbling) for {@code tackleMissTicks}.
+     */
+    public double tackleReachMinM = 0.25, tackleReachMaxM = 0.6;
+    public double tacklePokeMin = 3.0, tacklePokeMax = 7.0;
+    public int tackleLungeTicks = 9, tackleMissTicks = 15;
+    /**
+     * An outfielder going for a ball that comes at him between foot and head height, within hand reach, handles it by
+     * instinct with this chance, worst / best {@code concentration} (once per armed action; rare).
+     */
+    public double handballChanceMax = 0.08, handballChanceMin = 0.01;
+
+    /** B-03: the arrival speed of a ground pass struck at {@code power} 0..1, m/s. */
+    public double groundArrival(double power) {
+        if (power <= 0.5) {
+            return passArrivalSoftMps + (passArrivalMps - passArrivalSoftMps) * (power / 0.5);
+        }
+        return passArrivalMps + (passArrivalFirmMps - passArrivalMps) * ((power - 0.5) / 0.5);
+    }
+
+    /** B-03: the power 0..1 that gives a ground pass this arrival speed (inverse of {@link #groundArrival}). */
+    public double groundPower(double arrival) {
+        double u;
+        if (arrival <= passArrivalMps) {
+            double span = passArrivalMps - passArrivalSoftMps;
+            u = span > 0 ? 0.5 * (arrival - passArrivalSoftMps) / span : 0.5;
+        } else {
+            double span = passArrivalFirmMps - passArrivalMps;
+            u = span > 0 ? 0.5 + 0.5 * (arrival - passArrivalMps) / span : 0.5;
+        }
+        return u < 0 ? 0 : (u > 1 ? 1 : u);
+    }
+
     // ---- commands -----------------------------------------------------------------------------------------------
 
     /** Ticks an action stays armed waiting for the ball to come into reach (D: half a second at 30 Hz). */
@@ -208,6 +250,11 @@ public final class ActionParams {
         req(blockMinSpeedMps > 0 && blockMaxZ > 0 && blockLegM >= 0 && blockRestitution >= 0 && blockRestitution <= 1
                 && blockTangentKeep >= 0 && blockTangentKeep <= 1 && blockVerticalKeep >= 0 && blockVerticalKeep <= 1,
                 "block");
+        req(passArrivalSoftMps >= 0 && passArrivalSoftMps <= passArrivalMps && passArrivalFirmMps >= passArrivalMps,
+                "pass weight");
+        req(tackleReachMaxM >= tackleReachMinM && tackleReachMinM >= 0 && tacklePokeMax >= tacklePokeMin
+                && tacklePokeMin >= 0 && tackleLungeTicks > 0 && tackleMissTicks >= 0, "tackle");
+        req(handballChanceMax >= handballChanceMin && handballChanceMin >= 0 && handballChanceMax <= 1, "handball");
         req(armTicks > 0, "arm ticks");
         return this;
     }

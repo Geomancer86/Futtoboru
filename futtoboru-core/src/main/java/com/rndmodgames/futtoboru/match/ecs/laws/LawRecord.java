@@ -13,7 +13,11 @@ public final class LawRecord {
     /** Foul kinds. */
     public static final int FOUL_NONE = 0, FOUL_FROM_BEHIND = 1, FOUL_KEEPER_CHARGE = 2,
             /** A fair charge that floored a man, claimed as a foul. */
-            FOUL_ROUGH = 3;
+            FOUL_ROUGH = 3,
+            /** B-16: a tackle's lunge that took the man's legs instead of the ball (tripping: a foul since 1863). */
+            FOUL_TRIP = 6,
+            /** B-16: a man of the other side put down or upset from behind in the play for the ball (pushing). */
+            FOUL_PUSH = 7;
     /** Votes. */
     public static final int NO_VOTE = -1, VOTE_NO = 0, VOTE_YES = 1;
 

@@ -28,6 +28,9 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  * false). The laws (E-16) and event detection (E-17) read {@link #contactCount()} / {@link #contact(int)} in the same
  * tick.</li>
  * </ul>
+ * <b>B-16 trips:</b> a man in a tackle's lunge (B-04, {@link BodyComponent#lungeTicks}) who meets an opponent takes
+ * his legs (down at {@link BodyParams#tripDownSpeedMps} closing, else a stumble), his lunge ends, and the record marks
+ * the trip for the laws. No dice.
  * <b>A man on the ground</b> (knocked down, or injured off and not yet helped off; E-21-PUSH) is not a body to shove:
  * he does not move, a man who meets him is stopped along the normal (no bounce, no fall, no injury, no record) and the
  * whole overlap is taken out of the man on his feet. Two men on the ground leave each other be. Bodies helped off the
@@ -547,11 +550,20 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             if (bCharges) {
                 impulse += p.chargeDriveNs * (0.5 + athlete[j].strength01);
             }
+            // B-16: a lunging tackler (B-04) who meets an opponent instead of the ball takes his legs
+            boolean opponents = a.team != b.team;
+            double aClose = a.vx * nx + a.vy * ny;
+            double bClose = -(b.vx * nx + b.vy * ny);
+            boolean aTrips = opponents && a.lungeTicks > 0;
+            boolean bTrips = opponents && b.lungeTicks > 0;
             a.vx -= impulse * invA * nx;
             a.vy -= impulse * invA * ny;
             b.vx += impulse * invB * nx;
             b.vy += impulse * invB * ny;
             impact(i, j, nx, ny, -vn, impulse, aCharges, bCharges);
+            if (aTrips || bTrips) {
+                trip(i, j, aTrips, bTrips, aClose, bClose);
+            }
         }
         // remove the overlap at the end of the tick, along the normal, split by inverse mass
         double pen = r - (dx1 * nx + dy1 * ny);
@@ -630,6 +642,44 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         c.bFall = bFall;
         c.aInjury = aInjury;
         c.bInjury = bInjury;
+    }
+
+    /**
+     * B-16: the lunger's victim goes down when the lunger closed at {@link BodyParams#tripDownSpeedMps} or more, else
+     * stumbles; the lunge is over. Marked on this tick's record of the pair (the last one written) for the laws.
+     */
+    private void trip(int i, int j, boolean aTrips, boolean bTrips, double aClose, double bClose) {
+        ContactRecord last = recordCount > 0 ? records[recordCount - 1] : null;
+        ContactRecord c = last != null && last.a == index[i] && last.b == index[j] ? last : null;
+        if (aTrips) {
+            body[i].lungeTicks = 0;
+            int fall = takeLegs(body[j], aClose);
+            if (c != null) {
+                c.bTripped = true;
+                c.bFall = Math.max(c.bFall, fall);
+            }
+        }
+        if (bTrips) {
+            body[j].lungeTicks = 0;
+            int fall = takeLegs(body[i], bClose);
+            if (c != null) {
+                c.aTripped = true;
+                c.aFall = Math.max(c.aFall, fall);
+            }
+        }
+    }
+
+    private int takeLegs(BodyComponent victim, double closing) {
+        if (victim.isDown()) {
+            return ContactRecord.DOWN;
+        }
+        if (closing >= p.tripDownSpeedMps) {
+            victim.downTicks = Math.max(victim.downTicks, knockDownTicks);
+            victim.stumbleTicks = 0;
+            return ContactRecord.DOWN;
+        }
+        victim.stumbleTicks = Math.max(victim.stumbleTicks, stumbleTicks);
+        return ContactRecord.STUMBLE;
     }
 
     /** Stumble or knock-down from a speed change {@code dv}; thresholds scale with balance. */

@@ -59,7 +59,10 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.BallSegment;
  * <li><b>Fouls:</b> from this tick's {@code ContactRecord}s: a charge from behind, a charge on a protected keeper who
  * is not holding the ball (from 1892), or a fair charge that floored a man (claimed, mostly refused). Handball: a
  * player who reached for the ball with his hands where the law forbids it ({@code RESULT_ILLEGAL_HANDLING} with the
- * ball in hand reach). Carrying: a keeper forced to drop the ball at the step limit.</li>
+ * ball in hand reach). Carrying: a keeper forced to drop the ball at the step limit. B-16 (ENG-MEN1): a trip (a
+ * tackle's lunge that met the man, {@code ContactRecord#aTripped}), a push (a man upset from behind without a charge
+ * near the ball) and an outfielder's instinctive handball ({@code ActionRecord#HANDLED}); all fouls under the 1888
+ * laws, each a free kick on appeal.</li>
  * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles). Upheld: indirect free kick
  * where it happened (direct from 1903; a penalty from 1891 in the penalty zone), very rarely a sending-off after a
  * violent foul. Refused: play goes on.</li>
@@ -223,6 +226,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             ActionRecord r = actions.record(k);
             if (r.outcome == ActionRecord.RELEASED_CARRY_LIMIT) {
                 carrying(r, now);
+            } else if (r.outcome == ActionRecord.HANDLED) {
+                if (!outfieldHandball(r, now)) {
+                    played(r, now);
+                }
             } else if (r.outcome != ActionRecord.DROPPED_KNOCKED_DOWN) {
                 played(r, now);
             }
@@ -467,6 +474,30 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
     }
 
+    /**
+     * B-16: an outfielder handled the ball by instinct (ActionSystem): the wronged side appeals (clear evidence), the
+     * umpires decide; upheld, a free kick where he handled it (a penalty from 1891 in the zone). True if play stopped.
+     */
+    private boolean outfieldHandball(ActionRecord r, long now) {
+        if (appealRandom.nextDouble() >= lp.appealHandball) {
+            return false;
+        }
+        Team wronged = TEAMS[r.team].other();
+        LawRecord rec = recordOrSpare(LawRecord.HANDBALL, now);
+        rec.offender = r.actor;
+        rec.x = r.beforeX;
+        rec.y = r.beforeY;
+        state.appeals++;
+        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), 1,
+                foulNoise, r.beforeX, r.beforeY, Double.NaN)) {
+            return false;
+        }
+        state.appealsGiven++;
+        handballsGiven++;
+        award(rec, freeKick(wronged, r.beforeX, r.beforeY, true), now);
+        return true;
+    }
+
     private void carrying(ActionRecord r, long now) {
         if (appealRandom.nextDouble() >= lp.appealCarry) {
             return;
@@ -489,11 +520,81 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (c.tick != now) {
             return;
         }
-        if (c.bCharged) {
+        if (c.aTripped) {
+            foul(c, c.a, c.b, LawRecord.FOUL_TRIP, c.aFall == ContactRecord.DOWN ? 1 : 0.3, lp.appealTrip, now);
+        }
+        if (c.bTripped && state.inPlay()) {
+            foul(c, c.b, c.a, LawRecord.FOUL_TRIP, c.bFall == ContactRecord.DOWN ? 1 : 0.3, lp.appealTrip, now);
+        }
+        if (c.bCharged && state.inPlay()) {
             charge(c, c.a, c.b, c.aHitFromBehind, c.aKeeper, c.aFall, now);
         }
         if (c.aCharged && state.inPlay()) {
             charge(c, c.b, c.a, c.bHitFromBehind, c.bKeeper, c.bFall, now);
+        }
+        if (!c.aCharged && !c.bCharged && !c.aTripped && !c.bTripped && state.inPlay()) {
+            if (c.aHitFromBehind && c.aFall != ContactRecord.NONE) {
+                push(c, c.a, c.b, c.aFall, now);
+            }
+            if (c.bHitFromBehind && c.bFall != ContactRecord.NONE && state.inPlay()) {
+                push(c, c.b, c.a, c.bFall, now);
+            }
+        }
+    }
+
+    /**
+     * B-16: {@code victim} was upset from behind by {@code offender} of the other side without a charge, in the play
+     * for the ball (within {@link LawsParams#pushBallRangeM}): a push. Evidence strong when he went down, weak when he
+     * only stumbled.
+     */
+    private void push(ContactRecord c, int victim, int offender, int fall, long now) {
+        int vs = slotOf(victim);
+        int os = slotOf(offender);
+        if (vs < 0 || os < 0 || body[vs].team == body[os].team) {
+            return;
+        }
+        double dx = ball.x - c.x;
+        double dy = ball.y - c.y;
+        if (dx * dx + dy * dy > lp.pushBallRangeM * lp.pushBallRangeM) {
+            return;
+        }
+        foul(c, victim, offender, LawRecord.FOUL_PUSH, fall == ContactRecord.DOWN ? 0.6 : 0.1, lp.appealPush, now);
+    }
+
+    /**
+     * B-16: the wronged side appeals a trip or push with chance {@code chance}; the officials judge {@code evidence};
+     * upheld, a free kick where it happened (a penalty from 1891 in the zone), very rarely a sending-off.
+     */
+    private void foul(ContactRecord c, int victim, int offender, int kind, double evidence, double chance, long now) {
+        if (appealRandom.nextDouble() >= chance) {
+            return;
+        }
+        int vs = slotOf(victim);
+        if (vs < 0) {
+            return;
+        }
+        Team wronged = body[vs].team;
+        LawRecord rec = recordOrSpare(LawRecord.FOUL, now);
+        rec.foulKind = kind;
+        rec.offender = offender;
+        rec.victim = victim;
+        rec.x = c.x;
+        rec.y = c.y;
+        state.appeals++;
+        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
+                foulNoise, c.x, c.y, Double.NaN)) {
+            return;
+        }
+        state.appealsGiven++;
+        state.foulsGiven++;
+        if (kind == LawRecord.FOUL_TRIP) {
+            tripsGiven++;
+        } else {
+            pushesGiven++;
+        }
+        award(rec, freeKick(wronged, c.x, c.y, true), now);
+        if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
+            sendOff(offender, c.x, c.y, now);
         }
     }
 
@@ -808,6 +909,23 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             throw new IndexOutOfBoundsException(k);
         }
         return records[k];
+    }
+
+    private long tripsGiven;
+    private long pushesGiven;
+    private long handballsGiven;
+
+    /** B-16: trips, pushes and outfield handballs given so far this match (statistics, not state). */
+    public long tripsGiven() {
+        return tripsGiven;
+    }
+
+    public long pushesGiven() {
+        return pushesGiven;
+    }
+
+    public long handballsGiven() {
+        return handballsGiven;
     }
 
     /** Records beyond {@link #MAX_RECORDS_PER_TICK} so far (not kept). */

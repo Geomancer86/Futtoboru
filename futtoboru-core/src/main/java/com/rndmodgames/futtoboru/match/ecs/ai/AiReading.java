@@ -275,6 +275,61 @@ final class AiReading {
         return AiGeometry.rootOrInf(best);
     }
 
+    /** B-05: how many opponents {@link #gatherOpponents} gathered, and the believed place of the k-th. */
+    int gatheredCount() {
+        return oppN;
+    }
+
+    double gatheredX(int k) {
+        return oppX[k];
+    }
+
+    double gatheredY(int k) {
+        return oppY[k];
+    }
+
+    /**
+     * B-03 pass safety as a race: for a ground pass from (x0, y0) to (x1, y1) planned to arrive at {@code arrival}
+     * m/s, rolling at {@link AiParams#rollDecelBelief}, each gathered opponent races the ball to the point of its path
+     * nearest him (the target for a man beyond it; none behind the passer): his time is
+     * {@link AiParams#startDelayS} plus the gap beyond his reach at {@link AiParams#passRaceOppSpeedMps}. Returns the
+     * smallest margin (his time minus the ball's), s; {@link AiGeometry#INF} when none races. Beliefs only, no draws.
+     */
+    double raceGathered(double x0, double y0, double x1, double y1, double arrival) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        if (len2 < 1e-12) {
+            return AiGeometry.INF;
+        }
+        double len = Math.sqrt(len2);
+        double a = p.rollDecelBelief;
+        double v0sq = arrival * arrival + 2 * a * len;
+        double v0 = Math.sqrt(v0sq);
+        double best = AiGeometry.INF;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
+            if (t <= 0) {
+                continue;
+            }
+            if (t > 1) {
+                t = 1;
+            }
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double q = Math.sqrt(qx * qx + qy * qy);
+            double tBall = (v0 - Math.sqrt(Math.max(0, v0sq - 2 * a * t * len))) / a;
+            double tOpp = p.startDelayS + Math.max(0, q - p.passRaceReachM) / p.passRaceOppSpeedMps;
+            double m = tOpp - tBall;
+            if (m < best) {
+                best = m;
+            }
+        }
+        return best;
+    }
+
     /**
      * Closest a gathered opponent stands to the segment from (x0, y0) to (x1, y1) (ends excluded behind the passer),
      * AiGeometry.INF when none; minimum over squared distances, rooted once (see {@link #nearestOpponent}).

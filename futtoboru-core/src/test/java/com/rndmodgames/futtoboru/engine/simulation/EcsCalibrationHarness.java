@@ -73,12 +73,13 @@ class EcsCalibrationHarness extends BaseTest {
     /** What one simulated match gives the statistics. */
     record Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls, int corners,
             int goalKicks, int shots, int onTarget, int saves, double maxOverlapM, double meanOverlapM,
-            long overlapTicks, long fallbacks, long droppedContacts, int largestPile, long ticks) {
+            long overlapTicks, long fallbacks, long droppedContacts, int largestPile, long ticks, int passes,
+            int passesFound, int freeKicks, int tackles) {
 
         Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls, int corners,
                 int goalKicks) {
             this(home, away, injuries, off, passengers, offsides, fouls, corners, goalKicks, 0, 0, 0, 0, 0, 0, 0, 0,
-                    0, 0);
+                    0, 0, 0, 0, 0, 0);
         }
     }
 
@@ -206,7 +207,10 @@ class EcsCalibrationHarness extends BaseTest {
                 return new Played(r.homeGoals(), r.awayGoals(), inj[0], inj[1], inj[2], r.offsides(), r.fouls(),
                         corners, gk, shots, onTarget, saves, cs.maxResidualOverlapM(), cs.residualOverlapSumM() / ticks,
                         cs.residualOverlapTicks(), cs.broadPhaseFallbacks(), cs.droppedContacts(), cs.largestPile(),
-                        ticks);
+                        ticks, both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.PASSES),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.PASSES_FOUND),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.FREE_KICKS),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.TACKLES));
             };
             futures.add(pool.submit(job));
         }
@@ -362,6 +366,21 @@ class EcsCalibrationHarness extends BaseTest {
         b.append(String.format(Locale.ROOT, "%-22s %8.1f   (saves / (saves + goals))%n", "save %",
                 100 * saves / Math.max(1, saves + s[0] * n)));
         b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "goals per shot %", 100 * s[0] * n / Math.max(1, shots)));
+        // ENG-MEN1 (FUT-03 "between men"): passes, completion, free kicks and balls won off a dribbler
+        double passes = 0;
+        double found = 0;
+        double freeKicks = 0;
+        double tackles = 0;
+        for (Played p : sim) {
+            passes += p.passes();
+            found += p.passesFound();
+            freeKicks += p.freeKicks();
+            tackles += p.tackles();
+        }
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "passes/match", passes / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "pass completion %", 100 * found / Math.max(1, passes)));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "free kicks/match", freeKicks / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "tackles/match", tackles / n));
         b.append(String.format(Locale.ROOT, "A-11 contacts: max overlap %.3f m, mean worst overlap %.4f m/tick, "
                 + "ticks > 1 cm %.2f %%, broad-phase fallbacks %.1f/match, dropped %.2f/match, largest pile %d%n",
                 maxOverlap, meanOverlap / n, 100 * overlapTicks / Math.max(1, ticks), fallbacks / n, droppedC / n,
