@@ -75,6 +75,9 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * expiry per step, the return into the giver's run, the channel where the cross is on), the aerial duel (new
  * {@code action:duel} fork) and the cover man and marker jumping for a high ball; all five matches move
  * (dry m1 now 2-3, gale 5-2, unwatched dry 7-1). No tuning.
+ * Re-pinned by CAL-D (FUT-03 CAL pass, ecs-0.38): roll drag dry/wet/muddy/frozen 1.475/1.1/1.475/0.7375, injury
+ * risk 0.002 and plan bonus 0.8 in engine/ticks.json; the two unwatched matches move,
+ * play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN2 (FUT-03 CAL pass, ecs-0.30): worst keeper dive reach 0.10 to 0.22 m and trip appeal 0.2 to
  * 0.17 in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN1 (FUT-03 CAL pass, ecs-0.28): trip/push appeals 0.2/0.1, dribbleSpaceM 4.7 and awayNoiseGain
@@ -91,8 +94,8 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_DRY = 0xafdc0155895a6ad3L;
     static final long GOLDEN_PLAY_RAIN = 0x0c4fe801bf2196daL;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0xfc4867549242b9cdL;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x7848097c41349a0dL;
+    static final long GOLDEN_UNWATCHED_DRY = 0x51309fe465449b7fL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0xedaef8664a09355eL;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
