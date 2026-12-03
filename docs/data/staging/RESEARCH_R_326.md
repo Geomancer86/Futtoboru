@@ -33,3 +33,13 @@ The list is rebuilt by the script from the staged events; a later lane can regen
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`).
+
+## Fold (R-326, 2026-12-03)
+- `incoming/R-326/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 52 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 47 new, 0 identical, 2 differing, 0 squads unioned
+- `text/en/history.json`: 52 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 52 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `alphamega-stadium-limassol` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `ekaterinburg-arena` differs from the top-level record (top-level kept, sources/notes merged)
