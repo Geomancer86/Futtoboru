@@ -78,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     static final int FALLBACK_HOME = KitColours.NEUTRAL_LIGHT;
     static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
+    private PostMatchScene outro;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -133,6 +134,15 @@ public final class ViewFrame implements FrameContext {
 
     void setIntro(PreMatchScene intro) {
         this.intro = intro;
+    }
+
+    /** ANIM-04: the full-time scene being drawn, or null. */
+    public PostMatchScene outro() {
+        return outro;
+    }
+
+    void setOutro(PostMatchScene outro) {
+        this.outro = outro;
     }
 
     public boolean paused() {

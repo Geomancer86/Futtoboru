@@ -81,6 +81,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private ViewTransform ballView;
     private ViewTransform overheadBall;
     private final TrainerFigures trainers = new TrainerFigures();
+    private final PostMatchScene.Placement trainerPlace = new PostMatchScene.Placement();
     private final DepthSort sort = new DepthSort();
     private int[] kinds = new int[64];
     private int[] refs = new int[64];
@@ -327,6 +328,16 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             anim = life.anim(team);
             dir = life.dir(team);
         }
+        PostMatchScene outro = view.outro();
+        if (outro != null && clip == null && outro.trainer(team, x, y, trainerPlace)) {
+            // ANIM-04: the trainers follow the sides off after full time
+            x = trainerPlace.x;
+            y = trainerPlace.y;
+            if (trainerPlace.vx != 0 || trainerPlace.vy != 0) {
+                anim = TrainerLife.WALK;
+                dir = IndexActorSprites.direction(trainerPlace.heading);
+            }
+        }
         trainers.draw(batch, art, view, x, y, anim, dir);
     }
 
@@ -453,6 +464,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
+            }
             return p;
         }
         BodyComponent body = bodies.get(t.entity);
@@ -491,6 +505,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
+            }
         } else if (ball != null) {
             p.vx = ball.vx;
             p.vy = ball.vy;
@@ -508,6 +525,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
+            }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
             }
         }
         return p;
