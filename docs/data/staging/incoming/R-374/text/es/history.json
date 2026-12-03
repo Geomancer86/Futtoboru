@@ -639,6 +639,316 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Wikki_Tourists_F.C."
       ]
+    },
+    "newroz-sc": {
+      "hook": "Un club de Sulaymaniyah fundado en 1994 que llegó por primera vez a la máxima categoría iraquí en 2021.",
+      "history": [
+        "Lideraba la clasificación de la Liga Premier de Kurdistán de 2019-20, que fue cancelada.",
+        "Fue segundo en 2020-21 y se mudó a un nuevo estadio de 14 500 localidades en octubre de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newroz_SC"
+      ]
+    },
+    "zakho-sc": {
+      "hook": "Un club de Zajo registrado en 1987, finalista de la Copa de Irak en 2024-25.",
+      "history": [
+        "Ganó la Tercera División de Irak en 1991-92 y ascendió a segunda.",
+        "Ganó la Copa de Kurdistán en 2010-11 y 2011-12 y juega en el Estadio Internacional de Zajo, de 20 000 localidades."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zakho_SC"
+      ]
+    },
+    "al-naft-sc": {
+      "hook": "Un club de Bagdad creado por el Ministerio del Petróleo en 1979, subcampeón de la Liga de Estrellas de Irak en 2016-17.",
+      "history": [
+        "Está en la máxima categoría desde su primera temporada en 1985.",
+        "En 2018-19 eliminó al CS Sfaxien y llegó a los octavos de la Copa Árabe de Clubes Campeones."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Naft_SC"
+      ]
+    },
+    "diyala-sc": {
+      "hook": "Un club de Diyala fundado en 1957, dos veces campeón de la segunda categoría iraquí.",
+      "history": [
+        "Llegó por primera vez a la liga superior en 1975-76.",
+        "Ganó la Liga de Primera División en 1996-97 y 2023-24 y volvió a la Liga de Estrellas en 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diyala_SC"
+      ]
+    },
+    "al-mosul-sc": {
+      "hook": "Un club de Mosul fundado en 1947 como Al-Ahly.",
+      "history": [
+        "Se retiró de la Liga Premier de Irak de 2007-08 por razones de seguridad y de la de 2008-09 por problemas económicos.",
+        "Ganó la segunda categoría en 1981-82, 2001-02 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Mosul_SC"
+      ]
+    },
+    "al-gharraf-sc": {
+      "hook": "Un club de Dhi Qar fundado en 1994 que llegó por primera vez a la máxima categoría iraquí en 2025.",
+      "history": [
+        "Fue subcampeón de la Liga de Primera División de Irak de 2024-25.",
+        "Juega en la Liga de Estrellas de Irak, en el Estadio Al-Gharraf."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Gharraf_SC"
+      ]
+    },
+    "al-minaa-sc": {
+      "hook": "Un club portuario de Basora fundado en 1931 por trabajadores del transporte marítimo, campeón de Irak en 1977-78.",
+      "history": [
+        "Ganó la liga nacional en 1977-78, el primer título que fue a Basora.",
+        "Juega en el Estadio Olímpico Al-Minaa, de 30 000 localidades, su campo desde enero de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Minaa_SC"
+      ]
+    },
+    "naft-maysan-sc": {
+      "hook": "Un club de Amara fundado en 2003 por el Ministerio del Petróleo.",
+      "history": [
+        "Jugó en la Liga Premier de Irak en 2009-10 y descendió en 2011.",
+        "Regresó como subcampeón de 2012-13 y se ha mantenido en primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Naft_Maysan_SC"
+      ]
+    },
+    "al-kahrabaa-sc": {
+      "hook": "Un club de Bagdad fundado en 2001 en el seno del Ministerio de Electricidad.",
+      "history": [
+        "Llegó a la Liga Premier de Irak en 2004-05 y regresó de inmediato tras su descenso de 2013.",
+        "Perdió las finales de la Copa de Irak de 2018-19 y 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Kahrabaa_SC"
+      ]
+    },
+    "amanat-baghdad-sc": {
+      "hook": "Un club de Bagdad fundado en 1957 para la alcaldía de la ciudad, Amanat Baghdad desde 2014.",
+      "history": [
+        "Se fusionó con el Al-Baladiyat en 1977 para formar el Al-Amana SC.",
+        "Pasó a llamarse Baghdad SC en 2009 y Amanat Baghdad en 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amanat_Baghdad_SC"
+      ]
+    },
+    "al-najaf-sc": {
+      "hook": "Un club de Nayaf aprobado en 1961 como el primer club deportivo de la ciudad, tres veces subcampeón de la Liga de Estrellas.",
+      "history": [
+        "Fue segundo en 1995-96, 2005-06 y 2008-09.",
+        "Juega en el Nuevo Estadio de Nayaf, de 30 000 localidades, inaugurado en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Najaf_SC"
+      ]
+    },
+    "al-qasim-sc": {
+      "hook": "Un club de Babil fundado en 1973 por un grupo de jóvenes deportistas.",
+      "history": [
+        "Ganó la Primera División de Irak de 2018-19, al vencer al Zakho en los penaltis en la final.",
+        "Llegó a la Liga Premier de Irak en 2019-20 y juega en el Estadio Al Kifl."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Qasim_SC"
+      ]
+    },
+    "karbala-sc": {
+      "hook": "Un club de Kerbala fundado en 1958.",
+      "history": [
+        "Juega en la Liga de Estrellas de Irak, la máxima categoría del fútbol iraquí.",
+        "Su campo es el Estadio Internacional de Kerbala, de 30 000 localidades, inaugurado en 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karbala_SC"
+      ]
+    },
+    "cong-an-ho-chi-minh-city-fc": {
+      "hook": "Un club de Ciudad Ho Chi Minh fundado en 1958 como Saigon Harbour, cuatro veces campeón de Vietnam y hoy propiedad del Departamento de Seguridad Pública de la ciudad.",
+      "history": [
+        "Fue Saigon Port de 1975 a 2009 y Hồ Chí Minh City hasta 2025.",
+        "Ganó la Copa de Vietnam en 2025-26 y juega en el Estadio Thống Nhất, de 14 400 localidades."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cong_An_Ho_Chi_Minh_City_FC"
+      ]
+    },
+    "hai-phong-fc": {
+      "hook": "Un club de la ciudad portuaria de Haiphong, establecido en 1952 y dos veces campeón de la Copa de Vietnam.",
+      "history": [
+        "Ha tenido once nombres, de Công An Hải Phòng a Vicem Hải Phòng, y se llama simplemente Hải Phòng desde 2014.",
+        "Ganó la Copa en 1995 y 2014 y juega en el Estadio Lạch Tray, de 30 000 localidades, construido en 1957."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haiphong_FC"
+      ]
+    },
+    "hong-linh-ha-tinh-fc": {
+      "hook": "Un club de Hà Tĩnh fundado en 2019 que ganó la V.League 2 de inmediato.",
+      "history": [
+        "Se formó tras el traslado del Hà Nội B a Hà Tĩnh.",
+        "Ascendió para 2020 y terminó octavo en su primera temporada en la V.League 1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hong_Linh_Ha_Tinh_FC"
+      ]
+    },
+    "thanh-hoa-fc": {
+      "hook": "Un club de Thanh Hóa formado en 1962, dos veces campeón de la Copa de Vietnam y conocido como FLC y Đông Á Thanh Hóa.",
+      "history": [
+        "Fue disuelto en 1965 y refundado en 2000 para reactivar el fútbol de élite en la provincia.",
+        "Ganó la Copa de Vietnam en 2023 y 2023-24 y la Supercopa de 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dong_A_Thanh_Hoa"
+      ]
+    },
+    "shb-da-nang-fc": {
+      "hook": "Un club de Da Nang fundado en 1976, tres veces campeón de Vietnam y respaldado por el SHB Bank desde 2008.",
+      "history": [
+        "Ganó el título de 1992 como Quảng Nam-Đà Nẵng y los de 2009 y 2012 como SHB Đà Nẵng.",
+        "Descendió en 2023 tras 22 años en primera y ganó la V.League 2 en 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SHB_Da_Nang_FC"
+      ]
+    },
+    "cong-an-nhan-dan-fc": {
+      "hook": "Un club de Hưng Yên fundado en 2018 por Vingroup como Phố Hiến FC para los graduados de la Academia PVF.",
+      "history": [
+        "Pertenece al Ministerio de Seguridad Pública desde 2023 y hoy se llama Công An Nhân Dân.",
+        "Ascendió a la V.League 1 para 2025-26 y descendió tras una sola temporada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PVF-CAND_FC"
+      ]
+    },
+    "becamex-ho-chi-minh-city-fc": {
+      "hook": "Un club fundado en 1976 como Sông Bé, cuatro veces campeón de Vietnam y hoy Becamex Ho Chi Minh City.",
+      "history": [
+        "Ganó su primer título nacional, la Copa de Vietnam, en 1994.",
+        "Becamex IDC lo respaldó tras una toma de control en 2002 y el club ganó la liga en 2007, 2008, 2014 y 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Becamex_Ho_Chi_Minh_City_FC"
+      ]
+    },
+    "bac-ninh-fc": {
+      "hook": "Un club de Bắc Ninh creado en 2023 dentro de un proyecto provincial de desarrollo del fútbol.",
+      "history": [
+        "Compró una plaza en la Segunda División en 2024.",
+        "Ascendió a la V.League 1 por la promoción de 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bac_Ninh_FC"
+      ]
+    },
+    "wiliete-sc": {
+      "hook": "Un club de Benguela fundado en 2018 que ganó la Copa de Angola en 2025-26.",
+      "history": [
+        "Es un club polideportivo con sede en Benguela.",
+        "Llegó al Girabola tras la exclusión del Benfica do Lubango y juega en el estadio de Ombaka, de 35 000 localidades."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wiliete_S.C."
+      ]
+    },
+    "scottland-fc": {
+      "hook": "Un club de Harare fundado en 2023 que ganó la liga de Zimbabue en 2025 en su primera temporada en la élite.",
+      "history": [
+        "Ganó la Región Norte en 2024 y ascendió.",
+        "Fue el primer equipo desde el Black Rhinos de 1984 en ganar el título como recién ascendido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scottland_F.C."
+      ]
+    },
+    "nsingizini-hotspurs-fc": {
+      "hook": "Un club formado por la comunidad de Nsingizini en 1984 que ganó la liga de Esuatini en 2024-25 y 2025-26.",
+      "history": [
+        "Empezó en torneos de stokvel y después formó jugadores para clubes de la Premier League.",
+        "En 2026 ganó la liga, la Copa de la Feria Comercial y su primera Copa Ingwenyama."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nsingizini_Hotspurs_F.C."
+      ]
+    },
+    "ud-songo": {
+      "hook": "Un club de Songo fundado en 1982 por la compañía hidroeléctrica de Cahora Bassa, cuatro veces campeón de la Moçambola.",
+      "history": [
+        "Ganó la liga en 2017, 2018, 2022 y 2025.",
+        "Juega en el Estádio da HCB y ha ganado tres veces la Copa de Mozambique."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UD_Songo"
+      ]
+    },
+    "as-mangasport": {
+      "hook": "Un club de Moanda fundado en 1962, once veces campeón de Gabón.",
+      "history": [
+        "Ganó la liga en 1995, 2000, 2004, 2005, 2006, 2008, 2014, 2015, 2018, 2024-25 y 2026.",
+        "Juega en el Stade Henri Sylvoz."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Mangasport"
+      ]
+    },
+    "african-stars-fc": {
+      "hook": "Un club de Windhoek fundado en 1962 que ganó cuatro títulos seguidos de Namibia entre 2022-23 y 2025-26.",
+      "history": [
+        "También ganó cinco veces la antigua Liga Premier, de 1994 a 2017-18.",
+        "Juega en el Estadio Sam Nujoma, de 10 300 localidades."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/African_Stars_F.C."
+      ]
+    },
+    "fomboni-fc": {
+      "hook": "Un club de Mohéli fundado en 1985, cuatro veces campeón de Comoras.",
+      "history": [
+        "Ganó la liga comorana en 2001-02, 2014, 2019 y 2025-26.",
+        "Ganó la Copa de Comoras en 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fomboni_FC"
+      ]
+    },
+    "mighty-wanderers-fc": {
+      "hook": "Un club de Blantyre fundado en 1962 por inmigrantes portugueses, el club activo más antiguo de Malaui.",
+      "history": [
+        "Ganó la liga en 1990, 1995, 1997, 1998, 2006, 2017 y 2025.",
+        "En 2023 adquirió el Bangwe Super Queens, que pasó a ser el Mighty Wanderers Queens."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mighty_Wanderers_F.C."
+      ]
+    },
+    "simba-sc": {
+      "hook": "Un club de Dar es Salaam fundado en 1936 como The Queens, con 22 ligas tanzanas.",
+      "history": [
+        "Nació en 1936 de una escisión del club hoy llamado Young Africans y adoptó el nombre Simba en 1971.",
+        "Fue subcampeón de la Copa Confederación de la CAF en 2024-25 y juega en el Estadio Benjamin Mkapa, de 60 000 localidades."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simba_S.C."
+      ]
+    },
+    "young-africans-sc": {
+      "hook": "Un club de Dar es Salaam fundado en 1935, conocido como Yanga, con más de dos docenas de ligas tanzanas.",
+      "history": [
+        "Su historia reconocida empezó cuando el Dar es Salaam Africans formó un equipo para jugar contra clubes considerados no africanos.",
+        "Una escisión de 1936 originó el club hoy llamado Simba; el Young Africans fue subcampeón de la Copa Confederación de la CAF en 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_Africans_S.C."
+      ]
     }
   },
   "person": {}
