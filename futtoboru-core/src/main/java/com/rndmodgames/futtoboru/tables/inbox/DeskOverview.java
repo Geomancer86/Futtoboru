@@ -10,6 +10,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.inbox.DeskRows;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
+import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -24,6 +25,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * judging stars for that kind as the secretary sees them, the standing order, and this month's letters answered by him
  * and by you; under it the same actions as the letter's picker and the Responsibilities card: hand it to any man the
  * data allows (each with his stars), or answer them yourself. Rows come from {@link DeskRows}; words + stars (D46).
+ * DEL-01d: the stars follow how his past picks turned out (trust drift), with the one-line why under them.
  */
 public final class DeskOverview extends VisTable {
 
@@ -34,6 +36,8 @@ public final class DeskOverview extends VisTable {
     public static final String HAND_NAME = "desk-hand-";
     /** the "answer them myself" button is named this + the rule id */
     public static final String MYSELF_NAME = "desk-myself-";
+    /** DEL-01d: the one-line "why" of the delegate's stars is named this + the rule id */
+    public static final String TRUST_NAME = "desk-trust-";
     /** delegates per line of buttons (the card stays inside 1280 wide) */
     static final int PER_LINE = 3;
 
@@ -97,6 +101,13 @@ public final class DeskOverview extends VisTable {
             who.add(new StarRating(row.judging())).left().padLeft(UiTheme.space("xs"));
         }
         card.add(who).left().row();
+        if (row.trustWhy() != null) {
+            VisLabel why = new VisLabel(WhyLine.text(row.trustWhy()));
+            why.setName(TRUST_NAME + row.ruleId());
+            why.setColor(UiTheme.color("text.secondary"));
+            why.setWrap(true);
+            card.add(why).growX().minWidth(none()).row();
+        }
         String policyKey = row.lapsed() ? "desk_overview_policy_lapsed"
                 : row.policy() != null ? "desk_overview_policy_all" : "desk_overview_policy_none";
         VisLabel policy = new VisLabel(LanguageModLoader.getValue(policyKey));
@@ -127,8 +138,8 @@ public final class DeskOverview extends VisTable {
             });
             VisTable man = new VisTable(true);
             man.add(hand).left();
-            com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars = DeskRows.judging(o,
-                    row.ruleId());
+            com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars = DeskRows.judging(game,
+                    club != null ? club.getId() : null, o, row.ruleId());
             if (stars.seen()) {
                 man.add(new StarRating(stars)).left();
             }

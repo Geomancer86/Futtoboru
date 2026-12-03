@@ -13,6 +13,8 @@ import com.rndmodgames.futtoboru.data.DelegationPolicy;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.inbox.DelegateUndo;
+import com.rndmodgames.futtoboru.engine.inbox.DelegationCatalog;
+import com.rndmodgames.futtoboru.engine.inbox.DeskRows;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -41,6 +43,8 @@ public final class InboxDelegationActions {
     public static final String WHY_NAME = "deleg-why";
     /** a delegate button is named this + the observer's key */
     public static final String DELEGATE_NAME = "deleg-to-";
+    /** DEL-01d: a delegate's eye-for-the-kind stars in the picker are named this + the observer's key */
+    public static final String EYE_NAME = "deleg-eye-";
     /** DEL-01c: "Answer it myself instead" (the undo), the reason it cannot be undone, the taken-back note */
     public static final String UNDO_NAME = "deleg-undo";
     public static final String CANNOT_UNDO_NAME = "deleg-cannot-undo";
@@ -138,6 +142,19 @@ public final class InboxDelegationActions {
         InboxDelegate.Choice preview = InboxDelegate.choose(game, club, o, letter, root);
         if (preview != null && preview.score() != null && preview.score().seen()) {
             row.add(new StarRating(preview.score())).left();
+        }
+        // DEL-01d: his eye for this kind as the secretary sees it, after how his past picks turned out
+        com.rndmodgames.futtoboru.system.data.DataRecord rule = DelegationCatalog.ruleFor(letter);
+        com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating eye = rule == null
+                ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.NONE
+                : DeskRows.judging(game, club != null ? club.getId() : null, o, DelegationCatalog.idOf(rule));
+        if (eye.seen()) {
+            VisLabel eyeWord = new VisLabel(LanguageModLoader.getValue("desk_trust_eye"));
+            eyeWord.setColor(UiTheme.color("text.secondary"));
+            row.add(eyeWord).left().padLeft(UiTheme.space("xs"));
+            StarRating eyeStars = new StarRating(eye);
+            eyeStars.setName(EYE_NAME + o.key());
+            row.add(eyeStars).left();
         }
         button.addListener(new ChangeListener() {
             @Override
