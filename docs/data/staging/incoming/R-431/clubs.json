@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "dulwich",
+    "name": "Dulwich",
+    "country": "england",
+    "founded": 1884,
+    "nameHistory": [
+      {
+        "name": "Lennox Association Football Club",
+        "from": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dulwich_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dulwich_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Dulwich, London (county not printed). Founded 1884 by the merger of Lennox Association FC (1880) and Mosquitoes FC at the end of 1883-84. Ground: the Greyhound pub, Dulwich. White and dark blue. Seems to have disbanded about 1890 after its last FA Cup tie (infobox 'Dissolved: 1890?')."
+  },
+  {
+    "id": "rochester",
+    "name": "Rochester",
+    "country": "england",
+    "founded": 1868,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochester_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Rochester, Kent. Formed September 1868. Ground: Borstal Road (clubhouse on the Esplanade). Black and white hoops. Dissolved 1895: in September 1895 it resolved not to play in 1895-96."
+  },
+  {
+    "id": "old-harrovians",
+    "name": "Old Harrovians",
+    "country": "england",
+    "founded": 1876,
+    "nicknames": [
+      {
+        "name": "The Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Old_Harrovians_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Harrovians_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Old boys of Harrow School, London (county not printed). Developed in 1876 from the Harrow Chequers. Dark blue and white. Entered the FA Cup through 1892-93; disbanded 1931, re-established 1963."
+  },
+  {
+    "id": "old-foresters",
+    "name": "Old Foresters",
+    "country": "england",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Foresters_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Old boys of Forest School, Walthamstow, London (county not printed). Formally constituted 1876, roots said to predate it. Original dark blue, white shirts from 1884. Still active (Arthurian League)."
+  },
+  {
+    "id": "redcar",
+    "name": "Redcar and Coatham",
+    "country": "england",
+    "founded": 1878,
+    "nameHistory": [
+      {
+        "name": "Redcar & Coatham Y.M.C.A.",
+        "from": 1878,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Redcar_and_Coatham_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Seasiders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Redcar_and_Coatham_F.C."
+        ]
+      },
+      {
+        "name": "The Redcarites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Redcar_and_Coatham_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Redcar_and_Coatham_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Redcar, then North Riding of Yorkshire (county not printed in the text). Founded 1878 as Redcar & Coatham YMCA, Redcar & Coatham by 1880-81. Black and red stripes (1880), red and white stripes by 1889. Football side wound up 1894-95 'for want of funds'."
+  },
+  {
+    "id": "clitheroe",
+    "name": "Clitheroe",
+    "country": "england",
+    "founded": 1879,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clitheroe_F.C._(1887)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Clitheroe, Lancashire. Infobox gives 1879; body text says a club formed at a meeting on 7 October 1887 (Clitheroe F.C. (1887)). Grounds: Shaw Bridge, Waterloo Playing Fields from the end of 1888-89. Chocolate jerseys with yellow collars, later white shirts with blue collars. Dissolved 1898."
+  },
+  {
+    "id": "hurst",
+    "name": "Hurst",
+    "country": "england",
+    "founded": 1878,
+    "nameHistory": [
+      {
+        "name": "Hurst Football Club",
+        "from": 1878,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ashton_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_United_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hurst FC of Ashton-under-Lyne, Greater Manchester: Wikipedia's 'Hurst F.C.' is a redirect to Ashton United F.C. (founded 1878 as Hurst Football Club, renamed Ashton United on 1 February 1947). Folded 1892, re-formed April 1909. Black-and-white stripes at first; nickname 'the Lambs' (original). Ground Hurst Cross. Unsure: staged separately as Hurst because no Ashton United record exists; the same club on the page's own account."
+  },
+  {
+    "id": "ecclesfield",
+    "name": "Ecclesfield",
+    "country": "england",
+    "founded": 1873,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ecclesfield_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Ecclesfield, South Yorkshire. Founded 1873. Ground: Fairham's Croft. Amber and black at first, white jerseys by 1894. Infobox 'Dissolved 1894'; text says it restarted at a lower level in 1896."
+  },
+  {
+    "id": "hendon",
+    "name": "Hendon",
+    "country": "england",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hendon_F.C._(1876)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hendon, London (county not printed). Founded 1876 (Hendon F.C. (1876), a different club from later Hendon sides). Ground: Brampton Grove, off Brent Street (Hendon cricket ground). Dissolved 1939."
+  },
+  {
+    "id": "rawtenstall",
+    "name": "Rawtenstall",
+    "country": "england",
+    "founded": 1879,
+    "nicknames": [
+      {
+        "name": "The Light Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rawtenstall_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rawtenstall_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Rawtenstall, Rossendale, Lancashire. Founded 1879. Grounds: Cemetery Road, Burnley Road by 1887. Red and white at first. Dissolved 1898 (last record April 1898)."
+  },
+  {
+    "id": "hitchin",
+    "name": "Hitchin",
+    "country": "england",
+    "founded": 1865,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hitchin_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hitchin, Hertfordshire. Formed October 1865. Grounds: Dog Kennel Farm, the Cricket Ground, Bedford Road (Top Field from 1872/73). Chocolate and magenta, black and magenta from 1869. Folded during the First World War (final season 1910-11, dissolved about 1915). Not the modern Hitchin Town."
+  },
+  {
+    "id": "horncastle",
+    "name": "Horncastle Town",
+    "country": "england",
+    "founded": 1879,
+    "nicknames": [
+      {
+        "name": "The Wongers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Horncastle_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horncastle_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Horncastle, Lincolnshire. Founded 1879 (an earlier 'Horncastle' of 1866 seems to have become defunct in 1873). Ground The Wong. Cerise and French grey, Lincoln green from 1886. Formerly the Gridiron Men (year not printed). Active today."
+  },
+  {
+    "id": "grantham-town",
+    "name": "Grantham Town",
+    "country": "england",
+    "founded": 1874,
+    "nameHistory": [
+      {
+        "name": "Grantham Football Club",
+        "from": 1874,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Grantham_Town_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Gingerbreads",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Grantham_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grantham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Grantham, Lincolnshire. 'Established in 1874 as Grantham Football Club'; renamed Grantham Town in 1987. Ground in the 1880s-90s not printed (London Road later). The Wikipedia FA Cup pages link both 'Grantham' (1888-89, 1891-92) and 'Grantham Town' (1892-93, other source) to this club; the page prints no separate historic Grantham F.C. Grantham Rovers is a different club (staged). Withdrew from the Midland Alliance in 1892-93. Nickname the Gingerbreads. Unsure pair decided: grantham = grantham-town."
+  },
+  {
+    "id": "lyndhurst",
+    "name": "Lyndhurst",
+    "country": "england",
+    "founded": 1883,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lyndhurst_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Camberwell, south London (county not printed). Founded 1883. Ground: Denmark Hill / Champion Hill, probably Ruskin Park. Scarlet and white stripes. Disbanded after 1892-93; players moved to Anerley."
+  },
+  {
+    "id": "basford-rovers",
+    "name": "Basford Rovers",
+    "country": "england",
+    "founded": 1878,
+    "nicknames": [
+      {
+        "name": "The Rovers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Basford_Rovers_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basford_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Basford, Nottingham. Founded 1878. Grounds: Marmion Road, Vernon Road from 1885-86. Black and white stripes. Dissolved 1889; the name was revived in 1893 for two seasons."
+  },
+  {
+    "id": "royal-engineers",
+    "name": "Royal Engineers",
+    "country": "england",
+    "fullName": "Royal Engineers A.F.C.",
+    "founded": 1863,
+    "nicknames": [
+      {
+        "name": "The Sappers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Royal_Engineers_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Engineers_A.F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Royal Engineers A.F.C., Chatham, Kent. Founded 1863. Ground: the number one ground, Chatham (pitches on the Chatham Lines). Scarlet and blue hoops. Nickname the Sappers. Still active (Army FA Massey League). The article says its last FA Cup tie was a 5-1 defeat at Crusaders in the first qualifying round."
+  },
+  {
+    "id": "whitby",
+    "name": "Whitby Town",
+    "country": "england",
+    "founded": 1880,
+    "nameHistory": [
+      {
+        "name": "Streaneshalch F.C.",
+        "from": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      },
+      {
+        "name": "Whitby Football Club",
+        "from": 1882,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      },
+      {
+        "name": "Whitby United",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitby_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Whitby, North Yorkshire. Founded October 1880 as Streaneshalch FC; then Whitby Church Temperance (year not printed); Whitby Football Club (late 1882); Whitby United 1926; Whitby Town 1949. Ground: Turnbull Ground, Upgang Lane. Blue. Nicknames the Blues, the Seasiders. Lost to Scarborough in the first round proper, 1889. Active."
+  },
+  {
+    "id": "boston",
+    "name": "Boston",
+    "country": "england",
+    "founded": 1878,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Boston, Lincolnshire. Boston F.C. (1878): 'the club claimed' 1878. Grounds: Mrs Oldrid's Park, Lord Nelson Ground (Liquorpond Lane) by 1888. Gold and black. 'Broken up' early 1892 (dissolved 1892); Boston Town was founded 1894 and Boston United later replaced it."
+  },
+  {
+    "id": "cleethorpes-town",
+    "name": "Cleethorpes Town",
+    "country": "england",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cleethorpes_Town_F.C._(1884)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Cleethorpes, Lincolnshire. Cleethorpes Town F.C. (1884). Ground: Highgate, on Cleethorpes High Street. Cardinal shirts and white shorts. Dissolved 1893 (last record a defeat to Grimsby Town reserves). The name was revived in 1904 by St Peter's FC. Nickname the Donkey Drivers."
+  },
+  {
+    "id": "netherfield",
+    "name": "Netherfield",
+    "country": "england",
+    "founded": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netherfield_F.C._(1885)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Nottingham (Colwick), Nottinghamshire per categories. Netherfield F.C. (1885), founded 1885 (first recorded reference). Ground: Colwick. Dissolved 1891 (last record an 8-1 defeat in March 1891)."
+  },
+  {
+    "id": "mellors",
+    "name": "Mellors Limited",
+    "country": "england",
+    "founded": 1883,
+    "nameHistory": [
+      {
+        "name": "Notts Mellors",
+        "from": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mellors_Limited_F.C."
+        ]
+      },
+      {
+        "name": "Nottingham Wanderers",
+        "from": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mellors_Limited_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mellors_Limited_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Nottingham. Founded 1883 as Mellors Limited FC; Notts Mellors (start of 1887-88); Nottingham Wanderers (1888-89). Ground: Arkwright Street. Claret and slate grey, red and white from 1886. Dissolved 1889 (last recorded fixture April 1889)."
+  },
+  {
+    "id": "hartford-st-johns",
+    "name": "Hartford St John's",
+    "country": "england",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartford_St_John's_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hartford, Cheshire. Founded 1876. Ground: Red Lion Hotel, Hartford. Black and white. Nickname the Saints. After the 1888-89 season it merged with Davenham FC as Hartford & Davenham United (see hartford-davenham-united); a new Hartford St John's was revived in 1896."
+  },
+  {
+    "id": "irwell-springs",
+    "name": "Irwell Springs",
+    "country": "england",
+    "founded": 1879,
+    "nicknames": [
+      {
+        "name": "The Borough",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irwell_Springs_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irwell_Springs_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Bacup, Lancashire. Founded 1879 as Irwell Springs FC; Bacup (1892); Bacup Borough (by 1920). Ground West View. Active today as Bacup Borough (North West Counties League). Colours not printed."
+  },
+  {
+    "id": "astley-bridge",
+    "name": "Astley Bridge",
+    "country": "england",
+    "founded": 1875,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Astley_Bridge_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Astley Bridge, near Bolton, Lancashire (county not printed). Infobox 1875, history text 1877. Grounds: Sweetloves Lane, Astley Meadow. Navy blue and white (1879-82). Dissolved 1889; last records are from 1888-89. Nicknames the Bridgers, the Bridgeites."
+  },
+  {
+    "id": "aston-shakespeare",
+    "name": "Aston Shakespeare",
+    "country": "england",
+    "founded": 1879,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Shakespeare_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Aston, then Warwickshire. Founded 1879. Grounds: Chenston Road, Thimblemill Lane, Aston Cross. Blue and white. Spelling variant Aston Shakspeare. Dissolved 1890 (last result 30 November 1889). Nicknames the Bards, the Astonites, the Shakespearians."
+  },
+  {
+    "id": "park-grange",
+    "name": "Park Grange",
+    "country": "england",
+    "founded": 1874,
+    "nameHistory": [
+      {
+        "name": "Providence",
+        "from": 1874,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Park_Grange_F.C."
+        ]
+      },
+      {
+        "name": "Exchange Football Club",
+        "from": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Park_Grange_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Park_Grange_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Sheffield, South Yorkshire. Founded 1874 as Providence (also Sheffield Providence); Park Grange from summer 1882; Exchange Football Club from the start of 1888-89. Ground: Sheaf House Ground. Red and white, red and grey from 1877. Dissolved 1890. Nicknames the Grange, Grangeites. Page printed to name the club 'Park Grange' in the FA Cup tie."
+  },
+  {
+    "id": "beeston-st-johns",
+    "name": "Beeston St John's",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beeston_St_John's_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Beeston, Nottingham, Nottinghamshire (categories). Founded 1886. Ground: Padgers Road. Red jerseys. Dissolved 1895 (disbanded before 1895-96). Nicknames the Saints, the Johnians."
+  },
+  {
+    "id": "vale-of-llangollen",
+    "name": "Vale of Llangollen",
+    "country": "wales",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Llangollen_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Llangollen, Denbighshire, Wales. Founded 1887. Ground: Llangollen Cricket Field. Dissolved 1889; last recorded matches in 1889-90."
+  },
+  {
+    "id": "jardines",
+    "name": "Jardines",
+    "country": "england",
+    "founded": 1874,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jardines_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "1889-90",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Nottingham. Claimed 1874. Grounds: Forest Recreation Ground, Muskham Street from 1889. Red and black in 1884-85, red from 1885. Registered as Jardines; also printed Jardine's and Notts Jardines (undated). Dissolved 1919 after failing to rejoin the Notts Football Alliance."
+  },
+  {
+    "id": "bath-city",
+    "name": "Bath City",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bath_City_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Bath, Somerset. Bath AFC formed 19 July 1889; the page prints that the club was in financial trouble by 1891, amalgamated with a rugby club and ceased play for nine years; re-formed 11 September 1900 as Bath City. Wikipedia's 1890-91 qualifying page links 'Bath City' here; the page read does not mention an FA Cup qualifying entry. Placeholder identity on that link only."
+  },
+  {
+    "id": "chester-st-oswalds",
+    "name": "Chester St Oswalds",
+    "country": "england",
+    "founded": 1883,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_St_Oswalds_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Chester (Cheshire per categories). Formed 1883 by Mr L Bebbington. Ground: Exton Park, Parkgate Road (from July 1887), earlier the Roodee. White and blue vertical stripes (July 1887). Dissolved 26 January 1892. Nickname Saints."
+  },
+  {
+    "id": "city-ramblers",
+    "name": "City Ramblers",
+    "country": "england",
+    "founded": 1881,
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ramblers_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: London (played at Dulwich, Upton Park, Edmonton, Canning Town). Founded 1881 as The City Cricket Club; merged with Old St Paul's in 1890. Chocolate and white, later white. Dissolved 1896."
+  },
+  {
+    "id": "clifton-association",
+    "name": "Clifton Association",
+    "country": "england",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clifton_Association_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Clifton, Bristol. Founded 1884; 'Clifton' from 1893 when 'Association' was dropped. Grounds: Gloucester County Cricket Ground (by 1889), Chequers Ground Kingswood (from 1892). Chocolate and cardinal. Disbanded December 1897. The cup pages print both Clifton and Clifton Association; Wikipedia links both to this one club (slug clifton = clifton-association)."
+  },
+  {
+    "id": "clinton",
+    "name": "Clinton",
+    "country": "england",
+    "founded": 1883,
+    "nicknames": [
+      {
+        "name": "The Clintonites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Clinton_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clinton_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Sheffield, Yorkshire. Founded 1883. Grounds: Grimesthorpe Road, the All Saints cricket field (from 1889). Red jerseys. Nickname the Clintonites. Resigned from the Sheffield League in 1891."
+  },
+  {
+    "id": "eckington-works",
+    "name": "Eckington Works",
+    "country": "england",
+    "founded": 1880,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eckington_Works_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Eckington, Derbyshire. Founded 1880. Ground: Eckington High Street (facilities at the Rose & Crown). Red. Infobox 'Dissolved 1898?'; a same-named club arose in 1920."
+  },
+  {
+    "id": "folkestone",
+    "name": "Folkestone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folkestone_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Folkestone, Kent (town from the name). Identity unverified: Wikipedia's 1890-91 and 1891-92 qualifying pages link 'Folkestone' to Folkestone F.C., but that article prints a founding of 1894 (infobox; maybe reformed 1945), after these ties, so the 1890s side is not established from it. confidence placeholder."
+  },
+  {
+    "id": "gravesend",
+    "name": "Gravesend",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gravesend_United_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Gravesend, Kent (town from the name). The 1890-91 qualifying page shows 'Gravesend' as a redlink in the first round and Gravesend United F.C. in the second. Gravesend United's article says an earlier Gravesend Football Club (rugby and association sections by 1886) amalgamated with Gravesend Ormonde in 1893 to form Gravesend United. Not the same record as Gravesend United. confidence placeholder."
+  },
+  {
+    "id": "hednesford-town",
+    "name": "Hednesford Town",
+    "country": "england",
+    "founded": 1880,
+    "nicknames": [
+      {
+        "name": "The Pitmen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hednesford_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hednesford_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hednesford, Staffordshire. Founded 1880. Grounds: the Anglesey Hotel ground ('the Tins'), Cross Keys from 1904, Keys Park now. Sometimes called Hednesford Anglesey (year not printed); Hednesford 1937-38; original name restored 1971. Nickname the Pitmen. Active."
+  },
+  {
+    "id": "hurworth",
+    "name": "Hurworth",
+    "country": "england",
+    "founded": 1881,
+    "nicknames": [
+      {
+        "name": "The Hurworthians",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hurworth_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurworth_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hurworth-on-Tees, near Darlington, County Durham. Founded 1881. Ground: the Bay Horse inn. Blue and white. Nickname the Hurworthians. Dissolved 1900."
+  },
+  {
+    "id": "langley-green-victoria",
+    "name": "Langley Green Victoria",
+    "country": "england",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Langley_Green_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Langley Green, then Worcestershire. Founded 1884 from a cricket club dating to 1878. Ground: Causeway Ground. Claret and light blue. Nicknames the Vics, the Victoria. Withdrew from the Birmingham League after 1891-92 (infobox dissolved 1892)."
+  },
+  {
+    "id": "leeds-albion",
+    "name": "Leeds Albion",
+    "country": "england",
+    "founded": 1888,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Leeds, West Yorkshire. Founded February 1888. Ground: Cardigan Fields. Dissolved 1892 (no play after February 1892)."
+  },
+  {
+    "id": "liverpool-stanley",
+    "name": "Liverpool Stanley",
+    "country": "england",
+    "founded": 1882,
+    "nicknames": [
+      {
+        "name": "The Light Blues",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stanley_F.C._(Liverpool)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanley_F.C._(Liverpool)",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Liverpool. Wikipedia article 'Stanley F.C. (Liverpool)'; often referred to as Liverpool Stanley 1887-90 (the FA Cup pages print Liverpool Stanley). Founded 1882. Ground: Walton Stiles from 1885-86 (early matches Stanley Park). Blue and white. Nicknames the Light Blues, the Stiles. Dissolved 1896."
+  },
+  {
+    "id": "morpeth-harriers",
+    "name": "Morpeth Harriers",
+    "country": "england",
+    "founded": 1883,
+    "nicknames": [
+      {
+        "name": "The Harriers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Morpeth_Harriers_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morpeth_Harriers_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Morpeth, Northumberland. Infobox 1883 (uncertain). Ground: Grange House Field, Dogger Bank. Black shirts with a yellow hoop. Dissolved 1891; a new club was formed 1897 (AFC and YMCA merger); disbanded 1910."
+  },
+  {
+    "id": "owlerton",
+    "name": "Owlerton",
+    "country": "england",
+    "founded": 1873,
+    "nameHistory": [
+      {
+        "name": "Owlerton and Montrose Football Club",
+        "from": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Owlerton_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Owlerton_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Owlerton, north-west Sheffield. Founded 1873 (club later claimed 1869, 'unsupported'). Grounds: Rawson's Meadow, the Crown Inn by 1887. Scarlet and black hoops, blue and white stripes by 1887. Owlerton and Montrose FC (1892), then Owlerton again (date not printed). Dissolved 1897."
+  },
+  {
+    "id": "rhosllanerchrugog",
+    "name": "Rhosllanerchrugog",
+    "country": "wales",
+    "founded": 1889,
+    "nicknames": [
+      {
+        "name": "Rhos",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rhosllanerchrugog_F.C._(1889)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhosllanerchrugog_F.C._(1889)",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Rhosllanerchrugog, Wrexham area, Wales. Founded 1889. Ground: the Football Ground, Johnstown. Red shirts. Nickname Rhos. Disbanded 6 November 1896."
+  },
+  {
+    "id": "rotherham-swifts",
+    "name": "Rotherham Swifts",
+    "country": "england",
+    "founded": 1888,
+    "nicknames": [
+      {
+        "name": "The Swifts",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rotherham_Swifts_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Kimberworth, near Rotherham, Yorkshire. Founded 1888. Grounds: Richmond Park Ground, The Holmes. Blue and amber stripes. Dissolved before 1891-92."
+  },
+  {
+    "id": "walkley",
+    "name": "Walkley",
+    "country": "england",
+    "founded": 1870,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walkley_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Walkley, Sheffield. Founded 1870. Grounds: Hillsborough, Penistone Road (1877), behind the Old Grindstone Inn, Crookes (from 1888). Scarlet and white. Dissolved 1890 (last game October 1890)."
+  },
+  {
+    "id": "bristol-st-george",
+    "name": "Bristol St George",
+    "country": "england",
+    "founded": 1872,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roman_Glass_St_George_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: St George, Bristol. Wikipedia's 1891-92 qualifying page links 'Bristol St George' to the article now titled Roman Glass St George F.C. (founded 1872, not claimed; named St George / Bristol St George, years not printed; Roman Glass 1980; Roman Glass St George 1995). Nickname the Glass. Ground in the 1890s not printed (Whiteway Road until 2011-12). Identity rests on that link; confidence placeholder."
+  },
+  {
+    "id": "crouch-end",
+    "name": "Crouch End",
+    "country": "england",
+    "founded": 1883,
+    "nameHistory": [
+      {
+        "name": "Balmoral Football Club",
+        "from": 1883,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crouch_End_Vampires_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crouch_End_Vampires_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Crouch End, north London (county not printed). Body text: formed about 1883 as Balmoral Football Club; infobox lists 1883 as Crouch End; Crouch End Vampires from 1897 after merging with the Vampires of Norbury. Ground: Muswell Hill Sports Ground (now). Nickname the Vamps. Active today. Identity of the 1891-92 side rests on the cup page link (Crouch End F.C.)."
+  },
+  {
+    "id": "ashford-united",
+    "name": "Ashford United",
+    "country": "england",
+    "founded": 1881,
+    "nameHistory": [
+      {
+        "name": "South Eastern Rangers",
+        "from": 1881,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ashford_United_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Nuts & Bolts",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ashford_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashford_United_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Ashford, Kent. The page's club history: South Eastern Rangers (1881-1891); Ashford United (1891-1907); SE and CR Ashford Works / Ashford Railway Works (1907-1928); Ashford (1930-2010); Ashford United again from 2011 as a phoenix club. The 1891-92 tie falls in the 1891-1907 period. The original club collapsed in 1907 with debts of 80 pounds. Colours in 1891: white with a blue Maltese Cross."
+  },
+  {
+    "id": "somerset-rovers",
+    "name": "Somerset Rovers",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Somerset_County_Football_Association",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Somerset (the Somerset County FA's representative side; the Wikipedia link redirects to the Somerset County FA article). Rovers founded 1889, dissolved 1894 (as printed there); played at various member grounds, including Street for its 1891 cup tie. Wore county colours, crimson and black stripes edged white. confidence placeholder."
+  },
+  {
+    "id": "newbury",
+    "name": "Newbury Town",
+    "country": "england",
+    "founded": 1887,
+    "nicknames": [
+      {
+        "name": "Town",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Newbury_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newbury_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Newbury, Berkshire. Newbury Town F.C. founded 1887; Town Ground, Faraday Road; folded summer 1995. The article says they began entering the FA Cup in the 1890s; the 1891-92 page links 'Newbury' to Newbury Town. Identity rests on that link; confidence placeholder."
+  },
+  {
+    "id": "poole",
+    "name": "Poole",
+    "country": "england",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poole_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Poole, Dorset. The page 'Poole F.C.' redirects to Poole Town F.C.: Poole FC formed 1890 per infobox (merging Poole Rovers and Poole Hornets), 'established in 1880' per the lead; Poole & St Marys 1919-20; Poole FC entered voluntary liquidation in May 1930 and Poole Town FC was formed as successor. Nickname the Dolphins. Identity rests on the cup page link; confidence placeholder."
+  },
+  {
+    "id": "hereford",
+    "name": "Hereford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Hereford, Herefordshire (town from the name). The cup page link 'Hereford F.C.' goes to the 2014 phoenix club for Hereford United, so it is not the 1891-92 side; no page read describes the 1891-92 Hereford club. confidence placeholder."
+  },
+  {
+    "id": "stourbridge",
+    "name": "Stourbridge",
+    "country": "england",
+    "founded": 1876,
+    "nameHistory": [
+      {
+        "name": "Stourbridge Standard",
+        "from": 1876,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stourbridge_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Glassboys",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stourbridge_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stourbridge_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Stourbridge, West Midlands (then Worcestershire). Founded 1876 as Stourbridge Standard; Stourbridge by the late 1880s. Ground: War Memorial Athletic Ground, Amblecote (now). Nickname the Glassboys. Active."
+  },
+  {
+    "id": "prescot",
+    "name": "Prescot",
+    "country": "england",
+    "founded": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prescot_Cables_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Prescot, Merseyside (then Lancashire). Prescot Cables F.C., founded 1884; also known as Prescot and Prescot Town (years not printed); 'Cables' added in 1928; earlier Prescot Wire Works (years not printed). Ground: Valerie Park. Nickname Cables. The 1891-92 page links 'Prescot' to this club."
+  },
+  {
+    "id": "spennymoor",
+    "name": "Spennymoor",
+    "country": "england",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spennymoor_United_A.F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Spennymoor, County Durham. The 1891-92 page links 'Spennymoor' to Spennymoor United A.F.C. (formed 1904), whose article says Spennymoor Town formed in 1890 from two church teams (the 1904 amalgamation with Weardale Ironopolis made United). The 1891-92 side is Spennymoor Town by that account (an implication; confidence placeholder). Black and white stripes (United). Ground the Brewery Field."
+  },
+  {
+    "id": "tow-law",
+    "name": "Tow Law",
+    "country": "england",
+    "founded": 1890,
+    "nameHistory": [
+      {
+        "name": "Tow Law",
+        "from": 1890,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tow_Law_Town_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Lawyers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tow_Law_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tow_Law_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Tow Law, County Durham. Founded 1890 as Tow Law (a team is noted in Tow Law from 1881); Tow Law Town from 1905. Ground: Ironworks Road. Black and white stripes. Nickname the Lawyers. Northern League since 1920."
+  },
+  {
+    "id": "willington-athletic",
+    "name": "Willington Athletic",
+    "country": "england",
+    "founded": 1888,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willington_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Willington Quay, Northumberland. Founded 1888 (text) or 1889 (infobox). Grounds: Rosehill, Willington Quay (Howdon Station Ground) from 1900. Dark blue shirts. Resigned from the Northern Alliance before 1919-20."
+  },
+  {
+    "id": "royton",
+    "name": "Royton",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royton_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Royton, Lancashire. Royton A.F.C.; earliest reference the 1886-87 season. Ground: Middleton Road. Black and white vertical stripes. Defunct by January 1894."
+  },
+  {
+    "id": "mossbay-exchange",
+    "name": "Moss Bay Exchange",
+    "country": "england",
+    "founded": 1889,
+    "nicknames": [
+      {
+        "name": "The Bays",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Moss_Bay_Exchange_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moss_Bay_Exchange_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Moss Bay, Workington, Cumberland. Founded at a meeting on 26 October 1889. Grounds: Moor Close Farm, Westfield by 1891. Navy and white stripes, amber and black by 1894. Occasionally printed Mossbay Exchange (year not printed). Nickname the Bays. Dissolved 1917. Cup-CSV slug mossbay-exchange."
+  },
+  {
+    "id": "north-meols",
+    "name": "North Meols",
+    "country": "england",
+    "founded": 1891,
+    "nicknames": [
+      {
+        "name": "The Meolers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/North_Meols_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Meols_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Southport, Lancashire. Formed 1891 from a merger of High Park and Churchtown. Ground: The Steels, off Peet's Lane (the High Park ground until 1893). White shirts. Nickname the Meolers. Left the Lancashire Combination in 1893 for the Lancashire Alliance; folded before 1895-96."
+  },
+  {
+    "id": "sunderland-olympic",
+    "name": "Sunderland Olympic",
+    "country": "england",
+    "founded": 1888,
+    "nicknames": [
+      {
+        "name": "The 'Lympic",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sunderland_Olympic_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Olympic_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Sunderland. Founded 1888. Grounds: Eden Place, Abb's Field, Blue House Field (shared with Sunderland Albion from 1891), Rock Lodge in Roker (1892-93). White and blue. Nickname the 'Lympic. Dissolved 1893."
+  },
+  {
+    "id": "thorpe",
+    "name": "Thorpe",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thorpe_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Thorpe Hamlet, Norwich (county implied, not stated). Founded 1882. Grounds: Thunder Lane, School Lane from 1888. Navy blue, cardinal and grey from 1887. Entered the FA Cup from 1889-90 (last entry 1892-93); disbanded about 1893-1895 (page conflicts). Players joined Norwich CEYMS. The 1892-93 CSV slug norwich-thorpe is decided to be this club: the page prints no 'Norwich Thorpe' name, but this is the only Thorpe of Norwich on the Cup pages and its last entry is 1892-93 (an implication, not a printed statement)."
+  },
+  {
+    "id": "old-cranleighans",
+    "name": "Old Cranleighans",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Cranleighans_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Old boys of Cranleigh School, London (county not printed). Founded 1886. Ground: Catford Bridge, south London. Dark blue and orange. Dissolved 1919; revived 2023. The CSV also prints the variant Old Cranleighians."
+  },
+  {
+    "id": "hartford-davenham-united",
+    "name": "Hartford & Davenham United",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davenham_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Cheshire. Formed for 1889-90 by the merger of Hartford St John's and Davenham FC (the Davenham F.C. article, founded 1879, maroon, ground the Oddfellows Arms). Amalgamated with Northwich Victoria (agreed December 1889, effective May 1890)."
+  },
+  {
+    "id": "notts-swifts",
+    "name": "Notts Swifts",
+    "country": "england",
+    "founded": 1876,
+    "nameHistory": [
+      {
+        "name": "Mansfield Road",
+        "from": 1876,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Notts_Swifts_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Swifts",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Notts_Swifts_F.C."
+        ]
+      },
+      {
+        "name": "The Blacks",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Notts_Swifts_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Nottingham. 'Nottingham Swifts Football Club', founded 1876? (in or before); first called Mansfield Road, Notts Swifts from 1880. Ground: Forest Recreation Ground. Black shirts. Nicknames the Swifts, the Blacks. Dissolved 1892; Nottingham Forest Swifts of the Midland League was Forest's reserve side, not a continuation."
+  },
+  {
+    "id": "long-eaton-midland",
+    "name": "Long Eaton Midland",
+    "country": "england",
+    "founded": 1884,
+    "nameHistory": [
+      {
+        "name": "Long Eaton Midland Star",
+        "from": 1884,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Long_Eaton_Midland_F.C."
+        ]
+      }
+    ],
+    "nicknames": [
+      {
+        "name": "The Midlanders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Long_Eaton_Midland_F.C."
+        ]
+      },
+      {
+        "name": "The Mids",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Long_Eaton_Midland_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Midland_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Long Eaton, Derbyshire. Founded 1884 as Long Eaton Midland Star (shortened by the end of 1884-85). Ground: College Road. Blue and white. Nicknames the Midlanders, the Mids. Dissolved 1890."
+  },
+  {
+    "id": "north-end-athletic",
+    "name": "North End Athletic",
+    "country": "ireland",
+    "founded": 1887,
+    "nicknames": [
+      {
+        "name": "The North Enders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/North_End_Athletic_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_End_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: West Belfast. Founded 1887 out of an athletics club formerly called the Ravens (year not printed). Ground: North End Ground, Antrim Road and Crumlin Road junction. Black and white. Nickname the North Enders. Dissolved 1891 (ceased before 1890-91, final dissolution February 1891)."
+  },
+  {
+    "id": "derby-st-lukes",
+    "name": "Derby St Luke's",
+    "country": "england",
+    "founded": 1870,
+    "nicknames": [
+      {
+        "name": "The Churchmen",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Derby_St_Luke's_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_St_Luke's_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Derby, Derbyshire (county from categories). Founded 1870. Grounds: Peet Street, Vulcan Ground from 1890. Oxford and Cambridge blue, blue and white by 1890. Name shortened by its Sunday School in 1892-1893. Nickname the Churchmen. Joined the Combination in 1890-91 but did not complete fixtures; dissolved 1892. The CSV also prints Derby St Luke."
+  },
+  {
+    "id": "windsor-phoenix-athletic",
+    "name": "Windsor Phoenix",
+    "country": "england",
+    "founded": 1881,
+    "nameHistory": [
+      {
+        "name": "Windsor Phoenix Athletic Club",
+        "from": 1881,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Windsor_Phoenix_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Windsor_Phoenix_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Windsor, Berkshire. Founded 1881 as Windsor Phoenix Athletic Club ('Windsor Phoenix Athletic' used from 1883). Grounds: Home Park, Balloon Meadow Clewer. Dark and light blue. Agreed to merge with Windsor St Albans in 1892 as Windsor & Eton. The CSV also prints Windsor Phoenix."
+  },
+  {
+    "id": "1st-highland-light-infantry",
+    "name": "1st Highland Light Infantry",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: A regiment side (name as printed). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "1st-sherwood-foresters",
+    "name": "1st Sherwood Foresters",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: A regiment side (name as printed). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "2nd-west-kent-regiment",
+    "name": "2nd West Kent Regiment",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: A regiment side (name as printed). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ashton-under-lyne",
+    "name": "Ashton-under-Lyne",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Ashton-under-Lyne (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Not shown to be Hurst or Ashton United: no page says so. confidence placeholder."
+  },
+  {
+    "id": "barnard-castle-athletic",
+    "name": "Barnard Castle Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Barnard Castle (town from the name); the 1890-91 page links it to a redlink. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "barnton-rovers",
+    "name": "Barnton Rovers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Barnton (place from the name; Cheshire not printed). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "bishop-auckland-church-institute",
+    "name": "Bishop Auckland Church Institute",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Bishop Auckland (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Wikipedia's link goes to Bishop Auckland F.C., whose article lists 'Bishop Auckland Church Institute (1882 origins)' as an early form of that club; the 1890-91 page prints both Bishop Auckland and Bishop Auckland Church Institute as separate entrants, so they are not merged here. confidence placeholder."
+  },
+  {
+    "id": "blyth",
+    "name": "Blyth",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Blyth (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Not Blyth Spartans (no page ties them). confidence placeholder."
+  },
+  {
+    "id": "carlisle",
+    "name": "Carlisle",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Carlisle (city from the name); the 1890-91 page links it to a redlink. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Not Carlisle United (no page ties them). confidence placeholder."
+  },
+  {
+    "id": "crystal-palace-school-of-engineering",
+    "name": "Crystal Palace School of Engineering",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Crystal Palace, London (from the name); the 1890-91 page links it to the Crystal Palace School article. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "darlington-st-hildas",
+    "name": "Darlington St Hilda's",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Darlington (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "darlington-west-end",
+    "name": "Darlington West End",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Darlington (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "erith",
+    "name": "Erith",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Erith (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "finedon-revellers",
+    "name": "Finedon Revellers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Finedon (village from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "gedling-grove",
+    "name": "Gedling Grove",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Gedling (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "greenhalghs",
+    "name": "Greenhalgh's",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ironbridge",
+    "name": "Ironbridge",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Ironbridge (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "langley-mill-rangers",
+    "name": "Langley Mill Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Langley Mill (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "leys-recreation",
+    "name": "Leys Recreation",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "liverpool-caledonians",
+    "name": "Liverpool Caledonians",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Liverpool (from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "maidstone",
+    "name": "Maidstone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Maidstone (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Not the later Maidstone United (no page ties them). confidence placeholder."
+  },
+  {
+    "id": "old-hill-wanderers",
+    "name": "Old Hill Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Old Hill (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "polytechnic",
+    "name": "Polytechnic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "rendel",
+    "name": "Rendel",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "riddings",
+    "name": "Riddings",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Riddings (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "rothwell",
+    "name": "Rothwell",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Rothwell (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "rushden",
+    "name": "Rushden",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Rushden (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "seaham-harbour",
+    "name": "Seaham Harbour",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Seaham Harbour (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "surbiton-hill",
+    "name": "Surbiton Hill",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Surbiton (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "sutton-town-afc",
+    "name": "Sutton Town A.F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Sutton (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "wakefield",
+    "name": "Wakefield",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Wakefield (city from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "wellingborough-town",
+    "name": "Wellingborough Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Wellingborough (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "west-hartlepool-ner",
+    "name": "West Hartlepool N.E.R.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: West Hartlepool (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Name as printed; the N.E.R. reading is the page's. confidence placeholder."
+  },
+  {
+    "id": "west-hartlepool-rovers",
+    "name": "West Hartlepool Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: West Hartlepool (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "scarborough-rangers",
+    "name": "Scarborough Rangers",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Scarborough (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Unsure pair decided: separate from `scarborough` (the 1879 club). stevesfootballstats' 1892-93 page lists 'Darlington / Scarborough' and 'Rothwell / Scarborough Rangers' as two walkovers in the same round, both scratched, so two entrants. confidence placeholder."
+  },
+  {
+    "id": "chesham-generals",
+    "name": "Chesham Generals",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Chesham (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Unsure pair decided: separate from `chesham-town`. Wikipedia's Chesham United article says Chesham United was 'established in 1917 by a merger of' Chesham Town and Chesham Generals, so they are two clubs (founding year, ground and colours not printed). confidence placeholder."
+  },
+  {
+    "id": "flint",
+    "name": "Flint",
+    "country": "england",
+    "sources": [
+      "https://www.stevesfootballstats.uk/fa_cup_1892-93.html"
+    ],
+    "notes": "R-431: Flint (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Unsure pair left open: `flint-town-united-fc` is 'founded in 1886 as Flint F.C.' per its Wikipedia page, but that page never mentions the FA Cup or these ties, and it names Flint Town, Flint Athletic and Flint UAC as separate clubs around 1900, so the link is not stated. confidence placeholder."
+  },
+  {
+    "id": "mickley",
+    "name": "Mickley",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Mickley (place from the name; Northumberland not printed). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "loftus",
+    "name": "Loftus",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Loftus (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "leadgate-park",
+    "name": "Leadgate Park",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-431: Leadgate (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  }
+]

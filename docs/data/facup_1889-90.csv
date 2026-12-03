@@ -2,13 +2,13 @@ round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 Q1,1889-10-05,boston,gainsborough-trinity,0,2,,,WP-FAC-Q
 Q1,1889-10-05,birtley,bishop-auckland,3,1,,,WP-FAC-Q
 Q1,1889-10-05,bishop-auckland-church-institute,stockton,0,9,,,WP-FAC-Q
-Q1,1889-10-05,chatham,crusaders,4,5,,,WP-FAC-Q
-Q1,1889-10-05,chesham,maidenhead,0,1,,,WP-FAC-Q
-Q1,1889-10-05,chester,over-wanderers,2,0,,,WP-FAC-Q
+Q1,1889-10-05,chatham-town,crusaders,4,5,,,WP-FAC-Q
+Q1,1889-10-05,chesham-town,maidenhead,0,1,,,WP-FAC-Q
+Q1,1889-10-05,chester,winsford-united,2,0,,,WP-FAC-Q
 Q1,1889-10-05,chester-st-oswalds,druids,4,0,,,WP-FAC-Q
 Q1,1889-10-05,clapton,london-caledonians,,,,,WP-FAC-Q walkover
 Q1,1889-10-05,darlington-st-augustines,darlington,5,0,,,WP-FAC-Q
-Q1,1889-10-05,denton,gorton-villa,1,5,,,WP-FAC-Q
+Q1,1889-10-05,denton-fc,gorton-villa,1,5,,,WP-FAC-Q
 Q1,1889-10-05,derby-junction,matlock-town,4,2,,,WP-FAC-Q
 Q1,1889-10-05,dulwich,old-st-pauls,0,9,,,WP-FAC-Q
 Q1,1889-10-05,gateshead-ner,elswick-rangers,1,0,,,WP-FAC-Q
@@ -17,7 +17,7 @@ Q1,1889-10-05,heanor-town,long-eaton-midland,7,1,,,WP-FAC-Q
 Q1,1889-10-05,jardines,notts-swifts,4,1,,,WP-FAC-Q
 Q1,1889-10-05,macclesfield-town,hartford-davenham-united,2,4,,,WP-FAC-Q
 Q1,1889-10-05,middlesbrough,south-bank,3,4,,,WP-FAC-Q
-Q1,1889-10-05,millwall-athletic,schorne-college,0,4,,,WP-FAC-Q
+Q1,1889-10-05,millwall-athletic,schorne-college-fc,0,4,,,WP-FAC-Q
 Q1,1889-10-05,newcastle-east-end,shankhouse,4,0,,,WP-FAC-Q
 Q1,1889-10-05,newcastle-west-end,port-clarence,9,1,,,WP-FAC-Q
 Q1,1889-10-05,old-brightonians,marlow,4,0,,,WP-FAC-Q
@@ -29,19 +29,19 @@ Q1,1889-10-05,redcar,clinton,1,0,,,WP-FAC-Q
 Q1,1889-10-05,rotherham-town,doncaster-rovers,2,1,,,WP-FAC-Q
 Q1,1889-10-05,royal-arsenal,lyndhurst,11,0,,,WP-FAC-Q
 Q1,1889-10-05,scarborough,sheffield-united,1,6,,,WP-FAC-Q
-Q1,1889-10-05,shrewsbury-town,nantwich,3,2,,,WP-FAC-Q
+Q1,1889-10-05,shrewsbury-town,nantwich-town,3,2,,,WP-FAC-Q
 Q1,1889-10-05,south-shore,workington,,,,,WP-FAC-Q walkover
-Q1,1889-10-05,whitburn,morpeth-harriers,7,1,,,WP-FAC-Q
+Q1,1889-10-05,whitburn-fc-england,morpeth-harriers,7,1,,,WP-FAC-Q
 Q1,1889-10-05,walsall,wellington-st-georges,3,0,,,WP-FAC-Q
 Q1,1889-10-05,watford-rovers,swindon-town,5,3,,,WP-FAC-Q
 Q1,1889-10-05,wednesbury-old-athletic,leek,1,0,,,WP-FAC-Q
 Q1r,1889-10-12,old-st-marks,norwich-ceyms,2,1,,,WP-FAC-Q
-Q1,1889-10-12,whitby,attercliffe,6,0,,,WP-FAC-Q listed as a replay date on the page
+Q1,1889-10-12,whitby,attercliffe-fc,6,0,,,WP-FAC-Q listed as a replay date on the page
 Q2,1889-10-26,chester,burslem-port-vale,1,0,,,WP-FAC-Q
 Q2,1889-10-26,clapton,rochester,3,0,,,WP-FAC-Q
-Q2,1889-10-26,south-bank,whitburn,3,0,,,WP-FAC-Q
+Q2,1889-10-26,south-bank,whitburn-fc-england,3,0,,,WP-FAC-Q
 Q2,1889-10-26,reading,old-st-pauls,3,4,,,WP-FAC-Q
-Q2,1889-10-26,sheffield,walkley,2,0,,,WP-FAC-Q
+Q2,1889-10-26,sheffield-fc,walkley,2,0,,,WP-FAC-Q
 Q2,1889-10-26,maidenhead,luton-town,1,2,,,WP-FAC-Q
 Q2,1889-10-26,old-etonians,old-brightonians,3,3,,,WP-FAC-Q
 Q2,1889-10-26,northwich-victoria,wrexham,3,1,,,WP-FAC-Q
@@ -49,7 +49,7 @@ Q2,1889-10-26,south-shore,witton,3,1,,,WP-FAC-Q
 Q2,1889-10-26,redcar,rotherham-town,1,8,,,WP-FAC-Q
 Q2,1889-10-26,long-eaton-rangers,staveley,1,3,,,WP-FAC-Q
 Q2,1889-10-26,derby-junction,belper-town,6,1,,,WP-FAC-Q
-Q2,1889-10-26,notts-rangers,beeston,3,2,,,WP-FAC-Q
+Q2,1889-10-26,notts-rangers,beeston-fc-nottinghamshire,3,2,,,WP-FAC-Q
 Q2,1889-10-26,casuals,swifts,3,8,,,WP-FAC-Q
 Q2,1889-10-26,lincoln-city,notts-olympic,2,1,,,WP-FAC-Q
 Q2,1889-10-26,higher-walton,blackburn-park-road,,,,,WP-FAC-Q walkover
@@ -65,11 +65,11 @@ Q2,1889-10-26,birtley,newcastle-west-end,1,2,,,WP-FAC-Q
 Q2,1889-10-26,stockton,gateshead-ner,5,0,,,WP-FAC-Q
 Q2,1889-10-26,gorton-villa,darwen,2,7,,,WP-FAC-Q
 Q2,1889-10-26,whitby,rotherham-swifts,1,5,,,WP-FAC-Q
-Q2,1889-10-26,schorne-college,watford-rovers,1,2,,,WP-FAC-Q
+Q2,1889-10-26,schorne-college-fc,watford-rovers,1,2,,,WP-FAC-Q
 Q2,1889-10-26,beeston-st-johns,jardines,1,3,,,WP-FAC-Q
 Q2,1889-10-26,linfield,cliftonville,4,0,,,WP-FAC-Q
 Q2,1889-10-26,loughborough,derby-st-lukes,2,1,,,WP-FAC-Q declared void
-Q2,1889-10-26,sheffield-united,sheffield-heeley,1,0,,,WP-FAC-Q
+Q2,1889-10-26,sheffield-united,heeley,1,0,,,WP-FAC-Q
 Q2,1889-10-26,heanor-town,derby-midland,2,7,,,WP-FAC-Q
 Q2,1889-10-26,hartford-davenham-united,crewe-alexandra,0,4,,,WP-FAC-Q
 Q2,1889-10-26,thorpe,royal-arsenal,2,2,,,WP-FAC-Q
@@ -98,7 +98,7 @@ Q3,1889-11-16,chester-st-oswalds,chester,0,3,,,WP-FAC-Q
 Q3,1889-11-16,stockton,darlington-st-augustines,3,1,,,WP-FAC-Q
 Q3,1889-11-16,linfield,north-end-athletic,,,,,WP-FAC-Q walkover
 Q3,1889-11-16,rotherham-swifts,rotherham-town,0,0,,,WP-FAC-Q
-Q3,1889-11-16,sheffield-united,sheffield,3,0,,,WP-FAC-Q
+Q3,1889-11-16,sheffield-united,sheffield-fc,3,0,,,WP-FAC-Q
 Q3,1889-11-16,royal-arsenal,crusaders,5,2,,,WP-FAC-Q
 Q3,1889-11-16,old-st-pauls,luton-town,4,0,,,WP-FAC-Q
 Q3r,1889-11-25,gainsborough-trinity,jardines,4,1,,,WP-FAC-Q
