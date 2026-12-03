@@ -190,5 +190,12 @@
     "candidates": [],
     "reason": "age 2 in 1920-21: wrong same-name reuse; the right man is not staged (or ambiguous)",
     "resolved": "PM split: walter-probst-vorwaerts-1865 placeholder added to BFC Vorwärts 1920-21"
+  },
+  {
+    "season": "2023-24",
+    "club": "olympiacos-fc",
+    "removed": "quini-1949",
+    "candidates": [],
+    "reason": "age 74 in 2023-24: wrong same-name reuse; the right man is not staged (or ambiguous)"
   }
 ]

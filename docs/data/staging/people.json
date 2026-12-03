@@ -370283,5 +370283,1550 @@
       "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
     ],
     "notes": "R-315: in the XI or bench printed for the A-League Grand Final page named in sources (club Western United as printed). No birth staged: the Wikidata row(s) for the exact name did not carry Western United in the club list (or none was returned, or two men share the name), so no birth was taken; 1865 placeholder as in core. Country = nation of the club the page places him at (his nationality was not read)."
+  },
+  {
+    "id": "ademola-lookman-1997",
+    "firstName": "Ademola",
+    "lastName": "Lookman",
+    "born": "1997-10-20",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Ademola Lookman, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Europa League final (atalanta); 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "alberto-flores-1865",
+    "firstName": "Alberto",
+    "lastName": "Flores",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Alberto Flores appears in 2023 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "alberto-manzoni-1865",
+    "firstName": "Alberto",
+    "lastName": "Manzoni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Alberto Manzoni appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "alejandro-gomez-sevilla-1865",
+    "firstName": "Alejandro",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Alejandro Gómez appears in 2023 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "alexander-meyer-1865",
+    "firstName": "Alexander",
+    "lastName": "Meyer",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Alexander Meyer appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "alexandros-paschalakis-1989",
+    "firstName": "Alexandros",
+    "lastName": "Paschalakis",
+    "born": "1989-07-28",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Alexandros Paschalakis, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "almamy-toure-1996",
+    "firstName": "Almamy",
+    "lastName": "Touré",
+    "born": "1996-04-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Almamy Touré, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "amine-adli-2000",
+    "firstName": "Amine",
+    "lastName": "Adli",
+    "born": "2000-05-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Amine Adli, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: bayer-leverkusen as printed in 2024 UEFA Europa League final (bayer-leverkusen)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "andrea-belotti-1993",
+    "firstName": "Andrea",
+    "lastName": "Belotti",
+    "born": "1993-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Andrea Belotti, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: fiorentina, roma as printed in 2023 UEFA Europa League final (roma); 2024 UEFA Europa Conference League final (fiorentina)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "andreas-ntoi-2003",
+    "firstName": "Andreas",
+    "lastName": "Ntoi",
+    "born": "2003-02-02",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Andreas Ntoi, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "andre-horta-1996",
+    "firstName": "André",
+    "lastName": "Horta",
+    "born": "1996-11-07",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label André Horta, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "ansgar-knauff-2002",
+    "firstName": "Ansgar",
+    "lastName": "Knauff",
+    "born": "2002-01-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Ansgar Knauff, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "arda-guler-1865",
+    "firstName": "Arda",
+    "lastName": "Güler",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Arda Güler appears in 2024 UEFA Champions League final, 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "arnau-tenas-1865",
+    "firstName": "Arnau",
+    "lastName": "Tenas",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Arnau Tenas appears in 2025 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "arthur-fiorentina-1865",
+    "firstName": "",
+    "lastName": "Arthur",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Arthur (single name) appears in 2024 UEFA Europa Conference League final as printed (fiorentina); no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); the two Arthurs of the Fiorentina and Bayer Leverkusen pages are not assumed to be one man; nationality not printed (country of his club)."
+  },
+  {
+    "id": "arthur-bayer-leverkusen-1865",
+    "firstName": "",
+    "lastName": "Arthur",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Arthur (single name) appears in 2024 UEFA Europa League final as printed (bayer-leverkusen); no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); the two Arthurs of the Fiorentina and Bayer Leverkusen pages are not assumed to be one man; nationality not printed (country of his club)."
+  },
+  {
+    "id": "athanasios-papadoudis-2003",
+    "firstName": "Athanasios",
+    "lastName": "Papadoudis",
+    "born": "2003-09-06",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Athanasios Papadoudis, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "benjamin-tahirovic-2003",
+    "firstName": "Benjamin",
+    "lastName": "Tahirović",
+    "born": "2003-03-03",
+    "country": "bosnia-and-herzegovina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Benjamin Tahirović, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "berat-djimsiti-1993",
+    "firstName": "Berat",
+    "lastName": "Djimsiti",
+    "born": "1993-02-19",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Berat Djimsiti, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Europa League final (atalanta); 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "bradley-barcola-1865",
+    "firstName": "Bradley",
+    "lastName": "Barcola",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Bradley Barcola appears in 2025 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "brahim-diaz-1999",
+    "firstName": "Brahim",
+    "lastName": "Díaz",
+    "born": "1999-08-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Brahim Díaz, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: madrid-fc as printed in 2024 UEFA Champions League final (madrid-fc); 2024 UEFA Super Cup (madrid-fc)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "carlos-augusto-1999",
+    "firstName": "Carlos",
+    "lastName": "Augusto",
+    "born": "1999-01-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Carlos Augusto, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: inter as printed in 2025 UEFA Champions League final (inter)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "chiquinho-1995",
+    "firstName": "",
+    "lastName": "Chiquinho",
+    "born": "1995-07-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Chiquinho, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "christopher-lenz-1994",
+    "firstName": "Christopher",
+    "lastName": "Lenz",
+    "born": "1994-09-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Christopher Lenz, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "cristian-volpato-2003",
+    "firstName": "Cristian",
+    "lastName": "Volpato",
+    "born": "2003-11-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Cristian Volpato, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "daniel-podence-1995",
+    "firstName": "Daniel",
+    "lastName": "Podence",
+    "born": "1995-10-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Daniel Podence, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "david-carmo-1999",
+    "firstName": "David",
+    "lastName": "Carmo",
+    "born": "1999-07-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label David Carmo, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "davide-faraoni-1865",
+    "firstName": "Davide",
+    "lastName": "Faraoni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Davide Faraoni appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "davide-frattesi-1999",
+    "firstName": "Davide",
+    "lastName": "Frattesi",
+    "born": "1999-09-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Davide Frattesi, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: inter as printed in 2025 UEFA Champions League final (inter)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "dean-huijsen-2005",
+    "firstName": "Dean",
+    "lastName": "Huijsen",
+    "born": "2005-04-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Dean Huijsen, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: spain-national as printed in 2025 UEFA Nations League final (spain-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "diant-ramaj-2001",
+    "firstName": "Diant",
+    "lastName": "Ramaj",
+    "born": "2001-09-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Diant Ramaj, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "diego-llorente-1993",
+    "firstName": "Diego",
+    "lastName": "Llorente",
+    "born": "1993-08-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Diego Llorente, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "dodo-fiorentina-1865",
+    "firstName": "",
+    "lastName": "Dodô",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Dodô appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "dominic-vavassori-1865",
+    "firstName": "Dominic",
+    "lastName": "Vavassori",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Dominic Vavassori appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "donyell-malen-1999",
+    "firstName": "Donyell",
+    "lastName": "Malen",
+    "born": "1999-01-19",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Donyell Malen, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "desire-doue-2005",
+    "firstName": "Désiré",
+    "lastName": "Doué",
+    "born": "2005-06-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Désiré Doué, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "edmond-tapsoba-1999",
+    "firstName": "Edmond",
+    "lastName": "Tapsoba",
+    "born": "1999-02-02",
+    "country": "burkina-faso",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Edmond Tapsoba, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: bayer-leverkusen as printed in 2024 UEFA Europa League final (bayer-leverkusen)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "endrick-2006",
+    "firstName": "",
+    "lastName": "Endrick",
+    "born": "2006-07-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Endrick, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: madrid-fc as printed in 2024 UEFA Super Cup (madrid-fc)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "evan-ndicka-1999",
+    "firstName": "Evan",
+    "lastName": "Ndicka",
+    "born": "1999-08-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Evan Ndicka, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "fabiano-parisi-1865",
+    "firstName": "Fabiano",
+    "lastName": "Parisi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Fabiano Parisi appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "fabian-ruiz-1996",
+    "firstName": "Fabián",
+    "lastName": "Ruiz",
+    "born": "1996-04-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Nations_League_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Fabián Ruiz, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain, spain-national as printed in 2023 UEFA Nations League final (spain-national); 2025 UEFA Champions League final (paris-saint-germain); 2025 UEFA Nations League final (spain-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "faride-alidou-1865",
+    "firstName": "Faride",
+    "lastName": "Alidou",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Faride Alidou appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "federico-cassa-1865",
+    "firstName": "Federico",
+    "lastName": "Cassa",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Federico Cassa appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "felix-nmecha-1865",
+    "firstName": "Felix",
+    "lastName": "Nmecha",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Felix Nmecha appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "florian-wirtz-2003",
+    "firstName": "Florian",
+    "lastName": "Wirtz",
+    "born": "2003-05-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Florian Wirtz, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: bayer-leverkusen as printed in 2024 UEFA Europa League final (bayer-leverkusen)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "fran-garcia-1999",
+    "firstName": "Fran",
+    "lastName": "García",
+    "born": "1999-08-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Fran García, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: madrid-fc as printed in 2024 UEFA Champions League final (madrid-fc); 2024 UEFA Super Cup (madrid-fc)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "fran-gonzalez-1865",
+    "firstName": "Fran",
+    "lastName": "González",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Fran González appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "francesco-rossi-1991",
+    "firstName": "Francesco",
+    "lastName": "Rossi",
+    "born": "1991-04-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Francesco Rossi, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "francisco-conceicao-2002",
+    "firstName": "Francisco",
+    "lastName": "Conceição",
+    "born": "2002-12-14",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Francisco Conceição, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: portugal-national as printed in 2025 UEFA Nations League final (portugal-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "francisco-ortega-1865",
+    "firstName": "Francisco",
+    "lastName": "Ortega",
+    "born": "1865",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Francisco Ortega appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "georgios-masouras-1865",
+    "firstName": "Georgios",
+    "lastName": "Masouras",
+    "born": "1865",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Georgios Masouras appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "gianluca-scamacca-1999",
+    "firstName": "Gianluca",
+    "lastName": "Scamacca",
+    "born": "1999-01-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Gianluca Scamacca, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Europa League final (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "gianluigi-donnarumma-1999",
+    "firstName": "Gianluigi",
+    "lastName": "Donnarumma",
+    "born": "1999-02-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Gianluigi Donnarumma, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "gino-infantino-2003",
+    "firstName": "Gino",
+    "lastName": "Infantino",
+    "born": "2003-05-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Gino Infantino, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: fiorentina as printed in 2024 UEFA Europa Conference League final (fiorentina)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "goncalo-inacio-2001",
+    "firstName": "Gonçalo",
+    "lastName": "Inácio",
+    "born": "2001-08-25",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Gonçalo Inácio, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: portugal-national as printed in 2025 UEFA Nations League final (portugal-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "hrvoje-smolcic-1865",
+    "firstName": "Hrvoje",
+    "lastName": "Smolčić",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Hrvoje Smolčić appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "ian-maatsen-2002",
+    "firstName": "Ian",
+    "lastName": "Maatsen",
+    "born": "2002-03-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Ian Maatsen, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "ibrahim-mbaye-2008",
+    "firstName": "Ibrahim",
+    "lastName": "Mbaye",
+    "born": "2008-01-24",
+    "country": "senegal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Ibrahim Mbaye, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "ibrahim-sulemana-1865",
+    "firstName": "Ibrahim",
+    "lastName": "Sulemana",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Ibrahim Sulemana appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "isak-hien-1865",
+    "firstName": "Isak",
+    "lastName": "Hien",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Isak Hien appears in 2024 UEFA Europa League final, 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "jacobo-ramon-2005",
+    "firstName": "Jacobo",
+    "lastName": "Ramón",
+    "born": "2005-01-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Jacobo Ramón, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: madrid-fc as printed in 2024 UEFA Super Cup (madrid-fc)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "jamie-bynoe-gittens-1865",
+    "firstName": "Jamie",
+    "lastName": "Bynoe-Gittens",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Jamie Bynoe-Gittens appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "jens-grahl-1865",
+    "firstName": "Jens",
+    "lastName": "Grahl",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Jens Grahl appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "jens-petter-hauge-1865",
+    "firstName": "Jens",
+    "lastName": "Petter Hauge",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Jens Petter Hauge appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "jonathan-tah-1996",
+    "firstName": "Jonathan",
+    "lastName": "Tah",
+    "born": "1996-02-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Jonathan Tah, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: bayer-leverkusen as printed in 2024 UEFA Europa League final (bayer-leverkusen)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "joselu-1990",
+    "firstName": "",
+    "lastName": "Joselu",
+    "born": "1990-03-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Nations_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Joselu, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: madrid-fc, spain-national as printed in 2023 UEFA Nations League final (spain-national); 2024 UEFA Champions League final (madrid-fc)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "josep-martinez-1998",
+    "firstName": "Josep",
+    "lastName": "Martínez",
+    "born": "1998-05-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Josep Martínez, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: inter as printed in 2025 UEFA Champions League final (inter)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "joao-carvalho-1997",
+    "firstName": "João",
+    "lastName": "Carvalho",
+    "born": "1997-03-09",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label João Carvalho, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "joao-neves-2004",
+    "firstName": "João",
+    "lastName": "Neves",
+    "born": "2004-09-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label João Neves, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain, portugal-national as printed in 2025 UEFA Champions League final (paris-saint-germain); 2025 UEFA Nations League final (portugal-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "juan-musso-1994",
+    "firstName": "Juan",
+    "lastName": "Musso",
+    "born": "1994-05-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Juan Musso, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Europa League final (atalanta); 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "julian-ryerson-1997",
+    "firstName": "Julian",
+    "lastName": "Ryerson",
+    "born": "1997-11-17",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Julian Ryerson, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "karim-rekik-1994",
+    "firstName": "Karim",
+    "lastName": "Rekik",
+    "born": "1994-12-02",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Karim Rekik, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: sevilla as printed in 2023 UEFA Europa League final (sevilla)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "khvicha-kvaratskhelia-2001",
+    "firstName": "Khvicha",
+    "lastName": "Kvaratskhelia",
+    "born": "2001-02-12",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Khvicha Kvaratskhelia, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "kjell-watjen-1865",
+    "firstName": "Kjell",
+    "lastName": "Wätjen",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Kjell Wätjen appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "konstantinos-tzolakis-2002",
+    "firstName": "Konstantinos",
+    "lastName": "Tzolakis",
+    "born": "2002-11-08",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Konstantinos Tzolakis, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "kostas-fortounis-1992",
+    "firstName": "Kostas",
+    "lastName": "Fortounis",
+    "born": "1992-10-16",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Kostas Fortounis, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "lamine-yamal-2007",
+    "firstName": "Lamine",
+    "lastName": "Yamal",
+    "born": "2007-07-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Lamine Yamal, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: spain-national as printed in 2025 UEFA Nations League final (spain-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "loic-bade-1865",
+    "firstName": "Loïc",
+    "lastName": "Badé",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Loïc Badé appears in 2023 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "lucas-beltran-2001",
+    "firstName": "Lucas",
+    "lastName": "Beltrán",
+    "born": "2001-03-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Lucas Beltrán, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: fiorentina as printed in 2024 UEFA Europa Conference League final (fiorentina)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "lucas-beraldo-2003",
+    "firstName": "Lucas",
+    "lastName": "Beraldo",
+    "born": "2003-11-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Lucas Beraldo, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "luka-ivanusec-1865",
+    "firstName": "Luka",
+    "lastName": "Ivanušec",
+    "born": "1865",
+    "country": "croatia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: Luka Ivanušec appears in 2023 UEFA Nations League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "m-bala-nzola-1865",
+    "firstName": "M'Bala",
+    "lastName": "Nzola",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: M'Bala Nzola appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "mady-camara-1865",
+    "firstName": "Mady",
+    "lastName": "Camara",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Mady Camara appears in 2023 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "manu-bueno-1865",
+    "firstName": "Manu",
+    "lastName": "Bueno",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Manu Bueno appears in 2023 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "marcel-lotka-1865",
+    "firstName": "Marcel",
+    "lastName": "Lotka",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Marcel Lotka appears in 2024 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "marco-carnesecchi-1865",
+    "firstName": "Marco",
+    "lastName": "Carnesecchi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Marco Carnesecchi appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "marco-palestra-2005",
+    "firstName": "Marco",
+    "lastName": "Palestra",
+    "born": "2005-03-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Marco Palestra, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "marcao-1996",
+    "firstName": "",
+    "lastName": "Marcão",
+    "born": "1996-06-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Marcão, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: sevilla as printed in 2023 UEFA Europa League final (sevilla)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "mariano-madrid-fc-1865",
+    "firstName": "",
+    "lastName": "Mariano",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Mariano appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "marius-wolf-1995",
+    "firstName": "Marius",
+    "lastName": "Wolf",
+    "born": "1995-05-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Marius Wolf, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "marko-arnautovic-1989",
+    "firstName": "Marko",
+    "lastName": "Arnautović",
+    "born": "1989-04-19",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Marko Arnautović, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: inter as printed in 2025 UEFA Champions League final (inter)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "mateo-retegui-1999",
+    "firstName": "Mateo",
+    "lastName": "Retegui",
+    "born": "1999-04-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Mateo Retegui, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "matteo-ruggeri-2002",
+    "firstName": "Matteo",
+    "lastName": "Ruggeri",
+    "born": "2002-07-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Matteo Ruggeri, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: atalanta as printed in 2024 UEFA Europa League final (atalanta); 2024 UEFA Super Cup (atalanta)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "matvey-safonov-1999",
+    "firstName": "Matvey",
+    "lastName": "Safonov",
+    "born": "1999-02-25",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Matvey Safonov, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "matej-kovar-1865",
+    "firstName": "Matěj",
+    "lastName": "Kovář",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: Matěj Kovář appears in 2024 UEFA Europa League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "michael-kayode-1865",
+    "firstName": "Michael",
+    "lastName": "Kayode",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Michael Kayode appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "mile-svilar-1999",
+    "firstName": "Mile",
+    "lastName": "Svilar",
+    "born": "1999-08-27",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Mile Svilar, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "nelson-semedo-1993",
+    "firstName": "Nélson",
+    "lastName": "Semedo",
+    "born": "1993-11-16",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Nélson Semedo, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: portugal-national as printed in 2025 UEFA Nations League final (portugal-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "omar-richards-1998",
+    "firstName": "Omar",
+    "lastName": "Richards",
+    "born": "1998-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Omar Richards, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "panagiotis-retsos-1998",
+    "firstName": "Panagiotis",
+    "lastName": "Retsos",
+    "born": "1998-08-09",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Panagiotis Retsos, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "pietro-boer-2002",
+    "firstName": "Pietro",
+    "lastName": "Boer",
+    "born": "2002-05-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Pietro Boer, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "pietro-comi-1865",
+    "firstName": "Pietro",
+    "lastName": "Comi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Pietro Comi appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "pietro-tornaghi-1865",
+    "firstName": "Pietro",
+    "lastName": "Tornaghi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Pietro Tornaghi appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "raffaele-di-gennaro-1993",
+    "firstName": "Raffaele",
+    "lastName": "Di Gennaro",
+    "born": "1993-10-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Raffaele Di Gennaro, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: inter as printed in 2025 UEFA Champions League final (inter)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "renato-veiga-1865",
+    "firstName": "Renato",
+    "lastName": "Veiga",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: Renato Veiga appears in 2025 UEFA Nations League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "robin-le-normand-1996",
+    "firstName": "Robin",
+    "lastName": "Le Normand",
+    "born": "1996-11-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Nations_League_final",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Robin Le Normand, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: spain-national as printed in 2023 UEFA Nations League final (spain-national); 2025 UEFA Nations League final (spain-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "salih-ozcan-1998",
+    "firstName": "Salih",
+    "lastName": "Özcan",
+    "born": "1998-01-11",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Salih Özcan, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "santiago-hezze-2001",
+    "firstName": "Santiago",
+    "lastName": "Hezze",
+    "born": "2001-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Santiago Hezze, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "sebastian-rode-1990",
+    "firstName": "Sebastian",
+    "lastName": "Rode",
+    "born": "1990-10-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Sebastian Rode, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: eintracht-frankfurt as printed in 2022 UEFA Super Cup (eintracht-frankfurt)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "senny-mayulu-2006",
+    "firstName": "Senny",
+    "lastName": "Mayulu",
+    "born": "2006-05-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Senny Mayulu, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "sotiris-alexandropoulos-1865",
+    "firstName": "Sotiris",
+    "lastName": "Alexandropoulos",
+    "born": "1865",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: Sotiris Alexandropoulos appears in 2024 UEFA Europa Conference League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "stevan-jovetic-1989",
+    "firstName": "Stevan",
+    "lastName": "Jovetić",
+    "born": "1989-11-02",
+    "country": "montenegro",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Stevan Jovetić, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "sebastien-haller-1994",
+    "firstName": "Sébastien",
+    "lastName": "Haller",
+    "born": "1994-06-22",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Sébastien Haller, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: borussia-dortmund as printed in 2024 UEFA Champions League final (borussia-dortmund)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "tanguy-nianzou-2002",
+    "firstName": "Tanguy",
+    "lastName": "Nianzou",
+    "born": "2002-06-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Tanguy Nianzou, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: sevilla as printed in 2023 UEFA Europa League final (sevilla)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "tuta-eintracht-frankfurt-1865",
+    "firstName": "",
+    "lastName": "Tuta",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Super_Cup"
+    ],
+    "notes": "R-317: Tuta appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "warren-zaire-emery-2006",
+    "firstName": "Warren",
+    "lastName": "Zaïre-Emery",
+    "born": "2006-03-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Warren Zaïre-Emery, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: paris-saint-germain as printed in 2025 UEFA Champions League final (paris-saint-germain)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "yann-bisseck-1865",
+    "firstName": "Yann",
+    "lastName": "Bisseck",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
+    ],
+    "notes": "R-317: Yann Bisseck appears in 2025 UEFA Champions League final as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
+  },
+  {
+    "id": "youssef-el-arabi-1987",
+    "firstName": "Youssef",
+    "lastName": "El-Arabi",
+    "born": "1987-02-03",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_Conference_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Youssef El-Arabi, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: olympiacos as printed in 2024 UEFA Europa Conference League final (olympiacos)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "zeki-celik-1997",
+    "firstName": "Zeki",
+    "lastName": "Çelik",
+    "born": "1997-02-17",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Zeki Çelik, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: roma as printed in 2023 UEFA Europa League final (roma)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "alex-baena-2001",
+    "firstName": "Álex",
+    "lastName": "Baena",
+    "born": "2001-07-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Álex Baena, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: spain-national as printed in 2025 UEFA Nations League final (spain-national)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
+  },
+  {
+    "id": "alex-grimaldo-1995",
+    "firstName": "Álex",
+    "lastName": "Grimaldo",
+    "born": "1995-09-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final"
+    ],
+    "notes": "R-317: birth date from a Wikidata SPARQL row (exact label Álex Grimaldo, full club statements p:P54/ps:P54; the man's club list holds the side the page places him at: bayer-leverkusen as printed in 2024 UEFA Europa League final (bayer-leverkusen)). Country from his Wikidata citizenship (P27): the single one, or when several the one whose senior men's national team is in his P54 list, else the first listed (not from his club). Read through the fetch tool (a small model summarised the result), so unverified."
   }
 ]

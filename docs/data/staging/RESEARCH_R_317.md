@@ -32,3 +32,12 @@ Sonnet. Fetch tool only (no curl); en.wikipedia.org and query.wikidata.org, no b
 1. R-317b: Euro 2024 qualifying matches and play-offs for the non-British groups, the 2024-25 league phase matches of the British clubs' opponents with dates, the Euro 2024 group tables of A and C.
 2. R-317c: League champions with tables for the other countries 2022-23 to 2024-25 (Switzerland to Cyprus, as R-308) and the cup finals 2022-23 to 2024-25.
 3. A Wikidata retry for the 42 placeholders (exact labels, different spellings) and the surname-only bench men.
+
+## Fold (R-317, 2026-12-03)
+- `incoming/R-317/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 91 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 121 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2022-23/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2023-24/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024-25/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
