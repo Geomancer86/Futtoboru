@@ -1,0 +1,759 @@
+[
+ {
+  "id": "press-20250813-super-cup-2025-paris-saint-germain-tottenham-hotspur",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-08-13",
+  "effective": "2025-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250813-super-cup-2025-paris-saint-germain-tottenham-hotspur",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_UEFA_Super_Cup"
+  ],
+  "notes": "R-332: UEFA Super Cup 2025 (50th edition): Paris Saint-Germain 2-2 Tottenham Hotspur after 90 minutes, PSG won 4-3 on penalties (no extra time is printed; the reader's summary says the match went straight to the shoot-out). 13 Aug 2025, kick-off 21:00 (UTC+2), Stadio Friuli, Udine, attendance 21,025, referee João Pinheiro (Portugal); assistants Bruno Jesus, Luciano Maia; fourth official Elchin Masiyev (Azerbaijan); VAR Tiago Martins, assistant VAR Fábio Oliveira Melo and Pol van Boekel. Half-time score not printed as a scoreline (first-half statistics: Tottenham 1, PSG 0). Goals: Micky van de Ven 39', Cristian Romero 48' (Tottenham); Lee Kang-in 85', Gonçalo Ramos 90+4' (PSG). Shoot-out as printed: PSG Vitinha (missed), Gonçalo Ramos, Ousmane Dembélé, Lee Kang-in, Nuno Mendes (scored); Tottenham Dominic Solanke, Rodrigo Bentancur, Micky van de Ven (missed), Mathys Tel (missed), Pedro Porro (the page's list does not say which of the other takers scored). Cards: Bradley Barcola 55', Willian Pacho 58', Ousmane Dembélé 90' (PSG); Richarlison 53', Kevin Danso 62' (Tottenham). Player of the match Ousmane Dembélé. PSG XI (manager Luis Enrique; captain Marquinhos; shirt numbers as printed): Lucas Chevalier 30; Achraf Hakimi 2; Marquinhos 5; Willian Pacho 51; Nuno Mendes 25; Désiré Doué 14 (off 77'); Warren Zaïre-Emery 33 (off 68'); Vitinha 17; Bradley Barcola 29 (off 68'); Ousmane Dembélé 10; Khvicha Kvaratskhelia 7 (off 60'). PSG substitutes used: Fabián Ruiz 60', Lee Kang-in 68', Ibrahim Mbaye 68', Gonçalo Ramos 77' (pairings not printed). Unused: Matvey Safonov, Renato Marin, Lucas Beraldo, Lucas Hernandez, Noham Kamara. Tottenham XI (manager Thomas Frank; captain Cristian Romero): Guglielmo Vicario 1; Cristian Romero 17; Kevin Danso 4; Micky van de Ven 37; Pedro Porro 23; João Palhinha 6 (off 72'); Pape Matar Sarr 29 (off 90'); Rodrigo Bentancur 30; Djed Spence 24; Mohammed Kudus 20 (off 79'); Richarlison 9 (off 72'). Tottenham substitutes used: Archie Gray 72', Dominic Solanke 72', Brennan Johnson 72', Mathys Tel 79', Lucas Bergvall 90' (five on, four marked off on the page, pairings not printed). Unused: Antonín Kinský, Brandon Austin, Ben Davies, Jun'ai Byfield, Luka Vušković, Wilson Odobert. Stadium appointed by the UEFA Executive Committee on 16 December 2024. PSG the first French club to win the Super Cup (page). Page text read to character 100,000 of 112,715. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20251218-uecl-2025-26-league-phase-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-18",
+  "effective": "2025-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "armenia",
+    "austria",
+    "bosnia-and-herzegovina",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "england",
+    "finland",
+    "france",
+    "germany",
+    "greece",
+    "iceland",
+    "ireland",
+    "italy",
+    "kosovo",
+    "malta",
+    "netherlands",
+    "north-macedonia",
+    "poland",
+    "romania",
+    "scotland",
+    "slovakia",
+    "slovenia",
+    "spain",
+    "sweden",
+    "switzerland",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251218-uecl-2025-26-league-phase-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
+  ],
+  "notes": "R-332: UEFA Conference League 2025-26 league phase final table as printed (36 clubs, 6 matches each; the page says the league phase ended on 18 December 2025; positions 1-8 round of 16 seeded, 9-16 knockout phase play-offs seeded, 17-24 play-offs unseeded, 25-36 out). Checked in code: P = W+D+L, 3W+D = points, GF sum = GA sum, wins = losses, points in order: all rows equal. Lincoln Red Imps (Gibraltar) is outside the staged scope list. Table (club W-D-L GF-GA Pts): 1 Strasbourg 5-1-0 11-5 16; 2 Raków Częstochowa 4-2-0 9-2 14; 3 AEK Athens 4-1-1 14-7 13; 4 Sparta Prague 4-1-1 10-3 13; 5 Rayo Vallecano 4-1-1 13-7 13; 6 Shakhtar Donetsk 4-1-1 10-5 13; 7 Mainz 05 4-1-1 7-3 13; 8 AEK Larnaca 3-3-0 7-1 12; 9 Lausanne-Sport 3-2-1 6-3 11; 10 Crystal Palace 3-1-2 11-6 10; 11 Lech Poznań 3-1-2 12-8 10; 12 Samsunspor 3-1-2 10-6 10; 13 Celje 3-1-2 8-7 10; 14 AZ 3-1-2 7-7 10; 15 Fiorentina 3-0-3 8-5 9; 16 Rijeka 2-3-1 5-2 9; 17 Jagiellonia Białystok 2-3-1 5-4 9; 18 Omonia 2-2-2 5-4 8; 19 Noah 2-2-2 6-7 8; 20 Drita 2-2-2 4-8 8; 21 KuPS 1-4-1 6-5 7; 22 Shkëndija 2-1-3 4-5 7; 23 Zrinjski Mostar 2-1-3 8-10 7; 24 Sigma Olomouc 2-1-3 7-9 7; 25 Universitatea Craiova 2-1-3 6-8 7; 26 Lincoln Red Imps 2-1-3 7-15 7; 27 Dynamo Kyiv 2-0-4 9-9 6; 28 Legia Warsaw 2-0-4 8-8 6; 29 Slovan Bratislava 2-0-4 5-9 6; 30 Breiðablik 1-2-3 6-11 5; 31 Shamrock Rovers 1-1-4 7-13 4; 32 BK Häcken 0-3-3 5-8 3; 33 Hamrun Spartans 1-0-5 4-11 3; 34 Shelbourne 0-2-4 0-7 2; 35 Aberdeen 0-2-4 3-14 2; 36 Rapid Wien 0-1-5 3-14 1. The league-phase match results were not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260128-ucl-2025-26-league-phase-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-01-28",
+  "effective": "2026-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "azerbaijan",
+    "belgium",
+    "cyprus",
+    "czech-republic",
+    "denmark",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "kazakhstan",
+    "netherlands",
+    "norway",
+    "portugal",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260128-ucl-2025-26-league-phase-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_league_phase"
+  ],
+  "notes": "R-332: UEFA Champions League 2025-26 league phase final table as printed (36 clubs, 8 matches each; the page says the league phase ended on 28 January 2026; positions 1-8 round of 16 seeded, 9-16 knockout phase play-offs seeded, 17-24 play-offs unseeded, 25-36 out). Checked in code: P = W+D+L, 3W+D = points, GF sum = GA sum, wins = losses, points in order: all rows equal. Tiebreak note printed: during the league phase teams were ranked on criteria 1-5 only, then criteria 6-10 after the final matches. Table (club W-D-L GF-GA Pts): 1 Arsenal 8-0-0 23-4 24; 2 Bayern Munich 7-0-1 22-8 21; 3 Liverpool 6-0-2 20-8 18; 4 Tottenham Hotspur 5-2-1 17-7 17; 5 Barcelona 5-1-2 22-14 16; 6 Chelsea 5-1-2 17-10 16; 7 Sporting CP 5-1-2 17-11 16; 8 Manchester City 5-1-2 15-9 16; 9 Real Madrid 5-0-3 21-12 15; 10 Inter Milan 5-0-3 15-7 15; 11 Paris Saint-Germain 4-2-2 21-11 14; 12 Newcastle United 4-2-2 17-7 14; 13 Juventus 3-4-1 14-10 13; 14 Atlético Madrid 4-1-3 17-15 13; 15 Atalanta 4-1-3 10-10 13; 16 Bayer Leverkusen 3-3-2 13-14 12; 17 Borussia Dortmund 3-2-3 19-17 11; 18 Olympiacos 3-2-3 10-14 11; 19 Club Brugge 3-1-4 15-17 10; 20 Galatasaray 3-1-4 9-11 10; 21 Monaco 2-4-2 8-14 10; 22 Qarabağ 3-1-4 13-21 10; 23 Bodø/Glimt 2-3-3 14-15 9; 24 Benfica 3-0-5 10-12 9; 25 Marseille 3-0-5 11-14 9; 26 Pafos 2-3-3 8-11 9; 27 Union Saint-Gilloise 3-0-5 8-17 9; 28 PSV Eindhoven 2-2-4 16-16 8; 29 Athletic Bilbao 2-2-4 9-14 8; 30 Napoli 2-2-4 9-15 8; 31 Copenhagen 2-2-4 12-21 8; 32 Ajax 2-0-6 8-21 6; 33 Eintracht Frankfurt 1-1-6 10-21 4; 34 Slavia Prague 0-3-5 5-19 3; 35 Villarreal 0-1-7 5-18 1; 36 Kairat 0-1-7 7-22 1. The league-phase match results were not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260129-uel-2025-26-league-phase-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-01-29",
+  "effective": "2026-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "belgium",
+    "bulgaria",
+    "croatia",
+    "czech-republic",
+    "denmark",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "hungary",
+    "israel",
+    "italy",
+    "netherlands",
+    "norway",
+    "portugal",
+    "romania",
+    "scotland",
+    "serbia",
+    "spain",
+    "sweden",
+    "switzerland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260129-uel-2025-26-league-phase-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_league_phase"
+  ],
+  "notes": "R-332: UEFA Europa League 2025-26 league phase final table as printed (36 clubs, 8 matches each; the page says the league phase ended on 29 January 2026; positions 1-8 round of 16 seeded, 9-16 play-offs seeded, 17-24 play-offs unseeded, 25-36 out). Checked in code: P = W+D+L, 3W+D = points, GF sum = GA sum, wins = losses, points in order: all rows equal. Page note a: Real Betis (4th) and Porto (5th) level on 17 points, away goals scored Real Betis 5, Porto 3. Table (club W-D-L GF-GA Pts): 1 Lyon 7-0-1 18-5 21; 2 Aston Villa 7-0-1 14-6 21; 3 Midtjylland 6-1-1 18-8 19; 4 Real Betis 5-2-1 13-7 17; 5 Porto 5-2-1 13-7 17; 6 Braga 5-2-1 11-5 17; 7 SC Freiburg 5-2-1 10-4 17; 8 Roma 5-1-2 13-6 16; 9 Genk 5-1-2 11-7 16; 10 Bologna 4-3-1 14-7 15; 11 VfB Stuttgart 5-0-3 15-9 15; 12 Ferencváros 4-3-1 12-11 15; 13 Nottingham Forest 4-2-2 15-7 14; 14 Viktoria Plzeň 3-5-0 8-3 14; 15 Red Star Belgrade 4-2-2 7-6 14; 16 Celta Vigo 4-1-3 15-11 13; 17 PAOK 3-3-2 17-14 12; 18 Lille 4-0-4 12-9 12; 19 Fenerbahçe 3-3-2 10-7 12; 20 Panathinaikos 3-3-2 11-9 12; 21 Celtic 3-2-3 13-15 11; 22 Ludogorets Razgrad 3-1-4 12-15 10; 23 Dinamo Zagreb 3-1-4 12-16 10; 24 Brann 2-3-3 9-11 9; 25 Young Boys 3-0-5 10-16 9; 26 Sturm Graz 2-1-5 5-11 7; 27 FCSB 2-1-5 9-16 7; 28 Go Ahead Eagles 2-1-5 6-14 7; 29 Feyenoord 2-0-6 11-15 6; 30 Basel 2-0-6 9-13 6; 31 Red Bull Salzburg 2-0-6 10-15 6; 32 Rangers 1-1-6 5-14 4; 33 Nice 1-0-7 7-15 3; 34 Utrecht 0-1-7 5-15 1; 35 Malmö FF 0-1-7 4-15 1; 36 Maccabi Tel Aviv 0-1-7 2-22 1. The league-phase match results were not read (the page text was truncated after matchday 2). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260225-ucl-2025-26-knockout-phase-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-25",
+  "effective": "2026-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "belgium",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "norway",
+    "portugal",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260225-ucl-2025-26-knockout-phase-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Champions League 2025-26 knockout phase play-offs (first legs 17-18 Feb 2026, second legs 24-25 Feb 2026), eight ties as printed. Monaco v Paris Saint-Germain: 17 Feb Stade Louis II Monaco 2-3 PSG; 25 Feb Parc des Princes PSG 2-2 Monaco; PSG won 5-4 on aggregate. Galatasaray v Juventus: 17 Feb Rams Park Galatasaray 5-2 Juventus; 25 Feb Juventus Stadium Juventus 3-2 Galatasaray after extra time; Galatasaray won 7-5 on aggregate. Benfica v Real Madrid: 17 Feb Estádio da Luz Benfica 0-1 Real Madrid; 25 Feb Bernabéu Real Madrid 2-1 Benfica; Real Madrid won 3-1. Borussia Dortmund v Atalanta: 17 Feb Westfalenstadion Dortmund 2-0 Atalanta; 25 Feb Stadio Atleti Azzurri d'Italia Atalanta 4-1 Dortmund; Atalanta won 4-3. Qarabağ v Newcastle United: 18 Feb Tofiq Bahramov Republican Stadium Qarabağ 1-6 Newcastle; 24 Feb St James' Park Newcastle 3-2 Qarabağ; Newcastle won 9-3. Club Brugge v Atlético Madrid: 18 Feb Jan Breydel Stadium Brugge 3-3 Atlético; 24 Feb Metropolitano Atlético 4-1 Brugge; Atlético won 7-4. Bodø/Glimt v Inter Milan: 18 Feb Aspmyra Stadion Bodø/Glimt 3-1 Inter; 24 Feb San Siro Inter 1-2 Bodø/Glimt; Bodø/Glimt won 5-2. Olympiacos v Bayer Leverkusen: 18 Feb Karaiskakis Stadium Olympiacos 0-2 Leverkusen; 24 Feb BayArena Leverkusen 0-0 Olympiacos; Leverkusen won 2-0. All eight second legs and aggregates read consistently in code (leg sums = printed aggregate). No penalty shoot-out printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260226-uecl-2025-26-knockout-phase-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-26",
+  "effective": "2026-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "armenia",
+    "bosnia-and-herzegovina",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "england",
+    "finland",
+    "italy",
+    "kosovo",
+    "netherlands",
+    "north-macedonia",
+    "poland",
+    "slovenia",
+    "switzerland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260226-uecl-2025-26-knockout-phase-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Conference League 2025-26 knockout phase play-offs (19 and 26 Feb 2026), eight ties as printed (home club first). KuPS 0-2 Lech Poznań (Tammelan Stadion, Tampere), Lech Poznań 1-0 KuPS (Poznań Stadium); Lech Poznań won 3-0. Noah 1-0 AZ (Vazgen Sargsyan Republican Stadium, Yerevan), AZ 4-0 Noah (AFAS Stadion, Alkmaar); AZ won 4-1. Zrinjski Mostar 1-1 Crystal Palace (Stadion pod Bijelim Brijegom, Mostar), Crystal Palace 2-0 Zrinjski Mostar (Selhurst Park); Crystal Palace won 3-1. Jagiellonia Białystok 0-3 Fiorentina (Stadion Miejski, Białystok), Fiorentina 2-4 Jagiellonia Białystok after extra time (Stadio Artemio Franchi); Fiorentina won 5-4 on aggregate. Shkëndija 0-1 Samsunspor (Toše Proeski Arena, Skopje), Samsunspor 4-0 Shkëndija (Samsun 19 Mayıs Stadium); Samsunspor won 5-0. Drita 2-3 Celje (Fadil Vokrri Stadium, Pristina), Celje 3-2 Drita (Stadion Z'dežele, Celje); Celje won 6-4. Sigma Olomouc 1-1 Lausanne-Sport (Andrův stadion, Olomouc), Lausanne-Sport 1-2 Sigma Olomouc (Stade de la Tuilière); Sigma Olomouc won 3-2. Omonia 0-1 Rijeka (GSP Stadium, Nicosia), Rijeka 3-1 Omonia (Stadion Rujevica); Rijeka won 4-1. No shoot-out printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260226-uel-2025-26-knockout-phase-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-26",
+  "effective": "2026-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "bulgaria",
+    "croatia",
+    "czech-republic",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "hungary",
+    "italy",
+    "norway",
+    "scotland",
+    "serbia",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260226-uel-2025-26-knockout-phase-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Europa League 2025-26 knockout phase play-offs (19 and 26 Feb 2026), eight ties as printed. Ludogorets Razgrad v Ferencváros: Huvepharma Arena Razgrad 2-1; Ferencváros Stadion Budapest Ferencváros 2-0 Ludogorets; Ferencváros won 3-2 on aggregate. Panathinaikos v Viktoria Plzeň: Olympic Stadium Athens 2-2; Doosan Arena Plzeň 1-1 after extra time; 3-3 on aggregate, Panathinaikos won 4-3 on penalties. Dinamo Zagreb v Genk: Maksimir 1-3; Cegeka Arena Genk 3-3 after extra time; Genk won 6-4. PAOK v Celta Vigo: Toumba Stadium 1-2; Balaídos 1-0; aggregate printed 1-3 (Celta Vigo won 3-1). Celtic v VfB Stuttgart: Celtic Park 1-4 (Stuttgart); MHPArena Stuttgart printed 0-1 (the leg orientation is not stated; the aggregate is 2-4 to Stuttgart); Stuttgart won 4-2 on aggregate. Fenerbahçe v Nottingham Forest: Şükrü Saracoğlu Stadium 0-3 (Forest); City Ground 1-2; Forest won 4-2 on aggregate (printed 2-4 from Fenerbahçe's side). Brann v Bologna: Brann Stadion Bergen 0-1; Stadio Renato Dall'Ara 1-0; Bologna won 2-0. Lille v Red Star Belgrade: Stade Pierre-Mauroy 0-1 (Red Star); Red Star Stadium Belgrade 0-2 after extra time (Lille); Lille won 2-1 on aggregate. Winners: Ferencváros, Panathinaikos, Genk, Celta Vigo, VfB Stuttgart, Nottingham Forest, Bologna, Lille. Only Ludogorets-Ferencváros, Dinamo Zagreb-Genk and Panathinaikos-Plzeň leg orientations are printed home-first; the rest follow the reader's summary and the aggregate. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260318-ucl-2025-26-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-03-18",
+  "effective": "2026-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "germany",
+    "italy",
+    "norway",
+    "portugal",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260318-ucl-2025-26-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Champions League 2025-26 round of 16 (first legs 10-11 Mar 2026, second legs 17-18 Mar 2026), eight ties as printed. Legs listed in the order and with the scores the reader returned; where a second-leg scoreline is printed with the away club first or the aggregate does not read home-first, the aggregate and the winner are the printed facts and the leg orientation is flagged. Not checked against a second source. Paris Saint-Germain v Chelsea: 11 Mar Parc des Princes 5-2; 17 Mar Stamford Bridge 0-3 (PSG won the leg); PSG won 8-2 on aggregate. Galatasaray v Liverpool: 10 Mar Rams Park 1-0; 18 Mar Anfield 0-4 (printed that way; Liverpool won the leg); Liverpool won 4-1. Real Madrid v Manchester City: 11 Mar Bernabéu 3-0; 17 Mar City of Manchester Stadium 1-2; Real Madrid won 5-1. Atalanta v Bayern Munich: 10 Mar Bergamo 1-6; 18 Mar Allianz Arena 1-4 (Bayern won 4-1); Bayern won 10-2. Newcastle United v Barcelona: 10 Mar St James' Park 1-1; 18 Mar Camp Nou 7-2 (Barcelona won); Barcelona won 8-3. Atlético Madrid v Tottenham Hotspur: 10 Mar Metropolitano 5-2; 18 Mar Tottenham Hotspur Stadium 3-2 (Tottenham won the leg, printed 2-3 from Atlético's side); Atlético won 7-5. Bodø/Glimt v Sporting CP: 11 Mar Aspmyra Stadion 3-0 (Bodø/Glimt); 17 Mar Estádio José Alvalade 5-0 after extra time (Sporting won the leg); Sporting won 5-3 on aggregate, no penalties. Bayer Leverkusen v Arsenal: 11 Mar BayArena 1-1; 17 Mar Emirates Stadium 2-0 (Arsenal); Arsenal won 3-1. Winners: PSG, Liverpool, Real Madrid, Bayern Munich, Barcelona, Atlético Madrid, Sporting CP, Arsenal. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260319-uecl-2025-26-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-03-19",
+  "effective": "2026-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "netherlands",
+    "poland",
+    "slovenia",
+    "spain",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260319-uecl-2025-26-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Conference League 2025-26 round of 16 (12 Mar and 19 Mar 2026), eight ties as printed (home club first, from the match sections; the page's summary table was cut). Lech Poznań 1-3 Shakhtar Donetsk (Poznań Stadium), Shakhtar Donetsk 1-2 Lech Poznań (Henryk Reyman Municipal Stadium, Kraków); Shakhtar won 4-3. AZ 2-1 Sparta Prague (AFAS Stadion), Sparta Prague 0-4 AZ (Stadion Letná); AZ won 6-1. Crystal Palace 0-0 AEK Larnaca (Selhurst Park), AEK Larnaca 1-2 Crystal Palace after extra time (AEK Arena - Georgios Karapatakis, Larnaca); Crystal Palace won 2-1. Fiorentina 2-1 Raków Częstochowa (Stadio Artemio Franchi), Raków Częstochowa 1-2 Fiorentina (Zagłębie Sports Park, Sosnowiec); Fiorentina won 4-2. Samsunspor 1-3 Rayo Vallecano (Samsun 19 Mayıs Stadium), Rayo Vallecano 0-1 Samsunspor (Campo de Fútbol de Vallecas); Rayo Vallecano won 3-2. Celje 0-4 AEK Athens (Stadion Z'dežele), AEK Athens 0-2 Celje (Agia Sophia Stadium); AEK Athens won 4-2. Sigma Olomouc 0-0 Mainz 05 (Andrův stadion), Mainz 05 2-0 Sigma Olomouc (Mewa Arena); Mainz 05 won 2-0. Rijeka 1-2 Strasbourg (Stadion Rujevica), Strasbourg 1-1 Rijeka (Stade de la Meinau); Strasbourg won 3-2. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260319-uel-2025-26-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-03-19",
+  "effective": "2026-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "denmark",
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "hungary",
+    "italy",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260319-uel-2025-26-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Europa League 2025-26 round of 16 (12 Mar and 18-19 Mar 2026), eight ties as printed (home club first in each leg, from the match reports). Ferencváros 2-0 Braga (Ferencváros Stadion), Braga 4-0 Ferencváros (18 Mar, Estádio Municipal, Braga); Braga won 4-2. Panathinaikos 1-0 Real Betis (Olympic Stadium), Real Betis 4-0 Panathinaikos (19 Mar, La Cartuja, Seville); Real Betis won 4-1. Genk 1-0 SC Freiburg (Cegeka Arena), SC Freiburg 5-1 Genk (19 Mar, Europa-Park Stadion); SC Freiburg won 5-2. Celta Vigo 1-1 Lyon (Balaídos), Lyon 0-2 Celta Vigo (19 Mar, Parc Olympique Lyonnais, Décines-Charpieu); Celta Vigo won 3-1. VfB Stuttgart 1-2 Porto (MHPArena), Porto 2-0 VfB Stuttgart (19 Mar, Estádio do Dragão); Porto won 4-1. Nottingham Forest 0-1 Midtjylland (City Ground), Midtjylland 1-2 Nottingham Forest after extra time (19 Mar, MCH Arena, Herning); 2-2 on aggregate, Nottingham Forest won 3-0 on penalties. Bologna 1-1 Roma (Stadio Renato Dall'Ara), Roma 3-4 Bologna after extra time (19 Mar, Stadio Olimpico); Bologna won 5-4. Lille 0-1 Aston Villa (Stade Pierre-Mauroy), Aston Villa 2-0 Lille (19 Mar, Villa Park); Aston Villa won 3-0. First-leg date 12 Mar for all eight; the page's summary says second legs on 18 and 19 March. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260415-ucl-2025-26-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-04-15",
+  "effective": "2026-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "germany",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260415-ucl-2025-26-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Champions League 2025-26 quarter-finals (first legs 7-8 Apr 2026, second legs 14-15 Apr 2026), four ties as printed. Legs listed in the order and with the scores the reader returned; where a second-leg scoreline is printed with the away club first or the aggregate does not read home-first, the aggregate and the winner are the printed facts and the leg orientation is flagged. Not checked against a second source. Paris Saint-Germain v Liverpool: 8 Apr Parc des Princes 2-0; 14 Apr Anfield 0-2 (PSG won the leg); PSG won 4-0 on aggregate. Real Madrid v Bayern Munich: 7 Apr Bernabéu 1-2; 15 Apr Allianz Arena 3-4 (Bayern won 4-3); Bayern won 6-4. Barcelona v Atlético Madrid: 8 Apr Camp Nou 0-2; 14 Apr Metropolitano 1-2 (the reader's summary says Barcelona won the second leg 2-1); Atlético won 3-2 on aggregate. Sporting CP v Arsenal: 7 Apr Estádio José Alvalade 0-1; 15 Apr Emirates Stadium 0-0; Arsenal won 1-0. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260416-uecl-2025-26-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-04-16",
+  "effective": "2026-04-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "netherlands",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260416-uecl-2025-26-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Conference League 2025-26 quarter-finals as printed (home club first). Shakhtar Donetsk 3-0 AZ (9 Apr, Henryk Reyman Municipal Stadium, Kraków), AZ 2-2 Shakhtar Donetsk (16 Apr, AFAS Stadion); Shakhtar won 5-2. Crystal Palace 3-0 Fiorentina (9 Apr, Selhurst Park), Fiorentina 2-1 Crystal Palace (16 Apr, Stadio Artemio Franchi); Crystal Palace won 4-2. Rayo Vallecano 3-0 AEK Athens (9 Apr, Campo de Fútbol de Vallecas), AEK Athens 3-1 Rayo Vallecano (16 Apr, Agia Sophia Stadium); Rayo Vallecano won 4-3. Mainz 05 2-0 Strasbourg (9 Apr, Mewa Arena), Strasbourg 4-0 Mainz 05 (16 Apr, Stade de la Meinau); Strasbourg won 4-2. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260416-uel-2025-26-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-04-16",
+  "effective": "2026-04-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "germany",
+    "italy",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260416-uel-2025-26-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Europa League 2025-26 quarter-finals as printed (home club first). Braga 1-1 Real Betis (8 Apr, Estádio Municipal), Real Betis 2-4 Braga (16 Apr, La Cartuja); Braga won 5-3. SC Freiburg 3-0 Celta Vigo (9 Apr, Europa-Park Stadion), Celta Vigo 1-3 SC Freiburg (16 Apr, Balaídos); SC Freiburg won 6-1. Porto 1-1 Nottingham Forest (9 Apr, Estádio do Dragão), Nottingham Forest 1-0 Porto (16 Apr, City Ground); Nottingham Forest won 2-1. Bologna 1-3 Aston Villa (9 Apr, Stadio Renato Dall'Ara), Aston Villa 4-0 Bologna (16 Apr, Villa Park); Aston Villa won 7-1. No extra time printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260506-ucl-2025-26-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-06",
+  "effective": "2026-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260506-ucl-2025-26-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Champions_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Champions League 2025-26 semi-finals as printed. Paris Saint-Germain v Bayern Munich: 28 Apr 2026 Parc des Princes 5-4 (PSG); 6 May Allianz Arena 1-1; PSG won 6-5 on aggregate, no extra time. Atlético Madrid v Arsenal: 29 Apr Metropolitano 1-1; 5 May Emirates Stadium 1-0 (Arsenal); Arsenal won 2-1. Final: 30 May 2026 Puskás Aréna, Budapest, PSG v Arsenal (see the final event). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260507-uecl-2025-26-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-07",
+  "effective": "2026-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260507-uecl-2025-26-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Conference League 2025-26 semi-finals as printed (home club first). Shakhtar Donetsk 1-3 Crystal Palace (30 Apr 2026, Henryk Reyman Municipal Stadium, Kraków), Crystal Palace 2-1 Shakhtar Donetsk (7 May, Selhurst Park); Crystal Palace won 5-2 on aggregate. Rayo Vallecano 1-0 Strasbourg (30 Apr, Campo de Fútbol de Vallecas), Strasbourg 0-1 Rayo Vallecano (7 May, Stade de la Meinau); Rayo Vallecano won 2-0. Final: 27 May 2026 Red Bull Arena, Leipzig (see the final event). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260507-uel-2025-26-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-07",
+  "effective": "2026-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "germany",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260507-uel-2025-26-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League_knockout_phase"
+  ],
+  "notes": "R-332: UEFA Europa League 2025-26 semi-finals as printed (home club first). Braga 2-1 SC Freiburg (30 Apr 2026, Estádio Municipal), SC Freiburg 3-1 Braga (7 May, Europa-Park Stadion); SC Freiburg won 4-3 on aggregate. Nottingham Forest 1-0 Aston Villa (30 Apr, City Ground), Aston Villa 4-0 Nottingham Forest (7 May, Villa Park); Aston Villa won 4-1. Final: 20 May 2026 Beşiktaş Stadium, Istanbul (see the final event). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260516-germany-bundesliga-2025-26-champions-fc-bayern-munchen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-16",
+  "effective": "2026-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260516-germany-bundesliga-2025-26-champions-fc-bayern-munchen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Bundesliga"
+  ],
+  "notes": "R-332: Bundesliga 2025-26: champions Bayern Munich (34th Bundesliga title, 35th German title). Season 22 August 2025 to 16 May 2026. Relegated: VfL Wolfsburg (via the play-off), 1. FC Heidenheim, FC St. Pauli. Relegation play-off: VfL Wolfsburg 1-2 SC Paderborn on aggregate (first leg 0-0; second leg at Paderborn 2-1 after extra time); Paderborn promoted. Top scorer Harry Kane (Bayern Munich) 36 goals. No points deduction printed. Page note: Bayern's DFB-Pokal win moved the Europa League place down to 6th and the Conference League place to 7th. Page read to character 100,000 of 194,881. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 Bayern Munich 28-5-1 122-36 89; 2 Borussia Dortmund 22-7-5 70-34 73; 3 RB Leipzig 20-5-9 66-47 65; 4 VfB Stuttgart 18-8-8 71-49 62; 5 TSG Hoffenheim 18-7-9 65-52 61; 6 Bayer Leverkusen 17-8-9 68-47 59; 7 SC Freiburg 13-8-13 51-57 47; 8 Eintracht Frankfurt 11-11-12 61-65 44; 9 FC Augsburg 12-7-15 45-61 43; 10 Mainz 05 10-10-14 44-53 40; 11 Union Berlin 10-9-15 44-58 39; 12 Borussia Mönchengladbach 9-11-14 42-53 38; 13 Hamburger SV 9-11-14 40-54 38; 14 1. FC Köln 7-11-16 49-63 32; 15 Werder Bremen 8-8-18 37-60 32; 16 VfL Wolfsburg 7-8-19 45-69 29; 17 1. FC Heidenheim 6-8-20 41-72 26; 18 FC St. Pauli 6-8-20 29-60 26. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260516-portugal-primeira-liga-2025-26-champions-porto",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-16",
+  "effective": "2026-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260516-portugal-primeira-liga-2025-26-champions-porto",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Primeira_Liga"
+  ],
+  "notes": "R-332: Primeira Liga 2025-26: champions Porto (31st title). Season 8 August 2025 to 16 May 2026. Relegated: Tondela and AVS. Relegation play-off: Torreense 0-2 Casa Pia on aggregate (20 May 2026 0-0; 28 May 2026 Casa Pia 2-0, goals Larrazabal 38' and Ofori 77'); Casa Pia stayed up. Top scorer Luis Suárez (Sporting CP) 28 goals. No points deduction printed. Head-to-head tiebreak notes printed: Arouca 4, Vitória de Guimarães 1; Estoril Praia 4, Alverca 1; Rio Ave 4, Santa Clara 1; Estrela da Amadora 6, Casa Pia 0. Page read to character 100,000 of 216,802. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 Porto 28-4-2 66-18 88; 2 Sporting CP 25-7-2 89-24 82; 3 Benfica 23-11-0 74-25 80; 4 Braga 16-11-7 64-36 59; 5 Famalicão 15-11-8 42-29 56; 6 Gil Vicente 13-11-10 47-38 50; 7 Moreirense 12-7-15 37-49 43; 8 Arouca 12-6-16 47-64 42; 9 Vitória de Guimarães 12-6-16 39-51 42; 10 Estoril Praia 10-9-15 54-57 39; 11 Alverca 10-9-15 35-52 39; 12 Rio Ave 8-12-14 35-57 36; 13 Santa Clara 9-9-16 32-41 36; 14 Nacional 9-7-18 37-45 34; 15 Estrela da Amadora 6-12-16 38-56 30; 16 Casa Pia 6-12-16 31-57 30; 17 Tondela 6-10-18 27-55 28; 18 AVS 3-12-19 27-67 21. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260517-france-ligue-1-2025-26-champions-paris-saint-germain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-17",
+  "effective": "2026-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260517-france-ligue-1-2025-26-champions-paris-saint-germain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1"
+  ],
+  "notes": "R-332: Ligue 1 2025-26: champions Paris Saint-Germain (14th Ligue 1 title). Season 15 August 2025 to 17 May 2026. Relegated: Nantes and Metz. Relegation play-off: Nice (16th) v Saint-Étienne, 0-0 then Nice 4-1, Nice won 4-1 on aggregate and both clubs stayed in their divisions as the reader returned it (Saint-Étienne as the Ligue 2 play-off winner). Top scorer Esteban Lepaul 21 goals. No points deduction printed. Page note: Lens, the Coupe de France winners, qualified for the Champions League through league position, so the Europa League place passed to 6th and the Conference League place to 7th. Page read to character 100,000 of 170,374. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 Paris Saint-Germain 24-4-6 74-29 76; 2 Lens 22-4-8 66-35 70; 3 Lille 18-7-9 52-37 61; 4 Lyon 18-6-10 53-40 60; 5 Marseille 18-5-11 63-45 59; 6 Rennes 17-8-9 59-50 59; 7 Monaco 16-6-12 60-54 54; 8 Strasbourg 15-8-11 58-47 53; 9 Toulouse 12-9-13 47-46 45; 10 Lorient 11-12-11 48-51 45; 11 Paris FC 11-11-12 47-50 44; 12 Brest 10-9-15 43-55 39; 13 Angers 9-9-16 29-48 36; 14 Le Havre 7-14-13 32-44 35; 15 Auxerre 8-10-16 34-44 34; 16 Nice 7-11-16 37-60 32; 17 Nantes 5-9-20 29-52 24; 18 Metz 3-8-23 32-76 17. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260517-netherlands-eredivisie-2025-26-champions-psv-eindhoven",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-17",
+  "effective": "2026-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260517-netherlands-eredivisie-2025-26-champions-psv-eindhoven",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Eredivisie"
+  ],
+  "notes": "R-332: Eredivisie 2025-26: champions PSV Eindhoven (27th title). Season 8 August 2025 to 17 May 2026. Relegated: NAC Breda and Heracles Almelo directly; Volendam (16th) to the relegation play-off (the infobox lists all three as relegated). European play-off final: Ajax 1-1 Utrecht after extra time on 24 May 2026, Ajax won 4-3 on penalties. Promotion/relegation play-off final: Willem II 1-2 Volendam on 20 May 2026 and Volendam 1-2 Willem II after extra time on 23 May 2026; the shoot-out is cut off on the page, so the result is not staged. Top scorer Ayase Ueda 25 goals. No points deduction printed. Page note: AZ (7th) took a Europa League league-phase place as KNVB Cup winners. Page read to character 100,000 of 210,691. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 PSV Eindhoven 27-3-4 101-45 84; 2 Feyenoord 19-8-7 70-44 65; 3 NEC 16-11-7 77-53 59; 4 Twente 15-13-6 59-40 58; 5 Ajax 14-14-6 62-41 56; 6 Utrecht 15-8-11 55-42 53; 7 AZ 14-10-10 58-51 52; 8 Heerenveen 14-9-11 57-53 51; 9 Groningen 14-6-14 49-45 48; 10 Sparta Rotterdam 12-7-15 40-62 43; 11 Fortuna Sittard 11-6-17 49-63 39; 12 Go Ahead Eagles 8-14-12 54-53 38; 13 Excelsior 10-8-16 43-56 38; 14 Telstar 9-10-15 49-55 37; 15 PEC Zwolle 9-10-15 44-71 37; 16 Volendam 8-8-18 35-55 32; 17 NAC Breda 6-11-17 35-58 29; 18 Heracles Almelo 5-4-25 35-85 19. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260520-europa-league-final-2025-26-freiburg-aston-villa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-20",
+  "effective": "2026-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260520-europa-league-final-2025-26-freiburg-aston-villa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_UEFA_Europa_League_final"
+  ],
+  "notes": "R-332: UEFA Europa League final 2025-26: SC Freiburg 0-3 Aston Villa, 20 May 2026, kick-off 21:00 local (22:00 UTC+3), Beşiktaş Stadium, Istanbul, attendance 37,324 (bid capacity 42,684 printed). No extra time or shoot-out. Half-time score not printed as a scoreline (goals at 41' and 45+3' fall before the break). Referee François Letexier (France); assistants Cyril Mugnier, Mehdi Rahmouni; fourth official Alejandro Hernández Hernández (Spain); reserve assistant José Enrique Naranjo Pérez; VAR Jérôme Brisard, assistant VAR Willy Delajod, support VAR Dennis Higler (Netherlands). Goals: Youri Tielemans 41', Emiliano Buendía 45+3', Morgan Rogers 58' (all Aston Villa). Yellow cards: Philipp Treu 5' (Freiburg); Matty Cash 21', Emiliano Buendía 15', John McGinn 84' (Villa); no reds. Player of the match Emiliano Buendía. Freiburg XI (manager Julian Schuster; captain Vincenzo Grifo; shirt numbers as printed): Noah Atubolu 1; Lukas Kübler 17 (off 73'); Matthias Ginter 28; Philipp Lienhart 3 (off 61'); Philipp Treu 29; Maximilian Eggestein 8; Nicolas Höfler 27 (off 61'); Jan-Niklas Beste 19 (off 86'); Johan Manzambi 44; Vincenzo Grifo 32 (off 73'); Igor Matanović 31. Freiburg substitutes: Max Rosenfelder and Lucas Höler 61'; Jordy Makengo and Derry Scherhant 73'; Christian Günter 86'. Unused: Florian Müller, Jannik Huth, Anthony Jung, Bruno Ogbus, Patrick Osterhage, Cyriaque Irié, Maximilian Philipp. Aston Villa XI (manager Unai Emery; captain John McGinn): Emiliano Martínez 23; Matty Cash 2; Ezri Konsa 4; Pau Torres 14 (off 88'); Lucas Digne 12 (off 81'); Victor Lindelöf 3 (off 66'); Youri Tielemans 8 (off 88'); John McGinn 7; Morgan Rogers 27; Emiliano Buendía 10 (off 81'); Ollie Watkins 11. Villa substitutes: Amadou Onana 66'; Ian Maatsen and Jadon Sancho 81'; Tyrone Mings and Douglas Luiz 88' (the page does not pair on and off beyond the minutes). Unused: Marco Bizot, James Wright, Andrés García, Harvey Elliott, Lamare Bogarde, Tammy Abraham, Leon Bailey. Route (knockout phase page; the final page's own route table is garbled and gives other round labels): Freiburg 7th in the league phase, round of 16 Genk 5-2, quarter-final Celta Vigo 6-1, semi-final Braga 4-3; Villa 2nd in the league phase, round of 16 Lille 3-0, quarter-final Bologna 7-1, semi-final Nottingham Forest 4-1. Villa won their first Europa League title and, the page says, their first trophy in 30 years; as winners they were drawn to play PSG in the 2026 Super Cup. Page text read to character 100,000 of 126,858. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260524-italy-serie-a-2025-26-champions-inter-milan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-24",
+  "effective": "2026-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260524-italy-serie-a-2025-26-champions-inter-milan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A"
+  ],
+  "notes": "R-332: Serie A 2025-26: champions Inter Milan (21st title). Season 23 August 2025 to 24 May 2026. Relegated: Cremonese, Hellas Verona, Pisa. Top scorer Lautaro Martínez (Inter Milan) 17 goals. No points deduction printed. Page note: Torino and Parma level on 45, Torino ahead on head-to-head goal difference (printed order Torino 12th, Parma 13th). European qualification as read: Inter Milan, Napoli, Roma, Como Champions League places by position; AC Milan Europa League league phase and Atalanta Conference League play-off round, with a page note about the Coppa Italia winners' place passing down (the reader's wording of that note is unclear and is not staged). Page read to character 100,000 of 213,497. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 Inter Milan 27-6-5 89-35 87; 2 Napoli 23-7-8 58-36 76; 3 Roma 23-4-11 59-31 73; 4 Como 20-11-7 65-29 71; 5 AC Milan 20-10-8 53-35 70; 6 Juventus 19-12-7 61-34 69; 7 Atalanta 15-14-9 51-36 59; 8 Bologna 16-8-14 49-46 56; 9 Lazio 14-12-12 41-40 54; 10 Udinese 14-8-16 45-48 50; 11 Sassuolo 14-7-17 46-50 49; 12 Torino 12-9-17 44-63 45; 13 Parma 11-12-15 28-46 45; 14 Cagliari 11-10-17 40-53 43; 15 Fiorentina 9-15-14 41-50 42; 16 Genoa 10-11-17 41-51 41; 17 Lecce 10-8-20 28-50 38; 18 Cremonese 8-10-20 32-57 34; 19 Hellas Verona 3-12-23 25-61 21; 20 Pisa 2-12-24 26-71 18. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260524-spain-la-liga-2025-26-champions-barcelona",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-24",
+  "effective": "2026-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260524-spain-la-liga-2025-26-champions-barcelona",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga"
+  ],
+  "notes": "R-332: La Liga 2025-26: champions Barcelona (29th title). Season 15 August 2025 to 24 May 2026. Relegated: Mallorca, Girona, Oviedo. Top scorer Kylian Mbappé (Real Madrid) 25 goals. No points deduction printed. Page notes: Real Sociedad and Espanyol level on 46 (Real Sociedad 10th, noted as Europa League league phase place as Copa del Rey winners); Sevilla, Alavés and Elche level on 43 (head-to-head points Sevilla 6, Alavés 5, Elche 3); Levante, Osasuna and Mallorca level on 42 (head-to-head points Levante 7, Osasuna 5, Mallorca 3). Qualification labels as printed: Barcelona, Real Madrid, Villarreal, Atlético Madrid Champions League; Real Betis (5th) as read; Celta Vigo Europa League league phase; Getafe Conference League play-off round. Page read to character 100,000 of 219,002. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Final table (club W-D-L GF-GA Pts): 1 Barcelona 31-1-6 95-36 94; 2 Real Madrid 27-5-6 77-35 86; 3 Villarreal 22-6-10 72-46 72; 4 Atlético Madrid 21-6-11 62-44 69; 5 Real Betis 15-15-8 59-48 60; 6 Celta Vigo 14-12-12 53-48 54; 7 Getafe 15-6-17 32-38 51; 8 Rayo Vallecano 12-14-12 41-44 50; 9 Valencia 13-10-15 46-55 49; 10 Real Sociedad 11-13-14 59-61 46; 11 Espanyol 12-10-16 43-55 46; 12 Athletic Bilbao 13-6-19 43-58 45; 13 Sevilla 12-7-19 46-60 43; 14 Alavés 11-10-17 44-56 43; 15 Elche 10-13-15 49-57 43; 16 Levante 11-9-18 47-61 42; 17 Osasuna 11-9-18 44-50 42; 18 Mallorca 11-9-18 47-57 42; 19 Girona 9-14-15 39-55 41; 20 Oviedo 6-11-21 26-60 29. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260527-conference-league-final-2025-26-crystal-palace-rayo-vallecano",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-27",
+  "effective": "2026-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260527-conference-league-final-2025-26-crystal-palace-rayo-vallecano",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_UEFA_Conference_League_final"
+  ],
+  "notes": "R-332: UEFA Conference League final 2025-26: Crystal Palace 1-0 Rayo Vallecano, 27 May 2026, kick-off 21:00 (UTC+2), Red Bull Arena, Leipzig, attendance 39,176. Half-time 0-0 (from the first-half statistics); no extra time or shoot-out is printed. Referee Maurizio Mariani (Italy); assistants Daniele Bindoni, Alberto Tegoni; fourth official Glenn Nyberg (Sweden); reserve assistant Mahbod Beigi; VAR Marco Di Bello, assistant VAR Daniele Chiffi, support VAR Ivan Bebek (Croatia). Goal: Jean-Philippe Mateta 51' (rebound after Adam Wharton's shot was saved by Augusto Batalla). Cards: Crystal Palace Adam Wharton 42', Yéremy Pino 74', Chadi Riad 82'; Rayo Vallecano Pathé Ciss 20', Isi Palazón 23', Unai López 48', Álvaro García 62', Nobel Mendy 85', Alfonso Espino 90+2'. Player of the match Adam Wharton. Crystal Palace XI (manager Oliver Glasner; captain Dean Henderson; shirt numbers as printed): Dean Henderson 1; Chadi Riad 34; Maxence Lacroix 5; Jaydee Canvot 23; Daniel Muñoz 2; Adam Wharton 20; Daichi Kamada 18; Tyrick Mitchell 3; Ismaïla Sarr 7; Jean-Philippe Mateta 14; Yéremy Pino 10. Palace substitutes: Jørgen Strand Larsen 76' (for Mateta), Evann Guessand 80' (for Pino). Unused: Remi Matthews, Walter Benítez, Nathaniel Clyne, Borna Sosa, Chris Richards, Rio Cardines, Jefferson Lerma, Will Hughes, Justin Devenny, Brennan Johnson. Rayo Vallecano XI (manager Iñigo Pérez; captain Óscar Valentín): Augusto Batalla 13; Andrei Rațiu 2; Florian Lejeune 24; Pep Chavarría 3; Jorge de Frutos 19; Óscar Valentín 23; Pathé Ciss 6; Unai López 17; Álvaro García 18; Isi Palazón 7; Alemão 9. Rayo substitutes: Nobel Mendy and Pedro Díaz 62' (for Valentín and Unai López, not paired); Sergio Camello and Alfonso Espino 70' (for de Frutos and Álvaro García); Ilias Akhomach 77' (for Palazón). Unused: Daniel Cárdenas, Adrián Molina, Iván Balliu, Óscar Trejo, Gerard Gumbau. Route (knockout phase page; the final page's own route tables interleave both clubs): Palace league phase 10th, play-off Zrinjski Mostar 3-1, round of 16 AEK Larnaca 2-1, quarter-final Fiorentina 4-2, semi-final Shakhtar Donetsk 5-2; Rayo league phase 5th (seeded), round of 16 Samsunspor 3-2, quarter-final AEK Athens 4-3, semi-final Strasbourg 2-0. Page text read to character 100,000 of 115,738. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260530-champions-league-final-2025-26-paris-saint-germain-arsenal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-30",
+  "effective": "2026-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260530-champions-league-final-2025-26-paris-saint-germain-arsenal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final"
+  ],
+  "notes": "R-332: UEFA Champions League final 2025-26: Paris Saint-Germain 1-1 Arsenal after extra time, PSG won 4-3 on penalties. 30 May 2026, kick-off 18:00 (UTC+2), Puskás Aréna, Budapest, attendance 61,035. Referee Daniel Siebert (Germany); assistants Jan Seidel, Rafael Foltyn; fourth official Sandro Schärer (Switzerland); reserve assistant Guadalupe Porras Ayuso (Spain); VAR Bastian Dankert, assistant VAR Robert Schröder, support VAR Carlos del Cerro Grande. Half-time not printed as a scoreline (first-half statistics: PSG 0, Arsenal 1). Goals: Kai Havertz 6' (Arsenal); Ousmane Dembélé 65' penalty (PSG; the page's text places the foul by Cristhian Mosquera on Khvicha Kvaratskhelia in the 61st minute, so its minute figures differ). No goals in extra time. Shoot-out as printed: PSG Gonçalo Ramos scored, Désiré Doué scored, Nuno Mendes saved by David Raya, Achraf Hakimi scored, Lucas Beraldo scored; Arsenal Viktor Gyökeres scored, Eberechi Eze missed, Declan Rice scored, Gabriel Martinelli scored, Gabriel over the bar. Cards: João Neves 90+6', Nuno Mendes 118' (PSG); Cristhian Mosquera 47', Bukayo Saka 54', Viktor Gyökeres 98', Declan Rice 103', manager Mikel Arteta 103' (Arsenal); no red cards. Player of the match Vitinha. PSG XI (manager Luis Enrique; captain Marquinhos; shirt numbers as printed): Matvey Safonov 39; Achraf Hakimi 2; Marquinhos 5; Willian Pacho 51; Nuno Mendes 25; João Neves 87; Vitinha 17; Fabián Ruiz 8; Désiré Doué 14; Ousmane Dembélé 10; Khvicha Kvaratskhelia 7. PSG substitutes on: Bradley Barcola 83', Gonçalo Ramos 90+6', Warren Zaïre-Emery 95', Lucas Beraldo 106', Illia Zabarnyi 106'; off: Kvaratskhelia 83', Dembélé 90+6', Fabián Ruiz 95', Marquinhos 106', Vitinha 106' (the page lists the two lists without pairing them). Unused: Lucas Chevalier, Renato Marin, Lucas Hernandez, Lee Kang-in, Senny Mayulu, Dro Fernández, Ibrahim Mbaye. Arsenal XI (manager Mikel Arteta; captain Martin Ødegaard): David Raya 1; Cristhian Mosquera 3; William Saliba 2; Gabriel Magalhães 6; Piero Hincapié 5; Declan Rice 41; Myles Lewis-Skelly 49; Bukayo Saka 7; Martin Ødegaard 8; Leandro Trossard 19; Kai Havertz 29. Arsenal substitutes on: Jurriën Timber 66', Viktor Gyökeres 67', Noni Madueke 83', Gabriel Martinelli 83', Eberechi Eze 91', Martín Zubimendi 91'; off: Mosquera 66', Ødegaard 67', Saka 83', Trossard 83', Lewis-Skelly 91', Havertz 91' (not paired on the page). Unused: Kepa Arrizabalaga, Riccardo Calafiori, Christian Nørgaard, Mikel Merino, Max Dowman, Gabriel Jesus. Route: Arsenal league phase first (8 wins from 8), round of 16 Bayer Leverkusen 3-1 aggregate, quarter-final Sporting CP 1-0, semi-final Atlético Madrid 2-1; PSG round of 16 Chelsea 8-2, quarter-final Liverpool 4-0, semi-final Bayern Munich 6-5, knockout play-off Monaco 5-4 (route read from the knockout page). Page text read to character 100,000 of 157,953. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ },
+ {
+  "id": "press-20260531-belgium-pro-league-2025-26-champions-club-brugge",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-31",
+  "effective": "2026-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260531-belgium-pro-league-2025-26-champions-club-brugge",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+  ],
+  "notes": "R-332: Belgian Pro League 2025-26: champions Club Brugge (20th title; by the Champions' play-offs). Season 25 July 2025 to 31 May 2026. Relegated (infobox): Dender EH, last of the relegation play-offs, who go into a promotion/relegation play-off (the article body says no club is relegated automatically). Top scorer Nicolò Tresoldi 19 goals. The three play-off tables are not marked as halved; the page text says the starting points of Club Brugge, Sint-Truiden, Gent, Mechelen (Champions' play-offs) and Westerlo, Antwerp (Europe play-offs) were rounded up (half of the regular-season points), and the relegation play-off teams start with their full regular-season points: the printed totals equal half the regular-season points (rounded up) plus 3W+D of the ten matches for the Champions' and Europe groups (checked in code, all equal), so the points rule is not applied to those two groups as 3W+D alone; the relegation group totals equal regular-season points plus 3W+D of its six matches. Union SG won the Belgian Cup, so the Europa League play-off place passed to Sint-Truiden (page note). Page read to character 100,000 of 210,427. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions = points unless noted, GF sum = GA sum, wins = losses, points in order). Regular season (club W-D-L GF-GA Pts): 1 Union SG 19-9-2 50-17 66; 2 Club Brugge 20-3-7 59-36 63; 3 Sint-Truiden 18-3-9 47-35 57; 4 Gent 13-6-11 49-43 45; 5 Mechelen 12-9-9 39-37 45; 6 Anderlecht 12-8-10 43-39 44; 7 Genk 11-9-10 46-47 42; 8 Standard Liège 11-7-12 27-35 40; 9 Westerlo 10-9-11 36-40 39; 10 Antwerp 9-8-13 31-32 35; 11 Charleroi 9-7-14 38-42 34; 12 OH Leuven 9-7-14 32-43 34; 13 Zulte Waregem 8-8-14 38-47 32; 14 Cercle Brugge 7-10-13 39-47 31; 15 La Louvière 6-13-11 30-37 31; 16 Dender EH 3-10-17 24-51 19. Champions' play-offs (points halved, rounded up) (club W-D-L GF-GA Pts): 1 Club Brugge 8-1-1 32-9 57; 2 Union SG 6-2-2 16-10 53; 3 Sint-Truiden 4-2-4 14-11 43; 4 Anderlecht 3-2-5 16-23 33; 5 Gent 0-6-4 4-14 29; 6 Mechelen 1-3-6 9-24 29. Europe play-offs (points halved, rounded up) (club W-D-L GF-GA Pts): 1 Genk 4-5-1 11-6 38; 2 Standard Liège 5-2-3 17-11 37; 3 Charleroi 5-2-3 12-8 34; 4 Westerlo 4-1-5 14-17 33; 5 Antwerp 4-1-5 12-16 31; 6 OH Leuven 1-3-6 9-17 23. Relegation play-offs (starting points not halved; P = 6) (club W-D-L GF-GA Pts): 1 Zulte Waregem 5-1-0 15-6 48; 2 Cercle Brugge 3-1-2 14-11 41; 3 La Louvière 1-0-5 5-13 34; 4 Dender EH 2-0-4 7-11 25. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+ }
+]
