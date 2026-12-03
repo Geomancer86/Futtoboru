@@ -1,0 +1,354 @@
+[
+ {
+  "id": "pafos-fc",
+  "name": "Pafos",
+  "fullName": "Pafos Football Club",
+  "country": "cyprus",
+  "origin": "merger",
+  "founded": 2014,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pafos_FC"
+  ],
+  "notes": "R-326: page prints founded 10 June 2014 in Paphos by the merger of AEP Paphos and AEK Kouklia; no former names printed. Second Division runners-up and promoted 2014-15, relegated 2015-16, back 2016-17; Total Sports Investments took the club over in 2017. Cypriot Cup 2023-24 (3-0 v Omonia in the final, first major trophy) and 2025-26; first Cypriot First Division title 2024-25. Colours blue, white and gold; nicknames not printed. Home ground Stelios Kyriakides Stadium, capacity 9,300 (infobox) or 9,394 (lead), opening year not printed; Alphamega Stadium (10,830) used in Europe. First 100,000 of 122,972 characters read."
+ },
+ {
+  "id": "rks-rakow-czestochowa",
+  "name": "Raków Częstochowa",
+  "fullName": "Robotniczy Klub Sportowy Raków Częstochowa Spółka Akcyjna",
+  "country": "poland",
+  "origin": "other",
+  "founded": 1921,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rak%C3%B3w_Cz%C4%99stochowa"
+  ],
+  "notes": "R-326: page prints founded 15 March 1921 in the village of Raków (a district of Częstochowa from 1928) as Racovia; dissolved 1925 for lack of registration, reactivated 1927 as a workers sports club (Robotniczy Klub Sportowy Raków) under the Polish Socialist Party and backed by a Częstochowa steelworks; nickname Medaliki; colours not printed. Polish Cup final 1967 lost to Wisła Kraków; I liga winners 2018-19 (first Ekstraklasa since 21 years); Ekstraklasa 2022-23 (runners-up 2020-21, 2021-22, 2024-25); Polish Cup 2020-21 and 2021-22 (runners-up 1966-67, 2022-23, 2025-26); Super Cup 2021, 2022. Ground Miejski Stadion Piłkarski Raków, capacity 5,500, opening year not printed. First 100,000 of 117,106 characters read.",
+  "nameHistory": [
+   {
+    "name": "Racovia",
+    "from": 1921,
+    "to": 1925,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rak%C3%B3w_Cz%C4%99stochowa"
+    ]
+   },
+   {
+    "name": "Robotniczy Klub Sportowy Raków",
+    "from": 1927,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Rak%C3%B3w_Cz%C4%99stochowa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gks-piast-gliwice",
+  "name": "Piast Gliwice",
+  "fullName": "Gliwicki Klub Sportowy Piast",
+  "country": "poland",
+  "origin": "other",
+  "founded": 1945,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piast_Gliwice"
+  ],
+  "notes": "R-326: page prints founded 18 June 1945 (place not printed beyond Gliwice) by Poles forced out of former eastern Poland; nickname Piastunki; blue and red. The page lists 21 names from KS Piast Gliwice (1945) through Stal, Bumar and Bojków variants to GKS Piast Gliwice (1996); 1949 five local teams merged; 1964 merger with GKS Gliwice. Ekstraklasa 2018-19 (runners-up 2015-16), I liga 2011-12, Polish Cup runners-up 1977-78 and 1982-83. Ground Piotr Wieczorek Stadium, capacity 9,913 (infobox) or 10,000 (text), opened 2011.",
+  "nameHistory": [
+   {
+    "name": "KS Piast Gliwice",
+    "from": 1945,
+    "to": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   },
+   {
+    "name": "ZKS Stal Gliwice",
+    "from": 1949,
+    "to": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   },
+   {
+    "name": "GKS Piast Gliwice",
+    "from": 1964,
+    "to": 1983,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   },
+   {
+    "name": "KS Bumar Gliwice",
+    "from": 1990,
+    "to": 1991,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   },
+   {
+    "name": "KS Bojków Gliwice",
+    "from": 1995,
+    "to": 1995,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   },
+   {
+    "name": "GKS Piast Gliwice",
+    "from": 1996,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Piast_Gliwice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crusaders-fc",
+  "name": "Crusaders",
+  "fullName": "Crusaders Football Club",
+  "country": "ireland",
+  "origin": "other",
+  "founded": 1898,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crusaders_F.C."
+  ],
+  "notes": "R-326: page prints founded 1898 (exact date unknown) in north Belfast, first meeting believed at 182 North Queen Street; Thomas Palmer suggested the name; no former names printed. Joined the Irish Intermediate League in 1921 (won it nine times), elected to the senior Irish League in 1949 after Belfast Celtic withdrew. Irish League titles 1972-73, 1975-76, 1995, 1997, 2014-15, 2015-16, 2017-18; Irish Cup 1967, 1968, 2009, 2019, 2022, 2023; League Cup twice (2011-12 named). Red and black; nicknames The Crues, The Hatchetmen. Ground Seaview, capacity 3,383, officially opened 3 September 1921. First 100,000 of 160,077 characters read. Northern Ireland is staged under country ireland, as for the other Irish League clubs."
+ },
+ {
+  "id": "the-new-saints-fc",
+  "name": "The New Saints",
+  "fullName": "The New Saints of Oswestry Town & Llansantffraid Football Club",
+  "country": "wales",
+  "origin": "other",
+  "founded": 1959,
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_New_Saints_F.C."
+  ],
+  "notes": "R-326: page prints founded 1959 as Llansantffraid F.C. for the border village of Llansantffraid-ym-Mechain; Total Network Solutions Llansantffraid from 1997 (sponsor deal), a merger with Oswestry Town approved 2003, renamed The New Saints in 2006 when the sponsor was taken over. Promoted to the League of Wales 1992-93; Welsh Cup 1995-96 and 2004-05 (double). Welsh Premier / Cymru Premier titles 2004-05 to 2006-07, 2009-10, 2011-12 to 2018-19, 2021-22 to 2024-25 and 2025-26 as the page lists them (the page conflicts on the title count: lead 18, text \"14th title in seventeen seasons\"). Nicknames The Saints, TNS; colours not printed. Ground Park Hall, Oswestry, Shropshire (England), capacity 3,000; opening year not printed. First 100,000 of 161,698 characters read.",
+  "nameHistory": [
+   {
+    "name": "Llansantffraid",
+    "from": 1959,
+    "to": 1997,
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_New_Saints_F.C."
+    ]
+   },
+   {
+    "name": "Total Network Solutions",
+    "from": 1997,
+    "to": 2006,
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_New_Saints_F.C."
+    ]
+   },
+   {
+    "name": "The New Saints",
+    "from": 2006,
+    "sources": [
+     "https://en.wikipedia.org/wiki/The_New_Saints_F.C."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pfc-beroe-stara-zagora",
+  "name": "Beroe",
+  "fullName": "Professional Football Club Beroe Stara Zagora",
+  "country": "bulgaria",
+  "origin": "other",
+  "founded": 1916,
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora"
+  ],
+  "notes": "R-326: page prints founded 6 May 1916 as Vereya (infobox) while the history section gives 4 May 1924 as Beroya after a merger of Borislav and Rekord; Udarnik and Botev after the 1940s (years not printed), Beroe restored in 1959. First League 1985-86, Bulgarian Cup 2009-10 and 2012-13, Supercup 2013; Second League nine times; Balkans Cup four times. Joint-stock company 2008; CRD Sport bought 100% of the shares in 2023. Green and white; nicknames The Greens, Beroe Juniors. Ground Stadion Beroe, capacity 12,000 (infobox) or 12,128 (intro), built 1959. First 100,000 of 148,903 characters read.",
+  "nameHistory": [
+   {
+    "name": "Vereya",
+    "from": 1916,
+    "to": 1924,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora"
+    ]
+   },
+   {
+    "name": "Beroya",
+    "from": 1924,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora"
+    ]
+   },
+   {
+    "name": "Beroe",
+    "from": 1959,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cork-city-fc",
+  "name": "Cork City",
+  "fullName": "Cork City Football Club",
+  "country": "ireland",
+  "origin": "other",
+  "founded": 1984,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cork_City_F.C."
+  ],
+  "notes": "R-326: page prints founded and elected to the League of Ireland in 1984 (1984-85) after the 1982 bankruptcy of Cork United; the page says the present club is not the first to use the name Cork City (1920s sides, Cork City F.C. 1938-40); no former names printed except Cork City FORAS Co-op for 2010. Premier Division 1992-93, 2005, 2017; First Division 2011, 2022, 2024, 2026; FAI Cup 1998, 2007, 2016, 2017; League Cup 1987-88, 1994-95, 1998-99; Setanta Sports Cup 2008. Examinership 2008-09 and the holding company wound up in 2010, then the supporters trust FORAS. Green and white with red trim; nickname The Rebel Army. Ground Turners Cross from 1986, capacity 7,485 (infobox) or 7,365 (stadium section), opening year not printed. First 100,000 of 204,130 characters read."
+ },
+ {
+  "id": "sligo-rovers-fc",
+  "name": "Sligo Rovers",
+  "fullName": "Sligo Rovers Football Club",
+  "country": "ireland",
+  "origin": "other",
+  "founded": 1928,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sligo_Rovers_F.C."
+  ],
+  "notes": "R-326: page prints founded 17 September 1928 (place not stated beyond Sligo) from the merger of two junior sides, Sligo Town and Sligo Blues; Leinster Senior League 1933-34, joined the League of Ireland in 1934; league titles 1936-37, 1976-77, 2012; First Division 1993-94 and 2005; FAI Cup 1982-83, 1993-94, 2010, 2011, 2013; League Cup 1997-98 and 2010; Setanta Sports Cup 2014. Dismissed from the league in 1962 and readmitted a year later. Red with white sleeve uppers; nickname The Bit O'Red. Ground The Showgrounds, capacity 5,500 (3,873 seated), played there since the start, opening year not printed. First 100,000 of 209,260 characters read."
+ },
+ {
+  "id": "st-patricks-athletic-fc",
+  "name": "St Patrick's Athletic",
+  "fullName": "St Patrick's Athletic Football Club",
+  "country": "ireland",
+  "origin": "other",
+  "founded": 1929,
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Patrick%27s_Athletic_F.C."
+  ],
+  "notes": "R-326: page prints founded May 1929 (infobox 1929; place not stated, originally played in Phoenix Park) in Inchicore, Dublin area; Leinster Senior League titles before joining the League of Ireland in 1951-52 and winning it at the first attempt. League titles dated 1951-52, 1954-55, 1955-56, 1990, 1996, 1998, 1999, 2013 (the lead says nine, the ninth not printed); FAI Cup 1959, 1961, 2014, 2021, 2023; League Cup 2015 and 2016 dated. Red and white; nicknames Saints, The Athletic, Red Army, Super Saints. Ground Richmond Park, capacity 5,500 (2,800 seated), moved there in 1939, opening year not printed. First 100,000 of 298,344 characters read."
+ },
+ {
+  "id": "ael-limassol",
+  "name": "AEL Limassol",
+  "fullName": "Athlitiki Enosi Lemesou",
+  "country": "cyprus",
+  "origin": "other",
+  "founded": 1930,
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEL_Limassol"
+  ],
+  "notes": "R-326: page prints founded 4 October 1930 (place not stated beyond Limassol), first president Stavros Pittas; first match January 1931 (6-1 v PSC); founding member of the Cypriot First Division in 1934; Cypriot First Division 1940-41, 1952-53, 1954-55, 1955-56, 1967-68, 2011-12 (after a 44-year wait, Pambos Christodoulou hired 2011); Second Division 1996-97; Cypriot Cup 1938-39, 1939-40, 1947-48, 1984-85, 1986-87, 1988-89, 2018-19; Super Cup 1953, 1968, 1985, 2015. The 2014 title decider against APOEL was abandoned after firecrackers hit an APOEL player and APOEL was later awarded the title. Colours not printed; nicknames Blue-yellows and The Lions. Ground Alphamega Stadium, capacity 10,830 (infobox) or 10,700 seats, first match there 23 December 2022 (AEL v Olympiakos 2-0). First 100,000 of 177,894 characters read."
+ },
+ {
+  "id": "acs-sepsi-osk",
+  "name": "Sepsi OSK",
+  "fullName": "Asociația Club Sportiv Sepsi OSK Sfântu Gheorghe",
+  "country": "romania",
+  "origin": "other",
+  "founded": 2011,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sepsi_OSK"
+  ],
+  "notes": "R-326: page prints founded 2011 by László Diószegi and Dávid Kertész in Sfântu Gheorghe, Covasna County (founding place not stated beyond that); no former names printed. Liga V Covasna 2011-12, Liga IV 2013-14, Liga III 2015-16, Liga II runners-up 2016-17 and 2025-26; Cupa României 2021-22 and 2022-23 (runners-up 2019-20, lost 1-0 to FCSB); Supercupa 2022 and 2023. Red and white; nicknames The Red and Whites, The Székelys. Ground Sepsi Arena, capacity 8,400 (infobox), moved there in 2021. First 100,000 of 149,231 characters read."
+ },
+ {
+  "id": "afc-hermannstadt",
+  "name": "Hermannstadt",
+  "fullName": "Asociația Fotbal Club Hermannstadt",
+  "country": "romania",
+  "origin": "other",
+  "founded": 2015,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Hermannstadt"
+  ],
+  "notes": "R-326: page prints founded 29 July 2015 in Sibiu (founding place not stated beyond that), to continue football in Sibiu which the page traces to 1913; infobox says dissolved 1 August 2026; no former names printed. Liga IV Sibiu 2015-16, Liga III 2016-17, Liga II runners-up 2017-18 and 2021-22; Cupa României finals lost 0-2 to Universitatea Craiova (2018) and 2-3 to CFR Cluj (2025); relegated from Liga I in 2025-26 (14th). Colours not printed; nicknames The Red and Blacks, The Sibiu People. Ground Municipal (Sibiu Municipal Stadium), capacity 12,363, a new stadium inaugurated in 2022. First 100,000 of 107,255 characters read."
+ },
+ {
+  "id": "fc-corvinul-hunedoara",
+  "name": "Corvinul Hunedoara",
+  "fullName": "Asociația Club Sportiv FC Corvinul Hunedoara 1921",
+  "country": "romania",
+  "origin": "other",
+  "founded": 1921,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Corvinul_Hunedoara"
+  ],
+  "notes": "R-326: page prints founded 1921 in Hunedoara as Fero Sport Hunedoara, linked to the iron works; later names include Uzinele de Fier, Iancu Corvin, Metalul, Energia, Siderurgistul, FC Corvinul (1975), Corvinul 2005, FC Hunedoara, CS Hunedoara and CS Corvinul 1921 Hunedoara (2022); adopted the Corvinul name in 1958 as the history text says. Liga I best finish 3rd in 1981-82; 1982-83 UEFA Cup run; relegated 1992, excluded in 2004, successor clubs used its colours until the brand was reacquired in 2021. Cupa României 2023-24; Supercupa runners-up 2024; Liga II 2025-26 (promoted for 2026-27). Nicknames include Corbii and Oțelarii; colours white and blue (successor clubs used them). Ground Complexul Sportiv Corvinul (Michael Klein Stadium), capacity 16,500, opened 2 May 1960. First 100,000 of 155,984 characters read.",
+  "nameHistory": [
+   {
+    "name": "Fero Sport Hunedoara",
+    "from": 1921,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Corvinul_Hunedoara"
+    ]
+   },
+   {
+    "name": "Corvinul Hunedoara",
+    "from": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Corvinul_Hunedoara"
+    ]
+   },
+   {
+    "name": "FC Corvinul",
+    "from": 1975,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Corvinul_Hunedoara"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mjallby-aif",
+  "name": "Mjällby",
+  "fullName": "Mjällby Allmänna Idrottsförening",
+  "country": "sweden",
+  "origin": "other",
+  "founded": 1939,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mj%C3%A4llby_AIF"
+  ],
+  "notes": "R-326: page prints founded 1 April 1939 in Hällevik, Mjällby parish, Sölvesborg Municipality, by local football fans; no former names printed. First Allsvenskan season 1980 (relegated after one), Superettan 2009 and 2019, Division 1 Södra 2018; Allsvenskan champions 2025 (first title, three matches to spare); Svenska Cupen 2025-26 (2-1 v Hammarby in the final; runners-up 2022-23). Yellow and black; nicknames Maif. Ground Strandvallen, capacity 6,750 (infobox) or 7,000 (text), built 1953."
+ },
+ {
+  "id": "aris-limassol-fc",
+  "name": "Aris Limassol",
+  "fullName": "Aris Limassol Football Club",
+  "country": "cyprus",
+  "origin": "other",
+  "founded": 1930,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aris_Limassol_FC"
+  ],
+  "notes": "R-326: page prints founded 3 October 1930 (place not stated beyond Limassol); founder member of the Cyprus Football Association and in the first five First Division seasons; stopped in 1939 for money reasons and returned in 1952 in the Second Division. Second Division 1953-54, 1955-56, 1993-94, 2010-11, 2012-13; Cypriot Cup runners-up 1988-89; Belarusian investor Vladimir Fedorov took over in 2021; First Division champions 2022-23 (first title); Super Cup 2023; Europa League group stage 2023-24. Green, black and white; nickname The Light Brigade. Ground Alphamega Stadium, capacity 11,000 (opening year not printed; the AEL Limassol page gives the first match there as 23 December 2022)."
+ },
+ {
+  "id": "tsv-hartberg",
+  "name": "Hartberg",
+  "fullName": "Turn- und Sportverein Hartberg",
+  "country": "austria",
+  "origin": "other",
+  "founded": 1946,
+  "sources": [
+   "https://en.wikipedia.org/wiki/TSV_Hartberg"
+  ],
+  "notes": "R-326: page prints founded 29 April 1946 (place not stated beyond Hartberg, Styria); officially TSV Egger Glas Hartberg for sponsorship; no former names printed. Styrian Landesliga from 1978; Austrian Cup round of 16 in 1986-87 and quarter-finals in 1988-89 (lost on penalties to SV Austria Salzburg); Regionalliga Mitte 1995-96, 1998-99, 2005-06, 2016-17; Regionalliga Ost 2008-09; Second Division runners-up 2017-18 and first Bundesliga promotion; fifth in 2019-20 and a Europa League qualifying tie lost to Piast Gliwice. No cup title printed. Blue and white. Ground Profertil Arena Hartberg, capacity 5,024 (infobox), 4,500 (lead) or 6,000 after the 2006 expansion (the page does not reconcile them), opening year not printed."
+ },
+ {
+  "id": "wolfsberger-ac",
+  "name": "Wolfsberger AC",
+  "fullName": "Wolfsberger Athletik Club",
+  "country": "austria",
+  "origin": "other",
+  "founded": 1931,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfsberger_AC"
+  ],
+  "notes": "R-326: page prints founded 1931 by five men (place not stated beyond Wolfsberg, Carinthia); sponsor name Riegler & Zechmeister Pellets WAC (RZ Pellets WAC from 2014-15); WAC/St. Andrä in a joint venture with SK St. Andrä 2007-2012. Promoted to the second-tier Regional League in 1968; reactivated Regional League founder member 1994, relegated 2001-02; 2. Liga 2011-12 and Bundesliga promotion; 2018-19 third and Europa League group stage 2019-20; Austrian Cup 2024-25 and fourth in the Bundesliga. Colours not printed. Ground Lavanttal-Arena, Wolfsberg, capacity 7,300, opening year not printed. Austrian Cup 2024-25 is dated as the page prints it.",
+  "nameHistory": [
+   {
+    "name": "WAC/St. Andrä",
+    "from": 2007,
+    "to": 2012,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wolfsberger_AC"
+    ]
+   }
+  ]
+ }
+]

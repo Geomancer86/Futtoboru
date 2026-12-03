@@ -1,0 +1,170 @@
+[
+ {
+  "id": "stelios-kyriakides-stadium-paphos",
+  "name": "Stelios Kyriakides Stadium",
+  "description": "Home ground of Pafos in Paphos; capacity 9,300 in the infobox and 9,394 in the lead text (opening year not printed).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pafos_FC"
+  ],
+  "notes": "R-326: club page; no opening year or coordinates printed. The club uses Alphamega Stadium (10,830) for European ties.",
+  "capacity": 9300
+ },
+ {
+  "id": "miejski-stadion-pilkarski-rakow-czestochowa",
+  "name": "Miejski Stadion Piłkarski Raków",
+  "description": "Home ground of Raków Częstochowa; capacity 5,500 as printed (opening year not printed).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rak%C3%B3w_Cz%C4%99stochowa"
+  ],
+  "notes": "R-326: club page; the history text mentions a Raków municipal stadium with an athletics track built in 1951-1955 but does not say it is the present ground.",
+  "capacity": 5500
+ },
+ {
+  "id": "piotr-wieczorek-stadium-gliwice",
+  "name": "Piotr Wieczorek Stadium",
+  "description": "Home ground of Piast Gliwice, a 10,000-seat venue opened in 2011 as the page says; capacity 9,913 in the infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piast_Gliwice"
+  ],
+  "notes": "R-326: club page; the name history lists more names than staged (only some with years shown).",
+  "capacity": 9913,
+  "opened": 2011
+ },
+ {
+  "id": "seaview-belfast",
+  "name": "Seaview",
+  "description": "Home ground of Crusaders in north Belfast, officially opened on 3 September 1921; capacity 3,383 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crusaders_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 3383,
+  "opened": 1921
+ },
+ {
+  "id": "park-hall-oswestry",
+  "name": "Park Hall",
+  "description": "Home ground of The New Saints at Oswestry, Shropshire, just over the border from Wales; capacity 3,000 (all seated) as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_New_Saints_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read. The club played at the Recreation Ground in Llansantffraid in its first years.",
+  "capacity": 3000
+ },
+ {
+  "id": "stadion-beroe-stara-zagora",
+  "name": "Stadion Beroe",
+  "description": "Home ground of Beroe in Stara Zagora, built in 1959; capacity 12,000 in the infobox and 12,128 in the introduction.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 12000,
+  "opened": 1959
+ },
+ {
+  "id": "turners-cross-cork",
+  "name": "Turners Cross",
+  "description": "Home ground of Cork City in Cork since 1986 as the page says; capacity 7,485 in the infobox and 7,365 in the stadium section (opening year not printed).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cork_City_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 7485
+ },
+ {
+  "id": "the-showgrounds-sligo",
+  "name": "The Showgrounds",
+  "description": "Home ground of Sligo Rovers in Sligo, used since the club began; capacity 5,500 (3,873 seated) as printed, opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sligo_Rovers_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 5500
+ },
+ {
+  "id": "richmond-park-dublin",
+  "name": "Richmond Park",
+  "description": "Home ground of St Patrick's Athletic in Inchicore, Dublin, used since 1939 as the page says; capacity 5,500 (2,800 seated), opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Patrick%27s_Athletic_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 5500
+ },
+ {
+  "id": "alphamega-stadium-limassol",
+  "name": "Alphamega Stadium",
+  "description": "Home ground of AEL Limassol in Limassol; capacity 10,830 in the infobox and 10,700 seats in the stadium section; first match there on 23 December 2022 (AEL 2-0 Olympiakos). The page does not say the opening year directly.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEL_Limassol"
+  ],
+  "notes": "R-326: club page; the opening year is taken from the first match date printed; no coordinates read. Apollon Limassol shares the ground per other sources, not read here.",
+  "capacity": 10830,
+  "opened": 2022
+ },
+ {
+  "id": "sepsi-arena-sfantu-gheorghe",
+  "name": "Sepsi Arena",
+  "description": "Home ground of Sepsi OSK in Sfântu Gheorghe, the club moved there in 2021 as the page says; capacity 8,400 in the infobox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sepsi_OSK"
+  ],
+  "notes": "R-326: club page; the opening year is the year the page gives for the move; no coordinates read.",
+  "capacity": 8400,
+  "opened": 2021
+ },
+ {
+  "id": "stadionul-municipal-sibiu",
+  "name": "Stadionul Municipal",
+  "description": "Home ground of Hermannstadt in Sibiu; capacity 12,363 as printed; the page says the new stadium was inaugurated in 2022.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Hermannstadt"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 12363,
+  "opened": 2022
+ },
+ {
+  "id": "michael-klein-stadium-hunedoara",
+  "name": "Michael Klein Stadium",
+  "description": "Home ground of Corvinul Hunedoara (Complexul Sportiv Corvinul), opened on 2 May 1960 as the page says; capacity 16,500 with 3,000 seated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Corvinul_Hunedoara"
+  ],
+  "notes": "R-326: club page; a second ground, Petre Libardi Stadium (15,500), is listed without an opening year; no coordinates read.",
+  "capacity": 16500,
+  "opened": 1960
+ },
+ {
+  "id": "strandvallen-hallevik",
+  "name": "Strandvallen",
+  "description": "Home ground of Mjällby in Hällevik, built in 1953; capacity 6,750 in the infobox and 7,000 in the body text.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mj%C3%A4llby_AIF"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 6750,
+  "opened": 1953
+ },
+ {
+  "id": "profertil-arena-hartberg",
+  "name": "Profertil Arena Hartberg",
+  "description": "Home ground of TSV Hartberg; capacity 5,024 in the infobox, 4,500 in the lead and 6,000 after the 2006 expansion as the page prints (not reconciled); opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/TSV_Hartberg"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 5024
+ },
+ {
+  "id": "lavanttal-arena-wolfsberg",
+  "name": "Lavanttal-Arena",
+  "description": "Home ground of Wolfsberger AC in Wolfsberg, Carinthia; capacity 7,300 as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolfsberger_AC"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 7300
+ }
+]
