@@ -67,11 +67,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private final double[] lastVy = new double[MAX_MEN];
     private final long[] lastMotionTick = new long[MAX_MEN];
     private double cold;
+    private final AtmosphereEmitters atmosphere;
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_EVENTS);
         this.view = view;
         this.interpolation = interpolation;
+        this.atmosphere = new AtmosphereEmitters(view);
         Arrays.fill(breathSlot, Long.MIN_VALUE);
         Arrays.fill(lastMotionTick, Long.MIN_VALUE);
     }
@@ -85,8 +87,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             readTick(on && live);
         }
         cold = coldness(view.kickOff(), view.surface(), view.wetness());
-        if (on && live && cold > 0) {
+        // E-03: with an atmosphere context the era table also has a say over breath; none = the old, ungated look
+        boolean breathAllowed = view.atmosphere() == null || AtmosphereEmitters.allowed(view, AtmosphereEmitters.BREATH);
+        if (on && live && cold > 0 && breathAllowed) {
             breathe();
+        }
+        if (on && live) {
+            atmosphere.emit();
         }
     }
 
@@ -291,6 +298,11 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             default:
                 return 0;
         }
+    }
+
+    /** The pipe haze, ember and flare sources of this match (tests). */
+    public AtmosphereEmitters atmosphere() {
+        return atmosphere;
     }
 
     /** The coldness of the last frame (tests). */

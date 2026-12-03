@@ -76,6 +76,14 @@ public final class MatchViewer {
     public void setAtmosphere(AtmosphereContext atmosphere) {
         this.atmosphere = atmosphere;
         frame.setExhibition(atmosphere != null && atmosphere.exhibition() != null);
+        frame.setAtmosphere(atmosphere, frame.atmosphereEra());
+    }
+
+    /** E-03: as above, with the era table the haze, embers and flares ask. */
+    public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
+        this.atmosphere = atmosphere;
+        frame.setExhibition(atmosphere != null && atmosphere.exhibition() != null);
+        frame.setAtmosphere(atmosphere, era);
     }
 
     public AtmosphereContext atmosphere() {

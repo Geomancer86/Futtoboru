@@ -67,6 +67,8 @@ public final class ViewFrame implements FrameContext {
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
+    private AtmosphereContext atmosphere;
+    private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -368,6 +370,23 @@ public final class ViewFrame implements FrameContext {
         tossEra[0] = hats;
         tossEra[1] = sticks;
         tossEra[2] = handkerchiefs;
+    }
+
+    /**
+     * E-02/E-03: what the era gate needs to know about this match and the table to ask; null until the match screen
+     * feeds them (every era-gated atmosphere look then stays off, default deny).
+     */
+    public AtmosphereContext atmosphere() {
+        return atmosphere;
+    }
+
+    public AtmosphereEra atmosphereEra() {
+        return atmosphereEra;
+    }
+
+    public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
+        this.atmosphere = atmosphere;
+        this.atmosphereEra = era == null ? AtmosphereEra.EMPTY : era;
     }
 
     /** CROWD-MOMENTS: a cup final or semi-final (the winners' crowd runs on at the final whistle). */
