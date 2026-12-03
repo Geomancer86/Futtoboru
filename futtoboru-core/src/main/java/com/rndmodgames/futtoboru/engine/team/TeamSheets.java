@@ -131,11 +131,20 @@ public final class TeamSheets {
         return sheet;
     }
 
-    /** Re-picks the standing sheet's eleven for its shape (the editor's Auto-pick); style and shape stay. */
+    /** Re-picks the standing sheet's eleven for its shape (the editor's Auto-pick); its selection mode, style and shape stay. */
     public static void autoPick(Club club) {
         TeamSheet sheet = standing(club);
-        sheet.clearPlayers();
-        TeamSelector.fillEmpty(sheet, available(club), null);
+        SelectionModes.fill(sheet, available(club), sheet.getSelectionMode());
+    }
+
+    /**
+     * XI-ROTATE: fills the player's club's standing sheet by {@code mode} (Best XI, rotation, rest the tired, by the
+     * line) over its shape, and stamps the mode on it; style, shape and captain follow from the fill. The man he moves
+     * in afterwards stays.
+     */
+    public static void applyMode(Club club, com.rndmodgames.futtoboru.data.SelectionMode mode) {
+        TeamSheet sheet = standing(club);
+        SelectionModes.fill(sheet, available(club), mode);
     }
 
     /**

@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.SelectionMode;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
@@ -172,6 +173,13 @@ public class TeamSheetEditor extends VisTable {
             Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(sheet, squad);
             head.add(editable ? penaltyBox(squad) : new VisLabel(taker != null ? name(taker) : "-")).left()
                     .width(UiTheme.size("col.wide"));
+            head.row();
+        }
+        // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
+        if (editable) {
+            head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_fill_by")),
+                    "tip_team_sheet_fill_by")).left().width(UiTheme.size("col.number"));
+            head.add(modeBox()).left().width(UiTheme.size("col.wide"));
             head.row();
         }
         tactics.add(head).left();
@@ -562,6 +570,32 @@ public class TeamSheetEditor extends VisTable {
         String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
         String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
         return (first + " " + last).trim();
+    }
+
+    /**
+     * XI-ROTATE: the mode that fills the eleven. Choosing one fills a legal eleven at once (still hand-editable); the
+     * box keeps the sheet's current mode selected so he sees how it last filled.
+     */
+    private VisSelectBox<SelectionMode> modeBox() {
+        VisSelectBox<SelectionMode> box = new VisSelectBox<SelectionMode>() {
+            @Override
+            protected String toString(SelectionMode mode) {
+                return LanguageModLoader.getValue(mode.labelKey());
+            }
+        };
+        box.setName("selectionMode");
+        box.setItems(SelectionMode.values());
+        box.setSelected(sheet.getSelectionMode());
+        UiTooltips.tip(box, sheet.getSelectionMode().tipKey());
+        box.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                TeamSheets.applyMode(club, box.getSelected());
+                sheet = TeamSheets.standing(club);
+                TeamSheetEditor.this.changed();
+            }
+        });
+        return box;
     }
 
     private VisSelectBox<TeamShape> shapeBox() {

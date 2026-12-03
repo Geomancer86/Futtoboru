@@ -48,6 +48,8 @@ public class TeamSheet implements Serializable {
     private StandingOrder standingOrder;
     /** MATCH-05: the man the secretary names to take penalty kicks (optional; null: the best by attributes) */
     private Long penaltyTakerId;
+    /** XI-ROTATE: the mode the eleven was last filled by (optional; null: Best XI, as an old save). */
+    private SelectionMode selectionMode;
 
     public TeamSheet() {
     }
@@ -79,6 +81,7 @@ public class TeamSheet implements Serializable {
         c.ordersCaptainId = ordersCaptainId;
         c.standingOrder = standingOrder;
         c.penaltyTakerId = penaltyTakerId;
+        c.selectionMode = selectionMode;
         return c;
     }
 
@@ -301,6 +304,15 @@ public class TeamSheet implements Serializable {
 
     public void setPenaltyTakerId(Long penaltyTakerId) {
         this.penaltyTakerId = penaltyTakerId;
+    }
+
+    /** XI-ROTATE: the mode the eleven was last filled by, never null ({@link SelectionMode#BEST_XI} by default). */
+    public SelectionMode getSelectionMode() {
+        return SelectionMode.orBest(selectionMode);
+    }
+
+    public void setSelectionMode(SelectionMode selectionMode) {
+        this.selectionMode = selectionMode;
     }
 
     /** MD-01c: records the orders given for {@code matchId}: the sheet's shape, style and captain as they are now. */
