@@ -16,3 +16,13 @@ Only changed rows: Burton Swifts 1891-92 0 -> 3; Lincoln City 1891-92 4 -> 7; Sh
 ## Next
 1. Sheffield Wednesday 1890-92, Walsall, Crewe, Long Eaton, Bootle need a printed-XI source (FA Cup ties vs League clubs: Everton/Blue Correspondent, Burnley, lfchistory-style match pages) - none found free yet.
 2. owlstalk / Sheffield Wednesday history site and a Walsall history site for Alliance XIs.
+
+## Fold (R-440, 2026-12-03)
+- `incoming/R-440/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)

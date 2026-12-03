@@ -1086,9 +1086,10 @@
       "harry-davies-1865",
       "fred-spiksley-1870",
       "billy-betts-1864",
-      "albert-mumford-1865"
+      "albert-mumford-1865",
+      "bob-brown-1870"
     ],
-    "notes": "Harry Davies, bought from Birmingham St George's for GBP 40 (year not stated; placed here unverified). Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Fred Spiksley (1891-1903); Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Fred_Spiksley https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford."
+    "notes": "Harry Davies, bought from Birmingham St George's for GBP 40 (year not stated; placed here unverified). Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Fred Spiksley (1891-1903); Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Fred_Spiksley https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford. R-440: national-football-teams.com prints Bob Brown (born 19 Aug 1870, Scotland) among The Wednesday Sheffield 1891/92 (https://www.national-football-teams.com/club/9794/1891_1/The_Wednesday_Sheffield.html); secondary page."
   },
   {
     "club": "rotherham-town",
@@ -1304,9 +1305,12 @@
       "quentin-neill-1865",
       "john-irving-1865",
       "frank-smallman-1865",
-      "isaac-moore-1865"
+      "isaac-moore-1865",
+      "herbert-simpson-1863",
+      "ned-mettam-1868",
+      "slotch-shaw-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Isaac Moore (1890-1893). Items: https://www.wikidata.org/wiki/Q6076799",
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Isaac Moore (1890-1893). Items: https://www.wikidata.org/wiki/Q6076799 R-440: Wikipedia/Wikidata P54 club spans cover the season: Herbert Simpson Lincoln 1884-93 (https://en.wikipedia.org/wiki/Herbert_Simpson), Ned Mettam 1889-96 (Wikidata Q10556411), Slotch Shaw 1887-96 (Wikidata Q7541419); spans read as first season to the season before the last year.",
     "ground": "john-o-gaunts"
   },
   {
@@ -1331,5 +1335,14 @@
         "source": "https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer)"
       }
     ]
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "johnny-horne-1862",
+      "teddy-may-1865",
+      "ted-hadley-1865"
+    ],
+    "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin."
   }
 ]
