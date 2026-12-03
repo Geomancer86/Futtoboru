@@ -1,0 +1,488 @@
+[
+ {
+  "id": "press-20260226-recopa-sudamericana-2026-lanus-v-flamengo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-02-26",
+  "effective": "2026-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260226-recopa-sudamericana-2026-lanus-v-flamengo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Recopa_Sudamericana"
+  ],
+  "notes": "R-333: Recopa Sudamericana 2026, two legs, Lanús (Argentina; 2025 Copa Sudamericana winners) v Flamengo (Brazil; 2025 Copa Libertadores winners): Lanús won 4-2 on aggregate (the page prints 'aggregate Lanús 4-2 Flamengo'). Managers: Mauricio Pellegrino (Lanús), Filipe Luís (Flamengo). Captains: Carlos Izquierdoz (Lanús), Giorgian de Arrascaeta (Flamengo). FIRST LEG, 19 February 2026 (21:30 UTC-3), Estadio Ciudad de Lanús: Lanús 1-0 Flamengo. Goal: Rodrigo Castillo 77'. Attendance not printed. Referee Alexis Herrera (Venezuela); assistants Jorge Urrego and Lubin Torrealba, fourth official Yender Herrera, fifth official Erizon Nieto, VAR Carlos Orbe, AVARs Christian Lescano, Franklin Congo, Ángel Arteaga. Cards: Sasha Marcich (Lanús) yellow 52'; Jorge Carrascal (Flamengo) yellow 79'. Lanús XI: Nahuel Losada; Tomás Guidara; Carlos Izquierdoz (c); José Canale; Sasha Marcich; Agustín Medina (off 82'); Agustín Cardozo; Eduardo Salvio (off 66'); Marcelino Moreno (off 88'); Ramiro Carrera (off 66'); Rodrigo Castillo (off 88'); substitutes: Franco Petroli; Nicolás Morgantini; Gonzalo Pérez; Ronaldo Dejesús; Felipe Peña Biafore (on 82'); Franco Watson (on 88'); Matías Sepúlveda (on 66'); Walter Bou (on 88'); Bruno Cabrera; Dylan Aquino (on 66'); Thomás de Martis; Lucas Besozzi. Flamengo XI: Agustín Rossi; Guillermo Varela; Léo Ortiz; Léo Pereira; Alex Sandro; Erick Pulgar; Lucas Paquetá; Jorge Carrascal; Giorgian de Arrascaeta (c, off 58'); Everton (off 58'); Luiz Araújo (off 77'); substitutes: Andrew; Ayrton Lucas; Danilo; Emerson Royal; Vitão; Daniel Sales; Nicolás de la Cruz (on 77'); Evertton Araújo (on 77'); Pedro (on 58'); Samuel Lino (on 58'); Bruno Henrique (on 58'); Douglas Telles. SECOND LEG, 26 February 2026 (21:30 UTC-3), Maracanã, Rio de Janeiro: Flamengo 2-3 Lanús after extra time. Goals: Rodrigo Castillo 29' (Lanús); Giorgian de Arrascaeta 37' (pen., Flamengo); Jorginho 85' (pen., Flamengo); José Canale 118' (Lanús); Dylan Aquino 120+2' (Lanús). Attendance 64,470. Referee Gustavo Tejera (Uruguay); assistants Nicolás Tarán and Carlos Barreiro, fourth official José Burgos, fifth official Andrés Nievas, VAR Andrés Cunha, AVARs Miguel Araos, Richard Trinidad, José Cabero. Cards: Flamengo Erick Pulgar 88', Lucas Paquetá 120+1'; Lanús Tomás Guidara 105', Ramiro Carrera 69'. Flamengo XI: Agustín Rossi; Guillermo Varela (off 75'); Danilo (off 92'); Léo Pereira; Ayrton Lucas; Erick Pulgar; Evertton Araújo (off 64'); Jorge Carrascal (off 58'); Giorgian de Arrascaeta (c); Samuel Lino (off 57'); Gonzalo Plata (off 64'); substitutes: Andrew; Léo Ortiz (on 92'); Emerson Royal; Alex Sandro; Vitão; Nicolás de la Cruz; Lucas Paquetá (on 64'); Jorginho (on 64'); Luiz Araújo; Pedro (on 58'); Everton (on 57'); Bruno Henrique (on 75'). Lanús XI: Nahuel Losada; Tomás Guidara (off 106'); Carlos Izquierdoz (c); José Canale; Sasha Marcich; Agustín Medina; Agustín Cardozo (off 96'); Eduardo Salvio (off 64'); Marcelino Moreno (off 69'); Ramiro Carrera (off 70'); Rodrigo Castillo (off 96'); substitutes: Franco Petroli; Nicolás Morgantini; Gonzalo Pérez (on 106'); Ronaldo Dejesús; Felipe Peña Biafore (on 96'); Franco Watson; Matías Sepúlveda (on 64'); Walter Bou (on 96'); Bruno Cabrera; Dylan Aquino (on 69'); Thomás de Martis; Lucas Besozzi (on 70'). The page's line-up blocks carry no team label; the summary assigned them by manager and captain (unsure). The last 7,522 characters of the page were not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251105-copa-argentina-2025-final-independiente-rivadavia-v-argentinos-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-11-05",
+  "effective": "2025-11-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251105-copa-argentina-2025-final-independiente-rivadavia-v-argentinos-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_Argentina"
+  ],
+  "notes": "R-333: Copa Argentina 2025 final, 5 November 2025 (21:10), Estadio Monumental Presidente Perón, Córdoba: Independiente Rivadavia 2-2 Argentinos Juniors, Independiente Rivadavia won 5-3 on penalties (the page does not say whether 2-2 is after 90 or 120 minutes; no extra time is mentioned). Goals: Arce 8' and Matías Fernández 62' (Independiente Rivadavia); Lescano 63' and Godoy 90+7' (Argentinos Juniors). Shoot-out: Independiente Rivadavia (all five scored) Gómez, Villalba, Retamar, Studer, Villa; Argentinos Juniors Lescano (scored), López Muñoz (scored), Giaccone (scored), Molina (missed). Referee Nicolás Ramírez. Independiente Rivadavia won their first title and qualified for the 2026 Copa Libertadores group stage and the 2025 Supercopa Argentina. Attendance, cards, line-ups and substitutes not printed. Semi-finals (as printed): 23 October 2025 (21:10), Gigante de Arroyito, Rosario: Belgrano 1-2 Argentinos Juniors (L. Zelarayán 35'; López Muñoz 58', Molina 80' pen.), referee Yael Falcón Pérez. 24 October 2025 (22:10), Estadio Mario Alberto Kempes, Córdoba: Independiente Rivadavia 0-0 River Plate, Independiente Rivadavia won 4-3 on penalties (Independiente Rivadavia Gómez scored, Costa missed, Sartori scored, Studer scored, Villa scored; River Plate Borja missed, Galoppo missed, Colidio scored, Meza scored, Montiel scored), referee Andrés Gariano. Page read to character 200,000 of 221,454. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-21",
+  "effective": "2025-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251221-copa-do-brasil-2025-final-corinthians-v-vasco-da-gama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Copa_do_Brasil_finals"
+  ],
+  "notes": "R-333: Copa do Brasil 2025 final, two legs: Corinthians won 2-1 on aggregate over Vasco da Gama (Corinthians' fourth title; qualified for the 2026 Copa Libertadores group stage and the 2026 Supercopa do Brasil as printed on the main tournament page). Coaches: Dorival Júnior (Corinthians), Fernando Diniz (Vasco). FIRST LEG, 17 December 2025 (21:30 UTC-3), Neo Química Arena, São Paulo: Corinthians 0-0 Vasco da Gama. Attendance 47,339. Referee Rafael Klein. Cards: Raniele 45+3' and Vitinho 74' (Corinthians); Robert Renan 7' and Lucas Oliveira 45+3' (Vasco). Man of the match Andrés Gómez (Vasco). Captains Rodrigo Garro (Corinthians), Philippe Coutinho (Vasco). Corinthians XI: Hugo Souza; Matheuzinho; André Ramalho; Gustavo Henrique; Matheus Bidu; Raniele; Breno Bidon; José Andrés Martínez; Rodrigo Garro (c); Yuri Alberto; Memphis Depay; substitutes: Felipe Longo, Cacá, Fabrizio Angileri, João Pedro, Maycon, André Carrillo, Charles, André, Dieguinho, Ángel Romero, Vitinho, Gui Negão. Vasco XI: Léo Jardim; Paulo Henrique; Carlos Cuesta; Robert Renan; Puma Rodríguez; Cauan Barros; Thiago Mendes; Nuno Moreira; Philippe Coutinho (c); Andrés Gómez; Rayan; substitutes: Daniel Fuzato, Pablo, Victor Luis, Lucas Oliveira, Lucas Freitas, Tchê Tchê, Paulinho, Hugo Moura, David, Matheus França, GB, Pablo Vegetti. SECOND LEG, 21 December 2025 (18:00 UTC-3), Maracanã, Rio de Janeiro: Vasco da Gama 1-2 Corinthians. Goals: Yuri Alberto 18' and Memphis Depay 62' (Corinthians); Nuno Moreira 41' (Vasco). Attendance 67,111. Referee Wilton Pereira Sampaio. Man of the match Yuri Alberto. Cards as printed: Carlos Cuesta 47', Thiago Mendes 60', Pablo Vegetti 85' (Vasco, yellow); Yuri Alberto 60', Carrillo 81', Matheuzinho 84', João Pedro 90+4' (Corinthians, yellow); staff: Raony Thadeu red 90+6' (listed on the Corinthians side), Ricardo Colbachini yellow 75' (Vasco side), Dorival Júnior yellow 53'. Captains Maycon (Corinthians), Philippe Coutinho (Vasco). Corinthians XI: Hugo Souza; Matheuzinho; André Ramalho; Gustavo Henrique; Matheus Bidu; Raniele; José Andrés Martínez; Maycon (c); Breno Bidon; Yuri Alberto; Memphis Depay; substitutes: Felipe Longo, Cacá, Fabrizio Angileri, João Pedro, Rodrigo Garro, André Carrillo, Ryan, André, Dieguinho, Ángel Romero, Vitinho, Gui Negão. Vasco XI: Léo Jardim; Paulo Henrique; Carlos Cuesta; Robert Renan; Puma Rodríguez; Cauan Barros; Thiago Mendes; Nuno Moreira; Philippe Coutinho (c); Andrés Gómez; Rayan; substitutes: Daniel Fuzato, Victor Luis, Lucas Oliveira, Lucas Freitas, Tchê Tchê, Paulinho, Hugo Moura, David, Matheus França, Benjamín Garré, GB, Pablo Vegetti. The page's layout left some card and substitute side attributions ambiguous (assigned by the summary from managers and scorers); substitution minutes were not read. Only the first 100,000 of 122,956 characters of the finals page were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251217-fifa-intercontinental-cup-2025-final-paris-saint-germain-v-flamengo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-17",
+  "effective": "2025-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "brazil",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251217-fifa-intercontinental-cup-2025-final-paris-saint-germain-v-flamengo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Intercontinental_Cup_final",
+   "https://en.wikipedia.org/wiki/2025_FIFA_Intercontinental_Cup"
+  ],
+  "notes": "R-333: FIFA Intercontinental Cup 2025 final, 17 December 2025 (20:00 AST), Ahmad bin Ali Stadium, Al Rayyan: Paris Saint-Germain 1-1 Flamengo after extra time, PSG won 2-1 on penalties. Goals: Khvicha Kvaratskhelia 38' (PSG); Jorginho 62' (pen., Flamengo). Shoot-out: PSG Vitinha scored, Dembélé missed, Mendes scored, Barcola missed; Flamengo De la Cruz scored, Saúl missed, Pedro missed, Pereira missed, L. Araújo missed (as printed). Attendance 42,150. Man of the match Matvey Safonov (PSG). Referee Ismail Elfath (United States); assistants Corey Parker, Kyle Atkins; fourth official Amin Mohamed Omar (Egypt); reserve assistant Mahmoud Abouelregal; VAR Allen Chapman, assistant VAR Jarred Gillett (England), support VAR Antonio García (Uruguay). Cards: PSG yellow Fabián Ruiz 32', Vitinha 44', Willian Pacho 85'; Flamengo yellow Jorginho 20', Alex Sandro 23', Erick Pulgar 64', Gonzalo Plata 90+5', Saúl 96', Juninho 120'; no red cards printed. PSG (manager Luis Enrique; captain Marquinhos) XI: 39 Matvey Safonov; 33 Warren Zaïre-Emery; 5 Marquinhos; 51 Willian Pacho; 25 Nuno Mendes; 87 João Neves; 17 Vitinha; 8 Fabián Ruiz (off 106'); 14 Désiré Doué (off 78'); 19 Lee Kang-in (off 35'); 7 Khvicha Kvaratskhelia (off 91'); substitutes used: 24 Senny Mayulu (on 35', off 64'); 10 Ousmane Dembélé (on 78'); 29 Bradley Barcola (on 64'); 47 Quentin Ndjantou (on 106'); 49 Ibrahim Mbaye (on 91'). Flamengo (manager Filipe Luís; captain Bruno Henrique) XI: 1 Agustín Rossi; 2 Guillermo Varela; 3 Léo Ortiz; 4 Léo Pereira; 26 Alex Sandro; 5 Erick Pulgar (off 74'); 21 Jorginho (off 74'); 50 Gonzalo Plata (off 108'); 10 Giorgian de Arrascaeta (off 74'); 15 Jorge Carrascal (off 56'); 27 Bruno Henrique (off 90+2'); substitutes used: 8 Saúl (on 74'); 18 Nicolás de la Cruz (on 74'); 11 Everton (on 74'); 9 Pedro (on 56'); 7 Luiz Araújo (on 90+2'); 16 Samuel Lino (on 108'); 23 Juninho and 30 Michael (entry times not printed); other squad names printed without times: Dyogo Alves, Ayrton Lucas, Danilo, Emerson Royal, Evertton Araújo, Wallace Yan. The page's blocks carry no team label; assigned by managers, man of the match and penalty takers (unsure). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20251213-fifa-intercontinental-cup-2025-challenger-cup-flamengo-v-pyramids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-12-13",
+  "effective": "2025-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "egypt",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20251213-fifa-intercontinental-cup-2025-challenger-cup-flamengo-v-pyramids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Intercontinental_Cup"
+  ],
+  "notes": "R-333: FIFA Intercontinental Cup 2025 route to the final (the main page prints no line-ups, cards or captains for any match): 14 September 2025 (21:00 EGY), 30 June Stadium, Cairo, African-Asian-Pacific Cup play-off: Pyramids 3-0 Auckland City (El Karti 14', Hamdy 74', Ziko 85'; attendance 4,157; referee Adham Makhadmeh, Jordan). 23 September 2025 (21:00 AST), King Abdullah Sports City, Jeddah, second round: Al-Ahli 1-3 Pyramids (Toney 45' pen.; Mayele 21', 71', 75'; attendance 49,284; referee István Kovács, Romania). 10 December 2025 (20:00 AST), Ahmad bin Ali Stadium, Al Rayyan, Derby of the Americas: Cruz Azul 1-2 Flamengo (Sánchez 44'; De Arrascaeta 15', 71'; attendance 7,108; referee Glenn Nyberg, Sweden). 13 December 2025 (20:00 AST), Ahmad bin Ali Stadium, Challenger Cup play-off: Flamengo 2-0 Pyramids (Pereira 24', Danilo 52'; attendance 8,368; referee Abdulrahman Al-Jassim, Qatar). The final (17 December, PSG v Flamengo) is a separate event. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250713-fifa-club-world-cup-2025-final-chelsea-v-paris-saint-germain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-07-13",
+  "effective": "2025-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "france",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250713-fifa-club-world-cup-2025-final-chelsea-v-paris-saint-germain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 final, 13 July 2025 (15:00 EDT), MetLife Stadium, East Rutherford, New Jersey: Chelsea 3-0 Paris Saint-Germain. Goals: Cole Palmer 22' and 30', João Pedro 43' (Chelsea). Attendance 81,118; mostly cloudy, 83 F (28 C), 65% humidity. Man of the match Cole Palmer. Referee Alireza Faghani (Australia); assistants Anton Shchetinin and Ashley Beecham (Australia); fourth official Facundo Tello (Argentina); reserve assistant Gabriel Chade; VAR Bastian Dankert (Germany), assistant VAR Tatiana Guzmán (Nicaragua), support VAR Ivan Bebek (Croatia). Cards: Chelsea yellow Pedro Neto 34', Moisés Caicedo 36', Malo Gusto 40', Levi Colwill 81'; PSG yellow Ousmane Dembélé 87', Nuno Mendes 90+4'; PSG red card João Neves 85' (straight red). Chelsea (coach Enzo Maresca; captain Reece James) XI: 1 Robert Sánchez; 27 Malo Gusto; 23 Trevoh Chalobah; 6 Levi Colwill; 3 Marc Cucurella; 24 Reece James (off 77'); 25 Moisés Caicedo; 10 Cole Palmer; 8 Enzo Fernández (off 61'); 7 Pedro Neto (off 77'); 20 João Pedro (off 67'); substitutes: 17 Andrey Santos (on 61'); 22 Kiernan Dewsbury-Hall (on 77'); 9 Liam Delap (on 67'); 18 Christopher Nkunku (on 77'); unused as printed: 12 Filip Jörgensen, 39 Mike Penders, 44 Gabriel Slonina, 4 Tosin Adarabioyo, 19 Mamadou Sarr, 30 Aarón Anselmino, 34 Josh Acheampong, 45 Roméo Lavia, 15 Nicolas Jackson, 32 Tyrique George, 38 Marc Guiu. PSG (coach Luis Enrique; captain Marquinhos) XI: 1 Gianluigi Donnarumma; 2 Achraf Hakimi (off 73'); 5 Marquinhos; 4 Lucas Beraldo; 25 Nuno Mendes; 17 Vitinha; 87 João Neves (sent off 85'); 8 Fabián Ruiz (off 73'); 14 Désiré Doué (off 73'); 10 Ousmane Dembélé; 7 Khvicha Kvaratskhelia (off 58'); substitutes: 24 Senny Mayulu (on 73'); 33 Warren Zaïre-Emery (on 73'); 9 Gonçalo Ramos (on 73'); 29 Bradley Barcola (on 58'); unused as printed: 39 Matvey Safonov, 80 Arnau Tenas, 3 Presnel Kimpembe, 43 Noham Kamara, 19 Lee Kang-in, 20 Gabriel Moscardo, 49 Ibrahim Mbaye. Statistics as printed (Chelsea/PSG): shots 9/9, on target 5/6, possession 34%/66%, corners 3/5, fouls 15/12. Only the first 100,000 of 120,148 characters of the page were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250628-fifa-club-world-cup-2025-round-of-16-palmeiras-v-botafogo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-28",
+  "effective": "2025-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250628-fifa-club-world-cup-2025-round-of-16-palmeiras-v-botafogo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 28 June 2025 (12:00 EDT), Lincoln Financial Field, Philadelphia: Palmeiras 1-0 Botafogo after extra time. Goal: Paulinho 100' (Palmeiras). Attendance 33,657. Referee François Letexier (France). Man of the match John (Botafogo). Coaches Abel Ferreira (Palmeiras), Renato Paiva (Botafogo). Cards: Palmeiras Gustavo Gómez yellow 40' and second yellow (sent off) 116', Joaquín Piquerez 85', Estêvão 105', Aníbal Moreno 120+2'; Botafogo Alexander Barboza 3', Alex Telles 35', Artur 65', Newton 90+4', Marçal 105', Álvaro Montoro 105+3', John 120+5'. Palmeiras XI: Weverton; Agustín Giay; Gustavo Gómez (c); Bruno Fuchs; Joaquín Piquerez; Richard Ríos; Emiliano Martínez; Allan; Maurício; Estêvão; Vitor Roque; substitutes: Paulinho, Luighi, Mayke, Facundo Torres, Aníbal Moreno, Micael. Botafogo XI: John; Vitinho; Jair Cunha; Alexander Barboza; Alex Telles; Danilo Barbosa; Allan; Marlon Freitas (c); Artur; Igor Jesus; Jefferson Savarino; substitutes: Cuiabano, Álvaro Montoro, Joaquín Correa, Kaio Pantaleão, Newton, Arthur Cabral. Page read to character 100,000 of 274,030; the club-level summary events of R-318 already hold the group-stage results. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250628-fifa-club-world-cup-2025-round-of-16-benfica-v-chelsea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-28",
+  "effective": "2025-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal",
+    "england",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250628-fifa-club-world-cup-2025-round-of-16-benfica-v-chelsea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 28 June 2025 (16:00 EDT), Bank of America Stadium, Charlotte: Benfica 1-4 Chelsea after extra time. Goals: Ángel Di María 90+5' (pen., Benfica); Reece James 64', Christopher Nkunku 108', Pedro Neto 114', Kiernan Dewsbury-Hall 117' (Chelsea). The match was interrupted at 85' by adverse weather (17:53 EDT) and resumed at 19:48 EDT. Attendance 25,929. Referee Slavko Vinčić (Slovenia). Man of the match Moisés Caicedo. Coaches Bruno Lage (Benfica), Enzo Maresca (Chelsea). Cards: Benfica Vangelis Pavlidis 50', Florentino Luís 62', Orkun Kökçü 82', António Silva 90+2', Gianluca Prestianni yellow 90+6' and sent off 92', Tiago Gouveia 120+1'; Chelsea Moisés Caicedo 61', Cole Palmer 92', Levi Colwill 102'. Benfica XI: Anatoliy Trubin; Fredrik Aursnes; António Silva; Nicolás Otamendi (c); Samuel Dahl; Florentino Luís; Orkun Kökçü; Ángel Di María; Leandro Barreiro; Andreas Schjelderup; Vangelis Pavlidis; substitutes: Kerem Aktürkoğlu, Andrea Belotti, Gianluca Prestianni, João Veloso, Tiago Gouveia. Chelsea XI: Robert Sánchez; Reece James (c); Levi Colwill; Benoît Badiashile; Enzo Fernández; Roméo Lavia; Moisés Caicedo; Marc Cucurella; Pedro Neto; Liam Delap; Cole Palmer; substitutes: Tosin Adarabioyo, Christopher Nkunku, Kiernan Dewsbury-Hall, Malo Gusto, Trevoh Chalobah, Aarón Anselmino. The positions were not printed in the summary; the XI order is as the summary gave it. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250629-fifa-club-world-cup-2025-round-of-16-paris-saint-germain-v-inter-miami",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-29",
+  "effective": "2025-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250629-fifa-club-world-cup-2025-round-of-16-paris-saint-germain-v-inter-miami",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 29 June 2025 (12:00 EDT), Mercedes-Benz Stadium, Atlanta: Paris Saint-Germain 4-0 Inter Miami CF. Goals: João Neves 6' and 39', Achraf Hakimi 45+3' (PSG); Tomás Avilés 44' (own goal, listed on the Inter Miami side of the scorer list). Attendance 65,574. Referee Wilton Sampaio (Brazil). Man of the match João Neves (PSG). Coaches Luis Enrique (PSG), Javier Mascherano (Inter Miami). PSG XI as printed: Gianluigi Donnarumma; Achraf Hakimi; Marquinhos (c); Willian Pacho; Nuno Mendes; Vitinha; João Neves; Fabián Ruiz; Désiré Doué; Bradley Barcola; Khvicha Kvaratskhelia; substitutes: Warren Zaïre-Emery, Lucas Beraldo, Ousmane Dembélé, Lucas Hernández, Lee Kang-in. Inter Miami XI as printed (surnames only): Ustari; Weigandt; Falcón; Allen (off 19'); Alba; Allende; Redondo; Busquets; Segovia (off 75'); Messi (c); Suárez; substitutes: Avilés (on 19'), Cremaschi (on 75'). Inter Miami cards: Avilés 20', Weigandt 42', Suárez 74'; PSG cards not printed. The two XIs were read in two different passes of the page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250629-fifa-club-world-cup-2025-round-of-16-flamengo-v-bayern-munich",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-29",
+  "effective": "2025-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "germany",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250629-fifa-club-world-cup-2025-round-of-16-flamengo-v-bayern-munich",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 29 June 2025, Hard Rock Stadium, Miami Gardens: the summary printed the score as Flamengo 2-4 Bayern Munich (no extra time or penalty marker), and the date; the page's bracket text elsewhere read differently, so the score is unsure. Goals: Pulgar (own goal) 6', Kane 9' and 73', Goretzka 41' (Bayern); Gerson 33', Jorginho 55' (pen.) (Flamengo). Attendance 60,914. Referee Michael Oliver (England). Man of the match Harry Kane. Coaches Filipe Luís (Flamengo), Vincent Kompany (Bayern). Captains Gerson (Flamengo), Manuel Neuer (Bayern). Cards: Flamengo Pulgar 42', Plata 44', Allan 45+3', Wesley França 63'; Bayern Tah 44', Kimmich 65', Kane 83', Musiala 87', Laimer 90+1'. Flamengo XI: Rossi; Wesley França; Léo Ortiz; Léo Pereira; Alex Sandro (off 81'); Pulgar (off 45+1'); Jorginho (off 81'); Gerson (c, off 81'); Arrascaeta (off 57'); Luiz Araújo; Plata; substitutes: Allan (on 45+1'), Bruno Henrique (on 57'), Ayrton Lucas (on 81'), Nicolás de la Cruz (on 81'), Wallace Yan (on 81'). Bayern XI: Neuer (c); Laimer (off 90+3'); Upamecano; Tah; Stanišić; Kimmich; Goretzka (off 58'); Olise; Gnabry (off 72'); Coman (off 58'); Kane (off 90+3'); substitutes: Pavlović (on 58'), Sané (on 58'), Musiala (on 72'), Müller (on 90+3'), Sacha Boey (on 90+3'). Surnames only as printed; first names not printed in the summary. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250630-fifa-club-world-cup-2025-round-of-16-inter-milan-v-fluminense",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-30",
+  "effective": "2025-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "brazil",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250630-fifa-club-world-cup-2025-round-of-16-inter-milan-v-fluminense",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 30 June 2025, Bank of America Stadium, Charlotte: Inter Milan 0-2 Fluminense. Goals: Cano 3', Hércules 90+3' (Fluminense). Attendance 20,030. Referee Iván Barton (El Salvador). Man of the match Jhon Arias. Coaches Cristian Chivu (Inter), Renato Gaúcho (Fluminense). Captains Lautaro Martínez (Inter), Thiago Silva (Fluminense). Cards: Inter Asllani 8', Bastoni 38'; Fluminense Cano 16', Freytes 26', Renê 35', Thiago Santos 85', Renato Gaúcho 45+4'. Inter XI: Sommer; Darmian; de Vrij; Bastoni (off 71'); Dumfries (off 53'); Barella; Asllani (off 53'); Mkhitaryan (off 53'); Dimarco; Lautaro Martínez (c); Thuram (off 66'); substitutes: Sučić (on 53'), Carboni (on 53'), Luis Henrique (on 53'), Esposito (on 66'), Carlos Augusto (on 71'). Fluminense XI: Fábio; Ignácio; Thiago Silva (c); Freytes; Samuel Xavier; Renê; Martinelli (off 60'); Bernal (off 81'); Nonato (off 60'); Jhon Arias; Cano (off 66'); substitutes: Lima (on 60'), Hércules (on 60'), Everaldo (on 66'), Thiago Santos (on 81'). Surnames as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250630-fifa-club-world-cup-2025-round-of-16-manchester-city-v-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-06-30",
+  "effective": "2025-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "saudi-arabia",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250630-fifa-club-world-cup-2025-round-of-16-manchester-city-v-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 30 June 2025, Camping World Stadium, Orlando: Manchester City 3-4 Al Hilal after extra time. Goals: Silva 9', Haaland 55', Foden 104' (City); Marcos Leonardo 46' and 112', Malcom 52', Koulibaly 94' (Al Hilal). Attendance 42,311. Referee Jesús Valenzuela (Venezuela). Man of the match Marcos Leonardo. Coaches Pep Guardiola (City), Simone Inzaghi (Al Hilal). Captains Bernardo Silva (City), Mohamed Kanno (Al Hilal). Cards: City Gvardiol 27', Nunes 39', Akanji 105+1'; Al Hilal Marcos Leonardo 113'. City XI: Ederson; Nunes; Rúben Dias; Gvardiol (off 53'); Aït-Nouri; Reijnders (off 91'); Bernardo Silva (c); Gündoğan (off 53'); Savinho; Haaland (off 91'); Doku; substitutes: Rodri (on 53', off 100'), Aké (on 53'), Akanji (on 53'), Marmoush (on 91'), Cherki (on 91'), Foden (on 100'); the summary also marked Nunes off 53'. Al Hilal XI: Bounou; Koulibaly; Rúben Neves; Renan Lodi; Cancelo (off 88'); Milinković-Savić; Mohamed Kanno (c, off 83'); Al-Dawsari (off 106'); Al-Harbi (off 88'); Malcom (off 64'); Marcos Leonardo (off 116'); substitutes: Kaio César (on 64'), Lajami (on 83'), Al-Bulaihi (on 88'), Al-Yami (on 88'), Al-Juwayr (on 106'), Al-Ghannam (on 116'). Surnames as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250701-fifa-club-world-cup-2025-round-of-16-real-madrid-v-juventus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-07-01",
+  "effective": "2025-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "italy",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250701-fifa-club-world-cup-2025-round-of-16-real-madrid-v-juventus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 1 July 2025, Hard Rock Stadium, Miami Gardens: Real Madrid 1-0 Juventus. Goal: Gonzalo García 54'. Attendance 62,149. Referee Szymon Marciniak (Poland). Man of the match Federico Valverde (second pass of the page; first pass: not printed). Coaches Xabi Alonso (Real Madrid), Igor Tudor (Juventus). Captains Federico Valverde (Real Madrid), Manuel Locatelli (Juventus). Card: Bellingham yellow 87' (Real Madrid); Juventus cards not printed. Real Madrid XI: Courtois; Rüdiger; Tchouaméni; Huijsen; Alexander-Arnold; Valverde (c, off 90'); Güler (off 78'); Fran García; Bellingham; Gonzalo García (off 68'); Vinícius Júnior; substitutes: Mbappé (on 68'), Modrić (on 78'), Ceballos (on 90'). Juventus XI only partly printed in the part read: Di Gregorio, Kalulu, Rugani (off 86'), Kelly (off 59'), Alberto Costa, Locatelli; the rest not printed. A second read of the bracket showed a conflicting 3-0 for Real Madrid; the match section's 1-0 is staged (unsure). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250701-fifa-club-world-cup-2025-round-of-16-borussia-dortmund-v-monterrey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-07-01",
+  "effective": "2025-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "mexico",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250701-fifa-club-world-cup-2025-round-of-16-borussia-dortmund-v-monterrey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 round of 16 (United States), 1 July 2025, Mercedes-Benz Stadium, Atlanta: Borussia Dortmund 2-1 Monterrey. Goals: Guirassy 14' and 24' (Dortmund); Berterame 48' (Monterrey). Attendance 31,442. Referee Facundo Tello (Argentina). Man of the match Serhou Guirassy. Coaches Niko Kovač (Dortmund), Domènec Torrent (Monterrey). Captains Gregor Kobel (Dortmund), Sergio Ramos (Monterrey). Cards: Jobe Bellingham yellow 28'; Guirassy yellow 90+3'. Line-ups not printed in the part read (the summary left them out where the team assignment was unclear). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250704-fifa-club-world-cup-2025-quarter-final-fluminense-v-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-07-04",
+  "effective": "2025-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "saudi-arabia",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250704-fifa-club-world-cup-2025-quarter-final-fluminense-v-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 quarter-final, 4 July 2025 (15:00 EDT), Camping World Stadium, Orlando: Fluminense 2-1 Al Hilal (extra time and penalties not printed). Goals: Martinelli 40', Hércules 70' (Fluminense); Marcos Leonardo 51' (Al Hilal). Attendance 43,091. Referee Danny Makkelie (Netherlands). Man of the match Hércules. Coaches Renato Gaúcho (Fluminense), Simone Inzaghi (Al Hilal). Captains Thiago Silva, Mohamed Kanno. Cards: Fluminense Freytes 36', Martinelli 43', Thiago Silva 64'; Al Hilal Milinković-Savić 10', Renan Lodi 21', Rúben Neves 90', Koulibaly 90+7', Inzaghi 90'. Fluminense XI: Fábio; Ignácio; Thiago Silva (c); Freytes; Samuel Xavier; Martinelli; Bernal; Nonato; Gabriel Fuentes; Jhon Arias; Germán Cano; substitutes: Hércules (46'), Lima (68'), Everaldo (68'), Guga (83'), Thiago Santos (88'). Al Hilal XI: Bounou; Koulibaly; Rúben Neves; Renan Lodi; Cancelo; Milinković-Savić; Kanno (c); Al-Dawsari; Al-Harbi; Malcom; Marcos Leonardo; substitutes: Hamdallah (75'), Kaio César (83'), Ali Al-Bulaihi (83'), Hamad Al-Yami (90+3'), Musab Al-Juwayr (90+3'). Surnames as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20250704-fifa-club-world-cup-2025-quarter-final-palmeiras-v-chelsea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2025-07-04",
+  "effective": "2025-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "england",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20250704-fifa-club-world-cup-2025-quarter-final-palmeiras-v-chelsea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+  ],
+  "notes": "R-333: FIFA Club World Cup 2025 quarter-final, 4 July 2025 (21:00 EDT), Lincoln Financial Field, Philadelphia: Palmeiras 1-2 Chelsea (extra time and penalties not printed). Goals: Estêvão 53' (Palmeiras); Cole Palmer 16' and Weverton (own goal) 83' (Chelsea). Attendance 65,782. Referee Alireza Faghani (Australia). Coach Abel Ferreira (Palmeiras); Chelsea's coach not printed in the part read. Captains Weverton (Palmeiras), Enzo Fernández (Chelsea). Cards: Palmeiras Richard Ríos 78'; Chelsea Malo Gusto 41', Liam Delap 45+2', Levi Colwill 86'. Palmeiras XI as printed: Weverton (c); Giay; Fuchs; Micael; Allan; Vanderlan; Richard Ríos; Emiliano Martínez; Facundo Torres; Estêvão; Vitor Roque; substitutes: Paulinho (66'), Maurício (66'), Aníbal Moreno (76'), José Manuel López (76'), Raphael Veiga (85'). Chelsea XI as printed: Robert Sánchez; Malo Gusto; Chalobah; Colwill; Cucurella; Andrey Santos (off 90+1'); Cole Palmer; Enzo Fernández (c); Pedro Neto (off 87'); Delap (off 54'); Nkunku (off 54'); substitutes: Noni Madueke (54'); the rest of the list was cut off. The page was read to character 270,000 of 274,030; the other two quarter-finals (Real Madrid v Borussia Dortmund, Paris Saint-Germain v Bayern Munich) and both semi-finals were not printed in the text the fetch tool returned. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260524-belgrano-champions-torneo-apertura-2026-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-24",
+  "effective": "2026-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260524-belgrano-champions-torneo-apertura-2026-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-333: Argentine Primera División 2026, Torneo Apertura: champion Belgrano (Córdoba), their first national league title as printed. Final, 24 May 2026 (15:30), Estadio Mario Alberto Kempes, Córdoba: River Plate 2-3 Belgrano (the first read of the page listed it as Belgrano 3-2 River Plate). Goals: Colidio 18' and Galván 59' (River Plate); Morales 26', Fernández 85' (pen.) and 88' (Belgrano). Referee Yael Falcón Pérez. Attendance and line-ups not printed. Quarter-finals: 12 May Córdoba Belgrano 2-0 Unión; 12 May Buenos Aires Argentinos Juniors 1-0 Huracán (after extra time); 13 May Rosario Rosario Central 2-1 Racing (after extra time); 13 May Buenos Aires River Plate 2-0 Gimnasia y Esgrima (LP). Semi-finals: 16 May Buenos Aires River Plate 1-0 Rosario Central; 17 May Buenos Aires Argentinos Juniors 1-1 Belgrano after extra time, Belgrano won 4-3 on penalties (the source shows 3-4). Zone A final table (16 matches each; rows pos team W-D-L GF-GA pts): 1 Estudiantes (LP) 9-4-3 19-7 31; 2 Boca Juniors 8-6-2 22-9 30; 3 Vélez Sarsfield 7-7-2 18-12 28; 4 Talleres (C) 7-5-4 17-13 26; 5 Independiente 6-6-4 24-20 24; 6 Lanús 6-6-4 18-15 24; 7 San Lorenzo 5-7-4 14-14 22; 8 Unión 5-6-5 24-20 21; 9 Instituto 6-3-7 17-17 21; 10 Defensa y Justicia 4-7-5 18-21 19; 11 Gimnasia y Esgrima (M) 5-4-7 14-22 19; 12 Platense 3-7-6 10-15 16; 13 Central Córdoba (SdE) 4-4-8 11-21 16; 14 Newell's Old Boys 3-6-7 15-27 15; 15 Deportivo Riestra 1-8-7 5-12 11. Per-row checks (W+D+L = played, 3W+D = points) in code: no differences; sums of GF vs GA and W vs L differ inside each zone (A: GF 246, GA 245, W 79, L 75; B: GF 247, GA 248, W 84, L 88) because of the inter-zone matches, and agree over the two zones together (GF 493 = GA 493, W 163 = L 163). Zone B final table (16 matches each): 1 Independiente Rivadavia 10-4-2 29-15 34; 2 River Plate 9-2-5 22-12 29; 3 Argentinos Juniors 8-5-3 17-13 29; 4 Rosario Central 8-4-4 20-16 28; 5 Belgrano 7-5-4 17-13 26; 6 Gimnasia y Esgrima (LP) 8-2-6 19-19 26; 7 Huracán 5-7-4 17-13 22; 8 Racing 5-6-5 17-15 21; 9 Barracas Central 5-6-5 15-15 21; 10 Tigre 4-8-4 18-15 20; 11 Sarmiento (J) 6-1-9 13-20 19; 12 Banfield 5-3-8 17-19 18; 13 Atlético Tucumán 3-5-8 15-20 14; 14 Aldosivi 0-8-8 6-19 8; 15 Estudiantes (RC) 1-2-13 5-24 5. . Table columns: team, W-D-L, GF-GA, points; printed order; (C) marks as printed. The page's combined table and the knockout bracket layout were garbled in places and are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260608-junior-champions-torneo-apertura-2026-categoria-primera-a-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-06-08",
+  "effective": "2026-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260608-junior-champions-torneo-apertura-2026-categoria-primera-a-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-333: Categoría Primera A 2026, Torneo Apertura (16 January to 8 June 2026 as printed): champion Junior, who beat Atlético Nacional 3-1 on aggregate in the finals (twelfth league title as printed). First leg, 2 June 2026 (19:30 UTC-5), Estadio Romelio Martínez, Barranquilla: Junior 3-0 Atlético Nacional (Castrillón 7'; Muriel 36' and 53' pen.), referee Carlos Ortega. Second leg, 8 June 2026 (17:00 UTC-5), Estadio Atanasio Girardot, Medellín: Atlético Nacional 1-0 Junior (Cardona 56'), referee Carlos Betancur. Attendances not printed. Group A of the semi-final stage was won by Atlético Nacional (some fixtures of the results grid were garbled and are not staged; Group B not legible). First-stage table (19 matches each; rows pos team W-D-L GF-GA pts): 1 Atlético Nacional 13-1-5 35-15 40; 2 Junior 11-2-6 31-24 35; 3 Deportivo Pasto 10-4-5 29-25 34; 4 América de Cali 10-3-6 25-15 33; 5 Once Caldas 8-9-2 31-22 33; 6 Deportes Tolima 8-7-4 27-17 31; 7 Santa Fe 7-8-4 29-22 29; 8 Internacional de Bogotá 7-7-5 26-26 28; 9 Deportivo Cali 7-6-6 20-16 27; 10 Millonarios 7-5-7 31-23 26; 11 Independiente Medellín 7-5-7 26-24 26; 12 Águilas Doradas 7-5-7 20-25 26; 13 Atlético Bucaramanga 5-8-6 26-20 23; 14 Llaneros 4-10-5 17-20 22; 15 Fortaleza 5-7-7 22-27 22; 16 Jaguares 5-3-11 20-33 18; 17 Alianza 3-8-8 13-27 17; 18 Boyacá Chicó 5-2-12 15-32 17; 19 Cúcuta Deportivo 3-7-9 22-35 16; 20 Deportivo Pereira 1-7-11 15-32 10. checked in code (W+D+L = played, 3W+D = points, sum GF = sum GA, sum W = sum L): no differences. Table columns: team, W-D-L, GF-GA, points; printed order. Atlético Nacional finished first (40 points) and Junior second (35 points) in the first stage as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260524-olimpia-champions-torneo-apertura-2026-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-24",
+  "effective": "2026-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260524-olimpia-champions-torneo-apertura-2026-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Torneo_Apertura_2026_(Paraguay)"
+  ],
+  "notes": "R-333: Paraguayan Primera División, Torneo Apertura 2026 (23 January to 24 May 2026 as printed): champion Olimpia, who clinched the title on matchday 19 with a 1-1 draw against Sportivo Ameliano as printed; they qualify for the Copa Libertadores 2027. No final or play-off match is mentioned. General Caballero JLM and Atlético Tembetary are printed as relegated to the División Intermedia (the page's averages table). Final table (22 matches each; rows pos team W-D-L GF-GA pts): 1 Olimpia 15-4-3 37-17 49; 2 Nacional 10-9-3 31-22 39; 3 Cerro Porteño 11-5-6 30-22 38; 4 Sportivo Ameliano 8-9-5 27-21 33; 5 Sportivo Trinidense 8-8-6 30-24 32; 6 Libertad 9-4-9 34-26 31; 7 Guaraní 7-8-7 27-23 29; 8 Recoleta 8-4-10 35-32 28; 9 Rubio Ñu 6-5-11 15-26 23; 10 2 de Mayo 5-7-10 18-35 22; 11 Sportivo Luqueño 5-5-12 24-33 20; 12 San Lorenzo 3-6-13 14-41 15. checked in code (W+D+L = played, 3W+D = points, sum GF = sum GA, sum W = sum L): no differences. Table columns: team, W-D-L, GF-GA, points; printed order. Page read to character 100,000 of 241,444. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ },
+ {
+  "id": "press-20260511-racing-champions-torneo-apertura-2026-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2026-05-11",
+  "effective": "2026-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20260511-racing-champions-torneo-apertura-2026-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Torneo_Apertura_2026_(Uruguay)"
+  ],
+  "notes": "R-333: Uruguayan Primera División, Torneo Apertura 2026 (closing date 11 May 2026 as printed, matchday 15 played): champion Racing (Montevideo), their first title in this tournament as printed (marked (C) Campeón del Torneo Apertura). No play-off or final is mentioned in the part read. Ranking criteria as printed: points, goal difference, goals scored. Final table (15 matches each; rows pos team W-D-L GF-GA pts): 1 Racing 9-4-2 23-14 31; 2 Deportivo Maldonado 9-2-4 24-16 29; 3 Albion 8-4-3 26-16 28; 4 Peñarol 8-3-4 23-16 27; 5 Central Español 7-3-5 23-22 24; 6 Montevideo City 6-5-4 22-16 23; 7 Nacional 7-1-7 26-21 22; 8 Defensor Sporting 5-6-4 13-11 21; 9 Liverpool 5-5-5 20-18 20; 10 Montevideo Wanderers 6-2-7 16-21 20; 11 Danubio 4-6-5 17-21 18; 12 Cerro Largo 5-2-8 16-19 17; 13 Boston River 5-2-8 14-20 17; 14 Juventud 4-3-8 17-22 15; 15 Progreso 2-4-9 12-23 10; 16 Cerro 2-4-9 8-24 10. checked in code (W+D+L = played, 3W+D = points, sum GF = sum GA, sum W = sum L): no differences. Table columns: team, W-D-L, GF-GA, points; printed order. Page read to character 100,000 of 107,259. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified."
+ }
+]
