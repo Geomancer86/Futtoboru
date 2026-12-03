@@ -12,6 +12,8 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
 import com.rndmodgames.futtoboru.match.ecs.ai.DecisionSystem;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.PerceptionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
@@ -87,7 +89,10 @@ public final class MatchSystems {
             TeamTacticsComponent.class,
             PerceptionComponent.class,
             // E-18 crowd sections
-            CrowdComponent.class);
+            CrowdComponent.class,
+            // B-06H stage 1: player behaviour records and team phases
+            BrainComponent.class,
+            TeamPhaseComponent.class);
 
     private MatchSystems() {
     }
