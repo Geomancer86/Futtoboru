@@ -1,0 +1,174 @@
+[
+  {
+    "id": "estadio-kleber-andrade-cariacica",
+    "name": "Estádio Kleber Andrade",
+    "description": "Estádio Kleber Andrade, Cariacica, Espírito Santo; home of Rio Branco Atlético Clube; capacity 21,152.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rio_Branco_Atl%C3%A9tico_Clube"
+    ],
+    "notes": "R-398: The page says the club built it in 1983. Coordinates not read.",
+    "capacity": 21152,
+    "opened": 1983
+  },
+  {
+    "id": "fred-taylor-park-whenuapai",
+    "name": "Fred Taylor Park",
+    "description": "Fred Taylor Park, Whenuapai, West Auckland; home of Waitakere City from the 1991 merger with Massey AFC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waitakere_City_FC"
+    ],
+    "notes": "R-398: Capacity and opening year not printed. Earlier home of the club: Western Springs. Coordinates not read."
+  },
+  {
+    "id": "eyup-stadium-istanbul",
+    "name": "Eyüp Stadium",
+    "description": "Eyüp Stadium, Istanbul; shared by Feriköy and Eyüpspor; capacity 3,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feriköy_S.K."
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 3000
+  },
+  {
+    "id": "vainolanniemi-kuopio",
+    "name": "Väinölänniemi",
+    "description": "Väinölänniemi, Kuopio; home of KPT Kuopio; capacity 12,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KPT_Kuopio",
+      "https://en.wikipedia.org/wiki/1975_Mestaruussarja"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 12000
+  },
+  {
+    "id": "instituto-oviedo-nautico-leon",
+    "name": "Instituto Oviedo Náutico",
+    "description": "Instituto Oviedo Náutico, León, Guanajuato; ground of Unión de Curtidores; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Unión_de_Curtidores",
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 1000
+  },
+  {
+    "id": "estadio-jose-antonio-romero-feris-corrientes",
+    "name": "Estadio José Antonio Romero Feris",
+    "description": "Estadio José Antonio Romero Feris, Corrientes; home of Deportivo Mandiyú; capacity 15,700.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 15700
+  },
+  {
+    "id": "gelora-ratu-pamelingan-pamekasan",
+    "name": "Gelora Ratu Pamelingan Stadium",
+    "description": "Gelora Ratu Pamelingan Stadium, Pamekasan, Madura; home of Madura United from 2016; capacity 7,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pelita_Jaya",
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+    ],
+    "notes": "R-398: Opened 18 November 2016 as printed; the infobox gives 7,000 and the stadium section about 13,500. Coordinates not read.",
+    "capacity": 7000,
+    "opened": 2016
+  },
+  {
+    "id": "stade-charles-tondreau-mons",
+    "name": "Stade Charles Tondreau",
+    "description": "Stade Charles Tondreau, Mons; home of RAEC Mons; capacity 8,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RAEC_Mons_(1910)",
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division"
+    ],
+    "notes": "R-398: The page prints the club's ground opening on 25 September 1910 before 300 spectators but not the build year of this stadium, so no opened year. Coordinates not read.",
+    "capacity": 8000
+  },
+  {
+    "id": "parc-saint-victor-cap-haitien",
+    "name": "Parc Saint-Victor",
+    "description": "Parc Saint-Victor, Cap-Haïtien; home of FICA; capacity 7,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Inter_Club_Association",
+      "https://en.wikipedia.org/wiki/Ligue_Ha%C3%AFtienne"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 7500
+  },
+  {
+    "id": "new-kingsmead-durban",
+    "name": "New Kingsmead",
+    "description": "New Kingsmead, Durban; home of Durban City (1959).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durban_City_F.C._(1959)",
+      "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+    ],
+    "notes": "R-398: Capacity and opening year not printed. Coordinates not read."
+  },
+  {
+    "id": "balfour-park-stadium-johannesburg",
+    "name": "Balfour Park Stadium",
+    "description": "Balfour Park Stadium, Highlands North, Johannesburg; home of Highlands Park (1959); capacity 13,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)",
+      "https://en.wikipedia.org/wiki/National_Football_League_(South_Africa)"
+    ],
+    "notes": "R-398: Construction began in November 1959; the first home match in 1960 was played at Rand Stadium because the new ground was not finished; opening year not printed. Coordinates not read.",
+    "capacity": 13500
+  },
+  {
+    "id": "thurles-greyhound-stadium",
+    "name": "Thurles Greyhound Stadium",
+    "description": "Thurles Greyhound Stadium, Thurles, County Tipperary; ground of Thurles Town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thurles_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_League_of_Ireland"
+    ],
+    "notes": "R-398: Capacity and opening year not printed. Coordinates not read."
+  },
+  {
+    "id": "ankara-turk-telekom-stadi",
+    "name": "Ankara Türk Telekom Stadı",
+    "description": "Ankara Türk Telekom Stadı, Ankara; home of Türk Telekom GSK; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Türk_Telekom_GSK",
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 2000
+  },
+  {
+    "id": "el-sekka-el-hadid-stadium-cairo",
+    "name": "El Sekka El Hadid Stadium",
+    "description": "El Sekka El Hadid Stadium, Cairo; home of El Sekka El Hadid SC; capacity 25,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC",
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Egyptian_Premier_League"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 25000
+  },
+  {
+    "id": "stadionul-municipal-ramnicu-valcea",
+    "name": "Stadionul Municipal",
+    "description": "Stadionul Municipal, Râmnicu Vâlcea; home of Chimia Râmnicu Vâlcea; capacity 10,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chimia_R%C3%A2mnicu_V%C3%A2lcea",
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Divizia_A"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 10000
+  },
+  {
+    "id": "estadio-nielsen-louzada-mesquita",
+    "name": "Estádio Niélsen Louzada",
+    "description": "Estádio Niélsen Louzada (Louzadão), Mesquita, Rio de Janeiro; home of Mesquita Futebol Clube; capacity 6,000.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Mesquita_Futebol_Clube",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1987"
+    ],
+    "notes": "R-398: Opening year not printed. Coordinates not read.",
+    "capacity": 6000
+  }
+]
