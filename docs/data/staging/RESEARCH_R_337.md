@@ -26,3 +26,12 @@ Al Ahly, Inter Miami, FC Porto `futebol-clube-do-porto`, Botafogo `botafogo-foot
 1. Paris Saint-Germain v Bayern Munich (quarter-final) and Fluminense v Chelsea (semi-final) from the Club World Cup knockout page by a different route (the Bayern season page from character 100,000; the Fluminense 2025 season page).
 2. Copa de la Liga / Copa Venezuela / Copa Ecuador 2026, Chile and Bolivia 2026 first stages under their es titles (try `Campeonato_Nacional_2026` variants), the King's Cup 2025-26 final and the quarter-finals of the state championships.
 3. People for the Club World Cup XIs staged here, then club records for Pouso Alegre and Al-Kholood.
+
+## Fold (R-337, 2026-12-03)
+- `incoming/R-337/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -36,3 +36,11 @@ Note: South American names in the Libertadores events of the window (Alianza, An
 1. R-336b: the rest by country coefficient (Belarus, Israel, Ukraine, Cyprus, the Baltic and Nordic leagues), then the small countries; retry the 404 pages under the right titles first.
 2. Coordinates and openings for the new grounds.
 3. Re-run the name script after the next fold to see what is left.
+
+## Fold (R-336, 2026-12-03)
+- `incoming/R-336/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 66 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
