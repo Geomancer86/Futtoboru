@@ -1,0 +1,144 @@
+[
+  {
+    "id": "history-league-table-1897-98-first",
+    "kind": "other",
+    "date": "1898",
+    "clubs": [
+      "sheffield-united",
+      "sunderland",
+      "wolverhampton-wanderers",
+      "everton",
+      "sheffield-wednesday",
+      "aston-villa",
+      "west-bromwich-albion",
+      "nottingham-forest",
+      "liverpool",
+      "derby-county",
+      "bolton-wanderers",
+      "preston-north-end",
+      "notts-county",
+      "bury",
+      "blackburn-rovers",
+      "stoke"
+    ],
+    "summary": "Final 1897-98 First Division table (position, club, points): 1 sheffield-united 42; 2 sunderland 37; 3 wolverhampton-wanderers 35; 4 everton 35; 5 sheffield-wednesday 33; 6 aston-villa 33; 7 west-bromwich-albion 32; 8 nottingham-forest 31; 9 liverpool 28; 10 derby-county 28; 11 bolton-wanderers 26; 12 preston-north-end 24; 13 notts-county 24; 14 bury 24; 15 blackburn-rovers 24; 16 stoke 24. Champions: Sheffield United.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals not staged."
+  },
+  {
+    "id": "history-league-table-1897-98-second",
+    "kind": "other",
+    "date": "1898",
+    "clubs": [
+      "burnley",
+      "newcastle-united",
+      "ardwick",
+      "newton-heath",
+      "royal-arsenal",
+      "small-heath",
+      "leicester-fosse",
+      "luton-town",
+      "gainsborough-trinity",
+      "walsall",
+      "blackpool",
+      "grimsby-town",
+      "burton-swifts",
+      "lincoln-city",
+      "darwen",
+      "loughborough"
+    ],
+    "summary": "Final 1897-98 Second Division table (position, club, points): 1 burnley 48; 2 newcastle-united 45; 3 ardwick 39 (Manchester City); 4 newton-heath 38; 5 royal-arsenal 37 (Woolwich Arsenal); 6 small-heath 36; 7 leicester-fosse 33; 8 luton-town 30; 9 gainsborough-trinity 30; 10 walsall 29; 11 blackpool 25; 12 grimsby-town 24; 13 burton-swifts 21; 14 lincoln-city 17; 15 darwen 14; 16 loughborough 14. Champions: Burnley.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page."
+  },
+  {
+    "id": "history-agm-1897",
+    "kind": "agm",
+    "date": "1897-05",
+    "clubs": [
+      "luton-town",
+      "burton-wanderers",
+      "burton-swifts",
+      "lincoln-city",
+      "grimsby-town"
+    ],
+    "summary": "1897 annual meeting: Luton Town were elected to the Second Division (the only new club of 1897-98 on the League page); Burton Wanderers (15th of 16 in 1896-97) failed re-election and the demoted label is on the 1896-97 League page; Burton Swifts (14th) and Lincoln City (16th) were re-elected (City Ground list: Burton Swifts pass, Burton Wanderers fail replaced by Luton Town, Lincoln City pass). A proposal from Grimsby Town in 1897 to promote the Second Division's top two automatically, with the third and fourth playing the First Division's bottom two, was rejected by the League.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+      "https://thecityground.com/re_election.php",
+      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/"
+    ],
+    "notes": "Reference only (D17). Day, place, vote counts NOT found; that the Grimsby proposal fell at this May meeting rather than another meeting of 1897 is not printed. Staged era event: league-1897-luton-elected-burton-wanderers-out.",
+    "confidence": "medium"
+  },
+  {
+    "id": "history-fa-cup-final-1897-98",
+    "date": "1898-04-16",
+    "clubs": [
+      "nottingham-forest",
+      "derby-county"
+    ],
+    "summary": "1897-98 FA Cup winners: Nottingham Forest 3-1 Derby County, Crystal Palace, London, 1898-04-16 (62,017; Capes 2 and McPherson for Forest, Bloomer for Derby; referee J. Lewis). Their first FA Cup win. Semi-finals: Derby County 3-1 Everton (1898-03-19, Molineux), Nottingham Forest 1-1 Southampton (1898-03-19, Bramall Lane), replay 2-0 (1898-03-24, Crystal Palace).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-test-matches-1898",
+    "date": "1898-04",
+    "clubs": [
+      "stoke",
+      "blackburn-rovers",
+      "burnley",
+      "newcastle-united"
+    ],
+    "summary": "1898 test matches, mini-league of Blackburn Rovers (15th) and Stoke (16th) from the First Division and Burnley (1st) and Newcastle United (2nd) from the Second. Wed 20 Apr: Newcastle United 2-1 Stoke. Thu 21 Apr: Blackburn Rovers 1-3 Burnley. Sat 23 Apr: Stoke 1-0 Newcastle United; Burnley 2-0 Blackburn Rovers. Tue 26 Apr: Burnley 0-2 Stoke. Thu 28 Apr: Blackburn Rovers 4-3 Newcastle United. Sat 30 Apr: Stoke 0-0 Burnley (Victoria Ground, neutral basis); Newcastle United 4-0 Blackburn Rovers. Table: Stoke 5, Burnley 5, Newcastle United 4, Blackburn Rovers 2. The goalless Stoke-Burnley match, in which a point sent both up, 'aroused more than a few suspicions' of an arrangement. All four clubs were in the First Division for 1898-99.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+      "https://en.wikipedia.org/wiki/Match_fixing_in_English_football",
+      "https://en.wikipedia.org/wiki/English_Football_League"
+    ],
+    "notes": "Reference only (D17). Only the Stoke-Burnley venue is printed; scorers and attendances not. Weekdays are the calendar days of the printed dates, not printed. Staged press events: press-1898-test-match-*, press-1898-stoke-burnley-test-match-draw.",
+    "kind": "other",
+    "confidence": "medium"
+  },
+  {
+    "id": "history-agm-1898-end-of-test-matches",
+    "kind": "agm",
+    "date": "1898-05",
+    "clubs": [
+      "blackburn-rovers",
+      "newcastle-united",
+      "stoke",
+      "burnley",
+      "barnsley",
+      "glossop-north-end",
+      "new-brighton-tower",
+      "burslem-port-vale",
+      "darwen",
+      "loughborough"
+    ],
+    "summary": "1898 annual meeting, after the Stoke-Burnley 0-0: the League 'immediately withdrew the Test Match system in favour of automatic promotion and relegation' (two clubs each way, from 1898-99), and decided to expand the First Division from 16 to 18, so that all four test-match clubs (Stoke, Burnley, Blackburn Rovers, Newcastle United) stood in it for 1898-99; Blackburn Rovers were 'initially relegated but later reprieved'. Both divisions had eighteen clubs in 1898-99. New clubs in the Second Division: Barnsley, Burslem Port Vale, Glossop North End and New Brighton Tower; Darwen and Loughborough, bottom of 1897-98, were re-elected (staged era event league-1898-second-division-new-clubs).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place, proposer (one search summary named Charles Sutcliffe; no fetched page does, so not staged) and vote counts NOT found. The Wikipedia 1897-98 League page says the League 'decided to expand' and 'withdrew the Test Match system'; the English Football League page gives the date only as 1898 ('Automatic promotion and relegation for two clubs in each division were introduced in 1898'). Core era event league-1898-automatic-promotion carries the parameters (announced 30 Apr 1898, effective 1 Sep 1898). Date `1898-05` is the usual May meeting month, not printed."
+  }
+]
