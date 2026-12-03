@@ -30,3 +30,8 @@ Shamrock Rovers v Apollon (second leg a.e.t. confirmed on the Apollon page) and 
 ## Next
 1. If a producer-approved second source appears for the 2023-24 and 2021-22 match-report blocks (the Wikipedia text is cut), read them for the nine ties above.
 2. Check every other summary-only second leg of R-309/R-382 for the team-1-first reading (only legs with unequal scores can be wrong).
+
+## Fold (R-395, 2026-12-03)
+- `incoming/R-395/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
