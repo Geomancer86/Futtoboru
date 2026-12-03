@@ -24,6 +24,8 @@ public class ShortlistEntry implements Serializable {
     public static final String AGENT = "agent";
     /** the May "not retained" lists ({@link #detail} = his late club's name) */
     public static final String RELEASED = "released";
+    /** RES-01b: he stood out for a local side against our second eleven ({@link #detail} = the side's name) */
+    public static final String LOCAL = "local";
     /** the secretary put him on the list himself (Candidates screen) */
     public static final String OWN = "own";
 

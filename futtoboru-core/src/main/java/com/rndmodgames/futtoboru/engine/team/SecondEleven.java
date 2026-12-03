@@ -261,8 +261,25 @@ public final class SecondEleven {
 
     /** One reserve match played. */
     public record Played(Club home, Club away, TeamSheet homeSheet, TeamSheet awaySheet, int homeGoals,
-            int awayGoals) {
+            int awayGoals, String localSide) {
+        /** a League club's second eleven against another's */
+        public Played(Club home, Club away, TeamSheet homeSheet, TeamSheet awaySheet, int homeGoals, int awayGoals) {
+            this(home, away, homeSheet, awaySheet, homeGoals, awayGoals, null);
+        }
     }
+
+    /** placeholder (D30): the goals a middling second eleven scores against a local side's, a match */
+    static final double LOCAL_GOALS = 1.6;
+    /** placeholder (D30): how far a second eleven's ability beyond {@link #LOCAL_PAR} moves the goals */
+    static final double LOCAL_EDGE = 4.0;
+    /** placeholder (D30): the ability (0..1) of a local side that a second eleven of the same ability draws with */
+    static final double LOCAL_PAR = 0.4;
+    /** the town-side names in the bundle ("{0} Works") */
+    static final String[] LOCAL_NAMES = { "reserve_local_side_1", "reserve_local_side_2", "reserve_local_side_3",
+            "reserve_local_side_4", "reserve_local_side_5" };
+    /** the words after the town that a club's name drops to give the town */
+    private static final String[] TOWN_TAILS = { " North End", " Wanderers", " Rovers", " Albion", " Villa", " Athletic",
+            " United", " Town", " County", " Alexandra", " Stanley" };
 
     /**
      * The day's reserve matches (Saturdays): every club whose first eleven played today, paired against its first
@@ -317,12 +334,96 @@ public final class SecondEleven {
             }
         }
         // a second eleven left without its partner meets another one left over (in the order found)
-        for (int i = 0; i + 1 < unpaired.size(); i += 2) {
+        int i = 0;
+        for (; i + 1 < unpaired.size(); i += 2) {
             Club home = unpaired.get(i);
             Club away = unpaired.get(i + 1);
             out.add(play(game, home, unpairedSheets.get(home), away, unpairedSheets.get(away), day, root, rules));
         }
+        // RES-01b: the odd one left over, and every club whose first eleven has no match today, meets a local side
+        if (i < unpaired.size()) {
+            Club alone = unpaired.get(i);
+            out.add(playLocal(game, alone, unpairedSheets.get(alone), day, root, rules));
+        }
+        if (inSeason(day)) {
+            for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+                if (club.getId() == null || busy.contains(club.getId())) {
+                    continue;
+                }
+                TeamSheet sheet = pick(club, TeamSheets.peek(club), day);
+                if (sheet.selectedCount() >= MIN_MEN) {
+                    out.add(playLocal(game, club, sheet, day, root, rules));
+                }
+            }
+        }
         return out;
+    }
+
+    /** RES-01b: September to April (a local side plays in the season only) */
+    static boolean inSeason(LocalDate day) {
+        int m = day.getMonthValue();
+        return m >= 9 || m <= 4;
+    }
+
+    /** RES-01b: the town of a club, from its name ("Preston North End" is Preston) */
+    public static String townOf(Club club) {
+        String name = club.getShortName() != null && !club.getShortName().isBlank() ? club.getShortName()
+                : club.getName() != null ? club.getName() : "";
+        for (String tail : TOWN_TAILS) {
+            if (name.endsWith(tail) && name.length() > tail.length()) {
+                return name.substring(0, name.length() - tail.length());
+            }
+        }
+        return name;
+    }
+
+    /** RES-01b: the generated name of one of the town's local sides ("Preston Works"), the same on the same day */
+    public static String localSideName(Club club, LocalDate day, RandomSource root) {
+        int n = root.fork("reserve:side:" + day + ":" + club.getId()).nextInt(LOCAL_NAMES.length);
+        return com.rndmodgames.localization.LanguageModLoader.format(LOCAL_NAMES[n], townOf(club));
+    }
+
+    /** a goal count from a mean (placeholder Poisson, on the match's own stream) */
+    private static int goals(RandomSource rng, double mean) {
+        double limit = Math.exp(-Math.max(0.2, Math.min(4.5, mean)));
+        double p = 1;
+        int k = 0;
+        do {
+            k++;
+            p *= rng.nextDouble();
+        } while (p > limit && k < 12);
+        return k - 1;
+    }
+
+    /**
+     * RES-01b: the club's second eleven against a local side of its town (works team, church institute, old boys): no
+     * League partner that day. Settled without the engine, from the sheet's ability against a local side of par
+     * ability; booked like any reserve match (condition, spirits, the result line; no gate). The trialist plays, and a
+     * local man may stand out ({@link ReserveScouting}).
+     */
+    static Played playLocal(SaveGame game, Club club, TeamSheet sheet, LocalDate day, RandomSource root,
+            TrainingRules rules) {
+        String side = localSideName(club, day, root);
+        RandomSource rng = root.fork("reserve:local:result:" + day + ":" + club.getId());
+        double sum = 0;
+        int n = 0;
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        for (Long id : sheet.selectedIds()) {
+            Player p = squad.get(id);
+            if (p != null) {
+                sum += ContractTerms.ability(p);
+                n++;
+            }
+        }
+        double edge = (n == 0 ? LOCAL_PAR : sum / n) - LOCAL_PAR;
+        int gf = goals(rng.fork("for"), LOCAL_GOALS + LOCAL_EDGE * edge);
+        int ga = goals(rng.fork("against"), LOCAL_GOALS - LOCAL_EDGE * edge);
+        boolean home = (club.getId() + day.toEpochDay()) % 2 == 0;
+        after(club, sheet, gf, ga, null, home, day, rules);
+        last(club).setOpponentName(side);
+        com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, club, home, side, day, root);
+        com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.localStandout(game, club, home, side, day, root);
+        return new Played(club, null, sheet, null, gf, ga, side);
     }
 
     /** Plays one reserve match on the instant result and books what follows. */
@@ -335,6 +436,11 @@ public final class SecondEleven {
         MatchOutcome outcome = new InstantMatchEngine().play(fixture, root.fork(key));
         after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, rules);
         after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, rules);
+        // RES-01b: a man on trial plays in his club's second eleven
+        com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, home, true, away.getName(), day,
+                root);
+        com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, away, false, home.getName(),
+                day, root);
         return new Played(home, away, homeSheet, awaySheet, outcome.homeGoals(), outcome.awayGoals());
     }
 
@@ -369,7 +475,7 @@ public final class SecondEleven {
             }
         }
         List<ReserveResult> results = club.getReserveResults();
-        results.add(new ReserveResult(day.atTime(15, 0), opponent.getId(), home, goalsFor, goalsAgainst,
+        results.add(new ReserveResult(day.atTime(15, 0), opponent != null ? opponent.getId() : null, home, goalsFor, goalsAgainst,
                 sheet.selectedIds()));
         while (results.size() > KEEP_RESULTS) {
             results.remove(0);

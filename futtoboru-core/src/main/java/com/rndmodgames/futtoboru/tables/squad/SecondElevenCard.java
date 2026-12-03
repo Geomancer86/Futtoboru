@@ -46,6 +46,8 @@ public class SecondElevenCard extends VisTable {
     private final LocalDate saturday;
     private final Runnable onChange;
     private final java.util.function.Function<Long, String> clubNames;
+    /** RES-01b: the game the trialists are read from (null: no trialist section) */
+    private com.rndmodgames.futtoboru.system.SaveGame game;
 
     /**
      * @param today     the game day (next Saturday's second eleven is shown); null: no day known
@@ -176,6 +178,8 @@ public class SecondElevenCard extends VisTable {
         add(needs).left();
         row();
 
+        addTrialists();
+
         ReserveResult last = SecondEleven.last(club);
         VisLabel lastLine = new VisLabel(last != null ? LanguageModLoader.format(
                 last.isHome() ? "second_xi_last_home" : "second_xi_last_away",
@@ -185,7 +189,63 @@ public class SecondElevenCard extends VisTable {
         add(lastLine).left().padTop(UiTheme.space("xs"));
     }
 
+    /** RES-01b: the card also reads trials from this game */
+    public SecondElevenCard withGame(com.rndmodgames.futtoboru.system.SaveGame saved) {
+        this.game = saved;
+        clearChildren();
+        build();
+        return this;
+    }
+
+    /** RES-01b: the club's trialists: who will play for the reserves, and how it went (a why line, a word and stars) */
+    private void addTrialists() {
+        if (game == null || club.getId() == null) {
+            return;
+        }
+        List<com.rndmodgames.futtoboru.data.recruitment.Trial> mine = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Trial t : game.getTrials()) {
+            if (club.getId().equals(t.getClub()) && (t.isOpen() || t.getReserveSide() != null)) {
+                mine.add(t);
+            }
+        }
+        if (mine.isEmpty()) {
+            return;
+        }
+        VisLabel heading = new VisLabel(LanguageModLoader.getValue("second_xi_trialists_heading"));
+        heading.setColor(UiTheme.color("text.secondary"));
+        add(heading).left().padTop(UiTheme.space("xs"));
+        row();
+        VisTable list = new VisTable(true);
+        list.setName("secondElevenTrialists");
+        for (com.rndmodgames.futtoboru.data.recruitment.Trial t : mine) {
+            Player man = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.man(game, t.getPlayer());
+            String who = man != null ? TeamSheets.nameOf(man) : "?";
+            list.add(new VisLabel(who)).left().width(UiTheme.size("col.wide"));
+            if (t.isOpen()) {
+                VisLabel waits = new VisLabel(LanguageModLoader.getValue("second_xi_trialist_waits"));
+                waits.setWrap(true);
+                list.add(waits).left().width(UiTheme.size("col.xwide"));
+            } else {
+                VisTable cell = new VisTable();
+                VisLabel why = new VisLabel(com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.whyLine(t));
+                why.setWrap(true);
+                cell.add(why).left().width(UiTheme.size("col.xwide")).row();
+                cell.add(new VisLabel(LanguageModLoader.getValue(
+                        com.rndmodgames.futtoboru.engine.recruitment.Trials.wordsKey(t.getMarkTenths())))).left().row();
+                cell.add(PerceptionCard.stars(
+                        com.rndmodgames.futtoboru.engine.recruitment.Trials.markStars(t.getMarkTenths()))).left();
+                list.add(cell).left();
+            }
+            list.row();
+        }
+        add(list).left();
+        row();
+    }
+
     private String opponentName(ReserveResult r) {
+        if (r.getOpponentName() != null) {
+            return r.getOpponentName();
+        }
         String name = r.getOpponentId() != null && clubNames != null ? clubNames.apply(r.getOpponentId()) : null;
         return name != null ? name : "";
     }

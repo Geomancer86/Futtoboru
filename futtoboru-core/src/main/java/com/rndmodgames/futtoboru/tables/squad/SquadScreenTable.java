@@ -203,6 +203,7 @@ public class SquadScreenTable extends VisTable{
                 java.time.LocalDateTime today = game.getSession().getGame().getGameDate(); // MATCH-05: the laws of the day
                 teamSheetEditor.setLawsDate(today != null ? today.toLocalDate() : null);
                 SaveGame save = game.getSession().getGame(); // RES-01: the second eleven's last opponent by name
+                teamSheetEditor.setGame(save);
                 teamSheetEditor.setClubNames(id -> {
                     Club c = save.getClubById(id);
                     return c != null ? c.getName() : null;
