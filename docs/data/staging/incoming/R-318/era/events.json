@@ -539,5 +539,819 @@
    "https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana"
   ],
   "notes": "R-318: Botafogo 0-2 Racing (0-4 on aggregate; Racing won the 2025 Recopa Sudamericana, its first), Estádio Olímpico Nilton Santos, Rio de Janeiro, 27 February 2025 (21:30 UTC-3). Goals: Matías Zaracho 50', Bruno Zuculini 69'. Referee Jesús Valenzuela (Venezuela); attendance not printed. Botafogo XI (caretaker coach Cláudio Caçapa; captain Marlon Freitas): John; Vitinho (off 80'); Jair Cunha; Alexander Barboza; Alex Telles; Gregore (off 55'); Marlon Freitas; Jefferson Savarino (off 80'); Artur (off 55'); Igor Jesus; Matheus Martins (off 70'); substitutes used: Rwan Cruz 55', Jeffinho 55', Kayke 70', Mateo Ponte 80', Newton 80'. Racing XI (coach Gustavo Costas; captain Gabriel Arias): Gabriel Arias; Marco Di Cesare (off 57'); Nazareno Colombo; Santiago Quirós; Gastón Martirena (off 85'); Bruno Zuculini (off 78'); Juan Nardoni; Gabriel Rojas; Luciano Vietto (off 46'); Adrián Martínez (off 86'); Maximiliano Salas; substitutes used: Matías Zaracho 46', Germán Conti 57', Agustín Almendra 78', Facundo Mura 85', Santiago Solari 86'."
+ },
+ {
+  "id": "press-20240620-copa-america-2024-group-a-argentina-v-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-20",
+  "effective": "2024-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240620-copa-america-2024-group-a-argentina-v-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Argentina 2-0 Canada, group A of the 2024 Copa América (United States), Mercedes-Benz Stadium, Atlanta, Georgia, 2024-06-20 (8:00 pm EDT). Scorers: Álvarez 49'; Lautaro Martínez 88'. Attendance 70,564; referee Jesús Valenzuela (Venezuela)."
+ },
+ {
+  "id": "press-20240621-copa-america-2024-group-a-peru-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-21",
+  "effective": "2024-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240621-copa-america-2024-group-a-peru-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Peru 0-0 Chile, group A of the 2024 Copa América (United States), AT&T Stadium, Arlington, Texas, 2024-06-21 (7:00 pm CDT). Scorers: none. Attendance 43,030; referee Wilton Sampaio (Brazil)."
+ },
+ {
+  "id": "press-20240625-copa-america-2024-group-a-peru-v-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-25",
+  "effective": "2024-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240625-copa-america-2024-group-a-peru-v-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Peru 0-1 Canada, group A of the 2024 Copa América (United States), Children's Mercy Park, Kansas City, Kansas, 2024-06-25 (5:00 pm CDT). Scorers: David 74'. Attendance 15,625; referee Mario Escobar (Guatemala)."
+ },
+ {
+  "id": "press-20240625-copa-america-2024-group-a-chile-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-25",
+  "effective": "2024-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240625-copa-america-2024-group-a-chile-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Chile 0-1 Argentina, group A of the 2024 Copa América (United States), MetLife Stadium, East Rutherford, New Jersey, 2024-06-25 (9:00 pm EDT). Scorers: Lautaro Martínez 88'. Attendance 81,106; referee Andrés Matonte (Uruguay)."
+ },
+ {
+  "id": "press-20240629-copa-america-2024-group-a-argentina-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-29",
+  "effective": "2024-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240629-copa-america-2024-group-a-argentina-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Argentina 2-0 Peru, group A of the 2024 Copa América (United States), Hard Rock Stadium, Miami Gardens, Florida, 2024-06-29 (8:00 pm EDT). Scorers: Lautaro Martínez 47' and 86'. Attendance 64,972; referee César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20240629-copa-america-2024-group-a-canada-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-29",
+  "effective": "2024-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240629-copa-america-2024-group-a-canada-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Canada 0-0 Chile, group A of the 2024 Copa América (United States), Inter&Co Stadium, Orlando, Florida, 2024-06-29 (8:00 pm EDT). Scorers: none. Attendance 24,481; referee Wilmar Roldán (Colombia)."
+ },
+ {
+  "id": "press-20240622-copa-america-2024-group-b-ecuador-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-22",
+  "effective": "2024-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240622-copa-america-2024-group-b-ecuador-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Ecuador 1-2 Venezuela, group B of the 2024 Copa América (United States), Levi's Stadium, Santa Clara, California, 2024-06-22 (3:00 pm PDT). Scorers: Sarmiento 40' (Ecuador); Cádiz 64', Bello 74' (Venezuela). Attendance 29,864; referee Wilmar Roldán (Colombia)."
+ },
+ {
+  "id": "press-20240622-copa-america-2024-group-b-mexico-v-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-22",
+  "effective": "2024-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240622-copa-america-2024-group-b-mexico-v-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Mexico 1-0 Jamaica, group B of the 2024 Copa América (United States), NRG Stadium, Houston, Texas, 2024-06-22 (8:00 pm CDT). Scorers: Arteaga 69'. Attendance 53,763; referee Ismail Elfath (United States)."
+ },
+ {
+  "id": "press-20240626-copa-america-2024-group-b-ecuador-v-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-26",
+  "effective": "2024-06-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240626-copa-america-2024-group-b-ecuador-v-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Ecuador 3-1 Jamaica, group B of the 2024 Copa América (United States), Allegiant Stadium, Paradise, Nevada, 2024-06-26 (3:00 pm PDT). Scorers: Hincapié 13', Páez 45+4' (pen.), Minda 90+1' (Ecuador); Antonio 54' (Jamaica). Attendance 24,074; referee Cristián Garay (Chile)."
+ },
+ {
+  "id": "press-20240626-copa-america-2024-group-b-venezuela-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-26",
+  "effective": "2024-06-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240626-copa-america-2024-group-b-venezuela-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Venezuela 1-0 Mexico, group B of the 2024 Copa América (United States), SoFi Stadium, Inglewood, California, 2024-06-26 (6:00 pm PDT). Scorers: Rondón 57' (pen.). Attendance 72,773; referee Raphael Claus (Brazil)."
+ },
+ {
+  "id": "press-20240630-copa-america-2024-group-b-mexico-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-30",
+  "effective": "2024-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240630-copa-america-2024-group-b-mexico-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Mexico 0-0 Ecuador, group B of the 2024 Copa América (United States), State Farm Stadium, Glendale, Arizona, 2024-06-30 (5:00 pm MST). Scorers: none. Attendance 62,565; referee Mario Escobar (Guatemala)."
+ },
+ {
+  "id": "press-20240630-copa-america-2024-group-b-jamaica-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-30",
+  "effective": "2024-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240630-copa-america-2024-group-b-jamaica-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Jamaica 0-3 Venezuela, group B of the 2024 Copa América (United States), Q2 Stadium, Austin, Texas, 2024-06-30 (7:00 pm CDT). Scorers: Bello 49', Rondón 56', Ramírez 85'. Attendance 20,240; referee Maurizio Mariani (Italy)."
+ },
+ {
+  "id": "press-20240623-copa-america-2024-group-c-united-states-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-23",
+  "effective": "2024-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240623-copa-america-2024-group-c-united-states-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: United States 2-0 Bolivia, group C of the 2024 Copa América (United States), AT&T Stadium, Arlington, Texas, 2024-06-23 (5:00 pm CDT). Scorers: Pulisic 3', Balogun 44'. Attendance 47,873; referee Maurizio Mariani (Italy)."
+ },
+ {
+  "id": "press-20240623-copa-america-2024-group-c-uruguay-v-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-23",
+  "effective": "2024-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240623-copa-america-2024-group-c-uruguay-v-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Uruguay 3-1 Panama, group C of the 2024 Copa América (United States), Hard Rock Stadium, Miami Gardens, Florida, 2024-06-23 (9:00 pm EDT). Scorers: M. Araújo 16', Núñez 85', Viña 90+1' (Uruguay); Murillo 90+5' (Panama). Attendance 33,425; referee Piero Maza (Chile)."
+ },
+ {
+  "id": "press-20240627-copa-america-2024-group-c-panama-v-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-27",
+  "effective": "2024-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240627-copa-america-2024-group-c-panama-v-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Panama 2-1 United States, group C of the 2024 Copa América (United States), Mercedes-Benz Stadium, Atlanta, Georgia, 2024-06-27 (6:00 pm EDT). Scorers: Blackman 26', Fajardo 83' (Panama); Balogun 22' (United States). Attendance 59,145; referee Iván Barton (El Salvador)."
+ },
+ {
+  "id": "press-20240627-copa-america-2024-group-c-uruguay-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-27",
+  "effective": "2024-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240627-copa-america-2024-group-c-uruguay-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Uruguay 5-0 Bolivia, group C of the 2024 Copa América (United States), MetLife Stadium, East Rutherford, New Jersey, 2024-06-27 (9:00 pm EDT). Scorers: Pellistri 8', Núñez 21', M. Araújo 77', Valverde 81', Bentancur 89'. Attendance 48,033; referee Juan Gabriel Benítez (Paraguay)."
+ },
+ {
+  "id": "press-20240701-copa-america-2024-group-c-united-states-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-01",
+  "effective": "2024-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240701-copa-america-2024-group-c-united-states-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: United States 0-1 Uruguay, group C of the 2024 Copa América (United States), Arrowhead Stadium, Kansas City, Missouri, 2024-07-01 (8:00 pm CDT). Scorers: M. Olivera 66'. Attendance 55,460; referee Kevin Ortega (Peru)."
+ },
+ {
+  "id": "press-20240701-copa-america-2024-group-c-bolivia-v-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-01",
+  "effective": "2024-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240701-copa-america-2024-group-c-bolivia-v-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Bolivia 1-3 Panama, group C of the 2024 Copa América (United States), Inter&Co Stadium, Orlando, Florida, 2024-07-01 (9:00 pm EDT). Scorers: Miranda 69' (Bolivia); Fajardo 22', Guerrero 79', Yanis 90+1' (Panama). Attendance 16,129; referee Edina Alves (Brazil)."
+ },
+ {
+  "id": "press-20240624-copa-america-2024-group-d-colombia-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-24",
+  "effective": "2024-06-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240624-copa-america-2024-group-d-colombia-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Colombia 2-1 Paraguay, group D of the 2024 Copa América (United States), NRG Stadium, Houston, Texas, 2024-06-24 (5:00 pm CDT). Scorers: Muñoz 32', Lerma 42' (Colombia); Enciso 69' (Paraguay). Attendance 67,059; referee Darío Herrera (Argentina)."
+ },
+ {
+  "id": "press-20240624-copa-america-2024-group-d-brazil-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-24",
+  "effective": "2024-06-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240624-copa-america-2024-group-d-brazil-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Brazil 0-0 Costa Rica, group D of the 2024 Copa América (United States), SoFi Stadium, Inglewood, California, 2024-06-24 (6:00 pm PDT). Scorers: none. Attendance 67,158; referee César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20240628-copa-america-2024-group-d-colombia-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-28",
+  "effective": "2024-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240628-copa-america-2024-group-d-colombia-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Colombia 3-0 Costa Rica, group D of the 2024 Copa América (United States), State Farm Stadium, Glendale, Arizona, 2024-06-28 (3:00 pm MST). Scorers: Díaz 31' (pen.), Sánchez 59', Córdoba 62'. Attendance 27,386; referee Gustavo Tejera (Uruguay)."
+ },
+ {
+  "id": "press-20240628-copa-america-2024-group-d-paraguay-v-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-06-28",
+  "effective": "2024-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240628-copa-america-2024-group-d-paraguay-v-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Paraguay 1-4 Brazil, group D of the 2024 Copa América (United States), Allegiant Stadium, Paradise, Nevada, 2024-06-28 (6:00 pm PDT). Scorers: Alderete 48' (Paraguay); Vinícius 35' and 45+5', Savinho 43', Paquetá 65' (pen.) (Brazil). Attendance 46,939; referee Piero Maza (Chile)."
+ },
+ {
+  "id": "press-20240702-copa-america-2024-group-d-brazil-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-02",
+  "effective": "2024-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240702-copa-america-2024-group-d-brazil-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Brazil 1-1 Colombia, group D of the 2024 Copa América (United States), Levi's Stadium, Santa Clara, California, 2024-07-02 (6:00 pm PDT). Scorers: Raphinha 12' (Brazil); Muñoz 45+2' (Colombia). Attendance 70,971; referee Jesús Valenzuela (Venezuela)."
+ },
+ {
+  "id": "press-20240702-copa-america-2024-group-d-costa-rica-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-02",
+  "effective": "2024-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240702-copa-america-2024-group-d-costa-rica-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Costa Rica 2-1 Paraguay, group D of the 2024 Copa América (United States), Q2 Stadium, Austin, Texas, 2024-07-02 (8:00 pm CDT). Scorers: Calvo 3', Alcócer 7' (Costa Rica); Sosa 55' (Paraguay). Attendance 12,765; referee Yael Falcón (Argentina)."
+ },
+ {
+  "id": "press-20240704-copa-america-2024-quarter-final-argentina-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-04",
+  "effective": "2024-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240704-copa-america-2024-quarter-final-argentina-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Argentina 1-1 Ecuador, quarter final of the 2024 Copa América (United States), NRG Stadium, Houston, Texas, 2024-07-04 (8:00 pm CDT). Scorers: Lautaro Martínez 35' (Argentina); Rodríguez 90+2' (Ecuador). Attendance 69,456; referee Andrés Matonte (Uruguay). Argentina won 4-2 on penalties (as printed: Argentina Messi missed, Álvarez, Mac Allister, Montiel, Otamendi scored; Ecuador Mena missed, Minda missed, Yeboah and J. Caicedo scored)."
+ },
+ {
+  "id": "press-20240705-copa-america-2024-quarter-final-venezuela-v-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-05",
+  "effective": "2024-07-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240705-copa-america-2024-quarter-final-venezuela-v-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Venezuela 1-1 Canada, quarter final of the 2024 Copa América (United States), AT&T Stadium, Arlington, Texas, 2024-07-05 (8:00 pm CDT). Scorers: Rondón 65' (Venezuela); Shaffelburg 13' (Canada). Attendance 51,080; referee Wilton Sampaio (Brazil). Canada won 4-3 on penalties (as printed: Venezuela Rondón, Rincón, Cádiz scored, Herrera, Savarino, Ángel missed; Canada David, Bombito, Davies, Koné scored, Millar, Eustáquio missed)."
+ },
+ {
+  "id": "press-20240706-copa-america-2024-quarter-final-colombia-v-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-06",
+  "effective": "2024-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240706-copa-america-2024-quarter-final-colombia-v-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Colombia 5-0 Panama, quarter final of the 2024 Copa América (United States), State Farm Stadium, Glendale, Arizona, 2024-07-06 (3:00 pm MST). Scorers: Córdoba 8', Rodríguez 15' (pen.), Díaz 41', Ríos 70', Borja 90+4' (pen.). Attendance 39,740; referee Maurizio Mariani (Italy)."
+ },
+ {
+  "id": "press-20240706-copa-america-2024-quarter-final-uruguay-v-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-06",
+  "effective": "2024-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240706-copa-america-2024-quarter-final-uruguay-v-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Uruguay 0-0 Brazil, quarter final of the 2024 Copa América (United States), Allegiant Stadium, Paradise, Nevada, 2024-07-06 (6:00 pm PDT). Scorers: none. Attendance 55,770; referee Darío Herrera (Argentina). Uruguay won 4-2 on penalties (as printed: Uruguay Valverde, Bentancur, De Arrascaeta, Ugarte scored, Giménez missed; Brazil Pereira, Martinelli scored, Militão and Douglas Luiz missed)."
+ },
+ {
+  "id": "press-20240709-copa-america-2024-semi-final-argentina-v-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-09",
+  "effective": "2024-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240709-copa-america-2024-semi-final-argentina-v-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Argentina 2-0 Canada, semi final of the 2024 Copa América (United States), MetLife Stadium, East Rutherford, New Jersey, 2024-07-09 (8:00 pm EDT). Scorers: Álvarez 22', Messi 51'. Attendance 80,102; referee Piero Maza (Chile)."
+ },
+ {
+  "id": "press-20240710-copa-america-2024-semi-final-uruguay-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-10",
+  "effective": "2024-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240710-copa-america-2024-semi-final-uruguay-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Uruguay 0-1 Colombia, semi final of the 2024 Copa América (United States), Bank of America Stadium, Charlotte, North Carolina, 2024-07-10 (8:00 pm EDT). Scorers: Lerma 39' (Colombia). Attendance 70,644; referee César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20240713-copa-america-2024-third-place-match-canada-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-13",
+  "effective": "2024-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240713-copa-america-2024-third-place-match-canada-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_knockout_stage"
+  ],
+  "notes": "R-318: Canada 2-2 Uruguay, third place match of the 2024 Copa América (United States), Bank of America Stadium, Charlotte, North Carolina, 2024-07-13 (8:00 pm EDT). Scorers: Koné 22', David 80' (Canada); Bentancur 8', Suárez 90+2' (Uruguay). Attendance 24,386; referee Alexis Herrera (Venezuela). Uruguay won 4-3 on penalties (as printed: Canada David, Bombito, Choinière scored, Koné and Davies missed; Uruguay Valverde, Bentancur, De Arrascaeta, Suárez scored)."
+ },
+ {
+  "id": "press-20240714-copa-america-2024-final-argentina-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-14",
+  "effective": "2024-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240714-copa-america-2024-final-argentina-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final"
+  ],
+  "notes": "R-318: Argentina 1-0 Colombia after extra time, final of the 2024 Copa América (United States), Hard Rock Stadium, Miami Gardens, Florida, 14 July 2024. Scheduled for 8:00 pm EDT; kicked off at 9:22 pm EDT (UTC-4), delayed 82 minutes. Goal: Lautaro Martínez 112' (Argentina). Attendance 65,300; man of the match Ángel Di María; weather partly cloudy, 29 degrees C. Referee Raphael Claus (Brazil), assistants Bruno Pires and Rodrigo Correa (Brazil), fourth official Juan Gabriel Benítez (Paraguay), fifth official Eduardo Cardozo (Paraguay), VAR Rodolpho Toski, assistant VARs Danilo Manis, Daniel Nobre and Pablo Gonçalves (Brazil). Before the match, as printed: crowd disorder outside the stadium, people without tickets passed the barriers and the gates were closed and reopened, delaying the start by 82 minutes; arrests and ejections followed (the page reports 27 arrests and 55 ejections). Cards: Córdoba yellow 27' (Colombia), Mac Allister yellow 61' (Argentina), Borja yellow 115' (Colombia), Lo Celso yellow 118' (Argentina). Argentina XI (coach Lionel Scaloni; captain Lionel Messi): Emiliano Martínez; Gonzalo Montiel (off 72'); Cristian Romero; Lisandro Martínez; Nicolás Tagliafico; Ángel Di María (off 117'); Rodrigo De Paul; Enzo Fernández (off 97'); Alexis Mac Allister (off 97'); Lionel Messi (off 66'); Julián Álvarez (off 97'); substitutes used: Nicolás González 66', Nahuel Molina 72', Lautaro Martínez 97', Leandro Paredes 97', Giovani Lo Celso 97', Nicolás Otamendi 117'. Colombia XI (coach Néstor Lorenzo; captain James Rodríguez): Camilo Vargas; Santiago Arias; Davinson Sánchez; Carlos Cuesta; Johan Mojica; Richard Ríos (off 89'); Jefferson Lerma (off 106'); Jhon Arias (off 106'); James Rodríguez (off 91'); Jhon Córdoba (off 89'); Luis Díaz (off 106'); substitutes used: Rafael Santos Borré 89', Kevin Castaño 89', Juan Fernando Quintero 91', Mateus Uribe 106', Miguel Borja 106', Jorge Carrascal 106'."
+ },
+ {
+  "id": "press-20240714-argentina-champions-copa-america-2024",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2024-07-14",
+  "effective": "2024-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "canada",
+    "chile",
+    "colombia",
+    "costa-rica",
+    "ecuador",
+    "jamaica",
+    "mexico",
+    "panama",
+    "paraguay",
+    "peru",
+    "united-states",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20240714-argentina-champions-copa-america-2024",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-318: Argentina won the 2024 Copa América (United States, 20 June to 14 July 2024), 1-0 over Colombia after extra time in the final (see the final event); the 2024 edition added six CONCACAF guests (Canada, Costa Rica, Jamaica, Mexico, Panama, United States). Group tables as printed (Pts, P W-D-L, GF-GA), each recomputed in code from the six matches staged as events (points = 3W+D, GF = GA): Group A: Argentina 9 pts (3 P 3-0-0, 5-0); Canada 4 pts (3 P 1-1-1, 1-2); Chile 2 pts (3 P 0-2-1, 0-1); Peru 1 pts (3 P 0-1-2, 0-3) (printed table equals the recomputed one: yes). Group B: Venezuela 9 pts (3 P 3-0-0, 6-1); Ecuador 4 pts (3 P 1-1-1, 4-3); Mexico 4 pts (3 P 1-1-1, 1-1); Jamaica 0 pts (3 P 0-0-3, 1-7) (printed table equals the recomputed one: yes). Group C: Uruguay 9 pts (3 P 3-0-0, 9-1); Panama 6 pts (3 P 2-0-1, 6-5); United States 3 pts (3 P 1-0-2, 3-3); Bolivia 0 pts (3 P 0-0-3, 1-10) (printed table equals the recomputed one: yes). Group D: Colombia 7 pts (3 P 2-1-0, 6-2); Brazil 5 pts (3 P 1-2-0, 5-2); Costa Rica 4 pts (3 P 1-1-1, 2-4); Paraguay 0 pts (3 P 0-0-3, 3-8) (printed table equals the recomputed one: yes). Knockout: quarter-finals Argentina 1-1 Ecuador (4-2 on penalties), Venezuela 1-1 Canada (Canada 4-3 on penalties), Colombia 5-0 Panama, Uruguay 0-0 Brazil (Uruguay 4-2 on penalties); semi-finals Argentina 2-0 Canada, Uruguay 0-1 Colombia; third place Canada 2-2 Uruguay (Uruguay 4-3 on penalties); final Argentina 1-0 Colombia (a.e.t.)."
  }
 ]
