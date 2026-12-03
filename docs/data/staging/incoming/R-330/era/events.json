@@ -895,5 +895,905 @@
       "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
     ],
     "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group F, 2026-06-25: Tunisia 1-3 Netherlands at Arrowhead Stadium, Kansas City; attendance 68,391; kick-off 18:00 UTC-5. Referee Katia Itzel García (Mexico). Goals (surnames as printed): Tunisia: Mastouri 54 (the prose says 53); Netherlands: Skhiri 3 (own goal, Tunisia player), Brobbey 7, Van Hecke 62. Cards: not printed. Substitutions (surnames as printed, pairings not printed): Tunisia on Belhadj Mahmoud 67, Ben Ouanes 67, Achouri 67, Chaouat 75, Tounekti 90; off Ben Hamida 67, Ben Slimane 67, Khedira 67, Gharbi 75, Mastouri 90. Netherlands on Koopmeiners 72, Kluivert 72, Summerville 72, Depay 77, Lang 84; off De Jong 72, Reijnders 72, Malen 72, Brobbey 77, Gakpo 84. VAR decisions: not printed. Tunisia XI: 16 Aymen Dahmen; 3 Montassar Talbi; 17 Ellyes Skhiri (c); 21 Mohamed Amine Ben Hamida; 20 Yan Valery; 2 Ali Abdi; 13 Rani Khedira; 11 Ismaël Gharbi; 25 Anis Ben Slimane; 10 Hannibal Mejbri; 9 Hazem Mastouri. Netherlands XI: 1 Bart Verbruggen; 22 Denzel Dumfries; 6 Jan Paul van Hecke; 4 Virgil van Dijk (c); 5 Nathan Aké; 21 Frenkie de Jong; 8 Ryan Gravenberch; 14 Tijjani Reijnders; 18 Donyell Malen; 19 Brian Brobbey; 11 Cody Gakpo. Managers: Hervé Renard (Tunisia); Ronald Koeman (Netherlands). Man of the match Brian Brobbey (Netherlands). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0615-world-cup-belgium-v-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-15",
+    "effective": "2026-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0615-world-cup-belgium-v-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-15: Belgium 1-1 Egypt at Lumen Field, Seattle; attendance 66,775; kick-off 12:00 UTC-7. Referee Ramon Abatti (Brazil). Goals: Belgium: Mohamed Hany 66 (own goal, Egypt player); Egypt: Emam Ashour 19. Cards: yellow Belgium Timothy Castagne 14, Maxim De Cuyper 75; yellow Egypt Ahmed Fatouh 34, Marwan Attia 13; red none printed. Substitutions (pairings not printed): Belgium on Nicolas Raskin 56, Maxim De Cuyper 56, Romelu Lukaku 66, Hans Vanaken 86, Matias Fernandez-Pardo 86; off Timothy Castagne 56, Amadou Onana 56, Charles De Ketelaere 66, Kevin De Bruyne 86, Jérémy Doku 86. Egypt on Ramy Rabia 71, Hamza Abdelkarim 76, Zizo 76, Ibrahim Adel 88, Karim Hafez 88; off Emam Ashour 71, Mostafa Ziko 76, Mohamed Salah 76, Hamdy Fathy 88, Ahmed Fatouh 88. VAR decisions: not printed. Belgium XI: 1 Thibaut Courtois; 15 Thomas Meunier; 25 Nathan Ngoy; 4 Brandon Mechele; 21 Timothy Castagne; 24 Amadou Onana; 8 Youri Tielemans (c); 10 Leandro Trossard; 7 Kevin De Bruyne; 11 Jérémy Doku; 17 Charles De Ketelaere. Egypt XI: 23 Mostafa Shobeir; 3 Mohamed Hany; 2 Yasser Ibrahim; 14 Hamdy Fathy; 13 Ahmed Fatouh; 19 Marwan Attia; 17 Mohanad Lasheen; 11 Mostafa Ziko; 10 Mohamed Salah (c); 8 Emam Ashour; 22 Omar Marmoush. Managers: Rudi Garcia (Belgium); Hossam Hassan (Egypt). Man of the match Emam Ashour (Egypt). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0615-world-cup-iran-v-new-zealand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-15",
+    "effective": "2026-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0615-world-cup-iran-v-new-zealand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-15: Iran 2-2 New Zealand at SoFi Stadium, Inglewood; attendance 70,108; kick-off 18:00 UTC-7. Referee César Arturo Ramos (Mexico). Goals: Iran: Ramin Rezaeian 32; Mohammad Mohebi 64; New Zealand: Elijah Just 7, 54. Cards: yellow Iran Ehsan Hajsafi 89; none printed for New Zealand; red none printed. Substitutions (pairings not printed): Iran on Mehdi Ghayedi 45, Ali Alipour 53, Ehsan Hajsafi 65, Amirhossein Hosseinzadeh 80; off Arya Yousefi 45, Shahriyar Moghanlou 53, Saman Ghoddos 65, Mehdi Taremi 80. New Zealand on Ben Old 68, Ryan Thomas 68, Callan Elliot 78, Jesse Randall 90+2, Tyler Bindon 90+2; off Liberato Cacace 68, Callum McCowatt 68, Tim Payne 78, Sarpreet Singh 90+2, Marko Stamenić 90+2. VAR decisions: not printed. Iran XI: 1 Alireza Beiranvand; 23 Ramin Rezaeian; 4 Shojae Khalilzadeh; 19 Ali Nemati; 5 Milad Mohammadi; 14 Saman Ghoddos; 6 Saeid Ezatolahi; 9 Mehdi Taremi (c); 8 Mohammad Mohebi; 20 Shahriyar Moghanlou; 17 Arya Yousefi. New Zealand XI: 1 Max Crocombe; 2 Tim Payne; 16 Finn Surman; 5 Michael Boxall; 13 Liberato Cacace; 10 Sarpreet Singh; 6 Joe Bell; 8 Marko Stamenić; 11 Elijah Just; 9 Chris Wood (c); 20 Callum McCowatt. Managers: Amir Ghalenoei (Iran); Darren Bazeley (New Zealand). Man of the match Ramin Rezaeian (Iran). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0621-world-cup-belgium-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-21",
+    "effective": "2026-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0621-world-cup-belgium-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-21: Belgium 0-0 Iran at SoFi Stadium, Inglewood; attendance 70,317; kick-off 12:00 UTC-7. Referee Darío Herrera (Argentina). Goals: none. Cards: yellow Belgium Romelu Lukaku 3; yellow Iran Saeid Ezatolahi 33; red Belgium Nathan Ngoy 66. Substitutions (pairings not printed): Belgium on Timothy Castagne 58, Hans Vanaken 58, Dodi Lukébakio 58, Arthur Theate 73, Matias Fernandez-Pardo 87; off Thomas Meunier 58, Nicolas Raskin 58, Alexis Saelemaekers 58, Romelu Lukaku 73, Kevin De Bruyne 87. Iran on Alireza Jahanbakhsh 46, Mahdi Torabi 66, Milad Mohammadi 66, Shahriyar Moghanlou 79, Amirhossein Hosseinzadeh 85; off Saleh Hardani 46, Ehsan Hajsafi 66, Mohammad Mohebi 66, Saman Ghoddos 79, Saeid Ezatolahi 85. VAR decisions: not printed. Belgium XI: 1 Thibaut Courtois; 15 Thomas Meunier; 25 Nathan Ngoy; 4 Brandon Mechele; 5 Maxim De Cuyper; 23 Nicolas Raskin; 8 Youri Tielemans (c); 22 Alexis Saelemaekers; 7 Kevin De Bruyne; 10 Leandro Trossard; 9 Romelu Lukaku. Iran XI: 1 Alireza Beiranvand; 13 Hossein Kanaanizadegan; 4 Shojae Khalilzadeh; 19 Ali Nemati; 2 Saleh Hardani; 3 Ehsan Hajsafi (c); 14 Saman Ghoddos; 6 Saeid Ezatolahi; 23 Ramin Rezaeian; 9 Mehdi Taremi; 8 Mohammad Mohebi. Managers: Rudi Garcia (Belgium); Amir Ghalenoei (Iran). Man of the match Alireza Beiranvand (Iran). The match reports are dated 22 June in the reading while the match template says 21 June. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0621-world-cup-new-zealand-v-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-21",
+    "effective": "2026-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0621-world-cup-new-zealand-v-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-21: New Zealand 1-3 Egypt at BC Place, Vancouver; attendance 52,497; kick-off 18:00 UTC-7. Referee Omar Al Ali (United Arab Emirates). Goals: New Zealand: Finn Surman 15; Egypt: Mostafa Ziko 58, Mohamed Salah 67, Trézéguet 82. Cards: yellow New Zealand Sarpreet Singh 20, Callum McCowatt 34; yellow Egypt Mohanad Lasheen 17; red none printed. Substitutions (pairings not printed): New Zealand on Ben Old 66, Ryan Thomas 76, Jesse Randall 76, Tyler Bindon 85, Francis de Vries 85; off Callum McCowatt 66, Liberato Cacace 76, Sarpreet Singh 76, Tim Payne 85, Elijah Just 85. Egypt on Ramy Rabia 41, Hamza Abdelkarim 76, Trézéguet 76, Hossam Abdelmaguid 84, Zizo 84, Mohamed Abdelmonem 90+9; off Hamdy Fathy 41, Mostafa Ziko 76, Omar Marmoush 76, Mohamed Salah 84, Emam Ashour 84, Hossam Abdelmaguid 90+9. VAR decisions: not printed. New Zealand XI: 1 Max Crocombe; 2 Tim Payne; 16 Finn Surman; 5 Michael Boxall; 13 Liberato Cacace; 10 Sarpreet Singh; 6 Joe Bell; 8 Marko Stamenić; 11 Elijah Just; 9 Chris Wood (c); 20 Callum McCowatt. Egypt XI: 23 Mostafa Shobeir; 3 Mohamed Hany; 2 Yasser Ibrahim; 14 Hamdy Fathy; 13 Ahmed Fatouh; 19 Marwan Attia; 17 Mohanad Lasheen; 11 Mostafa Ziko; 10 Mohamed Salah (c); 8 Emam Ashour; 22 Omar Marmoush. Managers: Darren Bazeley (New Zealand); Hossam Hassan (Egypt). Man of the match Mohamed Salah (Egypt). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-egypt-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-egypt-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-26: Egypt 1-1 Iran at Lumen Field, Seattle; attendance 66,925; kick-off 20:00 UTC-7. Referee Szymon Marciniak (Poland). Goals: Egypt: Mahmoud Saber 5; Iran: Ramin Rezaeian 14. Cards: yellow Egypt Mahmoud Saber 19, Yasser Ibrahim 41, Mohanad Lasheen 90+2; yellow Iran Hossein Kanaanizadegan 19, Ali Nemati 43, Saeid Ezatolahi 79, Shojae Khalilzadeh 90+4; red none printed. Substitutions (pairings not printed): Egypt on Yasser Ibrahim 14, Omar Marmoush 46, Marwan Attia 46, Zizo 57, Hamza Abdelkarim 76; off Mohamed Abdelmonem 14, Mahmoud Saber 46, Emam Ashour 46, Mohamed Salah 57, Mostafa Ziko 76. Iran on Saleh Hardani 46, Shahriyar Moghanlou 67, Alireza Jahanbakhsh 90+1; off Hossein Kanaanizadegan 46, Saman Ghoddos 67, Mohammad Mohebi 90+1. VAR decisions: not printed in the match box (the prose describes a stoppage-time Khalilzadeh goal disallowed for offside). Egypt XI: 23 Mostafa Shobeir; 3 Mohamed Hany; 5 Ramy Rabia; 6 Mohamed Abdelmonem; 13 Ahmed Fatouh; 21 Mahmoud Saber; 17 Mohanad Lasheen; 8 Emam Ashour; 10 Mohamed Salah (c); 7 Trézéguet; 11 Mostafa Ziko. Iran XI: 1 Alireza Beiranvand; 13 Hossein Kanaanizadegan; 4 Shojae Khalilzadeh; 19 Ali Nemati; 23 Ramin Rezaeian; 5 Milad Mohammadi; 14 Saman Ghoddos; 6 Saeid Ezatolahi; 21 Mohammad Ghorbani; 8 Mohammad Mohebi; 9 Mehdi Taremi (c). Managers: Hossam Hassan (Egypt); Amir Ghalenoei (Iran). Man of the match Ramin Rezaeian (Iran). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-new-zealand-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-new-zealand-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group G, 2026-06-26: New Zealand 1-5 Belgium at BC Place, Vancouver; attendance 52,497; kick-off 20:00 UTC-7. Referee Adham Makhadmeh (Jordan). Goals: New Zealand: Elijah Just 84; Belgium: Leandro Trossard 28, 50; Kevin De Bruyne 66; Romelu Lukaku 86; Alexis Saelemaekers 90+4. Cards: yellow New Zealand Marko Stamenić 46, Elijah Just 56; none printed for Belgium; red none printed. Substitutions (pairings not printed): New Zealand on Jesse Randall 46, Ben Old 46, Michael Boxall 64, Callum McCowatt 64, Francis de Vries 79; off Sarpreet Singh 46, Ryan Thomas 46, Tim Payne 64, Joe Bell 64, Liberato Cacace 79. Belgium on Matias Fernandez-Pardo 56, Alexis Saelemaekers 72, Amadou Onana 72, Nicolas Raskin 85, Romelu Lukaku 85; off Jérémy Doku 56, Kevin De Bruyne 72, Leandro Trossard 72, Youri Tielemans 85, Charles De Ketelaere 85. VAR decisions: not printed. New Zealand XI: 1 Max Crocombe; 2 Tim Payne; 16 Finn Surman; 4 Tyler Bindon; 13 Liberato Cacace; 6 Joe Bell; 8 Marko Stamenić; 10 Sarpreet Singh; 23 Ryan Thomas; 11 Elijah Just; 9 Chris Wood (c). Belgium XI: 1 Thibaut Courtois; 21 Timothy Castagne; 4 Brandon Mechele; 3 Arthur Theate; 5 Maxim De Cuyper; 8 Youri Tielemans (c); 20 Hans Vanaken; 11 Jérémy Doku; 7 Kevin De Bruyne; 10 Leandro Trossard; 17 Charles De Ketelaere. Managers: Darren Bazeley (New Zealand); Rudi Garcia (Belgium). Man of the match Leandro Trossard (Belgium). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0615-world-cup-spain-v-cape-verde",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-15",
+    "effective": "2026-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0615-world-cup-spain-v-cape-verde",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-15: Spain 0-0 Cape Verde at Mercedes-Benz Stadium, Atlanta; attendance 67,640; kick-off 12:00 UTC-4. Referee Adham Makhadmeh (Jordan). Goals: none. Cards: yellow Spain Pedri 90+3; yellow Cape Verde Sidny Lopes Cabral 16; red not printed. Substitutions (pairings not printed): Spain on Mikel Merino 71, Lamine Yamal 71, Dani Olmo 81, Nico Williams 87; off Rodri 87, Fabián Ruiz 71, Ferran Torres 81, Gavi 71. Cape Verde on Nuno da Costa 61, Willy Semedo 61, Deroy Duarte 61, João Paulo 76, Telmo Arcanjo 79; off Sidny Lopes Cabral 76, Laros Duarte 61, Jamiro Monteiro 79, Dailon Livramento 61, Jovane Cabral 61. VAR decisions: not printed. Spain XI: 23 Unai Simón; 5 Marcos Llorente; 22 Pau Cubarsí; 14 Aymeric Laporte; 24 Marc Cucurella; 16 Rodri (c); 20 Pedri; 8 Fabián Ruiz; 7 Ferran Torres; 21 Mikel Oyarzabal; 9 Gavi. Cape Verde XI: 1 Vozinha; 22 Steven Moreira; 4 Pico; 3 Diney; 13 Sidny Lopes Cabral; 6 Kevin Pina; 15 Laros Duarte; 10 Jamiro Monteiro; 20 Ryan Mendes (c); 19 Dailon Livramento; 7 Jovane Cabral. Managers: Luis de la Fuente (Spain); Bubista (Cape Verde). Man of the match Vozinha (Cape Verde). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0615-world-cup-saudi-arabia-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-15",
+    "effective": "2026-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0615-world-cup-saudi-arabia-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-15: Saudi Arabia 1-1 Uruguay at Hard Rock Stadium, Miami Gardens; attendance 62,764; kick-off 18:00 UTC-4. Referee Maurizio Mariani (Italy). Goals: Saudi Arabia: Abdulelah Al-Amri 41; Uruguay: Maximiliano Araújo 80. Cards: yellow Saudi Arabia Abdulelah Al-Amri 44; none printed for Uruguay; red not printed. Substitutions (pairings not printed): Saudi Arabia on Nasser Al-Dawsari 63, Nawaf Boushal 81, Ali Lajami 90+3, Alaa Al-Hejji 90+3, Abdullah Al-Hamdan 90+3; off Musab Al-Juwayr 63, Mohammed Abu Al-Shamat 81, Saud Abdulhamid 90+3, Moteb Al-Harbi 90+3, Firas Al-Buraikan 90+3. Uruguay on Agustín Canobbio 46, Juan Manuel Sanabria 46, Nicolás de la Cruz 72, Brian Rodríguez 81, Rodrigo Aguirre 90; off Matías Viña 46, Darwin Núñez 46, Manuel Ugarte 72, Maximiliano Araújo 81, Federico Viñas 90. VAR decisions: not printed. Saudi Arabia XI: 21 Mohammed Al-Owais; 12 Saud Abdulhamid; 5 Hassan Al-Tambakti; 4 Abdulelah Al-Amri; 24 Moteb Al-Harbi; 26 Mohammed Abu Al-Shamat; 23 Mohamed Kanno; 15 Abdullah Al-Khaibari; 10 Salem Al-Dawsari (c); 9 Firas Al-Buraikan; 7 Musab Al-Juwayr. Uruguay XI: 23 Fernando Muslera; 13 Guillermo Varela; 3 Sebastián Cáceres; 16 Mathías Olivera; 17 Matías Viña; 8 Federico Valverde (c); 5 Manuel Ugarte; 6 Rodrigo Bentancur; 20 Maximiliano Araújo; 21 Federico Viñas; 9 Darwin Núñez. Managers: Georgios Donis (Saudi Arabia); Marcelo Bielsa (Uruguay). Man of the match Federico Valverde (Uruguay). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0621-world-cup-spain-v-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-21",
+    "effective": "2026-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0621-world-cup-spain-v-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-21: Spain 4-0 Saudi Arabia at Mercedes-Benz Stadium, Atlanta; attendance 68,239; kick-off 12:00 UTC-4. Referee Raphael Claus (Brazil). Goals: Spain: Lamine Yamal 10; Mikel Oyarzabal 21, 24; Hassan Al-Tambakti 49 (own goal, Saudi Arabia player). Cards: yellow Saudi Arabia Salem Al-Dawsari 30, Mohamed Kanno 60; red not printed. Substitutions (pairings not printed): Spain on Ferran Torres 46, Yéremy Pino 46, Mikel Merino 61, Nico Williams 61, Fabián Ruiz 70; off Lamine Yamal 46, Mikel Oyarzabal 46, Dani Olmo 61, Álex Baena 61, Pedri 70. Saudi Arabia on Mohamed Kanno 46, Abdullah Al-Hamdan 46, Mohammed Abu Al-Shamat 60, Alaa Al-Hejji 60, Khalid Al-Ghannam 90; off Musab Al-Juwayr 46, Abdullah Al-Khaibari 46, Abdulelah Al-Amri 60, Firas Al-Buraikan 60, Nasser Al-Dawsari 90. VAR decisions: not printed. Spain XI: 23 Unai Simón; 12 Pedro Porro; 22 Pau Cubarsí; 14 Aymeric Laporte; 24 Marc Cucurella; 16 Rodri (c); 20 Pedri; 10 Dani Olmo; 19 Lamine Yamal; 21 Mikel Oyarzabal; 15 Álex Baena. Saudi Arabia XI: 21 Mohammed Al-Owais; 4 Abdulelah Al-Amri; 3 Ali Lajami; 5 Hassan Al-Tambakti; 12 Saud Abdulhamid; 24 Moteb Al-Harbi; 7 Musab Al-Juwayr; 15 Abdullah Al-Khaibari; 6 Nasser Al-Dawsari; 10 Salem Al-Dawsari (c); 9 Firas Al-Buraikan. Managers: Luis de la Fuente (Spain); Georgios Donis (Saudi Arabia). Man of the match Mikel Oyarzabal (Spain). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0621-world-cup-uruguay-v-cape-verde",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-21",
+    "effective": "2026-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0621-world-cup-uruguay-v-cape-verde",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-21: Uruguay 2-2 Cape Verde at Hard Rock Stadium, Miami Gardens; attendance 64,003; kick-off 18:00 UTC-4. Referee Espen Eskås (Norway). Goals: Uruguay: Maximiliano Araújo 44; Agustín Canobbio 45+6; Cape Verde: Kevin Pina 21; Hélio Varela 61. Cards: yellow Uruguay Mathías Olivera 58, Rodrigo Bentancur 20; yellow Cape Verde Diney 90+3, Sidny Lopes Cabral 5; red not printed. Substitutions (pairings not printed): Uruguay on Nicolás de la Cruz 70, Darwin Núñez 70, Brian Rodríguez 81; off Manuel Ugarte 70, Federico Viñas 70, Maximiliano Araújo 81. Cape Verde on Deroy Duarte 46, Hélio Varela 58, Nuno da Costa 58, Laros Duarte 70, Yannick Semedo 80; off Telmo Arcanjo 46, Gilson Benchimol 58, Garry Rodrigues 58, Kevin Pina 70, Jamiro Monteiro 80. VAR decisions: not printed. Uruguay XI: 23 Fernando Muslera; 13 Guillermo Varela; 3 Sebastián Cáceres; 16 Mathías Olivera; 25 Juan Manuel Sanabria; 5 Manuel Ugarte; 6 Rodrigo Bentancur; 8 Federico Valverde (c); 14 Agustín Canobbio; 21 Federico Viñas; 20 Maximiliano Araújo. Cape Verde XI: 1 Vozinha; 22 Steven Moreira; 4 Pico; 3 Diney; 13 Sidny Lopes Cabral; 6 Kevin Pina; 20 Ryan Mendes (c); 10 Jamiro Monteiro; 18 Telmo Arcanjo; 9 Gilson Benchimol; 11 Garry Rodrigues. Managers: Marcelo Bielsa (Uruguay); Bubista (Cape Verde). Man of the match Kevin Pina (Cape Verde). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-cape-verde-v-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cape-verde",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-cape-verde-v-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-26: Cape Verde 0-0 Saudi Arabia at NRG Stadium, Houston; attendance 68,278; kick-off 19:00 UTC-5. Referee François Letexier (France). Goals: none. Cards: yellow Cape Verde Wagner Pina 8; yellow Saudi Arabia Saud Abdulhamid 4, Nasser Al-Dawsari 67, Firas Al-Buraikan 90+3; red not printed. Substitutions (pairings not printed): Cape Verde on Nuno da Costa 61, Hélio Varela 61, Laros Duarte 71, Garry Rodrigues 71, Steven Moreira 90+4; off Dailon Livramento 61, Willy Semedo 61, Jamiro Monteiro 71, Ryan Mendes 71, Wagner Pina 90+4. Saudi Arabia on Ali Lajami 33, Musab Al-Juwayr 46, Mohammed Abu Al-Shamat 65, Abdullah Al-Hamdan 65, Moteb Al-Harbi 82; off Hassan Al-Tambakti 33, Abdullah Al-Khaibari 46, Sultan Mandash 65, Salem Al-Dawsari 65, Nawaf Boushal 82. VAR decisions: not printed. Cape Verde XI: 1 Vozinha; 24 Wagner Pina; 4 Pico; 3 Diney; 8 João Paulo; 6 Kevin Pina; 14 Deroy Duarte; 10 Jamiro Monteiro; 20 Ryan Mendes (c); 19 Dailon Livramento; 17 Willy Semedo. Saudi Arabia XI: 21 Mohammed Al-Owais; 12 Saud Abdulhamid; 4 Abdulelah Al-Amri; 5 Hassan Al-Tambakti; 13 Nawaf Boushal; 20 Sultan Mandash; 15 Abdullah Al-Khaibari; 6 Nasser Al-Dawsari; 10 Salem Al-Dawsari (c); 9 Firas Al-Buraikan; 23 Mohamed Kanno. Managers: Bubista (Cape Verde); Georgios Donis (Saudi Arabia). Man of the match Deroy Duarte (Cape Verde). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-uruguay-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-uruguay-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group H, 2026-06-26: Uruguay 0-1 Spain at Estadio Akron, Zapopan; attendance 45,065; kick-off 18:00 UTC-6. Referee Ismail Elfath (United States). Goals: Spain: Álex Baena 42. Cards: yellow Uruguay Guillermo Varela 58, Juan Manuel Sanabria 54, Nicolás de la Cruz 90+3; yellow Spain Álex Baena 46; red Uruguay Agustín Canobbio 90+4 (direct red as marked; reason not printed). Substitutions (pairings not printed): Uruguay on Nicolás de la Cruz 45, Sergio Rochet 46, Federico Viñas 56, Brian Rodríguez 70; off Manuel Ugarte 45, Fernando Muslera 46, Federico Valverde 56, Juan Manuel Sanabria 70. Spain on Dani Olmo 60, Fabián Ruiz 60, Yéremy Pino 66, Nico Williams 76, Ferran Torres 76; off Mikel Merino 60, Pedri 60, Álex Baena 66, Lamine Yamal 76, Mikel Oyarzabal 76. VAR decisions: not printed. Uruguay XI: 23 Fernando Muslera; 13 Guillermo Varela; 3 Sebastián Cáceres; 16 Mathías Olivera; 25 Juan Manuel Sanabria; 5 Manuel Ugarte; 6 Rodrigo Bentancur; 8 Federico Valverde (c); 14 Agustín Canobbio; 9 Darwin Núñez; 20 Maximiliano Araújo. Spain XI: 23 Unai Simón; 5 Marcos Llorente; 22 Pau Cubarsí; 14 Aymeric Laporte; 24 Marc Cucurella; 16 Rodri (c); 6 Mikel Merino; 20 Pedri; 19 Lamine Yamal; 21 Mikel Oyarzabal; 15 Álex Baena. Managers: Marcelo Bielsa (Uruguay); Luis de la Fuente (Spain). Man of the match Álex Baena (Spain). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0616-world-cup-france-v-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-16",
+    "effective": "2026-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0616-world-cup-france-v-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-16: France 3-1 Senegal at MetLife Stadium, East Rutherford; attendance 80,545; kick-off 15:00 UTC-4. Referee Alireza Faghani (Australia). Goals: France: Kylian Mbappé 66, 90+6; Bradley Barcola 82; Senegal: Ibrahim Mbaye 90+5. Cards: not printed. Substitutions (pairings not printed): France on Bradley Barcola 80, Rayan Cherki 87; off Ousmane Dembélé 80, Désiré Doué 87. Senegal on Ibrahim Mbaye 75, Habib Diarra 75, Iliman Ndiaye 83, Bamba Dieng 83, Pathé Ciss 88; off Lamine Camara 75, Ismaïla Sarr 75, Nicolas Jackson 83, Pape Gueye 83, Idrissa Gueye 88. VAR decisions: a possible penalty for a challenge by Sadio Mané on Kylian Mbappé was reviewed and no penalty was given. France XI: 16 Mike Maignan; 5 Jules Koundé; 4 Dayot Upamecano; 17 William Saliba; 19 Théo Hernandez; 8 Aurélien Tchouaméni; 14 Adrien Rabiot; 11 Michael Olise; 7 Ousmane Dembélé; 20 Désiré Doué; 10 Kylian Mbappé (c). Senegal XI: 16 Édouard Mendy; 15 Krépin Diatta; 3 Kalidou Koulibaly (c); 19 Moussa Niakhaté; 25 El Hadji Malick Diouf; 8 Lamine Camara; 5 Idrissa Gueye; 26 Pape Gueye; 18 Ismaïla Sarr; 11 Nicolas Jackson; 10 Sadio Mané. Managers: Didier Deschamps (France); Pape Thiaw (Senegal). Man of the match Michael Olise (France). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0616-world-cup-iraq-v-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-16",
+    "effective": "2026-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0616-world-cup-iraq-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-16: Iraq 1-4 Norway at Gillette Stadium, Foxborough; attendance 63,106; kick-off 18:00 UTC-4. Referee Pierre Atcho (Gabon). Goals: Iraq: Aymen Hussein 39; Norway: Erling Haaland 29, 43; Leo Østigård 76; Aymen Hussein 90+6 (own goal, Iraq player). Cards: yellow Iraq Zaid Tahseen 86; red not printed. Substitutions (pairings not printed): Iraq on Marko Farji 59, Zidane Iqbal 59, Mustafa Saadoon 73, Ahmed Qasem 73, Mohanad Ali 78; off Zaid Ismail 59, Ali Al-Hamadi 59, Hussein Ali 73, Ali Jasim 73, Ibrahim Bayesh 78. Norway on Leo Østigård 73, Kristian Thorstvedt 73, Andreas Schjelderup 73, Oscar Bobb 73, Patrick Berg 81; off David Møller Wolfe 73, Fredrik Aursnes 73, Alexander Sørloth 73, Antonio Nusa 73, Martin Ødegaard 81. VAR decisions: not printed. Iraq XI: 12 Jalal Hassan (c); 3 Hussein Ali; 4 Zaid Tahseen; 5 Akam Hashim; 23 Merchas Doski; 8 Ibrahim Bayesh; 24 Zaid Ismail; 16 Amir Al-Ammari; 17 Ali Jasim; 18 Aymen Hussein; 9 Ali Al-Hamadi. Norway XI: 1 Ørjan Nyland; 26 Julian Ryerson; 3 Kristoffer Ajer; 17 Torbjørn Heggem; 5 David Møller Wolfe; 8 Sander Berge; 10 Martin Ødegaard (c); 14 Fredrik Aursnes; 7 Alexander Sørloth; 9 Erling Haaland; 20 Antonio Nusa. Managers: Graham Arnold (Iraq); Ståle Solbakken (Norway). Man of the match Erling Haaland (Norway). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0622-world-cup-france-v-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-22",
+    "effective": "2026-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0622-world-cup-france-v-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-22: France 3-0 Iraq at Lincoln Financial Field, Philadelphia; attendance 68,324; kick-off 17:00 UTC-4. Referee Drew Fischer (Canada). Goals: France: Kylian Mbappé 14, 54; Ousmane Dembélé 66. Cards: yellow Iraq Amir Al-Ammari 6; red not printed. Substitutions (pairings not printed): France on Désiré Doué 68, Rayan Cherki 68, Maghnes Akliouche 83, Malo Gusto 83, Marcus Thuram 90+1; off Ousmane Dembélé 68, Michael Olise 68, Bradley Barcola 83, Jules Koundé 83, Kylian Mbappé 90+1. Iraq on Ali Al-Hamadi 26, Rebin Sulaka 60, Youssef Amyn 60, Aimar Sher 68, Marko Farji 68; off Aymen Hussein 26, Zaid Tahseen 60, Zaid Ismail 60, Amir Al-Ammari 68, Ibrahim Bayesh 68. VAR decisions: not printed. France XI: 16 Mike Maignan; 5 Jules Koundé; 4 Dayot Upamecano; 17 William Saliba; 3 Lucas Digne; 6 Manu Koné; 14 Adrien Rabiot; 7 Ousmane Dembélé; 11 Michael Olise; 12 Bradley Barcola; 10 Kylian Mbappé (c). Iraq XI: 22 Ahmed Basil; 3 Hussein Ali; 4 Zaid Tahseen; 5 Akam Hashim; 23 Merchas Doski; 24 Zaid Ismail; 16 Amir Al-Ammari; 11 Ahmed Qasem; 14 Zidane Iqbal; 8 Ibrahim Bayesh; 18 Aymen Hussein (c). Managers: Didier Deschamps (France); Graham Arnold (Iraq). Man of the match Kylian Mbappé (France). The reading's text places a half-time interruption at 18:01 and a resumption at 20:00, which does not fit the 17:00 kick-off. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0622-world-cup-norway-v-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-22",
+    "effective": "2026-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0622-world-cup-norway-v-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-22: Norway 3-2 Senegal at MetLife Stadium, East Rutherford; attendance 80,663; kick-off 20:00 UTC-4. Referee Wilton Sampaio (Brazil). Goals: Norway: Marcus Holmgren Pedersen 43; Erling Haaland 48, 58; Senegal: Ismaïla Sarr 53, 90+3. Cards: not printed. Substitutions (pairings not printed): Norway on Marcus Holmgren Pedersen 13, Patrick Berg 46, Andreas Schjelderup 71, Oscar Bobb 84, Leo Østigård 84; off Julian Ryerson 13, Fredrik Aursnes 46, Antonio Nusa 71, Torbjørn Heggem 84, Alexander Sørloth 84. Senegal on Ibrahim Mbaye 54, Ismail Jakobs 54, Pathé Ciss 63, Mory Diaw 63, Pape Matar Sarr 72; off El Hadji Malick Diouf 54, Pape Gueye 54, Édouard Mendy 63, Lamine Camara 63, Kalidou Koulibaly 72. VAR decisions: not printed. Norway XI: 1 Ørjan Nyland; 26 Julian Ryerson; 3 Kristoffer Ajer; 17 Torbjørn Heggem; 5 David Møller Wolfe; 8 Sander Berge; 10 Martin Ødegaard (c); 14 Fredrik Aursnes; 7 Alexander Sørloth; 9 Erling Haaland; 20 Antonio Nusa. Senegal XI: 16 Édouard Mendy; 15 Krépin Diatta; 3 Kalidou Koulibaly (c); 19 Moussa Niakhaté; 25 El Hadji Malick Diouf; 8 Lamine Camara; 5 Idrissa Gueye; 26 Pape Gueye; 18 Ismaïla Sarr; 11 Nicolas Jackson; 10 Sadio Mané. Managers: Ståle Solbakken (Norway); Pape Thiaw (Senegal). Man of the match Erling Haaland (Norway). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-norway-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-norway-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-26: Norway 1-4 France at Gillette Stadium, Foxborough; attendance 64,146; kick-off 15:00 UTC-4. Referee Michael Oliver (England). Goals: Norway: Thelo Aasgaard 21; France: Ousmane Dembélé 7, 20, 32; Désiré Doué 90+4. Cards: yellow Norway Patrick Berg 10; yellow France Aurélien Tchouaméni 74; red not printed. Substitutions (pairings not printed): Norway on Morten Thorsby 46, Marcus Holmgren Pedersen 46, Sondre Langås 66, Jens Petter Hauge 83, Antonio Nusa 83; off Fredrik André Bjørkan 46, Kristian Thorstvedt 46, Henrik Falchener 66, Oscar Bobb 83, Andreas Schjelderup 83. France on Bradley Barcola 65, Rayan Cherki 65, Ibrahima Konaté 76, Jean-Philippe Mateta 86, Malo Gusto 86; off Ousmane Dembélé 65, Michael Olise 65, Dayot Upamecano 76, Kylian Mbappé 86, Jules Koundé 86. VAR decisions: not printed. Norway XI: 13 Egil Selvik; 14 Fredrik Aursnes; 25 Henrik Falchener; 4 Leo Østigård; 15 Fredrik André Bjørkan; 6 Patrick Berg (c); 18 Kristian Thorstvedt; 19 Thelo Aasgaard; 22 Oscar Bobb; 11 Jørgen Strand Larsen; 21 Andreas Schjelderup. France XI: 16 Mike Maignan; 5 Jules Koundé; 4 Dayot Upamecano; 26 Maxence Lacroix; 19 Théo Hernandez; 8 Aurélien Tchouaméni; 6 Manu Koné; 7 Ousmane Dembélé; 11 Michael Olise; 20 Désiré Doué; 10 Kylian Mbappé (c). Managers: Ståle Solbakken (Norway); Guy Stéphan (France). Man of the match Ousmane Dembélé (France). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0626-world-cup-senegal-v-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-26",
+    "effective": "2026-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0626-world-cup-senegal-v-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group I, 2026-06-26: Senegal 5-0 Iraq at BMO Field, Toronto; attendance 43,036; kick-off 15:00 UTC-4. Referee Anthony Taylor (England). Goals: Senegal: Habib Diarra 4; Ismaïla Sarr 56; Pape Gueye 59, 71; Iliman Ndiaye 82. Cards: yellow Senegal Abdoulaye Seck 18, Pape Gueye 81; yellow Iraq Amir Al-Ammari 75, Merchas Doski 90; red Iraq Rebin Sulaka 13 (printed only in the line-up and discipline data). Substitutions (pairings not printed): Senegal on Nicolas Jackson 56, Iliman Ndiaye 56, Pape Gueye 56, Pathé Ciss 58, Assane Diao 81; off Habib Diarra 56, Lamine Camara 56, Ibrahim Mbaye 56, Abdoulaye Seck 58, Ismaïla Sarr 81. Iraq on Manaf Younis 16, Jalal Hassan 46, Ahmed Maknzi 57, Ali Yousif 57, Kevin Yakob 67; off Ahmed Qasem 16, Ahmed Basil 46, Ali Al-Hamadi 57, Ali Jasim 57, Zidane Iqbal 67. VAR decisions: not printed. Senegal XI: 23 Mory Diaw; 15 Krépin Diatta; 4 Abdoulaye Seck; 19 Moussa Niakhaté; 14 Ismail Jakobs; 5 Idrissa Gueye (c); 21 Habib Diarra; 8 Lamine Camara; 20 Ibrahim Mbaye; 18 Ismaïla Sarr; 10 Sadio Mané. Iraq XI: 22 Ahmed Basil; 26 Frans Putros; 2 Rebin Sulaka; 5 Akam Hashim; 23 Merchas Doski; 11 Ahmed Qasem; 14 Zidane Iqbal; 16 Amir Al-Ammari; 8 Ibrahim Bayesh (c); 9 Ali Al-Hamadi; 17 Ali Jasim. Managers: Pape Thiaw (Senegal); Graham Arnold (Iraq). Man of the match Pape Gueye (Senegal). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0616-world-cup-argentina-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-16",
+    "effective": "2026-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0616-world-cup-argentina-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-16: Argentina 3-0 Algeria at Arrowhead Stadium, Kansas City; attendance 69,045; kick-off 20:00 UTC-5. Referee Szymon Marciniak (Poland). Goals: Argentina: Lionel Messi 17, 60, 76. Cards: not printed. Substitutions (pairings not printed): Argentina on Nahuel Molina 46, Julián Alvarez 55, Nicolás González 55, Nicolás Otamendi 80, Nico Paz 80; off Gonzalo Montiel 46, Lautaro Martínez 55, Thiago Almada 55, Cristian Romero 80, Lionel Messi 80. Algeria on Houssem Aouar 64, Riyad Mahrez 64, Mohamed Amoura 64, Ramiz Zerrouki 82, Adil Boulbina 82; off Hicham Boudaoui 64, Anis Hadj Moussa 64, Amine Gouiri 64, Nabil Bentaleb 82, Ibrahim Maza 82. VAR decisions: not printed. Argentina XI: 23 Emiliano Martínez; 4 Gonzalo Montiel; 13 Cristian Romero; 6 Lisandro Martínez; 25 Facundo Medina; 7 Rodrigo De Paul; 20 Alexis Mac Allister; 24 Enzo Fernández; 10 Lionel Messi (c); 22 Lautaro Martínez; 16 Thiago Almada. Algeria XI: 23 Luca Zidane; 17 Rafik Belghali; 2 Aïssa Mandi (c); 21 Ramy Bensebaini; 15 Rayan Aït-Nouri; 14 Hicham Boudaoui; 19 Nabil Bentaleb; 22 Ibrahim Maza; 11 Anis Hadj Moussa; 9 Amine Gouiri; 10 Farès Chaïbi. Managers: Lionel Scaloni (Argentina); Vladimir Petković (Algeria). Man of the match Lionel Messi (Argentina). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0616-world-cup-austria-v-jordan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-16",
+    "effective": "2026-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0616-world-cup-austria-v-jordan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-16: Austria 3-1 Jordan at Levi's Stadium, Santa Clara; attendance 68,527; kick-off 21:00 UTC-7. Referee Dahane Beida (Mauritania). Goals: Austria: Romano Schmid 20; Yazan Al-Arab 76 (own goal, Jordan player); Marko Arnautović 90+12 (penalty); Jordan: Ali Olwan 50. Cards: yellow Austria Marcel Sabitzer 77; red not printed. Substitutions (pairings not printed): Austria on Marko Arnautović 46, Carney Chukwuemeka 59, Kevin Danso 59, Paul Wanner 59, Patrick Wimmer 83; off Saša Kalajdžić 46, Xaver Schlager 59, Phillipp Mwene 59, David Alaba 59, Romano Schmid 83. Jordan on Salim Obaid 72, Saed Al-Rosan 81, Mahmoud Al-Mardi 82, Mohammad Al-Dawoud 88, Ali Azaizeh 89; off Mo Abualnadi 72, Abdallah Nasib 81, Ihsan Haddad 82, Musa Al-Taamari 88, Odeh Al-Fakhouri 89. VAR decisions: not printed. Austria XI: 1 Alexander Schlager; 5 Stefan Posch; 15 Philipp Lienhart; 8 David Alaba (c); 16 Phillipp Mwene; 6 Nicolas Seiwald; 4 Xaver Schlager; 18 Romano Schmid; 20 Konrad Laimer; 9 Marcel Sabitzer; 14 Saša Kalajdžić. Jordan XI: 1 Yazeed Abulaila; 3 Abdallah Nasib; 16 Mo Abualnadi; 5 Yazan Al-Arab; 23 Ihsan Haddad (c); 8 Noor Al-Rawabdeh; 21 Nizar Al-Rashdan; 20 Mohannad Abu Taha; 10 Musa Al-Taamari; 9 Ali Olwan; 11 Odeh Al-Fakhouri. Managers: Ralf Rangnick (Austria); Jamal Sellami (Jordan). Man of the match Ali Olwan (Jordan). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0622-world-cup-argentina-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-22",
+    "effective": "2026-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0622-world-cup-argentina-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-22: Argentina 2-0 Austria at AT&T Stadium, Arlington; attendance 70,649; kick-off 12:00 UTC-5. Referee Amin Omar (Egypt). Goals: Argentina: Lionel Messi 38, 90+5. Cards: yellow Argentina Facundo Medina 76, Leandro Paredes 90+2; yellow Austria Stefan Posch 41, Konrad Laimer 76; red not printed. Substitutions (pairings not printed): Argentina on Nicolás Otamendi 57, Julián Alvarez 64, Nicolás González 64, Leandro Paredes 82, Nicolás Tagliafico 82; off Cristian Romero 57, Thiago Almada 64, Lautaro Martínez 64, Facundo Medina 82, Rodrigo De Paul 82. Austria on Marko Arnautović 67, Alexander Prass 67, Marco Friedl 67, Patrick Wimmer 78, Carney Chukwuemeka 85; off Stefan Posch 67, David Alaba 67, Paul Wanner 67, Romano Schmid 78, Michael Gregoritsch 85. VAR decisions: not printed (the prose describes a missed penalty in the 8th minute that the match box does not list). Argentina XI: 23 Emiliano Martínez; 26 Nahuel Molina; 13 Cristian Romero; 6 Lisandro Martínez; 25 Facundo Medina; 20 Alexis Mac Allister; 7 Rodrigo De Paul; 24 Enzo Fernández; 16 Thiago Almada; 10 Lionel Messi (c); 22 Lautaro Martínez. Austria XI: 1 Alexander Schlager; 5 Stefan Posch; 3 Kevin Danso; 8 David Alaba (c); 20 Konrad Laimer; 6 Nicolas Seiwald; 4 Xaver Schlager; 18 Romano Schmid; 24 Paul Wanner; 9 Marcel Sabitzer; 11 Michael Gregoritsch. Managers: Lionel Scaloni (Argentina); Ralf Rangnick (Austria). Man of the match Lionel Messi (Argentina). Messi's career-goal count is stated inconsistently across the group page and is not staged. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0622-world-cup-jordan-v-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-22",
+    "effective": "2026-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0622-world-cup-jordan-v-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-22: Jordan 1-2 Algeria at Levi's Stadium, Santa Clara; attendance 68,371; kick-off 20:00 UTC-7. Referee Slavko Vinčić (Slovenia). Goals: Jordan: Nizar Al-Rashdan 36; Algeria: Nadhir Benbouali 69; Amine Gouiri 82. Cards: yellow Jordan Husam Abu Dahab 64; yellow Algeria Ramiz Zerrouki 44; red not printed. Substitutions (pairings not printed): Jordan on Odeh Al-Fakhouri 76, Ali Azaizeh 84, Mohammad Abu Hashish 85, Salim Obaid 90+1, Mohammad Abu Zrayq 90+2; off Mahmoud Al-Mardi 76, Musa Al-Taamari 84, Mohannad Abu Taha 85, Husam Abu Dahab 90+1, Ali Olwan 90+2. Algeria on Nadhir Benbouali 45, Nabil Bentaleb 45, Anis Hadj Moussa 76, Jaouen Hadjam 85, Zineddine Belaïd 86; off Hicham Boudaoui 45, Ramiz Zerrouki 45, Riyad Mahrez 76, Rayan Aït-Nouri 85, Amine Gouiri 86. VAR decisions: not printed. Jordan XI: 1 Yazeed Abulaila; 3 Abdallah Nasib; 5 Yazan Al-Arab; 4 Husam Abu Dahab; 23 Ihsan Haddad (c); 21 Nizar Al-Rashdan; 8 Noor Al-Rawabdeh; 20 Mohannad Abu Taha; 10 Musa Al-Taamari; 9 Ali Olwan; 13 Mahmoud Al-Mardi. Algeria XI: 23 Luca Zidane; 17 Rafik Belghali; 2 Aïssa Mandi; 21 Ramy Bensebaini; 15 Rayan Aït-Nouri; 14 Hicham Boudaoui; 6 Ramiz Zerrouki; 22 Ibrahim Maza; 7 Riyad Mahrez (c); 9 Amine Gouiri; 10 Farès Chaïbi. Managers: Jamal Sellami (Jordan); Vladimir Petković (Algeria). Man of the match Ibrahim Maza (Algeria). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-algeria-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-algeria-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-27: Algeria 3-3 Austria at Arrowhead Stadium, Kansas City; attendance 69,045; kick-off 21:00 UTC-5. Referee Ilgiz Tantashev (Uzbekistan). Goals: Algeria: Rafik Belghali 45; Riyad Mahrez 60, 90+3; Austria: Marko Arnautović 28; Marcel Sabitzer 55; Saša Kalajdžić 90+6. Cards: yellow Austria Marko Arnautović 11; none printed for Algeria; red not printed. Substitutions (pairings not printed): Algeria on Zineddine Belaïd 71, Rayan Aït-Nouri 71, Samir Chergui 71, Farès Ghedjemis 90+4; off Rafik Belghali 71, Jaouen Hadjam 71, Amine Gouiri 71, Houssem Aouar 90+4. Austria on Michael Gregoritsch 46, Florian Grillitsch 46, Paul Wanner 46, Kevin Danso 62, Saša Kalajdžić 90+5; off Xaver Schlager 46, Romano Schmid 46, Marko Arnautović 46, David Alaba 62, Phillipp Mwene 90+5. VAR decisions: not printed. Algeria XI: 16 Oussama Benbot; 17 Rafik Belghali; 2 Aïssa Mandi; 21 Ramy Bensebaini; 13 Jaouen Hadjam; 10 Farès Chaïbi; 19 Nabil Bentaleb; 7 Riyad Mahrez (c); 22 Ibrahim Maza; 8 Houssem Aouar; 9 Amine Gouiri. Austria XI: 1 Alexander Schlager; 5 Stefan Posch; 15 Philipp Lienhart; 8 David Alaba (c); 16 Phillipp Mwene; 6 Nicolas Seiwald; 4 Xaver Schlager; 20 Konrad Laimer; 18 Romano Schmid; 9 Marcel Sabitzer; 7 Marko Arnautović. Managers: Vladimir Petković (Algeria); Ralf Rangnick (Austria). Man of the match Riyad Mahrez (Algeria). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-jordan-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "jordan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-jordan-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group J, 2026-06-27: Jordan 1-3 Argentina at AT&T Stadium, Arlington; attendance 70,649; kick-off 21:00 UTC-5. Referee István Kovács (Romania). Goals: Jordan: Musa Al-Taamari 55; Argentina: Giovani Lo Celso 19; Lautaro Martínez 31 (penalty); Lionel Messi 80 (the prose says a free kick, the match box does not). Cards: yellow Jordan Yazan Al-Arab 64, Mohannad Abu Taha 17, Mohammad Abu Zrayq 90+4; none printed for Argentina; red not printed. Substitutions (pairings not printed): Jordan on Mahmoud Al-Mardi 46, Musa Al-Taamari 46, Amer Jamous 76, Salim Obaid 90, Mohammad Abu Zrayq 90; off Ali Azaizeh 46, Odeh Al-Fakhouri 46, Nizar Al-Rashdan 76, Husam Abu Dahab 90, Ali Olwan 90. Argentina on Thiago Almada 60, Lionel Messi 60, Alexis Mac Allister 60, Valentín Barco 71, José Manuel López 82; off Nico Paz 60, Giovani Lo Celso 60, Lautaro Martínez 60, Giuliano Simeone 71, Julián Alvarez 82. VAR decisions: not printed. Jordan XI: 1 Yazeed Abulaila; 3 Abdallah Nasib; 5 Yazan Al-Arab; 4 Husam Abu Dahab; 23 Ihsan Haddad (c); 21 Nizar Al-Rashdan; 8 Noor Al-Rawabdeh; 20 Mohannad Abu Taha; 24 Ali Azaizeh; 11 Odeh Al-Fakhouri; 9 Ali Olwan. Argentina XI: 23 Emiliano Martínez; 14 Exequiel Palacios; 19 Nicolás Otamendi (c); 2 Marcos Senesi; 3 Nicolás Tagliafico; 5 Leandro Paredes; 18 Nico Paz; 11 Giovani Lo Celso; 17 Giuliano Simeone; 22 Lautaro Martínez; 9 Julián Alvarez. Managers: Jamal Sellami (Jordan); Lionel Scaloni (Argentina). Man of the match Giovani Lo Celso (Argentina). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0617-world-cup-portugal-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-17",
+    "effective": "2026-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0617-world-cup-portugal-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-17: Portugal 1-1 DR Congo at NRG Stadium, Houston; attendance 68,777; kick-off 12:00 UTC-5. Referee Abdulrahman Al-Jassim (Qatar). Goals: Portugal: João Neves 6; DR Congo: Yoane Wissa 45+5. Cards: yellow Portugal Tomás Araújo 90+2, Bernardo Silva 13, Nélson Semedo 88; yellow DR Congo Chancel Mbemba 32; red not printed. Substitutions (pairings not printed): Portugal on Francisco Conceição 46, Rafael Leão 72, Nélson Semedo 72, Gonçalo Ramos 83; off Bernardo Silva 46, Nuno Mendes 72, Pedro Neto 72, Vitinha 83. DR Congo on Noah Sadiki 57, Charles Pickel 74, Joris Kayembe 74, Gédéon Kalulu 85, Simon Banza 85; off Ngal'ayel Mukau 57, Arthur Masuaku 74, Edo Kayembe 74, Aaron Wan-Bissaka 85, Cédric Bakambu 85. VAR decisions: not printed. Portugal XI: 1 Diogo Costa; 20 João Cancelo; 4 Tomás Araújo; 13 Renato Veiga; 25 Nuno Mendes; 15 João Neves; 23 Vitinha; 10 Bernardo Silva; 8 Bruno Fernandes; 18 Pedro Neto; 7 Cristiano Ronaldo (c). DR Congo XI: 1 Lionel Mpasi; 22 Chancel Mbemba (c); 4 Axel Tuanzebe; 3 Steve Kapuadi; 2 Aaron Wan-Bissaka; 26 Arthur Masuaku; 6 Ngal'ayel Mukau; 8 Samuel Moutoussamy; 25 Edo Kayembe; 17 Cédric Bakambu; 20 Yoane Wissa. Managers: Roberto Martínez (Portugal); Sébastien Desabre (DR Congo). Man of the match João Neves (Portugal). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0617-world-cup-uzbekistan-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-17",
+    "effective": "2026-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0617-world-cup-uzbekistan-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-17: Uzbekistan 1-3 Colombia at Estadio Azteca, Mexico City; attendance 80,824; kick-off 20:00 UTC-6. Referee Anthony Taylor (England). Goals: Uzbekistan: Abbosbek Fayzullaev 60; Colombia: Daniel Muñoz 40; Luis Díaz 65; Jaminton Campaz 90+9. Cards: yellow Uzbekistan Abdukodir Khusanov 34; yellow Colombia Johan Mojica 7; red not printed. Substitutions (pairings not printed): Uzbekistan on Farrukh Sayfiev 46, Dostonbek Khamdamov 46, Jakhongir Urozov 77, Azizbek Amonov 77, Igor Sergeev 90+3; off Sherzod Nasrullaev 46, Oston Urunov 46, Rustam Ashurmatov 77, Abbosbek Fayzullaev 77, Eldor Shomurodov 90+3. Colombia on Jaminton Campaz 72, Cucho Hernández 80, Richard Ríos 80, Andrés Gómez 90+3, Kevin Castaño 90+3; off James Rodríguez 72, Gustavo Puerta 80, Luis Suárez 80, Jhon Arias 90+3, Luis Díaz 90+3. VAR decisions: not printed. Uzbekistan XI: 1 Utkir Yusupov; 2 Abdukodir Khusanov; 18 Abdulla Abdullaev; 5 Rustam Ashurmatov; 24 Bekhruz Karimov; 7 Otabek Shukurov; 6 Akmal Mozgovoy; 13 Sherzod Nasrullaev; 22 Abbosbek Fayzullaev; 14 Eldor Shomurodov (c); 11 Oston Urunov. Colombia XI: 12 Camilo Vargas; 2 Daniel Muñoz; 23 Davinson Sánchez; 3 Jhon Lucumí; 17 Johan Mojica; 16 Jefferson Lerma; 14 Gustavo Puerta; 11 Jhon Arias; 10 James Rodríguez (c); 25 Luis Suárez; 7 Luis Díaz. Managers: Fabio Cannavaro (Uzbekistan); Néstor Lorenzo (Colombia). Man of the match Luis Díaz (Colombia). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0623-world-cup-portugal-v-uzbekistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-23",
+    "effective": "2026-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0623-world-cup-portugal-v-uzbekistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-23: Portugal 5-0 Uzbekistan at NRG Stadium, Houston; attendance 68,777; kick-off 12:00 UTC-5. Referee Jalal Jayed (Morocco). Goals: Portugal: Cristiano Ronaldo 6, 39; Nuno Mendes 17; Abduvohid Nematov 60 (own goal, Uzbekistan goalkeeper); Rafael Leão 87. Cards: yellow Portugal Renato Veiga 68; yellow Uzbekistan Odiljon Hamrobekov 14; red not printed. Substitutions (pairings not printed): Portugal on Nélson Semedo 46, Francisco Conceição 46, Francisco Trincão 63, Bernardo Silva 76, Rafael Leão 83; off João Cancelo 46, Pedro Neto 46, João Félix 63, João Neves 76, Vitinha 83. Uzbekistan on Khojiakbar Alijonov 46, Akmal Mozgovoy 46, Igor Sergeev 73, Ruslanbek Jiyanov 90+2, Sherzod Esanov 90+2; off Odiljon Hamrobekov 46, Sherzod Nasrullaev 46, Abbosbek Fayzullaev 73, Bekhruz Karimov 90+2, Otabek Shukurov 90+2. VAR decisions: not printed. Portugal XI: 1 Diogo Costa; 20 João Cancelo; 3 Rúben Dias; 13 Renato Veiga; 25 Nuno Mendes; 23 Vitinha; 15 João Neves; 18 Pedro Neto; 8 Bruno Fernandes; 11 João Félix; 7 Cristiano Ronaldo (c). Uzbekistan XI: 12 Abduvohid Nematov; 2 Abdukodir Khusanov; 18 Abdulla Abdullaev; 5 Rustam Ashurmatov; 24 Bekhruz Karimov; 9 Odiljon Hamrobekov; 7 Otabek Shukurov; 13 Sherzod Nasrullaev; 19 Azizjon Ganiev; 14 Eldor Shomurodov (c); 22 Abbosbek Fayzullaev. Managers: Roberto Martínez (Portugal); Fabio Cannavaro (Uzbekistan). Man of the match Cristiano Ronaldo (Portugal). The venue and attendance repeat the Portugal v DR Congo figures. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0623-world-cup-colombia-v-dr-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-23",
+    "effective": "2026-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0623-world-cup-colombia-v-dr-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-23: Colombia 1-0 DR Congo at Estadio Akron, Zapopan; attendance 45,358; kick-off 20:00 UTC-6. Referee Maurizio Mariani (Italy). Goals: Colombia: Daniel Muñoz 76. Cards: yellow Colombia Jhon Lucumí 56, Jefferson Lerma 90+4; yellow DR Congo Charles Pickel 90+3; red not printed. Substitutions (pairings not printed): Colombia on Juan Fernando Quintero 58, Jhon Córdoba 58, Richard Ríos 77; off James Rodríguez 58, Luis Suárez 58, Jhon Arias 77. DR Congo on Noah Sadiki 46, Simon Banza 57, Joris Kayembe 71, Charles Pickel 71, Nathanaël Mbuku 82; off Ngal'ayel Mukau 46, Cédric Bakambu 57, Edo Kayembe 71, Arthur Masuaku 71, Samuel Moutoussamy 82. VAR decisions: not printed. Colombia XI: 12 Camilo Vargas; 2 Daniel Muñoz; 23 Davinson Sánchez; 3 Jhon Lucumí; 17 Johan Mojica; 16 Jefferson Lerma; 14 Gustavo Puerta; 11 Jhon Arias; 10 James Rodríguez (c); 25 Luis Suárez; 7 Luis Díaz. DR Congo XI: 1 Lionel Mpasi; 22 Chancel Mbemba (c); 4 Axel Tuanzebe; 3 Steve Kapuadi; 2 Aaron Wan-Bissaka; 26 Arthur Masuaku; 6 Ngal'ayel Mukau; 8 Samuel Moutoussamy; 25 Edo Kayembe; 17 Cédric Bakambu; 20 Yoane Wissa. Managers: Néstor Lorenzo (Colombia); Sébastien Desabre (DR Congo). Man of the match Daniel Muñoz (Colombia). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-colombia-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-colombia-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-27: Colombia 0-0 Portugal at Hard Rock Stadium, Miami Gardens; attendance 64,478; kick-off 19:30 UTC-4. Referee Alireza Faghani (Australia). Goals: none. Cards: yellow Colombia Gustavo Puerta 86; red not printed. Substitutions (pairings not printed): Colombia on Luis Suárez 60, Richard Ríos 60, Juan Fernando Quintero 76, Kevin Castaño 76, Daniel Muñoz 87; off Jefferson Lerma 60, Jhon Córdoba 60, Jhon Arias 76, James Rodríguez 76, Santiago Arias 87. Portugal on João Neves 46, Diogo Dalot 46, Rafael Leão 70, Samú Costa 70, Matheus Nunes 90+2; off João Cancelo 46, Rúben Neves 46, Vitinha 70, João Félix 70, Nuno Mendes 90+2. VAR decisions: not printed. Colombia XI: 12 Camilo Vargas; 4 Santiago Arias; 23 Davinson Sánchez; 3 Jhon Lucumí; 22 Deiver Machado; 16 Jefferson Lerma; 14 Gustavo Puerta; 11 Jhon Arias; 10 James Rodríguez (c); 9 Jhon Córdoba; 7 Luis Díaz. Portugal XI: 1 Diogo Costa; 20 João Cancelo; 3 Rúben Dias; 13 Renato Veiga; 25 Nuno Mendes; 21 Rúben Neves; 23 Vitinha; 18 Pedro Neto; 8 Bruno Fernandes; 11 João Félix; 7 Cristiano Ronaldo (c). Managers: Néstor Lorenzo (Colombia); Roberto Martínez (Portugal). Man of the match Diogo Costa (Portugal). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-dr-congo-v-uzbekistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-dr-congo-v-uzbekistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group K, 2026-06-27: DR Congo 3-1 Uzbekistan at Mercedes-Benz Stadium, Atlanta; attendance 68,239; kick-off 19:30 UTC-4. Referee Felix Zwayer (Germany). Goals: DR Congo: Yoane Wissa 68 (penalty), 90+1; Fiston Mayele 78; Uzbekistan: Eldor Shomurodov 10. Cards: yellow DR Congo Noah Sadiki 21, Samuel Moutoussamy 62, Nathanaël Mbuku 45+4; yellow Uzbekistan Abdukodir Khusanov 43, Sherzod Nasrullaev 47; red not printed. Substitutions (pairings not printed): DR Congo on Fiston Mayele 51, Meschak Elia 72, Théo Bongonda 72, Ngal'ayel Mukau 72, Joris Kayembe 83; off Cédric Bakambu 51, Brian Cipenga 72, Samuel Moutoussamy 72, Nathanaël Mbuku 72, Arthur Masuaku 83. Uzbekistan on Odiljon Hamrobekov 58, Azizjon Ganiev 58, Oston Urunov 73, Jamshid Iskanderov 82, Igor Sergeev 82; off Otabek Shukurov 58, Dostonbek Khamdamov 58, Abbosbek Fayzullaev 73, Jakhongir Urozov 82, Akmal Mozgovoy 82. VAR decisions: not printed. DR Congo XI: 1 Lionel Mpasi; 2 Aaron Wan-Bissaka; 22 Chancel Mbemba (c); 4 Axel Tuanzebe; 26 Arthur Masuaku; 9 Brian Cipenga; 8 Samuel Moutoussamy; 14 Noah Sadiki; 7 Nathanaël Mbuku; 17 Cédric Bakambu; 20 Yoane Wissa. Uzbekistan XI: 12 Abduvohid Nematov; 2 Abdukodir Khusanov; 5 Rustam Ashurmatov; 26 Jakhongir Urozov; 3 Khojiakbar Alijonov; 7 Otabek Shukurov; 6 Akmal Mozgovoy; 13 Sherzod Nasrullaev; 22 Abbosbek Fayzullaev; 14 Eldor Shomurodov (c); 17 Dostonbek Khamdamov. Managers: Sébastien Desabre (DR Congo); Fabio Cannavaro (Uzbekistan). Man of the match Yoane Wissa (DR Congo). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0617-world-cup-england-v-croatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-17",
+    "effective": "2026-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0617-world-cup-england-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-17: England 4-2 Croatia at AT&T Stadium, Arlington; attendance 70,389; kick-off 15:00 UTC-5. Referee Clément Turpin (France). Goals: England: Harry Kane 12 (penalty), 42; Jude Bellingham 47; Marcus Rashford 85; Croatia: Martin Baturina 36; Petar Musa 45+5. Cards: not printed. Substitutions (pairings not printed): England on Morgan Rogers 72, Bukayo Saka 72, Marcus Rashford 72, Djed Spence 80, Marc Guéhi 87; off Declan Rice 72, Noni Madueke 72, Anthony Gordon 72, Jude Bellingham 80, John Stones 87. Croatia on Mateo Kovačić 58, Marco Pašalić 66, Igor Matanović 66, Andrej Kramarić 78, Nikola Vlašić 78; off Luka Modrić 58, Luka Vušković 66, Petar Musa 66, Mario Pašalić 78, Martin Baturina 78 (the reading prints Mateo and Marco Pašalić as printed). VAR decisions: not printed. England XI: 1 Jordan Pickford; 24 Reece James; 2 Ezri Konsa; 5 John Stones; 3 Nico O'Reilly; 8 Elliot Anderson; 4 Declan Rice; 20 Noni Madueke; 10 Jude Bellingham; 18 Anthony Gordon; 9 Harry Kane (c). Croatia XI: 1 Dominik Livaković; 6 Josip Šutalo; 22 Luka Vušković; 4 Joško Gvardiol; 2 Josip Stanišić; 10 Luka Modrić (c); 15 Mario Pašalić; 14 Ivan Perišić; 17 Petar Sučić; 26 Petar Musa; 16 Martin Baturina. Managers: Thomas Tuchel (England); Zlatko Dalić (Croatia). Man of the match Harry Kane (England). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0617-world-cup-ghana-v-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-17",
+    "effective": "2026-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0617-world-cup-ghana-v-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-17: Ghana 1-0 Panama at BMO Field, Toronto; attendance 42,942; kick-off 19:00 UTC-4. Referee Glenn Nyberg (Sweden). Goals: Ghana: Caleb Yirenkyi 90+5. Cards: yellow Ghana Caleb Yirenkyi 16; yellow Panama Carlos Harvey 90+9, César Blackman 72; red not printed. Substitutions (pairings not printed): Ghana on Benjamin Asare 46, Abdul Fatawu 58, Brandon Thomas-Asante 58, Kwasi Sibo 78, Prince Kwabena Adu 87; off Lawrence Ati-Zigi 46, Kamaldeen Sulemana 58, Ernest Nuamah 58, Elisha Owusu 78, Jordan Ayew 87. Panama on José Fajardo 63, Azarias Londoño 63, Ismael Díaz 74, Aníbal Godoy 90; off Cristian Martínez 63, Cecilio Waterman 63, José Luis Rodríguez 74, César Blackman 90. VAR decisions: not printed. Ghana XI: 1 Lawrence Ati-Zigi; 26 Marvin Senaya; 4 Jonas Adjetey; 18 Jerome Opoku; 14 Gideon Mensah; 15 Elisha Owusu; 3 Caleb Yirenkyi; 22 Kamaldeen Sulemana; 24 Ernest Nuamah; 9 Jordan Ayew (c); 11 Antoine Semenyo. Panama XI: 22 Orlando Mosquera; 13 Jiovany Ramos; 3 José Córdoba; 16 Andrés Andrade; 23 Michael Amir Murillo; 14 Carlos Harvey; 11 Yoel Bárcenas (c); 2 César Blackman; 6 Cristian Martínez; 18 Cecilio Waterman; 7 José Luis Rodríguez. Managers: Carlos Queiroz (Ghana); Thomas Christiansen (Panama). Man of the match Antoine Semenyo (Ghana). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0623-world-cup-england-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-23",
+    "effective": "2026-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0623-world-cup-england-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-23: England 0-0 Ghana at Gillette Stadium, Foxborough; attendance 63,983; kick-off 16:00 UTC-4. Referee Saíd Martínez (Honduras). Goals: none. Cards: yellow England Declan Rice 41; yellow Ghana Iñaki Williams 60; red not printed. Substitutions (pairings not printed): England on Bukayo Saka 65, Nico O'Reilly 65, Eberechi Eze 74, Morgan Rogers 74, Marcus Rashford 83; off Anthony Gordon 65, Djed Spence 65, Elliot Anderson 74, Jude Bellingham 74, Noni Madueke 83. Ghana on Abdul Fatawu 66, Prince Kwabena Adu 66, Kojo Peprah Oppong 87, Abdul Rahman Baba 90+5; off Iñaki Williams 66, Jordan Ayew 66, Marvin Senaya 87, Prince Kwabena Adu 90+5. VAR decisions: not printed. England XI: 1 Jordan Pickford; 24 Reece James; 2 Ezri Konsa; 6 Marc Guéhi; 25 Djed Spence; 8 Elliot Anderson; 4 Declan Rice; 20 Noni Madueke; 10 Jude Bellingham; 18 Anthony Gordon; 9 Harry Kane (c). Ghana XI: 16 Benjamin Asare; 26 Marvin Senaya; 4 Jonas Adjetey; 18 Jerome Opoku; 14 Gideon Mensah; 19 Iñaki Williams; 3 Caleb Yirenkyi; 5 Thomas Partey; 8 Kwasi Sibo; 9 Jordan Ayew (c); 11 Antoine Semenyo. Managers: Thomas Tuchel (England); Carlos Queiroz (Ghana). Man of the match Jude Bellingham (England). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0623-world-cup-panama-v-croatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-23",
+    "effective": "2026-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0623-world-cup-panama-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-23: Panama 0-1 Croatia at BMO Field, Toronto; attendance 43,036; kick-off 19:00 UTC-4. Referee Pierre Atcho (Gabon). Goals: Croatia: Ante Budimir 54. Cards: yellow Panama Yoel Bárcenas 61; yellow Croatia Petar Sučić 90+2; red not printed. Substitutions (pairings not printed): Panama on Cecilio Waterman 77, Azarias Londoño 83, Eric Davis 90, Tomás Rodríguez 90; off Jiovany Ramos 77, José Fajardo 83, Yoel Bárcenas 90, César Blackman 90. Croatia on Ante Budimir 46, Andrej Kramarić 46, Luka Sučić 72, Petar Sučić 72, Mario Pašalić 81; off Joško Gvardiol 46, Petar Musa 46, Mateo Kovačić 72, Marco Pašalić 72, Luka Modrić 81 (names and pairings as the reading printed them, unverified). VAR decisions: not printed. Panama XI: 22 Orlando Mosquera; 13 Jiovany Ramos; 3 José Córdoba; 16 Andrés Andrade; 23 Michael Amir Murillo; 14 Carlos Harvey; 11 Yoel Bárcenas (c); 2 César Blackman; 6 Cristian Martínez; 17 José Fajardo; 7 José Luis Rodríguez. Croatia XI: 1 Dominik Livaković; 2 Josip Stanišić; 6 Josip Šutalo; 3 Marin Pongračić; 4 Joško Gvardiol; 10 Luka Modrić (c); 8 Mateo Kovačić; 24 Marco Pašalić; 16 Martin Baturina; 14 Ivan Perišić; 26 Petar Musa. Managers: Thomas Christiansen (Panama); Zlatko Dalić (Croatia). Man of the match Cristian Martínez (Panama). The match template says 23 June while some report citations say 24 June. Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-panama-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-panama-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-27: Panama 0-2 England at MetLife Stadium, East Rutherford; attendance 80,663; kick-off 17:00 UTC-4. Referee Abdulrahman Al-Jassim (Qatar). Goals: England: Jude Bellingham 62; Harry Kane 67. Cards: yellow Panama Andrés Andrade 83, José Fajardo 53; yellow England Jarell Quansah 60; red not printed. Substitutions (pairings not printed): Panama on José Fajardo 46, Ismael Díaz 71, Azarias Londoño 71, Alberto Quintero 88, Eric Davis 88; off Tomás Rodríguez 46, José Luis Rodríguez 71, Yoel Bárcenas 71, Carlos Harvey 88, Jorge Gutiérrez 88. England on Djed Spence 63, Noni Madueke 63, Eberechi Eze 71, Ollie Watkins 84, Jordan Henderson 84; off Jarell Quansah 63, Bukayo Saka 63, Jude Bellingham 71, Elliot Anderson 84, Harry Kane 84. VAR decisions: not printed. Panama XI: 22 Orlando Mosquera; 4 Fidel Escobar; 3 José Córdoba; 16 Andrés Andrade; 23 Michael Amir Murillo; 14 Carlos Harvey; 11 Yoel Bárcenas (c); 26 Jorge Gutiérrez; 6 Cristian Martínez; 9 Tomás Rodríguez; 7 José Luis Rodríguez. England XI: 1 Jordan Pickford; 26 Jarell Quansah; 2 Ezri Konsa; 6 Marc Guéhi; 3 Nico O'Reilly; 8 Elliot Anderson; 10 Jude Bellingham; 7 Bukayo Saka; 17 Morgan Rogers; 11 Marcus Rashford; 9 Harry Kane (c). Managers: Thomas Christiansen (Panama); Thomas Tuchel (England). Man of the match Jude Bellingham (England). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2026-0627-world-cup-croatia-v-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-06-27",
+    "effective": "2026-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2026-0627-world-cup-croatia-v-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "notes": "R-330: 2026 FIFA World Cup (Canada, Mexico, United States), Group L, 2026-06-27: Croatia 2-1 Ghana at Lincoln Financial Field, Philadelphia; attendance 68,324; kick-off 17:00 UTC-4. Referee Drew Fischer (Canada). Goals: Croatia: Petar Sučić 31; Nikola Vlašić 83; Ghana: Derrick Luckassen 73. Cards: yellow Croatia Ivan Perišić 68; yellow Ghana Kojo Peprah Oppong 90+4; red not printed. Substitutions (pairings not printed): Croatia on Igor Matanović 66, Mario Pašalić 78, Joško Gvardiol 88, Marco Pašalić 88; off Ante Budimir 66, Mateo Kovačić 78, Nikola Vlašić 88, Martin Baturina 88. Ghana on Kojo Peprah Oppong 46, Abdul Fatawu 46, Brandon Thomas-Asante 71, Ernest Nuamah 71, Caleb Yirenkyi 85; off Jonas Adjetey 46, Elisha Owusu 46, Jordan Ayew 71, Kamaldeen Sulemana 71, Kwasi Sibo 85. VAR decisions: not printed. Croatia XI: 1 Dominik Livaković; 2 Josip Stanišić; 6 Josip Šutalo; 3 Marin Pongračić; 14 Ivan Perišić; 10 Luka Modrić (c); 8 Mateo Kovačić; 17 Petar Sučić; 13 Nikola Vlašić; 16 Martin Baturina; 11 Ante Budimir. Ghana XI: 16 Benjamin Asare; 26 Marvin Senaya; 4 Jonas Adjetey; 23 Derrick Luckassen; 14 Gideon Mensah; 5 Thomas Partey; 15 Elisha Owusu; 8 Kwasi Sibo; 11 Antoine Semenyo; 9 Jordan Ayew (c); 22 Kamaldeen Sulemana. Managers: Zlatko Dalić (Croatia); Carlos Queiroz (Ghana). Man of the match Petar Sučić (Croatia). Source: the page(s) named in sources, read through the fetch tool as wikitext (a small model summarised each page, so line-ups, minutes, cards, substitution pairings, attendances and spellings are unverified; items the reading did not print are marked not printed)."
   }
 ]
