@@ -361,6 +361,30 @@ pipeline {
     post {
         always {
             echo "Futtoboru build ${env.BUILD_NUMBER}: branch ${env.BRANCH} @ ${env.GIT_COMMIT_SHORT ?: 'N/A'} tier ${env.TIER ?: '?'} -> ${currentBuild.currentResult}"
+            script {
+                // GATE-36 (E-06 needs 7 green ECS daily verdicts, D36-1): a daily run on develop appends its ECS verdict
+                // (calibration, ECS soak, determinism, perf budget) to a history kept on the agent OUTSIDE the workspace
+                // (the 2-day workspace prune and the build discarder never touch it). Every build of this job on the Linux
+                // agent archives a copy (verdicts/ecs-daily.jsonl), so a recent build always holds the whole streak.
+                // `python tools/dev/verdict.py --gate` reads it. Advisory: never changes the build result.
+                if (isUnix() && !env.BRANCH_NAME && env.TIER) {
+                    catchError(buildResult: null, stageResult: null, message: 'ECS verdict not recorded (advisory)') {
+                        withEnv(["VERDICT_RESULT=${currentBuild.currentResult}", "VERDICT_START=${currentBuild.startTimeInMillis}"]) {
+                            sh '''
+                                HIST="$HOME/.futtoboru/verdicts/ecs-daily.jsonl"
+                                mkdir -p verdicts
+                                if [ "$TIER" = daily ] && [ "$BRANCH" = develop ] && [ -f tools/dev/ecs_gate.py ]; then
+                                    python3 tools/dev/ecs_gate.py collect --reports futtoboru-core/target --history "$HIST" \
+                                        --out verdicts/ecs-verdict.json --build "$BUILD_NUMBER" --sha "$GIT_COMMIT_SHORT" \
+                                        --branch "$BRANCH" --result "$VERDICT_RESULT" --started-ms "$VERDICT_START"
+                                fi
+                                if [ -f "$HIST" ]; then cp "$HIST" verdicts/ecs-daily.jsonl; fi
+                            '''
+                        }
+                        archiveArtifacts artifacts: 'verdicts/*', allowEmptyArchive: true
+                    }
+                }
+            }
         }
         failure {
             script {
