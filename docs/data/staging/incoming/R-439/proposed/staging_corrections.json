@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "club",
+    "id": "west-herts",
+    "field": "notes",
+    "old": "R-63: table-only record. Elected to Division Two for 1896-97 (tenth); third in 1897-98.",
+    "new": "R-63: table-only record. Elected to Division Two for 1896-97 (tenth); third in 1897-98. | R-439: same club as `watford-rovers`: the staged Watford F.C. page says Watford Rovers became the football section of the West Hertfordshire Club and Ground in 1891 and took the name West Herts in 1893, so the West Herts of the 1893-97 FA Cup and the 1896-98 Southern League is Watford Rovers under its 1893 name. Kept as its own id (table and cup rows reference it), not deleted; use `watford-rovers` as the club of record.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watford_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "chesterfield-fc",
+    "field": "notes",
+    "old": "R-329: decision in RESEARCH.md. The page prints the infobox dates 19 October 1866 'original' and 24 April 1919 'current'; the text says the 1867 club (staged `chesterfield-town`, the 1884 Chesterfield Town that joined the Football League in 1899) was followed in April 1919 by a council-formed club, Chesterfield Municipal, renamed Chesterfield FC in December 1920. Kept as its own id, not a rename of `chesterfield-town`. Founder members of the Third Division North 1921-22; Saltergate 1872-2010, then the SMH Group Stadium (capacity 10,600, opened 2010 as the B2net Stadium); FA Cup semi-finalists 1996-97; League Two champions 2010-11 and 2013-14, National League champions 2023-24. Page read to 100,000 of 138,753 characters.",
+    "new": "R-329: decision in RESEARCH.md. The page prints the infobox dates 19 October 1866 'original' and 24 April 1919 'current'; the text says the 1867 club (staged `chesterfield-town`, the 1884 Chesterfield Town that joined the Football League in 1899) was followed in April 1919 by a council-formed club, Chesterfield Municipal, renamed Chesterfield FC in December 1920. Kept as its own id, not a rename of `chesterfield-town`. Founder members of the Third Division North 1921-22; Saltergate 1872-2010, then the SMH Group Stadium (capacity 10,600, opened 2010 as the B2net Stadium); FA Cup semi-finalists 1996-97; League Two champions 2010-11 and 2013-14, National League champions 2023-24. Page read to 100,000 of 138,753 characters. | R-439: not a duplicate of `chesterfield-town` (the R-329 decision stands, from the Wikipedia page: the 1919 club is a different club). Every 'Chesterfield' tie of the 1893-97 FA Cup uses `chesterfield-town`; this id is unused in those files (R-435 'probably the same club' is withdrawn).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ]
+  }
+]
