@@ -162,6 +162,15 @@ class ReplyLineTests extends BaseTest {
         contracts.afterDay(date);
     }
 
+    /** AGE-01: how many of these men retired at the 1 May rollover (the seeded ageing draw) */
+    static int retiredOf(List<Player> men) {
+        int n = 0;
+        for (Player p : men) {
+            n += p != null && p.getPerson() != null && p.getPerson().isRetired() ? 1 : 0;
+        }
+        return n;
+    }
+
     private List<Message> letters(String type) {
         List<Message> out = new ArrayList<>();
         for (Message m : world.game.getAllMessages()) {
@@ -234,8 +243,10 @@ class ReplyLineTests extends BaseTest {
         int men = contracts.endingContracts(mine).size();
         String releasedName = ContractManager.nameOf(ContractManager.playerOf(mine, released));
         List<String> names = new ArrayList<>();
+        List<Player> listed = new ArrayList<>();
         for (PlayerContract c : contracts.endingContracts(mine)) {
-            names.add(ContractManager.nameOf(ContractManager.playerOf(mine, c)));
+            listed.add(ContractManager.playerOf(mine, c));
+            names.add(ContractManager.nameOf(listed.get(listed.size() - 1)));
         }
 
         day(5, 1);
@@ -243,7 +254,9 @@ class ReplyLineTests extends BaseTest {
         RetainedSettlement summary = contracts.settledSummary(mine);
         assertNotNull(summary, "the settled summary from 1 May");
         assertEquals(1889, summary.getSeason());
-        assertEquals(men, summary.getStayed().size() + summary.getLeft().size(), "every man of the list, once");
+        // AGE-01: a man who retires at the rollover never reaches the settlement (the letter lists him under Retired)
+        assertEquals(men - retiredOf(listed), summary.getStayed().size() + summary.getLeft().size(),
+                "every man of the list, once");
         assertFalse(summary.getStayed().isEmpty());
         assertFalse(summary.getLeft().isEmpty());
         Message letter = letters(ContractManager.MESSAGE_CLOSE_SEASON).get(0);
@@ -266,7 +279,7 @@ class ReplyLineTests extends BaseTest {
         for (String line : all) {
             committee += line.endsWith(committeeMark) ? 1 : 0; // the committee's terms, taken or refused
         }
-        assertEquals(men - 4, committee, "the men left undecided are named as the committee's");
+        assertEquals(men - 4 - retiredOf(listed), committee, "the men left undecided are named as the committee's");
 
         day(9, 1);
         assertNotNull(contracts.settledSummary(mine), "kept through the closed season");

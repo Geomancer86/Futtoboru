@@ -472,8 +472,17 @@ class RetainedListScreenLayoutTest extends BaseTest {
         String let = LanguageModLoader.format("retained_left_not_retained",
                 com.rndmodgames.futtoboru.engine.contracts.ContractManager.nameOf(
                         com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, ending.get(1))));
+        List<com.rndmodgames.futtoboru.data.Player> listed = new ArrayList<>();
+        for (PlayerContract c : ending) {
+            listed.add(com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, c));
+        }
         day(1889, 5, 1);
         world.game.setGameDate(LocalDateTime.of(1889, 5, 2, 12, 0));
+        // AGE-01: a man who retires at the rollover never reaches the settlement (the letter lists him under Retired)
+        int retired = 0;
+        for (com.rndmodgames.futtoboru.data.Player p : listed) {
+            retired += p != null && p.getPerson() != null && p.getPerson().isRetired() ? 1 : 0;
+        }
         for (float[] size : SIZES) {
             Stage stage = stage();
             try {
@@ -482,7 +491,7 @@ class RetainedListScreenLayoutTest extends BaseTest {
                 assertNotNull(screen.findActor("settled-summary"), where + ": the summary");
                 List<Actor> stayed = named(screen, "settled-stayed");
                 List<Actor> left = named(screen, "settled-left");
-                assertEquals(24, stayed.size() + left.size(), where + ": every man of the list, once");
+                assertEquals(ending.size() - retired, stayed.size() + left.size(), where + ": every man of the list, once");
                 String shown = text(screen);
                 assertTrue(shown.contains(answered), where + ": his answer, as the letter gave it");
                 assertTrue(shown.contains(let), where + ": why the man let go left");

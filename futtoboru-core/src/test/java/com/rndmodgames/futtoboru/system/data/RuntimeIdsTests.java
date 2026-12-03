@@ -78,8 +78,20 @@ class RuntimeIdsTests {
 
         // R-07: men signed during play (from the pools, with game ids) and their engagements are made in play
         java.util.Set<Long> signed = new java.util.HashSet<>();
+        // AMATEUR-PRO: a squad amateur turning paid is registered with the FA too, but keeps his engagement (the
+        // load-time contract, data id, changed in place): that registration is not a signing
+        java.util.Set<String> turnedPaid = new java.util.HashSet<>();
+        for (Club club : game.getAllClubs()) {
+            for (com.rndmodgames.futtoboru.data.PlayerContract k : club.getPlayerContracts()) {
+                if (k.getTurnedPaid() != null) {
+                    turnedPaid.add(k.getPlayerId() + "@" + k.getClubId() + "@" + k.getTurnedPaid());
+                }
+            }
+        }
         for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
-            signed.add(r.getPlayer());
+            if (!turnedPaid.contains(r.getPlayer() + "@" + r.getClub() + "@" + r.getSigned())) {
+                signed.add(r.getPlayer());
+            }
         }
         List<Object> madeInSquads = new ArrayList<>();
 

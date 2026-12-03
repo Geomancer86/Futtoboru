@@ -81,7 +81,11 @@ class CommitteeFromDayOneTests extends BaseTest {
         int counter = wage * 2;
         Committee.WageDecision counterVote = Committee.approveWage(g, club, Shortlists.pounds(counter));
         assertEquals(members, counterVote.yes() + counterVote.no(), "every member votes: " + counterVote);
-        assertEquals(counterVote.approved() ? Signings.SENT : Signings.VOTED_DOWN,
+        // PT-FIX-RECRUIT: a voted-down counter still goes, at the band, when the band beats what the man earns
+        PlayerContract held = club.getContractForPlayer(man.getId());
+        boolean atBand = Signings.pence(counterVote.bandWeekly())
+                > (held != null ? Signings.pence(held.getWeeklyWage()) : 0);
+        assertEquals(counterVote.approved() ? Signings.SENT : atBand ? Signings.SENT_BAND : Signings.VOTED_DOWN,
                 Poaching.counter(g, a, counter, g.getGameDate()));
     }
 }
