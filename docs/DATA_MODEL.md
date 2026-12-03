@@ -309,6 +309,11 @@ out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since,
 of a squad laid low over it (0..1), `minDays`..`maxDays` abed. All `placeholder` (D30) with sources for the waves'
 existence and spread. A man struck gets `Player.injury` of kind `influenza` (no match roll, not in `injuries.json`).
 
+`internationals/home_championship.json` (CALL-UP, D44, spec `international_match`, no runtime ids): one record per
+Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
+`placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
+(D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,

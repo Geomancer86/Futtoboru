@@ -448,6 +448,11 @@ SPECS = {
                        "maxDays": ("int", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
     "influenza_arrival": {"region": ("str", True), "date": ("date", True)},
+    # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
+    "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
+                            "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
+                            "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                            "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -477,6 +482,7 @@ PACK_FILES = {
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
+    "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -977,6 +983,18 @@ def check_influenza(data, where: str, rep: Report):
                 regions.add(a.get("region"))
 
 
+def check_internationals(data, where: str, rep: Report):
+    """CALL-UP: ids once; two different sides; a source or `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"match `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("home") is not None and r.get("home") == r.get("away"):
+            rep.error(w, f"`{r.get('home')}` cannot play itself")
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -1197,6 +1215,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza,
+               "internationals/home_championship.json": check_internationals,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
