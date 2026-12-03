@@ -926,14 +926,9 @@ public class InboxScreenTable extends VisTable {
         VisTextButton readButton = new VisTextButton(
             (message.getIsRead() != null && message.getIsRead()) ? LanguageModLoader.getValue("inbox_mark_unread") : LanguageModLoader.getValue("inbox_mark_read")
         );
-        readButton.addListener(new InputListener() {
+        readButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() { // NP-03: a click, as the other buttons
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 // Toggle read status
                 boolean currentReadStatus = (message.getIsRead() != null && message.getIsRead());
                 message.setIsRead(!currentReadStatus);

@@ -45,7 +45,11 @@ public class PreferencesManager {
 	public static final String SETTINGS_RESOLUTION_PREF = "settings.resolution";
 	/** U-03a: "0" = Auto (UiScale.AUTO), "1.0" = 100%, "2.0" = 200%; global, not per save game */
 	public static final String SETTINGS_UI_SCALE_PREF = "settings.ui_scale";
-	
+	/** SET-QOL: "enabled" (default) or "disabled"; the desktop launcher reads it before the window opens */
+	public static final String SETTINGS_VSYNC_PREF = "settings.vsync";
+	/** SET-QOL: the frame limit in frames per second, "30", "60", "120" or "0" (unlimited, default) */
+	public static final String SETTINGS_FRAME_LIMIT_PREF = "settings.frame_limit";
+
 	/** U-20a: the front-end theme id (ui/themes/<id>.json); the default is ShellTheme.DEFAULT_ID */
 	public static final String UI_THEME_PREF = "ui.theme";
 	/** U-20a: "enabled" turns the screen fade and the pops off */
@@ -74,6 +78,10 @@ public class PreferencesManager {
 	public static final String GAME_TICKER_SPEED_PREF = "game.ticker_speed";
 	/** STAT-WIDGETS: the watch screen's stat panels, which show and where (StatPanelLayout.encode) */
 	public static final String GAME_STAT_PANELS_PREF = "game.stat_panels";
+	/** SET-QOL: OFF, MONTHLY (default) or WEEKLY (GameOptions.AutosaveMode names) */
+	public static final String GAME_AUTOSAVE_PREF = "game.autosave";
+	/** SET-QOL: the last speed picked on the watch screen, "1", "2" or "4" */
+	public static final String GAME_WATCH_SPEED_PREF = "game.watch_speed";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -458,6 +466,52 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setLabelMode(mode);
 		updateUserPreference(GAME_LABEL_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.labelMode().name());
+	}
+
+	/** SET-QOL: the saved autosave mode; monthly when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.AutosaveMode getAutosaveMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.AutosaveMode.parse(prefs.getString(GAME_AUTOSAVE_PREF, null));
+	}
+
+	/** SET-QOL: saves the autosave mode and applies it at once (the next day the engine advances) */
+	public void updateAutosaveMode(com.rndmodgames.futtoboru.system.GameOptions.AutosaveMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setAutosaveMode(mode);
+		updateUserPreference(GAME_AUTOSAVE_PREF, com.rndmodgames.futtoboru.system.GameOptions.autosaveMode().name());
+	}
+
+	/** SET-QOL: the last watch speed picked; 1x when none or unknown */
+	public double getWatchSpeed() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.parseWatchSpeed(prefs.getString(GAME_WATCH_SPEED_PREF, null));
+	}
+
+	/** SET-QOL: saves the watch speed for the next match */
+	public void updateWatchSpeed(double speed) {
+
+		updateUserPreference(GAME_WATCH_SPEED_PREF, com.rndmodgames.futtoboru.system.GameOptions.watchSpeedValue(speed));
+	}
+
+	/** SET-QOL: VSync; on when none */
+	public boolean getVSync() {
+
+		return com.rndmodgames.futtoboru.ui.shell.DisplayOptions.vsync(prefs.getString(SETTINGS_VSYNC_PREF, null));
+	}
+
+	/** SET-QOL: the frame limit ("30", "60", "120", "0" = unlimited); unlimited when none or unknown */
+	public String getFrameLimit() {
+
+		return com.rndmodgames.futtoboru.ui.shell.DisplayOptions.frameLimit(prefs.getString(SETTINGS_FRAME_LIMIT_PREF, null));
+	}
+
+	/** SET-QOL: saves VSync and the frame limit and puts them in use at once */
+	public void updateFrameRate(boolean vsync, String frameLimit) {
+
+		String limit = com.rndmodgames.futtoboru.ui.shell.DisplayOptions.frameLimit(frameLimit);
+		prefs.putString(SETTINGS_VSYNC_PREF, vsync ? ENABLED : DISABLED);
+		updateUserPreference(SETTINGS_FRAME_LIMIT_PREF, limit);
+		com.rndmodgames.futtoboru.ui.shell.DisplayOptions.apply(com.badlogic.gdx.Gdx.graphics, vsync, limit);
 	}
 
 	/**

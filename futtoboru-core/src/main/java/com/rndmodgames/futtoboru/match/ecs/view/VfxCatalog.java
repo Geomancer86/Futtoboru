@@ -28,7 +28,9 @@ public final class VfxCatalog {
 
     /** The view events the feed knows (names follow {@code MatchEventType} where one exists). */
     public enum Event {
-        BOUNCE, HEADER, BREATH, WOODWORK
+        BOUNCE, HEADER, BREATH, WOODWORK,
+        /** VIEW-SURFACE: the ball landed in a puddle ({@link MarksPass#ballLanded}). */
+        PUDDLE
     }
 
     /** The ground an effect lands on. */

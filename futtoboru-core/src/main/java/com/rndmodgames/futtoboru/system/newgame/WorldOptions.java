@@ -26,6 +26,12 @@ public final class WorldOptions {
     /** the money and inflation mode ({@link Inflation}: off, reduced or historical) */
     public static final String INFLATION = "inflation";
 
+    /** NG-WORLD (DIV-02): "true" when the world seed was typed by hand (the seed itself is {@link SaveGame#getSeed()}) */
+    public static final String SEED_TYPED = "seedTyped";
+
+    /** the key {@link #nonDefault} gives a typed seed under (its value is the seed) */
+    public static final String SEED = "seed";
+
     /** the default start season (1888-89, the first season of the game) */
     public static final int DEFAULT_START_YEAR = 1888;
 
@@ -42,6 +48,23 @@ public final class WorldOptions {
         }
         game.getWorld().put(MATCH_ENGINE, MatchEngine.ECS.equals(engineId) ? MatchEngine.ECS : MatchEngine.INSTANT);
         game.getWorld().put(INFLATION, Inflation.selectedId());
+    }
+
+    /** NG-WORLD: marks a hand-typed world seed (a drawn or rolled seed is the default and leaves no mark). */
+    public static void recordSeed(SaveGame game, boolean typed) {
+        if (game == null) {
+            return;
+        }
+        if (typed) {
+            game.getWorld().put(SEED_TYPED, "true");
+        } else {
+            game.getWorld().remove(SEED_TYPED);
+        }
+    }
+
+    /** True when the game's seed was typed by hand. */
+    public static boolean seedTyped(SaveGame game) {
+        return game != null && "true".equals(game.getWorld().get(SEED_TYPED));
     }
 
     /** True when the season is not the default one. */
@@ -70,6 +93,9 @@ public final class WorldOptions {
         String inflation = game.getWorld().get(INFLATION);
         if (inflation != null && Inflation.nonDefault(inflation)) {
             out.put(INFLATION, Inflation.parse(inflation));
+        }
+        if (seedTyped(game) && game.getSeed() != null) {
+            out.put(SEED, Long.toString(game.getSeed()));
         }
         return out;
     }

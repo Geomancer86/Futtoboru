@@ -875,6 +875,9 @@ public class FuttoboruGameEngine {
         // DELEG-01: the player's standing delegation policies answer the matching letters of the day (design §6.3)
         step("inbox.delegation", () -> com.rndmodgames.futtoboru.engine.inbox.InboxDelegate.applyStandingPolicies(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+        // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
+        step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate()));
 
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
