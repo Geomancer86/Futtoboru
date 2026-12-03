@@ -25,3 +25,13 @@ Validated: `python tools/data/staging.py validate --incoming R-272` -> 0 errors.
 1. Club pages and NSL grand-final matches (separate pages "1996 National Soccer League Grand Final"...), NSL Cup, tables beyond the top 6, 1977-83 finals series; A-League founding.
 2. Chatham Cup final pages by season (runners-up, scores), NZ clubs listed above, the OFC Champions League 1987 Adelaide City.
 3. Iraq/Kuwait/Indonesia remaining club pages, Iraq Stars League 2010-26, Perserikatan season pages, Galatama clubs, DPR Korea clubs of 1966 (Wikipedia has little).
+
+## Fold (R-272, 2026-12-02)
+- `incoming/R-272/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 323 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1982/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

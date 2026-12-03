@@ -639,3 +639,4 @@
 - 2026-12-02 · MERGE · R-269 @ 9261c996, folded · South America tables 2007-10, age review closed; validate 0 errors; branch deleted (D49). CLAIM R-272 (gap batch 1, queued by the season-planning PM).
 - 2026-12-02 · CLAIM · producer "go with the proposed options": ws/NP-02 (NP-02 + NP-04), ws/AN-02, ws/STARS-04, ws/PH-01 (WS packages; no overlap with the design-review cram session, the menu rework or B3). Held until after Friday's playtest: NP-03, RF-03. AGE-01 (season package, B3) raised below.
 - 2026-12-02 · NOTE · **to BOOK3PRO:** AGE-01 (ageing + retirement) does not exist in code and blocks playing season 2 (1889-90, PK-01 after 15 Dec). It sits in `engine/season` (yours until 15 Dec): please card it, or say in your log if WS should take it.
+- 2026-12-02 · MERGE · R-270 @ e41c0dca and R-272 @ 50b5fe6e, folded · England 2010-14 (3 age-review pulls) + gap 1 (Oceania/Asia); validate 0 errors; branches deleted (D49). CLAIM R-273 (gap 2), R-274 (gap 3).

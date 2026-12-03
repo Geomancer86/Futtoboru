@@ -11565,5 +11565,153 @@
     "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
     "capacity": 8000,
     "opened": 1970
+  },
+  {
+    "id": "etihad-stadium",
+    "name": "Etihad Stadium",
+    "description": "Manchester City's stadium in east Manchester, opened 25 July 2002 as the City of Manchester Stadium for the Commonwealth Games, converted for football and opened as City's ground on 10 August 2003; renamed Etihad Stadium in July 2011.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_of_Manchester_Stadium"
+    ],
+    "notes": "R-270: capacity 47,405 for 2011-12 to 2013-14 (from the page's attendance table as read by the fetch tool; the page prints 61,038 as the current capacity and the 2014-15 expansion 47,400 to 55,100); coordinates 53.483144, -2.200390 (53 deg 28' 59\" N 2 deg 12' 01\" W as printed); owner Manchester City Council, tenant Manchester City since 2003; address Etihad Campus, Ashton New Road, M11 3FF; built for the 2002 Commonwealth Games. The record attendance on the page is dated after the staged period and is not used.",
+    "capacity": 47405,
+    "opened": 2002,
+    "ownedByClub": false
+  },
+  {
+    "id": "liberty-stadium",
+    "name": "Liberty Stadium",
+    "description": "Swansea City's stadium on Normandy Road, Swansea, opened 10 July 2005 (cost 27 million pounds), shared with the Ospreys; named White Rock Stadium while under construction (2004), New Stadium Swansea (2005) and Liberty Stadium from 2005.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liberty_Stadium"
+    ],
+    "notes": "R-270: capacity 21,088 as printed (the page's current figure, not checked against 2011-14); coordinates 51 deg 38' 32\" N 3 deg 56' 06\" W as printed; tenants Swansea City, Ospreys and selected Wales national team matches.",
+    "capacity": 21088,
+    "opened": 2005,
+    "ownedByClub": false
+  },
+  {
+    "id": "dw-stadium",
+    "name": "DW Stadium",
+    "description": "Wigan Athletic's and Wigan Warriors' stadium at Robin Park, Loire Drive, Wigan, opened 6 August 1999 as the JJB Stadium; the DW Stadium from 2009.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DW_Stadium"
+    ],
+    "notes": "R-270: capacity 25,138 as printed (the page's current figure, which the page also prints as Brick Community Stadium from 13 May 2024); coordinates 53 deg 32' 52\" N 2 deg 39' 14\" W as printed; record football attendance 25,133 against Manchester United in 2008 as printed; tenants Wigan Athletic and Wigan Warriors (1999-present), Orrell (1999-2000).",
+    "capacity": 25138,
+    "opened": 1999,
+    "ownedByClub": false
+  },
+  {
+    "id": "britannia-stadium",
+    "name": "Britannia Stadium",
+    "description": "Stoke City's stadium on Stanley Matthews Way, Stoke-on-Trent, opened 30 August 1997; the Britannia Stadium until 1 June 2016, then the bet365 Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Britannia_Stadium"
+    ],
+    "notes": "R-270: capacity 30,089 as printed (after the 2017 expansion, not the 2011-14 figure); coordinates 52 deg 59' 18\" N 2 deg 10' 32\" W as printed; record attendance 30,027 as printed.",
+    "capacity": 30089,
+    "opened": 1997,
+    "ownedByClub": false
+  },
+  {
+    "id": "lakeside-stadium-albert-park",
+    "name": "Lakeside Stadium",
+    "description": "Ground of South Melbourne in Albert Park, Melbourne, capacity 14,000 as printed (the page also calls the redeveloped ground Bob Jane Stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Melbourne_FC"
+    ],
+    "notes": "R-272: South Melbourne played at Middle Park Stadium (18,000 as printed) from 1959 to 1994 or 1995; the page gives no opening date for Lakeside; coordinates not read.",
+    "capacity": 14000
+  },
+  {
+    "id": "marconi-stadium-bossley-park",
+    "name": "Marconi Stadium",
+    "description": "Ground of Marconi Stallions in Bossley Park, Sydney, capacity 9,000 as printed, nicknamed the Palace.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marconi_Stallions_FC"
+    ],
+    "notes": "R-272: Opening date not printed; the Sartor brothers offered the Bossley Park site for $6900 (page); coordinates not read.",
+    "capacity": 9000
+  },
+  {
+    "id": "adelaide-city-park-oakden",
+    "name": "Adelaide City Park",
+    "description": "Present ground of Adelaide City in Oakden, capacity 5,500 as printed (listed 2004-).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adelaide_City_FC"
+    ],
+    "notes": "R-272: Adelaide City played at Hindmarsh Stadium from 1986 (infobox 1989) to 2003; capacity and opening of Hindmarsh not printed on the page read; coordinates not read.",
+    "capacity": 5500
+  },
+  {
+    "id": "olympic-village-heidelberg-west",
+    "name": "Olympic Village (Olympic Park)",
+    "description": "Ground of Heidelberg United in Heidelberg West, Victoria, capacity 12,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heidelberg_United_FC"
+    ],
+    "notes": "R-272: The NSL 1980 finals page names Olympic Park for a preliminary final; opening date not printed; coordinates not read.",
+    "capacity": 12000
+  },
+  {
+    "id": "knights-stadium-sunshine-north",
+    "name": "Knights Stadium",
+    "description": "Ground of Melbourne Knights in Sunshine North, capacity 15,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melbourne_Knights_FC"
+    ],
+    "notes": "R-272: Owned and operated by the club since 1989 (page); suburb printed both as Sunshine North and North Sunshine; coordinates not read.",
+    "capacity": 15000
+  },
+  {
+    "id": "bill-mckinlay-park-panmure",
+    "name": "Bill McKinlay Park",
+    "description": "Ground of University-Mount Wellington in Panmure, Auckland, capacity 5,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Wellington_AFC"
+    ],
+    "notes": "R-272: Present ground (page of Uni-Mount Bohemian AFC); opening not printed; coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "childers-road-reserve-gisborne",
+    "name": "Childers Road Reserve",
+    "description": "Ground of Gisborne City in Gisborne, capacity 1,655 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gisborne_City_AFC"
+    ],
+    "notes": "R-272: Opening not printed; present-day figure; coordinates not read.",
+    "capacity": 1655
+  },
+  {
+    "id": "al-zawraa-stadium-baghdad",
+    "name": "Al-Zawraa Stadium",
+    "description": "Ground of Al-Zawraa in Baghdad, capacity 15,443 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Zawraa_SC"
+    ],
+    "notes": "R-272: Opening not printed; coordinates not read.",
+    "capacity": 15443
+  },
+  {
+    "id": "al-kuwait-sports-club-stadium",
+    "name": "Al Kuwait Sports Club Stadium",
+    "description": "Home ground of Kuwait SC in Kuwait City (Kaifan), capacity 12,350 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kuwait_SC"
+    ],
+    "notes": "R-272: Opening not printed; coordinates not read.",
+    "capacity": 12350
+  },
+  {
+    "id": "mohammed-al-hamad-stadium-hawalli",
+    "name": "Mohammed Al-Hamad Stadium",
+    "description": "Ground of Qadsia in Hawalli, Kuwait, capacity 22,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qadsia_SC"
+    ],
+    "notes": "R-272: Opening not printed; coordinates not read.",
+    "capacity": 22000
   }
 ]

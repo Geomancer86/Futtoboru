@@ -29,3 +29,14 @@
 1. English clubs in Europe 2010-14, round of 16 onward in the Europa League and the missing group stages (Wikipedia season pages read past offset 100000, UEFA group pages).
 2. Single-name men of this batch (Oscar, Dante, Miranda, Gabi, Koke, Adrian, Silvio, Rodrigo, Jardel) and the conflicting Wikidata rows resolved by their Wikipedia pages.
 3. 2014-15 to 2016-17 England (Leicester 2016) in the same shape.
+
+## Fold (R-270, 2026-12-02)
+- `incoming/R-270/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 83 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 206 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2010-11/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2011-12/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2012-13/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2013-14/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

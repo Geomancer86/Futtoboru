@@ -312090,5 +312090,2666 @@
       "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
     ],
     "notes": "R-269: Rangers defender; birth 1991-12-27 from Wikidata Q267207 (SPARQL, exact English label 'Danny Wilson', footballer, full club statements p:P54/ps:P54 including Rangers F.C., also Blackpool F.C., Bristol City F.C., Heart of Midlothian F.C., Colorado Rapids, Liverpool F.C., Scotland men's team and Scotland youth teams; the other Danny Wilson, Q180319, born 1960-01-01, is the staged danny-wilson-1960 and has no Rangers statement). Seen at Rangers: the 2009 Scottish Cup final bench (defender, shirt 72, unused substitute as printed) and the 2010 Scottish League Cup final starting XI (centre-back, shirt 66, sent off 71' as printed); he is not in the 2009 League Cup final line-up. Wikipedia article title assumed from the name (disambiguated). Replaces the wrong danny-wilson-1960 in Rangers 2008-09 and 2009-10."
+  },
+  {
+    "id": "vincent-kompany-1986",
+    "firstName": "Vincent",
+    "lastName": "Kompany",
+    "born": "1986-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincent_Kompany",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-04-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick; 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "aleksandar-kolarov-1985",
+    "firstName": "Aleksandar",
+    "lastName": "Kolarov",
+    "born": "1985-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleksandar_Kolarov",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick; 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "nigel-de-jong-1984",
+    "firstName": "Nigel",
+    "lastName": "de Jong",
+    "born": "1984-11-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigel_de_Jong",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-11-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick."
+  },
+  {
+    "id": "adam-johnson-1987",
+    "firstName": "Adam",
+    "lastName": "Johnson",
+    "born": "1987-07-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Johnson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-07-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick; 2013-14 sunderland; England 2010-08-11; England 2010-09-03; England 2010-09-07; England 2010-10-12."
+  },
+  {
+    "id": "dedryck-boyata-1990",
+    "firstName": "Dedryck",
+    "lastName": "Boyata",
+    "born": "1990-11-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dedryck_Boyata",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-11-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick."
+  },
+  {
+    "id": "edin-dzeko-1986",
+    "firstName": "Edin",
+    "lastName": "Džeko",
+    "born": "1986-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edin_Džeko",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-03-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 ardwick; 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "andy-wilkinson-stoke-city-1865",
+    "firstName": "Andy",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (Wikidata has two rows (1984-08-06 and 1984-08-08); not chosen); 1865 placeholder as in the Burnley precedent. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "ryan-shawcross-1987",
+    "firstName": "Ryan",
+    "lastName": "Shawcross",
+    "born": "1987-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Shawcross",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-10-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke; England 2012-11-14."
+  },
+  {
+    "id": "marc-wilson-1987",
+    "firstName": "Marc",
+    "lastName": "Wilson",
+    "born": "1987-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Wilson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "glenn-whelan-1984",
+    "firstName": "Glenn",
+    "lastName": "Whelan",
+    "born": "1984-01-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glenn_Whelan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-01-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "rory-delap-1976",
+    "firstName": "Rory",
+    "lastName": "Delap",
+    "born": "1976-07-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rory_Delap",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1976-07-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "jonathan-walters-1983",
+    "firstName": "Jonathan",
+    "lastName": "Walters",
+    "born": "1983-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Walters",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-09-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "dean-whitehead-stoke-city-1865",
+    "firstName": "Dean",
+    "lastName": "Whitehead",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (Wikidata has two rows (1982-01-12 and 1982-01-21) with the same club list; not chosen); 1865 placeholder as in the Burnley precedent. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "danny-pugh-1982",
+    "firstName": "Danny",
+    "lastName": "Pugh",
+    "born": "1982-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Pugh",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-10-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "danny-collins-1980",
+    "firstName": "Danny",
+    "lastName": "Collins",
+    "born": "1980-08-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Collins",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1980-08-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "abdoulaye-faye-1978",
+    "firstName": "Abdoulaye",
+    "lastName": "Faye",
+    "born": "1978-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abdoulaye_Faye",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1978-02-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 stoke."
+  },
+  {
+    "id": "juan-mata-1988",
+    "firstName": "Juan",
+    "lastName": "Mata",
+    "born": "1988-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Mata",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-04-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea; 2013-14 chelsea."
+  },
+  {
+    "id": "ross-turnbull-1985",
+    "firstName": "Ross",
+    "lastName": "Turnbull",
+    "born": "1985-01-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ross_Turnbull",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-01-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea."
+  },
+  {
+    "id": "martin-skrtel-1984",
+    "firstName": "Martin",
+    "lastName": "Škrtel",
+    "born": "1984-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Škrtel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-12-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool."
+  },
+  {
+    "id": "jose-enrique-1986",
+    "firstName": "José",
+    "lastName": "Enrique",
+    "born": "1986-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/José_Enrique",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-01-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool."
+  },
+  {
+    "id": "jordan-henderson-1990",
+    "firstName": "Jordan",
+    "lastName": "Henderson",
+    "born": "1990-06-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jordan_Henderson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-06-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool; England 2010-11-17; England 2012-05-26; England 2012-06-02; England 2012-06-11; England 2012-06-24."
+  },
+  {
+    "id": "jay-spearing-1988",
+    "firstName": "Jay",
+    "lastName": "Spearing",
+    "born": "1988-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jay_Spearing",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool."
+  },
+  {
+    "id": "luis-suarez-1987",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1987-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Suárez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-01-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool."
+  },
+  {
+    "id": "andy-carroll-1989",
+    "firstName": "Andy",
+    "lastName": "Carroll",
+    "born": "1989-01-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Carroll",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-01-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool; England 2010-11-17; England 2011-03-29; England 2011-09-06; England 2012-05-26; England 2012-06-15."
+  },
+  {
+    "id": "martin-kelly-1990",
+    "firstName": "Martin",
+    "lastName": "Kelly",
+    "born": "1990-04-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Kelly",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-04-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool; England 2012-05-26."
+  },
+  {
+    "id": "jonjo-shelvey-1992",
+    "firstName": "Jonjo",
+    "lastName": "Shelvey",
+    "born": "1992-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonjo_Shelvey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 liverpool."
+  },
+  {
+    "id": "matija-nastasic-1993",
+    "firstName": "Matija",
+    "lastName": "Nastasić",
+    "born": "1993-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matija_Nastasić",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-03-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 ardwick."
+  },
+  {
+    "id": "samir-nasri-1987",
+    "firstName": "Samir",
+    "lastName": "Nasri",
+    "born": "1987-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samir_Nasri",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-06-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "costel-pantilimon-1987",
+    "firstName": "Costel",
+    "lastName": "Pantilimon",
+    "born": "1987-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Costel_Pantilimon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-02-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "javi-garcia-1987",
+    "firstName": "Javi",
+    "lastName": "García",
+    "born": "1987-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javi_García",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 ardwick; 2013-14 ardwick."
+  },
+  {
+    "id": "emmerson-boyce-1979",
+    "firstName": "Emmerson",
+    "lastName": "Boyce",
+    "born": "1979-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmerson_Boyce",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1979-09-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "antolin-alcaraz-1982",
+    "firstName": "Antolín",
+    "lastName": "Alcaraz",
+    "born": "1982-07-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antolín_Alcaraz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-07-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "james-mcarthur-1987",
+    "firstName": "James",
+    "lastName": "McArthur",
+    "born": "1987-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McArthur",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "james-mccarthy-1990",
+    "firstName": "James",
+    "lastName": "McCarthy",
+    "born": "1990-11-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McCarthy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-11-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "jordi-gomez-1985",
+    "firstName": "Jordi",
+    "lastName": "Gómez",
+    "born": "1985-05-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jordi_Gómez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-05-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "roger-espinoza-1986",
+    "firstName": "Roger",
+    "lastName": "Espinoza",
+    "born": "1986-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Espinoza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "callum-mcmanaman-1991",
+    "firstName": "Callum",
+    "lastName": "McManaman",
+    "born": "1991-04-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Callum_McManaman",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-04-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "ben-watson-1985",
+    "firstName": "Ben",
+    "lastName": "Watson",
+    "born": "1985-07-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Watson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-07-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "ali-al-habsi-1981",
+    "firstName": "Ali",
+    "lastName": "Al-Habsi",
+    "born": "1981-12-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Al-Habsi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1981-12-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "roman-golobart-1992",
+    "firstName": "Román",
+    "lastName": "Golobart",
+    "born": "1992-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Román_Golobart",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-03-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "fraser-fyvie-1993",
+    "firstName": "Fraser",
+    "lastName": "Fyvie",
+    "born": "1993-03-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fraser_Fyvie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "angelo-henriquez-1994",
+    "firstName": "Ángelo",
+    "lastName": "Henríquez",
+    "born": "1994-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ángelo_Henríquez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1994-04-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 wigan-athletic."
+  },
+  {
+    "id": "bacary-sagna-1983",
+    "firstName": "Bacary",
+    "lastName": "Sagna",
+    "born": "1983-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bacary_Sagna",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2013-14 royal-arsenal."
+  },
+  {
+    "id": "laurent-koscielny-1985",
+    "firstName": "Laurent",
+    "lastName": "Koscielny",
+    "born": "1985-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurent_Koscielny",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2013-14 royal-arsenal."
+  },
+  {
+    "id": "kieran-gibbs-1989",
+    "firstName": "Kieran",
+    "lastName": "Gibbs",
+    "born": "1989-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kieran_Gibbs",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2013-14 royal-arsenal; England 2010-08-11; England 2010-11-17; England 2013-11-19."
+  },
+  {
+    "id": "olivier-giroud-1986",
+    "firstName": "Olivier",
+    "lastName": "Giroud",
+    "born": "1986-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olivier_Giroud",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 royal-arsenal."
+  },
+  {
+    "id": "yaya-sanogo-1993",
+    "firstName": "Yaya",
+    "lastName": "Sanogo",
+    "born": "1993-01-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yaya_Sanogo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-01-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 royal-arsenal."
+  },
+  {
+    "id": "jack-wilshere-1992",
+    "firstName": "Jack",
+    "lastName": "Wilshere",
+    "born": "1992-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Wilshere",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-01-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2013-14 royal-arsenal; England 2010-08-11; England 2011-02-09; England 2011-03-26; England 2011-03-29."
+  },
+  {
+    "id": "wojciech-szczesny-1990",
+    "firstName": "Wojciech",
+    "lastName": "Szczęsny",
+    "born": "1990-04-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wojciech_Szczęsny",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-04-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal; 2013-14 royal-arsenal."
+  },
+  {
+    "id": "thomas-vermaelen-1985",
+    "firstName": "Thomas",
+    "lastName": "Vermaelen",
+    "born": "1985-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Vermaelen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-11-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 royal-arsenal."
+  },
+  {
+    "id": "nacho-monreal-1986",
+    "firstName": "Nacho",
+    "lastName": "Monreal",
+    "born": "1986-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nacho_Monreal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-02-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 royal-arsenal."
+  },
+  {
+    "id": "ahmed-elmohamady-1987",
+    "firstName": "Ahmed",
+    "lastName": "Elmohamady",
+    "born": "1987-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Elmohamady",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-09-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "james-chester-1989",
+    "firstName": "James",
+    "lastName": "Chester",
+    "born": "1989-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Chester",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-01-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "alex-bruce-1984",
+    "firstName": "Alex",
+    "lastName": "Bruce",
+    "born": "1984-09-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bruce",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-09-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "curtis-davies-1985",
+    "firstName": "Curtis",
+    "lastName": "Davies",
+    "born": "1985-03-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Curtis_Davies",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-03-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "liam-rosenior-1984",
+    "firstName": "Liam",
+    "lastName": "Rosenior",
+    "born": "1984-07-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liam_Rosenior",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-07-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "jake-livermore-1989",
+    "firstName": "Jake",
+    "lastName": "Livermore",
+    "born": "1989-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jake_Livermore",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-11-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city; England 2012-08-15."
+  },
+  {
+    "id": "david-meyler-1989",
+    "firstName": "David",
+    "lastName": "Meyler",
+    "born": "1989-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Meyler",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-05-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "stephen-quinn-1986",
+    "firstName": "Stephen",
+    "lastName": "Quinn",
+    "born": "1986-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Quinn",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-04-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "matty-fryatt-1986",
+    "firstName": "Matty",
+    "lastName": "Fryatt",
+    "born": "1986-03-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matty_Fryatt",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-03-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "paul-mcshane-1986",
+    "firstName": "Paul",
+    "lastName": "McShane",
+    "born": "1986-01-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_McShane",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-01-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "sone-aluko-1989",
+    "firstName": "Sone",
+    "lastName": "Aluko",
+    "born": "1989-02-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sone_Aluko",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-02-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "george-boyd-1985",
+    "firstName": "George",
+    "lastName": "Boyd",
+    "born": "1985-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Boyd",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-10-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "maynor-figueroa-1983",
+    "firstName": "Maynor",
+    "lastName": "Figueroa",
+    "born": "1983-05-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maynor_Figueroa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-05-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "robert-koren-1980",
+    "firstName": "Robert",
+    "lastName": "Koren",
+    "born": "1980-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Koren",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1980-09-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "yannick-sagbo-1988",
+    "firstName": "Yannick",
+    "lastName": "Sagbo",
+    "born": "1988-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yannick_Sagbo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 hull-city."
+  },
+  {
+    "id": "alex-song-1987",
+    "firstName": "Alex",
+    "lastName": "Song",
+    "born": "1987-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Song",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-09-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal."
+  },
+  {
+    "id": "nicklas-bendtner-1988",
+    "firstName": "Nicklas",
+    "lastName": "Bendtner",
+    "born": "1988-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicklas_Bendtner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal."
+  },
+  {
+    "id": "marouane-chamakh-1984",
+    "firstName": "Marouane",
+    "lastName": "Chamakh",
+    "born": "1984-01-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Chamakh",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-01-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 royal-arsenal."
+  },
+  {
+    "id": "liam-ridgewell-1984",
+    "firstName": "Liam",
+    "lastName": "Ridgewell",
+    "born": "1984-07-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liam_Ridgewell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-07-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "sebastian-larsson-1985",
+    "firstName": "Sebastian",
+    "lastName": "Larsson",
+    "born": "1985-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sebastian_Larsson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-06-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath; 2013-14 sunderland."
+  },
+  {
+    "id": "keith-fahey-1983",
+    "firstName": "Keith",
+    "lastName": "Fahey",
+    "born": "1983-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Fahey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-01-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "craig-gardner-1986",
+    "firstName": "Craig",
+    "lastName": "Gardner",
+    "born": "1986-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craig_Gardner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath; 2013-14 sunderland."
+  },
+  {
+    "id": "jean-beausejour-1984",
+    "firstName": "Jean",
+    "lastName": "Beausejour",
+    "born": "1984-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Beausejour",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-06-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "obafemi-martins-1984",
+    "firstName": "Obafemi",
+    "lastName": "Martins",
+    "born": "1984-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Obafemi_Martins",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-10-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "cameron-jerome-1986",
+    "firstName": "Cameron",
+    "lastName": "Jerome",
+    "born": "1986-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cameron_Jerome",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-08-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "maik-taylor-1971",
+    "firstName": "Maik",
+    "lastName": "Taylor",
+    "born": "1971-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maik_Taylor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1971-09-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 small-heath."
+  },
+  {
+    "id": "tom-heaton-1986",
+    "firstName": "Tom",
+    "lastName": "Heaton",
+    "born": "1986-04-15",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Heaton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-04-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "mark-hudson-1982",
+    "firstName": "Mark",
+    "lastName": "Hudson",
+    "born": "1982-03-30",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Hudson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-03-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "ben-turner-1988",
+    "firstName": "Ben",
+    "lastName": "Turner",
+    "born": "1988-01-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Turner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-01-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "andrew-taylor-1986",
+    "firstName": "Andrew",
+    "lastName": "Taylor",
+    "born": "1986-08-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Taylor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-08-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "aron-gunnarsson-1989",
+    "firstName": "Aron",
+    "lastName": "Gunnarsson",
+    "born": "1989-04-22",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aron_Gunnarsson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-04-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "joe-mason-1991",
+    "firstName": "Joe",
+    "lastName": "Mason",
+    "born": "1991-05-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Mason",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-05-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "rudy-gestede-1988",
+    "firstName": "Rudy",
+    "lastName": "Gestede",
+    "born": "1988-10-10",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rudy_Gestede",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "filip-kiss-1990",
+    "firstName": "Filip",
+    "lastName": "Kiss",
+    "born": "1990-10-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filip_Kiss",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-10-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "anthony-gerrard-1986",
+    "firstName": "Anthony",
+    "lastName": "Gerrard",
+    "born": "1986-02-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anthony_Gerrard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "darcy-blake-1988",
+    "firstName": "Darcy",
+    "lastName": "Blake",
+    "born": "1988-12-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darcy_Blake",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-12-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "robert-earnshaw-1981",
+    "firstName": "Robert",
+    "lastName": "Earnshaw",
+    "born": "1981-04-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Earnshaw",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1981-04-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 cardiff-city."
+  },
+  {
+    "id": "matt-duke-1977",
+    "firstName": "Matt",
+    "lastName": "Duke",
+    "born": "1977-06-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Duke",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1977-06-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "stephen-darby-1988",
+    "firstName": "Stephen",
+    "lastName": "Darby",
+    "born": "1988-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Darby",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-10-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "rory-mcardle-1987",
+    "firstName": "Rory",
+    "lastName": "McArdle",
+    "born": "1987-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rory_McArdle",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-05-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "carl-mchugh-1993",
+    "firstName": "Carl",
+    "lastName": "McHugh",
+    "born": "1993-02-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_McHugh",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-02-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "curtis-good-1993",
+    "firstName": "Curtis",
+    "lastName": "Good",
+    "born": "1993-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Curtis_Good",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-03-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "garry-thompson-1980",
+    "firstName": "Garry",
+    "lastName": "Thompson",
+    "born": "1980-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Garry_Thompson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1980-11-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "nathan-doyle-1987",
+    "firstName": "Nathan",
+    "lastName": "Doyle",
+    "born": "1987-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Doyle",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-01-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "will-atkinson-1988",
+    "firstName": "Will",
+    "lastName": "Atkinson",
+    "born": "1988-10-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Will_Atkinson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-10-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "james-hanson-1987",
+    "firstName": "James",
+    "lastName": "Hanson",
+    "born": "1987-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Hanson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-11-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "nahki-wells-1990",
+    "firstName": "Nahki",
+    "lastName": "Wells",
+    "born": "1990-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nahki_Wells",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-06-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "andrew-davies-bradford-city-1865",
+    "firstName": "Andrew",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (the staged andrew-davies-1865 is a Scottish placeholder; no Wikidata row queried); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "jon-mclaughlin-1987",
+    "firstName": "Jon",
+    "lastName": "McLaughlin",
+    "born": "1987-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jon_McLaughlin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-09-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "zavon-hines-1988",
+    "firstName": "Zavon",
+    "lastName": "Hines",
+    "born": "1988-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zavon_Hines",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-12-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "ricky-ravenhill-1981",
+    "firstName": "Ricky",
+    "lastName": "Ravenhill",
+    "born": "1981-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricky_Ravenhill",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1981-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "kyel-reid-1987",
+    "firstName": "Kyel",
+    "lastName": "Reid",
+    "born": "1987-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyel_Reid",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-11-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "blair-turgott-1994",
+    "firstName": "Blair",
+    "lastName": "Turgott",
+    "born": "1994-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blair_Turgott",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1994-05-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "alan-connell-1983",
+    "firstName": "Alan",
+    "lastName": "Connell",
+    "born": "1983-02-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Connell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-02-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 bradford-city."
+  },
+  {
+    "id": "gerhard-tremmel-1978",
+    "firstName": "Gerhard",
+    "lastName": "Tremmel",
+    "born": "1978-11-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerhard_Tremmel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1978-11-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "angel-rangel-1982",
+    "firstName": "Àngel",
+    "lastName": "Rangel",
+    "born": "1982-10-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Àngel_Rangel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-10-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "ki-sung-yueng-1989",
+    "firstName": "Sung-yueng",
+    "lastName": "Ki",
+    "born": "1989-01-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ki_Sung-yueng",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-01-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town; 2013-14 sunderland."
+  },
+  {
+    "id": "ashley-williams-1984",
+    "firstName": "Ashley",
+    "lastName": "Williams",
+    "born": "1984-08-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashley_Williams",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1984-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "leon-britton-1982",
+    "firstName": "Leon",
+    "lastName": "Britton",
+    "born": "1982-09-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Britton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-09-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "jonathan-de-guzman-1987",
+    "firstName": "Jonathan",
+    "lastName": "de Guzmán",
+    "born": "1987-09-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_de_Guzmán",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-09-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "nathan-dyer-1987",
+    "firstName": "Nathan",
+    "lastName": "Dyer",
+    "born": "1987-11-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Dyer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-11-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "pablo-hernandez-swansea-city-1865",
+    "firstName": "Pablo",
+    "lastName": "Hernández",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (the only Wikidata exact-label row is a Chilean/Argentine club man, not the Swansea man; not used); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "wayne-routledge-1985",
+    "firstName": "Wayne",
+    "lastName": "Routledge",
+    "born": "1985-01-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wayne_Routledge",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-01-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "miguel-perez-cuesta-1986",
+    "firstName": "Miguel",
+    "lastName": "Pérez Cuesta",
+    "born": "1986-03-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_Pérez_Cuesta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-03-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "garry-monk-1979",
+    "firstName": "Garry",
+    "lastName": "Monk",
+    "born": "1979-03-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Garry_Monk",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1979-03-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "roland-lamah-1987",
+    "firstName": "Roland",
+    "lastName": "Lamah",
+    "born": "1987-12-31",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roland_Lamah",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-12-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "dwight-tiendalli-1985",
+    "firstName": "Dwight",
+    "lastName": "Tiendalli",
+    "born": "1985-10-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dwight_Tiendalli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "michel-vorm-1983",
+    "firstName": "Michel",
+    "lastName": "Vorm",
+    "born": "1983-10-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michel_Vorm",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "kemy-agustien-1986",
+    "firstName": "Kemy",
+    "lastName": "Agustien",
+    "born": "1986-08-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kemy_Agustien",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-08-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "itay-shechter-1987",
+    "firstName": "Itay",
+    "lastName": "Shechter",
+    "born": "1987-02-22",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Itay_Shechter",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-02-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "luke-moore-1986",
+    "firstName": "Luke",
+    "lastName": "Moore",
+    "born": "1986-02-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luke_Moore",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-02-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 swansea-town."
+  },
+  {
+    "id": "alvaro-negredo-1985",
+    "firstName": "Álvaro",
+    "lastName": "Negredo",
+    "born": "1985-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Álvaro_Negredo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-08-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 ardwick."
+  },
+  {
+    "id": "vito-mannone-1988",
+    "firstName": "Vito",
+    "lastName": "Mannone",
+    "born": "1988-03-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vito_Mannone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-03-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "phil-bardsley-1985",
+    "firstName": "Phil",
+    "lastName": "Bardsley",
+    "born": "1985-06-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Bardsley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-06-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "jack-colback-1989",
+    "firstName": "Jack",
+    "lastName": "Colback",
+    "born": "1989-10-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Colback",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-10-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "fabio-borini-1991",
+    "firstName": "Fabio",
+    "lastName": "Borini",
+    "born": "1991-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabio_Borini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "emanuele-giaccherini-1985",
+    "firstName": "Emanuele",
+    "lastName": "Giaccherini",
+    "born": "1985-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emanuele_Giaccherini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-05-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "ondrej-celustka-1989",
+    "firstName": "Ondřej",
+    "lastName": "Čelůstka",
+    "born": "1989-06-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ondřej_Čelůstka",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-06-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "santiago-vergini-1988",
+    "firstName": "Santiago",
+    "lastName": "Vergini",
+    "born": "1988-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Vergini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-08-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "ignacio-scocco-1985",
+    "firstName": "Ignacio",
+    "lastName": "Scocco",
+    "born": "1985-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Scocco",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-05-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 sunderland."
+  },
+  {
+    "id": "ibrahim-afellay-1986",
+    "firstName": "Ibrahim",
+    "lastName": "Afellay",
+    "born": "1986-04-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrahim_Afellay",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-04-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 fc-barcelona."
+  },
+  {
+    "id": "oier-barcelona-1865",
+    "firstName": "",
+    "lastName": "Oier",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2010-11 fc-barcelona."
+  },
+  {
+    "id": "thiago-alcantara-1991",
+    "firstName": "Thiago",
+    "lastName": "Alcântara",
+    "born": "1991-04-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thiago_Alcântara",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-04-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 fc-barcelona."
+  },
+  {
+    "id": "chris-smalling-1989",
+    "firstName": "Chris",
+    "lastName": "Smalling",
+    "born": "1989-11-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Smalling",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-11-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2010-11 newton-heath; England 2011-09-02; England 2011-09-06; England 2012-02-29; England 2013-02-06; England 2013-11-15."
+  },
+  {
+    "id": "manuel-neuer-1986",
+    "firstName": "Manuel",
+    "lastName": "Neuer",
+    "born": "1986-03-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Neuer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen; 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "jerome-boateng-1988",
+    "firstName": "Jérôme",
+    "lastName": "Boateng",
+    "born": "1988-09-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jérôme_Boateng",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen; 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "toni-kroos-1990",
+    "firstName": "Toni",
+    "lastName": "Kroos",
+    "born": "1990-01-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toni_Kroos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-01-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen; 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "rafinha-1985",
+    "firstName": "",
+    "lastName": "Rafinha",
+    "born": "1985-09-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rafinha",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen; 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "takashi-usami-1992",
+    "firstName": "Takashi",
+    "lastName": "Usami",
+    "born": "1992-05-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Takashi_Usami",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-05-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen."
+  },
+  {
+    "id": "nils-petersen-1988",
+    "firstName": "Nils",
+    "lastName": "Petersen",
+    "born": "1988-12-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nils_Petersen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-12-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 fc-bayern-muenchen."
+  },
+  {
+    "id": "david-luiz-1987",
+    "firstName": "David",
+    "lastName": "Luiz",
+    "born": "1987-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Luiz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-04-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea; 2013-14 chelsea."
+  },
+  {
+    "id": "gary-cahill-1985",
+    "firstName": "Gary",
+    "lastName": "Cahill",
+    "born": "1985-12-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gary_Cahill",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-12-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea; 2013-14 chelsea; England 2010-09-03; England 2011-02-09; England 2011-03-29."
+  },
+  {
+    "id": "ryan-bertrand-1989",
+    "firstName": "Ryan",
+    "lastName": "Bertrand",
+    "born": "1989-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Bertrand",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-08-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea; England 2012-08-15."
+  },
+  {
+    "id": "oriol-romeu-1991",
+    "firstName": "Oriol",
+    "lastName": "Romeu",
+    "born": "1991-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oriol_Romeu",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-09-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2011-12 chelsea; 2012-13 chelsea."
+  },
+  {
+    "id": "artur-benfica-1865",
+    "firstName": "",
+    "lastName": "Artur",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "andre-almeida-1990",
+    "firstName": "André",
+    "lastName": "Almeida",
+    "born": "1990-09-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/André_Almeida",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "lorenzo-melgarejo-1990",
+    "firstName": "Lorenzo",
+    "lastName": "Melgarejo",
+    "born": "1990-08-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lorenzo_Melgarejo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-08-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "rodrigo-benfica-1865",
+    "firstName": "",
+    "lastName": "Rodrigo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "nicolas-gaitan-1988",
+    "firstName": "Nicolás",
+    "lastName": "Gaitán",
+    "born": "1988-02-23",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolás_Gaitán",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-02-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "oscar-cardozo-1983",
+    "firstName": "Óscar",
+    "lastName": "Cardozo",
+    "born": "1983-05-20",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Óscar_Cardozo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1983-05-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "ola-john-1992",
+    "firstName": "Ola",
+    "lastName": "John",
+    "born": "1992-05-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ola_John",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "lima-benfica-1865",
+    "firstName": "",
+    "lastName": "Lima",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name (the staged lima-1865 is another man); no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "jardel-benfica-1865",
+    "firstName": "",
+    "lastName": "Jardel",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "paulo-lopes-1978",
+    "firstName": "Paulo",
+    "lastName": "Lopes",
+    "born": "1978-06-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulo_Lopes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1978-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "jonathan-urretaviscaya-1990",
+    "firstName": "Jonathan",
+    "lastName": "Urretaviscaya",
+    "born": "1990-03-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Urretaviscaya",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-03-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "andre-gomes-1993",
+    "firstName": "André",
+    "lastName": "Gomes",
+    "born": "1993-07-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/André_Gomes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-07-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 sport-lisboa-e-benfica."
+  },
+  {
+    "id": "cesar-azpilicueta-1989",
+    "firstName": "César",
+    "lastName": "Azpilicueta",
+    "born": "1989-08-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/César_Azpilicueta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-08-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 chelsea; 2013-14 chelsea."
+  },
+  {
+    "id": "oscar-chelsea-1865",
+    "firstName": "",
+    "lastName": "Oscar",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 chelsea; 2013-14 chelsea."
+  },
+  {
+    "id": "marko-marin-1989",
+    "firstName": "Marko",
+    "lastName": "Marin",
+    "born": "1989-03-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marko_Marin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-03-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 chelsea."
+  },
+  {
+    "id": "nathan-ake-1995",
+    "firstName": "Nathan",
+    "lastName": "Aké",
+    "born": "1995-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Aké",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1995-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 chelsea."
+  },
+  {
+    "id": "victor-moses-1990",
+    "firstName": "Victor",
+    "lastName": "Moses",
+    "born": "1990-12-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Moses",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-12-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 chelsea."
+  },
+  {
+    "id": "eden-hazard-1991",
+    "firstName": "Eden",
+    "lastName": "Hazard",
+    "born": "1991-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-01-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 chelsea; 2013-14 chelsea."
+  },
+  {
+    "id": "thibaut-courtois-1992",
+    "firstName": "Thibaut",
+    "lastName": "Courtois",
+    "born": "1992-05-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thibaut_Courtois",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "miranda-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Miranda",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "diego-godin-1986",
+    "firstName": "Diego",
+    "lastName": "Godín",
+    "born": "1986-02-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Godín",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-02-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "filipe-luis-1985",
+    "firstName": "Filipe",
+    "lastName": "Luís",
+    "born": "1985-08-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filipe_Luís",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-08-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "mario-suarez-1987",
+    "firstName": "Mario",
+    "lastName": "Suárez",
+    "born": "1987-02-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Suárez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-02-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "gabi-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Gabi",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "adrian-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Adrián",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "koke-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Koke",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "arda-turan-1987",
+    "firstName": "Arda",
+    "lastName": "Turan",
+    "born": "1987-01-30",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arda_Turan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1987-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "radamel-falcao-1986",
+    "firstName": "Radamel",
+    "lastName": "Falcao",
+    "born": "1986-02-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radamel_Falcao",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "cristian-rodriguez-1985",
+    "firstName": "Cristian",
+    "lastName": "Rodríguez",
+    "born": "1985-09-30",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristian_Rodríguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1985-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "sergio-asenjo-1989",
+    "firstName": "Sergio",
+    "lastName": "Asenjo",
+    "born": "1989-06-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Asenjo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-06-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "silvio-atletico-madrid-1865",
+    "firstName": "",
+    "lastName": "Sílvio",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "diego-costa-1988",
+    "firstName": "Diego",
+    "lastName": "Costa",
+    "born": "1988-10-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Costa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2012-13 athletic-club-de-madrid."
+  },
+  {
+    "id": "dante-bayern-munich-1865",
+    "firstName": "",
+    "lastName": "Dante",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (single name; no exact-label Wikidata query); 1865 placeholder as in the Burnley precedent. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "david-alaba-1992",
+    "firstName": "David",
+    "lastName": "Alaba",
+    "born": "1992-06-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Alaba",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-06-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "mario-mandzukic-1986",
+    "firstName": "Mario",
+    "lastName": "Mandžukić",
+    "born": "1986-05-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Mandžukić",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-05-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "javi-martinez-1988",
+    "firstName": "Javi",
+    "lastName": "Martínez",
+    "born": "1988-09-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javi_Martínez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-09-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "mario-gotze-1992",
+    "firstName": "Mario",
+    "lastName": "Götze",
+    "born": "1992-06-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Götze",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-06-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "xherdan-shaqiri-1991",
+    "firstName": "Xherdan",
+    "lastName": "Shaqiri",
+    "born": "1991-10-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xherdan_Shaqiri",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "tom-starke-1981",
+    "firstName": "Tom",
+    "lastName": "Starke",
+    "born": "1981-03-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Starke",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1981-03-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 fc-bayern-muenchen."
+  },
+  {
+    "id": "andre-schurrle-1990",
+    "firstName": "André",
+    "lastName": "Schürrle",
+    "born": "1990-11-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/André_Schürrle",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-11-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 chelsea."
+  },
+  {
+    "id": "romelu-lukaku-1993",
+    "firstName": "Romelu",
+    "lastName": "Lukaku",
+    "born": "1993-05-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-05-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: 2013-14 chelsea."
+  },
+  {
+    "id": "jay-bothroyd-arsenal-1865",
+    "firstName": "Jay",
+    "lastName": "Bothroyd",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: no sourced birth (Wikidata has two rows (1982-05-05 and 1982-05-07); not chosen); 1865 placeholder as in the Burnley precedent. Seen at: England 2010-11-17."
+  },
+  {
+    "id": "matt-jarvis-1986",
+    "firstName": "Matt",
+    "lastName": "Jarvis",
+    "born": "1986-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Jarvis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-05-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2011-03-29."
+  },
+  {
+    "id": "phil-jones-1992",
+    "firstName": "Phil",
+    "lastName": "Jones",
+    "born": "1992-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Jones",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-02-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2011-10-07; England 2011-11-12; England 2011-11-15; England 2012-02-29; England 2012-05-26; England 2013-05-29."
+  },
+  {
+    "id": "kyle-walker-1990",
+    "firstName": "Kyle",
+    "lastName": "Walker",
+    "born": "1990-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyle_Walker",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1990-05-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2011-11-12; England 2011-11-15; England 2012-08-15; England 2013-08-14; England 2013-11-19."
+  },
+  {
+    "id": "alex-oxlade-chamberlain-1993",
+    "firstName": "Alex",
+    "lastName": "Oxlade-Chamberlain",
+    "born": "1993-08-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Oxlade-Chamberlain",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-08-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-05-26; England 2012-06-02; England 2012-06-11; England 2012-06-15; England 2012-06-19; England 2013-05-29."
+  },
+  {
+    "id": "jack-butland-1993",
+    "firstName": "Jack",
+    "lastName": "Butland",
+    "born": "1993-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Butland",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-08-15."
+  },
+  {
+    "id": "tom-cleverley-1989",
+    "firstName": "Tom",
+    "lastName": "Cleverley",
+    "born": "1989-08-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Cleverley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-08-15; England 2012-11-14; England 2013-02-06; England 2013-08-14; England 2013-11-15; England 2013-11-19."
+  },
+  {
+    "id": "john-ruddy-1986",
+    "firstName": "John",
+    "lastName": "Ruddy",
+    "born": "1986-10-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Ruddy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1986-10-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-08-15."
+  },
+  {
+    "id": "steven-caulker-1991",
+    "firstName": "Steven",
+    "lastName": "Caulker",
+    "born": "1991-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steven_Caulker",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-11-14."
+  },
+  {
+    "id": "raheem-sterling-1994",
+    "firstName": "Raheem",
+    "lastName": "Sterling",
+    "born": "1994-12-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raheem_Sterling",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1994-12-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-11-14; England 2014-03-05; England 2014-05-30."
+  },
+  {
+    "id": "carl-jenkinson-1992",
+    "firstName": "Carl",
+    "lastName": "Jenkinson",
+    "born": "1992-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Jenkinson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-11-14."
+  },
+  {
+    "id": "wilfried-zaha-1992",
+    "firstName": "Wilfried",
+    "lastName": "Zaha",
+    "born": "1992-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilfried_Zaha",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1992-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2012-11-14; England 2013-08-14."
+  },
+  {
+    "id": "rickie-lambert-1982",
+    "firstName": "Rickie",
+    "lastName": "Lambert",
+    "born": "1982-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rickie_Lambert",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1982-02-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-08-14; England 2013-11-19."
+  },
+  {
+    "id": "fraser-forster-1988",
+    "firstName": "Fraser",
+    "lastName": "Forster",
+    "born": "1988-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fraser_Forster",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-03-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-11-15."
+  },
+  {
+    "id": "adam-lallana-1988",
+    "firstName": "Adam",
+    "lastName": "Lallana",
+    "born": "1988-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Lallana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1988-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-11-15; England 2013-11-19; England 2014-03-05; England 2014-05-30."
+  },
+  {
+    "id": "jay-rodriguez-1989",
+    "firstName": "Jay",
+    "lastName": "Rodriguez",
+    "born": "1989-07-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jay_Rodriguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1989-07-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-11-15."
+  },
+  {
+    "id": "andros-townsend-1991",
+    "firstName": "Andros",
+    "lastName": "Townsend",
+    "born": "1991-07-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andros_Townsend",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1991-07-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-11-15; England 2013-11-19; England 2014-03-05."
+  },
+  {
+    "id": "ross-barkley-1993",
+    "firstName": "Ross",
+    "lastName": "Barkley",
+    "born": "1993-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ross_Barkley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1993-12-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2013-11-15; England 2013-11-19; England 2014-05-30."
+  },
+  {
+    "id": "luke-shaw-1995",
+    "firstName": "Luke",
+    "lastName": "Shaw",
+    "born": "1995-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luke_Shaw",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1995-07-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2014-03-05."
+  },
+  {
+    "id": "john-stones-1994",
+    "firstName": "John",
+    "lastName": "Stones",
+    "born": "1994-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Stones",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-270: birth 1994-05-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club. Seen at: England 2014-05-30."
   }
 ]
