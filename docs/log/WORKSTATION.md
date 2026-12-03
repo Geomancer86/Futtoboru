@@ -904,3 +904,4 @@
 - 2026-12-03 · CLAIM · PERF-1 · FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change)
 - 2026-12-03 · RESUME · research loop restarted after the weekly reset; CLAIM R-367, R-368, R-369.
 - 2026-12-03 · RESUME · WS PM after weekly reset · released merged claims on BOARD; relaunch: FIN-OD (finish parked WIP), research R-367, R-368, R-369 (new: 1890-91/1891-92 pack gaps, not 1889-90 = B3 SJ-89), CLAIM ENG-PERF (FUT-03 carry-over, perf only, goldens identical; FUT-03 session is stopped). Playtest jar: build from green develop right before Fri 4 Dec.
+- 2026-12-03 · MERGE · FIN-OD @ 6b73de175 · overdraft interest follows Bank Rate (bank_rate.json incl. Baring 1890), facility limit, letters 'limit near'/'bank rate changed' + why line, guarantors called past the limit, finances screen; AI clubs same. Lane tests + guards green, validate 0 errors.
