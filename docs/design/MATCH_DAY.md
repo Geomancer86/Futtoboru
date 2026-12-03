@@ -6,6 +6,9 @@ Futtoboru is a football manager: the secretary is the period's name for the mana
 manager game of the 2005-06 seasons gave on a match day, told in the forms of 1888. Nothing here copies another
 game's screens, names or look (VISION "Never"; D26): the forms are ours (newsprint ticker, committee room, team sheet).
 
+**Status (2 Dec):** every card of section 3 is built: MD-01a..i, MD-02a..h and MATCH-01..03 are merged (SHAs in
+section 3). The freeze below was lifted by D45; the text is kept as the design record.
+
 **The freeze.** D40-2 / D41-3: no `match/ecs/**`, no viewer work except a crash fix, no `InstantMatchEngine` change
 before January (R-FUT-D24); ROADMAP: no new match-view features until E-06. So this document is cut in two: what can
 be built now on the instant result, and what waits for the producer to lift the freeze. New numbers are `placeholder`.
@@ -31,17 +34,17 @@ be built now on the instant result, and what waits for the producer to lift the 
 | Preview: competition, round, date, ground, kick-off, forecast, derby mark | `tables/match/preview/MatchPreviewScreenTable`, `MatchPreviewData` | works |
 | "The committee thinks X the stronger side", strength in words, league place | same (PT-C01-3), `TeamStrength` | works |
 | Both expected elevens with rating, "cannot play" and committee-night marks, "jaded" warning, W/D/L form | same (BUG-02, D36-8b, CON-01) | works |
-| Buttons: Play match, Team sheet, Watch (only with the beta engine chosen) | same (BUG-04) | works; **leaving for the team sheet had no way back** (PT1-05/07, fix lane `ws/PT1-nav`) |
+| Buttons: Play match, Team sheet, Watch (only with the beta engine chosen) | same (BUG-04) | works; the way back is the hub's "Back to the match" bar (**Done**, MD-01a, 18b3577a) |
 | Team sheet: shape, style, captain, places, "best shape", "same eleven" | `tables/squad/TeamSheetEditor`, `engine/team/TeamSheets` (SHEET-01) | works |
 | Committee night changes one place when confidence is low | `engine/committee/CommitteeNight` | works |
 | The minute ticker for the instant result | `tables/match/result/MinuteTicker` (CMP-01) | works (Skip: PT1-11, fix lane) |
 | The why line, marks out of ten, man of the match | `engine/report/MatchWhy`, `MatchRatings` | works for every match |
 | Pre-match card over the pitch, walk-out, the toss | `match/watch/PreMatchCard`, `match/ecs/view/PreMatchScene` (F-21) | watched match only (beta engine) |
 | Orders while watching: shape, style, press / keep tight / wings; they bite at the next dead ball | `match/watch/MatchWatchView`, `match/ecs/ai/MatchCommand` (F-01) | watched match only |
-| Half-time talk, five choices with stated effects; AI sides choose too | `match/ecs/ai/TeamTalk` (F-16) | watched match only; **the instant result has no second half and ignores it** |
-| Opposition view as a screen of its own | none (an AI club's team sheet can be opened from Club detail) | missing |
-| A word to the men before kick-off | none | missing |
-| Orders to the captain on the default path | none (`TeamStrength` reads shape, style and the captain's leadership, nothing else) | missing |
+| Half-time talk, five choices with stated effects; AI sides choose too | `match/ecs/ai/TeamTalk` (F-16) | watched match only; the instant result now has two halves and an interval order (**Done**, MATCH-01/02, d5fb34a5, cb9aef51) |
+| Opposition view as a screen of its own | none (an AI club's team sheet can be opened from Club detail) | **Done** (MD-01b, ec7505ec: hub step 1, `OppositionData`) |
+| A word to the men before kick-off | none | **Done** (MD-01d, 8859654c: `DressingRoomWord`) |
+| Orders to the captain on the default path | none (`TeamStrength` reads shape, style and the captain's leadership, nothing else) | **Done** (MD-01c, 9e64f965; acts on the result since MATCH-02, cb9aef51) |
 
 ### 1.3 The match hub
 
@@ -90,7 +93,7 @@ button there.
 | Mode | What plays | Clock | Source | State |
 |---|---|---|---|---|
 | Result only | nothing; straight to the report | none | instant result | exists |
-| Minute by minute | the newsprint ticker: goals and voices as their minute comes | about a minute, Space skips | instant result (stored goal minutes, why codes) | ticker exists (CMP-01); voices are new |
+| Minute by minute | the newsprint ticker: goals and voices as their minute comes | about a minute, Space skips | instant result (stored goal minutes, why codes) | **Done** (voices MD-01g/h, 54c7abae, c0fecb74; modes MD-01i, 9739ce13) |
 | Watch: key events | the pitch only for goals, disputed goals, injuries, sendings-off; the clock runs on between | 3 to 5 minutes | ECS world | exists (MD-02d: clips of 8 s before, 4 s after, placeholder) |
 | Watch: extended | key events plus shots, saves and appeals upheld | 8 to 12 minutes | ECS world | exists (MD-02d: clips of 5 s before, 3 s after, placeholder) |
 | Watch: full | every minute (today's Watch, with 1x / 2x / 4x and Skip) | 20+ minutes at 4x | ECS world | exists (beta) |
@@ -101,6 +104,9 @@ complaint. Key and extended playback need the viewer to run the world ahead and 
 `ReplayBuffer` already records poses for the goal replay). That is viewer work with no change to the simulation.
 
 ### 2.2 Telling the sides apart, and a scoreboard
+**Done:** strip and chips on ticker and result (MD-01f, 54c7abae), strip over the pitch (MD-02a, c2b73eaf), sides
+told apart on the pitch (MD-02b, 30f6fbbb). The clash rule's research is still open (D42).
+
 - **Scoreboard strip**, top of every match view (ticker and pitch): home name, a shirt-colour chip, score, clock and
   half ("2nd half, 63 min"), chip, away name. The chip colour is the kit sheet's main colour, which the preview
   already reads (`MatchPreviewData`, the most frequent colour of the sheet). Kits are the repo's own generated or
@@ -114,6 +120,9 @@ complaint. Key and extended playback need the viewer to run the world ahead and 
   viewer work (frozen).
 
 ### 2.3 Stats, live and at full time
+**Done:** stats at any moment (MD-02e, c2b73eaf), passes and charges (MD-02f, a528be0e), stored-log events
+(MD-02h, cfd987a7), the honest full-time panel (MD-01i, 9739ce13).
+
 
 | Asked (PT1-12) | 1888 name on screen | Instant result today | ECS today | To add |
 |---|---|---|---|---|
@@ -136,6 +145,8 @@ complaint. Key and extended playback need the viewer to run the world ahead and 
 - No stat is an anachronism here: all were countable from the ropes in 1888. Labels use the period's words.
 
 ### 2.4 The feed: reporter, captain, trainer, crowd
+**Done:** four voices on the instant result (MD-01g/h, 54c7abae, c0fecb74) and on live events (MD-02g, 0bae2b5c).
+
 Today one voice exists: the reporter on the touchline (`match/watch/Commentary`, three to five period variants per
 event, chosen by a hash of the event, no random draw). The feed gains three voices on the same rule: **every line is
 a function of an event, a stat or a why code that the match really produced**. No line invents an incident.
@@ -152,6 +163,9 @@ lines; extended: all voices). Text is bundle keys in the four languages, variant
 does, so the same match always reads the same.
 
 ### 2.5 What the instant result can supply, and what needs the ECS engine
+**Status:** every row is built (cards in section 3), and the instant result now has an interval that changes the
+second half (MATCH-01..03, d5fb34a5, cb9aef51, 9f6878a7). Stats beyond goals on an instant match stay refused.
+
 
 | Wanted | Instant result (today's default) | Needs |
 |---|---|---|
@@ -163,7 +177,7 @@ does, so the same match always reads the same.
 | Key / extended / full on the pitch | no pitch on the instant result | freeze lifted for `match/watch` and `match/ecs/view` |
 | Sides told apart on the pitch | same | same |
 | Passes, pass %, fair charges | no | freeze lifted: tally (view side) or new events (sim) |
-| An interval that changes the second half | no (one step) | MATCH-01 to 03: `InstantMatchEngine` in two halves (R-FUT-D24), or E-06 |
+| An interval that changes the second half | no (one step); **Done** since MATCH-01..03 | MATCH-01 to 03: `InstantMatchEngine` in two halves (R-FUT-D24), or E-06 |
 
 ## 3. Lane cards
 
@@ -174,15 +188,15 @@ the AI secretary's use of it.
 
 | Id | Goal for the player | Scope | Done when | Size |
 |---|---|---|---|---|
-| **MD-01a** | The preview is a hub: four steps, a way back from each | `MatchPreviewScreenTable` (step strip, states), `MainMenuManager` ("Back to the match" bar on screens opened from the hub); builds on `ws/PT1-nav` | From the hub, team sheet and back, any number of times; the mouse Back button returns to the hub; nothing touched is still one press to play | 45 min |
-| **MD-01b** | Know the other side before kick-off | new `tables/match/preview/OppositionData` (pure) and card: expected eleven with our view of each man, shape and style, form, their last why line, men to fear, men out | The hub's step 1 opens the card for any opponent; `OppositionDataTests` | 45 min |
-| **MD-01c** | Orders to the captain, with his answer | hub card over `TeamSheets` (shape, style, captain) and its `Check` warnings; one captain's line per choice | Changing shape or style on the card changes the sheet; no captain, a short side or a man out of position shows red on the hub | 40 min |
-| **MD-01d** | A word to the men | new `engine/morale/DressingRoomWord` (pure; four choices moving `Spirits` on Monday, placeholder), hub card, the honest line; AI clubs choose by the same function | The choice is shown on the hub and named in Monday's trainer note as a cause; `DressingRoomWordTests` | 45 min |
-| **MD-01e** | Choose how to follow the match at kick-off | hub main button with Result only / Minute by minute / Watch (beta); remembered in `GameOptions` with a help line | The last choice is offered first; "Play match and continue" still one press | 30 min |
-| **MD-01f** | A scoreboard, and colours that tell the sides apart | new `ui/Scoreboard` widget (names, shirt-colour chips, score, clock, half) on `MinuteTicker` and `MatchResultScreenTable`; clash fallback for the chip (placeholder threshold) | Both screens show the strip; two clubs in like colours still get distinct chips | 40 min |
-| **MD-01g** | The minute ticker has a reporter and a crowd | new `engine/report/MatchVoices` (pure: lines from goals, minutes, weather, gate, derby, fan tiers; hash-picked variants), `MinuteTicker`; bundle keys | An instant match reads as a column of period lines with voice labels; same match, same text (`MatchVoicesTests`) | 45 min |
-| **MD-01h** | The captain and the trainer speak at the interval and at full time | `MatchVoices` (captain from `MatchWhy` codes, trainer from injuries and condition), the change-of-ends mark in `MinuteTicker` | At the half-time minute the ticker shows the score and "Ross: we are a man short at the back and it tells"; full time closes with the captain's line | 40 min |
-| **MD-01i** | Ticker modes, and an honest full-time panel | `MinuteTicker` (key events / all voices, speed), result screen: what is known, and "the reporter kept no count" beside the unknown rows | Two modes switch in play; no dash without its explanation | 35 min |
+| **MD-01a** (done, 18b3577a) | The preview is a hub: four steps, a way back from each | `MatchPreviewScreenTable` (step strip, states), `MainMenuManager` ("Back to the match" bar on screens opened from the hub); builds on `ws/PT1-nav` | From the hub, team sheet and back, any number of times; the mouse Back button returns to the hub; nothing touched is still one press to play | 45 min |
+| **MD-01b** (done, ec7505ec) | Know the other side before kick-off | new `tables/match/preview/OppositionData` (pure) and card: expected eleven with our view of each man, shape and style, form, their last why line, men to fear, men out | The hub's step 1 opens the card for any opponent; `OppositionDataTests` | 45 min |
+| **MD-01c** (done, 9e64f965) | Orders to the captain, with his answer | hub card over `TeamSheets` (shape, style, captain) and its `Check` warnings; one captain's line per choice | Changing shape or style on the card changes the sheet; no captain, a short side or a man out of position shows red on the hub | 40 min |
+| **MD-01d** (done, 8859654c) | A word to the men | new `engine/morale/DressingRoomWord` (pure; four choices moving `Spirits` on Monday, placeholder), hub card, the honest line; AI clubs choose by the same function | The choice is shown on the hub and named in Monday's trainer note as a cause; `DressingRoomWordTests` | 45 min |
+| **MD-01e** (done, 4cdd86aa) | Choose how to follow the match at kick-off | hub main button with Result only / Minute by minute / Watch (beta); remembered in `GameOptions` with a help line | The last choice is offered first; "Play match and continue" still one press | 30 min |
+| **MD-01f** (done, 54c7abae) | A scoreboard, and colours that tell the sides apart | new `ui/Scoreboard` widget (names, shirt-colour chips, score, clock, half) on `MinuteTicker` and `MatchResultScreenTable`; clash fallback for the chip (placeholder threshold) | Both screens show the strip; two clubs in like colours still get distinct chips | 40 min |
+| **MD-01g** (done, 54c7abae) | The minute ticker has a reporter and a crowd | new `engine/report/MatchVoices` (pure: lines from goals, minutes, weather, gate, derby, fan tiers; hash-picked variants), `MinuteTicker`; bundle keys | An instant match reads as a column of period lines with voice labels; same match, same text (`MatchVoicesTests`) | 45 min |
+| **MD-01h** (done, c0fecb74) | The captain and the trainer speak at the interval and at full time | `MatchVoices` (captain from `MatchWhy` codes, trainer from injuries and condition), the change-of-ends mark in `MinuteTicker` | At the half-time minute the ticker shows the score and "Ross: we are a man short at the back and it tells"; full time closes with the captain's line | 40 min |
+| **MD-01i** (done, 9739ce13) | Ticker modes, and an honest full-time panel | `MinuteTicker` (key events / all voices, speed), result screen: what is known, and "the reporter kept no count" beside the unknown rows | Two modes switch in play; no dash without its explanation | 35 min |
 
 **9 cards, about 6 hours.** They answer PT1-07 in full on the default path, and of PT1-12: team identification, a
 scoreboard, the feed with four voices and the key / extended choice for the ticker.
@@ -195,24 +209,25 @@ Three different locks. The first group changes no match result and no determinis
 
 | Id | Goal for the player | Scope | Size |
 |---|---|---|---|
-| **MD-02a** | The scoreboard strip over the pitch | `MatchWatchView` (the MD-01f widget) | 30 min |
-| **MD-02b** | Sides told apart on the pitch | kit clash at `IndexActorSprites` / `SpriteIndex.resolveKit`, ground marks in the side's colour (`MarksPass`), labels switch | 45 min |
-| **MD-02c** | The feed at key / extended / full | `MatchTickerText.LEVEL` becomes the chosen level; a switch in the dock | 30 min |
-| **MD-02d** | Key and extended playback of the pitch | the viewer runs the world ahead and shows clips around events of the level (`ReplayBuffer`, `ViewerClock`); the clock runs on between | 2 x 45 min |
-| **MD-02e** | Stats at any moment | the stats panel on a key and a button, not only at the breaks | 30 min |
-| **MD-02f** | Passes, pass % and fair charges | `MatchStats.Tally` reads the action records each tick; new rows; saved form `T2:` (old `T1:` still read) | 45 min |
-| **MD-02g** | Captain, trainer and crowd on live events | `Commentary` voices from live stats, `CrowdSystem` mood, knocks and passengers | 45 min |
+| **MD-02a** (done, c2b73eaf) | The scoreboard strip over the pitch | `MatchWatchView` (the MD-01f widget) | 30 min |
+| **MD-02b** (done, 30f6fbbb) | Sides told apart on the pitch | kit clash at `IndexActorSprites` / `SpriteIndex.resolveKit`, ground marks in the side's colour (`MarksPass`), labels switch | 45 min |
+| **MD-02c** (done, c2b73eaf) | The feed at key / extended / full | `MatchTickerText.LEVEL` becomes the chosen level; a switch in the dock | 30 min |
+| **MD-02d** (done, 04d46cf3) | Key and extended playback of the pitch | the viewer runs the world ahead and shows clips around events of the level (`ReplayBuffer`, `ViewerClock`); the clock runs on between | 2 x 45 min |
+| **MD-02e** (done, c2b73eaf) | Stats at any moment | the stats panel on a key and a button, not only at the breaks | 30 min |
+| **MD-02f** (done, a528be0e) | Passes, pass % and fair charges | `MatchStats.Tally` reads the action records each tick; new rows; saved form `T2:` (old `T1:` still read) | 45 min |
+| **MD-02g** (done, 0bae2b5c) | Captain, trainer and crowd on live events | `Commentary` voices from live stats, `CrowdSystem` mood, knocks and passengers | 45 min |
 
 **B. Simulation (`match/ecs/**`; lifts D40-2 for E-items; determinism hashes re-pinned):**
 
 | Id | Goal | Scope | Size |
 |---|---|---|---|
-| **MD-02h** | Stats for ECS matches nobody watched (STAT-01) | `PASS` and `CHARGE` events in `MatchEventDetector` and the stored log; corners in the log | 45 min + re-pin |
+| **MD-02h** (done, cfd987a7) | Stats for ECS matches nobody watched (STAT-01) | `PASS` and `CHARGE` events in `MatchEventDetector` and the stored log; corners in the log | 45 min + re-pin |
 
 **C. The default path (`InstantMatchEngine`; needs R-FUT-D24, or E-06 making the ECS engine the default):**
 the existing cards of the parity plan, not re-carded here: **MATCH-01** (the result in two halves; the calibration
 bands must hold), **MATCH-02** (orders to the captain and the word at the interval act on the result; MD-01c and
-MD-01d become its inputs), **MATCH-03** (the hurt man at the interval).
+MD-01d become its inputs), **MATCH-03** (the hurt man at the interval). **Done:** MATCH-01 d5fb34a5, MATCH-02 cb9aef51,
+MATCH-03 9f6878a7.
 
 **8 new cards (9 lanes) plus the 3 existing MATCH cards.**
 
@@ -223,8 +238,8 @@ the watched match a beta option. Group C (or E-06) is what makes match day a pla
 an interval, orders that matter, and, with E-06, a count for every match instead of goals only.
 
 ## 4. For the producer
-1. **Lift "no viewer work" for group A?** It touches no simulation code and moves no result. Recommended once the
+1. **Overtaken:** the freeze was lifted (D45) and group A is built. **Lift "no viewer work" for group A?** It touches no simulation code and moves no result. Recommended once the
    3.1 cards are in, since PT1-12 was found on that screen.
 2. **Stats on instant matches:** this design refuses to draw them after the fact. Confirm, or ask for E-06 earlier.
-3. **R-FUT-D24** stays the gate for an interval on the default path (January at the earliest by D41-3).
+3. **Overtaken:** MATCH-01..03 put the interval on the default path (d5fb34a5, cb9aef51, 9f6878a7). **R-FUT-D24** stays the gate for an interval on the default path (January at the earliest by D41-3).
 4. **Research (D42):** colour clashes in 1888-92 (who changed, by what rule) and the length of the interval.
