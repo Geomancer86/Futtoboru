@@ -1564,5 +1564,941 @@
       "https://bluecorrespondent.co.uk/1890-91/march1891.html"
     ],
     "notes": "League, Burnley v Everton, 1891-03-14: attendance as printed: 'over 10,000' (Lancashire Evening Post); 'gross receipts 221 pounds 10s' (Burnley Gazette); 'About 10,000' (Liverpool Mercury); 'About 10,000' (Burnley Express); '8,000 to 9,000 at kick-off, about 10,000 expected' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-bootle-0902",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-02",
+    "effective": "1891-09-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-bootle-0902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "notes": "League, Everton v Bootle, 1891-09-02: attendance as printed: 'between 6,000 and 7,000' (Daily Post); '6000 or 7000' (Liverpool Mercury); '7,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Report dates 2 and 7 Sep 1891."
+  },
+  {
+    "id": "press-1891-gate-west-bromwich-albion-everton-0905",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-05",
+    "effective": "1891-09-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-west-bromwich-albion-everton-0905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "notes": "League, West Bromwich Albion v Everton, 1891-09-05: attendance as printed: '6,000' (Lancashire Evening Post); 'fully 6,000 spectators' (Liverpool Football Echo); 'about 4,000 spectators' (Birmingham Daily Post); '4,000' (Athletic News); 'close on 6000 (as Everton v WBA)' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-darwen-0908",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-08",
+    "effective": "1891-09-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-darwen-0908",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "notes": "League, Everton v Darwen, 1891-09-08: attendance as printed: '7000 spectators' (Liverpool Mercury); '7,000' (Lancashire Evening Post); 'about 7,000' (Daily Post); 'six thousand' (Yorkshire Herald); '4,000' (Birmingham Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Daily Post: the game was contested in almost total darkness at the final whistle after a start delayed to nearly six o'clock; no early stoppage reported."
+  },
+  {
+    "id": "press-1891-gate-sunderland-everton-1003",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-10-03",
+    "effective": "1891-10-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-sunderland-everton-1003",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/october1891.html"
+    ],
+    "notes": "League, Sunderland v Everton, 1891-10-03: attendance as printed: 'about 10,000 spectators' (Athletic News); 'about 10,000' (Liverpool Mercury); 'about 10,000' (Liverpool Football Echo); '12,000' (Shields Daily News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-preston-north-end-1010",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-10-10",
+    "effective": "1891-10-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-preston-north-end-1010",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/october1891.html"
+    ],
+    "notes": "League, Everton v Preston North End, 1891-10-10: attendance as printed: '16,000 spectators (receipts 414 pounds)' (Athletic News); 'close on 16,000' (Liverpool Mercury); 'about 18,000 spectators' (Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-preston-north-end-everton-1102",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-02",
+    "effective": "1891-11-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-preston-north-end-everton-1102",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/november1891.html"
+    ],
+    "notes": "League, Preston North End v Everton, 1891-11-02: attendance as printed: 'Fully 12,000' (Birmingham Daily Post); 'Twelve thousand (general estimate)' (Athletic News); '15,000' (Sporting Life); '10,000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date; the match day is not printed in the extract."
+  },
+  {
+    "id": "press-1891-gate-everton-west-bromwich-albion-1109",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-09",
+    "effective": "1891-11-09",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-west-bromwich-albion-1109",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/november1891.html"
+    ],
+    "notes": "League, Everton v West Bromwich Albion, 1891-11-09: attendance as printed: '12,000' (Sporting Life); 'Over 16,000' (Liverpool Mercury); 'Some 12,000' (Birmingham Daily Post); 'Upwards of 10,000' (Daily Post); 'Quite 9,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date."
+  },
+  {
+    "id": "press-1891-gate-darwen-everton-1114",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-14",
+    "effective": "1891-11-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-darwen-everton-1114",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/november1891.html"
+    ],
+    "notes": "League, Darwen v Everton, 1891-11-14: attendance as printed: 'Some 5,000' (Sporting Life); 'not many more than 4,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-wolverhampton-wanderers-everton-1121",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-21",
+    "effective": "1891-11-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-wolverhampton-wanderers-everton-1121",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/november1891.html"
+    ],
+    "notes": "League, Wolverhampton Wanderers v Everton, 1891-11-21: attendance as printed: 'about 8,000 spectators' (Athletic News); 'about 7,000 present' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-aston-villa-1128",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-28",
+    "effective": "1891-11-28",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-aston-villa-1128",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/november1891.html"
+    ],
+    "notes": "League, Everton v Aston Villa, 1891-11-28: attendance as printed: 'about 8,000 being present' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-everton-bolton-wanderers-0901",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-bolton-wanderers-0901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Everton v Bolton Wanderers, 1892-09-01: attendance as printed: 'something like 10,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Thursday; League status not labelled in the extract (the lane lists it among the Goodison opening matches)."
+  },
+  {
+    "id": "press-1892-gate-everton-nottingham-forest-0905",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-05",
+    "effective": "1892-09-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-nottingham-forest-0905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Everton v Nottingham Forest, 1892-09-05: attendance as printed: 'more than 12,000' (Liverpool Courier); 'fully 12,000' (Sporting Life); 'about 14,000' (Liverpool Daily Post); '12,000 to 14,000' (Nottingham Guardian); 'The gate realized 329 (about 14,000 including ticket holders)' (Cricket and Football Field); 'quite 14,000 people' (Football News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date. Cricket and Football Field: 33,000 persons in the first three matches at Goodison Road."
+  },
+  {
+    "id": "press-1892-gate-everton-sheffield-united-0905",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-05",
+    "effective": "1892-09-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-sheffield-united-0905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Everton v Sheffield United, 1892-09-05: attendance as printed: '6,000' (Sheffield Independent); '6,000' (Liverpool Courier); '6,000' (Liverpool Mercury); 'fully 6,000' (Sheffield Daily Telegraph); 'quite 6,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date (Cricket and Football Field of 6 Sep dates the match 5 Sep). Sheffield Daily Telegraph: the game ended in a bad light, not stopped."
+  },
+  {
+    "id": "press-1892-gate-aston-villa-everton-0910",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-10",
+    "effective": "1892-09-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-aston-villa-everton-0910",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Aston Villa v Everton, 1892-09-10: attendance as printed: 'some 10,000' (Lancashire Evening Post); '10,000' (Cricket and Football Field); 'about 12,000' (Liverpool Mercury); 'about 12,000' (Birmingham Daily Post); 'twelve thousand' (Athletic News); 'between 11,000 and 12,000' (Birmingham Daily Gazette); 'about 10,000' (Liverpool Daily Post); 'about 10,000' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Reports dated 10 and 12 Sep."
+  },
+  {
+    "id": "press-1892-gate-blackburn-rovers-everton-0917",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-17",
+    "effective": "1892-09-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-blackburn-rovers-everton-0917",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Blackburn Rovers v Everton, 1892-09-17: attendance as printed: 'about 9,000' (Lancashire Evening Post); 'before 9,000' (Cricket and Football Field); 'fully 10,000' (Athletic News); '10,000' (Liverpool Mercury); '10,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-everton-newton-heath-0924",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-24",
+    "effective": "1892-09-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-newton-heath-0924",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Everton v Newton Heath, 1892-09-24: attendance as printed: 'fully 9,000, later 10,000' (Cricket and Football Field); 'About 10,000' (Lancashire Evening Post); 'About 10,000' (Liverpool Football Echo); 'About 10,000, receipts 220 pounds' (Athletic News); '10,000 to 12,000' (Liverpool Mercury); 'About 10,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-newton-heath-everton-0926",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-26",
+    "effective": "1892-09-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-newton-heath-everton-0926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Newton Heath v Everton, 1892-09-26: attendance as printed: 'About 5,000' (Manchester Courier); 'About 5,000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The replay stopped by darkness (see the 26 Sep 1892 event)."
+  },
+  {
+    "id": "press-1892-newton-heath-everton-darkness-replay",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-09-26",
+    "effective": "1892-09-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-newton-heath-everton-darkness-replay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/september1892.html"
+    ],
+    "notes": "League, Newton Heath v Everton, Mon 26 Sep 1892 (1-1): stopped for darkness about 15-16 minutes before the end (reports differ slightly on the time left): Liverpool Mercury 27 Sep, Liverpool Daily Post, Manchester Courier; Liverpool Echo (19 Oct): about fifteen minutes before the full ninety; Cricket and Football Field: 'short time being played on September 26th'. The Liverpool Daily Post said the replay 'will be placed in the hands of the league'."
+  },
+  {
+    "id": "press-1892-gate-everton-sunderland-1015",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-15",
+    "effective": "1892-10-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-sunderland-1015",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, Everton v Sunderland, 1892-10-15: attendance as printed: '560 pounds' (Lancashire Evening Post); '23,240 adults and boys plus 1,400 tickets = 24,640; over 550 pounds' (Crowd and Gate (paper not identified)); '547 pounds (about 23,000 paying)' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-west-bromwich-albion-everton-1017",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-17",
+    "effective": "1892-10-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-west-bromwich-albion-everton-1017",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, West Bromwich Albion v Everton, 1892-10-17: attendance as printed: 'about 5,000' (Liverpool Mercury); 'about 5,000' (Athletic News); '4,000' (Lancashire Evening Post); '8,000 (one unattributed report)' (unattributed). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date."
+  },
+  {
+    "id": "press-1892-gate-newton-heath-everton-1019",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-19",
+    "effective": "1892-10-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-newton-heath-everton-1019",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, Newton Heath v Everton, 1892-10-19: attendance as printed: '3000 odd' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The League-ordered replay (Everton won 4-3)."
+  },
+  {
+    "id": "press-1892-league-emergency-committee-orders-replay",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-19",
+    "effective": "1892-10-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-league-emergency-committee-orders-replay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League Emergency Committee ordered the 26 Sep 1892 Newton Heath v Everton match (stopped by darkness) to be replayed (Sporting Life, 20 Oct 1892); Liverpool Echo: the League ordered the replay at its meeting the previous weekend. The replay was played at Newton Heath on 19 Oct and went the full time (Everton won 4-3). Date is the replay day."
+  },
+  {
+    "id": "press-1892-gate-everton-accrington-1022",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-22",
+    "effective": "1892-10-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-accrington-1022",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, Everton v Accrington, 1892-10-22: attendance as printed: 'about 14,000' (Cricket and Football Field); 'about 14,000' (Lancashire Evening Post); 'about 14,000' (Liverpool Daily Post); 'about 14,000' (Athletic News); 'about 15,000' (Liverpool Mercury); 'quite 15,000' (Lancashire Evening Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-bolton-wanderers-everton-1029",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-29",
+    "effective": "1892-10-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-bolton-wanderers-everton-1029",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, Bolton Wanderers v Everton, 1892-10-29: attendance as printed: 'about 6,000' (Cricket and Football Field); 'not more than 6,000' (Athletic News); 'about 7,000' (Liverpool Mercury); 'about 7,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-penalty-bolton-everton-geary-missed-29-oct",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-29",
+    "effective": "1892-10-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-bolton-everton-geary-missed-29-oct",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/october1892.html"
+    ],
+    "notes": "League, Bolton Wanderers 4 Everton 1, Sat 29 Oct 1892 (referee John Lewis; about 7,000): Liverpool Mercury, 31 Oct 1892, subheading 'Fred Geary missed a penalty kick'; the shot went wide. CONFLICT: the staged event press-1892-penalty-bolton-everton-geary-missed puts a Geary miss at Bolton on Sat 5 Nov 1892 (Cricket and Football Field, Lancashire Evening Post); the same referee and the same kicker, so the two events may be one match with a wrong date in one source. Not resolved here."
+  },
+  {
+    "id": "press-1892-gate-everton-sheffield-wednesday-1126",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-11-26",
+    "effective": "1892-11-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-sheffield-wednesday-1126",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/november1892.html"
+    ],
+    "notes": "League, Everton v Sheffield Wednesday, 1892-11-26: attendance as printed: 'about 12,000' (Lancashire Evening Post); 'about 14,000' (Liverpool Mercury); 'scarcely less the 15,000' (Sheffield Independent); 'between 15,000 an 16,000' (Liverpool Daily Post); '12,000 or 14,000, receipts 268 pounds' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1892-gate-notts-county-everton-1217",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-12-17",
+    "effective": "1892-12-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-notts-county-everton-1217",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "League, Notts County v Everton, 1892-12-17: attendance as printed: 'about 8,000' (Liverpool Mercury); 'about 10,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the Saturday before the 19 Dec reports; not printed in the extract."
+  },
+  {
+    "id": "press-1892-penalty-notts-county-everton-two",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-12-17",
+    "effective": "1892-12-17",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-notts-county-everton-two",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "League, Notts County v Everton, Sat before 19 Dec 1892: Liverpool Daily Post (19 Dec): two penalty kicks went to Notts; takers and outcomes not named: 'no distinct advantage was gained from either of these'."
+  },
+  {
+    "id": "press-1892-gate-everton-burnley-1224",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-12-24",
+    "effective": "1892-12-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-gate-everton-burnley-1224",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "League, Everton v Burnley, 1892-12-24: attendance as printed: 'a crow of ten thousand people' (Burnley Express); 'about 11,000' (Cricket and Football Field); 'about 11,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-gate-nottingham-forest-everton-0112",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-12",
+    "effective": "1893-01-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-nottingham-forest-everton-0112",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Nottingham Forest v Everton, 1893-01-12: attendance as printed: 'about 5,000 persons' (Athletic News); 'about 5,000' (Nottingham Evening Post); 'About 2000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-penalty-nottingham-forest-everton-mcinnes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-12",
+    "effective": "1893-01-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-nottingham-forest-everton-mcinnes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Nottingham Forest v Everton, 12 Jan 1893: Liverpool Echo (Thu 12 Jan): 'after the Forest had been awarded a penalty' McInnes kicked it through (scored); the Liverpool Mercury describes McInnes's equaliser as coming from a free kick. Sources differ; the earlier lane left it unstaged as unclear."
+  },
+  {
+    "id": "press-1893-gate-everton-notts-county-0114",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-14",
+    "effective": "1893-01-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-notts-county-0114",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Everton v Notts County, 1893-01-14: attendance as printed: 'upwards of 9,000 spectators' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Cricket and Football Field \"Goodisonia\"; the lane lists a 7-9 Jan Everton v Notts County crowd of 8,000 to 10,000 as well, competition and date unclear."
+  },
+  {
+    "id": "press-1893-gate-everton-west-bromwich-albion-0114",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-14",
+    "effective": "1893-01-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-west-bromwich-albion-0114",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Everton v West Bromwich Albion, 1893-01-14: attendance as printed: 'before 12,000 spectators' (Cricket and Football Field); 'some 14,000 persons' (Liverpool Daily Post); 'about 12,000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-gate-everton-west-bromwich-albion-0121",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-21",
+    "effective": "1893-01-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-west-bromwich-albion-0121",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "FA Cup, Everton v West Bromwich Albion, 1893-01-21: attendance as printed: 'fully numbering 20,000' (Cricket and Football Field); '22,000 people present (estimate)' (Athletic News); 'about 25,000 (from takings a little over 570 pounds)' (Liverpool Mercury); 'not less than 25,000' (Liverpool Daily Post); 'slightly over 22,000 (28 Jan)' (Cricket and Football Field); '573 pounds (28 Jan)' (Lancashire Evening Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup; the page prints reports of 21, 23 and 28 Jan, which may include a replay."
+  },
+  {
+    "id": "press-1893-penalty-everton-west-brom-cup-awarded",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-23",
+    "effective": "1893-01-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-everton-west-brom-cup-awarded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "FA Cup, Everton v West Bromwich Albion, report of Liverpool Daily Post 23 Jan 1893: a penalty awarded to West Bromwich Albion after the restart; taker and outcome not stated."
+  },
+  {
+    "id": "press-1893-gate-stoke-everton-0128",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-28",
+    "effective": "1893-01-28",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-stoke-everton-0128",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Stoke v Everton, 1893-01-28: attendance as printed: '5,000' (Liverpool Mercury); '5,000' (Lancashire Evening Post); '4,000' (Athletic News); '1,000' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-penalty-stoke-everton-holt-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-28",
+    "effective": "1893-01-28",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-stoke-everton-holt-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/january1893.html"
+    ],
+    "notes": "League, Stoke v Everton, Sat 28 Jan 1893: Liverpool Mercury (30 Jan): Holt took the kick after Underwood was penalised, 'the latter lobbed over the bar' (missed)."
+  },
+  {
+    "id": "press-1893-gate-derby-county-everton-0130",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-01-30",
+    "effective": "1893-01-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-derby-county-everton-0130",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/february1893.html"
+    ],
+    "notes": "FA Cup, Derby County v Everton, 1893-01-30: attendance as printed: '625 pounds being taken (receipts)' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup first round; \"last Monday\" in the Field of 4 Feb 1893; date approximate."
+  },
+  {
+    "id": "press-1893-gate-everton-nottingham-forest-0204",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-04",
+    "effective": "1893-02-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-nottingham-forest-0204",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/february1893.html"
+    ],
+    "notes": "FA Cup, Everton v Nottingham Forest, 1893-02-04: attendance as printed: 'About 25,000 spectators' (Lancashire Evening Post); 'now numbers over 25,000' (Cricket and Football Field); 'twenty-five thousand spectators on the ground' (Football News); 'some 25,000 and 30,000 spectators' (Liverpool Daily Post); 'fully 27,000 spectators' (Liverpool Mercury); 'quite 25,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup second round; Athletic News: just over 600 pounds."
+  },
+  {
+    "id": "press-1893-gate-everton-preston-north-end-0211",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-11",
+    "effective": "1893-02-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-preston-north-end-0211",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/february1893.html"
+    ],
+    "notes": "League, Everton v Preston North End, 1893-02-11: attendance as printed: 'between 25,000 and 30,000' (Cricket and Football Field); '30,000 people being present' (Lancashire Evening Post); 'upwards of 28,000 paid (735 pounds 10s 9d)' (Liverpool Mercury); '735 pounds 10s 9d' (Athletic News); '738 pounds 10s' (Liverpool Daily Post); '735 pounds 10s 9d (28,000 paid)' (Northern Daily Telegraph). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Receipts as printed; the Mercury prints 725 pounds 10s 9d in one place."
+  },
+  {
+    "id": "press-1893-gate-everton-sheffield-wednesday-0218",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-18",
+    "effective": "1893-02-18",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-sheffield-wednesday-0218",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/february1893.html"
+    ],
+    "notes": "FA Cup, Everton v Sheffield Wednesday, 1893-02-18: attendance as printed: '24,541 turnstile count, gross 662 pounds 8s 2d' (Sheffield Evening Telegraph); '668 pounds 8s 2d' (Lancashire Evening Post); 'About 25,000' (Athletic News); 'About 26,000' (Liverpool Mercury); 'About 30,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup third round."
+  },
+  {
+    "id": "press-1893-gate-accrington-everton-0225",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-25",
+    "effective": "1893-02-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-accrington-everton-0225",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/february1893.html"
+    ],
+    "notes": "League, Accrington v Everton, 1893-02-25: attendance as printed: 'Before 4,000 spectators' (Lancashire Evening Post); 'About 5,000 spectators' (Cricket and Football Field); '4,000' (Liverpool Mercury); 'about 5,000' (Liverpool Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-gate-everton-preston-north-end-0304",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-04",
+    "effective": "1893-03-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-preston-north-end-0304",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "FA Cup, Everton v Preston North End, 1893-03-04: attendance as printed: '840 pounds' (Cricket and Football Field); '340 pounds' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup semi-final at Bramall Lane; the two figures conflict as printed."
+  },
+  {
+    "id": "press-1893-gate-preston-north-end-everton-0316",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-16",
+    "effective": "1893-03-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-preston-north-end-everton-0316",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "FA Cup, Preston North End v Everton, 1893-03-16: attendance as printed: '530 pounds' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup semi-final replay at Bramall Lane."
+  },
+  {
+    "id": "press-1893-everton-bootle-league-return-abandoned-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-20",
+    "effective": "1893-03-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-everton-bootle-league-return-abandoned-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "Everton v Bootle League return match, set for Mon 20 Mar 1893 at Hawthorne Road: Liverpool Mercury (20 Mar 1893) 'for the present abandoned'; the reason printed is the replayed English Cup tie (Everton v Preston North End), not weather."
+  },
+  {
+    "id": "press-1893-gate-preston-north-end-everton-0320",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-20",
+    "effective": "1893-03-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-preston-north-end-everton-0320",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "FA Cup, Preston North End v Everton, 1893-03-20: attendance as printed: '28,545 spectators and 790 pounds 4s' (Cricket and Football Field); '790 pounds' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup semi-final second replay at Ewood Park."
+  },
+  {
+    "id": "press-1893-gate-everton-wolverhampton-wanderers-0325",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-25",
+    "effective": "1893-03-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-wolverhampton-wanderers-0325",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "FA Cup, Everton v Wolverhampton Wanderers, 1893-03-25: attendance as printed: '2,500 pounds, a record gate' (Cricket and Football Field); 'about 40,000 present (35,000 to 40,000)' (Cricket and Football Field); '40,000 to 50,000' (Liverpool Mercury); 'ground said to hold 68,210' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup final at Fallowfield (as printed, Wolves v Everton)."
+  },
+  {
+    "id": "press-1893-gate-everton-blackburn-rovers-0401",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-01",
+    "effective": "1893-04-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-blackburn-rovers-0401",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 1893-04-01: attendance as printed: '15,000 spectators' (Liverpool Mercury); 'some 12,000 on lookers' (Yorkshire Herald); 'some 12,000 people' (Birmingham Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Result 4-0."
+  },
+  {
+    "id": "press-1893-gate-everton-bolton-wanderers-0403",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-03",
+    "effective": "1893-04-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-bolton-wanderers-0403",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "League, Everton v Bolton Wanderers, 1893-04-03: attendance as printed: 'about 20,000' (Liverpool Mercury); '20,000 persons' (Lancashire Evening Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Result 3-0."
+  },
+  {
+    "id": "press-1893-burnley-everton-return-delayed-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-08",
+    "effective": "1893-04-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-burnley-everton-return-delayed-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "Burnley v Everton (return League match), played 8 Apr 1893: 'delayed owing to the English Cup tie' (Athletic News, 10 Apr 1893); original date not printed."
+  },
+  {
+    "id": "press-1893-gate-burnley-everton-0408",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-08",
+    "effective": "1893-04-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-burnley-everton-0408",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "League, Burnley v Everton, 1893-04-08: attendance as printed: '8,000' (Cricket and Football Field); '7,000' (Liverpool Mercury); 'nearly eight thousand' (Birmingham Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1893-gate-everton-derby-county-0415",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-15",
+    "effective": "1893-04-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-gate-everton-derby-county-0415",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "League, Everton v Derby County, 1893-04-15: attendance as printed: '10,000' (Cricket and Football Field); '10,000' (Liverpool Mercury); '12,000' (Yorkshire Herald); '12,000' (Liverpool Daily Post); 'not quite 12,000' (Athletic News); 'Not more than 12,000' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
   }
 ]
