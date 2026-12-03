@@ -1,0 +1,3705 @@
+[
+  {
+    "id": "press-2010-0811-northern-ireland-v-montenegro-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-11",
+    "effective": "2010-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "montenegro"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-0811-northern-ireland-v-montenegro-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2010-08-11, Stadion Pod Goricom, Podgorica, attendance 5,000: Northern Ireland 0-2 Montenegro. Scorers (as printed): Đalović 43', 58' (Montenegro). Northern Ireland listed first by the page: Northern Ireland 0-2 Montenegro. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-0811-wales-v-luxembourg-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-11",
+    "effective": "2010-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-0811-wales-v-luxembourg-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2010-08-11, Parc y Scarlets, Llanelli, attendance 4,504: Wales 5-1 Luxembourg. Scorers (as printed): Cotterill 35', Ledley 48' (pen.), King 55', Williams 78', Bellamy 82' (Wales); Kitenge 44' (Luxembourg). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-0903-montenegro-v-wales-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-09-03",
+    "effective": "2010-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "montenegro",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-0903-montenegro-v-wales-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-09-03, Podgorica City Stadium, Podgorica, attendance 7,442: Montenegro 1-0 Wales. Scorers (as printed): Vučinić 30' (Montenegro). The list prints Wales first: Wales 0-1 Montenegro. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-0903-slovenia-v-northern-ireland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-09-03",
+    "effective": "2010-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovenia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-0903-slovenia-v-northern-ireland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-09-03, Ljudski vrt, Maribor, attendance 12,000: Slovenia 0-1 Northern Ireland. Scorers (as printed): C. Evans 70' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-1008-northern-ireland-v-italy-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-10-08",
+    "effective": "2010-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-1008-northern-ireland-v-italy-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-10-08, Windsor Park, Belfast, attendance 15,200: Northern Ireland 0-0 Italy. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-1008-wales-v-bulgaria-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-10-08",
+    "effective": "2010-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-1008-wales-v-bulgaria-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-10-08, Cardiff City Stadium, Cardiff, attendance 14,061: Wales 0-1 Bulgaria. Scorers (as printed): Popov 48' (Bulgaria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-1012-faroe-islands-v-northern-ireland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-10-12",
+    "effective": "2010-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-1012-faroe-islands-v-northern-ireland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-10-12, Svangaskarð, Toftir, attendance 1,921: Faroe Islands 1-1 Northern Ireland. Scorers (as printed): Holst 60' (Faroe Islands); Lafferty 76' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-1012-switzerland-v-wales-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-10-12",
+    "effective": "2010-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-1012-switzerland-v-wales-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2010-10-12, St. Jakob-Park, Basel, attendance 26,000: Switzerland 4-1 Wales. Scorers (as printed): Stocker 9', 89', Streller 22', Inler 82' (pen.) (Switzerland); Bale 13' (Wales). The list prints Wales first: Wales 1-4 Switzerland. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2010-1117-northern-ireland-v-morocco-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-11-17",
+    "effective": "2010-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2010-1117-northern-ireland-v-morocco-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2010-11-17, Windsor Park, Belfast, attendance 15,000: Northern Ireland 1-1 Morocco. Scorers (as printed): Patterson 86' (pen.) (Northern Ireland); Chamakh 55' (Morocco). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0325-serbia-v-northern-ireland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-03-25",
+    "effective": "2011-03-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0325-serbia-v-northern-ireland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-03-25, Stadion Crvena Zvezda, Belgrade, attendance 350 (as printed): Serbia 2-1 Northern Ireland. Scorers (as printed): Pantelić 65', Tošić 74' (Serbia); McAuley 40' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0329-northern-ireland-v-slovenia-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-03-29",
+    "effective": "2011-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0329-northern-ireland-v-slovenia-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-03-29, Windsor Park, Belfast, attendance 14,200: Northern Ireland 0-0 Slovenia. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0527-wales-v-northern-ireland-nations-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-27",
+    "effective": "2011-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0527-wales-v-northern-ireland-nations-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Nations Cup, 2011-05-27, Aviva Stadium, Dublin, attendance 529: Wales 2-0 Northern Ireland. Scorers (as printed): Ramsey 36', Earnshaw 69' (Wales). The Northern Ireland list prints the same match as Northern Ireland 0-2 Wales. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0810-northern-ireland-v-faroe-islands-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-08-10",
+    "effective": "2011-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0810-northern-ireland-v-faroe-islands-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-08-10, Windsor Park, Belfast, attendance 13,183: Northern Ireland 4-0 Faroe Islands. Scorers (as printed): Hughes 5', Davis 66', McCourt 71', 87' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0810-wales-v-australia-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-08-10",
+    "effective": "2011-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0810-wales-v-australia-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2011-08-10, Cardiff City Stadium, Cardiff, attendance 6,378: Wales 1-2 Australia. Scorers (as printed): Blake 38', Cahill 44', Kruse 60' (the page prints three Australian scorers against a 1-2 score and no Wales scorer; kept as printed). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0902-northern-ireland-v-serbia-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-09-02",
+    "effective": "2011-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0902-northern-ireland-v-serbia-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-09-02, Windsor Park, Belfast, attendance 15,148: Northern Ireland 0-1 Serbia. Scorers (as printed): Pantelić 67' (Serbia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0902-wales-v-montenegro-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-09-02",
+    "effective": "2011-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "montenegro"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0902-wales-v-montenegro-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-09-02, Cardiff City Stadium, Cardiff, attendance 8,194: Wales 2-1 Montenegro. Scorers (as printed): Morison 29', Ramsey 50' (Wales); Jovetić 71' (Montenegro). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-0906-estonia-v-northern-ireland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-09-06",
+    "effective": "2011-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-0906-estonia-v-northern-ireland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-09-06, A. Le Coq Arena, Tallinn, attendance 8,660: Estonia 4-1 Northern Ireland. Scorers (as printed): Vunk 28', Kink 32', Zenjov 59', Saag 90+3' (Estonia); Piiroja 40' (own goal, for Northern Ireland). The list prints Northern Ireland first: Northern Ireland 1-4 Estonia. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-1007-northern-ireland-v-estonia-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-10-07",
+    "effective": "2011-10-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-1007-northern-ireland-v-estonia-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-10-07, Windsor Park, Belfast, attendance 12,604: Northern Ireland 1-2 Estonia. Scorers (as printed): Davis 22' (Northern Ireland); Vassiljev 77' (pen.), 84' (Estonia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-1007-wales-v-switzerland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-10-07",
+    "effective": "2011-10-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-1007-wales-v-switzerland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-10-07, Liberty Stadium, Swansea, attendance 12,317: Wales 2-0 Switzerland. Scorers (as printed): Ramsey 60' (pen.), Bale 71' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-1011-bulgaria-v-wales-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-10-11",
+    "effective": "2011-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-1011-bulgaria-v-wales-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-10-11, Vasil Levski National Stadium, Sofia, attendance 1,672: Bulgaria 0-1 Wales. Scorers (as printed): Bale 45' (Wales). The list prints Wales first: Wales 1-0 Bulgaria. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-1011-italy-v-northern-ireland-euro-2012-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-10-11",
+    "effective": "2011-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-1011-italy-v-northern-ireland-euro-2012-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Euro 2012 qualifying, 2011-10-11, Stadio Adriatico, Pescara, attendance 19,480: Italy 3-0 Northern Ireland. Scorers (as printed): Cassano 21', 53' (Italy); McAuley 74' (own goal, for Italy). The list prints Northern Ireland first: Northern Ireland 0-3 Italy. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2011-1112-wales-v-norway-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-11-12",
+    "effective": "2011-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-1112-wales-v-norway-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2011-11-12, Cardiff City Stadium, Cardiff, attendance 12,637: Wales 4-1 Norway. Scorers (as printed): Bale 11', Bellamy 16', Vokes 88', 89' (Wales); Huseklepp 61' (Norway). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2012-0229-northern-ireland-v-norway-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-02-29",
+    "effective": "2012-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0229-northern-ireland-v-norway-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2012-02-29, Windsor Park, Belfast, attendance 9,759: Northern Ireland 0-3 Norway. Scorers (as printed): Nordtveit 44', Elyounoussi 88', Ruud 90+2' (Norway). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2012-0229-wales-v-costa-rica-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-02-29",
+    "effective": "2012-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0229-wales-v-costa-rica-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2012-02-29, Cardiff City Stadium, Cardiff, attendance 23,193: Wales 0-1 Costa Rica. Scorers (as printed): Campbell 7' (Costa Rica). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2012-0527-mexico-v-wales-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-27",
+    "effective": "2012-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0527-mexico-v-wales-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2012-05-27, MetLife Stadium, New York City, attendance 35,518: Mexico 2-0 Wales. Scorers (as printed): De Nigris 43', 89' (Mexico). The list prints Wales first: Wales 0-2 Mexico. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2012-0602-netherlands-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-02",
+    "effective": "2012-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0602-netherlands-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2012-06-02, Amsterdam (venue name not printed in the text read), attendance not printed: Netherlands 6-0 Northern Ireland. Scorers (as printed): van Persie 11', 29' (Netherlands; the remaining scorers were cut off in the text read). The list prints Northern Ireland first: Northern Ireland 0-6 Netherlands. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2012-0815-wales-v-bosnia-and-herzegovina-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-08-15",
+    "effective": "2012-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "bosnia-and-herzegovina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0815-wales-v-bosnia-and-herzegovina-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2012-08-15, Parc y Scarlets, Llanelli, attendance 6,253: Wales 0-2 Bosnia and Herzegovina. Scorers (as printed): Ibišević 21', Stevanović 54' (Bosnia and Herzegovina). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2013-0206-wales-v-austria-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-02-06",
+    "effective": "2013-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0206-wales-v-austria-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2013-02-06, Liberty Stadium, Swansea, attendance 8,202: Wales 2-1 Austria. Scorers (as printed): Bale 21', Vokes 52' (Wales); Janko 75' (Austria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1113-bosnia-and-herzegovina-v-republic-of-ireland-euro-2016-qualifying-play-off-first-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-11-13",
+    "effective": "2015-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1113-bosnia-and-herzegovina-v-republic-of-ireland-euro-2016-qualifying-play-off-first-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying_play-offs"
+    ],
+    "notes": "R-315: Euro 2016 qualifying play-off first leg, 2015-11-13, Bilino Polje, Zenica, attendance 12,000 (the results list prints no attendance), referee Felix Brych (Germany): Bosnia and Herzegovina 1-1 Republic of Ireland. Scorers (as printed): Džeko 85' (Bosnia and Herzegovina); Brady 82' (Republic of Ireland). Muhamed Bešić (Bosnia and Herzegovina) and John O'Shea (Republic of Ireland) served suspensions in this match, as the page says. No line-ups printed. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1116-republic-of-ireland-v-bosnia-and-herzegovina-euro-2016-qualifying-play-off-second-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-11-16",
+    "effective": "2015-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "bosnia-and-herzegovina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1116-republic-of-ireland-v-bosnia-and-herzegovina-euro-2016-qualifying-play-off-second-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying_play-offs"
+    ],
+    "notes": "R-315: Euro 2016 qualifying play-off second leg, 2015-11-16, Aviva Stadium, Dublin, attendance 50,500, referee Björn Kuipers (Netherlands): Republic of Ireland 2-0 Bosnia and Herzegovina. Scorers (as printed): Walters 24' (pen.), 70' (Republic of Ireland); Republic of Ireland won 3-1 on aggregate and qualified. Jonathan Walters served a suspension in this match, as the page says. No line-ups printed. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0831-republic-of-ireland-v-oman-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-08-31",
+    "effective": "2016-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "oman"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0831-republic-of-ireland-v-oman-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2016-08-31, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance not printed, referee Demetris Masias (Cyprus): Republic of Ireland 4-0 Oman. Scorers (as printed): Brady 8', Keane 30', Walters 34', 63' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0904-czech-republic-v-northern-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-09-04",
+    "effective": "2016-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0904-czech-republic-v-northern-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-09-04, Generali Arena, Prague, attendance 10,731, referee Anastasios Sidiropoulos (Greece): Czech Republic 0-0 Northern Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0905-serbia-v-republic-of-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-09-05",
+    "effective": "2016-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0905-serbia-v-republic-of-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-09-05, Belgrade (stadium not printed in the text read), attendance 7,896, referee Viktor Kassai (Hungary): Serbia 2-2 Republic of Ireland. Scorers (as printed): Kostić 62', Tadić 69' (pen.) (Serbia); Hendrick 3', Murphy 80' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 2-2 Serbia. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0905-wales-v-moldova-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-09-05",
+    "effective": "2016-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0905-wales-v-moldova-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-09-05, Cardiff City Stadium, Cardiff, attendance 31,731, referee Liran Liany (Israel): Wales 4-0 Moldova. Scorers (as printed): Vokes 38', Allen 44', Bale 51', 90+5' (pen.) (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1006-austria-v-wales-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-06",
+    "effective": "2016-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1006-austria-v-wales-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-06, Ernst-Happel-Stadion, Vienna, attendance 44,200, referee Cüneyt Çakır (Turkey): Austria 2-2 Wales. Scorers (as printed): Arnautović 28', 48' (Austria); Allen 22', Wimmer 45+1' (own goal) (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1006-republic-of-ireland-v-georgia-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-06",
+    "effective": "2016-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "georgia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1006-republic-of-ireland-v-georgia-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-06, Dublin (stadium not printed in the text read), attendance 39,793, referee Tony Chapron (France): Republic of Ireland 1-0 Georgia. Scorers (as printed): Coleman 56' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1008-northern-ireland-v-san-marino-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-08",
+    "effective": "2016-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "san-marino"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1008-northern-ireland-v-san-marino-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-08, Windsor Park, Belfast, attendance 18,234, referee István Kovács (Romania): Northern Ireland 4-0 San Marino. Scorers (as printed): Davis 26' (pen.), K. Lafferty 79', 90+4', Ward 85' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1009-moldova-v-republic-of-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-09",
+    "effective": "2016-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "moldova",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1009-moldova-v-republic-of-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-09, Chișinău (stadium not printed in the text read), attendance 6,089, referee Jakob Kehlet (Denmark): Moldova 1-3 Republic of Ireland. Scorers (as printed): Bugaiov 45+1' (Moldova); Long 2', McClean 69', 76' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 3-1 Moldova. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1009-wales-v-georgia-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-09",
+    "effective": "2016-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "georgia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1009-wales-v-georgia-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-09, Cardiff City Stadium, Cardiff, attendance 32,652, referee Paolo Mazzoleni (Italy): Wales 1-1 Georgia. Scorers (as printed): Bale 10' (Wales); Okriashvili 57' (Georgia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1011-germany-v-northern-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-10-11",
+    "effective": "2016-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1011-germany-v-northern-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-10-11, Niedersachsenstadion, Hanover, attendance 42,132, referee Paolo Tagliavento (Italy): Germany 2-0 Northern Ireland. Scorers (as printed): Draxler 13', Khedira 17' (Germany). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1111-northern-ireland-v-azerbaijan-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-11-11",
+    "effective": "2016-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "azerbaijan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1111-northern-ireland-v-azerbaijan-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-11-11, Windsor Park, Belfast, attendance 18,404, referee Clément Turpin (France): Northern Ireland 4-0 Azerbaijan. Scorers (as printed): K. Lafferty 27', McAuley 40', C. McLaughlin 66', Brunt 83' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1112-austria-v-republic-of-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-11-12",
+    "effective": "2016-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1112-austria-v-republic-of-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-11-12, Ernst-Happel-Stadion, Vienna, attendance not printed, referee Sergei Karasev (Russia): Austria 0-1 Republic of Ireland. Scorers (as printed): McClean 48' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-0 Austria. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1112-wales-v-serbia-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-11-12",
+    "effective": "2016-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1112-wales-v-serbia-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2016-11-12, Cardiff City Stadium, Cardiff, attendance 32,879, referee Alberto Undiano Mallenco (Spain): Wales 1-1 Serbia. Scorers (as printed): Bale 30' (Wales); A. Mitrović 86' (Serbia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0324-republic-of-ireland-v-wales-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-03-24",
+    "effective": "2017-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0324-republic-of-ireland-v-wales-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-03-24, Aviva Stadium, Dublin, attendance 49,989, referee Nicola Rizzoli (Italy): Republic of Ireland 0-0 Wales. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0326-northern-ireland-v-norway-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-03-26",
+    "effective": "2017-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0326-northern-ireland-v-norway-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-03-26, Windsor Park, Belfast, attendance 18,161, referee Hüseyin Göçek (Turkey): Northern Ireland 2-0 Norway. Scorers (as printed): Ward 2', Washington 33' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0328-republic-of-ireland-v-iceland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-03-28",
+    "effective": "2017-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0328-republic-of-ireland-v-iceland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2017-03-28, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 37,241, referee Jakob Kehlet (Denmark): Republic of Ireland 0-1 Iceland. Scorers (as printed): Magnússon 21' (Iceland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0601-mexico-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-01",
+    "effective": "2017-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0601-mexico-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2017-06-01, MetLife Stadium, East Rutherford, United States, attendance 42,017, referee Ted Unkel (United States): Mexico 3-1 Republic of Ireland. Scorers (as printed): J. M. Corona 16', Jiménez 25' (pen.), Vela 54' (Mexico); Gleeson 76' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-3 Mexico. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0604-republic-of-ireland-v-uruguay-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-04",
+    "effective": "2017-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0604-republic-of-ireland-v-uruguay-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2017-06-04, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 27,193, referee Craig Thomson (Scotland): Republic of Ireland 3-1 Uruguay. Scorers (as printed): Walters 28', Christie 51', McClean 77' (Republic of Ireland); Giménez 38' (Uruguay). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0610-azerbaijan-v-northern-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-10",
+    "effective": "2017-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "azerbaijan",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0610-azerbaijan-v-northern-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-06-10, Tofiq Bahramov Republican Stadium, Baku, attendance 27,978, referee Xavier Estrada Fernández (Spain): Azerbaijan 0-1 Northern Ireland. Scorers (as printed): Dallas 90+2' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0611-republic-of-ireland-v-austria-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-11",
+    "effective": "2017-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0611-republic-of-ireland-v-austria-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-06-11, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 50,000, referee David Fernández Borbalán (Spain): Republic of Ireland 1-1 Austria. Scorers (as printed): Walters 85' (Republic of Ireland); Hinteregger 31' (Austria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0611-serbia-v-wales-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-11",
+    "effective": "2017-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0611-serbia-v-wales-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-06-11, Red Star Stadium, Belgrade, attendance 46,673, referee Jorge Sousa (Portugal): Serbia 1-1 Wales. Scorers (as printed): A. Mitrović 74' (Serbia); Ramsey 35' (pen.) (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0901-san-marino-v-northern-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-01",
+    "effective": "2017-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "san-marino",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0901-san-marino-v-northern-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-01, San Marino Stadium, Serravalle, attendance 2,544, referee Enea Jorgji (Albania): San Marino 0-3 Northern Ireland. Scorers (as printed): Magennis 70', 75', Davis 78' (pen.) (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0902-georgia-v-republic-of-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-02",
+    "effective": "2017-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "georgia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0902-georgia-v-republic-of-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-02, Boris Paichadze Dinamo Arena, Tbilisi, attendance 19,669, referee Ivan Kružliak (Slovakia): Georgia 1-1 Republic of Ireland. Scorers (as printed): Qazaishvili 34' (Georgia); Duffy 4' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-1 Georgia. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0902-wales-v-austria-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-02",
+    "effective": "2017-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0902-wales-v-austria-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-02, Cardiff City Stadium, Cardiff, attendance 32,633, referee Ovidiu Hațegan (Romania): Wales 1-0 Austria. Scorers (as printed): Woodburn 74' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0904-northern-ireland-v-czech-republic-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-04",
+    "effective": "2017-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0904-northern-ireland-v-czech-republic-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-04, Windsor Park, Belfast, attendance 18,167, referee Daniele Orsato (Italy): Northern Ireland 2-0 Czech Republic. Scorers (as printed): J. Evans 28', Brunt 41' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0905-moldova-v-wales-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-05",
+    "effective": "2017-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "moldova",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0905-moldova-v-wales-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-05, Zimbru Stadium, Chișinău, attendance 10,272, referee Paweł Raczkowski (Poland): Moldova 0-2 Wales. Scorers (as printed): Robson-Kanu 80', Ramsey 90+3' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0905-republic-of-ireland-v-serbia-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-09-05",
+    "effective": "2017-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0905-republic-of-ireland-v-serbia-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-09-05, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 50,153, referee Cüneyt Çakır (Turkey): Republic of Ireland 0-1 Serbia. Scorers (as printed): Kolarov 55' (Serbia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1005-northern-ireland-v-germany-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-10-05",
+    "effective": "2017-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1005-northern-ireland-v-germany-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-10-05, Windsor Park, Belfast, attendance 18,104, referee Danny Makkelie (Netherlands): Northern Ireland 1-3 Germany. Scorers (as printed): Magennis 90+3' (Northern Ireland; the page summary did not print Germany's three scorers). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1006-georgia-v-wales-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-10-06",
+    "effective": "2017-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "georgia",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1006-georgia-v-wales-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-10-06, Boris Paichadze Dinamo Arena, Tbilisi, attendance 22,290, referee Jesús Gil Manzano (Spain): Georgia 0-1 Wales. Scorers (as printed): Lawrence 49' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1006-republic-of-ireland-v-moldova-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-10-06",
+    "effective": "2017-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1006-republic-of-ireland-v-moldova-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-10-06, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 50,560, referee Bas Nijhuis (Netherlands): Republic of Ireland 2-0 Moldova. Scorers (as printed): Murphy 2', 19' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1008-norway-v-northern-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-10-08",
+    "effective": "2017-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1008-norway-v-northern-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-10-08, Ullevaal Stadion, Oslo, attendance 10,244, referee Serhiy Boyko (Ukraine): Norway 1-0 Northern Ireland. Scorers (as printed): Brunt 71' (own goal, for Norway). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1009-wales-v-republic-of-ireland-2018-world-cup-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-10-09",
+    "effective": "2017-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1009-wales-v-republic-of-ireland-2018-world-cup-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying, 2017-10-09, Cardiff City Stadium, Cardiff, attendance 32,711, referee Damir Skomina (Slovenia): Wales 0-1 Republic of Ireland. Scorers (as printed): McClean 57' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1109-northern-ireland-v-switzerland-2018-world-cup-qualifying-play-off-first-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-11-09",
+    "effective": "2017-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1109-northern-ireland-v-switzerland-2018-world-cup-qualifying-play-off-first-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_second_round"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying play-off first leg, 2017-11-09, Windsor Park, Belfast, attendance 18,269, referee Ovidiu Hațegan (Romania): Northern Ireland 0-1 Switzerland. Scorers (as printed): Ricardo Rodríguez 58' (pen.) (Switzerland). Corry Evans missed the second leg through suspension, as the page says. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1111-denmark-v-republic-of-ireland-2018-world-cup-qualifying-play-off-first-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-11-11",
+    "effective": "2017-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1111-denmark-v-republic-of-ireland-2018-world-cup-qualifying-play-off-first-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_second_round",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying play-off first leg, 2017-11-11, Parken Stadium, Copenhagen, attendance 36,189, referee Milorad Mažić (Serbia): Denmark 0-0 Republic of Ireland. Scorers (as printed): None. David Meyler served a suspension in this match, as the play-off page says. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1112-switzerland-v-northern-ireland-2018-world-cup-qualifying-play-off-second-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-11-12",
+    "effective": "2017-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1112-switzerland-v-northern-ireland-2018-world-cup-qualifying-play-off-second-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_qualification_%E2%80%93_UEFA_second_round"
+    ],
+    "notes": "R-315: 2018 World Cup qualifying play-off second leg, 2017-11-12, St. Jakob-Park, Basel, attendance 36,000, referee Felix Brych (Germany): Switzerland 0-0 Northern Ireland. Scorers (as printed): None (Switzerland won 1-0 on aggregate). Corry Evans served a suspension in this match, as the page says. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0323-turkey-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-03-23",
+    "effective": "2018-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0323-turkey-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2018-03-23, Antalya Arena, Antalya, attendance 32,000, referee Slavko Vinčić (Slovenia): Turkey 1-0 Republic of Ireland. Scorers (as printed): Topal 52' (Turkey). The list prints Republic of Ireland first: Republic of Ireland 0-1 Turkey. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0528-france-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-28",
+    "effective": "2018-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0528-france-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2018-05-28, Stade de France, Saint-Denis, attendance 70,000, referee Georgi Kabakov (Bulgaria): France 2-0 Republic of Ireland. Scorers (as printed): Giroud 40', Fekir 44' (France). The list prints Republic of Ireland first: Republic of Ireland 0-2 France. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0602-republic-of-ireland-v-united-states-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-06-02",
+    "effective": "2018-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0602-republic-of-ireland-v-united-states-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2018-06-02, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 32,300, referee Andrew Dallas (Scotland): Republic of Ireland 2-1 United States. Scorers (as printed): Burke 57', Judge 90' (Republic of Ireland); Wood 45+1' (United States). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0906-wales-v-republic-of-ireland-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-09-06",
+    "effective": "2018-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0906-wales-v-republic-of-ireland-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-09-06, Cardiff City Stadium, Cardiff, attendance 25,657, referee Clément Turpin (France): Wales 4-1 Republic of Ireland. Scorers (as printed): Lawrence 6', Bale 18', Ramsey 37', C. Roberts 55' (Wales); S. Williams 66' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0908-northern-ireland-v-bosnia-and-herzegovina-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-09-08",
+    "effective": "2018-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "bosnia-and-herzegovina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0908-northern-ireland-v-bosnia-and-herzegovina-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-09-08, Windsor Park, Belfast, attendance 16,942, referee Pavel Královec (Czech Republic): Northern Ireland 1-2 Bosnia and Herzegovina. Scorers (as printed): Grigg 90+3' (Northern Ireland); Duljević 36', Sarić 64' (Bosnia and Herzegovina). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0909-denmark-v-wales-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-09-09",
+    "effective": "2018-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0909-denmark-v-wales-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-09-09, Aarhus Stadium, Aarhus, attendance 17,506, referee Deniz Aytekin (Germany): Denmark 2-0 Wales. Scorers (as printed): Eriksen 32', 63' (pen.) (Denmark). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0911-poland-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-09-11",
+    "effective": "2018-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0911-poland-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2018-09-11, Stadion Miejski, Wrocław, attendance 25,455, referee Boris Marhefka (Slovakia): Poland 1-1 Republic of Ireland. Scorers (as printed): Klich 87' (Poland); O'Brien 53' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-1 Poland. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1012-austria-v-northern-ireland-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-10-12",
+    "effective": "2018-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1012-austria-v-northern-ireland-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-10-12, Ernst-Happel-Stadion, Vienna, attendance 22,300, referee Georgi Kabakov (Bulgaria): Austria 1-0 Northern Ireland. Scorers (as printed): Arnautović 71' (Austria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1013-republic-of-ireland-v-denmark-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-10-13",
+    "effective": "2018-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1013-republic-of-ireland-v-denmark-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-10-13, Aviva Stadium, Dublin, attendance 41,220, referee Xavier Estrada Fernández (Spain): Republic of Ireland 0-0 Denmark. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1015-bosnia-and-herzegovina-v-northern-ireland-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-10-15",
+    "effective": "2018-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1015-bosnia-and-herzegovina-v-northern-ireland-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-10-15, Stadion Grbavica, Sarajevo, attendance 11,050, referee Mattias Gestranius (Finland): Bosnia and Herzegovina 2-0 Northern Ireland. Scorers (as printed): Džeko 27', 73' (Bosnia and Herzegovina). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1016-republic-of-ireland-v-wales-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-10-16",
+    "effective": "2018-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1016-republic-of-ireland-v-wales-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-10-16, Aviva Stadium, Dublin, attendance 38,321, referee Björn Kuipers (Netherlands): Republic of Ireland 0-1 Wales. Scorers (as printed): Wilson 58' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1115-republic-of-ireland-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-11-15",
+    "effective": "2018-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1115-republic-of-ireland-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: Friendly, 2018-11-15, Aviva Stadium (the page prints Lansdowne Road), Dublin, attendance 31,241, referee Slavko Vinčić (Slovenia): Republic of Ireland 0-0 Northern Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1116-wales-v-denmark-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-11-16",
+    "effective": "2018-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1116-wales-v-denmark-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-11-16, Cardiff City Stadium, Cardiff, attendance 32,354, referee Ivan Kružliak (Slovakia): Wales 1-2 Denmark. Scorers (as printed): Bale 89' (Wales); Nicolai Jørgensen 42', Braithwaite 88' (Denmark). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1118-northern-ireland-v-austria-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-11-18",
+    "effective": "2018-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1118-northern-ireland-v-austria-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-11-18, Windsor Park, Belfast, attendance 17,895, referee Jonathan Lardot (Belgium): Northern Ireland 1-2 Austria. Scorers (as printed): C. Evans 57' (Northern Ireland); Schlager 49', Lazaro 90+3' (Austria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2018-1119-denmark-v-republic-of-ireland-2018-19-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-11-19",
+    "effective": "2018-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-1119-denmark-v-republic-of-ireland-2018-19-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2010%E2%80%932019)"
+    ],
+    "notes": "R-315: 2018-19 Nations League B, 2018-11-19, Aarhus Stadium, Aarhus, attendance 11,130, referee Aliyar Aghayev (Azerbaijan): Denmark 0-0 Republic of Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0321-northern-ireland-v-estonia-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-21",
+    "effective": "2019-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0321-northern-ireland-v-estonia-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-03-21, Windsor Park, Belfast, attendance 18,176, referee Ivan Bebek (Croatia): Northern Ireland 2-0 Estonia. Scorers (as printed): McGinn 56', Davis 75' (pen.) (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0323-gibraltar-v-republic-of-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-23",
+    "effective": "2019-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0323-gibraltar-v-republic-of-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-03-23, Victoria Stadium, Gibraltar, attendance 2,000, referee Anastasios Papapetrou (Greece): Gibraltar 0-1 Republic of Ireland. Scorers (as printed): Hendrick 49' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0324-northern-ireland-v-belarus-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-24",
+    "effective": "2019-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "belarus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0324-northern-ireland-v-belarus-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-03-24, Windsor Park, Belfast, attendance 18,188, referee Paweł Raczkowski (Poland): Northern Ireland 2-1 Belarus. Scorers (as printed): J. Evans 30', Magennis 87' (Northern Ireland); Stasevich 33' (Belarus). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0324-wales-v-slovakia-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-24",
+    "effective": "2019-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0324-wales-v-slovakia-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-03-24, Cardiff City Stadium, Cardiff, attendance 31,617, referee Felix Zwayer (Germany): Wales 1-0 Slovakia. Scorers (as printed): James 5' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0326-republic-of-ireland-v-georgia-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-03-26",
+    "effective": "2019-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "georgia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0326-republic-of-ireland-v-georgia-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-03-26, Aviva Stadium, Dublin, attendance 40,317, referee Serdar Gözübüyük (Netherlands): Republic of Ireland 1-0 Georgia. Scorers (as printed): Hourihane 36' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0607-denmark-v-republic-of-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-07",
+    "effective": "2019-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0607-denmark-v-republic-of-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-07, Parken Stadium, Copenhagen, attendance 34,610, referee Cüneyt Çakır (Turkey): Denmark 1-1 Republic of Ireland. Scorers (as printed): Højbjerg 76' (Denmark); Duffy 85' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0608-croatia-v-wales-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-08",
+    "effective": "2019-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0608-croatia-v-wales-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-08, Stadion Gradski vrt, Osijek, attendance 17,061, referee István Kovács (Romania): Croatia 2-1 Wales. Scorers (as printed): J. Lawrence 17' (own goal), Perišić 48' (Croatia); Brooks 77' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0608-estonia-v-northern-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-08",
+    "effective": "2019-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0608-estonia-v-northern-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-08, Lilleküla Stadium, Tallinn, attendance 8,378, referee Fabio Verissimo (Portugal): Estonia 1-2 Northern Ireland. Scorers (as printed): Vassiljev 25' (Estonia); Washington 77', Magennis 80' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0610-republic-of-ireland-v-gibraltar-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-10",
+    "effective": "2019-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0610-republic-of-ireland-v-gibraltar-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-10, Aviva Stadium, Dublin, attendance 36,281, referee Radu Petrescu (Romania): Republic of Ireland 2-0 Gibraltar. Scorers (as printed): J. Chipolina 26'/29' (own goal) as printed, Brady 90+3' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0611-belarus-v-northern-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-11",
+    "effective": "2019-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0611-belarus-v-northern-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-11, Borisov Arena, Barysaw, attendance 5,250, referee Harald Lechner (Austria): Belarus 0-1 Northern Ireland. Scorers (as printed): McNair 86' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0611-hungary-v-wales-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-06-11",
+    "effective": "2019-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0611-hungary-v-wales-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-06-11, Groupama Arena, Budapest, attendance 18,350, referee Matej Jug (Slovenia): Hungary 1-0 Wales. Scorers (as printed): Pátkai 80' (Hungary). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0905-republic-of-ireland-v-switzerland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-09-05",
+    "effective": "2019-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0905-republic-of-ireland-v-switzerland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-09-05, Aviva Stadium, Dublin, attendance 44,111, referee Carlos del Cerro Grande (Spain): Republic of Ireland 1-1 Switzerland. Scorers (as printed): McGoldrick 85' (Republic of Ireland); Schär 74' (Switzerland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0906-wales-v-azerbaijan-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-09-06",
+    "effective": "2019-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "azerbaijan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0906-wales-v-azerbaijan-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-09-06, Cardiff City Stadium, Cardiff, attendance 28,385, referee Trustin Farrugia Cann (Malta): Wales 2-1 Azerbaijan. Scorers (as printed): Pashayev 26' (own goal), Bale 84' (Wales); Emreli 59' (Azerbaijan). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0909-northern-ireland-v-germany-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-09-09",
+    "effective": "2019-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0909-northern-ireland-v-germany-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-09-09, Windsor Park, Belfast, attendance 18,326, referee Daniele Orsato (Italy): Northern Ireland 0-2 Germany. Scorers (as printed): Halstenberg 48', Gnabry 90+3' (Germany). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1010-netherlands-v-northern-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-10-10",
+    "effective": "2019-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1010-netherlands-v-northern-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-10-10, De Kuip, Rotterdam, attendance 41,348, referee Benoît Bastien (France): Netherlands 3-1 Northern Ireland. Scorers (as printed): Magennis 75' (Northern Ireland; the page summary did not print the Netherlands scorers). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1010-slovakia-v-wales-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-10-10",
+    "effective": "2019-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1010-slovakia-v-wales-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-10-10, Anton Malatinský Stadium, Trnava, attendance 18,071, referee Carlos del Cerro Grande (Spain): Slovakia 1-1 Wales. Scorers (as printed): Kucka 53' (Slovakia); Moore 25' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1012-georgia-v-republic-of-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-10-12",
+    "effective": "2019-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "georgia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1012-georgia-v-republic-of-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-10-12, Boris Paichadze Dinamo Arena, Tbilisi, attendance 24,385, referee Marco Guida (Italy): Georgia 0-0 Republic of Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1013-wales-v-croatia-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-10-13",
+    "effective": "2019-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1013-wales-v-croatia-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-10-13, Cardiff City Stadium, Cardiff, attendance 31,745, referee Björn Kuipers (Netherlands): Wales 1-1 Croatia. Scorers (as printed): Bale 45+4' (Wales); Vlašić 9' (Croatia). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1015-switzerland-v-republic-of-ireland-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-10-15",
+    "effective": "2019-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1015-switzerland-v-republic-of-ireland-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-10-15, Stade de Genève, Geneva, attendance 24,766, referee Szymon Marciniak (Poland): Switzerland 2-0 Republic of Ireland. Scorers (as printed): Seferović 16', Fernandes 90+3' (Switzerland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1116-azerbaijan-v-wales-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-11-16",
+    "effective": "2019-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "azerbaijan",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1116-azerbaijan-v-wales-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_E"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-11-16, Bakcell Arena, Baku, attendance 8,622, referee Deniz Aytekin (Germany): Azerbaijan 0-2 Wales. Scorers (as printed): Moore 10', Wilson 34' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1116-northern-ireland-v-netherlands-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-11-16",
+    "effective": "2019-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1116-northern-ireland-v-netherlands-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_C"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-11-16, Windsor Park, Belfast, attendance 18,404, referee Szymon Marciniak (Poland): Northern Ireland 0-0 Netherlands. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-1118-republic-of-ireland-v-denmark-euro-2020-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-11-18",
+    "effective": "2019-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-1118-republic-of-ireland-v-denmark-euro-2020-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
+    ],
+    "notes": "R-315: Euro 2020 qualifying, 2019-11-18, Aviva Stadium, Dublin, attendance 50,000, referee Felix Brych (Germany): Republic of Ireland 1-1 Denmark. Scorers (as printed): Doherty 85' (Republic of Ireland); Braithwaite 73' (Denmark). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0903-bulgaria-v-republic-of-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-03",
+    "effective": "2020-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0903-bulgaria-v-republic-of-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-03, Vasil Levski National Stadium, Sofia, attendance 0 (closed doors): Bulgaria 1-1 Republic of Ireland. Scorers (as printed): Kraev 56' (Bulgaria); Duffy 90+3' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-1 Bulgaria. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0903-finland-v-wales-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-03",
+    "effective": "2020-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0903-finland-v-wales-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-03, Helsinki Olympic Stadium, Helsinki, attendance 0 (closed doors): Finland 0-1 Wales. Scorers (as printed): Moore 80' (Wales). The list prints Wales first: Wales 1-0 Finland. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0904-romania-v-northern-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-04",
+    "effective": "2020-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0904-romania-v-northern-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-04, Arena Națională, Bucharest, attendance 0 (closed doors): Romania 1-1 Northern Ireland. Scorers (as printed): Pușcaș 25' (Romania); Whyte 86' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0906-republic-of-ireland-v-finland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-06",
+    "effective": "2020-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0906-republic-of-ireland-v-finland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-06, Aviva Stadium, Dublin, attendance 0 (closed doors): Republic of Ireland 0-1 Finland. Scorers (as printed): Jensen 64' (Finland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0906-wales-v-bulgaria-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-06",
+    "effective": "2020-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0906-wales-v-bulgaria-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-06, Cardiff City Stadium, Cardiff, attendance 0 (closed doors): Wales 1-0 Bulgaria. Scorers (as printed): N. Williams 90+4' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0907-northern-ireland-v-norway-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-07",
+    "effective": "2020-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0907-northern-ireland-v-norway-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-09-07, Windsor Park, Belfast, attendance 0 (closed doors): Northern Ireland 1-5 Norway. Scorers (as printed): McNair 6' (Northern Ireland); Elyounoussi 2', Haaland 7', 58', Sørloth 19', 47' (Norway). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1008-bosnia-and-herzegovina-v-northern-ireland-euro-2020-play-off-path-b-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-08",
+    "effective": "2020-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1008-bosnia-and-herzegovina-v-northern-ireland-euro-2020-play-off-path-b-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_play-offs"
+    ],
+    "notes": "R-315: Euro 2020 play-off path B semi-final, 2020-10-08, Stadion Grbavica, Sarajevo, attendance 1,800, referee Antonio Mateu Lahoz (Spain): Bosnia and Herzegovina 1-1 Northern Ireland. Scorers (as printed): Krunić 14' (Bosnia and Herzegovina); McGinn 53' (Northern Ireland); after extra time Northern Ireland won 4-3 on penalties (Bosnia and Herzegovina: Pjanić scored, Hajradinović missed, Višća missed, Hotić scored, Džeko scored; Northern Ireland: Dallas scored, Lafferty scored, Saville missed, Washington scored, Boyce scored). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1008-slovakia-v-republic-of-ireland-euro-2020-play-off-path-b-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-08",
+    "effective": "2020-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1008-slovakia-v-republic-of-ireland-euro-2020-play-off-path-b-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_play-offs"
+    ],
+    "notes": "R-315: Euro 2020 play-off path B semi-final, 2020-10-08, Tehelné pole, Bratislava, attendance 0 (closed doors), referee Clément Turpin (France): Slovakia 0-0 Republic of Ireland. Scorers (as printed): None; after extra time Slovakia won 4-2 on penalties (Slovakia: Hamšík, Hrošovský, Haraslín, Greguš scored; Republic of Ireland: Hourihane scored, Brady scored, Browne missed, Doherty missed). The results list prints Republic of Ireland first (0-0, lost 2-4 on penalties). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1011-northern-ireland-v-austria-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-11",
+    "effective": "2020-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1011-northern-ireland-v-austria-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-10-11, Windsor Park, Belfast, attendance 600: Northern Ireland 0-1 Austria. Scorers (as printed): Gregoritsch 42' (Austria). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1011-republic-of-ireland-v-wales-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-11",
+    "effective": "2020-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1011-republic-of-ireland-v-wales-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-10-11, Aviva Stadium, Dublin, attendance 0 (closed doors): Republic of Ireland 0-0 Wales. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1014-bulgaria-v-wales-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-14",
+    "effective": "2020-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1014-bulgaria-v-wales-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-10-14, Vasil Levski National Stadium, Sofia, attendance 478: Bulgaria 0-1 Wales. Scorers (as printed): J. Williams 85' (Wales). The list prints Wales first: Wales 1-0 Bulgaria. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1014-finland-v-republic-of-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-14",
+    "effective": "2020-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1014-finland-v-republic-of-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-10-14, Helsinki Olympic Stadium, Helsinki, attendance 7,900: Finland 1-0 Republic of Ireland. Scorers (as printed): Jensen 66' (Finland). The list prints Republic of Ireland first: Republic of Ireland 0-1 Finland. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1014-norway-v-northern-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-10-14",
+    "effective": "2020-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1014-norway-v-northern-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-10-14, Ullevaal Stadion, Oslo, attendance 200: Norway 1-0 Northern Ireland. Scorers (as printed): Dallas 68' (own goal, for Norway). The list prints Northern Ireland first: Northern Ireland 0-1 Norway. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1112-northern-ireland-v-slovakia-euro-2020-play-off-path-b-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-12",
+    "effective": "2020-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1112-northern-ireland-v-slovakia-euro-2020-play-off-path-b-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_play-offs"
+    ],
+    "notes": "R-315: Euro 2020 play-off path B final, 2020-11-12, Windsor Park, Belfast, attendance 1,060, referee Felix Brych (Germany): Northern Ireland 1-2 Slovakia. Scorers (as printed): Kucka 17', Ďuriš 110' (Slovakia); Škriniar 88' (own goal, for Northern Ireland); after extra time. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1112-wales-v-united-states-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-12",
+    "effective": "2020-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1112-wales-v-united-states-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2020-11-12, Liberty Stadium, Swansea, attendance 0 (closed doors): Wales 0-0 United States. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1115-austria-v-northern-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-15",
+    "effective": "2020-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1115-austria-v-northern-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-11-15, Ernst-Happel-Stadion, Vienna, attendance 0 (closed doors): Austria 2-1 Northern Ireland. Scorers (as printed): Schaub 81', Grbić 87' (Austria); Magennis 75' (Northern Ireland). The list prints Northern Ireland first: Northern Ireland 1-2 Austria. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1115-wales-v-republic-of-ireland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-15",
+    "effective": "2020-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1115-wales-v-republic-of-ireland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-11-15, Cardiff City Stadium, Cardiff, attendance 0 (closed doors): Wales 1-0 Republic of Ireland. Scorers (as printed): Brooks 67' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1118-northern-ireland-v-romania-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-18",
+    "effective": "2020-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1118-northern-ireland-v-romania-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-11-18, Windsor Park, Belfast, attendance 1,060: Northern Ireland 1-1 Romania. Scorers (as printed): Boyce 56' (Northern Ireland); Bicfalvi 81' (Romania). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1118-republic-of-ireland-v-bulgaria-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-18",
+    "effective": "2020-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1118-republic-of-ireland-v-bulgaria-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-11-18, Aviva Stadium, Dublin, attendance 0 (closed doors): Republic of Ireland 0-0 Bulgaria. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-1118-wales-v-finland-2020-21-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-11-18",
+    "effective": "2020-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-1118-wales-v-finland-2020-21-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2020-21 Nations League B, 2020-11-18, Cardiff City Stadium, Cardiff, attendance 0 (closed doors): Wales 3-1 Finland. Scorers (as printed): Wilson 29', James 46', Moore 84' (Wales); Pukki 63' (Finland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0327-wales-v-mexico-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-03-27",
+    "effective": "2021-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0327-wales-v-mexico-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-03-27, Cardiff City Stadium, Cardiff, attendance 0 (closed doors): Wales 1-0 Mexico. Scorers (as printed): Moore 11' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0328-northern-ireland-v-united-states-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-03-28",
+    "effective": "2021-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0328-northern-ireland-v-united-states-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-03-28, Windsor Park, Belfast, attendance 0 (closed doors): Northern Ireland 1-2 United States. Scorers (as printed): McGinn 88' (Northern Ireland); Reyna 30', Pulisic 59' (pen.) (United States). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0330-qatar-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-03-30",
+    "effective": "2021-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0330-qatar-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-03-30, Nagyerdei Stadion, Debrecen, attendance 0 (closed doors): Qatar 1-1 Republic of Ireland. Scorers (as printed): Muntari 47' (Qatar); McClean 4' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-1 Qatar; played in Debrecen as printed. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0530-malta-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-30",
+    "effective": "2021-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malta",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0530-malta-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-05-30, Wörthersee Stadion, Klagenfurt, attendance 0 (closed doors): Malta 0-3 Northern Ireland. Scorers (as printed): Jones 2', Whyte 53', McCann 55' (Northern Ireland). The list prints Northern Ireland first: Northern Ireland 3-0 Malta; played in Klagenfurt as printed. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0602-france-v-wales-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-02",
+    "effective": "2021-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0602-france-v-wales-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-06-02, Allianz Riviera, Nice, attendance 0 (closed doors): France 3-0 Wales. Scorers (as printed): Mbappé 34', Griezmann 47', Dembélé 79' (France). The list prints Wales first: Wales 0-3 France. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0603-andorra-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-03",
+    "effective": "2021-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "andorra",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0603-andorra-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-06-03, Estadi Nacional, Andorra la Vella, attendance 0 (closed doors): Andorra 1-4 Republic of Ireland. Scorers (as printed): Vales 52' (Andorra); Parrott 58', 61', Knight 84', Horgan 89' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 4-1 Andorra. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0603-ukraine-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-03",
+    "effective": "2021-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0603-ukraine-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-06-03, Dnipro-Arena, Dnipro, attendance 15,000: Ukraine 1-0 Northern Ireland. Scorers (as printed): Zubkov 10' (Ukraine). The list prints Northern Ireland first: Northern Ireland 0-1 Ukraine. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0605-wales-v-albania-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-05",
+    "effective": "2021-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0605-wales-v-albania-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-06-05, Cardiff City Stadium, Cardiff, attendance 6,500: Wales 0-0 Albania. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0608-hungary-v-republic-of-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-08",
+    "effective": "2021-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0608-hungary-v-republic-of-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-06-08, Szusza Ferenc Stadion, Budapest, attendance 0 (closed doors): Hungary 0-0 Republic of Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0612-wales-v-switzerland-uefa-euro-2020-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-12",
+    "effective": "2021-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0612-wales-v-switzerland-uefa-euro-2020-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_A"
+    ],
+    "notes": "R-315: UEFA Euro 2020 Group A, 2021-06-12, Olympic Stadium, Baku, attendance 8,782, referee Clément Turpin (France): Wales 1-1 Switzerland. Scorers (as printed): Kieffer Moore 74' (Wales); Breel Embolo 49' (Switzerland). Cards: Wales Kieffer Moore 47' (yellow); Switzerland Fabian Schär 30', Kevin Mbabu 63' (yellow). Man of the match: Breel Embolo. Wales (manager Rob Page, captain Gareth Bale): Danny Ward; Connor Roberts; Joe Rodon; Ben Davies; Chris Mepham; Joe Morrell; Joe Allen; Aaron Ramsey (off 90+3'); Daniel James (off 75'); Kieffer Moore; Gareth Bale; substitutes: David Brooks (75'), Ethan Ampadu (90+3'). Switzerland: captain Granit Xhaka, manager Vladimir Petković; Switzerland's XI was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0616-turkey-v-wales-uefa-euro-2020-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-16",
+    "effective": "2021-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0616-turkey-v-wales-uefa-euro-2020-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_A"
+    ],
+    "notes": "R-315: UEFA Euro 2020 Group A, 2021-06-16, Olympic Stadium, Baku, attendance 19,762, referee Artur Soares Dias (Portugal): Turkey 0-2 Wales. Scorers (as printed): Ramsey 42', Connor Roberts 90+5' (Wales). Cards: Wales Chris Mepham 90+2', Ben Davies 90+2' (yellow); Turkey Hakan Çalhanoğlu 90+2', Burak Yılmaz 90+2' (yellow). Man of the match: Gareth Bale. Wales (manager Rob Page, captain Gareth Bale): Danny Ward; Connor Roberts; Chris Mepham; Joe Rodon; Ben Davies; Joe Morrell; Joe Allen (off 73'); Gareth Bale; Aaron Ramsey (off 85'); Daniel James (off 90+4'); Kieffer Moore; substitutes: Ethan Ampadu (73'), Harry Wilson (85'), Neco Williams (90+4'). Turkey: captain Burak Yılmaz, manager Şenol Güneş; Turkey's XI was not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0626-wales-v-denmark-uefa-euro-2020-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-26",
+    "effective": "2021-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0626-wales-v-denmark-uefa-euro-2020-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_phase"
+    ],
+    "notes": "R-315: UEFA Euro 2020 round of 16, 2021-06-26, Johan Cruyff Arena, Amsterdam, attendance 14,645, referee Daniel Siebert (Germany): Wales 0-4 Denmark. Scorers (as printed): Dolberg 27', 48', Mæhle 88', Braithwaite 90+4' (Denmark). Half-time not printed. Man of the match: Kasper Dolberg. Cards: Wales Joe Rodon 26', Kieffer Moore 40', David Brooks 80', Gareth Bale 90+3' (yellow), Harry Wilson 90' (red); none listed for Denmark. Wales (manager Rob Page, captain Gareth Bale): Danny Ward; Connor Roberts (off 40'); Joe Rodon; Chris Mepham; Ben Davies; Joe Morrell (off 59'); Joe Allen; Daniel James (off 78'); Aaron Ramsey; Gareth Bale; Kieffer Moore (off 78'); substitutes: Neco Williams (40'), Harry Wilson (59', sent off 90'), Tyler Roberts (78'), David Brooks (78'). Denmark (manager Kasper Hjulmand, captain Simon Kjær): Kasper Schmeichel; Andreas Christensen; Simon Kjær (off 77'); Jannik Vestergaard; Jens Stryger Larsen (off 77'); Pierre-Emile Højbjerg; Thomas Delaney (off 60'); Joakim Mæhle; Mikkel Damsgaard (off 60'); Kasper Dolberg (off 69'); Martin Braithwaite; substitutes: Mathias Jensen (60'), Christian Nørgaard (60'), Andreas Cornelius (69'), Nicolai Boilesen (77'), Joachim Andersen (77'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0901-finland-v-wales-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-09-01",
+    "effective": "2021-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0901-finland-v-wales-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-09-01, Helsinki Olympic Stadium, Helsinki, attendance 4,357: Finland 0-0 Wales. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0905-estonia-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-09-05",
+    "effective": "2021-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "estonia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0905-estonia-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-09-05, A. Le Coq Arena, Tallinn, attendance 2,524: Estonia 0-1 Northern Ireland. Scorers (as printed): Ferguson 75' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-1012-republic-of-ireland-v-qatar-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-10-12",
+    "effective": "2021-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-1012-republic-of-ireland-v-qatar-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2021-10-12, Aviva Stadium, Dublin, attendance 25,749: Republic of Ireland 4-0 Qatar. Scorers (as printed): Robinson 4', 13' (pen.), 53', Duffy 59' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0325-luxembourg-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-25",
+    "effective": "2022-03-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0325-luxembourg-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2022-03-25, Stade de Luxembourg, Luxembourg City, attendance 4,500: Luxembourg 1-3 Northern Ireland. Scorers (as printed): da Graça 58' (Luxembourg); Magennis 16', Davis 83', Whyte 85' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0326-republic-of-ireland-v-belgium-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-26",
+    "effective": "2022-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0326-republic-of-ireland-v-belgium-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2022-03-26, Aviva Stadium, Dublin, attendance 48,808: Republic of Ireland 2-2 Belgium. Scorers (as printed): Ogbene 35', Browne 85' (Republic of Ireland); Batshuayi 12', Vanaken 58' (Belgium). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0329-northern-ireland-v-hungary-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-29",
+    "effective": "2022-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0329-northern-ireland-v-hungary-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2022-03-29, Windsor Park, Belfast, attendance 18,000: Northern Ireland 0-1 Hungary. Scorers (as printed): Sallai 55' (Hungary). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0329-republic-of-ireland-v-lithuania-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-29",
+    "effective": "2022-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0329-republic-of-ireland-v-lithuania-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2022-03-29, Aviva Stadium, Dublin, attendance 30,686: Republic of Ireland 1-0 Lithuania. Scorers (as printed): Parrott 90+7' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0329-wales-v-czech-republic-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-03-29",
+    "effective": "2022-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0329-wales-v-czech-republic-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: Friendly, 2022-03-29, Cardiff City Stadium, Cardiff, attendance 12,912: Wales 1-1 Czech Republic. Scorers (as printed): Colwill 34' (Wales); Souček 32' (Czech Republic). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0601-poland-v-wales-2022-23-nations-league-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-01",
+    "effective": "2022-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0601-poland-v-wales-2022-23-nations-league-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League A, 2022-06-01, Stadion Wrocław, Wrocław, attendance 35,214: Poland 2-1 Wales. Scorers (as printed): Kamiński 72', Świderski 85' (Poland); J. Williams 52' (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0602-northern-ireland-v-greece-2022-23-nations-league-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-02",
+    "effective": "2022-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0602-northern-ireland-v-greece-2022-23-nations-league-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League C, 2022-06-02, Windsor Park, Belfast, attendance 16,977: Northern Ireland 0-1 Greece. Scorers (as printed): Bakasetas 39' (Greece). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0604-armenia-v-republic-of-ireland-2022-23-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-04",
+    "effective": "2022-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0604-armenia-v-republic-of-ireland-2022-23-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League B, 2022-06-04, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 10,600: Armenia 1-0 Republic of Ireland. Scorers (as printed): Spertsyan 74' (Armenia). The list prints Republic of Ireland first: Republic of Ireland 0-1 Armenia. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0605-cyprus-v-northern-ireland-2022-23-nations-league-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-05",
+    "effective": "2022-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0605-cyprus-v-northern-ireland-2022-23-nations-league-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League C, 2022-06-05, AEK Arena - Georgios Karapatakis, Larnaca, attendance 1,663: Cyprus 0-0 Northern Ireland. Scorers (as printed): None. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0608-republic-of-ireland-v-ukraine-2022-23-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-08",
+    "effective": "2022-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0608-republic-of-ireland-v-ukraine-2022-23-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League B, 2022-06-08, Aviva Stadium, Dublin, attendance 40,111: Republic of Ireland 0-1 Ukraine. Scorers (as printed): Tsyhankov 47' (Ukraine). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0608-wales-v-netherlands-2022-23-nations-league-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-08",
+    "effective": "2022-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0608-wales-v-netherlands-2022-23-nations-league-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League A, 2022-06-08, Cardiff City Stadium, Cardiff, attendance 23,395: Wales 1-2 Netherlands. Scorers (as printed): Norrington-Davies 90+2' (Wales); Koopmeiners 50', Weghorst 90+4' (Netherlands). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0609-kosovo-v-northern-ireland-2022-23-nations-league-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-09",
+    "effective": "2022-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kosovo",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0609-kosovo-v-northern-ireland-2022-23-nations-league-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League C, 2022-06-09, Fadil Vokrri Stadium, Pristina, attendance 11,700: Kosovo 3-2 Northern Ireland. Scorers (as printed): Muriqi 9' (pen.), 52', Bytyqi 19' (Kosovo); Lavery 44', Ballard 83' (Northern Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0611-republic-of-ireland-v-scotland-2022-23-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-11",
+    "effective": "2022-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0611-republic-of-ireland-v-scotland-2022-23-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League B, 2022-06-11, Aviva Stadium, Dublin, attendance 46,927: Republic of Ireland 3-0 Scotland. Scorers (as printed): Browne 20', Parrott 28', Obafemi 51' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0611-wales-v-belgium-2022-23-nations-league-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-11",
+    "effective": "2022-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0611-wales-v-belgium-2022-23-nations-league-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League A, 2022-06-11, Cardiff City Stadium, Cardiff, attendance 27,188: Wales 1-1 Belgium. Scorers (as printed): Johnson 86' (Wales); Tielemans 51' (Belgium). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0612-northern-ireland-v-cyprus-2022-23-nations-league-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-12",
+    "effective": "2022-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0612-northern-ireland-v-cyprus-2022-23-nations-league-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League C, 2022-06-12, Windsor Park, Belfast, attendance 16,454: Northern Ireland 2-2 Cyprus. Scorers (as printed): McNair 71', J. Evans 90+4' (Northern Ireland); Kakoullis 32', 51' (Cyprus). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0614-netherlands-v-wales-2022-23-nations-league-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-14",
+    "effective": "2022-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0614-netherlands-v-wales-2022-23-nations-league-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League A, 2022-06-14, Stadion Feijenoord, Rotterdam, attendance 37,247: Netherlands 3-2 Wales. Scorers (as printed): Lang 17', Gakpo 23', Depay 90+3' (Netherlands); Johnson 26', Bale 90+2' (pen.) (Wales). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0614-ukraine-v-republic-of-ireland-2022-23-nations-league-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-06-14",
+    "effective": "2022-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0614-ukraine-v-republic-of-ireland-2022-23-nations-league-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2020%E2%80%93present)"
+    ],
+    "notes": "R-315: 2022-23 Nations League B, 2022-06-14, Stadion Miejski ŁKS, Łódź, attendance 10,641: Ukraine 1-1 Republic of Ireland. Scorers (as printed): Dovbyk 47' (Ukraine); Collins 31' (Republic of Ireland). The list prints Republic of Ireland first: Republic of Ireland 1-1 Ukraine. No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  }
+]
