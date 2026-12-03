@@ -20,11 +20,13 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | B3 grounds (producer pick, chained one lane): GRD-VIS ground works drawn (stands/banking/fence in viewer + ground art, saved per ground) → STANDS-ALL stands + locations for the ~28 generic grounds → WEAR-01 season-long pitch wear → PITCH-01 per-ground pitch size/slope/surface in engine (E-12, result-changing: CAL with WS) + viewer | BOOK3PRO | `b3/GRD-VIS`, `b3/STANDS-ALL`, `b3/WEAR-01`, `b3/PITCH-01` | 2026-12-03 |
+| SAVE-FIX-062 (producer pulled forward over B3's v0.6.2 park, 2026-12-03): develop red on 5 "a second save is the same text" round-trip tests from the pro/semi-pro TurnProfessional feature + Signings/Perception/CandidateSources — find the non-deterministic serialization, make all 5 round-trip; green develop before Friday's jar. **B3: stand down on SAVE-FIX-062, WS has it.** | WORKSTATION | `ws/SAVE-FIX-062` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
+| WORKSTATION | SAVE-FIX-062 | the save/serialization round-trip path + the new save fields in `engine/contracts/**` (TurnProfessional) and `engine/recruitment/**` (Signings/Perception/CandidateSources); **B3 stand down on SAVE-FIX-062** — until it merges |
 | WORKSTATION | UI-LINKS-A (D54) | `menu/MainMenuManager`, `menu/GameScreenId`, `menu/MenuEntries`(+Tests), `tables/widgets/PlayerLink`(→EntityLink), `tables/person/PersonDetailsScreenTable`, new `tables/country/*` — until UI-LINKS-A merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
