@@ -44,6 +44,10 @@ final class GateBookCard {
         }
         VisLabel hint = small(LanguageModLoader.getValue("gate_price_hint"), "text.muted");
         card.add(hint).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
+        // FAN-02: why the gates run over or under the usual sale (the supporters' mood, as word and stars)
+        VisLabel crowd = small(com.rndmodgames.futtoboru.engine.fans.Supporters.gateLine(club), "text.secondary");
+        crowd.setName("gate-crowd");
+        card.add(crowd).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
         java.time.LocalDate today = save.getGameDate().toLocalDate();
         ClubEconomy economy = ClubEconomies.of(save, club, today);
         double[] steps = economy.getAdmissionSteps();

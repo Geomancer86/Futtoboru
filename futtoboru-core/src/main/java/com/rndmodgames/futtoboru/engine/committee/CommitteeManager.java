@@ -87,6 +87,8 @@ public final class CommitteeManager {
     static final int RELIEVED_AT = 45;
     /** FIX-AIMONEY: what a week with money in hand ({@link #moneyInHand}) adds to the confidence (placeholder, D30) */
     static final int MONEY_IN_HAND_WEIGHT = 1;
+    /** FAN-02: what a warm or a cross crowd adds or takes from a week's confidence (placeholder, D30) */
+    static final int SUPPORTERS_WEIGHT = 1;
     /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
     static final int NEW_MAN_DAYS = 56;
     static final int PRAISE_AT = 80;
@@ -552,6 +554,15 @@ public final class CommitteeManager {
         } else if (moneyInHand(club, c)) {
             up += MONEY_IN_HAND_WEIGHT;
             mover(movers, to, CommitteeMover.MONEY_IN_HAND, true, MONEY_IN_HAND_WEIGHT, null);
+        }
+        // FAN-02: the crowd's mood (every club has one, D31): a warm one pleases, a cross one weighs
+        int mood = com.rndmodgames.futtoboru.engine.fans.Supporters.of(club).getMood();
+        if (mood >= com.rndmodgames.futtoboru.engine.fans.Supporters.WARM_FROM) {
+            up += SUPPORTERS_WEIGHT;
+            mover(movers, to, CommitteeMover.SUPPORTERS_WARM, true, SUPPORTERS_WEIGHT, null);
+        } else if (mood < com.rndmodgames.futtoboru.engine.fans.Supporters.CROSS_BELOW) {
+            down += SUPPORTERS_WEIGHT;
+            mover(movers, to, CommitteeMover.SUPPORTERS_CROSS, false, SUPPORTERS_WEIGHT, null);
         }
         return (int) Math.round(up - down * severity(c));
     }
