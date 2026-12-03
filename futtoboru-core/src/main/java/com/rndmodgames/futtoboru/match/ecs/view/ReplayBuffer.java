@@ -170,7 +170,8 @@ public final class ReplayBuffer {
                     view[o + CUE] = frame.cues().cue(key, now).ordinal();
                     view[o + CUE_AGE] = (float) frame.cues().age(key, now);
                     view[o + CUE_HEADING] = (float) frame.cues().heading(key);
-                    if (frame.moment().celebrating(body.team, body.slot, now)) {
+                    boolean keeper = ViewKeepers.keeper(interpolation.getEngine(), body); // VIEW-NOKEEPER
+                    if (frame.moment().celebrating(body.team, body.slot, keeper, now)) {
                         flags |= F_CELEBRATE;
                     }
                     if (frame.celebration().celebrating(body.team, body.slot, now)) {
@@ -179,7 +180,7 @@ public final class ReplayBuffer {
                     if (frame.celebration().handshaking(key)) {
                         flags |= F_HANDSHAKE;
                     }
-                    if (frame.moment().dejected(body.team, body.slot, now)) {
+                    if (frame.moment().dejected(body.team, body.slot, keeper, now)) {
                         flags |= F_DEJECTED;
                     }
                     if (possession != null && possession.held && possession.holderIndex == ids.get(t.entity).index) {

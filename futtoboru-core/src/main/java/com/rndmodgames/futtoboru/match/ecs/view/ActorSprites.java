@@ -99,6 +99,11 @@ public interface ActorSprites {
         public SpawnRole role;
         /** Slot (0 = keeper) for players; order among officials (0 = referee, 1 and 2 umpires). */
         public int index;
+        /**
+         * VIEW-NOKEEPER: 1 when he keeps goal now (his side's keeper slot), 0 when not, -1 unknown (a pose built
+         * without a world: slot 0 keeps goal, as before). See {@link #keeps()}.
+         */
+        public int keeper = -1;
         /** Interpolated position, metres. */
         public double x, y, z;
         /** Velocity, m/s (ground plane; the ball's {@code vz} too). */
@@ -146,10 +151,16 @@ public interface ActorSprites {
             return Math.sqrt(vx * vx + vy * vy);
         }
 
+        /** VIEW-NOKEEPER: whether this player keeps goal (keeper poses, cap); never an official. */
+        public boolean keeps() {
+            return role != SpawnRole.OFFICIAL && (keeper < 0 ? index == 0 : keeper == 1);
+        }
+
         public Pose clear() {
             key = 0;
             role = null;
             index = 0;
+            keeper = -1;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
             hasFacing = facingLocked = down = charge = celebrate = arms = handshake = windup = stumble = dejected = holding = ballKnown = false;
             cue = PoseCues.Cue.NONE;

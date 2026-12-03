@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.ui.gfx.DepthSort;
 
 /**
@@ -82,6 +83,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
     private ViewTransform overheadBall;
+    /** VIEW-NOKEEPER: original slot of each side's keeper this frame, -1 none (0 until read: slot 0, as before). */
+    private final int[] keeperSlots = { 0, 0 };
     private final TrainerFigures trainers = new TrainerFigures();
     private final PostMatchScene.Placement trainerPlace = new PostMatchScene.Placement();
     private final DepthSort sort = new DepthSort();
@@ -176,6 +179,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         int officials = 0;
         ballView = null;
         overheadBall = null;
+        readKeepers();
         feedTrainers();
         feedRunUp();
         interpolation.placeHelped();
@@ -216,6 +220,22 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         sort.sort();
     }
 
+    /** VIEW-NOKEEPER: each side's keeper (original slot, -1 none) this frame, from the sides' tactics. */
+    private void readKeepers() {
+        for (int team = 0; team < 2; team++) {
+            keeperSlots[team] = ViewKeepers.keeperSlot(getEngine(), Team.values()[team]);
+        }
+    }
+
+    /** VIEW-NOKEEPER: whether {@code b} keeps goal for his side now (no man does on a side without a keeper). */
+    private boolean keeper(BodyComponent b) {
+        if (b == null) {
+            return false;
+        }
+        int k = keeperSlots[b.team.ordinal()];
+        return k != ViewKeepers.NONE && b.slot == k;
+    }
+
     /**
      * F-20: hands this tick's action and law records to {@link PoseCues} (read only; each tick once) and names the man
      * waiting to throw in. The simulation keeps a tick's records until the next tick, so a frame without a tick sees
@@ -232,7 +252,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             for (int k = 0; k < actions.recordCount(); k++) {
                 ActionRecord r = actions.record(k);
                 BodyComponent b = bodyOf(r.actor);
-                boolean keeper = b != null && b.slot == 0;
+                boolean keeper = keeper(b);
                 double lateral = 0;
                 if (keeper) {
                     lateral = -Math.sin(b.facing()) * (r.beforeX - b.x) + Math.cos(b.facing()) * (r.beforeY - b.y);
@@ -447,7 +467,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             BodyComponent b = bodies.get(t.entity);
-            if (b == null || b.team != state.restartTeam() || b.slot == 0) {
+            if (b == null || b.team != state.restartTeam() || keeper(b)) {
                 continue;
             }
             double d = (b.x - state.restartX) * (b.x - state.restartX) + (b.y - state.restartY) * (b.y - state.restartY);
@@ -505,7 +525,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         }
         int direction = directions[e];
         int step = (int) Math.floor((t.x + t.y) * 2.5);
-        placeholder(batch, art.white(), id.role, kit, Math.round(sx), Math.round(sy), scale, direction, step);
+        BodyComponent body = bodies.get(t.entity);
+        boolean keeper = body != null ? keeper(body) : kit == 0; // VIEW-NOKEEPER: no body (stand-ins): slot 0
+        placeholder(batch, art.white(), id.role, keeper, Math.round(sx), Math.round(sy), scale, direction, step);
     }
 
     /** ANIM-03: the man a trainer helps off walks (the walk frames, slowly) instead of lying where the sim left him. */
@@ -538,6 +560,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.ballZ = ballView.z;
             p.ballKnown = true;
         }
+        BodyComponent body = bodies.get(t.entity);
+        if (body != null) {
+            p.keeper = keeper(body) ? 1 : 0; // VIEW-NOKEEPER
+        }
         ReplayBuffer clip = interpolation.replay();
         if (clip != null && t.liveIndex < clip.entities()) {
             // E-21j-FIX: a replay draws each man from what was recorded with the frame, not from his live body
@@ -561,7 +587,6 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             return p;
         }
-        BodyComponent body = bodies.get(t.entity);
         BallComponent ball = balls.get(t.entity);
         if (body != null) {
             p.vx = body.vx;
@@ -594,7 +619,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 p.windup = PoseCues.windup(armed.intent, pending, dist);
                 p.anticipation = PoseCues.anticipation(armed.intent, pending, dist);
             }
-            if (id.index == 0 && ballView != null && p.anticipation == PoseCues.Anticipation.NONE) {
+            if (p.keeper == 1 && ballView != null && p.anticipation == PoseCues.Anticipation.NONE) {
                 BallComponent flight = balls.get(ballView.entity);
                 PossessionComponent own = possessions.get(ballView.entity);
                 if (flight != null && PoseCues.keeperSet(t.x, t.y, ballView.x, ballView.y, flight.vx, flight.vy,
@@ -603,7 +628,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 }
             }
             p.arms = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
-            p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
+            p.dejected = view.moment().dejected(body.team, body.slot, p.keeper == 1, view.viewSeconds());
             PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
             p.holding = poss != null && poss.held && poss.holderIndex == id.index;
             SetPieceRunUp runUp = view.runUp();
@@ -682,7 +707,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     }
 
     /** A blocky figure in the role's colours, feet at (fx, fy). */
-    private static void placeholder(Batch batch, TextureRegion white, SpawnRole role, int kit, float fx, float fy,
+    private static void placeholder(Batch batch, TextureRegion white, SpawnRole role, boolean keeps, float fx, float fy,
             double scale, int direction, int step) {
         int[] colours = KITS[role == SpawnRole.HOME_PLAYER ? 0 : (role == SpawnRole.AWAY_PLAYER ? 1 : 2)];
         int h = (int) Math.max(6, Math.round(PERSON_HEIGHT_M * scale));
@@ -711,7 +736,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         float hx = fx - headW / 2;
         ViewColors.set(batch, ArtMath.SKIN, 1f);
         batch.draw(white, hx, fy + legs + knickers + shirt, headW, head);
-        boolean keeper = kit == 0 && role != SpawnRole.OFFICIAL;
+        boolean keeper = keeps && role != SpawnRole.OFFICIAL;
         if (keeper || role == SpawnRole.OFFICIAL) {
             ViewColors.set(batch, keeper ? ArtMath.mul(colours[0], 0.6) : ArtMath.INK, 1f);
             batch.draw(white, hx - 1, fy + h - 1, headW + 2, 1);

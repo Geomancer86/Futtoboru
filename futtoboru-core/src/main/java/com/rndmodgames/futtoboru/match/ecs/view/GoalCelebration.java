@@ -189,6 +189,7 @@ public final class GoalCelebration {
         double age = now - moment.startSeconds();
         int side = moment.side().ordinal();
         int scorerSlot = MatchEvent.refSlot(moment.scorerRef());
+        keeperSlot = ViewKeepers.keeperSlot(pass.getEngine(), moment.side()); // VIEW-NOKEEPER: -1 none
         ViewTransform scorer = null;
         for (int i = 0; i < pass.size() && scorer == null; i++) {
             ViewTransform t = pass.get(i);
@@ -249,9 +250,12 @@ public final class GoalCelebration {
         double ownSign = 0;
         for (int i = 0; i < pass.size() && ownSign == 0; i++) {
             BodyComponent b = bodies.get(pass.get(i).entity);
-            if (b != null && b.team.ordinal() == side && b.slot == 0) {
+            if (b != null && b.team.ordinal() == side && b.slot == keeperSlot) {
                 ownSign = Math.signum(pass.get(i).currX());
             }
+        }
+        if (keeperSlot == ViewKeepers.NONE) {
+            ownSign = ViewKeepers.ownHalfSign(pass.getEngine(), moment.side()); // no keeper: the half they defend
         }
         if (ownSign == 0) {
             return;
@@ -261,7 +265,7 @@ public final class GoalCelebration {
         for (int i = 0; i < pass.size() && backCount < WALKERS; i++) {
             ViewTransform t = pass.get(i);
             BodyComponent b = bodies.get(t.entity);
-            if (b == null || b.team.ordinal() != side || b.slot == 0 || b.slot == scorerSlot || b.isDown()
+            if (b == null || b.team.ordinal() != side || b.slot == keeperSlot || b.slot == scorerSlot || b.isDown()
                     || picked(b.slot) || t.currX() * ownSign >= 0) {
                 continue;
             }
@@ -304,6 +308,8 @@ public final class GoalCelebration {
         return age >= 0 && age < endSeconds();
     }
 
+    /** VIEW-NOKEEPER: original slot of the scoring side's keeper at this frame, -1 when it plays without one. */
+    private int keeperSlot;
     private final int[] candSlot = new int[16];
     private final double[] candDist = new double[16];
 
@@ -312,7 +318,7 @@ public final class GoalCelebration {
         for (int i = 0; i < pass.size() && n < candSlot.length; i++) {
             ViewTransform t = pass.get(i);
             BodyComponent b = bodies.get(t.entity);
-            if (b == null || b.team.ordinal() != side || b.slot == 0 || b.slot == scorerSlot || b.isDown()) {
+            if (b == null || b.team.ordinal() != side || b.slot == keeperSlot || b.slot == scorerSlot || b.isDown()) {
                 continue;
             }
             double dx = t.currX() - scorer.currX();

@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.ui.gfx.TickGate;
 
 /**
@@ -507,6 +508,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
      */
     public void collectSideMarks() {
         sideCount = 0;
+        // VIEW-NOKEEPER: the ring goes to the man holding his side's keeper slot; none on a side without a keeper
+        int homeKeeper = ViewKeepers.keeperSlot(getEngine(), Team.HOME);
+        int awayKeeper = ViewKeepers.keeperSlot(getEngine(), Team.AWAY);
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
@@ -525,7 +529,8 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             sideX[sideCount] = t.x;
             sideY[sideCount] = t.y;
             sideRgb[sideCount] = view.sideColour(team);
-            sideKeeper[sideCount] = body != null && body.slot == 0;
+            int keeper = body == null ? ViewKeepers.NONE : body.team == Team.HOME ? homeKeeper : awayKeeper;
+            sideKeeper[sideCount] = body != null && keeper != ViewKeepers.NONE && body.slot == keeper;
             sideCount++;
         }
     }
