@@ -39,6 +39,8 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
+import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -107,6 +109,11 @@ public class NewCareerScreen implements Screen {
     private Country birthDefault;
     private Label formErrors;
 
+    // NG-WORLD (DIV-02): the world seed (kept across rebuilds): the drawn one by default, rolled or typed
+    private final VisTextField seedField = new VisTextField();
+    /** the seed shown without a hand typing it: the one the session drew, then each roll of the dice */
+    private long untypedSeed;
+
     // the widgets of the last build
     private VisTable summary;
     private Label footerError;
@@ -147,6 +154,13 @@ public class NewCareerScreen implements Screen {
             choices.profession(professions.get(0));
         }
         fitClub();
+
+        // NG-WORLD: the seed the main menu's New career drew; typing another replays that world
+        untypedSeed = game.getSeed();
+        seedField.setText(Long.toString(untypedSeed));
+        seedField.setName("seed-field");
+        choices.seed(untypedSeed).seedTyped(false);
+        seedField.addListener(changed(() -> seedEdited(seedField.getText())));
 
         // Esc = Back, Enter = Next (not while a dialog is open: it has its own keys)
         stage.addListener(new InputListener() {
@@ -343,6 +357,28 @@ public class NewCareerScreen implements Screen {
                 description.setWrap(true);
                 card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
             }
+            // NG-WORLD (DIV-03): how well the season is researched, a word + stars and one "why" line
+            if (option.research() != null) {
+                ResearchDepth.Counts research = option.research();
+                VisTable depth = new VisTable();
+                depth.setName("research-depth");
+                Label word = new Label(text(research.wordKey()), skin.smallTextStyle);
+                word.setName("research-word");
+                depth.add(word).left().padRight(UiTheme.space("sm"));
+                if (research.stars() > 0) {
+                    depth.add(new StarRating(research.rating())).left();
+                }
+                card.add(depth).left().padTop(UiTheme.space("sm")).row();
+                if (research.clubs() > 0) {
+                    Label why = new Label(LanguageModLoader.format("research_depth_why",
+                            Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
+                            Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
+                            skin.smallDimStyle);
+                    why.setName("research-why");
+                    why.setWrap(true);
+                    card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
+                }
+            }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {
                 line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
@@ -495,6 +531,48 @@ public class NewCareerScreen implements Screen {
         Label inflationHint = new Label(text("inflation_hint"), skin.smallDimStyle);
         inflationHint.setWrap(true);
         shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
+        content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        VisTable seedRow = new VisTable();
+        seedRow.setName("seed-row");
+        shareWidth(seedRow.add(seedField), UiTheme.size("newcareer.seed.w")).padRight(UiTheme.space("sm"));
+        TextButton roll = new VisTextButton(text("newcareer_seed_roll"));
+        roll.setName("seed-roll");
+        roll.addListener(changed(this::rollSeed));
+        seedRow.add(roll);
+        content.add(seedRow).left().row();
+        Label seedHint = new Label(text("newcareer_seed_hint"), skin.smallDimStyle);
+        seedHint.setWrap(true);
+        shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+    }
+
+    /** NG-WORLD: the dice: a fresh seed in the field (not a typed one: no badge) */
+    void rollSeed() {
+        untypedSeed = com.rndmodgames.futtoboru.engine.random.RandomSource.newSeed();
+        seedField.setText(Long.toString(untypedSeed));
+        choices.seed(untypedSeed).seedTyped(false);
+        if (summary != null) {
+            fillSummary();
+        }
+    }
+
+    /** NG-WORLD: the seed text changed by hand: a seed other than the drawn or rolled one is a typed choice */
+    void seedEdited(String text) {
+        Long seed = NewCareerChoices.parseSeed(text);
+        choices.seed(seed != null ? seed : untypedSeed).seedTyped(seed != null && seed != untypedSeed);
+        if (summary != null) {
+            fillSummary();
+        }
+    }
+
+    /** the choices so far (the headless flow test reads the seed) */
+    NewCareerChoices choices() {
+        return choices;
+    }
+
+    /** the seed field (the headless flow test types into it) */
+    VisTextField seedField() {
+        return seedField;
     }
 
     private void toggleCountry(Country country) {
@@ -720,6 +798,13 @@ public class NewCareerScreen implements Screen {
         if (WorldOptions.nonDefaultEngine(MatchEngines.selectedId())) {
             summaryRow("newcareer_sum_engine", text("match_engine_new"));
             summary.add(new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle)).colspan(2).left().row();
+        }
+        // NG-WORLD (DIV-02): the world seed; a typed one is a non-default choice
+        summaryRow("newcareer_sum_seed", choices.seed() != null ? Long.toString(choices.seed()) : null);
+        if (choices.seedTyped()) {
+            Label badge = new Label(text("newcareer_sum_badge_seed"), skin.smallAccentStyle);
+            badge.setName("seed-badge");
+            summary.add(badge).colspan(2).left().row();
         }
         summary.add(skin.divider()).growX().height(skin.hairline).colspan(2).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("sm")).row();
