@@ -900,3 +900,4 @@
   - PM tooling notes: Spanish bundles must be plain UTF-8 without accents; resolve bundle conflicts keeping both, then run BundleDuplicateKeysTest; even clean merges get one compile of the lane's tests.
 - 2026-12-03 · MERGE · R-364 @ e7ae3b97, folded · AFCON 2025, Arab Cup 2025, Nations League semis, Asian Cup qualifying (96 events, 7 grounds); validate 0 errors; branch deleted (D49). Handover update: nothing in flight; next queued R-367, R-368.
 - 2026-12-03 · CLAIM · ENG-FIX1 · FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real
+- 2026-12-03 · CLAIM · PERF-1 · FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change)
