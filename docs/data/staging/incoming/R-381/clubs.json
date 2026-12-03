@@ -1,0 +1,241 @@
+[
+  {
+    "id": "club-deportivo-cuenca-juniors",
+    "name": "Cuenca Juniors",
+    "fullName": "Club Deportivo Cuenca Juniors",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Cuenca_Juniors"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Serie B page): legal personality approved by the Ministerio del Deporte on 26 October 2023 (the page also dates a 2023 reclassification of \"Cuenca JRS\" from a formative club to a Club Deportivo); the founding place is not printed (the club is from Cuenca, headquarters registered in the Yanuncay parish); founder not printed. Nickname Los Gallos; blue, gold and black. Home ground Estadio Alejandro Serrano Aguilar, Cuenca (capacity 16,540, infobox opening 3 November 1945). Segunda Categoría del Azuay 2024 (unbeaten) and 2025; runner-up of the national Segunda Categoría 2025, promoted to Serie B 2026 (first season there). 2025 Copa Ecuador: beat Atletico Vinotinto on penalties and Barcelona SC 2-0. A different club from Deportivo Cuenca (staged, 1971).",
+    "founded": 2023
+  },
+  {
+    "id": "liga-deportiva-universitaria-de-portoviejo",
+    "name": "Liga de Portoviejo",
+    "fullName": "Liga Deportiva Universitaria de Portoviejo",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Deportiva_Universitaria_de_Portoviejo"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Serie B page): founded 15 November 1969 (city of Portoviejo; a founding place is not printed beyond that); the side began as the team of the Universidad Técnica de Manabí (UTM, 1952) and competed as LDU Portoviejo in provincial tournaments from 1968; founder not printed. Nicknames La Capira and La U verde; white and green. Home ground Estadio Reales Tamarindos, Portoviejo (opened 4 October 1970; capacity 21,000 in the infobox against 25,000 in the text). Serie B champion 1972-I, 1976-II, 1980-II, 1992-I and 2000; national Segunda Categoría champion 2025; best Serie A finish 3rd in 1982; rivalry with Delfín and Manta (Clásico Manabita). Not LDU Quito or LDU Loja (staged).",
+    "founded": 1969
+  },
+  {
+    "id": "sociedad-deportivo-santo-domingo",
+    "name": "Santo Domingo",
+    "fullName": "Sociedad Deportivo Santo Domingo",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sociedad_Deportivo_Santo_Domingo"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Serie B page; the es title Club_Deportivo_Vargas_Torres redirects here): the franchise is dated 15 March 1983 as Club Social y Deportivo Vargas Torres of Esmeraldas (Segunda Categoría runner-up 2022 under that name); in 2025 an investor group of Santo Domingo bought the Vargas Torres franchise and its Serie B place and in March 2026 the name changed to Sociedad Deportivo Santo Domingo. The original Santo Domingo club (Club Deportivo Especializado Santo Domingo, legally formed 2 August 2015, \"Deportivo Santo Domingo IK9\" in 2017) is described as the origin of the buyers; its Segunda Categoría side became \"Academia Niño Moi 23\". Whether the two are one club is not settled by the page, so the record follows the Serie B franchise. Founder not printed. Red and green; nicknames El Equipo Colorado, Los Roji-verdes. Ground Estadio Etho Vega, Santo Domingo de los Tsáchilas (capacity 10,172, opened 3 July 1993). Serie B 2026 relegation group, coach Juan Manuel Llop.",
+    "founded": 1983,
+    "nameHistory": [
+      {
+        "name": "Club Social y Deportivo Vargas Torres",
+        "from": 1983,
+        "to": 2026,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Sociedad_Deportivo_Santo_Domingo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vinotinto-del-ecuador-futbol-club",
+    "name": "Vinotinto del Ecuador",
+    "fullName": "Vinotinto del Ecuador Fútbol Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Vinotinto_del_Ecuador_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Serie B page): founded 11 April 1992 in the community of Cuniburo (near Guachalá, parish of Cangahua, canton Cayambe) as Cuniburo Fútbol Club; Roberto Bonifaz conceived the club and became lifetime president; renamed Vinotinto del Ecuador Fútbol Club in 2024 after purchase by the Venezuelan shareholder Giovanni Di Mella (infobox 25 October 2024; promoted to Serie A on 12 October 2024). Granate and white; nicknames Vinotinto and La Vinoneta; plays at the Estadio Olímpico Atahualpa, Quito (staged as estadio-olimpico-atahualpa) since 2023. Serie B champion 2024, Segunda Categoría champion 2022; Pichincha Segunda Categoría 2009; relegated from Serie A in 2025; runner-up of Serie B 2026 and promoted (R-379 event). The page presents it as a different project from Atlético Vinotinto / Atlético Fútbol Club (`club-atletico-vinotinto`), so no alias.",
+    "founded": 1992,
+    "nameHistory": [
+      {
+        "name": "Cuniburo Fútbol Club",
+        "from": 1992,
+        "to": 2024,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Vinotinto_del_Ecuador_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-3-de-noviembre",
+    "name": "3 de Noviembre",
+    "fullName": "3 de Noviembre Football Club",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_3_de_Noviembre"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 División Intermedia page): founded 15 May 1959 as Club 15 de Mayo (founding place and founder not printed); renamed Club 3 de Noviembre at an assembly on 15 May 1961 (name from the birthday of the president of the republic); full name \"3 de Noviembre F. B. C.\" in the infobox. Barrio San Pablo, Asunción; red, white and blue; nicknames El Trico and El Mango Tricolor. Ground Estadio Dr. Rubén Ramírez (opened 1970, about 1,500). Joined the federation in 1971; Cuarta División champion 2004; Primera B Metropolitana runner-up 1993 and 2025, promoted to the Intermedia for 2026 (first time at that level) via a penalty play-off against 15 de Mayo of Itapé.",
+    "founded": 1959,
+    "nameHistory": [
+      {
+        "name": "Club 15 de Mayo",
+        "from": 1959,
+        "to": 1961,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_3_de_Noviembre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paraguari-atletico-club",
+    "name": "Paraguarí AC",
+    "fullName": "Paraguarí Atlético Club",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Paraguar%C3%AD_Atl%C3%A9tico_Club"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 División Intermedia page; Club_Atlético_Paraguarí is a redirect to it): founded 1 July 2025 after an assembly of the Liga Regional de Fútbol de Paraguarí (place and founder not printed); in UFI competitions it appears as the Selección de la Liga Regional de Fútbol de Paraguarí. Red; nicknames Los Toreros, Los Fruteros. Ground Estadio General Bruguez, Paraguarí (about 2,000). The Selección won the Campeonato Nacional de Interligas 1936/37 and 2024/25 (promotion to the Intermedia 2026) and the Copa San Isidro de Curuguaty 2025 (honours of the Selección, not of the club); fourth in the 2026 Intermedia.",
+    "founded": 2025
+  },
+  {
+    "id": "club-doctor-benjamin-aceval",
+    "name": "Benjamín Aceval",
+    "fullName": "Club Doctor Benjamín Aceval",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Dr._Benjam%C3%ADn_Aceval"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 División Intermedia page): founded 6 June 1918 (place and founder not printed; the club is from Villa Hayes, Presidente Hayes, in the Chaco). Red shirt and blue shorts (infobox); nicknames Acevalenses and Decano Chaqueño. Ground Estadio Isidro Roussillón Pascottini, Villa Hayes (opened 2008, about 5,000). Primera B Metropolitana champion 2025 (promoted to the Intermedia 2026), Primera C champion 2022, UFI Copa de Campeones 2007; played the Intermedia in 2008 and 2009.",
+    "founded": 1918
+  },
+  {
+    "id": "club-10-de-noviembre-wilstermann-cooperativas",
+    "name": "10 de Noviembre Wilstermann",
+    "fullName": "Club 10 de Noviembre Wilstermann Cooperativas",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_10_de_Noviembre_Wilstermann_Cooperativas"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Copa Simón Bolívar page): founded 12 April 1958 by mining workers as Wilstermann Cooperativas (the founding place is not printed; the club is from Potosí); merged with the club 10 de Noviembre in 2000 and took the present name. Home red with blue trim. Ground Estadio Víctor Agustín Ugarte, Potosí (staged as estadio-victor-agustin-ugarte-potosi; capacity 32,105 on the page, opened 1992 in the text). No national titles; Potosí Primera A champion 1983, 1984, 2011/12, 2013/14, 2014/15, 2016/17, 2022, 2024 and 2025; played the Primera División in 1971, 1974, 1975 and 1985. Not Jorge Wilstermann of Cochabamba (staged).",
+    "founded": 1958,
+    "nameHistory": [
+      {
+        "name": "Wilstermann Cooperativas",
+        "from": 1958,
+        "to": 2000,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_10_de_Noviembre_Wilstermann_Cooperativas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-deportivo-fatic",
+    "name": "FATIC",
+    "fullName": "Club Deportivo FATIC",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_FATIC"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Copa Simón Bolívar page): founded 25 March 2000 by the Ticona family (the acronym; founding place not printed; El Alto, La Paz department); merged in 2016 with Club Deportivo Cultural Fraternidad Tigres as Fraternidad Tigres Fatic, and obtained legal status as Club Deportivo Fatic in late 2017. Nickname Auriazules; black and blue shirts. Ground Estadio Municipal de El Alto (Villa Ingenio; staged as estadio-municipal-de-el-alto, opened 16 July 2017); trains at Cancha 1.º de Mayo. La Paz Primera A champion 2019-2023 (runner-up 2018); Copa Bolivia regional phase 2022; in the Copa Simón Bolívar eight times 2018-2025.",
+    "founded": 2000,
+    "nameHistory": [
+      {
+        "name": "Fraternidad Tigres Fatic",
+        "from": 2016,
+        "to": 2017,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_FATIC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-garcia-agreda",
+    "name": "García Agreda",
+    "fullName": "Club Deportivo y Cultural Teniente Coronel Rodolfo García Agreda",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Garc%C3%ADa_Agreda"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Copa Simón Bolívar page): founded 28 February 1948 (place and founder not printed; the club is from Tarija). Nicknames El Panoseño and La V Azulada; white shirt with a blue V at home. Ground Estadio IV Centenario, Tarija (staged as estadio-iv-centenario-tarija; infobox 25,000, text 20,000, inaugurated 11 January 1950). Tarija Primera A champion 2011/12 and 2021 (five runner-up places); Copa Simón Bolívar semi-finalist 2010 and 2021; never in the Primera División. Not `union-central-tarija`.",
+    "founded": 1948
+  },
+  {
+    "id": "club-empresa-minera-huanuni",
+    "name": "Empresa Minera Huanuni",
+    "fullName": "Club Empresa Minera Huanuni",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Empresa_Minera_Huanuni"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Copa Simón Bolívar page): refounded in 2012 on the initiative of workers of the state mining company Empresa Minera Huanuni (Huanuni, Oruro; founder not printed); the infobox gives Club 31 de Octubre as the former name, used until 2012 (the founding year of that name is not printed, so no nameHistory entry). Blue and yellow; nicknames Los Estañeros and El Equipo Minero. Ground Estadio Manuel Flores, Huanuni (3,970 m, capacity 10,000). Oruro Primera A champion 2010, 2012/13, 2014/15, 2017, 2018, 2019, 2023 and 2025 (the page counts inconsistently); Copa Simón Bolívar semi-finalist 2015; one Primera División season, 1975.",
+    "founded": 2012
+  },
+  {
+    "id": "club-deportivo-universitario-del-beni",
+    "name": "Universitario del Beni",
+    "fullName": "Club Deportivo Universitario del Beni",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Universitario_del_Beni"
+    ],
+    "notes": "R-381: es Wikipedia (title from the link on the 2026 Copa Simón Bolívar page): founded 18 September 1968 (place not printed; the club is from Trinidad) by teachers and students of the Universidad Autónoma del Beni José Ballivián (UABJB), its owner. Nickname La U; blue, red and white. Ground Estadio José Lorgio Zambrano, Trinidad (about 8,000, opened 1971). Beni Primera A champion 14 times (1991 to 2023); Copa Simón Bolívar runner-up 2015-16; one Primera División season (1993, five points, relegated), replacing Real Beni.",
+    "founded": 1968
+  },
+  {
+    "id": "club-atletico-acassuso",
+    "name": "Acassuso",
+    "fullName": "Club Atlético Acassuso",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Acassuso"
+    ],
+    "notes": "R-381: en Wikipedia (title from the link on the 2026 Primera Nacional page): founded 7 September 1922 in Villa Acassuso (San Isidro Partido) by a group of football enthusiasts as Villa Acassuso Football Club (the founders are not named); the present name came about two years after the 1923 field opening (no printed year, so no nameHistory end). Nicknames Los Quemeros and Ssuso; dark blue. Ground Estadio La Quema, Boulogne Sur Mer (capacity 1,500; land granted 1977, opened 1983). Honours: Primera C 1937 and 2006-07, Primera D 1971 and 2000-01, Intermedia 1928, dissident-league Segunda 1923. The page is inconsistent about its division (infobox: Primera Nacional, 17th in Zone A and relegated; text: Primera B); the page was last updated for 2019.",
+    "founded": 1922,
+    "nameHistory": [
+      {
+        "name": "Villa Acassuso Football Club",
+        "from": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Acassuso"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-atletico-ferrocarril-midland",
+    "name": "Ferrocarril Midland",
+    "fullName": "Club Atlético Ferrocarril Midland",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Ferrocarril_Midland"
+    ],
+    "notes": "R-381: en Wikipedia (title from the link on the 2026 Primera Nacional page): founded in 1914 by workers of the Buenos Aires Midland Railway (the infobox gives 26 April 1914, the history text 28 June 1914; founding place not printed; the club is from Libertad, Merlo Partido). In 1929 it split into Club Midland and Club Atlético Libertad and was reunited in 1933 (colours white and blue after the merger); nickname Funebreros. Ground Estadio Ferrocarril Midland, Libertad (3,600; opening not printed). Primera D champion 1968, 1988-89 (50 games unbeaten) and 2008-09; Primera B Metropolitana champion 2025 and promoted to the Primera Nacional. Not `midland-athletic` or `derby-midland` (staged, other countries).",
+    "founded": 1914
+  },
+  {
+    "id": "club-deportivo-estudiantil-cni",
+    "name": "Estudiantil CNI",
+    "fullName": "Club Deportivo Estudiantil CNI",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estudiantil_CNI"
+    ],
+    "notes": "R-381: en Wikipedia (title from the link on the 2026 Liga 2 page): founded 30 July 1996 by a group of teachers of the CNI Educational Institution as a non-profit club for young students (founding place not printed; the club plays in Iquitos, Loreto). White; green second kit. Ground Estadio Max Augustín, Iquitos (staged as estadio-max-augustin-iquitos). Liga 3 champion 2025; Loreto departmental champion 2016, 2017, 2018, 2022 and 2024; reached the Copa Perú national stage in 2016, 2017, 2018, 2022 and 2024. Not Comerciantes FC or other Iquitos clubs.",
+    "founded": 1996
+  }
+]
