@@ -506,7 +506,8 @@ public final class GameInvariants {
 
     /**
      * R-07: every squad man has an engagement (professional, or an amateur's expenses-only one); no man is registered
-     * with two clubs in a season (a later registration must be the FA Council's consented move from the earlier club);
+     * with two clubs in a season where the rules ask for consent (a later professional registration must be the FA
+     * Council's consented move from the earlier club; an amateur's needs none);
      * a man waiting for his registration waits at the club he is in, and only he is marked unregistered.
      */
     public static void signingsAreSound(String where, SaveGame game) {
@@ -538,13 +539,26 @@ public final class GameInvariants {
             }
             String key = r.getPlayer() + ":" + r.getSeason();
             com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
-            if (before != null && !before.getClub().equals(r.getClub())) {
+            if (before != null && !before.getClub().equals(r.getClub()) && consentNeeded(r)) {
                 check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
                         + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
-                        + r.getSeason());
+                        + r.getSeason() + " (" + before + ", " + r + ")");
             }
             first.put(key, r);
         }
+    }
+
+    /**
+     * FIX-RED7: a second registration needs the FA Council's consent only where {@code recruitment/rules.json} says so
+     * on the day he signed: the 1885/1888 rules apply to professionals, so an amateur released in mid-season (SQD-01,
+     * MOR-02) may sign for another club as an amateur without it, as amateurs did.
+     */
+    private static boolean consentNeeded(com.rndmodgames.futtoboru.data.recruitment.Registration r) {
+        java.time.LocalDate day = r.getSigned() != null ? r.getSigned().toLocalDate()
+                : r.getApproval() != null ? r.getApproval().toLocalDate() : null;
+        return day == null || com.rndmodgames.futtoboru.engine.recruitment.Registrations.rule(
+                com.rndmodgames.futtoboru.data.recruitment.RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day,
+                r.isProfessional()) != null;
     }
 
     /**

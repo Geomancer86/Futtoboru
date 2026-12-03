@@ -9,10 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| DEL-01b: delegation for trainer-applicant letters + a player's own unrest (MOR-02) letters, through InboxDelegate/DelegateEyes, per INBOX_DELEGATION §10 item 6 | WORKSTATION | `ws/DEL-01b` | 2026-12-03 |
-| UX-SWEEP: headless walk of every screen (v0.6.1 save) at 1280x720 / 1920x1080 / 2560x1440 — actors off-window, clipped labels, overlaps, dead buttons — fix what it finds, keep the walker as a test (D46) | WORKSTATION | `ws/UX-SWEEP` | 2026-12-03 |
 | CAL-WATCHED: bring the ECS watched-clock draws (20.6% on 528 matches) back toward 17 within the E-20 bands, robust run, placeholder knobs (D45 CAL) | WORKSTATION | `ws/CAL-WATCHED` | 2026-12-03 |
-| ECS-REF-NAMES: the watched (ECS) match shows REF-01's named referee + umpires (officials' labels/kit in the viewer, watched-feed lines), view/text only | WORKSTATION | `ws/ECS-REF-NAMES` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |

@@ -10,6 +10,8 @@ import java.util.function.Function;
 import java.util.function.IntFunction;
 import java.util.function.LongToIntFunction;
 
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
+import com.rndmodgames.futtoboru.engine.officials.Official;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices.Side;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices.Voice;
@@ -105,6 +107,10 @@ public final class LiveVoices {
     private int lastCrowd = Integer.MIN_VALUE / 2;
     private int lastRopes = Integer.MIN_VALUE / 2;
     private int lastNear = Integer.MIN_VALUE / 2;
+    // ECS-REF-NAMES: the officials
+    private MatchOfficials.Crew crew;
+    private String awayName;
+    private boolean refereeSpoke;
 
     /**
      * @param matchKey the hash seed of every variant
@@ -204,6 +210,7 @@ public final class LiveVoices {
             return out;
         }
         count(e);
+        referee(e, out);
         nearThing(e, out);
         if (captain != null) {
             captain(e, out);
@@ -283,6 +290,29 @@ public final class LiveVoices {
     }
 
     /** the live tally the voices keep: shots by side, minute and man */
+    /**
+     * ECS-REF-NAMES: the officials of the fixture ({@code MatchOfficials.of}); the feed then says who has charge at the
+     * kick-off, as the instant result's minute feed does (REF-01). Null: the referee does not speak.
+     */
+    public void officials(MatchOfficials.Crew crew, String awayName) {
+        this.crew = crew;
+        this.awayName = awayName;
+    }
+
+    /** the referee's line at the kick-off that opens the match (once) */
+    private void referee(MatchEvent e, List<Line> out) {
+        if (crew == null || refereeSpoke || e.type() != MatchEventType.KICK_OFF || e.data() != 1) {
+            return;
+        }
+        refereeSpoke = true;
+        Official ref = crew.referee();
+        out.add(new Line(e.tick(), e.minute(), Voice.REFEREE, Side.NONE,
+                picker.pick("referee_kickoff", e.minute(), ref.surname(), ref.town() != null ? ref.town() : "",
+                        crew.homeUmpire().surname(), homeName, crew.awayUmpire().surname(),
+                        awayName != null ? awayName : ""),
+                MatchEventLevel.KEY));
+    }
+
     private void count(MatchEvent e) {
         int s = e.side() == null ? -1 : e.side().ordinal();
         if (e.type() == MatchEventType.SHOT && s >= 0) {

@@ -231,6 +231,12 @@ public final class ResponsibilitiesCard {
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(key)) {
             return LanguageModLoader.getValue("inbox_deleg_category_petition"); // DEL-01a
         }
+        if (com.rndmodgames.futtoboru.engine.morale.UnrestRequests.MSG_REQUEST.equals(key)) {
+            return LanguageModLoader.getValue("inbox_deleg_category_unrest"); // DEL-01b
+        }
+        if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS.equals(key)) {
+            return LanguageModLoader.getValue("inbox_deleg_category_trainer"); // DEL-01b
+        }
         return key;
     }
 }
