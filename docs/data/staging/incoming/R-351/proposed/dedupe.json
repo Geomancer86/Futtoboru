@@ -118,5 +118,35 @@
    "https://query.wikidata.org/sparql"
   ],
   "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-05-13 (day precision); the staged dated man has the same name and the same birth date."
+ },
+ {
+  "keep": "giovane-sport-club-corinthians-paulista-1865",
+  "drop": "giovane-ssc-napoli-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Giovane_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-11-24 (day precision); the staged dated man has the same name and the same birth date."
+ },
+ {
+  "keep": "chadi-riad-2003",
+  "drop": "chadi-riad-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chadi_Riad",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-06-17 (day precision); the staged dated man has the same name and the same birth date."
+ },
+ {
+  "keep": "jorgen-strand-larsen-2000",
+  "drop": "jorgen-strand-larsen-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jørgen_Strand_Larsen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-02-06 (day precision); the staged dated man has the same name and the same birth date."
  }
 ]
