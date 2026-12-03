@@ -301,6 +301,7 @@ public final class AnnualMeeting {
             game.getAnnualMeetings().add(r);
             made.add(r);
             if (ours) {
+                com.rndmodgames.futtoboru.engine.records.Career.seasonServed(game, club); // AN-02
                 callToMeeting(app, club, r, now);
             }
         }
@@ -379,6 +380,9 @@ public final class AnnualMeeting {
             }
             committee.setConfidence(Math.max(0, Math.min(100, committee.getConfidence() + delta)));
         } else if (committee.getSecretaryId() != null) {
+            if (!r.isReengaged()) {
+                com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02: no terms were on offer
+            }
             CommitteeManager.dismissAtMeeting(game, club, committee, game.getGameDate(), app.getClubStaffManager());
         }
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", club.getName() + " " + r.getSeasonYear() + ": the secretary "
@@ -409,6 +413,7 @@ public final class AnnualMeeting {
             r.setAccepted(accept);
             r.setDecided(true);
             if (!accept && committee != null && committee.getSecretaryId() != null) {
+                com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
                 CommitteeManager.dismissAtMeeting(game, club, committee, now != null ? now : game.getGameDate(),
                         app.getClubStaffManager());
             }
