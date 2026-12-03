@@ -829,3 +829,4 @@
 - 2026-12-03 · MERGE · R-322 @ 323b83bb, folded (2 corrections, 4 merges) · South America 2023-25 remainder; validate 0 errors; branch deleted (D49). CLAIM R-325 South American club gap fill 2011-25.
 - 2026-12-03 · MERGE · R-323 @ 9b4d813b, folded · Europe's other leagues + cups 2022-25; validate 0 errors; branch deleted (D49). CLAIM R-326 European club gap fill 2010-25.
 - 2026-12-03 · MERGE · R-324 @ 52ed277e, folded (12 corrections); Douglas Luiz → brazil · rest-of-world follow-up; validate 0 errors; branch deleted (D49). CLAIM R-327 European cup finals remainder.
+- 2026-12-03 · MERGE · R-325 @ dbf4d3e9, folded · 48 South American clubs; validate 0 errors; branch deleted (D49). CLAIM R-328 South American club gap fill 2.

@@ -44,3 +44,12 @@ es: Club_Nacional_Potosí, Patriotas_Fútbol_Club_(Boyacá), Club_Deportivo_Univ
 1. The remaining ~100 above, by seasons: Paraguay (Ameliano, Trinidense, General Caballero JLM, Santaní, Guaireña), Bolivia (Royal Pari, Real Tomayapo, Palmaflor), Ecuador (Guayaquil City, Orense), Brazil (Água Santa, Portuguesa-RJ, Red Bull Brasil, Velo Clube, Maricá), Peru (Mannucci, Cantolao, Grau, Cusco, Chankas), Venezuela (Portuguesa), Uruguay (Sud América, Montevideo City Torque), Argentina (Barracas Central, Riestra, Independiente Rivadavia); try other page titles for the 404s first.
 2. Quilmes name chain and the Itagüí/Águilas Doradas question as `staging_corrections`.
 3. Grounds of the R-325 clubs: coordinates (none read).
+
+## Fold (R-325, 2026-12-03)
+- `incoming/R-325/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
