@@ -1,0 +1,741 @@
+[
+  {
+    "id": "press-20261115-uefa-nations-league-2026-27-league-a-group-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-15",
+    "effective": "2026-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium",
+        "italy",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261115-uefa-nations-league-2026-27-league-a-group-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A group 1 (France, Belgium, Italy, Turkey), league phase played 2026-09-25 to 2026-11-15 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-25 20:45: Italy 0-2 Belgium, Stadio Olimpico, Rome, attendance 47,155, referee Daniel Siebert (Germany); scorers as printed: Belgium: Godts 20', Lukébakio 69' 2. 2026-09-25 20:45 (21:45 UTC+3): Turkey 0-1 France, Kocaeli Stadium, İzmit, attendance 28,205, referee Felix Zwayer (Germany); scorers as printed: France: Mbappé 54' 3. 2026-09-28 20:45: Belgium 0-1 France, King Baudouin Stadium, Brussels, attendance 40,857, referee Rade Obrenović (Slovenia); scorers as printed: France: Olise 88' 4. 2026-09-28 20:45 (21:45 UTC+3): Turkey 1-4 Italy, Centennial Atatürk Stadium, Bursa, attendance 33,891, referee Michael Oliver (England); scorers as printed: Turkey: Yılmaz 47'. Italy: Bastoni 9', Frattesi 22', Kayode 27', P. Esposito 50' 5. 2026-10-02 20:45: Belgium 3-0 Turkey, Stade Maurice Dufrasne, Liège, attendance 24,386, referee Rohit Saggi (Norway); scorers as printed: Belgium: De Bruyne 10', 60', Lukaku 76' 6. 2026-10-02 20:45: France 1-1 Italy, Stade de France, Saint-Denis, attendance 77,118, referee Jesús Gil Manzano (Spain); scorers as printed: France: Olise 55'. Italy: Bastoni 68' 7. 2026-10-05 20:45: France 4-1 Belgium, Stade de France, Saint-Denis, attendance 75,389, referee Nick Walsh (Scotland); scorers as printed: France: Doué 77', Cherki 81', Olise 88', 90+1'. Belgium: Lukébakio 35' 8. 2026-10-05 20:45: Italy 3-1 Turkey, Stadio Renato Dall'Ara, Bologna, attendance 30,040, referee Szymon Marciniak (Poland); scorers as printed: Italy: Scamacca 26', Calafiori 64', P. Esposito 87'. Turkey: Şimşir 61' 9. 2026-11-12 18:00 (20:00 UTC+3): Turkey 1-2 Belgium, Gürsel Aksel Stadium, İzmir, attendance 19,697, referee Sandro Schärer (Switzerland); scorers as printed: Turkey: Güler 20'. Belgium: De Bruyne 27', De Ketelaere 30' 10. 2026-11-12 20:45: Italy 3-1 France, San Siro, Milan, attendance 71,452, referee István Kovács (Romania); scorers as printed: Italy: P. Esposito 26', 75' (pen.), Frattesi 63'. France: Olise 10' 11. 2026-11-15 20:45: Belgium 4-1 Italy, King Baudouin Stadium, Brussels, attendance 41,842, referee Espen Eskås (Norway); scorers as printed: Belgium: De Cuyper 15', Ngoy 22', Doku 26', Moreira 80'. Italy: P. Esposito 11' 12. 2026-11-15 20:45: France 2-1 Turkey, Stade Atlantique, Bordeaux, attendance 40,033, referee Chris Kavanagh (England); scorers as printed: France: Topçu 49' (o.g.), Kroupi 80'. Turkey: Bardakcı 90' Printed final table (P W D L GF GA GD Pts): 1 France P6 W4 D1 L1 GF10 GA6 GD+4 Pts13; 2 Belgium P6 W4 D0 L2 GF12 GA7 GD+5 Pts12; 3 Italy P6 W3 D1 L2 GF12 GA10 GD+2 Pts10; 4 Turkey P6 W0 D0 L6 GF4 GA15 GD-11 Pts0. Printed final-table notes: France advance to the quarter-finals, Belgium advance to the quarter-finals, Turkey (R) relegated to League B. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-a-group-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "netherlands",
+        "greece",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-a-group-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A group 2 (Germany, Netherlands, Greece, Serbia), league phase played 2026-09-24 to 2026-11-16 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-24 20:45: Netherlands 1-1 Germany, Johan Cruyff Arena, Amsterdam, attendance 51,437, referee Alejandro Hernández Hernández (Spain); scorers as printed: Netherlands: Gakpo 90+2'. Germany: Nmecha 32' 2. 2026-09-24 20:45: Serbia 1-2 Greece, Rajko Mitić Stadium, Belgrade, attendance 5,701, referee Glenn Nyberg (Sweden); scorers as printed: Serbia: Živković 4'. Greece: Tzolis 74', Douvikas 90+5' 3. 2026-09-27 18:00: Serbia 1-2 Netherlands, Rajko Mitić Stadium, Belgrade, attendance 15,212, referee Szymon Marciniak (Poland); scorers as printed: Serbia: Jović 46'. Netherlands: Meerdink 30' (pen.), 69' 4. 2026-09-27 20:45: Germany 0-1 Greece, WWK Arena, Augsburg, attendance 28,945, referee Chris Kavanagh (England); scorers as printed: Greece: Kourbelis 74' 5. 2026-10-01 20:45: Germany 2-0 Serbia, Allianz Arena, Munich, attendance 68,121, referee Espen Eskås (Norway); scorers as printed: Germany: Bischof 39', Wirtz 61' 6. 2026-10-01 20:45 (21:45 UTC+3): Greece 2-2 Netherlands, Toumba Stadium, Thessaloniki, attendance 26,538, referee Marco Guida (Italy); scorers as printed: Greece: Ioannidis 23', Masouras 45+2'. Netherlands: Van Dijk 59', Reijnders 89' 7. 2026-10-04 20:45: Netherlands 2-1 Serbia, Philips Stadion, Eindhoven, attendance 31,387, referee Donatas Rumšas (Lithuania); scorers as printed: Netherlands: Koopmeiners 31', Zirkzee 71'. Serbia: Cvetković 35' 8. 2026-10-04 20:45 (21:45 UTC+3): Greece 0-0 Germany, Toumba Stadium, Thessaloniki, attendance 27,599, referee Clément Turpin (France); scorers as printed: none listed 9. 2026-11-13 20:45: Netherlands 7-0 Greece, Johan Cruyff Arena, Amsterdam, attendance 51,221, referee Rohit Saggi (Norway); scorers as printed: Netherlands: Summerville 6', Reijnders 12', 18', 33', J. Timber 40', 59', Malen 61' 10. 2026-11-13 20:45: Serbia 1-3 Germany, Rajko Mitić Stadium, Belgrade, attendance 2,962, referee Javier Alberola Rojas (Spain); scorers as printed: Serbia: Babić 56'. Listed also: Babić 3' (o.g.), Wirtz 14', Gruda 50' 11. 2026-11-16 20:45: Germany 5-0 Netherlands, Olympiastadion, Berlin, attendance 71,765, referee Glenn Nyberg (Sweden); scorers as printed: Germany: Scherhant 41', Wirtz 60', 71', Schlotterbeck 65', Gruda 77' 12. 2026-11-16 20:45 (21:45 UTC+2): Greece 1-0 Serbia, Panthessaliko Stadium, Volos, attendance 20,960, referee Michael Oliver (England); scorers as printed: Greece: Masouras 69' Printed final table (P W D L GF GA GD Pts): 1 Germany P6 W3 D2 L1 GF11 GA3 GD+8 Pts11; 2 Netherlands P6 W3 D2 L1 GF14 GA10 GD+4 Pts11; 3 Greece P6 W3 D2 L1 GF6 GA10 GD-4 Pts11; 4 Serbia P6 W0 D0 L6 GF4 GA12 GD-8 Pts0. Printed final-table notes: Germany and the Netherlands advance to the quarter-finals, Serbia in the relegation play-offs; Germany, the Netherlands and Greece finished level on 11 points, separated by head-to-head points (5 each, as the League A page prints); the tie-break rule is applied by the page, not recomputed here. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261115-uefa-nations-league-2026-27-league-a-group-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-15",
+    "effective": "2026-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain",
+        "croatia",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261115-uefa-nations-league-2026-27-league-a-group-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A group 3 (England, Spain, Croatia, Czech Republic), league phase played 2026-09-26 to 2026-11-15 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-26 20:45: Czech Republic 1-2 Croatia, Fortuna Arena, Prague, attendance 15,421, referee Simone Sozza (Italy); scorers as printed: Czech Republic: Karabec 54'. Croatia: Modrić 47', Marco Pašalić 77' 2. 2026-09-26 20:45 (19:45 UTC+1): England 2-3 Spain, Wembley Stadium, London, attendance 84,525, referee Davide Massa (Italy); scorers as printed: England: Gordon 36', Kane 40'. Spain: Yamal 2', Baena 60', Oyarzabal 74' 3. 2026-09-29 20:45: Czech Republic 0-2 England, Fortuna Arena, Prague, attendance 18,930, referee Halil Umut Meler (Turkey); scorers as printed: England: Gordon 47', Kane 69' 4. 2026-09-29 20:45: Spain 4-1 Croatia, Ramón Sánchez-Pizjuán Stadium, Seville, attendance 40,294, referee Serdar Gözübüyük (Netherlands); scorers as printed: Spain: Yamal 2', 63', Pubill 31', Williams 89'. Croatia: Beljo 28' 5. 2026-10-03 18:00: Croatia 0-7 England, Stadion Rujevica, Rijeka, attendance 6,342, referee Sven Jablonski (Germany); scorers as printed: England: Kane 8', 53', Bellingham 21', Gordon 39', Saka 45', 68', Rogers 87' 6. 2026-10-03 20:45: Spain 3-1 Czech Republic, Carlos Tartiere, Oviedo, attendance 28,515, referee Vassilis Fotias (Greece); scorers as printed: Spain: Yamal 6', Rodri 35', Merino 89'. Czech Republic: Sláma 69' 7. 2026-10-06 20:45: Croatia 1-2 Spain, Stadion Poljud, Split, attendance 32,690, referee Erik Lambrechts (Belgium); scorers as printed: Croatia: Perišić 17'. Spain: Merino 61', 88' 8. 2026-10-06 20:45 (19:45 UTC+1): England 3-0 Czech Republic, Wembley Stadium, London, attendance 78,864, referee Serdar Gözübüyük (Netherlands); scorers as printed: England: Coufal 27' (o.g.), Kane 40', 57' 9. 2026-11-12 20:45: Czech Republic 0-2 Spain, Stadion Letná, Prague, attendance 18,193, referee Nikola Dabanović (Montenegro); scorers as printed: Spain: Baena 39' (pen.), Pubill 90+6' 10. 2026-11-12 20:45 (19:45 UTC+0): England 2-1 Croatia, Wembley Stadium, London, attendance 80,484, referee Morten Krogh (Denmark); scorers as printed: England: Rogers 24', Kane 64' (pen.). Croatia: P. Sučić 59' 11. 2026-11-15 20:45: Croatia 2-1 Czech Republic, Opus Arena, Osijek, attendance 12,009, referee Luís Godinho (Portugal); scorers as printed: Croatia: Perišić 2', Majer 87'. Czech Republic: Hložek 84' 12. 2026-11-15 20:45: Spain 2-3 England, Metropolitano Stadium, Madrid, attendance 63,788, referee Clément Turpin (France); scorers as printed: Spain: Oyarzabal 65' (pen.), Williams 75'. England: Kane 45' (pen.), Konsa 53', White 57' Printed final table (P W D L GF GA GD Pts): 1 England P6 W5 D0 L1 GF19 GA6 GD+13 Pts15; 2 Spain P6 W5 D0 L1 GF16 GA8 GD+8 Pts15; 3 Croatia P6 W2 D0 L4 GF7 GA17 GD-10 Pts6; 4 Czech Republic P6 W0 D0 L6 GF3 GA14 GD-11 Pts0. Printed final-table notes: England and Spain advance to the quarter-finals, Croatia (3rd) in the relegation play-offs, Czech Republic (R) relegated to League B. England and Spain finished level on 15 points; the table is printed with England first and a tie-break note whose wording was not read. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261117-uefa-nations-league-2026-27-league-a-group-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-17",
+    "effective": "2026-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "norway",
+        "denmark",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261117-uefa-nations-league-2026-27-league-a-group-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A group 4 (Portugal, Norway, Denmark, Wales), league phase played 2026-09-24 to 2026-11-17 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-24 20:45: Norway 3-2 Denmark, Ullevaal Stadion, Oslo, attendance 25,002, referee Tobias Stieler (Germany); scorers as printed: Norway: Bobb 14', Haaland 18', 74'. Denmark: Damsgaard 25', Højlund 60' 2. 2026-09-24 20:45 (19:45 UTC+1): Portugal 1-0 Wales, Estádio José Alvalade, Lisbon, attendance 47,725, referee Donatas Rumšas (Lithuania); scorers as printed: Portugal: Félix 22' 3. 2026-09-27 18:00: Denmark 2-0 Wales, Parken Stadium, Copenhagen, attendance 34,588, referee Willy Delajod (France); scorers as printed: Denmark: Davies 53' (o.g.), Isaksen 66' 4. 2026-09-27 20:45: Norway 1-2 Portugal, Ullevaal Stadion, Oslo, attendance 25,953, referee François Letexier (France); scorers as printed: Norway: Haaland 51'. Portugal: Félix 17', Ramos 54' 5. 2026-10-01 20:45: Denmark 2-4 Portugal, Parken Stadium, Copenhagen, attendance 35,951, referee Mykola Balakin (Ukraine); scorers as printed: Denmark: Damsgaard 23', Højlund 53'. Portugal: Cancelo 13', Ramos 25', Vitinha 67', Félix 87' 6. 2026-10-01 20:45 (19:45 UTC+1): Wales 2-1 Norway, Cardiff City Stadium, Cardiff, attendance 32,076, referee Alejandro Hernández Hernández (Spain); scorers as printed: Wales: James 38', Williams 48'. Norway: Bobb 11' 7. 2026-10-04 20:45 (19:45 UTC+1): Portugal 2-1 Norway, Estádio do Dragão, Porto, attendance 48,832, referee Maurizio Mariani (Italy); scorers as printed: Portugal: Cancelo 38', Ramos 79'. Norway: Ajer 36' 8. 2026-10-04 20:45 (19:45 UTC+1): Wales 0-1 Denmark, Cardiff City Stadium, Cardiff, attendance 25,108, referee Irfan Peljto (Bosnia and Herzegovina); scorers as printed: Denmark: Højlund 75' (pen.) 9. 2026-11-14 18:00: Norway 3-1 Wales, Ullevaal Stadion, Oslo, attendance 25,317, referee Oleksiy Derevinskyi (Ukraine); scorers as printed: Norway: Nusa 59', Schjelderup 68', Haaland 88' (pen.). Wales: Brooks 79' 10. 2026-11-14 20:45 (19:45 UTC+0): Portugal 1-4 Denmark, Estádio Municipal de Braga, Braga, attendance 24,879, referee Rade Obrenović (Slovenia); scorers as printed: Portugal: B. Silva 90+3'. Denmark: Højbjerg 43' (pen.), Højlund 50', 57', Andersen 75' 11. 2026-11-17 20:45: Denmark 2-3 Norway, Parken Stadium, Copenhagen, attendance 36,047, referee Halil Umut Meler (Turkey); scorers as printed: Denmark: Højlund 11', Højbjerg 14'. Norway: Haaland 37', 90+6' (pen.), Ødegaard 83' 12. 2026-11-17 20:45 (19:45 UTC+0): Wales 2-3 Portugal, Cardiff City Stadium, Cardiff, attendance 32,682, referee Sven Jablonski (Germany); scorers as printed: Wales: Brooks 13', Thomas 40'. Portugal: Fernandes 11', Neto 43', Forbs 70' Printed final table (P W D L GF GA GD Pts): 1 Portugal P6 W5 D0 L1 GF13 GA10 GD+3 Pts15; 2 Norway P6 W3 D0 L3 GF12 GA11 GD+1 Pts9; 3 Denmark P6 W3 D0 L3 GF13 GA11 GD+2 Pts9; 4 Wales P6 W1 D0 L5 GF5 GA11 GD-6 Pts3. Printed final-table notes: Portugal advance to the quarter-finals; Norway above Denmark on head-to-head points (Norway 6, Denmark 0) with both on 9; Norway advance to the quarter-finals (League A main page); Denmark and Wales in the relegation play-offs (as the group page prints them). Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-b-group-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "slovenia",
+        "scotland",
+        "north-macedonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-b-group-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B group 1 (Switzerland, Slovenia, Scotland, North Macedonia), league phase played 2026-09-26 to 2026-11-16 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-26 15:00: Slovenia 0-0 Scotland, Stožice Stadium, Ljubljana, attendance 12,182, referee Horațiu Feșnic (Romania); scorers as printed: none 2. 2026-09-26 20:45: North Macedonia 0-3 Switzerland, Toše Proeski Arena, Skopje, attendance 11,474, referee Daniel Schlager (Germany); scorers as printed: Freuler 22'; Amdouni 41', 74' 3. 2026-09-29 20:45: Slovenia 2-0 North Macedonia, Stožice Stadium, Ljubljana, attendance 10,246, referee Andrea Colombo (Italy); scorers as printed: Lovrić 55'; Matko 82' 4. 2026-09-29 20:45 (19:45 UTC+1): Scotland 0-3 Switzerland, Hampden Park, Glasgow, attendance 41,028, referee Nenad Minaković (Serbia); scorers as printed: Rodriguez 12'; Elvedi 55'; Amdouni 82' 5. 2026-10-03 20:45: North Macedonia 0-2 Scotland, Toše Proeski Arena, Skopje, attendance 8,256, referee François Letexier (France); scorers as printed: Bowie 7'; McGinn 70' (pen.) 6. 2026-10-03 20:45: Switzerland 2-1 Slovenia, Thermoplan Arena, Lucerne, attendance 15,240, referee Ivan Kružliak (Slovakia); scorers as printed: Janža 10' (o.g.); Ndoye 38'; Vipotnik 2' 7. 2026-10-06 20:45: Switzerland 3-0 North Macedonia, Thermoplan Arena, Lucerne, attendance 15,730, referee Edgars Maļcevs (Latvia); scorers as printed: Rieder 43'; Manzambi 73'; Ndoye 81' 8. 2026-10-06 20:45 (19:45 UTC+1): Scotland 1-2 Slovenia, Hampden Park, Glasgow, attendance 34,466, referee José María Sánchez Martínez (Spain); scorers as printed: Christie 31'; Matko 56'; Šturm 71' 9. 2026-11-13 20:45: Slovenia 0-0 Switzerland, Ljudski vrt, Maribor, attendance 10,500, referee Jasper Vergoote (Belgium); scorers as printed: none 10. 2026-11-13 20:45 (19:45 UTC+0): Scotland 2-1 North Macedonia, Hampden Park, Glasgow, attendance 41,585, referee Michal Očenáš (Slovakia); scorers as printed: McGinn 54', 74' (pen.); Rastoder 57' 11. 2026-11-16 20:45: North Macedonia 0-3 Slovenia, Toše Proeski Arena, Skopje, attendance 1,875, referee Serdar Gözübüyük (Netherlands); scorers as printed: Šturm 29', 90+1'; Zec 66' 12. 2026-11-16 20:45: Switzerland 4-0 Scotland, Sitterstadion, St. Gallen, attendance 17,742, referee Danny Makkelie (Netherlands); scorers as printed: Ferguson 22' (o.g.); Boteli 47'; Sanches 51'; Amdouni 89' Printed final table (P W D L GF GA GD Pts): 1 Switzerland P6 W5 D1 L0 GF15 GA1 GD+14 Pts16; 2 Slovenia P6 W3 D2 L1 GF8 GA3 GD+5 Pts11; 3 Scotland P6 W2 D1 L3 GF5 GA10 GD-5 Pts7; 4 North Macedonia P6 W0 D0 L6 GF1 GA15 GD-14 Pts0. Printed final-table notes: Switzerland (P) promoted to League A; Slovenia to the promotion play-offs; North Macedonia to the relegation play-offs. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261117-uefa-nations-league-2026-27-league-b-group-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-17",
+    "effective": "2026-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "hungary",
+        "ukraine",
+        "georgia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261117-uefa-nations-league-2026-27-league-b-group-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B group 2 (Northern Ireland, Hungary, Ukraine, Georgia), league phase played 2026-09-25 to 2026-11-17 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-25 18:00 (20:00 UTC+4): Georgia 0-1 Northern Ireland, Boris Paichadze Dinamo Arena, Tbilisi, attendance 7,470, referee Orel Grinfeld (Israel); scorers as printed: S. Charles 90+9' 2. 2026-09-25 20:45: Hungary 0-1 Ukraine, Puskás Aréna, Budapest, attendance 56,796, referee Jarred Gillett (England); scorers as printed: Sikan 42' 3. 2026-09-28 18:00 (20:00 UTC+4): Georgia 0-0 Ukraine, Boris Paichadze Dinamo Arena, Tbilisi, attendance 43,382, referee Aliyar Aghayev (Azerbaijan); scorers as printed: none 4. 2026-09-28 20:45 (19:45 UTC+1): Northern Ireland 0-0 Hungary, Windsor Park, Belfast, attendance 18,082, referee Ricardo de Burgos Bengoetxea (Spain); scorers as printed: none 5. 2026-10-02 20:45: Hungary 1-0 Georgia, Puskás Aréna, Budapest, attendance 52,870, referee Srđan Jovanović (Serbia); scorers as printed: Kerkez 35' 6. 2026-10-02 20:45: Ukraine 0-3 Northern Ireland, Anton Malatinský Stadium, Trnava (Slovakia), attendance 7,080, referee Jasper Vergoote (Belgium); scorers as printed: Brown 9', 61'; Price 22' 7. 2026-10-05 20:45: Ukraine 1-2 Hungary, Anton Malatinský Stadium, Trnava (Slovakia), attendance 7,910, referee Igor Pajač (Croatia); scorers as printed: Yaremchuk 83'; M. Tóth 52'; Csinger 85' 8. 2026-10-05 20:45 (19:45 UTC+1): Northern Ireland 0-0 Georgia, Windsor Park, Belfast, attendance 18,140, referee Sebastian Gishamer (Austria); scorers as printed: none 9. 2026-11-14 18:00 (21:00 UTC+4): Georgia 0-2 Hungary, Mikheil Meskhi Stadium, Tbilisi, attendance 19,187, referee Ondřej Berka (Czech Republic); scorers as printed: Dvali 73' (o.g.); Varga 85' 10. 2026-11-14 20:45 (19:45 UTC+0): Northern Ireland 1-0 Ukraine, Windsor Park, Belfast, attendance 18,225, referee François Letexier (France); scorers as printed: Devlin 68' 11. 2026-11-17 20:45: Hungary 1-1 Northern Ireland, Puskás Aréna, Budapest, attendance 55,276, referee Marco Guida (Italy); scorers as printed: Varga 35'; Devenny 65' 12. 2026-11-17 20:45: Ukraine 1-0 Georgia, Košická futbalová aréna, Košice (Slovakia), attendance 5,400, referee Martin Matoša (Slovenia); scorers as printed: Sikan 1' Printed final table (P W D L GF GA GD Pts): 1 Northern Ireland P6 W3 D3 L0 GF6 GA1 GD+5 Pts12; 2 Hungary P6 W3 D2 L1 GF6 GA3 GD+3 Pts11; 3 Ukraine P6 W2 D1 L3 GF3 GA6 GD-3 Pts7; 4 Georgia P6 W0 D2 L4 GF0 GA5 GD-5 Pts2. Printed final-table notes: Northern Ireland (P) promoted to League A; Hungary to the promotion play-offs; Georgia to the relegation play-offs. The home matches of Ukraine were played in Slovakia (Trnava and Košice) as the venues are printed. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261117-uefa-nations-league-2026-27-league-b-group-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-17",
+    "effective": "2026-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "ireland",
+        "kosovo",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261117-uefa-nations-league-2026-27-league-b-group-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B group 3 (Austria, Republic of Ireland, Kosovo, Israel), league phase played 2026-09-24 to 2026-11-17 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-24 20:45: Austria 3-1 Israel, Raiffeisen Arena, Linz, attendance 15,200, referee Georgi Kabakov (Bulgaria); scorers as printed: Austria: Schmid 43' (pen.), Mwene 90', Kalajdžić 90+3'. Israel: Abu Farchi 55' 2. 2026-09-24 20:45: Kosovo 1-0 Republic of Ireland, Fadil Vokrri Stadium, Pristina, attendance 12,627, referee Lawrence Visser (Belgium); scorers as printed: Kosovo: Muriqi 83' 3. 2026-09-27 18:00: Austria 3-1 Kosovo, Ernst-Happel-Stadion, Vienna, attendance 47,000, referee Nick Walsh (Scotland); scorers as printed: Austria: Affengruber 23', Adamu 45+2', Chukwuemeka 61'. Kosovo: Zhegrova 83' (pen.) 4. 2026-09-27 20:45: Israel 0-3 Republic of Ireland, Nagyerdei Stadion, Debrecen (Hungary), attendance 319, referee Harm Osmers (Germany); scorers as printed: Ireland: Parrott 13', Idah 16', Moylan 25' 5. 2026-10-01 20:45: Israel 0-0 Kosovo, Nagyerdei Stadion, Debrecen (Hungary), attendance 440, referee Radu Petrescu (Romania); scorers as printed: none listed 6. 2026-10-01 20:45 (19:45 UTC+1): Republic of Ireland 2-2 Austria, Aviva Stadium, Dublin, attendance 45,784, referee Allard Lindhout (Netherlands); scorers as printed: Ireland: Parrott 12', 45' (pen.). Austria: Prass 71', Gregoritsch 77' 7. 2026-10-04 18:00: Kosovo 1-1 Austria, Fadil Vokrri Stadium, Pristina, attendance 12,567, referee António Nobre (Portugal); scorers as printed: Kosovo: Asllani 70'. Austria: Lang 85' 8. 2026-10-04 20:45: Republic of Ireland 1-1 Israel, TSC Arena, Bačka Topola (Serbia), attendance printed 0, referee Juan Martínez Munuera (Spain); scorers as printed: Ireland: Parrott 39' (pen.). Israel: D. Peretz 47' 9. 2026-11-14 15:00: Kosovo 0-0 Israel, Fadil Vokrri Stadium, Pristina, attendance 12,426, referee Ivan Kružliak (Slovakia); scorers as printed: none listed 10. 2026-11-14 20:45: Austria 1-0 Republic of Ireland, Raiffeisen Arena, Linz, attendance 16,700, referee Irfan Peljto (Bosnia and Herzegovina); scorers as printed: Austria: Kalajdžić 79' 11. 2026-11-17 20:45: Israel 1-1 Austria, Nagyerdei Stadion, Debrecen (Hungary), attendance 510, referee Davide Massa (Italy); scorers as printed: Israel: Do. Peretz 36'. Austria: Kalajdžić 62' 12. 2026-11-17 20:45 (19:45 UTC+0): Republic of Ireland 3-0 Kosovo, Aviva Stadium, Dublin, attendance 50,381, referee Edgars Maļcevs (Latvia); scorers as printed: Ireland: Parrott 28' (pen.), 50' (pen.), Moylan 75' Printed final table (P W D L GF GA GD Pts): 1 Austria P6 W3 D3 L0 GF11 GA6 GD+5 Pts12; 2 Republic of Ireland P6 W2 D2 L2 GF9 GA5 GD+4 Pts8; 3 Kosovo P6 W1 D3 L2 GF3 GA7 GD-4 Pts6; 4 Israel P6 W0 D4 L2 GF3 GA8 GD-5 Pts4. Printed final-table notes: Austria (P) promoted to League A; Republic of Ireland to the promotion play-offs; Israel to the relegation play-offs. Israel home matches were played at neutral venues (Debrecen in Hungary) and Republic of Ireland v Israel (4 October 2026) was played at the TSC Arena, Bačka Topola (Serbia) behind closed doors at the Football Association of Ireland's request for safety reasons, as printed. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261117-uefa-nations-league-2026-27-league-b-group-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-17",
+    "effective": "2026-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "bosnia-and-herzegovina",
+        "poland",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261117-uefa-nations-league-2026-27-league-b-group-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B group 4 (Sweden, Bosnia and Herzegovina, Poland, Romania), league phase played 2026-09-25 to 2026-11-17 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-25 20:45: Poland 0-0 Bosnia and Herzegovina, Stadion Narodowy, Warsaw, attendance 46,775, referee Anastasios Papapetrou (Greece); scorers as printed: none listed 2. 2026-09-25 20:45: Sweden 2-1 Romania, Nationalarenan, Solna, attendance 31,882, referee Ondřej Berka (Czech Republic); scorers as printed: Isak 20'; Gyökeres 43'; Man 29' 3. 2026-09-28 20:45: Sweden 3-1 Poland, Nationalarenan, Solna, attendance 24,637, referee Javier Alberola Rojas (Spain); scorers as printed: Nygren 8'; Ayari 64'; Gyökeres 72'; Szymański 43' 4. 2026-09-28 20:45 (21:45 UTC+3): Romania 2-4 Bosnia and Herzegovina, Arena Națională, Bucharest, attendance printed 0, referee Luis Godinho (Portugal); scorers as printed: Bîrligea 28'; Cicâldău 62'; Gigović 12'; Muharemović 19'; Tabaković 40'; Mahmić 55' (behind closed doors) 5. 2026-10-02 20:45: Bosnia and Herzegovina 1-1 Sweden, Bilino Polje Stadium, Zenica, attendance 11,700, referee Oleksii Derevinskyi (Ukraine); scorers as printed: Alajbegović 80'; Gyökeres 61' 6. 2026-10-02 20:45: Poland 6-0 Romania, Stadion Narodowy, Warsaw, attendance 51,054, referee Urs Schnyder (Switzerland); scorers as printed: Lewandowski 24' (pen.), 47', 86'; Ghiță 49' (o.g.); Zieliński 62'; Bednarek 66' 7. 2026-10-05 20:45: Bosnia and Herzegovina 1-0 Poland, Bilino Polje Stadium, Zenica, attendance 11,700, referee Jérémie Pignard (France); scorers as printed: Bašić 84' (pen.) 8. 2026-10-05 20:45 (21:45 UTC+3): Romania 0-1 Sweden, Arena Națională, Bucharest, attendance 49,426, referee Elchin Masiyev (Azerbaijan); scorers as printed: Gyökeres 13' 9. 2026-11-14 20:45: Sweden 3-2 Bosnia and Herzegovina, Nationalarenan, Solna, attendance 51,049, referee Simone Sozza (Italy); scorers as printed: Svensson 5'; Gyökeres 11' (pen.), 45+2' (pen.); Gigović 47'; Kolašinac 62' 10. 2026-11-14 20:45 (21:45 UTC+2): Romania 2-1 Poland, Arena Națională, Bucharest, attendance 45,827, referee Sebastian Gishamer (Austria); scorers as printed: Cicâldău 68'; Man 72'; Reguła 82' 11. 2026-11-17 20:45: Bosnia and Herzegovina 2-1 Romania, Bilino Polje Stadium, Zenica, attendance 11,460, referee José María Sánchez Martínez (Spain); scorers as printed: Tahirović 44'; Bajraktarević 82' (o.g.); Birligea 6' 12. 2026-11-17 20:45: Poland 1-1 Sweden, Wrocław Stadium, Wrocław, attendance 38,516, referee Felix Zwayer (Germany); scorers as printed: Benedyczak 16'; Larsson 24' Printed final table (P W D L GF GA GD Pts): 1 Sweden P6 W4 D2 L0 GF11 GA6 GD+5 Pts14; 2 Bosnia and Herzegovina P6 W3 D2 L1 GF10 GA7 GD+3 Pts11; 3 Poland P6 W1 D2 L3 GF9 GA7 GD+2 Pts5; 4 Romania P6 W1 D0 L5 GF6 GA16 GD-10 Pts3. Printed final-table notes: Sweden (P) promoted to League A; Bosnia and Herzegovina to the promotion play-offs; Romania to the relegation play-offs. Romania v Bosnia and Herzegovina (28 September 2026) was played behind closed doors (attendance printed 0). Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261115-uefa-nations-league-2026-27-league-c-group-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-15",
+    "effective": "2026-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "belarus",
+        "finland",
+        "san-marino"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261115-uefa-nations-league-2026-27-league-c-group-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_C",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League C group 1 (Albania, Belarus, Finland, San Marino), league phase played 2026-09-26 to 2026-11-15 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-26 18:00: San Marino 0-7 Finland, San Marino Stadium, Serravalle, attendance 1,148, referee Nathan Verboomen (Belgium); scorers as printed: Pohjanpalo 5', 79', 88' (pen.); Svanbäck 14'; Källman 33'; Walta 50', 55' 2. 2026-09-26 20:45: Albania 2-0 Belarus, Arena Kombëtare, Tirana, attendance 18,150, referee Sam Barrott (England); scorers as printed: Asllani 34' (pen.); Muçi 45+2' 3. 2026-09-29 18:00 (19:00 UTC+3): Finland 0-0 Belarus, Helsinki Olympic Stadium, Helsinki, attendance 7,262, referee Nikola Dabanović (Montenegro); scorers as printed: none 4. 2026-09-29 20:45: San Marino 0-3 Albania, San Marino Stadium, Serravalle, attendance 3,402, referee Mihály Káprály (Hungary); scorers as printed: Mehmeti 21'; Uzuni 27'; Manaj 65' 5. 2026-10-03 15:00 (16:00 UTC+3): Finland 2-1 Albania, Helsinki Olympic Stadium, Helsinki, attendance 24,885, referee Rob Hennessy (Republic of Ireland); scorers as printed: Walta 26', 71'; Manaj 4' 6. 2026-10-03 18:00: Belarus 4-0 San Marino, Illovszky Rudolf Stadion, Budapest (Hungary), attendance printed 0, referee Alexandros Tsakalidis (Greece); scorers as printed: Kontsevoy 46', 88'; Shumansky 65'; Ebong 68' 7. 2026-10-06 20:45: Albania 2-1 San Marino, Arena Kombëtare, Tirana, attendance 16,240, referee Mehmet Türkmen (Turkey); scorers as printed: Asllani 11', 90+3' (pen.); Lazzari 66' 8. 2026-10-06 20:45: Belarus 1-0 Finland, Illovszky Rudolf Stadion, Budapest (Hungary), attendance printed 0, referee Sascha Stegemann (Germany); scorers as printed: Shumansky 1' 9. 2026-11-12 20:45: Albania 2-0 Finland, Arena Kombëtare, Tirana, attendance 20,942, referee João Pinheiro (Portugal); scorers as printed: Muçi 35'; Manaj 50' 10. 2026-11-12 20:45: San Marino 0-2 Belarus, San Marino Stadium, Serravalle, attendance 365, referee Goga Kikacheishvili (Georgia); scorers as printed: Gomanov 13'; Kontesvoy 17' 11. 2026-11-15 18:00: Belarus 0-2 Albania, Illovszky Rudolf Stadion, Budapest (Hungary), attendance printed 0, referee Igor Pajač (Croatia); scorers as printed: Manaj 28'; Hysaj 57' 12. 2026-11-15 18:00 (19:00 UTC+2): Finland 7-2 San Marino, Töölö Football Stadium, Helsinki, attendance 7,153, referee Georgi Kabakov (Bulgaria); scorers as printed: Svanbäck 8', 20', 78'; Walta 17'; Pohjanpalo 36', 42'; Håkans 70'; Nanni 26' (pen.), 76' Printed final table (P W D L GF GA GD Pts): 1 Albania P6 W5 D0 L1 GF12 GA3 GD+9 Pts15; 2 Belarus P6 W3 D1 L2 GF7 GA4 GD+3 Pts10; 3 Finland P6 W3 D1 L2 GF16 GA6 GD+10 Pts10; 4 San Marino P6 W0 D0 L6 GF3 GA25 GD-22 Pts0. Printed final-table notes: Albania (P) promoted to League B; Belarus above Finland on head-to-head points (Belarus 4, Finland 1) after both finished on 10, Belarus to the promotion play-offs. Belarus home matches were played in Budapest (Illovszky Rudolf Stadion) behind closed doors (attendance printed 0). Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261115-uefa-nations-league-2026-27-league-c-group-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-15",
+    "effective": "2026-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "montenegro",
+        "cyprus",
+        "armenia",
+        "latvia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261115-uefa-nations-league-2026-27-league-c-group-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_C",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League C group 2 (Montenegro, Cyprus, Armenia, Latvia), league phase played 2026-09-25 to 2026-11-15 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-25 18:00 (20:00 UTC+4): Armenia 2-0 Latvia, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 11,093, referee Martin Matoša (Slovenia); scorers as printed: Arutyunyan 31'; Garibyan 75' 2. 2026-09-25 20:45: Montenegro 2-1 Cyprus, Podgorica City Stadium, Podgorica, attendance 6,726, referee Daniele Chiffi (Italy); scorers as printed: Krstović 66' (pen.); Osmajić 86'; Edwards 55' 3. 2026-09-28 18:00 (19:00 UTC+3): Latvia 0-0 Cyprus, Skonto Stadium, Riga, attendance 6,069, referee Michal Očenáš (Slovakia); scorers as printed: none 4. 2026-09-28 18:00 (20:00 UTC+4): Armenia 2-3 Montenegro, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 11,400, referee José Luis Munuera Montero (Spain); scorers as printed: Serobyan 34'; Spertsyan 65'; Piloyan 20' (o.g.); Krstović 38'; Latković 89' 5. 2026-10-02 18:00 (19:00 UTC+3): Cyprus 2-0 Armenia, GSP Stadium, Nicosia, attendance 3,456, referee Mohammad Al-Emara (Finland); scorers as printed: Konomis 19'; Kakoullis 31' 6. 2026-10-02 18:00 (19:00 UTC+3): Latvia 1-2 Montenegro, Skonto Stadium, Riga, attendance 6,149, referee Radoslav Gidzhenov (Bulgaria); scorers as printed: Strods 82'; Adžić 3', 56' 7. 2026-10-05 18:00 (19:00 UTC+3): Cyprus 2-1 Latvia, GSP Stadium, Nicosia, attendance 2,354, referee Giorgi Kruashvili (Georgia); scorers as printed: Kosti 70'; Edwards 90+4'; Dašķevičs 57' 8. 2026-10-05 20:45: Montenegro 0-0 Armenia, Podgorica City Stadium, Podgorica, attendance 9,700, referee Manfredas Lukjančukas (Lithuania); scorers as printed: none 9. 2026-11-12 18:00 (21:00 UTC+4): Armenia 1-1 Cyprus, Vazgen Sargsyan Republican Stadium, Yerevan, attendance 7,000, referee Orel Grinfeld (Israel); scorers as printed: Garibyan 58'; Pikis 9' 10. 2026-11-12 20:45: Montenegro 2-1 Latvia, Podgorica City Stadium, Podgorica, attendance 5,799, referee Jérôme Brisard (France); scorers as printed: Krstović 70'; Maraš 90+1'; Meļņiks 72' 11. 2026-11-15 15:00 (16:00 UTC+2): Cyprus 1-4 Montenegro, Alphamega Stadium, Limassol, attendance 5,695, referee Sander van der Eijk (Netherlands); scorers as printed: Pittas 52' (pen.); Osmajić 5'; Vukotić 58'; Krstović 67', 83' 12. 2026-11-15 15:00 (16:00 UTC+2): Latvia 0-0 Armenia, Skonto Stadium, Riga, attendance 5,355, referee Vasilios Fotias (Greece); scorers as printed: none Printed final table (P W D L GF GA GD Pts): 1 Montenegro P6 W5 D1 L0 GF13 GA6 GD+7 Pts16; 2 Cyprus P6 W2 D2 L2 GF7 GA8 GD-1 Pts8; 3 Armenia P6 W1 D3 L2 GF5 GA6 GD-1 Pts6; 4 Latvia P6 W0 D2 L4 GF3 GA8 GD-5 Pts2. Printed final-table notes: Montenegro (P) promoted to League B; Cyprus to the promotion play-offs. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-c-group-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia",
+        "moldova",
+        "kazakhstan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-c-group-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_C",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League C group 3 (Slovakia, Faroe Islands, Moldova, Kazakhstan), league phase played 2026-09-26 to 2026-11-16 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-26 18:00 (17:00 UTC+1): Faroe Islands 1-1 Kazakhstan, Tórsvøllur, Tórshavn, attendance 2,458, referee Ishmael Barbara (Malta); scorers as printed: Samuelsen 14'; Yerlanov 26' 2. 2026-09-26 20:45: Slovakia 2-0 Moldova, Tatran Stadium, Prešov, attendance 6,003, referee Juxhin Xhaja (Albania); scorers as printed: Schranz 32'; Duda 40' (pen.) 3. 2026-09-29 18:00 (19:00 UTC+3): Moldova 1-1 Faroe Islands, Zimbru Stadium, Chișinău, attendance 4,542, referee Julian Weinberger (Austria); scorers as printed: Perciun 66'; Davidsen 27' (pen.) 4. 2026-09-29 20:45: Slovakia 2-1 Kazakhstan, Košická futbalová aréna, Košice, attendance 9,109, referee Patrik Kolarić (Croatia); scorers as printed: L. Sauer 26'; Hancko 82'; Karimov 35' 5. 2026-10-02 16:00 (19:00 UTC+5): Kazakhstan 1-2 Moldova, Astana Arena, Astana, attendance 20,119, referee Marian Barbu (Romania); scorers as printed: Alip 64'; Cleșcenco 45+1'; Popescu 50' 6. 2026-10-02 20:45 (19:45 UTC+1): Faroe Islands 1-1 Slovakia, Tórsvøllur, Tórshavn, attendance 2,853, referee Mohammed Al-Hakim (Sweden); scorers as printed: Justinussen 66'; Vatnhamar 38' (o.g.) 7. 2026-10-06 16:00 (19:00 UTC+5): Kazakhstan 2-2 Faroe Islands, Astana Arena, Astana, attendance 10,315, referee Kristo Tohver (Estonia); scorers as printed: Knudsen 22'; Malyi 68'; Turi 63'; Alip 76' 8. 2026-10-06 20:45 (21:45 UTC+3): Moldova 0-4 Slovakia, Zimbru Stadium, Chișinău, attendance 5,942, referee Yigal Frid (Israel); scorers as printed: Strelec 8'; Suslov 44'; Hancko 60'; Haraslín 75' 9. 2026-11-13 18:00 (19:00 UTC+2): Moldova 2-1 Kazakhstan, Zimbru Stadium, Chișinău, attendance 6,783, referee Andrea Colombo (Italy); scorers as printed: Moldova: Popescu 39', 77'. Kazakhstan: Chesnokov 51' 10. 2026-11-13 20:45: Slovakia 2-2 Faroe Islands, Košická futbalová aréna, Košice, attendance 11,013, referee Mohammad Al-Emara (Finland); scorers as printed: Slovakia: Prekop 17', Haraslín 74'. Faroe Islands: Davidsen 30' (pen.), Samuelsen 47' 11. 2026-11-16 16:00 (15:00 UTC+0): Faroe Islands 1-0 Moldova, Tórsvøllur, Tórshavn, attendance 4,167, referee Enea Jorgji (Albania); scorers as printed: Faroe Islands: Samuelsen 24' 12. 2026-11-16 16:00 (20:00 UTC+5): Kazakhstan 2-2 Slovakia, Astana Arena, Astana, attendance 13,877, referee Aliyar Aghayev (Azerbaijan); scorers as printed: Kazakhstan: Chesnokov 29', Vorogovskiy 65'. Slovakia: Boženík 56', Kaprálik 90+5' Printed final table (P W D L GF GA GD Pts): 1 Slovakia P6 W3 D3 L0 GF13 GA6 GD+7 Pts12; 2 Faroe Islands P6 W1 D5 L0 GF8 GA7 GD+1 Pts8; 3 Moldova P6 W2 D1 L3 GF5 GA10 GD-5 Pts7; 4 Kazakhstan P6 W0 D3 L3 GF8 GA11 GD-3 Pts3. Printed final-table notes: Slovakia (P) promoted to League B; Faroe Islands to the promotion play-offs. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-c-group-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iceland",
+        "estonia",
+        "bulgaria",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-c-group-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_C",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League C group 4 (Iceland, Estonia, Bulgaria, Luxembourg), league phase played 2026-09-26 to 2026-11-16 (all 12 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-26 18:00 (16:00 UTC+0): Iceland 1-1 Estonia, Laugardalsvöllur, Reykjavík, attendance 5,320, referee Miloš Milanović (Serbia); scorers as printed: Iceland: Guðjohnsen 45'. Estonia: Paskotši 64' 2. 2026-09-26 18:00 (19:00 UTC+3): Bulgaria 1-2 Luxembourg, Hristo Botev Stadium, Plovdiv, attendance 4,300, referee Sander van der Eijk (Netherlands); scorers as printed: Bulgaria: Chandarov 18'. Luxembourg: Barreiro 37', V. Thill 65' 3. 2026-09-29 20:45: Luxembourg 0-3 Iceland, Stade de Luxembourg, Luxembourg City, attendance 8,879, referee Enea Jorgji (Albania); scorers as printed: Iceland: Guðjohnsen 13', Óskarsson 39', Pálsson 73' 4. 2026-09-29 20:45 (21:45 UTC+3): Bulgaria 0-0 Estonia, Hristo Botev Stadium, Plovdiv, attendance 960, referee Goga Kikacheishvili (Georgia); scorers as printed: none listed 5. 2026-10-03 18:00 (16:00 UTC+0): Iceland 3-0 Bulgaria, Laugardalsvöllur, Reykjavík, attendance 5,069, referee Balázs Berke (Hungary); scorers as printed: Iceland: Óskarsson 37', 60'; Ellertsson 90' 6. 2026-10-03 18:00 (19:00 UTC+3): Estonia 1-0 Luxembourg, Lilleküla Stadium, Tallinn, attendance 7,211, referee Paweł Raczkowski (Poland); scorers as printed: Estonia: Peetson 5' 7. 2026-10-06 20:45: Luxembourg 0-2 Bulgaria, Stade de Luxembourg, Luxembourg City, attendance 8,027, referee Andris Treimanis (Latvia); scorers as printed: Bulgaria: Balov 19', Iliev 34' 8. 2026-10-06 20:45 (21:45 UTC+3): Estonia 0-0 Iceland, Lilleküla Stadium, Tallinn, attendance 5,987, referee David Dickinson (Scotland); scorers as printed: none listed 9. 2026-11-13 20:45: Luxembourg 0-1 Estonia, Stade de Luxembourg, Luxembourg City, attendance 9,214, referee Ishmael Barbara (Malta); scorers as printed: Estonia: Paskotši 42' 10. 2026-11-13 20:45 (21:45 UTC+2): Bulgaria 0-5 Iceland, Hristo Botev Stadium, Plovdiv, attendance 1,150, referee Florian Badstübner (Germany); scorers as printed: Iceland: Guðjohnsen 17' (pen.), 68', 79'; Óskarsson 21'; Tsenov 52' (own goal) 11. 2026-11-16 18:00 (17:00 UTC+0): Iceland 3-0 Luxembourg, Laugardalsvöllur, Reykjavík, attendance 2,644, referee Marian Barbu (Romania); scorers as printed: Iceland: Willumsson 25', Guðjohnsen 37' (pen.), Ellertsson 50' 12. 2026-11-16 18:00 (19:00 UTC+2): Estonia 2-1 Bulgaria, Lilleküla Stadium, Tallinn, attendance 8,006, referee Nenad Minaković (Serbia); scorers as printed: Estonia: Kristal 8', Palumets 60'. Bulgaria: Kovachev 45+1' Printed final table (P W D L GF GA GD Pts): 1 Iceland P6 W4 D2 L0 GF15 GA1 GD+14 Pts14; 2 Estonia P6 W3 D3 L0 GF5 GA2 GD+3 Pts12; 3 Bulgaria P6 W1 D1 L4 GF4 GA12 GD-8 Pts4; 4 Luxembourg P6 W1 D0 L5 GF2 GA11 GD-9 Pts3. Printed final-table notes: Iceland (P) promoted to League B; Estonia to the promotion play-offs. Table checked in code against the 12 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-d-group-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malta",
+        "andorra"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-d-group-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_D",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League D group 1 (Malta, Andorra, Gibraltar), league phase played 2026-09-24 to 2026-11-16 (all 6 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-24 18:00: Andorra 1-2 Malta, Estadi de la FAF, Encamp, attendance 905, referee Joey Kooij (Netherlands); scorers as printed: Andorra: López 17'. Malta: Cardona 36', Teuma 81' 2. 2026-09-27 18:00: Gibraltar 0-0 Andorra, Europa Sports Park, Gibraltar, attendance 1,382, referee Genc Nuza (Kosovo); scorers as printed: none listed 3. 2026-10-01 20:45: Malta 1-1 Gibraltar, National Stadium, Ta' Qali, attendance 4,090, referee Antoni Bandić (Bosnia and Herzegovina); scorers as printed: Mbong 53'; Scanlon 61' 4. 2026-10-04 18:00: Malta 1-0 Andorra, National Stadium, Ta' Qali, attendance 5,894, referee Mikkel Redder (Denmark); scorers as printed: Teuma 49' 5. 2026-11-13 20:45: Andorra 2-0 Gibraltar, Estadi de la FAF, Encamp, attendance 710, referee Rob Hennessy (Republic of Ireland); scorers as printed: López 24'; Rosas 35' 6. 2026-11-16 20:45: Gibraltar 1-1 Malta, Europa Sports Park, Gibraltar, attendance 1,095, referee Balázs Berke (Hungary); scorers as printed: Richards 81'; Shaw 19' Printed final table (P W D L GF GA GD Pts): 1 Malta P4 W2 D2 L0 GF5 GA3 GD+2 Pts8; 2 Andorra P4 W1 D1 L2 GF3 GA3 GD+0 Pts4; 3 Gibraltar P4 W0 D3 L1 GF2 GA4 GD-2 Pts3. Three-team group (4 matches each): Malta, Andorra and Gibraltar are each marked (P) in the table as printed; Malta first on 8 points. Table checked in code against the 6 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261116-uefa-nations-league-2026-27-league-d-group-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-16",
+    "effective": "2026-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "azerbaijan",
+        "lithuania",
+        "liechtenstein"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261116-uefa-nations-league-2026-27-league-d-group-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_D",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League D group 2 (Azerbaijan, Lithuania, Liechtenstein), league phase played 2026-09-24 to 2026-11-16 (all 6 matches played; the page prints 'All statistics correct as of 17 November 2026' and shows the quarter-finals and play-offs, March 2027, as not yet played). Matches in date order, times as printed (CET/CEST, local time or UTC offset in brackets where printed), score home team first: 1. 2026-09-24 20:45: Liechtenstein 0-2 Lithuania, Rheinpark Stadion, Vaduz, attendance 1,055, referee Ante Čulina (Croatia); scorers as printed: Michelbrink 53'; Dolžnikov 66' 2. 2026-09-27 15:00 (16:00 UTC+3): Lithuania 1-1 Azerbaijan, Darius and Girėnas Stadium, Kaunas, attendance 7,539, referee Menelaos Antoniou (Cyprus); scorers as printed: Kučys 9' (pen.); Emreli 14' 3. 2026-10-01 18:00 (20:00 UTC+4): Azerbaijan 0-0 Liechtenstein, Tofiq Bahramov Republican Stadium, Baku, attendance 4,200, referee Christian-Petru Ciochirca (Austria); scorers as printed: none listed 4. 2026-10-04 15:00 (17:00 UTC+4): Azerbaijan 1-0 Lithuania, Neftçi Arena, Baku, attendance 5,000, referee Gustavo Correia (Portugal); scorers as printed: Khaybulayev 25' 5. 2026-11-13 20:45: Liechtenstein 0-1 Azerbaijan, Rheinpark Stadion, Vaduz, attendance 1,071, referee Kristo Tohver (Estonia); scorers as printed: Emreli 26' 6. 2026-11-16 18:00 (19:00 UTC+2): Lithuania 2-1 Liechtenstein, Darius and Girėnas Stadium, Kaunas, attendance 2,276, referee Allard Lindhout (Netherlands); scorers as printed: Jankauskas 16'; Ruzgis 50' (pen.); Sele 60' Printed final table (P W D L GF GA GD Pts): 1 Azerbaijan P4 W2 D2 L0 GF3 GA1 GD+2 Pts8; 2 Lithuania P4 W2 D1 L1 GF5 GA3 GD+2 Pts7; 3 Liechtenstein P4 W0 D1 L3 GF1 GA5 GD-4 Pts1. Three-team group (4 matches each): Azerbaijan, Lithuania and Liechtenstein are each marked (P) in the table as printed; Azerbaijan first on 8 points. Table checked in code against the 6 printed results (W+D+L = played; sum of GF = sum of GA; points 3W+D; every row equal to the printed row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; match pages give scorers without always naming the side (kept as printed, side labels only where the page printed them); items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20260926-england-v-spain-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-26",
+    "effective": "2026-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260926-england-v-spain-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1091",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 1 of 6 (englandstats match 1091): Saturday 26 September 2026, 19:45, Wembley Stadium, London, attendance 84,525, referee Davide Massa (Imperia, Italy): England 2-3 Spain (half-time 2-1). Scorers: Anthony Gordon 36' (assist Jude Bellingham), Harry Kane 40' (assist Nico O'Reilly) for England; Lamine Yamal 2', Álex Baena 60', Mikel Oyarzabal 74' for Spain. Cards: Nico O'Reilly 67', Marc Guéhi 69', Jude Bellingham 81' (England, yellow); none listed for Spain. Managers Thomas Tuchel (England), Luis de la Fuente (Spain). England XI (4-2-3-1, captain Harry Kane): 13 James Trafford; 22 Jarell Quansah; 5 Ezri Konsa; 6 Marc Guéhi; 3 Nico O'Reilly; 16 Myles Lewis-Skelly; 8 Elliot Anderson; 7 Bukayo Saka; 10 Jude Bellingham; 11 Anthony Gordon; 9 Harry Kane (c). Substitutions: 70' James Garner for Myles Lewis-Skelly; 70' Morgan Rogers for Anthony Gordon; 83' Morgan Gibbs-White for Bukayo Saka; 83' Dominic Calvert-Lewin for Harry Kane; 89' Jarrad Branthwaite for Marc Guéhi (as printed: the page lists the off and on names in two separate lists, paired here in order). Spain XI (captain Rodri): 23 Unai Simón; 4 Eric García; 22 Marc Cucurella; 14 Aymeric Laporte; 5 Pau Cubarsí; 16 Rodri (c); 19 Lamine Yamal; 8 Fabián Ruiz; 7 Ferran Torres; 10 Dani Olmo; 17 Nico Williams. Substitutions: 54' Álex Baena and Mikel Oyarzabal for Ferran Torres and Nico Williams; 70' Pedri for Fabián Ruiz; 82' Mikel Merino for Dani Olmo (pairing of the 54' pair as listed, not printed one to one). Notes: Harry Kane missed a penalty in the 54th minute (crossbar) after a VAR review awarded it for a foul by Rodri on Jude Bellingham, ending a run of 15 consecutive converted penalties; Kane's goal is his 86th of 93 for England as the page's goal listing counts. Unused substitutes: none listed. ELO as printed: England lose 18 points to 2107 (3rd), Spain 1st. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20260929-czech-republic-v-england-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-29",
+    "effective": "2026-09-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260929-czech-republic-v-england-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1092",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 2 of 6 (englandstats match 1092): Tuesday 29 September 2026, 20:45, Fortuna Stadium, Prague, attendance 18,930, referee Halil Umut Meler (Turkey): Czech Republic 0-2 England (half-time 0-0). Scorers: Anthony Gordon 47' (header, assist Trent Alexander-Arnold); Harry Kane 69' (left foot; no assist listed). Cards: Pavel Šulc 25' (Czech Republic, yellow upgraded to red after a VAR review for a challenge on Anderson); Myles Lewis-Skelly 35' (England, yellow); Santi Denia 35' (Czech manager, yellow). Managers Thomas Tuchel and Santi Denia. England XI (4-2-3-1, captain Harry Kane): 13 James Trafford; 2 Trent Alexander-Arnold; 3 Lewis Hall; 16 Myles Lewis-Skelly; 12 Trevoh Chalobah; 6 Marc Guéhi; 7 Bukayo Saka; 8 Elliot Anderson; 9 Harry Kane (c); 17 Morgan Rogers; 11 Anthony Gordon. Substitutions: half-time Eze (21) for Myles Lewis-Skelly (first name not printed in the reading); 70' Alex Scott (4) for Elliot Anderson; 71' Rio Ngumoha (14) for Bukayo Saka; 71' Jude Bellingham (10) for Harry Kane; 81' Morgan Gibbs-White (20) for Anthony Gordon. Czech Republic XI (captain Ladislav Krejčí): 1 Matěj Kovář; 6 Štěpán Chaloupek; 5 Jiří Sláma; 4 Robin Hranáč; 7 Ladislav Krejčí (c); 12 Lukáš Červ; 8 Michal Sadílek; 18 Matěj Radosta; 15 Pavel Šulc; 10 Adam Hložek; 9 Adam Karabec. Substitutions: 45' Ondřej Lingr (20) for Adam Karabec (ankle injury in the 41st minute); 56' Alex Král (21) for Michal Sadílek; 57' Lukáš Ambros (13) for Matěj Radosta; 80' Daniel Vašulín (11) for Lukáš Červ; 80' Roman Macek (19) for Adam Hložek. Notes: Alex Scott's England debut (first cap); Gordon's 6th and Kane's 87th international goal; Kane's 95th captaincy. ELO as printed: England 2114 (3rd), Czech Republic 51st. Unused substitutes: none (all five used on each side). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261003-croatia-v-england-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-03",
+    "effective": "2026-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261003-croatia-v-england-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1093",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 3 of 6 (englandstats match 1093): Saturday 3 October 2026, 18:00, Stadion Rujevica, Rijeka, attendance 6,342 (played behind closed doors with about 6,000 local children and 100 England fans invited, as printed), referee Sven Jablonski (Germany): Croatia 0-7 England (half-time 0-4). Scorers: Harry Kane 8' (assist Jude Bellingham), Jude Bellingham 21' (assist Anthony Gordon), Anthony Gordon 39' (header, assist Jarell Quansah), Bukayo Saka 45' (assist Jude Bellingham), Harry Kane 53' (assist Elliot Anderson), Bukayo Saka 68' (assist Harry Kane), Morgan Rogers 87' (assist Jude Bellingham). Cards: Mateo Kovačić 69' (Croatia, yellow); none for England. Managers Thomas Tuchel (England), Slaven Bilić (Croatia). England XI (4-2-3-1, captain Harry Kane): 1 Jordan Pickford; 22 Jarell Quansah; 5 Ezri Konsa; 6 Marc Guéhi; 3 Lewis Hall (off 79'); 4 Alex Scott (off 70'); 8 Elliot Anderson (off 79'); 10 Jude Bellingham; 7 Bukayo Saka; 11 Anthony Gordon (off 70'); 9 Harry Kane (c, off 70'). Substitutes: 70' 21 Eberechi Eze, 70' 18 James Garner, 70' 17 Morgan Rogers, 79' 20 Morgan Gibbs-White, 79' 16 Myles Lewis-Skelly (who replaced whom is not printed). Croatia XI (captain Luka Modrić): 1 Dominik Livaković; 2 Josip Stanišić (off 76'); 5 Luka Vušković; 4 Joško Gvardiol; 14 Ivan Perišić; 10 Luka Modrić (c, off 57'); 7 Franjo Ivanović; 8 Mateo Kovačić; 11 Petar Musa (off at half-time); 17 Petar Sučić (off at half-time); 16 Martin Baturina (off at half-time). Croatia substitutes: half-time 20 Igor Matanović, 15 Mario Pašalić, 13 Nikola Vlašić; 57' 18 Kristijan Jakić; 76' 6 Josip Šutalo. Notes: Morgan Rogers won his 25th cap; Saka's 45' goal was England's 2,400th; no penalties; England gained 30 ELO points to 2144 (3rd). The page does not list unused substitutes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261006-england-v-czech-republic-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-06",
+    "effective": "2026-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261006-england-v-czech-republic-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1094",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 4 of 6 (englandstats match 1094): Tuesday 6 October 2026, 19:45, Wembley Stadium, London, attendance 78,864, referee Serdar Gözübüyük (Netherlands): England 3-0 Czech Republic (half-time 2-0). Scorers: Vladimír Coufal 27' (own goal, assist Harry Kane as printed); Harry Kane 40' (right foot, assist Morgan Rogers); Harry Kane 57' (header, assist Lewis Hall). Cards: Myles Lewis-Skelly 53' (England); Michal Sadílek 54', Martin Vitík 68' (Czech Republic), all yellow. Managers Thomas Tuchel and Santi Denia. England XI (4-2-3-1, captain Harry Kane): 1 Jordan Pickford; 2 Trent Alexander-Arnold; 3 Lewis Hall (off 72'); 16 Myles Lewis-Skelly; 4 Jarell Quansah; 6 Marc Guéhi (off 63'); 21 Eberechi Eze; 8 Elliot Anderson (off 63'); 9 Harry Kane (c, off 82'); 10 Jude Bellingham (off 73'); 17 Morgan Rogers. Substitutes: 63' 18 James Garner (to left back), 63' 15 Jarrad Branthwaite, 72' 20 Morgan Gibbs-White, 73' 14 Rio Ngumoha, 82' 19 Dominic Calvert-Lewin. Czech Republic XI (captain Vladimír Coufal): 16 Lukáš Horníček; 5 Vladimír Coufal (c, off 84'); 7 Jiří Sláma (off 68'); 14 Martin Vitík; 4 Robin Hranáč; 21 Alex Král; 13 Lukáš Ambros (off 58'); 8 Michal Sadílek (off 68'); 9 Ryan Naderi; 15 Pavel Šulc; 20 Ondřej Lingr (off half-time). Substitutes: half-time 18 Matěj Radosta; 58' 10 Adam Hložek; 68' 3 Ondřej Zmrzlý; 68' 19 Roman Macek; 84' 2 Ondřej Kričfaluši (as printed). Notes: Kane's 125th cap equals Peter Shilton's England record; his 91st goal in his 125th game; 97th captaincy; Eze's 25th cap; Lewis-Skelly will miss the next match (Croatia) after this booking. No penalties or first caps. Unused substitutes: none listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261112-england-v-croatia-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-12",
+    "effective": "2026-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261112-england-v-croatia-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1095",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 5 of 6 (englandstats match 1095): Thursday 12 November 2026, 19:45, Wembley Stadium, London, attendance 80,484, referee Morten Krogh (Denmark): England 2-1 Croatia (half-time 1-0). Scorers: Morgan Rogers 24' (assist Jude Bellingham); Harry Kane 64' (penalty; assist listed Jarell Quansah as printed); Petar Sučić 59' (Croatia). Cards: Ivan Smolčić 63' (Croatia, yellow); none for England. Managers Thomas Tuchel and Slaven Bilić. England XI (4-2-3-1, captain Harry Kane): 1 Jordan Pickford; 2 Trent Alexander-Arnold (off 78'); 3 Lewis Hall; 4 Declan Rice (off 77'); 5 Dan Burn; 6 Jarell Quansah; 17 Morgan Rogers; 8 Elliot Anderson; 9 Harry Kane (c); 10 Jude Bellingham; 11 Anthony Gordon (off 77'). Substitutes used: 77' Rio Ngumoha (20) for Anthony Gordon; 77' James Garner (18) for Declan Rice; 78' Ben White (12) for Trent Alexander-Arnold. Croatia XI (captain Mateo Kovačić): 1 Dominik Livaković; 14 Ivan Smolčić (off 76'); 13 Nikola Vlašić; 2 Josip Stanišić; 3 Luka Vušković; 4 Joško Gvardiol; 22 Josip Mišić (off 76'); 8 Mateo Kovačić (c, off 90'); 20 Igor Matanović (off 70'); 17 Petar Sučić (off 70'); 16 Martin Baturina. Croatia substitutes used: 70' Ante Budimir (11), 70' Mario Pašalić (15), 76' Marco Pašalić (19), 76' Luka Modrić (10), 90' Lovro Majer (7) (who replaced whom is not printed). Notes: Kane's penalty is his 92nd England goal and his 27th from 32 penalties; his 126th cap makes him England's record cap holder, passing Peter Shilton; 98th captaincy; James Garner had a goal disallowed in the 86th minute (offside against Bellingham before the cross); no debutants noted. England 2150 ELO (3rd, +4), Croatia 18th. Unused substitutes: not listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261115-spain-v-england-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-15",
+    "effective": "2026-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261115-spain-v-england-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://englandstats.com/matches.php?mid=1096",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_A"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League A Group A3, game 6 of 6 (englandstats match 1096): Sunday 15 November 2026, 19:45, Metropolitano Stadium, Madrid, attendance 63,788, referee Clément Turpin (Oullins, France): Spain 2-3 England (half-time 0-1). Scorers: Harry Kane 45' (penalty, his 93rd England goal); Ezri Konsa 53' (header, assist Declan Rice); Ben White 57' (assist Jude Bellingham) for England; Mikel Oyarzabal 65' (penalty), Nico Williams 75' for Spain. Cards: Declan Rice 15' (yellow), Elliot Anderson 63' (RED), Djed Spence 67' (yellow, booked while on the bench before taking the field) for England; Marc Cucurella 50', Álex Baena 68' (yellow) for Spain. Managers Thomas Tuchel and Luis de la Fuente. England XI (captain Harry Kane): 13 James Trafford; 12 Ben White; 3 Lewis Hall; 4 Declan Rice; 5 Ezri Konsa; 6 Jarell Quansah; 17 Morgan Rogers; 8 Elliot Anderson; 9 Harry Kane (c); 10 Jude Bellingham; 11 Anthony Gordon. Substitutions: 78' Myles Lewis-Skelly (22) for Harry Kane; 83' Dominic Calvert-Lewin (19) for Jude Bellingham; 83' Djed Spence (14) for Anthony Gordon; 89' Dan Burn (15) for Ben White. After the red card England went to a 4-4-1 and Dan Burn later went into central defence with Quansah moving to right-back. Spain XI (captain Unai Simón): 23 Unai Simón (c); 2 Marc Pubill; 22 Marc Cucurella; 14 Aymeric Laporte; 5 Pau Cubarsí; 18 Martín Zubimendi; 10 Lamine Yamal; 8 Fabián Ruiz; 21 Mikel Oyarzabal; 6 Mikel Merino; 15 Álex Baena. Substitutions: 20' Pedro Porro (12) for Marc Pubill; half-time Dean Huijsen (4) for Pau Cubarsí; half-time Pedri (20) for Fabián Ruiz; half-time Fermín López (9) for Mikel Merino; 72' Nico Williams (17) for Martín Zubimendi. Notes: Kane scored his 28th penalty from 33 taken, England's 160th overall; he has scored in seven straight away games and captained England for the 99th time. Unused substitutes: not listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20260926-slovenia-v-scotland-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-26",
+    "effective": "2026-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovenia",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260926-slovenia-v-scotland-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20260926.html",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B Group B1, round 1 of 6 (londonhearts match 857; the page heads it 'UEFA Nations League 2026 Qualifying'): Saturday 26 September 2026, Stadion Stozice (Stožice Stadium, Ljubljana), attendance 12,182, referee Horatiu Fesnic (Romania): Slovenia 0-0 Scotland (half-time 0-0), no scorers. Manager Sebastien Pocognoli (as the page spells it); 5 team changes. Cards: Jack Hendry yellow (opposition cards not printed). Scotland XI: 1 Angus Gunn; 2 Aaron Hickey (off 78, Ben Gannon-Doak on); 3 Andy Robertson; 4 Jack Hendry (captain); 5 Scott McKenna; 6 Stephen Welsh; 7 John McGinn; 8 Billy Gilmour; 9 Oli McBurnie; 10 Robbie Ure (off 67, Kieron Bowie on); 11 Lewis Ferguson. Substitutes: 13 Ben Gannon-Doak (78), Kieron Bowie (67; shirt number not printed). Slovenia XI and substitutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20260929-scotland-v-switzerland-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-29",
+    "effective": "2026-09-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260929-scotland-v-switzerland-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20260929.html",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B Group B1, round 2 of 6 (londonhearts match 858): Tuesday 29 September 2026, Hampden Park, Glasgow, attendance 41,028, referee Nenad Minakovic (Serbia): Scotland 0-3 Switzerland (half-time 0-1). Scorers: Ricardo Rodríguez 12', Nico Elvedi 55', Zeki Amdouni 82' (Switzerland). Cards: Jack Hendry RED (minute not shown); Kieron Bowie yellow (no minute). Manager Sebastien Pocognoli. Scotland XI: 1 Angus Gunn; 2 Nathan Patterson (off 59); 3 Andy Robertson (off 74); 4 Jack Hendry (red card); 5 Scott McKenna; 6 Luis Binks; 7 John McGinn; 8 Billy Gilmour (off 59); 9 Oli McBurnie (off 59); 10 Kieron Bowie (off 73); 11 Lewis Ferguson. Substitutes: 13 Ben Gannon-Doak for Nathan Patterson 59'; 14 Josh Doig for Andy Robertson 74'; 19 Ryan Christie for Billy Gilmour 59'; 20 Robbie Ure for Oli McBurnie 59'; 21 Stephen Welsh for Kieron Bowie 73'. The captain is not confirmed: the page's captain icon sits beside 'Josh Thomas Doig', who came on at 74' (as read). Switzerland XI and substitutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261003-north-macedonia-v-scotland-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-03",
+    "effective": "2026-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-macedonia",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261003-north-macedonia-v-scotland-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20261003.html",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B Group B1, round 3 of 6 (londonhearts): Saturday 3 October 2026, City Stadium (Toše Proeski Arena, Skopje as the group page prints it), attendance 8,256, referee Francois Letexier (France): North Macedonia 0-2 Scotland (half-time 1-0 as printed, which conflicts with the printed goals at 7' and 70' for Scotland and none for North Macedonia: kept as printed). Scorers: Kieron Bowie 7'; John McGinn 70' (penalty). Cards: Scott McKenna RED (minute not given); Oli McBurnie yellow. Manager Sebastien Pocognoli. Scotland XI: 1 Angus Gunn; 2 Ben Gannon-Doak (off 75'); 3 Andy Robertson (captain); 4 Stephen Welsh; 5 Scott McKenna (red card); 6 Luis Binks; 7 John McGinn; 8 Billy Gilmour (off 88'); 9 Oli McBurnie (off 46'); 10 Kieron Bowie (off 75'); 11 Lewis Ferguson. Substitutes: 75' Aaron Hickey (13) for Ben Gannon-Doak; 75' Robbie Ure (21) for Kieron Bowie; 46' Ryan Christie (20) for Oli McBurnie; 88' Luke Graham (19) for Billy Gilmour. Notes: Andy Robertson won his 100th cap; Scotland had players sent off in consecutive games for the first time. North Macedonia XI and substitutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261006-scotland-v-slovenia-nations-league-2026-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-06",
+    "effective": "2026-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261006-scotland-v-slovenia-nations-league-2026-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20261006.html",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League_B"
+    ],
+    "notes": "R-372: UEFA Nations League 2026-27, League B Group B1, round 4 of 6 (londonhearts match 860): Tuesday 6 October 2026, Hampden Park, Glasgow, attendance 34,466, referee Jose María Sanchez (Spain): Scotland 1-2 Slovenia (half-time 1-0). Scorers: Ryan Christie 31' (Scotland); Aljosa Matko 56' and Danijel Sturm 71' (Slovenia). Cards: yellow-card icons against Luis Binks and John McGinn, minutes not given (the page's layout does not clearly tie each icon to a player); no red card. Manager Sebastien Pocognoli; 2 team changes. Scotland XI: 1 Angus Gunn; 2 Ben Gannon-Doak (off 73'); 3 Andy Robertson; 4 Jack Hendry (captain); 5 Stephen Welsh (off 66'); 6 Luis Binks; 7 John McGinn (off 87'); 8 Billy Gilmour; 9 Oli McBurnie (off 66'); 10 Ryan Christie (off 72'); 11 Lewis Ferguson. Substitutes: 13 Findlay Curtis for Ben Gannon-Doak 73'; 16 Aaron Hickey for Stephen Welsh 66'; 18 Robbie Ure for John McGinn 87'; 20 Kieron Bowie for Oli McBurnie 66'; 21 Josh McPake for Ryan Christie 72'. Slovenia XI and substitutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and line-ups are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261006-arabian-gulf-cup-27th-saudi-arabia-champions-2026",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-06",
+    "effective": "2026-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "oman",
+        "iraq",
+        "kuwait",
+        "united-arab-emirates",
+        "qatar",
+        "yemen",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261006-arabian-gulf-cup-27th-saudi-arabia-champions-2026",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/27th_Arabian_Gulf_Cup"
+    ],
+    "notes": "R-372: 27th Arabian Gulf Cup, Saudi Arabia (Jeddah), 23 September to 6 October 2026, 8 teams, 15 matches, finished (page prints 'Champions Saudi Arabia (4th title)', runners-up United Arab Emirates). Times UTC+3 as printed; venues King Abdullah Sports City Stadium and Prince Abdullah Al-Faisal Sports City Stadium, Jeddah. Group A (Saudi Arabia, Oman, Iraq, Kuwait): 23 Sep 17:30 Iraq 1-1 Oman (Qasim 6' Iraq; Al-Rawahi 67' Oman; Prince Abdullah Al-Faisal; attendance not printed; referee Omar Al Ali, UAE); 23 Sep 21:00 Saudi Arabia 1-0 Kuwait (Al Haqan 73' own goal; King Abdullah; 31,245; João Pinheiro, Portugal); 26 Sep 18:55 Kuwait 2-3 Iraq (Nasser 75' pen., 90' Kuwait; Iqbal 52', Rasheed 83', Nabeel 90+9' Iraq; Prince Abdullah; 6,196; Jalal Jayed, Morocco); 26 Sep 21:00 Oman 0-3 Saudi Arabia (Al-Buraikan 11', 34'; Kadesh 18'; King Abdullah; 23,186; Ammar Mahfoodh, Bahrain); 29 Sep 20:30 Saudi Arabia 2-0 Iraq (Al-Salem 55', Al-Hamdan 69'; King Abdullah; 41,594; Danny Makkelie, Netherlands); 29 Sep 20:30 Oman 3-1 Kuwait (Al-Rawahi 65', 81', Al-Shaqsy 84' Oman; Al-Khaldi 6' Kuwait; Prince Abdullah; 1,184; Mohammed Ahmed Al-Shammari, Qatar). Group A table as printed: 1 Saudi Arabia 3 3 0 0 6:0 9; 2 Oman 3 1 1 1 4:5 4; 3 Iraq 3 1 1 1 4:5 4; 4 Kuwait 3 0 0 3 3:7 0; Oman and Iraq tied on head-to-head, goal difference, goals scored and disciplinary points, and a drawing of lots on 29 September 2026 gave Oman second place (as printed). Group B (United Arab Emirates, Qatar, Yemen, Bahrain): 24 Sep 18:55 UAE 4-0 Yemen (Giménez 26', 51', Luanzinho 45+4' UAE; Sahal 36' own goal Yemen; King Abdullah; 10,138; Qasim Al-Hatmi, Oman); 24 Sep 21:00 Qatar 2-0 Bahrain (Khoukhi 61', Al-Haydos 90+9' pen.; Prince Abdullah; 1,918; Khalid Al-Turais, Saudi Arabia); 27 Sep 18:55 Yemen 0-1 Qatar (Abdurisag 64'; King Abdullah; 8,398; Adham Makhadmeh, Jordan); 27 Sep 21:00 Bahrain 0-3 UAE (Camara 30', Bala 66', Saleh 88'; Prince Abdullah; 1,747; Abdullah Jamali, Kuwait); 30 Sep 20:30 UAE 1-1 Qatar (Saleh 45+4' UAE; A. Ali 33' Qatar; King Abdullah; attendance not printed; Jalal Jayed, Morocco); 30 Sep 20:30 Bahrain 2-5 Yemen (Al-Doseri 7', Madan 67' Bahrain; Al-Gahwashi 18', Al-Matari 31', Al-Wasmani 40', 90+5', Qasem 44' Yemen; Prince Abdullah; 6,403; Zaid Thamer Mohammed, Iraq). Group B table as printed: 1 UAE 3 2 1 0 8:1 7; 2 Qatar 3 2 1 0 4:1 7; 3 Yemen 3 1 0 2 5:7 3; 4 Bahrain 3 0 0 3 2:10 0 (UAE first, ahead of Qatar on equal points; the tie-break is not printed in the reading). Knockout: semi-final 3 Oct 18:55 Saudi Arabia 0-0 Qatar after extra time, Saudi Arabia 3-2 on penalties (King Abdullah; 51,342; João Pinheiro; shootout as printed: Saudi Arabia Al-Hamdan scored, Kanno scored, Al-Tambakti missed, Al-Buraikan missed, Ali scored; Qatar A. Ali missed, Edmilson scored, Gaber missed, Khoukhi missed, Al-Ganehi scored: the printed takers give Saudi Arabia 3 scored, Qatar 2 scored); semi-final 3 Oct 21:30 UAE 1-0 Oman (Camara 22'; Prince Abdullah; 2,088; Danny Makkelie); final 6 Oct 21:00 Saudi Arabia 2-0 UAE (Al-Hammami 11', Al-Buraikan 13'; King Abdullah; 62,827; Jalal Jayed). Awards as printed: top scorer Firas Al-Buraikan (Saudi Arabia, 3), most valuable player Hammam Al-Hammami (Saudi Arabia), best goalkeeper Mohammed Al-Owais (Saudi Arabia). Tournament totals as printed: 15 matches, 39 goals, attendance 253,370. Both group tables checked in code against the printed results (W+D+L = played, 3W+D = points, goals for and against per row): 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261005-fifa-asean-cup-2026-indonesia-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-05",
+    "effective": "2026-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "thailand",
+        "vietnam",
+        "philippines",
+        "malaysia",
+        "singapore",
+        "bangladesh",
+        "pakistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261005-fifa-asean-cup-2026-indonesia-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_ASEAN_Cup"
+    ],
+    "notes": "R-372: 2026 FIFA ASEAN Cup, Indonesia (Jakarta and Bandung), 21 September to 5 October 2026, 8 teams (Indonesia hosts, Thailand, Vietnam, Philippines, Malaysia, Singapore and the SAFF guests Bangladesh and Pakistan), finished: Indonesia champions (first title) 2-2 Thailand after extra time, 4-2 on penalties. Times UTC+7 as printed; scorers are printed without side labels (kept in the printed order, 'also' = the listed other side). Group A: 25 Sep 16:00 Bangladesh 0-3 Malaysia (Arif 18', 37'; Bérgson 52'; Gelora Bung Karno Stadium, Jakarta; attendance not printed; referee Resul Mammedov, Turkmenistan); 25 Sep 20:00 Indonesia 2-0 Singapore (Oratmangoen 13'; Romeny 74' pen.; GBK; 38,702; Rustam Lutfullin, Uzbekistan); 28 Sep 16:00 Singapore 1-0 Bangladesh (H. Stewart 35'; GBK; not printed; Mongkolchai Pechsri, Thailand); 28 Sep 19:30 Malaysia 0-0 Indonesia (GBK; 56,894; Ko Hyung-jin, South Korea); 1 Oct 19:30 Indonesia 9-2 Bangladesh (Baker 11', 20', 37', 42', 90+7'; Ridho 32'; Hubner 45+1'; Vickery 90'; Diks 90+6'; also Emon 36', Wahid 90+1'; GBK; 33,595; Nasrullo Kabirov, Tajikistan); 1 Oct 19:30 Malaysia 6-0 Singapore (Bérgson 8' pen., 62', 90+3'; Wilkin 26'; Josué 76'; Syahir 87'; Si Jalak Harupat Stadium, Bandung; not printed; Kim Jong-hyeok, South Korea). Group A table as printed: 1 Indonesia 3 2 1 0 11:2 7; 2 Malaysia 3 2 1 0 9:0 7; 3 Singapore 3 1 0 2 1:8 3; 4 Bangladesh 3 0 0 3 2:13 0. Group B: 26 Sep 16:00 Pakistan 0-4 Thailand (Teerasak 31', 84'; Soonsup-Bell 41'; Zeb 64' own goal; Bandung; not printed; Kim Hee-gon, South Korea); 26 Sep 20:02 Vietnam 1-0 Philippines (Nguyễn Đình Bắc 25'; Bandung; not printed; Thoriq Alkatiri, Indonesia); 29 Sep 16:00 Philippines 2-2 Pakistan (Reyes 24'; Kristensen 32' pen.; Ali Khan 47'; Arshad 62'; Bandung; not printed; Abdurashid Khudoyberganov, Uzbekistan); 29 Sep 19:30 Thailand 2-0 Vietnam (Sarach 10'; Chaiyaphon 90+3'; Bandung; not printed; Ben Abraham, Australia); 2 Oct 16:00 Vietnam 4-2 Pakistan (Nguyễn Hai Long 51'; Nguyễn Hoàng Đức 57'; Nguyễn Đình Bắc 80'; Williams Minh Hoàng 90+1'; also Mohib 31', Kaleemullah 88'; GBK; not printed; Muhammad Taqi, Singapore); 2 Oct 16:40 Thailand 1-2 Philippines (Iklas 55'; also Kristensen 3', 68'; Bandung; not printed; Razlan Joffri Ali, Malaysia). Group B table as printed: 1 Thailand 3 2 0 1 7:2 6; 2 Vietnam 3 2 0 1 5:4 6; 3 Philippines 3 1 1 1 4:4 4; 4 Pakistan 3 0 1 2 4:10 1. Knockout: bronze final 5 Oct 16:00 Malaysia 1-0 Vietnam (Tierney 62'; GBK; not printed; Ko Hyung-jin); final 5 Oct 20:00 Indonesia 2-2 Thailand after extra time, 4-2 on penalties (Indonesia James 84', Baggott 116'; Thailand Iklas 87', Peeradol 111'; Gelora Bung Karno Stadium, Jakarta; attendance 70,098; referee Akhrol Riskullaev, Uzbekistan; shootout as printed Indonesia Diks, James, Baggott, Pattynama scored; Thailand Bihr and Waris scored, Sarach and Nattapong missed). Final standings as printed: 1 Indonesia, 2 Thailand, 3 Malaysia, 4 Vietnam, then Philippines, Singapore, Pakistan, Bangladesh out in the group stage (the page's standings print Indonesia 4 2 2 0 13:4 8 and Malaysia 4 3 1 0 10:0 10; those rows add the final (a draw after 90 minutes plus extra time as the table counts it) and the bronze final to the group rows: Indonesia 7+1 points, 11+2 goals for, Malaysia 7+3 points; kept as printed). Group tables checked in code against the printed results: 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261003-fifa-asean-challenge-cup-2026-hong-kong-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-03",
+    "effective": "2026-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "cambodia",
+        "laos",
+        "brunei",
+        "east-timor"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261003-fifa-asean-challenge-cup-2026-hong-kong-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_ASEAN_Cup"
+    ],
+    "notes": "R-372: 2026 FIFA ASEAN Challenge Cup, Hong Kong (Kowloon), 24 September to 3 October 2026 (group matches 24 to 30 September, final 3 October), 6 teams (Hong Kong hosts, Myanmar, Cambodia, Laos, Brunei, Timor-Leste), finished: Hong Kong champions (first title). Times UTC+8 as printed; scorers printed without side labels (kept in the printed order). Group A: 24 Sep 17:00 Laos 3-1 Brunei (Bounphachan 4' pen.; Xayasith 24'; Bounchay 67'; also Haziq 45+1'; Mong Kok Stadium; attendance 250; referee Wong Wai Lun, Hong Kong); 27 Sep 15:00 Hong Kong 4-0 Laos (Sun Ming Him 12'; Camargo 33'; Dudu 55'; Orr 90+1' pen.; Kai Tak Stadium; 18,873; Sanzhar Zhakypbekov, Kyrgyzstan); 30 Sep 20:00 Brunei 0-2 Hong Kong (Chan Siu Kwan 60'; Orr 90+1'; Kai Tak; 20,116; Abdullo Davlatov, Tajikistan). Group A table as printed: 1 Hong Kong 2 2 0 0 6:0 6; 2 Laos 2 1 0 1 3:5 3; 3 Brunei 2 0 0 2 1:5 0. Group B: 24 Sep 20:00 Myanmar 2-0 Timor-Leste (Win Naing Tun 19'; Than Paing 75'; Mong Kok Stadium; attendance not printed; Zayniddin Alimov, Kyrgyzstan); 27 Sep 18:00 Cambodia 1-0 Myanmar (Kakada 90+4'; Kai Tak; not printed; Wong Wai Lun); 30 Sep 17:00 Timor-Leste 2-2 Cambodia (João Pedro 17'; Bakhito 58'; also Nieto 28', 38' pen.; Kai Tak; not printed; Torphong Somsing, Thailand). Group B table as printed: 1 Cambodia 2 1 1 0 3:2 4; 2 Myanmar 2 1 0 1 2:1 3; 3 Timor-Leste 2 0 1 1 2:4 1. Final 3 Oct 18:00 Hong Kong 2-0 Cambodia (Orr 41'; Everton 58' pen.; Kai Tak Stadium, Kowloon; attendance 31,374; referee Sanzhar Zhakypbekov, Kyrgyzstan); only group winners advanced to the final and there was no bronze final (as the page prints). Final standings as printed: 1 Hong Kong, 2 Cambodia, 3 Myanmar, 4 Laos, 5 Timor-Leste, 6 Brunei. Group tables checked in code against the printed results: 0 defects. Hong Kong has no game country record, so only the other teams are listed in the scope. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-20261117-saff-championship-2026-india-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-17",
+    "effective": "2026-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bangladesh",
+        "bhutan",
+        "india",
+        "maldives",
+        "pakistan",
+        "sri-lanka"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261117-saff-championship-2026-india-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_SAFF_Championship"
+    ],
+    "notes": "R-372: 2026 SAFF Championship, Bangladesh (National Stadium, Dhaka), 5 to 17 November 2026, 6 teams (Bangladesh hosts, Bhutan, India (B team), Maldives, Pakistan, Sri Lanka; Nepal did not take part), finished: India champions (10th title), Pakistan runners-up. Times BST (UTC+6) as printed; every match at the National Stadium, Dhaka. Group A: 5 Nov 20:00 Bhutan 0-1 Bangladesh (Ibrahim 69', as the goalscorer list places him with Bangladesh; attendance 12,783; referee Thoriq Alkatiri, Indonesia); 8 Nov 20:00 Sri Lanka 2-2 Bhutan (Kelaart 35', Razeek 43' Sri Lanka; Tshering 34', Gyeltshen 76' Bhutan; 1,012; Mohammed Khalfan Al Manai, Oman); 11 Nov 20:00 Bangladesh 4-0 Sri Lanka (Shome 8', Choudhury 44', Wahid 53', Rakib 87'; 18,631; Lê Vũ Linh, Vietnam). Group A table as printed: 1 Bangladesh 2 2 0 0 5:0 6; 2 Bhutan 2 0 1 1 2:3 1; 3 Sri Lanka 2 0 1 1 2:6 1 (the page prints only the top team as advanced). Group B: 5 Nov 15:30 Pakistan 2-3 India (Najeeb 90+1', Ghazi 90+4' Pakistan; Bhat 13', 19', Kipgen 32' India; 2,300; Ngô Duy Lân, Vietnam); 8 Nov 15:30 Maldives 0-3 Pakistan (M. Abdullah 3' pen. Maldives; Najeeb 8', 23' Pakistan; 203; Ahmad A'Qashah, Singapore); 11 Nov 15:30 India 1-0 Maldives (Bhat 38' pen.; 1,969; Mohammed Khalfan Al Manai). Group B table as printed: 1 India 2 2 0 0 4:2 6; 2 Pakistan 2 1 0 1 5:3 3; 3 Maldives 2 0 0 2 0:4 0. Knockout: semi-final 14 Nov 15:00 India 2-1 Bhutan (Vishnu 8', Konsham 27' India; Kinzang Tashi Tobden 48' Bhutan; 1,700; Thoriq Alkatiri); semi-final 14 Nov 20:30 Bangladesh 0-1 Pakistan (Arshad 86' Pakistan; 21,983; Ngô Duy Lân); final 17 Nov 20:30 India 2-1 Pakistan (Bhat 61', Mandi 88' India; Ghazi 45+1' Pakistan; 9,348; Mohammed Khalfan Al Manai). Top scorer as printed Suhail Bhat (India, 4 goals); totals as printed: 9 matches, 25 goals, attendance 69,929. Group tables checked in code against the printed results: 0 defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, attendances and tables are unverified; items the reading did not print are marked not printed."
+  }
+]
