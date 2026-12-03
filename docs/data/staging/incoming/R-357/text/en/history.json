@@ -150,6 +150,56 @@
     "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
    ]
   },
+  "club-atletico-los-andes": {
+   "hook": "The red-and-white Mil Rayitas of Lomas de Zamora, founded on 1 January 1917, with top-flight spells in 1960-71 and 2000-01.",
+   "history": [
+    "Los Andes was founded on 1 January 1917 in Lomas de Zamora as Los Andes Foot-ball Club; its first assembly met in a feed shop. It has worn red and white stripes since 1921 and plays at the Estadio Eduardo Gallardón, opened on 28 September 1940.",
+    "It won the Primera C in 1938, reached the Primera División in 1960 and 1967, went back in 2000, and won the Primera B Metropolitana in 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+   ]
+  },
+  "club-atletico-talleres-remedios-de-escalada": {
+   "hook": "The Albirrojo of Remedios de Escalada, founded in 1906, 13 seasons in the first division between 1926 and 1938.",
+   "history": [
+    "Talleres was founded on 1 June 1906 in Remedios de Escalada, Lanús, as Talleres United Football Club, and became Club Atlético Talleres in 1926. It plays in red and white at the Estadio Pablo Comelli, opened in 1926.",
+    "It played 13 seasons in the Primera División (1926-38), won the Primera C in 1970 and 1978 and the Primera B in 1987-88 and 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+   ]
+  },
+  "club-atletico-estudiantes-buenos-aires": {
+   "hook": "The black-and-white Pincha of Caseros, founded by students in 1898 and in the first division from 1904.",
+   "history": [
+    "Estudiantes de Buenos Aires was founded on 15 August 1898 by students of two city schools, as Colegio Nacional Sur, and became the Club de los Estudiantes in 1899. It plays in black and white at the Estadio Ciudad de Caseros, opened on 11 May 1963.",
+    "It debuted in the Primera División in 1904, won the Copa de Competencia El Diario that year, and has also won the Primera B (1977) and the Apertura of the Primera B Metropolitana (2006)."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+   ]
+  },
+  "club-atletico-defensores-unidos": {
+   "hook": "The celeste Villero of Zárate, founded in 1914 by dissidents of Club Paraná.",
+   "history": [
+    "Defensores Unidos was founded on 14 July 1914 in Zárate by members who left Club Paraná, as Defensores de Paraná, and took its present name two years later. It plays in celeste at the Estadio Mario Losinno, opened in 1942.",
+    "It won the Liga Zarateña 17 times between 1928 and 1965, joined the AFA in 1966, won the Primera D in 2007-08, the Primera C in 1993-94 and 2017-18 and the Primera B in 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+   ]
+  },
+  "22-de-julio-futbol-club": {
+   "hook": "An Esmeraldas club founded in 2020 as Cimarrón Furia Verde, Segunda Categoría champion in 2024.",
+   "history": [
+    "22 de Julio was founded on 28 July 2020 in Esmeraldas as Cimarrón Furia Verde and took its present name on 12 September 2023, using it from 2024. It plays in white, blue and green at the Estadio Folke Anderson, opened on 5 August 1956.",
+    "It won the national Segunda Categoría in 2024, played the Serie B in 2025 and 2026 and was relegated back to the Segunda Categoría."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+   ]
+  },
   "club-atletico-guemes": {
    "hook": "The blue-and-red Gauchos of Santiago del Estero, founded in 1932 and in the Primera Nacional since 2021.",
    "history": [
@@ -428,6 +478,86 @@
    ],
    "sources": [
     "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+   ]
+  },
+  "club-de-gimnasia-y-tiro": {
+   "hook": "The white-and-sky-blue Albo of Salta, founded in 1902 in a hotel bar, in the Primera Nacional from 2024.",
+   "history": [
+    "Gimnasia y Tiro was founded on 29 November 1902 at a meeting of over 100 people in the bar of the Gran Hotel in Salta, with Francisco Alsina Alemán heading the provisional committee, under the name Club Atlético Salteño. It plays in white and sky blue and is the Albo.",
+    "It played the national championships of 1979 and 1981 and the Primera División in 1993-94 and 1997-98, won the Octogonal of 1992-93, and returned to the Primera Nacional through the 2023 Federal A final against Douglas Haig, won on penalties."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Tiro"
+   ]
+  },
+  "club-tristan-suarez": {
+   "hook": "El Lechero of Tristán Suárez, Ezeiza, blue and white, in the Primera Nacional since 2021.",
+   "history": [
+    "Tristán Suárez dates its founding to 8 August 1929, in the Buenos Aires locality of that name, though the page also traces it to a Sportivo Suarense of 1923. It plays in blue and white as El Lechero and has used its present name, Club Tristán Suárez, since 2014.",
+    "It won the Primera D in 1975, reached the Primera B Metropolitana in 1995 and was promoted to the Primera Nacional on 25 January 2021. Home is the Estadio 20 de Octubre, whose official matches began on 24 May 1964."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+   ]
+  },
+  "club-atletico-san-miguel": {
+   "hook": "El Trueno Verde of San Miguel, in green and white since 1922, back in the second tier in 2023.",
+   "history": [
+    "San Miguel was founded on 7 August 1922 as Club Independiente San Miguel, was Germinal de San Miguel from 1929 after a merger and has been Club Atlético San Miguel since 1931. It plays in green and white and is El Trueno Verde, at the Estadio Malvinas Argentinas in Los Polvorines, opened in 1978.",
+    "It won the Primera D in 1979 and the Primera C in 1984, played the Primera B Nacional in 1997-2001, fell to the Primera D in 2013 and climbed back, reaching the Primera Nacional in 2023 through a play-off."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+   ]
+  },
+  "urena-sport-club": {
+   "hook": "The Azucareros of Ureña, Táchira, founded in 2008, twice Segunda División champion.",
+   "history": [
+    "Ureña Sport Club was founded on 3 September 2008 in the Táchira border municipality of Ureña by Edwin Quilagury, Ronaldy Contreras, Wilmer Sánchez and the mayor, Nelson Becerra Torres. It is known as Los Azucareros and plays at the Estadio El Caney.",
+    "It won the Segunda División in 2014-15 and again in 2023, and has had two spells in the Primera División, in 2015-16 and from 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Ure%C3%B1a_Sport_Club"
+   ]
+  },
+  "titanes-futbol-club": {
+   "hook": "A Venezuelan second-division club born in 2016 on a bought franchise, champion in 2021 and gone by 2026.",
+   "history": [
+    "Titanes Fútbol Club was founded on 6 January 2016 in San Felipe on the franchise of Casa D'Italia, played as Titanes Maracaibo from 2019 and Titanes Guanare from 2022, and was known as El Bicolor.",
+    "It won the Segunda División in 2021 and was runner-up in 2025; promoted in 2022, it could not play the Primera División without a club licence, and it disappeared in early 2026 when a half of Zamora FC was merged into it."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+   ]
+  },
+  "fundacion-atletico-el-vigia-futbol-club": {
+   "hook": "The yellow-and-green Auriverde of El Vigía, Mérida, founded in 1987, 12 seasons in the Venezuelan top flight.",
+   "history": [
+    "Atlético El Vigía was founded on 13 August 1987 by a group of local merchants and sports enthusiasts in El Vigía, Mérida. It plays in yellow and green as El Auriverde, and was Unión Atlético El Vigía from 2003 and Fundación Atlético El Vigía from 2017.",
+    "It played 12 seasons in the Primera División (1993-96, 1998-2003, 2008-14) and won the Segunda División in 1992-93, 2002-03 and 2006-07; it has been in the second division since 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+   ]
+  },
+  "barranquilla-futbol-club": {
+   "hook": "A Barranquilla club founded in 2005 by local businessmen, in the Colombian second division ever since.",
+   "history": [
+    "Barranquilla Fútbol Club was founded on 8 April 2005 by a group of young Barranquilla businessmen led by Arturo Char, and took the place of Johann Fútbol Club. It is known as La Academia and plays at the Estadio Romelio Martínez.",
+    "It has played the Primera B for 21 seasons without reaching the top flight or winning a title; it topped its group stage in 2008-II and 2017-II."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Barranquilla_F%C3%BAtbol_Club"
+   ]
+  },
+  "bogota-futbol-club": {
+   "hook": "A Bogotá second-division club founded in 2003, in yellow and red, with 21 Primera B seasons since 2004.",
+   "history": [
+    "Bogotá Fútbol Club was founded on 18 March 2003 under Ferney Perdomo, its driving force and president, and plays in yellow and red as Los Bogotanos. Its record lists a Club Deportivo El Cóndor for 1991-2003 before it.",
+    "It has played the Primera B since 2004 without a season in the top flight, finishing third in 2013, at the Estadio Metropolitano de Techo, opened on 16 May 1954."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bogot%C3%A1_F%C3%BAtbol_Club"
    ]
   }
  }

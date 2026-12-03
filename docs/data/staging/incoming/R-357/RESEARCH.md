@@ -13,9 +13,21 @@ Sonnet. Fetch tool only (es.wikipedia.org; pt.wikipedia.org for Brazil); no bot 
 - Remaining unsure pairs not worked (country-name coincidences with other countries, left as R-354 listed them): Colegiales, Colón, Racing (C), 3 de Febrero, Guadalajara, San Luis, Independiente (CG), River Plate (PY), San Lorenzo (PY), Santos (PE), Bolívar (VE), Monagas B and Puerto Cabello B (reserve sides, no record), Barquisimeto.
 
 ## (2) Club records written
-See clubs.json (the count is in the commit message and the final report). Countries done so far: Argentina, Brazil, Peru, Colombia, Chile, Uruguay, Ecuador, Venezuela (a few each); Paraguay and Bolivia still open.
+clubs.json (en + es, pt for the Brazilian clubs; grounds where a capacity or opening is printed). Written: Argentina 20 (Gimnasia y Esgrima de Mendoza, Estudiantes de Río Cuarto, Madryn, Alvarado, Chaco For Ever, Agropecuario, Almirante Brown, Maipú, Morón, Güemes, Mitre SdE, San Martín T, San Telmo, Gimnasia y Tiro, Tristán Suárez, San Miguel, Los Andes, Talleres RdE, Estudiantes BA, Defensores Unidos); Brazil 13 (Londrina, ABC, Atlético Goianiense, Avaí, CRB, Cuiabá, Vila Nova, Remo, Brusque, Confiança, Tombense, Operário Ferroviário, Amazonas); Peru 8 (FC Cajamarca, Moquegua, Coopsol, Llacuabamba, Pirata, UCV Trujillo, ADA Jaén, Bentín Tacna Heroica); Colombia 4 (Real Santander, Real Cundinamarca, Barranquilla, Bogotá); Chile 2 (Recoleta, Santa Cruz); Ecuador 3 (9 de Octubre, Gualaceo, 22 de Julio); Uruguay 1 (La Luz); Venezuela 5 (Angostura, Real Frontera, Ureña, Titanes, Atlético El Vigía). Deportivo Miranda = `deportivo-italia-caracas` (already staged as R-243: founded 1948 as Deportivo Italia, Deportivo Miranda from 2023); no new record.
+Champions and promoted clubs of the R-354 events: all now have an id (new this batch: Gimnasia y Esgrima de Mendoza, Estudiantes de Río Cuarto, Londrina, FC Cajamarca, Madryn, Moquegua).
+
+## Still without an id (55 of the R-354 list)
+- Argentina 2: Central Norte (es page is a disambiguation: Tucumán 1911, Salta 1921, Resistencia 1926; which one is in the tables not decided), Defensores de Belgrano (Villa Ramallo; es title not found).
+- Bolivia 21: 1 de Mayo, ABB, Chaco F.C., Chocorosi, Ciudad Nueva S.C., Deportivo Shalon, Fancesa, Ingenieros, Ingenio, Libertad F.C., Municipal Tarija, Nacional Sucre, Nueva Cliza, Olympic, Pucarani, Río San Juan Humi, San Juan F.C., Tiquipaya, Torre Fuerte, Universitario de Pando, Unión Tarija (maps to `union-central-tarija`; pages for the rest not tried).
+- Brazil 10: Anápolis, Athletic (MG), Botafogo-PB, CSA, Caxias (RS), Floresta, Itabaiana, Maringá, Retrô, Ypiranga (RS).
+- Colombia 2: Inter Palmira, Orsomarso (es titles tried 404).
+- Ecuador 6: Atlético Vinotinto, Chacaritas, Independiente Juniors (404), Leones, San Antonio, Vargas Torres (the es title Club_Deportivo_Vargas_Torres redirects to Sociedad Deportivo Santo Domingo, which prints a Vargas Torres franchise of Esmeraldas becoming Santo Domingo in March 2026; not conflated here).
+- Paraguay 4: 12 de Junio (404), Encarnación (404), Fernando de la Mora, Pastoreo.
+- Peru 2: Comerciantes (Iquitos; es title not found), San Marcos (the es page FC_San_Marcos is the Nicaraguan club; the Huaraz club's title not found).
+- Uruguay 3: Artigas, Cerrito (404), Uruguay Montevideo.
+- Venezuela 5: Barquisimeto, Dynamo Puerto, Héroes de Falcón (404), and the reserve sides Academia Puerto Cabello B and Monagas B (no record by design).
 
 ## Gaps and next
-- Pages that gave a 404 under the title tried: Asociación_Deportiva_Cajamarca, Comerciantes_Fútbol_Club, Club_Almirante_Brown_(Arrecifes), Club_Atlético_Agropecuario_Argentino, Defensores_Unidos_(Zárate), Estudiantes (Buenos Aires), Gimnasia y Tiro, Tristán Suárez, Club_Gimnasia_y_Esgrima_(Mendoza): need other titles via the clubs' own list pages.
-- Central Norte (Argentina): the es page is a disambiguation (Tucumán 1911, Salta 1921, Resistencia 1926); which one plays the tables is not decided.
-- Several records read only the first 100,000 characters.
+- es titles that gave 404: Asociación_Deportiva_Cajamarca, Comerciantes_Fútbol_Club, Club_Almirante_Brown_(Arrecifes), Club_Atlético_Agropecuario_Argentino, Defensores_Unidos_(Zárate), Defensores_de_Belgrano_(Villa_Ramallo), Club_Gimnasia_y_Esgrima_(Mendoza), Orsomarso, Inter_Palmira, Cerrito_Football_Club, Club_Deportivo_12_de_Junio, Sportivo_Encarnación, Independiente_Juniors, Héroes_de_Falcón_Fútbol_Club. The opensearch API of es.wikipedia returned the neighbourhood page for Cerrito, not a club; titles need another route (the league pages' links).
+- All records read the first 100,000 characters of each page only; the Palmarés sections were often cut off, so honours lists are partial. Coordinates not read.
+- Next: R-357b for the 55 above (Bolivia first: 21 clubs, es pages of the 2025 Copa Simón Bolívar groups), then the Deportivo Miranda/Italchacao and Quilmes style name chains for the older clubs.

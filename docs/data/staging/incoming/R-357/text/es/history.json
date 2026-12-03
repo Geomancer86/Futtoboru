@@ -150,6 +150,56 @@
     "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
    ]
   },
+  "club-atletico-los-andes": {
+   "hook": "Las Mil Rayitas rojiblancas de Lomas de Zamora, fundadas el 1 de enero de 1917, con pasos por Primera en 1960-71 y 2000-01.",
+   "history": [
+    "Los Andes se fundó el 1 de enero de 1917 en Lomas de Zamora como Los Andes Foot-ball Club; su primera asamblea se reunió en una forrajería. Viste rayas rojas y blancas desde 1921 y juega en el estadio Eduardo Gallardón, inaugurado el 28 de septiembre de 1940.",
+    "Ganó la Primera C en 1938, llegó a Primera División en 1960 y 1967, volvió en 2000 y ganó la Primera B Metropolitana en 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+   ]
+  },
+  "club-atletico-talleres-remedios-de-escalada": {
+   "hook": "El Albirrojo de Remedios de Escalada, fundado en 1906, con 13 temporadas en Primera entre 1926 y 1938.",
+   "history": [
+    "Talleres se fundó el 1 de junio de 1906 en Remedios de Escalada, Lanús, como Talleres United Football Club, y es Club Atlético Talleres desde 1926. Viste de rojo y blanco y juega en el estadio Pablo Comelli, inaugurado en 1926.",
+    "Jugó 13 temporadas en Primera División (1926-38), ganó la Primera C en 1970 y 1978 y la Primera B en 1987-88 y 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+   ]
+  },
+  "club-atletico-estudiantes-buenos-aires": {
+   "hook": "El Pincha blanquinegro de Caseros, fundado por estudiantes en 1898 y en Primera desde 1904.",
+   "history": [
+    "Estudiantes de Buenos Aires se fundó el 15 de agosto de 1898 por estudiantes de dos colegios de la ciudad, como Colegio Nacional Sur, y pasó a ser el Club de los Estudiantes en 1899. Viste de blanco y negro y juega en el estadio Ciudad de Caseros, inaugurado el 11 de mayo de 1963.",
+    "Debutó en Primera División en 1904, ganó ese año la Copa de Competencia El Diario y también la Primera B (1977) y el Apertura de la Primera B Metropolitana (2006)."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+   ]
+  },
+  "club-atletico-defensores-unidos": {
+   "hook": "El Villero celeste de Zárate, fundado en 1914 por disidentes del Club Paraná.",
+   "history": [
+    "Defensores Unidos se fundó el 14 de julio de 1914 en Zárate por socios que dejaron el Club Paraná, como Defensores de Paraná, y adoptó su nombre actual dos años después. Viste de celeste y juega en el estadio Mario Losinno, inaugurado en 1942.",
+    "Ganó la Liga Zarateña 17 veces entre 1928 y 1965, se afilió a la AFA en 1966, ganó la Primera D en 2007-08, la Primera C en 1993-94 y 2017-18 y la Primera B en 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+   ]
+  },
+  "22-de-julio-futbol-club": {
+   "hook": "Un club de Esmeraldas fundado en 2020 como Cimarrón Furia Verde, campeón de la Segunda Categoría en 2024.",
+   "history": [
+    "22 de Julio se fundó el 28 de julio de 2020 en Esmeraldas como Cimarrón Furia Verde y adoptó su nombre actual el 12 de septiembre de 2023, que usa desde 2024. Viste de blanco, azul y verde y juega en el estadio Folke Anderson, inaugurado el 5 de agosto de 1956.",
+    "Ganó la Segunda Categoría nacional en 2024, jugó la Serie B en 2025 y 2026 y descendió de nuevo a la Segunda Categoría."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+   ]
+  },
   "club-atletico-guemes": {
    "hook": "Los Gauchos azulgranas de Santiago del Estero, fundados en 1932 y en la Primera Nacional desde 2021.",
    "history": [
@@ -428,6 +478,86 @@
    ],
    "sources": [
     "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+   ]
+  },
+  "club-de-gimnasia-y-tiro": {
+   "hook": "El Albo blanquiceleste de Salta, fundado en 1902 en el bar de un hotel, en la Primera Nacional desde 2024.",
+   "history": [
+    "Gimnasia y Tiro se fundó el 29 de noviembre de 1902 en una reunión de más de cien personas en el bar del Gran Hotel de Salta, con Francisco Alsina Alemán al frente de la comisión provisoria, con el nombre de Club Atlético Salteño. Viste de blanco y celeste y es el Albo.",
+    "Jugó los campeonatos nacionales de 1979 y 1981 y la Primera División en 1993-94 y 1997-98, ganó el Octogonal de 1992-93 y volvió a la Primera Nacional por la final del Federal A de 2023 contra Douglas Haig, ganada por penales."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Tiro"
+   ]
+  },
+  "club-tristan-suarez": {
+   "hook": "El Lechero de Tristán Suárez, Ezeiza, azul y blanco, en la Primera Nacional desde 2021.",
+   "history": [
+    "Tristán Suárez fecha su fundación el 8 de agosto de 1929 en la localidad bonaerense de ese nombre, aunque la página también lo remonta a un Sportivo Suarense de 1923. Viste de azul y blanco como El Lechero y se llama Club Tristán Suárez desde 2014.",
+    "Ganó la Primera D en 1975, llegó a la Primera B Metropolitana en 1995 y ascendió a la Primera Nacional el 25 de enero de 2021. Su casa es el estadio 20 de Octubre, cuyos partidos oficiales comenzaron el 24 de mayo de 1964."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+   ]
+  },
+  "club-atletico-san-miguel": {
+   "hook": "El Trueno Verde de San Miguel, de verde y blanco desde 1922, de vuelta en la segunda categoría en 2023.",
+   "history": [
+    "San Miguel se fundó el 7 de agosto de 1922 como Club Independiente San Miguel, fue Germinal de San Miguel desde 1929 tras una fusión y es Club Atlético San Miguel desde 1931. Viste de verde y blanco, es El Trueno Verde y juega en el estadio Malvinas Argentinas de Los Polvorines, inaugurado en 1978.",
+    "Ganó la Primera D en 1979 y la Primera C en 1984, jugó la Primera B Nacional en 1997-2001, cayó a la Primera D en 2013 y volvió a subir hasta la Primera Nacional en 2023 por un reducido."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+   ]
+  },
+  "urena-sport-club": {
+   "hook": "Los Azucareros de Ureña, Táchira, fundados en 2008 y dos veces campeones de la Segunda División.",
+   "history": [
+    "Ureña Sport Club se fundó el 3 de septiembre de 2008 en el municipio fronterizo de Ureña, Táchira, por Edwin Quilagury, Ronaldy Contreras, Wilmer Sánchez y el alcalde Nelson Becerra Torres. Es conocido como Los Azucareros y juega en el estadio El Caney.",
+    "Ganó la Segunda División en 2014-15 y otra vez en 2023, y tuvo dos pasos por la Primera División, en 2015-16 y desde 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Ure%C3%B1a_Sport_Club"
+   ]
+  },
+  "titanes-futbol-club": {
+   "hook": "Un club de la segunda venezolana nacido en 2016 sobre una ficha comprada, campeón en 2021 y desaparecido en 2026.",
+   "history": [
+    "Titanes Fútbol Club se fundó el 6 de enero de 2016 en San Felipe sobre la ficha del Casa D'Italia, jugó como Titanes Maracaibo desde 2019 y Titanes Guanare desde 2022, y era conocido como El Bicolor.",
+    "Ganó la Segunda División en 2021 y fue subcampeón en 2025; ascendido en 2022, no pudo jugar en Primera División por falta de licencia, y desapareció a principios de 2026 al fusionarse con él la mitad del Zamora FC."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+   ]
+  },
+  "fundacion-atletico-el-vigia-futbol-club": {
+   "hook": "El Auriverde de El Vigía, Mérida, fundado en 1987, con 12 temporadas en Primera División de Venezuela.",
+   "history": [
+    "Atlético El Vigía se fundó el 13 de agosto de 1987 por un grupo de comerciantes y deportistas entusiastas de El Vigía, Mérida. Viste de amarillo y verde como El Auriverde, y fue Unión Atlético El Vigía desde 2003 y Fundación Atlético El Vigía desde 2017.",
+    "Jugó 12 temporadas en Primera División (1993-96, 1998-2003, 2008-14) y ganó la Segunda División en 1992-93, 2002-03 y 2006-07; está en la segunda categoría desde 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+   ]
+  },
+  "barranquilla-futbol-club": {
+   "hook": "Un club barranquillero fundado en 2005 por empresarios locales, en la segunda división colombiana desde entonces.",
+   "history": [
+    "Barranquilla Fútbol Club se fundó el 8 de abril de 2005 por un grupo de jóvenes empresarios barranquilleros liderado por Arturo Char, y ocupó el lugar del Johann Fútbol Club. Se lo conoce como La Academia y juega en el estadio Romelio Martínez.",
+    "Ha jugado 21 temporadas de Primera B sin llegar a la máxima categoría ni ganar un título; fue primero de su grupo en 2008-II y 2017-II."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Barranquilla_F%C3%BAtbol_Club"
+   ]
+  },
+  "bogota-futbol-club": {
+   "hook": "Un club de segunda de Bogotá fundado en 2003, amarillo y rojo, con 21 temporadas de Primera B desde 2004.",
+   "history": [
+    "Bogotá Fútbol Club se fundó el 18 de marzo de 2003 bajo Ferney Perdomo, su gestor y presidente, y viste de amarillo y rojo como Los Bogotanos. Su ficha enumera un Club Deportivo El Cóndor entre 1991 y 2003.",
+    "Juega la Primera B desde 2004 sin pasar por la máxima categoría, con un tercer puesto en 2013, en el estadio Metropolitano de Techo, inaugurado el 16 de mayo de 1954."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bogot%C3%A1_F%C3%BAtbol_Club"
    ]
   }
  }

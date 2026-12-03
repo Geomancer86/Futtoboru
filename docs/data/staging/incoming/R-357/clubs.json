@@ -282,6 +282,104 @@
   ]
  },
  {
+  "id": "club-atletico-los-andes",
+  "name": "Los Andes",
+  "fullName": "Club Atlético Los Andes",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+  ],
+  "notes": "R-357: es Wikipedia: Lomas de Zamora, Buenos Aires province; founded 1 January 1917 as Los Andes Foot-ball Club (first assembly at a feed shop of the Jurjo and Cobiella families; first board Eduardo Gallardón, Adolfo Langet, Marcos Panizzi); red and white stripes from 1921; Lomas, Mil Rayitas. Ground Estadio Eduardo Gallardón, capacity 35,000, opened 28 September 1940. Primera C champion 1938; Primera División 1960, 1967-71 and 2000-01; Primera B Metropolitana champion 2014; Primera Nacional. First 100,000 of 330,355 characters read. Not universidad-de-los-andes-fc (name match only).",
+  "founded": 1917
+ },
+ {
+  "id": "club-atletico-talleres-remedios-de-escalada",
+  "name": "Talleres de Remedios de Escalada",
+  "fullName": "Club Atlético Talleres",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+  ],
+  "notes": "R-357: es Wikipedia: Remedios de Escalada, partido de Lanús; founded 1 June 1906 (founding act signed 17 May 1906 at the home of Enrique Félix Tait; first committee Jorge Rezzoagli, Agustín Yraizoz, Diego Mac Lennan, Juan Perinetti, Pablo Comelli, José Nervi, José Rey) as Talleres United Football Club; Talleres Football Club from the end of 1919; Club Atlético Talleres from 1926; Unión Talleres-Lanús for 1934 only; red and white; Albirrojo. Ground Estadio Pablo Comelli, capacity 18,000, opened 1926. Primera División 1926-38; Intermedia 1925; Primera C 1970 and 1978; Primera B 1987-88 and 2023; Primera Nacional (the page is inconsistent on the 2026 league). First 100,000 of 312,432 characters read.",
+  "founded": 1906,
+  "nameHistory": [
+   {
+    "name": "Talleres United Football Club",
+    "from": 1906,
+    "to": 1919,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+    ]
+   },
+   {
+    "name": "Talleres Football Club",
+    "from": 1919,
+    "to": 1926,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-estudiantes-buenos-aires",
+  "name": "Estudiantes de Buenos Aires",
+  "fullName": "Club Atlético Estudiantes",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+  ],
+  "notes": "R-357: es Wikipedia: Caseros, Tres de Febrero; founded 15 August 1898 in the city of Buenos Aires by students of the Colegio Mariano Moreno and the Colegio Nacional de Buenos Aires (the Englishmen Hansen, McCarthy and Fitz Simon guided it; no founder list), first ground on Avenida Blandengues and Calle Oro, Palermo; originally Colegio Nacional Sur (1898), Club de los Estudiantes in 1899; black and white; El Pincha de Caseros. Ground Estadio Ciudad de Caseros, capacity 16,740, opened 11 May 1963. Primera División debut 1904 and 1977-78; Copa de Competencia El Diario 1904; Jockey Club cup 1910; Primera B champion 1977; Primera Nacional. First 100,000 of 340,370 characters read. Not estudiantes-de-rio-cuarto nor estudiantes-la-plata.",
+  "founded": 1898,
+  "nameHistory": [
+   {
+    "name": "Colegio Nacional Sur",
+    "from": 1898,
+    "to": 1899,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-defensores-unidos",
+  "name": "Defensores Unidos",
+  "fullName": "Club Atlético Defensores Unidos",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+  ],
+  "notes": "R-357: es Wikipedia: Zárate, Buenos Aires province; founded 14 July 1914 by members who left Club Paraná, as Club Atlético Defensores de Paraná (no individual founders; renamed Defensores Unidos two years later, year not printed); celeste; CADU, Villero. Ground Estadio Mario Losinno (El Gigante de Villa Fox), capacity 9,500 in the infobox and 12,500 in the text, opened 1942, renamed 8 December 2019. Liga Zarateña 17 titles (1928 to 1965); AFA debut 1966; Primera C 1969; Primera B 1988; Primera D champion 2007-08; Primera C champion 1993-94 and 2017-18; Primera B champion 2022. First 100,000 of 170,850 characters read.",
+  "founded": 1914
+ },
+ {
+  "id": "22-de-julio-futbol-club",
+  "name": "22 de Julio",
+  "fullName": "22 de Julio Fútbol Club",
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: Esmeraldas; founded 28 July 2020 as Club Deportivo Cimarrón Furia Verde (place and founders not printed; Nixon Macías Holguín president, Óscar Tedini technical director of the 2020 project); renamed 22 de Julio Fútbol Club on 12 September 2023 (used from 2024); white, blue and green; El 22, Los del Ancla. Ground Estadio Folke Anderson, Esmeraldas, capacity 14,000, opened 5 August 1956. Segunda Categoría national champion 2024; Serie B 2025-26 (relegated, 6th in the relegation group in 2026).",
+  "founded": 2020,
+  "nameHistory": [
+   {
+    "name": "Cimarrón Furia Verde",
+    "from": 2020,
+    "to": 2023,
+    "sources": [
+     "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
   "id": "club-atletico-guemes",
   "name": "Güemes",
   "fullName": "Club Atlético Güemes",
@@ -740,5 +838,197 @@
   ],
   "notes": "R-357: es Wikipedia: seat in San Cristóbal, Táchira; founded 14 January 2011 in San Antonio de Táchira by Javier Moreno (president and founder); colours not printed; Azulgranas. Ground Estadio IUT (renamed for matches), capacity 800 (opening not printed). Tercera División 2015 (professional debut 16 August 2015, 0-0 v FA San Camilo); in 2016 it acquired the REDI Colón franchise for the Segunda División, where it has played since. No titles printed.",
   "founded": 2011
+ },
+ {
+  "id": "club-de-gimnasia-y-tiro",
+  "name": "Gimnasia y Tiro",
+  "fullName": "Club de Gimnasia y Tiro",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Tiro"
+  ],
+  "notes": "R-357: es Wikipedia: Salta; founded 29 November 1902 in the bar of the Gran Hotel, corner of España and Zuviría streets, by followers of José Eustaquio Alderete (over 100 people; Francisco Alsina Alemán president of the provisional committee; no other founders named) as Club Atlético Salteño, later Gimnasia y Tiro after its activities (year not printed); white and sky blue; Albo, Millonario. Ground El Gigante del Norte, Leguizamón and Vicente López, capacity 24,300 (opening not printed). Nacional championships 1979 and 1981; Primera División 1993-94 and 1997-98; Octogonal (Nacional B) champion 1992-93; Torneo Argentino B 2010-11; Federal A final 2023 v Douglas Haig 1-1, won 3-1 on penalties, promoted to the Primera Nacional. First 100,000 of 227,898 characters read.",
+  "founded": 1902
+ },
+ {
+  "id": "club-tristan-suarez",
+  "name": "Tristán Suárez",
+  "fullName": "Club Tristán Suárez",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+  ],
+  "notes": "R-357: es Wikipedia: Tristán Suárez, partido de Ezeiza, Buenos Aires; founded 8 August 1929 in the locality of Tristán Suárez (infobox; the history section says it began in 1923 as Sportivo Suarense), by 25 men named on the page (Germán Morando, Juan Carlos Parvorell, Andrés Berasain, Guillermo R. Gaddini and others); blue and white; El Lechero. Names: Sportivo Suarense 1923, Sportivo Tristán Suárez 1929, Club Social y Deportivo Tristán Suárez y Biblioteca Popular Domingo Faustino Sarmiento 1965, Club Tristán Suárez 2014. Ground Estadio 20 de Octubre, capacity 7,000 (infobox; 7,500 in the stadium section), official matches from 24 May 1964, renamed 20 de Octubre in 2002. Primera D champion 1975; Primera B Metropolitana from 1995; promoted to the Primera Nacional 25 January 2021. First 100,000 of 170,437 characters read.",
+  "founded": 1929,
+  "nameHistory": [
+   {
+    "name": "Sportivo Suarense",
+    "from": 1923,
+    "to": 1929,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+    ]
+   },
+   {
+    "name": "Sportivo Tristán Suárez",
+    "from": 1929,
+    "to": 1965,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+    ]
+   },
+   {
+    "name": "Club Social y Deportivo Tristán Suárez y Biblioteca Popular Domingo Faustino Sarmiento",
+    "from": 1965,
+    "to": 2014,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-san-miguel",
+  "name": "San Miguel",
+  "fullName": "Club Atlético San Miguel",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+  ],
+  "notes": "R-357: es Wikipedia: seat in the partido de San Miguel, Buenos Aires province, ground in Los Polvorines (Malvinas Argentinas); founded 7 August 1922 (place and founders not printed) as Club Independiente San Miguel; Germinal de San Miguel 1929 (merger with Club Germinal de Villa Lynch), Club Atlético San Miguel from 1931 when the merger was dissolved; green and white; El Trueno Verde (from 1985). Ground Estadio Malvinas Argentinas, José León Suárez 2828, capacity 9,044, opened 1978 (first match 3 September 1978 v Deportivo Italiano). Primera D champion 1979; Primera C champion 1984; Primera B Nacional 1997-2001; relegated to Primera D 2013; Primera Nacional from 2023 (play-off). First 100,000 of 227,233 characters read.",
+  "founded": 1922,
+  "nameHistory": [
+   {
+    "name": "Club Independiente San Miguel",
+    "from": 1922,
+    "to": 1929,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+    ]
+   },
+   {
+    "name": "Germinal de San Miguel",
+    "from": 1929,
+    "to": 1931,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "urena-sport-club",
+  "name": "Ureña",
+  "fullName": "Ureña Sport Club",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Ure%C3%B1a_Sport_Club"
+  ],
+  "notes": "R-357: es Wikipedia: Ureña municipality (Pedro María Ureña), Táchira (infobox location La Fría); founded 3 September 2008 (the history section says 2007) by Edwin Quilagury, Ronaldy Contreras, Wilmer Sánchez and the then mayor Nelson Becerra Torres (place not printed); colours not printed; Los Azucareros. Ground Estadio Orlando Mora Figueroa (El Caney), capacity 500 in the infobox and about 2,000-3,500 in the stadium section (opening not printed). Segunda División B 2009-10; Segunda División 2010-15 (champion 2014-15 and 2023); Primera División 2015-16 and from 2023 (29 November 2023).",
+  "founded": 2008
+ },
+ {
+  "id": "titanes-futbol-club",
+  "name": "Titanes",
+  "fullName": "Titanes Fútbol Club Guanare",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: founded 6 January 2016 in San Felipe (Yaracuy) on the franchise of Casa D'Italia Fútbol Club (founders not printed); El Bicolor. Names: Titanes Fútbol Club 2016, Titanes Fútbol Club Maracaibo 2019, Titanes Fútbol Club 2021, Titanes Fútbol Club Guanare 2022; the page says the club disappeared at the start of 2026 when half of Zamora Fútbol Club was bought and merged into it (Zamora Fútbol Club \"B\" 2026). Ground Estadio Rafael Calles Pinto, Guanare, capacity 13,000 (opening not printed). Segunda División champion 2021, runner-up 2025; promoted to the Primera División in 2022 but not allowed to play there (no club licence).",
+  "founded": 2016,
+  "nameHistory": [
+   {
+    "name": "Titanes Fútbol Club Maracaibo",
+    "from": 2019,
+    "to": 2021,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "Titanes Fútbol Club Guanare",
+    "from": 2022,
+    "to": 2026,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fundacion-atletico-el-vigia-futbol-club",
+  "name": "Atlético El Vigía",
+  "fullName": "Fundación Atlético El Vigía Fútbol Club",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: El Vigía, Mérida; founded 13 August 1987 (place not printed) by a group of local merchants and sports enthusiasts (none named; Ramón \"El Gato\" Hernández is called the club's founder); yellow with green; El Auriverde, El Equipo Platanero. Names (name-change table): El Vigía Fútbol Club 1993, Internacional El Vigía 1999, El Vigía Fútbol Club 2000, Unión Atlético El Vigía 2003, Fundación Atlético El Vigía Fútbol Club 2017 (the text gives some other years). Ground Estadio Ramón \"Gato\" Hernández (formerly Estadio 12 de Febrero), capacity 10,000 in the infobox and about 12,000 in the text (opening not printed). Primera División 12 seasons (1993-96, 1998-2003, 2008-14); Segunda División titles 1992-93, 2002-03, 2006-07. Read to 100,000 of 101,235 characters.",
+  "founded": 1987,
+  "nameHistory": [
+   {
+    "name": "El Vigía Fútbol Club",
+    "from": 1993,
+    "to": 1999,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "Internacional El Vigía",
+    "from": 1999,
+    "to": 2000,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "El Vigía Fútbol Club",
+    "from": 2000,
+    "to": 2003,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "Unión Atlético El Vigía",
+    "from": 2003,
+    "to": 2017,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "barranquilla-futbol-club",
+  "name": "Barranquilla",
+  "fullName": "Barranquilla Fútbol Club",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Barranquilla_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: founded 8 April 2005 in Barranquilla (place not printed) by young local businessmen led by Arturo Char; first board Alejandro Arteta Abello, Aquiles Mercado González, Alberto Acosta Manzur, Rafael Pineda Badel and Moisés Díaz Velásquez; it took the place of Johann Fútbol Club in 2005; kit colours not stated (the first shield burgundy); Los Rojos de Curramba, La Academia. Ground Estadio Romelio Martínez, capacity 8,600 (opening 1986 in the infobox, built 1935 in the text); sometimes the Estadio Metropolitano Roberto Meléndez. Primera B 21 seasons from 2005, no Primera A season, no title; first in the group stage 2008-II and 2017-II. First 100,000 of 117,567 characters read. The tables' Barranquilla is this club, not junior-barranquilla.",
+  "founded": 2005
+ },
+ {
+  "id": "bogota-futbol-club",
+  "name": "Bogotá",
+  "fullName": "Bogotá Fútbol Club S.A.",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Bogot%C3%A1_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: founded 18 March 2003 (place and founders not printed; Ferney Perdomo is the driving force, owner and president); yellow and red; Los Bogotanos, Rolos. The club record lists Club Deportivo El Cóndor for 1991-2003 and Bogotá F.C. from 2004 (not described as a renaming; no nameHistory). Ground Estadio Metropolitano de Techo, capacity 10,000, opened 16 May 1954. Primera B 21 seasons from 2004, none in Primera A, no title; best finish third, 2013. First 100,000 of 126,738 characters read. The tables' Bogotá is this club (the alias check matched only parts of boyaca-chico-fc, fortaleza-fc-bogota and tigres-fc-bogota).",
+  "founded": 2003
  }
 ]

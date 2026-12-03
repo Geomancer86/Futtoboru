@@ -130,6 +130,61 @@
   "opened": 2013
  },
  {
+  "id": "estadio-eduardo-gallardon",
+  "name": "Estadio Eduardo Gallardón",
+  "description": "Ground of Los Andes in Lomas de Zamora; capacity 35,000, opened 28 September 1940.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 35000,
+  "opened": 1940
+ },
+ {
+  "id": "estadio-pablo-comelli",
+  "name": "Estadio Pablo Comelli",
+  "description": "Ground of Talleres de Remedios de Escalada; capacity 18,000, opened 1926.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 18000,
+  "opened": 1926
+ },
+ {
+  "id": "estadio-ciudad-de-caseros",
+  "name": "Estadio Ciudad de Caseros",
+  "description": "Ground of Estudiantes de Buenos Aires in Caseros; capacity 16,740, opened 11 May 1963.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 16740,
+  "opened": 1963
+ },
+ {
+  "id": "estadio-mario-losinno",
+  "name": "Estadio Mario Losinno",
+  "description": "Ground of Defensores Unidos in Zárate (El Gigante de Villa Fox); capacity 9,500 in the infobox and 12,500 in the text; opened 1942; renamed on 8 December 2019.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 9500,
+  "opened": 1942
+ },
+ {
+  "id": "estadio-folke-anderson",
+  "name": "Estadio Folke Anderson",
+  "description": "Ground of 22 de Julio in Esmeraldas (Avenida 6 de Diciembre and Quito); capacity 14,000, opened 5 August 1956.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 14000,
+  "opened": 1956
+ },
+ {
   "id": "estadio-arturo-jiya-miranda",
   "name": "Estadio Arturo \"Jiya\" Miranda",
   "description": "Ground of Güemes in Santiago del Estero (La Isla); capacity 12,000.",
@@ -402,5 +457,87 @@
   "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
   "capacity": 5000,
   "opened": 2007
+ },
+ {
+  "id": "estadio-el-gigante-del-norte",
+  "name": "Estadio El Gigante del Norte",
+  "description": "Ground of Gimnasia y Tiro in Salta (Leguizamón and Vicente López); capacity 24,300; opening not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Tiro"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 24300
+ },
+ {
+  "id": "estadio-20-de-octubre",
+  "name": "Estadio 20 de Octubre",
+  "description": "Ground of Tristán Suárez in Tristán Suárez, Ezeiza; capacity 7,000 (infobox; 7,500 in the stadium section); official matches from 24 May 1964; renamed 20 de Octubre in 2002.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 7000,
+  "opened": 1964
+ },
+ {
+  "id": "estadio-malvinas-argentinas",
+  "name": "Estadio Malvinas Argentinas",
+  "description": "Ground of San Miguel in Los Polvorines (José León Suárez 2828); capacity 9,044, opened 1978 (first match 3 September 1978).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 9044,
+  "opened": 1978
+ },
+ {
+  "id": "estadio-orlando-mora-figueroa",
+  "name": "Estadio Orlando Mora Figueroa (El Caney)",
+  "description": "Ground of Ureña Sport Club in Ureña, Táchira; capacity 500 in the infobox, about 2,000-3,500 in the stadium section; opening not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Ure%C3%B1a_Sport_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read."
+ },
+ {
+  "id": "estadio-rafael-calles-pinto",
+  "name": "Estadio Rafael Calles Pinto",
+  "description": "Ground of Titanes in Guanare, Portuguesa; capacity 13,000; opening not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 13000
+ },
+ {
+  "id": "estadio-ramon-gato-hernandez",
+  "name": "Estadio Ramón \"Gato\" Hernández",
+  "description": "Ground of Atlético El Vigía in El Vigía, Mérida (formerly Estadio 12 de Febrero); capacity 10,000 in the infobox, about 12,000 in the text; opening not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 10000
+ },
+ {
+  "id": "estadio-romelio-martinez",
+  "name": "Estadio Romelio Martínez",
+  "description": "Ground of Barranquilla FC in Barranquilla; capacity 8,600; opening 1986 in the infobox, built 1935 in the text.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Barranquilla_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 8600
+ },
+ {
+  "id": "estadio-metropolitano-de-techo",
+  "name": "Estadio Metropolitano de Techo",
+  "description": "Ground of Bogotá FC in Bogotá; capacity 10,000, opened 16 May 1954.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Bogot%C3%A1_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1954
  }
 ]
