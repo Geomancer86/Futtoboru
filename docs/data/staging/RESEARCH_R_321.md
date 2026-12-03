@@ -31,3 +31,14 @@ The staged `quini-1949` (Sporting Gijon, 1978) was the wrong man. The 2024 Confe
 1. Scottish, Welsh and Irish clubs in Europe 2022-25 from the club season pages read at offset 100000 (UCL/UEL/UECL sections), one event per club and season.
 2. Births for the 80 placeholders by a per-man search at the club the page places him at (for example from each player's Wikipedia infobox), then `placeholder_born_dupes.py`.
 3. Wales, Northern Ireland and Republic of Ireland match pages with line-ups from a lineup source other than Wikipedia (not bot-checked), and the 2025-26 Nations League and 2026 World Cup seasons are out of this batch.
+
+## Fold (R-321, 2026-12-03)
+- `incoming/R-321/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 132 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 143 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/2022-23/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2023-24/squads.json`: 3 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2024-25/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jefte-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2023-24/squads.json: `olympiacos-fc` differs from the top-level record (top-level kept, sources/notes merged)
