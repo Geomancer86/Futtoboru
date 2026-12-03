@@ -49,6 +49,7 @@ messages.deliver
 messages.paper
 messages.replyMarks
 inbox.delegation
+inbox.trust
 inbox.budget
 attributes.daily
 attributes.snapshots
