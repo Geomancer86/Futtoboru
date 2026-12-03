@@ -1,0 +1,107 @@
+[
+ {
+  "id": "otkritie-arena-moscow",
+  "name": "Otkritie Arena",
+  "description": "Otkritie Arena stadium in Moscow, venue of 5 matches of the 2018 FIFA World Cup, tournament capacity 44,190. Venue of 5 matches of the 2018 FIFA World Cup: 2018-06-16 Argentina 1-1 Iceland (Group D, 44,190); 2018-06-19 Poland 1-2 Senegal (Group H, 44,190); 2018-06-23 Belgium 5-2 Tunisia (Group G, 44,190); 2018-06-27 Serbia 0-2 Brazil (Group E, 44,190); 2018-07-03 Colombia 1-1 aet (pens 3-4) England (Round of 16, 44,190).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lukoil_Arena",
+   "https://en.wikipedia.org/wiki/Otkritie_Arena",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Otkritie Arena (Spartak Stadium, now Lukoil Arena)  opened 5 September 2014; location Volokolamskoye sh. 69, Moscow; owner Spartak Moscow (Lukoil); built 2010-2014; tenants Spartak Moscow (2014-present); Russia national team (selected matches). Capacity 45,360 (Russian Premier League); 2018 World Cup capacity 44,190 as the stadium page prints it. Coordinates as printed on the stadium page (55|49|4.3|N|37|26|24.9|E); decimal 55.8179, 37.4402 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 45360,
+  "opened": 2014,
+  "ownedByClub": false
+ },
+ {
+  "id": "krestovsky-stadium-saint-petersburg",
+  "name": "Krestovsky Stadium",
+  "description": "Krestovsky Stadium stadium in Saint Petersburg, venue of 7 matches of the 2018 FIFA World Cup, tournament capacity 64,468. Venue of 7 matches of the 2018 FIFA World Cup: 2018-06-15 Morocco 0-1 Iran (Group B, 62,548); 2018-06-19 Russia 3-1 Egypt (Group A, 64,468); 2018-06-22 Brazil 2-0 Costa Rica (Group E, 64,468); 2018-06-26 Nigeria 1-2 Argentina (Group D, 64,468); 2018-07-03 Sweden 1-0 Switzerland (Round of 16, 64,042); 2018-07-10 France 1-0 Belgium (Semi-final, 64,286); 2018-07-14 Belgium 2-0 England (Third-place match, 64,406).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krestovsky_Stadium",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Krestovsky Stadium (Saint Petersburg Stadium, Gazprom Arena)  opened 22 April 2017; location Futbol'naya Alleya 1, western part of Krestovsky Island; owner Saint Petersburg City Administration; built construction began late 2008, commissioned 29 December 2016; tenants Zenit Saint Petersburg (2017-present); Russia national team (selected matches). Capacity 68,000 general, 60,177 for the Russian Premier League; the page says seats were increased to 68,000 for the World Cup; former names Zenit Arena, Gazprom Arena, Piter Arena before October 2015; record attendance 71,381 (Russia v Finland ice hockey, 16 December 2018); 2018 World Cup capacity 64,468 as the stadium page prints it. Coordinates: the page prints none (empty coordinate template); the tournament page prints Saint Petersburg 59.973, 30.2205 at city level. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 68000,
+  "opened": 2017,
+  "ownedByClub": false
+ },
+ {
+  "id": "fisht-olympic-stadium-sochi",
+  "name": "Fisht Olympic Stadium",
+  "description": "Fisht Olympic Stadium stadium in Sochi, venue of 6 matches of the 2018 FIFA World Cup, tournament capacity 44,287. Venue of 6 matches of the 2018 FIFA World Cup: 2018-06-15 Portugal 3-3 Spain (Group B, 43,866); 2018-06-18 Belgium 3-0 Panama (Group G, 43,257); 2018-06-23 Germany 2-1 Sweden (Group F, 44,287); 2018-06-26 Australia 0-2 Peru (Group C, 44,073); 2018-06-30 Uruguay 2-1 Portugal (Round of 16, 44,287); 2018-07-07 Russia 2-2 aet (pens 3-4) Croatia (Quarter-final, 44,287).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Fisht Olympic Stadium  opened 2013 (infobox); the history section says it was unveiled in 2009; location Sochi Olympic Park, Adler, 15 Olympic Avenue; owner Government of Russia (Olympstroy); built 2011-2013, groundbreaking 2010; architects Populous and Buro Happold; cost US$779 million; tenants PFC Sochi (2018-present); Russia national football and rugby union teams (selected matches). Capacity 45,994 (Russian Premier League); 2018 World Cup capacity 44,287 as the stadium page prints it. Coordinates as printed on the stadium page (43.4022667, 39.9561111). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 45994,
+  "opened": 2013,
+  "ownedByClub": false
+ },
+ {
+  "id": "volgograd-arena",
+  "name": "Volgograd Arena",
+  "description": "Volgograd Arena stadium in Volgograd, venue of 4 matches of the 2018 FIFA World Cup, tournament capacity 43,713. Venue of 4 matches of the 2018 FIFA World Cup: 2018-06-18 Tunisia 1-2 England (Group G, 41,064); 2018-06-22 Nigeria 2-0 Iceland (Group D, 40,904); 2018-06-25 Saudi Arabia 2-1 Egypt (Group A, 36,823); 2018-06-28 Japan 0-1 Poland (Group H, 42,189).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Volgograd_Arena",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Volgograd Arena  opened 2018 (infobox); inaugurated 3 April 2018 (body text); location Lenina Ave 76, Volgograd; owner not printed; built 2014-2017; the page credits PI Arena and GMP Architekten; tenants FC Rotor Volgograd (2018-present). Capacity 45,568 (official); 2018 World Cup capacity 43,713 as the stadium page prints it. Coordinates as printed on the stadium page (48|44|04|N|44|32|55|E); decimal 48.7344, 44.5486 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 45568,
+  "opened": 2018,
+  "ownedByClub": false
+ },
+ {
+  "id": "nizhny-novgorod-stadium",
+  "name": "Nizhny Novgorod Stadium",
+  "description": "Nizhny Novgorod Stadium stadium in Nizhny Novgorod, venue of 6 matches of the 2018 FIFA World Cup, tournament capacity 43,319. Venue of 6 matches of the 2018 FIFA World Cup: 2018-06-18 Sweden 1-0 South Korea (Group F, 42,300); 2018-06-21 Argentina 0-3 Croatia (Group D, 43,319); 2018-06-24 England 6-1 Panama (Group G, 43,319); 2018-06-27 Switzerland 2-2 Costa Rica (Group E, 43,319); 2018-07-01 Croatia 1-1 aet (pens 3-2) Denmark (Round of 16, 40,851); 2018-07-06 Uruguay 0-2 France (Quarter-final, 43,319).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Stadium",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Nizhny Novgorod Stadium (Sovcombank Arena)  opened 2018; location Betankura st. 1A, Nizhny Novgorod; owner not printed; built 2016-2017, groundbreaking 2015; tenants FC Pari Nizhny Novgorod (2018-present); Russia national team (selected matches). Capacity 44,899 (official); 2018 World Cup capacity 43,319 as the stadium page prints it. Coordinates as printed on the stadium page (56|20|15|N|43|57|48|E); decimal 56.3375, 43.9633 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 44899,
+  "opened": 2018,
+  "ownedByClub": false
+ },
+ {
+  "id": "mordovia-arena-saransk",
+  "name": "Mordovia Arena",
+  "description": "Mordovia Arena stadium in Saransk, venue of 4 matches of the 2018 FIFA World Cup, tournament capacity 44,442. Venue of 4 matches of the 2018 FIFA World Cup: 2018-06-16 Peru 0-1 Denmark (Group C, 40,502); 2018-06-19 Colombia 1-2 Japan (Group H, 40,842); 2018-06-25 Iran 1-1 Portugal (Group B, 41,685); 2018-06-28 Panama 1-2 Tunisia (Group G, 37,168).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mordovia_Arena",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Mordovia Arena  opened 21 April 2018; location Volgogradskaya Ulitsa 1, Saransk, Mordovia; owner not printed; built 2010-2018, groundbreaking 2010; the upper stands were to be dismantled afterwards, reducing capacity to 30,000; tenants Russia national team (selected matches); FC Mordovia Saransk (2018-2020); FC Tambov (2019-2021); FC Saransk (2021-2022). Capacity 44,442 (tournament mode); 2018 World Cup capacity 44,442 as the stadium page prints it. Coordinates as printed on the stadium page (54|10|58|N|45|12|05|E); decimal 54.1828, 45.2014 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 44442,
+  "opened": 2018,
+  "ownedByClub": false
+ },
+ {
+  "id": "kaliningrad-stadium",
+  "name": "Kaliningrad Stadium",
+  "description": "Kaliningrad Stadium stadium in Kaliningrad, venue of 4 matches of the 2018 FIFA World Cup, tournament capacity 33,973. Venue of 4 matches of the 2018 FIFA World Cup: 2018-06-16 Croatia 2-0 Nigeria (Group D, 31,136); 2018-06-22 Serbia 1-2 Switzerland (Group E, 33,167); 2018-06-25 Spain 2-2 Morocco (Group B, 33,973); 2018-06-28 England 0-1 Belgium (Group G, 33,973).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaliningrad_Stadium",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Kaliningrad Stadium (now Rostec Arena)  opened 12 May 2018 (infobox); the text says the first match was played on 11 April 2018; location Solnechnyy Bul'var, Oktyabrsky Island, Kaliningrad; owner not printed; built 2016-2018; tenants FC Baltika Kaliningrad (2018-present); Russia national team (selected matches). Capacity 35,016; the text gives 35,000 seats before the post-tournament reduction to 25,000; the World Cup capacity is not printed on the page (the highest World Cup attendance there was 33,973); 2018 World Cup capacity 33,973 as the stadium page prints it. Coordinates as printed on the stadium page (54|41|53|N|20|32|02|E); decimal 54.6981, 20.5339 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 35016,
+  "opened": 2018,
+  "ownedByClub": false
+ },
+ {
+  "id": "ekaterinburg-arena",
+  "name": "Central Stadium",
+  "description": "Central Stadium stadium in Yekaterinburg, venue of 4 matches of the 2018 FIFA World Cup, tournament capacity 35,696. Venue of 4 matches of the 2018 FIFA World Cup: 2018-06-15 Egypt 0-1 Uruguay (Group A, 27,015); 2018-06-21 France 1-0 Peru (Group C, 32,789); 2018-06-24 Japan 2-2 Senegal (Group H, 32,572); 2018-06-27 Mexico 0-3 Sweden (Group F, 33,061).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Stadium_(Yekaterinburg)",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+  ],
+  "notes": "R-297: Central Stadium (Yekaterinburg Arena, Ekaterinburg Arena)  opened 1957 (the opening date is not printed); reopened after reconstruction 1 April 2018; location Ulitsa Repina 5, Yekaterinburg; owner not printed (a public company, JSC Central Stadium, was formed in 2004); built built 1957 (called Central Stadium when it opened); first match after reconstruction 1 April 2018, Ural v Rubin Kazan; tenants FC Ural Yekaterinburg (1957-present). Capacity 35,061 (infobox); the World Cup capacity 35,696 includes 12,000 temporary seats; record 26,700 for the 2012 Russian Cup final (text); 2018 World Cup capacity 35,696 as the stadium page prints it. Coordinates as printed on the stadium page (56|49|57|N|60|34|25|E); decimal 56.8325, 60.5736 (converted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so figures are unverified).",
+  "capacity": 35061,
+  "opened": 1957,
+  "ownedByClub": false
+ }
+]
