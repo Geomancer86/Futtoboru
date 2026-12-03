@@ -28,3 +28,13 @@ Dulwich Hamlet, Llandrindod Wells, Roter Stern Belgrad, LMDT (a league, not a cl
 ## Next
 1. Resolve the remaining 2-event names with the Mitropa Cup, Belgian, Danish, Norwegian and Swiss league pages of their era (link tables first).
 2. Athletic pages for Rio (Paissandu from the 1908 pt page), Argentine Argentino de Quilmes.
+
+## Fold (R-396, 2026-12-03)
+- `incoming/R-396/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 18 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `tunavallen-eskilstuna` differs from the top-level record (top-level kept, sources/notes merged)

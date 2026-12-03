@@ -5908,9 +5908,29 @@
     "fullName": "Vigo Sporting",
     "country": "spain",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908_Copa_del_Rey"
+      "https://en.wikipedia.org/wiki/1908_Copa_del_Rey",
+      "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
     ],
-    "notes": "Galician club, runner-up of the 1908 Copa del Rey (lost 2-1 to Madrid FC, 12 April 1908; Posada 85')."
+    "notes": "Galician club, runner-up of the 1908 Copa del Rey (lost 2-1 to Madrid FC, 12 April 1908; Posada 85'). R-396: Vigo, Galicia; founded 7 December 1913 as Vigo Sporting Club after the merger of Vigo Foot-ball Club (founded 1905, merged with New Club in 1906) with Sporting Club (1911); the royal title was granted on 6 May 1914 by Alfonso XIII. Colours not named; ground Campo de Coya, Vigo (capacity not printed). Five Galician championships (1913-14, 1916-17, 1918-19, 1919-20, 1922-23); runner-up in 1908 in a competition the page does not name (the events show the 1908 Copa del Rey tie of Madrid FC against Real Vigo Sporting, which the page does not print); three Copa del Rey semi-finals. Merged with Real Fortuna on 10 August 1923 to form Real Club Celta de Vigo (`rc-celta-de-vigo`; see `real-fortuna-vigo`). The Galician Regional Championship page links Real Vigo S. C. to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. PM: merged parallel-lane duplicate `real-vigo-sporting-club`.",
+    "origin": "other",
+    "founded": 1913,
+    "nameHistory": [
+      {
+        "name": "Vigo Sporting Club",
+        "from": 1913,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+        ]
+      },
+      {
+        "name": "Real Vigo Sporting Club",
+        "from": 1914,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+        ]
+      }
+    ]
   },
   {
     "id": "deportivo-la-coruna",
@@ -7327,9 +7347,26 @@
     "origin": "cricket",
     "sources": [
       "https://en.wikipedia.org/wiki/FK_Austria_Wien",
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
     ],
-    "notes": "Infobox founding 15 Mar 1911; traces to Wiener Cricketer (20 Oct 1910, Vienna), renamed Wiener Amateur-SV in Dec 1910; took the name Fußballklub Austria Wien on 28 Nov 1926. Played as SV Amateure in the first national league: eighth in 1911-12, fourth in 1912-13 (19 points), fifth in 1913-14. Founders and pre-1914 grounds not on the page."
+    "notes": "Infobox founding 15 Mar 1911; traces to Wiener Cricketer (20 Oct 1910, Vienna), renamed Wiener Amateur-SV in Dec 1910; took the name Fußballklub Austria Wien on 28 Nov 1926. Played as SV Amateure in the first national league: eighth in 1911-12, fourth in 1912-13 (19 points), fifth in 1913-14. Founders and pre-1914 grounds not on the page.",
+    "nameHistory": [
+      {
+        "name": "Wiener Amateur-SV",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+        ]
+      },
+      {
+        "name": "FK Austria Wien",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+        ]
+      }
+    ]
   },
   {
     "id": "hakoah-vienna",
@@ -15175,9 +15212,19 @@
     "country": "switzerland",
     "origin": "merger",
     "sources": [
-      "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+      "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nationalliga_A"
     ],
-    "notes": "R-233: Founded 1906 as FC Cantonal; formed in 1970 by the merger of FC Cantonal and FC Xamax (founded 1912); present name after the May 2013 merger with FC Serrieres; declared bankruptcy on 26 January 2012 and restarted in the amateur leagues in 2012-13. Neuchatel. Nickname Xamax."
+    "notes": "R-233: Founded 1906 as FC Cantonal; formed in 1970 by the merger of FC Cantonal and FC Xamax (founded 1912); present name after the May 2013 merger with FC Serrieres; declared bankruptcy on 26 January 2012 and restarted in the amateur leagues in 2012-13. Neuchatel. Nickname Xamax.",
+    "nameHistory": [
+      {
+        "name": "FC Cantonal",
+        "from": 1906,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+        ]
+      }
+    ]
   },
   {
     "id": "bursaspor",
@@ -15793,9 +15840,69 @@
     "country": "slovakia",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Inter_Bratislava"
+      "https://en.wikipedia.org/wiki/Inter_Bratislava",
+      "https://en.wikipedia.org/wiki/FK_Inter_Bratislava",
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
     ],
-    "notes": "R-240: Founded 1 July 1940 as SK Apollo (the Apollo refinery, later Slovnaft); TJ Internacional Slovnaft ZTS Bratislava from 1986 after merging with ZTS Petrzalka; AUSK Inter Slovnaft 1991; FK Inter Bratislava 2004. Czechoslovak champions 1958-59; 3rd in 1989-90 and Slovak Cup winners 1989-90; Slovak league 1999-2000 and 2000-01; Mitropa Cup 1968-69. Stadion Pasienky (capacity 11,591 in the infobox, 13,295 in the stadium's own article)."
+    "notes": "R-240: Founded 1 July 1940 as SK Apollo (the Apollo refinery, later Slovnaft); TJ Internacional Slovnaft ZTS Bratislava from 1986 after merging with ZTS Petrzalka; AUSK Inter Slovnaft 1991; FK Inter Bratislava 2004. Czechoslovak champions 1958-59; 3rd in 1989-90 and Slovak Cup winners 1989-90; Slovak league 1999-2000 and 2000-01; Mitropa Cup 1968-69. Stadion Pasienky (capacity 11,591 in the infobox, 13,295 in the stadium's own article).",
+    "nameHistory": [
+      {
+        "name": "ŠK Apollo Bratislava",
+        "from": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "TKNB Bratislava",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "Sokol SNB Bratislava",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "TJ Červená Hviezda Bratislava",
+        "from": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "TJ Internacionál Slovnaft Bratislava",
+        "from": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "TJ Internacionál Slovnaft ZŤS Bratislava",
+        "from": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "AŠK Inter Slovnaft Bratislava",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      },
+      {
+        "name": "FK Inter Bratislava",
+        "from": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+        ]
+      }
+    ]
   },
   {
     "id": "fc-banik-ostrava",
@@ -16252,9 +16359,26 @@
     "country": "germany",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/MSV_Duisburg"
+      "https://en.wikipedia.org/wiki/MSV_Duisburg",
+      "https://en.wikipedia.org/wiki/1931_German_football_championship"
     ],
-    "notes": "R-240: Founded 2 June 1902 as Meidericher Spielverein; Meidericher SV until 1966-67, MSV Duisburg from 1967. Bundesliga runners-up 1963-64; DFB-Pokal finalists 1965-66, 1974-75, 1997-98, 2010-11; in the 1993-94 Bundesliga (9th), relegated the next season. MSV-Arena (31,364). Rachid Azzouzi's page prints MSV Duisburg for 1989-95, matching the 1994 squads page's 'Duisburg'."
+    "notes": "R-240: Founded 2 June 1902 as Meidericher Spielverein; Meidericher SV until 1966-67, MSV Duisburg from 1967. Bundesliga runners-up 1963-64; DFB-Pokal finalists 1965-66, 1974-75, 1997-98, 2010-11; in the 1993-94 Bundesliga (9th), relegated the next season. MSV-Arena (31,364). Rachid Azzouzi's page prints MSV Duisburg for 1989-95, matching the 1994 squads page's 'Duisburg'.",
+    "nameHistory": [
+      {
+        "name": "Meidericher Spielverein",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MSV_Duisburg"
+        ]
+      },
+      {
+        "name": "MSV Duisburg",
+        "from": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MSV_Duisburg"
+        ]
+      }
+    ]
   },
   {
     "id": "cp-merida",
@@ -63661,5 +63785,851 @@
     ],
     "notes": "R-394: Vefa neighbourhood, Fatih district, Istanbul; page prints founded 1908 as Vefa Idman Yurdu, later Vefa Spor Klubu after the Republic (no year printed). Green and white. Second League champions 1964-65 (promoted to the First League); Istanbul Super Amateur 1st Group 2014-15; the page has no honours section. Still active. Ground Vefa Stadium (staged ground vefa-stadium), capacity 6,500 on the infobox and 6,000 in the history section; opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "founded": 1908
+  },
+  {
+    "id": "notts-olympic",
+    "name": "Notts Olympic",
+    "fullName": "Notts Olympic F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_Olympic_F.C."
+    ],
+    "founded": 1876,
+    "notes": "R-396: Radford, Nottingham; infobox founding 1876 (the club claimed 1884 and was playing as Notts Olympic from about 1882); founded as Radford Excelsior in the early 1870s (no year printed, so no nameHistory row). Nickname the Olympians. Colours changed often: white at first, dark and light blue halves 1884-85, red and green 1890, black and red stripes by February 1891. Grounds: the Forest recreation ground, Churchfields Lane (Churchville) from 1884, the Gregory Ground 1892-94, now Selhurst Street, Radford (capacities not printed). Founder member of the Midland Alliance in 1891; later Notts Amateur League, Notts Alliance, Notts League (1906). Nottinghamshire Senior Cup runners-up 1886-87 and 1892-93. FA Cup: lost 2-0 to Notts County 1884-85, beat Nottingham Wanderers 4-1 in a 1885-86 replay, lost 13-0 to Leicester Fosse 1894-95, last entry 1896-97. Defunct by May 1916 (infobox 1916 and 1959); revived 1948-1959 and again in 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "attercliffe-fc",
+    "name": "Attercliffe",
+    "fullName": "Attercliffe F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Attercliffe_F.C."
+    ],
+    "founded": 1870,
+    "nameHistory": [
+      {
+        "name": "Christchurch",
+        "from": 1870,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Attercliffe_F.C."
+        ]
+      }
+    ],
+    "notes": "R-396: Attercliffe, Sheffield; formed 1870 as Christchurch (also Attercliffe Christ Church), renamed Attercliffe in 1873. Nickname the Attercliffeites. Grounds: Shirland Lane (1872), Brightside Lane (1878), Newhall Grounds (by 1886), Old Forge Ground (1887), the Holmes/Carbrook cricket ground from 1890-91, a ground behind the Pheasant Inn from September 1899 (capacities not printed). Colours blue and white (hoops probably) in the 1870s, blue and black from 1878, blue and white stripes late 1880s, white by 1891. Debut lost 2-0 to The Wednesday on 30 November 1870. Sheffield Senior Cup runners-up 1877-78 (lost to The Wednesday at Bramall Lane before about 4,000); Sheffield Association Minor Cup winners 1883-84 to 1886-87; founder member of the Sheffield & District League 1889-90 (third in 1892-93). FA Cup first round 1886-87 (lost 7-0 at Staveley) and 1887-88 (lost 9-0 at Heeley); first FA Cup win 1897-98 over Wombwell Town. Seems to have disbanded after a 1903 defeat to Mexborough West End; revived at the Pheasant Inn 1923-27. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "schorne-college-fc",
+    "name": "Schorne College",
+    "fullName": "Schorne College (Past & Present) F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Schorne_College_F.C."
+    ],
+    "founded": 1883,
+    "notes": "R-396: North Marston, Buckinghamshire; club of current and former pupils of Schorne College, formally and originally Schorne College (Past & Present) (no year printed). Founding: the club gave 1887, playing by 1883 at the latest (infobox 1883). Black and white shirts; nicknames the Schornians and the Collegians. Ground: Manor Field near the college; cup matches at the Vale of Aylesbury Cricket Ground, Aylesbury (capacity not printed). FA Cup: 1888-89 first qualifying round drew 2-2 with Old Foresters at Snaresbrook then lost in extra time; 1889-90 won 4-0 at Millwall Athletic, then lost to Watford Rovers; 1890-91 lost 6-1 at Windsor Phoenix. Berks & Bucks Senior Cup 1889-90 drew 6-6 with Chesham and lost the replay. Played at reportable level until 1906-07; infobox dissolved 1907; the college closed in 1910. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "great-bridge-unity",
+    "name": "Great Bridge Unity",
+    "fullName": "Great Bridge Unity F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_Bridge_Unity_F.C."
+    ],
+    "founded": 1879,
+    "notes": "R-396: Great Bridge, then Staffordshire, now West Midlands; founded 1879; no other names printed. Nickname the Unity. Ground Horseley Heath (capacity not printed). Colours red and black at first, white shirts from 1889 (formally black and white). Co-founded the Birmingham and District League in 1889-90, dropped out, rejoined for 1891-92 but did not finish the season; last matches in the 1895-96 West Midland League. Honours: Dudley Charity Cup winners 1885-86; West Bromwich Charity Cup runners-up 1887-88 (lost the 1888 final 10-1 to West Bromwich Albion). FA Cup best 4th round 1887-88: beat Burton Swifts 5-2 away and Birmingham Excelsior, lost to Bootle amid protests over an offside winner. Disqualified from the 1890-91 FA Cup after beating Kidderminster, on a protest by Langley Green Victoria. Dissolved 1897; a 1910s namesake played in the Hill Top League, Birmingham. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "norwich-ceyms",
+    "name": "Norwich CEYMS",
+    "fullName": "Norwich CEYMS F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich_CEYMS_F.C."
+    ],
+    "founded": 1888,
+    "notes": "R-396: Founded 22 August 1888 by the local branch of the Church of England Young Men's Society (CEYMS); based in Norwich, now at Hilltops Sports Ground, Swardeston, Norfolk (from 1988; capacity not printed); earlier grounds The Rec on Earlham Road and Newmarket Road grounds. Known locally as Churches; no other names printed; colours not printed in words. Founder member of the Norfolk & Suffolk League 1897 (champions 1899-1900, 1906-07, 1910-11, 1935-36); Eastern Counties League from 1937; Anglian Combination from 1964. Norfolk Senior Cup winners 1891-92, 1896-97, 1899-1900, 1901-02, 1903-04. Best FA Cup run: fourth qualifying round 1906-07. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-locarno",
+    "name": "FC Locarno",
+    "fullName": "Football Club Locarno",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Locarno",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nationalliga_A"
+    ],
+    "founded": 1906,
+    "notes": "R-396: Locarno, Ticino; founded 1906 (infobox 1 July 1906); name history, colours and nickname not printed. Stadium Stadio del Lido, capacity 11,000 (1,000 seated). Swiss top flight in 1930-31, 1933-36, 1945-53 and 1986-87; Swiss Cup runners-up 1950-51. The 1949-50 Nationalliga A page links FC Locarno to this article (the 1950 Switzerland XI names a Locarno player). Bankruptcy and administration in 2018 with relegation to the ninth tier; bought by Mauro Cavalli and promoted four times; sold in 2023 to North Sixth Group. Now 2. Liga Interregional. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "salgotarjani-btc",
+    "name": "Salgótarjáni BTC",
+    "fullName": "Salgótarjáni Barátok Torna Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC",
+      "https://en.wikipedia.org/wiki/1955_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "founded": 1920,
+    "nameHistory": [
+      {
+        "name": "Salgótarjáni Torna Club",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Bányatelepi Torna Club",
+        "from": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Tárna Sport Egyesület",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Bányász Sport Kör",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Torna Club",
+        "from": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Bányász Torna Club",
+        "from": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Barátság Torna Club",
+        "from": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Barátság Torna Club-Salgglas Sport Egyesület",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Barátság Torna Club",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      },
+      {
+        "name": "Salgótarjáni Barátok Torna Club",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+        ]
+      }
+    ],
+    "notes": "R-396: Salgótarján, Nógrád; founded 1920; nickname Stécé; colours not printed. The 1955 Nemzeti Bajnokság I table links the label Salgótarjáni BTC to this article; the 1955 Austria-Hungary match names the side Salgótarjáni Bányász (Salgótarjáni Bányász Sport Kör from 1951 on the page, end year not printed; later Bányász Torna Club until 1977, no start year printed, so no row). Names with years printed: Salgótarjáni Torna Club 1920-22, Salgótarjáni Bányatelepi Torna Club 1922-49, Salgótarjáni Tárna Sport Egyesület 1949-51, Salgótarjáni Torna Club 1977-84 (after a 1977 merger with Salgótarjáni Kohász SE), Bányász TC 1984-88, Barátság TC 1988-92, Barátság TC-Salgglas SE 1992-93, Barátság TC 1993-2001, Barátok TC from 2001 (Barátok TC-Puebla from 2012). Stadium Szojka Ferenc Stadion, capacity 7,000 (2,500 seated). Top flight 1935-36, 1940-49, 1949-50, 1950-57, 1957-63, 1965-77, 1978-80 (page season rows, loosely formatted). NB II champions 1939-40, 1964, 1977-78; NB III champions 1961-62, 1988-89, 1993-94; Magyar Kupa runners-up 1940-41 and 1955-58 (as printed). Page read to 100,000 of 105,741 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vfl-benrath",
+    "name": "VfL Benrath",
+    "fullName": "Verein für Leibesübungen Benrath 1906",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfL_Benrath",
+      "https://en.wikipedia.org/wiki/1932_German_football_championship"
+    ],
+    "founded": 1906,
+    "nameHistory": [
+      {
+        "name": "Benrather Fußball Club",
+        "from": 1906,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VfL_Benrath"
+        ]
+      },
+      {
+        "name": "Benrather Fußball Verein",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VfL_Benrath"
+        ]
+      },
+      {
+        "name": "Verein für Leibesübungen Benrath 1906",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VfL_Benrath"
+        ]
+      }
+    ],
+    "notes": "R-396: Benrath, a southern district of Düsseldorf; founded 16 April 1906 as Benrather Fußball Club; 1910 merger with FC Hohenzollern Benrath-Hassels as Benrather Fußball Verein; 1919 joined Turnclub Benrath as VfL Benrath 1906; 1921-23 union with Turnverein 1881 Benrath as TSG 1881 Benrath (ended 1923, no row). Colours and nickname not printed. Ground Münchner Straße, capacity 15,000. West German Cup winners 1932 and 1933 (national round of 16: 1930 lost 0-1 to Eintracht Frankfurt, 1932 lost 1-3 to Hamburger SV, 1933 lost 0-2 to 1860 Munich); Gauliga Niederrhein champions 1934 and 1935; 1935 semi-final lost 2-4 to VfB Stuttgart; relegated 1939, back 1941-42, top flight to the end of the war; German amateur champions 1957 (4-2 against Alemannia 90 Berlin); 2. Liga West 1957-62; local football from 1973, now Kreisliga A Düsseldorf. The 1932 German championship page links VfL Benrath to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chemnitzer-psv",
+    "name": "Chemnitzer PSV",
+    "fullName": "Chemnitzer Polizeisportverein e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSV_Chemnitz",
+      "https://en.wikipedia.org/wiki/1932_German_football_championship"
+    ],
+    "founded": 1920,
+    "nameHistory": [
+      {
+        "name": "PSV Chemnitz",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      },
+      {
+        "name": "SG OrPo Chemnitz",
+        "from": 1942,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      },
+      {
+        "name": "SV Police Chemnitz",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      },
+      {
+        "name": "SV Deutsche Volkspolizei Chemnitz",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      },
+      {
+        "name": "SG Dynamo Chemnitz",
+        "from": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      },
+      {
+        "name": "Chemnitzer Polizeisportverein",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+        ]
+      }
+    ],
+    "notes": "R-396: Chemnitz, Saxony; founded 16 August 1920 by 37 police officers as PSV Chemnitz; colours green and white. Names: SG OrPo Chemnitz 1942; dissolved 1945 with the ban on clubs in the Soviet zone; SV Police Chemnitz founded 4 October 1948; SV Deutsche Volkspolizei Chemnitz 1 July 1949; SG Dynamo Chemnitz 1953, then SG Dynamo Karl-Marx-Stadt (year not printed, no row); refounded 12 June 1990 as Chemnitzer Polizeisportverein. Not the staged `chemnitzer-fc` (a separate club); the Stadion an der Gellertstraße (opened 13 May 1934, 25,000 at the opening, capacity not printed) was taken over by the city in 1950 and is now Chemnitzer FC's home. Central German champions 1932 (3-2 over Dresdner SC); Gauliga Sachsen champions 1935 and 1936; Saxon Cup 1935; national round: 1932 lost the quarter-final to Bayern Munich, 1933 lost 1-6 to FSV Frankfurt, 1935 lost the semi-final 2-3 to Schalke 04 (1934 not printed). Present ground Stadion an der Clausstraße, capacity 3,000 (opened 25 January 2002). German field-handball champions 1928 (as Polizei-Turnverein Chemnitz-Gablenz). The 1932 German championship page links PSV Chemnitz to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "lfls-kaunas",
+    "name": "LFLS Kaunas",
+    "fullName": "Lietuvos fizinio lavinimosi sąjunga Kaunas",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LFLS_Kaunas",
+      "https://en.wikipedia.org/wiki/A_Lyga"
+    ],
+    "founded": 1920,
+    "notes": "R-396: Kaunas; infobox founding 15 September 1920 (the lead text says 1919, so the page is inconsistent); full name Lietuvos fizinio lavinimosi sąjunga (alternate Lietuvos Fizinio Lavinimosi Sąjunga Kaunas); nickname the canaries (kanarėlės); name changes and colours not printed. Said to have installed the first football field and built the first stadium in Kaunas (no name or date) and to have established the Lithuanian league in 1924. Lithuanian champions 1922, 1923, 1927, 1932 and 1942 (the lead text says third place in 1922, which conflicts with the honours list); runners-up 1928, 1929, 1930, 1933, 1934, 1936; third 1924 and 1936-37; Kooperacijos Cup winners 1924 (cup finals 1924 and 1925 in the events); bronze at the 1938 Lithuanian National Olympics. Dissolved 1945; briefly revived 1997. Its second team was the only reserve side to play in the interwar top division. The A Lyga page links LFLS Kaunas to this article (LFLS Šančiai, the 1922 runner-up, links to the Kovas Kaunas article, so no record). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "real-fortuna-vigo",
+    "name": "Real Fortuna",
+    "fullName": "Real Club Fortuna de Vigo",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "founded": 1905,
+    "nameHistory": [
+      {
+        "name": "Fortuna Foot-Ball Club",
+        "from": 1905,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+        ]
+      },
+      {
+        "name": "Real Fortuna Foot-ball Club",
+        "from": 1908,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+        ]
+      }
+    ],
+    "notes": "R-396: Vigo, Galicia; founded 11 September 1905 as Fortuna Foot-Ball Club; Real Fortuna Foot-ball Club from 1908. Colours not printed. Ground the old Bouzas ground in Vigo, opened 1908 (capacity not printed). The page speaks of three official Galician championships and five more in the unofficial championship of the Vigo Football Club, and lists 1908 (Galicia and Asturias) and the regional titles of 1909, 1910, 1911 and 1912 (the count does not match); its 1917-18 title was annulled by the Galician federation in 1919. The Galician Regional Championship page links Real Fortuna F. C. to this article (champion 1914-15, runner-up 1918-19). It disappeared on 10 August 1923 in the merger with Real Vigo Sporting Club that formed Real Club Celta de Vigo (staged as `rc-celta-de-vigo`); Real Vigo SC is `real-vigo-sporting-club`. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sv-hindenburg-allenstein",
+    "name": "SV Hindenburg Allenstein",
+    "fullName": "Sportvereinigung Hindenburg Allenstein",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Hindenburg_Allenstein",
+      "https://en.wikipedia.org/wiki/1932_German_football_championship"
+    ],
+    "founded": 1921,
+    "notes": "R-396: Allenstein, East Prussia (now Olsztyn, Poland); founded 1921 as Sportvereinigung Hindenburg Allenstein, named after Paul von Hindenburg; about 1935 it became a military side, Standort-Sportvereinigung Hindenburg Allenstein (no exact year, so no row). Colours not named in text (kit file names mention black stripes); nickname not printed. Ground Reiterkaserne (capacity not printed). Baltic champions 1932 (lost 0-6 to Eintracht Frankfurt in the national round of 16); Gauliga Ostpreußen from 1933, lost the 1933 division final 2-3 to Preußen Danzig; champions 1935 (in the text, not in the honours list), 1936, 1937 and 1939; Tschammerpokal 1936-38; last national appearance 1939 before military sides were barred; disappeared 1945. The 1932 German championship page links this club to the SV Hindenburg Allenstein article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sv-prussia-samland-koenigsberg",
+    "name": "SV Prussia-Samland Königsberg",
+    "fullName": "Sportvereinigung Prussia-Samland Königsberg",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg",
+      "https://en.wikipedia.org/wiki/1933_German_football_championship"
+    ],
+    "founded": 1904,
+    "nameHistory": [
+      {
+        "name": "Fußball-Club Prussia Königsberg",
+        "from": 1904,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+        ]
+      },
+      {
+        "name": "Sportvereinigung Prussia-Samland Königsberg",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+        ]
+      }
+    ],
+    "notes": "R-396: Königsberg, East Prussia (now Kaliningrad, Russia); founded early 1904 as Fußball-Club Prussia Königsberg; 1908 merged with Sportzirkel Samland Königsberg 1904 as Sportvereinigung Prussia-Samland Königsberg. Colours and nickname not printed. Ground Sportplatz Prussia-Samland on Steffeckstraße, Amalienau, capacity 6,000. Baltic champions 1910 (beat BuEV Danzig 2-1), 1913, 1914, 1931 and 1933; national quarter-finals 1913 (lost 1-6 to Viktoria 89 Berlin) and 1914 (lost 1-4 to VfB Leipzig); 1933 lost 1-7 to Beuthen in the national round of 16; Gauliga Ostpreußen from 1933, lost the 1935 division final to Yorck Boyen Insterburg; Tschammerpokal 1941; disappeared 1945. The 1933 German championship page lists the club as SV Prussia-Samland Königsberg (the match line has it unlinked, the target is taken from the qualifying table). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "beuthener-susv-09",
+    "name": "Beuthener SuSV 09",
+    "fullName": "Beuthener Spiel- und Sport-Verein 1909 e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beuthener_SuSV_09",
+      "https://en.wikipedia.org/wiki/1930_German_football_championship"
+    ],
+    "founded": 1909,
+    "nameHistory": [
+      {
+        "name": "Sport-Verein Britannia Beuthen",
+        "from": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beuthener_SuSV_09"
+        ]
+      },
+      {
+        "name": "Beuthener Spiel- und Sport-Verein",
+        "from": 1911,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Beuthener_SuSV_09"
+        ]
+      }
+    ],
+    "notes": "R-396: Beuthen, Upper Silesia (now Bytom, Poland); founded 15 June 1909 as Sport-Verein Britannia Beuthen, renamed Beuthener Spiel- und Sport-Verein in 1911 (shown as Beuthen 09 in the events). Colours and nickname not printed. Grounds: Hohenzollerngrube until 1918, An der Heinitzgrube 1918-39, in the war Beuthener Stadion, BBC Platz or Giesche-Kampfbahn (capacities not printed). South-East German champions 1930, 1931, 1932 and 1933; national round of 16: 1930 lost 2-3 to Hertha Berlin, 1931 lost 0-2 to Hamburger SV, 1932 lost 1-5 to PSV Chemnitz, 1933 beat Prussia-Samland Königsberg 7-1 and lost the quarter-final 0-3 to 1860 Munich; Gauliga Schlesien champions 1934 and 1937; relegated 1938 and played in the Gauliga Oberschlesien to 1945; Tschammerpokal 1936-38; Richard Malik capped twice 1932-33; disappeared 1945. The 1930 German championship page links Beuthen 09 to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vorwaerts-rasensport-gleiwitz",
+    "name": "Vorwärts-Rasensport Gleiwitz",
+    "fullName": "Sportvereinigung Vorwärts-Rasensport Gleiwitz",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz",
+      "https://en.wikipedia.org/wiki/1933_German_football_championship"
+    ],
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Sport-Club Vorwärts Gleiwitz",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz"
+        ]
+      },
+      {
+        "name": "Sportvereinigung Vorwärts-Rasensport Gleiwitz",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vorw%C3%A4rts-Rasensport_Gleiwitz"
+        ]
+      }
+    ],
+    "notes": "R-396: Gleiwitz, Upper Silesia (now Gliwice, Poland); origin the gymnastics club Turnverein Vorwärts Gleiwitz of 1878 (football department 1910); independent in 1923 as Sport-Club Vorwärts Gleiwitz (the page's founding year); 1926 merger with Rasensportverein 1909 Gleiwitz as Sportvereinigung Vorwärts-Rasensport Gleiwitz. Colours and nickname not printed. Ground Jahn-Platz, capacity 15,000 (about 1941). Oberschlesien champions (II) 1924 and 1927; Gauliga Schlesien from 1933, champions 1935, 1936, 1938 and 1939; Gauliga Oberschlesien champions 1940; reached the 1936 national semi-final (lost 1-3 to Fortuna Düsseldorf) and finished fourth after losing the third-place match 1-8 to Schalke 04; Tschammerpokal 1935-41 except 1937; disappeared 1945. The 1933 German championship page links the club (Fortuna 9-0 Vorwärts RaSpo Gleiwitz in the round of 16) to the Vorwärts-Rasensport Gleiwitz article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "viktoria-stolp",
+    "name": "Viktoria Stolp",
+    "fullName": "Sportverein Viktoria von 1909 e.V. Stolp",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viktoria_Stolp",
+      "https://en.wikipedia.org/wiki/1932_German_football_championship"
+    ],
+    "founded": 1909,
+    "notes": "R-396: Stolp, Pomerania (now Słupsk, Poland); founded 5 September 1909 as Sportverein Viktoria Stolp; 1910 merged with Fußball-Club Britannia Stolp. Colours and nickname not printed. Grounds: Auker-Sportplatz 1909-23 (2,500), Viktoria-Sportplatz Elysium 1923-37 (3,000), Hindenburg-Kampfbahn (15,000 in the text, 1,600 seats; the infobox figure of 600,000,000 is an obvious error). Baltenverband Pommern champions 1932 (finished second overall, lost 0-3 to Tennis Borussia Berlin in the national round of 16); Gauliga Pommern champions 1934, 1936, 1937 and 1939; Tschammerpokal 1936, 1939, 1941; 1942 lost the Pommern-Ost division final 1-6 to LSV Pütnitz; disappeared 1945. The 1932 German championship page links Viktoria Stolp to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vfb-fichte-bielefeld",
+    "name": "VfB Fichte Bielefeld",
+    "fullName": "VfB Fichte Bielefeld",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld",
+      "https://en.wikipedia.org/wiki/1931_German_football_championship"
+    ],
+    "founded": 1903,
+    "nameHistory": [
+      {
+        "name": "VfB Fichte Bielefeld",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld"
+        ]
+      }
+    ],
+    "notes": "R-396: Bielefeld, North Rhine-Westphalia; the article (founded 1903) covers VfB Bielefeld 03 (the events' VfB Bielefeld) and SpVgg Fichte Bielefeld 06/07, which merged on 1 July 1999 as VfB Fichte Bielefeld. Colours and nickname not printed. Ground Stadion Rußheide, capacity about 12,000. VfB Bielefeld was Western German runners-up in 1931 (lost 2-5 to Hertha in the 1931 national round of 16), promoted to the Gauliga Westfalen in 1941 and relegated at once, joined Arminia Bielefeld in the wartime side KSG VfB/DSC Arminia from 1943, in the 2. Oberliga West from 1950, later an amateur championship semi-finalist; Verbandsliga Westfalen champions 1973 and 2001; Oberliga Westfalen 2001-06; Landesliga from 2016. The 1931 German championship page links VfB Bielefeld to the VfB Fichte Bielefeld article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bfc-alemannia-90",
+    "name": "BFC Alemannia 90",
+    "fullName": "Berliner Fußball-Club Alemannia 1890",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Alemannia_90",
+      "https://en.wikipedia.org/wiki/1924_German_football_championship"
+    ],
+    "founded": 1890,
+    "nameHistory": [
+      {
+        "name": "SV Jugendlust 1890 Berlin",
+        "from": 1890,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      },
+      {
+        "name": "Alemannia",
+        "from": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      },
+      {
+        "name": "Sportgemeinde Prenzlauer Berg West",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      },
+      {
+        "name": "Alemannia 90 Berlin",
+        "from": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      },
+      {
+        "name": "BFC Alemannia 90 Wacker",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      },
+      {
+        "name": "BFC Alemannia 90",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+        ]
+      }
+    ],
+    "notes": "R-396: Northern Berlin; founded 1890 as SV Jugendlust 1890 Berlin, renamed in February the same year (lead: Berliner Thor- und Fussball Club Allemannia 1890); BFC Alemannia 90 Berlin in the 1890s (year not printed, no row); Alemannia 1933; Sportgemeinde Prenzlauer Berg West 1945; Alemannia 90 Berlin 1947-48; BFC Alemannia 90 Wacker 1994 after absorbing members of SC Wacker 04 Berlin; original name again in 2013. Colours and nickname not printed. Ground Wackerplatz, capacity 5,000. A founding club of the DFB in 1900; Märkischer Fußball-Bund titles 1905 and 1907; Brandenburg champions 1924 (runners-up 1925) and in the German championship rounds both years (the 1924 events show it losing 1-6 to Nürnberg in the quarter-final; the page prints neither); relegated 1929 and 1956; Amateur-Oberliga Berlin champions 1957 and 1970; Berlin Landespokal runners-up 1949 and 2005; Kreisliga A in 2015-16. The 1924 German championship page links BFC Alemannia 90 to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "viktoria-forst",
+    "name": "Viktoria Forst",
+    "fullName": "Fußballclub Viktoria 1901 Forst",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viktoria_Forst",
+      "https://en.wikipedia.org/wiki/1925_German_football_championship"
+    ],
+    "founded": 1901,
+    "notes": "R-396: Forst (Lausitz), Brandenburg (then Germany); founded 1901; no other names printed. Colours and nickname not printed. Ground Viktoriaplatz Kronenstraße (capacity not printed). South-East German champions 1922 and 1925 (the page text speaks of one title only); lost the 1920 and 1920-21 finals to Breslau; 1925 national round of 16 lost 1-2 to Schwarz-Weiß Essen; 1926 lost 0-5 to SpVgg Fürth; disappeared after the war (infobox dissolved 1945). The 1925 German championship page links Viktoria Forst to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-wacker-leipzig",
+    "name": "SC Wacker Leipzig",
+    "fullName": "Sport-Club Wacker Leipzig",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wacker_Leipzig",
+      "https://en.wikipedia.org/wiki/1929_German_football_championship"
+    ],
+    "founded": 1895,
+    "nameHistory": [
+      {
+        "name": "SC Wacker Leipzig",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+        ]
+      },
+      {
+        "name": "SG Motor Gohlis-Nord Leipzig",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+        ]
+      },
+      {
+        "name": "Motor Nord Leipzig",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wacker_Leipzig"
+        ]
+      }
+    ],
+    "notes": "R-396: Leipzig, Saxony; founded 24 February 1895 by the merger of the school clubs Concordia Leipzig and Saxonia Leipzig (as an FC); SC Wacker Leipzig from 1918; Friesen Leipzig joined in 1921; re-constituted 1946 as SG Motor Gohlis-Nord Leipzig, Motor Nord Leipzig from 1958 (infobox: folded 1945). Colours and nickname not printed. Grounds: Gohliser Exerzierplatz 1902-23, Wacker-Platz Debrahof 1923-45, later Stadion des Friedens (capacities not printed). Central German champions 1902 and 1908; Mitteldeutscher Pokal winners 1929 (the page does not mention a national round); top flight to 1937 (Gauliga Sachsen after 1933, relegated 1937, single Gauliga seasons 1940 and 1944); 2. DDR-Liga from 1958, relegated 1963. The 1929 German championship page links Wacker Leipzig (1-5 against Schalke in the round of 16) to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-atletico-liberal-argentino",
+    "name": "Liberal Argentino",
+    "fullName": "Club Atlético Liberal Argentino",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Liberal_Argentino",
+      "https://en.wikipedia.org/wiki/1924_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1906,
+    "notes": "R-396: Villa Crespo, Buenos Aires; founded 15 September 1906; no name changes printed. Colours not named in words (kit images show red stripes); nickname not printed. Ground Warnes 181, Villa Crespo (capacity not printed); chairman Miguel Ortiz de Zárate in the infobox. Debuted in the Primera División in 1924 (20th of 24) after winning the 1923 División Intermedia in the Asociación Amateurs de Football; relegated 1928 (events: relegated with Porteño); back in the AFA first division in 1933; the page gives two results for 1934 (8th in the narrative, 20th of 23 in the section and infobox). Honours: Primera B 1931, Copa Bullrich 1916. Believed dissolved around 1935 after leaving the Argentine association. The 1924 Primera page links Liberal Argentino to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sociedad-sportiva-argentina",
+    "name": "Sociedad Sportiva Argentina",
+    "fullName": "Sociedad Sportiva Argentina",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina",
+      "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1899,
+    "nameHistory": [
+      {
+        "name": "Sociedad Hípica Argentina",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+        ]
+      },
+      {
+        "name": "Sociedad Sportiva Argentina",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+        ]
+      }
+    ],
+    "notes": "R-396: Buenos Aires; founded 23 September 1899 as Sociedad Hípica Argentina, renamed Sociedad Sportiva Argentina in June 1902 under president Baron de Marchi. Nicknames La Sportiva and Hípica; colours not stated. Headquarters Florida 183; the stadium stood in Palermo beside the Hipódromo Argentino (Av. Vértiz and Av. Dorrego), grandstands inaugurated 1900, capacity 10,000 with extra stands for 1909 matches. It hosted the Tie Cup finals of 1902, 1903 and 1905 (the 1905 final in the events) and the first Copa Lipton in 1905. Played the Primera División in 1912 and 1913 with the dissident Federación Argentina de Football and finished last both times (its only official seasons). The Army took the stadium over in 1914 and the club was dissolved. The 1912 Primera page links the label to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sport-club-brasil-rio",
+    "name": "Sport Club Brasil",
+    "fullName": "Sport Club Brasil",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sport_Club_Brasil",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ],
+    "founded": 1912,
+    "notes": "R-396: Urca, Rio de Janeiro; founded 18 November 1912; only the name Sport Club Brasil is printed. Colours white and red (a horizontal red band; the Clube da Faixa Rubra). Ground Estádio da Praia Vermelha (capacity not printed). Football in the Campeonato Carioca in 1923 and 1934 as listed (the AMEA championships of 1924, 1925 and 1934 are not mentioned on the page); Carioca juvenile champions 1932; basketball Carioca champions 1928. Football department closed in 1935; extinct 1937 (infobox); no merger printed. Not the staged `clube-de-regatas-brasil`. The 1925 Carioca page links SC Brasil to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-deportivo-patria-aragon",
+    "name": "Patria Aragón",
+    "fullName": "Club Deportivo Patria Aragón",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Patria_Arag%C3%B3n",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "founded": 1926,
+    "notes": "R-396: Zaragoza; the page's text gives 1926 for the club (a page category says 1925), formed by the merger of Club Deportivo Patria (founded 1923 as Club Deportivo Tradición) and Unión Sportiva Aragón (1924). Colours: white shirt with light-blue cuffs and collar, black shorts, white socks. Ground Campo del Arrabal, opened 12 March 1922, capacity 8,000. Campeonato Regional de Aragón runners-up in 1928, 1929, 1930 and 1931 (the 1927-28 and 1928-29 events show Iberia SC as champion). Disappeared in 1931. The Aragón regional championship page links CD Patria Aragón to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ifk-eskilstuna",
+    "name": "IFK Eskilstuna",
+    "fullName": "Idrottsföreningen Kamraterna Eskilstuna",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFK_Eskilstuna",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Allsvenskan"
+    ],
+    "founded": 1897,
+    "notes": "R-396: Eskilstuna, Södermanland; founded 9 September 1897 (the page calls it the club's 7th Idrottsföreningen Kamraterna); the page says it was known earlier especially as Eskilstuna-Kamraterna (no years, so no row). Colours and nickname not printed. Ground Tunavallen, capacity 8,800 (attendance record 22,491 against GAIS in 1963). Allsvenskan seasons 1924-25 to 1928-29, 1930-31 to 1935-36, 1942-43, 1957-58 and 1964; best finish fifth in 1931-32. Swedish champions 1921 (Svenska Mästerskapet; runners-up 1923); Division 1 Norra runners-up 1987 and 1988; relegated from Division 2 in 2024. Not the staged `afc-eskilstuna`. The 1924-25 and 1957-58 Allsvenskan pages link IFK Eskilstuna to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "motala-aif",
+    "name": "Motala AIF",
+    "fullName": "Motala Allmänna Idrottsförening Fotbollsklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motala_AIF",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Allsvenskan"
+    ],
+    "founded": 1907,
+    "notes": "R-396: Motala, Östergötland; founded 29 August 1907; nickname Maif; no name changes or colours printed. Ground Motala Idrottspark, capacity 8,500. One Allsvenskan season, 1957-58, in which a club attendance record of 13,058 was set against Örgryte IS; relegated that season (with IFK Eskilstuna); honours not printed; in Division 1 Södra (third tier) in 2020. The 1957-58 Allsvenskan page links Motala AIF to this article (the results table links Motala AIF FK). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "brigittenauer-ac",
+    "name": "Brigittenauer AC",
+    "fullName": "Brigittenauer Athletiksport-Club",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brigittenauer_AC",
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
+    ],
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "1. Brigittenauer AC",
+        "from": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Brigittenauer_AC"
+        ]
+      }
+    ],
+    "notes": "R-396: Brigittenau, Vienna; founded 27 August 1925; colours black, red and yellow; nickname not printed. Ground Sportplatz Spielmanngasse (capacity not printed). Names after founding: merged with SCR Hochstädt Wien as Brigittenauer AC-Hochstädt (no year), with SV Helios Brigittenau and back to Brigittenauer AC, 1. Brigittenauer AC in 1974, Brigittenauer SC Feuerwehr after a merger with SKV Feuerwehr Wien (some seasons after 1983, no year), and in 2009 a merger with ISS Admira Landhaus ended the name (infobox: disbanded 2012). Second division 1925, runner-up to Admira in 1927 (the page calls it the first league), last in 1929 and relegated, second in 1930, unbeaten second-division champions 1931, seventh in the first division 1932, last 1933, relegated 1938 and 1983. Infobox: Austrian Cup third place 1928 and runner-up 1933 (the events print the 1933 Wiener Cup final lost 0-1 to Austria Wien). The List of Austrian football champions page links Brigittenauer AC to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "de-spartaan",
+    "name": "De Spartaan",
+    "fullName": "Voetbalvereniging De Spartaan",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VVA/Spartaan",
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "founded": 1903,
+    "notes": "R-396: Amsterdam (the page places VVA/Spartaan in Amsterdam-West, Bos en Lommer; the 1926 cup-final event says Utrecht, which the page does not mention, probably the venue); De Spartaan founded 20 April 1903 per the page's fusion sentence; fused with VVA (Voetbal Vereniging Amsterdam, founded 22 September 1901) on 1 July 1988 as VVA/Spartaan (infobox founding 1901). Colours and nickname not printed. Ground Sportpark Jan van Galen (capacity not printed; the modern club's). Reached the KNVB Cup final in 1926 (lost 5-2 to LONGA) and 1937 (lost 0-1 to FC Eindhoven); VVA reached the 1918 final. KNVB District Cup West I (Sunday clubs) 1965 and 1968; players Jan van Gendt, Jaap Grobbe and Jan de Natris capped with De Spartaan 1917-23. The KNVB Cup page links De Spartaan to the VVA/Spartaan article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sk-kladno",
+    "name": "SK Kladno",
+    "fullName": "Sportovní klub Kladno",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Kladno",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Czechoslovak_First_League"
+    ],
+    "founded": 1903,
+    "nameHistory": [
+      {
+        "name": "Sportovní kroužek Kladno",
+        "from": 1903,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "SK Kladno",
+        "from": 1904,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "ZSJ SONP Kladno",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ Sokol SONP Kladno",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "DSO Baník Kladno",
+        "from": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ SONP Kladno",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ Baník Kladno",
+        "from": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ SONP Kladno",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ Poldi SONP Kladno",
+        "from": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "TJ Poldi Kladno",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "FC Terrex Kladno",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "FC Agrox Kladno",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      },
+      {
+        "name": "SK Kladno",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Kladno"
+        ]
+      }
+    ],
+    "notes": "R-396: Kladno, Bohemia; founded 15 February 1903 as Sportovní kroužek Kladno in the hotel U Českého dvora. Names with years: SK Kladno 1904, ZSJ SONP Kladno 1948, TJ Sokol SONP Kladno 1949, DSO Baník Kladno 1953, TJ SONP Kladno 1958, TJ Baník Kladno 1960, TJ SONP Kladno 1961, TJ Poldi SONP Kladno 1977, TJ Poldi Kladno 1989, FC Terrex Kladno 1993, FC Agrox Kladno 1994, SK Kladno 1995. Nicknames Oceláři (Steelers) and Modrobílí; blue and white. Ground Stadion Františka Kloze, capacity 4,000. Top flight without a break 1925-47 (expelled in 1946-47 for manipulating results), back 1948-49, 1952-58, 1960-65 and to 1969-70, then the Czech First League 2006-10; third in 1933-34 and 1946-47; Second League champions 1925, 1947-48, 1951, 1959-60, 2005-06; Czech Cup runners-up 1975-76; 1934 Mitropa Cup (drew 1-1 and won 3-2 against Inter in round one, quarter-finals against Ferencváros listed 4-1 and 0-6); merged with SK Spolana Neratovice in 2003. The 1935-36 Czechoslovak First League page links SK Kladno to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ca-spora-luxembourg",
+    "name": "CA Spora Luxembourg",
+    "fullName": "Club Athlétique Spora Luxembourg",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CA_Spora_Luxembourg",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "founded": 1923,
+    "notes": "R-396: Luxembourg City; formed in 1923 by the merger of Racing Club Luxembourg (National Division 1909-10, Cup 1921-22) and Sporting Club Luxembourg (National Division 1910-11 and 1918-19); played as Moselland Luxemburg during the German occupation (no years printed, so no row). Colours blue and yellow; nickname not printed. Ground Stade Josy Barthel, capacity 8,054. Eleven National Division titles (1924-25, 1927-28, 1928-29, 1933-34, 1934-35, 1935-36, 1937-38, 1948-49, 1955-56, 1960-61, 1988-89) and eight Luxembourg Cups (1927-28, 1931-32, 1939-40, 1949-50, 1956-57, 1964-65, 1965-66, 1979-80). European Cup: 1956-57 preliminary round against Borussia Dortmund (3-4 away, 2-1 at home, 5-5, lost the play-off 0-7) and 1961-62 preliminary round against Boldklubben 1913 (0-6 and 2-9). Last National Division season 2004-05; merged in 2005 with CS Alliance 01 and Union Luxembourg as Racing FC Union Luxembourg. The 1956-57 European Cup page links CA Spora Luxembourg to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "el-sekka-el-hadid-sc",
+    "name": "El Sekka El Hadid",
+    "fullName": "El Sekka El Hadid Sporting Club",
+    "country": "egypt",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC",
+      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Egyptian_Premier_League"
+    ],
+    "founded": 1903,
+    "notes": "R-396: Cairo; founded 1903 (the page calls it the oldest football club in Egypt and the Middle East and says El Sekka El Hadid Club formed the first football team in Egypt in 1903); railways club (Sekka Hadid, short name SKH); no name changes printed; colours not named. Ground El Sekka El Hadid Stadium, capacity 25,000. A founder of the Egyptian Premier League (eighth of 11 in 1948-49, marked citation needed); 23 Premier League seasons up to 1992-93; relegated to the Third Division in 2009-10 (the page also lists it in the Second Division). Honours: Cairo League 1923-24 and 1925-26; Sultan Hussein Cup 1923-24 and 1935-36; Egypt Cup runners-up seven times (1922-23, 1923-24, 1935-36, 1936-37, 1945-46, 1950-51, 1963-64), no wins. The 1950-51 Egyptian Premier League page links El Sekka El Hadid to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "larvik-turn-if",
+    "name": "Larvik Turn",
+    "fullName": "Larvik Turn & Idrettsforening",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larvik_Turn_%26_IF",
+      "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+    ],
+    "founded": 1865,
+    "notes": "R-396: Larvik, Vestfold; founded 1865 as a gymnastics club (the football section has played since 1906); no name changes printed; colours and nickname not printed. Ground Lovisenlund, Larvik (capacity not printed). Top level 1937-48 and 1952-62, second level 1948-52, 1963 and 1973-77; the page lists Norwegian champion years 1953, 1955 and 1956 (as printed) and a single Norwegian Cup final in 1956, lost 2-1 to Skeid (marked citation needed). Third and fourth levels afterwards; Third Division group 5 in 2011. The Norwegian Football Cup page links Larvik Turn (1956 runner-up) to the article Larvik Turn & IF. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "altinordu-idman-yurdu",
+    "name": "Altınordu İdman Yurdu",
+    "fullName": "Altınordu İdman Yurdu",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_%C4%B0dman_Yurdu",
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "founded": 1909,
+    "nameHistory": [
+      {
+        "name": "Progres FC",
+        "from": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_%C4%B0dman_Yurdu"
+        ]
+      },
+      {
+        "name": "Altınordu İdman Yurdu",
+        "from": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alt%C4%B1nordu_%C4%B0dman_Yurdu"
+        ]
+      }
+    ],
+    "notes": "R-396: Istanbul; founded 1909 as Progres FC (Aydınoğlu Raşit Bey credited), renamed Altınordu İdman Yurdu in 1914. Colours red and navy blue; nickname not printed. Ground Papazın Çayırı (the page links it to the Şükrü Saracoğlu Stadium site; capacity not printed). Istanbul Football League champions 1916-17 and 1917-18; dissolved 1926, no merger printed. The Istanbul Football League page links Altınordu İdman Yurdu (and Progress FC, as shown) to this article. This record is the Istanbul club; the 1951 Turkish Championship and 1959-60 National League events that name Altınordu may mean a different club of the same name (not checked, no page read for it). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]
