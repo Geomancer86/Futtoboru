@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "club",
+    "id": "odds-ballklubb",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Odd Grenland",
+        "from": 1994,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odds_BK"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odds_BK"
+    ],
+    "notes": "R-345: the Odds BK page prints Odd Grenland for 1994-2012 (cooperation with Pors), Odds BK again from 2013; later name of the staged club, so no second id.",
+    "applied": false
+  }
+]
