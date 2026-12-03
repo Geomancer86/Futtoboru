@@ -150,7 +150,8 @@ public final class StartingTerms {
 
     /**
      * What the club's committee may spend on professionals a playing week in a season, or null for a club outside the
-     * League or without a ground (no cap). The same rule as {@link #fit} applies at the start of the game.
+     * League or without a ground (no cap). The same rule as {@link #fit} applies at the start of the game. ALL-01e: an
+     * Alliance club's means are its Alliance home games at {@code LeagueGate.ALLIANCE_CROWD} of its ground.
      */
     public static BigDecimal meansOf(SaveGame g, Club club, int season) {
         if (g == null || club == null || club.getStadium() == null || club.getStadium().getCapacity() == null
@@ -158,10 +159,17 @@ public final class StartingTerms {
             return null;
         }
         int homeGames = 0;
+        double crowd = 1.0;
         if (ContractManager.hasLeagueClubs(g)) { // ALL-01a: the Football League's clubs, by id
             League league = com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(g);
             if (com.rndmodgames.futtoboru.engine.season.Leagues.lists(league, club)) {
                 homeGames = league.getLeagueClubs().size() - 1;
+            } else { // ALL-01e: an Alliance club's means are its Alliance gates, at its league's share
+                League other = com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club);
+                if (other != null && other.getLeagueClubs() != null) {
+                    homeGames = other.getLeagueClubs().size() - 1;
+                    crowd = com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(g, other);
+                }
             }
         } else { // the League is not formed yet: the data season's clubs, as ContractManager.standingOf
             java.util.Collection<String> clubs = DatabaseLoader.getInstance().getSeasonLeagueClubs(season);
@@ -172,6 +180,6 @@ public final class StartingTerms {
         }
         ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
                 ContractManager.standingOf(g, club, season));
-        return weeklyMeans(club.getStadium().getCapacity(), economy, homeGames);
+        return weeklyMeans((int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
     }
 }

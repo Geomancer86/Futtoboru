@@ -94,7 +94,8 @@ public final class GateBook {
         int ceiling = capacity;
         // the sale a day: the model's share of the ground, a friendly's own share, the crowd's answer to the price (GATE-01)
         double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy)
-                * ExhibitionGate.crowdFactorOf(game, match, false); // E-05: the curiosity of a night under the lamps
+                * ExhibitionGate.crowdFactorOf(game, match, false) // E-05: the curiosity of a night under the lamps
+                * LeagueGate.crowdFactor(game, match); // ALL-01e: an Alliance match draws its league's share
         int maxPerDay = (int) ((capacity / 7) * share);
         int minPerDay = Math.max((int) ((friendly ? 5 : 20) * share), 1);
         if (friendly && economy.getFriendlyCrowdMax() > 0) {
@@ -195,8 +196,13 @@ public final class GateBook {
                     && home.getId().equals(m.getHomeClubId()) && m.getMatchDateTime() != null
                     && !m.getMatchDateTime().toLocalDate().isBefore(today)) {
                 probe.setAwayClubId(m.getAwayClubId());
+                probe.setCompetitionId(m.getCompetitionId()); // ALL-01e: its league's crowd
                 break;
             }
+        }
+        if (probe.getCompetitionId() == null && matchType == Match.LEAGUE_MATCH) { // ALL-01e: the club's own league
+            probe.setCompetitionId(com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(game,
+                    com.rndmodgames.futtoboru.engine.season.Leagues.of(game, home)));
         }
         return forecast(game, probe, today);
     }

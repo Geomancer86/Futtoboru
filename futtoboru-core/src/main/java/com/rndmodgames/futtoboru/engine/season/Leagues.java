@@ -154,6 +154,15 @@ public final class Leagues {
         return lists(footballLeague(game), club);
     }
 
+    /**
+     * ALL-01e: the league below the Football League the club plays in (the Alliance), or null for a League club or a
+     * club in no league.
+     */
+    public static League otherLeagueOf(SaveGame game, Club club) {
+        League l = of(game, club);
+        return l != null && !isFootballLeague(game, l) ? l : null;
+    }
+
     /** @return true when the Football League has its clubs (it is formed) */
     public static boolean footballLeagueFormed(SaveGame game) {
         League fl = footballLeague(game);

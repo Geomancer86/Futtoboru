@@ -14,8 +14,10 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.discipline.AllianceFines;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -127,7 +129,7 @@ public class FriendlyArranger {
         if (date == null || date.isBefore(today.plusDays(MIN_NOTICE_DAYS))) {
             return Reason.TOO_SOON;
         }
-        if (hasMatchOn(own, date, null)) {
+        if (ownEngaged(own, date, null)) {
             return Reason.OWN_ENGAGED;
         }
         for (Match proposed : own.getProposedMatches()) {
@@ -693,6 +695,10 @@ public class FriendlyArranger {
             }
             Club other = game().getClubById(otherClubId(friendly, club));
             LocalDate day = friendly.getMatchDateTime().toLocalDate();
+            settleAllianceClash(club, friendly, day); // ALL-01e: booked over a published fixture: fined, match put back
+            if (other != null) {
+                settleAllianceClash(other, friendly, day);
+            }
             boolean clash = hasCompetitionMatchOn(club, day) || (other != null && hasCompetitionMatchOn(other, day));
             if (!clash) {
                 continue;
@@ -717,12 +723,21 @@ public class FriendlyArranger {
         }
     }
 
+    /** ALL-01e: the Alliance settles a friendly of its member over its fixture that day ({@link AllianceFines#settle}). */
+    private void settleAllianceClash(Club member, Match friendly, LocalDate day) {
+        Match fixture = AllianceFines.fixtureOn(game(), member, day);
+        if (fixture != null) {
+            AllianceFines.settle(game(), member, friendly, fixture,
+                    app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null);
+        }
+    }
+
     private Reason decide(Match match, Club own, Club opponent, LocalDate today) {
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         if (day == null || !day.isAfter(today)) {
             return Reason.TOO_LATE;
         }
-        if (hasMatchOn(own, day, match)) {
+        if (ownEngaged(own, day, match)) {
             return Reason.OWN_ENGAGED;
         }
         if (hasMatchOn(opponent, day, match)) {
@@ -735,6 +750,23 @@ public class FriendlyArranger {
         boolean opponentAtHome = opponent.getId().equals(match.getHomeClubId());
         // a club asked to play at home may have let its ground; a club asked to travel may not pay the fares
         return random.nextBoolean() ? Reason.NO_SIDE : (opponentAtHome ? Reason.GROUND_LET : Reason.TRAVEL);
+    }
+
+    /**
+     * ALL-01e: the manager's own engagements on {@code day}. His club's Alliance fixture does not stop him: he may book
+     * a friendly over it, and the Alliance puts its match back and fines the club ({@link AllianceFines}, the
+     * arrange form says so first). Any other club (the AI) is engaged by any match, so it never books over a fixture.
+     */
+    private boolean ownEngaged(Club own, LocalDate day, Match except) {
+        if (!hasMatchOn(own, day, except)) {
+            return false;
+        }
+        return !(TeamSheets.isManaged(own, game()) && AllianceFines.onlyAllianceFixturesOn(game(), own, day, except));
+    }
+
+    /** ALL-01e: the manager's club's Alliance fixture on {@code day}, which a friendly then would clash with, or null */
+    public Match allianceClashOn(Club own, LocalDate day) {
+        return own != null && day != null ? AllianceFines.fixtureOn(game(), own, day) : null;
     }
 
     /** True when {@code club} has an unplayed match other than {@code except} on {@code day}. */

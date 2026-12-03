@@ -100,6 +100,8 @@ public final class Signings {
     /** what the club's standing adds to what he asks: a League club nothing, another club, an amateur club */
     static final double STANDING_OTHER = 1.1;
     static final double STANDING_AMATEUR = 1.25;
+    /** ALL-01e: an Alliance club, between a League club and any other (placeholder, D30) */
+    static final double STANDING_ALLIANCE = 1.05;
     /** what a move adds: from another region (times how much he minds), a Scot coming south */
     static final double MOVE = 0.15;
     static final double SCOT_SOUTH = 0.1;
@@ -161,6 +163,9 @@ public final class Signings {
         String s = ContractManager.standingOf(game, club, season);
         if (ContractBand.AMATEUR.equals(s)) {
             return STANDING_AMATEUR;
+        }
+        if (ContractBand.ALLIANCE.equals(s)) {
+            return STANDING_ALLIANCE;
         }
         return ContractBand.OTHER.equals(s) ? STANDING_OTHER : 1.0;
     }

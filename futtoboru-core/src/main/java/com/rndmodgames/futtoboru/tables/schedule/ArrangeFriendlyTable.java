@@ -255,7 +255,26 @@ public class ArrangeFriendlyTable extends VisTable {
                 : lamps != null && home != null
                         ? GateBook.forecastExhibition(save, home, selectedDate.toLocalDate(), lamps)
                         : GateBook.forecastFriendly(save, home, selectedDate.toLocalDate());
-        expectedLabel.setText(GateBook.describe(gate));
+        String expected = GateBook.describe(gate);
+        String clash = allianceClashLine(save);
+        expectedLabel.setText(expected.isEmpty() ? clash.trim() : expected + clash);
+    }
+
+    /** ALL-01e: the warning when the picked day is the club's Alliance match day (a friendly then is fined). */
+    private String allianceClashLine(com.rndmodgames.futtoboru.system.SaveGame save) {
+        if (save == null || currentClub == null || selectedDate == null) {
+            return "";
+        }
+        Match fixture = new FriendlyArranger(game).allianceClashOn(currentClub, selectedDate.toLocalDate());
+        if (fixture == null) {
+            return "";
+        }
+        Long rivalId = currentClub.getId().equals(fixture.getHomeClubId()) ? fixture.getAwayClubId()
+                : fixture.getHomeClubId();
+        Club rival = save.getClubById(rivalId);
+        return "\n" + FriendlyArranger.fill(text("friendly_alliance_clash"), rival != null ? rival.getName() : "?",
+                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.engine.discipline.AllianceFines.CLASH_FINE));
     }
 
     private void send() {

@@ -1045,8 +1045,25 @@ public class ContractManager {
     }
 
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
-        return ContractBand.forClub(DatabaseLoader.getInstance().getContractBands(season), club != null ? club.getDataId() : null,
-                isLeagueClub(g, club));
+        return ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
+                club != null ? club.getDataId() : null, leagueStanding(g, club, season, false));
+    }
+
+    /**
+     * ALL-01e: {@link ContractBand#LEAGUE} for a Football League club, {@link ContractBand#ALLIANCE} for a club of
+     * the league below it, else {@link ContractBand#OTHER}. Before the League is formed a club is a League club when
+     * {@code dataSeason} and the data season lists it ({@link #standingOf}), else not ({@link #bandOf}, as G-12a had it).
+     */
+    static String leagueStanding(SaveGame g, Club club, int season, boolean dataSeason) {
+        if (dataSeason && !hasLeagueClubs(g)) {
+            return club != null && DatabaseLoader.getInstance().getSeasonLeagueClubs(season).contains(club.getDataId())
+                    ? ContractBand.LEAGUE : ContractBand.OTHER;
+        }
+        if (isLeagueClub(g, club)) {
+            return ContractBand.LEAGUE;
+        }
+        return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
+                : ContractBand.OTHER;
     }
 
     /**
@@ -1055,10 +1072,8 @@ public class ContractManager {
      * the close season) the data season's League clubs.
      */
     public static String standingOf(SaveGame g, Club club, int season) {
-        boolean league = hasLeagueClubs(g) ? isLeagueClub(g, club)
-                : club != null && DatabaseLoader.getInstance().getSeasonLeagueClubs(season).contains(club.getDataId());
-        return ContractBand.forClub(DatabaseLoader.getInstance().getContractBands(season), club != null ? club.getDataId() : null,
-                league).getStanding();
+        return ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
+                club != null ? club.getDataId() : null, leagueStanding(g, club, season, true)).getStanding();
     }
 
     /** ALL-01a: true once the Football League (by id, not any league) has its clubs. */

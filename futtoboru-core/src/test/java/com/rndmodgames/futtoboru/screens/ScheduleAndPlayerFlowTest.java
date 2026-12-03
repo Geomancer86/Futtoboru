@@ -159,6 +159,60 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         assertSound("schedule after an invitation");
     }
 
+    /**
+     * ALL-01e: the manager of an Alliance club who picks his Alliance match day on the calendar is told, on the
+     * arrange card, that a friendly then is fined and the match put back; the card still fits.
+     */
+    @Test
+    void anAllianceMatchDayOnTheArrangeCardWarnsOfTheFine() {
+        Club mine = game.getCurrentClub();
+        com.rndmodgames.futtoboru.data.League ally = new com.rndmodgames.futtoboru.data.League();
+        ally.setId(game.getIdAllocator().nextId());
+        ally.setName("Football Alliance");
+        ally.setDataId(com.rndmodgames.futtoboru.engine.season.FoundingRule.ALLIANCE);
+        ally.setLevel(2);
+        ally.setLeagueClubs(new java.util.ArrayList<>());
+        game.getMainAuthority().getLeagues().add(ally);
+        Club rival = null;
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c != mine && !com.rndmodgames.futtoboru.engine.season.Leagues.lists(
+                    com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(game), c)) {
+                rival = c;
+                break;
+            }
+        }
+        assertNotNull(rival);
+        com.rndmodgames.futtoboru.engine.season.Leagues.join(game, ally, mine);
+        com.rndmodgames.futtoboru.engine.season.Leagues.join(game, ally, rival);
+        java.time.LocalDate day = game.getGameDate().toLocalDate().plusDays(3);
+        while (day.getDayOfWeek() != java.time.DayOfWeek.SATURDAY) {
+            day = day.plusDays(1);
+        }
+        Match fixture = new Match();
+        fixture.setId(game.getIdAllocator().nextId());
+        fixture.setMatchType(Match.LEAGUE_MATCH);
+        fixture.setCompetitionId(ally.getId());
+        fixture.setHomeClubId(mine.getId());
+        fixture.setAwayClubId(rival.getId());
+        fixture.setMatchDateTime(day.atTime(15, 0));
+        mine.getScheduledMatches().add(fixture);
+        rival.getScheduledMatches().add(fixture);
+
+        openScreen(SIZES[0][0], SIZES[0][1]);
+        open(GameScreenId.SCHEDULE);
+        List<com.rndmodgames.futtoboru.tables.schedule.ArrangeFriendlyTable> cards = visible(stage().getRoot(),
+                com.rndmodgames.futtoboru.tables.schedule.ArrangeFriendlyTable.class);
+        assertEquals(1, cards.size(), "the arrange card");
+        String warning = t("friendly_alliance_clash").replace("{0}", rival.getName()).substring(0, 20);
+        assertFalse(text(stage().getRoot()).contains(warning), "no warning before a day is picked");
+        cards.get(0).setSelectedDate(day.atStartOfDay()); // as the calendar does
+        cards.get(0).updateDynamicComponents();
+        frame();
+        assertTrue(text(stage().getRoot()).contains(rival.getName()) && text(stage().getRoot())
+                .contains(warning), "the card warns of the Alliance fine");
+        assertSound("schedule on an Alliance match day");
+    }
+
     // ============================================================================================ player page
 
     private Player ownMan() {

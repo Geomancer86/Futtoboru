@@ -332,10 +332,21 @@ public class JobManager {
             }
         }
         int created = 0;
+        boolean playerSeeksWork = currentGame.getOwner() != null && currentGame.getCurrentClub() == null;
         for (Club club : clubs.values()) {
             for (Profession profession : clubStaffManager.getVacantPositions(club)) {
-                if (open.add(postKey(club.getId(), profession.getId())) && createJobOpening(club, profession) != null) {
+                if (!open.add(postKey(club.getId(), profession.getId()))) {
+                    continue;
+                }
+                JobOpening advert = createJobOpening(club, profession);
+                if (advert != null) {
                     created++;
+                    // INV-01 (D31, found by ALL-01e): while the player is out of work a vacancy waits for applications
+                    // to its deadline, as a departure's does; else StaffRoles refilled every dismissal at once and a
+                    // dismissed secretary could wait months with no post open to him
+                    if (playerSeeksWork) {
+                        advert.setHeldOpen(true);
+                    }
                 }
             }
         }

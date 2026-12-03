@@ -319,7 +319,7 @@ public final class CommitteeManager {
             int sizeRank = sizeRank(club, members);
             Integer last = lastPosition(league, club, year - 1);
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
-            c.setTargetPosition(Math.max(1, Math.min(n, base + 2)));
+            c.setTargetPosition(target(game, league, n, base, sizeRank));
             c.setLeagueSize(n);
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
@@ -372,7 +372,26 @@ public final class CommitteeManager {
         int n = league.getLeagueClubs().size();
         int sizeRank = sizeRank(club, league.getLeagueClubs());
         int base = place != null ? (int) Math.round((sizeRank + place) / 2.0) : sizeRank;
-        return Math.max(1, Math.min(n, base + 2));
+        return target(game, league, n, base, sizeRank);
+    }
+
+    /**
+     * The place asked of a club of {@code league} ({@code n} clubs) whose size and last place give {@code base}: two
+     * below it; ALL-01e: in the league below the Football League (the Alliance) a club of the top half by size is
+     * asked for the top half, the place it needs to make its case for election to the League (placeholder, D30); a
+     * small club is asked what its size allows, as in the League.
+     */
+    static int target(SaveGame game, League league, int n, int base, int sizeRank) {
+        int target = Math.max(1, Math.min(n, base + 2));
+        if (isAllianceLeague(game, league) && sizeRank * 2 <= n) {
+            target = Math.min(target, Math.max(1, n / 2));
+        }
+        return target;
+    }
+
+    /** ALL-01e: true for a league below the Football League (the Alliance) */
+    static boolean isAllianceLeague(SaveGame game, League league) {
+        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isFootballLeague(game, league);
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
@@ -781,6 +800,9 @@ public final class CommitteeManager {
                 : "committee_exp_balance_debt", Money.format(c.getStartBalance())));
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
+        }
+        if (isAllianceLeague(game, league)) { // ALL-01e: an Alliance committee wants the League
+            lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 Money.format(Committee.bandWeekly(club))));
