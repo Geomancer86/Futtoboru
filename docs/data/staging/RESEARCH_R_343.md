@@ -23,3 +23,21 @@ Palmeiras `palestra-italia-sao-paulo`, Corinthians `sport-club-corinthians-pauli
 1. R-343B: Uruguay (Peñarol `curcc`, Nacional, Defensor, Liverpool...), Colombia, Chile, Paraguay squads via the same search + revisions route; the Argentine clubs listed above.
 2. Wikipedia player-page births for the 1,017 placeholders, batches by club.
 3. Second pass for the partial pages (es/pt Wikipedia squads).
+
+## Fold (R-343, 2026-12-03)
+- `incoming/R-343/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 1018 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/2025/squads.json`: 32 new, 0 identical, 9 differing, 9 squads unioned
+- `seasons/2026/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `julio-soler-2005` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `clube-de-regatas-do-flamengo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `palestra-italia-sao-paulo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `botafogo-football-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `fluminense-football-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `sport-club-corinthians-paulista` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `vasco-da-gama` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `atletico-mineiro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `racing-club-avellaneda` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `club-atletico-lanus` differs from the top-level record (top-level kept, sources/notes merged)

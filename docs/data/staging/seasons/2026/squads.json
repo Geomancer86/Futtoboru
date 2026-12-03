@@ -4043,5 +4043,12 @@
       "tarek-alaa-2002"
     ],
     "notes": "R-340: men of the 2026 FIFA World Cup squads whose printed club on the squads page is this club (matched by name + country; from the R-330 person notes and a second pass through the squads page wikitext, names matched to staged men by name and birth date); calendar-year season 2026; not a full club squad."
+  },
+  {
+    "club": "steaua-bucuresti",
+    "players": [
+      "joao-paulo-1998"
+    ],
+    "notes": "R-343: the one 2026 FIFA World Cup squad man printed with club FCSB (ROU) (R-330, Cape Verde shirt 8); FCSB = steaua-bucuresti (R-326 decision). Source: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads"
   }
 ]

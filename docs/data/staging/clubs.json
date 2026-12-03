@@ -41270,5 +41270,16 @@
       }
     ],
     "notes": "R-340: Frosinone, Lazio; founded 5 March 1906 as Unione Sportiva Frusinate, refounded in 1959 and 1990 after the federation cancelled its registration; Frosinone Calcio from 1990; first Serie B 2006, first Serie A 2015, again 2018 and 2023; Serie B winners 2022-23; second in Serie B 2025-26 and in Serie A. Capacity 16,227, opening year not printed. Page read to character 100,000 of 211,186. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+  },
+  {
+    "id": "ceara-sporting-club",
+    "name": "Ceará",
+    "fullName": "Ceará Sporting Club",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season"
+    ],
+    "notes": "R-343 minimal record: the Fortaleza club of the 2025 Brasileirão Série A, staged only to hold its 2025 squad row; founding date, ground and history not researched here."
   }
 ]
