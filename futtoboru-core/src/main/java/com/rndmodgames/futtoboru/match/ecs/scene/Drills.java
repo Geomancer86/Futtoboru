@@ -163,7 +163,7 @@ final class Drills {
             }
             boolean crossed = ball.x < -hl;
             boolean in = crossed && Math.abs(ball.y) < mouth && ball.z < bar;
-            double speed = Math.hypot(ball.vx, ball.vy);
+            double speed = StrictMath.hypot(ball.vx, ball.vy);
             boolean dead = caught || crossed || Math.abs(ball.y) > pitch.halfWidth()
                     || (world.tickCount() - shotTick > hz / 2 && speed < 0.6 && ball.z < 0.2)
                     || world.tickCount() - shotTick > SHOT_SECONDS * hz;
@@ -285,7 +285,7 @@ final class Drills {
             double backX = ball.x + RUN_UP_M;
             if (runUp) {
                 move[s].toward(body[s].x, body[s].y, backX, ball.y, 5);
-                if (Math.hypot(backX - body[s].x, ball.y - body[s].y) < 0.7) {
+                if (StrictMath.hypot(backX - body[s].x, ball.y - body[s].y) < 0.7) {
                     runUp = false;
                 }
                 return;
@@ -401,7 +401,7 @@ final class Drills {
             }
             if (defender >= 0 && !off(defender)) {
                 move[defender].toward(body[defender].x, body[defender].y, ball.x, ball.y, 4.5);
-                move[defender].charge = Math.hypot(body[trialist].x - body[defender].x,
+                move[defender].charge = StrictMath.hypot(body[trialist].x - body[defender].x,
                         body[trialist].y - body[defender].y) < 1.4;
                 if (!act[defender].armed() && dist(defender) < 1.6 && shotTick < 0) {
                     move[defender].lunge = true;
@@ -420,7 +420,7 @@ final class Drills {
                 } else {
                     // a touch ahead; with the back close, a touch wide of him, away from his side
                     boolean close = defender >= 0 && !off(defender)
-                            && Math.hypot(body[defender].x - ball.x, body[defender].y - ball.y) < 8;
+                            && StrictMath.hypot(body[defender].x - ball.x, body[defender].y - ball.y) < 8;
                     double side = !close ? 0 : (body[defender].y >= ball.y ? -5 : 5);
                     double ty = Math.max(-12, Math.min(12, ball.y + side));
                     act[trialist].set(ActionIntent.DRIBBLE_TOUCH, ball.x - 4, ty, 0, 0.35, ARM);
@@ -440,8 +440,8 @@ final class Drills {
                 mark(SceneMark.Kind.REP_START, trialist);
             }
             if (resetting) {
-                boolean back = Math.hypot(spotX[trialist] - body[trialist].x, spotY[trialist] - body[trialist].y) < 0.8
-                        && (defender < 0 || Math.hypot(spotX[defender] - body[defender].x,
+                boolean back = StrictMath.hypot(spotX[trialist] - body[trialist].x, spotY[trialist] - body[trialist].y) < 0.8
+                        && (defender < 0 || StrictMath.hypot(spotX[defender] - body[defender].x,
                                 spotY[defender] - body[defender].y) < 0.8);
                 if (back || t - resetFrom > RESET_SECONDS * hz) {
                     resetting = false;
@@ -599,8 +599,8 @@ final class Drills {
                 mark(SceneMark.Kind.REP_START, trialist);
             }
             if (resetting) {
-                boolean back = Math.hypot(spotX[trialist] - body[trialist].x, spotY[trialist] - body[trialist].y) < 0.8
-                        && Math.hypot(spotX[server] - body[server].x, spotY[server] - body[server].y) < 0.8;
+                boolean back = StrictMath.hypot(spotX[trialist] - body[trialist].x, spotY[trialist] - body[trialist].y) < 0.8
+                        && StrictMath.hypot(spotX[server] - body[server].x, spotY[server] - body[server].y) < 0.8;
                 if (back || t - resetFrom > RESET_SECONDS * hz) {
                     resetting = false;
                     placeBall(-hl + 20.4, -27);

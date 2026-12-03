@@ -493,7 +493,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** The player's ratings for the body and ball simulation, playing at {@code slot}'s position. */
     static AthleteInputs inputs(Player p, Position slot, MatchFixture fixture) {
-        return inputs(p, slot, fixture.kickOff());
+        return inputs(p, slot, fixture == null ? null : fixture.kickOff());
     }
 
     /**
