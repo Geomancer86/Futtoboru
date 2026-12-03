@@ -38,3 +38,7 @@ Derby County pages are all-seasons summaries with no match rows.
 
 ## Next
 Blue Correspondent for Everton away crowds; other FA Cup rounds 1889-90 to 1892-93 (most still blank); Aston Villa/Preston pages print no crowd column.
+
+## Fold (R-421, 2026-12-03)
+- `incoming/R-421/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
