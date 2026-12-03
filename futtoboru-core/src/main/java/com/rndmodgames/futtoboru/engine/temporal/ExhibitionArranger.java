@@ -139,6 +139,7 @@ public final class ExhibitionArranger {
         match.setMatchDateTime(day.atTime(rules.kickOffHour(), rules.kickOffMinute()));
         match.setKickOffHour(rules.kickOffHour());
         match.setExhibition(new ExhibitionPlan(kind.id(), kind.lampCount(), kind.hireShillings()));
+        match.setOccasion(Occasions.GALA); // E-06: an exhibition night is a gala evening
         FriendlyTerms t = match.getFriendlyTerms();
         if (t != null) {
             match.setFriendlyTerms(new FriendlyTerms(

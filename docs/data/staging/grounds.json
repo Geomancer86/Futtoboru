@@ -12854,5 +12854,14 @@
       "https://en.wikipedia.org/wiki/King_Power_Stadium"
     ],
     "notes": "R-294: read through the fetch tool (a small model summarised the page), so figures are unverified. Leicester City is staged under its early-name club id leicester-fosse; squads dated 2002-03 or later belong at this ground."
+  },
+  {
+    "id": "arena-conda-chapeco",
+    "name": "Arena Condá",
+    "description": "Chapecoense's home ground in Chapecó, Santa Catarina, capacity 19,351.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol"
+    ],
+    "notes": "R-295: opening year not printed on the page read; capacity 19,351 as printed."
   }
 ]

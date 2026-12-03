@@ -651,9 +651,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         message.setTitle(LanguageModLoader.format("msg_champion_title", champion.getName(), seasonName));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_champion_text", champion.getName(), league.getName(),
-               Money.format(prize)));
-        
+        String dataId = com.rndmodgames.futtoboru.engine.season.Leagues.declaredIdOf(currentGame, league);
+        String honour = com.rndmodgames.futtoboru.engine.season.Leagues.honourOf(
+                dataId != null ? DatabaseLoader.getInstance().getGameData() : null, dataId);
+        if ("flag".equals(honour) && (prize == null || prize.signum() == 0)) {
+            // ALL-01c: the Alliance gives no money, its champions a blue silk flag
+            content.append(LanguageModLoader.format("msg_champion_flag_text", champion.getName(), league.getName()));
+        } else {
+            content.append(LanguageModLoader.format("msg_champion_text", champion.getName(), league.getName(),
+                    Money.format(prize)));
+        }
+
         message.setPlainTextMessage(content.toString());
         message.setIsRead(false);
         message.setIsDeleted(false);

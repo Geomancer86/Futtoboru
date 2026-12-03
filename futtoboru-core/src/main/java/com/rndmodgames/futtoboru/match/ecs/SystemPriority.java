@@ -65,6 +65,8 @@ public final class SystemPriority {
     public static final int DRAW_ATMOSPHERE = 1500;
     /** Shake, grade, flashes. */
     public static final int DRAW_CAMERA_FX = 1800;
+    /** C-13: weather and hour grade and vignette, before the dusk map; the labels and flashes stay clear of it. */
+    public static final int DRAW_POST_GRADE = 1799;
     /** Daylight grade by the match clock and date (E-21i), over everything including weather and fog. */
     public static final int DRAW_GRADE = 1801;
     /** C-14: the goalmouth flash of a goal, after the dusk grade so the grade never dims it. */
@@ -74,6 +76,7 @@ public final class SystemPriority {
     /** C-06: emissive particles (sparks, flames), after the dusk grade so it never dims them. */
     public static final int DRAW_EMISSIVE = 1810;
     public static final int DRAW_DEBUG = 1850;
+    /** D-10: the replay plate (sepia, frame) over everything, while a goal replay is on screen. */
     public static final int DRAW_POST = 1900;
 
     private SystemPriority() {

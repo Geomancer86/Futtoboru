@@ -48,11 +48,17 @@ public final class VfxCatalog {
         /** C-08/E-03: the glow of a cigarette in the crowd; optional. */
         EMBER,
         /** C-08/E-03: a match struck in the dusk; optional. */
-        FLARE;
+        FLARE,
+        /** E-06: a firework rocket climbing (rising, trailing); optional. */
+        FIREWORK_ROCKET,
+        /** E-06: a burst of gold, red or blue stars; optional. */
+        FIREWORK_BURST_GOLD, FIREWORK_BURST_RED, FIREWORK_BURST_BLUE,
+        /** E-06: sparks falling from a burst; optional. */
+        FIREWORK_SPARKS;
 
         /** The atmosphere events may be missing from a catalogue (nothing is drawn for them). */
         boolean optional() {
-            return this == HAZE || this == EMBER || this == FLARE;
+            return this == HAZE || this == EMBER || this == FLARE || name().startsWith("FIREWORK");
         }
     }
 
@@ -198,14 +204,31 @@ public final class VfxCatalog {
     private static final Set<String> SCHEMA_2_FIELDS = Set.of("look", "additive", "emissive", "rgb0", "rgb1", "alpha0",
             "alpha1", "size0", "size1", "spin", "ghosts", "ghostDt", "light");
 
-    private static final Set<String> TOP_LEVEL = Set.of("schemaVersion", "note", "emitters", "events");
+    private static final Set<String> TOP_LEVEL = Set.of("schemaVersion", "note", "moths", "emitters", "events");
+
+    /**
+     * C-07: the lamp moths, schema 2 (null when the file declares none). Per lamp: {@code perLamp} moths that orbit at
+     * {@code orbitRadius} m and {@code orbitRate} rad/s, wobble by {@code wobble} m/s at {@code wobbleHz}, blink at
+     * {@code flapHz}; {@code size} in m; {@code minLamp} the lamp level below which they leave; {@code max} the most
+     * drawn at once.
+     */
+    public record Moths(int perLamp, double flapHz, double orbitRadius, double orbitRate, double wobble,
+            double wobbleHz, double size, float alpha, int rgb, double minLamp, int max) {
+    }
 
     private final List<Emitter> emitters;
     private final Map<Event, EnumMap<Ground, Emitter>> events;
+    private final Moths moths;
 
-    private VfxCatalog(List<Emitter> emitters, Map<Event, EnumMap<Ground, Emitter>> events) {
+    private VfxCatalog(List<Emitter> emitters, Map<Event, EnumMap<Ground, Emitter>> events, Moths moths) {
         this.emitters = emitters;
         this.events = events;
+        this.moths = moths;
+    }
+
+    /** The lamp moths (C-07), or null when the catalogue has none. */
+    public Moths moths() {
+        return moths;
     }
 
     /** The shipped catalogue ({@link #PATH} on the classpath). */
@@ -234,6 +257,21 @@ public final class VfxCatalog {
         if (schema < MIN_SCHEMA_VERSION || schema > SCHEMA_VERSION) {
             throw new IllegalArgumentException(PATH + ": schemaVersion must be " + MIN_SCHEMA_VERSION + " or "
                     + SCHEMA_VERSION);
+        }
+        Moths moths = null;
+        JsonValue mv = root.get("moths");
+        if (mv != null) {
+            if (schema < 2) {
+                throw new IllegalArgumentException(PATH + ": moths needs schemaVersion 2");
+            }
+            moths = new Moths(mv.getInt("perLamp"), mv.getDouble("flapHz"), mv.getDouble("orbitRadius"),
+                    mv.getDouble("orbitRate"), mv.getDouble("wobble"), mv.getDouble("wobbleHz"), mv.getDouble("size"),
+                    mv.getFloat("alpha"), Integer.parseInt(mv.getString("rgb"), 16), mv.getDouble("minLamp"),
+                    mv.getInt("max"));
+            if (moths.perLamp() < 0 || moths.size() <= 0 || moths.max() < 0 || moths.alpha() < 0
+                    || moths.alpha() > 1) {
+                throw new IllegalArgumentException(PATH + ": bad moths block");
+            }
         }
         Map<String, Emitter> byId = new LinkedHashMap<>();
         JsonValue em = root.get("emitters");
@@ -276,7 +314,7 @@ public final class VfxCatalog {
                 throw new IllegalArgumentException(PATH + ": every event needs an entry " + List.of(Event.values()));
             }
         }
-        return new VfxCatalog(Collections.unmodifiableList(new ArrayList<>(byId.values())), events);
+        return new VfxCatalog(Collections.unmodifiableList(new ArrayList<>(byId.values())), events, moths);
     }
 
     /** The emitter of {@code event} on {@code ground}; null only for an optional atmosphere event the file leaves out. */

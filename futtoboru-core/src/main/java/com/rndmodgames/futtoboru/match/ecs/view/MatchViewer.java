@@ -23,6 +23,9 @@ public final class MatchViewer {
     private double replayAt;
     /** MD-02d: the replay follows the match speed (a lead-in clip) instead of normal speed (the goal replay) */
     private boolean replayAtMatchSpeed;
+    /** D-10: the goal replay's own speed (a share of normal) and whether it wears the newsprint plate */
+    private double replaySpeed = 1.0;
+    private boolean replayPlate;
     private PreMatchScene intro;
     private PostMatchScene outro;
     private HalfTimeScene halfTime;
@@ -75,14 +78,14 @@ public final class MatchViewer {
     /** E-02: the match's atmosphere context, set once by the match screen before the first frame; passes ignore it yet. */
     public void setAtmosphere(AtmosphereContext atmosphere) {
         this.atmosphere = atmosphere;
-        frame.setExhibition(atmosphere != null && atmosphere.exhibition() != null);
+        frame.setExhibitionPlan(atmosphere == null ? null : atmosphere.exhibition());
         frame.setAtmosphere(atmosphere, frame.atmosphereEra());
     }
 
     /** E-03: as above, with the era table the haze, embers and flares ask. */
     public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
         this.atmosphere = atmosphere;
-        frame.setExhibition(atmosphere != null && atmosphere.exhibition() != null);
+        frame.setExhibitionPlan(atmosphere == null ? null : atmosphere.exhibition());
         frame.setAtmosphere(atmosphere, era);
     }
 
@@ -110,7 +113,7 @@ public final class MatchViewer {
             halfTime.advance(frameSeconds);
         }
         if (replayClip != null && !paused) {
-            replayAt += frameSeconds * (replayAtMatchSpeed ? clock.speed() : 1.0) / world.tickSeconds();
+            replayAt += frameSeconds * (replayAtMatchSpeed ? clock.speed() : replaySpeed) / world.tickSeconds();
             if (replayAt >= replayClip.size() - 1) {
                 stopReplay();
             }
@@ -120,6 +123,7 @@ public final class MatchViewer {
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
         frame.setReplaying(replaying);
+        frame.setPlate(replaying && replayPlate);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
@@ -199,6 +203,8 @@ public final class MatchViewer {
             return;
         }
         replayAtMatchSpeed = atMatchSpeed;
+        replaySpeed = 1.0;
+        replayPlate = false;
         replayClip = clip;
         replayAt = 0;
         interpolation.setReplay(clip, 0);
@@ -208,12 +214,27 @@ public final class MatchViewer {
         }
     }
 
+    /**
+     * D-10: the replay of a goal: the last {@link ReplayPlate#SECONDS} of {@code clip} at {@code speed} (a share of
+     * normal; half speed unless Reduce motion), in the newsprint plate and the sepia grade. View only; a lead-in clip
+     * ({@link #startReplay(ReplayBuffer, boolean)}) never wears the plate.
+     */
+    public void startGoalReplay(ReplayBuffer clip, double speed) {
+        startReplay(clip, false);
+        if (replayClip != null) {
+            replaySpeed = Math.max(0.1, Math.min(1.0, speed));
+            replayPlate = true;
+        }
+    }
+
     /** Back to the live match, on the same tick. */
     public void stopReplay() {
         if (replayClip == null) {
             return;
         }
         replayClip = null;
+        replayPlate = false;
+        frame.setPlate(false);
         interpolation.setReplay(null, 0);
         int b = ballIndex();
         if (b >= 0) {
