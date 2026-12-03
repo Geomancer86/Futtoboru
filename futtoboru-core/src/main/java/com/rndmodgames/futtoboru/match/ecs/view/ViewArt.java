@@ -59,7 +59,7 @@ public final class ViewArt implements Disposable {
         if (atlas != null) {
             return;
         }
-        atlas = new RuntimeAtlas();
+        atlas = new RuntimeAtlas(com.badlogic.gdx.graphics.Texture.TextureFilter.Nearest, 4096, 4096);
         white = atlas.white();
         pitchArt = new PitchArt(pitch, style);
         pitchRegion = upload(pitchArt.rgb, pitchArt.width, pitchArt.height);
