@@ -801,3 +801,4 @@
 - 2026-12-03 · CLAIM · ENG-SHOT · FUT-03 wave 'Shot and save' (result-changing, serial): B-01 keeper dives, B-02 shot placement/power/lane, A-11 contact solver iterations (producer: add now)
 - 2026-12-03 · MERGE · R-308 @ 3ce4a6b0, folded · European leagues + cups 2018-22; validate 0 errors; branch deleted (D49). CLAIM R-310 2022 World Cup.
 - 2026-12-03 · MERGE · R-309 @ 15106f59 (partial), folded · Scotland/Wales/Ireland 2018-22; validate 0 errors; branch deleted (D49). CLAIM R-311 rest of the world 2018-22.
+- 2026-12-03 · MERGE · R-307 @ c32d0049 (partial), folded · South America 2019-22; validate 0 errors; branch deleted (D49). CLAIM R-312 South America tables 2019-22 + P27 nationality pass.
