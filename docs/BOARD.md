@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| VIEW-NOKEEPER (FUT-03 handed): viewer pose cues, celebrations and marks use TeamTacticsComponent.keeperSlot() instead of slot 0 (n v n, no keeper); view only | WORKSTATION | `ws/VIEW-NOKEEPER` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | RS-SQ90 research: sourced men for the thin 1889-90..1891-92 squads (League and Alliance clubs under 11) plus Accrington and Darwen 1892-93, via Wayback club A-Z pages, englandfootballonline, Wikipedia infoboxes; staging only | BOOK3PRO | `b3/RS-SQ90` | 2026-12-03 |
 | GD-PACK2 wire the pack fields (inert until 16 Dec data): next season's cup edition `format` into CupEntry.next at the rollover (rule read, guard decision), a competition `level` field read by SecondDivision.level(), squad `moves` (with dates) in registration; tests with the staged fixtures | BOOK3PRO | `b3/GD-PACK2` | 2026-12-03 |
