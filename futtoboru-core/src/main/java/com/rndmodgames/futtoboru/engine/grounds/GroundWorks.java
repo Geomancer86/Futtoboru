@@ -82,6 +82,12 @@ public final class GroundWorks {
                 : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles" : "motion_kind_ground_press";
     }
 
+    /** @return the bundle key naming a side of the ground ({@code GroundBuilt#getSide}) */
+    static String sideKey(String side) {
+        return "FAR".equals(side) ? "ground_side_far" : "NEAR".equals(side) ? "ground_side_near"
+                : "LEFT".equals(side) ? "ground_side_left" : "ground_side_right";
+    }
+
     public static boolean isKind(String kind) {
         return KINDS.contains(kind);
     }
@@ -256,11 +262,30 @@ public final class GroundWorks {
             return null;
         }
         List<String> parts = new ArrayList<>();
+        Stadium ground = club.getStadium();
+        java.util.Map<String, Integer> nth = new java.util.HashMap<>();
         for (GroundWork w : c.getGroundBuilt()) {
-            parts.add(LanguageModLoader.format("ground_work_built_item", LanguageModLoader.getValue(nameKey(w.getKind())),
-                    GameFormat.mediumDate(w.getReadyOn().toLocalDate())));
+            String date = GameFormat.mediumDate(w.getReadyOn().toLocalDate());
+            com.rndmodgames.futtoboru.data.GroundBuilt b = ground == null ? null : recorded(ground, w.getKind(), nth.merge(w.getKind(), 1, Integer::sum) - 1);
+            parts.add(b != null && b.getSide() != null
+                    ? LanguageModLoader.format("ground_work_built_side", LanguageModLoader.getValue(nameKey(w.getKind())),
+                            LanguageModLoader.getValue(sideKey(b.getSide())),
+                            date, GameFormat.integer(b.getPlaces()))
+                    : LanguageModLoader.format("ground_work_built_item", LanguageModLoader.getValue(nameKey(w.getKind())),
+                            date));
         }
         return String.join(", ", parts);
+    }
+
+    /** @return the ground's record of the {@code nth} built work of a kind (0 first) with places, or null */
+    private static com.rndmodgames.futtoboru.data.GroundBuilt recorded(Stadium ground, String kind, int nth) {
+        int seen = 0;
+        for (com.rndmodgames.futtoboru.data.GroundBuilt b : ground.getBuilt()) {
+            if (kind.equals(b.getKind()) && seen++ == nth) {
+                return b;
+            }
+        }
+        return null;
     }
 
     /** A carried work: pays from the balance and puts the work under way. @return false when it cannot be done */
@@ -306,7 +331,9 @@ public final class GroundWorks {
                     warmSupporters(club, today);
                 }
                 if (ground != null && ground.getCapacity() != null) {
-                    ground.setCapacity(Math.min(MAX_CAPACITY, ground.getCapacity() + w.getPlaces()));
+                    int before = ground.getCapacity();
+                    ground.setCapacity(Math.min(MAX_CAPACITY, before + w.getPlaces()));
+                    recordBuilt(ground, w, ground.getCapacity() - before, today);
                 }
                 done++;
                 if (messages != null && TeamSheets.isManaged(club, game)) {
@@ -315,6 +342,13 @@ public final class GroundWorks {
             }
         }
         return done;
+    }
+
+    /** GRD-VIS: keeps the work with the ground, on the side the viewer draws it (least cover; placeholder rule, D30). */
+    static void recordBuilt(Stadium ground, GroundWork w, int places, LocalDateTime today) {
+        String side = places > 0 ? com.rndmodgames.futtoboru.match.ecs.view.GroundBuiltStands.pickSide(
+                com.rndmodgames.futtoboru.match.ecs.view.GroundStands.generatedFor(ground), w.getKind()) : null;
+        ground.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(w.getKind(), side, today.getYear(), places));
     }
 
     private static void warmSupporters(Club club, LocalDateTime today) {

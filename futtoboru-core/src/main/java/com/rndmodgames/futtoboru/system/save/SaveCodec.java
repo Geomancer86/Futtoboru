@@ -623,6 +623,18 @@ public final class SaveCodec {
             json.writeValue("landValue", s.getLandValue(), BigDecimal.class);
             json.writeValue("owned", s.isOwned());
             json.writeValue("annualRent", s.getAnnualRent(), BigDecimal.class);
+            if (!s.getBuilt().isEmpty()) { // GRD-VIS: optional, absent in old saves
+                json.writeArrayStart("built");
+                for (com.rndmodgames.futtoboru.data.GroundBuilt b : s.getBuilt()) {
+                    json.writeObjectStart();
+                    json.writeValue("kind", b.getKind());
+                    json.writeValue("side", b.getSide());
+                    json.writeValue("year", b.getYear());
+                    json.writeValue("places", b.getPlaces());
+                    json.writeObjectEnd();
+                }
+                json.writeArrayEnd();
+            }
             json.writeObjectEnd();
         }
 
@@ -663,6 +675,13 @@ public final class SaveCodec {
             s.setLandValue(json.readValue(BigDecimal.class, v.get("landValue")));
             s.setOwned(v.getBoolean("owned", false));
             s.setAnnualRent(json.readValue(BigDecimal.class, v.get("annualRent")));
+            JsonValue built = v.get("built");
+            if (built != null && built.isArray()) {
+                for (JsonValue b = built.child; b != null; b = b.next) {
+                    s.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(b.getString("kind", null),
+                            b.getString("side", null), b.getInt("year", 0), b.getInt("places", 0)));
+                }
+            }
             return s;
         }
     }

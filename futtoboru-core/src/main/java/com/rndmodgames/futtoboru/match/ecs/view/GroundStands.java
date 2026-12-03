@@ -234,7 +234,29 @@ public final class GroundStands {
         if (ground == null) {
             ground = homeGround;
         }
-        return ground == null ? null : shared().layout(ground.getDataId());
+        return forGround(ground);
+    }
+
+    /**
+     * GRD-VIS: the stands of a ground with the works built there ({@link GroundBuiltStands}) on its descriptor; with no
+     * works, the descriptor as it is (null: the generic crowd).
+     */
+    public static Layout forGround(com.rndmodgames.futtoboru.data.Stadium ground) {
+        if (ground == null) {
+            return null;
+        }
+        Layout base = shared().layout(ground.getDataId());
+        return ground.getBuilt().isEmpty() ? base : merged(ground, base);
+    }
+
+    /** As {@link #forGround} but a ground with no descriptor and no works gets a generated one too. */
+    public static Layout generatedFor(com.rndmodgames.futtoboru.data.Stadium ground) {
+        return ground == null ? null : merged(ground, shared().layout(ground.getDataId()));
+    }
+
+    private static Layout merged(com.rndmodgames.futtoboru.data.Stadium ground, Layout base) {
+        return GroundBuiltStands.merge(ground.getDataId(), base, ground.getCapacity() != null ? ground.getCapacity() : 0,
+                ground.getBuilt());
     }
 
     /** Ground ids with an entry. */
