@@ -26,6 +26,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-SHOT: FUT-03 CAL pass for waves AI stage 1 + Shot and save (ecs-0.25): bring goals/game, H/D/A, stronger-side, 0-0s back into bands via data knobs | WORKSTATION | `ws/CAL-SHOT` | 2026-12-03 |
 | VIEW-DIVE: FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders) | WORKSTATION | `ws/VIEW-DIVE` | 2026-12-03 |
 | IQ-ATTR-2: FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs | WORKSTATION | `ws/IQ-ATTR-2` | 2026-12-03 |
+| STARS-FIX: D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop | WORKSTATION | `ws/STARS-FIX` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
