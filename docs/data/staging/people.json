@@ -2114,7 +2114,8 @@
     "sources": [
       "https://www.national-football-teams.com/club/665/1891/Everton_Fc.html",
       "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
     ],
     "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: England caps in the 1888-92 Home Championship (1): 7 Mar 1891 v Ireland (6-1, Wolverhampton). Debut for England on 7 Mar 1891."
   },
@@ -325922,7 +325923,9 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7329466",
-      "https://en.wikipedia.org/wiki/Richard_Thornber"
+      "https://en.wikipedia.org/wiki/Richard_Thornber",
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html",
+      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
     ],
     "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
@@ -435890,7 +435893,9 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7668513",
-      "https://en.wikipedia.org/wiki/Timothy_Marsden"
+      "https://en.wikipedia.org/wiki/Timothy_Marsden",
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html",
+      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
     ],
     "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7668513, infobox years of his Wikipedia article); birth is a year only (Wikidata 1865-01-01). Country is not stated by the source and is set from the club (England): check."
   },
@@ -435916,7 +435921,8 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6244299",
-      "https://en.wikipedia.org/wiki/John_Leach_(footballer)"
+      "https://en.wikipedia.org/wiki/John_Leach_(footballer)",
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html"
     ],
     "notes": "ALL-00: Darwen 1891-98 (Wikidata Q6244299). Country is not stated by the source and is set from the club (England): check."
   },
@@ -435942,7 +435948,9 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.wikidata.org/wiki/Q5238276",
-      "https://en.wikipedia.org/wiki/David_Owen_(footballer)"
+      "https://en.wikipedia.org/wiki/David_Owen_(footballer)",
+      "https://bluecorrespondent.co.uk/1888-89/may1889.html",
+      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
     ],
     "notes": "ALL-00: Darwen 1891-94 (Wikidata Q5238276). No birth found, 1865 is a placeholder (Burnley precedent). Country is not stated by the source and is set from the club (England): check."
   },
@@ -453860,5 +453868,134 @@
       "https://www.wikidata.org/wiki/Q5344371"
     ],
     "notes": "RS-SQ90: Wikidata P54 lists Burton Swifts with a club span covering 1892-93; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
+  },
+  {
+    "id": "harry-fecitt-1865",
+    "firstName": "Harry",
+    "lastName": "Fecitt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Fecitt",
+      "https://www.wikidata.org/wiki/Q10501106"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "walter-place-1869",
+    "firstName": "Walter",
+    "lastName": "Place",
+    "born": "1869",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Place_(footballer,_born_1869)",
+      "https://www.wikidata.org/wiki/Q7965847"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "archie-osborne-1868",
+    "firstName": "Archie",
+    "lastName": "Osborne",
+    "born": "1868",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Osborne",
+      "https://www.wikidata.org/wiki/Q4786761"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "hughie-clifford-1866",
+    "firstName": "Hughie",
+    "lastName": "Clifford",
+    "born": "1866-01-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford",
+      "https://www.wikidata.org/wiki/Q5933529"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified."
+  },
+  {
+    "id": "hughie-phillips-1864",
+    "firstName": "Hughie",
+    "lastName": "Phillips",
+    "born": "1864",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Phillips",
+      "https://www.wikidata.org/wiki/Q5933579"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "george-haynes-1865",
+    "firstName": "George",
+    "lastName": "Haynes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Haynes_(footballer)",
+      "https://www.wikidata.org/wiki/Q5540353"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "albert-millard-1868",
+    "firstName": "Albert",
+    "lastName": "Millard",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Millard",
+      "https://www.wikidata.org/wiki/Q4710844"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified. Birth year only (Wikidata gives year precision)."
+  },
+  {
+    "id": "jim-burleigh-1869",
+    "firstName": "Jim",
+    "lastName": "Burleigh",
+    "born": "1869-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Burleigh",
+      "https://www.wikidata.org/wiki/Q6193932"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified."
+  },
+  {
+    "id": "charles-baker-1870",
+    "firstName": "Charles",
+    "lastName": "Baker",
+    "born": "1870-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Baker_(footballer)",
+      "https://www.wikidata.org/wiki/Q5075382"
+    ],
+    "notes": "R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with an English Wikipedia article; birth, birthplace and country from Wikidata (P569, P19, P27). Year span only, unverified."
+  },
+  {
+    "id": "john-spence-1865",
+    "firstName": "John",
+    "lastName": "Spence",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+    ],
+    "notes": "R-385b: wing half, 8 apps (5 League) in the 1890-91 Sunderland season page squad table; full name as printed, no birth found (1865 placeholder). Country is the club's (not on the page)."
   }
 ]

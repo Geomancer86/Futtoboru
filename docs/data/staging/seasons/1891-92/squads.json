@@ -99,9 +99,10 @@
       "willie-naughton-1870",
       "joe-schofield-1865",
       "john-tunnicliffe-1865",
-      "wilmot-turner-1865"
+      "wilmot-turner-1865",
+      "jack-eccles-1865"
     ],
-    "notes": "First League season back after the Alliance (re-elected with 6 votes). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season. Fourteen men are placeholders (name only). davy-brodie-1863 and davy-christie-1867 come from the top-level staging people.json (lane D). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1891/Stoke_Fc.html (only the players that page lists)."
+    "notes": "First League season back after the Alliance (re-elected with 6 votes). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season. Fourteen men are placeholders (name only). davy-brodie-1863 and davy-christie-1867 come from the top-level staging people.json (lane D). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1891/Stoke_Fc.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Jack Eccles (1890-1900). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Jack_Eccles_(footballer)."
   },
   {
     "club": "aston-villa",
@@ -145,9 +146,10 @@
       "jem-bayliss-1865",
       "tom-perry-1871",
       "mark-nicholson-1871",
-      "tom-mcculloch-1865"
+      "tom-mcculloch-1865",
+      "bob-crone-1870"
     ],
-    "notes": "FA Cup winners 1892 (3-0 v Villa, Kennington Oval). Names from https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season and https://en.wikipedia.org/wiki/1892_FA_Cup_final; no squad table. Tom Perry left out (ambiguous with core charlie-perry-1864). Five men are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1891/West_Bromwich_Albion.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final)."
+    "notes": "FA Cup winners 1892 (3-0 v Villa, Kennington Oval). Names from https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season and https://en.wikipedia.org/wiki/1892_FA_Cup_final; no squad table. Tom Perry left out (ambiguous with core charlie-perry-1864). Five men are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1891/West_Bromwich_Albion.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Bob Crone (1891-1894). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Crone."
   },
   {
     "club": "blackburn-rovers",
@@ -167,9 +169,12 @@
       "harry-campbell-1867",
       "nat-walton-1867",
       "william-townley-1866",
-      "henry-chippendale-1870"
+      "henry-chippendale-1870",
+      "willie-almond-1868",
+      "coombe-hall-1871",
+      "rowland-pennington-1870"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/661/1891/Blackburn_Rovers.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/661/1891/Blackburn_Rovers.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Willie Almond (1888-1892); Coombe Hall (1890-1895); Rowland Pennington (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Coombe_Hall, https://en.wikipedia.org/wiki/Rowland_Pennington, https://en.wikipedia.org/wiki/Willie_Almond."
   },
   {
     "club": "bolton-wanderers",
@@ -208,9 +213,17 @@
       "albert-fletcher-1867",
       "robert-topham-1867",
       "harry-wood-1868",
-      "jack-bowdler-1869"
+      "jack-bowdler-1869",
+      "david-wykes-1867",
+      "charles-booth-1865",
+      "jim-burleigh-1869",
+      "george-swift-1865",
+      "billy-heath-1865-2",
+      "charles-baker-1870",
+      "will-devey-1866",
+      "tommy-dunn-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892); George Swift (1891-1894); Billy Heath (1891-1892); Charles Baker (1891-1893); Will Devey (1891-1892); Tommy Dunn (1891-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Heath, https://en.wikipedia.org/wiki/Charles_Baker_(footballer), https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/George_Swift_(footballer), https://en.wikipedia.org/wiki/Jim_Burleigh, https://en.wikipedia.org/wiki/Tommy_Dunn, https://en.wikipedia.org/wiki/Will_Devey."
   },
   {
     "club": "notts-county",
@@ -226,9 +239,14 @@
       "jimmy-oswald-1868",
       "harry-daft-1866",
       "billy-gunn-1858",
-      "james-abrahams-1868"
+      "james-abrahams-1868",
+      "harry-walkerdine-1870",
+      "jack-hendry-1865",
+      "andrew-mcgregor-1865",
+      "archie-osborne-1868",
+      "charlie-bramley-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Abrahams (1891-1892). Items: https://www.wikidata.org/wiki/Q6128345"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Abrahams (1891-1892). Items: https://www.wikidata.org/wiki/Q6128345 R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Harry Walkerdine (1889-1893); Jack Hendry (1890-1896); Andrew McGregor (1890-1893); Archie Osborne (1890-1894); Charlie Bramley (1891-1898). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Andrew_McGregor, https://en.wikipedia.org/wiki/Archie_Osborne, https://en.wikipedia.org/wiki/Charlie_Bramley, https://en.wikipedia.org/wiki/Harry_Walkerdine, https://en.wikipedia.org/wiki/Jack_Hendry_(footballer,_born_1867)."
   },
   {
     "club": "crewe-alexandra",
@@ -312,7 +330,7 @@
       "tom-pendergast-1870",
       "arthur-elliott-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Arthur Elliott (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Arthur Elliott (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer)."
   },
   {
     "club": "nottingham-forest",
