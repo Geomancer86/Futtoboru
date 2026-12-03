@@ -244,7 +244,7 @@ public final class MatchReport {
     }
 
     /** True when the report tells of a disputed goal (tests). */
-    boolean hasDisputedGoal() {
+    public boolean hasDisputedGoal() {
         return disputed;
     }
 

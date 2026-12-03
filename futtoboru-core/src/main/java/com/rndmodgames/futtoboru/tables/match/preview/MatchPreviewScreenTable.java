@@ -223,6 +223,10 @@ public class MatchPreviewScreenTable extends VisTable {
         // PT-C01-3: who is the stronger side, in the committee's eyes, with each side's place and form
         buildStrength(home, homeSheet, away, awaySheet);
 
+        // REF-01 (D46): the referee and the two umpires, each in words and stars as the secretary knows them
+        this.row();
+        this.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
+
         VisTable sheets = new VisTable(true);
         addSheet(sheets, match, home, homeSheet);
         addSheet(sheets, match, away, awaySheet);

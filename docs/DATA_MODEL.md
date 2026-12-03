@@ -326,6 +326,8 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 
 `contracts/advice.json` (pack level, `advice-rule`: `id`, `value`, `confidence`; ids 1112-1150), all `placeholder`: the retained-list advice (RET-02b). Trainer thresholds (`form-*`, `*-share`, `age-*`, `condition-poor-below`, `long-injury-days`, `spirits-low-below`) and weights (`w-<reason>`), his verdict cuts (`trainer-keep-from`, `trainer-cheap-from`, `cheap-wage-share`); committee thresholds (`wage-low-upto`, `wage-high-from`, `crowd-*-tier`) and weights that only order its reasons (its verdict is `CommitteeView`, the 1 May rule). Read by `engine/contracts/RetainedAdvice`.
 
+`officials/officials.json` (classpath, outside the packs: `gamedata/core` is frozen; REF-01): the placeholder pool of match officials, `referees` (`id`, `name`, `town`, `strictness`, `eye`) and `umpires` (`id`, `name`, `strictness`, `eye`), invented names, traits 0-100 `placeholder` (D30). Read by `engine/officials/OfficialsPool`; nothing is saved (a fixture's officials are a pure function of it).
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files

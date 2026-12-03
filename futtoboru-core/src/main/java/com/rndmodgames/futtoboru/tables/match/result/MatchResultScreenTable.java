@@ -21,7 +21,10 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
+import com.rndmodgames.futtoboru.engine.officials.OfficialsText;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.report.MatchFacts;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
@@ -34,6 +37,8 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.tables.match.preview.OfficialsCard;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
@@ -352,6 +357,8 @@ public class MatchResultScreenTable extends VisTable {
         // MD-01g: the reporter and the crowd, from what the instant result knows (no new draw)
         tickerVoices = MatchVoices.lines(MatchVoices.inputOf(game.getSession().getGame(), match,
                 Futtoboru.randomOf(game)));
+        // REF-01: the referee takes charge at the kick-off and settles the appeals (the report's disputed goal)
+        tickerVoices = OfficialsText.merge(tickerVoices, refereeLines(match));
         tickerLines = new VisTable();
         tickerLines.setName("ticker-lines");
         tickerLinesShown = -1;
@@ -673,6 +680,8 @@ public class MatchResultScreenTable extends VisTable {
             addFact(facts, LanguageModLoader.getValue("match_gate"), LanguageModLoader.getValue(gate == NeutralVenues.Gate.ASSOCIATION ? "match_gate_association"
                     : gate == NeutralVenues.Gate.SHARED ? "match_gate_shared" : "match_gate_home"));
         }
+        // REF-01 (D46): the referee and each club's umpire, in words and stars as the secretary knows them
+        addOfficials(facts, match, homeClub, awayClub);
         details.add(game.getGroundArt().picture(GroundArt.groundId(ground), true, UiTheme.size("art.thumb.w"),
                 UiTheme.size("art.thumb.h"))).top().padRight(UiTheme.space("md"));
         details.add(facts).top().left().growX();
@@ -725,7 +734,37 @@ public class MatchResultScreenTable extends VisTable {
         paragraph.setWrap(true);
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        // REF-01: who refereed and stood as umpires, and how the referee ruled on the disputed goal the report tells
+        VisLabel officials = new VisLabel(OfficialsText.reportSentence(
+                MatchOfficials.of(game.getSession().getGame(), match), homeClub.getName(), awayClub.getName(),
+                OfficialsText.ruling(MatchFacts.of(game.getSession().getGame(), match), report.hasDisputedGoal()),
+                LanguageModLoader::getValue));
+        officials.setName(OFFICIALS_REPORT_NAME);
+        officials.setWrap(true);
+        officials.setAlignment(Align.left);
+        reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** REF-01: the report's sentence on the officials */
+    static final String OFFICIALS_REPORT_NAME = "result-officials-report";
+
+    /** REF-01: the referee's lines of a played match's feed (his charge at the kick-off, the appeals) */
+    private List<MatchVoices.Line> refereeLines(Match match) {
+        SaveGame save = game.getSession().getGame();
+        MatchReport report = MatchReport.of(save, match);
+        return OfficialsText.feed(MatchOfficials.of(save, match), MatchFacts.of(save, match),
+                report.hasDisputedGoal(), LanguageModLoader::getValue);
+    }
+
+    /** REF-01: the referee's and the umpires' rows in the match facts */
+    private void addOfficials(VisTable facts, Match match, Club homeClub, Club awayClub) {
+        SaveGame save = game.getSession().getGame();
+        MatchOfficials.Crew crew = MatchOfficials.of(save, match);
+        java.util.Map<String, Integer> seen = MatchOfficials.exposure(save, save.getCurrentClub());
+        OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen);
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub), crew.homeUmpire(), save.getCurrentClub(), seen);
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub), crew.awayUmpire(), save.getCurrentClub(), seen);
     }
 
     /** MD-01h: the full-time lines of the captain and the trainer; empty when the match is not the secretary's */
