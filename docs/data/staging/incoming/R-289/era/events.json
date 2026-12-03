@@ -1627,5 +1627,723 @@
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"
     ],
     "notes": "R-289: 2014 FIFA World Cup (Brazil), summary as the tournament page prints it: Germany champions (1-0 Argentina after extra time, Götze 113', Maracanã, 13 July 2014), Argentina runners-up, Netherlands third (3-0 Brazil), Brazil fourth. 171 goals in 64 matches (attendance total not printed). Top scorers: James Rodríguez (Colombia) 6 goals; Thomas Müller (Germany) 5; Lionel Messi (Argentina), Neymar (Brazil) and Robin van Persie (Netherlands) 4 each. Golden Ball: Lionel Messi (1st), Thomas Müller (2nd), Arjen Robben (3rd). Golden Boot: James Rodríguez (6 goals, 2 assists), Thomas Müller (5 goals, 3 assists), Neymar (4 goals, 1 assist). Golden Glove: Manuel Neuer. Young Player Award: Paul Pogba. FIFA Fair Play Trophy: Colombia. Silver and Bronze Boot lines not in the text read. Qualified teams (32): AFC Australia, Iran, Japan, South Korea; CAF Algeria, Cameroon, Ghana, Ivory Coast, Nigeria; CONCACAF Costa Rica, Honduras, Mexico, United States; CONMEBOL Argentina, Brazil, Chile, Colombia, Ecuador, Uruguay; UEFA Belgium, Bosnia and Herzegovina, Croatia, England, France, Germany, Greece, Italy, Netherlands, Portugal, Russia, Spain, Switzerland (OFC none). Brazil was elected host unopposed on 30 October 2007 after Colombia withdrew; FIFA had announced in March 2003 that the tournament would be held in South America. Final draw 6 December 2013 at the Costa do Sauípe resort in Bahia. Group tables (Pld W D L GF GA Pts as printed on each group page) are in the group match entries. Source: the tournament page, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "croatia",
+        "north-macedonia",
+        "scotland",
+        "serbia",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_A",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group A (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Belgium 10 8 2 0 18 4 26; Croatia 10 5 2 3 12 9 17; Serbia 10 4 2 4 18 11 14; Scotland 10 3 2 5 8 12 11; Wales 10 3 1 6 9 20 10; Macedonia 10 2 1 7 7 16 7. Matches: 2012-09-07 | Croatia 1-0 Macedonia | Stadion Maksimir, Zagreb | 13,883 | Croatia: Jelavić 69' | Alon Yefet (Israel) ; 2012-09-07 | Wales 0-2 Belgium | Cardiff City Stadium, Cardiff | 20,156 | Belgium: Kompany 42', Vertonghen 83' | Stefan Johannesson (Sweden) ; 2012-09-08 | Scotland 0-0 Serbia | Hampden Park, Glasgow | 47,369 | none | Jonas Eriksson (Sweden) ; 2012-09-11 | Serbia 6-1 Wales | Stadion Karađorđe, Novi Sad | 10,660 | Serbia: Kolarov 16', Tošić 24', Đuričić 37', Tadić 55', Ivanović 80', Sulejmani 90'; Wales: Bale 31' | Duarte Gomes (Portugal) ; 2012-09-11 | Belgium 1-1 Croatia | King Baudouin Stadium, Brussels | 39,987 | Belgium: Gillet 45+1'; Croatia: Perišić 6' | Alberto Undiano Mallenco (Spain) ; 2012-09-11 | Scotland 1-1 Macedonia | Hampden Park, Glasgow | 32,430 | Scotland: Miller 43'; Macedonia: Noveski 11' | Sergei Karasev (Russia) ; 2012-10-12 | Macedonia 1-2 Croatia | Philip II Arena, Skopje | 25,230 | Macedonia: Ibraimi 16'; Croatia: Ćorluka 33', Rakitić 60' | Peter Rasmussen (Denmark) ; 2012-10-12 | Serbia 0-3 Belgium | Stadion Crvena Zvezda, Belgrade | 21,650 | Belgium: Benteke 34', De Bruyne 68', Mirallas 90+1' | Pavel Královec (Czech Republic) ; 2012-10-12 | Wales 2-1 Scotland | Cardiff City Stadium, Cardiff | 23,249 | Wales: Bale 80' (pen.), 87'; Scotland: Morrison 27' | Florian Meyer (Germany) ; 2012-10-16 | Croatia 2-0 Wales | Stadion Gradski vrt, Osijek | 17,500 | Croatia: Mandžukić 27', Eduardo 57' | Alexandru Tudor (Romania) ; 2012-10-16 | Macedonia 1-0 Serbia | Philip II Arena, Skopje | 26,181 | Macedonia: Ibraimi 59' (pen.) | Bas Nijhuis (Netherlands) ; 2012-10-16 | Belgium 2-0 Scotland | King Baudouin Stadium, Brussels | 44,132 | Belgium: Benteke 68', Kompany 71' | Tom Harald Hagen (Norway) ; 2013-03-22 | Croatia 2-0 Serbia | Stadion Maksimir, Zagreb | 35,722 | Croatia: Mandžukić 23', Olić 37' | Cüneyt Çakır (Turkey) ; 2013-03-22 | Macedonia 0-2 Belgium | Philip II Arena, Skopje | 15,947 | Belgium: De Bruyne 26', Hazard 62' (pen.) | Deniz Aytekin (Germany) ; 2013-03-22 | Scotland 1-2 Wales | Hampden Park, Glasgow | 39,365 | Scotland: Hanley 45+2'; Wales: Ramsey 72' (pen.), Robson-Kanu 74' | Antony Gautier (France) ; 2013-03-26 | Serbia 2-0 Scotland | Stadion Karađorđe, Novi Sad | 6,500 | Serbia: Đuričić 60', 66' | István Vad (Hungary) ; 2013-03-26 | Belgium 1-0 Macedonia | King Baudouin Stadium, Brussels | 44,230 | Belgium: Hazard 62' | Olegário Benquerença (Portugal) ; 2013-03-26 | Wales 1-2 Croatia | Liberty Stadium, Swansea | 12,534 | Wales: Bale 21' (pen.); Croatia: Lovren 77', Eduardo 87' | Luca Banti (Italy) ; 2013-06-07 | Croatia 0-1 Scotland | Stadion Maksimir, Zagreb | 25,016 | Scotland: Snodgrass 26' | David Fernández Borbalán (Spain) ; 2013-06-07 | Belgium 2-1 Serbia | King Baudouin Stadium, Brussels | 45,844 | Belgium: De Bruyne 13', Fellaini 60'; Serbia: Kolarov 87' | Stéphane Lannoy (France) ; 2013-09-06 | Macedonia 2-1 Wales | Philip II Arena, Skopje | 18,000 | Macedonia: Tričkovski 20', Trajkovski 80'; Wales: Ramsey 39' (pen.) | Sascha Kever (Switzerland) ; 2013-09-06 | Serbia 1-1 Croatia | Stadion Crvena Zvezda, Belgrade | 30,000 | Serbia: Mitrović 66'; Croatia: Mandžukić 53' | Felix Brych (Germany) ; 2013-09-06 | Scotland 0-2 Belgium | Hampden Park, Glasgow | 40,284 | Belgium: Defour 34', Mirallas 89' | Paolo Tagliavento (Italy) ; 2013-09-10 | Macedonia 1-2 Scotland | Philip II Arena, Skopje | 14,093 | Macedonia: Kostovski 85'; Scotland: Anya 60', Maloney 89' | Fredy Fautrel (France) ; 2013-09-10 | Wales 0-3 Serbia | Cardiff City Stadium, Cardiff | 10,923 | Serbia: Đorđević 8', Kolarov 38', Marković 55' | Szymon Marciniak (Poland) ; 2013-10-11 | Croatia 1-2 Belgium | Stadion Maksimir, Zagreb | 13,000 | Croatia: Kranjčar 84'; Belgium: Lukaku 16', 38' | Howard Webb (England) ; 2013-10-11 | Wales 1-0 Macedonia | Cardiff City Stadium, Cardiff | 11,257 | Wales: Church 67' | Suren Baliyan (Armenia) ; 2013-10-15 | Serbia 5-1 Macedonia | Stadion Jagodina, Jagodina | 8,294 | Serbia: Tošić 16', Basta 19', Kolarov 38' (pen.), Tadić 54', Šćepović 74'; Macedonia: Jahović 83' | Richard Trutz (Slovakia) ; 2013-10-15 | Belgium 1-1 Wales | King Baudouin Stadium, Brussels | 45,401 | Belgium: De Bruyne 64'; Wales: Ramsey 88' | Sergei Karasev (Russia) ; 2013-10-15 | Scotland 2-0 Croatia | Hampden Park, Glasgow | 30,172 | Scotland: Snodgrass 28', Naismith 73' | Ovidiu Hațegan (Romania). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "bulgaria",
+        "czech-republic",
+        "denmark",
+        "italy",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_B",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group B (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Italy 10 6 4 0 19 9 22; Denmark 10 4 4 2 17 12 16; Czech Republic 10 4 3 3 13 9 15; Bulgaria 10 3 4 3 14 9 13; Armenia 10 4 1 5 12 13 13; Malta 10 1 0 9 5 28 3. Matches: 2012-09-07 | Malta 0-1 Armenia | National Stadium, Ta' Qali | 3,517 | Armenia: Sarkisov 70' | Rene Eisner (Austria) ; 2012-09-07 | Bulgaria 2-2 Italy | Vasil Levski National Stadium, Sofia | 12,993 | Bulgaria: Manolev 30', G. Milanov 66'; Italy: Osvaldo 36', 40' | Martin Atkinson (England) ; 2012-09-08 | Denmark 0-0 Czech Republic | Parken, Copenhagen | 24,004 | none | Wolfgang Stark (Germany) ; 2012-09-11 | Bulgaria 1-0 Armenia | Vasil Levski National Stadium, Sofia | 17,883 | Bulgaria: Manolev 43' | Stephan Studer (Switzerland) ; 2012-09-11 | Italy 2-0 Malta | Stadio Alberto Braglia, Modena | 18,000 | Italy: Destro 5', Peluso 90+2' | Antti Munukka (Finland) ; 2012-10-12 | Czech Republic 3-1 Malta | Stadion města Plzně, Plzeň | 10,358 | Czech Republic: Gebre Selassie 34', Pekhart 52', Rezek 67'; Malta: Briffa 38' | Anar Salmanov (Azerbaijan) ; 2012-10-12 | Armenia 1-3 Italy | Hrazdan Stadium, Yerevan | 25,000 | Armenia: Mkhitaryan 28'; Italy: Pirlo 11' (pen.), De Rossi 64', Osvaldo 82' | Marijo Strahonja (Croatia) ; 2012-10-12 | Bulgaria 1-1 Denmark | Vasil Levski National Stadium, Sofia | 20,780 | Bulgaria: Rangelov 7'; Denmark: Bendtner 40' | Tony Chapron (France) ; 2012-10-16 | Czech Republic 0-0 Bulgaria | Generali Arena, Prague | 16,163 | none | Vladislav Bezborodov (Russia) ; 2012-10-16 | Italy 3-1 Denmark | Stadio Giuseppe Meazza, Milan | 37,027 | Italy: Montolivo 34', De Rossi 37', Balotelli 54'; Denmark: Kvist 45+1' | Damir Skomina (Slovenia) ; 2013-03-22 | Bulgaria 6-0 Malta | Vasil Levski National Stadium, Sofia | 0 (as printed) | Bulgaria: Tonev 6', 38', 68', I. Popov 47', Gargorov 55', Ivanov 78' | Eitan Shemeulevitch (Israel) ; 2013-03-22 | Czech Republic 0-3 Denmark | Andrův stadion, Olomouc | 12,288 | Denmark: Cornelius 57', Kjær 67', Zimling 83' | Manuel De Sousa (Portugal) ; 2013-03-26 | Armenia 0-3 Czech Republic | Republican Stadium, Yerevan | 14,403 | Czech Republic: Vydra 47', 81', Kolář 90+4' | Cristian Balaj (Romania) ; 2013-03-26 | Denmark 1-1 Bulgaria | Parken, Copenhagen | 22,357 | Denmark: Agger 63' (pen.); Bulgaria: Manolev 51' | Fırat Aydınus (Turkey) ; 2013-03-26 | Malta 0-2 Italy | National Stadium, Ta' Qali | 17,011 | Italy: Balotelli 8' (pen.), 45' | Serdar Gözübüyük (Netherlands) ; 2013-06-07 | Armenia 0-1 Malta | Republican Stadium, Yerevan | 8,500 | Malta: Mifsud 8' | Arnold Hunter (Northern Ireland) ; 2013-06-07 | Czech Republic 0-0 Italy | Generali Arena, Prague | 18,235 | none | Svein Oddvar Moen (Norway) ; 2013-06-11 | Denmark 0-4 Armenia | Parken, Copenhagen | 14,284 | Armenia: Movsisyan 1', 59', Özbiliz 19', Mkhitaryan 82' | Aleksei Nikolaev (Russia) ; 2013-09-06 | Czech Republic 1-2 Armenia | Eden Arena, Prague | 17,628 | Czech Republic: Rosický 70'; Armenia: Mkrtchyan 30', Ghazaryan 90+2' | Antony Gautier (France) ; 2013-09-06 | Malta 1-2 Denmark | National Stadium, Ta' Qali | 5,576 | Malta: Failla 38'; Denmark: Andreasen 2', Camilleri 52' (o.g.) | Anastasios Sidiropoulos (Greece) ; 2013-09-06 | Italy 1-0 Bulgaria | Stadio Renzo Barbera, Palermo | 28,662 | Italy: Gilardino 38' | Carlos Velasco Carballo (Spain) ; 2013-09-10 | Armenia 0-1 Denmark | Hrazdan Stadium, Yerevan | 23,000 | Denmark: Agger 73' (pen.) | Bas Nijhuis (Netherlands) ; 2013-09-10 | Malta 1-2 Bulgaria | National Stadium, Ta' Qali | 4,884 | Malta: Herrera 77'; Bulgaria: Dimitrov 9', Gargorov 59' | Alexandru Tudor (Romania) ; 2013-09-10 | Italy 2-1 Czech Republic | Juventus Stadium, Turin | 35,299 | Italy: Chiellini 51', Balotelli 54' (pen.); Czech Republic: Kozák 19' | Jonas Eriksson (Sweden) ; 2013-10-11 | Armenia 2-1 Bulgaria | Vazgen Sargsyan Republican Stadium, Yerevan | 11,000 | Armenia: Özbiliz 45+1', Movsisyan 87'; Bulgaria: Popov 61' | Felix Brych (Germany) ; 2013-10-11 | Malta 1-4 Czech Republic | National Stadium, Ta' Qali | 4,530 | Malta: Mifsud 47'; Czech Republic: Hübschman 3', Lafata 33', Kadlec 51', Pekhart 90' | Matej Jug (Slovenia) ; 2013-10-11 | Denmark 2-2 Italy | Parken, Copenhagen | 35,305 | Denmark: Bendtner 45+1', 79'; Italy: Osvaldo 28', Aquilani 90+1' | Stéphane Lannoy (France) ; 2013-10-15 | Bulgaria 0-1 Czech Republic | Vasil Levski National Stadium, Sofia | 25,464 | Czech Republic: Dočkal 51' | Viktor Kassai (Hungary) ; 2013-10-15 | Denmark 6-0 Malta | Parken, Copenhagen | 11,479 | Denmark: Rasmussen 8', 74', Agger 11' (pen.), 39' (pen.), Bjelland 28', Nielsen 84' | Aleksandar Stavrev (Macedonia) ; 2013-10-15 | Italy 2-2 Armenia | Stadio San Paolo, Naples | 22,000 | Italy: Florenzi 24', Balotelli 76'; Armenia: Movsisyan 5', Mkhitaryan 70' | Michael Oliver (England). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "germany",
+        "ireland",
+        "kazakhstan",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_C",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group C (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Germany 10 9 1 0 36 10 28; Sweden 10 6 2 2 19 14 20; Austria 10 5 2 3 20 10 17; Republic of Ireland 10 4 2 4 16 17 14; Kazakhstan 10 1 2 7 6 21 5; Faroe Islands 10 0 1 9 4 29 1. Matches: 2012-09-07 | Kazakhstan 1-2 Republic of Ireland | Astana Arena, Astana | 12,384 | Kazakhstan: Nurdauletov 37'; Republic of Ireland: Keane 88' (pen.), Doyle 90' | Ionut Avram (Romania) ; 2012-09-07 | Germany 3-0 Faroe Islands | AWD-Arena, Hanover | 32,769 | Germany: Götze 28', Özil 54', 72' | Robert Madden (Scotland) ; 2012-09-11 | Sweden 2-0 Kazakhstan | Swedbank Stadion, Malmö | 20,414 | Sweden: R. Elm 37', Berg 90+4' | Serhiy Boiko (Ukraine) ; 2012-09-11 | Austria 1-2 Germany | Ernst-Happel-Stadion, Vienna | 47,000 | Austria: Junuzović 57'; Germany: Reus 44', Özil 52' (pen.) | Björn Kuipers (Netherlands) ; 2012-10-12 | Kazakhstan 0-0 Austria | Astana Arena, Astana | 12,900 | none | Tamás Bognar (Hungary) ; 2012-10-12 | Faroe Islands 1-2 Sweden | Tórsvøllur, Tórshavn | 5,079 | Faroe Islands: Baldvinsson 57'; Sweden: Kačaniklić 65', Ibrahimović 75' | Anastasios Sidiropoulos (Greece) ; 2012-10-12 | Republic of Ireland 1-6 Germany | Aviva Stadium, Dublin | 49,850 | Republic of Ireland: Keogh 90+2'; Germany: Reus 32', 40', Özil 55' (pen.), Klose 58', Kroos 61', 83' | Nicola Rizzoli (Italy) ; 2012-10-16 | Faroe Islands 1-4 Republic of Ireland | Tórsvøllur, Tórshavn | 4,300 | Faroe Islands: A. Hansen 69'; Republic of Ireland: Wilson 46', Walters 53', Justinussen 73' (o.g.), O'Dea 88' | Lorenc Jemini (Albania) ; 2012-10-16 | Austria 4-0 Kazakhstan | Ernst-Happel-Stadion, Vienna | 43,000 | Austria: Janko 24', 63', Alaba 71', Harnik 90+3' | Jakob Kehlet (Denmark) ; 2012-10-16 | Germany 4-4 Sweden | Olympiastadion, Berlin | 72,369 | Germany: Klose 8', 15', Mertesacker 39', Özil 55'; Sweden: Ibrahimović 62', Lustig 64', Elmander 76', R. Elm 90+3' | Pedro Proença (Portugal) ; 2013-03-22 | Kazakhstan 0-3 Germany | Astana Arena, Astana | 29,300 | Germany: Müller 20', 73', Götze 22' | Anastassios Kakos (Greece) ; 2013-03-22 | Austria 6-0 Faroe Islands | Ernst-Happel-Stadion, Vienna | 24,200 | Austria: Hosiner 8', 20', Ivanschitz 28', Junuzović 77', Alaba 78', Garics 82' | Oleksandr Derdo (Ukraine) ; 2013-03-22 | Sweden 0-0 Republic of Ireland | Friends Arena, Solna | 49,436 | none | Alberto Undiano Mallenco (Spain) ; 2013-03-26 | Germany 4-1 Kazakhstan | Frankenstadion, Nuremberg | 43,520 | Germany: Reus 23', 90', Götze 27', Gündoğan 31'; Kazakhstan: Schmidtgal 46' | Halis Özkahya (Turkey) ; 2013-03-26 | Republic of Ireland 2-2 Austria | Aviva Stadium, Dublin | 35,100 | Republic of Ireland: Walters 25' (pen.), 45+1'; Austria: Harnik 11', Alaba 90+3' | Marijo Strahonja (Croatia) ; 2013-06-07 | Austria 2-1 Sweden | Ernst-Happel-Stadion, Vienna | 48,500 | Austria: Alaba 26' (pen.), Janko 32'; Sweden: Elmander 82' | Gianluca Rocchi (Italy) ; 2013-06-07 | Republic of Ireland 3-0 Faroe Islands | Aviva Stadium, Dublin | 30,805 | Republic of Ireland: Keane 5', 55', 81' | Mattias Gestranius (Finland) ; 2013-06-11 | Sweden 2-0 Faroe Islands | Friends Arena, Solna | 32,858 | Sweden: Ibrahimović 35', 82' (pen.) | Nikolay Yordanov (Bulgaria) ; 2013-09-06 | Kazakhstan 2-1 Faroe Islands | Astana Arena, Astana | 9,000 | Kazakhstan: Nurdauletov 49' (pen.), Finonchenko 63'; Faroe Islands: Benjaminsen 23' | Johnny Casanova (San Marino) ; 2013-09-06 | Germany 3-0 Austria | Allianz Arena, Munich | 68,000 | Germany: Klose 33', Kroos 51', Müller 88' | Milorad Mažić (Serbia) ; 2013-09-06 | Republic of Ireland 1-2 Sweden | Aviva Stadium, Dublin | 50,000 | Republic of Ireland: Keane 22'; Sweden: Elmander 33', Svensson 57' | Damir Skomina (Slovenia) ; 2013-09-10 | Kazakhstan 0-1 Sweden | Astana Arena, Astana | 24,000 | Sweden: Ibrahimović 1' | Miroslav Zelinka (Czech Republic) ; 2013-09-10 | Austria 1-0 Republic of Ireland | Ernst-Happel-Stadion, Vienna | 48,500 | Austria: Alaba 84' | Olegário Benquerença (Portugal) ; 2013-09-10 | Faroe Islands 0-3 Germany | Tórsvøllur, Tórshavn | 4,118 | Germany: Mertesacker 22', Özil 74' (pen.), Müller 84' | Gediminas Mažeika (Lithuania) ; 2013-10-11 | Faroe Islands 1-1 Kazakhstan | Tórsvøllur, Tórshavn | 1,870 | Faroe Islands: Hansson 41'; Kazakhstan: Finonchenko 55' | Dumitru Muntean (Moldova) ; 2013-10-11 | Germany 3-0 Republic of Ireland | RheinEnergieStadion, Cologne | 46,237 | Germany: Khedira 11', Schürrle 58', Özil 90+1' | Serge Gumienny (Belgium) ; 2013-10-11 | Sweden 2-1 Austria | Friends Arena, Solna | 49,416 | Sweden: Olsson 56', Ibrahimović 86'; Austria: Harnik 29' | Cüneyt Çakır (Turkey) ; 2013-10-15 | Sweden 3-5 Germany | Friends Arena, Solna | 49,251 | Sweden: Hysén 6', 69', Kačaniklić 42'; Germany: Özil 45', Götze 52', Schürrle 57', 66', 76' | William Collum (Scotland) ; 2013-10-15 | Faroe Islands 0-3 Austria | Tórsvøllur, Tórshavn | 3,100 | Austria: Ivanschitz 16', Prödl 64', Alaba 67' (pen.) | Liran Liany (Israel) ; 2013-10-15 | Republic of Ireland 3-1 Kazakhstan | Aviva Stadium, Dublin | 21,700 | Republic of Ireland: Keane 17' (pen.), O'Shea 26', Shomko 77' (o.g.); Kazakhstan: Shomko 13' | Vadims Direktorenko (Latvia). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "azerbaijan",
+        "israel",
+        "luxembourg",
+        "portugal",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_F",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group F (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Russia 10 7 1 2 20 5 22; Portugal 10 6 3 1 20 9 21; Israel 10 3 5 2 19 14 14; Azerbaijan 10 1 6 3 7 11 9; Northern Ireland 10 1 4 5 9 17 7; Luxembourg 10 1 3 6 7 26 6. Matches: 2012-09-07 | Russia 2-0 Northern Ireland | Lokomotiv Stadium, Moscow | 14,300 | Russia: Fayzulin 30', Shirokov 78' (pen.) | Antonio Mateu Lahoz (Spain) ; 2012-09-07 | Azerbaijan 1-1 Israel | Tofiq Bahramov Republican Stadium, Baku | 22,211 | Azerbaijan: Abishov 65'; Israel: Natcho 50' | Matej Jug (Slovenia) ; 2012-09-07 | Luxembourg 1-2 Portugal | Stade Josy Barthel, Luxembourg City | 8,125 | Luxembourg: da Mota 13'; Portugal: Ronaldo 28', Postiga 54' | Kristo Tohver (Estonia) ; 2012-09-11 | Israel 0-4 Russia | Ramat Gan Stadium, Ramat Gan | 28,131 | Russia: Kerzhakov 7', 64', Kokorin 18', Fayzulin 78' | Mark Clattenburg (England) ; 2012-09-11 | Northern Ireland 1-1 Luxembourg | Windsor Park, Belfast | 10,674 | Northern Ireland: Shiels 14'; Luxembourg: da Mota 86' | Vlado Glodjović (Serbia) ; 2012-09-11 | Portugal 3-0 Azerbaijan | Estádio Municipal de Braga, Braga | 29,971 | Portugal: Varela 63', Postiga 85', Alves 88' | Szymon Marciniak (Poland) ; 2012-10-12 | Russia 1-0 Portugal | Luzhniki Stadium, Moscow | 54,212 | Russia: Kerzhakov 6' | Viktor Kassai (Hungary) ; 2012-10-12 | Luxembourg 0-6 Israel | Stade Josy Barthel, Luxembourg City | 2,631 | Israel: Radi 4', Ben Basat 12', Hemed 27', 74', 90+1', Melikson 61' | Leontios Trattou (Cyprus) ; 2012-10-16 | Russia 1-0 Azerbaijan | Luzhniki Stadium, Moscow | 15,033 | Russia: Shirokov 84' (pen.) | Aleksandar Stavrev (Macedonia) ; 2012-10-16 | Israel 3-0 Luxembourg | Ramat Gan Stadium, Ramat Gan | 20,400 | Israel: Hemed 13', 48', Ben Basat 35' | Harald Lechner (Austria) ; 2012-10-16 | Portugal 1-1 Northern Ireland | Estádio do Dragão, Porto | 48,711 | Portugal: Postiga 79'; Northern Ireland: McGinn 30' | Thorsten Kinhöfer (Germany) ; 2012-11-14 | Northern Ireland 1-1 Azerbaijan | Windsor Park, Belfast | 12,372 | Northern Ireland: Healy 90+6'; Azerbaijan: Aliyev 5' | Viktor Shvetsov (Ukraine) ; 2013-03-22 | Israel 3-3 Portugal | Ramat Gan Stadium, Ramat Gan | 38,600 | Israel: Hemed 24', Ben Basat 40', Gershon 70'; Portugal: Alves 2', Postiga 72', Coentrão 90+3' | Stéphane Lannoy (France) ; 2013-03-22 | Luxembourg 0-0 Azerbaijan | Stade Josy Barthel, Luxembourg City | 1,324 | none | Padraigh Sutton (Republic of Ireland) ; 2013-03-26 | Azerbaijan 0-2 Portugal | Tofiq Bahramov Republican Stadium, Baku | 24,558 | Portugal: Alves 63', H. Almeida 79' | Andre Marriner (England) ; 2013-03-26 | Northern Ireland 0-2 Israel | Windsor Park, Belfast | 11,200 | Israel: Refaelov 77', Ben Basat 84' | Hannes Kaasik (Estonia) ; 2013-06-07 | Azerbaijan 1-1 Luxembourg | Eighth Kilometer District Stadium, Baku | 9,258 | Azerbaijan: Abishov 71'; Luxembourg: Bensi 80' | Mihaly Fabian (Hungary) ; 2013-06-07 | Portugal 1-0 Russia | Estádio da Luz, Lisbon | 54,697 | Portugal: Postiga 9' | Damir Skomina (Slovenia) ; 2013-08-14 | Northern Ireland 1-0 Russia | Windsor Park, Belfast | 11,178 | Northern Ireland: Paterson 43' | Tom Harald Hagen (Norway) ; 2013-09-06 | Russia 4-1 Luxembourg | Central Stadium, Kazan | 18,525 | Russia: Kokorin 1', 36', Kerzhakov 59', Samedov 90+3'; Luxembourg: Joachim 90' | Bobby Madden (Scotland) ; 2013-09-06 | Northern Ireland 2-4 Portugal | Windsor Park, Belfast | 13,629 | Northern Ireland: McAuley 36', Ward 52'; Portugal: Alves 21', Ronaldo 68', 77', 83' | Danny Makkelie (Netherlands) ; 2013-09-07 | Israel 1-1 Azerbaijan | Ramat Gan Stadium, Ramat Gan | 21,250 | Israel: Shechter 73'; Azerbaijan: Amirguliyev 61' | Stefan Johannesson (Sweden) ; 2013-09-10 | Russia 3-1 Israel | Petrovsky Stadium, Saint Petersburg | 21,107 | Russia: V. Berezutski 49', Kokorin 52', Glushakov 74'; Israel: Zahavi 90+3' | Manuel Gräfe (Germany) ; 2013-09-10 | Luxembourg 3-2 Northern Ireland | Stade Josy Barthel, Luxembourg City | 4,114 | Luxembourg: Joachim 45+1', Bensi 78', Jänisch 87'; Northern Ireland: Paterson 14', McAuley 82' | Robert Malek (Poland) ; 2013-10-11 | Azerbaijan 2-0 Northern Ireland | Eighth Kilometer District Stadium, Baku | 10,100 | Azerbaijan: Dadashov 58', Shukurov 90+4' | Andrea De Marco (Italy) ; 2013-10-11 | Luxembourg 0-4 Russia | Stade Josy Barthel, Luxembourg City | 5,354 | Russia: Samedov 9', Fayzulin 39', Glushakov 45+2', Kerzhakov 73' | Stephan Studer (Switzerland) ; 2013-10-11 | Portugal 1-1 Israel | Estádio José Alvalade, Lisbon | 48,317 | Portugal: Costa 28'; Israel: Ben Basat 85' | Tom Harald Hagen (Norway) ; 2013-10-15 | Azerbaijan 1-1 Russia | Eighth Kilometer District Stadium, Baku | 11,000 | Azerbaijan: Javadov 90'; Russia: Shirokov 16' | Milorad Mažić (Serbia) ; 2013-10-15 | Israel 1-1 Northern Ireland | Ramat Gan Stadium, Ramat Gan | 12,785 | Israel: Ben Basat 43'; Northern Ireland: Davis 72' | Laurent Duhamel (France) ; 2013-10-15 | Portugal 3-0 Luxembourg | Estádio Cidade de Coimbra, Coimbra | 18,955 | Portugal: Varela 30', Nani 36', Postiga 78' | Bülent Yıldırım (Turkey). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "moldova",
+        "montenegro",
+        "poland",
+        "san-marino",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group H (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: England 10 6 4 0 31 4 22; Ukraine 10 6 3 1 28 4 21; Montenegro 10 4 3 3 18 17 15; Poland 10 3 4 3 18 12 13; Moldova 10 3 2 5 12 17 11; San Marino 10 0 0 10 1 54 0. Matches: 2012-09-07 | Montenegro 2-2 Poland | Stadion pod Goricom, Podgorica | 11,420 | Montenegro: Drinčić 27', Vučinić 45+2'; Poland: Błaszczykowski 6' (pen.), Mierzejewski 55' | Kristinn Jakobsson (Iceland) ; 2012-09-07 | Moldova 0-5 England | Arena Zimbru, Chișinău | 10,500 | England: Lampard 4' (pen.), 29', Defoe 32', Milner 74', Baines 83' | Pol van Boekel (Netherlands) ; 2012-09-11 | San Marino 0-6 Montenegro | Stadio Olimpico, Serravalle | 1,947 | Montenegro: Đorđević 24', Bećiraj 26', 51', Zverotić 69', Delibašić 78', 82' | Neil Doyle (Ireland) ; 2012-09-11 | Poland 2-0 Moldova | Stadion Miejski, Wrocław | 26,145 | Poland: Błaszczykowski 33' (pen.), Wawrzyniak 81' | Ilias Spathas (Greece) ; 2012-09-11 | England 1-1 Ukraine | Wembley Stadium, London | 68,102 | England: Lampard 87' (pen.); Ukraine: Konoplyanka 39' | Cüneyt Çakır (Turkey) ; 2012-10-12 | Moldova 0-0 Ukraine | Arena Zimbru, Chișinău | 12,500 | none | Clément Turpin (France) ; 2012-10-12 | England 5-0 San Marino | Wembley Stadium, London | 86,645 | England: Rooney 35' (pen.), 70', Welbeck 37', 72', Oxlade-Chamberlain 77' | Gediminas Mažeika (Lithuania) ; 2012-10-16 | Ukraine 0-1 Montenegro | Olympic Stadium, Kyiv | 50,597 | Montenegro: Damjanović 45' | Michael Koukoulakis (Greece) ; 2012-10-16 | San Marino 0-2 Moldova | Stadio Olimpico, Serravalle | 736 | Moldova: Dadu 72' (pen.), Epureanu 78' | Marios Panayi (Cyprus) ; 2012-10-17 | Poland 1-1 England | Stadion Narodowy, Warsaw | 47,000 | Poland: Glik 70'; England: Rooney 31' | Gianluca Rocchi (Italy) ; 2012-11-14 | Montenegro 3-0 San Marino | Stadion pod Goricom, Podgorica | 7,158 | Montenegro: Delibašić 14', 31', Zverotić 68' | Sandor Szabo (Hungary) ; 2013-03-22 | Moldova 0-1 Montenegro | Arena Zimbru, Chișinău | 5,400 | Montenegro: Vučinić 78' | Daniele Orsato (Italy) ; 2013-03-22 | Poland 1-3 Ukraine | Stadion Narodowy, Warsaw | 55,565 | Poland: Piszczek 18'; Ukraine: Yarmolenko 2', Husyev 7', Zozulya 45' | Pavel Královec (Czech Republic) ; 2013-03-22 | San Marino 0-8 England | Stadio Olimpico, Serravalle | 4,952 | England: Della Valle 12' (o.g.), Oxlade-Chamberlain 29', Defoe 34', 77', Young 39', Lampard 42', Rooney 54', Sturridge 70' | Alain Bieri (Switzerland) ; 2013-03-26 | Ukraine 2-1 Moldova | Chornomorets Stadium, Odesa | 31,948 | Ukraine: Yarmolenko 61', Khacheridi 70'; Moldova: Suvorov 80' | Kenn Hansen (Denmark) ; 2013-03-26 | Poland 5-0 San Marino | Stadion Narodowy, Warsaw | 43,008 | Poland: Lewandowski 21' (pen.), 50' (pen.), Piszczek 28', Teodorczyk 60', Kosecki 90+2' | Ken Henry Johnsen (Norway) ; 2013-03-26 | Montenegro 1-1 England | Stadion pod Goricom, Podgorica | 13,000 | Montenegro: Kaluđerović 76'; England: Rooney 6' | Jonas Eriksson (Sweden) ; 2013-06-07 | Moldova 1-1 Poland | Arena Zimbru, Chișinău | 8,726 | Moldova: Sidorenco 36'; Poland: Błaszczykowski 6' | Fernando Teixeira Vitienes (Spain) ; 2013-06-07 | Montenegro 0-4 Ukraine | Stadion pod Goricom, Podgorica | 11,996 | Ukraine: Harmash 51', Konoplyanka 77', Fedetskiy 84', Bezus 90+3' | Manuel Gräfe (Germany) ; 2013-09-06 | Ukraine 9-0 San Marino | Arena Lviv, Lviv | 34,190 | Ukraine: Dević 11', Seleznyov 26', Edmar 32', Khacheridi 45', 54', Konoplyanka 50', Bezus 63', Fedetskiy 74', Rakytskiy 90+3' | Neil Doyle (Republic of Ireland) ; 2013-09-06 | Poland 1-1 Montenegro | Stadion Narodowy, Warsaw | 45,652 | Poland: Lewandowski 16'; Montenegro: Damjanović 11' | Björn Kuipers (Netherlands) ; 2013-09-06 | England 4-0 Moldova | Wembley Stadium, London | 61,607 | England: Gerrard 12', Lambert 26', Welbeck 45+1', 50' | Ivan Kružliak (Slovakia) ; 2013-09-10 | San Marino 1-5 Poland | Stadio Olimpico, Serravalle | 1,597 | San Marino: Della Valle 22'; Poland: Zieliński 10', 66', Błaszczykowski 23', Sobota 34', Mierzejewski 75' | Marco Borg (Malta) ; 2013-09-10 | Ukraine 0-0 England | Olympic Stadium, Kyiv | 69,890 | none | Pedro Proença (Portugal) ; 2013-10-11 | Moldova 3-0 San Marino | Arena Zimbru, Chișinău | 7,348 | Moldova: Frunză 55', Sidorenco 59', 89' | Ignasi Villamayor Rozados (Andorra) ; 2013-10-11 | Ukraine 1-0 Poland | Metalist Stadium, Kharkiv | 39,136 | Ukraine: Yarmolenko 64' | Jonas Eriksson (Sweden) ; 2013-10-11 | England 4-1 Montenegro | Wembley Stadium, London | 83,807 | England: Rooney 48', Bošković 62' (o.g.), Townsend 78', Sturridge 90+3' (pen.); Montenegro: Damjanović 71' | Alberto Undiano Mallenco (Spain) ; 2013-10-15 | England 2-0 Poland | Wembley Stadium, London | 85,186 | England: Rooney 41', Gerrard 88' | Damir Skomina (Slovenia) ; 2013-10-15 | Montenegro 2-5 Moldova | Stadion pod Goricom, Podgorica | 5,770 | Montenegro: Jovetić 55' (pen.), 90+1'; Moldova: Antoniuc 28', 89', Armaș 62', Sidorenco 64', Ioniță 73' | Robert Schörgenhofer (Austria) ; 2013-10-15 | San Marino 0-8 Ukraine | Stadio Olimpico, Serravalle | 1,268 | Ukraine: Seleznyov 13' (pen.), 18', Dević 15', 51', 57' (pen.), Yarmolenko 55', Bezus 65', Mandzyuk 80' | Harald Lechner (Austria). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "andorra",
+        "estonia",
+        "hungary",
+        "netherlands",
+        "romania",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_D",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group D (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Netherlands 10 9 1 0 34 5 28; Romania 10 6 1 3 19 12 19; Hungary 10 5 2 3 21 20 17; Turkey 10 5 1 4 16 9 16; Estonia 10 2 1 7 6 20 7; Andorra 10 0 0 10 0 30 0. Matches: 2012-09-07 | Estonia 0-2 Romania | Lilleküla Stadium, Tallinn | 7,936 | Romania: Torje 56', Marica 76' | Milorad Mažić (Serbia) ; 2012-09-07 | Andorra 0-5 Hungary | Estadi Comunal, Andorra la Vella | 815 | Hungary: Juhász 12', Gera 33', Szalai 54', Priskin 68', Koman 82' | Emir Alecković (Bosnia and Herzegovina) ; 2012-09-07 | Netherlands 2-0 Turkey | Amsterdam Arena, Amsterdam | 49,500 | Netherlands: Van Persie 17', Narsingh 90+3' | Carlos Velasco Carballo (Spain) ; 2012-09-11 | Romania 4-0 Andorra | Arena Națională, Bucharest | 24,630 | Romania: Torje 29', Lazăr 44', Găman 90', Maxim 90+3' | Pavle Radovanović (Montenegro) ; 2012-09-11 | Turkey 3-0 Estonia | Şükrü Saracoğlu Stadium, Istanbul | 44,168 | Turkey: Emre 44', Bulut 60', İnan 75' | Marcin Borski (Poland) ; 2012-09-11 | Hungary 1-4 Netherlands | Ferenc Puskás Stadion, Budapest | 22,700 | Hungary: Dzsudzsák 7' (pen.); Netherlands: Lens 3', 53', Martins Indi 19', Huntelaar 75' | Pedro Proença (Portugal) ; 2012-10-12 | Turkey 0-1 Romania | Şükrü Saracoğlu Stadium, Istanbul | 46,203 | Romania: Grozav 45' | Howard Webb (England) ; 2012-10-12 | Estonia 0-1 Hungary | Lilleküla Stadium, Tallinn | 5,661 | Hungary: Hajnal 46' | Liran Liany (Israel) ; 2012-10-12 | Netherlands 3-0 Andorra | De Kuip, Rotterdam | 43,000 | Netherlands: Van der Vaart 7', Huntelaar 15', Schaken 50' | Aleksei Kulbakov (Belarus) ; 2012-10-16 | Andorra 0-1 Estonia | Estadi Comunal, Andorra la Vella | 723 | Estonia: Oper 57' | Dimitar Meckarovski (Macedonia) ; 2012-10-16 | Romania 1-4 Netherlands | Arena Națională, Bucharest | 53,329 | Romania: Marica 40'; Netherlands: Lens 9', Martins Indi 29', Van der Vaart 45+1' (pen.), Van Persie 86' | Craig Thomson (Scotland) ; 2012-10-16 | Hungary 3-1 Turkey | Ferenc Puskás Stadion, Budapest | 21,563 | Hungary: Koman 31', Szalai 50', Gera 57' (pen.); Turkey: Erdinç 22' | Daniele Orsato (Italy) ; 2013-03-22 | Andorra 0-2 Turkey | Estadi Comunal, Andorra la Vella | 910 | Turkey: İnan 30', Yılmaz 45+1' | Nerijus Dunauskas (Lithuania) ; 2013-03-22 | Hungary 2-2 Romania | Ferenc Puskás Stadion, Budapest | 0 (as printed) | Hungary: Vanczák 16', Dzsudzsák 71' (pen.); Romania: Mutu 68' (pen.), Chipciu 90+2' | Wolfgang Stark (Germany) ; 2013-03-22 | Netherlands 3-0 Estonia | Amsterdam Arena, Amsterdam | 48,675 | Netherlands: Van der Vaart 47', Van Persie 72', Schaken 84' | Vitali Meshkov (Russia) ; 2013-03-26 | Estonia 2-0 Andorra | Lilleküla Stadium, Tallinn | 5,237 | Estonia: Anier 45+1', Lindpere 61' | Ján Valášek (Slovakia) ; 2013-03-26 | Turkey 1-1 Hungary | Şükrü Saracoğlu Stadium, Istanbul | 37,904 | Turkey: Yılmaz 64'; Hungary: Böde 71' | Milorad Mažić (Serbia) ; 2013-03-26 | Netherlands 4-0 Romania | Amsterdam Arena, Amsterdam | 47,496 | Netherlands: Van der Vaart 12', Van Persie 56', 65' (pen.), Lens 90' | Mark Clattenburg (England) ; 2013-09-06 | Romania 3-0 Hungary | Arena Națională, Bucharest | 41,405 | Romania: Marica 2', Pintilii 31', Tănase 88' | Alberto Undiano Mallenco (Spain) ; 2013-09-06 | Turkey 5-0 Andorra | Kadir Has Stadium, Kayseri | 21,923 | Turkey: Bulut 35', 39', 67', Yılmaz 64', Turan 90+2' | Sven Bindels (Luxembourg) ; 2013-09-06 | Estonia 2-2 Netherlands | Lilleküla Stadium, Tallinn | 10,210 | Estonia: Vassiljev 18', 57'; Netherlands: Robben 2', Van Persie 90+4' (pen.) | Serhiy Boyko (Ukraine) ; 2013-09-10 | Romania 0-2 Turkey | Arena Națională, Bucharest | 44,537 | Turkey: Yılmaz 22', Erdinç 90+4' | Svein Oddvar Moen (Norway) ; 2013-09-10 | Andorra 0-2 Netherlands | Estadi Comunal, Andorra la Vella | 1,100 | Netherlands: Van Persie 50', 54' | Ante Vučemilović-Šimunović Jr. (Croatia) ; 2013-09-10 | Hungary 5-1 Estonia | Ferenc Puskás Stadion, Budapest | 7,741 | Hungary: Klavan (o.g.) 11', Hajnal 21', Böde 41', Németh 69', Dzsudzsák 85'; Estonia: Kink 48' | Aleksei Kulbakov (Belarus) ; 2013-10-11 | Andorra 0-4 Romania | Estadi Comunal, Andorra la Vella | 1,100 | Romania: Keșerü 43', Stancu 53', Torje 63' (pen.), Lazăr 85' | Stephan Klossner (Switzerland) ; 2013-10-11 | Estonia 0-2 Turkey | Lilleküla Stadium, Tallinn | 8,572 | Turkey: Bulut 22', Yılmaz 46' | Nicola Rizzoli (Italy) ; 2013-10-11 | Netherlands 8-1 Hungary | Amsterdam Arena, Amsterdam | 52,027 | Netherlands: Van Persie 16', 44', 53', Strootman 25', Lens 38', Van der Vaart 86', Robben 90', Devecseri (o.g.) 65'; Hungary: Dzsudzsák 47' (pen.) | Martin Atkinson (England) ; 2013-10-15 | Hungary 2-0 Andorra | Ferenc Puskás Stadion, Budapest | 5,200 | Hungary: Nikolić 51', Lima (o.g.) 76' | Daniel Stefański (Poland) ; 2013-10-15 | Romania 2-0 Estonia | Arena Națională, Bucharest | 18,852 | Romania: Marica 30' (pen.), 81' | Marijo Strahonja (Croatia) ; 2013-10-15 | Turkey 0-2 Netherlands | Şükrü Saracoğlu Stadium, Istanbul | 41,814 | Netherlands: Robben 8', Sneijder 47' | Olegário Benquerença (Portugal). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "cyprus",
+        "iceland",
+        "norway",
+        "slovenia",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_E",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group E (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Switzerland 10 7 3 0 17 6 24; Iceland 10 5 2 3 17 15 17; Slovenia 10 5 0 5 14 11 15; Norway 10 3 3 4 10 13 12; Albania 10 3 2 5 9 11 11; Cyprus 10 1 2 7 4 15 5. Matches: 2012-09-07 | Albania 3-1 Cyprus | Qemal Stafa Stadium, Tirana | 19,400 | Albania: Sadiku 36', Çani 84', Bogdani 87'; Cyprus: Laban 45+5' | Artyom Kuchin (Kazakhstan) ; 2012-09-07 | Slovenia 0-2 Switzerland | Stožice, Ljubljana | 13,213 | Switzerland: Xhaka 20', Inler 51' | Paolo Tagliavento (Italy) ; 2012-09-07 | Iceland 2-0 Norway | Laugardalsvöllur, Reykjavík | 8,352 | Iceland: Árnason 22', Finnbogason 81' | Anthony Gautier (France) ; 2012-09-11 | Cyprus 1-0 Iceland | Antonis Papadopoulos Stadium, Larnaca | 1,600 | Cyprus: Makrides 58' | Sébastien Delferiere (Belgium) ; 2012-09-11 | Norway 2-1 Slovenia | Ullevaal Stadion, Oslo | 11,168 | Norway: Henriksen 26', J. A. Riise 90+3' (pen.); Slovenia: Šuler 16' | Fırat Aydınus (Turkey) ; 2012-09-11 | Switzerland 2-0 Albania | Swissporarena, Lucerne | 16,500 | Switzerland: Shaqiri 23', Inler 68' (pen.) | Ovidiu Alin Hategan (Romania) ; 2012-10-12 | Albania 1-2 Iceland | Qemal Stafa Stadium, Tirana | 8,200 | Albania: Çani 28'; Iceland: Bjarnason 19', Sigurðsson 81' | Tony Asumaa (Finland) ; 2012-10-12 | Switzerland 1-1 Norway | Stade de Suisse, Bern | 30,712 | Switzerland: Gavranović 79'; Norway: Hangeland 81' | David Fernández Borbalán (Spain) ; 2012-10-12 | Slovenia 2-1 Cyprus | Ljudski vrt, Maribor | 7,988 | Slovenia: Matavž 38', 61'; Cyprus: Aloneftis 83' | Ivan Kružliak (Slovakia) ; 2012-10-16 | Cyprus 1-3 Norway | Antonis Papadopoulos Stadium, Larnaca | 2,493 | Cyprus: Aloneftis 42'; Norway: Hangeland 45', Elyounoussi 81' (pen.), King 83' | Paweł Gil (Poland) ; 2012-10-16 | Iceland 0-2 Switzerland | Laugardalsvöllur, Reykjavík | 8,369 | Switzerland: Barnetta 66', Gavranović 79' | Alan Kelly (Republic of Ireland) ; 2012-10-16 | Albania 1-0 Slovenia | Qemal Stafa Stadium, Tirana | 18,000 | Albania: Roshi 37' | Martin Hansson (Sweden) ; 2013-03-22 | Slovenia 1-2 Iceland | Stožice, Ljubljana | 6,500 | Slovenia: Novaković 34'; Iceland: Sigurðsson 55', 78' | Stavros Tritsonis (Greece) ; 2013-03-22 | Norway 0-1 Albania | Ullevaal Stadion, Oslo | 11,207 | Albania: Salihi 66' | Kevin Blom (Netherlands) ; 2013-03-23 | Cyprus 0-0 Switzerland | GSP Stadium, Nicosia | 2,045 | none | Manuel Gräfe (Germany) ; 2013-06-07 | Albania 1-1 Norway | Qemal Stafa Stadium, Tirana | 21,600 | Albania: Rama 40'; Norway: Høgli 87' | William Collum (Scotland) ; 2013-06-07 | Iceland 2-4 Slovenia | Laugardalsvöllur, Reykjavík | 9,202 | Iceland: Bjarnason 22', Finnbogason 26' (pen.); Slovenia: Kirm 11', Birsa 31' (pen.), Cesar 61', Krhin 86' | Felix Zwayer (Germany) ; 2013-06-08 | Switzerland 1-0 Cyprus | Stade de Genève, Geneva | 16,900 | Switzerland: Seferovic 90' | Paolo Mazzoleni (Italy) ; 2013-09-06 | Norway 2-0 Cyprus | Ullevaal Stadion, Oslo | 11,295 | Norway: Elyounoussi 43', King 66' | Kenn Hansen (Denmark) ; 2013-09-06 | Slovenia 1-0 Albania | Stožice, Ljubljana | 13,843 | Slovenia: Kampl 19' | István Vad (Hungary) ; 2013-09-06 | Switzerland 4-4 Iceland | Stade de Suisse, Bern | 26,000 | Switzerland: Lichtsteiner 15', 30', Schär 27', Džemaili 54' (pen.); Iceland: Guðmundsson 3', 68', 90+1', Sigþórsson 56' | Sergei Karasev (Russia) ; 2013-09-10 | Norway 0-2 Switzerland | Ullevaal Stadion, Oslo | 16,631 | Switzerland: Schär 12', 51' | Howard Webb (England) ; 2013-09-10 | Cyprus 0-2 Slovenia | GSP Stadium, Nicosia | 714 | Slovenia: Novaković 12', Iličić 80' | Ruddy Buquet (France) ; 2013-09-10 | Iceland 2-1 Albania | Laugardalsvöllur, Reykjavík | 9,768 | Iceland: Bjarnason 13', Sigþórsson 47'; Albania: Rama 9' | Andre Marriner (England) ; 2013-10-11 | Albania 1-2 Switzerland | Qemal Stafa Stadium, Tirana | 17,000 | Albania: Salihi 89' (pen.); Switzerland: Shaqiri 47', Lang 77' | Pedro Proença (Portugal) ; 2013-10-11 | Iceland 2-0 Cyprus | Laugardalsvöllur, Reykjavík | 9,767 | Iceland: Sigþórsson 60', Sigurðsson 76' | István Vad (Hungary) ; 2013-10-11 | Slovenia 3-0 Norway | Ljudski vrt, Maribor | 10,890 | Slovenia: Novaković 13', 14', 49' | Carlos Velasco Carballo (Spain) ; 2013-10-15 | Cyprus 0-0 Albania | GSP Stadium, Nicosia | 341 | none | Ivan Bebek (Croatia) ; 2013-10-15 | Norway 1-1 Iceland | Ullevaal Stadion, Oslo | 6,796 | Norway: Braaten 30'; Iceland: Sigþórsson 12' | Paolo Tagliavento (Italy) ; 2013-10-15 | Switzerland 1-0 Slovenia | Stade de Suisse, Bern | 22,014 | Switzerland: Xhaka 74' | Björn Kuipers (Netherlands). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "greece",
+        "latvia",
+        "liechtenstein",
+        "lithuania",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_G",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group G (matches dated 2012-09-07 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Bosnia and Herzegovina 10 8 1 1 30 6 25; Greece 10 8 1 1 12 4 25; Slovakia 10 3 4 3 11 10 13; Lithuania 10 3 2 5 9 11 11; Latvia 10 2 2 6 10 20 8; Liechtenstein 10 0 2 8 4 25 2. Matches: 2012-09-07 | Liechtenstein 1-8 Bosnia and Herzegovina | Rheinpark Stadion, Vaduz | 5,900 | Liechtenstein: Christen 60'; Bosnia and Herzegovina: Misimović 26', 31', Ibišević 33', 39', 82', Džeko 46', 64', 80' | Marco Borg (Malta) ; 2012-09-07 | Lithuania 1-1 Slovakia | LFF stadionas, Vilnius | 4,000 | Lithuania: Žaliūkas 18'; Slovakia: Sapara 41' | Carlos Clos Gómez (Spain) ; 2012-09-07 | Latvia 1-2 Greece | Skonto stadions, Riga | 7,956 | Latvia: Cauņa 41' (pen.); Greece: Spyropoulos 57', Gekas 69' | Ivan Bebek (Croatia) ; 2012-09-11 | Bosnia and Herzegovina 4-1 Latvia | Stadion Bilino Polje, Zenica | 11,900 | Bosnia and Herzegovina: Misimović 12', 54', Pjanić 44', Džeko 90+2'; Latvia: Gorkšs 5' | Deniz Aytekin (Germany) ; 2012-09-11 | Slovakia 2-0 Liechtenstein | Štadión Pasienky, Bratislava | 4,326 | Slovakia: Sapara 37', Jakubko 79' | Simon Lee Evans (Wales) ; 2012-09-11 | Greece 2-0 Lithuania | Karaiskakis Stadium, Athens | 21,466 | Greece: Ninis 55', Mitroglou 72' | Mark Courtney (Northern Ireland) ; 2012-10-12 | Liechtenstein 0-2 Lithuania | Rheinpark Stadion, Vaduz | 1,112 | Lithuania: Česnauskis 50', 74' | Slavko Vinčić (Slovenia) ; 2012-10-12 | Slovakia 2-1 Latvia | Štadión Pasienky, Bratislava | 4,012 | Slovakia: Hamšík 5' (pen.), Sapara 9'; Latvia: Verpakovskis 84' (pen.) | Danny Makkelie (Netherlands) ; 2012-10-12 | Greece 0-0 Bosnia and Herzegovina | Karaiskakis Stadium, Athens | 26,211 | none | Antonio Damato (Italy) ; 2012-10-16 | Latvia 2-0 Liechtenstein | Skonto stadions, Riga | 3,500 | Latvia: Kamešs 29', Gauračs 77' | István Kovács (Hungary) ; 2012-10-16 | Bosnia and Herzegovina 3-0 Lithuania | Stadion Bilino polje, Zenica | 11,920 | Bosnia and Herzegovina: Ibišević 29', Džeko 35', Pjanić 41' | Miroslav Zelinka (Czech Republic) ; 2012-10-16 | Slovakia 0-1 Greece | Štadión Pasienky, Bratislava | 7,494 | Greece: Salpingidis 63' | William Collum (Scotland) ; 2013-03-22 | Liechtenstein 1-1 Latvia | Rheinpark Stadion, Vaduz | 1,150 | Liechtenstein: Polverino 17'; Latvia: Cauņa 30' | Kevin Clancy (Scotland) ; 2013-03-22 | Slovakia 1-1 Lithuania | Štadión pod Dubňom, Žilina | 4,560 | Slovakia: Jakubko 40'; Lithuania: Šernas 19' | Michael Oliver (England) ; 2013-03-22 | Bosnia and Herzegovina 3-1 Greece | Stadion Bilino polje, Zenica | 11,100 | Bosnia and Herzegovina: Džeko 29', 53', Ibišević 36'; Greece: Gekas 90+3' | Björn Kuipers (Netherlands) ; 2013-06-07 | Latvia 0-5 Bosnia and Herzegovina | Skonto stadions, Riga | 7,700 | Bosnia and Herzegovina: Lulić 48', Ibišević 53', Medunjanin 63', Pjanić 80', Džeko 82' | Mike Dean (England) ; 2013-06-07 | Liechtenstein 1-1 Slovakia | Rheinpark Stadion, Vaduz | 1,623 | Liechtenstein: Büchel 13'; Slovakia: Ďurica 73' | Martin Strömbergsson (Sweden) ; 2013-06-07 | Lithuania 0-1 Greece | LFF stadionas, Vilnius | 4,500 | Greece: Christodoulopoulos 20' | Olegário Benquerença (Portugal) ; 2013-09-06 | Latvia 2-1 Lithuania | Skonto stadions, Riga | 7,306 | Latvia: Bulvītis 20', Zjuzins 42'; Lithuania: Matulevičius 44' | Sébastien Delferiere (Belgium) ; 2013-09-06 | Bosnia and Herzegovina 0-1 Slovakia | Stadion Bilino Polje, Zenica | 11,620 | Slovakia: Pečovský 77' | Nicola Rizzoli (Italy) ; 2013-09-06 | Liechtenstein 0-1 Greece | Rheinpark Stadion, Vaduz | 2,680 | Greece: Mitroglou 72' | Stanislav Todorov (Bulgaria) ; 2013-09-10 | Lithuania 2-0 Liechtenstein | ARVI futbolo arena, Marijampolė | 1,955 | Lithuania: Matulevičius 18', Kijanskas 40' | Lasha Silagava (Georgia) ; 2013-09-10 | Slovakia 1-2 Bosnia and Herzegovina | Štadión pod Dubňom, Žilina | 9,438 | Slovakia: Hamšík 43'; Bosnia and Herzegovina: Bičakčić 70', Hajrović 78' | David Fernández Borbalán (Spain) ; 2013-09-10 | Greece 1-0 Latvia | Karaiskakis Stadium, Athens | 18,983 | Greece: Salpingidis 58' | Kristinn Jakobsson (Iceland) ; 2013-10-11 | Lithuania 2-0 Latvia | LFF stadionas, Vilnius | 2,900 | Lithuania: Černych 7', Mikoliūnas 68' | Petur Reinert (Faroe Islands) ; 2013-10-11 | Bosnia and Herzegovina 4-1 Liechtenstein | Stadion Bilino Polje, Zenica | 11,200 | Bosnia and Herzegovina: Džeko 27', 39', Misimović 34', Ibišević 38'; Liechtenstein: Hasler 61' | Richard Liesveld (Netherlands) ; 2013-10-11 | Greece 1-0 Slovakia | Karaiskakis Stadium, Athens | 21,067 | Greece: Škrtel 44' (o.g.) | Deniz Aytekin (Germany) ; 2013-10-15 | Greece 2-0 Liechtenstein | Karaiskakis Stadium, Athens | 18,676 | Greece: Salpingidis 7', Karagounis 81' | Libor Kovařík (Czech Republic) ; 2013-10-15 | Lithuania 0-1 Bosnia and Herzegovina | Darius and Girėnas Stadium, Kaunas | 6,239 | Bosnia and Herzegovina: Ibišević 68' | Felix Zwayer (Germany) ; 2013-10-15 | Latvia 2-2 Slovakia | Skonto stadions, Riga | 3,813 | Latvia: Šabala 47', Rode 90+2'; Slovakia: Jakubko 9', Saláta 16' | Yevhen Aranovskiy (Ukraine). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-uefa-group-i",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus",
+        "finland",
+        "france",
+        "georgia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-uefa-group-i",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_I",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA Group I (matches dated 2012-09-07 to 2013-10-15); 20 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Spain 8 6 2 0 14 3 20; France 8 5 2 1 15 6 17; Finland 8 2 3 3 5 9 9; Georgia 8 1 2 5 3 10 5; Belarus 8 1 1 6 7 16 4. Matches: 2012-09-07 | Georgia 1-0 Belarus | Dinamo Arena, Tbilisi | 20,000 | Georgia: Okriashvili 52' | Stanislav Todorov (Bulgaria) ; 2012-09-07 | Finland 0-1 France | Olympiastadion, Helsinki | 35,111 | France: Diaby 20' | Craig Thomson (Scotland) ; 2012-09-11 | Georgia 0-1 Spain | Dinamo Arena, Tbilisi | 54,598 | Spain: Soldado 86' | Svein Oddvar Moen (Norway) ; 2012-09-11 | France 3-1 Belarus | Stade de France, Saint-Denis | 52,552 | France: Capoue 49', Jallet 68', Ribéry 80'; Belarus: Putsila 72' | Hüseyin Göçek (Turkey) ; 2012-10-12 | Finland 1-1 Georgia | Olympiastadion, Helsinki | 12,607 | Finland: Hämäläinen 62'; Georgia: Kashia 56' | Yevhen Aranovskiy (Ukraine) ; 2012-10-12 | Belarus 0-4 Spain | Dynama Stadium, Minsk | 28,800 | Spain: Alba 12', Pedro 21', 69', 79' | Serge Gumienny (Belgium) ; 2012-10-16 | Belarus 2-0 Georgia | Dynama Stadium, Minsk | 15,300 | Belarus: Bressan 6', Drahun 28' | Robert Schörgenhofer (Austria) ; 2012-10-16 | Spain 1-1 France | Vicente Calderón, Madrid | 46,825 | Spain: Ramos 25'; France: Giroud 90+4' | Felix Brych (Germany) ; 2013-03-22 | Spain 1-1 Finland | El Molinón, Gijón | 27,637 | Spain: Ramos 49'; Finland: Pukki 79' | Ovidiu Hațegan (Romania) ; 2013-03-22 | France 3-1 Georgia | Stade de France, Saint-Denis | 71,147 | France: Giroud 45+1', Valbuena 47', Ribéry 61'; Georgia: Kobakhidze 71' | Ivan Bebek (Croatia) ; 2013-03-26 | France 0-1 Spain | Stade de France, Saint-Denis | 78,329 | Spain: Pedro 58' | Viktor Kassai (Hungary) ; 2013-06-07 | Finland 1-0 Belarus | Olympiastadion, Helsinki | 24,916 | Finland: Shitov 57' (o.g.) | Eli Hacmon (Israel) ; 2013-06-11 | Belarus 1-1 Finland | Central Stadium, Gomel | 10,100 | Belarus: Verkhovtsov 85'; Finland: Pukki 24' | Libor Kovařík (Czech Republic) ; 2013-09-06 | Georgia 0-0 France | Dinamo Arena, Tbilisi | 26,360 | none | Fırat Aydınus (Turkey) ; 2013-09-06 | Finland 0-2 Spain | Olympiastadion, Helsinki | 37,492 | Spain: Alba 19', Negredo 86' | Ivan Bebek (Croatia) ; 2013-09-10 | Georgia 0-1 Finland | Mikheil Meskhi Stadium, Tbilisi | 25,321 | Finland: R. Eremenko 74' (pen.) | Leontios Trattou (Cyprus) ; 2013-09-10 | Belarus 2-4 France | Central Stadium, Gomel | 12,203 | Belarus: Filipenko 32', Kalachev 57'; France: Ribéry 47' (pen.), 64', Nasri 71', Pogba 73' | Daniele Orsato (Italy) ; 2013-10-11 | Spain 2-1 Belarus | Iberostar Stadium, Palma | 22,900 | Spain: Xavi 61', Negredo 78'; Belarus: Kornilenko 89' | Bas Nijhuis (Netherlands) ; 2013-10-15 | France 3-0 Finland | Stade de France, Saint-Denis | 70,156 | France: Ribéry 8', Toivio 75' (o.g.), Benzema 87' | Michael Koukoulakis (Greece) ; 2013-10-15 | Spain 2-0 Georgia | Carlos Belmonte, Albacete | 16,133 | Spain: Negredo 26', Mata 61' | Florian Meyer (Germany). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1119-world-cup-qualifying-uefa-playoffs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-11-19",
+    "effective": "2013-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "france",
+        "greece",
+        "iceland",
+        "portugal",
+        "romania",
+        "sweden",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1119-world-cup-qualifying-uefa-playoffs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_(UEFA)",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, UEFA second round (play-offs) (legs dated 15 and 19 November 2013, the page does not assign dates to legs); 8 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Group runners-up ranking as printed (W D L GF GA, points not printed): Greece (G) 6 1 1 9 4; France (I) 5 2 1 15 6; Portugal (F) 4 3 1 15 8; Ukraine (H) 4 3 1 11 4; Sweden (C) 4 2 2 15 13; Iceland (E) 4 2 2 15 14; Romania (D) 4 1 3 11 12; Croatia (A) 3 2 3 9 8; Denmark (B) 2 4 2 9 11 (the nine runners-up; matches v the last-placed team excluded; the top eight advanced to the play-offs). Matches: 2013-11-19 | Portugal 1-0 Sweden | not printed | not printed | first leg as printed (the page gives 15 and 19 November 2013 without assigning them to legs; event dated 19 Nov); scorers not printed | not printed ; 2013-11-19 | Portugal 3-2 Sweden | not printed | not printed | second leg as printed (aggregate 4-2 Portugal; the reading flagged that 3-2 reconciles only from Portugal's side; the page does not state the home team) | not printed ; 2013-11-19 | Ukraine 2-0 France | not printed | not printed | first leg as printed; scorers not printed | not printed ; 2013-11-19 | Ukraine 0-3 France | not printed | not printed | second leg as printed (France advance 3-2 on aggregate; home team not stated) | not printed ; 2013-11-19 | Greece 3-1 Romania | not printed | not printed | first leg as printed; scorers not printed | not printed ; 2013-11-19 | Greece 1-1 Romania | not printed | not printed | second leg as printed (Greece advance 4-2 on aggregate; home team not stated) | not printed ; 2013-11-19 | Iceland 0-0 Croatia | not printed | not printed | first leg as printed; scorers not printed | not printed ; 2013-11-19 | Iceland 0-2 Croatia | not printed | not printed | second leg as printed (Croatia advance 2-0 on aggregate; home team not stated) | not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-conmebol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "chile",
+        "colombia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-conmebol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, CONMEBOL qualifying (single league) (matches dated 2011-10-07 to 2013-10-15); 72 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Argentina 16 9 5 2 35 15 32; Colombia 16 9 3 4 27 13 30; Chile 16 9 1 6 29 25 28; Ecuador 16 7 4 5 20 16 25; Uruguay 16 7 4 5 25 25 25; Venezuela 16 5 5 6 14 20 20; Peru 16 4 3 9 17 26 15; Bolivia 16 2 6 8 17 30 12; Paraguay 16 3 3 10 17 31 12. Matches: 2011-10-07 | Uruguay 4-2 Bolivia | Estadio Centenario, Montevideo | 25,500 | Uruguay: Suárez 3', Lugano 25', 71', Cavani 34'; Bolivia: Cardozo 17', Moreno 87' (pen.) | Víctor Hugo Carrillo (Peru) ; 2011-10-07 | Ecuador 2-0 Venezuela | Estadio Olímpico Atahualpa, Quito | 32,278 | Ecuador: J. Ayoví 15', C. Benítez 28' | Enrique Osses (Chile) ; 2011-10-07 | Argentina 4-1 Chile | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 26,161 | Argentina: Higuaín 7', 52', 63', Messi 25'; Chile: Fernández 59' | Wilmar Roldán (Colombia) ; 2011-10-07 | Peru 2-0 Paraguay | Estadio Nacional, Lima | 40,000 | Peru: Guerrero 46', 71' | Sergio Pezzotta (Argentina) ; 2011-10-11 | Bolivia 1-2 Colombia | Estadio Hernando Siles, La Paz | 33,155 | Bolivia: Flores 85'; Colombia: Pabón 48', Falcao 90+3' | Carlos Amarilla (Paraguay) ; 2011-10-11 | Chile 4-2 Peru | Estadio Monumental David Arellano, Santiago | 39,000 | Chile: Ponce 2', Vargas 18', Medel 48', Suazo 63' (pen.); Peru: Pizarro 49', Farfán 60' | Raúl Orosco (Bolivia) ; 2011-10-11 | Paraguay 1-1 Uruguay | Estadio Defensores del Chaco, Asunción | 12,922 | Paraguay: Ortiz 90+2'; Uruguay: Forlán 68' | Wilson Seneme (Brazil) ; 2011-10-11 | Venezuela 1-0 Argentina | Estadio José Antonio Anzoátegui, Puerto La Cruz | 35,600 | Venezuela: Amorebieta 62' | Roberto Silvera (Uruguay) ; 2011-11-11 | Argentina 1-1 Bolivia | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 27,592 | Argentina: Lavezzi 60'; Bolivia: Moreno 55' | Carlos Vera (Ecuador) ; 2011-11-11 | Uruguay 4-0 Chile | Estadio Centenario, Montevideo | 40,500 | Uruguay: Suárez 42', 45', 67', 73' | Héctor Baldassi (Argentina) ; 2011-11-11 | Colombia 1-1 Venezuela | Estadio Metropolitano Roberto Meléndez, Barranquilla | 43,953 | Colombia: Guarín 11'; Venezuela: F. Feltscher 78' | Omar Ponce (Ecuador) ; 2011-11-11 | Paraguay 2-1 Ecuador | Estadio Defensores del Chaco, Asunción | 11,173 | Paraguay: Riveros 47', Verón 57'; Ecuador: J. R. Rojas 90+2' | Hernando Buitrago (Colombia) ; 2011-11-15 | Colombia 1-2 Argentina | Estadio Metropolitano Roberto Meléndez, Barranquilla | 49,600 | Colombia: Pabón 44'; Argentina: Messi 61', Agüero 83' | Sálvio Fagundes (Brazil) ; 2011-11-15 | Ecuador 2-0 Peru | Estadio Olímpico Atahualpa, Quito | 34,481 | Ecuador: Méndez 69', C. Benítez 88' | Jorge Larrionda (Uruguay) ; 2011-11-15 | Chile 2-0 Paraguay | Estadio Nacional, Santiago | 44,726 | Chile: Contreras 28', M. Campos 86' | Héber Lopes (Brazil) ; 2011-11-15 | Venezuela 1-0 Bolivia | Estadio Polideportivo de Pueblo Nuevo, San Cristóbal | 33,351 | Venezuela: Vizcarrondo 25' | Georges Buckley (Peru) ; 2012-06-02 | Uruguay 1-1 Venezuela | Estadio Centenario, Montevideo | 57,000 | Uruguay: Forlán 38'; Venezuela: Rondón 84' | Antonio Arias (Paraguay) ; 2012-06-02 | Bolivia 0-2 Chile | Estadio Hernando Siles, La Paz | 34,389 | Chile: Aránguiz 45+2', Vidal 83' | Alfredo Intriago (Ecuador) ; 2012-06-02 | Argentina 4-0 Ecuador | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 50,000 | Argentina: Agüero 19', Higuaín 29', Messi 31', Di María 76' | Víctor Hugo Rivera (Peru) ; 2012-06-03 | Peru 0-1 Colombia | Estadio Nacional, Lima | 34,866 | Colombia: J. Rodríguez 51' | Néstor Pitana (Argentina) ; 2012-06-09 | Bolivia 3-1 Paraguay | Estadio Hernando Siles, La Paz | 17,320 | Bolivia: Peña 9', Escobar 69', 80'; Paraguay: Riveros 81' | Roberto Silvera (Uruguay) ; 2012-06-09 | Venezuela 0-2 Chile | Estadio José Antonio Anzoátegui, Puerto La Cruz | 35,000 | Chile: Fernández 85', Aránguiz 90+1' | Hernando Buitrago (Colombia) ; 2012-06-10 | Uruguay 4-2 Peru | Estadio Centenario, Montevideo | 55,000 | Uruguay: Suárez 15', Pereira 29', C. Rodríguez 62', Eguren 90+3'; Peru: Godín 40' (o.g.), Guerrero 47' | Leandro Vuaden (Brazil) ; 2012-06-10 | Ecuador 1-0 Colombia | Estadio Olímpico Atahualpa, Quito | 37,353 | Ecuador: C. Benítez 53' | Wilson Seneme (Brazil) ; 2012-09-07 | Colombia 4-0 Uruguay | Estadio Metropolitano Roberto Meléndez, Barranquilla | 45,000 | Colombia: Falcao 2', T. Gutiérrez 47', 51', Zúñiga 90' | Héber Lopes (Brazil) ; 2012-09-07 | Ecuador 1-0 Bolivia | Estadio Olímpico Atahualpa, Quito | 32,213 | Ecuador: Caicedo 73' (pen.) | Juan Soto (Venezuela) ; 2012-09-07 | Argentina 3-1 Paraguay | Estadio Mario Alberto Kempes, Córdoba | 51,000 | Argentina: Di María 3', Higuaín 30', Messi 64'; Paraguay: Fabbro 17' (pen.) | Wilson Seneme (Brazil) ; 2012-09-07 | Peru 2-1 Venezuela | Estadio Nacional, Lima | 54,998 | Peru: Farfán 47', 59'; Venezuela: Arango 42' | Martín Vázquez (Uruguay) ; 2012-09-11 | Chile 1-3 Colombia | Estadio Monumental David Arellano, Santiago | 38,000 | Chile: Fernández 41'; Colombia: J. Rodríguez 58', Falcao 73', T. Gutiérrez 76' | Víctor Hugo Carrillo (Peru) ; 2012-09-11 | Uruguay 1-1 Ecuador | Estadio Centenario, Montevideo | 38,000 | Uruguay: Cavani 66'; Ecuador: Caicedo 7' (pen.) | Carlos Amarilla (Paraguay) ; 2012-09-11 | Paraguay 0-2 Venezuela | Estadio Defensores del Chaco, Asunción | 13,680 | Venezuela: Rondón 45', 67' | Enrique Osses (Chile) ; 2012-09-11 | Peru 1-1 Argentina | Estadio Nacional, Lima | 54,721 | Peru: Zambrano 21'; Argentina: Higuaín 37' | Wilmar Roldán (Colombia) ; 2012-10-12 | Bolivia 1-1 Peru | Estadio Hernando Siles, La Paz | 46,500 | Bolivia: Chumacero 51'; Peru: Mariño 21' | Carlos Vera (Ecuador) ; 2012-10-12 | Colombia 2-0 Paraguay | Estadio Metropolitano Roberto Meléndez, Barranquilla | 45,000 | Colombia: Falcao 52', 89' | Sergio Pezzotta (Argentina) ; 2012-10-12 | Ecuador 3-1 Chile | Estadio Olímpico Atahualpa, Quito | 32,600 | Ecuador: Caicedo 33', 56' (pen.), Castillo 90+2'; Chile: Paredes 25' (o.g.) | Héber Lopes (Brazil) ; 2012-10-12 | Argentina 3-0 Uruguay | Estadio Malvinas Argentinas, Mendoza | 31,997 | Argentina: Messi 65', 79', Agüero 74' | Leandro Vuaden (Brazil) ; 2012-10-16 | Bolivia 4-1 Uruguay | Estadio Hernando Siles, La Paz | 25,402 | Bolivia: Saucedo 5', 50', 54', Mojica 26'; Uruguay: Suárez 80' | Víctor Hugo Rivera (Peru) ; 2012-10-16 | Venezuela 1-1 Ecuador | Estadio José Antonio Anzoátegui, Puerto La Cruz | 35,076 | Venezuela: Arango 5'; Ecuador: Castillo 23' | Néstor Pitana (Argentina) ; 2012-10-16 | Paraguay 1-0 Peru | Estadio Defensores del Chaco, Asunción | 40,114 | Paraguay: Aguilar 52' | Pablo Lunati (Argentina) ; 2012-10-16 | Chile 1-2 Argentina | Estadio Nacional, Santiago | 45,000 | Chile: F. Gutiérrez 90+1'; Argentina: Messi 28', Higuaín 31' | Antonio Arias (Paraguay) ; 2013-03-22 | Colombia 5-0 Bolivia | Estadio Metropolitano Roberto Meléndez, Barranquilla | 40,478 | Colombia: Torres 20', Valdés 49', T. Gutiérrez 62', Falcao 86', Armero 90+2' | Carlos Vera (Ecuador) ; 2013-03-22 | Uruguay 1-1 Paraguay | Estadio Centenario, Montevideo | 32,000 | Uruguay: Suárez 81'; Paraguay: É. Benítez 85' | Wilmar Roldán (Colombia) ; 2013-03-22 | Argentina 3-0 Venezuela | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 40,000 | Argentina: Higuaín 29', 59', Messi 45' (pen.) | Víctor Hugo Carrillo (Peru) ; 2013-03-22 | Peru 1-0 Chile | Estadio Nacional, Lima | 60,081 | Peru: Farfán 87' | Diego Abal (Argentina) ; 2013-03-26 | Bolivia 1-1 Argentina | Estadio Hernando Siles, La Paz | 35,000 | Bolivia: Moreno 25'; Argentina: Banega 44' | Enrique Osses (Chile) ; 2013-03-26 | Ecuador 4-1 Paraguay | Estadio Olímpico Atahualpa, Quito | 33,048 | Ecuador: Caicedo 37', Montero 49', 74', C. Benítez 54'; Paraguay: Caballero 15' | Sandro Ricci (Brazil) ; 2013-03-26 | Chile 2-0 Uruguay | Estadio Nacional, Santiago | 43,816 | Chile: Paredes 10', Vargas 77' | Néstor Pitana (Argentina) ; 2013-03-26 | Venezuela 1-0 Colombia | Estadio Polideportivo Cachamay, Ciudad Guayana | 41,250 | Venezuela: Rondón 14' | Antonio Arias (Paraguay) ; 2013-06-07 | Bolivia 1-1 Venezuela | Estadio Hernando Siles, La Paz | 10,155 | Bolivia: J. Campos 86'; Venezuela: Arango 58' | Patricio Loustau (Argentina) ; 2013-06-07 | Argentina 0-0 Colombia | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 44,807 | none | Marlon Escalante (Venezuela) ; 2013-06-07 | Paraguay 1-2 Chile | Estadio Defensores del Chaco, Asunción | 30,000 | Paraguay: Santa Cruz 87'; Chile: Vargas 41', Vidal 56' | Leandro Vuaden (Brazil) ; 2013-06-07 | Peru 1-0 Ecuador | Estadio Nacional, Lima | 47,000 | Peru: Pizarro 11' | Marcelo Henrique (Brazil) ; 2013-06-11 | Colombia 2-0 Peru | Estadio Metropolitano Roberto Meléndez, Barranquilla | 42,265 | Colombia: Falcao 12' (pen.), T. Gutiérrez 45' | Sandro Ricci (Brazil) ; 2013-06-11 | Ecuador 1-1 Argentina | Estadio Olímpico Atahualpa, Quito | 35,000 | Ecuador: Castillo 17'; Argentina: Agüero 4' (pen.) | Enrique Cáceres (Paraguay) ; 2013-06-11 | Venezuela 0-1 Uruguay | Estadio Polideportivo Cachamay, Ciudad Guayana | 36,297 | Uruguay: Cavani 27' | Paulo César de Oliveira (Brazil) ; 2013-06-11 | Chile 3-1 Bolivia | Estadio Nacional, Santiago | 45,000 | Chile: Vargas 16', Sánchez 17', Vidal 90+2'; Bolivia: Moreno 32' | Darío Ubriaco (Uruguay) ; 2013-09-06 | Colombia 1-0 Ecuador | Estadio Metropolitano Roberto Meléndez, Barranquilla | 46,000 | Colombia: J. Rodríguez 30' | Héber Lopes (Brazil) ; 2013-09-06 | Paraguay 4-0 Bolivia | Estadio Defensores del Chaco, Asunción | 20,000 | Paraguay: Fabbro 16', Santa Cruz 47', Ortiz 80', Gómez 83' | Víctor Hugo Carrillo (Peru) ; 2013-09-06 | Chile 3-0 Venezuela | Estadio Nacional, Santiago | 46,500 | Chile: Vargas 10', M. González 29', Vidal 85' | Sandro Ricci (Brazil) ; 2013-09-06 | Peru 1-2 Uruguay | Estadio Nacional, Lima | 49,222 | Peru: Farfán 84'; Uruguay: Suárez 43' (pen.), 67' | Patricio Loustau (Argentina) ; 2013-09-10 | Bolivia 1-1 Ecuador | Estadio Hernando Siles, La Paz | 12,043 | Bolivia: Arrascaita 47'; Ecuador: Caicedo 57' (pen.) | Paulo César de Oliveira (Brazil) ; 2013-09-10 | Uruguay 2-0 Colombia | Estadio Centenario, Montevideo | 51,000 | Uruguay: Cavani 77', Stuani 80' | Antonio Arias (Paraguay) ; 2013-09-10 | Venezuela 3-2 Peru | Estadio José Antonio Anzoátegui, Puerto La Cruz | 40,049 | Venezuela: Rondón 36', C. González 59' (pen.), Otero 76'; Peru: Hurtado 19', Zambrano 86' | Néstor Pitana (Argentina) ; 2013-09-10 | Paraguay 2-5 Argentina | Estadio Defensores del Chaco, Asunción | 27,000 | Paraguay: Núñez 18', Santa Cruz 85'; Argentina: Messi 12' (pen.), 52' (pen.), Agüero 32', Di María 49', M. Rodríguez 90' | Enrique Osses (Chile) ; 2013-10-11 | Colombia 3-3 Chile | Estadio Metropolitano Roberto Meléndez, Barranquilla | 40,388 | Colombia: T. Gutiérrez 69', Falcao 74' (pen.), 83' (pen.); Chile: Vidal 18' (pen.), Sánchez 21', 29' | Paulo César de Oliveira (Brazil) ; 2013-10-11 | Ecuador 1-0 Uruguay | Estadio Olímpico Atahualpa, Quito | 32,996 | Ecuador: Montero 30' | Sandro Ricci (Brazil) ; 2013-10-11 | Venezuela 1-1 Paraguay | Estadio Polideportivo de Pueblo Nuevo, San Cristóbal | 27,277 | Venezuela: Seijas 82'; Paraguay: É. Benítez 28' | Víctor Hugo Carrillo (Peru) ; 2013-10-11 | Argentina 3-1 Peru | Estadio Monumental Antonio Vespucio Liberti, Buenos Aires | 48,977 | Argentina: Lavezzi 23', 34', Palacio 47'; Peru: Pizarro 20' | Carlos Vera (Ecuador) ; 2013-10-15 | Paraguay 1-2 Colombia | Estadio Defensores del Chaco, Asunción | 7,142 | Paraguay: J. L. Rojas 7'; Colombia: Yepes 38', 56' | Diego Abal (Argentina) ; 2013-10-15 | Chile 2-1 Ecuador | Estadio Nacional, Santiago | 47,458 | Chile: Sánchez 35', Medel 38'; Ecuador: Caicedo 66' | Leandro Vuaden (Brazil) ; 2013-10-15 | Uruguay 3-2 Argentina | Estadio Centenario, Montevideo | 55,000 | Uruguay: C. Rodríguez 6', Suárez 34' (pen.), Cavani 49'; Argentina: M. Rodríguez 14', 41' | Marcelo Henrique (Brazil) ; 2013-10-15 | Peru 1-1 Bolivia | Estadio Nacional, Lima | 0 (as printed, with a page note) | Peru: Yotún 18'; Bolivia: Bejarano 45' | Enrique Cáceres (Paraguay). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifying-concacaf-hexagonal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "honduras",
+        "jamaica",
+        "mexico",
+        "panama",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifying-concacaf-hexagonal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_CONCACAF_fourth_round",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, CONCACAF fourth round (the Hexagonal) (matches dated 2013-02-06 to 2013-10-15); 30 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: United States 10 7 1 2 15 8 22; Costa Rica 10 5 3 2 13 7 18; Honduras 10 4 3 3 13 12 15; Mexico 10 2 5 3 7 9 11; Panama 10 1 5 4 10 14 8; Jamaica 10 0 5 5 5 13 5 (top three qualify, fourth place to the play-off v OFC). Matches: 2013-02-06 | Honduras 2-1 United States | Estadio Olímpico Metropolitano, San Pedro Sula | 32,000 | Honduras: J. García 40', Bengtson 79'; United States: Dempsey 36' | Wálter Quesada (Costa Rica) ; 2013-02-06 | Panama 2-2 Costa Rica | Estadio Rommel Fernández, Panama City | 25,000 | Panama: Henríquez 15', R. Torres 27'; Costa Rica: Saborío 39', Ruiz 84' | Francisco Chacón (Mexico) ; 2013-02-06 | Mexico 0-0 Jamaica | Estadio Azteca, Mexico City | 43,002 | none | Mark Geiger (United States) ; 2013-03-22 | Honduras 2-2 Mexico | Estadio Olímpico Metropolitano, San Pedro Sula | 38,500 | Honduras: Costly 77', Bengtson 80'; Mexico: Hernández 28', 54' | Courtney Campbell (Jamaica) ; 2013-03-22 | Jamaica 1-1 Panama | Independence Park, Kingston | 25,000 | Jamaica: Elliott 23'; Panama: Henríquez 66' | Héctor Rodríguez (Honduras) ; 2013-03-22 | United States 1-0 Costa Rica | Dick's Sporting Goods Park, Commerce City | 19,374 | United States: Dempsey 16' | Joel Aguilar (El Salvador) ; 2013-03-26 | Costa Rica 2-0 Jamaica | Estadio Nacional de Costa Rica, San José | 32,427 | Costa Rica: Umaña 22', Calvo 82' | Enrico Wijngaarde (Suriname) ; 2013-03-26 | Panama 2-0 Honduras | Estadio Rommel Fernández, Panama City | 18,253 | Panama: Tejada 1', Pérez 74' | Jair Marrufo (United States) ; 2013-03-26 | Mexico 0-0 United States | Estadio Azteca, Mexico City | 85,500 | none | Walter López (Guatemala) ; 2013-06-04 | Jamaica 0-1 Mexico | Independence Park, Kingston | 16,483 | Mexico: De Nigris 48' | Joel Aguilar (El Salvador) ; 2013-06-07 | Jamaica 1-2 United States | Independence Park, Kingston | 12,130 | Jamaica: Beckford 89'; United States: Altidore 30', Evans 90+2' | Roberto Moreno (Panama) ; 2013-06-07 | Panama 0-0 Mexico | Estadio Rommel Fernández, Panama City | 27,100 | none | Wálter Quesada (Costa Rica) ; 2013-06-07 | Costa Rica 1-0 Honduras | Estadio Nacional de Costa Rica, San José | 35,000 | Costa Rica: Miller 25' | Walter López (Guatemala) ; 2013-06-11 | Mexico 0-0 Costa Rica | Estadio Azteca, Mexico City | 65,753 | none | Mark Geiger (United States) ; 2013-06-11 | Honduras 2-0 Jamaica | Estadio Nacional Carías Andino, Tegucigalpa | 29,000 | Honduras: O. García 10', Rojas 88' | Marco Rodríguez (Mexico) ; 2013-06-11 | United States 2-0 Panama | CenturyLink Field, Seattle | 40,847 | United States: Altidore 36', E. Johnson 53' | Roberto García (Mexico) ; 2013-06-18 | United States 1-0 Honduras | Rio Tinto Stadium, Sandy | 20,250 | United States: Altidore 73' | Enrico Wijngaarde (Suriname) ; 2013-06-18 | Costa Rica 2-0 Panama | Estadio Nacional de Costa Rica, San José | 35,000 | Costa Rica: Ruiz 49', Borges 52' | Courtney Campbell (Jamaica) ; 2013-09-06 | Mexico 1-2 Honduras | Estadio Azteca, Mexico City | 73,981 | Mexico: Peralta 6'; Honduras: Bengtson 63', Costly 66' | Roberto Moreno (Panama) ; 2013-09-06 | Costa Rica 3-1 United States | Estadio Nacional de Costa Rica, San José | 35,000 | Costa Rica: Acosta 2', Borges 9', Campbell 75'; United States: Dempsey 43' (pen.) | Marco Rodríguez (Mexico) ; 2013-09-06 | Panama 0-0 Jamaica | Estadio Rommel Fernández, Panama City | 20,000 | none | Walter López (Guatemala) ; 2013-09-10 | Jamaica 1-1 Costa Rica | Independence Park, Kingston | 6,100 | Jamaica: Anderson 90+2'; Costa Rica: Brenes 74' | Jair Marrufo (United States) ; 2013-09-10 | United States 2-0 Mexico | Columbus Crew Stadium, Columbus | 24,584 | United States: E. Johnson 49', Donovan 78' | Courtney Campbell (Jamaica) ; 2013-09-10 | Honduras 2-2 Panama | Estadio Nacional Carías Andino, Tegucigalpa | 26,582 | Honduras: Costly 28', Palacios 62'; Panama: G. Torres 50', Chen 90+1' | Mark Geiger (United States) ; 2013-10-11 | Honduras 1-0 Costa Rica | Estadio Olímpico Metropolitano, San Pedro Sula | 38,500 | Honduras: Bengtson 64' | Jair Marrufo (United States) ; 2013-10-11 | United States 2-0 Jamaica | Sporting Park, Kansas City | 18,467 | United States: Zusi 77', Altidore 81' | Elmer Bonilla (El Salvador) ; 2013-10-11 | Mexico 2-1 Panama | Estadio Azteca, Mexico City | 90,758 | Mexico: Peralta 39', Jiménez 85'; Panama: Tejada 81' | Joel Aguilar (El Salvador) ; 2013-10-15 | Costa Rica 2-1 Mexico | Estadio Nacional de Costa Rica, San José | 35,000 | Costa Rica: Ruiz 24', Saborío 63'; Mexico: Peralta 28' | Walter López (Guatemala) ; 2013-10-15 | Jamaica 2-2 Honduras | Independence Park, Kingston | 6,000 | Jamaica: Claros (o.g.) 3', Austin 59' (pen.); Honduras: Costly 2', Figueroa 32' | Mark Geiger (United States) ; 2013-10-15 | Panama 2-3 United States | Estadio Rommel Fernández, Panama City | 18,254 | Panama: G. Torres 18', Tejada 83'; United States: Orozco 64', Zusi 90+2', Jóhannsson 90+3' | Courtney Campbell (Jamaica). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0618-world-cup-qualifying-afc-fourth-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-18",
+    "effective": "2013-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "iran",
+        "iraq",
+        "japan",
+        "jordan",
+        "lebanon",
+        "oman",
+        "qatar",
+        "south-korea",
+        "uzbekistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0618-world-cup-qualifying-afc-fourth-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_AFC_fourth_round",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, AFC fourth round (two groups of five) (matches dated 2012-06-03 to 2013-06-18); 40 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Group A: Iran 8 5 1 2 8 2 16; South Korea 8 4 2 2 13 7 14; Uzbekistan 8 4 2 2 11 6 14; Qatar 8 2 1 5 5 13 7; Lebanon 8 1 2 5 3 12 5 | Group B: Japan 8 5 2 1 16 5 17; Australia 8 3 4 1 12 7 13; Jordan 8 3 1 4 7 16 10; Oman 8 2 3 3 7 10 9; Iraq 8 1 2 5 4 8 5. Matches: 2012-06-03 | Group A: Uzbekistan 0-1 Iran | JAR Stadium, Tashkent | 9,000 | Iran: Khalatbari 90+3' | Yuichi Nishimura (Japan) ; 2012-06-03 | Group A: Lebanon 0-1 Qatar | Camille Chamoun Sports City Stadium, Beirut | 40,000 | Qatar: Soria 64' | Nawaf Shukralla (Bahrain) ; 2012-06-08 | Group A: Lebanon 1-1 Uzbekistan | Camille Chamoun Sports City Stadium, Beirut | 13,000 | Lebanon: Al Saadi 34'; Uzbekistan: Hasanov 12' | Abdullah Al Hilali (Oman) ; 2012-06-08 | Group A: Qatar 1-4 South Korea | Jassim Bin Hamad Stadium, Doha | 10,730 | Qatar: Ahmed 22'; South Korea: Lee Keun-ho 26', 80', Kwak Tae-hwi 55', Kim Shin-wook 64' | Ali Al-Badwawi (United Arab Emirates) ; 2012-06-12 | Group A: South Korea 3-0 Lebanon | Goyang Stadium, Goyang | 36,756 | South Korea: Kim Bo-kyung 30', 48', Koo Ja-cheol 90' | Masaaki Toma (Japan) ; 2012-06-12 | Group A: Iran 0-0 Qatar | Azadi Stadium, Tehran | 100,000 | none | Peter Green (Australia) ; 2012-09-11 | Group A: Uzbekistan 2-2 South Korea | Pakhtakor Markaziy Stadium, Tashkent | 33,000 | Uzbekistan: Ki Sung-yueng 13' (o.g.), Tursunov 59'; South Korea: Filiposyan 44' (o.g.), Lee Dong-gook 57' | Benjamin Williams (Australia) ; 2012-09-11 | Group A: Lebanon 1-0 Iran | Camille Chamoun Sports City Stadium, Beirut | 14,000 | Lebanon: Antar 27' | Tan Hai (China PR) ; 2012-10-16 | Group A: Qatar 0-1 Uzbekistan | Jassim Bin Hamad Stadium, Doha | 11,260 | Uzbekistan: Tursunov 13' | Tan Hai (China PR) ; 2012-10-16 | Group A: Iran 1-0 South Korea | Azadi Stadium, Tehran | 99,885 | Iran: Nekounam 76' | Abdul Malik Abdul Bashir (Singapore) ; 2012-11-14 | Group A: Qatar 1-0 Lebanon | Jassim Bin Hamad Stadium, Doha | 12,870 | Qatar: Soria 75' | Khalil Al Ghamdi (Saudi Arabia) ; 2012-11-14 | Group A: Iran 0-1 Uzbekistan | Azadi Stadium, Tehran | 43,700 | Uzbekistan: Bakayev 71' | Ali Al-Badwawi (United Arab Emirates) ; 2013-03-26 | Group A: South Korea 2-1 Qatar | Seoul World Cup Stadium, Seoul | 37,222 | South Korea: Lee Keun-ho 60', Son Heung-min 90+6'; Qatar: Ibrahim 63' | Yuichi Nishimura (Japan) ; 2013-03-26 | Group A: Uzbekistan 1-0 Lebanon | Bunyodkor Stadium, Tashkent | 31,197 | Uzbekistan: Djeparov 63' | Abdul Malik Abdul Bashir (Singapore) ; 2013-06-04 | Group A: Qatar 0-1 Iran | Jassim Bin Hamad Stadium, Doha | 11,872 | Iran: Ghoochannejhad 66' | Abdul Malik Abdul Bashir (Singapore) ; 2013-06-04 | Group A: Lebanon 1-1 South Korea | Camille Chamoun Sports City Stadium, Beirut | 8,430 | Lebanon: Maatouk 12'; South Korea: Kim Chi-woo 90+6' | Benjamin Williams (Australia) ; 2013-06-11 | Group A: South Korea 1-0 Uzbekistan | Seoul World Cup Stadium, Seoul | 50,699 | South Korea: Shorakhmedov 43' (o.g.) | Minoru Tōjō (Japan) ; 2013-06-11 | Group A: Iran 4-0 Lebanon | Azadi Stadium, Tehran | 91,300 | Iran: Khalatbari 39', Nekounam 45+1', 86', Ghoochannejhad 46' | Masaaki Toma (Japan) ; 2013-06-18 | Group A: South Korea 0-1 Iran | Ulsan Munsu Football Stadium, Ulsan | 42,243 | Iran: Ghoochannejhad 60' | Tan Hai (China PR) ; 2013-06-18 | Group A: Uzbekistan 5-1 Qatar | Bunyodkor Stadium, Tashkent | 34,000 | Uzbekistan: Nasimov 61', 74', Zoteev 72', Ahmedov 87', Bakayev 90+1'; Qatar: Ilyas 37' | Peter Green (Australia) ; 2012-06-03 | Group B: Japan 3-0 Oman | Saitama Stadium 2002, Saitama | 63,551 | Japan: Honda 11', Maeda 51', Okazaki 54' | Ravshan Irmatov (Uzbekistan) ; 2012-06-03 | Group B: Jordan 1-1 Iraq | Amman International Stadium, Amman | 17,000 | Jordan: Hayel 43'; Iraq: Akram 14' | Valentin Kovalenko (Uzbekistan) ; 2012-06-08 | Group B: Japan 6-0 Jordan | Saitama Stadium 2002, Saitama | 60,874 | Japan: Maeda 18', Honda 22', 31', 53' (pen.), Kagawa 35', Kurihara 89' | Kim Dong-Jin (Korea Republic) ; 2012-06-08 | Group B: Oman 0-0 Australia | Sultan Qaboos Sports Complex, Muscat | 11,000 | none | Alireza Faghani (Iran) ; 2012-06-12 | Group B: Australia 1-1 Japan | Brisbane Stadium, Brisbane | 40,189 | Australia: Wilkshire 70' (pen.); Japan: Kurihara 65' | Khalil Al Ghamdi (Saudi Arabia) ; 2012-06-12 | Group B: Iraq 1-1 Oman | Grand Hamad Stadium, Doha (Qatar) | 1,650 | Iraq: Mahmoud 37' (pen.); Oman: Al Balushi 8' | Abdulrahman Abdou (Qatar) ; 2012-09-11 | Group B: Japan 1-0 Iraq | Saitama Stadium 2002, Saitama | 60,593 | Japan: Maeda 25' | Abdul Malik Abdul Bashir (Singapore) ; 2012-09-11 | Group B: Jordan 2-1 Australia | King Abdullah Stadium, Amman | 16,000 | Jordan: Abdel-Fattah 50' (pen.), Amer Deeb 73'; Australia: Thompson 86' | Abdullah Balideh (Qatar) ; 2012-10-16 | Group B: Oman 2-1 Jordan | Sultan Qaboos Sports Complex, Muscat | 26,000 | Oman: Al Mahaijri 62', Al-Mashri 87'; Jordan: Bawab 90' | Nawaf Shukralla (Bahrain) ; 2012-10-16 | Group B: Iraq 1-2 Australia | Grand Hamad Stadium, Doha (Qatar) | 2,183 | Iraq: Abdul-Zahra 72'; Australia: Cahill 80', Thompson 84' | Lee Min-Hu (Korea Republic) ; 2012-11-14 | Group B: Oman 1-2 Japan | Sultan Qaboos Sports Complex, Muscat | 28,360 | Oman: Al Mahaijri 77'; Japan: Kiyotake 20', Okazaki 90' | Abdullah Balideh (Qatar) ; 2012-11-14 | Group B: Iraq 1-0 Jordan | Grand Hamad Stadium, Doha (Qatar) | 1,755 | Iraq: Ahmed 86' | Tan Hai (China PR) ; 2013-03-26 | Group B: Australia 2-2 Oman | Stadium Australia, Sydney | 34,603 | Australia: Cahill 52', Holman 85'; Oman: Al-Muqbali 7', Jedinak 49' (o.g.) | Ravshan Irmatov (Uzbekistan) ; 2013-03-26 | Group B: Jordan 2-1 Japan | King Abdullah Stadium, Amman | 18,000 | Jordan: Bani Attiah 45+1', Hayel 60'; Japan: Kagawa 69' | Alireza Faghani (Iran) ; 2013-06-04 | Group B: Japan 1-1 Australia | Saitama Stadium 2002, Saitama | 62,172 | Japan: Honda 90+1' (pen.); Australia: Oar 81' | Nawaf Shukralla (Bahrain) ; 2013-06-04 | Group B: Oman 1-0 Iraq | Sultan Qaboos Sports Complex, Muscat | 18,300 | Oman: Al Ajmi 45+4' | Kim Dong-Jin (Korea Republic) ; 2013-06-11 | Group B: Australia 4-0 Jordan | Docklands Stadium, Melbourne | 43,785 | Australia: Bresciano 15', Cahill 61', Kruse 76', Neill 84' | Abdul Malik Abdul Bashir (Singapore) ; 2013-06-11 | Group B: Iraq 0-1 Japan | Grand Hamad Stadium, Doha (Qatar) | 1,100 | Japan: Okazaki 89' | Valentin Kovalenko (Uzbekistan) ; 2013-06-18 | Group B: Australia 1-0 Iraq | Stadium Australia, Sydney | 80,523 | Australia: Kennedy 83' | Alireza Faghani (Iran) ; 2013-06-18 | Group B: Jordan 1-0 Oman | King Abdullah Stadium, Amman | 14,000 | Jordan: Hayel 58' | Valentin Kovalenko (Uzbekistan). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1119-world-cup-qualifying-caf-third-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-11-19",
+    "effective": "2013-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "burkina-faso",
+        "cameroon",
+        "egypt",
+        "ethiopia",
+        "ghana",
+        "ivory-coast",
+        "nigeria",
+        "senegal",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1119-world-cup-qualifying-caf-third-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_CAF_third_round",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, CAF third round (five two-legged ties) (matches dated 2013-10-12 to 2013-11-19); 10 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Aggregates as printed: Ivory Coast 4-2 Senegal; Nigeria 4-1 Ethiopia; Cameroon 4-1 Tunisia; Ghana 7-3 Egypt; Burkina Faso 3-3 Algeria (Algeria on away goals); qualified: Ivory Coast, Nigeria, Cameroon, Ghana, Algeria. Matches: 2013-10-12 | Ivory Coast 3-1 Senegal | Stade Félix Houphouët-Boigny, Abidjan | 30,000 | Ivory Coast: Drogba 3' (pen.), L. Sané 14' (o.g.), Kalou 49'; Senegal: P. Cissé 90+4' | Rajindraparsad Seechurn (Mauritius) ; 2013-11-16 | Senegal 1-1 Ivory Coast | Stade Mohamed V, Casablanca (Morocco) | 15,000 | Senegal: Sow 72' (pen.); Ivory Coast: Kalou 90+4' | Djamel Haimoudi (Algeria) ; 2013-10-13 | Ethiopia 1-2 Nigeria | Addis Ababa Stadium, Addis Ababa | 22,000 | Ethiopia: Assefa 57'; Nigeria: Emenike 67', 90' (pen.) | Néant Alioum (Cameroon) ; 2013-11-16 | Nigeria 2-0 Ethiopia | U. J. Esuene Stadium, Calabar | 8,000 | Nigeria: Moses 20' (pen.), Obinna 81' | Bakary Gassama (Gambia) ; 2013-10-13 | Tunisia 0-0 Cameroon | Stade Olympique de Radès, Tunis | 50,000 | none | Koman Coulibaly (Mali) ; 2013-11-17 | Cameroon 4-1 Tunisia | Ahmadou Ahidjo Stadium, Yaoundé | 35,570 | Cameroon: Webó 3', Moukandjo 29', Makoun 65', 85'; Tunisia: Akaïchi 50' | Rajindraparsad Seechurn (Mauritius) ; 2013-10-15 | Ghana 6-1 Egypt | Baba Yara Stadium, Kumasi | 38,000 | Ghana: Gyan 5', 53', Gomaa 23' (o.g.), Waris 44', Muntari 72' (pen.), Atsu 88'; Egypt: Aboutrika 41' (pen.) | Bouchaïb El Ahrach (Morocco) ; 2013-11-19 | Egypt 2-1 Ghana | 30 June Stadium, Cairo | 25,000 | Egypt: Zaki 25', Gedo 83'; Ghana: Boateng 88' | Noumandiez Doué (Ivory Coast) ; 2013-10-12 | Burkina Faso 3-2 Algeria | Stade du 4-Août, Ouagadougou | 31,000 | Burkina Faso: Pitroipa 45+2', D. Koné 65', Bancé 86' (pen.); Algeria: Feghouli 50', Medjani 68' | Janny Sikazwe (Zambia) ; 2013-11-19 | Algeria 1-0 Burkina Faso | Stade Mustapha Tchaker, Blida | 35,000 | Algeria: Bougherra 49' | Badara Diatta (Senegal). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0326-world-cup-qualifying-ofc-third-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-03-26",
+    "effective": "2013-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "new-zealand",
+        "solomon-islands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0326-world-cup-qualifying-ofc-third-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_OFC_third_round",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, OFC third round (final group) (matches dated 2012-09-07 to 2013-03-26); 12 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: New Zealand 6 6 0 0 17 2 18; New Caledonia 6 4 0 2 17 6 12; Tahiti 6 1 0 5 2 12 3; Solomon Islands 6 1 0 5 5 21 3 (New Zealand advanced to the play-off v the fourth-placed team of the CONCACAF fourth round). Matches: 2012-09-07 | Solomon Islands 2-0 Tahiti | Lawson Tama Stadium, Honiara | 22,000 | Solomon Islands: Fa'arodo 17', Teleda 60' | Jamie Cross (New Zealand) ; 2012-09-07 | New Caledonia 0-2 New Zealand | Stade Numa-Daly Magenta, Nouméa | 6,000 | New Zealand: Smeltz 11', Wood 39' | Norbert Hauata (Tahiti) ; 2012-09-11 | New Zealand 6-1 Solomon Islands | North Harbour Stadium, Auckland | 7,931 | New Zealand: Smeltz 12', Barbarouses 25', Killen 53', Lochhead 69', Wood 80', Rojas 83'; Solomon Islands: Fa'arodo 51' | Bertrand Billon (New Caledonia) ; 2012-09-11 | Tahiti 0-4 New Caledonia | Stade Pater Te Hono Nui, Pirae | 574 | New Caledonia: Samin (o.g.) 59', Kaï 60', Gope-Fenepej 63', 90' | Andrew Achari (Fiji) ; 2012-10-12 | Solomon Islands 2-6 New Caledonia | Lawson Tama Stadium, Honiara | 8,000 | Solomon Islands: Tanito 33', Nawo 59'; New Caledonia: R. Kayara 8', Gope-Fenepej 45', 81', 90+1', Faisi (o.g.) 77', Haeko 89' | Peter O'Leary (New Zealand) ; 2012-10-12 | Tahiti 0-2 New Zealand | Stade Pater Te Hono Nui, Pirae | 600 | New Zealand: Smeltz 24', Sigmund 82' | Bruce George (Vanuatu) ; 2012-10-16 | New Zealand 3-0 Tahiti | AMI Stadium, Christchurch | 10,751 | New Zealand: McGlinchey 2', 90+3', Killen 89' | Gerald Oiaka (Solomon Islands) ; 2012-10-16 | New Caledonia 5-0 Solomon Islands | Stade Numa-Daly Magenta, Nouméa | 4,000 | New Caledonia: Gope-Fenepej 4', R. Kayara 8', Kabeu 30', Lolohea 42', 87' | Kader Zitouni (Tahiti) ; 2013-03-22 | New Zealand 2-1 New Caledonia | Forsyth Barr Stadium, Dunedin | 9,000 | New Zealand: Killen 10', Smith 90+3'; New Caledonia: Lolohea 56' | Strebre Delovski (Australia) ; 2013-03-22 | Tahiti 2-0 Solomon Islands | Stade Pater Te Hono Nui, Pirae | 550 | Tahiti: Bourebare 25', Hyanine 78' | Andrew Achari (Fiji) ; 2013-03-26 | Solomon Islands 0-2 New Zealand | Lawson Tama Stadium, Honiara | 5,600 | New Zealand: Payne 3', 88' | Averii Jacques (Tahiti) ; 2013-03-26 | New Caledonia 1-0 Tahiti | Stade Numa-Daly Magenta, Nouméa | 1,000 | New Caledonia: Lolohea 86' | Rakesh Varman (Fiji). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1120-world-cup-qualifying-intercontinental-playoffs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-11-20",
+    "effective": "2013-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "jordan",
+        "mexico",
+        "new-zealand",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1120-world-cup-qualifying-intercontinental-playoffs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_(inter-confederation_play-offs)",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying, Inter-confederation play-offs (Jordan v Uruguay, Mexico v New Zealand) (matches dated 2013-11-13 to 2013-11-20); 4 matches as printed (date | match | venue | attendance | scorers | referee), then the table (Pld W D L GF GA Pts as printed). Table: Aggregates as printed: Uruguay 5-0 Jordan (Uruguay qualify); Mexico 9-3 New Zealand (Mexico qualify). Matches: 2013-11-13 | Jordan 0-5 Uruguay | Amman International Stadium, Amman | 17,370 | Uruguay: M. Pereira 22', Stuani 42', Lodeiro 69', Rodríguez 78', Cavani 90+1' | Svein Oddvar Moen (Norway) ; 2013-11-20 | Uruguay 0-0 Jordan | Estadio Centenario, Montevideo | 62,000 | none | Jonas Eriksson (Sweden) ; 2013-11-13 | Mexico 5-1 New Zealand | Estadio Azteca, Mexico City | 99,832 | Mexico: Aguilar 32', Jiménez 40', Peralta 48', 80', Márquez 84'; New Zealand: James 85' | Viktor Kassai (Hungary) ; 2013-11-20 | New Zealand 2-4 Mexico | Westpac Stadium, Wellington | 35,206 | New Zealand: James 80' (pen.), Fallon 83'; Mexico: Peralta 14', 29', 33', Peña 87' | Felix Brych (Germany). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2012-0907-world-cup-qualifier-moldova-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-09-07",
+    "effective": "2012-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0907-world-cup-qualifier-moldova-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=911",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2012-09-07 (englandstats: Friday 7th September 2012, 9:45pm): Moldova 0-5 England (HT 0-3) at Stadionul Zimbru, Chisinau (the Wikipedia group page prints Arena Zimbru, Chișinău, attendance 10,500 and 7 September); attendance 10,250 as englandstats prints it. Referee Pol van Boekel (Netherlands). Managers Roy Hodgson (England), Ion Caras (Moldova). England scorers: Frank Lampard 3' (pen), 29' (assist Glen Johnson), Jermain Defoe 32' (assist Alex Oxlade-Chamberlain), James Milner 74' (assist Theo Walcott), Leighton Baines 83' (assist Danny Welbeck). Cards: Simeon Bulgaru (Moldova) yellow 3'; Glen Johnson (England) yellow 5'. England XI (4-2-3-1): 1 Joe Hart (GK); 2 Glen Johnson; 3 Leighton Baines; 4 Steven Gerrard (c); 5 Joleon Lescott; 6 John Terry; 7 James Milner; 8 Frank Lampard; 9 Jermain Defoe; 10 Tom Cleverley; 11 Alex Oxlade-Chamberlain. Substitutions: half-time Michael Carrick for Gerrard; 58' Theo Walcott for Oxlade-Chamberlain; 68' Danny Welbeck for Defoe. Moldova squad as printed (starters not labelled): 1 Stanislav Namașco, 2 Igor Armaș, 3 Victor Golovatenco, 4 Alexandru Onica, 6 Alexandru Epureanu (c), 7 Serghei Covalciuc, 8 Alexandru Gațcan, 9 Igor Picușceac, 10 Gheorghe Ovseanicov, 13 Simeon Bulgaru, 16 Alexandru Suvorov, 17 Eugen Sidorenco, 18 Artur Pătraș, 20 Alexandru Dedov; Moldova substitutions: half-time Dedov for Suvorov; 76' Sidorenco for Picușceac; 85' Ovseanicov for Sidorenco (as printed). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2012-0911-world-cup-qualifier-england-v-ukraine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-09-11",
+    "effective": "2012-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-0911-world-cup-qualifier-england-v-ukraine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=912",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2012-09-11 (Tuesday, 8:00pm): England 1-1 Ukraine (HT 0-1) at Wembley Stadium, London; attendance 68,102. Referee Cüneyt Çakır (Turkey). Managers Roy Hodgson, Oleh Blokhin. Goals: England Frank Lampard 87' (pen); Ukraine Yevhen Konoplyanka 38'. England XI (4-2-3-1): 1 Joe Hart (GK); 2 Glen Johnson; 3 Leighton Baines; 4 Steven Gerrard (c); 5 Joleon Lescott; 6 Phil Jagielka; 7 James Milner; 8 Frank Lampard; 9 Jermain Defoe; 10 Tom Cleverley; 11 Alex Oxlade-Chamberlain. Substitutions: 62' Danny Welbeck for Cleverley; 69' Daniel Sturridge for Oxlade-Chamberlain; 73' Ryan Bertrand for Baines. Cards (England): Defoe yellow 47'; Gerrard yellow 54' and second yellow/red 88' (sent off); Lescott yellow 70'; Milner yellow 74'; Johnson yellow 90+3'. Ukraine XI: 12 Andriy Pyatov (GK); 2 Yevhen Selin; 3 Yevhen Khacheridi; 4 Anatoliy Tymoshchuk (c); 20 Yaroslav Rakitskiy; 6 Denys Harmash; 9 Oleh Husyev; 8 Roman Zozulya; 11 Andriy Yarmolenko; 10 Yevhen Konoplyanka; 14 Ruslan Rotan (shirt numbers as printed). Ukraine substitutions: 75' Vladyslav Vashchuk (13) for Selin; 89' Marko Dević (22) for Zozulya; 90+2' Serhiy Nazarenko (18) for Rotan. Ukraine cards: Selin 56', Harmash 79', Khacheridi 86' (yellow). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2012-1012-world-cup-qualifier-england-v-san-marino",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-10-12",
+    "effective": "2012-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "san-marino"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-1012-world-cup-qualifier-england-v-san-marino",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=913",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2012-10-12 (Friday, 8:00pm): England 5-0 San Marino (HT 2-0) at Wembley Stadium, London; attendance 85,654 as englandstats prints it (the group page prints 86,645). Referee Gediminas Mažeika (Lithuania). Managers Roy Hodgson, Giampaolo Mazza. England scorers: Wayne Rooney 35' (pen), 70'; Danny Welbeck 37', 72'; Alex Oxlade-Chamberlain 77'. England XI (4-4-2): 1 Joe Hart (GK); 2 Kyle Walker; 3 Leighton Baines; 4 Michael Carrick (off 66'); 5 Phil Jagielka; 6 Gary Cahill; 7 Theo Walcott (off 10'); 8 Tom Cleverley; 9 Danny Welbeck; 10 Wayne Rooney (c) (off 73'); 11 Alex Oxlade-Chamberlain. Substitutions: 10' Aaron Lennon (19) for Walcott; 66' Jonjo Shelvey (17) for Carrick; 73' Andy Carroll (20) for Rooney. Cards: Aldo Simoncini 34' and Danilo Rinaldi 65' (San Marino, booked). San Marino XI: 1 Aldo Simoncini; 2 Fabio Vitaioli (off 84'); 3 Mirko Palazzi; 4 Cristian Brolli; 5 Davide Simoncini; 6 Alessandro Della Valle (c); 7 Enrico Cibelli; 8 Matteo Coppini (off 76'); 9 Michele Cervellini; 10 Danilo Rinaldi (off 79'); 11 Alex Gasperoni. San Marino substitutions: 15 Lorenzo Buscarini (76'), 18 Andy Selva (79'), 13 Simone Bacciocchi (84'). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2012-1017-world-cup-qualifier-poland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-10-17",
+    "effective": "2012-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2012-1017-world-cup-qualifier-poland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=914",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2012-10-17 (Wednesday, 5:00pm; postponed from 16 October): Poland 1-1 England (HT 0-1) at Stadion Narodowy, Warsaw; attendance 47,300. Referee Gianluca Rocchi (Italy). Managers Roy Hodgson, Waldemar Fornalik. Goals: England Wayne Rooney 31'; Poland Kamil Glik 70'. England XI (4-2-3-1): 1 Joe Hart (GK); 2 Glen Johnson; 3 Ashley Cole; 4 Steven Gerrard (c); 5 Phil Jagielka; 6 Joleon Lescott; 7 James Milner; 8 Michael Carrick; 9 Jermain Defoe; 10 Wayne Rooney; 11 Tom Cleverley. Substitutions: 67' Danny Welbeck (22) for Defoe; 73' Alex Oxlade-Chamberlain (17) for Rooney. Cards: Ashley Cole (England) booked 38'; Eugen Polanski 11' and Kamil Glik 64' (Poland). Poland XI: 22 Przemysław Tytoń; 26 Łukasz Piszczek; 14 Jakub Wawrzyniak; 27 Marcin Wasilewski (c); 2 Kamil Glik; 8 Grzegorz Krychowiak; 21 Kamil Grosicki; 7 Eugen Polanski; 9 Robert Lewandowski; 10 Ludovic Obraniak; 13 Paweł Wszołek. Poland substitutions: 63' Adrian Mierzejewski (18) for Wszołek; 83' Arkadiusz Milik (17) for Grosicki; 90' Ariel Borysiuk (6) for Obraniak. Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0322-world-cup-qualifier-san-marino-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-03-22",
+    "effective": "2013-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "san-marino"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0322-world-cup-qualifier-san-marino-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=917",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-03-22 (Friday, 9:00pm): San Marino 0-8 England (HT 0-5) at Stadio Olimpico, Serravalle; attendance 4,900 as englandstats prints it (the group page prints 4,952). Referee Alain Bieri (Switzerland). Managers Roy Hodgson, Giampaolo Mazza. Goals as printed: Alessandro Della Valle (o.g.) 12'; Alex Oxlade-Chamberlain 28'; Jermain Defoe 35', 77'; Ashley Young 39'; Frank Lampard 42'; Wayne Rooney 54'; Daniel Sturridge 70'. England XI (4-4-2): 1 Joe Hart (GK); 2 Kyle Walker; 3 Leighton Baines; 4 Tom Cleverley (off 56'); 5 Joleon Lescott; 6 Chris Smalling; 7 Alex Oxlade-Chamberlain; 8 Frank Lampard (c) (off 67'); 9 Jermain Defoe; 10 Wayne Rooney (off 56'); 11 Ashley Young. Substitutions: 56' Leon Osman for Cleverley; 56' Daniel Sturridge for Rooney; 67' Scott Parker for Lampard. England cards not printed. San Marino XI: 1 Aldo Simoncini; 2 Fabio Vitaioli; 3 Mirko Palazzi; 4 Alex Gasperoni; 5 Alessandro Della Valle; 6 Davide Simoncini (yellow 53'); 7 Matteo Vitaioli; 8 Fabio Bollini (off 81'); 9 Michele Cervellini (yellow 59'); 10 Andy Selva (c) (off 75'); 11 Enrico Cibelli (off 68'). San Marino substitutions: Lorenzo Buscarini (68'), Danilo Rinaldi (75'), Carlo Valentini (81'). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0326-world-cup-qualifier-montenegro-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-03-26",
+    "effective": "2013-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "montenegro"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0326-world-cup-qualifier-montenegro-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=918",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-03-26 (Tuesday, 9:00pm): Montenegro 1-1 England (HT 0-1) at Stadion pod Goricom, Podgorica; attendance 12,000 as englandstats prints it (the group page prints 13,000). Referee Jonas Eriksson (Sweden). Managers Roy Hodgson, Branko Brnović. Goals: England Wayne Rooney 6' (header, assist Steven Gerrard); Montenegro Dejan Damjanović 76'. England XI (4-2-3-1): 1 Joe Hart (GK); 2 Glen Johnson; 3 Ashley Cole; 4 Steven Gerrard (c); 5 Joleon Lescott; 6 Chris Smalling; 7 James Milner; 8 Michael Carrick; 9 Danny Welbeck; 10 Wayne Rooney; 11 Tom Cleverley. Substitution: 77' Ashley Young for Cleverley. Cards: Glen Johnson 30' and Danny Welbeck 42' (England, yellow); Mitar Novaković 27', Vladimir Volkov 63', Miodrag Džudović 90+2', Andrija Delibašić 90+3' (Montenegro, yellow). Montenegro XI: 1 Mladen Božović; 21 Stefan Savić; 19 Vladimir Božović; 20 Miodrag Džudović; 3 Marko Baša; 17 Elsad Zverotić; 9 Mirko Vučinić (c); 13 Mitar Novaković; 8 Stevan Jovetić; 7 Simon Vukčević; 5 Vladimir Volkov. Montenegro substitutions: half-time Dejan Damjanović for Novaković; 63' Miloš Krkotić for Vukčević; 75' Andrija Delibašić for Vladimir Božović. Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0906-world-cup-qualifier-england-v-moldova",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-09-06",
+    "effective": "2013-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0906-world-cup-qualifier-england-v-moldova",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=922",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-09-06 (Friday, 8:00pm): England 4-0 Moldova (HT 3-0) at Wembley Stadium, London; attendance 61,607 as englandstats prints it (the group page prints 61,607). Referee Ivan Kružliak (Slovakia). Managers Roy Hodgson, Ion Caras. Goals: Steven Gerrard 12'; Rickie Lambert 26'; Danny Welbeck 45+1', 50'. England XI (4-1-4-1): 1 Joe Hart (GK); 2 Kyle Walker; 3 Ashley Cole (off half-time); 4 Steven Gerrard (c); 5 Gary Cahill; 6 Phil Jagielka; 7 Theo Walcott; 8 Frank Lampard; 9 Danny Welbeck; 10 Jack Wilshere (off 59'); 11 Rickie Lambert (off 70'). Substitutions: half-time 14 Leighton Baines for Cole; 59' 18 Ross Barkley for Wilshere; 70' 17 James Milner for Lambert. Cards: Danny Welbeck yellow 45'. Moldova XI: 1 Stanislav Namașco; 2 Igor Armaș; 3 Victor Golovatenco; 6 Alexandru Epureanu (c); 13 Simeon Bulgaru (off 57'); 14 Vitalie Bordian; 7 Artur Ioniță (off 19'); 9 Alexandru Antoniuc; 10 Alexandru Dedov; 11 Serghei Gheorghiev (off 84'); 20 Eugen Sidorenco. Moldova substitutions: 4 Alexandru Onica (19'), 16 Alexandru Suharev (57'), 19 Alexandru Pașcenco (84'); Moldova cards not printed. Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-0910-world-cup-qualifier-ukraine-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-09-10",
+    "effective": "2013-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-0910-world-cup-qualifier-ukraine-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=923",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-09-10 (Tuesday, 9:45pm): Ukraine 0-0 England (HT 0-0) at Olimpiyskiy, Kiev; attendance 69,890. Referee Pedro Proença (Portugal). Managers Roy Hodgson, Mykhaylo Fomenko. No goals. England XI (4-1-4-1): 1 Joe Hart (GK); 2 Kyle Walker; 3 Ashley Cole; 4 Steven Gerrard (c); 5 Gary Cahill; 6 Phil Jagielka; 7 Theo Walcott; 8 Frank Lampard; 9 Rickie Lambert; 10 Jack Wilshere; 11 James Milner. Substitutions: 68' Ashley Young for Wilshere; 88' Tom Cleverley for Walcott. Cards: Oleksandr Kucher (Ukraine) 61'; Kyle Walker (England) 70' (yellow). Ukraine XI: 12 Andriy Pyatov (GK); 17 Artem Fedetskyi; 13 Vyacheslav Shevchuk; 3 Yevhen Khacheridi; 5 Oleksandr Kucher (c); 6 Taras Stepanenko; 7 Andriy Yarmolenko; 21 Edmar; 8 Roman Zozulya; 9 Oleh Husyev; 10 Yevhen Konoplyanka. Ukraine substitutions: 68' Roman Bezus for Husyev; 90' Yevhen Seleznyov for Zozulya; 90+3' Dmytro Khomchenovskyi for Yarmolenko. Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1011-world-cup-qualifier-england-v-montenegro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-11",
+    "effective": "2013-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "montenegro"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1011-world-cup-qualifier-england-v-montenegro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=924",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-10-11 (Friday, 8:00pm): England 4-1 Montenegro (HT 0-0) at Wembley Stadium, London; attendance 83,807. Referee Alberto Undiano Mallenco (Spain). Managers Roy Hodgson, Branko Brnović. Goals: England Wayne Rooney 48', Branko Bošković (o.g.) 62', Andros Townsend 78', Daniel Sturridge 90' (pen); Montenegro Dejan Damjanović 71'. England XI: 1 Joe Hart (GK); 2 Kyle Walker (yellow 55', as printed); 3 Leighton Baines; 4 Steven Gerrard (c) (off 87'); 5 Gary Cahill; 6 Phil Jagielka; 7 Andros Townsend (off 80'); 8 Frank Lampard (off 65'); 9 Daniel Sturridge; 10 Wayne Rooney; 11 Danny Welbeck. Substitutions: 65' 16 Michael Carrick; 80' 19 Jack Wilshere; 87' 17 James Milner (players off as printed in the XI). Montenegro XI: 1 Vukašin Poleksić; 2 Savo Pavićević (yellow 50', off 57'); 4 Milan Jovanović; 6 Ivan Kecojević; 21 Stefan Savić; 18 Nikola Drinčić; 17 Elsad Zverotić; 23 Branko Bošković; 14 Dejan Damjanović; 8 Stevan Jovetić (c) (off 81'); 5 Vladimir Volkov (yellow 53', off 72'). Montenegro substitutions: 11 Fatos Beqiraj (57'), 7 Simon Vukčević (72'), 22 Filip Kasalica (81'). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
+  },
+  {
+    "id": "press-2013-1015-world-cup-qualifier-england-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-10-15",
+    "effective": "2013-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2013-1015-world-cup-qualifier-england-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=925",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_H"
+    ],
+    "notes": "R-289: 2014 FIFA World Cup qualifying (UEFA), England's match. Group H, 2013-10-15 (Tuesday, 8:00pm): England 2-0 Poland (HT 1-0) at Wembley Stadium, London; attendance 85,186. Referee Damir Skomina (Slovenia). Managers Roy Hodgson, Waldemar Fornalik. Goals: Wayne Rooney 41', Steven Gerrard 88'. England XI (4-2-3-1): 1 Joe Hart (GK); 2 Chris Smalling; 3 Leighton Baines; 4 Steven Gerrard (c); 5 Gary Cahill; 6 Phil Jagielka; 7 Andros Townsend (off 86'); 8 Michael Carrick (off 71'); 9 Daniel Sturridge (off 82'); 10 Wayne Rooney (yellow 80'); 11 Danny Welbeck. Substitutions: 71' Frank Lampard (16, yellow 76'); 82' Jack Wilshere (15); 86' James Milner (17). Poland XI: 12 Wojciech Szczęsny; 2 Grzegorz Wojtkowiak; 3 Artur Jędrzejczyk (yellow 77'); 15 Kamil Glik; 19 Piotr Celeban; 8 Grzegorz Krychowiak; 16 Jakub Błaszczykowski (c); 6 Mariusz Lewandowski (off half-time); 9 Robert Lewandowski; 18 Adrian Mierzejewski (off 75'); 5 Waldemar Sobota (off 65'). Poland substitutions: 11 Mateusz Klich (half-time), 17 Sławomir Peszko (65'), 10 Piotr Zieliński (75'). Venue, scorers, line-ups and cards from the englandstats.com match page; the score, date, referee and the final group table (England 10 6 4 0 31 4 22) are also in the UEFA Group H entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page, so scores, minutes, attendances and referees are unverified; items the reading did not print are marked not printed)."
   }
 ]
