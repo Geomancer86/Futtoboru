@@ -124,6 +124,40 @@ class SecondElevenTests extends BaseTest {
         assertFalse(SecondEleven.need(left, SATURDAY.plusDays(40)).reason() == SecondEleven.Need.BACK_FROM_INJURY);
     }
 
+    /**
+     * FIX-FR8: the player's second sheet holds so many fit men that only ten are left off it (a first-eleven man hurt
+     * after he picked it): the first eleven still fields eleven, the missing place from the second sheet, and the
+     * second eleven is then picked from the men left.
+     */
+    @Test
+    void theFirstElevenFieldsElevenBeforeTheSecondSheetKeepsItsMen() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club preston = game.getCurrentClub();
+        Club other = clubs(game).get(0);
+        TeamSheets.standing(preston);
+        List<Player> fit = TeamSheets.available(preston);
+        assertTrue(fit.size() >= TeamShape.SLOTS + 2, "fit men: " + fit.size());
+        // keep 21 fit at most, so ten are left off a full second sheet
+        for (int i = 2 * TeamShape.SLOTS - 1; i < fit.size(); i++) {
+            fit.get(i).setAwayUntil(SATURDAY.plusDays(1).atStartOfDay());
+        }
+        fit = TeamSheets.available(preston);
+        TeamSheet second = new TeamSheet(preston.getId(), TeamShape.TWO_THREE_FIVE, ClubStyle.COMBINATION);
+        int slot = 0;
+        for (int i = TeamShape.SLOTS - 1; i < fit.size(); i++) {
+            second.setPlayerId(slot++, fit.get(i).getId());
+        }
+        preston.setSecondSheet(second);
+        assertEquals(TeamShape.SLOTS - 1, SecondEleven.firstTeamCandidates(preston, SATURDAY).size());
+
+        Match m = played(game, 990002L, preston, other, SATURDAY);
+        assertEquals(TeamShape.SLOTS, m.getHomeSheet().selectedCount(), "eleven fit men off the second sheet or not");
+        TeamSheet reserves = SecondEleven.pick(preston, m.getHomeSheet(), SATURDAY);
+        for (Long id : reserves.selectedIds()) {
+            assertFalse(m.getHomeSheet().isSelected(id), id + " on both sheets");
+        }
+    }
+
     @Test
     void aManIsNeverOnBothSheetsTheSameDay() {
         SaveGame game = NewGameFixture.newGame(application);
