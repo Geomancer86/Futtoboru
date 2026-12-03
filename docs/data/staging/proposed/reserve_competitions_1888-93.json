@@ -1,0 +1,290 @@
+{
+  "status": "RES-03a: reserve and second-eleven competitions 1889-90 to 1892-93 in the season.json `editions` shape, one entry per season. Not read by the validator (like southern_league_editions.json); the four competitions are in competitions.json. Participant convention: `<club-id>:reserves` is that club's second eleven (RES-03b maps it to the club's second sheet); a plain id is an independent club. Independent clubs not yet in clubs.json are listed in `independentParticipants` (RES-03b: generate them as local sides or stage clubs).",
+  "seasons": [
+    {
+      "id": "1889-90",
+      "editions": [
+        {
+          "id": "north-east-lancashire-league-1889-90",
+          "competition": "north-east-lancashire-league",
+          "name": "1889-90 North-east Lancashire League",
+          "participants": [
+            "bells-temperance",
+            "brierfield",
+            "burnley-union-star",
+            "colne-and-district",
+            "darwen-rovers",
+            "haslingden-association",
+            "haslingden-church-institute",
+            "irwell-springs",
+            "padiham",
+            "peel-bank-rovers",
+            "ramsbottom",
+            "rawtenstall"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+          ],
+          "notes": "12 founding members; no reserve sides of League clubs (admitted from 1890-91). Champions Brierfield (goal average over Irwell Springs, after a 4-point deduction). Single source.",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "1890-91",
+      "editions": [
+        {
+          "id": "the-combination-1890-91",
+          "competition": "the-combination",
+          "name": "1890-91 The Combination",
+          "participants": [
+            "gorton-villa",
+            "macclesfield",
+            "chester",
+            "burton-swifts",
+            "denton",
+            "northwich-victoria",
+            "hyde",
+            "wrexham",
+            "leek"
+          ],
+          "sources": [
+            "https://rsssf.org/tablese/engcombinationhist.html",
+            "https://en.wikipedia.org/wiki/The_Combination"
+          ],
+          "notes": "RSSSF final table (9 played 14-16 matches; Witton, Derby St Luke's, Stafford County left before playing). No reserve side. Champions Gorton Villa.",
+          "confidence": "verified"
+        },
+        {
+          "id": "north-east-lancashire-league-1890-91",
+          "competition": "north-east-lancashire-league",
+          "name": "1890-91 North-east Lancashire League",
+          "participants": [
+            "accrington:reserves",
+            "blackburn-rovers:reserves",
+            "burnley:reserves",
+            "brierfield",
+            "colne-and-district",
+            "darwen-rovers",
+            "haslingden-church-institute",
+            "irwell-springs",
+            "peel-bank-rovers",
+            "ramsbottom",
+            "rawtenstall",
+            "clitheroe"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+          ],
+          "notes": "Membership reconstructed from the Wikipedia change table. Blackburn Rovers reserves and Colne did not complete the season. Champions Accrington reserves (won their first 15 matches). Burnley Swifts is Burnley's second eleven, written burnley:reserves.",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "1891-92",
+      "editions": [
+        {
+          "id": "lancashire-combination-1891-92",
+          "competition": "lancashire-combination",
+          "name": "1891-92 Lancashire Combination",
+          "participants": [
+            "blackburn-rovers:reserves",
+            "hindley",
+            "royton",
+            "bolton-wanderers:reserves",
+            "preston-north-end:reserves",
+            "north-meols",
+            "skelmersdale-united",
+            "liverpool-stanley",
+            "halliwell"
+          ],
+          "sources": [
+            "https://rsssf.org/tablese/englancacombhist.html",
+            "https://en.wikipedia.org/wiki/Lancashire_Combination"
+          ],
+          "notes": "RSSSF final table: 9 listed, Halliwell played nothing; Hindley and Liverpool Stanley left. Champions Blackburn Rovers II (10-3-1). 3 of 9 sides are League reserves.",
+          "confidence": "verified"
+        },
+        {
+          "id": "the-combination-1891-92",
+          "competition": "the-combination",
+          "name": "1891-92 The Combination",
+          "participants": [
+            "everton:reserves",
+            "northwich-victoria",
+            "macclesfield",
+            "stoke:reserves",
+            "buxton",
+            "wrexham",
+            "chirk-aaa",
+            "chester",
+            "gorton-villa",
+            "leek",
+            "stockport-county",
+            "denton"
+          ],
+          "sources": [
+            "https://rsssf.org/tablese/engcombinationhist.html",
+            "https://en.wikipedia.org/wiki/The_Combination"
+          ],
+          "notes": "RSSSF final table, 12 clubs, 22 matches each. Everton II champions (17-2-3, 99-20); Northwich Victoria second. Stoke Swifts taken as Stoke's second eleven (name match; the link is unverified).",
+          "confidence": "unverified"
+        },
+        {
+          "id": "north-east-lancashire-league-1891-92",
+          "competition": "north-east-lancashire-league",
+          "name": "1891-92 North-east Lancashire League",
+          "participants": [
+            "brierfield",
+            "irwell-springs",
+            "peel-bank-rovers",
+            "ramsbottom",
+            "rawtenstall",
+            "accrington:reserves",
+            "burnley:reserves",
+            "clitheroe",
+            "bells-temperance",
+            "darwen:reserves",
+            "oswaldtwistle-rovers",
+            "padiham"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+          ],
+          "notes": "Reconstructed from the Wikipedia change table; Blackburn Rovers reserves no longer listed. Champions Accrington reserves.",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "1892-93",
+      "editions": [
+        {
+          "id": "lancashire-combination-1892-93",
+          "competition": "lancashire-combination",
+          "name": "1892-93 Lancashire Combination",
+          "participants": [
+            "blackburn-rovers:reserves",
+            "darwen:reserves",
+            "newton-heath:reserves",
+            "bolton-wanderers:reserves",
+            "turton",
+            "north-meols",
+            "royton",
+            "ardwick:reserves",
+            "preston-north-end:reserves",
+            "skelmersdale-united",
+            "tranmere-rovers"
+          ],
+          "sources": [
+            "https://rsssf.org/tablese/englancacombhist.html",
+            "https://en.wikipedia.org/wiki/Lancashire_Combination"
+          ],
+          "notes": "RSSSF final table, 11 clubs, 20 matches each; Lostock Hall newly admitted for 1892-93 (not in the table). 'Ardwick Manchester II' is Ardwick's reserves. Champions Blackburn Rovers II (14-1-5).",
+          "confidence": "verified"
+        },
+        {
+          "id": "the-combination-1892-93",
+          "competition": "the-combination",
+          "name": "1892-93 The Combination",
+          "participants": [
+            "everton:reserves",
+            "stoke:reserves",
+            "chester",
+            "chirk-aaa",
+            "buxton",
+            "stockport-county",
+            "dresden-united",
+            "wrexham",
+            "macclesfield",
+            "leek",
+            "nantwich",
+            "gorton-villa"
+          ],
+          "sources": [
+            "https://rsssf.org/tablese/engcombinationhist.html",
+            "https://en.wikipedia.org/wiki/The_Combination"
+          ],
+          "notes": "RSSSF final table, 12 clubs, 22 matches each. Everton II champions (18-2-2, 107-13); Stoke Swifts second.",
+          "confidence": "unverified"
+        },
+        {
+          "id": "north-east-lancashire-league-1892-93",
+          "competition": "north-east-lancashire-league",
+          "name": "1892-93 North-east Lancashire League",
+          "participants": [
+            "bells-temperance",
+            "brierfield",
+            "irwell-springs",
+            "peel-bank-rovers",
+            "ramsbottom",
+            "rawtenstall",
+            "accrington:reserves",
+            "burnley:reserves",
+            "clitheroe",
+            "oswaldtwistle-rovers",
+            "padiham",
+            "haslingden-association"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+          ],
+          "notes": "Reconstructed from the Wikipedia change table. Champions Burnley Swifts (the text); the season table on the same page lists Darwen reserves: a conflict inside one source, unresolved.",
+          "confidence": "unverified"
+        },
+        {
+          "id": "birmingham-district-league-1892-93",
+          "competition": "birmingham-district-league",
+          "name": "1892-93 Birmingham & District League",
+          "participants": [
+            "wolverhampton-wanderers:reserves"
+          ],
+          "sources": [
+            "https://fchd.info/lghist/wmid.htm"
+          ],
+          "notes": "PLACEHOLDER: only the champions are known (Wolverhampton Wanderers reserves, fchd.info); the other members, the table and any other League club's second eleven are not found.",
+          "confidence": "placeholder"
+        }
+      ]
+    }
+  ],
+  "independentParticipants": [
+    "bells-temperance",
+    "brierfield",
+    "burnley-union-star",
+    "burton-swifts",
+    "buxton",
+    "chester",
+    "chirk-aaa",
+    "clitheroe",
+    "colne-and-district",
+    "darwen-rovers",
+    "denton",
+    "dresden-united",
+    "gorton-villa",
+    "halliwell",
+    "haslingden-association",
+    "haslingden-church-institute",
+    "hindley",
+    "hyde",
+    "irwell-springs",
+    "leek",
+    "liverpool-stanley",
+    "macclesfield",
+    "nantwich",
+    "north-meols",
+    "northwich-victoria",
+    "oswaldtwistle-rovers",
+    "padiham",
+    "peel-bank-rovers",
+    "ramsbottom",
+    "rawtenstall",
+    "royton",
+    "skelmersdale-united",
+    "stockport-county",
+    "tranmere-rovers",
+    "turton",
+    "wrexham"
+  ]
+}
