@@ -28,3 +28,13 @@ Dead (404): es "Primera División de Chile 2011/2012/2013", en "2011-2014 Primer
 1. R-291b: the remaining table clubs by club page, Venezuela, Peru, Ecuador and Paraguay first (champion-adjacent clubs first).
 2. R-291c: the missing tails (Ecuador 2014 second stage and final, Peru 2013 and 2014 finals, Venezuela and Bolivia separate tables, Chile 2013-14 Clausura finals).
 3. A dedupe check of the three Argentine clubs with candidate ids (Belgrano, Quilmes, Unión) by page.
+
+## Fold (R-291, 2026-12-03)
+- `incoming/R-291/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 61 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `deportivo-italia-caracas` differs from the top-level record (top-level kept, sources/notes merged)
