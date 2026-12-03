@@ -8,6 +8,7 @@ import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.FloatArray;
 import com.badlogic.gdx.utils.IntArray;
+import com.rndmodgames.futtoboru.data.ExhibitionPlan;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
@@ -87,6 +88,7 @@ public final class ShadowPass extends EntitySystem implements DrawPass {
     private final FloatArray casts = new FloatArray(CAST_STRIDE * 64);
     private final Array<ActorSprites.Sprite> castSprites = new Array<>(true, 64);
     private final CastShadow.Lights lights = new CastShadow.Lights();
+    private final ExhibitionLamps lamps = new ExhibitionLamps();
     private final double[] corner = new double[8];
     private final double[] ray = new double[4];
     private final double[] sunDir = new double[2];
@@ -266,6 +268,29 @@ public final class ShadowPass extends EntitySystem implements DrawPass {
         double strength = CastShadow.sunStrength(sunElevation, CastShadow.overcast(kind, fog), night);
         CastShadow.sunDirection(sunAzimuth, view.groundBearing(), sunDir);
         lights.addSun(sunDir[0], sunDir[1], sunElevation, strength);
+        addLamps(night);
+    }
+
+    /**
+     * C-05: on an exhibition night each lit lamp is a point light of the shadow list, so under four arc towers a man
+     * throws up to four shadows (the {@link #LIGHTS_KNOB} of the quality level). Dimmed by the plan's failure.
+     */
+    private void addLamps(double night) {
+        ExhibitionPlan plan = view.exhibitionPlan();
+        if (plan == null || !view.exhibition() || view.pitch() == null) {
+            return;
+        }
+        double fade = ViewLights.lampFade(night);
+        if (fade <= 0) {
+            return;
+        }
+        lamps.set(plan, view.pitch().halfLength(), view.pitch().halfWidth());
+        ExhibitionLamps.Spec spec = lamps.spec();
+        double seconds = view.tick() * view.tickSeconds();
+        for (int i = 0; i < lamps.size(); i++) {
+            lights.addPoint(lamps.x(i), lamps.y(i), spec.height(), spec.intensity()
+                    * ExhibitionLamps.level(plan, i, seconds), spec.shadowReach(), fade);
+        }
     }
 
     /** C-01: each man's silhouette (or an ellipse when he has no sprite) thrown by his strongest lights. */
