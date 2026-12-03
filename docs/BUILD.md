@@ -176,7 +176,10 @@ git worktree add .worktrees/<item> -b b3/<item> origin/develop
   was meant to be manual, and its workspaces filled ~120 GB of the build VM. Branches are deleted at merge (CLAUDE.md
   "Git rules"). **To verify a branch by hand:** "Futtoboru DEV" → "Build with Parameters",
   `BUILD_BRANCH=b3/<item>`, `TEST_TIER=full`, or on the home LAN `python tools/ci_jenkins.py run --branch b3/<item>
-  [--tier full]` (`status`: the last builds), which reads `~/.futtoboru/jenkins.properties` (`url=`, and `user=` + `token=` or
+  [--tier full] [--node TOSHIBA]` (`status`: the last builds). `BUILD_NODE` (2026-12-02) picks the agent:
+  `EXECUTOR_BACKUP` (default, Linux + xvfb, every tier) or `TOSHIBA` (a Windows laptop agent, 2 executors, exclusive:
+  it only takes builds that ask for it; fast/slow/full, not smoke or viewer shots). Use it to offload branch checks and
+  to catch Windows-only failures, which reads `~/.futtoboru/jenkins.properties` (`url=`, and `user=` + `token=` or
   `credentials=<file with them>`; never in the repo). Publishes JUnit results and archives the desktop jar. Job setup
   (once): Pipeline job, "Pipeline script from SCM", this repo, script path `Jenkinsfile`, credentials
   `GITHUB_GEOMANCER86`. The job loads the Jenkinsfile from develop on every build, so a Jenkinsfile change (T-01's

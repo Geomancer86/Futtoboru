@@ -67,6 +67,8 @@ public final class ViewFrame implements FrameContext {
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
+    private final VfxEvents vfx = new VfxEvents();
+    private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
     /** side colours when the sprites know no shirt (placeholders, the debug viewer) */
@@ -319,6 +321,23 @@ public final class ViewFrame implements FrameContext {
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
+    }
+
+    /** VFX-01: the view events waiting for the particle pass, and the last woodwork strike (the frame's shudder). */
+    public VfxEvents vfx() {
+        return vfx;
+    }
+
+    /**
+     * VFX-01: seed of the match's particles, fixed per match (the watch screen sets it from the match key) so the same
+     * match always throws up the same mud and breath; separate from {@link #cosmetic()} and {@link #crowdSeed()}.
+     */
+    public long vfxSeed() {
+        return vfxSeed;
+    }
+
+    public void setVfxSeed(long seed) {
+        this.vfxSeed = seed;
     }
 
     /** The camera shake of goals and big charges. */

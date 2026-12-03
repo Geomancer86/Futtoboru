@@ -35,7 +35,9 @@ class GfxKnobsTest {
             assertTrue(q.knobs(module).contains(GraphicsQuality.ON), module + " has no on knob");
             for (String level : GraphicsQuality.QUALITIES) {
                 q.select(level);
-                assertTrue(q.on(module), module + " off at " + level);
+                // VFX-01: the particles are off at low quality, every other module draws at every level
+                boolean off = module.equals("particles") && level.equals(GraphicsQuality.LOW);
+                assertEquals(!off, q.on(module), module + (off ? " on" : " off") + " at " + level);
                 if (q.knobs(module).contains(GraphicsQuality.TICKS)) {
                     assertTrue(q.ticks(module) >= 1);
                 }

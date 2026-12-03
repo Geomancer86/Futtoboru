@@ -246,6 +246,8 @@ public final class MatchWatchView {
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
         // CROWD-MOMENTS: the same match always draws the same crowd; a cup final or semi-final ends in a pitch invasion
         frame.setCrowdSeed(fixture.matchKey().hashCode());
+        // VFX-01: the same match always throws up the same mud, spray and breath
+        frame.setVfxSeed(fixture.matchKey().hashCode() * 0x9E3779B97F4A7C15L + 21);
         frame.setCupClimax(com.rndmodgames.futtoboru.match.ecs.view.CrowdMoments.bigCupTie(match.getRound(),
                 lastRoundOf(game.getCurrentGame(), match),
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
