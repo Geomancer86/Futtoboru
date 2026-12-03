@@ -887,3 +887,4 @@
 - 2026-12-03 · MERGE · PIN-FIX @ a66d7a0bc · D31: RetainedAdviceTests hash re-pinned (-1263598042 -> 2109742121); bisected to the IQ-ATTR-2 merge: ContractTerms.ability/ClubJudges count footballIq for halves/forwards (intended). Test-only. Branch deleted (D49).
 
 2026-12-03 11:02 · HANDOVER · WORKSTATION PM · weekly Claude limit at 99%; state in docs/handover/WORKSTATION_2026-12-03.md. Unmerged + pushed: ws/FIN-OD (WIP), ws/PIN-FIX. 18 claims merged (release). Resume after reset.
+- 2026-12-03 · MERGE · R-365 @ 3bcc7e29, R-366 @ 1fbf089b, folded · Libertadores/Sudamericana 2026 finals, Brasileirão 2026, 215 UEFA qualifying ties 2025-26; validate 0 errors; branches deleted (D49). CLAIM R-367 SA 2026 knockouts follow-up, R-368 UEFA 2026-27 so far.

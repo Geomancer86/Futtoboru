@@ -38,3 +38,8 @@ Gibraltar and the Faroe Islands have no game country slug: their clubs are named
 1. Qualifying-round club records for the unmatched clubs above (plus Gibraltar, Faroese, Andorran sides).
 2. UEFA 2025-26 qualifying phases of the women's competitions are not read.
 3. Domestic cup qualifiers into these rounds (Scottish, Welsh and Irish cup winners' routes) for the same clubs.
+
+## Fold (R-366, 2026-12-03)
+- `incoming/R-366/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
