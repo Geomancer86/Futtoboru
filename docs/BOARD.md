@@ -9,9 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WHY-ECS (FUT-04 bug, D31): on ECS worlds the result why reads the played match; pre-match causes second, 'on paper' | WORKSTATION | `ws/WHY-ECS` | 2026-12-03 |
-| ERA-KIT (FUT-04 bug, D31): viewer uses the real season's kits, neutral kit for unknown clubs | WORKSTATION | `ws/ERA-KIT` | 2026-12-03 |
-| STAR-PIXEL (FUT-04 bug, D31): pixel-shape stars drawn at size, no linear squeeze | WORKSTATION | `ws/STAR-PIXEL` | 2026-12-03 |
+| CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
+| DESK-PRESET (D57 Q-G2): desk presets at New Career, default Secretary's desk | WORKSTATION | `ws/DESK-PRESET` | 2026-12-03 |
+| FILLER-MARK (D57 Q-H3): filler mark + source lines on money/era tooltips | WORKSTATION | `ws/FILLER-MARK` | 2026-12-03 |
+| BUNDLE-FRAG (D57 Q-V4): per-lane language fragments + fold tool | WORKSTATION | `ws/BUNDLE-FRAG` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | SAVE-93 (GAP-1.0d card 6): save size and load time of the seed 1888 career on 1 May 1893 (ECS and instant worlds) against the 1.0 rule <= 30 MB; what grows per season; trim only if over | BOOK3PRO | `b3/SAVE-93` | 2026-12-03 |
 | CAL-PROBE (GAP-1.0d card 4, input for WS CAL-E per D55 Q-9 A): ECS career harness prints per-season goals (open play / penalties / set pieces), H/D/A, mean XI ratings, sendings-off, injuries next to the real per-season bands; harness only | BOOK3PRO | `b3/CAL-PROBE` | 2026-12-03 |
