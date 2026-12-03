@@ -153,3 +153,6 @@ settings.xml
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# viewer screenshot baselines (E-21l): game art, private (PRIVACY.md)
+/viewer-shots/
