@@ -33,7 +33,7 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * hashes stay; a gale case m3 is pinned (4-1 to the side with the gale at its back first).
  * Re-pinned by AI-S1 (B-06H stage 1, ecs-0.20): BrainComponent and TeamPhaseComponent hashed, role holds and exit
  * hysteresis, marker keeps his man, no overlap left on a man lying down; dry m1 now 1-3, wet m2 3-2.
- * Re-pinned by AI-S1B (B-06H stage 1 end, ecs-0.21): phase parameter sets and brain profiles from brains.json (today's
+ * Re-pinned by AI-S1B (B-06H stage 1 end, ecs-0.22): phase parameter sets and brain profiles from brains.json (today's
  * values), sticky utility and the dribble hold, profile and choice hashed; dry m1 now 3-1, wet m2 4-5, gale 6-4.
  * Before: FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
  * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
