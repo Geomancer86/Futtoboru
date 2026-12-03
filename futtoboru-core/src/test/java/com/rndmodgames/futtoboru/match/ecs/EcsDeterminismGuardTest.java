@@ -111,7 +111,10 @@ class EcsDeterminismGuardTest {
         com.rndmodgames.futtoboru.engine.simulation.TickProfiles data =
                 com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault();
         TickProfile[] profiles = { data.watched(), data.unwatched(null) };
-        assertEquals(TickProfile.FULL, profiles[0], "a watched match keeps the 30 Hz clock");
+        // CAL-WATCHED: the watched clock keeps the reference 30 Hz bodies and 60 Hz ball; its AI thinks at 7.5 Hz
+        assertEquals(PhysicsParams.REFERENCE_HZ, profiles[0].tickHz(), "a watched match keeps the 30 Hz clock");
+        assertEquals(TickProfile.FULL.ballHz(), profiles[0].ballHz(), "and the 60 Hz ball");
+        assertEquals(profiles[1].thinkHz(), profiles[0].thinkHz(), 0, "both clocks think at the same rate");
         long[] hashes = new long[profiles.length];
         for (int k = 0; k < profiles.length; k++) {
             EcsMatchEngine engine = new EcsMatchEngine(data.apply(new PhysicsParams(), profiles[k]));

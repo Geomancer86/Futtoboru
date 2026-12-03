@@ -102,6 +102,8 @@ public final class AiParams {
      * Utility weights (before style). E-19d: wShot 1.4 -> 1.45 (placeholder D30): the 30 Hz clock back in the draw band.
      * FIX-CAL-DRAWS: 1.45 -> 1.5 (placeholder D30): E-21-PUSH (men on the ground block runners) cost the 30 Hz clock
      * ~0.1 goals a game and pushed draws to 21.2 % (band 13-21); 1.5 gives 4.48 goals, 18.9 % draws.
+     * CAL-WATCHED: 1.5 stays the 10 Hz reference value; the clocks the game plays (engine/ticks.json) think at 7.5 Hz
+     * and set their own weight there.
      */
     public double wShot = 1.5, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
     /** Style multipliers on dribbling and on passing (dribbling side / combination side). */

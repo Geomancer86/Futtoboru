@@ -2,8 +2,9 @@ package com.rndmodgames.futtoboru.match.ecs;
 
 /**
  * The clock of one match (E-19d, D14): simulation ticks per second, ball substeps per tick and how often each player
- * thinks ({@code thinksPerCycle} times every {@code thinkEveryTicks} ticks, spread evenly and staggered by player). A
- * watched match runs the full profile (30 Hz, the ball at 60 Hz, AI at 10 Hz: once every 3 ticks); a match nobody
+ * thinks ({@code thinksPerCycle} times every {@code thinkEveryTicks} ticks, spread evenly and staggered by player).
+ * {@link #FULL} is the engine's reference (30 Hz, the ball at 60 Hz, AI at 10 Hz: once every 3 ticks); a watched match
+ * runs the data's {@code watched} profile (CAL-WATCHED: 30 Hz and the 60 Hz ball, AI at 7.5 Hz); a match nobody
  * watches may run a coarser one chosen by data per competition ({@code gamedata/core/engine/ticks.json}), e.g. 15 Hz
  * with the ball still at 60 Hz and the AI still at 10 Hz (twice every 3 ticks). The same match at the same profile
  * gives the same result; the profile is saved with the match (next to the engine version) so "watch again" rebuilds
