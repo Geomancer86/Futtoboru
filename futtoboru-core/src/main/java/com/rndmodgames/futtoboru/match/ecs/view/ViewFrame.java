@@ -78,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
+    private final SetPieceRunUp runUp = new SetPieceRunUp();
     private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
@@ -473,6 +474,11 @@ public final class ViewFrame implements FrameContext {
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
     public GoalMoment moment() {
         return moment;
+    }
+
+    /** ANIM-06: the goal-kick / throw-in taker's drawn step back and run-up (view only). */
+    public SetPieceRunUp runUp() {
+        return runUp;
     }
 
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */

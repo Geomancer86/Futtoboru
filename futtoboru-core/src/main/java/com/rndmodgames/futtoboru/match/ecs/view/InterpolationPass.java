@@ -50,6 +50,8 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private HalfTimeScene halfTime;
     private GoalCelebration celebration;
     private TrainerLife trainers;
+    private SetPieceRunUp runUp;
+    private double lastAlpha;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -144,12 +146,32 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         if (celebration != null) {
             celebration.apply(this, frame.viewSeconds(), world.tickSeconds());
         }
+        lastAlpha = a;
         placeHelped();
+        placeRunUp();
     }
 
     /** ANIM-03: the trainers' view state (set by {@link ActorPass}); the man being helped off is drawn where it says. */
     void setTrainers(TrainerLife trainers) {
         this.trainers = trainers;
+    }
+
+    /** ANIM-06: the set-piece taker's run-up (set by {@link ActorPass}). */
+    void setRunUp(SetPieceRunUp runUp) {
+        this.runUp = runUp;
+    }
+
+    /** Shifts the run-up man from his simulated spot by the view's offset (drawn position only). */
+    void placeRunUp() {
+        if (runUp == null || replay != null || runUp.man() < 0) {
+            return;
+        }
+        int key = runUp.man();
+        ViewTransform t = key >= slots.length ? null : slots[key];
+        if (t != null) {
+            t.x = (float) (t.prevX + (t.currX - t.prevX) * lastAlpha + runUp.offsetX());
+            t.y = (float) (t.prevY + (t.currY - t.prevY) * lastAlpha + runUp.offsetY());
+        }
     }
 
     /** Puts the man a trainer is helping off at his drawn spot (the simulation has already laid him beyond the line). */
