@@ -29,7 +29,7 @@ public final class CalendarData {
 
     /** What an entry is. */
     public enum Kind {
-        LEAGUE, FA_CUP, COUNTY_CUP, FRIENDLY, TRAINING, MESSAGE,
+        LEAGUE, FA_CUP, COUNTY_CUP, TEST_MATCH, FRIENDLY, TRAINING, MESSAGE,
         /** QOL-05: deadlines: the retained list opens / closes, a draw, a letter's reply-by day */
         RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE
     }
@@ -241,6 +241,8 @@ public final class CalendarData {
             return "category.cup";
         case COUNTY_CUP:
             return "category.recruitment";
+        case TEST_MATCH:
+            return "category.authority";
         case TRAINING:
             return "state.warning";
         case MESSAGE:
@@ -322,6 +324,9 @@ public final class CalendarData {
         Integer type = m.getMatchType();
         if (type != null && type == Match.LEAGUE_MATCH) {
             return Kind.LEAGUE;
+        }
+        if (m.isTestMatch()) { // LG-1892g: not a cup tie
+            return Kind.TEST_MATCH;
         }
         if (type != null && type == Match.CUP_MATCH) {
             for (Competition c : competitions) {

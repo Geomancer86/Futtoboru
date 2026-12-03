@@ -465,7 +465,7 @@ public final class TestMatches {
     }
 
     /** The tie's match by id, from either club's fixtures or results. */
-    static Match find(SaveGame game, TestMatchTie tie, Long matchId) {
+    public static Match find(SaveGame game, TestMatchTie tie, Long matchId) {
         if (game == null || matchId == null) {
             return null;
         }
@@ -543,7 +543,7 @@ public final class TestMatches {
     }
 
     /** The ground's name for a letter: the neutral ground's, else the First Division club's own. */
-    static String groundName(SaveGame game, TestMatchTie tie) {
+    public static String groundName(SaveGame game, TestMatchTie tie) {
         Stadium s = null;
         if (tie.getVenue() != null) {
             s = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGroundByDataId(tie.getVenue()) : null;
@@ -615,7 +615,7 @@ public final class TestMatches {
         return letter;
     }
 
-    private static String scores(SaveGame game, TestMatchTie tie) {
+    public static String scores(SaveGame game, TestMatchTie tie) {
         List<String> out = new ArrayList<>();
         for (Long id : tie.getMatchIds()) {
             Match m = find(game, tie, id);
@@ -627,7 +627,7 @@ public final class TestMatches {
         return String.join("; ", out);
     }
 
-    private static String meaning(SaveGame game, League fl, League second, TestMatchTie tie) {
+    public static String meaning(SaveGame game, League fl, League second, TestMatchTie tie) {
         if (tie.isDecidedByCommittee()) {
             return LanguageModLoader.format("test_matches_line_committee", name(game, tie.getFirstClubId()),
                     fl.getName());

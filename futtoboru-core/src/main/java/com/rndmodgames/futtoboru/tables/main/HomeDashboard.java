@@ -148,7 +148,8 @@ public final class HomeDashboard {
         long days = today == null ? 0
                 : ChronoUnit.DAYS.between(today.toLocalDate(), next.getMatchDateTime().toLocalDate());
         return new Fixture(next.getMatchDateTime(), opponent != null ? opponent.getName() : null, home,
-                matchType(next), competitionName(game, next.getCompetitionId()), days);
+                matchType(next), next.isTestMatch() ? com.rndmodgames.localization.LanguageModLoader.getValue("test_match_name") // LG-1892g
+                        : competitionName(game, next.getCompetitionId()), days);
     }
 
     static Result lastResult(SaveGame game, Club club) {

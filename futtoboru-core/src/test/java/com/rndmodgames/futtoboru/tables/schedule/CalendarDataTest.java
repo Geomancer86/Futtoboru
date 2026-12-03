@@ -177,6 +177,15 @@ class CalendarDataTest {
         assertEquals(1, CalendarData.upcoming(LocalDate.of(1888, 10, 16), club, List.of(), NAMES::get, 1).size());
     }
 
+    /** LG-1892g (D31): a test match is not an FA Cup tie on the calendar */
+    @Test
+    void aTestMatchIsItsOwnKind() {
+        Match test = match(40, Match.CUP_MATCH, 1, 2, LocalDate.of(1893, 4, 22), false, 0, 0);
+        test.setTestMatch(true);
+        assertEquals(Kind.TEST_MATCH, CalendarData.kindOf(test, List.of()));
+        assertEquals(Kind.FA_CUP, CalendarData.kindOf(match(41, Match.CUP_MATCH, 1, 2, LocalDate.of(1893, 2, 4), false, 0, 0), List.of()));
+    }
+
     @Test
     void everyKindHasAColour() {
         for (Kind kind : Kind.values()) {

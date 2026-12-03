@@ -127,6 +127,13 @@ public class CompetitionsScreenTable extends VisTable {
                 });
         }
 
+        // LG-1892g: the test matches between the divisions, once a series exists
+        com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests =
+            com.rndmodgames.futtoboru.engine.season.TestMatchReport.latest(currentGame);
+        if (tests != null) {
+            this.add(TestMatchCard.build(tests)).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+
         // --- CUPS SECTION ---
         List<com.rndmodgames.futtoboru.data.Competition> cups = currentGame.getAllCups();
         if (cups != null && !cups.isEmpty()) {
