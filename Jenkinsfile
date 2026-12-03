@@ -17,15 +17,15 @@
 pipeline {
 
     agent {
-        // BUILD_NODE is null on a job's very first run; cron/poll builds use the default: EXECUTOR_BACKUP
-        label "${params.BUILD_NODE ?: 'EXECUTOR_BACKUP'}"
+        // auto (and null on a job's very first run): the job "Futtoboru Windows" builds on TOSHIBA, every other job on EXECUTOR_BACKUP
+        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : (env.JOB_NAME == 'Futtoboru Windows' ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
     }
 
     parameters {
         choice(
             name: 'BUILD_NODE',
-            choices: ['EXECUTOR_BACKUP', 'TOSHIBA'],
-            description: 'Agent to build on. EXECUTOR_BACKUP: Linux VM with xvfb (all tiers). TOSHIBA: Windows laptop agent, 2 executors (fast/slow/full; no xvfb, so smoke and VIEWER_SHOTS stay on EXECUTOR_BACKUP). Use it to offload branch checks and to catch Windows-only test failures'
+            choices: ['auto', 'EXECUTOR_BACKUP', 'TOSHIBA'],
+            description: 'Agent to build on. auto: TOSHIBA for the job "Futtoboru Windows", EXECUTOR_BACKUP otherwise. EXECUTOR_BACKUP: Linux VM with xvfb (all tiers). TOSHIBA: Windows laptop agent, 1 executor (no xvfb: smoke/daily run as full there, VIEWER_SHOTS stays on EXECUTOR_BACKUP). Use it to offload branch checks and to catch Windows-only test failures'
         )
         string(
             name: 'BUILD_BRANCH',
@@ -123,6 +123,10 @@ pipeline {
                         } else {
                             tier = 'fast'
                         }
+                    }
+                    // Windows agents (TOSHIBA) have no xvfb and no GL in the SYSTEM session: the desktop smoke can't run there
+                    if (!isUnix() && (tier == 'smoke' || tier == 'daily')) {
+                        tier = 'full'
                     }
                     env.TIER = tier
                     // T-02: coverage (JaCoCo) only in the long Jenkins runs, never in the fast tier

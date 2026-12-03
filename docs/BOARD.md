@@ -22,7 +22,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | AGE-01 ageing + retirement at the 1 May rollover (WS handover; blocks season 2 / PK-01): yearly age curve on attributes, retirements (player + AI clubs, one path), "Retired" in the close-season letter | BOOK3PRO | `b3/AGE-01` | 2026-12-02 |
 | STAT-WIDGETS watch screen: movable, persistent match-stat panels (producer pick; WS named it open) | BOOK3PRO | `b3/STAT-WIDGETS` | 2026-12-02 |
-| B3 engine/graphics: ANIM-03 visible carry-off (view eases the sim's instant jump: man helped off beside the trainer) + trainers rest on the near touchline of their bench side (view-only) | BOOK3PRO | `b3/ANIM-03` | 2026-12-03 |
+| B3 engine/graphics: SPR-01 per-player look variety (moustache/beard, hair colour, cap, build/height; stable per player, 1888 style), then ANIM-04 full-time scene (three cheers, walk off) | BOOK3PRO | `b3/SPR-01`, `b3/ANIM-04` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
