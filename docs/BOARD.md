@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | ECS-INJ2 (FUT-03 OK): on ECS skip InjuryRules' per-match pre-match roll in the adapter; injuries only from play; carried-in injuries keep availability rules; rewrite hurtMenStartTheEcsMatchWeakened (FUT-03 approved) | WORKSTATION | `ws/ECS-INJ2` | 2026-12-03 |
-| WATCH-QOL (FUT-03 handed): watch-screen QoL for ECS matches (speed keys, jump to next incident, side stats/men-count panel from STAT-01, key-events filter), headless tests | WORKSTATION | `ws/WATCH-QOL` | 2026-12-03 |
 | GFX-FALLBACK (FUT-03 handed): headless checks that fog/light/patch viewer knobs fall back cleanly under GfxBudget (low budget, missing GL features), fix any crash found | WORKSTATION | `ws/GFX-FALLBACK` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
