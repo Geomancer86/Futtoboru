@@ -66,3 +66,8 @@ No staged id (clubs of the tables and play-offs, by country):
 - peru: ADA, Bentín Tacna Heroica, Cajamarca, Cantolao, Comerciantes, Coopsol, Llacuabamba, Moquegua, Pirata, San Marcos, UCV
 - uruguay: Artigas, Central Español, Cerrito, La Luz, Uruguay Montevideo
 - venezuela: Academia Puerto Cabello B, Angostura, Aragua, Atlético El Vigía, Barquisimeto, Deportivo Miranda, Dynamo Puerto, Héroes de Falcón, Monagas B, Real Frontera, Titanes, Ureña
+
+## Fold (R-354, 2026-12-03)
+- `incoming/R-354/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
