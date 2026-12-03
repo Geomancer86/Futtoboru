@@ -30,8 +30,28 @@ public class DisciplineCase implements Serializable {
     private LocalDateTime answeredOn;
     /** The last day the letter waits for an answer; after it the apology is taken as accepted. */
     private LocalDateTime replyBy;
+    /** DIS-03: what the committee decided on a third offence in the season: {@code suspend}, {@code list} or {@code release}. */
+    private String decision;
+    /** DIS-03: the man's offences this football year, this one included. */
+    private Integer nth;
 
     public DisciplineCase() {
+    }
+
+    public String getDecision() {
+        return decision;
+    }
+
+    public void setDecision(String decision) {
+        this.decision = decision;
+    }
+
+    public int getNth() {
+        return nth != null ? nth : 1;
+    }
+
+    public void setNth(Integer nth) {
+        this.nth = nth;
     }
 
     public Long getId() {

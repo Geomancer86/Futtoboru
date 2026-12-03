@@ -59,7 +59,8 @@ class CommitteeTrainingFlowTest extends SaveScreenHarness {
         assertTrue(shown.contains(t("motion_heading")), "the motion card");
         assertTrue(shown.contains(t("committee_members")), "the members");
         assertTrue(shown.contains(c.getMembers().get(0).getFullName()), "a member by name");
-        assertEquals(Motions.KINDS.size(), buttons(t("motion_put")).size(), "one button for each kind of motion");
+        assertEquals(Motions.KINDS.size() + 2, buttons(t("motion_put")).size(), "one button for each kind of motion, and the two rule-book motions (DIS-03)");
+        assertTrue(shown.contains(t("rules_heading")), "the rule book card (DIS-03)");
         assertSound("committee");
     }
 
